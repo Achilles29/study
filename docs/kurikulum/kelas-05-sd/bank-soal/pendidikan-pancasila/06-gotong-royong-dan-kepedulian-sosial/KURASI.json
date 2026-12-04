@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "ea42c79810601ab1fc45af727b12189e19682ddefa5e4d616b9f486becd08aa1",
+  "alignment": "Kerja sama lintas kemampuan sebagai dasar gotong royong serta kepedulian sosial.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/06-gotong-royong-dan-kepedulian-sosial/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "74d6e41510ebf385106af2dfe535fc8dc6e9c0d4a0657ad26f3bb9a26a02158d",
+      "expected_answer": "dipisahkan untuk diperiksa sebelum dihitung sebagai bantuan siap kirim",
+      "reason": "Belum diperiksa tidak sama dengan sudah layak atau sudah rusak.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "e31ef71d49479cef325f95457af12e44cbca48c5ac0f876183aec52f917b5342",
+      "expected_answer": "menambahkan kontribusi pencatatan dan pemeriksaan yang benar-benar dilakukan",
+      "reason": "Kontribusi nyata dapat terjadi di luar foto.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "df9dc61bc7ece555dde7f5c542a6d0529e9f864d7f53b72167500e419ac0a687",
+      "expected_answer": "manfaat acara tidak menghapus tanggung jawab atas dampaknya",
+      "reason": "Keberhasilan acara tidak menghapus tanggung jawab atas dampaknya.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "model": "two parallel preparation roles, then two dependent roles",
+      "calculation": "max(3,5)+2+2=9",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Soal dasar, kunci dan kaitan dengan materi ditinjau dari isi bank terkini; gambar sumber dibuka.",
+    "Kasus sulit ditulis khusus kelas 5, ditinjau kembali untuk batas simpulan, hak, tanggung jawab, kesetaraan dan satu kunci.",
+    "Semua sebelas gambar berbeda paket diperiksa; tiga gambar dasar tetap memakai sumber yang sama.",
+    "Draf status papan informasi diperjelas agar jawaban kemajuan tidak menambahkan fakta yang belum disebut."
+  ],
+  "limits": [
+    "Dasar bersama dipakai untuk penguatan prasyarat; bukan 800 butir baru.",
+    "Pemeriksaan otomatis tidak menjamin semua penafsiran semantik; kurasi membaca tetap diperlukan.",
+    "Label sulit belum dikalibrasi empiris atau dipastikan sebagai kisi-kisi lomba tertentu.",
+    "Paket mengikuti delapan topik rancangan kelas 5; bukan klaim seluruh CP dua tahun Fase C telah tercakup."
+  ]
+}

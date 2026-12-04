@@ -1,0 +1,216 @@
+{
+  "mapel": "Seni Tari",
+  "kelas": "1 SD",
+  "topics": 8,
+  "questions": 800,
+  "difficulty": {
+    "mudah": 240,
+    "sedang": 240,
+    "susah": 320
+  },
+  "per_topic": [
+    {
+      "topic": "Gerak tubuh dan ruang aman",
+      "semester": "Semester 1",
+      "questions": 100,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "susah": 40
+      },
+      "unique_prompts": 100,
+      "images_referenced": [
+        "01-tari-gerak-di-tempat.png",
+        "01-tari-jalur.png",
+        "01-tari-jejak-langkah.png",
+        "01-tari-ruang-aman.png"
+      ],
+      "csv_sha256": "202bb41c9f531b5a19a2fcff0ec131b771fe941b5e188849b765778e17c1cdca",
+      "checks": {
+        "required_fields_complete": true,
+        "four_distinct_options": true,
+        "answer_key_matches_item_specific_correct_option": true,
+        "hard_answers_unique": true,
+        "hard_explanations_unique": true,
+        "hard_question_endings_unique": true,
+        "curriculum_slug_grade_tier": true
+      }
+    },
+    {
+      "topic": "Gerak mengikuti ketukan",
+      "semester": "Semester 1",
+      "questions": 100,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "susah": 40
+      },
+      "unique_prompts": 100,
+      "images_referenced": [
+        "02-kartu-ketukan.png",
+        "02-tempo-lambat-cepat.png"
+      ],
+      "csv_sha256": "8dad9f0dd3bf9d3038352b8fcb84808326c4eb4a96c24060df6e2343889bbdfe",
+      "checks": {
+        "required_fields_complete": true,
+        "four_distinct_options": true,
+        "answer_key_matches_item_specific_correct_option": true,
+        "hard_answers_unique": true,
+        "hard_explanations_unique": true,
+        "hard_question_endings_unique": true,
+        "curriculum_slug_grade_tier": true
+      }
+    },
+    {
+      "topic": "Tinggi-rendah gerak",
+      "semester": "Semester 1",
+      "questions": 100,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "susah": 40
+      },
+      "unique_prompts": 100,
+      "images_referenced": [
+        "03-level-tinggi-rendah.png"
+      ],
+      "csv_sha256": "5d57166d30c62cf3b4bb56613da981814bf67e456c61bfbf11801757c5624c4d",
+      "checks": {
+        "required_fields_complete": true,
+        "four_distinct_options": true,
+        "answer_key_matches_item_specific_correct_option": true,
+        "hard_answers_unique": true,
+        "hard_explanations_unique": true,
+        "hard_question_endings_unique": true,
+        "curriculum_slug_grade_tier": true
+      }
+    },
+    {
+      "topic": "Meniru gerak alam",
+      "semester": "Semester 1",
+      "questions": 100,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "susah": 40
+      },
+      "unique_prompts": 100,
+      "images_referenced": [
+        "04-inspirasi-alam.png",
+        "04-urutan-alam.png"
+      ],
+      "csv_sha256": "e3258035e0038264e06f7c6b13570fda9596fa14c9d75096fc685c25e401013f",
+      "checks": {
+        "required_fields_complete": true,
+        "four_distinct_options": true,
+        "answer_key_matches_item_specific_correct_option": true,
+        "hard_answers_unique": true,
+        "hard_explanations_unique": true,
+        "hard_question_endings_unique": true,
+        "curriculum_slug_grade_tier": true
+      }
+    },
+    {
+      "topic": "Ekspresi wajah sederhana",
+      "semester": "Semester 2",
+      "questions": 100,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "susah": 40
+      },
+      "unique_prompts": 100,
+      "images_referenced": [
+        "05-kartu-ekspresi.png",
+        "05-urutan-ekspresi.png"
+      ],
+      "csv_sha256": "89e944bafceaf6f5816e9cdc99d282b514037bb12dfc0969a1a172fc2be9281a",
+      "checks": {
+        "required_fields_complete": true,
+        "four_distinct_options": true,
+        "answer_key_matches_item_specific_correct_option": true,
+        "hard_answers_unique": true,
+        "hard_explanations_unique": true,
+        "hard_question_endings_unique": true,
+        "curriculum_slug_grade_tier": true
+      }
+    },
+    {
+      "topic": "Gerak bersama teman",
+      "semester": "Semester 2",
+      "questions": 100,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "susah": 40
+      },
+      "unique_prompts": 100,
+      "images_referenced": [
+        "06-aba-aba.png",
+        "06-formasi-kelompok.png"
+      ],
+      "csv_sha256": "e6e1fe8a470c06eee50abcecb0628bbac2d238aebf860e8a27c14fd929097b10",
+      "checks": {
+        "required_fields_complete": true,
+        "four_distinct_options": true,
+        "answer_key_matches_item_specific_correct_option": true,
+        "hard_answers_unique": true,
+        "hard_explanations_unique": true,
+        "hard_question_endings_unique": true,
+        "curriculum_slug_grade_tier": true
+      }
+    },
+    {
+      "topic": "Rangkaian gerak pendek",
+      "semester": "Semester 2",
+      "questions": 100,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "susah": 40
+      },
+      "unique_prompts": 100,
+      "images_referenced": [
+        "07-kartu-urutan.png",
+        "07-pola-ulang.png"
+      ],
+      "csv_sha256": "9358b1888c050790dfb2d1343aeea20e4fcf763779fbfd5e4ac3c1068f8b613e",
+      "checks": {
+        "required_fields_complete": true,
+        "four_distinct_options": true,
+        "answer_key_matches_item_specific_correct_option": true,
+        "hard_answers_unique": true,
+        "hard_explanations_unique": true,
+        "hard_question_endings_unique": true,
+        "curriculum_slug_grade_tier": true
+      }
+    },
+    {
+      "topic": "Pertunjukan dan apresiasi",
+      "semester": "Semester 2",
+      "questions": 100,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "susah": 40
+      },
+      "unique_prompts": 100,
+      "images_referenced": [
+        "08-apresiasi.png",
+        "08-panggung-penonton.png"
+      ],
+      "csv_sha256": "58541814553eb274449aafd1a028dba35428af229e930093b1712f43281c1474",
+      "checks": {
+        "required_fields_complete": true,
+        "four_distinct_options": true,
+        "answer_key_matches_item_specific_correct_option": true,
+        "hard_answers_unique": true,
+        "hard_explanations_unique": true,
+        "hard_question_endings_unique": true,
+        "curriculum_slug_grade_tier": true
+      }
+    }
+  ],
+  "research": "Panduan resmi Seni Tari Fase A-F Kemendikdasmen 2025 dan CP BSKAP 046/H/KR/2025",
+  "note": "Siap ditinjau dan diimpor; belum diimpor oleh generator ini."
+}

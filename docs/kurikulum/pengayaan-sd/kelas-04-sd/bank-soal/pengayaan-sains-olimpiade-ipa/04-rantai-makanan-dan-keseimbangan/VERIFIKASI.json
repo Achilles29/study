@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Produsen, konsumen, pengurai dan jejaring; arah energi eksplisit serta perubahan populasi bersyarat.",
+  "new_author_files": [
+    "science-04.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "science-04.txt",
+      "line": 61,
+      "question_sha256": "c116fc212672855aa21dd70ecd75c49def30c9a4f4473b4ab2f16e439a89e07e",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 68,
+      "question_sha256": "3332fbd40751756727dde2fca5ed77c16f4ba62670c005913cbed8239c301b77",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 69,
+      "question_sha256": "60467e3d89005232cc7328d2f092aad12392ff7065ef437c948babdc9c0889d2",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 70,
+      "question_sha256": "63d61f1e994743d34226adb62ac58d7dd27d21b115046cfb16e135ca3d8c7a89",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 74,
+      "question_sha256": "ce29cfe479ef3f8014c5680ce2d5005d49f17b22b46c65ed181c572d2ab0be7a",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 75,
+      "question_sha256": "c64c425507dfff15e01825e3a1c109c21692715791e2b91c343e951f43a182c2",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 76,
+      "question_sha256": "dae0b20e6d03dd74c7b4368157ad4a8ddd452899e3d12b82932e616ec4fdc5c1",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 77,
+      "question_sha256": "47c840f55b62afa2323ecb9ff164490e15d0f38832849d53609262e4a0f636e8",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 83,
+      "question_sha256": "9ba24f3c4c16d68f871dd9311c9176b2565f5a7381bf5e0209d7e760396c77bd",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 87,
+      "question_sha256": "ac8ea4880f2551245cd4f7446c63e251ba89540d41ecb18b479fb3f64008c993",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 91,
+      "question_sha256": "46a9b08bf5ffd13bab7ad2e2f8319e4abc1c874699555017ff0ff4014edc1e24",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 92,
+      "question_sha256": "1f61ff45c5f4ee875317e977724081af2ddce1694f45fcb9e2b40f6fd5b8c7c7",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 96,
+      "question_sha256": "a144830106a56f75e2b1d216b457c73158db5d963323747807b6bf405135ccdd",
+      "result": "passed"
+    },
+    {
+      "file": "science-04.txt",
+      "line": 99,
+      "question_sha256": "4e0e5ba649499ee77a679d545ed373a5c8dea4e296ece30999c2de095e1c7889",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

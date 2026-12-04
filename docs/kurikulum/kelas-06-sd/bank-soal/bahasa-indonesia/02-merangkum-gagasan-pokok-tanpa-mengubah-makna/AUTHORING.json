@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Ruang baca menambah layanan peminjaman pada Jumat. Hari Senin dan Rabu tetap dibuka. Penambahan ini dicoba selama satu bulan, lalu dievaluasi berdasarkan catatan pengunjung.\n\nGagasan inti paragraf ini apa?",
+    "answer": "uji coba tambahan hari peminjaman",
+    "wrong": [
+      "penghapusan jadwal lama",
+      "penggantian seluruh petugas",
+      "pembangunan ruang baru"
+    ],
+    "explanation": "Paragraf berpusat pada tambahan layanan Jumat yang masih berupa percobaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 1,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ruang baca menambah layanan peminjaman pada Jumat. Hari Senin dan Rabu tetap dibuka. Penambahan ini dicoba selama satu bulan, lalu dievaluasi berdasarkan catatan pengunjung.\n\nHari baru yang ditambahkan ialah kapan?",
+    "answer": "Jumat",
+    "wrong": [
+      "Senin",
+      "Rabu",
+      "Minggu"
+    ],
+    "explanation": "Jumat dinyatakan sebagai hari tambahan; dua hari lainnya tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ruang baca menambah layanan peminjaman pada Jumat. Hari Senin dan Rabu tetap dibuka. Penambahan ini dicoba selama satu bulan, lalu dievaluasi berdasarkan catatan pengunjung.\n\nInformasi durasi yang perlu dijaga dalam ringkasan?",
+    "answer": "uji coba satu bulan",
+    "wrong": [
+      "berlaku selamanya",
+      "sudah berjalan satu tahun",
+      "hanya satu kali kunjungan"
+    ],
+    "explanation": "Durasi menentukan batas berlakunya percobaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Warga menanam pohon di tepi lapangan. Mereka juga membuat jadwal penyiraman karena bibit memerlukan perawatan. Pada akhir pekan pertama, dua bibit layu dan diperiksa penyebabnya.\n\nTopik utamanya apa?",
+    "answer": "penanaman dan perawatan bibit",
+    "wrong": [
+      "pembangunan lapangan baru",
+      "penggantian seluruh warga",
+      "perlombaan menyiram tercepat"
+    ],
+    "explanation": "Penanaman dihubungkan dengan perawatan dan pemantauan bibit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Warga menanam pohon di tepi lapangan. Mereka juga membuat jadwal penyiraman karena bibit memerlukan perawatan. Pada akhir pekan pertama, dua bibit layu dan diperiksa penyebabnya.\n\nMengapa jadwal penyiraman dibuat?",
+    "answer": "bibit perlu dirawat",
+    "wrong": [
+      "semua bibit sudah mati",
+      "lapangan akan dijual",
+      "warga berhenti menanam"
+    ],
+    "explanation": "Alasan tersebut dinyatakan langsung setelah kegiatan penanaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Warga menanam pohon di tepi lapangan. Mereka juga membuat jadwal penyiraman karena bibit memerlukan perawatan. Pada akhir pekan pertama, dua bibit layu dan diperiksa penyebabnya.\n\nApa yang diketahui tentang dua bibit?",
+    "answer": "layu pada akhir pekan pertama",
+    "wrong": [
+      "pasti mati sejak ditanam",
+      "sudah pulih seluruhnya",
+      "tidak pernah disiram menurut bukti pasti"
+    ],
+    "explanation": "Teks hanya memastikan kondisi layu dan pemeriksaan sebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam cerita, Lila mengira buku catatannya hilang. Ia hampir menuduh adiknya, tetapi memilih mencari dahulu. Buku itu ternyata terselip di tasnya sendiri. Lila kemudian meminta maaf karena sempat berbicara ketus.\n\nMasalah awal Lila apa?",
+    "answer": "mengira catatannya hilang",
+    "wrong": [
+      "ingin membeli tas",
+      "tak punya adik",
+      "tak bisa membaca buku"
+    ],
+    "explanation": "Perasaan kehilangan memulai rangkaian konflik cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam cerita, Lila mengira buku catatannya hilang. Ia hampir menuduh adiknya, tetapi memilih mencari dahulu. Buku itu ternyata terselip di tasnya sendiri. Lila kemudian meminta maaf karena sempat berbicara ketus.\n\nDi mana buku ditemukan?",
+    "answer": "di tas Lila",
+    "wrong": [
+      "di lemari adik",
+      "di ruang baca",
+      "di halaman rumah"
+    ],
+    "explanation": "Teks menyebut buku terselip di tasnya sendiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam cerita, Lila mengira buku catatannya hilang. Ia hampir menuduh adiknya, tetapi memilih mencari dahulu. Buku itu ternyata terselip di tasnya sendiri. Lila kemudian meminta maaf karena sempat berbicara ketus.\n\nTindakan pada akhir cerita?",
+    "answer": "meminta maaf",
+    "wrong": [
+      "menyembunyikan buku",
+      "membeli catatan baru",
+      "menuduh tanpa mencari"
+    ],
+    "explanation": "Permintaan maaf menutup kejadian setelah kekeliruan diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saringan P menahan lebih banyak potongan daun daripada Q dalam uji kelas. Air hasil keduanya masih harus diperiksa mutunya. Guru menegaskan bahwa tampak lebih bening belum berarti aman diminum.\n\nApa yang dibandingkan?",
+    "answer": "kemampuan menahan potongan daun",
+    "wrong": [
+      "harga semua saringan",
+      "kecepatan siswa minum",
+      "suhu ruang kelas"
+    ],
+    "explanation": "Perbandingan yang dicatat menyangkut potongan daun yang tertahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saringan P menahan lebih banyak potongan daun daripada Q dalam uji kelas. Air hasil keduanya masih harus diperiksa mutunya. Guru menegaskan bahwa tampak lebih bening belum berarti aman diminum.\n\nMana menahan lebih banyak potongan daun?",
+    "answer": "P",
+    "wrong": [
+      "Q",
+      "keduanya sama menurut teks",
+      "tidak ada yang diuji"
+    ],
+    "explanation": "Hasil perbandingan dinyatakan langsung pada kalimat pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saringan P menahan lebih banyak potongan daun daripada Q dalam uji kelas. Air hasil keduanya masih harus diperiksa mutunya. Guru menegaskan bahwa tampak lebih bening belum berarti aman diminum.\n\nHal yang belum dipastikan?",
+    "answer": "keamanan air untuk diminum",
+    "wrong": [
+      "adanya dua saringan",
+      "P menahan lebih banyak daun",
+      "guru memberi penegasan"
+    ],
+    "explanation": "Mutu air masih perlu pemeriksaan lebih lanjut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 4,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pasar desa mulai menyediakan tempat isi ulang air bagi pedagang. Pengelola berharap botol sekali pakai berkurang. Jumlah sampah akan dicatat selama empat pekan untuk menilai hasilnya.\n\nKegiatan baru yang dijelaskan?",
+    "answer": "penyediaan tempat isi ulang",
+    "wrong": [
+      "penutupan pasar",
+      "pelarangan seluruh minuman",
+      "pembangunan pabrik botol"
+    ],
+    "explanation": "Tempat isi ulang merupakan tindakan yang sudah dimulai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pasar desa mulai menyediakan tempat isi ulang air bagi pedagang. Pengelola berharap botol sekali pakai berkurang. Jumlah sampah akan dicatat selama empat pekan untuk menilai hasilnya.\n\nApa harapan pengelola?",
+    "answer": "botol sekali pakai berkurang",
+    "wrong": [
+      "semua pedagang pindah",
+      "pasar hanya buka empat hari",
+      "air tidak lagi dibutuhkan"
+    ],
+    "explanation": "Harapan berbeda dari hasil yang sudah terukur.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 5,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pasar desa mulai menyediakan tempat isi ulang air bagi pedagang. Pengelola berharap botol sekali pakai berkurang. Jumlah sampah akan dicatat selama empat pekan untuk menilai hasilnya.\n\nBerapa lama sampah akan dicatat?",
+    "answer": "empat pekan",
+    "wrong": [
+      "empat tahun",
+      "satu hari",
+      "dua bulan"
+    ],
+    "explanation": "Durasi pencatatan disebut langsung dalam teks.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 5,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rafi membantu ibunya menyiapkan pameran foto lama. Ia menulis tahun dan asal setiap foto, bukan sekadar judul yang menarik. Ketika satu foto belum diketahui tahunnya, ia memberi keterangan “tahun belum dipastikan”.\n\nApa pekerjaan Rafi?",
+    "answer": "menyiapkan keterangan foto lama",
+    "wrong": [
+      "memotret seluruh kota",
+      "menjual kamera baru",
+      "mengganti semua foto"
+    ],
+    "explanation": "Kegiatannya menulis informasi yang menjelaskan asal foto.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 6,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rafi membantu ibunya menyiapkan pameran foto lama. Ia menulis tahun dan asal setiap foto, bukan sekadar judul yang menarik. Ketika satu foto belum diketahui tahunnya, ia memberi keterangan “tahun belum dipastikan”.\n\nInformasi yang dicatat untuk setiap foto?",
+    "answer": "tahun dan asal",
+    "wrong": [
+      "harga kamera dan pemilik tas",
+      "nama semua pengunjung",
+      "jumlah gedung di kota"
+    ],
+    "explanation": "Dua jenis informasi itu dinyatakan langsung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 6,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rafi membantu ibunya menyiapkan pameran foto lama. Ia menulis tahun dan asal setiap foto, bukan sekadar judul yang menarik. Ketika satu foto belum diketahui tahunnya, ia memberi keterangan “tahun belum dipastikan”.\n\nApa yang dilakukan saat tahun belum diketahui?",
+    "answer": "menandai belum dipastikan",
+    "wrong": [
+      "mengarang tahun agar lengkap",
+      "menghapus seluruh pameran",
+      "menganggap foto baru"
+    ],
+    "explanation": "Status ketidakpastian dicatat secara terbuka.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 6,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelas mengadakan pertukaran buku secara sukarela. Buku harus layak dibaca, dan pemilik menulis nama serta judul pada daftar untuk mencegah tertukar. Buku yang tidak ikut pertukaran tetap menjadi milik masing-masing.\n\nSifat keikutsertaan kegiatan?",
+    "answer": "sukarela",
+    "wrong": [
+      "wajib bagi semua",
+      "ditentukan harga buku",
+      "hanya untuk petugas"
+    ],
+    "explanation": "Kata sukarela menyatakan peserta memilih ikut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 7,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelas mengadakan pertukaran buku secara sukarela. Buku harus layak dibaca, dan pemilik menulis nama serta judul pada daftar untuk mencegah tertukar. Buku yang tidak ikut pertukaran tetap menjadi milik masing-masing.\n\nSyarat kondisi buku?",
+    "answer": "layak dibaca",
+    "wrong": [
+      "harus baru dibeli",
+      "harus bersampul merah",
+      "harus berbahasa asing"
+    ],
+    "explanation": "Teks tidak membatasi kebaruan atau warna buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 7,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelas mengadakan pertukaran buku secara sukarela. Buku harus layak dibaca, dan pemilik menulis nama serta judul pada daftar untuk mencegah tertukar. Buku yang tidak ikut pertukaran tetap menjadi milik masing-masing.\n\nTujuan daftar pemilik dan judul?",
+    "answer": "mencegah tertukar",
+    "wrong": [
+      "menentukan nilai ujian",
+      "menghitung harga toko",
+      "membatalkan kepemilikan"
+    ],
+    "explanation": "Daftar menghubungkan buku dengan pemilik pada kegiatan tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 7,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Petani memakai catatan hujan dan keadaan tanah untuk menentukan waktu menanam. Pengalaman tahun lalu menjadi pembanding, tetapi keputusan juga mengikuti kondisi sekarang. Satu hari hujan belum tentu menggambarkan seluruh musim.\n\nKeputusan yang dibahas?",
+    "answer": "waktu menanam",
+    "wrong": [
+      "harga seragam",
+      "nama desa baru",
+      "warna wadah"
+    ],
+    "explanation": "Semua informasi diarahkan pada penentuan waktu tanam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 8,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Petani memakai catatan hujan dan keadaan tanah untuk menentukan waktu menanam. Pengalaman tahun lalu menjadi pembanding, tetapi keputusan juga mengikuti kondisi sekarang. Satu hari hujan belum tentu menggambarkan seluruh musim.\n\nDua data keadaan yang disebut?",
+    "answer": "hujan dan tanah",
+    "wrong": [
+      "jumlah toko dan kursi",
+      "warna rumah dan buku",
+      "nama jalan dan murid"
+    ],
+    "explanation": "Keduanya berkaitan langsung dengan kondisi penanaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 8,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Petani memakai catatan hujan dan keadaan tanah untuk menentukan waktu menanam. Pengalaman tahun lalu menjadi pembanding, tetapi keputusan juga mengikuti kondisi sekarang. Satu hari hujan belum tentu menggambarkan seluruh musim.\n\nPengalaman tahun lalu dipakai sebagai apa?",
+    "answer": "pembanding",
+    "wrong": [
+      "jaminan keadaan pasti sama",
+      "pengganti semua pengamatan kini",
+      "larangan mengubah keputusan"
+    ],
+    "explanation": "Pengalaman membantu perbandingan tetapi kondisi kini tetap diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 8,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mira membaca cerpen tentang anak yang menolak bantuan agar dianggap mandiri. Setelah pekerjaannya hampir gagal, tokoh itu belajar membagi tugas dan meminta bantuan yang sesuai. Mira menilai perubahan sikap tokoh membuat akhir cerita masuk akal.\n\nPerubahan tokoh yang disebut?",
+    "answer": "dari menolak bantuan menjadi bekerja sama",
+    "wrong": [
+      "dari suka membaca menjadi tidur",
+      "dari berkebun menjadi berdagang",
+      "dari menulis menjadi melukis"
+    ],
+    "explanation": "Perubahan sikap berkaitan langsung dengan bantuan dan pembagian tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 9,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mira membaca cerpen tentang anak yang menolak bantuan agar dianggap mandiri. Setelah pekerjaannya hampir gagal, tokoh itu belajar membagi tugas dan meminta bantuan yang sesuai. Mira menilai perubahan sikap tokoh membuat akhir cerita masuk akal.\n\nBagian yang merupakan penilaian Mira?",
+    "answer": "perubahan sikap membuat akhir masuk akal",
+    "wrong": [
+      "tokoh menolak bantuan",
+      "pekerjaan hampir gagal",
+      "tokoh membagi tugas"
+    ],
+    "explanation": "Penilaian menyatakan pertimbangan pembaca tentang kualitas cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 9,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mira membaca cerpen tentang anak yang menolak bantuan agar dianggap mandiri. Setelah pekerjaannya hampir gagal, tokoh itu belajar membagi tugas dan meminta bantuan yang sesuai. Mira menilai perubahan sikap tokoh membuat akhir cerita masuk akal.\n\nRingkasan alur perlu mempertahankan apa?",
+    "answer": "masalah, perubahan sikap, dan akibatnya",
+    "wrong": [
+      "nama semua buku di rak",
+      "harga cerpen",
+      "biografi penulis yang tak disebut"
+    ],
+    "explanation": "Ringkasan cerita memilih unsur yang membentuk hubungan kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 9,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan kelas membandingkan dua jalur ke kebun. Jalur A lebih pendek tetapi melewati tangga. Jalur B lebih panjang dan memiliki jalur landai. Kelompok memilih B agar semua anggota dapat ikut dengan akses yang sesuai.\n\nApa yang dibandingkan?",
+    "answer": "dua jalur ke kebun",
+    "wrong": [
+      "dua jenis tanaman",
+      "dua harga alat",
+      "dua jadwal ujian"
+    ],
+    "explanation": "Perbandingan mencakup panjang dan kondisi akses rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 10,
+      "line": 65
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan kelas membandingkan dua jalur ke kebun. Jalur A lebih pendek tetapi melewati tangga. Jalur B lebih panjang dan memiliki jalur landai. Kelompok memilih B agar semua anggota dapat ikut dengan akses yang sesuai.\n\nMengapa B dipilih?",
+    "answer": "aksesnya lebih sesuai bagi semua anggota",
+    "wrong": [
+      "selalu paling pendek",
+      "mempunyai tangga lebih tinggi",
+      "tidak menuju kebun"
+    ],
+    "explanation": "Keputusan mempertimbangkan kebutuhan akses, bukan panjang semata.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 10,
+      "line": 66
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan kelas membandingkan dua jalur ke kebun. Jalur A lebih pendek tetapi melewati tangga. Jalur B lebih panjang dan memiliki jalur landai. Kelompok memilih B agar semua anggota dapat ikut dengan akses yang sesuai.\n\nSifat jalur A yang disebut?",
+    "answer": "lebih pendek tetapi bertangga",
+    "wrong": [
+      "lebih panjang dan landai",
+      "tanpa jalan sama sekali",
+      "ditutup permanen"
+    ],
+    "explanation": "Dua sifat A perlu dibaca bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 10,
+      "line": 67
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ruang baca menambah layanan peminjaman pada Jumat. Hari Senin dan Rabu tetap dibuka. Penambahan ini dicoba selama satu bulan, lalu dievaluasi berdasarkan catatan pengunjung.\n\nRingkasan mana mempertahankan makna?",
+    "answer": "Ruang baca mencoba layanan Jumat selama sebulan tanpa menghapus Senin dan Rabu.",
+    "wrong": [
+      "Ruang baca mengganti Senin dan Rabu dengan Jumat selamanya.",
+      "Ruang baca telah membuktikan Jumat selalu paling ramai.",
+      "Ruang baca ditutup sebulan untuk mengevaluasi pengunjung."
+    ],
+    "explanation": "Kunci mempertahankan tambahan, durasi dan kelanjutan jadwal lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ruang baca menambah layanan peminjaman pada Jumat. Hari Senin dan Rabu tetap dibuka. Penambahan ini dicoba selama satu bulan, lalu dievaluasi berdasarkan catatan pengunjung.\n\nMenghapus kata “dicoba” lalu menulis “ditetapkan permanen” mengubah apa?",
+    "answer": "status kebijakan",
+    "wrong": [
+      "nama ruang",
+      "urutan hari kalender",
+      "jenis buku"
+    ],
+    "explanation": "Percobaan belum sama dengan keputusan permanen.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ruang baca menambah layanan peminjaman pada Jumat. Hari Senin dan Rabu tetap dibuka. Penambahan ini dicoba selama satu bulan, lalu dievaluasi berdasarkan catatan pengunjung.\n\nCatatan pengunjung dalam teks berfungsi sebagai apa?",
+    "answer": "bahan evaluasi layanan",
+    "wrong": [
+      "bukti semua hari pasti ramai",
+      "syarat menjadi petugas",
+      "daftar buku yang rusak"
+    ],
+    "explanation": "Catatan dipakai untuk menilai percobaan, bukan membuktikan hasil yang belum diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 1,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Warga menanam pohon di tepi lapangan. Mereka juga membuat jadwal penyiraman karena bibit memerlukan perawatan. Pada akhir pekan pertama, dua bibit layu dan diperiksa penyebabnya.\n\nKalimat ringkas yang sesuai?",
+    "answer": "Warga menanam dan merawat pohon serta memeriksa dua bibit yang layu.",
+    "wrong": [
+      "Warga gagal merawat seluruh pohon karena dua bibit layu.",
+      "Semua pohon layu akibat tak pernah disiram.",
+      "Penyiraman telah membuat setiap bibit tumbuh sama cepat."
+    ],
+    "explanation": "Ringkasan menjaga cakupan dua bibit dan tidak mengarang sebab.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Warga menanam pohon di tepi lapangan. Mereka juga membuat jadwal penyiraman karena bibit memerlukan perawatan. Pada akhir pekan pertama, dua bibit layu dan diperiksa penyebabnya.\n\nRincian mana tidak boleh ditambahkan tanpa sumber?",
+    "answer": "penyebab pasti kedua bibit layu",
+    "wrong": [
+      "adanya jadwal penyiraman",
+      "lokasi tepi lapangan",
+      "adanya pemeriksaan bibit"
+    ],
+    "explanation": "Penyebab belum dilaporkan; baru sedang diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 2,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Warga menanam pohon di tepi lapangan. Mereka juga membuat jadwal penyiraman karena bibit memerlukan perawatan. Pada akhir pekan pertama, dua bibit layu dan diperiksa penyebabnya.\n\nRingkasan “warga menanam pohon” belum mencakup bagian penting apa?",
+    "answer": "perawatan dan pemantauan sesudah menanam",
+    "wrong": [
+      "nama semua warga",
+      "harga alat yang tak disebut",
+      "tanggal lahir penanam"
+    ],
+    "explanation": "Paragraf juga menekankan tanggung jawab perawatan setelah penanaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 2,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam cerita, Lila mengira buku catatannya hilang. Ia hampir menuduh adiknya, tetapi memilih mencari dahulu. Buku itu ternyata terselip di tasnya sendiri. Lila kemudian meminta maaf karena sempat berbicara ketus.\n\nRingkasan yang menjaga urutan cerita?",
+    "answer": "Lila mencari catatan yang disangka hilang, menemukannya di tas sendiri, lalu meminta maaf.",
+    "wrong": [
+      "Adik mengambil catatan Lila lalu mengembalikannya setelah dimarahi.",
+      "Lila meminta maaf sebelum kehilangan buku dan tidak mencarinya.",
+      "Lila kehilangan buku selamanya karena tasnya rusak."
+    ],
+    "explanation": "Urutan dan pelaku tidak boleh berubah saat cerita diringkas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 3,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam cerita, Lila mengira buku catatannya hilang. Ia hampir menuduh adiknya, tetapi memilih mencari dahulu. Buku itu ternyata terselip di tasnya sendiri. Lila kemudian meminta maaf karena sempat berbicara ketus.\n\nMengapa “adiknya mencuri buku” tidak tepat ditulis?",
+    "answer": "tindakan itu tidak terbukti dalam cerita",
+    "wrong": [
+      "adiknya tak boleh muncul di ringkasan",
+      "buku tidak pernah ada",
+      "semua cerita harus tanpa konflik"
+    ],
+    "explanation": "Dugaan tokoh bukan fakta kejadian yang disahkan cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 3,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam cerita, Lila mengira buku catatannya hilang. Ia hampir menuduh adiknya, tetapi memilih mencari dahulu. Buku itu ternyata terselip di tasnya sendiri. Lila kemudian meminta maaf karena sempat berbicara ketus.\n\nPesan yang paling terkait peristiwa?",
+    "answer": "periksa keadaan sebelum menuduh dan perbaiki sikap yang keliru",
+    "wrong": [
+      "setiap buku hilang pasti dicuri",
+      "mencari barang tidak perlu dilakukan",
+      "adik selalu mengetahui semua barang"
+    ],
+    "explanation": "Pesan mengikuti pilihan mencari, temuan di tas dan permintaan maaf.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 3,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saringan P menahan lebih banyak potongan daun daripada Q dalam uji kelas. Air hasil keduanya masih harus diperiksa mutunya. Guru menegaskan bahwa tampak lebih bening belum berarti aman diminum.\n\nRingkasan tepat?",
+    "answer": "P lebih banyak menahan daun daripada Q, tetapi mutu air keduanya belum dipastikan.",
+    "wrong": [
+      "P menghasilkan air pasti aman karena lebih bening.",
+      "Q tidak menahan daun sama sekali sehingga semua hasilnya gagal.",
+      "Guru menyatakan semua saringan selalu membersihkan seluruh zat."
+    ],
+    "explanation": "Ringkasan mempertahankan hasil khusus sekaligus keterbatasannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 4,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saringan P menahan lebih banyak potongan daun daripada Q dalam uji kelas. Air hasil keduanya masih harus diperiksa mutunya. Guru menegaskan bahwa tampak lebih bening belum berarti aman diminum.\n\nKata penghubung yang sesuai antara hasil dan batasnya?",
+    "answer": "tetapi",
+    "wrong": [
+      "karena itu pasti",
+      "sebelum adanya",
+      "sehingga semua"
+    ],
+    "explanation": "Hubungan kalimat menunjukkan pembatasan kesimpulan, bukan jaminan keamanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 4,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saringan P menahan lebih banyak potongan daun daripada Q dalam uji kelas. Air hasil keduanya masih harus diperiksa mutunya. Guru menegaskan bahwa tampak lebih bening belum berarti aman diminum.\n\nMengapa “P lebih baik untuk semua tujuan” melampaui teks?",
+    "answer": "hanya satu kemampuan yang dibandingkan",
+    "wrong": [
+      "teks tidak menyebut P",
+      "semua tujuan sudah diuji",
+      "Q pasti tak berfungsi"
+    ],
+    "explanation": "Data satu aspek tidak mewakili semua ukuran mutu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 4,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pasar desa mulai menyediakan tempat isi ulang air bagi pedagang. Pengelola berharap botol sekali pakai berkurang. Jumlah sampah akan dicatat selama empat pekan untuk menilai hasilnya.\n\nRingkasan yang mempertahankan status bukti?",
+    "answer": "Pasar menyediakan isi ulang untuk mengurangi botol sekali pakai dan akan mencatat sampah empat pekan.",
+    "wrong": [
+      "Isi ulang telah terbukti menghapus semua sampah pasar.",
+      "Pedagang dilarang membawa semua botol mulai hari ini.",
+      "Pengelola sudah menyelesaikan pengamatan empat pekan."
+    ],
+    "explanation": "Kunci membedakan tindakan kini, tujuan dan pengamatan yang direncanakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 5,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pasar desa mulai menyediakan tempat isi ulang air bagi pedagang. Pengelola berharap botol sekali pakai berkurang. Jumlah sampah akan dicatat selama empat pekan untuk menilai hasilnya.\n\nMengubah “berharap” menjadi “membuktikan” menyebabkan apa?",
+    "answer": "tujuan disamakan dengan hasil yang belum diukur",
+    "wrong": [
+      "durasi pencatatan tetap pasti sama",
+      "nama pasar berubah",
+      "jenis pedagang bertambah"
+    ],
+    "explanation": "Kata tersebut menyatakan tingkat dukungan bukti yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 5,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pasar desa mulai menyediakan tempat isi ulang air bagi pedagang. Pengelola berharap botol sekali pakai berkurang. Jumlah sampah akan dicatat selama empat pekan untuk menilai hasilnya.\n\nBagian “untuk menilai hasilnya” menunjukkan fungsi pencatatan apa?",
+    "answer": "evaluasi",
+    "wrong": [
+      "hiasan laporan",
+      "penutupan kegiatan",
+      "penggantian pedagang"
+    ],
+    "explanation": "Pencatatan membantu menilai dampak tindakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 5,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rafi membantu ibunya menyiapkan pameran foto lama. Ia menulis tahun dan asal setiap foto, bukan sekadar judul yang menarik. Ketika satu foto belum diketahui tahunnya, ia memberi keterangan “tahun belum dipastikan”.\n\nRingkasan terbaik menurut isi?",
+    "answer": "Rafi memberi keterangan asal dan tahun foto serta menandai tahun yang belum pasti.",
+    "wrong": [
+      "Rafi mengetahui semua tahun foto dan menggantinya dengan judul.",
+      "Rafi menghapus foto yang belum diketahui tahun pembuatannya.",
+      "Pameran Rafi hanya menampilkan foto yang baru diambil."
+    ],
+    "explanation": "Kunci mempertahankan kegiatan utama dan penanganan informasi yang belum diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 6,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rafi membantu ibunya menyiapkan pameran foto lama. Ia menulis tahun dan asal setiap foto, bukan sekadar judul yang menarik. Ketika satu foto belum diketahui tahunnya, ia memberi keterangan “tahun belum dipastikan”.\n\nMengapa tindakan terakhir penting dalam ringkasan?",
+    "answer": "menunjukkan ketelitian Rafi terhadap bukti",
+    "wrong": [
+      "membuktikan semua foto palsu",
+      "menentukan kamera yang dipakai",
+      "menyatakan pameran gagal"
+    ],
+    "explanation": "Status tahun yang tidak dikarang memberi makna pada sikap tokoh.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 6,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rafi membantu ibunya menyiapkan pameran foto lama. Ia menulis tahun dan asal setiap foto, bukan sekadar judul yang menarik. Ketika satu foto belum diketahui tahunnya, ia memberi keterangan “tahun belum dipastikan”.\n\nKeterangan “semua tahun telah diketahui” bertentangan dengan bagian mana?",
+    "answer": "satu tahun belum dipastikan",
+    "wrong": [
+      "judul perlu menarik",
+      "Rafi membantu ibu",
+      "foto dipamerkan"
+    ],
+    "explanation": "Ada informasi eksplisit tentang foto yang tahunnya belum diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 6,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelas mengadakan pertukaran buku secara sukarela. Buku harus layak dibaca, dan pemilik menulis nama serta judul pada daftar untuk mencegah tertukar. Buku yang tidak ikut pertukaran tetap menjadi milik masing-masing.\n\nRingkasan yang sesuai?",
+    "answer": "Pertukaran buku berlangsung sukarela dengan buku layak baca dan daftar pemilik/judul untuk mencegah tertukar.",
+    "wrong": [
+      "Semua murid wajib menyerahkan seluruh bukunya menjadi milik kelas.",
+      "Hanya buku baru yang boleh ditukar karena harga menentukan peserta.",
+      "Daftar pemilik dipakai untuk mengambil buku yang tidak ikut kegiatan."
+    ],
+    "explanation": "Ringkasan mempertahankan syarat tanpa memperluas cakupan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 7,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelas mengadakan pertukaran buku secara sukarela. Buku harus layak dibaca, dan pemilik menulis nama serta judul pada daftar untuk mencegah tertukar. Buku yang tidak ikut pertukaran tetap menjadi milik masing-masing.\n\nKalimat “seluruh buku menjadi milik kelas” mengubah apa?",
+    "answer": "cakupan buku dan kepemilikannya",
+    "wrong": [
+      "warna sampul buku",
+      "tempat daftar dicetak",
+      "jumlah baris judul"
+    ],
+    "explanation": "Teks menjaga kepemilikan buku yang tidak ikut, bukan memindahkan semuanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 7,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelas mengadakan pertukaran buku secara sukarela. Buku harus layak dibaca, dan pemilik menulis nama serta judul pada daftar untuk mencegah tertukar. Buku yang tidak ikut pertukaran tetap menjadi milik masing-masing.\n\nJika harus dipadatkan menjadi satu kalimat, rincian mana tetap penting?",
+    "answer": "sukarela dan syarat buku",
+    "wrong": [
+      "harga buku yang tidak disebut",
+      "nama toko yang tidak disebut",
+      "waktu beli yang tidak disebut"
+    ],
+    "explanation": "Sifat keikutsertaan serta syarat benda memengaruhi makna kegiatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 7,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Petani memakai catatan hujan dan keadaan tanah untuk menentukan waktu menanam. Pengalaman tahun lalu menjadi pembanding, tetapi keputusan juga mengikuti kondisi sekarang. Satu hari hujan belum tentu menggambarkan seluruh musim.\n\nRingkasan akurat?",
+    "answer": "Petani mempertimbangkan catatan hujan, tanah dan pengalaman sambil menilai kondisi kini.",
+    "wrong": [
+      "Petani selalu memakai tanggal tahun lalu tanpa melihat keadaan.",
+      "Satu hari hujan menentukan seluruh musim dengan pasti.",
+      "Keadaan tanah tidak pernah berkaitan dengan waktu tanam."
+    ],
+    "explanation": "Kunci menggabungkan sumber pertimbangan serta batas penarikan kesimpulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 8,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Petani memakai catatan hujan dan keadaan tanah untuk menentukan waktu menanam. Pengalaman tahun lalu menjadi pembanding, tetapi keputusan juga mengikuti kondisi sekarang. Satu hari hujan belum tentu menggambarkan seluruh musim.\n\nMengapa frasa “kondisi sekarang” tidak boleh hilang?",
+    "answer": "keputusan tidak hanya bergantung pengalaman lama",
+    "wrong": [
+      "semua catatan lama pasti salah",
+      "hujan hanya terjadi sekali",
+      "tanah selalu sama"
+    ],
+    "explanation": "Frasa itu mempertahankan keseimbangan antara pembanding lama dan data kini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 8,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Petani memakai catatan hujan dan keadaan tanah untuk menentukan waktu menanam. Pengalaman tahun lalu menjadi pembanding, tetapi keputusan juga mengikuti kondisi sekarang. Satu hari hujan belum tentu menggambarkan seluruh musim.\n\nPernyataan mana terlalu luas?",
+    "answer": "setiap hujan sehari membuktikan musim selalu basah",
+    "wrong": [
+      "pengalaman bisa menjadi pembanding",
+      "keadaan tanah diperhatikan",
+      "keputusan mengikuti kondisi kini"
+    ],
+    "explanation": "Teks secara eksplisit menolak menyamakan satu hari dengan seluruh musim.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 8,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mira membaca cerpen tentang anak yang menolak bantuan agar dianggap mandiri. Setelah pekerjaannya hampir gagal, tokoh itu belajar membagi tugas dan meminta bantuan yang sesuai. Mira menilai perubahan sikap tokoh membuat akhir cerita masuk akal.\n\nRingkasan yang membedakan isi dan penilaian?",
+    "answer": "Cerpen menampilkan tokoh yang belajar bekerja sama; Mira menilai perubahan itu mendukung akhir cerita.",
+    "wrong": [
+      "Mira adalah tokoh yang pasti melakukan semua kejadian cerpen.",
+      "Penulis menyatakan semua bantuan selalu wajib diterima.",
+      "Tokoh gagal selamanya tanpa perubahan sikap."
+    ],
+    "explanation": "Kunci tidak mencampur pembaca dengan tokoh dan menandai penilaian sebagai penilaian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 9,
+      "line": 61
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mira membaca cerpen tentang anak yang menolak bantuan agar dianggap mandiri. Setelah pekerjaannya hampir gagal, tokoh itu belajar membagi tugas dan meminta bantuan yang sesuai. Mira menilai perubahan sikap tokoh membuat akhir cerita masuk akal.\n\nMenghapus bagian “Mira menilai” sebelum “akhir masuk akal” dapat membuat apa kabur?",
+    "answer": "asal penilaian pembaca",
+    "wrong": [
+      "nama tokoh yang tidak disebut",
+      "jumlah halaman pasti",
+      "hari terbit cerpen"
+    ],
+    "explanation": "Penanda itu memperjelas bahwa kalimat evaluatif berasal dari pembaca.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 9,
+      "line": 62
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mira membaca cerpen tentang anak yang menolak bantuan agar dianggap mandiri. Setelah pekerjaannya hampir gagal, tokoh itu belajar membagi tugas dan meminta bantuan yang sesuai. Mira menilai perubahan sikap tokoh membuat akhir cerita masuk akal.\n\nPesan yang terkait cerita tanpa berlebihan?",
+    "answer": "mandiri dapat berjalan bersama kerja sama dan bantuan yang tepat",
+    "wrong": [
+      "semua pekerjaan harus selalu diserahkan kepada orang lain",
+      "meminta bantuan pasti membuat gagal",
+      "bekerja sendiri selalu terlarang"
+    ],
+    "explanation": "Cerita menunjukkan perlunya menyesuaikan sikap, bukan aturan mutlak untuk semua pekerjaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 9,
+      "line": 63
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan kelas membandingkan dua jalur ke kebun. Jalur A lebih pendek tetapi melewati tangga. Jalur B lebih panjang dan memiliki jalur landai. Kelompok memilih B agar semua anggota dapat ikut dengan akses yang sesuai.\n\nRingkasan mana menjaga alasan keputusan?",
+    "answer": "Kelompok memilih jalur B yang lebih panjang karena akses landainya lebih sesuai bagi semua anggota.",
+    "wrong": [
+      "Kelompok memilih B karena jaraknya paling pendek.",
+      "Jalur A tidak pernah boleh dipakai siapa pun.",
+      "Kelompok membatalkan kunjungan karena semua jalur tertutup."
+    ],
+    "explanation": "Kunci menjaga perbandingan dan kriteria yang mendasari pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 10,
+      "line": 68
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan kelas membandingkan dua jalur ke kebun. Jalur A lebih pendek tetapi melewati tangga. Jalur B lebih panjang dan memiliki jalur landai. Kelompok memilih B agar semua anggota dapat ikut dengan akses yang sesuai.\n\nMenghilangkan alasan akses akan membuat pembaca mungkin salah memahami apa?",
+    "answer": "dasar pemilihan B",
+    "wrong": [
+      "bahwa ada dua jalur",
+      "bahwa kebun tujuan",
+      "bahwa A disebut lebih pendek"
+    ],
+    "explanation": "Tanpa alasan, pilihan jalur lebih panjang dapat tampak tidak mempunyai dasar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 10,
+      "line": 69
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan kelas membandingkan dua jalur ke kebun. Jalur A lebih pendek tetapi melewati tangga. Jalur B lebih panjang dan memiliki jalur landai. Kelompok memilih B agar semua anggota dapat ikut dengan akses yang sesuai.\n\nApa yang tidak dapat ditambahkan dari teks?",
+    "answer": "lama perjalanan pasti pada setiap jalur",
+    "wrong": [
+      "B memiliki jalur landai",
+      "A melewati tangga",
+      "kelompok memilih B"
+    ],
+    "explanation": "Panjang relatif tidak memberikan waktu tempuh pasti.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02-dasar.txt",
+      "authoring_file_sha256": "0ff3977665ac1d7d0e2019d6233f21c39344606c9123c53e7d65325887e383df",
+      "case": 10,
+      "line": 70
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan: “Setelah tiga pekan, taman sekolah memiliki 24 bibit yang masih hidup dari 30 yang ditanam. Dua kelas bergiliran menyiram. Penyebab enam bibit tidak bertahan belum dipastikan; tim akan memeriksa tanah dan perawatannya.” Ringkasan harus satu kalimat, menjaga hasil utama dan batas sebab.\n\nRingkasan yang memenuhi tugas?\n[GAMBAR: bibit-dan-batas.png]",
+    "answer": "Dari 30 bibit, 24 bertahan setelah tiga pekan, sementara penyebab kehilangan enam masih diperiksa.",
+    "wrong": [
+      "Semua bibit mati karena dua kelas lupa menyiram.",
+      "Dua kelas menanam 24 bibit dan semuanya bertahan selamanya.",
+      "Taman telah membuktikan tanah satu-satunya penyebab kehilangan bibit."
+    ],
+    "explanation": "Kunci menjaga jumlah asal, hasil, waktu dan sebab yang belum pasti.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "bibit-dan-batas.png": "/www/wwwroot/study/scripts/sd6_stage1/images/bibit-dan-batas.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan: “Setelah tiga pekan, taman sekolah memiliki 24 bibit yang masih hidup dari 30 yang ditanam. Dua kelas bergiliran menyiram. Penyebab enam bibit tidak bertahan belum dipastikan; tim akan memeriksa tanah dan perawatannya.” Ringkasan harus satu kalimat, menjaga hasil utama dan batas sebab.\n\nInformasi mana tak boleh diubah menjadi fakta?",
+    "answer": "kelalaian penyiraman sebagai penyebab pasti",
+    "wrong": [
+      "24 bibit masih hidup",
+      "30 bibit ditanam",
+      "pengamatan tiga pekan"
+    ],
+    "explanation": "Jadwal menyiram tidak membuktikan kelalaian atau sebab kematian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan: “Setelah tiga pekan, taman sekolah memiliki 24 bibit yang masih hidup dari 30 yang ditanam. Dua kelas bergiliran menyiram. Penyebab enam bibit tidak bertahan belum dipastikan; tim akan memeriksa tanah dan perawatannya.” Ringkasan harus satu kalimat, menjaga hasil utama dan batas sebab.\n\nMengapa “dari 30 yang ditanam” penting?",
+    "answer": "memberi pembanding jumlah bertahan",
+    "wrong": [
+      "menyatakan semua bibit jenis sama",
+      "membuktikan siapa yang salah",
+      "menentukan tanah pasti kering"
+    ],
+    "explanation": "Tanpa jumlah asal, pembaca kehilangan ukuran cakupan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan: “Setelah tiga pekan, taman sekolah memiliki 24 bibit yang masih hidup dari 30 yang ditanam. Dua kelas bergiliran menyiram. Penyebab enam bibit tidak bertahan belum dipastikan; tim akan memeriksa tanah dan perawatannya.” Ringkasan harus satu kalimat, menjaga hasil utama dan batas sebab.\n\nRingkasan “taman memiliki 24 bibit” kehilangan apa?",
+    "answer": "hubungan dengan penanaman awal dan periode pengamatan",
+    "wrong": [
+      "nama semua penyiram yang disebut lengkap",
+      "harga bibit yang tertera",
+      "lokasi rumah anggota"
+    ],
+    "explanation": "Teks menekankan bertahan dari jumlah awal selama waktu tertentu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan: “Setelah tiga pekan, taman sekolah memiliki 24 bibit yang masih hidup dari 30 yang ditanam. Dua kelas bergiliran menyiram. Penyebab enam bibit tidak bertahan belum dipastikan; tim akan memeriksa tanah dan perawatannya.” Ringkasan harus satu kalimat, menjaga hasil utama dan batas sebab.\n\nJika harus memangkas rincian, mana paling aman dihilangkan lebih dahulu untuk tugas ini?",
+    "answer": "jumlah kelas yang bergiliran menyiram",
+    "wrong": [
+      "jumlah bibit yang bertahan",
+      "jumlah bibit awal",
+      "status sebab belum dipastikan"
+    ],
+    "explanation": "Kriteria tugas memprioritaskan hasil dan batas sebab; jumlah kelas bersifat pendukung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A mengusulkan kunjungan perpustakaan Sabtu karena ruang lebih lengang. Teks B menambahkan bahwa sebagian anggota tidak mendapat transportasi Sabtu; mereka mengusulkan Jumat dengan pembagian waktu. Kedua kelompok sepakat kunjungan harus dapat diikuti semua anggota. Belum ada jadwal yang diputuskan.\n\nRingkasan gabungan yang tepat?",
+    "answer": "Dua usul jadwal dipertimbangkan dengan tujuan akses semua anggota; keputusan belum dibuat.",
+    "wrong": [
+      "Semua anggota sepakat Sabtu tanpa kendala.",
+      "Kunjungan dibatalkan karena tak ada usulan.",
+      "Jumat sudah ditetapkan dan semua masalah selesai."
+    ],
+    "explanation": "Kunci menyatukan persamaan tujuan, perbedaan usul dan status keputusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A mengusulkan kunjungan perpustakaan Sabtu karena ruang lebih lengang. Teks B menambahkan bahwa sebagian anggota tidak mendapat transportasi Sabtu; mereka mengusulkan Jumat dengan pembagian waktu. Kedua kelompok sepakat kunjungan harus dapat diikuti semua anggota. Belum ada jadwal yang diputuskan.\n\nApa gagasan bersama kedua teks?",
+    "answer": "kunjungan perlu dapat diikuti semua anggota",
+    "wrong": [
+      "Sabtu satu-satunya hari mungkin",
+      "ruang wajib selalu kosong",
+      "transportasi bukan pertimbangan"
+    ],
+    "explanation": "Tujuan akses bersama dinyatakan disepakati, sedangkan hari masih berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A mengusulkan kunjungan perpustakaan Sabtu karena ruang lebih lengang. Teks B menambahkan bahwa sebagian anggota tidak mendapat transportasi Sabtu; mereka mengusulkan Jumat dengan pembagian waktu. Kedua kelompok sepakat kunjungan harus dapat diikuti semua anggota. Belum ada jadwal yang diputuskan.\n\nKalimat “anggota menolak perpustakaan” mengubah apa?",
+    "answer": "perbedaan jadwal menjadi penolakan kegiatan",
+    "wrong": [
+      "kesepakatan tujuan menjadi bukti lengkap",
+      "kebutuhan transportasi menjadi fakta cuaca",
+      "jumlah anggota menjadi ukuran ruang"
+    ],
+    "explanation": "Keberatan terhadap waktu tertentu bukan penolakan tujuan kunjungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A mengusulkan kunjungan perpustakaan Sabtu karena ruang lebih lengang. Teks B menambahkan bahwa sebagian anggota tidak mendapat transportasi Sabtu; mereka mengusulkan Jumat dengan pembagian waktu. Kedua kelompok sepakat kunjungan harus dapat diikuti semua anggota. Belum ada jadwal yang diputuskan.\n\nRincian yang menjelaskan usul Jumat?",
+    "answer": "kendala transportasi sebagian anggota pada Sabtu",
+    "wrong": [
+      "ruang lebih lengang pada Sabtu",
+      "keputusan akhir yang sudah menetapkan Jumat",
+      "ketiadaan minat mengunjungi perpustakaan"
+    ],
+    "explanation": "Rincian tersebut menjadi dasar alternatif jadwal pada Teks B.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A mengusulkan kunjungan perpustakaan Sabtu karena ruang lebih lengang. Teks B menambahkan bahwa sebagian anggota tidak mendapat transportasi Sabtu; mereka mengusulkan Jumat dengan pembagian waktu. Kedua kelompok sepakat kunjungan harus dapat diikuti semua anggota. Belum ada jadwal yang diputuskan.\n\nMengapa ringkasan perlu memuat “belum diputuskan”?",
+    "answer": "agar usulan tidak disangka keputusan final",
+    "wrong": [
+      "agar semua argumen dihapus",
+      "karena semua jadwal pasti salah",
+      "karena Jumat tak mungkin dipilih"
+    ],
+    "explanation": "Status proses merupakan bagian makna informasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerpen rekaan, Damar menyembunyikan hasil percobaan yang gagal karena ingin timnya dipuji. Temannya menemukan catatan yang hilang dan mengajak mengulang uji. Damar mengakui tindakannya; tim melaporkan kegagalan dan perubahan yang dilakukan, meski tidak mendapat hadiah utama.\n\nRingkasan yang mempertahankan konflik dan perubahan?",
+    "answer": "Damar sempat menyembunyikan kegagalan, lalu mengaku dan bersama tim melaporkan proses secara jujur.",
+    "wrong": [
+      "Damar selalu jujur sejak awal dan tim mendapat hadiah utama.",
+      "Teman Damar memalsukan semua hasil agar tim menang.",
+      "Tim menghentikan percobaan tanpa mengetahui masalah."
+    ],
+    "explanation": "Urutan perubahan tokoh dan hasil akhir perlu dipertahankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerpen rekaan, Damar menyembunyikan hasil percobaan yang gagal karena ingin timnya dipuji. Temannya menemukan catatan yang hilang dan mengajak mengulang uji. Damar mengakui tindakannya; tim melaporkan kegagalan dan perubahan yang dilakukan, meski tidak mendapat hadiah utama.\n\nRincian tak mendapat hadiah utama terutama menunjukkan apa?",
+    "answer": "kejujuran dipilih tanpa jaminan kemenangan",
+    "wrong": [
+      "seluruh laporan pasti salah",
+      "teman Damar melarang uji",
+      "percobaan tak pernah dilakukan"
+    ],
+    "explanation": "Akhir itu memberi makna pada pilihan tokoh, bukan bukti kualitas data secara otomatis.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerpen rekaan, Damar menyembunyikan hasil percobaan yang gagal karena ingin timnya dipuji. Temannya menemukan catatan yang hilang dan mengajak mengulang uji. Damar mengakui tindakannya; tim melaporkan kegagalan dan perubahan yang dilakukan, meski tidak mendapat hadiah utama.\n\nMengapa “tim gagal total” kurang tepat?",
+    "answer": "meniadakan pembelajaran dan tindakan perbaikan yang terjadi",
+    "wrong": [
+      "karena tim pasti juara",
+      "karena semua percobaan berhasil",
+      "karena cerita tak memuat konflik"
+    ],
+    "explanation": "Hasil hadiah berbeda dari perkembangan sikap dan proses penyelidikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerpen rekaan, Damar menyembunyikan hasil percobaan yang gagal karena ingin timnya dipuji. Temannya menemukan catatan yang hilang dan mengajak mengulang uji. Damar mengakui tindakannya; tim melaporkan kegagalan dan perubahan yang dilakukan, meski tidak mendapat hadiah utama.\n\nUnsur yang paling penting dipertahankan untuk pesan cerita?",
+    "answer": "pengakuan dan pelaporan proses setelah penyembunyian",
+    "wrong": [
+      "nama hadiah yang tidak disebut",
+      "harga bahan yang tak dicatat",
+      "jumlah kursi ruang pameran"
+    ],
+    "explanation": "Pilihan tindakan tokoh membentuk pesan kejujuran dan perbaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerpen rekaan, Damar menyembunyikan hasil percobaan yang gagal karena ingin timnya dipuji. Temannya menemukan catatan yang hilang dan mengajak mengulang uji. Damar mengakui tindakannya; tim melaporkan kegagalan dan perubahan yang dilakukan, meski tidak mendapat hadiah utama.\n\nMengubah “diajak mengulang” menjadi “dipaksa memalsukan” melanggar apa?",
+    "answer": "kesetiaan terhadap tindakan dan hubungan tokoh",
+    "wrong": [
+      "aturan bahwa ringkasan harus sama panjang",
+      "larangan menyebut percobaan",
+      "kewajiban menghapus semua dialog"
+    ],
+    "explanation": "Ringkasan boleh memadatkan, bukan mengganti kejadian dengan tindakan berlawanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan rekaan: “Kegiatan pagi dialihkan ke aula jika hujan. Dalam cuaca cerah, kegiatan tetap di halaman. Anggota yang membutuhkan bantuan akses didampingi petugas. Pengumuman lokasi dikirim pukul 06.30.” Cuaca belum diketahui saat ringkasan disiapkan.\n\nRingkasan paling tepat?",
+    "answer": "Lokasi mengikuti cuaca, bantuan akses disediakan, dan lokasi diumumkan pukul 06.30.",
+    "wrong": [
+      "Kegiatan pasti di aula dan semua peserta membawa petugas sendiri.",
+      "Kegiatan pasti di halaman walau hujan.",
+      "Pengumuman dibatalkan karena cuaca belum diketahui."
+    ],
+    "explanation": "Kunci menjaga aturan bersyarat, dukungan dan waktu pengumuman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan rekaan: “Kegiatan pagi dialihkan ke aula jika hujan. Dalam cuaca cerah, kegiatan tetap di halaman. Anggota yang membutuhkan bantuan akses didampingi petugas. Pengumuman lokasi dikirim pukul 06.30.” Cuaca belum diketahui saat ringkasan disiapkan.\n\nMengapa “pasti di aula” tidak setia sumber?",
+    "answer": "menghapus syarat hujan",
+    "wrong": [
+      "mengganti pukul 06.30",
+      "menambah petugas akses",
+      "menyatakan aula tak ada"
+    ],
+    "explanation": "Aula hanya dipakai pada kondisi tertentu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan rekaan: “Kegiatan pagi dialihkan ke aula jika hujan. Dalam cuaca cerah, kegiatan tetap di halaman. Anggota yang membutuhkan bantuan akses didampingi petugas. Pengumuman lokasi dikirim pukul 06.30.” Cuaca belum diketahui saat ringkasan disiapkan.\n\nKata “jika” berfungsi apa dalam informasi ini?",
+    "answer": "menghubungkan kondisi dengan pilihan lokasi",
+    "wrong": [
+      "menghitung jumlah peserta",
+      "menyatakan semua waktu sama",
+      "menghapus kemungkinan halaman"
+    ],
+    "explanation": "Kondisi menentukan cabang keputusan yang berlaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan rekaan: “Kegiatan pagi dialihkan ke aula jika hujan. Dalam cuaca cerah, kegiatan tetap di halaman. Anggota yang membutuhkan bantuan akses didampingi petugas. Pengumuman lokasi dikirim pukul 06.30.” Cuaca belum diketahui saat ringkasan disiapkan.\n\nJika ringkasan ditujukan kepada anggota yang butuh akses, rincian mana sangat relevan?",
+    "answer": "pendampingan petugas",
+    "wrong": [
+      "kepastian semua kegiatan berlangsung di aula",
+      "pembatalan bantuan saat cuaca cerah",
+      "kewajiban setiap anggota membawa petugas sendiri"
+    ],
+    "explanation": "Kebutuhan pembaca menentukan rincian penting yang jangan dihilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan rekaan: “Kegiatan pagi dialihkan ke aula jika hujan. Dalam cuaca cerah, kegiatan tetap di halaman. Anggota yang membutuhkan bantuan akses didampingi petugas. Pengumuman lokasi dikirim pukul 06.30.” Cuaca belum diketahui saat ringkasan disiapkan.\n\nApa yang belum boleh ditambahkan?",
+    "answer": "prakiraan pasti hujan pagi itu",
+    "wrong": [
+      "jam pengumuman",
+      "pilihan aula saat hujan",
+      "pilihan halaman saat cerah"
+    ],
+    "explanation": "Sumber memberi aturan, bukan hasil prakiraan cuaca.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ulasan rekaan: “Buku ini menjelaskan daur air dengan diagram berlabel dan contoh dekat kehidupan. Urutan bahasannya jelas, tetapi beberapa istilah baru tidak diberi penjelasan. Saya menyarankan membaca bersama glosarium atau pendamping.” Tugas ringkasan harus menjaga kelebihan, keterbatasan dan saran.\n\nRingkasan yang memenuhi tiga unsur?",
+    "answer": "Buku menjelaskan daur air secara teratur dengan diagram, tetapi istilah baru perlu bantuan penjelasan.",
+    "wrong": [
+      "Buku sempurna untuk semua pembaca tanpa bantuan.",
+      "Buku tak mempunyai diagram dan tidak bermanfaat.",
+      "Buku hanya berisi glosarium tanpa contoh."
+    ],
+    "explanation": "Kunci mempertahankan alasan pujian dan batas yang mendasari saran.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ulasan rekaan: “Buku ini menjelaskan daur air dengan diagram berlabel dan contoh dekat kehidupan. Urutan bahasannya jelas, tetapi beberapa istilah baru tidak diberi penjelasan. Saya menyarankan membaca bersama glosarium atau pendamping.” Tugas ringkasan harus menjaga kelebihan, keterbatasan dan saran.\n\nMengapa “penulis melarang membaca sendiri” tidak tepat?",
+    "answer": "saran bantuan diubah menjadi larangan mutlak",
+    "wrong": [
+      "glosarium sudah dicetak di setiap halaman",
+      "buku pasti tidak punya istilah",
+      "pendamping disebut sebagai penulis buku"
+    ],
+    "explanation": "Modalitas menyarankan berbeda dari melarang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ulasan rekaan: “Buku ini menjelaskan daur air dengan diagram berlabel dan contoh dekat kehidupan. Urutan bahasannya jelas, tetapi beberapa istilah baru tidak diberi penjelasan. Saya menyarankan membaca bersama glosarium atau pendamping.” Tugas ringkasan harus menjaga kelebihan, keterbatasan dan saran.\n\nPenilaian positif yang mempunyai dasar dalam teks?",
+    "answer": "urutan jelas dan diagram berlabel",
+    "wrong": [
+      "harga paling murah",
+      "semua fakta pasti lengkap",
+      "sampul paling indah"
+    ],
+    "explanation": "Dua alasan tersebut dinyatakan dalam ulasan, bukan ditambahkan oleh peringkas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ulasan rekaan: “Buku ini menjelaskan daur air dengan diagram berlabel dan contoh dekat kehidupan. Urutan bahasannya jelas, tetapi beberapa istilah baru tidak diberi penjelasan. Saya menyarankan membaca bersama glosarium atau pendamping.” Tugas ringkasan harus menjaga kelebihan, keterbatasan dan saran.\n\nJika ringkasan hanya memuat kekurangan istilah, apa risikonya?",
+    "answer": "gambaran evaluasi menjadi tak seimbang",
+    "wrong": [
+      "semua informasi otomatis lebih tepat",
+      "buku berubah jenis menjadi kamus",
+      "saran pasti tidak perlu"
+    ],
+    "explanation": "Penulis juga menyampaikan kelebihan yang penting bagi penilaian keseluruhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ulasan rekaan: “Buku ini menjelaskan daur air dengan diagram berlabel dan contoh dekat kehidupan. Urutan bahasannya jelas, tetapi beberapa istilah baru tidak diberi penjelasan. Saya menyarankan membaca bersama glosarium atau pendamping.” Tugas ringkasan harus menjaga kelebihan, keterbatasan dan saran.\n\nRingkasan sebaiknya membedakan apa?",
+    "answer": "isi buku dan penilaian pengulas",
+    "wrong": [
+      "kelebihan buku dan fakta bahwa semua pembaca pasti setuju",
+      "saran pengulas dan larangan membaca mandiri yang tidak disebut",
+      "istilah yang belum dijelaskan dan kesimpulan bahwa seluruh isi salah"
+    ],
+    "explanation": "Pernyataan evaluatif berasal dari pengulas, bukan otomatis isi atau janji buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan menyebut 12 peserta mengikuti pelatihan; sembilan menyelesaikan tugas mandiri, dua dengan bantuan, satu berhenti. Pembuat draf menulis “11 peserta mampu mandiri” karena menggabungkan dua keberhasilan dengan bantuan. Tujuan ringkasan adalah gambaran pelaksanaan yang akurat.\n\nRingkasan data yang benar?",
+    "answer": "Dari 12 peserta, sembilan mandiri, dua dibantu, dan satu berhenti.",
+    "wrong": [
+      "Sebelas peserta mandiri dan satu tak pernah hadir.",
+      "Semua peserta selesai tanpa hambatan.",
+      "Sembilan peserta ikut, sementara tiga lainnya tidak diuji."
+    ],
+    "explanation": "Kunci menjaga seluruh status yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan menyebut 12 peserta mengikuti pelatihan; sembilan menyelesaikan tugas mandiri, dua dengan bantuan, satu berhenti. Pembuat draf menulis “11 peserta mampu mandiri” karena menggabungkan dua keberhasilan dengan bantuan. Tujuan ringkasan adalah gambaran pelaksanaan yang akurat.\n\nKesalahan draf terletak pada apa?",
+    "answer": "penggabungan dua jenis keberhasilan berbeda",
+    "wrong": [
+      "jumlah total peserta menjadi nol",
+      "penghapusan seluruh tugas",
+      "penggantian hari pelatihan"
+    ],
+    "explanation": "Bantuan merupakan pembeda penting terhadap klaim mandiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan menyebut 12 peserta mengikuti pelatihan; sembilan menyelesaikan tugas mandiri, dua dengan bantuan, satu berhenti. Pembuat draf menulis “11 peserta mampu mandiri” karena menggabungkan dua keberhasilan dengan bantuan. Tujuan ringkasan adalah gambaran pelaksanaan yang akurat.\n\nApa yang tak boleh disimpulkan tentang peserta berhenti?",
+    "answer": "pasti tidak mampu mempelajari tugas",
+    "wrong": [
+      "ia belum menyelesaikan percobaan itu",
+      "statusnya berbeda dari selesai mandiri",
+      "ia termasuk 12 peserta"
+    ],
+    "explanation": "Alasan berhenti dan kemampuan umum tidak diberikan oleh data tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan menyebut 12 peserta mengikuti pelatihan; sembilan menyelesaikan tugas mandiri, dua dengan bantuan, satu berhenti. Pembuat draf menulis “11 peserta mampu mandiri” karena menggabungkan dua keberhasilan dengan bantuan. Tujuan ringkasan adalah gambaran pelaksanaan yang akurat.\n\nJika ringkasan dipadatkan, frasa mana tetap harus dijaga?",
+    "answer": "sembilan mandiri, dua dengan bantuan",
+    "wrong": [
+      "semua pasti mampu",
+      "sebelas tanpa bantuan",
+      "satu tidak pernah ikut"
+    ],
+    "explanation": "Pemadatan tidak boleh menghapus perbedaan kategori yang mengubah makna hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan rekaan menyebut 12 peserta mengikuti pelatihan; sembilan menyelesaikan tugas mandiri, dua dengan bantuan, satu berhenti. Pembuat draf menulis “11 peserta mampu mandiri” karena menggabungkan dua keberhasilan dengan bantuan. Tujuan ringkasan adalah gambaran pelaksanaan yang akurat.\n\nMengapa menyimpan angka total diperlukan?",
+    "answer": "pembaca memahami cakupan semua status",
+    "wrong": [
+      "semua peserta pasti sama kebutuhannya",
+      "angka kecil selalu kurang penting",
+      "jumlah peserta membuktikan sebab"
+    ],
+    "explanation": "Total memberi konteks untuk membaca rincian, bukan menjelaskan sebab hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Artikel rekaan menerangkan bahwa jalur perdagangan membawa barang sekaligus perjumpaan bahasa dan keterampilan. Namun perubahan budaya tidak selalu sama pada semua kelompok; sebagian mempertahankan kebiasaan lama sambil menyesuaikan unsur baru. Contoh yang dibahas hanya dua desa.\n\nRingkasan yang tepat?",
+    "answer": "Perdagangan dapat membawa pertukaran budaya dengan perubahan beragam, seperti pada dua desa yang dibahas.",
+    "wrong": [
+      "Semua budaya di seluruh dunia berubah sama karena perdagangan.",
+      "Perdagangan hanya memindahkan barang tanpa perjumpaan orang.",
+      "Kebiasaan lama pasti hilang seluruhnya di kedua desa."
+    ],
+    "explanation": "Kunci mempertahankan hubungan dan variasi tanpa memperluas dua contoh menjadi semua kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Artikel rekaan menerangkan bahwa jalur perdagangan membawa barang sekaligus perjumpaan bahasa dan keterampilan. Namun perubahan budaya tidak selalu sama pada semua kelompok; sebagian mempertahankan kebiasaan lama sambil menyesuaikan unsur baru. Contoh yang dibahas hanya dua desa.\n\nKata mana penting untuk mencegah kepastian berlebihan?",
+    "answer": "dapat",
+    "wrong": [
+      "barang",
+      "bahasa",
+      "desa"
+    ],
+    "explanation": "Dapat menandai kemungkinan hubungan, bukan hukum pasti seragam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Artikel rekaan menerangkan bahwa jalur perdagangan membawa barang sekaligus perjumpaan bahasa dan keterampilan. Namun perubahan budaya tidak selalu sama pada semua kelompok; sebagian mempertahankan kebiasaan lama sambil menyesuaikan unsur baru. Contoh yang dibahas hanya dua desa.\n\nApa fungsi menyebut dua desa?",
+    "answer": "menunjukkan batas contoh yang dibahas",
+    "wrong": [
+      "membuktikan semua desa sama",
+      "menolak kemungkinan contoh lain",
+      "menentukan semua bahasa berasal dari sana"
+    ],
+    "explanation": "Cakupan contoh membatasi generalisasi ringkasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Artikel rekaan menerangkan bahwa jalur perdagangan membawa barang sekaligus perjumpaan bahasa dan keterampilan. Namun perubahan budaya tidak selalu sama pada semua kelompok; sebagian mempertahankan kebiasaan lama sambil menyesuaikan unsur baru. Contoh yang dibahas hanya dua desa.\n\n“Menyesuaikan unsur baru” tidak sama dengan apa?",
+    "answer": "menghapus seluruh kebiasaan lama",
+    "wrong": [
+      "memakai sebagian unsur dari perjumpaan",
+      "mengalami perubahan tertentu",
+      "mempertahankan bagian kebiasaan yang ada"
+    ],
+    "explanation": "Teks justru menyebut kebiasaan lama dapat tetap berjalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Artikel rekaan menerangkan bahwa jalur perdagangan membawa barang sekaligus perjumpaan bahasa dan keterampilan. Namun perubahan budaya tidak selalu sama pada semua kelompok; sebagian mempertahankan kebiasaan lama sambil menyesuaikan unsur baru. Contoh yang dibahas hanya dua desa.\n\nRincian yang menguatkan gagasan bukan sekadar barang?",
+    "answer": "perjumpaan bahasa dan keterampilan",
+    "wrong": [
+      "harga rumah yang tak disebut",
+      "jumlah kendaraan yang tak dicatat",
+      "panjang judul artikel"
+    ],
+    "explanation": "Dua contoh itu menunjukkan dimensi sosial perjumpaan dagang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam dialog rekaan, ketua mengusulkan poster karena cepat dibuat. Anggota lain meminta audio bagi pembaca yang membutuhkan. Mereka menyepakati poster berteks jelas disertai pilihan audio, lalu akan menguji keduanya. Keputusan ini belum membuktikan semua pengguna sudah terlayani.\n\nRingkasan yang menjaga proses dan batas?",
+    "answer": "Tim menyepakati poster dan pilihan audio untuk diuji, belum menyatakan semua kebutuhan terpenuhi.",
+    "wrong": [
+      "Tim menolak poster dan langsung membuktikan audio sempurna.",
+      "Ketua memaksa semua orang mendengarkan audio.",
+      "Tim menganggap pengujian tidak diperlukan setelah kesepakatan."
+    ],
+    "explanation": "Kunci membedakan usul, kesepakatan dan bukti hasil uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam dialog rekaan, ketua mengusulkan poster karena cepat dibuat. Anggota lain meminta audio bagi pembaca yang membutuhkan. Mereka menyepakati poster berteks jelas disertai pilihan audio, lalu akan menguji keduanya. Keputusan ini belum membuktikan semua pengguna sudah terlayani.\n\nDua alasan awal yang perlu dihubungkan?",
+    "answer": "kecepatan pembuatan dan kebutuhan akses",
+    "wrong": [
+      "kecepatan pembuatan dan jaminan semua orang memahami",
+      "kebutuhan audio dan keputusan menghapus poster",
+      "kesepakatan tim dan bukti uji yang sudah selesai"
+    ],
+    "explanation": "Kesepakatan menanggapi efisiensi serta akses, bukan pertimbangan yang tak disebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam dialog rekaan, ketua mengusulkan poster karena cepat dibuat. Anggota lain meminta audio bagi pembaca yang membutuhkan. Mereka menyepakati poster berteks jelas disertai pilihan audio, lalu akan menguji keduanya. Keputusan ini belum membuktikan semua pengguna sudah terlayani.\n\nApa status “semua kebutuhan terpenuhi”?",
+    "answer": "belum dibuktikan",
+    "wrong": [
+      "sudah hasil uji lengkap",
+      "ditolak mustahil selamanya",
+      "pasti benar karena sepakat"
+    ],
+    "explanation": "Kesepakatan rancangan belum sama dengan pengujian seluruh pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam dialog rekaan, ketua mengusulkan poster karena cepat dibuat. Anggota lain meminta audio bagi pembaca yang membutuhkan. Mereka menyepakati poster berteks jelas disertai pilihan audio, lalu akan menguji keduanya. Keputusan ini belum membuktikan semua pengguna sudah terlayani.\n\nJika ringkasan hanya menulis “tim membuat poster”, apa hilang?",
+    "answer": "pilihan audio serta rencana pengujian",
+    "wrong": [
+      "nama semua anggota yang lengkap",
+      "anggaran rinci",
+      "alamat rumah pembaca"
+    ],
+    "explanation": "Dua unsur itu menentukan makna respons terhadap kebutuhan akses.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam dialog rekaan, ketua mengusulkan poster karena cepat dibuat. Anggota lain meminta audio bagi pembaca yang membutuhkan. Mereka menyepakati poster berteks jelas disertai pilihan audio, lalu akan menguji keduanya. Keputusan ini belum membuktikan semua pengguna sudah terlayani.\n\nSimpulan proses yang didukung?",
+    "answer": "perbedaan usul dapat digabung lalu diuji",
+    "wrong": [
+      "usul berbeda selalu membatalkan proyek",
+      "keputusan bersama tak boleh direvisi",
+      "rancangan yang cepat pasti sesuai semua orang"
+    ],
+    "explanation": "Dialog menunjukkan pencarian jalan bersama dengan evaluasi yang masih diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Gagasan pokok, gagasan pendukung, ringkasan proporsional, modalitas dan kesetiaan makna.",
+      "authoring_file": "scripts/sd6_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "5004faaf2273865ce61f36c6e3ed68f07a7ecdac8634e9f0a8c33990c15178d3",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

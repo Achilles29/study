@@ -1,0 +1,2485 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 3 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 60 orang dan Q 30. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "90",
+    "wrong": [
+      "91",
+      "89",
+      "92"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        60,
+        30
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 3 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 4 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 80 orang dan Q 40. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "120",
+    "wrong": [
+      "121",
+      "119",
+      "122"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        80,
+        40
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 4 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 5 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 100 orang dan Q 50. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "150",
+    "wrong": [
+      "151",
+      "149",
+      "152"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        100,
+        50
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 5 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 6 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 120 orang dan Q 60. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "180",
+    "wrong": [
+      "181",
+      "179",
+      "182"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        120,
+        60
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 6 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 7 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 140 orang dan Q 70. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "210",
+    "wrong": [
+      "211",
+      "209",
+      "212"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        140,
+        70
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 7 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 8 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 160 orang dan Q 80. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        160,
+        80
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 8 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 9 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 180 orang dan Q 90. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "270",
+    "wrong": [
+      "271",
+      "269",
+      "272"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        180,
+        90
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 9 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 10 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 200 orang dan Q 100. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "300",
+    "wrong": [
+      "301",
+      "299",
+      "302"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        200,
+        100
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 10 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 11 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 220 orang dan Q 110. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "330",
+    "wrong": [
+      "331",
+      "329",
+      "332"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        220,
+        110
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 11 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 12 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Jalur yang boleh dipertimbangkan dalam latihan ialah …",
+    "answer": "jalur terbuka menurut petugas pada skenario itu.",
+    "wrong": [
+      "jalur merah karena tampak pendek.",
+      "jalur mana pun tanpa memeriksa informasi.",
+      "jalur tertutup bila dipakai berkelompok."
+    ],
+    "explanation": "Status penutupan menjadi batas pemilihan; jarak pendek tidak menghapus larangan atau kondisi bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "jalur-ditutup",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model latihan, titik kumpul P dapat menampung 240 orang dan Q 120. Cakupannya tidak bertumpang tindih. Berapa kapasitas gabungan?",
+    "answer": "360",
+    "wrong": [
+      "361",
+      "359",
+      "362"
+    ],
+    "explanation": "Jumlahkan kapasitas dua tempat yang terpisah pada model; ini bukan verifikasi keamanan lokasi nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kapasitas-tempat",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        240,
+        120
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 12 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Informasi perubahan rute sebaiknya diverifikasi melalui …",
+    "answer": "petugas atau kanal resmi yang ditetapkan.",
+    "wrong": [
+      "unggahan tanpa sumber paling ramai.",
+      "pesan yang paling menakutkan.",
+      "tebakan anggota kelompok tercepat."
+    ],
+    "explanation": "Kesiapsiagaan memerlukan informasi dari sumber yang berwenang dan sesuai kondisi, bukan popularitas pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-peringatan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 94 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 94,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 3 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 11 dan 6 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        11,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 124 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 124,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 4 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 12 dan 7 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        12,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 154 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 154,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 5 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 13 dan 8 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        13,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 184 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 184,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 6 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 14 dan 9 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        14,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 214 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 214,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 7 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 15 dan 10 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        15,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 244 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 244,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 8 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 16 dan 11 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        16,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 274 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 274,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 9 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 17 dan 12 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        17,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 304 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 304,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 10 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 18 dan 13 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        18,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 334 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 334,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 11 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 19 dan 14 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        19,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada latihan tercatat 364 peserta. Satu ruang model berkapasitas 30; seluruh peserta perlu tertampung. Berapa ruang minimum?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Pembagian dibulatkan ke atas; empat peserta sisa tetap membutuhkan kapasitas tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kebutuhan-tempat",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 364,
+      "capacity": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 12 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Dua blok menghadapi bahaya sama, tetapi jumlah orang dan kondisi bangunannya berbeda. Mengapa risiko dampaknya belum tentu sama?",
+    "answer": "paparan dan kerentanan dapat berbeda.",
+    "wrong": [
+      "bahaya sama menjamin korban sama.",
+      "jumlah orang tidak pernah relevan.",
+      "bangunan tidak mungkin memengaruhi dampak."
+    ],
+    "explanation": "Risiko tidak ditentukan satu faktor saja; paparan serta kerentanan perlu ditelaah bersama bahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "bahaya-vs-risiko",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jalur latihan dua tahap mempunyai kapasitas 20 dan 15 orang per menit. Tidak ada penumpukan atau jalur lain. Berapa arus maksimum yang dapat melalui keduanya?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Arus lintasan dibatasi tahap berkapasitas paling kecil, dengan asumsi model yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "arus-terbatas",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        20,
+        15
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 3 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 13 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 8. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?\n\n[GAMBAR: smp7-tahap5-sosial-olimpiade-ips-07.png]",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 13,
+      "capacities": [
+        8,
+        8
+      ]
+    },
+    "new_images": {
+      "smp7-tahap5-sosial-olimpiade-ips-07.png": "/www/wwwroot/study/scripts/smp7_stage5/images/sosial-olimpiade-ips-07.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 16 peserta, berapa menit minimum?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 16,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 3 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 4 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 14 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 9. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 14,
+      "capacities": [
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 21 peserta, berapa menit minimum?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 21,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 4 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 5 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 15 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 10. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 15,
+      "capacities": [
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 26 peserta, berapa menit minimum?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 26,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 5 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 6 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 16 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 11. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 16,
+      "capacities": [
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 31 peserta, berapa menit minimum?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 31,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 6 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 7 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 17 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 12. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 17,
+      "capacities": [
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 36 peserta, berapa menit minimum?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 36,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 7 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 8 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 18 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 13. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 18,
+      "capacities": [
+        8,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 41 peserta, berapa menit minimum?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 41,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 8 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 9 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 19 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 14. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 19,
+      "capacities": [
+        8,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 46 peserta, berapa menit minimum?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 46,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 9 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 10 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 20 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 15. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 20,
+      "capacities": [
+        8,
+        15
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 51 peserta, berapa menit minimum?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 51,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 10 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 11 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 21 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 16. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 21,
+      "capacities": [
+        8,
+        16
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 56 peserta, berapa menit minimum?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 56,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 11 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 12 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Rute P lebih pendek tetapi ditutup. Rute Q lebih panjang dan terbuka. Kesimpulan yang tepat ialah …",
+    "answer": "P dikeluarkan dari pilihan meskipun jaraknya lebih pendek.",
+    "wrong": [
+      "P selalu dipilih karena jarak minimum.",
+      "Q pasti aman pada setiap keadaan nyata.",
+      "penutupan boleh diabaikan bila kapasitas besar."
+    ],
+    "explanation": "Optimasi hanya dilakukan di antara rute yang diizinkan; kondisi latihan tidak menjamin semua keadaan nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pendek-tapi-tertutup",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model latihan ada 22 orang dan dua lokasi yang telah ditetapkan petugas. P kapasitas 8, Q kapasitas 17. Semua orang ditempatkan; P dan Q boleh tidak penuh. Ada berapa pasangan jumlah penghuni (P,Q) yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Misalkan penghuni P=x, maka Q=a+10−x. Uji batas 0≤x≤8 dan kapasitas Q; jangan menganggap semua x otomatis sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "alokasi-dua-tempat",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "two_site_allocation",
+      "N": 22,
+      "capacities": [
+        8,
+        17
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model latihan, setiap gelombang membawa paling banyak 5 peserta dan memerlukan 2 menit. Gelombang tidak bertumpang tindih. Untuk 61 peserta, berapa menit minimum?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Diperlukan a+1 gelombang karena ada satu peserta sisa. Kalikan dua menit per gelombang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "waktu-gelombang",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "waves",
+      "N": 61,
+      "capacity": 5,
+      "duration": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta latihan kesiapsiagaan memiliki 12 blok. Jalur merah ditutup petugas dan tidak boleh dipilih. Jalur hijau dinyatakan terbuka hanya pada skenario latihan; keputusan nyata mengikuti arahan petugas. Peta bahaya dibuat pada kondisi lama. Sebelum keputusan ruang baru, apa yang perlu ditinjau?",
+    "answer": "kemutakhiran peta dan perubahan kondisi setempat.",
+    "wrong": [
+      "hanya warna peta yang paling disukai.",
+      "anggapan semua kondisi selalu tetap.",
+      "jumlah orang yang menyimpan gambar peta."
+    ],
+    "explanation": "Peta merupakan sumber dengan waktu dan batas; keputusan ruang memerlukan informasi yang relevan serta arahan pihak berwenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "peta-bukan-kepastian",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  }
+]

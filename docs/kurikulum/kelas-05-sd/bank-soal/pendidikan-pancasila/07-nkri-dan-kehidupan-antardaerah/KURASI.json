@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "57ba96d68d097fde196ed686d01eb0e3fa1b64ce1f6a9413c5b78b7346c51016",
+  "alignment": "Hubungan lingkungan tempat tinggal dengan NKRI sebagai fondasi; kasus baru memperluas ke kabupaten/kota, provinsi, dan kerja antardaerah.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/07-nkri-dan-kehidupan-antardaerah/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "60b98e371f9aaa6b093926fd6e5a4960216623661c9de9f1a7d93f7bf3dfcb83",
+      "expected_answer": "Kabupaten Telaga dan Kota Pesisir berada dalam Provinsi Seruni",
+      "reason": "Kedua wilayah merupakan saudara dalam provinsi rekaan, bukan kota selalu bagian kabupaten.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "8eb2538b18bf926fb4d7c89caf97b4ae305a66dd2e5eb38f0effd5ce9426b0e8",
+      "expected_answer": "nama wilayah merupakan rekaan untuk belajar hubungan wilayah",
+      "reason": "Contoh buatan tidak boleh disajikan sebagai peta wilayah nyata.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 5,
+      "question_sha256": "0f2d534c9bb386087f2246f58f55075ac6270cd797975a55482dde796e1645fd",
+      "expected_answer": "seluruh kebutuhan penerima sudah terpenuhi",
+      "reason": "Pengiriman dan penerimaan belum membuktikan seluruh kebutuhan terpenuhi.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "model": "Count RT in displayed fictional diagram",
+      "calculation": "Mekar=2+2=4; Damar=2+1=3",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Soal dasar, kunci dan kaitan dengan materi ditinjau dari isi bank terkini; gambar sumber dibuka.",
+    "Kasus sulit ditulis khusus kelas 5, ditinjau kembali untuk batas simpulan, hak, tanggung jawab, kesetaraan dan satu kunci.",
+    "Semua sebelas gambar berbeda paket diperiksa; tiga gambar dasar tetap memakai sumber yang sama.",
+    "Draf status papan informasi diperjelas agar jawaban kemajuan tidak menambahkan fakta yang belum disebut."
+  ],
+  "limits": [
+    "Dasar bersama dipakai untuk penguatan prasyarat; bukan 800 butir baru.",
+    "Pemeriksaan otomatis tidak menjamin semua penafsiran semantik; kurasi membaca tetap diperlukan.",
+    "Label sulit belum dikalibrasi empiris atau dipastikan sebagai kisi-kisi lomba tertentu.",
+    "Paket mengikuti delapan topik rancangan kelas 5; bukan klaim seluruh CP dua tahun Fase C telah tercakup."
+  ]
+}

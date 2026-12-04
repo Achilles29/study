@@ -1,0 +1,2897 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 5 simbol, tanpa metadata?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 3 huruf A berurutan lalu 5 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAABBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 0011 bernilai berapa?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "0011"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 6 simbol, tanpa metadata?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 4 huruf A berurutan lalu 6 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAABBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 0100 bernilai berapa?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "0100"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 7 simbol, tanpa metadata?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 5 huruf A berurutan lalu 7 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAAABBBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 0101 bernilai berapa?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "0101"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 8 simbol, tanpa metadata?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 6 huruf A berurutan lalu 8 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAAAABBBBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 0110 bernilai berapa?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "0110"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 9 simbol, tanpa metadata?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 7 huruf A berurutan lalu 9 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAAAAABBBBBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 0111 bernilai berapa?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "0111"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 10 simbol, tanpa metadata?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 8 huruf A berurutan lalu 10 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAAAAAABBBBBBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 1000 bernilai berapa?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "1000"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 11 simbol, tanpa metadata?",
+    "answer": "33",
+    "wrong": [
+      "34",
+      "32",
+      "35"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 9 huruf A berurutan lalu 11 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAAAAAAABBBBBBBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 1001 bernilai berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "1001"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 12 simbol, tanpa metadata?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 10 huruf A berurutan lalu 12 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAAAAAAAABBBBBBBBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 1010 bernilai berapa?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "1010"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 13 simbol, tanpa metadata?",
+    "answer": "39",
+    "wrong": [
+      "40",
+      "38",
+      "41"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 11 huruf A berurutan lalu 13 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAAAAAAAAABBBBBBBBBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 1011 bernilai berapa?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "1011"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap simbol pesan disimpan dengan kode 3 bit tetap. Berapa bit untuk satu pesan sepanjang 14 simbol, tanpa metadata?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Kalikan panjang pesan dengan tiga bit per simbol. Jumlah jenis simbol tidak mengubah panjang pesan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "panjang-bit",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan RLE menulis pasangan (simbol,jumlah). Pesan mempunyai 12 huruf A berurutan lalu 14 huruf B berurutan. Berapa pasangan RLE-nya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ada dua run: satu A lalu satu B. Setiap run menjadi satu pasangan, bukan satu pasangan per huruf.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "run-length",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "runs",
+      "text": "AAAAAAAAAAAABBBBBBBBBBBBBB"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kode biner posisi 8,4,2,1, empat bit 1100 bernilai berapa?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Jumlahkan nilai posisi yang bitnya satu; posisi dengan bit nol tidak menambah nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "biner",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary",
+      "bits": "1100"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 2 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 5 simbol.",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 001001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "001001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 100. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 3 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 6 simbol.",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 00101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "00101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 101. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 4 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 7 simbol.",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 0010101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "0010101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 102. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 5 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 8 simbol.",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 001010101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "001010101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 103. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 6 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 9 simbol.",
+    "answer": "64",
+    "wrong": [
+      "65",
+      "63",
+      "66"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 00101010101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "00101010101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 104. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 7 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 10 simbol.",
+    "answer": "128",
+    "wrong": [
+      "129",
+      "127",
+      "130"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 0010101010101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "0010101010101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 105. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 8 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 11 simbol.",
+    "answer": "256",
+    "wrong": [
+      "257",
+      "255",
+      "258"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 001010101010101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "001010101010101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 106. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 9 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 12 simbol.",
+    "answer": "512",
+    "wrong": [
+      "513",
+      "511",
+      "514"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 00101010101010101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "00101010101010101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 107. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 10 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 13 simbol.",
+    "answer": "1024",
+    "wrong": [
+      "1025",
+      "1023",
+      "1026"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 0010101010101010101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "0010101010101010101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 108. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode tetap memakai 11 bit untuk membedakan simbol. Berapa simbol maksimum yang dapat diberi kode unik? Pesan contoh terdiri atas 14 simbol.",
+    "answer": "2048",
+    "wrong": [
+      "2049",
+      "2047",
+      "2050"
+    ],
+    "explanation": "Setiap bit mempunyai dua nilai. Dengan k bit ada 2^k kode yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kapasitas-kode",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 11
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=00,B=01,C=10,D=11. Pesan 001010101010101010101001 dibaca dalam blok dua bit. Berapa simbol C?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Pisahkan pesan menjadi blok dua bit lalu hitung blok 10 yang menyatakan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dekode-blok",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "block_count",
+      "bits": "001010101010101010101001",
+      "width": 2,
+      "target": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A=0 dan B=00 dipakai tanpa pemisah dalam arsip 109. Mengapa pesan 00 belum dapat dipulihkan secara tunggal?",
+    "answer": "Dapat berarti B atau dua A.",
+    "wrong": [
+      "Pasti hanya berarti B.",
+      "Semua kode harus memakai huruf.",
+      "Pesan tidak mempunyai simbol nol."
+    ],
+    "explanation": "Rangkaian 00 dapat dipotong menjadi 00 atau 0|0; kode tanpa aturan pemisah tidak memberi hasil tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "batas-kode",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "87698",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.\n\nJumlah kunjungan A dan B ialah ....\n[GAMBAR:1]",
+      "explanation": "A bernilai 4+4+2=10, B 4+2=6. Nilai simbol harus mengikuti legenda yang sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 01:05:28",
+      "updated_at": "2026-11-22 01:05:28",
+      "answer_key": null,
+      "fingerprint": "43ef93abbcdd7b5d2ff7c9c9555a43f1a88ce2a74bf8cee1739a0605a61fab3b",
+      "image_json": "{\"storage_key\":\"c726f6c99f0268135270a49c27a596f57b142c79ab57818d999adeaec968e93a.png\",\"mime_type\":\"image\\/png\",\"byte_size\":21602,\"width\":1120,\"height\":680,\"sha256\":\"6f2c8785cc8d389a2aeed79b37f977971f773e627270790d6338a5375cb8f09d\",\"original_name\":\"piktogram-kunjungan.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "350538",
+          "question_id": "87698",
+          "option_text": "6 dan 4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "350540",
+          "question_id": "87698",
+          "option_text": "8 dan 4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "350542",
+          "question_id": "87698",
+          "option_text": "10 dan 6",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "350544",
+          "question_id": "87698",
+          "option_text": "12 dan 8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "87698",
+          "subject_id": "44",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 87698,
+      "content_version": 1,
+      "fingerprint": "43ef93abbcdd7b5d2ff7c9c9555a43f1a88ce2a74bf8cee1739a0605a61fab3b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data",
+      "number": 71,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "87700",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.\n\nSelisih kunjungan A terhadap B ialah ....",
+      "explanation": "Sepuluh dikurangi enam adalah empat, setara satu kotak penuh pada legenda ini.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 01:05:28",
+      "updated_at": "2026-11-22 01:05:28",
+      "answer_key": null,
+      "fingerprint": "b7efb59912abfaf830633c4fde536a197775e2607a530f8a05d3584aac0c1804",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "350546",
+          "question_id": "87700",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "350548",
+          "question_id": "87700",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "350550",
+          "question_id": "87700",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "350552",
+          "question_id": "87700",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "87700",
+          "subject_id": "44",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 87700,
+      "content_version": 1,
+      "fingerprint": "b7efb59912abfaf830633c4fde536a197775e2607a530f8a05d3584aac0c1804",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data",
+      "number": 72,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "87702",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.\n\nJika legenda diganti satu penuh berarti 2 tanpa mengubah gambar, ....",
+      "explanation": "Nilai simbol menentukan angka penyajian. Mengganti legenda mengubah arti tampilan, bukan data sumber nyata.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 01:05:28",
+      "updated_at": "2026-11-22 01:05:28",
+      "answer_key": null,
+      "fingerprint": "0349bc6cd59843fcf8f96ada7ca8f1e4bb4b71507d51171a63bbefc20de6fd31",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "350554",
+          "question_id": "87702",
+          "option_text": "angka tetap karena gambar sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "350556",
+          "question_id": "87702",
+          "option_text": "jumlah kunjungan sumber otomatis ikut turun",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "350558",
+          "question_id": "87702",
+          "option_text": "seluruh simbol menjadi tidak dapat dibaca",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "350560",
+          "question_id": "87702",
+          "option_text": "angka yang dinyatakan gambar menjadi setengah dari semula",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "87702",
+          "subject_id": "44",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 87702,
+      "content_version": 1,
+      "fingerprint": "0349bc6cd59843fcf8f96ada7ca8f1e4bb4b71507d51171a63bbefc20de6fd31",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data",
+      "number": 73,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "87704",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.\n\nJika B mendapat dua kunjungan tambahan, tampilan yang sesuai ialah ....",
+      "explanation": "B semula enam, ditambah dua menjadi delapan. Dua penuh masing-masing empat menyatakan delapan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 01:05:28",
+      "updated_at": "2026-11-22 01:05:28",
+      "answer_key": null,
+      "fingerprint": "ac14e0e4c8317c6856036d9dc88b5658c72f14aeb4e25eff73bfe915ca0f78ac",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "350562",
+          "question_id": "87704",
+          "option_text": "B menjadi satu penuh saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "350564",
+          "question_id": "87704",
+          "option_text": "B menjadi tiga kotak penuh",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "350566",
+          "question_id": "87704",
+          "option_text": "B menjadi dua kotak penuh",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "350568",
+          "question_id": "87704",
+          "option_text": "B tetap satu penuh dan setengah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "87704",
+          "subject_id": "44",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 87704,
+      "content_version": 1,
+      "fingerprint": "ac14e0e4c8317c6856036d9dc88b5658c72f14aeb4e25eff73bfe915ca0f78ac",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data",
+      "number": 74,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "87706",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.\n\nApa yang belum dapat disimpulkan?",
+      "explanation": "Seseorang dapat berkunjung berulang. Catatan kunjungan tidak otomatis menyimpan jumlah orang unik.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 01:05:28",
+      "updated_at": "2026-11-22 01:05:28",
+      "answer_key": null,
+      "fingerprint": "47ecda8dea0eacc936edbb96ef036b2a31f6addb5b4db1d8637e0af702b796dc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "350570",
+          "question_id": "87706",
+          "option_text": "A empat kunjungan lebih banyak daripada B",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "350572",
+          "question_id": "87706",
+          "option_text": "B mencatat enam kunjungan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "350574",
+          "question_id": "87706",
+          "option_text": "A mencatat sepuluh kunjungan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "350576",
+          "question_id": "87706",
+          "option_text": "A dikunjungi sepuluh orang berbeda",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "87706",
+          "subject_id": "44",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 87706,
+      "content_version": 1,
+      "fingerprint": "47ecda8dea0eacc936edbb96ef036b2a31f6addb5b4db1d8637e0af702b796dc",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data",
+      "number": 75,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 17 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 5 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?\n\n[GAMBAR: smp7-tahap5-informatika-kompetitif-01.png]",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 5,
+      "ones": 2
+    },
+    "new_images": {
+      "smp7-tahap5-informatika-kompetitif-01.png": "/www/wwwroot/study/scripts/smp7_stage5/images/informatika-kompetitif-01.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 3 A, 5 B, lalu 4 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        3,
+        5,
+        4
+      ],
+      "pair_cost": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan pemeriksa menyatakan jumlah empat nilai beserta satu nilai pemeriksa harus kelipatan 7. Nilai datanya 3,5,4,6. Nilai pemeriksa dipilih 0–6. Berapa nilainya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jumlahkan empat nilai, lalu pilih sisa penambah yang membuat total habis dibagi 7. Ini mendeteksi sebagian kesalahan, bukan semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "checksum",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "checksum",
+      "data": [
+        3,
+        5,
+        4,
+        6
+      ],
+      "mod": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 18 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 6 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 6,
+      "ones": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 4 A, 6 B, lalu 5 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        4,
+        6,
+        5
+      ],
+      "pair_cost": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan pemeriksa menyatakan jumlah empat nilai beserta satu nilai pemeriksa harus kelipatan 7. Nilai datanya 4,6,4,6. Nilai pemeriksa dipilih 0–6. Berapa nilainya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Jumlahkan empat nilai, lalu pilih sisa penambah yang membuat total habis dibagi 7. Ini mendeteksi sebagian kesalahan, bukan semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "checksum",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "checksum",
+      "data": [
+        4,
+        6,
+        4,
+        6
+      ],
+      "mod": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 19 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 19
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 7 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 7,
+      "ones": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 5 A, 7 B, lalu 6 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        5,
+        7,
+        6
+      ],
+      "pair_cost": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan pemeriksa menyatakan jumlah empat nilai beserta satu nilai pemeriksa harus kelipatan 7. Nilai datanya 5,7,4,6. Nilai pemeriksa dipilih 0–6. Berapa nilainya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlahkan empat nilai, lalu pilih sisa penambah yang membuat total habis dibagi 7. Ini mendeteksi sebagian kesalahan, bukan semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "checksum",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "checksum",
+      "data": [
+        5,
+        7,
+        4,
+        6
+      ],
+      "mod": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 20 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 8 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 8,
+      "ones": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 6 A, 8 B, lalu 7 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        6,
+        8,
+        7
+      ],
+      "pair_cost": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan pemeriksa menyatakan jumlah empat nilai beserta satu nilai pemeriksa harus kelipatan 7. Nilai datanya 6,8,4,6. Nilai pemeriksa dipilih 0–6. Berapa nilainya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jumlahkan empat nilai, lalu pilih sisa penambah yang membuat total habis dibagi 7. Ini mendeteksi sebagian kesalahan, bukan semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "checksum",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "checksum",
+      "data": [
+        6,
+        8,
+        4,
+        6
+      ],
+      "mod": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 21 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 9 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 9,
+      "ones": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 7 A, 9 B, lalu 8 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        7,
+        9,
+        8
+      ],
+      "pair_cost": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan pemeriksa menyatakan jumlah empat nilai beserta satu nilai pemeriksa harus kelipatan 7. Nilai datanya 7,9,4,6. Nilai pemeriksa dipilih 0–6. Berapa nilainya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Jumlahkan empat nilai, lalu pilih sisa penambah yang membuat total habis dibagi 7. Ini mendeteksi sebagian kesalahan, bukan semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "checksum",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "checksum",
+      "data": [
+        7,
+        9,
+        4,
+        6
+      ],
+      "mod": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 22 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 10 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?",
+    "answer": "45",
+    "wrong": [
+      "46",
+      "44",
+      "47"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 10,
+      "ones": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 8 A, 10 B, lalu 9 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        8,
+        10,
+        9
+      ],
+      "pair_cost": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan pemeriksa menyatakan jumlah empat nilai beserta satu nilai pemeriksa harus kelipatan 7. Nilai datanya 8,10,4,6. Nilai pemeriksa dipilih 0–6. Berapa nilainya?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlahkan empat nilai, lalu pilih sisa penambah yang membuat total habis dibagi 7. Ini mendeteksi sebagian kesalahan, bukan semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "checksum",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "checksum",
+      "data": [
+        8,
+        10,
+        4,
+        6
+      ],
+      "mod": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 23 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 11 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?",
+    "answer": "55",
+    "wrong": [
+      "56",
+      "54",
+      "57"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 11,
+      "ones": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 9 A, 11 B, lalu 10 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        9,
+        11,
+        10
+      ],
+      "pair_cost": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan pemeriksa menyatakan jumlah empat nilai beserta satu nilai pemeriksa harus kelipatan 7. Nilai datanya 9,11,4,6. Nilai pemeriksa dipilih 0–6. Berapa nilainya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Jumlahkan empat nilai, lalu pilih sisa penambah yang membuat total habis dibagi 7. Ini mendeteksi sebagian kesalahan, bukan semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "checksum",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "checksum",
+      "data": [
+        9,
+        11,
+        4,
+        6
+      ],
+      "mod": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 24 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 12 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?",
+    "answer": "66",
+    "wrong": [
+      "67",
+      "65",
+      "68"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 12,
+      "ones": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 10 A, 12 B, lalu 11 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        10,
+        12,
+        11
+      ],
+      "pair_cost": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan pemeriksa menyatakan jumlah empat nilai beserta satu nilai pemeriksa harus kelipatan 7. Nilai datanya 10,12,4,6. Nilai pemeriksa dipilih 0–6. Berapa nilainya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jumlahkan empat nilai, lalu pilih sisa penambah yang membuat total habis dibagi 7. Ini mendeteksi sebagian kesalahan, bukan semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "checksum",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "checksum",
+      "data": [
+        10,
+        12,
+        4,
+        6
+      ],
+      "mod": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kamus berisi 25 simbol. Semua kode biner harus sama panjang dan unik. Berapa bit minimum per simbol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Cari k terkecil dengan 2^k sekurang-kurangnya jumlah simbol; k−1 bit belum cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "lebar-minimum",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "minimum_bits",
+      "count": 25
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kode 13 bit hanya boleh mempunyai tepat dua bit 1. Ada berapa kode sah?",
+    "answer": "78",
+    "wrong": [
+      "79",
+      "77",
+      "80"
+    ],
+    "explanation": "Pilih dua posisi bit 1 dari seluruh tempat; setiap himpunan posisi memberi satu kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "kode-bobot",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "bit_weight",
+      "bits": 13,
+      "ones": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pesan terdiri atas 11 A, 13 B, lalu 12 A. RLE memakai 2 unit penyimpanan per pasangan, sedangkan pesan asli 1 unit per huruf. Berapa unit yang dihemat, tanpa metadata?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Ada tiga run sehingga RLE memakai enam unit. Kurangi dari panjang asli 2a+b+1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rle-panjang",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "rle_saving",
+      "lengths": [
+        11,
+        13,
+        12
+      ],
+      "pair_cost": 2
+    }
+  }
+]

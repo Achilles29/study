@@ -1,0 +1,10 @@
+# Tahap 10 — pengayaan Logika dan Berpikir Kritis kelas 5 SD
+
+1. **Delapan materi / 800 soal selesai diimpor dan aktif.** Per materi: 30 mudah, 30 sedang, 40 sulit, empat opsi, satu kunci dan pembahasan. Ada 480 baru dan 320 dasar terkurasi dengan ID bersama. Seluruh 320 soal sulit baru dalam 64 kasus; pola dan kombinatorika seluruhnya baru.
+2. [Katalog materi dan file impor](logika-dan-berpikir-kritis/README.md), [kurikulum tahunan](../logika-dan-berpikir-kritis.md), [riset dan kurasi](logika-dan-berpikir-kritis/RESEARCH.md).
+3. Kurasi mencakup 179 pemeriksaan butir terarah, 28 model/perhitungan terpisah, perbaikan kalimat yang berulang dan spasi, penggantian kasus yang terlalu mirip, serta penegasan arti jumlah dan batas aturan. Sembilan gambar berbeda dibuka dan dicocokkan dengan teks.
+4. Seluruh 800 butir cocok setelah dibaca kembali dari bank, termasuk opsi, kunci, pembahasan, mapel, kelas, tingkat, status aktif dan media. Hash serta piksel gambar tersimpan cocok. [Audit bank](AUDIT-TAHAP-10.json), [verifikasi berkas](VERIFIKASI-TAHAP-10.json), [pemeriksaan sumber dan model](logika-dan-berpikir-kritis/VERIFIKASI.json).
+5. Isi 9.122 cakupan kelas 5 sebelumnya serta masing-masing 11.200 cakupan kelas 3 dan kelas 4 yang diperiksa tetap terjaga. Sebanyak 47 draf lama dipertahankan. Hanya delapan baris progres mapel pengayaan ini diubah menjadi aktif. Tidak ada perubahan kode aplikasi yang diperlukan pada tahap ini.
+6. Total kelas 5: sepuluh mapel inti aplikasi dan dua pengayaan, 96 materi / 9.600 butir dipetakan, terdiri atas 6.526 baru dan 3.074 dasar bersama. Ditambah 275 soal aktif lama menjadi 9.875 soal unik aktif. Jumlah lama tidak dipakai sebagai bukti kelengkapan materi.
+7. Kesulitan belum dikalibrasi peserta atau kisi-kisi olimpiade tertentu. Latihan tertulis perlu dilengkapi investigasi, diskusi alasan, karya dan penilaian proses. Pemeriksaan integritas tidak berarti seluruh antarmuka aplikasi telah diuji.
+8. Berikutnya pengayaan Sains Olimpiade IPA kelas 5. Sosial Olimpiade IPS serta Koding/KA pradasar juga masih menunggu; total tiga mapel / 24 materi. Agama/kepercayaan, muatan lokal dan teater tetap dilewati.

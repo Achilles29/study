@@ -1,0 +1,242 @@
+{
+  "status": "passed",
+  "date": "2026-11-27",
+  "proposal_sha256": "dee6bbb934f4046603bc15e5ae690432cc871890858c4f263753983469e192ad",
+  "revised_active_questions": 34,
+  "quarantined_questions": 145,
+  "key_positions_preserved": 179,
+  "manual_semantic_checks": [
+    {
+      "question_id": 91382,
+      "expected_meaning": "1, 2, 3",
+      "reason": "Initialization once before loop; states1/2/3, not reset-per-round.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4134,
+      "expected_meaning": "membuka tas",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4136,
+      "expected_meaning": "mengumpulkan debu",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4140,
+      "expected_meaning": "mengambil bibit",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4142,
+      "expected_meaning": "menggambar di kertas",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4146,
+      "expected_meaning": "memilih buku",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4148,
+      "expected_meaning": "memakai sabun",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4152,
+      "expected_meaning": "mencuci tangan",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4154,
+      "expected_meaning": "membaca cerita",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4158,
+      "expected_meaning": "mengisi botol",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4160,
+      "expected_meaning": "menaruh bibit",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4164,
+      "expected_meaning": "memakai sepatu",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4166,
+      "expected_meaning": "membaca halaman",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4170,
+      "expected_meaning": "menyiapkan gelas",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4172,
+      "expected_meaning": "makan roti",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4176,
+      "expected_meaning": "mengambil sapu",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4178,
+      "expected_meaning": "memasukkan botol ke tas",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4182,
+      "expected_meaning": "mengambil kertas",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4184,
+      "expected_meaning": "berjalan ke pintu",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4188,
+      "expected_meaning": "membuka keran",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 4190,
+      "expected_meaning": "minum air",
+      "reason": "Revised context and all4retained choices read: completed steps, dependencies and stated goal select one action. Original key preserved.",
+      "status": "passed"
+    },
+    {
+      "question_id": 5668,
+      "expected_meaning": "Aku merasa gembira.",
+      "reason": "Walking beforecard-making;gembirafeeling;3capitalizedsentenceswithperiods. Otheroptionsalterfeeling,orderorcapital.",
+      "status": "passed"
+    },
+    {
+      "question_id": 54772,
+      "expected_meaning": "buku hijau",
+      "reason": "Blue-ifavailable/green-else; currentblueabsentandgreenpresentselectgreen.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18418,
+      "expected_meaning": "13",
+      "reason": "Two disjointclasses7+6=13.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18420,
+      "expected_meaning": "13",
+      "reason": "Initial1plus4weeks×3newseedlings,explicit no death or transfer.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18422,
+      "expected_meaning": "Senin",
+      "reason": "Mondayindex0,Saturday5;5+9mod7=0, excluding today.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18424,
+      "expected_meaning": "2.45",
+      "reason": "Longhand9is45min;shorthandbetween2and3is2:45.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18426,
+      "expected_meaning": "7 jam",
+      "reason": "Same day19:00−12:00=7h.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18428,
+      "expected_meaning": "10",
+      "reason": "Original balloon image opened:10distinct balloons including overlapping ones.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18432,
+      "expected_meaning": "Sembilan",
+      "reason": "3+6=9.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18434,
+      "expected_meaning": "6",
+      "reason": "Original banana image opened:6fruits;basketnotcounted.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18436,
+      "expected_meaning": "8",
+      "reason": "15−5−2=8.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18438,
+      "expected_meaning": "7",
+      "reason": "11−1−3=7.",
+      "status": "passed"
+    },
+    {
+      "question_id": 18440,
+      "expected_meaning": "8",
+      "reason": "Two cooking batches5+3=8,nosubtraction.",
+      "status": "passed"
+    }
+  ],
+  "shared_subject_sample_read": 25,
+  "shared_subject_total_screened": 432,
+  "legacy_drafts_retained": {
+    "sd_2": 120,
+    "sd_5": 47
+  },
+  "limits": [
+    "Seluruh bank dipindai secara struktural; pembacaan semantik dilakukan terarah, bukan klaim kurasi manual baru seluruh51.683soal aktif.",
+    "Riset dan kurikulum membatasi tindakan;47draft lama tidak diaktifkan karena status sumber masih pending_review."
+  ],
+  "images_opened": [
+    {
+      "id": 18414,
+      "scope": "out-of-grade expression; no new answer claim"
+    },
+    {
+      "id": 18428,
+      "scope": "visual count and context"
+    },
+    {
+      "id": 18434,
+      "scope": "visual count and context"
+    }
+  ],
+  "duplicate_groups_reviewed": 90,
+  "strict_duplicate_groups": 34,
+  "level_questions_read": 52,
+  "errors": []
+}

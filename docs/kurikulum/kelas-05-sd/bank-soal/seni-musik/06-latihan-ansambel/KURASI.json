@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "7b47ebb47af8ee465cfe6ba8fafa76a7c531ec63fa5453a06f3430fdf0780455",
+  "alignment": "Latihan ansambel: hubungan masuk, iringan-melodi, waktu diam, tanda, pergantian peran, alat dan uji gabungan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/06-latihan-ansambel/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "5be8b014bd0a71f589fe8ee39328714d61bd024574e17666ebbf437f370241b7",
+      "expected_answer": "9",
+      "reason": "Dua putaran empat ketukan mengisi 1–8; melodi mulai 9.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "18492b19f3089bf42dbfee33fefd8e7c946bf8bcc6c5b62d7a2ceae3fd4e8ba9",
+      "expected_answer": "R saja",
+      "reason": "Posisi ketiga putaran kedua adalah tugas rebana R.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "b70f19da411119749549fa4b59549af26e13a0e8b823e0dc5b18868bc4527a17",
+      "expected_answer": "pada 5 sesuai rencana",
+      "reason": "Siap pada4 tidak memindahkan masuk yang direncanakan pada5.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "50df39d959f1267921a7b98795e2a7005d24a98795d62508e5c6ec1b2b423858",
+      "expected_answer": "2, 4, dan 6",
+      "reason": "B awal2/4; putaran kedua hanya posisi2global6.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "a5b4d772919d5c382e80cf697f587230d43665298cde0c5fb75410b297e61864",
+      "expected_answer": "keduanya diam",
+      "reason": "A posisi4 diam; B posisi4 putaran2 direvisi diam.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai unsur, notasi, komposisi, penyajian serta evaluasi musik sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, pola, waktu dan cakupan bukti dicocokkan dengan konteks.",
+    "Legenda notasi dan aturan khusus kasus disebut; waktu, batas frasa dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Empat puluh dasar lama dikeluarkan untuk memberi ruang cakupan ekspresi, frasa, konteks alat daerah dan dokumentasi.",
+    "Butir dasar dengan pembahasan rujukan urutan opsi dikeluarkan dari paket baru; isi kelas sumber tidak diubah.",
+    "Sejumlah pengecoh baru yang terlalu jauh dari konteks diganti alternatif musikal.",
+    "Sumber nada tahan diperjelas menjadi pianika agar contoh tidak menggantung pada kemampuan alat kayu yang tidak ditentukan.",
+    "Legenda titik, diam, batas frasa dan birama serta aturan kasus penggunaan rekaman dijelaskan dalam konteks."
+  ],
+  "limits": [
+    "Bukan 800 butir baru: 440 dasar memakai ID bersama tanpa mengubah isi sumber.",
+    "Model terpilih serta pemeriksaan integritas tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau diklaim sebagai standar olimpiade tertentu.",
+    "Soal tertulis tidak menggantikan praktik mendengar, bernyanyi, memainkan, mencipta dan menilai musik."
+  ]
+}

@@ -51,6 +51,6 @@ class Family_practice_model extends CI_Model
 	public function result($parent_user_id, $child_user_id, $attempt_id)
 	{
 		$this->attempts_scope($parent_user_id, $child_user_id);
-		return $this->db->select('a.*, s.title, s.course_id, s.rules_version, s.session_type')->where('a.id', (int) $attempt_id)->where('a.status', 'graded')->get()->row_array();
+		return $this->db->select('a.*, s.title, s.course_id, s.rules_version, s.session_type')->where('a.id', (int) $attempt_id)->where_in('a.status', array('graded','submitted'))->get()->row_array();
 	}
 }

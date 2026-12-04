@@ -1,0 +1,3442 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan ruang diskusi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan ruang diskusi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan ruang diskusi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei layanan kantin hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei layanan kantin hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei layanan kantin hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei peminjaman alat seni hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei peminjaman alat seni hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei peminjaman alat seni hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei penggunaan kebun sekolah hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei penggunaan kebun sekolah hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei penggunaan kebun sekolah hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan papan informasi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mana yang relevan dengan tujuan?",
+    "answer": "kelas dan pilihan responden.",
+    "wrong": [
+      "kata sandi akun responden.",
+      "alamat rumah setiap responden.",
+      "foto kartu identitas responden."
+    ],
+    "explanation": "Data dikumpulkan sesuai kebutuhan; kata sandi, alamat, dan kartu identitas tidak diperlukan untuk jumlah pilihan per kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "data-minimal",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan papan informasi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Formulir meminta kata sandi akun sekolah. Tindakan yang tepat?",
+    "answer": "hentikan pengisian dan laporkan kepada guru.",
+    "wrong": [
+      "kirim agar formulir cepat selesai.",
+      "pinjam kata sandi teman.",
+      "tempel kata sandi pada laporan."
+    ],
+    "explanation": "Kata sandi tidak diperlukan untuk survei ini dan tidak dibagikan melalui formulir semacam itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kata-sandi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek survei kebutuhan papan informasi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Gambar milik orang lain ingin dipakai. Apa yang perlu diperiksa?",
+    "answer": "izin penggunaan dan atribusi yang diminta.",
+    "wrong": [
+      "hanya jumlah suka gambar itu.",
+      "hanya ukuran nama pembuat.",
+      "apakah sumber bisa disembunyikan."
+    ],
+    "explanation": "Ketersediaan gambar di internet bukan izin bebas; periksa ketentuan penggunaan dan sebutkan sumber sesuai syaratnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-karya",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan ruang diskusi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan ruang diskusi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan ruang diskusi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei layanan kantin hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei layanan kantin hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei layanan kantin hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei peminjaman alat seni hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei peminjaman alat seni hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei peminjaman alat seni hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei penggunaan kebun sekolah hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei penggunaan kebun sekolah hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei penggunaan kebun sekolah hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan papan informasi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Pesan mendesak meminta masuk melalui tautan asing. Langkah berikut paling tepat?",
+    "answer": "memeriksa melalui kanal sekolah yang dikenal.",
+    "wrong": [
+      "langsung masuk karena pesannya mendesak.",
+      "meneruskan tautan sebagai pengumuman resmi.",
+      "memasukkan kata sandi percobaan milik teman."
+    ],
+    "explanation": "Verifikasi memakai kanal yang sudah dikenal membantu menghindari rekayasa sosial; urgensi bukan bukti keaslian.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "tautan-palsu",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan papan informasi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data mentah hanya boleh diakses petugas berwenang. Publikasi yang sesuai ialah …",
+    "answer": "ringkasan agregat yang telah diperiksa.",
+    "wrong": [
+      "daftar akun lengkap semua responden.",
+      "tautan data mentah tanpa pembatasan.",
+      "salinan kata sandi petugas survei."
+    ],
+    "explanation": "Publikasi mengikuti tujuan dan pembatasan akses; ringkasan tetap diperiksa agar tidak mengungkap identitas secara tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "akses-terbatas",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek survei kebutuhan papan informasi hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tujuan pengolahan sudah selesai dan jadwal hapus telah tiba. Tindakan yang sesuai?",
+    "answer": "menjalankan penghapusan sesuai aturan yang disepakati.",
+    "wrong": [
+      "menyimpan selamanya tanpa alasan.",
+      "membagikan semua salinan sebelum dihapus.",
+      "menghapus bukti persetujuan lalu menjual data."
+    ],
+    "explanation": "Penyimpanan dibatasi oleh tujuan serta aturan yang disepakati; akses dan salinan juga perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "penghapusan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100626",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan mengaku dari petugas perpustakaan dan mendesak siswa mengirim kode masuk dalam dua menit agar akun tidak ditutup. Nama tampilan sama dengan nama petugas, tetapi siswa tidak sedang mencoba masuk. Guru menyediakan kontak petugas yang sudah dikenal untuk memeriksa permintaan meragukan. Pesan belum dibalas.\n\nTindakan pertama yang paling tepat ialah ....",
+      "explanation": "Desakan waktu dan nama tampilan bukan bukti identitas. Menahan kode serta memakai jalur terpisah mencegah penyerahan rahasia sebelum permintaan diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "3ceb02b27a86296aa73c77c4dadca552cd3e658db3ae9caf55df5f897777140b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401735",
+          "question_id": "100626",
+          "option_text": "jaga kode, konfirmasi lewat kontak lama",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "401736",
+          "question_id": "100626",
+          "option_text": "balas dengan sebagian kode untuk menguji pengirim",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401737",
+          "question_id": "100626",
+          "option_text": "kirim kode agar batas waktu tidak lewat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401738",
+          "question_id": "100626",
+          "option_text": "ikuti nomor baru yang hanya tercantum dalam pesan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100626",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100626,
+      "content_version": 1,
+      "fingerprint": "3ceb02b27a86296aa73c77c4dadca552cd3e658db3ae9caf55df5f897777140b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 61,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100627",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan mengaku dari petugas perpustakaan dan mendesak siswa mengirim kode masuk dalam dua menit agar akun tidak ditutup. Nama tampilan sama dengan nama petugas, tetapi siswa tidak sedang mencoba masuk. Guru menyediakan kontak petugas yang sudah dikenal untuk memeriksa permintaan meragukan. Pesan belum dibalas.\n\nMengapa mengirim sebagian kode tetap tidak tepat?",
+      "explanation": "Verifikasi dilakukan melalui jalur yang dikenal, bukan dengan menyerahkan bagian dari rahasia kepada pengirim yang belum dikenali.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "ab89d81d5ebc8ebbb5743b5808bf96a987d64366f471259325b37742c202e9e9",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401739",
+          "question_id": "100627",
+          "option_text": "kode masuk pasti sama dengan nomor anggota perpustakaan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401740",
+          "question_id": "100627",
+          "option_text": "sebagian kode selalu berubah menjadi kata sandi baru",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401741",
+          "question_id": "100627",
+          "option_text": "potongan kode membuktikan petugas asli",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401742",
+          "question_id": "100627",
+          "option_text": "verifikasi tidak perlu memberikan rahasia",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100627",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100627,
+      "content_version": 1,
+      "fingerprint": "ab89d81d5ebc8ebbb5743b5808bf96a987d64366f471259325b37742c202e9e9",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 62,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100628",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan mengaku dari petugas perpustakaan dan mendesak siswa mengirim kode masuk dalam dua menit agar akun tidak ditutup. Nama tampilan sama dengan nama petugas, tetapi siswa tidak sedang mencoba masuk. Guru menyediakan kontak petugas yang sudah dikenal untuk memeriksa permintaan meragukan. Pesan belum dibalas.\n\nPola tekanan yang tampak pada pesan ialah ....",
+      "explanation": "Pesan memanfaatkan rasa takut dan keterdesakan untuk mendorong tindakan sebelum pemeriksaan. Pola itu patut memicu kehati-hatian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "a4e91406bbd8558085edbf94cad93c3fc5144da52a5fe31376c594c821ddc386",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401743",
+          "question_id": "100628",
+          "option_text": "ringkasan buku dengan sumber yang dapat dibaca",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401744",
+          "question_id": "100628",
+          "option_text": "pemberitahuan jadwal tanpa permintaan tindakan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401745",
+          "question_id": "100628",
+          "option_text": "undangan membaca yang tidak meminta data",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401746",
+          "question_id": "100628",
+          "option_text": "ancaman akun hilang dengan desakan waktu",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100628",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100628,
+      "content_version": 1,
+      "fingerprint": "a4e91406bbd8558085edbf94cad93c3fc5144da52a5fe31376c594c821ddc386",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 63,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100629",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan mengaku dari petugas perpustakaan dan mendesak siswa mengirim kode masuk dalam dua menit agar akun tidak ditutup. Nama tampilan sama dengan nama petugas, tetapi siswa tidak sedang mencoba masuk. Guru menyediakan kontak petugas yang sudah dikenal untuk memeriksa permintaan meragukan. Pesan belum dibalas.\n\nJika petugas asli membantah pesan tersebut, langkah berikutnya ialah ....",
+      "explanation": "Pelaporan memberi pengelola kesempatan menangani peniruan. Rahasia tetap tidak disebarkan saat membuat laporan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "4c226eabb7b98a5ab7feeeedc2ae7c9681775e53f5bf494db247e0f2b4818c3d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401747",
+          "question_id": "100629",
+          "option_text": "laporkan pesan tanpa menyebarkan kode",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "401748",
+          "question_id": "100629",
+          "option_text": "minta teman ikut mengirim kode",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401749",
+          "question_id": "100629",
+          "option_text": "teruskan pesan beserta kode ke grup umum",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401750",
+          "question_id": "100629",
+          "option_text": "hapus semua bukti sebelum memberi tahu siapa pun",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100629",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100629,
+      "content_version": 1,
+      "fingerprint": "4c226eabb7b98a5ab7feeeedc2ae7c9681775e53f5bf494db247e0f2b4818c3d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 64,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100630",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan mengaku dari petugas perpustakaan dan mendesak siswa mengirim kode masuk dalam dua menit agar akun tidak ditutup. Nama tampilan sama dengan nama petugas, tetapi siswa tidak sedang mencoba masuk. Guru menyediakan kontak petugas yang sudah dikenal untuk memeriksa permintaan meragukan. Pesan belum dibalas.\n\nKesimpulan yang tepat tentang nama tampilan ialah ....",
+      "explanation": "Nama dapat ditiru. Pemeriksaan perlu bukti yang lebih kuat tanpa menganggap semua nama akun pasti salah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "7cf93bce4d5761cf0b53f6ffb9df5a6eb54562b3b3db16bbaa276bdff29ef661",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401751",
+          "question_id": "100630",
+          "option_text": "nama yang panjang selalu lebih dapat dipercaya",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401752",
+          "question_id": "100630",
+          "option_text": "semua nama tampilan pasti palsu",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401753",
+          "question_id": "100630",
+          "option_text": "nama bukan bukti tunggal identitas",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "401754",
+          "question_id": "100630",
+          "option_text": "selalu membuktikan siapa yang mengirim pesan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100630",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100630,
+      "content_version": 1,
+      "fingerprint": "7cf93bce4d5761cf0b53f6ffb9df5a6eb54562b3b3db16bbaa276bdff29ef661",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 65,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100631",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk simulasi, alamat layanan resmi yang sudah dikonfirmasi adalah katalog.sekolah.example. Pesan mencantumkan teks “Katalog Sekolah”, tetapi tujuan tautannya katalog.sekolah.example.hadiah.example. Guru meminta siswa membuka layanan melalui penanda alamat resmi yang sudah disimpan, bukan mencoba tautan pesan. Alamat contoh tidak merujuk layanan nyata.\n\nApa masalah tautan menurut informasi kasus?\n[GAMBAR:1]",
+      "explanation": "Teks dan alamat tujuan bisa berbeda. Alamat contoh yang diberikan tidak sama dengan alamat resmi yang disepakati.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "84d788e51e4f353a7856d6f216126952594ec7955dac77f78f9e5e718db0965c",
+      "image_json": "{\"storage_key\":\"3625b8c7ea939df0c87ee63fb52d8a09acf1ebc7c7d011d703ddb3827dcd64fd.png\",\"mime_type\":\"image\\/png\",\"byte_size\":47184,\"width\":1120,\"height\":680,\"sha256\":\"cf724e7ba4aa581fd73eacfdbc53128aed11216889aa67f9a7ee802a774203cb\",\"original_name\":\"alamat-dan-tautan.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401755",
+          "question_id": "100631",
+          "option_text": "semua alamat panjang pasti resmi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401756",
+          "question_id": "100631",
+          "option_text": "alamat tujuan berbeda dari alamat resmi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "401757",
+          "question_id": "100631",
+          "option_text": "tujuannya pasti sama karena memuat kata sekolah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401758",
+          "question_id": "100631",
+          "option_text": "nama teks tautan selalu mengalahkan alamat tujuan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100631",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100631,
+      "content_version": 1,
+      "fingerprint": "84d788e51e4f353a7856d6f216126952594ec7955dac77f78f9e5e718db0965c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 66,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100632",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk simulasi, alamat layanan resmi yang sudah dikonfirmasi adalah katalog.sekolah.example. Pesan mencantumkan teks “Katalog Sekolah”, tetapi tujuan tautannya katalog.sekolah.example.hadiah.example. Guru meminta siswa membuka layanan melalui penanda alamat resmi yang sudah disimpan, bukan mencoba tautan pesan. Alamat contoh tidak merujuk layanan nyata.\n\nCara masuk yang sesuai arahan guru ialah ....",
+      "explanation": "Arahan memilih jalur yang sudah dikonfirmasi dan menghindari pengujian langsung pada tautan yang diragukan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "42f5df89f57011f0b51255e5da2266d3522a80d2e59831898cd2000dd11fc059",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401759",
+          "question_id": "100632",
+          "option_text": "kirim sandi melalui balasan agar tidak perlu membuka situs",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401760",
+          "question_id": "100632",
+          "option_text": "gunakan penanda alamat resmi yang sudah disimpan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "401761",
+          "question_id": "100632",
+          "option_text": "klik tautan pesan untuk melihat apakah meminta sandi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401762",
+          "question_id": "100632",
+          "option_text": "salin seluruh alamat pesan tanpa membandingkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100632",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100632,
+      "content_version": 1,
+      "fingerprint": "42f5df89f57011f0b51255e5da2266d3522a80d2e59831898cd2000dd11fc059",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 67,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100633",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk simulasi, alamat layanan resmi yang sudah dikonfirmasi adalah katalog.sekolah.example. Pesan mencantumkan teks “Katalog Sekolah”, tetapi tujuan tautannya katalog.sekolah.example.hadiah.example. Guru meminta siswa membuka layanan melalui penanda alamat resmi yang sudah disimpan, bukan mencoba tautan pesan. Alamat contoh tidak merujuk layanan nyata.\n\nJika halaman tiruan memakai logo sekolah yang sama, apa arti logo itu?",
+      "explanation": "Tampilan dapat ditiru. Identitas layanan tidak ditentukan hanya oleh gambar logo.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "e83d45958e6446cf870dae24a8b3f6cf7e93cd1a8939d0c5b94da674f728e017",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401763",
+          "question_id": "100633",
+          "option_text": "membuktikan semua isian pasti aman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401764",
+          "question_id": "100633",
+          "option_text": "belum membuktikan halaman dikelola sekolah",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "401765",
+          "question_id": "100633",
+          "option_text": "menjamin alamat tujuan menjadi resmi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401766",
+          "question_id": "100633",
+          "option_text": "mengubah izin pengelolaan akun",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100633",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100633,
+      "content_version": 1,
+      "fingerprint": "e83d45958e6446cf870dae24a8b3f6cf7e93cd1a8939d0c5b94da674f728e017",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 68,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100634",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk simulasi, alamat layanan resmi yang sudah dikonfirmasi adalah katalog.sekolah.example. Pesan mencantumkan teks “Katalog Sekolah”, tetapi tujuan tautannya katalog.sekolah.example.hadiah.example. Guru meminta siswa membuka layanan melalui penanda alamat resmi yang sudah disimpan, bukan mencoba tautan pesan. Alamat contoh tidak merujuk layanan nyata.\n\nMengapa indikator sambungan terenkripsi saja tidak cukup untuk menilai keaslian layanan?",
+      "explanation": "Perlindungan jalur dan identitas pihak tujuan adalah hal berbeda. Jalur terlindungi menuju pihak yang salah tetap bukan layanan yang diinginkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "183db726de5d8cc7c5846831f172ba6603f7059a79cf506836d07acccbc49a1f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401767",
+          "question_id": "100634",
+          "option_text": "enkripsi jalur belum membuktikan identitas",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "401768",
+          "question_id": "100634",
+          "option_text": "enkripsi selalu berarti tidak ada sambungan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401769",
+          "question_id": "100634",
+          "option_text": "semua situs terenkripsi pasti milik pemerintah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401770",
+          "question_id": "100634",
+          "option_text": "alamat resmi tidak pernah memakai enkripsi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100634",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100634,
+      "content_version": 1,
+      "fingerprint": "183db726de5d8cc7c5846831f172ba6603f7059a79cf506836d07acccbc49a1f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 69,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100635",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk simulasi, alamat layanan resmi yang sudah dikonfirmasi adalah katalog.sekolah.example. Pesan mencantumkan teks “Katalog Sekolah”, tetapi tujuan tautannya katalog.sekolah.example.hadiah.example. Guru meminta siswa membuka layanan melalui penanda alamat resmi yang sudah disimpan, bukan mencoba tautan pesan. Alamat contoh tidak merujuk layanan nyata.\n\nCatatan laporan yang membantu pemeriksaan ialah ....",
+      "explanation": "Alamat serta konteks pesan membantu pengelola menelusuri masalah. Rahasia tidak diperlukan dalam laporan tersebut.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "47239ec7c87fb2300d58b704115022c9842900b140d6feeed28d80ffaa2984da",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401771",
+          "question_id": "100635",
+          "option_text": "daftar kode masuk semua penerima",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401772",
+          "question_id": "100635",
+          "option_text": "nama pemilik akun yang ditebak tanpa bukti",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401773",
+          "question_id": "100635",
+          "option_text": "sandi siswa bersama tangkapan layar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401774",
+          "question_id": "100635",
+          "option_text": "alamat tujuan dan asal pesan tanpa rahasia",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100635",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100635,
+      "content_version": 1,
+      "fingerprint": "47239ec7c87fb2300d58b704115022c9842900b140d6feeed28d80ffaa2984da",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 70,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100636",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Akun latihan dikelola guru. Dua layanan pernah memakai sandi yang sama. Salah satunya kemudian diketahui mengalami kebocoran sandi. Guru akan memperbaiki akses lewat perangkat yang dipercaya dan pengaturan resmi. Siswa tidak diminta mengubah akun sendiri atau mengirim rahasia kepada teman.\n\nRisiko yang timbul dari penggunaan sandi sama ialah ....",
+      "explanation": "Pemakaian ulang memungkinkan satu rahasia yang bocor dipakai mencoba akses lain. Risiko itu tidak memerlukan kedua layanan mempunyai pemilik yang sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "9aba7e9afe0fcb55a58879f371c104619787d1b62e8017ccd823f444283f38ad",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401775",
+          "question_id": "100636",
+          "option_text": "kebocoran otomatis memperbaiki layanan kedua",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401776",
+          "question_id": "100636",
+          "option_text": "dua layanan selalu menghapus sandi bersamaan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401777",
+          "question_id": "100636",
+          "option_text": "sandi bocor dapat dicoba pada layanan lain",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "401778",
+          "question_id": "100636",
+          "option_text": "sandi sama membuktikan kedua layanan satu pemilik",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100636",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100636,
+      "content_version": 1,
+      "fingerprint": "9aba7e9afe0fcb55a58879f371c104619787d1b62e8017ccd823f444283f38ad",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 71,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100637",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Akun latihan dikelola guru. Dua layanan pernah memakai sandi yang sama. Salah satunya kemudian diketahui mengalami kebocoran sandi. Guru akan memperbaiki akses lewat perangkat yang dipercaya dan pengaturan resmi. Siswa tidak diminta mengubah akun sendiri atau mengirim rahasia kepada teman.\n\nPerbaikan yang paling sesuai untuk pengelolaan guru ialah ....",
+      "explanation": "Perbedaan sandi membatasi dampak pemakaian ulang. Pengelolaan serta perlindungan tambahan dilakukan melalui jalur resmi oleh pihak yang berwenang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "310e1ea0d02661659dd0b9189c1266c038370fb85ef0482b246dc8b0721e566a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401779",
+          "question_id": "100637",
+          "option_text": "ubah semua huruf menjadi kapital tetapi tetap sama antarlayanan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401780",
+          "question_id": "100637",
+          "option_text": "sebar sandi baru agar semua orang dapat memeriksa",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401781",
+          "question_id": "100637",
+          "option_text": "gunakan sandi kuat yang berbeda dan tinjau perlindungan akun",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "401782",
+          "question_id": "100637",
+          "option_text": "pakai nama kelas pada semua akun",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100637",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100637,
+      "content_version": 1,
+      "fingerprint": "310e1ea0d02661659dd0b9189c1266c038370fb85ef0482b246dc8b0721e566a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 72,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100638",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Akun latihan dikelola guru. Dua layanan pernah memakai sandi yang sama. Salah satunya kemudian diketahui mengalami kebocoran sandi. Guru akan memperbaiki akses lewat perangkat yang dipercaya dan pengaturan resmi. Siswa tidak diminta mengubah akun sendiri atau mengirim rahasia kepada teman.\n\nMengapa menambahkan satu angka yang sama pada semua sandi belum menyelesaikan pemakaian ulang?",
+      "explanation": "Masalah lintas layanan tetap ada jika hasil akhirnya sama. Kekuatan dan keunikan perlu dipertimbangkan sebagai hal berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "4983746696b787c3439a8859a930c9339185ab0641c865a8b19c0dd57bcdb9c3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401783",
+          "question_id": "100638",
+          "option_text": "setiap angka membuat sandi tidak dapat diketik",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401784",
+          "question_id": "100638",
+          "option_text": "semua masih memakai rahasia yang sama",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "401785",
+          "question_id": "100638",
+          "option_text": "huruf tidak boleh digunakan bersama angka",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401786",
+          "question_id": "100638",
+          "option_text": "angka otomatis menjadi kode sekali pakai",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100638",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100638,
+      "content_version": 1,
+      "fingerprint": "4983746696b787c3439a8859a930c9339185ab0641c865a8b19c0dd57bcdb9c3",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 73,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100639",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Akun latihan dikelola guru. Dua layanan pernah memakai sandi yang sama. Salah satunya kemudian diketahui mengalami kebocoran sandi. Guru akan memperbaiki akses lewat perangkat yang dipercaya dan pengaturan resmi. Siswa tidak diminta mengubah akun sendiri atau mengirim rahasia kepada teman.\n\nApa yang layak dicatat siswa ketika diminta membantu laporan?",
+      "explanation": "Laporan dapat menyampaikan masalah tanpa memperbesar paparan rahasia. Guru mengelola bagian akun yang berwenang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "c88cf8bd943701391af730101db13a17bc36509bfd18ebe683a86321791f7e45",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401787",
+          "question_id": "100639",
+          "option_text": "sandi lama dan baru pada poster kelas",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401788",
+          "question_id": "100639",
+          "option_text": "layanan dan gejala tanpa sandi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "401789",
+          "question_id": "100639",
+          "option_text": "semua kode masuk di grup umum",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401790",
+          "question_id": "100639",
+          "option_text": "daftar sandi milik teman untuk pembanding",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100639",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100639,
+      "content_version": 1,
+      "fingerprint": "c88cf8bd943701391af730101db13a17bc36509bfd18ebe683a86321791f7e45",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 74,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100640",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Akun latihan dikelola guru. Dua layanan pernah memakai sandi yang sama. Salah satunya kemudian diketahui mengalami kebocoran sandi. Guru akan memperbaiki akses lewat perangkat yang dipercaya dan pengaturan resmi. Siswa tidak diminta mengubah akun sendiri atau mengirim rahasia kepada teman.\n\nJika sandi baru sudah dibuat, apa yang belum otomatis terbukti?",
+      "explanation": "Mengganti satu rahasia tidak membuktikan semua jalur akses atau dampak lama sudah selesai. Pengelola perlu meninjau sesi dan kejadian terkait.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "6f4e63313bb256441dd719df58740e450966b0abd1572a28fda70647d6220773",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401791",
+          "question_id": "100640",
+          "option_text": "sandi baru berbeda dari sandi lama jika sudah diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401792",
+          "question_id": "100640",
+          "option_text": "guru telah melakukan satu tindakan pemulihan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401793",
+          "question_id": "100640",
+          "option_text": "akhir semua sesi lama dan ketiadaan salinan data",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "401794",
+          "question_id": "100640",
+          "option_text": "akses akun perlu terus ditinjau sesuai keadaan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100640",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100640,
+      "content_version": 1,
+      "fingerprint": "6f4e63313bb256441dd719df58740e450966b0abd1572a28fda70647d6220773",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 75,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100641",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada layanan contoh, verifikasi dua langkah meminta sandi dan persetujuan tambahan pada perangkat guru. Guru tidak sedang masuk ketika permintaan persetujuan muncul. Tombol Tolak tersedia. Petunjuk sekolah menyatakan permintaan yang tidak dikenali harus ditolak dan dilaporkan melalui jalur resmi.\n\nTindakan sesuai petunjuk ialah ....",
+      "explanation": "Permintaan tak dikenal bukan alasan memberikan faktor tambahan. Penolakan disertai pemeriksaan membantu mencegah akses yang tidak diinginkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "da401bd557915d13987720d7a3730cd1d7a885929b7e8c689e9e62ea40b54b1f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401795",
+          "question_id": "100641",
+          "option_text": "kirim persetujuan ke akun yang baru menghubungi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401796",
+          "question_id": "100641",
+          "option_text": "tolak lalu periksa lewat jalur resmi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "401797",
+          "question_id": "100641",
+          "option_text": "setujui agar pemberitahuan segera hilang",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401798",
+          "question_id": "100641",
+          "option_text": "minta siswa lain menyetujui permintaan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100641",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100641,
+      "content_version": 1,
+      "fingerprint": "da401bd557915d13987720d7a3730cd1d7a885929b7e8c689e9e62ea40b54b1f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 76,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100642",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada layanan contoh, verifikasi dua langkah meminta sandi dan persetujuan tambahan pada perangkat guru. Guru tidak sedang masuk ketika permintaan persetujuan muncul. Tombol Tolak tersedia. Petunjuk sekolah menyatakan permintaan yang tidak dikenali harus ditolak dan dilaporkan melalui jalur resmi.\n\nApa manfaat langkah tambahan dalam model ini?",
+      "explanation": "Lapisan tambahan menambah syarat akses, tetapi tidak membuat semua bentuk penipuan mustahil atau membolehkan rahasia disebarkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "a7727ee19ba00fca29ade51a67c0a46c6c6d94e97e293c45ad70e3adb18367a9",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401799",
+          "question_id": "100642",
+          "option_text": "sandi saja belum cukup menyelesaikan masuk akun",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "401800",
+          "question_id": "100642",
+          "option_text": "semua upaya penipuan otomatis mustahil",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401801",
+          "question_id": "100642",
+          "option_text": "sandi boleh diumumkan setelah fitur aktif",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401802",
+          "question_id": "100642",
+          "option_text": "pengguna tidak perlu mengenali permintaan masuk",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100642",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100642,
+      "content_version": 1,
+      "fingerprint": "a7727ee19ba00fca29ade51a67c0a46c6c6d94e97e293c45ad70e3adb18367a9",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 77,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100643",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada layanan contoh, verifikasi dua langkah meminta sandi dan persetujuan tambahan pada perangkat guru. Guru tidak sedang masuk ketika permintaan persetujuan muncul. Tombol Tolak tersedia. Petunjuk sekolah menyatakan permintaan yang tidak dikenali harus ditolak dan dilaporkan melalui jalur resmi.\n\nJika permintaan terus muncul, langkah yang tepat ialah ....",
+      "explanation": "Permintaan berulang perlu ditangani melalui pengelolaan akun, bukan diterima karena lelah atau terburu-buru.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "210499489e49ba4699fe0d525691e10f13c695440b38264eb4265cd2f11f892e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401803",
+          "question_id": "100643",
+          "option_text": "pengelola meninjau upaya masuk dan keamanan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "401804",
+          "question_id": "100643",
+          "option_text": "setujui satu kali agar pengirim berhenti",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401805",
+          "question_id": "100643",
+          "option_text": "matikan semua perlindungan tanpa peninjauan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401806",
+          "question_id": "100643",
+          "option_text": "bagikan kode kepada pengirim yang paling sabar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100643",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100643,
+      "content_version": 1,
+      "fingerprint": "210499489e49ba4699fe0d525691e10f13c695440b38264eb4265cd2f11f892e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 78,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100644",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada layanan contoh, verifikasi dua langkah meminta sandi dan persetujuan tambahan pada perangkat guru. Guru tidak sedang masuk ketika permintaan persetujuan muncul. Tombol Tolak tersedia. Petunjuk sekolah menyatakan permintaan yang tidak dikenali harus ditolak dan dilaporkan melalui jalur resmi.\n\nCatatan yang paling berguna untuk pengelola ialah ....",
+      "explanation": "Riwayat kejadian membantu membandingkan permintaan dengan kegiatan masuk yang sah, sambil menjaga rahasia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "9e634e9c57bfb647a941f98b089bebd42f8de2e5dd43ba44436e99cfc345fcc5",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401807",
+          "question_id": "100644",
+          "option_text": "jumlah huruf nama kelas",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401808",
+          "question_id": "100644",
+          "option_text": "sandi guru pada lembar terbuka",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "401809",
+          "question_id": "100644",
+          "option_text": "warna tombol persetujuan saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401810",
+          "question_id": "100644",
+          "option_text": "waktu permintaan dan tindakan yang diambil, tanpa kode rahasia",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100644",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100644,
+      "content_version": 1,
+      "fingerprint": "9e634e9c57bfb647a941f98b089bebd42f8de2e5dd43ba44436e99cfc345fcc5",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 79,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100645",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada layanan contoh, verifikasi dua langkah meminta sandi dan persetujuan tambahan pada perangkat guru. Guru tidak sedang masuk ketika permintaan persetujuan muncul. Tombol Tolak tersedia. Petunjuk sekolah menyatakan permintaan yang tidak dikenali harus ditolak dan dilaporkan melalui jalur resmi.\n\nMengapa laporan tidak langsung menyebut siswa tertentu sebagai pelaku?",
+      "explanation": "Pengamatan dan identitas pelaku adalah dua hal berbeda. Pelaporan perlu menyatakan bukti tanpa tuduhan yang belum didukung.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-24.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-24 12:42:54",
+      "updated_at": "2026-11-24 12:42:54",
+      "answer_key": null,
+      "fingerprint": "316499adf26d85dea66ace40cc801aeb2ba7e6221d40bfa6c38d81bb1bee4912",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "401811",
+          "question_id": "100645",
+          "option_text": "semua peristiwa akun wajib dirahasiakan dari guru",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "401812",
+          "question_id": "100645",
+          "option_text": "identitas pelaku belum dibuktikan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "401813",
+          "question_id": "100645",
+          "option_text": "setiap permintaan pasti dibuat siswa terdekat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "401814",
+          "question_id": "100645",
+          "option_text": "laporan hanya sah jika sudah ada nama tersangka",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100645",
+          "subject_id": "44",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "informatika-dan-literasi-digital",
+          "subject_name": "Informatika dan Literasi Digital",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100645,
+      "content_version": 1,
+      "fingerprint": "316499adf26d85dea66ace40cc801aeb2ba7e6221d40bfa6c38d81bb1bee4912",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/05-keamanan-dan-respons-insiden",
+      "number": 80,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 7,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Satu kelas hanya mempunyai satu responden. Apa risiko menampilkan pilihannya per kelas?",
+    "answer": "pilihan individu mungkin dapat ditebak.",
+    "wrong": [
+      "agregat selalu mustahil terkait individu.",
+      "seluruh tabel pasti dapat dipublikasikan tanpa penilaian.",
+      "jumlah satu menghapus semua risiko privasi."
+    ],
+    "explanation": "Kelompok sangat kecil dapat membuat ringkasan mengungkap jawaban seseorang; bentuk publikasi perlu ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "agregat-kecil",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tiga akun mengulang pesan yang sama dari satu asal tanpa pemeriksaan. Status bukti pesan itu ialah …",
+    "answer": "belum menjadi tiga konfirmasi independen.",
+    "wrong": [
+      "pasti tiga pemeriksaan yang berbeda.",
+      "pasti benar karena diulang.",
+      "tidak memerlukan sumber awal lagi."
+    ],
+    "explanation": "Salinan satu asal tidak menambah bukti independen; jejak sumber dan pemeriksaan langsung tetap diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-independen",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Akses memerlukan peran petugas dan izin aktif. P punya keduanya, Q hanya peran, R hanya izin, S tidak keduanya. Berapa akun berhak mengakses?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Syarat memakai DAN; hanya P memenuhi kedua syarat, bukan gabungan akun yang memenuhi salah satunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-dan-peran",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei layanan perpustakaan hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data berhasil dicadangkan tetapi izin aksesnya terlalu luas. Kesimpulan yang tepat ialah …",
+    "answer": "ketersediaan salinan belum menyelesaikan masalah akses.",
+    "wrong": [
+      "cadangan membuktikan semua izin sudah benar.",
+      "izin tidak relevan selama data dapat dipulihkan.",
+      "salinan tambahan selalu memperkecil semua risiko."
+    ],
+    "explanation": "Cadangan membantu pemulihan, sedangkan pembatasan akses menjaga kerahasiaan; keduanya menjawab masalah berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "cadangan-bukan-izin",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Satu kelas hanya mempunyai satu responden. Apa risiko menampilkan pilihannya per kelas?",
+    "answer": "pilihan individu mungkin dapat ditebak.",
+    "wrong": [
+      "agregat selalu mustahil terkait individu.",
+      "seluruh tabel pasti dapat dipublikasikan tanpa penilaian.",
+      "jumlah satu menghapus semua risiko privasi."
+    ],
+    "explanation": "Kelompok sangat kecil dapat membuat ringkasan mengungkap jawaban seseorang; bentuk publikasi perlu ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "agregat-kecil",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tiga akun mengulang pesan yang sama dari satu asal tanpa pemeriksaan. Status bukti pesan itu ialah …",
+    "answer": "belum menjadi tiga konfirmasi independen.",
+    "wrong": [
+      "pasti tiga pemeriksaan yang berbeda.",
+      "pasti benar karena diulang.",
+      "tidak memerlukan sumber awal lagi."
+    ],
+    "explanation": "Salinan satu asal tidak menambah bukti independen; jejak sumber dan pemeriksaan langsung tetap diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-independen",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Akses memerlukan peran petugas dan izin aktif. P punya keduanya, Q hanya peran, R hanya izin, S tidak keduanya. Berapa akun berhak mengakses?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Syarat memakai DAN; hanya P memenuhi kedua syarat, bukan gabungan akun yang memenuhi salah satunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-dan-peran",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei pilihan kegiatan klub hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data berhasil dicadangkan tetapi izin aksesnya terlalu luas. Kesimpulan yang tepat ialah …",
+    "answer": "ketersediaan salinan belum menyelesaikan masalah akses.",
+    "wrong": [
+      "cadangan membuktikan semua izin sudah benar.",
+      "izin tidak relevan selama data dapat dipulihkan.",
+      "salinan tambahan selalu memperkecil semua risiko."
+    ],
+    "explanation": "Cadangan membantu pemulihan, sedangkan pembatasan akses menjaga kerahasiaan; keduanya menjawab masalah berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "cadangan-bukan-izin",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Satu kelas hanya mempunyai satu responden. Apa risiko menampilkan pilihannya per kelas?",
+    "answer": "pilihan individu mungkin dapat ditebak.",
+    "wrong": [
+      "agregat selalu mustahil terkait individu.",
+      "seluruh tabel pasti dapat dipublikasikan tanpa penilaian.",
+      "jumlah satu menghapus semua risiko privasi."
+    ],
+    "explanation": "Kelompok sangat kecil dapat membuat ringkasan mengungkap jawaban seseorang; bentuk publikasi perlu ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "agregat-kecil",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tiga akun mengulang pesan yang sama dari satu asal tanpa pemeriksaan. Status bukti pesan itu ialah …",
+    "answer": "belum menjadi tiga konfirmasi independen.",
+    "wrong": [
+      "pasti tiga pemeriksaan yang berbeda.",
+      "pasti benar karena diulang.",
+      "tidak memerlukan sumber awal lagi."
+    ],
+    "explanation": "Salinan satu asal tidak menambah bukti independen; jejak sumber dan pemeriksaan langsung tetap diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-independen",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Akses memerlukan peran petugas dan izin aktif. P punya keduanya, Q hanya peran, R hanya izin, S tidak keduanya. Berapa akun berhak mengakses?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Syarat memakai DAN; hanya P memenuhi kedua syarat, bukan gabungan akun yang memenuhi salah satunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-dan-peran",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei kebutuhan tempat baca hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data berhasil dicadangkan tetapi izin aksesnya terlalu luas. Kesimpulan yang tepat ialah …",
+    "answer": "ketersediaan salinan belum menyelesaikan masalah akses.",
+    "wrong": [
+      "cadangan membuktikan semua izin sudah benar.",
+      "izin tidak relevan selama data dapat dipulihkan.",
+      "salinan tambahan selalu memperkecil semua risiko."
+    ],
+    "explanation": "Cadangan membantu pemulihan, sedangkan pembatasan akses menjaga kerahasiaan; keduanya menjawab masalah berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "cadangan-bukan-izin",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Satu kelas hanya mempunyai satu responden. Apa risiko menampilkan pilihannya per kelas?",
+    "answer": "pilihan individu mungkin dapat ditebak.",
+    "wrong": [
+      "agregat selalu mustahil terkait individu.",
+      "seluruh tabel pasti dapat dipublikasikan tanpa penilaian.",
+      "jumlah satu menghapus semua risiko privasi."
+    ],
+    "explanation": "Kelompok sangat kecil dapat membuat ringkasan mengungkap jawaban seseorang; bentuk publikasi perlu ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "agregat-kecil",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tiga akun mengulang pesan yang sama dari satu asal tanpa pemeriksaan. Status bukti pesan itu ialah …",
+    "answer": "belum menjadi tiga konfirmasi independen.",
+    "wrong": [
+      "pasti tiga pemeriksaan yang berbeda.",
+      "pasti benar karena diulang.",
+      "tidak memerlukan sumber awal lagi."
+    ],
+    "explanation": "Salinan satu asal tidak menambah bukti independen; jejak sumber dan pemeriksaan langsung tetap diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-independen",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Akses memerlukan peran petugas dan izin aktif. P punya keduanya, Q hanya peran, R hanya izin, S tidak keduanya. Berapa akun berhak mengakses?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Syarat memakai DAN; hanya P memenuhi kedua syarat, bukan gabungan akun yang memenuhi salah satunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-dan-peran",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei akses fasilitas olahraga hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data berhasil dicadangkan tetapi izin aksesnya terlalu luas. Kesimpulan yang tepat ialah …",
+    "answer": "ketersediaan salinan belum menyelesaikan masalah akses.",
+    "wrong": [
+      "cadangan membuktikan semua izin sudah benar.",
+      "izin tidak relevan selama data dapat dipulihkan.",
+      "salinan tambahan selalu memperkecil semua risiko."
+    ],
+    "explanation": "Cadangan membantu pemulihan, sedangkan pembatasan akses menjaga kerahasiaan; keduanya menjawab masalah berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "cadangan-bukan-izin",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Satu kelas hanya mempunyai satu responden. Apa risiko menampilkan pilihannya per kelas?",
+    "answer": "pilihan individu mungkin dapat ditebak.",
+    "wrong": [
+      "agregat selalu mustahil terkait individu.",
+      "seluruh tabel pasti dapat dipublikasikan tanpa penilaian.",
+      "jumlah satu menghapus semua risiko privasi."
+    ],
+    "explanation": "Kelompok sangat kecil dapat membuat ringkasan mengungkap jawaban seseorang; bentuk publikasi perlu ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "agregat-kecil",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Tiga akun mengulang pesan yang sama dari satu asal tanpa pemeriksaan. Status bukti pesan itu ialah …",
+    "answer": "belum menjadi tiga konfirmasi independen.",
+    "wrong": [
+      "pasti tiga pemeriksaan yang berbeda.",
+      "pasti benar karena diulang.",
+      "tidak memerlukan sumber awal lagi."
+    ],
+    "explanation": "Salinan satu asal tidak menambah bukti independen; jejak sumber dan pemeriksaan langsung tetap diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "sumber-independen",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Akses memerlukan peran petugas dan izin aktif. P punya keduanya, Q hanya peran, R hanya izin, S tidak keduanya. Berapa akun berhak mengakses?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Syarat memakai DAN; hanya P memenuhi kedua syarat, bukan gabungan akun yang memenuhi salah satunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "izin-dan-peran",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek survei pilihan jadwal belajar hanya memerlukan jumlah pilihan per kelas. Tidak perlu nama atau alamat, dan hasil dipublikasikan secara agregat. Data berhasil dicadangkan tetapi izin aksesnya terlalu luas. Kesimpulan yang tepat ialah …",
+    "answer": "ketersediaan salinan belum menyelesaikan masalah akses.",
+    "wrong": [
+      "cadangan membuktikan semua izin sudah benar.",
+      "izin tidak relevan selama data dapat dipulihkan.",
+      "salinan tambahan selalu memperkecil semua risiko."
+    ],
+    "explanation": "Cadangan membantu pemulihan, sedangkan pembatasan akses menjaga kerahasiaan; keduanya menjawab masalah berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "cadangan-bukan-izin",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": null
+  }
+]

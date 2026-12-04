@@ -1,0 +1,31 @@
+{
+  "status": "siap_impor",
+  "date": "2026-12-01",
+  "sha256_csv": "7207d98baafdb5cb2a5f2cd8f87e802df98394b0f8ada9d3918d879f16f55cfd",
+  "sha256_images": {
+    "proyek-03.png": "ee8aa28fedfef7b1b650f214341b6a523a70d383edb03e34c0fd198719a4ab0e"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Rancangan tahunan Fase D; paket mencampurkan prasyarat terkurasi dan soal pelengkap baru sesuai catatan asal.",
+    "Soal lama digunakan dengan ID dan versi asli; pemakaian ulang tidak dihitung sebagai ide baru.",
+    "Soal baru memakai kasus, testlet, dan varian yang tercatat. Kesulitan editorial belum dikalibrasi pada peserta olimpiade.",
+    "Asesmen pilihan ganda melengkapi, bukan menggantikan, praktik, proses kreatif, dan penjelasan strategi."
+  ],
+  "new_items": 20,
+  "shared_items": 80,
+  "semantic_review_completed": true,
+  "semantic_review_scope": [
+    "Soal baru: pengecekan rancangan, syarat, jawaban dan pembahasan; 687 hasil hitung diuji dengan perhitungan/penelusuran terpisah.",
+    "Soal pakai ulang: keterlacakan paket terkurasi, versi, opsi dan kunci diperiksa seluruhnya; kesesuaian sumber per materi serta sampel semantik ditinjau. Bukan pembacaan manual ulang seluruh 12.483 butir.",
+    "Prasyarat lintas kelas dan variasi/testlet dicatat terbuka. Label sulit bersifat editorial, belum dikalibrasi peserta olimpiade."
+  ],
+  "curation_record": "KURASI.json",
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "d735f17e8bc5b1d76bee8d3d1b78dee511a6a5b12e22fc52af33d1d7c8bec3c2",
+  "alignment": "Desain informasi/atribusi: tujuan audiens, urutan informasi, keterbacaan, akses alternatif, representasi bukti, sumber serta izin latihan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/07-desain-informasi-dan-atribusi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "1262e04fce8840a0eb5ec504787dcd6a9919205ae6ca32fba839c6d43f1a9d36",
+      "expected_answer": "Q karena pembaca dapat menemukan informasi tindakan yang diperlukan",
+      "reason": "Qmemuat5unsur, Ptakhadirtempatjelas.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "7975bdcff5c001c26d23292443ff74deaa4cdc7eaffc4feabcc74e5a14996a7f",
+      "expected_answer": "nomor dan panah memberi dua urutan yang berbeda",
+      "reason": "NomorA1B2C3,panahA-C-B.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "2e9183f7966d8db5ac27c8eca4f588b9d9c73765f2100536b0f8f4ee1b7e671a",
+      "expected_answer": "beri nama atau pola yang jelas dan tampilkan musik bernilai 0",
+      "reason": "Dua kebutuhan: akses tanpa warna dan seluruh kategori termasuknol.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "28355d3bb0501f34a4e712ccf9dc92449569bda87d5365e17f89b6de8dad2f75",
+      "expected_answer": "A dengan kredit yang diwajibkan",
+      "reason": "Abolehpotongdanlaman, Btakbolehpotong, Chanyalatihantertutup.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "8174a10f106b015189de2830187e1a8e602453c4d44ffae0857d6caf40ce7a47",
+      "expected_answer": "pisahkan foto Rani, teks Nia, diagram koleksi beserta sumbernya, dan tata letak Raka",
+      "reason": "Pembuat bahan berbeda dari penyusun tata letak.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "06fc5a0a0612cf8154a54b616026c31b5278d5dcadc1e817263ae77cf779a1b1",
+      "expected_answer": "jumlah simbol bertunas dan cakupan klaim pada judul",
+      "reason": "Simbol6tidaksesuai4/6baki; judulsekolahmelampauisumber.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "31631ac462dad6337fe3eb092ad4a1fedc875cc90a8f6b091eafacc515f2b8f1",
+      "expected_answer": "tambahkan identitas sumber yang terbaca pada halaman cetak terkait",
+      "reason": "Tombolinteraktifsendiritidakmenyediakanasalpadakertas.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "77c8b1d2dc7179fed8992ffa96be7bc8e303a88369a45c65a9b138c65b250509",
+      "expected_answer": "hasil P lebih baik pada uji itu, tetapi pengaruh desain dan bantuan lisan belum dipisahkan",
+      "reason": "Desaindanbantuanberubahbersama.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "74195c52333d4d5e1a94734abfac6454716d6edb7c0c70390d4f1fcafeae12bb",
+      "expected_answer": "A–B–C",
+      "reason": "Pilihgambar sebelumketeranganlalucek kecocokan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "59ebf2d88f5ae0e051dd496168d942b5f50b71d738a4efe8d0f9a488a866d72e",
+      "expected_answer": "tiga ikon dan dua ikon",
+      "reason": "Legenda2jawabanperikonmenyatakan6dan4.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "d74884528d1474bfd032d073e6426c7e888732f101fb5cab9ba925e06d6a6c0a",
+      "expected_answer": "bukti untuk A tidak mengizinkan penggunaan C",
+      "reason": "Kartu terkaitbahan, bukansemuagambar.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "52f6bd7fb216497e0363bc07ffb4416f169118dc38789a7a2456957a92770ff3",
+      "expected_answer": "Pada pengamatan ini, 4 dari 6 bibit di baki A bertunas.",
+      "reason": "Cakupanbaki danangka4/6dipertahankan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai sistem, kolaborasi berkas, evaluasi sumber, representasi data, layanan/identitas, keamanan, desain serta dampak sosial sesuai materi.",
+    "Sebelas gambar berbeda dibuka; alur, cabang versi, asal informasi, piktogram, jaringan, jalur konfirmasi, urutan serta skor minat dicocokkan dengan konteks.",
+    "Aturan model dan legenda disebut; kebutuhan fungsi, penyerahan versi, cakupan bukti, satuan, hak/izin dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

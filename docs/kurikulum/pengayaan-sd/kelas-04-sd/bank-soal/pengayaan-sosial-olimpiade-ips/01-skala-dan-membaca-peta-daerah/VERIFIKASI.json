@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Peta/grid/arah dengan 30 pelengkap skala, perkiraan jarak dan batas model peta.",
+  "new_author_files": [
+    "social-01.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "social-01.txt",
+      "line": 19,
+      "question_sha256": "6314c2cdff635d219870648b8f3c2d7935acede1ddf5357eca248d1e0b77f461",
+      "result": "passed"
+    },
+    {
+      "file": "social-01.txt",
+      "line": 20,
+      "question_sha256": "8edb6033222db375d194eb72b356dfa864d24f90845f7ad4672221cd15a8244e",
+      "result": "passed"
+    },
+    {
+      "file": "social-01.txt",
+      "line": 21,
+      "question_sha256": "6813f5b638a751f506561ce85923e7286f3d6aacde0e6c7f86871276a34947dc",
+      "result": "passed"
+    },
+    {
+      "file": "social-01.txt",
+      "line": 23,
+      "question_sha256": "838fa83656833813038f5138f5858e692ec9f40f93dc787d34e2be516b2deba7",
+      "result": "passed"
+    },
+    {
+      "file": "social-01.txt",
+      "line": 25,
+      "question_sha256": "fc72be006bd2eaf05766f9d81f795be72d47fe2730e63518aa303282b939cd64",
+      "result": "passed"
+    },
+    {
+      "file": "social-01.txt",
+      "line": 26,
+      "question_sha256": "6cb4ad539b74903dff0feaa36d98d316d4cffce0680c368dcc11b304feb02db8",
+      "result": "passed"
+    },
+    {
+      "file": "social-01.txt",
+      "line": 27,
+      "question_sha256": "f7bad1939cf01ff241d8db615841d382c1df7cd8a711dee7bc2c0850a203dfa3",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/pengayaan-sosial-olimpiade-ips/03-peta-arah-dan-lingkungan-kabupaten-kota",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

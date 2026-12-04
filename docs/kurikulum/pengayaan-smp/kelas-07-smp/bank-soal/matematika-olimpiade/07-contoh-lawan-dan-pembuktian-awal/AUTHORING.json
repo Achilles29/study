@@ -1,0 +1,2685 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤15 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 15,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 6 dan 10 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        6,
+        10
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=12. Berapa n/2?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 12,
+      "divisor": 2,
+      "value": "6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤16 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 16,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 8 dan 12 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        8,
+        12
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=16. Berapa n/2?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 16,
+      "divisor": 2,
+      "value": "8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤17 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 17,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 10 dan 14 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        10,
+        14
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=20. Berapa n/2?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 20,
+      "divisor": 2,
+      "value": "10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤18 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 18,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 12 dan 16 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        12,
+        16
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=24. Berapa n/2?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 24,
+      "divisor": 2,
+      "value": "12"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤19 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 19,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 14 dan 18 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        14,
+        18
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=28. Berapa n/2?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 28,
+      "divisor": 2,
+      "value": "14"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤20 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 20,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 16 dan 20 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        16,
+        20
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=32. Berapa n/2?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 32,
+      "divisor": 2,
+      "value": "16"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤21 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 21,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 18 dan 22 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        18,
+        22
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=36. Berapa n/2?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 36,
+      "divisor": 2,
+      "value": "18"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤22 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 22,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 20 dan 24 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        20,
+        24
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=40. Berapa n/2?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 40,
+      "divisor": 2,
+      "value": "20"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤23 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 23,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 22 dan 26 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        22,
+        26
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=44. Berapa n/2?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 44,
+      "divisor": 2,
+      "value": "22"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim: setiap bilangan bulat 1≤n≤24 mempunyai n² ganjil. Berapa contoh lawan terkecil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "n=2 memberi 4 yang genap; n=1 memberi 1 sehingga belum menjadi contoh lawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "contoh-lawan-kuadrat",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "smallest_even_counterexample",
+      "N": 24,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 24 dan 28 keduanya genap. Berapa sisa jumlahnya jika dibagi 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jumlah dua bilangan genap tetap genap karena 2a+2b=2(a+b).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "paritas-jumlah",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "mod_sum",
+      "terms": [
+        24,
+        28
+      ],
+      "mod": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan menyatakan jika n kelipatan 4 maka n genap. n=48. Berapa n/2?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "n=4a sehingga dibagi dua memberi 2a, masih bulat; ini sesuai aturan satu arah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "uji-implikasi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "division",
+      "dividend": 48,
+      "divisor": 2,
+      "value": "24"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 4 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 4,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥3n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<3. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 3,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+3)²−x²−6x bernilai tetap. Berapa nilainya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Kembangkan (x+3)²=x²+6x+9; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 3,
+      "value": "9"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 6 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 6,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥4n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<4. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 4,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+4)²−x²−8x bernilai tetap. Berapa nilainya?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Kembangkan (x+4)²=x²+8x+16; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 4,
+      "value": "16"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 8 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 8,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥5n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<5. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 5,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+5)²−x²−10x bernilai tetap. Berapa nilainya?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Kembangkan (x+5)²=x²+10x+25; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 5,
+      "value": "25"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 10 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 10,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥6n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<6. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 6,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+6)²−x²−12x bernilai tetap. Berapa nilainya?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Kembangkan (x+6)²=x²+12x+36; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 6,
+      "value": "36"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 12 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 12,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥7n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<7. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 7,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+7)²−x²−14x bernilai tetap. Berapa nilainya?",
+    "answer": "49",
+    "wrong": [
+      "50",
+      "48",
+      "51"
+    ],
+    "explanation": "Kembangkan (x+7)²=x²+14x+49; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 7,
+      "value": "49"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 14 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 14,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥8n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<8. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 8,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+8)²−x²−16x bernilai tetap. Berapa nilainya?",
+    "answer": "64",
+    "wrong": [
+      "65",
+      "63",
+      "66"
+    ],
+    "explanation": "Kembangkan (x+8)²=x²+16x+64; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 8,
+      "value": "64"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 16 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 16,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥9n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<9. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 9,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+9)²−x²−18x bernilai tetap. Berapa nilainya?",
+    "answer": "81",
+    "wrong": [
+      "82",
+      "80",
+      "83"
+    ],
+    "explanation": "Kembangkan (x+9)²=x²+18x+81; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 9,
+      "value": "81"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 18 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 18,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥10n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<10. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 10,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+10)²−x²−20x bernilai tetap. Berapa nilainya?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Kembangkan (x+10)²=x²+20x+100; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 10,
+      "value": "100"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 20 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 20,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥11n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<11. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 11,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+11)²−x²−22x bernilai tetap. Berapa nilainya?",
+    "answer": "121",
+    "wrong": [
+      "122",
+      "120",
+      "123"
+    ],
+    "explanation": "Kembangkan (x+11)²=x²+22x+121; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 11,
+      "value": "121"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan benar: kelipatan 22 selalu genap. Berapa bilangan genap positif terkecil yang menggugurkan kebalikannya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Dua genap tetapi bukan kelipatan pembagi genap yang lebih besar dari dua; ini menggugurkan kebalikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "salah-arah",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "reverse_counterexample",
+      "mod": 22,
+      "value": "2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaim n²≥12n diuji pada bilangan bulat positif. Berapa nilai n terkecil yang menjadi contoh lawan?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "n=1 memberi 1<12. Domain positif dimulai dari 1 sehingga ini contoh lawan terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pencarian-domain",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_linear_counterexample",
+      "a": 12,
+      "value": "1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk semua bilangan x, (x+12)²−x²−24x bernilai tetap. Berapa nilainya?",
+    "answer": "144",
+    "wrong": [
+      "145",
+      "143",
+      "146"
+    ],
+    "explanation": "Kembangkan (x+12)²=x²+24x+144; suku x saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "identitas",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_identity",
+      "a": 12,
+      "value": "144"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤20, berapa nilai n membuat n(n+1) genap?\n\n[GAMBAR: smp7-tahap5-matematika-olimpiade-07.png]",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 20,
+      "value": "20"
+    },
+    "new_images": {
+      "smp7-tahap5-matematika-olimpiade-07.png": "/www/wwwroot/study/scripts/smp7_stage5/images/matematika-olimpiade-07.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤12 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 12,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤30 sehingga n dan n+1 keduanya habis dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 3, selisihnya 1 harus kelipatan 3. Karena 3>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 30,
+      "p": 3,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=7. Berapa x?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=7 dan x=3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 7,
+      "value": "3"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤21, berapa nilai n membuat n(n+1) genap?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 21,
+      "value": "21"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤13 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 13,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤31 sehingga n dan n+1 keduanya habis dibagi 4?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 4, selisihnya 1 harus kelipatan 4. Karena 4>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 31,
+      "p": 4,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=9. Berapa x?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=9 dan x=4.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 9,
+      "value": "4"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤22, berapa nilai n membuat n(n+1) genap?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 22,
+      "value": "22"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤14 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 14,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤32 sehingga n dan n+1 keduanya habis dibagi 5?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 5, selisihnya 1 harus kelipatan 5. Karena 5>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 32,
+      "p": 5,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=11. Berapa x?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=11 dan x=5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 11,
+      "value": "5"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤23, berapa nilai n membuat n(n+1) genap?",
+    "answer": "23",
+    "wrong": [
+      "24",
+      "22",
+      "25"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 23,
+      "value": "23"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤15 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 15,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤33 sehingga n dan n+1 keduanya habis dibagi 6?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 6, selisihnya 1 harus kelipatan 6. Karena 6>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 33,
+      "p": 6,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=13. Berapa x?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=13 dan x=6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 13,
+      "value": "6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤24, berapa nilai n membuat n(n+1) genap?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 24,
+      "value": "24"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤16 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 16,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤34 sehingga n dan n+1 keduanya habis dibagi 7?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 7, selisihnya 1 harus kelipatan 7. Karena 7>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 34,
+      "p": 7,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=15. Berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=15 dan x=7.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 15,
+      "value": "7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤25, berapa nilai n membuat n(n+1) genap?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 25,
+      "value": "25"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤17 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 17,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤35 sehingga n dan n+1 keduanya habis dibagi 8?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 8, selisihnya 1 harus kelipatan 8. Karena 8>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 35,
+      "p": 8,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=17. Berapa x?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=17 dan x=8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 17,
+      "value": "8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤26, berapa nilai n membuat n(n+1) genap?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 26,
+      "value": "26"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤18 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 18,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤36 sehingga n dan n+1 keduanya habis dibagi 9?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 9, selisihnya 1 harus kelipatan 9. Karena 9>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 36,
+      "p": 9,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=19. Berapa x?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=19 dan x=9.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 19,
+      "value": "9"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤27, berapa nilai n membuat n(n+1) genap?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 27,
+      "value": "27"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤19 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 19,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤37 sehingga n dan n+1 keduanya habis dibagi 10?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 10, selisihnya 1 harus kelipatan 10. Karena 10>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 37,
+      "p": 10,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=21. Berapa x?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=21 dan x=10.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 21,
+      "value": "10"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤28, berapa nilai n membuat n(n+1) genap?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 28,
+      "value": "28"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤20 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 20,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤38 sehingga n dan n+1 keduanya habis dibagi 11?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 11, selisihnya 1 harus kelipatan 11. Karena 11>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 38,
+      "p": 11,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=23. Berapa x?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=23 dan x=11.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 23,
+      "value": "11"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam domain 1≤n≤29, berapa nilai n membuat n(n+1) genap?",
+    "answer": "29",
+    "wrong": [
+      "30",
+      "28",
+      "31"
+    ],
+    "explanation": "Dua bilangan berurutan selalu mempunyai satu anggota genap. Maka seluruh domain memenuhi, bukan sekadar contoh yang dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "pembuktian-berturutan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_even",
+      "N": 29,
+      "value": "29"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan 1≤n≤21 yang kuadratnya bersisa 2 jika dibagi 3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Periksa tiga kelas sisa n: 0,1,2. Kuadratnya bersisa 0,1,1; sisa 2 mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kelas-sisa",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_mod",
+      "N": 21,
+      "mod": 3,
+      "residue": 2,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa n dalam 1≤n≤39 sehingga n dan n+1 keduanya habis dibagi 12?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Jika keduanya kelipatan 12, selisihnya 1 harus kelipatan 12. Karena 12>1, ini mustahil.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "dua-berturutan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "consecutive_divisible",
+      "N": 39,
+      "p": 12,
+      "value": "0"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan bulat x memenuhi (x+1)²−x²=25. Berapa x?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Identitas selisihnya 2x+1. Maka 2x+1=25 dan x=12.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 7,
+      "design": "kuadrat-selisih",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "square_difference_inverse",
+      "difference": 25,
+      "value": "12"
+    }
+  }
+]

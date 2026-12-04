@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "41098118ac3ca3ff9976227bb30187bf4e47a73a842f15182bd36bd43f137f6c",
+  "alignment": "Senam serta alat: keseimbangan statis/dinamis, peralihan rangkaian, tumpuan, matras dan kesiapan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pjok/05-senam-dan-keselamatan-alat/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "5762e3e0f935a6f8ca38f04623c046cd8442c72779780d3a1b9697b2a4fc555d",
+      "expected_answer": "semua rangkaian senam harus memakai kaki selebar mungkin",
+      "reason": "Hasil satu tugas statis tidak menentukan bentuk tumpuan seluruh rangkaian.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "86fea38ab412d07e09eb1b7728071fe8d9adf48ae81ada4f36ef71e52e59f33a",
+      "expected_answer": "Q, karena ketepatan dan kendalinya sesuai tuntutan",
+      "reason": "Kriteria kendali dan ketepatan, bukan kecepatan tertinggi.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "4e5ccac81a0586d95216c3cf798dd2276f5073abfcf28a92af1d3e81f08bbf20",
+      "expected_answer": "dua peserta dapat bertemu dalam area gerak yang belum kosong",
+      "reason": "Area belum kosong saat peserta berikut masuk.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai teknik/keputusan gerak, bukan matematika yang hanya dilabeli olahraga.",
+    "Sembilan gambar berbeda dibuka; bentuk, data, label, dan panah dicocokkan dengan konteks.",
+    "Aturan modifikasi disebut dalam soal; satuan data, keadaan pengukuran dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dasar atletik ditulis baru untuk menghindari naskah satuan menempel serta dominasi hitungan pada sumber lama.",
+    "Satu dasar bola besar diganti agar bahasa pilihan jawaban natural.",
+    "Kalimat tentang laju bola kecil diperjelas.",
+    "Larangan lari membawa bola dan posisi C di luar zona akhir ditegaskan agar kunci strategi tidak menambahkan asumsi.",
+    "Penjelasan waktu peralihan ritmik diperjelas.",
+    "Kepala panah diagram dukungan ditempatkan di luar lingkaran pemain agar terlihat."
+  ],
+  "limits": [
+    "Dasar bersama mempertahankan ID dan isi, bukan salinan; paket bukan 800 butir baru.",
+    "Pemeriksaan otomatis dan model terpilih tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau dijamin sebagai kisi-kisi lomba tertentu.",
+    "Soal pengetahuan tidak menggantikan praktik gerak dengan guru; data latihan bukan diagnosis atau resep latihan universal."
+  ]
+}

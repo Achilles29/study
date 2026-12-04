@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "ipas",
+  "material": 3,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "a23ca11799eb5ab0491a3f5777931de8bb117ff5ad25a2ebda9e77e4973883d7",
+  "alignment": "Adaptasi, habitat, komponen biotik/abiotik, jejaring makanan dan keseimbangan ekosistem.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/ipas/03-adaptasi-dan-keseimbangan-ekosistem/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "tak langsung",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "kegiatan dan lingkungan",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "P 6, Q 4",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "kejadian kunjungan",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "bahan dapat beredar",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "air dan perlindungan",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "persaingan",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "peran serangga beragam",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "ipas",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "computed": "P 6, Q 4"
+    }
+  ],
+  "math_verification": "../../VERIFIKASI-ISI-TAHAP-1.json",
+  "editorial_findings_fixed": [
+    "Batas ruas jalan diperjelas: hanya D terlarang; A dan B tetap dapat diinjak.",
+    "84 pembahasan numerik diperjelas;108 set opsi numerik dan58 set opsi kontekstual diperbaiki.",
+    "Kata yang menyatu dan pemisahan kata tak tepat diperbaiki pada naskah baru saja.",
+    "Rasio setara 4:6 bukan pengecoh sah sebelum tugas menyebut bentuk paling sederhana; syarat itu kini eksplisit.",
+    "Gambar rangkaian diberi titik kontak sakelar utama; seluruh gambar dibuka bersama konteks."
+  ],
+  "source_review_limits": "1.120 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Label sulit adalah editorial dan belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru memakai192konteks, lima pertanyaan menilai aspek berbeda setiap konteks.",
+    "Sebagian pendalaman seperti peluang berurutan, rata-rata dan volume mengikuti rancangan aplikasi, bukan daftar bab nasional baku kelas6.",
+    "Pilihan ganda tidak menggantikan praktik, menyimak, karya tulis, presentasi atau pemeriksaan kesehatan.",
+    "Pemeriksaan otomatis mendukung pembacaan, tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/ipas/03-adaptasi-dan-keseimbangan-ekosistem/gambar/jejaring-makanan.png",
+      "subject": "ipas",
+      "material": 3,
+      "name": "jejaring-makanan.png",
+      "sha256": "1600bcb8e2702543087d5c5f265941e59fc3660cf4616a68f4fc1f107baef027"
+    }
+  ]
+}

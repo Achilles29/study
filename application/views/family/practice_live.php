@@ -20,7 +20,7 @@
 			<p class="fw-semibold question-rich-text"><?php echo Question_media::render($question['prompt'], $layout, $image_url, 'soal '.($index + 1)); ?></p>
 			<?php if ($gallery): ?><div class="row g-2 mb-3"><?php foreach ($gallery as $image_index): ?><div class="col-6"><img class="img-fluid rounded bank-question-image" src="<?php echo $image_url($image_index); ?>" alt="Gambar <?php echo $image_index + 1; ?> pendamping soal <?php echo $index + 1; ?>" loading="lazy"></div><?php endforeach; ?></div><?php endif; ?>
 			<?php foreach ($question['options'] as $option): ?><div class="practice-option mb-2" data-live-option="<?php echo (int)$option['id']; ?>"><span class="question-rich-text"><?php echo Question_media::render($option['option_text'], $layout, $image_url, 'pilihan jawaban'); ?></span> <span class="badge text-bg-info" data-live-selected hidden>Pilihan anak</span></div><?php endforeach; ?>
-			<p class="small text-secondary mt-3 mb-0" data-live-timing>Belum dijawab atau belum tersimpan.</p>
+			<?php if(($question['question_type']??'single_choice')==='essay'): ?><div class="border rounded p-3"><strong>Jawaban uraian</strong><p class="mb-0 text-break" style="white-space:pre-wrap" data-live-essay><?php echo html_escape($question['answer_text']??''); ?></p></div><?php endif; ?><p class="small text-secondary mt-3 mb-0" data-live-timing>Belum dijawab atau belum tersimpan.</p>
 		</article></div>
 	<?php endforeach; ?>
 	</div>

@@ -1,0 +1,74 @@
+{
+  "pjok": {
+    "1": {
+      "source_sha256": "6dda3dc4024512bffa0ed05ef6f322fe10f8b6ec1c7d746b457b2703e30445d0",
+      "notes": [
+        "Telaah kesesuaian: seluruh soal tetap tentang taktik permainan beregu, transisi, ruang, komunikasi, aturan modifikasi, dan evaluasi latihan.",
+        "Kurasi awal mengganti seluruh 40 draf sulit yang terlalu condong ke kombinatorika/probabilitas dengan analisis situasi olahraga; draf itu belum pernah diimpor.",
+        "Kurasi kunci: memilih keputusan berdasarkan informasi eksplisit; jalur lanjutan yang belum diketahui tidak dianggap pasti terbuka; pengamatan pendek tidak dijadikan jaminan universal.",
+        "Aturan tiga detik, tiga sentuhan, nonkontak, dan kewajiban setiap pemain menerima dinyatakan sebagai aturan latihan. Tidak menyamakan semuanya dengan regulasi pertandingan resmi."
+      ],
+      "review": "Editorial reading of authored stems, four options and explanations; separate automated verification follows.",
+      "items": 100
+    },
+    "2": {
+      "source_sha256": "bb1a6e25ba995b7f9cdf09ad6cfa2c38883b9e1804db8e48689c09a515b3228d",
+      "notes": [
+        "Telaah 100 butir: sasaran dan kontrol bulu tangkis, tenis meja, koordinasi ganda, permainan pukul-lari, adaptasi alat, dan refleksi keputusan.",
+        "Aturan pukul-lari dan pantulan dinyatakan sebagai modifikasi sekolah; tidak mengarang regulasi pertandingan resmi. Arah pukulan selalu dibatasi area sah dan kesiapan pelaksanaan.",
+        "Kurasi pilihan dan pembahasan: membedakan hasil kebetulan dari keputusan, jumlah keberhasilan dari proporsi, serta keterampilan saat ini dari batas kemampuan permanen.",
+        "Gambar situasi bulu tangkis diperiksa langsung; hanya sketsa posisi, tidak mengklaim dimensi resmi atau lintasan bola."
+      ],
+      "items": 100,
+      "review": "Editorial reading of stems, options, answer and explanation; selected executable checks recorded separately."
+    }
+  },
+  "informatika": {
+    "1": {
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "notes": [
+        "Telaah kesesuaian: pemodelan, batas, ukuran biaya, data unik, pencarian, rute kecil, penjadwalan, cakupan, dan contoh tandingan strategi lokal.",
+        "Kurasi kunci mencakup perbedaan kurang dari versus minimal, seri, masukan kosong, biaya persiapan, batas akses, serta biaya waktu dan memori yang berbeda.",
+        "Memperbaiki butir 67 agar aturan pemuatan terdapat dalam stimulus lengkap; tidak bergantung pada soal sebelumnya.",
+        "Optimasi diperiksa dengan enumerasi semua pilihan pada masalah kecil. Tidak memakai label algoritma maju tanpa definisi yang diperlukan siswa."
+      ],
+      "review": "Editorial reading of authored stems, four options and explanations; separate automated verification follows.",
+      "items": 100
+    },
+    "2": {
+      "source_sha256": "6d8dee83cb3b6ee63efcd704b3bc3b4bb29ba054dd763d058a47c4b8a746de7b",
+      "notes": [
+        "Telaah 100 butir: data hilang dan nol, rata-rata berbobot, skala grafik, pencilan, sampling, kunci penggabungan, satuan dan laju, hitungan unik lintas waktu, serta publikasi agregat.",
+        "Setelah membaca panduan ONS, memperjelas perbaikan grafik: batang mulai nol, sedangkan detail rentang sempit dapat memakai titik atau garis dengan skala jelas. Tidak menyatakan batang terpotong sebagai rancangan yang disarankan.",
+        "Kurasi kunci: grafik berhasil dibuat bukan bukti data benar; penggandaan join dan total kategori tidak cocok harus diperiksa dari sumber; angka tidak dikoreksi lewat tebakan.",
+        "Kasus privasi merupakan penalaran desain data sintetis, bukan nasihat atau klaim hukum Indonesia; tidak menjanjikan anonimitas hanya karena nama dihapus."
+      ],
+      "items": 100,
+      "review": "Editorial reading of stems, options, answer and explanation; selected executable checks recorded separately."
+    }
+  },
+  "koding-dan-kecerdasan-artifisial": {
+    "1": {
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "notes": [
+        "Telaah kesesuaian: parameter, nilai kembalian, tanggung jawab modul, kontrak, jenis dan satuan, efek samping, integrasi, komposisi, serta uji batas.",
+        "Kurasi kunci membedakan mencetak dari mengembalikan nilai, pengulangan dari nilai unik, posisi pertama dari terakhir, serta status gagal dari angka nol.",
+        "Memperbaiki butir 34 dengan definisi fungsi lengkap agar berdiri sendiri dalam aplikasi.",
+        "Trace terpilih dijalankan independen; uji terbatas untuk identitas umum didampingi alasan aljabar/logika, tidak disebut pembuktian universal lewat tes."
+      ],
+      "review": "Editorial reading of authored stems, four options and explanations; separate automated verification follows.",
+      "items": 100
+    },
+    "2": {
+      "source_sha256": "b742731283b475c61be76a8276a33ab32597984a50a8b4fa6c22163af4a44de6",
+      "notes": [
+        "Telaah 100 butir: pemrograman pengolahan daftar, penanda, deduplikasi, jendela, kumulatif, tabel referensi, pencarian, frekuensi, urutan bertingkat, serta penanganan gagal.",
+        "Kurasi semua kunci dan penelusuran: nol sah tidak disamakan dengan hilang; ID duplikat berbeda dari pasangan identik; urutan penambahan dan pengecekan penanda harus sesuai kontrak.",
+        "Perbedaan fungsi yang kelihatan sama diuji dengan contoh pembeda; hasil total yang sama belum membuktikan daftar, hitungan, efek samping, dan status gagal benar.",
+        "Gambar jendela menampilkan posisi mulai satu dan empat jendela tanpa kembali ke awal; angka selaras dengan stimulus dan diuji terpisah."
+      ],
+      "items": 100,
+      "review": "Editorial reading of stems, options, answer and explanation; selected executable checks recorded separately."
+    }
+  }
+}

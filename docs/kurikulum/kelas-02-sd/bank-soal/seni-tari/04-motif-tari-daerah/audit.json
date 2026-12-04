@@ -1,0 +1,114 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "d8101be0a66a805d84c1e242b5f6a35661a122ded27734ede954338d50f7df6e",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "D": 25,
+    "C": 25,
+    "A": 25,
+    "B": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "sha256_csv": "8cac605b936ad7544c2b441f20668de1f1809d5f56e9361d7f856991f1612fda",
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    3,
+    6,
+    14,
+    26,
+    61,
+    62,
+    64,
+    67,
+    68,
+    69,
+    70,
+    73,
+    75,
+    77,
+    78,
+    79,
+    81,
+    82,
+    84,
+    86,
+    88,
+    92,
+    95,
+    98,
+    99,
+    100
+  ],
+  "final_precision_reread": [
+    100
+  ],
+  "image_references": {
+    "5": [
+      "04-kartu-pengenalan.png"
+    ],
+    "10": [
+      "04-motif-kelas.png"
+    ],
+    "12": [
+      "04-kartu-pengenalan.png"
+    ],
+    "18": [
+      "04-motif-kelas.png"
+    ],
+    "25": [
+      "04-kartu-pengenalan.png"
+    ],
+    "27": [
+      "04-motif-kelas.png"
+    ],
+    "31": [
+      "04-kartu-pengenalan.png"
+    ],
+    "36": [
+      "04-kartu-pengenalan.png"
+    ],
+    "40": [
+      "04-motif-kelas.png"
+    ],
+    "48": [
+      "04-motif-kelas.png"
+    ],
+    "61": [
+      "04-kartu-pengenalan.png"
+    ],
+    "64": [
+      "04-motif-kelas.png"
+    ],
+    "71": [
+      "04-motif-kelas.png"
+    ],
+    "82": [
+      "04-kartu-pengenalan.png"
+    ]
+  },
+  "sha256_images": {
+    "04-kartu-pengenalan.png": "f514cb8edd71d1b9dcf8f89e77daa5b96e78e2b744271cf04e8e9e0259f77acf",
+    "04-motif-kelas.png": "ec4628871aa931c0043728299395b4c29ca031252a9b159119772ce9f57e01ec"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 17
+  },
+  "notes": [
+    "Kedua PNG final dibuka pada ukuran asli dan14rujukan diperiksa.",
+    "Soal61/73 diganti substantif;69tegas ketiga nama berbeda;77tegas transisi tidak digabung;98tegas dua orang di luar kedua daftar.",
+    "Perbaikan lain termasuk pengecoh relevan dan spasi kode yang melekat. Seluruh set berubah dibaca ulang dengan4opsi/kunci/bahasan.",
+    "Motif rekaan pada kartu bukan notasi pakem tiga tari. Fakta asal/inspirasi dibatasi pada sumber primer yang benar-benar dibaca."
+  ],
+  "limitations": "Kurasi penulis dan17kasus terbatas; bukan kalibrasi kesulitan empiris atau sertifikasi olimpiade resmi."
+}

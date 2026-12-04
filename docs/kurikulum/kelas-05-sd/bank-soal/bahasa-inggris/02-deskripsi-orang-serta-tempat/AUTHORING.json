@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nWho wears round glasses?",
+    "answer": "Nina.",
+    "wrong": [
+      "Niko.",
+      "Both children.",
+      "Neither child."
+    ],
+    "explanation": "Kacamata disebut untuk Nina.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 2,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nWhat colour is Nina's bag?",
+    "answer": "Green.",
+    "wrong": [
+      "Grey.",
+      "Blue.",
+      "Black."
+    ],
+    "explanation": "Nina carries a green bag menyatakan tas Nina berwarna hijau, bukan abu-abu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 3,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nWhat do both children wear?",
+    "answer": "Blue school shirts.",
+    "wrong": [
+      "Round glasses.",
+      "Green bags.",
+      "Grey hats."
+    ],
+    "explanation": "Kemeja biru dimiliki keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 4,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nWho has straight hair?",
+    "answer": "Niko.",
+    "wrong": [
+      "Nina.",
+      "Both children.",
+      "The text does not say."
+    ],
+    "explanation": "Rambut lurus menjelaskan Niko.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 5,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nIn “a grey one”, what does “one” replace?",
+    "answer": "A bag.",
+    "wrong": [
+      "A shirt.",
+      "A child.",
+      "A pair of glasses."
+    ],
+    "explanation": "A grey one menggantikan a grey bag; warna abu-abu merujuk tas Niko.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 6,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nWhich phrase describes Nina's hair?",
+    "answer": "Short and curly.",
+    "wrong": [
+      "Long and straight.",
+      "Short and straight.",
+      "Long and curly."
+    ],
+    "explanation": "Kedua ciri rambut Nina harus tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 7,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nA teacher looks for the child with glasses and a green bag. Who fits both clues?",
+    "answer": "Nina.",
+    "wrong": [
+      "Niko.",
+      "Both children.",
+      "Neither child."
+    ],
+    "explanation": "Kacamata dan tas hijau sama-sama mengarah kepada Nina.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 8,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nWhich detail alone cannot distinguish Nina from Niko?",
+    "answer": "A blue school shirt.",
+    "wrong": [
+      "Curly hair.",
+      "Round glasses.",
+      "A grey bag."
+    ],
+    "explanation": "Kemeja biru dipakai keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 9,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nWhich description mixes the two children incorrectly?",
+    "answer": "Nina has straight hair and a grey bag.",
+    "wrong": [
+      "Nina has glasses and curly hair.",
+      "Niko has straight hair and a grey bag.",
+      "Both children wear blue shirts."
+    ],
+    "explanation": "Rambut lurus dan tas abu-abu adalah ciri Niko.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 10,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nina has short curly hair and wears round glasses. Her brother Niko has straight hair and no glasses. Both wear blue school shirts. Nina carries a green bag; Niko carries a grey one.\n\nWhat remains unknown about the children?",
+    "answer": "Their heights.",
+    "wrong": [
+      "Their bag colours.",
+      "Who wears glasses.",
+      "Their shirt colour."
+    ],
+    "explanation": "Tinggi badan tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 11,
+      "case": 1,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nHow many windows are described?",
+    "answer": "Two.",
+    "wrong": [
+      "One.",
+      "Three.",
+      "Four."
+    ],
+    "explanation": "Two wide windows menyatakan dua jendela lebar di perpustakaan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 13,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nWhere is the rug?",
+    "answer": "Under the table.",
+    "wrong": [
+      "Beside the door.",
+      "Above a shelf.",
+      "Outside the library."
+    ],
+    "explanation": "Under the table berarti di bawah meja; karpet tidak berada di dekat pintu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 14,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nWhat colour is the rug?",
+    "answer": "Blue.",
+    "wrong": [
+      "Green.",
+      "Red.",
+      "Yellow."
+    ],
+    "explanation": "A blue rug menyatakan karpet berwarna biru yang terletak di bawah meja.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 15,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nWhere are the bookshelves?",
+    "answer": "Below the windows.",
+    "wrong": [
+      "Above the windows.",
+      "Outside the door.",
+      "On the table."
+    ],
+    "explanation": "Masing-masing rak berada di bawah sebuah jendela.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 16,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nWhat is between the shelves?",
+    "answer": "The reading table.",
+    "wrong": [
+      "The entrance.",
+      "A tall tree.",
+      "A cupboard."
+    ],
+    "explanation": "Meja baca terletak di antara kedua rak.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 17,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nWhich adjective describes the shelves?",
+    "answer": "Low.",
+    "wrong": [
+      "Round.",
+      "Wet.",
+      "Narrow."
+    ],
+    "explanation": "Low bookshelf berarti rak rendah, bukan rak tinggi atau ciri bentuk lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 18,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nWhich description preserves the positions?",
+    "answer": "Shelves below windows, a table between shelves, a rug under the table.",
+    "wrong": [
+      "Windows under shelves, a table outside, a rug on top.",
+      "Shelves on the table and a rug beside the door.",
+      "A rug above the windows and shelves outside."
+    ],
+    "explanation": "Semua hubungan posisi harus sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 19,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nA drawing puts the rug beside the door. What needs changing?",
+    "answer": "Move the rug under the reading table.",
+    "wrong": [
+      "Remove both windows.",
+      "Put the table above the windows.",
+      "Move every shelf outside."
+    ],
+    "explanation": "Hanya letak karpet bertentangan dengan bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 20,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nCan the text tell us whether the library has a red clock?",
+    "answer": "No, no clock is described.",
+    "wrong": [
+      "Yes, the clock is red.",
+      "Yes, there are two red clocks.",
+      "No, libraries cannot have clocks."
+    ],
+    "explanation": "Tidak disebutkan bukan berarti mustahil ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 21,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The new library has two wide windows. A low bookshelf stands below each window. The reading table is between the shelves. A blue rug lies under the table, not beside the door.\n\nWhich title best matches this description?",
+    "answer": "Inside the New Library.",
+    "wrong": [
+      "How to Borrow a Book.",
+      "A Journey to the Sea.",
+      "The History of Blue Paint."
+    ],
+    "explanation": "Teks menjelaskan susunan dalam perpustakaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 22,
+      "case": 2,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nWhat is Pak Adi's job?",
+    "answer": "A gardener.",
+    "wrong": [
+      "A driver.",
+      "A baker.",
+      "A pilot."
+    ],
+    "explanation": "Gardener berarti tukang kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 24,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nWhat does he wear outside?",
+    "answer": "A wide hat.",
+    "wrong": [
+      "A red scarf.",
+      "A thick coat.",
+      "Round gloves."
+    ],
+    "explanation": "Topi lebar disebutkan untuk bekerja di luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 25,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nWho is his assistant?",
+    "answer": "Bu Rini.",
+    "wrong": [
+      "Nina.",
+      "Pak Bima.",
+      "Niko."
+    ],
+    "explanation": "Kalimat tentang assistant menyebut Bu Rini sebagai asisten Pak Adi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 26,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nWhich quality do both adults share?",
+    "answer": "Patience.",
+    "wrong": [
+      "Being talkative.",
+      "Being quiet.",
+      "Wearing the same hat."
+    ],
+    "explanation": "Keduanya digambarkan sabar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 27,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nWhat does “quiet” describe here?",
+    "answer": "How little Pak Adi usually talks.",
+    "wrong": [
+      "The colour of his hat.",
+      "The size of a plant.",
+      "The assistant's age."
+    ],
+    "explanation": "Quiet menjelaskan sifat tidak banyak bicara.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 28,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nHow does Pak Adi answer plant questions?",
+    "answer": "Patiently.",
+    "wrong": [
+      "Angrily.",
+      "Carelessly.",
+      "In a hurry every time."
+    ],
+    "explanation": "Patiently berarti dengan sabar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 29,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nWhich statement respects the contrast?",
+    "answer": "Pak Adi is quiet but still helps pupils with explanations.",
+    "wrong": [
+      "Pak Adi never answers because he is quiet.",
+      "Bu Rini is impatient because she talks.",
+      "Both adults refuse questions."
+    ],
+    "explanation": "But menunjukkan diam tidak menghalangi penjelasan sabar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 30,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nWhich description wrongly treats two different traits as opposites?",
+    "answer": "A talkative person cannot be patient.",
+    "wrong": [
+      "Bu Rini is talkative and patient.",
+      "Pak Adi is quiet and patient.",
+      "Both adults can help with questions."
+    ],
+    "explanation": "Bacaan memberi contoh banyak bicara dan sabar bersamaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 31,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nWhich information cannot be found?",
+    "answer": "How old Pak Adi is.",
+    "wrong": [
+      "His job.",
+      "What he wears outside.",
+      "How he explains plant care."
+    ],
+    "explanation": "Teks menjelaskan pekerjaan, topi, dan sifat Pak Adi, tetapi tidak menyebut umurnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 32,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pak Adi is the school gardener. He wears a wide hat when working outside. He is quiet, but he explains plant care patiently when pupils ask. His assistant, Bu Rini, is talkative and also patient.\n\nChoose the best short introduction.",
+    "answer": "Pak Adi is a quiet gardener who explains plant care patiently.",
+    "wrong": [
+      "Pak Adi is a loud driver who dislikes plants.",
+      "Pak Adi is a pupil who never wears a hat.",
+      "Pak Adi and Bu Rini are both silent bakers."
+    ],
+    "explanation": "Pekerjaan, sifat, dan tindakannya sesuai bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 33,
+      "case": 3,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhich cottage has a red roof?",
+    "answer": "A.",
+    "wrong": [
+      "B.",
+      "C.",
+      "B and C."
+    ],
+    "explanation": "A memiliki atap merah; B dan C sama-sama memiliki atap cokelat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 35,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhich cottage is yellow?",
+    "answer": "C.",
+    "wrong": [
+      "A.",
+      "B.",
+      "A and B."
+    ],
+    "explanation": "Warna kuning menjelaskan C.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 36,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhich cottage is large?",
+    "answer": "B.",
+    "wrong": [
+      "A.",
+      "C.",
+      "A and C."
+    ],
+    "explanation": "B satu-satunya yang digambarkan besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 37,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhich two cottages have brown roofs?",
+    "answer": "B and C.",
+    "wrong": [
+      "A and B.",
+      "A and C.",
+      "All three."
+    ],
+    "explanation": "Atap B dan C berwarna cokelat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 38,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhat do A and C share?",
+    "answer": "They are small.",
+    "wrong": [
+      "They are yellow.",
+      "They have red roofs.",
+      "They have front porches."
+    ],
+    "explanation": "Cottage A dan Cottage C masing-masing digambarkan small, yaitu kecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 39,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhat does “Only A” tell us about porches?",
+    "answer": "B and C have no front porch.",
+    "wrong": [
+      "Every cottage has a porch.",
+      "C has two porches.",
+      "B has A's porch."
+    ],
+    "explanation": "Only membatasi teras depan pada A.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 40,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nA visitor wants a small cottage with a brown roof. Which fits?\n[GAMBAR: cottage-clues.png]",
+    "answer": "C.",
+    "wrong": [
+      "A.",
+      "B.",
+      "A and B."
+    ],
+    "explanation": "C memenuhi ukuran kecil serta atap cokelat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 41,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    },
+    "new_images": {
+      "cottage-clues.png": "/www/wwwroot/study/scripts/sd5_stage2/images/cottage-clues.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhich clue is enough to identify A on its own?",
+    "answer": "It has a front porch.",
+    "wrong": [
+      "It is small.",
+      "It is white.",
+      "It is a cottage."
+    ],
+    "explanation": "Teras depan hanya ada pada A; kecil dan putih masing-masing dimiliki yang lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 42,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhich description is impossible under these details?",
+    "answer": "A large yellow cottage.",
+    "wrong": [
+      "A small white cottage.",
+      "A large white cottage.",
+      "A small yellow cottage."
+    ],
+    "explanation": "Tidak ada pondok besar yang kuning dalam daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 43,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "There are three cottages. Cottage A is small and white with a red roof. Cottage B is large and white with a brown roof. Cottage C is small and yellow with a brown roof. Only A has a front porch.\n\nWhich extra detail would help compare comfort but is not given?",
+    "answer": "The rooms' ventilation.",
+    "wrong": [
+      "The roof colours.",
+      "Which cottage is large.",
+      "Which cottage has a porch."
+    ],
+    "explanation": "Ventilasi tidak dideskripsikan; warna dan ukuran bukan bukti kenyamanan lengkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 44,
+      "case": 4,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWho holds a yellow ball?",
+    "answer": "Tono.",
+    "wrong": [
+      "Rafi.",
+      "Jaya.",
+      "All three."
+    ],
+    "explanation": "Bola kuning dipegang Tono.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 46,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWhat do all three wear?",
+    "answer": "White caps.",
+    "wrong": [
+      "Red shirts.",
+      "Black coats.",
+      "Yellow glasses."
+    ],
+    "explanation": "Topi putih dipakai ketiganya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 47,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWho has no ball?",
+    "answer": "Jaya.",
+    "wrong": [
+      "Tono.",
+      "Rafi.",
+      "None of them."
+    ],
+    "explanation": "Jaya has no ball menyatakan Jaya tidak memegang bola, berbeda dari dua temannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 48,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWho is taller than Rafi?",
+    "answer": "Jaya.",
+    "wrong": [
+      "Tono.",
+      "Both boys.",
+      "Neither boy."
+    ],
+    "explanation": "Rafi lebih pendek dari Jaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 49,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWhich ball belongs in Rafi's description?",
+    "answer": "A red ball.",
+    "wrong": [
+      "A yellow ball.",
+      "A blue ball.",
+      "No ball."
+    ],
+    "explanation": "Rafi holds a red ball menunjukkan bola merah adalah bagian deskripsi Rafi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 50,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWhich comparison is correct?",
+    "answer": "Tono is shorter than Rafi.",
+    "wrong": [
+      "Tono is taller than Jaya.",
+      "Rafi is taller than Jaya.",
+      "All three have equal heights."
+    ],
+    "explanation": "Dua perbandingan menempatkan Tono di bawah Rafi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 51,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nPut the boys in order from shortest to tallest.",
+    "answer": "Tono, Rafi, Jaya.",
+    "wrong": [
+      "Jaya, Rafi, Tono.",
+      "Rafi, Tono, Jaya.",
+      "Tono, Jaya, Rafi."
+    ],
+    "explanation": "Rafi berada di antara Tono dan Jaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 52,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWhich clue identifies the middle-height boy?",
+    "answer": "He holds a red ball.",
+    "wrong": [
+      "He wears a white cap.",
+      "He has no ball.",
+      "He holds a yellow ball."
+    ],
+    "explanation": "Anak dengan tinggi tengah adalah Rafi, pemegang bola merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 53,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWhich statement combines height and belongings correctly?",
+    "answer": "The tallest boy has no ball.",
+    "wrong": [
+      "The shortest boy holds a red ball.",
+      "The middle-height boy has no cap.",
+      "The tallest boy holds a yellow ball."
+    ],
+    "explanation": "Jaya paling tinggi dan tidak memiliki bola.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 54,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rafi is taller than Tono but shorter than Jaya. All three wear white caps. Tono holds a yellow ball. Rafi holds a red ball, and Jaya has no ball.\n\nWhat cannot be stated from this comparison?",
+    "answer": "Rafi is 150 centimetres tall.",
+    "wrong": [
+      "Rafi is taller than Tono.",
+      "Jaya is taller than Rafi.",
+      "Tono holds the yellow ball."
+    ],
+    "explanation": "Perbandingan tidak memberikan ukuran sentimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 55,
+      "case": 5,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nWhat does the stall sell?",
+    "answer": "Woven baskets.",
+    "wrong": [
+      "School books.",
+      "Fresh fish.",
+      "Toy trains."
+    ],
+    "explanation": "Barang yang dijual ialah keranjang anyaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 57,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nWhat colour is the awning?",
+    "answer": "Green.",
+    "wrong": [
+      "Purple.",
+      "White.",
+      "Orange."
+    ],
+    "explanation": "A green awning menyatakan naungan di atas kios berwarna hijau.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 58,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nWhere is the stall?",
+    "answer": "Near the gate.",
+    "wrong": [
+      "Under a bridge.",
+      "Inside a bus.",
+      "Behind the sea."
+    ],
+    "explanation": "Near the gate berarti dekat gerbang; lokasi kios bukan di dalam gedung lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 59,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nWhich phrase describes the handles?",
+    "answer": "Strong.",
+    "wrong": [
+      "Missing.",
+      "Very hot.",
+      "Made of ice."
+    ],
+    "explanation": "Strong handles menjelaskan bahwa pegangan keranjang kuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 60,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nDoes “light” describe colour or weight here?",
+    "answer": "Weight.",
+    "wrong": [
+      "Only colour.",
+      "The time of day.",
+      "The stall's address."
+    ],
+    "explanation": "Light dipasangkan dengan pegangan kuat untuk ciri benda; berarti ringan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 61,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nWhat should a visitor do before touching a basket?",
+    "answer": "Ask.",
+    "wrong": [
+      "Buy every basket.",
+      "Close the gate.",
+      "Remove the awning."
+    ],
+    "explanation": "Sign memuat ask before touching.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 62,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nWhich description includes appearance and function-related details?",
+    "answer": "Bright baskets that are light and have strong handles.",
+    "wrong": [
+      "Dark baskets that cannot be carried.",
+      "Heavy baskets with no handles.",
+      "Green baskets used only as awnings."
+    ],
+    "explanation": "Warna terang serta bobot dan pegangan semuanya diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 63,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nWhich note invents information?",
+    "answer": "Every basket costs ten thousand rupiah.",
+    "wrong": [
+      "The stall is near the gate.",
+      "A green awning shades the stall.",
+      "Visitors should ask before touching."
+    ],
+    "explanation": "Tidak ada harga dalam deskripsi kios; angka harga tertentu merupakan tambahan rekaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 64,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nA pupil writes “The awning is a basket handle.” What is the correction?",
+    "answer": "The awning shades the stall; baskets have handles.",
+    "wrong": [
+      "The baskets shade the sky.",
+      "Every handle is a gate.",
+      "The awning is inside each basket."
+    ],
+    "explanation": "Dua benda mempunyai fungsi berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 65,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A market stall stands near the gate. It sells bright woven baskets. The baskets are light and have strong handles. A sign says “Please ask before touching.” A green awning shades the stall.\n\nWhich sentence best introduces the place?",
+    "answer": "Near the gate, a shaded stall sells bright woven baskets.",
+    "wrong": [
+      "At sea, a green boat sells cold drinks.",
+      "Inside the library, baskets have no handles.",
+      "Behind a bridge, every basket is heavy."
+    ],
+    "explanation": "Lokasi serta ciri utama tetap sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 66,
+      "case": 6,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nWhat colour is the bottle's cap?",
+    "answer": "Black.",
+    "wrong": [
+      "White.",
+      "Silver.",
+      "Blue."
+    ],
+    "explanation": "Tutup botol berwarna hitam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 68,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nHow many lunch boxes are described?",
+    "answer": "Two.",
+    "wrong": [
+      "One.",
+      "Three.",
+      "Four."
+    ],
+    "explanation": "Kotak makan merah dan biru berjumlah dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 69,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nAre any names written on these items?",
+    "answer": "No.",
+    "wrong": [
+      "Yes, on every item.",
+      "Only on the bottle.",
+      "Only on the blue box."
+    ],
+    "explanation": "Teks menyatakan tidak ada nama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 70,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nWhich object has a silver lid?",
+    "answer": "The red lunch box.",
+    "wrong": [
+      "The blue lunch box.",
+      "The red bottle.",
+      "The property box."
+    ],
+    "explanation": "Silver lid melekat pada kotak makan merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 71,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nWhich description fits the blue item?",
+    "answer": "A lunch box with a white lid.",
+    "wrong": [
+      "A bottle with a silver cap.",
+      "A lunch box with a black lid.",
+      "A bottle with no cap."
+    ],
+    "explanation": "A blue lunch box with a white lid memasangkan kotak biru dengan tutup putih.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 72,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nWhat does “them” refer to in the last sentence?",
+    "answer": "The listed lost items.",
+    "wrong": [
+      "Only the lids.",
+      "The pupils' names.",
+      "The classroom walls."
+    ],
+    "explanation": "Them mengacu pada benda-benda yang didaftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 73,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nA pupil says only “I lost something red.” Why is that unclear?",
+    "answer": "Two listed objects are red.",
+    "wrong": [
+      "Nothing listed is red.",
+      "Every object is blue.",
+      "Only one object is listed."
+    ],
+    "explanation": "Botol dan satu kotak makan sama-sama merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 74,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nWhich description uniquely identifies the red lunch box?",
+    "answer": "A red container with a silver lid.",
+    "wrong": [
+      "Something red.",
+      "Something with a lid.",
+      "An item with no name."
+    ],
+    "explanation": "Warna dan tutup bersama membedakannya dari dua benda lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 75,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nWhat still needs checking before returning an item to a claimant?",
+    "answer": "Whether the claimant can identify their own item accurately.",
+    "wrong": [
+      "Whether red is a colour.",
+      "Whether the box contains objects.",
+      "Whether white lids exist."
+    ],
+    "explanation": "Tidak ada nama; kepemilikan belum ditentukan hanya oleh daftar ciri.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 76,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The lost-property box contains a red lunch box with a silver lid, a red bottle with a black cap, and a blue lunch box with a white lid. No names are written on them.\n\nWhich label matches all three objects?",
+    "answer": "Two lunch boxes and one bottle; all unlabelled.",
+    "wrong": [
+      "Three bottles with names.",
+      "One lunch box and two labelled bottles.",
+      "Two red lunch boxes and one blue bottle."
+    ],
+    "explanation": "Jumlah, jenis, serta status nama harus semuanya benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 77,
+      "case": 7,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhich room is upstairs?",
+    "answer": "The classroom.",
+    "wrong": [
+      "The store room.",
+      "The kitchen.",
+      "The shop."
+    ],
+    "explanation": "Ruang kelas berada di lantai atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 79,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhat do the classroom windows face?",
+    "answer": "The garden.",
+    "wrong": [
+      "The sea.",
+      "The car park.",
+      "The kitchen."
+    ],
+    "explanation": "Jendelanya menghadap taman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 80,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhat are both doors made of?",
+    "answer": "Wood.",
+    "wrong": [
+      "Glass only.",
+      "Metal only.",
+      "Paper."
+    ],
+    "explanation": "Wooden berarti terbuat dari kayu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 81,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhich curtains are thick?",
+    "answer": "The store room's.",
+    "wrong": [
+      "The classroom's.",
+      "Both sets.",
+      "Neither set."
+    ],
+    "explanation": "Tirai tebal menjelaskan gudang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 82,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhich two adjectives describe the classroom?",
+    "answer": "Bright and airy.",
+    "wrong": [
+      "Dark and crowded.",
+      "Cold and wet.",
+      "Noisy and tiny."
+    ],
+    "explanation": "Kelas digambarkan terang dan berudara baik.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 83,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhat is different about the rooms' positions?",
+    "answer": "One is upstairs; one is downstairs.",
+    "wrong": [
+      "Both are upstairs.",
+      "Both are downstairs.",
+      "One is outside the building."
+    ],
+    "explanation": "Upstairs berlawanan dengan downstairs.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 84,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhich feature cannot distinguish the rooms?",
+    "answer": "Wooden doors.",
+    "wrong": [
+      "Thick curtains.",
+      "Garden-facing windows.",
+      "An upstairs position."
+    ],
+    "explanation": "Pintu kayu merupakan ciri bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 85,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nA description says the store room is bright and airy. Why is it inaccurate?",
+    "answer": "Those adjectives describe the classroom; the store room is dark.",
+    "wrong": [
+      "The classroom has no windows.",
+      "Both rooms have no doors.",
+      "Airy means made of wood."
+    ],
+    "explanation": "Ciri ruang kelas tidak boleh dipindahkan ke gudang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 86,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhich comparison is fully supported?",
+    "answer": "The classroom has thin curtains; the store room has thick curtains.",
+    "wrong": [
+      "The classroom is smaller than the store room.",
+      "Both rooms face the garden.",
+      "The store room is warmer than the classroom."
+    ],
+    "explanation": "Perbandingan tirai eksplisit; ukuran dan suhu tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 87,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The upstairs classroom is bright and airy. Its curtains are thin, and its windows face the garden. The downstairs store room is dark and has thick curtains. Both rooms have wooden doors.\n\nWhat detail would be needed to compare room sizes?",
+    "answer": "The rooms' dimensions.",
+    "wrong": [
+      "The curtain colours only.",
+      "The door material already given.",
+      "The name of the garden."
+    ],
+    "explanation": "Terang atau gelap tidak menjelaskan ukuran ruang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 88,
+      "case": 8,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhat is Bu Sari's job?",
+    "answer": "A baker.",
+    "wrong": [
+      "A farmer.",
+      "A dentist.",
+      "A driver."
+    ],
+    "explanation": "Baker berarti pembuat roti.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 90,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhere is the bread?",
+    "answer": "On clean shelves.",
+    "wrong": [
+      "On the pavement.",
+      "Under a bed.",
+      "Inside a bus."
+    ],
+    "explanation": "Roti terletak pada rak bersih.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 91,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nHow does Bu Sari speak?",
+    "answer": "Softly.",
+    "wrong": [
+      "Angrily.",
+      "With a whistle.",
+      "Without words."
+    ],
+    "explanation": "Softly berarti dengan suara lembut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 92,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhich word describes the bakery's width?",
+    "answer": "Narrow.",
+    "wrong": [
+      "Round.",
+      "Tall.",
+      "Loud."
+    ],
+    "explanation": "Narrow menjelaskan lebar toko yang sempit, bukan tinggi atau bentuknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 93,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhat is the counter made of, according to the text?",
+    "answer": "Glass.",
+    "wrong": [
+      "Ice.",
+      "Paper.",
+      "Cloth."
+    ],
+    "explanation": "Glass counter berarti meja pajang kaca.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 94,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhich action supports “friendly”?",
+    "answer": "Remembering customers' names.",
+    "wrong": [
+      "Hiding all the bread.",
+      "Refusing to speak.",
+      "Keeping shelves dirty."
+    ],
+    "explanation": "Mengingat nama pelanggan mendukung gambaran ramah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 95,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhat does “narrow but tidy” suggest?",
+    "answer": "A small width does not stop the shop from being neat.",
+    "wrong": [
+      "The shop is wide and dirty.",
+      "A narrow shop must be untidy.",
+      "Tidy means very wide."
+    ],
+    "explanation": "But menghubungkan dua sifat yang tidak saling meniadakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 96,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhich description is supported without exaggeration?",
+    "answer": "Bu Sari remembers many customers' names.",
+    "wrong": [
+      "Bu Sari remembers every person's name in town.",
+      "All customers visit every day.",
+      "Her bakery is the largest in the country."
+    ],
+    "explanation": "Many tidak sama dengan every atau klaim peringkat luas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 97,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhich pair describes the person and the place respectively?",
+    "answer": "Friendly; narrow but tidy.",
+    "wrong": [
+      "Narrow; friendly but glass.",
+      "Glass; softly but bread.",
+      "Tidy shelves; remembers names."
+    ],
+    "explanation": "Friendly menjelaskan orang; narrow dan tidy menjelaskan toko.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 98,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Hana's neighbour, Bu Sari, is a friendly baker. Her bakery is narrow but tidy. Bread sits on clean shelves behind a glass counter. Bu Sari speaks softly and remembers many customers' names.\n\nWhich question remains unanswered?",
+    "answer": "When the bakery opens.",
+    "wrong": [
+      "What Bu Sari makes.",
+      "How she speaks.",
+      "Where the bread sits."
+    ],
+    "explanation": "Jam buka tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 99,
+      "case": 9,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nWho wears a plain shirt and a cap?",
+    "answer": "Oki.",
+    "wrong": [
+      "Lala.",
+      "Prita.",
+      "Seno."
+    ],
+    "explanation": "Oki mengenakan kaus polos serta topi; anggota lain tidak memiliki pasangan ciri yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 101,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nWho wears stripes and a cap?",
+    "answer": "Seno.",
+    "wrong": [
+      "Oki.",
+      "Prita.",
+      "Lala."
+    ],
+    "explanation": "Seno memakai garis-garis serta topi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 102,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nDoes Lala wear a cap?",
+    "answer": "No.",
+    "wrong": [
+      "Yes, a red one.",
+      "Yes, two.",
+      "Only a blue one."
+    ],
+    "explanation": "Kalimat akhir menyatakan Lala tanpa topi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 103,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nWhich pair wears plain shirts?",
+    "answer": "Oki and Prita.",
+    "wrong": [
+      "Lala and Seno.",
+      "Oki and Seno.",
+      "Lala and Prita."
+    ],
+    "explanation": "Plain shirts berarti kaus polos; yang memakainya ialah Oki dan Prita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 104,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nWhich pair wears no cap?",
+    "answer": "Lala and Prita.",
+    "wrong": [
+      "Oki and Seno.",
+      "Lala and Oki.",
+      "Prita and Seno."
+    ],
+    "explanation": "Prita dan Lala tidak memakai topi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 105,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nWhat is the opposite of “striped” in this description?",
+    "answer": "Plain.",
+    "wrong": [
+      "Tall.",
+      "Curly.",
+      "Quiet."
+    ],
+    "explanation": "Ciri kaus berpasangan antara bergaris dan polos.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 106,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nIs “the pupil in a striped shirt” enough to identify one member?",
+    "answer": "No, it could mean Lala or Seno.",
+    "wrong": [
+      "Yes, it only means Oki.",
+      "Yes, it only means Prita.",
+      "No, nobody wears stripes."
+    ],
+    "explanation": "Dua anggota mengenakan kaus bergaris.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 107,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nWhich extra clue identifies Lala from the striped-shirt pair?",
+    "answer": "No cap.",
+    "wrong": [
+      "A plain shirt.",
+      "A cap.",
+      "No shirt."
+    ],
+    "explanation": "Di antara Lala dan Seno, ketiadaan topi membedakan Lala.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 108,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nWhich description does not match anyone?",
+    "answer": "A plain shirt with two caps.",
+    "wrong": [
+      "A plain shirt with no cap.",
+      "A striped shirt with a cap.",
+      "A striped shirt with no cap."
+    ],
+    "explanation": "Tidak ada orang yang disebut memakai dua topi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 109,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Four club members stand in a line. Lala wears a striped shirt. Oki wears a plain shirt and a cap. Prita wears a plain shirt without a cap. Seno wears a striped shirt and a cap. Lala has no cap.\n\nWhich statement adds information not provided?",
+    "answer": "Prita stands first in the line.",
+    "wrong": [
+      "Prita wears a plain shirt.",
+      "Oki wears a cap.",
+      "Seno wears stripes."
+    ],
+    "explanation": "Urutan berdiri tidak diuraikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage2/english-02.txt",
+      "line": 110,
+      "case": 10,
+      "authoring_file_sha256": "fa8dacdab26d676297fe7c84509a65eb37b0db797bc881ee1bf3d35b53504c0a"
+    }
+  }
+]

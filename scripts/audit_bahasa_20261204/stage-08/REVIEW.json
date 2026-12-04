@@ -1,0 +1,756 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "16f61b8c90d3338eabdafd5843ed0df40968fc2399b37ae434bc0e019fcf1a1a",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "Original listening instructions showed repeated pattern of simple orders and lack of audio; 100 replacements composed with aural scripts.",
+  "audio": {
+    "manifest_sha256": "2b7f070eff5417bd5d07d944b98d6e023775132f21cfcb335323f059062a8466",
+    "review_sha256": "0bffa620580d0de340507dd9d47480dd016d20e719f07c694856fb4df1b656d1",
+    "mp3_files": 100,
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "recognizer_review": {
+      "status": "semantic_review_passed",
+      "audio_manifest_sha256": "2b7f070eff5417bd5d07d944b98d6e023775132f21cfcb335323f059062a8466",
+      "transcripts_sha256": "41b6346808f4b0c8b36a75b1f41acdb7511c0d4af471fcfbdf6072c99da50225",
+      "records_reviewed": 100,
+      "regenerated_unique_questions": 23,
+      "regenerated_again": [
+        97
+      ],
+      "medium_initial_checks": [
+        3,
+        8,
+        14,
+        26,
+        30,
+        32,
+        33,
+        36,
+        41,
+        42
+      ],
+      "human_auditory_review": false,
+      "limits": "Transkripsi otomatis digunakan sebagai bukti pendukung makna. Tidak membuktikan kejernihan, intonasi alami atau pelafalan manusia. Seluruh kunci dapat ditentukan dari informasi transkripsi akhir; beberapa variasi ASR dicatat per butir.",
+      "records": [
+        {
+          "number": 1,
+          "sha256": "c0adb88f0cf65facb90908f1929e08b132e54eebb0941ce4459211ea9ea7a86f",
+          "answer": "penjaga sekolah",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Ejaan ASR menyapap; penjaga sekolah jelas."
+        },
+        {
+          "number": 2,
+          "sha256": "b549fff766fb2c20566544e077e6a7d318b0ea49ef21200c0fffa4cbc14a3c4a",
+          "answer": "pensil",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 3,
+          "sha256": "2898ca661fccc2aa814b686d884a080c0fc23c28f60eb7011679f48857359167",
+          "answer": "di bunga dekat pagar",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Rekaman ulang, lokasi bunga dekat pagar jelas."
+        },
+        {
+          "number": 4,
+          "sha256": "bece43e59d1dc070ee1e8c49909419febe6a5b06351355b1ecca879e2b7ffaab",
+          "answer": "sore",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 5,
+          "sha256": "426dea42d9453ad9a31e1732ec6dd0ea497e2709434de69a8b0733a7ad358740",
+          "answer": "membukakan pintu",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "ASR menyatukan adik/yang; tindakan membuka pintu jelas."
+        },
+        {
+          "number": 6,
+          "sha256": "0e774a73e1e5a07ac8cbc82305c030e2b95016d012d7637f26113c68f1820cc0",
+          "answer": "senang",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 7,
+          "sha256": "4691031790d6179fe1124474a98b6f0991b643ebee397a24d576bc41a414bf32",
+          "answer": "di meja makan",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Berkata tidak tepat ditulis Bekata; tempat meja makan jelas."
+        },
+        {
+          "number": 8,
+          "sha256": "f936362d4aa2bd7632d2a4b030eab6ca58cd20248d13a54763dbaeebac88b3a9",
+          "answer": "kuning",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 9,
+          "sha256": "ad663d31a957602247193b5581f02a728fd23d3c6346acbbfb9baf838b801f77",
+          "answer": "mandi",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 10,
+          "sha256": "3c328b483623862cc638090feba7084f143e94c858227f6e756663008860ce56",
+          "answer": "Selamat pagi.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 11,
+          "sha256": "6122ada323407196f5e17624e087533c34005f69c27292fa99444960b9f0b8e6",
+          "answer": "menginjak rumput",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "ASR meninjak; larangan menginjak rumput jelas."
+        },
+        {
+          "number": 12,
+          "sha256": "9209f3098bad0e7339b9b33d86c82a9f9c4117fac1aa89bea7a624027b4f539f",
+          "answer": "meminjam buku",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 13,
+          "sha256": "b104ed99c6a7399e8ba15672b0cb8f7b99f55887db05c03c2ef24b12533a91c2",
+          "answer": "bermain congklak",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 14,
+          "sha256": "cc46b4bfe81a90c5e494670fc5f44ea7ff941e18c1cd8459f35db08e35fbfa75",
+          "answer": "jeruk",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Apel ditulis apal; jeruk sebagai benda yang diambil jelas."
+        },
+        {
+          "number": 15,
+          "sha256": "2b366de59ce2ec7e3716b26545efac5202f2a7528a7cb6d82a70f9dba95d2176",
+          "answer": "di atas meja",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 16,
+          "sha256": "e58343761022ee9700cd6d6c3477a5582c77a0e7061705caa7952c7f420e5899",
+          "answer": "adik",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Kakak/kaka dan bunga/bumah berbeda; pelaku menggambar tetap adik."
+        },
+        {
+          "number": 17,
+          "sha256": "1476960202cb0b6edabeb6a415c9b94953a8793c870bac97ccdf845918e0d394",
+          "answer": "murid bertopi merah",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 18,
+          "sha256": "74914db18abe05f114f9c577b43d9c35d638fe564161abc7b2df4ec25804647d",
+          "answer": "handuk",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 19,
+          "sha256": "55fa517bda2d6af3b4e527eba095dff3f4eb40822fa2a62d36aca64053389070",
+          "answer": "ruang musik",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 20,
+          "sha256": "e74cd075636c121abe496c92bb8c7c3fd9021320a0dcf34b511486cb76dfe5c0",
+          "answer": "meminta maaf",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 21,
+          "sha256": "7123a314b979eeb1758b08d653b370846fd90c5d472776b458d8c7f274bcb811",
+          "answer": "karena hujan",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 22,
+          "sha256": "c66455fab93c32196e237a396e920d47d8bdcec62717d84d27c209d594fb3b41",
+          "answer": "membersihkan meja",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 23,
+          "sha256": "1dc35488bcc94a7655595cec21e0c07f3cca9252825c71385e6323dd204c6cfd",
+          "answer": "putih",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 24,
+          "sha256": "7c3454173ce0130f8931510e68db0975103b957877595def86d7749a32a2b131",
+          "answer": "ibu",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 25,
+          "sha256": "0df540bef548c233f254bd8c9cbe8e69e37ce4f7249ea8c30150c46b6461430a",
+          "answer": "buku cerita",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 26,
+          "sha256": "9f69429cd44b83294603be583b01f5fcd1955b4dfb5259a8c95d1e380a0fdb96",
+          "answer": "bunga mekar",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Menyiram ditulis menyerambunga; hasil bunga mekar tetap jelas."
+        },
+        {
+          "number": 27,
+          "sha256": "d528171593e88ff87a2f2f4f0107ec975c0141de54bdd0d9d0fa8a2cf1e42990",
+          "answer": "bantuan membawa tas",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 28,
+          "sha256": "1192cf651b4d3d0866b532da323d43c8fe6f6eae4474e266c07327b7a5d5a6c8",
+          "answer": "ruang tamu",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 29,
+          "sha256": "1afec29c84c41139fb146ed5496cb74cf395cc3c1bf8434137762f6642bb0989",
+          "answer": "penghapus",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 30,
+          "sha256": "6d132aaf002c27b657e4aabafa7319902d8f5ffb233436f8acfe304f2db9fa8f",
+          "answer": "setelah mencuci tangan",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 31,
+          "sha256": "2d3c5b093344ea1c2c776415e6749d7dcfc7eca1982d63e14660403266d2fe30",
+          "answer": "di tempat duduknya",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 32,
+          "sha256": "6363b166355add4e3d741b22563e7096b2d2f823b53dd0ec241688df712ced51",
+          "answer": "ibu",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Nama awal ditulis Ditah; tokoh sesudah minum memberikan gelas kepada ibu jelas."
+        },
+        {
+          "number": 33,
+          "sha256": "3fb518a3839407e233676876b1cddb2a97f419b5e09e43ad95e81fc9ee401b05",
+          "answer": "meja yang kosong kini berisi buku",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 34,
+          "sha256": "f3252aba1f16142d05eb84e686e2afadd18f87245f8d1d3d614ce3ef7b72cbb5",
+          "answer": "sesudah istirahat",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 35,
+          "sha256": "beb071cf1a3726d098277879d5f965e1496de412fcaadb2c268476fc2f9a1ce3",
+          "answer": "Nino merah, Bima biru.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 36,
+          "sha256": "0415b13a822794b0ddc40900a1424baab1753852ee592fa9e61e8f5ecd78a11e",
+          "answer": "topi yang ditemukan di lantai",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 37,
+          "sha256": "6ddd240059cd6d9d8767a2e2f0cc0916f5285b0dd3b3853a86f247a0d930a25e",
+          "answer": "memetik dan membawa mangga",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 38,
+          "sha256": "ad510bbffbf0dbb2cfacb19246659ca2850ed9cb1e09a32a78ea60c2c3af7bf6",
+          "answer": "membaca buku di rumah",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 39,
+          "sha256": "861471e498e1901af99445358ef5a2056377ac5c2d1a764db08180166743f500",
+          "answer": "isi hadiah",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Ejaan Benny; isi hadiah tetap tidak disebut."
+        },
+        {
+          "number": 40,
+          "sha256": "eabbe8f422ddf20291c1c8cab968456e2e3d9bc6dea48fa52ec60a4e214a6a36",
+          "answer": "masukkan kertas ke kotak",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 41,
+          "sha256": "14766dddc59c4209c1ccd8566f3991a77062d7e24998abf59ac8084c69dca272",
+          "answer": "ruang keluarga",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 42,
+          "sha256": "8305bdade07e29b7cb750a2bb04560f317482e1a94d59c165297825a39e2e58f",
+          "answer": "penggaris",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Memilih ditulis memiliki oleh small; medium memilih; larangan penggaris jelas."
+        },
+        {
+          "number": 43,
+          "sha256": "712a131958565dc8114c9bdf17a6faa7be6d4beb71d02d79d2bb4348ac4c41f7",
+          "answer": "agar tidak terlambat",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 44,
+          "sha256": "f0929db8d213faa93d3c2fbbe4c978c0c198e5d8e83d0b77d6243441bfa8799f",
+          "answer": "cemas menjadi lega",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 45,
+          "sha256": "757535c4f079b630e8d1b160f5fc9e1103eb0c0066652967c4a51558d7a5c89a",
+          "answer": "Raka",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "ASR menyatukan mencuci buah; Raka sebagai pemotong tetap jelas."
+        },
+        {
+          "number": 46,
+          "sha256": "4d48dd929241e155bc6def67046abe153b09f4fc907e0f19e0a96d17df53202a",
+          "answer": "setelah buku dirapikan",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 47,
+          "sha256": "21e9448cb81eba896a061a20b09cab4eb022639329f4555e6fad7ec3bac6bdc5",
+          "answer": "buku gambar",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Bahwala untuk bawalah; koreksi ke buku gambar jelas."
+        },
+        {
+          "number": 48,
+          "sha256": "f345e335785531c230e13be1581c71174cb071a913707e3e0a794b256c0a38dd",
+          "answer": "Nisa",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 49,
+          "sha256": "437e395fa8f79440ade1da6a0f98686df87099714cede5183c2cc81831460c58",
+          "answer": "mengelap sepeda",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 50,
+          "sha256": "5b554cac0ce9ffeb434a5dd6e533e312390424e557d07592c2ce78eabe4ade44",
+          "answer": "Beni piring, Rara sendok.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 51,
+          "sha256": "559d64921beb28a80338b2982c2decfa41d502c47d1e505e6a40b238d5e692b9",
+          "answer": "buku dan penggaris",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Seno ditulis Senuh; tiga benda dan hanya pensil dikeluarkan jelas."
+        },
+        {
+          "number": 52,
+          "sha256": "dd0934fa019f9fae4b3a4d6c2d0bb06e08f8afe5cc4ef98bdba350988e57e45c",
+          "answer": "Rabu",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 53,
+          "sha256": "c229b2ec88950b976b2cbc519cd99f88f781a8305c348e702f8527ec8a03733b",
+          "answer": "udara dingin",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Rudi ditulis Hudi; Mira dan alasan udara dingin jelas."
+        },
+        {
+          "number": 54,
+          "sha256": "858df4447a4ecc839047dc161b2e7b69d8dcbad08a61ded0d85b9030b19190bb",
+          "answer": "menyimpan krayon",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 55,
+          "sha256": "ce2a7ddb369abb456d9f42b545b5118999faec351e8ebd88911790312d4c04eb",
+          "answer": "gambar rumah berwarna",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 56,
+          "sha256": "c499c0a037b94f8e485163843b88c803fbb4ed1ec8a5cf542edcde2b01e8d1a8",
+          "answer": "air minum dan topi",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Bahwala; air minum dan topi serta pengecualian buku gambar jelas."
+        },
+        {
+          "number": 57,
+          "sha256": "e04d171ce7696a638ab48832b875c93102c05612f96554aa3cea08fc906b529e",
+          "answer": "di taman",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Tonow sebagai nama; tempat akhir taman jelas."
+        },
+        {
+          "number": 58,
+          "sha256": "793c42b5d5c1d3d8ffa904bc5e81edd4e1c435555bd4e360a0d6b52a2decd16b",
+          "answer": "Rina",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 59,
+          "sha256": "ecc7ff827920d996a0c1bd289f3ed60158df3a9027736a2676a45c3b6c8d3baa",
+          "answer": "dibaca bersama",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 60,
+          "sha256": "9db438eb25e33070a7e60804b767f771389bccead12ff17653662b776a918fe5",
+          "answer": "mengumpulkan daun",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 61,
+          "sha256": "d3f0782a99d675ed3002ecc8aaa826acd1994dde8b16e09cb94b5117533cc409",
+          "answer": "Kamis di ruang seni.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 62,
+          "sha256": "dade4986421ed4ef34bfbafae526a4195241f85bf1b0912659ed0dd1079ef8fd",
+          "answer": "ambil buku merah dari rak bawah, taruh di meja",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "ASR rakh, letakan; warna buku, rak bawah, meja, negasi buku biru tetap jelas."
+        },
+        {
+          "number": 63,
+          "sha256": "8133040dbcd6afd0caa68bec78dba6e2ef329d33c582115b6b2fa4a09f7b687e",
+          "answer": "Sari",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 64,
+          "sha256": "64f6212946665322f88db7b3f0ceb788209e4aa5a6b2756d4b0c7b1cfb875812",
+          "answer": "Nina piring, Kakak sendok.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Meja ditulis mijah; pertanyaan menguji Nina-piring, kakak-sendok, bukan tempat."
+        },
+        {
+          "number": 65,
+          "sha256": "155cc1c0f82e42af38ce72ae41e48dcaffd3dd4ef2e86c875ef99e644af5b451",
+          "answer": "menggambar di kelas",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 66,
+          "sha256": "a015717b8637c786e2063ce411a23ac14aa841ae7859aa72ff6f858db7977780",
+          "answer": "Mengantar roti sebelum membelinya.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Nama Riko ditulis Hiko; pertanyaan/opsi tidak lagi membawa nama; urutan beli dan antar jelas."
+        },
+        {
+          "number": 67,
+          "sha256": "18a7236dac1d45b3cfb654e38f32afd69442f08822edd204fe47a03cec621df4",
+          "answer": "Dina melihat kucing di taman.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 68,
+          "sha256": "dd85bf4322732a75e3bf1ff08f84cf1867d1081fc2f996f139ca7cc61c5f6316",
+          "answer": "Lala belajar bersama kakak hingga bisa membaca sendiri.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Berlatih ditulis berlati; bantuan kakak, Lala mampu membaca sendiri jelas."
+        },
+        {
+          "number": 69,
+          "sha256": "c1515b07869d4c561f66b65f3de1bd946907fb57ba67590a9e8a0db31098a5bd",
+          "answer": "Nisa",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 70,
+          "sha256": "7bad27f4b938f1c4080ba07c4d0de9e929d5b7c1d3b0eb073be3e219b288001e",
+          "answer": "lepas sepatu, taruh di rak, masuk ruang bermain",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 71,
+          "sha256": "88bce2ca26e0737abd56206907e83dfc4aed84faf5b851d16b6225c5624adb6a",
+          "answer": "Buah apa yang harus dibeli?",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 72,
+          "sha256": "14f1368f152fa512d67415b1aba2e76c9480ee128312ade995a23ec98f8f12bc",
+          "answer": "Kamis di aula.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 73,
+          "sha256": "33908fa43737d2d4b55841d1e9de249655799901f192de6bf6b8826554428c04",
+          "answer": "penghapus milik Rudi",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Beni ditulis Bini dan Rudi ditulis Rudy; penghapus milik Rudi dan penyangkalan pensil tetap jelas."
+        },
+        {
+          "number": 74,
+          "sha256": "3cb0278331911d58e22dea150ddf003d8adc4060df62d44f7fb2f6ddb0776f94",
+          "answer": "Buku boleh dipinjam dengan syarat dikembalikan besok.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 75,
+          "sha256": "4f26eb611791f3dfd140a228f8e47885a4ea469f1f3d1b4042227c812b57a764",
+          "answer": "kakak",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 76,
+          "sha256": "c414a0b751f97ba2c278fead2786d046dea48c8bdad7152c8936dde20d0512fd",
+          "answer": "menggambar pohon",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Raffi dan mengambar; peristiwa gambar pohon jelas."
+        },
+        {
+          "number": 77,
+          "sha256": "c16096f37e19a0e2b2860b69b2953f8f7c885d40643c579e128e915a87d65c61",
+          "answer": "di kursi teras",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 78,
+          "sha256": "205de988c7eb540b0eea00727e99000d28befa3ebb0d8a935ce318ecba7114c4",
+          "answer": "mengelap meja",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Tonno; pertukaran tugas menyapu/mengelap jelas."
+        },
+        {
+          "number": 79,
+          "sha256": "923ade9b20f29fbba247d2879cbaa61bfdf326c909883c39dda37e2ac2b45d08",
+          "answer": "satu buku dan satu pensil",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 80,
+          "sha256": "203a238b1e8f4103a2bf332b29e2245114619481d5060e4807cdbe73827037c6",
+          "answer": "Buku yang dibawa berwarna merah.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 81,
+          "sha256": "6f92797651b85c09a3c4318a73aeddf603cc7333b35b13db5bbc11ac2a6eb3e2",
+          "answer": "berencana ke taman, menunggu di rumah, lalu pergi ke taman",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 82,
+          "sha256": "a196b9aac7e7fac09236a898780900b53d9449426a5509030f5b41f7e2421e89",
+          "answer": "satu kartu biru di atas meja",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 83,
+          "sha256": "efeb682e4dda805d7811b0390712633856754801707810177161de805689f781",
+          "answer": "Kakak meminjam buku; adik mengambil tas.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 84,
+          "sha256": "23531ee289a601e56c59109c24c5860c090911f307ea83b10bf0f42e2c162782",
+          "answer": "nama anak di sudut atas",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Pungtuasi ASR kehilangan batas dua kalimat; kondisi kosong dan tulis nama di sudut atas jelas."
+        },
+        {
+          "number": 85,
+          "sha256": "2d8373c5d4838c66942f66d8b33bd253c7e9af77851dccdd952480e519d2e222",
+          "answer": "Dita menerima satu kartu; satu kartu Lani ada di tas.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 86,
+          "sha256": "fa354487eaae8fcd200f024f45f1a5f8f6ade6f4b979a5887ceb025f79d59f6d",
+          "answer": "buku belum ditemukan; cari di meja",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 87,
+          "sha256": "b02d8a935ebb0f3d30c2256122985395291bf274510e7efed7b5cce7dfba6a30",
+          "answer": "menggunakan buku gambar di kelas",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 88,
+          "sha256": "a516d54d20547c3b0e3287ee5766d7a16121dbf0d864358622a7d39ef71f0442",
+          "answer": "Adik meminjam payung kakak karena hujan.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 89,
+          "sha256": "0fb574d5eb7adb490ddba23c28a14992165d947d25e0035829544dac830f4d70",
+          "answer": "menghias lalu memberikan kartu",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 90,
+          "sha256": "b033dce4d6acc6714fdef2e799cae23f5c4eeb1f01912fde30e247c52adbe4eb",
+          "answer": "topi",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 91,
+          "sha256": "cf64617befa6bb322fee4fb12043e410c800cbef5c2adaa134326ad6c02a4e74",
+          "answer": "hewan yang dilihat berubah dari burung menjadi kucing",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 92,
+          "sha256": "de0c3f37944ed7284241c5804fb19c6a1ef56706bf9c61ea6212edf4932aa02a",
+          "answer": "pensil dan penggaris",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 93,
+          "sha256": "5ecffa7abfdb00d0e36e69c1a949a4cabb3d21dd44b32906fa05c0705922a464",
+          "answer": "Besok anak itu berencana membaca bersama kakak.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 94,
+          "sha256": "166c5ed3f5237d403d2d76d60649822c8b63b5b65820eb0f2693c8151e7ed145",
+          "answer": "melipat kertas",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 95,
+          "sha256": "efcc1f7c3b400f54a1c758469788ad1123bce3875a21b05a442675da49982162",
+          "answer": "bawa buku masuk kelas dan taruh di meja guru",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 96,
+          "sha256": "9f8e9cf9299f54852cabf8203fb6e00cd1330ace0d9e6b6d87aec8a73c6558c9",
+          "answer": "Senin",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 97,
+          "sha256": "268ffdea3d15d5910bff1ddcb7d3ec909a6d5318f018d8808f95a7de35b5ef69",
+          "answer": "buku di atas meja",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        },
+        {
+          "number": 98,
+          "sha256": "4fb6151b4d7f2119e5d176aee90f3ecb1544580ed1662fea1c1b4d46605cb6d2",
+          "answer": "ruang belum dibuka; masuk setelah pintu dibuka",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Benih dan banku; keadaan belum dibuka kemudian pintu dibuka jelas."
+        },
+        {
+          "number": 99,
+          "sha256": "5d1eb20f777bb117cc6bd912313028faecbbd254241ef6f64d601812947a72f3",
+          "answer": "ambil pot, isi tanah, taruh bibit, beri air",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Sari ditulis Sarim; seluruh empat kegiatan dan urutannya jelas."
+        },
+        {
+          "number": 100,
+          "sha256": "3752e99a47ed8a8492fa1f5f692ee66523dc7297ba34d0462d1584dfeca95fe1",
+          "answer": "Besok setelah istirahat ke ruang baca, bawa buku cerita tanpa krayon.",
+          "answer_bearing_information_supported_by_recognition": true,
+          "note": "Dibandingkan dengan naskah dan pertanyaan: informasi yang diperlukan untuk kunci sesuai; variasi ejaan/spasi atau tanda baca tidak mengubah arti yang diuji."
+        }
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 0,
+    "new_images": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/bahasa-indonesia.md",
+    "pdf_sha256": "61cfd4020251df77c98686ac6f5cdd02bab0569e642a23dbe89d36137a498532",
+    "actually_read": "Fase A extracted lines683–729: aural speech, instructions, familiar stories; local semester1 topic1.",
+    "limits": "TTS audio and semantic recognition evidence; not a human voice performance or empirical competition calibration."
+  },
+  "limits": [
+    "100 listening stimuli and questions rewritten. Actual MP3s are linked rather than displaying the answer-bearing script in the prompt.",
+    "Hard items test multiple details, instructions, corrections, and sequence. Difficulty editorial only.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty retained. Entire rest of bank still pending."
+  ]
+}

@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nNilai yang menjadi penanda ialah ...",
+    "answer": "0",
+    "wrong": [
+      "−2",
+      "4",
+      "7"
+    ],
+    "explanation": "Kontrak menetapkan nol sebagai penanda, berbeda dari bilangan negatif yang masih sah.",
+    "source_line": 3,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nData sah sebelum penanda pada contoh ialah ...",
+    "answer": "4 dan −2",
+    "wrong": [
+      "4 saja",
+      "4,−2,0,7",
+      "7 saja"
+    ],
+    "explanation": "Empat dan minus dua mendahului nol. Tujuh terletak setelah penanda sehingga tidak termasuk.",
+    "source_line": 4,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nNilai awal total ialah ...",
+    "answer": "0",
+    "wrong": [
+      "4",
+      "−2",
+      "7"
+    ],
+    "explanation": "Inisialisasi dilakukan sebelum pembacaan daftar dan dinyatakan nol.",
+    "source_line": 5,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nJumlah yang diminta pada contoh ialah ...",
+    "answer": "2",
+    "wrong": [
+      "9",
+      "4",
+      "0"
+    ],
+    "explanation": "Empat ditambah minus dua menghasilkan dua. Nol penanda dan tujuh sesudahnya tidak dihitung.",
+    "source_line": 6,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nVersi awal juga memberi 2. Mengapa urutan salah belum tampak dari hasil angka?",
+    "answer": "Menambahkan penanda nol tidak mengubah total",
+    "wrong": [
+      "Semua penanda selalu boleh dihitung",
+      "Bilangan negatif otomatis diabaikan",
+      "Program membaca tujuh tetapi menghapusnya lagi"
+    ],
+    "explanation": "Nol bersifat netral pada penjumlahan, sehingga satu keluaran ini dapat menutupi perbedaan proses.",
+    "source_line": 7,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nLangkah yang membuat penanda benar-benar tidak diproses sebagai data ialah ...",
+    "answer": "Periksa penanda sebelum menambahkan x",
+    "wrong": [
+      "Hapus semua bilangan negatif",
+      "Tambahkan x dua kali",
+      "Pindahkan total=0 ke setiap langkah"
+    ],
+    "explanation": "Pemeriksaan awal menghentikan putaran sebelum pengolahan penanda, sesuai definisi tugas.",
+    "source_line": 8,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nProgram diperluas untuk menghitung banyak data selain jumlahnya. Jika penanda tetap dihitung sebelum pemeriksaan, hasil banyak pada contoh menjadi ...",
+    "answer": "3, padahal yang sah 2",
+    "wrong": [
+      "2, sama dengan yang sah",
+      "4, padahal yang sah 3",
+      "1, padahal yang sah 2"
+    ],
+    "explanation": "Empat, minus dua, dan nol terlanjur menaikkan pencacah, walaupun jumlah tetap dua. Ukuran tambahan mengungkap kesalahan yang tersembunyi.",
+    "source_line": 9,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nMengapa menguji jumlah saja pada banyak contoh berpenanda nol tetap belum membedakan urutan kedua versi itu?",
+    "answer": "Penambahan nol selalu netral, meskipun semantik memasukkan penanda tetap berbeda",
+    "wrong": [
+      "Banyak uji selalu membuat kedua versi benar",
+      "Nol tidak pernah dapat muncul pada masukan",
+      "Bilangan negatif membuat semua jumlah sama"
+    ],
+    "explanation": "Kebutuhan proses atau keluaran tambahan seperti banyak data diperlukan untuk memperlihatkan perbedaan ini; angka jumlah dapat tetap setara.",
+    "source_line": 10,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nVersi lain berhenti pada x≤0. Contoh mana membedakannya dari kontrak yang benar?",
+    "answer": "[4,−2,0,7]",
+    "wrong": [
+      "[4,0,7]",
+      "[0,7]",
+      "[4,7]"
+    ],
+    "explanation": "Pada contoh pertama, versi salah berhenti di minus dua dan memberi empat, padahal minus dua sah dan hasil benar dua. Kandidat lain tidak memuat negatif sah sebelum akhir.",
+    "source_line": 11,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.\n\nUji regresi setelah perbaikan sebaiknya mencakup ...",
+    "answer": "Penanda di awal, negatif sah, tanpa penanda, dan hitungan data selain jumlah",
+    "wrong": [
+      "Hanya contoh positif yang sama diulang",
+      "Hanya panjang nama fungsi",
+      "Hanya daftar yang sengaja sudah berisi hasil akhir"
+    ],
+    "explanation": "Kasus uji perlu mencakup perbedaan semantik, batas, dan keluaran yang menjadi kontrak, bukan satu contoh yang tidak membedakan.",
+    "source_line": 12,
+    "testlet": "sentinel"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nPanjang D ialah ...",
+    "answer": "4",
+    "wrong": [
+      "1",
+      "3",
+      "16"
+    ],
+    "explanation": "Ada empat elemen dalam daftar; banyak elemen berbeda dari jumlah nilainya.",
+    "source_line": 14,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nElemen pada posisi 3 ialah ...",
+    "answer": "8",
+    "wrong": [
+      "5",
+      "2",
+      "1"
+    ],
+    "explanation": "Posisi dihitung mulai satu sehingga elemen ketiga bernilai delapan.",
+    "source_line": 15,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nPosisi terakhir yang seharusnya dibaca ialah ...",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "0"
+    ],
+    "explanation": "Pada daftar panjang empat dengan posisi mulai satu, posisi sah terakhir adalah empat.",
+    "source_line": 16,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nHasil versi salah pada D ialah ...",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "11",
+      "10"
+    ],
+    "explanation": "Program membaca posisi satu, dua, tiga: lima ditambah dua ditambah delapan sama dengan lima belas, tanpa elemen terakhir satu.",
+    "source_line": 17,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nJumlah yang benar ialah ...",
+    "answer": "16",
+    "wrong": [
+      "15",
+      "14",
+      "8"
+    ],
+    "explanation": "Keempat elemen dijumlahkan: 5+2+8+1=16.",
+    "source_line": 18,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nPerbaikan batas atas pengulangan ialah ...",
+    "answer": "Sampai n, termasuk n",
+    "wrong": [
+      "Sampai n+1, termasuk n+1",
+      "Mulai posisi 0 hingga n",
+      "Hanya baca posisi n"
+    ],
+    "explanation": "Seluruh posisi sah satu sampai n perlu dibaca. Memperluas sampai n+1 justru mengakses di luar daftar.",
+    "source_line": 19,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nMasukan mana membuat kesalahan melewatkan elemen akhir tersembunyi dari jumlah?",
+    "answer": "[5,2,8,0]",
+    "wrong": [
+      "[5,2,8,1]",
+      "[5,2,8,−1]",
+      "[5,2,8,3]"
+    ],
+    "explanation": "Elemen terakhir nol tidak mengubah jumlah, sehingga versi yang mengabaikannya kebetulan memberi hasil sama.",
+    "source_line": 20,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nProgram lain menghitung rata-rata dengan jumlah versi salah tetapi pembagi n. Untuk D, hasilnya ialah ...",
+    "answer": "3,75",
+    "wrong": [
+      "4",
+      "5",
+      "15"
+    ],
+    "explanation": "Jumlah salah lima belas dibagi empat menghasilkan tiga koma tujuh lima, bukan rata-rata benar empat.",
+    "source_line": 21,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nPada daftar satu elemen [9], versi salah dengan rentang 1 sampai 0 tidak menjalankan langkah. Dampaknya ialah ...",
+    "answer": "Menghasilkan 0 padahal seharusnya 9",
+    "wrong": [
+      "Menghasilkan 9 karena elemen pertama selalu otomatis dibaca",
+      "Menghasilkan 18 karena dua batas sama",
+      "Mengakses posisi 2 pada setiap percobaan"
+    ],
+    "explanation": "Rentang kosong membuat tidak ada penambahan. Kasus satu elemen mengungkap batas yang terlewat secara langsung.",
+    "source_line": 22,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.\n\nMengapa mengubah semua penomoran menjadi mulai 0 tanpa menyesuaikan akses bukan perbaikan yang cukup?",
+    "answer": "Konvensi posisi dan seluruh batas akses harus konsisten",
+    "wrong": [
+      "Posisi nol selalu dilarang dalam semua bahasa",
+      "Daftar berisi empat elemen harus selalu punya lima posisi",
+      "Nama i menjamin penomoran otomatis berubah"
+    ],
+    "explanation": "Perubahan konvensi memengaruhi awal, akhir, dan pemetaan akses. Mengubah satu bagian saja dapat membuat kesalahan baru.",
+    "source_line": 23,
+    "testlet": "indeks"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nHubungan dua syarat menurut kebutuhan ialah ...",
+    "answer": "Keduanya harus terpenuhi",
+    "wrong": [
+      "Salah satu saja cukup",
+      "Keduanya harus gagal",
+      "Usia tidak perlu diperiksa"
+    ],
+    "explanation": "Kebutuhan memakai dan sehingga usia serta kelengkapan sama-sama menjadi syarat wajib.",
+    "source_line": 25,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nPeserta yang jelas memenuhi kedua syarat ialah ...",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "A berusia tiga belas dan formulirnya lengkap, sesuai kedua batas yang ditentukan.",
+    "source_line": 26,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nJenis nilai variabel lengkap ialah ...",
+    "answer": "Benar atau salah",
+    "wrong": [
+      "Bilangan jarak",
+      "Daftar seluruh usia",
+      "Waktu mulai"
+    ],
+    "explanation": "Variabel lengkap adalah kondisi logis, bukan angka usia atau daftar peserta.",
+    "source_line": 27,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nPeserta yang diterima versi salah ialah ...",
+    "answer": "A, B, C",
+    "wrong": [
+      "A saja",
+      "A dan B",
+      "A, B, C, D"
+    ],
+    "explanation": "A memenuhi dua syarat; B usia cukup; C formulir lengkap. Operator atau menerima ketiganya, sedangkan D gagal keduanya.",
+    "source_line": 28,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nPeserta yang diterima menurut kebutuhan benar ialah ...",
+    "answer": "A saja",
+    "wrong": [
+      "A dan B",
+      "A dan C",
+      "B dan C"
+    ],
+    "explanation": "B dan C masing-masing gagal satu syarat wajib, sehingga hanya A lolos.",
+    "source_line": 29,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nPerbaikan logika yang sesuai ialah ...",
+    "answer": "Ganti atau menjadi dan",
+    "wrong": [
+      "Ganti usia minimal menjadi usia tepat 12",
+      "Abaikan lengkap jika usia diketahui",
+      "Balik semua hasil menjadi kebalikannya"
+    ],
+    "explanation": "Kesalahan terletak pada hubungan dua syarat, bukan batas usia yang sudah sesuai kebutuhan.",
+    "source_line": 30,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nUji A dan D saja tidak mengungkap kesalahan karena ...",
+    "answer": "Kedua operator memberi hasil sama ketika dua kondisi sama-sama benar atau sama-sama salah",
+    "wrong": [
+      "A dan D memakai usia yang sama",
+      "Operator dan serta atau selalu setara",
+      "D tidak boleh menjadi masukan pengujian"
+    ],
+    "explanation": "Perbedaan terlihat pada kondisi campuran, yaitu satu benar dan satu salah. Uji harus mencakup kombinasi itu.",
+    "source_line": 31,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nHimpunan uji terkecil yang memuat contoh untuk dua bentuk salah-terima yang berbeda ialah ...",
+    "answer": "B dan C",
+    "wrong": [
+      "A dan D",
+      "A dan B",
+      "C dan D"
+    ],
+    "explanation": "B menunjukkan formulir gagal tetapi usia cukup; C menunjukkan usia gagal tetapi formulir lengkap. Keduanya diterima keliru oleh atau.",
+    "source_line": 32,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nJika aturan baru adalah usia minimal 12 atau izin khusus, apakah mengganti semua operator atau di seluruh proyek menjadi dan tepat?",
+    "answer": "Tidak, tiap keputusan harus diperiksa terhadap kebutuhannya sendiri",
+    "wrong": [
+      "Ya, operator atau selalu menunjukkan bug",
+      "Ya, karena perbaikan pertama berlaku untuk semua aturan",
+      "Tidak, karena semua operator dan pasti salah"
+    ],
+    "explanation": "Operator yang benar bergantung pada hubungan syarat yang dimaksud. Perbaikan tidak dilakukan lewat penggantian global tanpa menilai konteks.",
+    "source_line": 33,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.\n\nData uji batas usia yang relevan setelah perbaikan ialah ...",
+    "answer": "Usia 11 dan 12 dengan kelengkapan yang dikendalikan",
+    "wrong": [
+      "Hanya usia 20 dan 30 yang lengkap",
+      "Hanya nama peserta yang berbeda",
+      "Semua usia diubah menjadi 12 tanpa memeriksa kelengkapan"
+    ],
+    "explanation": "Nilai tepat di bawah dan pada ambang memeriksa batas inklusif. Kondisi kelengkapan juga perlu jelas agar hasil dapat ditafsirkan.",
+    "source_line": 34,
+    "testlet": "syarat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nSesudah B=A, jumlah daftar yang dirujuk A dan B ialah ...",
+    "answer": "Satu daftar bersama",
+    "wrong": [
+      "Dua daftar independen",
+      "Tidak ada daftar",
+      "Empat daftar"
+    ],
+    "explanation": "Konvensi penugasan pada stimulus menyatakan keduanya memakai objek daftar yang sama.",
+    "source_line": 36,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nPerintah untuk membuat daftar terpisah pada kasus ini ialah ...",
+    "answer": "B=salin(A)",
+    "wrong": [
+      "B=A",
+      "A=B tanpa nilai B",
+      "Hapus A"
+    ],
+    "explanation": "Fungsi salin didefinisikan menghasilkan daftar baru dengan nilai awal sama, sesuai kebutuhan independensi pada contoh datar ini.",
+    "source_line": 37,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nMasukan A harus tetap ...",
+    "answer": "[2,4]",
+    "wrong": [
+      "[2,4,6]",
+      "[6]",
+      "[]"
+    ],
+    "explanation": "Kebutuhan menegaskan masukan tidak diubah; daftar hasil boleh berbeda, tetapi A tetap seperti semula.",
+    "source_line": 38,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nB=A lalu tambahkan 6 ke B. Nilai yang dilihat A menjadi ...",
+    "answer": "[2,4,6]",
+    "wrong": [
+      "[2,4]",
+      "[6]",
+      "[6,2,4]"
+    ],
+    "explanation": "A dan B merujuk daftar yang sama, sehingga penambahan melalui B tampak pula melalui A.",
+    "source_line": 39,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nB=salin(A) lalu tambahkan 6 ke B, dengan A mula-mula [2,4]. Hasil A dan B ialah ...",
+    "answer": "A=[2,4], B=[2,4,6]",
+    "wrong": [
+      "A=[2,4,6], B=[2,4,6]",
+      "A=[], B=[6]",
+      "A=[2,4], B=[6]"
+    ],
+    "explanation": "Salinan terpisah membuat perubahan B tidak mengubah daftar masukan pada kasus yang dijelaskan.",
+    "source_line": 40,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nKesalahan versi yang memakai B=A berkaitan dengan ...",
+    "answer": "Efek perubahan pada masukan bersama",
+    "wrong": [
+      "Rumus penjumlahan yang selalu salah",
+      "Nama variabel yang terlalu pendek",
+      "Jumlah elemen yang tidak dapat dihitung"
+    ],
+    "explanation": "Bug muncul karena hubungan referensi dan kebutuhan menjaga masukan, bukan karena angka enam tidak sah.",
+    "source_line": 41,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nUji hanya memeriksa isi B dan menyatakan lolos ketika [2,4,6]. Kekurangannya ialah ...",
+    "answer": "Belum memeriksa keutuhan A yang juga termasuk kontrak",
+    "wrong": [
+      "Isi B pasti salah dalam semua versi",
+      "A tidak mungkin diperiksa setelah program selesai",
+      "Hasil baru tidak boleh memiliki elemen tambahan"
+    ],
+    "explanation": "Dua versi dapat menghasilkan B sama, tetapi efek pada A berbeda. Pengujian perlu mencakup kedua bagian kebutuhan.",
+    "source_line": 42,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nPengembang memakai salin(A), tetapi kemudian mengurutkan A asli sebelum hasil dikembalikan. Apakah kebutuhan terjaga?",
+    "answer": "Belum tentu; perubahan A tetap harus diperiksa, bukan hanya keberadaan salinan",
+    "wrong": [
+      "Pasti terjaga karena satu salinan sudah pernah dibuat",
+      "Pasti terjaga selama B memiliki panjang benar",
+      "Tidak perlu dinilai jika contoh A kebetulan terurut"
+    ],
+    "explanation": "Pembuatan salinan tidak mengizinkan perubahan lain terhadap sumber. Contoh yang sudah terurut juga dapat menyembunyikan efek pengurutan.",
+    "source_line": 43,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nMasukan yang lebih langsung mengungkap pengurutan sumber secara tidak sengaja ialah ...",
+    "answer": "[4,2]",
+    "wrong": [
+      "[2,4]",
+      "[2,2]",
+      "[]"
+    ],
+    "explanation": "Daftar empat lalu dua akan berubah jika diurutkan menaik; tiga kandidat lain dapat tampak tetap meskipun pengurutan dilakukan.",
+    "source_line": 44,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].\n\nMengapa kesimpulan kasus ini tidak boleh langsung diperluas ke semua daftar bertingkat?",
+    "answer": "Kontrak salin hanya dijelaskan untuk daftar datar dengan elemen bilangan",
+    "wrong": [
+      "Salinan selalu menghapus seluruh struktur bertingkat",
+      "Semua daftar bertingkat pasti terpisah penuh tanpa aturan",
+      "Nama salin menjamin semua bahasa berperilaku identik"
+    ],
+    "explanation": "Perilaku penyalinan struktur bersarang memerlukan definisi tambahan. Tidak tepat mengasumsikan rincian yang tidak ada pada stimulus.",
+    "source_line": 45,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nYang dihitung menurut kebutuhan ialah ...",
+    "answer": "Banyak nilai positif pada panggilan saat itu",
+    "wrong": [
+      "Jumlah seluruh bilangan",
+      "Hanya nilai terakhir",
+      "Akumulasi semua panggilan sejak program dibuka"
+    ],
+    "explanation": "Kontrak memisahkan tiap panggilan. Riwayat panggilan lain tidak seharusnya menambah hasilnya.",
+    "source_line": 47,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nNilai 0 pada syarat positif ...",
+    "answer": "Tidak menambah hitungan",
+    "wrong": [
+      "Menambah satu",
+      "Menghapus seluruh hitungan",
+      "Menghentikan fungsi"
+    ],
+    "explanation": "Positif berarti lebih dari nol, sehingga nol tidak termasuk.",
+    "source_line": 48,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nBanyak positif pada daftar pertama ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Dua dan tiga positif, sedangkan minus satu tidak menambah hitungan.",
+    "source_line": 49,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nHasil dua panggilan versi salah berturut-turut ialah ...",
+    "answer": "2 lalu 3",
+    "wrong": [
+      "2 lalu 1",
+      "3 lalu 4",
+      "1 lalu 2"
+    ],
+    "explanation": "Panggilan pertama menaikkan n ke dua. Panggilan kedua menambah satu lagi dari lima sehingga hasil tiga, bukan satu.",
+    "source_line": 50,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nHasil dua panggilan yang benar seharusnya ...",
+    "answer": "2 lalu 1",
+    "wrong": [
+      "2 lalu 3",
+      "3 lalu 1",
+      "1 lalu 1"
+    ],
+    "explanation": "Masing-masing daftar dihitung sendiri tanpa membawa penghitung sebelumnya.",
+    "source_line": 51,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nPerbaikan yang sesuai ialah ...",
+    "answer": "Mulai penghitung lokal 0 pada setiap panggilan",
+    "wrong": [
+      "Mulai n=0 sebelum setiap elemen",
+      "Tambahkan satu hanya pada panggilan pertama",
+      "Tetapkan hasil sama dengan panjang data"
+    ],
+    "explanation": "Penghitung diinisialisasi per panggilan, tetapi tetap dipertahankan antarelemen agar hitungannya tidak hilang.",
+    "source_line": 52,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nMengapa uji yang selalu memulai proses baru sebelum satu panggilan dapat melewatkan bug ini?",
+    "answer": "Penghitung bersama kembali 0 sehingga ketergantungan riwayat belum terlihat",
+    "wrong": [
+      "Setiap proses baru membuat data selalu negatif",
+      "Satu panggilan tidak pernah bisa diperiksa",
+      "Semua uji terpisah pasti tidak berguna"
+    ],
+    "explanation": "Kegagalan memerlukan riwayat beberapa panggilan pada keadaan yang sama. Uji tunggal dari awal bersih dapat kebetulan sesuai.",
+    "source_line": 53,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nSesudah dua panggilan versi salah, hitung([]) menghasilkan ...",
+    "answer": "3, padahal yang benar 0",
+    "wrong": [
+      "0, sama dengan kebutuhan",
+      "1, karena daftar kosong dianggap satu",
+      "2, karena panggilan terakhir diabaikan"
+    ],
+    "explanation": "Tanpa elemen positif n tidak berubah dan tetap tiga. Ini memperlihatkan kebocoran keadaan lama ke kebutuhan daftar kosong.",
+    "source_line": 54,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nPerbaikan “atur n=0 pada setiap elemen” menghasilkan apa untuk [2,−1,3]?",
+    "answer": "1, bukan 2",
+    "wrong": [
+      "2, sesuai kebutuhan",
+      "3, sesuai panjang",
+      "0 pada semua data"
+    ],
+    "explanation": "Penghitung terhapus tiap langkah dan hanya elemen terakhir tiga menaikkannya menjadi satu. Lokasi inisialisasi penting.",
+    "source_line": 55,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).\n\nUji regresi yang paling terkait masalah ialah ...",
+    "answer": "Beberapa panggilan berurutan, termasuk kosong, pada proses yang sama",
+    "wrong": [
+      "Hanya satu panggilan positif setelah memulai ulang",
+      "Hanya nilai maksimum semua daftar",
+      "Hanya ukuran tampilan hasil"
+    ],
+    "explanation": "Perilaku yang salah bergantung pada riwayat, sehingga pengujian perlu mempertahankan keadaan antar-panggilan sebagaimana penggunaan yang dituju.",
+    "source_line": 56,
+    "testlet": "riwayat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nNilai awal k ialah ...",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Keadaan awal dinyatakan nol, yang juga memenuhi kondisi genap.",
+    "source_line": 58,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nKondisi untuk masuk pengulangan ialah ...",
+    "answer": "k<4",
+    "wrong": [
+      "k>4",
+      "k=4 saja",
+      "k tidak boleh nol"
+    ],
+    "explanation": "Selama k lebih kecil dari empat, tubuh pengulangan dijalankan.",
+    "source_line": 59,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nCabang yang dijalankan pertama ialah ...",
+    "answer": "Cabang genap yang mencatat k",
+    "wrong": [
+      "Cabang selain itu yang menambah k",
+      "Tidak ada cabang",
+      "Langsung keluar karena k=0"
+    ],
+    "explanation": "Nol genap sehingga putaran pertama memakai cabang pencatatan tanpa penambahan pada versi salah.",
+    "source_line": 60,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nSesudah satu putaran versi salah, k bernilai ...",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Cabang genap tidak mengubah k. Keadaan tetap nol sehingga tidak ada kemajuan menuju batas berhenti.",
+    "source_line": 61,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nApa yang terjadi jika versi salah diteruskan dengan kondisi sama?",
+    "answer": "Nol dicatat berulang dan proses tidak maju",
+    "wrong": [
+      "Program mencatat nol sekali lalu selesai",
+      "k langsung menjadi empat",
+      "Hasil pasti [0,2]"
+    ],
+    "explanation": "Selalu k nol membuat kondisi tetap benar dan cabang yang sama terus dijalankan.",
+    "source_line": 62,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nPerbaikan yang sesuai kebutuhan ialah ...",
+    "answer": "Tambahkan k satu setelah percabangan pada setiap putaran",
+    "wrong": [
+      "Tambahkan hanya pada cabang ganjil seperti semula",
+      "Ubah kondisi menjadi k≤4 tanpa perubahan lain",
+      "Hapus kondisi berhenti"
+    ],
+    "explanation": "Pembaruan di luar percabangan memastikan kemajuan satu pada setiap iterasi sambil mempertahankan pemilihan genap.",
+    "source_line": 63,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nHasil catatan versi yang benar ialah ...",
+    "answer": "[0,2]",
+    "wrong": [
+      "[0,1,2,3]",
+      "[2,4]",
+      "[0,2,4]"
+    ],
+    "explanation": "k diperiksa untuk nol, satu, dua, tiga; hanya nol dan dua genap. Nilai empat tidak masuk karena batasnya ketat.",
+    "source_line": 64,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nJika penambahan dilakukan sebelum pemeriksaan genap pada tiap putaran, dengan kondisi awal tetap k<4, hasil menjadi ...",
+    "answer": "[2,4]",
+    "wrong": [
+      "[0,2]",
+      "[0,2,4]",
+      "[1,3]"
+    ],
+    "explanation": "Nilai yang diperiksa di tubuh kini satu, dua, tiga, empat. Kondisi masuk terakhir diperiksa ketika k masih tiga, sehingga empat terlanjur dicatat.",
+    "source_line": 65,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nUkuran kemajuan yang menjelaskan versi benar akan berhenti ialah ...",
+    "answer": "Sisa 4−k turun satu setiap putaran saat masih berjalan",
+    "wrong": [
+      "Banyak catatan selalu bertambah satu setiap putaran",
+      "Nilai k selalu tetap nol",
+      "Jumlah cabang program makin sedikit"
+    ],
+    "explanation": "k bertambah satu tanpa pengecualian hingga empat. Banyak catatan tidak selalu berubah karena nilai ganjil tidak dicatat.",
+    "source_line": 66,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.\n[GAMBAR: debug-cabang-k.png]\n\nUntuk memeriksa versi salah secara aman dalam alat uji, tindakan yang sesuai ialah ...",
+    "answer": "Batasi jumlah langkah simulasi dan periksa keadaan berulang",
+    "wrong": [
+      "Biarkan berjalan tanpa batas sampai hasil muncul",
+      "Hapus bukti keadaan awal",
+      "Anggap proses selesai karena tidak menampilkan pesan kesalahan"
+    ],
+    "explanation": "Batas langkah membantu mengungkap ketidakmajuan tanpa menggantung pengujian. Tidak adanya pesan bukan bukti penghentian.",
+    "source_line": 67,
+    "testlet": "berhenti"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nTeks yang tidak sah ialah ...",
+    "answer": "“x”",
+    "wrong": [
+      "“3”",
+      "“0”",
+      "“5”"
+    ],
+    "explanation": "Huruf x tidak merepresentasikan bilangan yang diizinkan; tiga teks lainnya dapat menjadi bilangan tak negatif.",
+    "source_line": 69,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nPosisi teks tidak sah ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Urutan daftar menempatkan x di elemen kedua dengan penomoran mulai satu.",
+    "source_line": 70,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nTeks “0” setelah konversi merupakan ...",
+    "answer": "Bilangan nol yang sah",
+    "wrong": [
+      "Status gagal",
+      "Bilangan satu",
+      "Penanda berhenti wajib"
+    ],
+    "explanation": "Kebutuhan membolehkan tak negatif dan tidak menetapkan nol sebagai penanda, sehingga nol tetap sah.",
+    "source_line": 71,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nJumlah nilai sah ialah ...",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "3",
+      "13"
+    ],
+    "explanation": "Tiga ditambah nol ditambah lima menghasilkan delapan. Masukan x tidak dijadikan angka acak.",
+    "source_line": 72,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nBanyak masukan ditolak ialah ...",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "2",
+      "4"
+    ],
+    "explanation": "Hanya x ditolak pada daftar contoh, sehingga pencacah gagal bernilai satu.",
+    "source_line": 73,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nPenanganan yang menjaga informasi masalah ialah ...",
+    "answer": "Catat posisi gagal dan lanjutkan sesuai aturan pengolahan nilai sah",
+    "wrong": [
+      "Ganti setiap gagal menjadi nol tanpa penanda",
+      "Hapus seluruh daftar sumber",
+      "Selalu anggap teks tak dikenal bernilai satu"
+    ],
+    "explanation": "Penolakan menjadi keluaran yang diminta. Menggantinya diam-diam dengan nilai sah menghilangkan informasi kegagalan.",
+    "source_line": 74,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nMengganti x dengan nol menghasilkan jumlah tetap 8. Mengapa belum memenuhi kebutuhan?",
+    "answer": "Hitungan masukan ditolak dan makna kegagalan hilang walaupun jumlah kebetulan sama",
+    "wrong": [
+      "Jumlah delapan pasti salah secara aritmetika",
+      "Nol tidak boleh digunakan pada semua program",
+      "Teks x seharusnya selalu menghasilkan nilai delapan"
+    ],
+    "explanation": "Kebutuhan memiliki dua keluaran dan makna validitas. Kecocokan satu total tidak membuktikan keduanya terpenuhi.",
+    "source_line": 75,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nJika uji hanya berisi teks angka positif, kelemahan cakupannya ialah ...",
+    "answer": "Tidak menguji konversi gagal dan nol sah",
+    "wrong": [
+      "Seluruh uji pasti tidak dapat dijalankan",
+      "Angka positif tidak termasuk masukan sah",
+      "Semua jenis kesalahan telah terwakili"
+    ],
+    "explanation": "Kasus gagal dan batas nol merupakan bagian kontrak yang tidak dilalui masukan positif biasa.",
+    "source_line": 76,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nVersi baru menghentikan seluruh pengolahan saat x gagal. Untuk daftar contoh, hasil jumlah parsial menjadi ...",
+    "answer": "3",
+    "wrong": [
+      "8",
+      "5",
+      "0"
+    ],
+    "explanation": "Hanya teks tiga di posisi pertama yang telah diproses. Penghentian mengabaikan nol serta lima berikutnya dan berbeda dari kebutuhan lanjutkan.",
+    "source_line": 77,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.\n\nLaporan debugging yang paling dapat ditindaklanjuti memuat ...",
+    "answer": "Masukan contoh, aturan yang diharapkan, keluaran nyata, dan posisi gagal",
+    "wrong": [
+      "Hanya kalimat “program aneh” tanpa contoh",
+      "Hanya foto warna tombol",
+      "Hanya nama pembuat program tanpa perilaku"
+    ],
+    "explanation": "Contoh terukur dan perbedaan hasil membantu mengulang kegagalan serta menilai apakah perbaikan memenuhi kebutuhan.",
+    "source_line": 78,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nBesaran yang harus dibandingkan dengan 100 ialah ...",
+    "answer": "Total sebelum potongan",
+    "wrong": [
+      "Jumlah barang saja",
+      "Harga satuan saja",
+      "Nilai potongan"
+    ],
+    "explanation": "Kebutuhan menetapkan ambang berdasarkan total harga kali jumlah, bukan salah satu faktor secara terpisah.",
+    "source_line": 80,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nUntuk harga 20 dan jumlah 5, totalnya ...",
+    "answer": "100",
+    "wrong": [
+      "25",
+      "15",
+      "20"
+    ],
+    "explanation": "Perkalian dua puluh dengan lima menghasilkan seratus satuan biaya.",
+    "source_line": 81,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nNilai potongan ketika syarat terpenuhi ialah ...",
+    "answer": "10",
+    "wrong": [
+      "100",
+      "1",
+      "0 selalu"
+    ],
+    "explanation": "Aturan memberikan potongan tetap sepuluh, bukan sepuluh persen atau seratus.",
+    "source_line": 82,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nHasil akhir yang benar untuk harga 20 jumlah 5 ialah ...",
+    "answer": "90",
+    "wrong": [
+      "100",
+      "95",
+      "110"
+    ],
+    "explanation": "Total seratus memenuhi ambang inklusif, lalu dikurangi sepuluh menjadi sembilan puluh.",
+    "source_line": 83,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nVersi salah menghasilkan ...",
+    "answer": "100",
+    "wrong": [
+      "90",
+      "95",
+      "0"
+    ],
+    "explanation": "Jumlah lima kurang dari seratus sehingga versi salah tidak memberi potongan, meskipun total sebenarnya memenuhi syarat.",
+    "source_line": 84,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nPerbaikan pemeriksaan ialah ...",
+    "answer": "Gunakan total≥100",
+    "wrong": [
+      "Gunakan harga≥100 saja",
+      "Gunakan jumlah>100 saja",
+      "Berikan potongan untuk semua total"
+    ],
+    "explanation": "Nilai dan batas harus mengikuti definisi kebutuhan: total sebelum potongan minimal seratus.",
+    "source_line": 85,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nUji harga 1 jumlah 100 kebetulan lolos pada kedua versi karena ...",
+    "answer": "Total dan jumlah sama-sama mencapai ambang pada masukan itu",
+    "wrong": [
+      "Versi salah telah benar untuk seluruh masukan",
+      "Potongan seharusnya tidak diberikan sama sekali",
+      "Jumlah barang tidak pernah memengaruhi total"
+    ],
+    "explanation": "Satu masukan membuat dua besaran kebetulan sama, sehingga tidak membedakan variabel yang salah diperiksa.",
+    "source_line": 86,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nMasukan mana paling langsung menguji kesetaraan tepat di ambang tanpa membuat jumlah juga 100?",
+    "answer": "Harga 25, jumlah 4",
+    "wrong": [
+      "Harga 1, jumlah 100",
+      "Harga 10, jumlah 9",
+      "Harga 5, jumlah 10"
+    ],
+    "explanation": "Dua puluh lima kali empat tepat seratus, sedangkan jumlah empat. Ini memeriksa batas total sekaligus membedakan pemeriksaan jumlah.",
+    "source_line": 87,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nJika pengembang mengganti syarat menjadi total>100, kasus mana menunjukkan kesalahan batas?",
+    "answer": "Harga 20, jumlah 5",
+    "wrong": [
+      "Harga 20, jumlah 6",
+      "Harga 20, jumlah 4",
+      "Harga 1, jumlah 0"
+    ],
+    "explanation": "Total seratus tepat harus mendapat potongan menurut minimal, tetapi syarat ketat lebih besar menolaknya. Nilai di atas dan di bawah tidak membedakan kedua batas.",
+    "source_line": 88,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.\n\nCara uji yang lebih lengkap menggabungkan ...",
+    "answer": "Total di bawah, tepat, di atas ambang serta variasi faktor yang memberi total sama",
+    "wrong": [
+      "Hanya jumlah barang seratus pada semua percobaan",
+      "Hanya harga nol tanpa kasus lain",
+      "Hanya satu transaksi dengan hasil akhir positif"
+    ],
+    "explanation": "Variasi faktor membantu mengungkap variabel yang tertukar, sedangkan nilai sekitar ambang menguji batas keputusan.",
+    "source_line": 89,
+    "testlet": "keranjang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nArah setelah satu belok kanan dari utara ialah ...",
+    "answer": "Timur",
+    "wrong": [
+      "Barat",
+      "Selatan",
+      "Utara"
+    ],
+    "explanation": "Urutan arah yang didefinisikan menempatkan timur sesudah utara untuk belok kanan.",
+    "source_line": 91,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nBelok kanan sendiri mengubah ...",
+    "answer": "Arah, bukan posisi",
+    "wrong": [
+      "Posisi x dua langkah",
+      "Posisi y dua langkah",
+      "Semua koordinat menjadi nol"
+    ],
+    "explanation": "Gerak belok tidak memindahkan robot menurut konvensi stimulus; maju merupakan tindakan yang mengubah posisi.",
+    "source_line": 92,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nPosisi setelah maju dua dari keadaan awal ialah ...",
+    "answer": "(0,2)",
+    "wrong": [
+      "(2,0)",
+      "(0,−2)",
+      "(−2,0)"
+    ],
+    "explanation": "Arah utara menambah y; dua langkah menghasilkan nol pada x dan dua pada y.",
+    "source_line": 93,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nKeadaan setelah satu putaran lengkap ialah ...",
+    "answer": "(0,2), timur",
+    "wrong": [
+      "(2,0), utara",
+      "(0,2), utara",
+      "(0,0), timur"
+    ],
+    "explanation": "Robot maju dua ke utara lalu berbelok kanan, sehingga posisi nol,dua dan arah timur.",
+    "source_line": 94,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nPosisi setelah empat putaran yang benar ialah ...",
+    "answer": "(0,0)",
+    "wrong": [
+      "(2,2)",
+      "(0,2)",
+      "(2,0)"
+    ],
+    "explanation": "Empat sisi dua langkah membentuk persegi tertutup dan kembali ke posisi awal.",
+    "source_line": 95,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nArah akhir setelah empat putaran ialah ...",
+    "answer": "Utara",
+    "wrong": [
+      "Timur",
+      "Selatan",
+      "Barat"
+    ],
+    "explanation": "Empat belok kanan mengembalikan arah ke utara sesuai putaran empat arah.",
+    "source_line": 96,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nJika pengulangan salah hanya tiga kali, posisi dan arah akhirnya ialah ...",
+    "answer": "(2,0), barat",
+    "wrong": [
+      "(0,0), utara",
+      "(0,2), timur",
+      "(2,2), selatan"
+    ],
+    "explanation": "Sesudah tiga sisi robot berada di dua,nol. Tiga belok kanan mengarahkannya ke barat, sehingga sisi penutup belum dikerjakan.",
+    "source_line": 97,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nProgram lain berbelok dahulu lalu maju dua, tetap empat kali. Apa yang dapat disimpulkan?",
+    "answer": "Posisi dan arah akhir sama, tetapi urutan lintasan berbeda",
+    "wrong": [
+      "Seluruh lintasan pasti identik karena keadaan akhir sama",
+      "Posisi akhir pasti (2,2)",
+      "Arah akhir pasti barat"
+    ],
+    "explanation": "Versi itu mulai ke timur, bukan utara, lalu menutup persegi lain. Pemeriksaan akhir saja tidak menjamin urutan gerak yang diminta.",
+    "source_line": 98,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nBukti uji yang paling langsung membedakan dua urutan itu ialah ...",
+    "answer": "Keadaan setelah tindakan pertama",
+    "wrong": [
+      "Hanya koordinat setelah empat putaran",
+      "Hanya arah setelah empat belokan",
+      "Hanya panjang total lintasan"
+    ],
+    "explanation": "Tindakan pertama asli berpindah ke utara, sedangkan versi lain hanya berubah arah ke timur. Ukuran akhir yang disebut tetap sama.",
+    "source_line": 99,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.\n\nMengapa kebutuhan lintasan harus ditentukan sebelum menyebut versi kedua salah atau setara?",
+    "answer": "Kesetaraan keadaan akhir berbeda dari kesetaraan urutan tindakan yang mungkin diwajibkan",
+    "wrong": [
+      "Semua program dengan empat putaran selalu identik",
+      "Arah robot tidak pernah menjadi bagian kontrak",
+      "Nama maju otomatis membuat semua lintasan sah"
+    ],
+    "explanation": "Penilaian bug mengikuti kontrak yang diminta. Dua proses dapat setara untuk tujuan akhir tetapi berbeda untuk tugas urutan lintasan.",
+    "source_line": 100,
+    "testlet": "robot"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nHasil yang diharapkan pada contoh ialah ...",
+    "answer": "−2",
+    "wrong": [
+      "0",
+      "−4",
+      "−7"
+    ],
+    "explanation": "Minus dua adalah bilangan terbesar di antara tiga masukan negatif; nol tidak ada dalam daftar.",
+    "source_line": 102,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nNilai awal versi salah ialah ...",
+    "answer": "0",
+    "wrong": [
+      "−2",
+      "−4",
+      "−7"
+    ],
+    "explanation": "Kode mengawali kandidat dengan nol yang tidak harus menjadi anggota masukan.",
+    "source_line": 103,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nMengapa tidak ada elemen contoh menggantikan nol?",
+    "answer": "Seluruh nilai lebih kecil dari nol",
+    "wrong": [
+      "Semua nilainya sama",
+      "Daftar tidak dibaca karena kosong",
+      "Operator lebih besar selalu berarti lebih kecil"
+    ],
+    "explanation": "Ketiga nilai negatif gagal syarat x>0 sehingga kandidat yang tidak sah tetap dipertahankan.",
+    "source_line": 104,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nPerbaikan yang sesuai untuk daftar tidak kosong ialah ...",
+    "answer": "Awali terbesar dengan elemen pertama lalu periksa sisanya",
+    "wrong": [
+      "Ganti awal menjadi 1",
+      "Abaikan semua negatif",
+      "Urutkan nama pengguna"
+    ],
+    "explanation": "Kandidat awal menjadi anggota data, lalu perbandingan menemukan maksimum sebenarnya termasuk pada daftar seluruhnya negatif.",
+    "source_line": 105,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nUntuk masukan [−9], versi yang diperbaiki seharusnya memberi ...",
+    "answer": "−9",
+    "wrong": [
+      "0",
+      "9",
+      "Tidak ada hasil karena hanya satu"
+    ],
+    "explanation": "Daftar tidak kosong dengan satu elemen memiliki maksimum elemen itu sendiri.",
+    "source_line": 106,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nSebelum mendukung daftar kosong, tim perlu ...",
+    "answer": "Menentukan hasil atau status khususnya dalam kontrak",
+    "wrong": [
+      "Membaca elemen pertama yang tidak ada",
+      "Menyebut nol pasti maksimum data kosong",
+      "Menyalin hasil panggilan sebelumnya"
+    ],
+    "explanation": "Perluasan masukan memerlukan definisi perilaku, karena daftar kosong tidak mempunyai elemen maksimum dari datanya.",
+    "source_line": 107,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nMengganti nilai awal menjadi −1000 belum merupakan perbaikan umum karena ...",
+    "answer": "Masukan sah dapat seluruhnya lebih kecil daripada −1000",
+    "wrong": [
+      "Semua bilangan negatif pasti lebih besar daripada −1000",
+      "Nilai awal tidak pernah memengaruhi maksimum",
+      "Perbaikan hanya perlu cocok pada satu contoh laporan"
+    ],
+    "explanation": "Kandidat konstan tetap berisiko tidak menjadi anggota dan lebih besar daripada semua nilai sah; contoh di bawah minus seribu membantahnya.",
+    "source_line": 108,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nMasukan yang paling langsung membantah perbaikan awal −1000 ialah ...",
+    "answer": "[−2000,−1500]",
+    "wrong": [
+      "[−4,−2,−7]",
+      "[0,2,7]",
+      "[−1000,−900]"
+    ],
+    "explanation": "Pada kandidat pertama tidak ada nilai melebihi minus seribu, sehingga hasil keliru tetap minus seribu, bukan minus seribu lima ratus.",
+    "source_line": 109,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nUji regresi yang paling sesuai meliputi ...",
+    "answer": "Satu elemen, semua negatif, duplikat maksimum, dan campuran bertanda",
+    "wrong": [
+      "Hanya contoh laporan yang sama tanpa variasi",
+      "Hanya angka positif yang selalu bertambah",
+      "Hanya panjang daftar tanpa memeriksa nilai hasil"
+    ],
+    "explanation": "Kasus bervariasi memeriksa batas serta perilaku yang tetap dijanjikan setelah perubahan, bukan hanya satu bug yang telah diketahui.",
+    "source_line": 110,
+    "testlet": "laporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.\n\nSesudah semua uji terpilih lolos, pernyataan yang tepat ialah ...",
+    "answer": "Bukti mendukung kasus yang diuji; cakupan dan alasan algoritma tetap perlu dinilai",
+    "wrong": [
+      "Seluruh kemungkinan masukan otomatis terbukti dari banyaknya uji",
+      "Tidak perlu menyimpan hasil uji lagi",
+      "Tidak ada perubahan masa depan yang dapat menimbulkan bug"
+    ],
+    "explanation": "Pengujian memberi bukti terarah dengan batas cakupan. Penalaran tentang kontrak dan proses tetap membantu menilai kasus di luar contoh yang dijalankan.",
+    "source_line": 111,
+    "testlet": "laporan"
+  }
+]

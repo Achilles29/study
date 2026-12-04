@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhich area is closed?",
+    "answer": "The reading room",
+    "wrong": [
+      "The return boxes",
+      "The entire town",
+      "Every school office"
+    ],
+    "explanation": "Pengumuman membatasi penutupan pada ruang baca.",
+    "source_line": 2,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhen does the loan desk close?",
+    "answer": "At noon",
+    "wrong": [
+      "At midnight",
+      "At 9 p.m.",
+      "At 6 a.m."
+    ],
+    "explanation": "Noon berarti pukul dua belas siang, bukan tengah malam.",
+    "source_line": 3,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhere are the return boxes?",
+    "answer": "Outside the main door",
+    "wrong": [
+      "Inside the repair area",
+      "At the bus station",
+      "Behind every classroom"
+    ],
+    "explanation": "Lokasi kotak pengembalian disebut di luar pintu utama.",
+    "source_line": 4,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhat does “today” refer to?",
+    "answer": "Wednesday",
+    "wrong": [
+      "Every day indefinitely",
+      "The day of the next holiday",
+      "A date not linked to the heading"
+    ],
+    "explanation": "Tajuk bertanggal hari Rabu memberi rujukan waktu kata today.",
+    "source_line": 5,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhat can a reader do after the desk closes?",
+    "answer": "Use the outside return boxes",
+    "wrong": [
+      "Enter the repair area",
+      "Read inside the closed room",
+      "Demand the desk stay open all night"
+    ],
+    "explanation": "Kotak pengembalian tetap menjadi saluran yang diperbolehkan sesudah loket tutup.",
+    "source_line": 6,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhich statement correctly interprets the notice?",
+    "answer": "Some services continue despite the room closure.",
+    "wrong": [
+      "Every service stops for a month.",
+      "Repairs occur outside every return box.",
+      "The desk is open at midnight."
+    ],
+    "explanation": "Pengumuman membedakan penutupan area dan kelanjutan layanan tertentu.",
+    "source_line": 7,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nA reader arrives at 1 p.m. with a return. Which action follows the notice?",
+    "answer": "Use the outside box without entering the repair area.",
+    "wrong": [
+      "Go into the reading room to find a worker.",
+      "Assume no return method exists.",
+      "Use the loan desk because noon means midnight."
+    ],
+    "explanation": "Pilihan kunci memenuhi waktu, saluran pengembalian, serta batas area yang disebut.",
+    "source_line": 8,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhich shortened notice would be misleading?",
+    "answer": "The whole library is closed with no return service.",
+    "wrong": [
+      "Reading room closed today.",
+      "Loan desk open 9 a.m.–noon.",
+      "Outside return boxes remain usable."
+    ],
+    "explanation": "Ringkasan salah memperluas penutupan dan menghapus layanan yang masih tersedia.",
+    "source_line": 9,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhich question remains unanswered?",
+    "answer": "When the reading room will reopen",
+    "wrong": [
+      "Where the return boxes are",
+      "When the loan desk closes",
+      "Whether the repair area may be entered"
+    ],
+    "explanation": "Tidak ada tanggal pembukaan kembali ruang baca pada pengumuman.",
+    "source_line": 10,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "LIBRARY UPDATE — WEDNESDAY\nThe reading room is closed today for repairs. The loan desk remains open from 9 a.m. to noon. Return boxes outside the main door may be used after the desk closes. Please do not enter the repair area.\n\nWhat distinction is essential for following the update?",
+    "answer": "Access to a room differs from access to all library services.",
+    "wrong": [
+      "A desk and a room always have identical hours.",
+      "Closed today means closed permanently.",
+      "Every outside box is a repair zone."
+    ],
+    "explanation": "Pemahaman area dan layanan mencegah pembaca menggeneralisasi penutupan secara keliru.",
+    "source_line": 11,
+    "testlet": "librarynotice"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhen is the meeting?",
+    "answer": "Tuesday",
+    "wrong": [
+      "Monday morning",
+      "Wednesday night",
+      "Every day"
+    ],
+    "explanation": "Tomorrow dalam pesan Senin merujuk Selasa.",
+    "source_line": 13,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhat is the current room?",
+    "answer": "Room 5",
+    "wrong": [
+      "Room 2",
+      "Room 10",
+      "No room"
+    ],
+    "explanation": "Pesan terbaru mengganti ruang lama dengan Ruang 5.",
+    "source_line": 14,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhat time remains unchanged?",
+    "answer": "10 a.m.",
+    "wrong": [
+      "4 p.m.",
+      "2 a.m.",
+      "Midnight"
+    ],
+    "explanation": "Jam pertemuan tetap sepuluh pagi, berbeda dari waktu pengiriman pesan.",
+    "source_line": 15,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhat should a reader do if the attachment fails?",
+    "answer": "Reply to request the details as text",
+    "wrong": [
+      "Use Room 2 without checking",
+      "Delete every message",
+      "Change the meeting time"
+    ],
+    "explanation": "Pengirim menyediakan saluran alternatif saat berkas sulit dibuka.",
+    "source_line": 16,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhich file should be used?",
+    "answer": "The version dated Monday",
+    "wrong": [
+      "The older version because it came first",
+      "Any file without a date",
+      "The one with the longest name automatically"
+    ],
+    "explanation": "Penanda tanggal membantu memilih revisi yang dimaksud pengirim.",
+    "source_line": 17,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhat is the main purpose of the message?",
+    "answer": "To update the meeting information and offer access help",
+    "wrong": [
+      "To report a completed meeting",
+      "To cancel every club",
+      "To advertise a new computer"
+    ],
+    "explanation": "Pesan mengubah lokasi sambil mempertahankan waktu dan menjawab hambatan akses berkas.",
+    "source_line": 18,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhich reminder is accurate?",
+    "answer": "Tuesday, 10 a.m., Room 5; ask for text details if needed.",
+    "wrong": [
+      "Monday, 4 p.m., Room 2.",
+      "Tuesday at midnight in Room 10.",
+      "Wednesday, 10 p.m., wherever the old file says."
+    ],
+    "explanation": "Ringkasan perlu menggabungkan rujukan hari, waktu tetap, dan ruang terbaru.",
+    "source_line": 19,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nA pupil sees only the old file. What information is most at risk of being wrong?",
+    "answer": "The room number",
+    "wrong": [
+      "The meeting's 10 a.m. start",
+      "The club's existence",
+      "The fact that there is a meeting"
+    ],
+    "explanation": "Satu unsur yang secara eksplisit berubah dari file lama ialah lokasi.",
+    "source_line": 20,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhy is offering text details useful?",
+    "answer": "Receiving an attachment does not guarantee being able to open it.",
+    "wrong": [
+      "Every reader refuses attachments.",
+      "Text details remove the need for a room.",
+      "The old file is now the latest."
+    ],
+    "explanation": "Pengiriman dan keteraksesan berkas merupakan dua hal berbeda.",
+    "source_line": 21,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Message sent on Monday at 4 p.m.: “Please use the attached version dated Monday for tomorrow's club meeting. The older file says Room 2; we are now in Room 5. The start remains 10 a.m. If the new attachment will not open, reply here and I will send the details as text.”\n\nWhich claim cannot be made from the message?",
+    "answer": "The meeting's topic has changed.",
+    "wrong": [
+      "The room has changed.",
+      "The start time has not changed.",
+      "An alternative format is offered."
+    ],
+    "explanation": "Pesan tidak memberi informasi perubahan agenda atau pokok pertemuan.",
+    "source_line": 22,
+    "testlet": "attachment"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nHow many sessions may one applicant choose?",
+    "answer": "One",
+    "wrong": [
+      "Both by default",
+      "Three",
+      "Any number without a form"
+    ],
+    "explanation": "Pengumuman meminta satu pilihan sesi pada formulir.",
+    "source_line": 24,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nWhen is the application deadline?",
+    "answer": "Friday at noon",
+    "wrong": [
+      "Friday at midnight",
+      "Saturday after the workshop",
+      "Thursday at 11 p.m."
+    ],
+    "explanation": "Tenggat 12 noon adalah tengah hari Jumat.",
+    "source_line": 25,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nWhat is provided?",
+    "answer": "Materials",
+    "wrong": [
+      "Every applicant's travel",
+      "A place without confirmation",
+      "An overnight room"
+    ],
+    "explanation": "Pengumuman menyatakan bahan disediakan, tanpa janji kebutuhan lain.",
+    "source_line": 26,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nWhat confirms a place?",
+    "answer": "Receiving a session code",
+    "wrong": [
+      "Submitting any blank form",
+      "Arriving after both sessions",
+      "Seeing the poster"
+    ],
+    "explanation": "Kode sesi menjadi bukti konfirmasi yang dibedakan dari pengajuan.",
+    "source_line": 27,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nWhen should a confirmed 11 a.m. participant arrive?",
+    "answer": "10.50 a.m.",
+    "wrong": [
+      "11.10 a.m.",
+      "10 a.m.",
+      "Noon"
+    ],
+    "explanation": "Sepuluh menit sebelum pukul sebelas adalah 10.50.",
+    "source_line": 28,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nWhat does “your confirmed start” refer to?",
+    "answer": "The start of the session assigned by the code",
+    "wrong": [
+      "The time the poster was printed",
+      "The deadline on every form",
+      "The end of both sessions"
+    ],
+    "explanation": "Rujukan waktu mengikuti sesi yang sudah dikonfirmasi, bukan pilihan yang masih diajukan.",
+    "source_line": 29,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nA pupil submitted at 11 a.m. Friday but has no code. What is justified?",
+    "answer": "The form was on time, but the place is not yet confirmed.",
+    "wrong": [
+      "A place in both sessions is guaranteed.",
+      "The pupil must attend at midnight.",
+      "The application was necessarily late."
+    ],
+    "explanation": "Ketepatan pengajuan dan konfirmasi penerimaan tetap merupakan tahap berbeda.",
+    "source_line": 30,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nWhich message most usefully asks for clarification?",
+    "answer": "I submitted before noon but have no session code; has my place been confirmed?",
+    "wrong": [
+      "I saw the poster, so reserve both sessions automatically.",
+      "I will arrive after noon regardless of the code.",
+      "Please remove the deadline for everyone without checking."
+    ],
+    "explanation": "Pertanyaan menyebut status dan kebutuhan informasi yang belum pasti tanpa mengasumsikan penerimaan.",
+    "source_line": 31,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nWhich summary changes the rule incorrectly?",
+    "answer": "All applicants may attend both sessions without a code.",
+    "wrong": [
+      "Choose one session.",
+      "Materials are provided.",
+      "Arrive before the confirmed start."
+    ],
+    "explanation": "Ringkasan salah menghapus pembatas satu sesi dan syarat konfirmasi.",
+    "source_line": 32,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "CLAY WORKSHOP\nTwo sessions on Saturday: 9–10 a.m. or 11 a.m.–noon. Choose one session on your form by Friday, 12 noon. Materials are provided. Your place is confirmed only when you receive a session code. Please arrive ten minutes before your confirmed start.\n\nWhat further detail would help someone plan the journey?",
+    "answer": "The workshop venue or address",
+    "wrong": [
+      "Whether noon means midday",
+      "The existence of two sessions",
+      "Whether materials are mentioned"
+    ],
+    "explanation": "Alamat tidak dicantumkan pada stimulus, sedangkan tiga informasi lain sudah tersedia.",
+    "source_line": 33,
+    "testlet": "booking"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhat was found?",
+    "answer": "A small blue bag",
+    "wrong": [
+      "A red bicycle",
+      "A glass box",
+      "A large green tent"
+    ],
+    "explanation": "Ciri benda yang diumumkan ialah tas kecil berwarna biru.",
+    "source_line": 35,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhere should the claimant go?",
+    "answer": "The school office",
+    "wrong": [
+      "The market",
+      "A public photo website",
+      "The sports stadium"
+    ],
+    "explanation": "Pengurusan dilakukan melalui petugas kantor sekolah.",
+    "source_line": 36,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhen was the bag handed in?",
+    "answer": "After lunch on Tuesday",
+    "wrong": [
+      "Before Monday's sunrise",
+      "Friday midnight",
+      "Every afternoon"
+    ],
+    "explanation": "Keterangan waktu membantu menghubungkan pengumuman dengan kehilangan yang mungkin terjadi.",
+    "source_line": 37,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhy should the claimant describe an unshown item?",
+    "answer": "To help verify the claim without revealing every detail publicly",
+    "wrong": [
+      "To advertise the bag for sale",
+      "To change the bag's colour",
+      "To prove everyone owns it"
+    ],
+    "explanation": "Rincian yang tidak diumumkan dapat membantu pemeriksaan kepemilikan.",
+    "source_line": 38,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nHow should the conversation happen?",
+    "answer": "Privately with office staff",
+    "wrong": [
+      "By posting all documents to the class group",
+      "By announcing passwords publicly",
+      "Only through anonymous rumours"
+    ],
+    "explanation": "Pengumuman mengarahkan pemeriksaan secara pribadi agar data tidak tersebar.",
+    "source_line": 39,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhich action is explicitly discouraged?",
+    "answer": "Posting identification documents in the group",
+    "wrong": [
+      "Speaking to staff",
+      "Describing a relevant item privately",
+      "Checking the notice"
+    ],
+    "explanation": "Batas publikasi dokumen identitas dinyatakan langsung.",
+    "source_line": 40,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhich response follows both verification and privacy guidance?",
+    "answer": "Ask staff privately and describe an item known to the owner.",
+    "wrong": [
+      "Post every document and claim the bag without details.",
+      "Ask classmates to guess the contents publicly.",
+      "Take the bag because its colour is familiar."
+    ],
+    "explanation": "Pilihan kunci memenuhi pemeriksaan klaim dan pembatasan penyebaran data pribadi.",
+    "source_line": 41,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhy does the notice omit the contents?",
+    "answer": "A non-public detail can help distinguish a genuine claim.",
+    "wrong": [
+      "The office certainly does not know anything.",
+      "The bag is definitely empty.",
+      "The owner has no right to ask."
+    ],
+    "explanation": "Penghilangan rincian dapat merupakan bagian metode verifikasi, bukan bukti ketiadaan isi.",
+    "source_line": 42,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhich inference is unsupported?",
+    "answer": "The student who handed it in caused it to be lost.",
+    "wrong": [
+      "The bag reached the office.",
+      "A claimant needs to provide information.",
+      "Private communication is requested."
+    ],
+    "explanation": "Menemukan atau menyerahkan benda tidak membuktikan siapa penyebab kehilangan.",
+    "source_line": 43,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "FOUND PROPERTY\nA small blue bag was handed to the school office after lunch on Tuesday. To claim it, describe an item inside that is not shown in the notice. Please speak privately to the office staff. Do not post personal identification documents in the class group.\n\nWhich addition would most improve practical access to the notice?",
+    "answer": "Office opening hours and an appropriate contact method",
+    "wrong": [
+      "The claimant's full identity before verification",
+      "A list of everyone's private documents",
+      "An accusation against the finder"
+    ],
+    "explanation": "Jam dan saluran kontak membantu tindak lanjut tanpa mengorbankan privasi.",
+    "source_line": 44,
+    "testlet": "found"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nWhich gate is used during the temporary period?",
+    "answer": "The west gate",
+    "wrong": [
+      "The main entrance",
+      "The east gate",
+      "The park gate"
+    ],
+    "explanation": "Pengumuman memindahkan titik jemput ke gerbang barat.",
+    "source_line": 46,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nWhat is the departure time?",
+    "answer": "3.15 p.m.",
+    "wrong": [
+      "3.15 a.m.",
+      "2 p.m.",
+      "Midnight"
+    ],
+    "explanation": "Waktu berangkat tetap dan dibedakan dari perubahan lokasi.",
+    "source_line": 47,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nDoes the shuttle run at the weekend?",
+    "answer": "No",
+    "wrong": [
+      "Yes, every hour",
+      "Only at midnight",
+      "The notice guarantees both days"
+    ],
+    "explanation": "Kalimat terakhir menyatakan layanan tidak beroperasi pada akhir pekan.",
+    "source_line": 48,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nWhere should a pupil wait on Thursday?",
+    "answer": "At the west gate",
+    "wrong": [
+      "At the main entrance",
+      "At any gate without checking",
+      "At the weekend stop"
+    ],
+    "explanation": "Kamis termasuk rentang Selasa sampai Jumat yang memakai titik sementara.",
+    "source_line": 49,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nWhen is the usual stop expected to return?",
+    "answer": "Monday",
+    "wrong": [
+      "Saturday",
+      "Thursday",
+      "Sunday morning"
+    ],
+    "explanation": "Jadwal kembali ke titik biasa dinyatakan pada Senin.",
+    "source_line": 50,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nWhy is the stop changed?",
+    "answer": "Repairs at the main entrance",
+    "wrong": [
+      "A change of shuttle colour",
+      "A new school name",
+      "A weekend festival not mentioned"
+    ],
+    "explanation": "Pekerjaan perbaikan pintu utama menjadi alasan perubahan titik jemput.",
+    "source_line": 51,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nWhich reminder is accurate for Friday?",
+    "answer": "Wait at the west gate for the 3.15 p.m. departure.",
+    "wrong": [
+      "Use the main entrance at 3.15 a.m.",
+      "Wait on Saturday because Friday has no service.",
+      "Departure is cancelled all week."
+    ],
+    "explanation": "Pengingat menggabungkan rentang hari, lokasi, dan jam yang tetap.",
+    "source_line": 52,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nA pupil says the temporary stop is used every day until Monday. What is missing?",
+    "answer": "There is no weekend service.",
+    "wrong": [
+      "The west gate does not exist.",
+      "Departure has moved to morning.",
+      "Monday is in the temporary Tuesday–Friday period."
+    ],
+    "explanation": "Rentang pemakaian titik tidak menciptakan layanan pada hari yang tidak beroperasi.",
+    "source_line": 53,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nWhich question cannot be answered from this notice?",
+    "answer": "The shuttle fare",
+    "wrong": [
+      "The temporary gate",
+      "The departure time",
+      "The weekend schedule"
+    ],
+    "explanation": "Informasi biaya tidak tercantum, sedangkan tiga hal lain dinyatakan.",
+    "source_line": 54,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "TEMPORARY BUS STOP\nFrom Tuesday to Friday, the school shuttle will use the west gate while repairs continue at the main entrance. Departure remains 3.15 p.m. The usual stop will be used again on Monday. The shuttle does not run at the weekend.\n\nWhat is the main distinction readers must preserve?",
+    "answer": "The location changes, but the departure time does not.",
+    "wrong": [
+      "Both the time and every route are cancelled.",
+      "Temporary means permanent.",
+      "The weekend follows the ordinary weekday schedule."
+    ],
+    "explanation": "Memisahkan unsur berubah dan tetap mencegah salah membaca pembaruan.",
+    "source_line": 55,
+    "testlet": "stop"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nWhich format is required for the final text?",
+    "answer": "PDF",
+    "wrong": [
+      "JPG only",
+      "An audio recording",
+      "A paper map"
+    ],
+    "explanation": "Pengumuman membedakan format teks akhir dan gambar proses.",
+    "source_line": 57,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nWhat is the maximum combined size?",
+    "answer": "4 MB",
+    "wrong": [
+      "4 MB for each file without limit",
+      "8 MB always",
+      "1 MB"
+    ],
+    "explanation": "Batas berlaku pada jumlah ukuran dua berkas, bukan tiap berkas secara terpisah.",
+    "source_line": 58,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nWho is the intended reviewer?",
+    "answer": "The teacher",
+    "wrong": [
+      "Every public website visitor",
+      "A shop owner",
+      "An unknown social-media account"
+    ],
+    "explanation": "Area pengumpulan diperuntukkan penelaahan guru, bukan publikasi umum.",
+    "source_line": 59,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nWhich filename information is requested?",
+    "answer": "The class code and assigned number",
+    "wrong": [
+      "Everyone's private password",
+      "A home address",
+      "A bank account"
+    ],
+    "explanation": "Identifikasi tugas memakai kode kelas dan nomor yang ditetapkan.",
+    "source_line": 60,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nWhat should a pupil do after an upload failure?",
+    "answer": "Contact the teacher before the deadline",
+    "wrong": [
+      "Publish all files publicly instead",
+      "Assume the work is submitted",
+      "Delete the original text"
+    ],
+    "explanation": "Saluran bantuan dan batas waktunya dinyatakan secara khusus.",
+    "source_line": 61,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nDoes “combined size” mean a separate 4 MB allowance for each file?",
+    "answer": "No, it limits their total.",
+    "wrong": [
+      "Yes, the total must be 8 MB.",
+      "It limits only the filenames.",
+      "It describes the teacher's device."
+    ],
+    "explanation": "Combined menunjukkan penjumlahan ukuran kedua berkas.",
+    "source_line": 62,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nA PDF is 1.5 MB and a JPG is 2 MB. What follows from the size rule?",
+    "answer": "Their 3.5 MB total meets the limit.",
+    "wrong": [
+      "They exceed the limit by 0.5 MB.",
+      "Each must be exactly 4 MB.",
+      "The formats must be swapped."
+    ],
+    "explanation": "Jumlah 1,5+2=3,5 MB tidak melebihi 4 MB dan formatnya sesuai.",
+    "source_line": 63,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nA pupil uploads two 3 MB files. Which correction is relevant?",
+    "answer": "Reduce the total below or equal to 4 MB while keeping the required formats.",
+    "wrong": [
+      "Keep them because each is below 4 MB.",
+      "Rename them to make size irrelevant.",
+      "Send only a public link without asking."
+    ],
+    "explanation": "Jumlah 6 MB melampaui batas meskipun ukuran masing-masing kurang dari 4.",
+    "source_line": 64,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nWhich action would violate the stated purpose?",
+    "answer": "Making the teacher-review submission publicly accessible without the required arrangement",
+    "wrong": [
+      "Using the assigned number",
+      "Keeping the PDF format",
+      "Requesting help before the deadline"
+    ],
+    "explanation": "Pengumuman membatasi area pada penelaahan guru sehingga publikasi bukan pengganti otomatis.",
+    "source_line": 65,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "PORTFOLIO UPLOAD\nSubmit two files: your final text as a PDF and one process image as a JPG. Their combined size must not exceed 4 MB. Use the class code and your assigned number in the filenames. The submission area is for teacher review, not public sharing. If uploading fails, contact the teacher before the deadline.\n\nWhich message most clearly requests help?",
+    "answer": "My two required files total 3.5 MB, but the upload fails; may I use another approved method?",
+    "wrong": [
+      "I clicked once, so my portfolio must be received.",
+      "Here is everyone's private password.",
+      "Please guess which files I meant."
+    ],
+    "explanation": "Pesan memberi rincian masalah dan meminta jalur yang disetujui tanpa mengklaim penerimaan.",
+    "source_line": 66,
+    "testlet": "upload"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhere should volunteers meet?",
+    "answer": "At the tool-room door",
+    "wrong": [
+      "Inside any classroom",
+      "At the bus station",
+      "Behind the cafeteria"
+    ],
+    "explanation": "Titik kumpul disebut sebelum kegiatan dimulai.",
+    "source_line": 68,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhat is provided?",
+    "answer": "Tools",
+    "wrong": [
+      "Every volunteer's water",
+      "Transport for everyone",
+      "An overnight room"
+    ],
+    "explanation": "Pengumuman membedakan alat yang disediakan dan air yang perlu dibawa.",
+    "source_line": 69,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhen do activities begin?",
+    "answer": "9 a.m.",
+    "wrong": [
+      "8.45 p.m.",
+      "11 a.m.",
+      "Friday afternoon"
+    ],
+    "explanation": "Briefing dimulai lebih awal; kegiatan inti berjalan pukul sembilan sampai sebelas.",
+    "source_line": 70,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhy should an absence be reported early?",
+    "answer": "So the groups can be adjusted",
+    "wrong": [
+      "So every tool can be sold",
+      "So the garden can be closed forever",
+      "So a different school is built"
+    ],
+    "explanation": "Alasan pemberitahuan terkait pengaturan kelompok.",
+    "source_line": 71,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhat is the role of the 8.45 time?",
+    "answer": "It is the briefing meeting time, not the activity's end.",
+    "wrong": [
+      "It is the Friday deadline.",
+      "It is the only time to leave.",
+      "It is midnight in another zone."
+    ],
+    "explanation": "Rujukan waktu perlu dipisahkan berdasarkan tahap acara.",
+    "source_line": 72,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhat does “assigned” indicate?",
+    "answer": "A leader has been designated for each group.",
+    "wrong": [
+      "Any visitor automatically becomes the leader.",
+      "No group arrangement exists.",
+      "Pupils may choose to leave unseen."
+    ],
+    "explanation": "Assigned mengacu pembagian tanggung jawab yang sudah ditetapkan.",
+    "source_line": 73,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhich plan follows the full notice?",
+    "answer": "Arrive at 8.45 with water, attend the briefing, and stay with the assigned leader.",
+    "wrong": [
+      "Arrive at 11 and take tools home.",
+      "Skip the briefing because tools are provided.",
+      "Report an absence after all activities end."
+    ],
+    "explanation": "Pilihan kunci memenuhi waktu, persiapan, dan tata kelompok yang ditetapkan.",
+    "source_line": 74,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nA pupil plans to arrive at 9 because activities start then. What important step would be missed?",
+    "answer": "The earlier briefing",
+    "wrong": [
+      "The Friday afternoon absence deadline automatically",
+      "The end of all activities",
+      "The chance to bring water at home only"
+    ],
+    "explanation": "Pengumuman meminta hadir sebelum kegiatan untuk penjelasan awal.",
+    "source_line": 75,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhich conclusion is unsupported?",
+    "answer": "All volunteers must bring their own tools.",
+    "wrong": [
+      "Tools are provided.",
+      "Water should be brought.",
+      "Groups may need adjustment after absences."
+    ],
+    "explanation": "Pernyataan salah membalik ketentuan tentang penyediaan alat.",
+    "source_line": 76,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "GARDEN VOLUNTEERS — SATURDAY\nMeet at the tool-room door at 8.45 a.m. for a briefing. Activities run from 9 to 11. Pupils must stay with their assigned group leader. Bring drinking water; tools will be provided. If you cannot attend, tell the organiser by Friday afternoon so the groups can be adjusted.\n\nWhich inquiry addresses information absent from the notice?",
+    "answer": "What should we do if the organiser changes plans because of weather?",
+    "wrong": [
+      "When does the activity start?",
+      "Are tools provided?",
+      "Where is the meeting point?"
+    ],
+    "explanation": "Ketentuan perubahan kondisi cuaca belum disediakan dalam pengumuman.",
+    "source_line": 77,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nHow may allowed object photos be taken?",
+    "answer": "Without flash",
+    "wrong": [
+      "Only with flash",
+      "Only while blocking the path",
+      "Without regard to signs"
+    ],
+    "explanation": "Ketentuan umum foto objek mensyaratkan tanpa lampu kilat.",
+    "source_line": 79,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nWhat does a “No Photos” sign mean for that display?",
+    "answer": "Photography is not allowed there.",
+    "wrong": [
+      "Flash is required.",
+      "Only portraits are required.",
+      "The path may be blocked."
+    ],
+    "explanation": "Pengecualian bertanda mengalahkan izin umum pada objek terkait.",
+    "source_line": 80,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nWhat must remain unblocked?",
+    "answer": "The path",
+    "wrong": [
+      "The camera's brand name",
+      "Every label's border",
+      "The ticket's colour"
+    ],
+    "explanation": "Aturan menjaga kelancaran akses pengunjung lain.",
+    "source_line": 81,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nWhat is needed for identifiable visitor photos?",
+    "answer": "Separate permission",
+    "wrong": [
+      "Only an object ticket",
+      "No checking at all",
+      "A longer camera strap"
+    ],
+    "explanation": "Izin memotret orang tidak otomatis tercakup izin foto karya.",
+    "source_line": 82,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nWhich distinction is made in the final sentence?",
+    "answer": "Object photography and portrait publication have different permissions.",
+    "wrong": [
+      "All photographs have identical uses.",
+      "A portrait is an unlabelled object.",
+      "Publishing requires blocking the path."
+    ],
+    "explanation": "Pengumuman memisahkan subjek foto dan penggunaan potret seseorang.",
+    "source_line": 83,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nA display has no restriction sign. What general conditions still apply?",
+    "answer": "No flash and no blocking the path",
+    "wrong": [
+      "Flash and a blocked path",
+      "A requirement to include visitors' faces",
+      "No conditions at all"
+    ],
+    "explanation": "Ketiadaan tanda khusus tidak menghapus aturan umum.",
+    "source_line": 84,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nWhich action meets all conditions?",
+    "answer": "Photograph an unrestricted object without flash while keeping the path clear.",
+    "wrong": [
+      "Use flash at a marked display.",
+      "Include visitors' faces without asking.",
+      "Stand across the only path for an extended shoot."
+    ],
+    "explanation": "Pilihan kunci memenuhi izin objek, pembatas teknik, dan akses ruang.",
+    "source_line": 85,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nWhy is “Photos allowed” an incomplete summary?",
+    "answer": "It omits exceptions and conditions that change what is permitted.",
+    "wrong": [
+      "It gives a wrong camera model.",
+      "It makes every photo a portrait.",
+      "It includes every restriction."
+    ],
+    "explanation": "Ringkasan terlalu singkat dapat menyesatkan jika menghilangkan pembatas yang menentukan keputusan.",
+    "source_line": 86,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nA visitor permits a private portrait but not public posting. What follows?",
+    "answer": "Permission to take the portrait does not establish permission to publish it.",
+    "wrong": [
+      "Any permission covers all later uses.",
+      "Public posting is automatically required.",
+      "The object sign determines the visitor's consent."
+    ],
+    "explanation": "Pengambilan dan publikasi perlu mengikuti ruang lingkup persetujuan masing-masing.",
+    "source_line": 87,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "GALLERY PHOTOGRAPHY\nPhotographs of displayed objects are allowed without flash, except where a “No Photos” sign is shown. Do not block the path. Ask for separate permission before taking identifiable pictures of visitors or staff. Permission to photograph an object does not include permission to publish someone's portrait.\n\nWhich question asks about an unresolved use?",
+    "answer": "May this photograph be used in a commercial brochure?",
+    "wrong": [
+      "Is flash generally allowed?",
+      "May I block the path?",
+      "Do object rules automatically cover portraits?"
+    ],
+    "explanation": "Penggunaan komersial tidak dinyatakan; ketiga pertanyaan lain memiliki petunjuk langsung dalam pengumuman.",
+    "source_line": 88,
+    "testlet": "gallery"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nWhat is the normal price?",
+    "answer": "12 tokens",
+    "wrong": [
+      "2 tokens",
+      "10 tokens",
+      "14 tokens"
+    ],
+    "explanation": "Harga dasar tercantum sebelum potongan diterapkan.",
+    "source_line": 90,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nWhich days are included?",
+    "answer": "Weekdays",
+    "wrong": [
+      "Weekends only",
+      "Every public holiday necessarily",
+      "Saturday and Sunday only"
+    ],
+    "explanation": "Weekdays merujuk hari kerja dalam ketentuan tawaran.",
+    "source_line": 91,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nWhat item is required for this discount?",
+    "answer": "A suitable reusable cup",
+    "wrong": [
+      "A camera",
+      "A bus ticket",
+      "A paper map"
+    ],
+    "explanation": "Syarat potongan mengharuskan wadah pakai ulang yang sesuai.",
+    "source_line": 92,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nWhat is the discounted price when all conditions are met?",
+    "answer": "10 tokens",
+    "wrong": [
+      "14 tokens",
+      "2 tokens",
+      "12 tokens plus 2"
+    ],
+    "explanation": "Harga 12 dikurangi 2 menghasilkan 10 token.",
+    "source_line": 93,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nCan two offers be combined on one drink?",
+    "answer": "No",
+    "wrong": [
+      "Yes, without a limit",
+      "Only after noon",
+      "The poster guarantees every combination"
+    ],
+    "explanation": "Larangan penggabungan berlaku langsung pada tawaran ini.",
+    "source_line": 94,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nWhat does “before 11 a.m.” exclude?",
+    "answer": "An order at 11.15 a.m.",
+    "wrong": [
+      "An order at 10 a.m.",
+      "An order at 9.30 a.m.",
+      "An order at 10.45 a.m."
+    ],
+    "explanation": "Pukul 11.15 sudah melewati batas waktu yang dinyatakan.",
+    "source_line": 95,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nWho clearly meets the conditions?",
+    "answer": "A customer with a suitable reusable cup on Tuesday at 10 a.m.",
+    "wrong": [
+      "A customer without the cup on Monday at 10 a.m.",
+      "A customer with the cup on Sunday at 10 a.m.",
+      "A customer with the cup on Tuesday at noon"
+    ],
+    "explanation": "Pilihan kunci memenuhi syarat hari, waktu, dan wadah secara bersamaan.",
+    "source_line": 96,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nWhy can't the poster prove every café gives the same discount?",
+    "answer": "Its scope is one stated trial.",
+    "wrong": [
+      "The price has no unit.",
+      "Weekdays do not exist.",
+      "The poster contains no conditions."
+    ],
+    "explanation": "Penutup membatasi cakupan dan mencegah aturan satu usaha digeneralisasi ke semua tempat.",
+    "source_line": 97,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nA customer uses the cup and another voucher. What should be checked?",
+    "answer": "Which single offer may apply, since combinations are not allowed",
+    "wrong": [
+      "How to add unlimited discounts",
+      "Whether Sunday becomes a weekday",
+      "Whether all drinks are free"
+    ],
+    "explanation": "Larangan gabungan menuntut pemilihan tawaran sesuai aturan, bukan penjumlahan otomatis.",
+    "source_line": 98,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "CAFÉ TRIAL OFFER\nOn weekdays before 11 a.m., a customer using a suitable reusable cup receives 2 tokens off one drink. One discount per drink; offers cannot be combined. The normal drink price is 12 tokens. The poster describes this café's fictional trial, not a general rule for other cafés.\n\nWhich notice would change the original meaning?",
+    "answer": "Two tokens off every drink at all times, with any container",
+    "wrong": [
+      "Two tokens off under the listed conditions",
+      "One discount per drink",
+      "Trial offer at this café"
+    ],
+    "explanation": "Ringkasan salah menghapus seluruh syarat waktu dan wadah.",
+    "source_line": 99,
+    "testlet": "discount"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nHow often is the newsletter sent?",
+    "answer": "Weekly",
+    "wrong": [
+      "Hourly",
+      "Once in ten years",
+      "Every minute"
+    ],
+    "explanation": "Frekuensi dinyatakan dengan weekly, yaitu setiap pekan.",
+    "source_line": 101,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nWhat follows registration?",
+    "answer": "A confirmation message",
+    "wrong": [
+      "A guaranteed printed prize",
+      "A meeting at midnight",
+      "A new school identity card"
+    ],
+    "explanation": "Pengguna diminta membuka pesan konfirmasi setelah mendaftar.",
+    "source_line": 102,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nWhat can subscribers do later?",
+    "answer": "Unsubscribe through a newsletter link",
+    "wrong": [
+      "Never stop the subscription",
+      "Change every school rule",
+      "Delete others' addresses publicly"
+    ],
+    "explanation": "Pengumuman menyediakan cara berhenti berlangganan.",
+    "source_line": 103,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nWhat does “pending” mean here?",
+    "answer": "Waiting for the required confirmation",
+    "wrong": [
+      "Permanently completed",
+      "Already cancelled",
+      "Publicly approved by all pupils"
+    ],
+    "explanation": "Status pending berada sebelum pemenuhan langkah konfirmasi.",
+    "source_line": 104,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nWhose address should be used?",
+    "answer": "One's own, or another's only with their agreement",
+    "wrong": [
+      "Any address copied without asking",
+      "Every classmate's address automatically",
+      "A random private address"
+    ],
+    "explanation": "Batas persetujuan mencegah pendaftaran orang lain tanpa izin.",
+    "source_line": 105,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nWhich action completes the stated confirmation step?",
+    "answer": "Choosing “Confirm” in the message",
+    "wrong": [
+      "Merely viewing the registration page",
+      "Ignoring the email",
+      "Posting the address publicly"
+    ],
+    "explanation": "Langkah aktif pada pesan diperlukan setelah pengisian formulir.",
+    "source_line": 106,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nA pupil enters an address but does not confirm. Which status is accurate?",
+    "answer": "The subscription is pending.",
+    "wrong": [
+      "The subscription is definitely active.",
+      "The pupil has unsubscribed.",
+      "The newsletter has been printed."
+    ],
+    "explanation": "Pengisian awal belum menyelesaikan proses aktivasi.",
+    "source_line": 107,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nWhich summary preserves choice and procedure?",
+    "answer": "Register voluntarily, confirm by email, and use the unsubscribe link if you wish to stop.",
+    "wrong": [
+      "Every pupil is subscribed forever.",
+      "Any registered address belongs to the school.",
+      "A friend may register everyone without asking."
+    ],
+    "explanation": "Ringkasan menjaga kesukarelaan, langkah konfirmasi, dan kesempatan berhenti.",
+    "source_line": 108,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nA pupil receives no confirmation message. Which request is most relevant?",
+    "answer": "Could you check whether the confirmation was sent and how I can complete it?",
+    "wrong": [
+      "Please publish all subscribers' addresses.",
+      "I must already be confirmed because I entered an address.",
+      "Remove every unsubscribe option."
+    ],
+    "explanation": "Pertanyaan menelusuri tahap yang hilang tanpa menganggap status selesai.",
+    "source_line": 109,
+    "testlet": "newsletter"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "SCHOOL NEWSLETTER\nEnter your email if you want the weekly newsletter. After registering, open the confirmation message and choose “Confirm”. Until then, the subscription is pending. You may unsubscribe using the link in any newsletter. Do not enter another person's address without their agreement.\n\nWhy does the last rule matter?",
+    "answer": "Registration affects another person's communication choices.",
+    "wrong": [
+      "Every address is public property.",
+      "Entering an address proves ownership.",
+      "Weekly messages require no agreement."
+    ],
+    "explanation": "Penggunaan alamat orang lain perlu menghormati pilihan dan persetujuannya.",
+    "source_line": 110,
+    "testlet": "newsletter"
+  }
+]

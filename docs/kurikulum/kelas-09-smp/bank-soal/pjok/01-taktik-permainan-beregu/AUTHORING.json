@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam permainan invasi, penyerang tanpa bola bergerak menjauh dari penjaga menuju ruang kosong. Apa tujuan utamanya?",
+    "answer": "Menyediakan jalur umpan yang lebih terbuka",
+    "wrong": [
+      "Menambah jumlah pemain di lapangan",
+      "Mengubah garis batas permainan",
+      "Menghentikan waktu pertandingan"
+    ],
+    "explanation": "Gerak tanpa bola membantu pembawa bola menemukan penerima yang tidak tertutup penjaga.",
+    "source_line": 2,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bola berpindah kepada lawan setelah umpan terpotong. Perubahan peran tim yang kehilangan bola disebut apa?",
+    "answer": "Transisi dari menyerang ke bertahan",
+    "wrong": [
+      "Rotasi servis",
+      "Pergantian pemain",
+      "Pengundian posisi"
+    ],
+    "explanation": "Perubahan penguasaan bola menuntut tim segera menata peran bertahan.",
+    "source_line": 3,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua penyerang berdiri berimpitan di belakang satu penjaga. Perbaikan posisi yang paling langsung membuka pilihan umpan ialah ...",
+    "answer": "Salah satunya bergeser ke jalur berbeda",
+    "wrong": [
+      "Keduanya tetap berhimpitan",
+      "Keduanya mendekati penjaga yang sama",
+      "Keduanya memunggungi pembawa bola"
+    ],
+    "explanation": "Jarak dan sudut yang berbeda membuat satu penjaga lebih sulit menutup kedua pilihan sekaligus.",
+    "source_line": 4,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat bertahan, rekan mendekati pembawa bola lawan. Pemain kedua berdiri lebih dalam untuk menutup ruang di belakangnya. Pemain kedua memberi ...",
+    "answer": "Perlindungan atau cover",
+    "wrong": [
+      "Servis pembuka",
+      "Lemparan ke dalam",
+      "Pergantian regu"
+    ],
+    "explanation": "Cover menyediakan lapisan pertahanan jika pemain pertama dilewati.",
+    "source_line": 5,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam latihan umpan tiga lawan satu, mengapa penerima perlu melihat posisi penjaga sebelum menerima bola?",
+    "answer": "Agar dapat menyiapkan tindakan berikutnya",
+    "wrong": [
+      "Agar selalu menembak dari mana pun",
+      "Agar tidak perlu mengontrol bola",
+      "Agar penjaga wajib berhenti bergerak"
+    ],
+    "explanation": "Pengamatan sebelum menerima mempercepat pilihan yang sesuai dengan ruang dan tekanan.",
+    "source_line": 6,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kapten mengingatkan, “Lebarkan posisi saat menyerang.” Maksud yang sesuai ialah ...",
+    "answer": "Menggunakan ruang ke samping untuk membuka pertahanan",
+    "wrong": [
+      "Semua pemain berdiri di garis tengah",
+      "Semua pemain mendekati bola",
+      "Pemain meninggalkan batas lapangan"
+    ],
+    "explanation": "Lebar serangan menyebarkan pilihan sehingga pertahanan tidak cukup berkumpul di satu titik.",
+    "source_line": 7,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah tim voli sekolah membagi tugas menerima bola pertama, mengumpan, dan mengirim bola ke lawan. Manfaat pembagian ini ialah ...",
+    "answer": "Mengurangi kebingungan mengenai tanggung jawab",
+    "wrong": [
+      "Mengizinkan seorang pemain menyentuh bola tanpa batas",
+      "Menghapus kebutuhan berkomunikasi",
+      "Menjamin setiap serangan menghasilkan angka"
+    ],
+    "explanation": "Pembagian peran memperjelas tanggung jawab, tetapi keberhasilan tetap memerlukan pelaksanaan dan komunikasi.",
+    "source_line": 8,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua pemain mengejar bola yang sama dan hampir bertabrakan. Kebiasaan yang perlu dibangun ialah ...",
+    "answer": "Panggilan singkat yang disepakati saat mengambil bola",
+    "wrong": [
+      "Masing-masing menunggu bola jatuh",
+      "Memanggil hanya setelah bola jatuh",
+      "Menganggap pemain lain selalu mendengar pikiran kita"
+    ],
+    "explanation": "Panggilan yang jelas membantu menentukan siapa yang mengambil bola sebelum terjadi benturan.",
+    "source_line": 9,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ketika menyerang, pemain bertahan lawan berkumpul di sisi kanan. Ruang sisi kiri terbuka. Apa yang sebaiknya diamati tim?",
+    "answer": "Peluang memindahkan arah serangan ke sisi kiri",
+    "wrong": [
+      "Warna sepatu penonton",
+      "Nomor urut pergantian babak",
+      "Tinggi pagar di luar lapangan"
+    ],
+    "explanation": "Pemindahan arah serangan dapat memanfaatkan ruang yang ditinggalkan pertahanan.",
+    "source_line": 10,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam latihan bola basket tanpa kontak, jalur ke ring tertutup dan rekan di sayap bebas. Pilihan yang mempertahankan peluang serangan ialah ...",
+    "answer": "Mengoper kepada rekan yang memiliki jalur terbuka",
+    "wrong": [
+      "Menerobos dengan mendorong penjaga",
+      "Melempar bola keluar lapangan",
+      "Berhenti mengamati posisi rekan"
+    ],
+    "explanation": "Umpan ke pemain bebas menjaga penguasaan dan membuka peluang berikutnya tanpa kontak terlarang.",
+    "source_line": 11,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Guru membatasi pembawa bola hanya boleh menahan bola tiga detik dalam permainan modifikasi. Aturan itu terutama mendorong ...",
+    "answer": "Keputusan dan dukungan rekan yang lebih cepat",
+    "wrong": [
+      "Pemain selalu menunggu empat detik",
+      "Satu pemain menguasai bola sepanjang babak",
+      "Pemain mengabaikan penerima"
+    ],
+    "explanation": "Batas waktu penguasaan memerlukan pilihan cepat serta penerima yang siap.",
+    "source_line": 12,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu tim terus kehilangan bola karena umpan diarahkan melewati penjaga yang berdiri tepat di jalurnya. Informasi yang paling perlu diperiksa sebelum mengoper ialah ...",
+    "answer": "Keterbukaan jalur menuju penerima",
+    "wrong": [
+      "Jumlah kursi di tepi lapangan",
+      "Warna papan skor",
+      "Urutan nama dalam daftar hadir"
+    ],
+    "explanation": "Umpan tidak cukup ditujukan kepada rekan; jalur antara pengirim dan penerima juga harus diamati.",
+    "source_line": 13,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa yang dimaksud mendukung pembawa bola dari belakang?",
+    "answer": "Menjadi pilihan umpan kembali ketika jalur depan tertutup",
+    "wrong": [
+      "Berdiri di luar garis agar tidak terlihat",
+      "Menunggu di belakang gawang lawan",
+      "Selalu bergerak menjauhi semua rekan"
+    ],
+    "explanation": "Pilihan umpan kembali membantu tim mempertahankan penguasaan ketika serangan depan tertutup.",
+    "source_line": 14,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pertahanan satu lawan satu, apa yang perlu dilakukan ketika pemain yang dijaga berpindah ke ruang lain?",
+    "answer": "Menyesuaikan posisi sambil tetap memantau bola",
+    "wrong": [
+      "Hanya melihat nomor punggung sendiri",
+      "Menjaga tempat awal tanpa memperhatikan penugasan",
+      "Selalu mengejar wasit"
+    ],
+    "explanation": "Penjagaan mengikuti pergerakan lawan, tetapi informasi posisi bola tetap dibutuhkan.",
+    "source_line": 15,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pertahanan daerah, tanggung jawab utama pemain berkaitan dengan ...",
+    "answer": "Ruang yang ditugaskan dan ancaman di dalamnya",
+    "wrong": [
+      "Satu nomor punggung dalam semua keadaan",
+      "Jumlah penonton di tribune",
+      "Pemain cadangan lawan saja"
+    ],
+    "explanation": "Pertahanan daerah mengatur perlindungan ruang, dengan komunikasi ketika ancaman berpindah.",
+    "source_line": 16,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa pemain perlu kembali menjaga setelah serangannya gagal?",
+    "answer": "Lawan dapat segera memulai serangan balik",
+    "wrong": [
+      "Serangan gagal selalu mengakhiri babak",
+      "Semua lawan wajib berhenti sepuluh detik",
+      "Bola otomatis menjadi milik tim yang gagal"
+    ],
+    "explanation": "Kegagalan serangan dapat diikuti perubahan penguasaan sehingga ruang bertahan perlu ditutup kembali.",
+    "source_line": 17,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim menyepakati isyarat tangan untuk meminta umpan ke ruang kosong. Syarat agar isyarat itu berguna ialah ...",
+    "answer": "Maknanya dipahami anggota tim",
+    "wrong": [
+      "Maknanya berubah setiap detik",
+      "Hanya kapten mengetahui artinya",
+      "Penerima tidak perlu melihat situasi"
+    ],
+    "explanation": "Isyarat hanya membantu koordinasi jika pengirim dan penerima memahami arti yang sama.",
+    "source_line": 18,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang pemain selalu maju ketika rekannya maju sehingga ruang belakang kosong. Prinsip yang belum terjaga ialah ...",
+    "answer": "Keseimbangan posisi tim",
+    "wrong": [
+      "Urutan abjad pemain",
+      "Ketepatan warna seragam",
+      "Jumlah bola cadangan"
+    ],
+    "explanation": "Keseimbangan mengatur dukungan serangan sekaligus kesiapan menghadapi kehilangan bola.",
+    "source_line": 19,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Guru ingin menilai keputusan taktis, bukan hanya hasil tembakan. Pengamatan mana paling sesuai?",
+    "answer": "Apakah pemain memilih antara mengoper dan menembak berdasarkan posisi penjaga",
+    "wrong": [
+      "Hanya apakah bola akhirnya masuk",
+      "Hanya tinggi badan pemain",
+      "Hanya keras suara dukungan"
+    ],
+    "explanation": "Keputusan taktis dinilai dari kecocokan tindakan dengan situasi, bukan hasil akhirnya saja.",
+    "source_line": 20,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Umpan akurat belum tentu tepat secara taktis karena ...",
+    "answer": "Penerima mungkin langsung terjepit tanpa pilihan lanjutan",
+    "wrong": [
+      "Semua umpan akurat melanggar aturan",
+      "Penerima bebas selalu merugikan tim",
+      "Ketepatan tidak berhubungan dengan penguasaan bola"
+    ],
+    "explanation": "Kualitas umpan mencakup keadaan penerima sesudah menerima, selain ketepatan arah.",
+    "source_line": 21,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pemain di sisi jauh dari bola bergerak ke ruang yang belum dijaga. Kontribusinya terhadap tim ialah ...",
+    "answer": "Menciptakan pilihan serangan meskipun belum menyentuh bola",
+    "wrong": [
+      "Mengurangi jumlah pilihan pembawa bola",
+      "Menghapus tugas bertahan semua pemain",
+      "Mengubah permainan menjadi perorangan"
+    ],
+    "explanation": "Gerak di sisi jauh dapat menjadi sasaran pemindahan bola ketika pertahanan bergeser.",
+    "source_line": 22,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu pemain mempertahankan jarak aman dan mengarahkan pembawa bola lawan ke sisi lapangan. Tujuan taktis yang masuk akal ialah ...",
+    "answer": "Mempersempit pilihan arah lawan",
+    "wrong": [
+      "Membebaskan semua jalur tengah",
+      "Menghilangkan garis lapangan",
+      "Menghentikan pertandingan tanpa keputusan wasit"
+    ],
+    "explanation": "Sisi lapangan dapat membatasi ruang gerak lawan sehingga pilihan serangannya berkurang.",
+    "source_line": 23,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim sedang belajar pola baru. Mengapa latihan tanpa lawan dapat digunakan pada awal pembelajaran?",
+    "answer": "Untuk memahami urutan dan posisi sebelum menambah tekanan",
+    "wrong": [
+      "Untuk membuktikan pola pasti berhasil dalam pertandingan",
+      "Untuk mengganti semua latihan dengan penonton",
+      "Untuk meniadakan evaluasi"
+    ],
+    "explanation": "Latihan awal memudahkan pengenalan pola, tetapi keberhasilannya masih perlu diuji menghadapi tekanan.",
+    "source_line": 24,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam permainan modifikasi, setiap pemain harus menerima bola sebelum tim boleh mencetak angka. Catatan apa yang langsung membantu mematuhi aturan?",
+    "answer": "Siapa saja yang sudah menerima pada penguasaan itu",
+    "wrong": [
+      "Siapa yang paling tinggi",
+      "Siapa yang datang paling awal",
+      "Siapa yang paling keras berteriak"
+    ],
+    "explanation": "Aturan mensyaratkan keterlibatan setiap pemain sehingga penerimaan tiap anggota perlu dipantau.",
+    "source_line": 25,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Istilah intersepsi dalam permainan beregu mengacu pada ...",
+    "answer": "Memotong bola yang dikirim lawan",
+    "wrong": [
+      "Meminta waktu istirahat",
+      "Mengganti ukuran lapangan",
+      "Membagikan rompi latihan"
+    ],
+    "explanation": "Intersepsi terjadi ketika pemain mengambil atau memotong bola dalam pengiriman lawan.",
+    "source_line": 26,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa pergantian tugas menyerang dan bertahan perlu dilatih untuk semua anggota?",
+    "answer": "Agar tim dapat menyesuaikan peran saat penguasaan berubah",
+    "wrong": [
+      "Agar kapten tidak perlu berkomunikasi",
+      "Agar semua pemain selalu berdiri di posisi sama",
+      "Agar aturan pertandingan tidak berlaku"
+    ],
+    "explanation": "Permainan dinamis menuntut kesiapan semua pemain menghadapi perubahan penguasaan.",
+    "source_line": 27,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim memilih umpan pendek beruntun karena jalur panjang sering dipotong. Tindakan ini menunjukkan ...",
+    "answer": "Penyesuaian taktik terhadap pola pertahanan lawan",
+    "wrong": [
+      "Pengabaian informasi pertandingan",
+      "Penggantian aturan tanpa persetujuan",
+      "Jaminan tim tidak akan kehilangan bola"
+    ],
+    "explanation": "Tim menggunakan informasi tentang intersepsi untuk memilih cara mengalirkan bola yang lebih sesuai.",
+    "source_line": 28,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang siswa belum lancar mengirim bola jauh. Penyesuaian tugas yang mendukung keterlibatannya ialah ...",
+    "answer": "Menyediakan pilihan umpan lebih dekat dan latihan bertahap",
+    "wrong": [
+      "Melarangnya menyentuh bola dalam semua latihan",
+      "Memaksanya melempar sekeras mungkin meskipun nyeri",
+      "Menetapkan kegagalan sebagai hukuman kelompok"
+    ],
+    "explanation": "Jarak yang sesuai membantu siswa mengambil peran sambil mengembangkan keterampilan secara bertahap.",
+    "source_line": 29,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam diskusi tim, umpan balik yang paling membantu perbaikan taktik ialah ...",
+    "answer": "“Saat jalur tengah tertutup, coba lihat penerima di sayap.”",
+    "wrong": [
+      "“Kamu memang tidak bisa bermain.”",
+      "“Semua kesalahan pasti karena satu orang.”",
+      "“Tidak perlu melihat kejadian tadi.”"
+    ],
+    "explanation": "Umpan balik menyebut situasi dan tindakan yang dapat diperbaiki, bukan menyerang pribadi.",
+    "source_line": 30,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum permainan modifikasi dimulai, tim perlu mengetahui ...",
+    "answer": "Tujuan, batas lapangan, dan aturan yang disepakati",
+    "wrong": [
+      "Hasil akhir pertandingan",
+      "Kesalahan yang pasti dilakukan lawan",
+      "Nama pemenang sebelum bermain"
+    ],
+    "explanation": "Keputusan taktis harus mengikuti tujuan dan aturan kegiatan yang sedang dimainkan.",
+    "source_line": 31,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam permainan empat lawan empat, A membawa bola di tengah. B dan C berdiri sejajar tepat di belakang penjaga yang sama, sedangkan D berada di sisi kiri dengan jalur umpan terbuka. Prioritas umpan berdasarkan informasi itu ialah ...",
+    "answer": "D, karena jalurnya terbuka",
+    "wrong": [
+      "B, karena tertutup penjaga",
+      "C, karena berada di jalur yang sama dengan B",
+      "Tidak seorang pun karena semua pasti tertutup"
+    ],
+    "explanation": "D satu-satunya penerima yang dinyatakan memiliki jalur terbuka; kedekatan saja bukan alasan memilih B atau C.",
+    "source_line": 32,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim Merah kehilangan bola ketika tiga pemainnya berada jauh di depan dan satu pemain berada di belakang. Tindakan awal pemain belakang yang paling mendukung transisi ialah ...",
+    "answer": "Menunda serangan lawan sambil memberi waktu rekan kembali",
+    "wrong": [
+      "Maju meninggalkan seluruh ruang belakang",
+      "Menunggu tanpa mengamati bola",
+      "Meminta semua rekan tetap di depan"
+    ],
+    "explanation": "Penundaan yang sah memberi kesempatan tim memulihkan keseimbangan pertahanan.",
+    "source_line": 33,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua penjaga mendekati pembawa bola di tepi lapangan. Satu rekan membuka jalur umpan kembali dan rekan lain tetap bersembunyi di belakang penjaga. Keputusan yang paling masuk akal ialah ...",
+    "answer": "Menggunakan umpan kembali untuk keluar dari tekanan",
+    "wrong": [
+      "Memaksa umpan melewati dua penjaga",
+      "Menahan bola hingga direbut",
+      "Mendorong penjaga agar jalur terbuka"
+    ],
+    "explanation": "Pilihan umpan kembali yang terbuka mengurangi risiko kehilangan bola dalam kepungan.",
+    "source_line": 34,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam latihan voli, dua penerima diam karena masing-masing mengira bola akan diambil rekannya. Perbaikan yang paling langsung mengatasi penyebabnya ialah ...",
+    "answer": "Menyepakati batas tanggung jawab dan panggilan pengambil bola",
+    "wrong": [
+      "Mengganti warna bola saja",
+      "Menambah kekuatan pukulan tanpa membagi tugas",
+      "Menghapus semua komunikasi"
+    ],
+    "explanation": "Masalahnya berupa ketidakjelasan tanggung jawab, sehingga pembagian area dan panggilan perlu diperjelas.",
+    "source_line": 35,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pemain A mengoper ke B lalu berdiri diam di jalur yang tertutup. Pola dukungan berikutnya yang lebih berguna ialah ...",
+    "answer": "A bergerak ke jalur baru agar B memiliki pilihan lanjutan",
+    "wrong": [
+      "A tetap di belakang penjaga sepanjang serangan",
+      "A keluar lapangan tanpa alasan",
+      "A menutup jalur umpan rekan lain"
+    ],
+    "explanation": "Gerak setelah mengoper mempertahankan hubungan antarpemain dan membuka kelanjutan serangan.",
+    "source_line": 36,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam permainan zona, penjaga kanan mengejar bola jauh ke kiri tanpa memberi tahu rekannya. Lawan kemudian menerima bola di ruang kanan. Kegagalan koordinasi utamanya ialah ...",
+    "answer": "Ruang yang ditinggalkan tidak dialihkan penjagaannya",
+    "wrong": [
+      "Bola berpindah terlalu pelan menurut semua aturan",
+      "Penerima lawan tidak boleh berpindah ruang",
+      "Semua penjaga harus mengejar bola bersamaan"
+    ],
+    "explanation": "Pertahanan ruang memerlukan penutupan atau pengalihan tanggung jawab ketika seorang penjaga bergeser.",
+    "source_line": 37,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim mengulang serangan melalui jalur tengah sebanyak delapan kali dan enam kali dipotong. Pada dua serangan melalui sayap, keduanya mencapai daerah sasaran. Kesimpulan paling wajar untuk latihan berikutnya ialah ...",
+    "answer": "Menguji variasi sayap lebih lanjut sambil tetap mencatat hasil",
+    "wrong": [
+      "Menyatakan sayap pasti berhasil pada semua lawan",
+      "Menghapus semua catatan karena jumlahnya kecil",
+      "Memastikan jalur tengah selalu terbaik"
+    ],
+    "explanation": "Data awal memberi alasan menguji pilihan lain, tetapi dua keberhasilan belum menjamin keunggulan universal.",
+    "source_line": 38,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua tim sama-sama melakukan sepuluh serangan. Tim A menciptakan tujuh peluang tembak terbuka, tim B tiga. Ukuran yang sedang dibandingkan ialah ...",
+    "answer": "Kemampuan menciptakan peluang dari jumlah serangan yang sama",
+    "wrong": [
+      "Ketepatan semua tembakan masuk",
+      "Jumlah pelanggaran penjaga",
+      "Daya tahan setiap pemain"
+    ],
+    "explanation": "Peluang tembak terbuka mengukur hasil pengaturan serangan, bukan otomatis keberhasilan tembakannya.",
+    "source_line": 39,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu regu harus mempertahankan penguasaan selama dua puluh detik dalam latihan. Jalur maju tertutup, tetapi umpan menyamping dan kembali terbuka. Pilihan yang paling sesuai tujuan ialah ...",
+    "answer": "Mengalirkan bola melalui jalur terbuka sambil terus mencari ruang",
+    "wrong": [
+      "Selalu memaksa bola maju",
+      "Menembak dari mana pun meski sasaran tidak menjadi tujuan latihan",
+      "Sengaja memberikan bola kepada lawan"
+    ],
+    "explanation": "Tujuan latihan adalah mempertahankan bola sehingga arah umpan disesuaikan dengan ruang yang tersedia.",
+    "source_line": 40,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam permainan nonkontak, penjaga selalu mencoba merebut bola dengan menabrak penerima. Koreksi yang sesuai tujuan taktis dan aturan ialah ...",
+    "answer": "Membaca arah umpan dan menutup jalur tanpa tabrakan",
+    "wrong": [
+      "Menambah keras tabrakan",
+      "Membiarkan semua kontak karena ingin menang",
+      "Mendorong penerima sebelum bola datang"
+    ],
+    "explanation": "Intersepsi dan penempatan posisi dapat menekan lawan sambil mematuhi aturan nonkontak.",
+    "source_line": 41,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim menyerang hanya dari satu sisi sehingga pertahanan lawan menetap di sana. Perubahan yang paling mungkin meregangkan pertahanan ialah ...",
+    "answer": "Memindahkan bola melalui dukungan menuju sisi seberang",
+    "wrong": [
+      "Menambah pemain di titik sempit yang sama",
+      "Mengirim bola berulang ke penjaga terdekat",
+      "Menghentikan gerak pemain tanpa bola"
+    ],
+    "explanation": "Perpindahan sisi memaksa pertahanan menyesuaikan posisi dan dapat membuka ruang baru.",
+    "source_line": 42,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga pemain menyerang dua penjaga. Pemain tanpa bola terus berdiri tepat di belakang pembawa bola sehingga penjaga cukup menutup satu jalur. Bagaimana memanfaatkan keunggulan jumlah?",
+    "answer": "Membuka dua jalur dukungan dengan sudut berbeda",
+    "wrong": [
+      "Merapatkan ketiganya pada satu garis",
+      "Menyuruh satu pemain keluar lapangan",
+      "Memaksa pembawa bola melewati dua penjaga sendirian"
+    ],
+    "explanation": "Keunggulan jumlah baru berguna jika posisi menyediakan pilihan yang tidak dapat ditutup bersamaan.",
+    "source_line": 43,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Guru meminta evaluasi pertahanan. Catatan mana paling dapat digunakan untuk memperbaiki cover?",
+    "answer": "Lokasi penjaga kedua ketika penjaga pertama dilewati",
+    "wrong": [
+      "Warna rompi penonton",
+      "Nama tim pada poster",
+      "Jumlah foto sebelum pertandingan"
+    ],
+    "explanation": "Posisi lapisan kedua saat pertahanan pertama ditembus langsung berkaitan dengan fungsi cover.",
+    "source_line": 44,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah tim selalu berhasil mengoper tetapi jarang mencapai sasaran. Uji latihan yang paling sesuai masalahnya ialah ...",
+    "answer": "Menambah sasaran kemajuan ke zona depan sambil mempertahankan pilihan aman",
+    "wrong": [
+      "Hanya menghitung umpan tanpa arah",
+      "Menghapus sasaran dan area serangan",
+      "Menentukan pemenang dari jumlah seragam"
+    ],
+    "explanation": "Penguasaan bola perlu dihubungkan dengan kemajuan serangan, bukan sekadar banyaknya operan.",
+    "source_line": 45,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam latihan voli, lawan mengelompok di depan dan area belakang kosong. Jika kontrol bola dan aturan memungkinkan, pilihan penempatan yang perlu dipertimbangkan ialah ...",
+    "answer": "Mengirim bola ke area belakang yang kosong",
+    "wrong": [
+      "Selalu mengarahkan bola ke kerumunan depan",
+      "Mengarahkan bola ke luar batas",
+      "Menghentikan permainan tanpa alasan"
+    ],
+    "explanation": "Penempatan diarahkan berdasarkan ruang kosong, bukan semata-mata kuatnya pengiriman.",
+    "source_line": 46,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seorang pemain dapat menembak sekarang dari posisi terjaga atau mengoper ke rekan yang bebas dekat sasaran. Tidak ada tekanan waktu. Keputusan dengan peluang lebih baik berdasarkan situasi ialah ...",
+    "answer": "Mengoper ke rekan yang bebas dekat sasaran",
+    "wrong": [
+      "Selalu menembak karena sedang memegang bola",
+      "Mengoper keluar lapangan",
+      "Menunggu semua rekan dijaga"
+    ],
+    "explanation": "Pilihan tindakan mempertimbangkan kualitas peluang yang tersedia, bukan hanya siapa pembawa bola.",
+    "source_line": 47,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika pertahanan rapat di tengah, mengapa penyerang di sayap tidak sebaiknya ikut berkerumun ke tengah?",
+    "answer": "Lebar dukungannya dapat membuka jalur pemindahan bola",
+    "wrong": [
+      "Pemain sayap tidak boleh menyentuh bola",
+      "Ruang sayap selalu bernilai nol",
+      "Pertahanan tidak dapat bergeser"
+    ],
+    "explanation": "Pemain sayap menjaga pilihan ruang yang berbeda dari area tempat pertahanan sudah terkumpul.",
+    "source_line": 48,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kapten memberi perintah panjang ketika reli masih berjalan dan rekan tidak menangkap maksudnya. Perbaikan komunikasi yang lebih sesuai ialah ...",
+    "answer": "Menggunakan kata singkat yang telah disepakati lalu berdiskusi saat jeda",
+    "wrong": [
+      "Mengubah istilah pada setiap reli",
+      "Menyalahkan rekan di tengah permainan",
+      "Berbicara semakin panjang tanpa isyarat"
+    ],
+    "explanation": "Komunikasi saat permainan perlu cepat dipahami; penjelasan terperinci dapat dilakukan ketika jeda.",
+    "source_line": 49,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam permainan empat lawan empat, aturan baru memberi angka hanya setelah umpan ke dua sisi berbeda. Tim terus mengumpan di satu sisi. Apa penyesuaian utamanya?",
+    "answer": "Menyiapkan penerima dan jalur pemindahan ke sisi lain",
+    "wrong": [
+      "Menambah keras umpan di sisi yang sama",
+      "Menghitung setiap umpan sebagai angka",
+      "Membiarkan pemain sisi lain meninggalkan lapangan"
+    ],
+    "explanation": "Aturan mengharuskan pemanfaatan dua sisi sehingga pola dukungan harus membuka pemindahan tersebut.",
+    "source_line": 50,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua regu mencatat kehilangan bola. Regu X kehilangan lima kali dalam dua puluh penguasaan, regu Y empat kali dalam sepuluh. Regu dengan proporsi kehilangan lebih kecil ialah ...",
+    "answer": "X, yaitu 25 persen",
+    "wrong": [
+      "Y, yaitu 4 persen",
+      "X, yaitu 5 persen",
+      "Y, yaitu 20 persen"
+    ],
+    "explanation": "X kehilangan 5/20=25 persen, sedangkan Y 4/10=40 persen; jumlah mentah saja tidak cukup.",
+    "source_line": 51,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim membandingkan dua pola dengan lawan berbeda tingkat kemampuan. Mengapa hasilnya belum cukup untuk menyatakan satu pola lebih unggul?",
+    "answer": "Kekuatan lawan dapat ikut memengaruhi hasil",
+    "wrong": [
+      "Pola serangan tidak pernah bisa diuji",
+      "Jumlah percobaan selalu tidak berguna",
+      "Semua lawan pasti memiliki kemampuan sama"
+    ],
+    "explanation": "Perbandingan taktik perlu mempertimbangkan kondisi pengujian, termasuk kekuatan lawan.",
+    "source_line": 52,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penjaga pertama menekan bola, penjaga kedua menutup jalur umpan berbahaya. Jika keduanya justru mengejar pembawa bola yang sama, risiko utamanya ialah ...",
+    "answer": "Penerima lain memperoleh jalur yang tidak terjaga",
+    "wrong": [
+      "Jumlah bola di lapangan bertambah",
+      "Tim penyerang harus berhenti otomatis",
+      "Lapangan menjadi lebih pendek"
+    ],
+    "explanation": "Dua penjaga pada sasaran sama dapat meninggalkan pilihan umpan lain tanpa perlindungan.",
+    "source_line": 53,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim mencoba tekanan tinggi tetapi sering terlambat kembali. Sasaran latihan berikutnya yang paling terkait ialah ...",
+    "answer": "Waktu dan posisi pemulihan pertahanan setelah tekanan gagal",
+    "wrong": [
+      "Hanya selebrasi setelah angka",
+      "Hanya warna papan strategi",
+      "Urutan masuk ruang ganti"
+    ],
+    "explanation": "Masalah muncul ketika tekanan gagal, sehingga transisi pemulihan perlu diuji dan diperbaiki.",
+    "source_line": 54,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan latihan melarang merebut bola dari tangan; bola hanya boleh dipotong saat diumpankan. Taktik bertahan yang sesuai ialah ...",
+    "answer": "Membaca calon penerima dan menutup jalur umpan",
+    "wrong": [
+      "Menarik bola dari genggaman lawan",
+      "Menahan lengan pembawa bola",
+      "Mendorong pembawa bola keluar batas"
+    ],
+    "explanation": "Aturan modifikasi mengarahkan pertahanan pada antisipasi umpan tanpa merebut dari tangan.",
+    "source_line": 55,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam serangan balik tiga lawan dua, pembawa bola menarik satu penjaga mendekat. Satu rekan berada bebas di kanan dan jalurnya terbuka. Apa manfaat mengoper pada saat itu?",
+    "answer": "Memanfaatkan ruang yang ditinggalkan penjaga",
+    "wrong": [
+      "Mengembalikan jumlah pemain menjadi sama",
+      "Menjamin semua umpan berikutnya berhasil",
+      "Membebaskan semua lawan dari tugas bertahan"
+    ],
+    "explanation": "Pergerakan penjaga ke pembawa bola menciptakan peluang bagi rekan yang tidak tertutup.",
+    "source_line": 56,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Guru mengubah lapangan lebih lebar dengan jumlah pemain tetap. Hipotesis taktis yang layak diuji ialah ...",
+    "answer": "Apakah jarak antarpemain dan pemindahan sisi lebih membantu membuka ruang",
+    "wrong": [
+      "Apakah semua aturan otomatis hilang",
+      "Apakah pemain tak perlu lagi mengamati lawan",
+      "Apakah satu umpan pasti menghasilkan angka"
+    ],
+    "explanation": "Perubahan lebar mengubah ruang sehingga pengaruhnya terhadap jarak dan pilihan serangan dapat diteliti.",
+    "source_line": 57,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sesudah latihan, seorang pemain mengatakan pola tidak berguna karena satu umpan gagal. Tanggapan evaluatif yang tepat ialah ...",
+    "answer": "Pisahkan kesalahan pelaksanaan dari kecocokan pola, lalu tinjau beberapa kejadian",
+    "wrong": [
+      "Satu kegagalan membuktikan pola selalu salah",
+      "Pola yang bagus tidak mungkin gagal",
+      "Tidak perlu melihat posisi saat umpan dikirim"
+    ],
+    "explanation": "Kesalahan teknik dan pilihan taktis tidak selalu sama; beberapa kejadian memberi dasar evaluasi lebih baik.",
+    "source_line": 58,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam voli modifikasi, setiap tim boleh menggunakan paling banyak tiga sentuhan. Penerimaan pertama melambung ke pengumpan yang siap. Rencana berikutnya yang sesuai ialah ...",
+    "answer": "Pengumpan menyiapkan bola bagi rekan yang memiliki sasaran serangan terbuka",
+    "wrong": [
+      "Pengumpan menahan bola agar tim sempat berdiskusi",
+      "Tim melakukan empat sentuhan wajib",
+      "Semua pemain menyentuh bola bersamaan"
+    ],
+    "explanation": "Dengan batas tiga sentuhan, dua sentuhan berikutnya perlu dikoordinasikan untuk mengirim bola sesuai aturan.",
+    "source_line": 59,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lawan berulang kali mengirim bola ke celah dua penerima. Selain latihan teknik, perubahan koordinasi yang dibutuhkan ialah ...",
+    "answer": "Menentukan prioritas pengambil di area perbatasan",
+    "wrong": [
+      "Menyuruh kedua penerima selalu menghindar",
+      "Menutup mata ketika bola datang",
+      "Mengganti nama tim setiap reli"
+    ],
+    "explanation": "Celah antarpenerima perlu tanggung jawab yang jelas agar tidak selalu dianggap milik pemain lain.",
+    "source_line": 60,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu regu meminta semua pemain bergantian menjadi pengamat taktik saat jeda. Manfaat pembelajaran yang paling relevan ialah ...",
+    "answer": "Setiap anggota berlatih membaca ruang dan memberi alasan atas keputusan",
+    "wrong": [
+      "Pemain pengamat tidak perlu belajar keterampilan",
+      "Hanya kapten yang boleh memahami strategi",
+      "Pengamatan otomatis menggantikan semua praktik"
+    ],
+    "explanation": "Pergantian peran memberi kesempatan mempelajari alasan di balik keputusan, lalu menghubungkannya dengan praktik.",
+    "source_line": 61,
+    "testlet": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan invasi nonkontak empat lawan empat, bola berada pada A di tepi kanan. Dua penjaga menutup umpan maju dan ke tengah. B berada di belakang A dengan jalur umpan terbuka; C berdiri lebar di kiri dan D di depan tengah. Tujuan tim mempertahankan bola lalu memasuki zona sasaran. Tidak ada batas waktu serangan, dan semua posisi yang disebut berada di dalam lapangan.\n\nRangkaian tindakan yang paling sesuai untuk keluar dari tekanan ialah ...",
+    "answer": "A mengoper kembali ke B, lalu tim menilai peluang memindahkan bola ke kiri",
+    "wrong": [
+      "A memaksa umpan maju yang tertutup, lalu seluruh rekan menunggu",
+      "A menggiring keluar batas agar tekanan hilang",
+      "B ikut merapat ke A sehingga dua penjaga menutup keduanya"
+    ],
+    "explanation": "Umpan A–B dinyatakan terbuka. Sesudah lepas dari kepungan, tim dapat menilai sisi kiri tanpa menganggap jalur B–C pasti terbuka.",
+    "source_line": 63,
+    "testlet": "tekanan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan invasi nonkontak empat lawan empat, bola berada pada A di tepi kanan. Dua penjaga menutup umpan maju dan ke tengah. B berada di belakang A dengan jalur umpan terbuka; C berdiri lebar di kiri dan D di depan tengah. Tujuan tim mempertahankan bola lalu memasuki zona sasaran. Tidak ada batas waktu serangan, dan semua posisi yang disebut berada di dalam lapangan.\n\nC melihat B akan menerima umpan kembali. Tindakan C yang paling menjaga fungsi lebarnya ialah ...",
+    "answer": "Menyesuaikan sudut agar terlihat oleh B sambil mengamati penjaga",
+    "wrong": [
+      "Berlari tepat ke belakang A tanpa melihat bola",
+      "Berdiri di luar garis kiri agar tidak dijaga",
+      "Menutup ruang B supaya semua rekan berkumpul"
+    ],
+    "explanation": "C perlu mempertahankan pilihan sisi jauh dan memperbaiki hubungan pandangan dengan pembawa bola baru, bukan sekadar tetap diam.",
+    "source_line": 64,
+    "testlet": "tekanan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan invasi nonkontak empat lawan empat, bola berada pada A di tepi kanan. Dua penjaga menutup umpan maju dan ke tengah. B berada di belakang A dengan jalur umpan terbuka; C berdiri lebar di kiri dan D di depan tengah. Tujuan tim mempertahankan bola lalu memasuki zona sasaran. Tidak ada batas waktu serangan, dan semua posisi yang disebut berada di dalam lapangan.\n\nJika seorang penjaga kemudian meninggalkan D untuk menutup B–C, informasi baru apa yang paling perlu diperiksa B?",
+    "answer": "Apakah jalur menuju D kini terbuka dan D siap menerima",
+    "wrong": [
+      "Apakah C memakai nomor punggung lebih besar",
+      "Apakah D sudah mencetak angka sebelumnya",
+      "Apakah A pasti tidak boleh menerima lagi"
+    ],
+    "explanation": "Perubahan penjagaan dapat membuka pilihan berbeda. B perlu memeriksa jalur dan kesiapan D, bukan menjalankan rencana awal tanpa penyesuaian.",
+    "source_line": 65,
+    "testlet": "tekanan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan invasi nonkontak empat lawan empat, bola berada pada A di tepi kanan. Dua penjaga menutup umpan maju dan ke tengah. B berada di belakang A dengan jalur umpan terbuka; C berdiri lebar di kiri dan D di depan tengah. Tujuan tim mempertahankan bola lalu memasuki zona sasaran. Tidak ada batas waktu serangan, dan semua posisi yang disebut berada di dalam lapangan.\n\nTeman menyimpulkan bahwa A–B–C selalu menjadi pola terbaik. Mengapa simpulan itu berlebihan?",
+    "answer": "Keterbukaan A–B diketahui, tetapi jalur berikutnya dapat berubah bersama pergerakan penjaga",
+    "wrong": [
+      "Setiap umpan ke belakang pasti melanggar",
+      "C tidak boleh ikut menyerang",
+      "Pola hanya boleh ditentukan oleh penonton"
+    ],
+    "explanation": "Keputusan pertama didukung situasi, sedangkan kelanjutan harus dibaca kembali. Satu pola tidak otomatis sesuai semua perubahan pertahanan.",
+    "source_line": 66,
+    "testlet": "tekanan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim Biru menyerang dengan A di depan, B dan C di sayap, serta D lebih dalam. Umpan B dipotong lawan di sisi kanan. A masih jauh di depan, C mulai kembali, dan D berada di antara pembawa bola lawan dan sasaran Biru. Aturan melarang kontak badan yang disengaja.\n\nTindakan awal D yang paling mendukung pemulihan tim ialah ...",
+    "answer": "Menghambat kemajuan lawan secara sah sambil melindungi jalur ke sasaran",
+    "wrong": [
+      "Mengejar B untuk menegur kesalahan umpan",
+      "Maju tanpa kendali sehingga sasaran tidak terlindungi",
+      "Mendorong pembawa bola agar rekan sempat kembali"
+    ],
+    "explanation": "D merupakan lapisan terakhir saat itu. Penundaan dan perlindungan jalur memberi waktu rekan pulih tanpa melanggar aturan.",
+    "source_line": 68,
+    "testlet": "transisi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim Biru menyerang dengan A di depan, B dan C di sayap, serta D lebih dalam. Umpan B dipotong lawan di sisi kanan. A masih jauh di depan, C mulai kembali, dan D berada di antara pembawa bola lawan dan sasaran Biru. Aturan melarang kontak badan yang disengaja.\n\nC sudah kembali dan melihat lawan kedua berlari bebas di sisi jauh. Pembagian tugas yang paling seimbang ialah ...",
+    "answer": "D mengendalikan ancaman pembawa bola, C menutup penerima berbahaya sambil berkomunikasi",
+    "wrong": [
+      "C dan D mengejar pembawa bola dari arah sama",
+      "C menunggu A kembali sebelum mengambil posisi",
+      "D meninggalkan sasaran agar C menjaga semua lawan"
+    ],
+    "explanation": "Pembagian tekanan dan perlindungan mengurangi risiko umpan kepada penerima bebas. Keduanya tetap perlu menyesuaikan jarak dan posisi bola.",
+    "source_line": 69,
+    "testlet": "transisi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim Biru menyerang dengan A di depan, B dan C di sayap, serta D lebih dalam. Umpan B dipotong lawan di sisi kanan. A masih jauh di depan, C mulai kembali, dan D berada di antara pembawa bola lawan dan sasaran Biru. Aturan melarang kontak badan yang disengaja.\n\nPelatih ingin mengetahui apakah masalah berulang disebabkan transisi lambat. Catatan mana paling langsung mengujinya?",
+    "answer": "Posisi dan waktu kembalinya rekan setelah bola hilang, dikaitkan dengan peluang lawan",
+    "wrong": [
+      "Jumlah pujian kepada B sebelum bermain",
+      "Warna sepatu seluruh pemain",
+      "Jumlah operan saat tim masih menguasai bola tanpa mencatat kehilangan"
+    ],
+    "explanation": "Catatan harus menghubungkan momen kehilangan, respons pemulihan, dan ancaman yang muncul; data serangan saja belum menguji transisi.",
+    "source_line": 70,
+    "testlet": "transisi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim Biru menyerang dengan A di depan, B dan C di sayap, serta D lebih dalam. Umpan B dipotong lawan di sisi kanan. A masih jauh di depan, C mulai kembali, dan D berada di antara pembawa bola lawan dan sasaran Biru. Aturan melarang kontak badan yang disengaja.\n\nB berhasil kembali sebelum lawan menembak. Umpan balik paling berguna kepadanya ialah ...",
+    "answer": "Meninjau pilihan umpan sebelum intersepsi dan respons kembali sesudahnya secara terpisah",
+    "wrong": [
+      "Menyebut seluruh penampilannya buruk hanya dari satu umpan",
+      "Menyatakan umpan awal benar karena ia akhirnya kembali",
+      "Mengabaikan pemulihan karena hanya kesalahan pertama yang penting"
+    ],
+    "explanation": "Kesalahan keputusan awal dan respons sesudah kehilangan merupakan dua aspek yang dapat dinilai berbeda dan diperbaiki secara khusus.",
+    "source_line": 71,
+    "testlet": "transisi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam voli modifikasi, tim paling banyak memakai tiga sentuhan dan bola tidak boleh ditangkap. Penerimaan pertama sering jatuh di antara R dan S. Keduanya diam menunggu rekannya. T siap mengumpan, sedangkan U berada dekat net. Lawan banyak berkumpul di depan sehingga bagian belakang lapangannya beberapa kali kosong. Kondisi ini hanya pengamatan latihan, bukan jaminan setiap reli.\n\nPerbaikan awal yang paling mungkin mengurangi bola jatuh tanpa disentuh ialah ...",
+    "answer": "Menentukan prioritas R atau S pada area perbatasan dan melatih panggilan pengambil bola",
+    "wrong": [
+      "Meminta T menyerang pada setiap sentuhan pertama",
+      "Menyuruh U meninggalkan lapangan",
+      "Menambah kekuatan serangan tanpa mengubah tugas penerimaan"
+    ],
+    "explanation": "Masalah terjadi sebelum pengumpanan. Kejelasan tanggung jawab dan panggilan langsung menanggapi sumber kebingungan.",
+    "source_line": 73,
+    "testlet": "voli"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam voli modifikasi, tim paling banyak memakai tiga sentuhan dan bola tidak boleh ditangkap. Penerimaan pertama sering jatuh di antara R dan S. Keduanya diam menunggu rekannya. T siap mengumpan, sedangkan U berada dekat net. Lawan banyak berkumpul di depan sehingga bagian belakang lapangannya beberapa kali kosong. Kondisi ini hanya pengamatan latihan, bukan jaminan setiap reli.\n\nR sudah memanggil dan menerima bola dengan baik ke T. Keputusan U yang paling mendukung serangan terarah ialah ...",
+    "answer": "Menyiapkan posisi serang sambil membaca ruang lawan dan kualitas umpan T",
+    "wrong": [
+      "Menunggu bola jatuh tanpa melihat T",
+      "Meminta T menangkap bola untuk berdiskusi",
+      "Selalu menutup mata agar gerak tidak terbaca"
+    ],
+    "explanation": "U perlu menghubungkan kesiapan gerak, bola dari pengumpan, dan ruang lawan. Ruang kosong tidak berguna jika bola tidak dapat dikendalikan ke sana.",
+    "source_line": 74,
+    "testlet": "voli"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam voli modifikasi, tim paling banyak memakai tiga sentuhan dan bola tidak boleh ditangkap. Penerimaan pertama sering jatuh di antara R dan S. Keduanya diam menunggu rekannya. T siap mengumpan, sedangkan U berada dekat net. Lawan banyak berkumpul di depan sehingga bagian belakang lapangannya beberapa kali kosong. Kondisi ini hanya pengamatan latihan, bukan jaminan setiap reli.\n\nT menerima bola kedua sangat rendah sehingga umpan terarah ke U sulit dilakukan. Prinsip keputusan yang paling tepat ialah ...",
+    "answer": "Menyesuaikan kelanjutan dengan bola yang benar-benar tersedia agar tetap sah dan terkendali",
+    "wrong": [
+      "Tetap memaksa pola awal tanpa melihat tinggi bola",
+      "Melakukan sentuhan keempat karena rencana awal belum selesai",
+      "Menahan bola sampai semua posisi ideal"
+    ],
+    "explanation": "Taktik perlu menyesuaikan kualitas penerimaan dan batas sentuhan. Rencana bukan alasan mengabaikan keadaan aktual atau aturan.",
+    "source_line": 75,
+    "testlet": "voli"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam voli modifikasi, tim paling banyak memakai tiga sentuhan dan bola tidak boleh ditangkap. Penerimaan pertama sering jatuh di antara R dan S. Keduanya diam menunggu rekannya. T siap mengumpan, sedangkan U berada dekat net. Lawan banyak berkumpul di depan sehingga bagian belakang lapangannya beberapa kali kosong. Kondisi ini hanya pengamatan latihan, bukan jaminan setiap reli.\n\nSesudah perubahan, penerimaan membaik tetapi serangan tetap diarahkan ke kerumunan lawan. Sasaran perbaikan berikutnya ialah ...",
+    "answer": "Mengaitkan pengamatan ruang kosong dengan pemilihan arah pengiriman bola",
+    "wrong": [
+      "Mengulang pembagian tugas R–S saja tanpa menilai serangan",
+      "Menganggap penerimaan baik menjamin angka",
+      "Menghapus pengumpan dari seluruh latihan"
+    ],
+    "explanation": "Masalah baru berada pada pemanfaatan ruang saat mengirim bola, sehingga penilaian tidak boleh berhenti pada keberhasilan penerimaan.",
+    "source_line": 76,
+    "testlet": "voli"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menguji pola X dan Y pada permainan empat lawan empat. X dicoba dua puluh kali melawan regu berpengalaman dan menghasilkan delapan peluang terbuka. Y dicoba sepuluh kali melawan regu pemula dan menghasilkan enam peluang terbuka. Luas lapangan sama, tetapi susunan pemain penyerang juga berbeda. Guru ingin menilai manfaat pola, bukan memilih siswa berdasarkan satu hasil.\n\nKesimpulan mana paling didukung data?",
+    "answer": "Proporsi peluang Y lebih tinggi pada uji ini, tetapi pengaruh pola belum terpisah dari perbedaan lawan dan pemain",
+    "wrong": [
+      "Y pasti lebih unggul menghadapi semua lawan",
+      "X pasti lebih unggul karena delapan lebih besar dari enam",
+      "Dua pola pasti sama karena luas lapangan sama"
+    ],
+    "explanation": "Y mencatat 60 persen dan X 40 persen, tetapi kondisi lawan dan susunan penyerang berbeda sehingga penjelasan tunggal belum kuat.",
+    "source_line": 78,
+    "testlet": "pola"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menguji pola X dan Y pada permainan empat lawan empat. X dicoba dua puluh kali melawan regu berpengalaman dan menghasilkan delapan peluang terbuka. Y dicoba sepuluh kali melawan regu pemula dan menghasilkan enam peluang terbuka. Luas lapangan sama, tetapi susunan pemain penyerang juga berbeda. Guru ingin menilai manfaat pola, bukan memilih siswa berdasarkan satu hasil.\n\nRancangan uji lanjutan yang paling memperbaiki perbandingan ialah ...",
+    "answer": "Menguji kedua pola dengan lawan serta susunan penyerang yang sebanding dan mengulang percobaan",
+    "wrong": [
+      "Mempertahankan lawan berbeda lalu hanya menambah foto",
+      "Menguji Y sekali lagi dan langsung menetapkannya terbaik",
+      "Mengganti luas lapangan hanya ketika X dimainkan"
+    ],
+    "explanation": "Perbandingan lebih berguna jika perbedaan kondisi utama dikurangi dan hasil tidak bergantung pada satu kejadian.",
+    "source_line": 79,
+    "testlet": "pola"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menguji pola X dan Y pada permainan empat lawan empat. X dicoba dua puluh kali melawan regu berpengalaman dan menghasilkan delapan peluang terbuka. Y dicoba sepuluh kali melawan regu pemula dan menghasilkan enam peluang terbuka. Luas lapangan sama, tetapi susunan pemain penyerang juga berbeda. Guru ingin menilai manfaat pola, bukan memilih siswa berdasarkan satu hasil.\n\nMengapa menghitung hanya peluang terbuka tanpa jumlah serangan dapat menyesatkan?",
+    "answer": "Pola dengan lebih banyak kesempatan bisa menghasilkan lebih banyak peluang meski proporsinya lebih rendah",
+    "wrong": [
+      "Peluang terbuka selalu sama dengan angka masuk",
+      "Jumlah serangan tidak mungkin dihitung",
+      "Delapan peluang selalu lebih buruk dari enam peluang"
+    ],
+    "explanation": "Banyak peluang perlu dibaca bersama banyak kesempatan. X memiliki lebih banyak peluang mentah tetapi proporsi lebih rendah pada uji ini.",
+    "source_line": 80,
+    "testlet": "pola"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menguji pola X dan Y pada permainan empat lawan empat. X dicoba dua puluh kali melawan regu berpengalaman dan menghasilkan delapan peluang terbuka. Y dicoba sepuluh kali melawan regu pemula dan menghasilkan enam peluang terbuka. Luas lapangan sama, tetapi susunan pemain penyerang juga berbeda. Guru ingin menilai manfaat pola, bukan memilih siswa berdasarkan satu hasil.\n\nGuru juga ingin memeriksa keterlibatan anggota. Catatan tambahan yang paling sesuai ialah ...",
+    "answer": "Sebaran penerimaan dan keputusan tiap pemain pada setiap pola",
+    "wrong": [
+      "Hanya nama pencetak angka terakhir",
+      "Hanya jumlah penonton saat uji",
+      "Hanya warna bola pada tiap serangan"
+    ],
+    "explanation": "Keterlibatan tidak tercermin penuh dalam hasil akhir serangan; sebaran peran dan keputusan perlu diamati secara langsung.",
+    "source_line": 81,
+    "testlet": "pola"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pertahanan daerah tiga pemain, A menjaga kiri, B tengah, C kanan. Bola lawan berada di kiri sehingga A menekan pembawa bola. B bergeser mendukung A dan seorang penyerang lawan bergerak dari tengah menuju kanan. Komunikasi tim terlambat dan C ikut mendekati bola di kiri. Aturan permainan tidak menetapkan pemain harus terpaku pada titik tertentu.\n\nRisiko paling langsung dari gerak C ialah ...",
+    "answer": "Ruang kanan dapat terbuka bagi penyerang yang bergerak ke sana",
+    "wrong": [
+      "Bola lawan otomatis keluar lapangan",
+      "A tidak lagi boleh menekan pembawa bola",
+      "Jumlah penjaga otomatis bertambah"
+    ],
+    "explanation": "Ketika semua perhatian menuju kiri, ancaman sisi jauh dapat lepas. Penjagaan daerah tetap perlu mempertimbangkan persebaran lawan.",
+    "source_line": 83,
+    "testlet": "zona"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pertahanan daerah tiga pemain, A menjaga kiri, B tengah, C kanan. Bola lawan berada di kiri sehingga A menekan pembawa bola. B bergeser mendukung A dan seorang penyerang lawan bergerak dari tengah menuju kanan. Komunikasi tim terlambat dan C ikut mendekati bola di kiri. Aturan permainan tidak menetapkan pemain harus terpaku pada titik tertentu.\n\nInstruksi yang paling sesuai untuk memperbaiki koordinasi ialah ...",
+    "answer": "B memberi tahu cakupan dukungannya dan C tetap memantau ruang kanan serta penyerang yang masuk",
+    "wrong": [
+      "Semua penjaga mengejar bola tanpa pembagian ruang",
+      "C selalu membelakangi penyerang agar fokus ke kiri",
+      "A mundur keluar lapangan agar ruang terlihat lebih luas"
+    ],
+    "explanation": "Tekanan pada bola perlu disertai perlindungan ruang lain. Komunikasi membantu memastikan tanggung jawab tidak kosong atau bertumpuk.",
+    "source_line": 84,
+    "testlet": "zona"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pertahanan daerah tiga pemain, A menjaga kiri, B tengah, C kanan. Bola lawan berada di kiri sehingga A menekan pembawa bola. B bergeser mendukung A dan seorang penyerang lawan bergerak dari tengah menuju kanan. Komunikasi tim terlambat dan C ikut mendekati bola di kiri. Aturan permainan tidak menetapkan pemain harus terpaku pada titik tertentu.\n\nJika bola kemudian dipindahkan lawan ke kanan, apa yang perlu dilakukan tim?",
+    "answer": "Menyesuaikan tekanan dan perlindungan mengikuti posisi bola baru sambil menjaga hubungan antarpemain",
+    "wrong": [
+      "A tetap menekan titik kosong di kiri",
+      "Semua pemain tetap pada tindakan lama tanpa menilai bola",
+      "B menganggap semua tugasnya selesai setelah bergeser pertama kali"
+    ],
+    "explanation": "Pertahanan daerah bersifat dinamis. Titik tekanan berubah ketika bola berpindah, sementara perlindungan ruang tetap dikoordinasikan.",
+    "source_line": 85,
+    "testlet": "zona"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pertahanan daerah tiga pemain, A menjaga kiri, B tengah, C kanan. Bola lawan berada di kiri sehingga A menekan pembawa bola. B bergeser mendukung A dan seorang penyerang lawan bergerak dari tengah menuju kanan. Komunikasi tim terlambat dan C ikut mendekati bola di kiri. Aturan permainan tidak menetapkan pemain harus terpaku pada titik tertentu.\n\nPernyataan “C tidak boleh bergeser sama sekali karena menjaga daerah” keliru karena ...",
+    "answer": "Penjagaan ruang memerlukan penyesuaian, dengan memperhatikan bola, ancaman, dan cakupan rekan",
+    "wrong": [
+      "Penjagaan daerah berarti tidak ada tanggung jawab ruang",
+      "C wajib selalu mengejar bola ke sisi lain",
+      "Pemain daerah hanya boleh bergerak saat jeda"
+    ],
+    "explanation": "Masalahnya bukan gerak itu sendiri, melainkan pergeseran yang mengabaikan ancaman dan meninggalkan ruang tanpa perlindungan.",
+    "source_line": 86,
+    "testlet": "zona"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam latihan tiga penyerang melawan dua penjaga, A membawa bola, B di sayap kanan, dan C di kiri lebih dekat sasaran. Satu penjaga mendekati A; penjaga kedua berada di antara B dan C. Umpan A–B terbuka, sedangkan A–C tertutup. Tujuan serangan mencari peluang dekat sasaran tanpa kontak badan.\n\nPilihan awal paling masuk akal dan alasannya ialah ...",
+    "answer": "A mengoper ke B agar bola melewati tekanan pertama melalui jalur yang terbuka",
+    "wrong": [
+      "A memaksa A–C karena C lebih dekat sasaran",
+      "B dan C merapat di belakang A",
+      "A menabrak penjaga agar keunggulan jumlah terasa"
+    ],
+    "explanation": "Kedekatan C tidak mengatasi jalur yang tertutup. Umpan terbuka ke B dapat mempertahankan keunggulan pilihan serangan.",
+    "source_line": 88,
+    "testlet": "ungguljumlah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam latihan tiga penyerang melawan dua penjaga, A membawa bola, B di sayap kanan, dan C di kiri lebih dekat sasaran. Satu penjaga mendekati A; penjaga kedua berada di antara B dan C. Umpan A–B terbuka, sedangkan A–C tertutup. Tujuan serangan mencari peluang dekat sasaran tanpa kontak badan.\n\nPenjaga kedua bergerak mendekati B setelah bola diterima B. Apa yang perlu diamati C?",
+    "answer": "Ruang dan jalur yang terbuka setelah penjaga bergeser, lalu menyesuaikan posisi sebagai penerima",
+    "wrong": [
+      "Nomor punggung A tanpa memeriksa bola",
+      "Hanya garis luar tanpa memperhatikan penjaga",
+      "Kesempatan berdiri tepat di belakang penjaga yang sama"
+    ],
+    "explanation": "Gerak penjaga mengubah ruang. C perlu menyesuaikan dukungan berdasarkan perubahan itu, bukan hanya mempertahankan posisi awal.",
+    "source_line": 89,
+    "testlet": "ungguljumlah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam latihan tiga penyerang melawan dua penjaga, A membawa bola, B di sayap kanan, dan C di kiri lebih dekat sasaran. Satu penjaga mendekati A; penjaga kedua berada di antara B dan C. Umpan A–B terbuka, sedangkan A–C tertutup. Tujuan serangan mencari peluang dekat sasaran tanpa kontak badan.\n\nMengapa keunggulan tiga lawan dua belum menjamin serangan berhasil?",
+    "answer": "Posisi penyerang bisa tetap membuat semua jalur efektif tertutup atau keputusan terlambat",
+    "wrong": [
+      "Jumlah pemain tidak pernah memengaruhi pilihan",
+      "Dua penjaga tidak boleh bergerak",
+      "Setiap tim dengan tiga pemain otomatis mendapat angka"
+    ],
+    "explanation": "Keunggulan jumlah harus diubah menjadi pilihan ruang dan tindakan tepat waktu. Susunan dan pelaksanaan tetap berpengaruh.",
+    "source_line": 90,
+    "testlet": "ungguljumlah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam latihan tiga penyerang melawan dua penjaga, A membawa bola, B di sayap kanan, dan C di kiri lebih dekat sasaran. Satu penjaga mendekati A; penjaga kedua berada di antara B dan C. Umpan A–B terbuka, sedangkan A–C tertutup. Tujuan serangan mencari peluang dekat sasaran tanpa kontak badan.\n\nPelatih ingin latihan tetap menantang tetapi dapat diikuti pemain baru. Penyesuaian paling selaras ialah ...",
+    "answer": "Memulai dengan tekanan penjaga yang terkendali lalu meningkatkannya setelah pilihan umpan dipahami",
+    "wrong": [
+      "Menghapus penjaga selamanya lalu menyatakan taktik pertandingan dikuasai",
+      "Menaikkan kontak badan agar keputusan dipaksa",
+      "Membatasi pemain baru hanya melihat tanpa kesempatan mencoba"
+    ],
+    "explanation": "Tekanan bertahap mempertahankan tujuan membaca pilihan sambil memberi kesempatan memahami situasi sebelum tantangan meningkat.",
+    "source_line": 91,
+    "testlet": "ungguljumlah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan bola basket modifikasi, satu penguasaan tinggal empat detik. A berada jauh dari ring dan dijaga; B dekat ring dengan jalur umpan terbuka dan sudah siap; C juga dekat ring tetapi jalurnya tertutup. Pada latihan sebelumnya, umpan A–B dan pelepasan bola B dapat selesai dalam tiga detik. Aturan sekolah dan aba-aba waktu telah dijelaskan guru.\n\nKeputusan paling didukung informasi ialah ...",
+    "answer": "A segera mengoper ke B untuk memanfaatkan peluang dekat ring dalam waktu yang tersedia",
+    "wrong": [
+      "A menahan bola lima detik agar penjaga lelah",
+      "A mengoper ke C hanya karena sama-sama dekat ring",
+      "A selalu menembak jauh karena sedang memegang bola"
+    ],
+    "explanation": "B memiliki jalur terbuka dan rangkaian yang sudah diuji cukup waktu. Keputusan menggabungkan ruang, kesiapan, dan batas waktu.",
+    "source_line": 93,
+    "testlet": "kesempatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan bola basket modifikasi, satu penguasaan tinggal empat detik. A berada jauh dari ring dan dijaga; B dekat ring dengan jalur umpan terbuka dan sudah siap; C juga dekat ring tetapi jalurnya tertutup. Pada latihan sebelumnya, umpan A–B dan pelepasan bola B dapat selesai dalam tiga detik. Aturan sekolah dan aba-aba waktu telah dijelaskan guru.\n\nJika B membelakangi bola dan tidak siap menerima, apa yang berubah dalam penilaian?",
+    "answer": "Umpan terbuka secara geometris belum tentu menjadi pilihan aman karena kesiapan penerima menurun",
+    "wrong": [
+      "Kedekatan B ke ring menjamin tangkapan",
+      "Jalur C otomatis terbuka",
+      "Batas waktu otomatis bertambah"
+    ],
+    "explanation": "Kelayakan umpan mencakup kesiapan penerima. Perubahan kesiapan memerlukan penilaian ulang meskipun tidak ada penjaga di jalurnya.",
+    "source_line": 94,
+    "testlet": "kesempatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan bola basket modifikasi, satu penguasaan tinggal empat detik. A berada jauh dari ring dan dijaga; B dekat ring dengan jalur umpan terbuka dan sudah siap; C juga dekat ring tetapi jalurnya tertutup. Pada latihan sebelumnya, umpan A–B dan pelepasan bola B dapat selesai dalam tiga detik. Aturan sekolah dan aba-aba waktu telah dijelaskan guru.\n\nGuru ingin membedakan keputusan baik dari hasil kebetulan. Situasi mana menunjukkan perbedaan itu?",
+    "answer": "A memilih B yang siap dan terbuka, tetapi B gagal menyelesaikan; pilihan awal tetap dapat dinilai masuk akal",
+    "wrong": [
+      "Setiap tembakan masuk membuktikan semua keputusan sebelumnya benar",
+      "Setiap kegagalan membuktikan pilihan awal salah",
+      "Hasil akhir saja selalu cukup menilai seluruh taktik"
+    ],
+    "explanation": "Keputusan menggunakan informasi sebelum tindakan, sedangkan hasil juga dipengaruhi pelaksanaan dan variasi. Keduanya perlu ditinjau terpisah.",
+    "source_line": 95,
+    "testlet": "kesempatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan bola basket modifikasi, satu penguasaan tinggal empat detik. A berada jauh dari ring dan dijaga; B dekat ring dengan jalur umpan terbuka dan sudah siap; C juga dekat ring tetapi jalurnya tertutup. Pada latihan sebelumnya, umpan A–B dan pelepasan bola B dapat selesai dalam tiga detik. Aturan sekolah dan aba-aba waktu telah dijelaskan guru.\n\nMengapa hasil latihan tiga detik tidak boleh disebut jaminan rangkaian selalu selesai tepat waktu?",
+    "answer": "Tekanan lawan dan pelaksanaan dapat berubah sehingga durasi nyata tidak selalu sama",
+    "wrong": [
+      "Pengukuran waktu tidak pernah berguna",
+      "Empat detik selalu lebih singkat dari tiga detik",
+      "Penerima dekat ring tidak memerlukan waktu"
+    ],
+    "explanation": "Data latihan membantu keputusan, tetapi tidak menghapus variasi situasi. Pemain tetap harus bertindak dan memantau waktu yang tersedia.",
+    "source_line": 96,
+    "testlet": "kesempatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan lima lawan lima nonkontak, guru menetapkan setiap anggota tim harus menerima bola setidaknya sekali sebelum tim boleh menembak. Dalam satu penguasaan, A, B, C, dan D sudah menerima; E belum. E berada di sayap, tetapi jalur langsung dari pembawa bola C sedang ditutup. Umpan C–D terbuka dan D dapat melihat E. Keterbukaan D–E belum diketahui.\n\nRencana yang paling sesuai aturan tanpa memaksakan umpan ialah ...",
+    "answer": "C dapat menggunakan D sebagai dukungan, lalu D memeriksa kemungkinan mengalirkan bola ke E",
+    "wrong": [
+      "C langsung menembak karena empat penerima dianggap cukup",
+      "C memaksa umpan ke E tanpa memperhatikan penjaga",
+      "E keluar lapangan agar syaratnya hilang"
+    ],
+    "explanation": "E masih perlu dilibatkan. Dukungan D dapat membantu mencari jalur baru, tetapi D–E tetap harus diperiksa dan tidak diasumsikan terbuka.",
+    "source_line": 98,
+    "testlet": "keterlibatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan lima lawan lima nonkontak, guru menetapkan setiap anggota tim harus menerima bola setidaknya sekali sebelum tim boleh menembak. Dalam satu penguasaan, A, B, C, dan D sudah menerima; E belum. E berada di sayap, tetapi jalur langsung dari pembawa bola C sedang ditutup. Umpan C–D terbuka dan D dapat melihat E. Keterbukaan D–E belum diketahui.\n\nE lalu bergerak ke sudut yang terlihat oleh D dan jalurnya terbuka. Kontribusi gerak E yang paling tepat dijelaskan ialah ...",
+    "answer": "Menyelesaikan kebutuhan keterlibatan melalui dukungan yang disesuaikan dengan posisi bola",
+    "wrong": [
+      "Membuat aturan penerimaan tidak lagi berlaku",
+      "Mengubah E menjadi satu-satunya pemain yang boleh menembak",
+      "Menjamin tim pasti mencetak angka sesudah menerima"
+    ],
+    "explanation": "E menyediakan pilihan yang relevan dengan syarat latihan. Penerimaan memenuhi satu syarat, tetapi hasil serangan tetap belum pasti.",
+    "source_line": 99,
+    "testlet": "keterlibatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan lima lawan lima nonkontak, guru menetapkan setiap anggota tim harus menerima bola setidaknya sekali sebelum tim boleh menembak. Dalam satu penguasaan, A, B, C, dan D sudah menerima; E belum. E berada di sayap, tetapi jalur langsung dari pembawa bola C sedang ditutup. Umpan C–D terbuka dan D dapat melihat E. Keterbukaan D–E belum diketahui.\n\nTim terus memberi umpan ke E hanya untuk memenuhi syarat, lalu mengabaikannya pada keputusan berikutnya. Indikator tambahan untuk menilai keterlibatan bermakna ialah ...",
+    "answer": "Apakah E memiliki kesempatan membaca situasi dan memilih tindakan setelah menerima",
+    "wrong": [
+      "Apakah E selalu langsung mengembalikan tanpa melihat",
+      "Apakah E memakai rompi yang sama seperti guru",
+      "Apakah E pernah disebut dalam daftar hadir"
+    ],
+    "explanation": "Penerimaan formal tidak otomatis berarti keterlibatan keputusan. Pengamatan perlu melihat kesempatan bertindak dan berpikir dalam permainan.",
+    "source_line": 100,
+    "testlet": "keterlibatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan lima lawan lima nonkontak, guru menetapkan setiap anggota tim harus menerima bola setidaknya sekali sebelum tim boleh menembak. Dalam satu penguasaan, A, B, C, dan D sudah menerima; E belum. E berada di sayap, tetapi jalur langsung dari pembawa bola C sedang ditutup. Umpan C–D terbuka dan D dapat melihat E. Keterbukaan D–E belum diketahui.\n\nSeorang siswa mengusulkan menghapus aturan agar serangan lebih cepat. Jawaban yang paling sesuai tujuan pembelajaran ialah ...",
+    "answer": "Menilai apakah aturan masih dibutuhkan untuk memperluas keterlibatan, bukan hanya mengejar kecepatan serangan",
+    "wrong": [
+      "Semua aturan modifikasi harus dipakai selamanya",
+      "Kecepatan serangan selalu satu-satunya tujuan PJOK",
+      "Keterlibatan anggota tidak perlu dipertimbangkan"
+    ],
+    "explanation": "Aturan modifikasi dipilih berdasarkan tujuan. Perubahan dapat dipertimbangkan setelah menilai apakah sasaran keterlibatan sudah tercapai.",
+    "source_line": 101,
+    "testlet": "keterlibatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mencoba formasi lebar selama tiga putaran. Putaran pertama menghasilkan banyak jalur umpan tetapi beberapa penerima terlambat siap. Putaran kedua kesiapan membaik, namun ketika bola hilang semua pemain jauh dari sasaran sendiri. Putaran ketiga satu pemain diberi tugas dukungan lebih dalam; jalur serangan tetap tersedia dan pemulihan pertahanan lebih cepat. Lawan yang sama digunakan, tetapi tiga putaran belum cukup untuk kesimpulan umum.\n\nMasalah yang ditangani perubahan pada putaran ketiga ialah ...",
+    "answer": "Keseimbangan antara pilihan menyerang dan kesiapan menghadapi kehilangan bola",
+    "wrong": [
+      "Ketepatan warna garis",
+      "Jumlah sentuhan yang diperbolehkan semua olahraga",
+      "Kekuatan pukulan servis voli"
+    ],
+    "explanation": "Dukungan lebih dalam dimaksudkan mempertahankan penghubung serangan sekaligus memperbaiki kesiapan transisi bertahan.",
+    "source_line": 103,
+    "testlet": "evaluasiformasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mencoba formasi lebar selama tiga putaran. Putaran pertama menghasilkan banyak jalur umpan tetapi beberapa penerima terlambat siap. Putaran kedua kesiapan membaik, namun ketika bola hilang semua pemain jauh dari sasaran sendiri. Putaran ketiga satu pemain diberi tugas dukungan lebih dalam; jalur serangan tetap tersedia dan pemulihan pertahanan lebih cepat. Lawan yang sama digunakan, tetapi tiga putaran belum cukup untuk kesimpulan umum.\n\nKesimpulan yang paling proporsional setelah tiga putaran ialah ...",
+    "answer": "Dukungan lebih dalam layak diuji ulang karena membantu pemulihan pada kondisi latihan ini",
+    "wrong": [
+      "Formasi itu pasti mengalahkan semua lawan",
+      "Lebar serangan tidak pernah diperlukan",
+      "Putaran pertama membuktikan semua penerima tidak mampu belajar"
+    ],
+    "explanation": "Perubahan menunjukkan manfaat awal yang relevan, tetapi pengulangan dan konteks lain masih dibutuhkan sebelum menyimpulkan lebih luas.",
+    "source_line": 104,
+    "testlet": "evaluasiformasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mencoba formasi lebar selama tiga putaran. Putaran pertama menghasilkan banyak jalur umpan tetapi beberapa penerima terlambat siap. Putaran kedua kesiapan membaik, namun ketika bola hilang semua pemain jauh dari sasaran sendiri. Putaran ketiga satu pemain diberi tugas dukungan lebih dalam; jalur serangan tetap tersedia dan pemulihan pertahanan lebih cepat. Lawan yang sama digunakan, tetapi tiga putaran belum cukup untuk kesimpulan umum.\n\nPengamatan lanjutan mana paling membantu memastikan perbaikan tidak mengorbankan serangan?",
+    "answer": "Mencatat peluang maju dan keberhasilan pemulihan pertahanan pada kondisi uji yang sebanding",
+    "wrong": [
+      "Hanya menghitung keberadaan pemain lebih dalam",
+      "Hanya mencatat hasil akhir tanpa perubahan penguasaan",
+      "Hanya menanyakan siapa yang menyukai formasi"
+    ],
+    "explanation": "Dua tujuan perlu dilihat bersama: serangan tetap dapat berkembang dan pertahanan lebih siap ketika bola hilang.",
+    "source_line": 105,
+    "testlet": "evaluasiformasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mencoba formasi lebar selama tiga putaran. Putaran pertama menghasilkan banyak jalur umpan tetapi beberapa penerima terlambat siap. Putaran kedua kesiapan membaik, namun ketika bola hilang semua pemain jauh dari sasaran sendiri. Putaran ketiga satu pemain diberi tugas dukungan lebih dalam; jalur serangan tetap tersedia dan pemulihan pertahanan lebih cepat. Lawan yang sama digunakan, tetapi tiga putaran belum cukup untuk kesimpulan umum.\n\nJika pemain dukungan lebih dalam terus berada terlalu jauh hingga tidak dapat menerima umpan, koreksi yang paling sesuai ialah ...",
+    "answer": "Menyesuaikan jaraknya agar tetap terhubung dengan serangan dan siap membantu pertahanan",
+    "wrong": [
+      "Menghapus tugas bertahan seluruh tim",
+      "Menyuruhnya tetap di luar jangkauan umpan",
+      "Memaksa semua pemain kembali berkumpul pada bola"
+    ],
+    "explanation": "Peran dukungan menyeimbangkan dua kebutuhan. Kedalaman berlebihan dapat memutus hubungan serangan sehingga jarak perlu diperbaiki.",
+    "source_line": 106,
+    "testlet": "evaluasiformasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu bermain pada lapangan lebar dengan sasaran di ujung. Lawan menjaga rapat bagian tengah tetapi lambat bergeser ke sisi jauh. Tim penyerang semula berhasil memindahkan bola melalui dua pemain dukungan. Pada putaran berikutnya lawan menempatkan satu penjaga untuk menutup umpan penghubung. Aturan permainan tidak berubah.\n\nRespons yang paling sesuai terhadap penutupan umpan penghubung ialah ...",
+    "answer": "Mencari sudut dukungan atau jalur alternatif sambil menilai ruang yang ditinggalkan penjaga tersebut",
+    "wrong": [
+      "Mengulang umpan yang sama tanpa memeriksa jalur",
+      "Menganggap keberhasilan putaran pertama menjamin putaran kedua",
+      "Menyuruh pemain sisi jauh keluar agar tidak dijaga"
+    ],
+    "explanation": "Perubahan penjagaan mengubah kelayakan pola. Tim perlu membaca jalur alternatif dan ruang baru, bukan menjalankan pola secara kaku.",
+    "source_line": 108,
+    "testlet": "adaptasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu bermain pada lapangan lebar dengan sasaran di ujung. Lawan menjaga rapat bagian tengah tetapi lambat bergeser ke sisi jauh. Tim penyerang semula berhasil memindahkan bola melalui dua pemain dukungan. Pada putaran berikutnya lawan menempatkan satu penjaga untuk menutup umpan penghubung. Aturan permainan tidak berubah.\n\nMengapa memindahkan bola ke sisi jauh sebelumnya masuk akal?",
+    "answer": "Pertahanan tengah rapat dan pergeseran lawan ke sisi jauh lambat pada pengamatan itu",
+    "wrong": [
+      "Semua umpan menyamping selalu menghasilkan angka",
+      "Pemain tengah tidak boleh menerima bola",
+      "Lapangan lebar membuat semua penjaga berhenti"
+    ],
+    "explanation": "Pilihan taktik terkait informasi tertentu tentang ruang dan respons lawan, bukan aturan universal bahwa umpan menyamping selalu terbaik.",
+    "source_line": 109,
+    "testlet": "adaptasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu bermain pada lapangan lebar dengan sasaran di ujung. Lawan menjaga rapat bagian tengah tetapi lambat bergeser ke sisi jauh. Tim penyerang semula berhasil memindahkan bola melalui dua pemain dukungan. Pada putaran berikutnya lawan menempatkan satu penjaga untuk menutup umpan penghubung. Aturan permainan tidak berubah.\n\nSeorang penyerang mengusulkan menggiring langsung ke tengah setelah penjaga penghubung bergeser keluar. Informasi apa paling penting sebelum menerima usul?",
+    "answer": "Apakah ruang tengah benar-benar terbuka dan tersedia dukungan jika jalur berikutnya tertutup",
+    "wrong": [
+      "Apakah pengusul paling lama menjadi kapten",
+      "Apakah pola awal pernah dipuji penonton",
+      "Apakah bola yang dipakai paling baru"
+    ],
+    "explanation": "Pergeseran satu penjaga mungkin membuka ruang, tetapi tim perlu memeriksa ancaman yang tersisa dan dukungan, bukan menganggap tengah otomatis aman.",
+    "source_line": 110,
+    "testlet": "adaptasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu bermain pada lapangan lebar dengan sasaran di ujung. Lawan menjaga rapat bagian tengah tetapi lambat bergeser ke sisi jauh. Tim penyerang semula berhasil memindahkan bola melalui dua pemain dukungan. Pada putaran berikutnya lawan menempatkan satu penjaga untuk menutup umpan penghubung. Aturan permainan tidak berubah.\n\nPelajaran taktis yang paling kuat dari perubahan antarputaran ialah ...",
+    "answer": "Rencana perlu diperbarui berdasarkan respons lawan sambil mempertahankan tujuan permainan",
+    "wrong": [
+      "Satu pola yang pernah berhasil harus dipakai tanpa perubahan",
+      "Membaca lawan hanya diperlukan sebelum pertandingan",
+      "Semua perubahan rencana menandakan latihan sebelumnya gagal"
+    ],
+    "explanation": "Interaksi dua tim membuat ruang dan pilihan terus berubah. Adaptasi mempertahankan tujuan melalui keputusan yang sesuai keadaan terbaru.",
+    "source_line": 111,
+    "testlet": "adaptasi"
+  }
+]

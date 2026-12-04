@@ -1,0 +1,36 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "67092df0f0c95bcc4d7aac183d5f96f15cd06027bd6c0911024559dcc8f8039a",
+  "sha256_images": {
+    "087-1.png": "95166d9d7f41afcbfa522311a3233d6a2d2fa53b016f2fef090706663a81ed11",
+    "097-1.png": "138340c645bcea78a32c8e6a7db678db254f44b5dedaacb45badd7b12ebfa35c"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Motif dan ragam hias dalam konteks sumber, identitas, pengembangan, pengulangan serta batas generalisasi budaya.",
+    "Butir Fase B memakai ID, versi isi dan opsi terbit yang sama setelah pencocokan topik. Catatan asal setiap butir dapat ditelusuri; tidak mengklon bank kelas 3.",
+    "Pilihan ganda melatih pengetahuan dan penalaran; asesmen praktik/portofolio tetap diperlukan. Tingkat sulit belum dikalibrasi empiris dan bukan klaim silabus olimpiade seni resmi."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "review_date": "2026-11-18",
+  "review_rounds": [
+    "Riset panduan 2025 dan pemetaan delapan materi kelas 4; butir Fase B dipilih berdasarkan topik serta catatan kurasi sumber.",
+    "Draf pelengkap ditinjau untuk syarat, satu kunci, pengecoh dan pembahasan; hitungan yang tidak selaras, izin katalog publik, serta durasi/sumber isyarat diperjelas sebelum ekspor final.",
+    "Audit seluruh 100 baris, opsi berbeda, kunci, 30/30/40, keunikan prompt, marker dan hash media. Pemeriksaan model terbatas serta verifier sumber dijalankan; gambar tahap ini dibuka."
+  ],
+  "verification_report": "../VERIFIKASI-INDEPENDEN.json",
+  "limitations": [
+    "Butir bersama mempertahankan isi dan versi terbit yang telah dikurasi; pemeriksaan tahap ini mencakup kecocokan topik, isi bank terkini, struktur/media, dan menjalankan ulang model sumber.",
+    "Model terbatas dan pemeriksaan editorial tidak menjamin kesulitan empiris atau bebas kesalahan mutlak. Tidak menggantikan praktik/portofolio seni."
+  ],
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

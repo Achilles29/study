@@ -1,0 +1,3565 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 3 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 3 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 3 dan 5 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 4 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 4 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 4 dan 6 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        4,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 5 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 5 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 5 dan 7 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 6 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 6 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 6 dan 8 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        6,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 7 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 7 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 7 dan 9 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 8 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 8 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 8 dan 10 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 9 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 9 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 9 dan 11 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        9,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 10 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 10 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 10 dan 12 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        10,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 11 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 11 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 11 dan 13 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        11,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 12 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Ada berapa jenis pemakan daun yang disebut?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Ulat dan belalang disebut sebagai pemakan daun pada model; organisme lain belum dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jalur-energi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaring makanan model kebun memuat 12 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Panah daun menuju ulat berarti …",
+    "answer": "ulat memperoleh makanan dari daun.",
+    "wrong": [
+      "daun memakan ulat.",
+      "ulat pasti penyebab tunggal jumlah daun.",
+      "energi mengalir dari ulat menjadi Matahari."
+    ],
+    "explanation": "Panah mengikuti aturan model dari makanan menuju pemakannya, bukan sekadar arah gerak organisme.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "arah-panah",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua petak kebun mempunyai 12 dan 14 belalang pada waktu pengamatan sama. Berapa jumlah yang tercatat?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Jumlah catatan dua petak diperoleh dengan menjumlahkan keduanya; bukan taksiran seluruh kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-petak",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        12,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 3 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 3 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 15 lalu 12 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 15,
+      "after": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 4 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 4 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 20 lalu 16 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 20,
+      "after": 16
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 5 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 5 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 25 lalu 20 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 25,
+      "after": 20
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 6 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 6 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 30 lalu 24 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 30,
+      "after": 24
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 7 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 7 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 35 lalu 28 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 35,
+      "after": 28
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 8 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 8 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 40 lalu 32 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 40,
+      "after": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 9 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 9 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 45 lalu 36 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 45,
+      "after": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 10 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 10 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 50 lalu 40 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 50,
+      "after": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 11 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 11 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 55 lalu 44 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 55,
+      "after": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 12 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Mengapa model ini bukan hanya satu rantai lurus?",
+    "answer": "ada dua jalur makanan dari daun ke burung.",
+    "wrong": [
+      "semua organisme memakan semua yang lain.",
+      "panah tidak mempunyai arti.",
+      "tidak ada hubungan antara organisme."
+    ],
+    "explanation": "Ulat dan belalang memberi dua jalur alternatif daun–pemakan–burung pada model tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "jaring-bukan-rantai",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring makanan model kebun memuat 12 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Burung berkurang. Prediksi yang paling berhati-hati ialah …",
+    "answer": "tekanan pemangsaan dapat berkurang, faktor lain perlu ditelaah.",
+    "wrong": [
+      "ulat pasti bertambah tanpa batas.",
+      "semua daun pasti habis pada hari itu.",
+      "tidak mungkin ada perubahan apa pun."
+    ],
+    "explanation": "Model memberi arah dugaan pengaruh, tetapi makanan, cuaca dan faktor lain dapat mengubah respons nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "prediksi-bersyarat",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah ulat tercatat 60 lalu 48 pada luas dan waktu pengamatan sebanding. Berapa persen penurunan terhadap awal?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penurunan a dari awal 5a sama dengan seperlima atau 20%; angka ini belum menjelaskan penyebabnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "perubahan-populasi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "percent_drop",
+      "before": 60,
+      "after": 48
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101309",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jejaring rekaan memakai panah dari makanan ke pemakan: rumput → belalang; rumput → kelinci; belalang → katak; belalang → burung; katak → ular; burung → ular. Daftar makanan dibatasi pada panah tersebut untuk soal ini. Tidak ada angka kebutuhan, jumlah populasi atau laju reproduksi yang diberikan.\n\nJika belalang tidak tersedia, konsumen mana kehilangan semua makanan langsung dalam daftar?\n[GAMBAR:1]",
+      "explanation": "Katak dan burung masing-masing hanya mempunyai belalang sebagai sumber langsung. Ular masih mempunyai dua jenis sumber yang tercantum, meskipun keduanya dapat ikut terpengaruh kemudian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "41c53fe0633df20f40656ead05800fb486bad20e50cd16656adf0e383eb8b18e",
+      "image_json": "{\"storage_key\":\"6517fe7b6658df4f20940d91c4af569a5df9a52aea60f161fc91b0f679ada386.png\",\"mime_type\":\"image\\/png\",\"byte_size\":33252,\"width\":1120,\"height\":680,\"sha256\":\"581193b82d9c2f4dc9efeea705385158e70a313e6ed38c09b3bb5979722a04a9\",\"original_name\":\"jejaring-kebun.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404467",
+          "question_id": "101309",
+          "option_text": "hanya ular",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404468",
+          "question_id": "101309",
+          "option_text": "rumput dan kelinci",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404469",
+          "question_id": "101309",
+          "option_text": "kelinci dan ular",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404470",
+          "question_id": "101309",
+          "option_text": "katak dan burung",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101309",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101309,
+      "content_version": 1,
+      "fingerprint": "41c53fe0633df20f40656ead05800fb486bad20e50cd16656adf0e383eb8b18e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 61,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101310",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jejaring rekaan memakai panah dari makanan ke pemakan: rumput → belalang; rumput → kelinci; belalang → katak; belalang → burung; katak → ular; burung → ular. Daftar makanan dibatasi pada panah tersebut untuk soal ini. Tidak ada angka kebutuhan, jumlah populasi atau laju reproduksi yang diberikan.\n\nMengapa ular tetap dapat terpengaruh walau tidak memakan belalang langsung?",
+      "explanation": "Hubungan berantai dapat menghasilkan dampak tidak langsung. Hilangnya pasokan bagi katak/burung dapat mengubah ketersediaan makanan ular.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "e644310f7c7d0a62f76d92f8efa2fdbc7c93f7bcd156929b4f9ac5c4005987f6",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404471",
+          "question_id": "101310",
+          "option_text": "semua panah selalu menuju ular langsung",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404472",
+          "question_id": "101310",
+          "option_text": "belalang menghasilkan energi baru bagi Matahari",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404473",
+          "question_id": "101310",
+          "option_text": "ular memakan rumput melalui kelinci pada gambar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404474",
+          "question_id": "101310",
+          "option_text": "kedua makanannya bergantung pada belalang",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101310",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101310,
+      "content_version": 1,
+      "fingerprint": "e644310f7c7d0a62f76d92f8efa2fdbc7c93f7bcd156929b4f9ac5c4005987f6",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 62,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101311",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jejaring rekaan memakai panah dari makanan ke pemakan: rumput → belalang; rumput → kelinci; belalang → katak; belalang → burung; katak → ular; burung → ular. Daftar makanan dibatasi pada panah tersebut untuk soal ini. Tidak ada angka kebutuhan, jumlah populasi atau laju reproduksi yang diberikan.\n\nOrganisme mana tidak mempunyai jalur makanan menuju ular pada daftar ini?",
+      "explanation": "Tidak ada panah dari kelinci ke pemakan lain dalam daftar. Ini batas model, bukan pernyataan bahwa kelinci tidak pernah dimangsa di alam.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "d32b16d95319a5451f9fa4e8dd05e16cedfd42c801b23eb23ea99d5b37604f71",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404475",
+          "question_id": "101311",
+          "option_text": "burung",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404476",
+          "question_id": "101311",
+          "option_text": "katak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404477",
+          "question_id": "101311",
+          "option_text": "belalang",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404478",
+          "question_id": "101311",
+          "option_text": "kelinci",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101311",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101311,
+      "content_version": 1,
+      "fingerprint": "d32b16d95319a5451f9fa4e8dd05e16cedfd42c801b23eb23ea99d5b37604f71",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 63,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101312",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jejaring rekaan memakai panah dari makanan ke pemakan: rumput → belalang; rumput → kelinci; belalang → katak; belalang → burung; katak → ular; burung → ular. Daftar makanan dibatasi pada panah tersebut untuk soal ini. Tidak ada angka kebutuhan, jumlah populasi atau laju reproduksi yang diberikan.\n\nApakah berkurangnya ular pasti membuat katak dan burung bertambah dengan jumlah sama?",
+      "explanation": "Jejaring menunjukkan hubungan, bukan besarnya perubahan populasi. Persediaan makanan, habitat dan faktor lain dapat membedakan respons.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "a6e30da0011de02b105045b57c16a1c3f8869c996bb4f7a5c23c960f15500dbc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404479",
+          "question_id": "101312",
+          "option_text": "tidak; seluruh katak pasti berubah menjadi burung",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404480",
+          "question_id": "101312",
+          "option_text": "ya; semua pemakan mempunyai laju tumbuh identik",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404481",
+          "question_id": "101312",
+          "option_text": "tidak; besar respons belum diketahui",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "404482",
+          "question_id": "101312",
+          "option_text": "ya; dua panah berarti dua populasi wajib sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101312",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101312,
+      "content_version": 1,
+      "fingerprint": "a6e30da0011de02b105045b57c16a1c3f8869c996bb4f7a5c23c960f15500dbc",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 64,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101313",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jejaring rekaan memakai panah dari makanan ke pemakan: rumput → belalang; rumput → kelinci; belalang → katak; belalang → burung; katak → ular; burung → ular. Daftar makanan dibatasi pada panah tersebut untuk soal ini. Tidak ada angka kebutuhan, jumlah populasi atau laju reproduksi yang diberikan.\n\nPelestarian yang hanya menambah tempat untuk ular belum tentu memulihkan jejaring karena ....",
+      "explanation": "Kondisi predator berhubungan dengan sumber makanannya, yang pada akhirnya terkait produsen. Melihat satu jenis tempat tanpa pasokan belum lengkap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "cf9ec3dcd52d1cdb4ae02bbeaa670e88b6f57627ab84b9fa13ca9560d42ff320",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404483",
+          "question_id": "101313",
+          "option_text": "semua hewan dapat menggantikan peran rumput",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404484",
+          "question_id": "101313",
+          "option_text": "pasokan pada tingkat lain juga diperlukan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "404485",
+          "question_id": "101313",
+          "option_text": "organisme puncak tidak memerlukan makanan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404486",
+          "question_id": "101313",
+          "option_text": "jumlah tempat saja menentukan semua populasi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101313",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101313,
+      "content_version": 1,
+      "fingerprint": "cf9ec3dcd52d1cdb4ae02bbeaa670e88b6f57627ab84b9fa13ca9560d42ff320",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 65,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101314",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua rencana kebun dinilai dari data simulasi. A biaya 6 kupon, menyediakan 8 petak bunga untuk penyerbuk tetapi 0 tempat bersarang bagi burung jenis X. B biaya 8, menyediakan 6 petak bunga dan 2 tempat bersarang. Kebutuhan proyek: sedikitnya 5 petak bunga dan 2 tempat bersarang, biaya paling banyak 8. Tidak ada rencana gabungan dalam pilihan ini.\n\nRencana yang memenuhi seluruh kebutuhan ialah ....",
+      "explanation": "A gagal pada syarat dua tempat bersarang, walaupun bunga lebih banyak dan biaya lebih rendah. B memenuhi 6≥5,2≥2,8≤8.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "f4e65f121fcc7b9a4bb46cf1ad3f9787cc3ae4b6a98b6790f0f3f0990a8a2760",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404487",
+          "question_id": "101314",
+          "option_text": "A",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404488",
+          "question_id": "101314",
+          "option_text": "keduanya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404489",
+          "question_id": "101314",
+          "option_text": "B",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "404490",
+          "question_id": "101314",
+          "option_text": "tidak satu pun",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101314",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101314,
+      "content_version": 1,
+      "fingerprint": "f4e65f121fcc7b9a4bb46cf1ad3f9787cc3ae4b6a98b6790f0f3f0990a8a2760",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 66,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101315",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua rencana kebun dinilai dari data simulasi. A biaya 6 kupon, menyediakan 8 petak bunga untuk penyerbuk tetapi 0 tempat bersarang bagi burung jenis X. B biaya 8, menyediakan 6 petak bunga dan 2 tempat bersarang. Kebutuhan proyek: sedikitnya 5 petak bunga dan 2 tempat bersarang, biaya paling banyak 8. Tidak ada rencana gabungan dalam pilihan ini.\n\nApa kekeliruan jika A dipilih hanya karena bunga lebih banyak?",
+      "explanation": "Keunggulan pada satu sumber daya tidak menutupi kekurangan pada syarat wajib yang lain. Konservasi mempertimbangkan beberapa kebutuhan jenis berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "f046f4ed52832651ad01366fffb80cbb48539aa0e238282a5c8b10d6e5b79c78",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404491",
+          "question_id": "101315",
+          "option_text": "memakai informasi tentang penyerbuk",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404492",
+          "question_id": "101315",
+          "option_text": "mengabaikan syarat tempat bersarang",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "404493",
+          "question_id": "101315",
+          "option_text": "menghitung delapan bunga lebih banyak daripada enam",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404494",
+          "question_id": "101315",
+          "option_text": "mencatat biaya A lebih rendah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101315",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101315,
+      "content_version": 1,
+      "fingerprint": "f046f4ed52832651ad01366fffb80cbb48539aa0e238282a5c8b10d6e5b79c78",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 67,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101316",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua rencana kebun dinilai dari data simulasi. A biaya 6 kupon, menyediakan 8 petak bunga untuk penyerbuk tetapi 0 tempat bersarang bagi burung jenis X. B biaya 8, menyediakan 6 petak bunga dan 2 tempat bersarang. Kebutuhan proyek: sedikitnya 5 petak bunga dan 2 tempat bersarang, biaya paling banyak 8. Tidak ada rencana gabungan dalam pilihan ini.\n\nJika batas biaya turun menjadi 7 sementara dua syarat habitat tetap, hasilnya ....",
+      "explanation": "B melewati biaya, sedangkan A tetap tidak menyediakan tempat bersarang. Perubahan batas memerlukan rencana baru, bukan menghapus kebutuhan habitat tanpa penjelasan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "711ccd864b96f694b566f00566293a1139706e6153a2edbf10614d3a62a72e00",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404495",
+          "question_id": "101316",
+          "option_text": "B tetap lolos karena bunga cukup",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404496",
+          "question_id": "101316",
+          "option_text": "A kini memenuhi semua syarat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404497",
+          "question_id": "101316",
+          "option_text": "keduanya lolos dengan jumlah bunga lama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404498",
+          "question_id": "101316",
+          "option_text": "belum ada pilihan yang memenuhi semuanya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101316",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101316,
+      "content_version": 1,
+      "fingerprint": "711ccd864b96f694b566f00566293a1139706e6153a2edbf10614d3a62a72e00",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 68,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101317",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua rencana kebun dinilai dari data simulasi. A biaya 6 kupon, menyediakan 8 petak bunga untuk penyerbuk tetapi 0 tempat bersarang bagi burung jenis X. B biaya 8, menyediakan 6 petak bunga dan 2 tempat bersarang. Kebutuhan proyek: sedikitnya 5 petak bunga dan 2 tempat bersarang, biaya paling banyak 8. Tidak ada rencana gabungan dalam pilihan ini.\n\nPengamatan lanjutan apa paling membantu menilai fungsi dua tempat bersarang B?",
+      "explanation": "Keberadaan bangunan belum memastikan fungsi bagi jenis sasaran. Akses, penggunaan dan kondisi aman lebih langsung menguji tujuan konservasi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "0cc9852991203e369b8d6e2778492f2a8e22ceb00a7c12a4e2ab12ac2c4ff005",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404499",
+          "question_id": "101317",
+          "option_text": "berapa banyak huruf pada nama kebun",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404500",
+          "question_id": "101317",
+          "option_text": "akses dan penggunaan sarang oleh X",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "404501",
+          "question_id": "101317",
+          "option_text": "berapa banyak salinan poster rancangan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404502",
+          "question_id": "101317",
+          "option_text": "berapa cerah cat tempat bersarang menurut pembuat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101317",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101317,
+      "content_version": 1,
+      "fingerprint": "0cc9852991203e369b8d6e2778492f2a8e22ceb00a7c12a4e2ab12ac2c4ff005",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 69,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101318",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua rencana kebun dinilai dari data simulasi. A biaya 6 kupon, menyediakan 8 petak bunga untuk penyerbuk tetapi 0 tempat bersarang bagi burung jenis X. B biaya 8, menyediakan 6 petak bunga dan 2 tempat bersarang. Kebutuhan proyek: sedikitnya 5 petak bunga dan 2 tempat bersarang, biaya paling banyak 8. Tidak ada rencana gabungan dalam pilihan ini.\n\nMengapa hasil kebun ini tidak menjamin semua burung terbantu?",
+      "explanation": "Rencana menyebut burung X dengan kebutuhan tertentu. Perluasan ke jenis lain memerlukan informasi kebutuhan serta dampaknya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "5a3554ed9d2cc38657faae28609ebc9b556d0947ee626b406bb07ac02cb96c04",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404503",
+          "question_id": "101318",
+          "option_text": "kebutuhan jenis lain belum dinilai",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "404504",
+          "question_id": "101318",
+          "option_text": "semua jenis mempunyai makanan identik",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404505",
+          "question_id": "101318",
+          "option_text": "semua burung tidak memerlukan habitat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404506",
+          "question_id": "101318",
+          "option_text": "dua tempat bersarang pasti merugikan seluruh burung",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101318",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101318,
+      "content_version": 1,
+      "fingerprint": "5a3554ed9d2cc38657faae28609ebc9b556d0947ee626b406bb07ac02cb96c04",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 70,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101319",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tabel habitat rekaan menunjukkan jumlah tumbuhan muda setelah musim kering. Lokasi P: semula 20, bertahan 12; Q: semula 10, bertahan 8. P diberi penutup tanah tetapi lebih panas; Q tanpa penutup tetapi teduh. Hasil sah, namun kondisi lokasi tidak disamakan.\n\nPerbandingan bagian yang bertahan ialah ....",
+      "explanation": "Bagian bertahan adalah jumlah akhir dibagi awal. P tiga perlima, Q empat perlima. Membandingkan jumlah akhir saja mengabaikan populasi awal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "fd607208f9cd891035d68dfa0810e8b66300a347d5dad721a45b63921c1684c3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404507",
+          "question_id": "101319",
+          "option_text": "P 20/12, Q 10/8; P lebih besar",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404508",
+          "question_id": "101319",
+          "option_text": "keduanya sama karena selisih awal berbeda 10",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404509",
+          "question_id": "101319",
+          "option_text": "P lebih besar karena 12 lebih banyak daripada 8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404510",
+          "question_id": "101319",
+          "option_text": "P 12/20, Q 8/10; Q lebih besar bagiannya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101319",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101319,
+      "content_version": 1,
+      "fingerprint": "fd607208f9cd891035d68dfa0810e8b66300a347d5dad721a45b63921c1684c3",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 71,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101320",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tabel habitat rekaan menunjukkan jumlah tumbuhan muda setelah musim kering. Lokasi P: semula 20, bertahan 12; Q: semula 10, bertahan 8. P diberi penutup tanah tetapi lebih panas; Q tanpa penutup tetapi teduh. Hasil sah, namun kondisi lokasi tidak disamakan.\n\nApakah tabel membuktikan penutup tanah menurunkan ketahanan?",
+      "explanation": "Kondisi penutup tidak terpisah dari suhu/teduh. Data menunjukkan perbedaan, bukan penyebab tunggalnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "de49348915ea209d9a1cb5e3633d0a0a9463d543934ee0cf0a0582bd601ca5de",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404511",
+          "question_id": "101320",
+          "option_text": "ya; Q mempunyai bagian bertahan lebih tinggi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404512",
+          "question_id": "101320",
+          "option_text": "tidak; semua hasil P harus dibuang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404513",
+          "question_id": "101320",
+          "option_text": "belum; keteduhan dan suhu ikut berbeda",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "404514",
+          "question_id": "101320",
+          "option_text": "ya; dua lokasi cukup menutup semua penyebab",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101320",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101320,
+      "content_version": 1,
+      "fingerprint": "de49348915ea209d9a1cb5e3633d0a0a9463d543934ee0cf0a0582bd601ca5de",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 72,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101321",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tabel habitat rekaan menunjukkan jumlah tumbuhan muda setelah musim kering. Lokasi P: semula 20, bertahan 12; Q: semula 10, bertahan 8. P diberi penutup tanah tetapi lebih panas; Q tanpa penutup tetapi teduh. Hasil sah, namun kondisi lokasi tidak disamakan.\n\nRancangan pembeda yang lebih tepat ialah ....",
+      "explanation": "Pembanding perlu memisahkan penutup dari faktor lingkungan yang lain. Hasil kegagalan juga perlu dicatat, bukan dipilih sesudah terlihat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "64434b893e672f6c559aa9efc8fb25dd625a563a564d33a18ffb0a32b52b849e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404515",
+          "question_id": "101321",
+          "option_text": "membandingkan P lama dengan Q tahun lain tanpa catatan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404516",
+          "question_id": "101321",
+          "option_text": "memilih hanya tumbuhan yang sudah bertahan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404517",
+          "question_id": "101321",
+          "option_text": "penutup berbeda, cahaya/air sebanding",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "404518",
+          "question_id": "101321",
+          "option_text": "dua jenis tanaman berbeda di dua suhu berbeda",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101321",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101321,
+      "content_version": 1,
+      "fingerprint": "64434b893e672f6c559aa9efc8fb25dd625a563a564d33a18ffb0a32b52b849e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 73,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101322",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tabel habitat rekaan menunjukkan jumlah tumbuhan muda setelah musim kering. Lokasi P: semula 20, bertahan 12; Q: semula 10, bertahan 8. P diberi penutup tanah tetapi lebih panas; Q tanpa penutup tetapi teduh. Hasil sah, namun kondisi lokasi tidak disamakan.\n\nJumlah tumbuhan yang tidak bertahan pada kedua lokasi ialah ....",
+      "explanation": "Kurangkan yang bertahan dari awal:20−12=8 dan 10−8=2. Angka ini berbeda dari bagian relatif yang dipakai pada pertanyaan pertama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "02b90813f14433e29e3a4c1c6153776af57a9c114c34944438c2b2b873c4df6f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404519",
+          "question_id": "101322",
+          "option_text": "P 12, Q 8",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404520",
+          "question_id": "101322",
+          "option_text": "P 20, Q 10",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404521",
+          "question_id": "101322",
+          "option_text": "P 8, Q 8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404522",
+          "question_id": "101322",
+          "option_text": "P 8, Q 2",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101322",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101322,
+      "content_version": 1,
+      "fingerprint": "02b90813f14433e29e3a4c1c6153776af57a9c114c34944438c2b2b873c4df6f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 74,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101323",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tabel habitat rekaan menunjukkan jumlah tumbuhan muda setelah musim kering. Lokasi P: semula 20, bertahan 12; Q: semula 10, bertahan 8. P diberi penutup tanah tetapi lebih panas; Q tanpa penutup tetapi teduh. Hasil sah, namun kondisi lokasi tidak disamakan.\n\nJika ingin menilai ketahanan jenis berbeda, informasi tambahan utama ialah ....",
+      "explanation": "Tabel belum menyatakan semua jenis sama. Identitas dan kondisi membantu membatasi cakupan serta merancang perbandingan antartumbuhan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "e29b02c25b3b94422c8741ca2611a8666c9b6da759194412117f4b6ea9a29863",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404523",
+          "question_id": "101323",
+          "option_text": "jenis tanaman dan respons yang terukur",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "404524",
+          "question_id": "101323",
+          "option_text": "jumlah pengamat tanpa keterangan metode",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404525",
+          "question_id": "101323",
+          "option_text": "nomor halaman laporan saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404526",
+          "question_id": "101323",
+          "option_text": "warna kupon biaya pengamatan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101323",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101323,
+      "content_version": 1,
+      "fingerprint": "e29b02c25b3b94422c8741ca2611a8666c9b6da759194412117f4b6ea9a29863",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 75,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101324",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam simulasi tumbuhan, sifat daun sempit telah ada pada sebagian individu sejak awal. Setelah beberapa musim kering, individu bersifat itu lebih banyak meninggalkan keturunan pada kondisi yang dimodelkan. Perubahan berlangsung antargenerasi; tidak dinyatakan bahwa setiap tumbuhan mengubah daun karena keinginan.\n\nPenjelasan yang mengikuti model ialah ....",
+      "explanation": "Model menyebut variasi awal dan perbedaan keberhasilan antargenerasi. Itu berbeda dari perubahan disengaja atau serentak pada semua individu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "2447db8e109f8bdce2e0c9dc8637d5211fbb9f95e24c8ceb23792e059f51d080",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404527",
+          "question_id": "101324",
+          "option_text": "semua daun berubah serentak karena tumbuhan memilihnya",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404528",
+          "question_id": "101324",
+          "option_text": "variasi awal berkaitan keberhasilan keturunan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "404529",
+          "question_id": "101324",
+          "option_text": "setiap daun lebar langsung menjadi daun sempit dalam sehari",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404530",
+          "question_id": "101324",
+          "option_text": "musim kering menciptakan sifat identik pada semua individu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101324",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101324,
+      "content_version": 1,
+      "fingerprint": "2447db8e109f8bdce2e0c9dc8637d5211fbb9f95e24c8ceb23792e059f51d080",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 76,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101325",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam simulasi tumbuhan, sifat daun sempit telah ada pada sebagian individu sejak awal. Setelah beberapa musim kering, individu bersifat itu lebih banyak meninggalkan keturunan pada kondisi yang dimodelkan. Perubahan berlangsung antargenerasi; tidak dinyatakan bahwa setiap tumbuhan mengubah daun karena keinginan.\n\nData mana paling membantu memeriksa perubahan antargenerasi?",
+      "explanation": "Membandingkan bagian sifat pada generasi berbeda menilai pola yang diklaim. Pengamatan satu individu tidak mencakup perubahan komposisi populasi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "206afe026b75dd3313fb6c6f0f020f21e6df6b8475bdbe2c908b3951e33a4318",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404531",
+          "question_id": "101325",
+          "option_text": "bagian sifat pada induk dan keturunan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "404532",
+          "question_id": "101325",
+          "option_text": "jumlah daun jatuh tanpa mengetahui sifat induknya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404533",
+          "question_id": "101325",
+          "option_text": "warna label pot pada akhir musim",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404534",
+          "question_id": "101325",
+          "option_text": "tinggi satu individu hanya pada siang hari",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101325",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101325,
+      "content_version": 1,
+      "fingerprint": "206afe026b75dd3313fb6c6f0f020f21e6df6b8475bdbe2c908b3951e33a4318",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 77,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101326",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam simulasi tumbuhan, sifat daun sempit telah ada pada sebagian individu sejak awal. Setelah beberapa musim kering, individu bersifat itu lebih banyak meninggalkan keturunan pada kondisi yang dimodelkan. Perubahan berlangsung antargenerasi; tidak dinyatakan bahwa setiap tumbuhan mengubah daun karena keinginan.\n\nApakah sifat yang menguntungkan pada musim kering pasti terbaik pada semua habitat?",
+      "explanation": "Keuntungan suatu sifat perlu dihubungkan dengan kondisi tertentu. Model tidak menyatakan satu bentuk daun selalu unggul di semua lingkungan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "aa5a6b21d6bf6ac06e9d28e581361c69e1a8aa089d3744fb4633d702f2bf16dd",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404535",
+          "question_id": "101326",
+          "option_text": "tidak; semua sifat yang berguna pasti merugikan di tempat sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404536",
+          "question_id": "101326",
+          "option_text": "tidak; keuntungan bergantung kondisi dan kebutuhan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "404537",
+          "question_id": "101326",
+          "option_text": "ya; habitat tidak memengaruhi keberhasilan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404538",
+          "question_id": "101326",
+          "option_text": "ya; satu hasil baik berlaku untuk seluruh lingkungan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101326",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101326,
+      "content_version": 1,
+      "fingerprint": "aa5a6b21d6bf6ac06e9d28e581361c69e1a8aa089d3744fb4633d702f2bf16dd",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 78,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101327",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam simulasi tumbuhan, sifat daun sempit telah ada pada sebagian individu sejak awal. Setelah beberapa musim kering, individu bersifat itu lebih banyak meninggalkan keturunan pada kondisi yang dimodelkan. Perubahan berlangsung antargenerasi; tidak dinyatakan bahwa setiap tumbuhan mengubah daun karena keinginan.\n\nMengapa pemilihan satu tumbuhan tinggi saja belum menunjukkan pola populasi?",
+      "explanation": "Klaim menyangkut perubahan komposisi sifat antargenerasi, bukan prestasi satu tanaman. Perlu catatan kelompok dan keturunan yang sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "9d51be360366a762177230acc5f309714d5e371eb383f6f6265b203c6c1195b0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404539",
+          "question_id": "101327",
+          "option_text": "satu tumbuhan mewakili seluruh keturunan tanpa pengecekan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404540",
+          "question_id": "101327",
+          "option_text": "tinggi tanaman tidak pernah dapat diukur",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404541",
+          "question_id": "101327",
+          "option_text": "satu individu bukan komposisi populasi",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "404542",
+          "question_id": "101327",
+          "option_text": "semua individu selalu mempunyai tinggi sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101327",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101327,
+      "content_version": 1,
+      "fingerprint": "9d51be360366a762177230acc5f309714d5e371eb383f6f6265b203c6c1195b0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 79,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101328",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam simulasi tumbuhan, sifat daun sempit telah ada pada sebagian individu sejak awal. Setelah beberapa musim kering, individu bersifat itu lebih banyak meninggalkan keturunan pada kondisi yang dimodelkan. Perubahan berlangsung antargenerasi; tidak dinyatakan bahwa setiap tumbuhan mengubah daun karena keinginan.\n\nJika semua individu yang ada mati sebelum menghasilkan keturunan, apa batas kesimpulan tentang penyesuaian pada model?",
+      "explanation": "Perubahan yang menguntungkan tidak menjamin keselamatan setiap populasi ketika tekanan terlalu besar. Kelangsungan memerlukan individu yang bertahan dan bereproduksi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-26.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 23:28:52",
+      "updated_at": "2026-11-25 23:28:52",
+      "answer_key": null,
+      "fingerprint": "2808ef6c5c2b578b2bc5291df3f57e0d31c567d3f8d0504dc5e47decac3d4785",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "404543",
+          "question_id": "101328",
+          "option_text": "perubahan lingkungan selalu menunggu organisme siap",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "404544",
+          "question_id": "101328",
+          "option_text": "semua individu pasti hidup kembali dengan daun baru",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "404545",
+          "question_id": "101328",
+          "option_text": "kematian membuktikan variasi awal tidak pernah ada",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "404546",
+          "question_id": "101328",
+          "option_text": "kelangsungan populasi belum terjamin",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101328",
+          "subject_id": "40",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101328,
+      "content_version": 1,
+      "fingerprint": "2808ef6c5c2b578b2bc5291df3f57e0d31c567d3f8d0504dc5e47decac3d4785",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-ekosistem-adaptasi-dan-perubahan-iklim",
+      "number": 80,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model terbatas, satu burung memerlukan 3 unit makanan. Ada 4 burung; ulat menyediakan 6 unit, belalang 9. Jika hanya dua sumber ini dihitung, berapa surplus makanan dibanding kebutuhan?\n\n[GAMBAR: smp7-tahap5-sains-olimpiade-ipa-03.png]",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Ketersediaan 5a, kebutuhan 4a. Surplus a pada model; ini bukan jaminan semua individu memperoleh makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-sumber-makanan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "resource_surplus",
+      "sources": [
+        6,
+        9
+      ],
+      "count": 4,
+      "per": 3
+    },
+    "new_images": {
+      "smp7-tahap5-sains-olimpiade-ipa-03.png": "/www/wwwroot/study/scripts/smp7_stage5/images/sains-olimpiade-ipa-03.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 3 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Setelah hari hujan, jumlah ulat menurun dan burung bertambah. Apa yang belum terbukti?",
+    "answer": "bahwa pertambahan burung menjadi satu-satunya penyebab penurunan ulat.",
+    "wrong": [
+      "bahwa dua perubahan dapat dicatat pada waktu berdekatan.",
+      "bahwa cuaca perlu dicatat saat menafsirkan hasil.",
+      "bahwa model memiliki keterbatasan cakupan."
+    ],
+    "explanation": "Kejadian bersamaan belum memisahkan pengaruh pemangsaan, cuaca, pengamatan, dan faktor lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "korelasi-kebun",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Petak P luas 3 m² mempunyai 12 belalang. Q luas 5 m² mempunyai 15 belalang. Berapa selisih kepadatan P−Q per m²?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Kepadatan P=4 dan Q=3 belalang per m²; selisihnya satu. Jumlah mentah tidak dipakai untuk membandingkan luas berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kepadatan-sebanding",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_difference",
+      "counts": [
+        12,
+        15
+      ],
+      "areas": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 3 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Pada satu petak, pelindung tanaman dan penyiraman berubah sekaligus. Hasil daun lebih utuh. Kesimpulan yang sah ialah …",
+    "answer": "pengaruh tiap perubahan belum dapat dipisahkan.",
+    "wrong": [
+      "pelindung saja pasti menjadi penyebab tunggal.",
+      "penyiraman saja pasti menjadi penyebab tunggal.",
+      "perubahan bersamaan membuktikan semua faktor terkendali."
+    ],
+    "explanation": "Dua faktor berubah bersama; perlu pembanding yang sesuai untuk menilai pengaruh masing-masing.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "intervensi-bercampur",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model terbatas, satu burung memerlukan 4 unit makanan. Ada 4 burung; ulat menyediakan 8 unit, belalang 12. Jika hanya dua sumber ini dihitung, berapa surplus makanan dibanding kebutuhan?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Ketersediaan 5a, kebutuhan 4a. Surplus a pada model; ini bukan jaminan semua individu memperoleh makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-sumber-makanan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "resource_surplus",
+      "sources": [
+        8,
+        12
+      ],
+      "count": 4,
+      "per": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 4 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Setelah hari hujan, jumlah ulat menurun dan burung bertambah. Apa yang belum terbukti?",
+    "answer": "bahwa pertambahan burung menjadi satu-satunya penyebab penurunan ulat.",
+    "wrong": [
+      "bahwa dua perubahan dapat dicatat pada waktu berdekatan.",
+      "bahwa cuaca perlu dicatat saat menafsirkan hasil.",
+      "bahwa model memiliki keterbatasan cakupan."
+    ],
+    "explanation": "Kejadian bersamaan belum memisahkan pengaruh pemangsaan, cuaca, pengamatan, dan faktor lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "korelasi-kebun",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Petak P luas 4 m² mempunyai 16 belalang. Q luas 6 m² mempunyai 18 belalang. Berapa selisih kepadatan P−Q per m²?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Kepadatan P=4 dan Q=3 belalang per m²; selisihnya satu. Jumlah mentah tidak dipakai untuk membandingkan luas berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kepadatan-sebanding",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_difference",
+      "counts": [
+        16,
+        18
+      ],
+      "areas": [
+        4,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 4 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Pada satu petak, pelindung tanaman dan penyiraman berubah sekaligus. Hasil daun lebih utuh. Kesimpulan yang sah ialah …",
+    "answer": "pengaruh tiap perubahan belum dapat dipisahkan.",
+    "wrong": [
+      "pelindung saja pasti menjadi penyebab tunggal.",
+      "penyiraman saja pasti menjadi penyebab tunggal.",
+      "perubahan bersamaan membuktikan semua faktor terkendali."
+    ],
+    "explanation": "Dua faktor berubah bersama; perlu pembanding yang sesuai untuk menilai pengaruh masing-masing.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "intervensi-bercampur",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model terbatas, satu burung memerlukan 5 unit makanan. Ada 4 burung; ulat menyediakan 10 unit, belalang 15. Jika hanya dua sumber ini dihitung, berapa surplus makanan dibanding kebutuhan?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Ketersediaan 5a, kebutuhan 4a. Surplus a pada model; ini bukan jaminan semua individu memperoleh makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-sumber-makanan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "resource_surplus",
+      "sources": [
+        10,
+        15
+      ],
+      "count": 4,
+      "per": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 5 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Setelah hari hujan, jumlah ulat menurun dan burung bertambah. Apa yang belum terbukti?",
+    "answer": "bahwa pertambahan burung menjadi satu-satunya penyebab penurunan ulat.",
+    "wrong": [
+      "bahwa dua perubahan dapat dicatat pada waktu berdekatan.",
+      "bahwa cuaca perlu dicatat saat menafsirkan hasil.",
+      "bahwa model memiliki keterbatasan cakupan."
+    ],
+    "explanation": "Kejadian bersamaan belum memisahkan pengaruh pemangsaan, cuaca, pengamatan, dan faktor lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "korelasi-kebun",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Petak P luas 5 m² mempunyai 20 belalang. Q luas 7 m² mempunyai 21 belalang. Berapa selisih kepadatan P−Q per m²?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Kepadatan P=4 dan Q=3 belalang per m²; selisihnya satu. Jumlah mentah tidak dipakai untuk membandingkan luas berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kepadatan-sebanding",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_difference",
+      "counts": [
+        20,
+        21
+      ],
+      "areas": [
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 5 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Pada satu petak, pelindung tanaman dan penyiraman berubah sekaligus. Hasil daun lebih utuh. Kesimpulan yang sah ialah …",
+    "answer": "pengaruh tiap perubahan belum dapat dipisahkan.",
+    "wrong": [
+      "pelindung saja pasti menjadi penyebab tunggal.",
+      "penyiraman saja pasti menjadi penyebab tunggal.",
+      "perubahan bersamaan membuktikan semua faktor terkendali."
+    ],
+    "explanation": "Dua faktor berubah bersama; perlu pembanding yang sesuai untuk menilai pengaruh masing-masing.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "intervensi-bercampur",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model terbatas, satu burung memerlukan 6 unit makanan. Ada 4 burung; ulat menyediakan 12 unit, belalang 18. Jika hanya dua sumber ini dihitung, berapa surplus makanan dibanding kebutuhan?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Ketersediaan 5a, kebutuhan 4a. Surplus a pada model; ini bukan jaminan semua individu memperoleh makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-sumber-makanan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "resource_surplus",
+      "sources": [
+        12,
+        18
+      ],
+      "count": 4,
+      "per": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 6 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Setelah hari hujan, jumlah ulat menurun dan burung bertambah. Apa yang belum terbukti?",
+    "answer": "bahwa pertambahan burung menjadi satu-satunya penyebab penurunan ulat.",
+    "wrong": [
+      "bahwa dua perubahan dapat dicatat pada waktu berdekatan.",
+      "bahwa cuaca perlu dicatat saat menafsirkan hasil.",
+      "bahwa model memiliki keterbatasan cakupan."
+    ],
+    "explanation": "Kejadian bersamaan belum memisahkan pengaruh pemangsaan, cuaca, pengamatan, dan faktor lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "korelasi-kebun",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Petak P luas 6 m² mempunyai 24 belalang. Q luas 8 m² mempunyai 24 belalang. Berapa selisih kepadatan P−Q per m²?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Kepadatan P=4 dan Q=3 belalang per m²; selisihnya satu. Jumlah mentah tidak dipakai untuk membandingkan luas berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kepadatan-sebanding",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_difference",
+      "counts": [
+        24,
+        24
+      ],
+      "areas": [
+        6,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 6 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Pada satu petak, pelindung tanaman dan penyiraman berubah sekaligus. Hasil daun lebih utuh. Kesimpulan yang sah ialah …",
+    "answer": "pengaruh tiap perubahan belum dapat dipisahkan.",
+    "wrong": [
+      "pelindung saja pasti menjadi penyebab tunggal.",
+      "penyiraman saja pasti menjadi penyebab tunggal.",
+      "perubahan bersamaan membuktikan semua faktor terkendali."
+    ],
+    "explanation": "Dua faktor berubah bersama; perlu pembanding yang sesuai untuk menilai pengaruh masing-masing.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "intervensi-bercampur",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model terbatas, satu burung memerlukan 7 unit makanan. Ada 4 burung; ulat menyediakan 14 unit, belalang 21. Jika hanya dua sumber ini dihitung, berapa surplus makanan dibanding kebutuhan?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Ketersediaan 5a, kebutuhan 4a. Surplus a pada model; ini bukan jaminan semua individu memperoleh makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-sumber-makanan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "resource_surplus",
+      "sources": [
+        14,
+        21
+      ],
+      "count": 4,
+      "per": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 7 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Setelah hari hujan, jumlah ulat menurun dan burung bertambah. Apa yang belum terbukti?",
+    "answer": "bahwa pertambahan burung menjadi satu-satunya penyebab penurunan ulat.",
+    "wrong": [
+      "bahwa dua perubahan dapat dicatat pada waktu berdekatan.",
+      "bahwa cuaca perlu dicatat saat menafsirkan hasil.",
+      "bahwa model memiliki keterbatasan cakupan."
+    ],
+    "explanation": "Kejadian bersamaan belum memisahkan pengaruh pemangsaan, cuaca, pengamatan, dan faktor lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "korelasi-kebun",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Petak P luas 7 m² mempunyai 28 belalang. Q luas 9 m² mempunyai 27 belalang. Berapa selisih kepadatan P−Q per m²?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Kepadatan P=4 dan Q=3 belalang per m²; selisihnya satu. Jumlah mentah tidak dipakai untuk membandingkan luas berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kepadatan-sebanding",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_difference",
+      "counts": [
+        28,
+        27
+      ],
+      "areas": [
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring makanan model kebun memuat 7 petak pengamatan: daun dimakan ulat dan belalang; ulat serta belalang dimakan burung. Tanda panah dari makanan menuju pemakan. Data ini belum mencakup seluruh organisme kebun. Pada satu petak, pelindung tanaman dan penyiraman berubah sekaligus. Hasil daun lebih utuh. Kesimpulan yang sah ialah …",
+    "answer": "pengaruh tiap perubahan belum dapat dipisahkan.",
+    "wrong": [
+      "pelindung saja pasti menjadi penyebab tunggal.",
+      "penyiraman saja pasti menjadi penyebab tunggal.",
+      "perubahan bersamaan membuktikan semua faktor terkendali."
+    ],
+    "explanation": "Dua faktor berubah bersama; perlu pembanding yang sesuai untuk menilai pengaruh masing-masing.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "intervensi-bercampur",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  }
+]

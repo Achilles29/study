@@ -1,0 +1,96 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "944e7cfa7be84477b074b6be8f3a3c7e92d36975a88e7635e2e390ec77fec85f",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "C": 25,
+    "B": 25,
+    "A": 25,
+    "D": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "sha256_csv": "c613980acf0619c96ae429a178e42f88db436b39b9989dfe39db30819053496f",
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    8,
+    11,
+    21,
+    29,
+    55,
+    64,
+    71,
+    72,
+    83,
+    84,
+    86,
+    88,
+    91,
+    94,
+    95,
+    96
+  ],
+  "final_precision_reread": [
+    8,
+    95
+  ],
+  "image_references": {
+    "2": [
+      "01-posisi-tubuh.png"
+    ],
+    "6": [
+      "01-kartu-arah.png"
+    ],
+    "9": [
+      "01-posisi-tubuh.png"
+    ],
+    "14": [
+      "01-posisi-tubuh.png"
+    ],
+    "19": [
+      "01-kartu-arah.png"
+    ],
+    "25": [
+      "01-posisi-tubuh.png"
+    ],
+    "32": [
+      "01-kartu-arah.png"
+    ],
+    "35": [
+      "01-posisi-tubuh.png"
+    ],
+    "39": [
+      "01-kartu-arah.png"
+    ],
+    "43": [
+      "01-posisi-tubuh.png"
+    ],
+    "51": [
+      "01-kartu-arah.png"
+    ],
+    "61": [
+      "01-kartu-arah.png"
+    ],
+    "76": [
+      "01-kartu-arah.png"
+    ]
+  },
+  "sha256_images": {
+    "01-kartu-arah.png": "8a94f45a5362149d2df5a0cdd459f1540f3a9d55f2c819e4974332a7a65e7350",
+    "01-posisi-tubuh.png": "e9aecfd25e2ea5133a59a156930e2c7eb8e09e3bce3a0a24fbaae9ad35455c4c"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 15
+  },
+  "limitations": "Model memeriksa kasus terbatas, bukan kalibrasi kesulitan empiris. Arah/level adalah pengayaan konkret pada kurikulum lokal Fase A."
+}

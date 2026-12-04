@@ -1,0 +1,323 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "subject": "pengayaan-sains-olimpiade-ipa",
+  "material": 7,
+  "questions": 100,
+  "new": 70,
+  "shared": 30,
+  "csv_sha256": "df2d21575ed8d758702ce4d1756ed2312ed9a7e3b6d145420e122649baf71e6b",
+  "alignment": "Sumber dan alur energi, energi berguna, konservasi/efisiensi, pasokan berubah, penyimpanan dan dampak pilihan sumber daya.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/07-energi-sumber-daya-dan-efisiensi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "5 satuan",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "P 5 siklus",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "S+W",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "A 30",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "A 12",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "P dan R",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "20=12+3+5",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "P total 20",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "expected_meaning": "4 satuan surplus",
+      "independent_reason": "Capacity5minus initial3accepts2of surplus6, leaving4unretained.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "1",
+      "independent_reason": "Charged state5minus night4leaves1.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 1,
+      "offset": 3,
+      "expected_meaning": "kekurangan 3",
+      "independent_reason": "Cloudy daydraw2from3leaves1, night4short by3.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "expected_meaning": "P 5 siklus 50",
+      "independent_reason": "Enumerate integer cycle counts for useful output≥30.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "Q saja",
+      "independent_reason": "Input limit49admits48but not50.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 2,
+      "offset": 4,
+      "expected_meaning": "P 20, Q 18",
+      "independent_reason": "Residual nonuseful output50−30 and 48−30.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "expected_meaning": "S+W",
+      "independent_reason": "Enumerate cost and time-specific supply; storage only from actual daytime surplus.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "2 satuan",
+      "independent_reason": "S8dayminus need6leaves2, not full storage capacity4.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 3,
+      "offset": 3,
+      "expected_meaning": "2 S+T",
+      "independent_reason": "Raise budget to8, two panels16allow direct6 and stored4.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 3,
+      "offset": 4,
+      "expected_meaning": "kekurangan 3",
+      "independent_reason": "Nightwind1against4load, no storage in S+W.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "A 30, B 16",
+      "independent_reason": "Equal heat-capacity model2units/°C; subtract final from initial before multiply.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "expected_meaning": "A 12, B 15",
+      "independent_reason": "Separate use rate from duration; efficient-per-hour device can consume more total.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 5,
+      "offset": 3,
+      "expected_meaning": "9",
+      "independent_reason": "Equalize duration3hbefore comparing9versus12.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 6,
+      "offset": 2,
+      "expected_meaning": "R",
+      "independent_reason": "Maximize electric output only among mandatory habitat-flow compliant options.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "P menyisakan 5",
+      "independent_reason": "New flow8minus withdrawals3 and 4gives5 and 4, below6.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 7,
+      "offset": 3,
+      "expected_meaning": "13",
+      "independent_reason": "Whole chain: upstream heat5+lamp heat8; intermediary12not added as fresh input.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "expected_meaning": "Q total 18, cukup",
+      "independent_reason": "Total20does not cover day3without storage; steady6covers all days.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 8,
+      "offset": 2,
+      "expected_meaning": "8",
+      "independent_reason": "Two4unit surpluses, no automatic interday transfer.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "6",
+      "independent_reason": "Day3deficit6requires capacity≥6; prior surplus8can fill it under controlled dispatch.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "prompt_anchor": "keluar dari generator",
+      "expected_meaning": "12",
+      "independent_reason": "Shared flow20input→12electrical+8heat; motor12→7motion+4heat+1sound.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "prompt_anchor": "baterai berisi 14",
+      "expected_meaning": "5",
+      "independent_reason": "14−(2+1)×3=5.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "prompt_anchor": "Tiga lampu lama",
+      "expected_meaning": "12",
+      "independent_reason": "3×4×2−3×2×2=12saved on equal illumination/duration.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-7.json",
+  "editorial_findings_fixed": [
+    "30 dasar energi yang sudah masuk kelas6 dikeluarkan sebelum ekspor; diganti30dasar sumberdaya/efisiensi baru.",
+    "Kata antarpetak dan poros sebagai garis khayal diperbaiki.",
+    "Satu soal rotasi tidak lagi merujuk gambar yang tidak disertakan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan pada seluruh naskah baru.",
+    "Neraca energi panel membedakan surplus tak tertampung, isi awal dan kapasitas.",
+    "Pemisahan kode P/Q/Z dari kata kerja dirapikan setelah penyederhanaan opsi.",
+    "Gambar rangkaian diberi jarak antara kotak baterai dan sakelar B agar tidak terlihat bertumpuk.",
+    "Dua bahan sama-sama menghantar tidak disamakan nilai konduktivitasnya.",
+    "Ungkapan kemiringan belahan selatan diperjelas sebagai condong, bukan perubahan jarak.",
+    "Satuan per jam/per menit dan tanda baca perbandingan pasokan dirapikan.",
+    "210 pilihan benar yang bertele-tele diringkas secara eksplisit; syarat jawaban dipertahankan dan dibaca kembali bersama konteks."
+  ],
+  "source_review_limits": "270 dasar dipilih dari paket sains kelas5terkurasi. Pemetaan, ID/versi dan seluruh isi sumber diikat; pembacaan ulang sumber terarah terutama ukuran, fisiologi, jejaring, massa serta6butir bergambar. Tidak mengklaim audit manual baru seluruh opsi270dasar.",
+  "limits": [
+    "Pengayaan ProjectPintar melengkapi IPAS, bukan mapel wajib nasional terpisah.",
+    "Silabus OSNSD2026dibaca untuk cakupan;8unit bukan seluruh silabus dan label sulit belum dikalibrasi peserta/seleksi.",
+    "320soal sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data tubuh, cuaca, kadar, batas kebutuhan dan energi merupakan rekaan/aturan model yang dinyatakan, bukan diagnosis, target aktivitas atau ambang nyata universal.",
+    "Kegiatan memakai model, data atau demonstrasi pendamping; tidak mengarahkan peserta menatap Matahari, memakai stopkontak, mencicipi sampel, memanaskan sendiri atau membebani tubuh.",
+    "Pemeriksaan sumber, model, ekspor serta baca balik melengkapi kurasi; tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/07-energi-sumber-daya-dan-efisiensi/gambar/003-1.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "name": "003-1.png",
+      "sha256": "0552cf6a4ad6192f85034913ce14ebdc6a7919a9797ce7df766487e5bf9017ad"
+    },
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/07-energi-sumber-daya-dan-efisiensi/gambar/pasokan-dan-simpanan.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 7,
+      "name": "pasokan-dan-simpanan.png",
+      "sha256": "1ddf5311c2e046ae19fcd5487399cf9539d02d5b758adbd956b926b30b689ef4"
+    }
+  ]
+}

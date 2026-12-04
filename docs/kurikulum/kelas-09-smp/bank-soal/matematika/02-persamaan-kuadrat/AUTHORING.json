@@ -1,0 +1,2807 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−3)(x−5)=0. Berapa akar yang lebih kecil?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Hasil kali nol berarti salah satu faktor nol; dua akar a dan a+2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -8,
+        15
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "faktor-akar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x+3)(x−2)=0. Berapa akar negatifnya?",
+    "answer": "-3",
+    "wrong": [
+      "-2",
+      "-4",
+      "-1"
+    ],
+    "explanation": "Faktor x+a nol pada x=−a, sedangkan faktor kedua memberi 2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        1,
+        -6
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-negatif-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persamaan x²−7x+12=0 mempunyai dua akar. Berapa jumlahnya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Dari faktor (x−a)(x−a−1), jumlah akar 2a+1; dapat pula memakai −b/a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -7,
+        12
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-akar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Akar persamaan (x−3)(x+2)=0 adalah r dan s. Berapa rs?",
+    "answer": "-6",
+    "wrong": [
+      "-5",
+      "-7",
+      "-4"
+    ],
+    "explanation": "Akar a dan −2 memiliki hasil kali −2a, sesuai suku tetap persamaan monik.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -1,
+        -6
+      ],
+      "stat": "product"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "produk-akar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x(x−3)=0. Berapa akar selain nol?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Selain x=0, faktor kedua nol ketika x=a.",
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-nol-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−3)²=0. Ada berapa nilai x real berbeda yang memenuhi?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar ganda tetap satu nilai berbeda, yaitu a; kemultiplikasian tidak sama dengan banyak nilai.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -6,
+        9
+      ],
+      "stat": "count"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kembar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−4)(x−6)=0. Berapa akar yang lebih kecil?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Hasil kali nol berarti salah satu faktor nol; dua akar a dan a+2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -10,
+        24
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "faktor-akar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x+4)(x−2)=0. Berapa akar negatifnya?",
+    "answer": "-4",
+    "wrong": [
+      "-3",
+      "-5",
+      "-2"
+    ],
+    "explanation": "Faktor x+a nol pada x=−a, sedangkan faktor kedua memberi 2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        2,
+        -8
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-negatif-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persamaan x²−9x+20=0 mempunyai dua akar. Berapa jumlahnya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dari faktor (x−a)(x−a−1), jumlah akar 2a+1; dapat pula memakai −b/a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -9,
+        20
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-akar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Akar persamaan (x−4)(x+2)=0 adalah r dan s. Berapa rs?",
+    "answer": "-8",
+    "wrong": [
+      "-7",
+      "-9",
+      "-6"
+    ],
+    "explanation": "Akar a dan −2 memiliki hasil kali −2a, sesuai suku tetap persamaan monik.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -2,
+        -8
+      ],
+      "stat": "product"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "produk-akar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x(x−4)=0. Berapa akar selain nol?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Selain x=0, faktor kedua nol ketika x=a.",
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-nol-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−4)²=0. Ada berapa nilai x real berbeda yang memenuhi?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar ganda tetap satu nilai berbeda, yaitu a; kemultiplikasian tidak sama dengan banyak nilai.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -8,
+        16
+      ],
+      "stat": "count"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kembar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−5)(x−7)=0. Berapa akar yang lebih kecil?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Hasil kali nol berarti salah satu faktor nol; dua akar a dan a+2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -12,
+        35
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "faktor-akar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x+5)(x−2)=0. Berapa akar negatifnya?",
+    "answer": "-5",
+    "wrong": [
+      "-4",
+      "-6",
+      "-3"
+    ],
+    "explanation": "Faktor x+a nol pada x=−a, sedangkan faktor kedua memberi 2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        3,
+        -10
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-negatif-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persamaan x²−11x+30=0 mempunyai dua akar. Berapa jumlahnya?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Dari faktor (x−a)(x−a−1), jumlah akar 2a+1; dapat pula memakai −b/a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -11,
+        30
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-akar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Akar persamaan (x−5)(x+2)=0 adalah r dan s. Berapa rs?",
+    "answer": "-10",
+    "wrong": [
+      "-9",
+      "-11",
+      "-8"
+    ],
+    "explanation": "Akar a dan −2 memiliki hasil kali −2a, sesuai suku tetap persamaan monik.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -3,
+        -10
+      ],
+      "stat": "product"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "produk-akar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x(x−5)=0. Berapa akar selain nol?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Selain x=0, faktor kedua nol ketika x=a.",
+    "certificate": {
+      "kind": "identity",
+      "a": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-nol-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−5)²=0. Ada berapa nilai x real berbeda yang memenuhi?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar ganda tetap satu nilai berbeda, yaitu a; kemultiplikasian tidak sama dengan banyak nilai.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -10,
+        25
+      ],
+      "stat": "count"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kembar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−6)(x−8)=0. Berapa akar yang lebih kecil?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Hasil kali nol berarti salah satu faktor nol; dua akar a dan a+2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -14,
+        48
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "faktor-akar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x+6)(x−2)=0. Berapa akar negatifnya?",
+    "answer": "-6",
+    "wrong": [
+      "-5",
+      "-7",
+      "-4"
+    ],
+    "explanation": "Faktor x+a nol pada x=−a, sedangkan faktor kedua memberi 2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        4,
+        -12
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-negatif-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persamaan x²−13x+42=0 mempunyai dua akar. Berapa jumlahnya?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Dari faktor (x−a)(x−a−1), jumlah akar 2a+1; dapat pula memakai −b/a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -13,
+        42
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-akar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Akar persamaan (x−6)(x+2)=0 adalah r dan s. Berapa rs?",
+    "answer": "-12",
+    "wrong": [
+      "-11",
+      "-13",
+      "-10"
+    ],
+    "explanation": "Akar a dan −2 memiliki hasil kali −2a, sesuai suku tetap persamaan monik.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -4,
+        -12
+      ],
+      "stat": "product"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "produk-akar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x(x−6)=0. Berapa akar selain nol?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Selain x=0, faktor kedua nol ketika x=a.",
+    "certificate": {
+      "kind": "identity",
+      "a": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-nol-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−6)²=0. Ada berapa nilai x real berbeda yang memenuhi?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar ganda tetap satu nilai berbeda, yaitu a; kemultiplikasian tidak sama dengan banyak nilai.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -12,
+        36
+      ],
+      "stat": "count"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kembar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−7)(x−9)=0. Berapa akar yang lebih kecil?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Hasil kali nol berarti salah satu faktor nol; dua akar a dan a+2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -16,
+        63
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "faktor-akar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x+7)(x−2)=0. Berapa akar negatifnya?",
+    "answer": "-7",
+    "wrong": [
+      "-6",
+      "-8",
+      "-5"
+    ],
+    "explanation": "Faktor x+a nol pada x=−a, sedangkan faktor kedua memberi 2.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        5,
+        -14
+      ],
+      "stat": "min"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-negatif-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persamaan x²−15x+56=0 mempunyai dua akar. Berapa jumlahnya?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Dari faktor (x−a)(x−a−1), jumlah akar 2a+1; dapat pula memakai −b/a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -15,
+        56
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-akar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Akar persamaan (x−7)(x+2)=0 adalah r dan s. Berapa rs?",
+    "answer": "-14",
+    "wrong": [
+      "-13",
+      "-15",
+      "-12"
+    ],
+    "explanation": "Akar a dan −2 memiliki hasil kali −2a, sesuai suku tetap persamaan monik.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -5,
+        -14
+      ],
+      "stat": "product"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "produk-akar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x(x−7)=0. Berapa akar selain nol?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Selain x=0, faktor kedua nol ketika x=a.",
+    "certificate": {
+      "kind": "identity",
+      "a": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-nol-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "(x−7)²=0. Ada berapa nilai x real berbeda yang memenuhi?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar ganda tetap satu nilai berbeda, yaitu a; kemultiplikasian tidak sama dengan banyak nilai.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -14,
+        49
+      ],
+      "stat": "count"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kembar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²=9. Berapa jumlah kuadrat semua akar real berbeda?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Ada akar a dan −a; masing-masing kuadrat a². Jangan hanya mengambil akar utama.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        0,
+        -9
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-kuadrat-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²−7x+k=0 mempunyai akar x=2. Berapa k?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Masukkan x=2: 4−2(a+4)+k=0, sehingga k=2a+4.",
+    "certificate": {
+      "kind": "quadratic_missing_constant",
+      "root": 2,
+      "b": -7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "substitusi-parameter-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang luas 18 cm² mempunyai panjang 3 cm lebih dari lebar. Berapa lebarnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Lebar positif memenuhi w(w+3)=a(a+3). Faktorisasi memberi w=a atau w=−a−3; ukuran negatif ditolak.",
+    "certificate": {
+      "kind": "rectangle_from_area",
+      "area": 18,
+      "difference": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-persegi-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berapa diskriminan persamaan x²−6x+5=0? Gunakan D=b²−4ac.",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "D=4a²−4(a²−4)=16. Rumus yang diberikan perlu memakai tanda b dengan benar.",
+    "certificate": {
+      "kind": "discriminant",
+      "coeff": [
+        1,
+        -6,
+        5
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "discriminant-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar persamaan (x−3)(x−6)=0 adalah r<s. Berapa s−r?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Akar a dan a+3 berjarak 3; bukan selisih kuadrat atau jumlah akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -9,
+        18
+      ],
+      "stat": "gap"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "nilai-akar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar r,s dari x²−5x+6=0 tidak nol. Berapa 1/r+1/s?",
+    "answer": "5/6",
+    "wrong": [
+      "11/6",
+      "-1/6",
+      "17/6"
+    ],
+    "explanation": "Gunakan (r+s)/(rs). Jumlah a+2 dan hasil kali 2a, sehingga tidak perlu mencari akar satu per satu.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -5,
+        6
+      ],
+      "stat": "reciprocal_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-kebalikan-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²=16. Berapa jumlah kuadrat semua akar real berbeda?",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Ada akar a dan −a; masing-masing kuadrat a². Jangan hanya mengambil akar utama.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        0,
+        -16
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-kuadrat-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²−8x+k=0 mempunyai akar x=2. Berapa k?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Masukkan x=2: 4−2(a+4)+k=0, sehingga k=2a+4.",
+    "certificate": {
+      "kind": "quadratic_missing_constant",
+      "root": 2,
+      "b": -8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "substitusi-parameter-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang luas 28 cm² mempunyai panjang 3 cm lebih dari lebar. Berapa lebarnya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Lebar positif memenuhi w(w+3)=a(a+3). Faktorisasi memberi w=a atau w=−a−3; ukuran negatif ditolak.",
+    "certificate": {
+      "kind": "rectangle_from_area",
+      "area": 28,
+      "difference": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-persegi-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berapa diskriminan persamaan x²−8x+12=0? Gunakan D=b²−4ac.",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "D=4a²−4(a²−4)=16. Rumus yang diberikan perlu memakai tanda b dengan benar.",
+    "certificate": {
+      "kind": "discriminant",
+      "coeff": [
+        1,
+        -8,
+        12
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "discriminant-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar persamaan (x−4)(x−7)=0 adalah r<s. Berapa s−r?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Akar a dan a+3 berjarak 3; bukan selisih kuadrat atau jumlah akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -11,
+        28
+      ],
+      "stat": "gap"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "nilai-akar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar r,s dari x²−6x+8=0 tidak nol. Berapa 1/r+1/s?",
+    "answer": "3/4",
+    "wrong": [
+      "7/4",
+      "-1/4",
+      "11/4"
+    ],
+    "explanation": "Gunakan (r+s)/(rs). Jumlah a+2 dan hasil kali 2a, sehingga tidak perlu mencari akar satu per satu.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -6,
+        8
+      ],
+      "stat": "reciprocal_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-kebalikan-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²=25. Berapa jumlah kuadrat semua akar real berbeda?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Ada akar a dan −a; masing-masing kuadrat a². Jangan hanya mengambil akar utama.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        0,
+        -25
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-kuadrat-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²−9x+k=0 mempunyai akar x=2. Berapa k?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Masukkan x=2: 4−2(a+4)+k=0, sehingga k=2a+4.",
+    "certificate": {
+      "kind": "quadratic_missing_constant",
+      "root": 2,
+      "b": -9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "substitusi-parameter-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang luas 40 cm² mempunyai panjang 3 cm lebih dari lebar. Berapa lebarnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Lebar positif memenuhi w(w+3)=a(a+3). Faktorisasi memberi w=a atau w=−a−3; ukuran negatif ditolak.",
+    "certificate": {
+      "kind": "rectangle_from_area",
+      "area": 40,
+      "difference": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-persegi-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berapa diskriminan persamaan x²−10x+21=0? Gunakan D=b²−4ac.",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "D=4a²−4(a²−4)=16. Rumus yang diberikan perlu memakai tanda b dengan benar.",
+    "certificate": {
+      "kind": "discriminant",
+      "coeff": [
+        1,
+        -10,
+        21
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "discriminant-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar persamaan (x−5)(x−8)=0 adalah r<s. Berapa s−r?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Akar a dan a+3 berjarak 3; bukan selisih kuadrat atau jumlah akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -13,
+        40
+      ],
+      "stat": "gap"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "nilai-akar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar r,s dari x²−7x+10=0 tidak nol. Berapa 1/r+1/s?",
+    "answer": "7/10",
+    "wrong": [
+      "17/10",
+      "-3/10",
+      "27/10"
+    ],
+    "explanation": "Gunakan (r+s)/(rs). Jumlah a+2 dan hasil kali 2a, sehingga tidak perlu mencari akar satu per satu.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -7,
+        10
+      ],
+      "stat": "reciprocal_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-kebalikan-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²=36. Berapa jumlah kuadrat semua akar real berbeda?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Ada akar a dan −a; masing-masing kuadrat a². Jangan hanya mengambil akar utama.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        0,
+        -36
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-kuadrat-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²−10x+k=0 mempunyai akar x=2. Berapa k?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Masukkan x=2: 4−2(a+4)+k=0, sehingga k=2a+4.",
+    "certificate": {
+      "kind": "quadratic_missing_constant",
+      "root": 2,
+      "b": -10
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "substitusi-parameter-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang luas 54 cm² mempunyai panjang 3 cm lebih dari lebar. Berapa lebarnya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Lebar positif memenuhi w(w+3)=a(a+3). Faktorisasi memberi w=a atau w=−a−3; ukuran negatif ditolak.",
+    "certificate": {
+      "kind": "rectangle_from_area",
+      "area": 54,
+      "difference": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-persegi-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berapa diskriminan persamaan x²−12x+32=0? Gunakan D=b²−4ac.",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "D=4a²−4(a²−4)=16. Rumus yang diberikan perlu memakai tanda b dengan benar.",
+    "certificate": {
+      "kind": "discriminant",
+      "coeff": [
+        1,
+        -12,
+        32
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "discriminant-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar persamaan (x−6)(x−9)=0 adalah r<s. Berapa s−r?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Akar a dan a+3 berjarak 3; bukan selisih kuadrat atau jumlah akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -15,
+        54
+      ],
+      "stat": "gap"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "nilai-akar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar r,s dari x²−8x+12=0 tidak nol. Berapa 1/r+1/s?",
+    "answer": "2/3",
+    "wrong": [
+      "5/3",
+      "-1/3",
+      "8/3"
+    ],
+    "explanation": "Gunakan (r+s)/(rs). Jumlah a+2 dan hasil kali 2a, sehingga tidak perlu mencari akar satu per satu.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -8,
+        12
+      ],
+      "stat": "reciprocal_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-kebalikan-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²=49. Berapa jumlah kuadrat semua akar real berbeda?",
+    "answer": "98",
+    "wrong": [
+      "99",
+      "97",
+      "100"
+    ],
+    "explanation": "Ada akar a dan −a; masing-masing kuadrat a². Jangan hanya mengambil akar utama.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        0,
+        -49
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-kuadrat-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x²−11x+k=0 mempunyai akar x=2. Berapa k?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Masukkan x=2: 4−2(a+4)+k=0, sehingga k=2a+4.",
+    "certificate": {
+      "kind": "quadratic_missing_constant",
+      "root": 2,
+      "b": -11
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "substitusi-parameter-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang luas 70 cm² mempunyai panjang 3 cm lebih dari lebar. Berapa lebarnya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Lebar positif memenuhi w(w+3)=a(a+3). Faktorisasi memberi w=a atau w=−a−3; ukuran negatif ditolak.",
+    "certificate": {
+      "kind": "rectangle_from_area",
+      "area": 70,
+      "difference": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-persegi-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berapa diskriminan persamaan x²−14x+45=0? Gunakan D=b²−4ac.",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "D=4a²−4(a²−4)=16. Rumus yang diberikan perlu memakai tanda b dengan benar.",
+    "certificate": {
+      "kind": "discriminant",
+      "coeff": [
+        1,
+        -14,
+        45
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "discriminant-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar persamaan (x−7)(x−10)=0 adalah r<s. Berapa s−r?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Akar a dan a+3 berjarak 3; bukan selisih kuadrat atau jumlah akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -17,
+        70
+      ],
+      "stat": "gap"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "nilai-akar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Akar r,s dari x²−9x+14=0 tidak nol. Berapa 1/r+1/s?",
+    "answer": "9/14",
+    "wrong": [
+      "23/14",
+      "-5/14",
+      "37/14"
+    ],
+    "explanation": "Gunakan (r+s)/(rs). Jumlah a+2 dan hasil kali 2a, sehingga tidak perlu mencari akar satu per satu.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -9,
+        14
+      ],
+      "stat": "reciprocal_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "jumlah-kebalikan-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Akar r,s dari x²−7x+12=0. Berapa r²+s²?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "r²+s²=(r+s)²−2rs. Gunakan jumlah dan hasil kali tanpa membulatkan akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -7,
+        12
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-akar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan bulat x yang memenuhi (x−3)(x−9)<0?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Hasil kali negatif ketika x di antara dua akar secara ketat; nilai a+1 sampai a+5 berjumlah lima.",
+    "certificate": {
+      "kind": "negative_product_count",
+      "roots": [
+        3,
+        9
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "interval-solusi-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−6x+k=0 mempunyai akar real kembar. Berapa k?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Akar kembar membutuhkan D=0: (2a)²−4k=0. Jadi k=a².",
+    "certificate": {
+      "kind": "double_root_constant",
+      "b": -6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "syarat-akar-kembar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−9x+k=0 mempunyai dua akar bulat positif berbeda. Berapa nilai k terbesar yang mungkin?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Jumlah dua akar tetap ganjil 2a+3. Hasil kali terbesar tercapai pada pasangan positif berbeda paling dekat: a+1 dan a+2.",
+    "certificate": {
+      "kind": "max_distinct_root_product",
+      "sum": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-bulat-positif-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi bersisi 7 cm diberi bingkai di bagian dalam dengan lebar seragam w. Daerah tengah luas 9 cm². Berapa w?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sisi tengah a+4−2w harus positif dan kuadratnya a². Sisi positif a memberi w=2; akar negatif tidak layak.",
+    "certificate": {
+      "kind": "inner_frame",
+      "outer": 7,
+      "innerarea": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-jalur-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+1/x=3, x real bukan nol. Berapa x²+1/x²?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kuadrat hubungan memberi x²+2+1/x²=a². Kurangi dua; a≥3 memungkinkan x real.",
+    "certificate": {
+      "kind": "square_minus_two",
+      "value": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-resiprok-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan (x−3)(x+4)=0. Berapa akar yang berada pada interval −3≤x≤3?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar positif a termasuk batas. Akar −a−1 lebih kecil dari batas kiri dan tidak dihitung.",
+    "certificate": {
+      "kind": "roots_in_interval",
+      "coeff": [
+        1,
+        1,
+        -12
+      ],
+      "lo": -3,
+      "hi": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-dalam-batas-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk x real, √(x+3)=x−3. Berapa banyak solusi yang mungkin berada pada x<3?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "-1",
+      "2"
+    ],
+    "explanation": "Ruas kiri tidak negatif, sehingga ruas kanan x−a harus ≥0. Semua x<a gugur sebelum pengkuadratan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "ekstraneous-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Akar r,s dari x²−9x+20=0. Berapa r²+s²?",
+    "answer": "41",
+    "wrong": [
+      "42",
+      "40",
+      "43"
+    ],
+    "explanation": "r²+s²=(r+s)²−2rs. Gunakan jumlah dan hasil kali tanpa membulatkan akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -9,
+        20
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-akar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan bulat x yang memenuhi (x−4)(x−10)<0?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Hasil kali negatif ketika x di antara dua akar secara ketat; nilai a+1 sampai a+5 berjumlah lima.",
+    "certificate": {
+      "kind": "negative_product_count",
+      "roots": [
+        4,
+        10
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "interval-solusi-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−8x+k=0 mempunyai akar real kembar. Berapa k?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Akar kembar membutuhkan D=0: (2a)²−4k=0. Jadi k=a².",
+    "certificate": {
+      "kind": "double_root_constant",
+      "b": -8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "syarat-akar-kembar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−11x+k=0 mempunyai dua akar bulat positif berbeda. Berapa nilai k terbesar yang mungkin?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Jumlah dua akar tetap ganjil 2a+3. Hasil kali terbesar tercapai pada pasangan positif berbeda paling dekat: a+1 dan a+2.",
+    "certificate": {
+      "kind": "max_distinct_root_product",
+      "sum": 11
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-bulat-positif-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi bersisi 8 cm diberi bingkai di bagian dalam dengan lebar seragam w. Daerah tengah luas 16 cm². Berapa w?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sisi tengah a+4−2w harus positif dan kuadratnya a². Sisi positif a memberi w=2; akar negatif tidak layak.",
+    "certificate": {
+      "kind": "inner_frame",
+      "outer": 8,
+      "innerarea": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-jalur-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+1/x=4, x real bukan nol. Berapa x²+1/x²?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Kuadrat hubungan memberi x²+2+1/x²=a². Kurangi dua; a≥3 memungkinkan x real.",
+    "certificate": {
+      "kind": "square_minus_two",
+      "value": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-resiprok-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan (x−4)(x+5)=0. Berapa akar yang berada pada interval −4≤x≤4?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar positif a termasuk batas. Akar −a−1 lebih kecil dari batas kiri dan tidak dihitung.",
+    "certificate": {
+      "kind": "roots_in_interval",
+      "coeff": [
+        1,
+        1,
+        -20
+      ],
+      "lo": -4,
+      "hi": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-dalam-batas-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk x real, √(x+4)=x−4. Berapa banyak solusi yang mungkin berada pada x<4?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "-1",
+      "2"
+    ],
+    "explanation": "Ruas kiri tidak negatif, sehingga ruas kanan x−a harus ≥0. Semua x<a gugur sebelum pengkuadratan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "ekstraneous-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Akar r,s dari x²−11x+30=0. Berapa r²+s²?",
+    "answer": "61",
+    "wrong": [
+      "62",
+      "60",
+      "63"
+    ],
+    "explanation": "r²+s²=(r+s)²−2rs. Gunakan jumlah dan hasil kali tanpa membulatkan akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -11,
+        30
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-akar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan bulat x yang memenuhi (x−5)(x−11)<0?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Hasil kali negatif ketika x di antara dua akar secara ketat; nilai a+1 sampai a+5 berjumlah lima.",
+    "certificate": {
+      "kind": "negative_product_count",
+      "roots": [
+        5,
+        11
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "interval-solusi-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−10x+k=0 mempunyai akar real kembar. Berapa k?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Akar kembar membutuhkan D=0: (2a)²−4k=0. Jadi k=a².",
+    "certificate": {
+      "kind": "double_root_constant",
+      "b": -10
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "syarat-akar-kembar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−13x+k=0 mempunyai dua akar bulat positif berbeda. Berapa nilai k terbesar yang mungkin?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Jumlah dua akar tetap ganjil 2a+3. Hasil kali terbesar tercapai pada pasangan positif berbeda paling dekat: a+1 dan a+2.",
+    "certificate": {
+      "kind": "max_distinct_root_product",
+      "sum": 13
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-bulat-positif-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi bersisi 9 cm diberi bingkai di bagian dalam dengan lebar seragam w. Daerah tengah luas 25 cm². Berapa w?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sisi tengah a+4−2w harus positif dan kuadratnya a². Sisi positif a memberi w=2; akar negatif tidak layak.",
+    "certificate": {
+      "kind": "inner_frame",
+      "outer": 9,
+      "innerarea": 25
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-jalur-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+1/x=5, x real bukan nol. Berapa x²+1/x²?",
+    "answer": "23",
+    "wrong": [
+      "24",
+      "22",
+      "25"
+    ],
+    "explanation": "Kuadrat hubungan memberi x²+2+1/x²=a². Kurangi dua; a≥3 memungkinkan x real.",
+    "certificate": {
+      "kind": "square_minus_two",
+      "value": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-resiprok-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan (x−5)(x+6)=0. Berapa akar yang berada pada interval −5≤x≤5?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar positif a termasuk batas. Akar −a−1 lebih kecil dari batas kiri dan tidak dihitung.",
+    "certificate": {
+      "kind": "roots_in_interval",
+      "coeff": [
+        1,
+        1,
+        -30
+      ],
+      "lo": -5,
+      "hi": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-dalam-batas-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk x real, √(x+5)=x−5. Berapa banyak solusi yang mungkin berada pada x<5?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "-1",
+      "2"
+    ],
+    "explanation": "Ruas kiri tidak negatif, sehingga ruas kanan x−a harus ≥0. Semua x<a gugur sebelum pengkuadratan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "ekstraneous-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Akar r,s dari x²−13x+42=0. Berapa r²+s²?",
+    "answer": "85",
+    "wrong": [
+      "86",
+      "84",
+      "87"
+    ],
+    "explanation": "r²+s²=(r+s)²−2rs. Gunakan jumlah dan hasil kali tanpa membulatkan akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -13,
+        42
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-akar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan bulat x yang memenuhi (x−6)(x−12)<0?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Hasil kali negatif ketika x di antara dua akar secara ketat; nilai a+1 sampai a+5 berjumlah lima.",
+    "certificate": {
+      "kind": "negative_product_count",
+      "roots": [
+        6,
+        12
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "interval-solusi-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−12x+k=0 mempunyai akar real kembar. Berapa k?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Akar kembar membutuhkan D=0: (2a)²−4k=0. Jadi k=a².",
+    "certificate": {
+      "kind": "double_root_constant",
+      "b": -12
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "syarat-akar-kembar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−15x+k=0 mempunyai dua akar bulat positif berbeda. Berapa nilai k terbesar yang mungkin?",
+    "answer": "56",
+    "wrong": [
+      "57",
+      "55",
+      "58"
+    ],
+    "explanation": "Jumlah dua akar tetap ganjil 2a+3. Hasil kali terbesar tercapai pada pasangan positif berbeda paling dekat: a+1 dan a+2.",
+    "certificate": {
+      "kind": "max_distinct_root_product",
+      "sum": 15
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-bulat-positif-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi bersisi 10 cm diberi bingkai di bagian dalam dengan lebar seragam w. Daerah tengah luas 36 cm². Berapa w?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sisi tengah a+4−2w harus positif dan kuadratnya a². Sisi positif a memberi w=2; akar negatif tidak layak.",
+    "certificate": {
+      "kind": "inner_frame",
+      "outer": 10,
+      "innerarea": 36
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-jalur-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+1/x=6, x real bukan nol. Berapa x²+1/x²?",
+    "answer": "34",
+    "wrong": [
+      "35",
+      "33",
+      "36"
+    ],
+    "explanation": "Kuadrat hubungan memberi x²+2+1/x²=a². Kurangi dua; a≥3 memungkinkan x real.",
+    "certificate": {
+      "kind": "square_minus_two",
+      "value": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-resiprok-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan (x−6)(x+7)=0. Berapa akar yang berada pada interval −6≤x≤6?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar positif a termasuk batas. Akar −a−1 lebih kecil dari batas kiri dan tidak dihitung.",
+    "certificate": {
+      "kind": "roots_in_interval",
+      "coeff": [
+        1,
+        1,
+        -42
+      ],
+      "lo": -6,
+      "hi": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-dalam-batas-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk x real, √(x+6)=x−6. Berapa banyak solusi yang mungkin berada pada x<6?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "-1",
+      "2"
+    ],
+    "explanation": "Ruas kiri tidak negatif, sehingga ruas kanan x−a harus ≥0. Semua x<a gugur sebelum pengkuadratan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "ekstraneous-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Akar r,s dari x²−15x+56=0. Berapa r²+s²?",
+    "answer": "113",
+    "wrong": [
+      "114",
+      "112",
+      "115"
+    ],
+    "explanation": "r²+s²=(r+s)²−2rs. Gunakan jumlah dan hasil kali tanpa membulatkan akar.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -15,
+        56
+      ],
+      "stat": "square_sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-akar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa bilangan bulat x yang memenuhi (x−7)(x−13)<0?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Hasil kali negatif ketika x di antara dua akar secara ketat; nilai a+1 sampai a+5 berjumlah lima.",
+    "certificate": {
+      "kind": "negative_product_count",
+      "roots": [
+        7,
+        13
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "interval-solusi-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−14x+k=0 mempunyai akar real kembar. Berapa k?",
+    "answer": "49",
+    "wrong": [
+      "50",
+      "48",
+      "51"
+    ],
+    "explanation": "Akar kembar membutuhkan D=0: (2a)²−4k=0. Jadi k=a².",
+    "certificate": {
+      "kind": "double_root_constant",
+      "b": -14
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "syarat-akar-kembar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan x²−17x+k=0 mempunyai dua akar bulat positif berbeda. Berapa nilai k terbesar yang mungkin?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Jumlah dua akar tetap ganjil 2a+3. Hasil kali terbesar tercapai pada pasangan positif berbeda paling dekat: a+1 dan a+2.",
+    "certificate": {
+      "kind": "max_distinct_root_product",
+      "sum": 17
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-bulat-positif-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi bersisi 11 cm diberi bingkai di bagian dalam dengan lebar seragam w. Daerah tengah luas 49 cm². Berapa w?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sisi tengah a+4−2w harus positif dan kuadratnya a². Sisi positif a memberi w=2; akar negatif tidak layak.",
+    "certificate": {
+      "kind": "inner_frame",
+      "outer": 11,
+      "innerarea": 49
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "luas-jalur-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+1/x=7, x real bukan nol. Berapa x²+1/x²?",
+    "answer": "47",
+    "wrong": [
+      "48",
+      "46",
+      "49"
+    ],
+    "explanation": "Kuadrat hubungan memberi x²+2+1/x²=a². Kurangi dua; a≥3 memungkinkan x real.",
+    "certificate": {
+      "kind": "square_minus_two",
+      "value": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "kuadrat-resiprok-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persamaan (x−7)(x+8)=0. Berapa akar yang berada pada interval −7≤x≤7?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Akar positif a termasuk batas. Akar −a−1 lebih kecil dari batas kiri dan tidak dihitung.",
+    "certificate": {
+      "kind": "roots_in_interval",
+      "coeff": [
+        1,
+        1,
+        -56
+      ],
+      "lo": -7,
+      "hi": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "akar-dalam-batas-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk x real, √(x+7)=x−7. Berapa banyak solusi yang mungkin berada pada x<7?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "-1",
+      "2"
+    ],
+    "explanation": "Ruas kiri tidak negatif, sehingga ruas kanan x−a harus ≥0. Semua x<a gugur sebelum pengkuadratan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 2,
+      "design": "ekstraneous-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  }
+]

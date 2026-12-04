@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "subject": "ipas",
+  "grade": "sd_5",
+  "material": "Peristiwa sejarah Indonesia",
+  "semester": "2",
+  "questions": 100,
+  "csv_sha256": "8ccb9499dd065291878156d42637ffbca466c713029cba0646528ac07527a5d1",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/ipas/07-peristiwa-sejarah-indonesia/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "scope_bound_items": 100,
+  "numeric_certificates": 0,
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 7,
+      "question_sha256": "8774d42db79709b2b058483cac52047141f58ac84626ad3aed77fcb1ce2c2f9f",
+      "expected_answer": "17 Agustus 1945",
+      "calculation": null,
+      "factual_source": "https://setneg.go.id/baca/index/membuka_catatan_sejarah_detik_detik_proklamasi_17_agustus_1945",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 7,
+      "question_sha256": "ea4d7453c329c31ea9513cad45af60b9735b3356923d767a4308f04923d6412c",
+      "expected_answer": "28 Oktober 1928",
+      "calculation": null,
+      "factual_source": "https://muspada.kemenbud.go.id/sejarah-sumpah-pemuda/",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 7,
+      "question_sha256": "766fb1010604dd91a82e047629a33839ce25deed5eee387257d6cf548d2672e7",
+      "expected_answer": "Kongres Pemuda II",
+      "calculation": null,
+      "factual_source": "https://muspada.kemenbud.go.id/sejarah-sumpah-pemuda/",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 7,
+      "question_sha256": "46b21a1cb0fc88d03906d424ab4391ec5b347925eb8a371955d8e4e8454ffba3",
+      "expected_answer": "Laksamana Tadashi Maeda",
+      "calculation": null,
+      "factual_source": "https://iha.kemenbud.go.id/portfolio/museum-perumusan-naskah-proklamasi/",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 7,
+      "question_sha256": "974c3d5481c45ccb778a6a5a460e8099dd0fbe82ef8ef072694550a72f2be83d",
+      "expected_answer": "Surabaya",
+      "calculation": null,
+      "factual_source": "https://anri.go.id/publikasi/berita/peringati-hari-pahlawan-pameran-binar-angkat-tema-peristiwa-pertempuran-10-november-1945",
+      "result": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Mapel dan materi dicocokkan dengan rancangan kelas 5/Fase C.",
+    "Naskah, pilihan, satu kunci dan pembahasan ditinjau saat penulisan dan kurasi ulang.",
+    "Keadaan angka/syarat dan keterbacaan gambar diperiksa; kesalahan draf dicatat pada acuan kurasi."
+  ],
+  "limits": [
+    "Checks document bounded calculations, explicit factual anchors, and editorial curation; not an absolute guarantee or empirical difficulty calibration."
+  ]
+}

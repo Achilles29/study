@@ -1,0 +1,34 @@
+{
+  "kelas": "sd_3",
+  "mapel": "seni-rupa",
+  "materi": "Warna dan suasana",
+  "semester": 1,
+  "jumlah": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "sha256_csv": "fe94c0032559e917eba4f5d76b0111025f19edd95a43d18dbc6ba068576a553e",
+  "key_distribution": {
+    "D": 25,
+    "B": 25,
+    "A": 25,
+    "C": 25
+  },
+  "finite_models": 26,
+  "hard_max_character_similarity": 0.4615,
+  "images": 4,
+  "image_questions": [
+    65,
+    78,
+    86,
+    91
+  ],
+  "manual_checks": [
+    "Putaran1: FaseB/materi3semester1 dan buku guru kelasIII2025 dipakai; primer/sekunder dibatasi model cat,emosi warna tidak dianggap universal.",
+    "Putaran2:100stem-kunci-opsi-bahasan dibaca ulang;26model pendukung lulus; stok sesudah pemakaian,kapasitas,gradasi,hubungan resep dan letak warna ditelusuri.",
+    "Putaran3:43/47/48/54/55/56/78/82/86/91/94/98ditulis ulang untuk variasi dan nalar;72menegaskan satu penonton tidak tenang,89nilai terang eksplisit,95membedakan palet awal dari warna diterapkan.4PNG dan SVG diperiksa selaras ukuran,judul,kartu,serta dua langkah transformasi.",
+    "Putaran tambahan setelah tinjauan silang:76mengoptimalkan pencucian kuas dengan warna berulang dan urutan pelapisan;79memeriksa satu pertukaran terhadap seluruh baris/kolom;94menghitung ruang kemungkinan terang-gelap berbatas;97menghitung palet berdasarkan jumlah kelompok dan pasangan berseberangan. Seluruh opsi dan bahasan empat revisi dibaca setelah pengacakan,26model lulus kembali. Empat PNG tetap identik."
+  ]
+}

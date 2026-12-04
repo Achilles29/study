@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "161cee9f2e1103e50dd9c1d6e293ee81361e7a375d8ce8d087a953f4e3f6de55",
+  "alignment": "Seni rupa tradisi: sumber bentuk, pengolahan motif, variasi, teknik, penamaan dan informasi budaya sesuai cakupan sumber.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-rupa/04-seni-rupa-tradisi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "7768eef27b6eb4accc777d04cdffb08899bf9062afa38c4f8098a12668b8a90e",
+      "expected_answer": "rancangan kertas terinspirasi kawung, dibuat dengan pensil warna",
+      "reason": "Motif tidak disamakan dengan teknik batik pada kain.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "181e673f912bd89e6f27597467e44ee424e5e4295d31615c3af079bcf87b9696",
+      "expected_answer": "daun di kiri, titik di bawah",
+      "reason": "CerminLR:(-1,0)->(1,0); putar180->(-1,0); titikatas->bawah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "a0cbd3dcc140537958a241d06a586ff8d5ba8b6d6fa2bc128de54eb24e22f408",
+      "expected_answer": "daun di kanan, titik di bawah",
+      "reason": "Putar180 tanpa cermin membawa kiri ke kanan dan atas ke bawah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "011163c0d474553ea81eb0ff4303482c71ea39754bd6d6f2385b0a9792676b5d",
+      "expected_answer": "A",
+      "reason": "Deret ABAB dilanjutkan A, bukan B yang mengulang batas.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "5faaa87c950dc1a86a9107265933fe51ab9bc822783af151e151e2b58a6bd9ae",
+      "expected_answer": "X dan Y selalu berarti sama di semua tempat",
+      "reason": "Dua sumber tidak membuktikan kesetaraan universal semua komunitas.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai pengamatan, ruang, warna, tradisi, desain, konstruksi, pameran serta kritik rupa sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, batas, arah, ukuran tampak, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan bentuk, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Perspektif serta warna/kontras ditulis baru seluruhnya agar tidak dipenuhi materi lain.",
+    "Syarat benda sebanding dan objek buram/bening ditegaskan; aturan dekat besar tidak digeneralisasi ke semua ukuran asli.",
+    "Satu kalimat titik hilang pada horizon diperjelas dan istilah yang tidak sesuai kegiatan rupa disesuaikan.",
+    "Butir bayangan dasar diperjelas untuk menghindari pertanyaan negatif dengan cakupan terlalu luas.",
+    "Diagram tiga tiang dipisah menjadi panel pembanding agar tidak disalahbaca sebagai satu konstruksi lanskap.",
+    "Panah pada ilustrasi draf dibuat tunggal dan jelas bertentangan dengan teks sesuai kasus kesalahan yang diminta."
+  ],
+  "limits": [
+    "Paket bukan 800 soal baru: 360 dasar memakai ID bersama tanpa perubahan isi.",
+    "Pilihan ganda adalah latihan pemahaman pendamping; panduan resmi mengutamakan unjuk kerja dan portofolio untuk asesmen keterampilan seni rupa.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar olimpiade tertentu.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka aplikasi."
+  ]
+}

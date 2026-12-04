@@ -67,6 +67,13 @@ function synthetic_jpeg($width = 12, $height = 9)
 	try { imagejpeg($image, NULL, 85); return ob_get_contents(); }
 	finally { ob_end_clean(); }
 }
+function png_header_dimensions($width, $height)
+{
+	$bytes = synthetic_png(1, 1);
+	$bytes = substr_replace($bytes, pack('NN', $width, $height), 16, 8);
+	$crc = hex2bin(hash('crc32b', substr($bytes, 12, 17)));
+	return substr_replace($bytes, $crc, 29, 4);
+}
 
 $previous_root = getenv('STUDY_MEDIA_ROOT');
 putenv('STUDY_MEDIA_ROOT');
@@ -163,6 +170,18 @@ try
 				expect_image(is_string($store->read($result['image'])), 'Small image cannot be read after import.');
 			}
 		}
+		// A normal scanned page used to fail despite being a small, valid PNG.
+		$created_files[] = $source;
+		file_put_contents($source, synthetic_png(2480, 3508));
+		$result = $store->from_local_file($source, 'soal.01.png');
+		expect_image($result['status'] === 'ok', 'High-resolution PNG or safe dotted filename was rejected.');
+		$created_files[] = $storage.DIRECTORY_SEPARATOR.$result['image']['storage_key'];
+		expect_image($result['image']['width'] < 2480 && $result['image']['height'] < 3508 && $result['image']['width'] * $result['image']['height'] <= Lesson_image_store::MAX_PIXELS, 'Scanned page was not downscaled within stored limits.');
+		$scaled_bytes = $store->read($result['image']);
+		expect_image(is_string($scaled_bytes), 'Downscaled scanned page cannot be read.');
+		$scaled_pixels = imagecreatefromstring($scaled_bytes);
+		expect_image(($scaled_pixels !== FALSE) && ((imagecolorat($scaled_pixels, 0, 0) >> 24) & 0x7f) === 50, 'Downscaling must preserve PNG transparency.');
+		unset($scaled_pixels, $scaled_bytes);
 		// An invalid ancillary color profile must not reject otherwise decodable pixels.
 		$tiny = synthetic_png(4, 4);
 		$profile = "Profile\0\0".gzcompress('tiny invalid color profile');
@@ -193,7 +212,7 @@ try
 			$created_files[] = $storage.DIRECTORY_SEPARATOR.$repeated['image']['storage_key'];
 			expect_image($store->remove($image['storage_key']) && $store->remove($repeated['image']['storage_key']), 'Generated canonical image cleanup failed.');
 		}
-		$invalid_bytes = array('<svg xmlns="http://www.w3.org/2000/svg"></svg>', '<?php echo 1; ?>', str_repeat('x', Lesson_image_store::MAX_UPLOAD_BYTES + 1), substr(synthetic_png(12, 9), 0, 40), synthetic_png(4097, 1), synthetic_png(2001, 2000));
+		$invalid_bytes = array('<svg xmlns="http://www.w3.org/2000/svg"></svg>', '<?php echo 1; ?>', str_repeat('x', Lesson_image_store::MAX_UPLOAD_BYTES + 1), substr(synthetic_png(12, 9), 0, 40), png_header_dimensions(8193, 1), png_header_dimensions(4097, 4000));
 		foreach ($invalid_bytes as $bytes)
 		{
 			file_put_contents($source, $bytes);

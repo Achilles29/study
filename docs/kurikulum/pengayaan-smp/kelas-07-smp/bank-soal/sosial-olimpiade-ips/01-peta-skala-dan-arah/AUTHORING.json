@@ -1,0 +1,3760 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 3 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "300",
+    "wrong": [
+      "301",
+      "299",
+      "302"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 3,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 3 cm dan 5 cm. Berapa panjang rute pada peta?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (3,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 3,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 4 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "400",
+    "wrong": [
+      "401",
+      "399",
+      "402"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 4,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 4 cm dan 6 cm. Berapa panjang rute pada peta?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        4,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (4,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 4,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 5 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "500",
+    "wrong": [
+      "501",
+      "499",
+      "502"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 5,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 5 cm dan 7 cm. Berapa panjang rute pada peta?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (5,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 5,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 6 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "600",
+    "wrong": [
+      "601",
+      "599",
+      "602"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 6,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 6 cm dan 8 cm. Berapa panjang rute pada peta?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        6,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (6,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 6,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 7 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "700",
+    "wrong": [
+      "701",
+      "699",
+      "702"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 7,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 7 cm dan 9 cm. Berapa panjang rute pada peta?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (7,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 7,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 8 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "800",
+    "wrong": [
+      "801",
+      "799",
+      "802"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 8,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 8 cm dan 10 cm. Berapa panjang rute pada peta?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (8,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 8,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 9 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "900",
+    "wrong": [
+      "901",
+      "899",
+      "902"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 9,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 9 cm dan 11 cm. Berapa panjang rute pada peta?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        9,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (9,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 9,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 10 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "1000",
+    "wrong": [
+      "1001",
+      "999",
+      "1002"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 10,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 10 cm dan 12 cm. Berapa panjang rute pada peta?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        10,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (10,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 10,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 11 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "1100",
+    "wrong": [
+      "1101",
+      "1099",
+      "1102"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 11,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 11 cm dan 13 cm. Berapa panjang rute pada peta?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        11,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (11,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 11,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah berskala 1:10000. Jarak dua tempat 12 cm pada denah. Berapa meter jarak yang direpresentasikan?",
+    "answer": "1200",
+    "wrong": [
+      "1201",
+      "1199",
+      "1202"
+    ],
+    "explanation": "Kalikan jarak denah dengan penyebut skala untuk cm sebenarnya, kemudian bagi seratus untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_scale",
+      "cm": 12,
+      "scale": 10000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute pada peta terdiri atas ruas 12 cm dan 14 cm. Berapa panjang rute pada peta?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Ruas yang dilalui berurutan dijumlah; ini panjang rute, bukan selalu jarak lurus antarujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-ruas",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        12,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kisi peta, timur menaikkan x dan utara menaikkan y. Titik awal (12,2) bergerak tiga petak ke timur. Berapa koordinat x akhirnya?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Gerak ke timur menambah koordinat x tiga tanpa mengubah y.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-koordinat",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_x",
+      "start": 12,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 3 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 3,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (3,5). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 3,
+      "y": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 3 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 4 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 4,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (4,6). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 4,
+      "y": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 4 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 5 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 5,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (5,7). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 5,
+      "y": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 5 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 6 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 6,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (6,8). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 6,
+      "y": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 6 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 7 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 7,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (7,9). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 7,
+      "y": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 7 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 8 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 8,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (8,10). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 8,
+      "y": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 8 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 9 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 9,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (9,11). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 9,
+      "y": 11
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 9 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 10 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 10,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (10,12). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 10,
+      "y": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 10 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 11 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 11,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (11,13). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 11,
+      "y": 13
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 11 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1:20000 terbaca 12 cm. Pada peta 1:10000, berapa cm untuk jarak sebenarnya yang sama?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Penyebut skala menjadi setengah, sehingga gambar jarak yang sama menjadi dua kali panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "dua-skala",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "scale_conversion",
+      "length": 12,
+      "from_scale": 20000,
+      "to_scale": 10000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute kisi hanya boleh bergerak sejajar garis, dari (0,0) ke (12,14). Berapa petak panjang rute terpendek tanpa hambatan?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Perlu a langkah mendatar dan b tegak; rute tanpa putaran mempunyai jumlah a+b.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jarak-kisi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "manhattan",
+      "x": 12,
+      "y": 14
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peta wilayah dengan 12 zona memakai warna untuk kelas kepadatan, bukan ketinggian. Apa yang dapat dibaca langsung dari warnanya?",
+    "answer": "kelas kepadatan menurut legenda.",
+    "wrong": [
+      "tinggi bukit setiap zona.",
+      "pendapatan semua keluarga.",
+      "jumlah bangunan tanpa data tambahan."
+    ],
+    "explanation": "Simbol peta ditafsirkan sesuai legenda dan variabel yang dipetakan, bukan anggapan semua warna menunjukkan relief.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "peta-tematik",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "101999",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua peta rekaan memakai batas wilayah yang sama. Pada peta jumlah penduduk, P berpenduduk 600 orang di 2 km² dan Q 900 orang di 6 km². Peta kedua mengarsir wilayah berdasarkan kepadatan: gelap untuk sedikitnya 200 orang/km², terang untuk kurang dari 200. Warna tidak menunjukkan kesejahteraan atau penyebab persebaran.\n\nPewarnaan yang sesuai data ialah ....\n[GAMBAR:1]",
+      "explanation": "Kepadatan P 600÷2=300 dan Q 900÷6=150. P melewati batas 200, sedangkan Q tidak, walau jumlah penduduk Q lebih besar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "4531c3ac7f8987d783bd5a6e1db77914ebd1d6a47eb31b11efe95fa787a83b4c",
+      "image_json": "{\"storage_key\":\"11413f6adbbe254224a81f2235fd6afc7542018b86cf83d8b97d4f24b9114f85.png\",\"mime_type\":\"image\\/png\",\"byte_size\":48199,\"width\":1120,\"height\":680,\"sha256\":\"7ac6948967468088d5cbd4a7a13624688226f4a28a67d7f925f592bfff7924f1\",\"original_name\":\"jumlah-dan-luas.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406582",
+          "question_id": "101999",
+          "option_text": "P terang, Q gelap",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406583",
+          "question_id": "101999",
+          "option_text": "keduanya terang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406584",
+          "question_id": "101999",
+          "option_text": "P gelap, Q terang",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "406585",
+          "question_id": "101999",
+          "option_text": "keduanya gelap",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "101999",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 101999,
+      "content_version": 1,
+      "fingerprint": "4531c3ac7f8987d783bd5a6e1db77914ebd1d6a47eb31b11efe95fa787a83b4c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 61,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102000",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua peta rekaan memakai batas wilayah yang sama. Pada peta jumlah penduduk, P berpenduduk 600 orang di 2 km² dan Q 900 orang di 6 km². Peta kedua mengarsir wilayah berdasarkan kepadatan: gelap untuk sedikitnya 200 orang/km², terang untuk kurang dari 200. Warna tidak menunjukkan kesejahteraan atau penyebab persebaran.\n\nApa kekeliruan memilih Q lebih padat hanya karena 900 lebih besar daripada 600?",
+      "explanation": "Kepadatan adalah jumlah per satuan luas. Jumlah total lebih besar belum menentukan kepadatan ketika luas berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "57a82249431f252829bd7dd85cf61a0671a5cb822c2ce7a216a94b8e3badc18e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406586",
+          "question_id": "102000",
+          "option_text": "membandingkan dua wilayah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406587",
+          "question_id": "102000",
+          "option_text": "membaca satuan orang pada tabel",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406588",
+          "question_id": "102000",
+          "option_text": "mengabaikan perbedaan luas",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "406589",
+          "question_id": "102000",
+          "option_text": "memakai jumlah penduduk sebagai data",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102000",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102000,
+      "content_version": 1,
+      "fingerprint": "57a82249431f252829bd7dd85cf61a0671a5cb822c2ce7a216a94b8e3badc18e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 62,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102001",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua peta rekaan memakai batas wilayah yang sama. Pada peta jumlah penduduk, P berpenduduk 600 orang di 2 km² dan Q 900 orang di 6 km². Peta kedua mengarsir wilayah berdasarkan kepadatan: gelap untuk sedikitnya 200 orang/km², terang untuk kurang dari 200. Warna tidak menunjukkan kesejahteraan atau penyebab persebaran.\n\nKepadatan gabungan P/Q menurut data ialah ....",
+      "explanation": "Jumlah 1.500 dibagi luas 8 menjadi 187,5. Rata-rata sederhana 300 dan 150 menjadi 225 mengabaikan luas berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "9798cc3b56be256438dcdde65ab67031cbff205488392f85e9a359007180abc4",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406590",
+          "question_id": "102001",
+          "option_text": "187,5 orang/km²",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "406591",
+          "question_id": "102001",
+          "option_text": "300 orang/km²",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406592",
+          "question_id": "102001",
+          "option_text": "225 orang/km²",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406593",
+          "question_id": "102001",
+          "option_text": "750 orang/km²",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102001",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102001,
+      "content_version": 1,
+      "fingerprint": "9798cc3b56be256438dcdde65ab67031cbff205488392f85e9a359007180abc4",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 63,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102002",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua peta rekaan memakai batas wilayah yang sama. Pada peta jumlah penduduk, P berpenduduk 600 orang di 2 km² dan Q 900 orang di 6 km². Peta kedua mengarsir wilayah berdasarkan kepadatan: gelap untuk sedikitnya 200 orang/km², terang untuk kurang dari 200. Warna tidak menunjukkan kesejahteraan atau penyebab persebaran.\n\nApakah warna gelap membuktikan layanan P lebih baik?",
+      "explanation": "Tema peta dibatasi kepadatan. Kapasitas, akses serta mutu layanan memerlukan data lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "81c82b974f8413c82c92a7809707d3bdf8f196b0ee7d3c49a4e9672024f772ea",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406594",
+          "question_id": "102002",
+          "option_text": "belum; P pasti tidak mempunyai layanan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406595",
+          "question_id": "102002",
+          "option_text": "ya; semua arsiran gelap berarti maju",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406596",
+          "question_id": "102002",
+          "option_text": "belum; legenda hanya menyatakan kepadatan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "406597",
+          "question_id": "102002",
+          "option_text": "ya; jumlah penduduk menentukan mutu layanan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102002",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102002,
+      "content_version": 1,
+      "fingerprint": "81c82b974f8413c82c92a7809707d3bdf8f196b0ee7d3c49a4e9672024f772ea",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 64,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102003",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua peta rekaan memakai batas wilayah yang sama. Pada peta jumlah penduduk, P berpenduduk 600 orang di 2 km² dan Q 900 orang di 6 km². Peta kedua mengarsir wilayah berdasarkan kepadatan: gelap untuk sedikitnya 200 orang/km², terang untuk kurang dari 200. Warna tidak menunjukkan kesejahteraan atau penyebab persebaran.\n\nSaat membandingkan dengan peta tahun lain, hal pertama yang harus diselaraskan ialah ....",
+      "explanation": "Perubahan batas atau kategori dapat mengubah arsiran tanpa perubahan sebanding dalam keadaan masyarakat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "b2d57419ff7a85712fc8ce6bf7130806efe6c8197325fcbd7f3d7ff2f4902568",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406598",
+          "question_id": "102003",
+          "option_text": "batas wilayah, waktu dan kelas legenda",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "406599",
+          "question_id": "102003",
+          "option_text": "jumlah huruf nama wilayah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406600",
+          "question_id": "102003",
+          "option_text": "ukuran judul tanpa isi peta",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406601",
+          "question_id": "102003",
+          "option_text": "warna sampul laporan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102003",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102003,
+      "content_version": 1,
+      "fingerprint": "b2d57419ff7a85712fc8ce6bf7130806efe6c8197325fcbd7f3d7ff2f4902568",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 65,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102004",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta kertas berskala 1:50.000 memuat jalan sepanjang 4 cm. Salinannya diperbesar seragam menjadi dua kali panjang dan lebar; tulisan skala angka tetap tercetak 1:50.000. Tidak ada perubahan jalan nyata. Pembesaran mempertahankan bentuk serta arah.\n\nJarak jalan sebenarnya dan skala angka salinan yang benar ialah ....",
+      "explanation": "Awal 4×50.000 cm=2 km. Salinan jalan menjadi 8 cm sehingga setiap cm mewakili 25.000 cm, bukan 50.000.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "b8f2b5f7ade4363cd9b63f325e3d95a61fc349dcc4cc94459d935df74a17f1da",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406602",
+          "question_id": "102004",
+          "option_text": "4 km;1:50.000",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406603",
+          "question_id": "102004",
+          "option_text": "2 km;1:100.000",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406604",
+          "question_id": "102004",
+          "option_text": "2 km;1:25.000",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "406605",
+          "question_id": "102004",
+          "option_text": "8 km;1:25.000",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102004",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102004,
+      "content_version": 1,
+      "fingerprint": "b8f2b5f7ade4363cd9b63f325e3d95a61fc349dcc4cc94459d935df74a17f1da",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 66,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102005",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta kertas berskala 1:50.000 memuat jalan sepanjang 4 cm. Salinannya diperbesar seragam menjadi dua kali panjang dan lebar; tulisan skala angka tetap tercetak 1:50.000. Tidak ada perubahan jalan nyata. Pembesaran mempertahankan bentuk serta arah.\n\nMengapa memakai skala angka lama pada salinan memberi jarak keliru?",
+      "explanation": "Pembesaran mengubah perbandingan panjang gambar terhadap lapangan. Tulisan yang ikut disalin belum tentu masih berlaku.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "4cde7bda57728c2de39a95f6ccb6cd5e2789f23670f90811936741943bdb5551",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406606",
+          "question_id": "102005",
+          "option_text": "jalan nyata menjadi lebih panjang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406607",
+          "question_id": "102005",
+          "option_text": "gambar membesar, angka skala masih lama",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "406608",
+          "question_id": "102005",
+          "option_text": "semua peta tidak dapat diperbesar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406609",
+          "question_id": "102005",
+          "option_text": "arah utara berubah menjadi selatan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102005",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102005,
+      "content_version": 1,
+      "fingerprint": "4cde7bda57728c2de39a95f6ccb6cd5e2789f23670f90811936741943bdb5551",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 67,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102006",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta kertas berskala 1:50.000 memuat jalan sepanjang 4 cm. Salinannya diperbesar seragam menjadi dua kali panjang dan lebar; tulisan skala angka tetap tercetak 1:50.000. Tidak ada perubahan jalan nyata. Pembesaran mempertahankan bentuk serta arah.\n\nGaris skala grafis ikut diperbesar bersama peta. Apakah hubungan garis itu terhadap jarak yang diwakilinya tetap dapat dipakai?",
+      "explanation": "Garis dan seluruh peta diperbesar dengan faktor sama. Nilai jarak yang dilambangkan garis tetap sesuai, berbeda dari angka rasio yang tidak diubah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "ca335c2e6736e97b9c2623893647d3c9bb5505bec0c0f3bf61f0fa44c5b76817",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406610",
+          "question_id": "102006",
+          "option_text": "tidak; garis selalu harus dibuang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406611",
+          "question_id": "102006",
+          "option_text": "ya, bila pembesarannya seragam",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "406612",
+          "question_id": "102006",
+          "option_text": "ya, walau pembesaran hanya satu arah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406613",
+          "question_id": "102006",
+          "option_text": "tidak; semua arah lapangan berubah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102006",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102006,
+      "content_version": 1,
+      "fingerprint": "ca335c2e6736e97b9c2623893647d3c9bb5505bec0c0f3bf61f0fa44c5b76817",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 68,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102007",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta kertas berskala 1:50.000 memuat jalan sepanjang 4 cm. Salinannya diperbesar seragam menjadi dua kali panjang dan lebar; tulisan skala angka tetap tercetak 1:50.000. Tidak ada perubahan jalan nyata. Pembesaran mempertahankan bentuk serta arah.\n\nJika salinan justru dilebarkan dua kali hanya mendatar, apa batas penggunaan satu skala seragam?",
+      "explanation": "Peregangan satu arah mengubah bentuk serta rasio menurut arah. Satu rasio panjang tidak lagi mewakili semua arah secara sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "3fbcb4aa485fd1aebab45ecea6d346095bbac119573b2d30d6e851129fd6cd67",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406614",
+          "question_id": "102007",
+          "option_text": "semua wilayah nyata menjadi dua kali luas",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406615",
+          "question_id": "102007",
+          "option_text": "utara selalu berputar 90°",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406616",
+          "question_id": "102007",
+          "option_text": "jarak mendatar dan tegak mengalami faktor berbeda",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "406617",
+          "question_id": "102007",
+          "option_text": "semua panjang tetap setengah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102007",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102007,
+      "content_version": 1,
+      "fingerprint": "3fbcb4aa485fd1aebab45ecea6d346095bbac119573b2d30d6e851129fd6cd67",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 69,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102008",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta kertas berskala 1:50.000 memuat jalan sepanjang 4 cm. Salinannya diperbesar seragam menjadi dua kali panjang dan lebar; tulisan skala angka tetap tercetak 1:50.000. Tidak ada perubahan jalan nyata. Pembesaran mempertahankan bentuk serta arah.\n\nJarak lurus 2 km pada peta belum memastikan perjalanan 2 km karena ....",
+      "explanation": "Peta jarak lurus berbeda dari jaringan rute yang benar-benar dapat dilalui. Perjalanan perlu mengikuti ruas tersedia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "c2fbebf9b267240b92c4539bcd288abca0a4d5dcdcba119728dc8ffb46a15c6c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406618",
+          "question_id": "102008",
+          "option_text": "legenda selalu memberi kecepatan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406619",
+          "question_id": "102008",
+          "option_text": "rute jalan dapat memutar",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "406620",
+          "question_id": "102008",
+          "option_text": "semua jalan pasti lurus",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406621",
+          "question_id": "102008",
+          "option_text": "skala menyatakan waktu menunggu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102008",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102008,
+      "content_version": 1,
+      "fingerprint": "c2fbebf9b267240b92c4539bcd288abca0a4d5dcdcba119728dc8ffb46a15c6c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 70,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102009",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan rekaan dua arah memuat AB 2 km,BD 5 km,AC 3 km,CD 2 km,BC 1 km. Balai di A, pusat layanan di D. Semua ruas terbuka kecuali jika disebut. Gambar jaringan bukan peta navigasi. Tujuan pertama memilih jarak terpendek, bukan waktu tercepat.\n\nRute terpendek dari A ke D menurut data ialah ....",
+      "explanation": "ACD=3+2=5 dan ABCD=2+1+2=5. Keduanya minimum; ABD 7 dan ACBD 9 lebih panjang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "841dbcd0e319d4f3e23fe3ae0640213422af520ecd86fc333398db0daeb374b4",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406622",
+          "question_id": "102009",
+          "option_text": "A–C–B–D,9 km",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406623",
+          "question_id": "102009",
+          "option_text": "ACD dan ABCD, masing-masing 5 km",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "406624",
+          "question_id": "102009",
+          "option_text": "A–B–C–D,6 km",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406625",
+          "question_id": "102009",
+          "option_text": "A–B–D,7 km",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102009",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102009,
+      "content_version": 1,
+      "fingerprint": "841dbcd0e319d4f3e23fe3ae0640213422af520ecd86fc333398db0daeb374b4",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 71,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102010",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan rekaan dua arah memuat AB 2 km,BD 5 km,AC 3 km,CD 2 km,BC 1 km. Balai di A, pusat layanan di D. Semua ruas terbuka kecuali jika disebut. Gambar jaringan bukan peta navigasi. Tujuan pertama memilih jarak terpendek, bukan waktu tercepat.\n\nJika BC ditutup, rute terpendek yang masih tersedia ialah ....",
+      "explanation": "Penutupan BC menghapus rute yang melewatinya. ACD tetap 5, lebih pendek daripada ABD 7.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "49c3e9f3370b70e6460b8e07e536be804c3048b5164334e815ba90c2a7f53e85",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406626",
+          "question_id": "102010",
+          "option_text": "A–C–D,5 km",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "406627",
+          "question_id": "102010",
+          "option_text": "A–B–C–D,5 km",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406628",
+          "question_id": "102010",
+          "option_text": "tidak ada rute sama sekali",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406629",
+          "question_id": "102010",
+          "option_text": "A–C–B–D,9 km",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102010",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102010,
+      "content_version": 1,
+      "fingerprint": "49c3e9f3370b70e6460b8e07e536be804c3048b5164334e815ba90c2a7f53e85",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 72,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102011",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan rekaan dua arah memuat AB 2 km,BD 5 km,AC 3 km,CD 2 km,BC 1 km. Balai di A, pusat layanan di D. Semua ruas terbuka kecuali jika disebut. Gambar jaringan bukan peta navigasi. Tujuan pertama memilih jarak terpendek, bukan waktu tercepat.\n\nMengapa jarak terpendek belum tentu waktu terpendek?",
+      "explanation": "Waktu memerlukan hubungan jarak-kecepatan serta hambatan. Data jarak saja tidak menetapkan yang tercepat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "b3e81ffb826c2d813e431d1aa5d7e29e8b08f6ce29bfc0cfb6998282b93d1bef",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406630",
+          "question_id": "102011",
+          "option_text": "waktu tempuh belum diberikan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "406631",
+          "question_id": "102011",
+          "option_text": "semua perjalanan selalu satu jam",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406632",
+          "question_id": "102011",
+          "option_text": "peta tidak dapat menunjukkan jalan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406633",
+          "question_id": "102011",
+          "option_text": "setiap kilometer berarti satu menit",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102011",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102011,
+      "content_version": 1,
+      "fingerprint": "b3e81ffb826c2d813e431d1aa5d7e29e8b08f6ce29bfc0cfb6998282b93d1bef",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 73,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102012",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan rekaan dua arah memuat AB 2 km,BD 5 km,AC 3 km,CD 2 km,BC 1 km. Balai di A, pusat layanan di D. Semua ruas terbuka kecuali jika disebut. Gambar jaringan bukan peta navigasi. Tujuan pertama memilih jarak terpendek, bukan waktu tercepat.\n\nPenduduk bermobil dan pengguna kursi roda mungkin memerlukan penilaian akses berbeda karena ....",
+      "explanation": "Jenis permukaan, kemiringan atau sarana dapat memengaruhi akses. Informasi terbuka bagi kendaraan tertentu tidak otomatis bagi semua pengguna.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "eee28ef3ce3c66db6d53b49e74f6b125d7eb3f1cc1406aeee125b4d719ff5f16",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406634",
+          "question_id": "102012",
+          "option_text": "ruas paling pendek pasti dapat dilalui semua orang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406635",
+          "question_id": "102012",
+          "option_text": "ketersediaan ruas belum menjelaskan kelayakan tiap pengguna",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "406636",
+          "question_id": "102012",
+          "option_text": "batas kabupaten selalu melarang perpindahan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406637",
+          "question_id": "102012",
+          "option_text": "semua pengguna pasti memakai kecepatan sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102012",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102012,
+      "content_version": 1,
+      "fingerprint": "eee28ef3ce3c66db6d53b49e74f6b125d7eb3f1cc1406aeee125b4d719ff5f16",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 74,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102013",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan rekaan dua arah memuat AB 2 km,BD 5 km,AC 3 km,CD 2 km,BC 1 km. Balai di A, pusat layanan di D. Semua ruas terbuka kecuali jika disebut. Gambar jaringan bukan peta navigasi. Tujuan pertama memilih jarak terpendek, bukan waktu tercepat.\n\nTambahan informasi yang paling membantu menilai akses saat musim hujan ialah ....",
+      "explanation": "Kondisi menurut waktu dapat mengubah jaringan layak. Peta rekaan ini tidak menjamin keselamatan rute lapang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "0d59d3f7671545c3f6fbd5ef69010b07227a5dec5b2e8f60a5b21c15330ed92e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406638",
+          "question_id": "102013",
+          "option_text": "warna rumah pada sampul",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406639",
+          "question_id": "102013",
+          "option_text": "nama petugas paling panjang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406640",
+          "question_id": "102013",
+          "option_text": "jumlah cetakan peta",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406641",
+          "question_id": "102013",
+          "option_text": "kelayakan ruas saat hujan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102013",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102013,
+      "content_version": 1,
+      "fingerprint": "0d59d3f7671545c3f6fbd5ef69010b07227a5dec5b2e8f60a5b21c15330ed92e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 75,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102014",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta tema P mengarsir tiga kelurahan dengan banyak halte; peta tema Q mengarsir tiga kelurahan dengan banyak toko. Dua wilayah muncul pada kedua kelompok. Batas serta waktu kedua peta sama. Tidak ada informasi urutan pembangunan atau jumlah pengunjung.\n\nKesimpulan yang didukung irisan kedua peta ialah ....",
+      "explanation": "Irisan menunjukkan kesamaan lokasi dua ciri. Ia tidak menetapkan urutan atau sebab pembangunan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "2d900831df11605c854594926db5b9520970c684d8d44f5d5ec0f2026b9810f3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406642",
+          "question_id": "102014",
+          "option_text": "dua wilayah punya kedua ciri",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "406643",
+          "question_id": "102014",
+          "option_text": "semua wilayah tanpa halte tidak punya toko",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406644",
+          "question_id": "102014",
+          "option_text": "halte pasti satu-satunya penyebab toko",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406645",
+          "question_id": "102014",
+          "option_text": "toko dibangun lebih dahulu di semua wilayah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102014",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102014,
+      "content_version": 1,
+      "fingerprint": "2d900831df11605c854594926db5b9520970c684d8d44f5d5ec0f2026b9810f3",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 76,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102015",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta tema P mengarsir tiga kelurahan dengan banyak halte; peta tema Q mengarsir tiga kelurahan dengan banyak toko. Dua wilayah muncul pada kedua kelompok. Batas serta waktu kedua peta sama. Tidak ada informasi urutan pembangunan atau jumlah pengunjung.\n\nBerapa wilayah berbeda paling sedikit tercakup oleh gabungan dua kelompok itu?",
+      "explanation": "Tiap kelompok 3, irisan 2, gabungan 3+3−2=4. Wilayah yang masuk keduanya tidak dihitung dua kali.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "a38032000657cf005039711de46a0df3b9a707c09db8e91d55449699f046e676",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406646",
+          "question_id": "102015",
+          "option_text": "8 wilayah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406647",
+          "question_id": "102015",
+          "option_text": "6 wilayah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406648",
+          "question_id": "102015",
+          "option_text": "4 wilayah",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "406649",
+          "question_id": "102015",
+          "option_text": "2 wilayah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102015",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102015,
+      "content_version": 1,
+      "fingerprint": "a38032000657cf005039711de46a0df3b9a707c09db8e91d55449699f046e676",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 77,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102016",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta tema P mengarsir tiga kelurahan dengan banyak halte; peta tema Q mengarsir tiga kelurahan dengan banyak toko. Dua wilayah muncul pada kedua kelompok. Batas serta waktu kedua peta sama. Tidak ada informasi urutan pembangunan atau jumlah pengunjung.\n\nData mana paling membantu menelaah apakah pembukaan halte mendahului pertambahan toko?",
+      "explanation": "Dugaan sebab memerlukan urutan serta faktor pembanding, bukan kemiripan warna atau irisan saja.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "59ef5b8aeee3e4d015fb4a81bb296646c1f25343918d6926e421896f408ae16f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406650",
+          "question_id": "102016",
+          "option_text": "ukuran ikon toko saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406651",
+          "question_id": "102016",
+          "option_text": "jumlah huruf kata halte",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "406652",
+          "question_id": "102016",
+          "option_text": "kronologi halte/toko dan pembanding relevan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "406653",
+          "question_id": "102016",
+          "option_text": "warna arsiran diganti lebih cerah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102016",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102016,
+      "content_version": 1,
+      "fingerprint": "59ef5b8aeee3e4d015fb4a81bb296646c1f25343918d6926e421896f408ae16f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 78,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102017",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta tema P mengarsir tiga kelurahan dengan banyak halte; peta tema Q mengarsir tiga kelurahan dengan banyak toko. Dua wilayah muncul pada kedua kelompok. Batas serta waktu kedua peta sama. Tidak ada informasi urutan pembangunan atau jumlah pengunjung.\n\nJika peta hanya mencatat toko berizin pada daftar tertentu, area tanpa simbol berarti ....",
+      "explanation": "Cakupan sumber membatasi arti kekosongan peta. Tidak tercatat berbeda dari seluruh kegiatan pasti tidak ada.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "accd22063a2bef330eb114b58b05407aeeb0b32357554863cd6de499828ad83a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406654",
+          "question_id": "102017",
+          "option_text": "seluruh warga tidak bekerja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406655",
+          "question_id": "102017",
+          "option_text": "tidak tercatat pada daftar itu",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "406656",
+          "question_id": "102017",
+          "option_text": "tidak pernah ada toko sepanjang masa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406657",
+          "question_id": "102017",
+          "option_text": "pasti tidak ada kegiatan ekonomi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102017",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102017,
+      "content_version": 1,
+      "fingerprint": "accd22063a2bef330eb114b58b05407aeeb0b32357554863cd6de499828ad83a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 79,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102018",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peta tema P mengarsir tiga kelurahan dengan banyak halte; peta tema Q mengarsir tiga kelurahan dengan banyak toko. Dua wilayah muncul pada kedua kelompok. Batas serta waktu kedua peta sama. Tidak ada informasi urutan pembangunan atau jumlah pengunjung.\n\nJudul yang paling jujur untuk laporan ialah ....",
+      "explanation": "Judul menyebut pola teramati tanpa menambah sebab atau penilaian kesejahteraan yang tidak didukung.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:38",
+      "updated_at": "2026-11-27 03:14:38",
+      "answer_key": null,
+      "fingerprint": "7a77bc2adad04abeb2cffe39157ccebb8d8218d0ddbce45b46235c51fcb31c6e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "406658",
+          "question_id": "102018",
+          "option_text": "halte menyebabkan semua perdagangan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "406659",
+          "question_id": "102018",
+          "option_text": "persebaran dua tema pada waktu sama",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "406660",
+          "question_id": "102018",
+          "option_text": "setiap halte selalu diikuti tiga toko",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "406661",
+          "question_id": "102018",
+          "option_text": "wilayah tanpa toko pasti miskin",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102018",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102018,
+      "content_version": 1,
+      "fingerprint": "7a77bc2adad04abeb2cffe39157ccebb8d8218d0ddbce45b46235c51fcb31c6e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang",
+      "number": 80,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta jaringan memberi ruas A–B 3 km, B–D 4, A–C 5 dan C–D 1. Semua dua arah, ruas lain tidak ada. Berapa selisih panjang A–B–D dikurangi A–C–D?\n\n[GAMBAR: smp7-tahap5-sosial-olimpiade-ips-01.png]",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Rute pertama a+4, kedua b+1=a+3; selisih satu kilometer. Jangan memakai jarak garis lurus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rute-pembanding",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_difference",
+      "P": [
+        3,
+        4
+      ],
+      "Q": [
+        5,
+        1
+      ]
+    },
+    "new_images": {
+      "smp7-tahap5-sosial-olimpiade-ips-01.png": "/www/wwwroot/study/scripts/smp7_stage5/images/sosial-olimpiade-ips-01.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi panjang pada peta 1:1000 berukuran 3 cm × 2 cm. Berapa luas sebenarnya dalam m²?",
+    "answer": "600",
+    "wrong": [
+      "601",
+      "599",
+      "602"
+    ],
+    "explanation": "Setiap cm mewakili sepuluh meter, sehingga sisi sebenarnya 10a dan 20 meter; luas 200a m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "luas-skala",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_area",
+      "sides": [
+        3,
+        2
+      ],
+      "scale": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari titik (0,0), rute menempuh 7 petak timur, 5 utara, 3 barat, lalu 2 selatan. Berapa jumlah koordinat x+y titik akhir?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Perubahan bersih x empat, y b−2. Jumlah koordinat 4+b−2; panjang rute adalah ukuran yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-perpindahan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_sum",
+      "steps": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          -3,
+          0
+        ],
+        [
+          0,
+          -2
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram rute memiliki 3 simpul dengan garis penghubung tanpa skala atau label panjang. Mengapa garis paling pendek di gambar belum membuktikan rute nyata terpendek?",
+    "answer": "panjang gambar tidak dinyatakan sebanding dengan jarak nyata.",
+    "wrong": [
+      "diagram tanpa skala tidak mempunyai informasi hubungan.",
+      "semua rute nyata pasti sama panjang.",
+      "jumlah simpul menentukan semua jarak."
+    ],
+    "explanation": "Diagram dapat menunjukkan hubungan antartempat tanpa menyatakan jarak metrik; perlu label atau skala untuk membandingkan panjang nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "diagram-bukan-skala",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta jaringan memberi ruas A–B 4 km, B–D 4, A–C 6 dan C–D 1. Semua dua arah, ruas lain tidak ada. Berapa selisih panjang A–B–D dikurangi A–C–D?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Rute pertama a+4, kedua b+1=a+3; selisih satu kilometer. Jangan memakai jarak garis lurus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rute-pembanding",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_difference",
+      "P": [
+        4,
+        4
+      ],
+      "Q": [
+        6,
+        1
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi panjang pada peta 1:1000 berukuran 4 cm × 2 cm. Berapa luas sebenarnya dalam m²?",
+    "answer": "800",
+    "wrong": [
+      "801",
+      "799",
+      "802"
+    ],
+    "explanation": "Setiap cm mewakili sepuluh meter, sehingga sisi sebenarnya 10a dan 20 meter; luas 200a m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "luas-skala",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_area",
+      "sides": [
+        4,
+        2
+      ],
+      "scale": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari titik (0,0), rute menempuh 8 petak timur, 6 utara, 4 barat, lalu 2 selatan. Berapa jumlah koordinat x+y titik akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Perubahan bersih x empat, y b−2. Jumlah koordinat 4+b−2; panjang rute adalah ukuran yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-perpindahan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_sum",
+      "steps": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          -4,
+          0
+        ],
+        [
+          0,
+          -2
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram rute memiliki 4 simpul dengan garis penghubung tanpa skala atau label panjang. Mengapa garis paling pendek di gambar belum membuktikan rute nyata terpendek?",
+    "answer": "panjang gambar tidak dinyatakan sebanding dengan jarak nyata.",
+    "wrong": [
+      "diagram tanpa skala tidak mempunyai informasi hubungan.",
+      "semua rute nyata pasti sama panjang.",
+      "jumlah simpul menentukan semua jarak."
+    ],
+    "explanation": "Diagram dapat menunjukkan hubungan antartempat tanpa menyatakan jarak metrik; perlu label atau skala untuk membandingkan panjang nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "diagram-bukan-skala",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta jaringan memberi ruas A–B 5 km, B–D 4, A–C 7 dan C–D 1. Semua dua arah, ruas lain tidak ada. Berapa selisih panjang A–B–D dikurangi A–C–D?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Rute pertama a+4, kedua b+1=a+3; selisih satu kilometer. Jangan memakai jarak garis lurus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rute-pembanding",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_difference",
+      "P": [
+        5,
+        4
+      ],
+      "Q": [
+        7,
+        1
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi panjang pada peta 1:1000 berukuran 5 cm × 2 cm. Berapa luas sebenarnya dalam m²?",
+    "answer": "1000",
+    "wrong": [
+      "1001",
+      "999",
+      "1002"
+    ],
+    "explanation": "Setiap cm mewakili sepuluh meter, sehingga sisi sebenarnya 10a dan 20 meter; luas 200a m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "luas-skala",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_area",
+      "sides": [
+        5,
+        2
+      ],
+      "scale": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari titik (0,0), rute menempuh 9 petak timur, 7 utara, 5 barat, lalu 2 selatan. Berapa jumlah koordinat x+y titik akhir?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Perubahan bersih x empat, y b−2. Jumlah koordinat 4+b−2; panjang rute adalah ukuran yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-perpindahan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_sum",
+      "steps": [
+        [
+          9,
+          0
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          -2
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram rute memiliki 5 simpul dengan garis penghubung tanpa skala atau label panjang. Mengapa garis paling pendek di gambar belum membuktikan rute nyata terpendek?",
+    "answer": "panjang gambar tidak dinyatakan sebanding dengan jarak nyata.",
+    "wrong": [
+      "diagram tanpa skala tidak mempunyai informasi hubungan.",
+      "semua rute nyata pasti sama panjang.",
+      "jumlah simpul menentukan semua jarak."
+    ],
+    "explanation": "Diagram dapat menunjukkan hubungan antartempat tanpa menyatakan jarak metrik; perlu label atau skala untuk membandingkan panjang nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "diagram-bukan-skala",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta jaringan memberi ruas A–B 6 km, B–D 4, A–C 8 dan C–D 1. Semua dua arah, ruas lain tidak ada. Berapa selisih panjang A–B–D dikurangi A–C–D?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Rute pertama a+4, kedua b+1=a+3; selisih satu kilometer. Jangan memakai jarak garis lurus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rute-pembanding",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_difference",
+      "P": [
+        6,
+        4
+      ],
+      "Q": [
+        8,
+        1
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi panjang pada peta 1:1000 berukuran 6 cm × 2 cm. Berapa luas sebenarnya dalam m²?",
+    "answer": "1200",
+    "wrong": [
+      "1201",
+      "1199",
+      "1202"
+    ],
+    "explanation": "Setiap cm mewakili sepuluh meter, sehingga sisi sebenarnya 10a dan 20 meter; luas 200a m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "luas-skala",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_area",
+      "sides": [
+        6,
+        2
+      ],
+      "scale": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari titik (0,0), rute menempuh 10 petak timur, 8 utara, 6 barat, lalu 2 selatan. Berapa jumlah koordinat x+y titik akhir?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Perubahan bersih x empat, y b−2. Jumlah koordinat 4+b−2; panjang rute adalah ukuran yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-perpindahan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_sum",
+      "steps": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          -6,
+          0
+        ],
+        [
+          0,
+          -2
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram rute memiliki 6 simpul dengan garis penghubung tanpa skala atau label panjang. Mengapa garis paling pendek di gambar belum membuktikan rute nyata terpendek?",
+    "answer": "panjang gambar tidak dinyatakan sebanding dengan jarak nyata.",
+    "wrong": [
+      "diagram tanpa skala tidak mempunyai informasi hubungan.",
+      "semua rute nyata pasti sama panjang.",
+      "jumlah simpul menentukan semua jarak."
+    ],
+    "explanation": "Diagram dapat menunjukkan hubungan antartempat tanpa menyatakan jarak metrik; perlu label atau skala untuk membandingkan panjang nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "diagram-bukan-skala",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta jaringan memberi ruas A–B 7 km, B–D 4, A–C 9 dan C–D 1. Semua dua arah, ruas lain tidak ada. Berapa selisih panjang A–B–D dikurangi A–C–D?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Rute pertama a+4, kedua b+1=a+3; selisih satu kilometer. Jangan memakai jarak garis lurus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rute-pembanding",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_difference",
+      "P": [
+        7,
+        4
+      ],
+      "Q": [
+        9,
+        1
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi panjang pada peta 1:1000 berukuran 7 cm × 2 cm. Berapa luas sebenarnya dalam m²?",
+    "answer": "1400",
+    "wrong": [
+      "1401",
+      "1399",
+      "1402"
+    ],
+    "explanation": "Setiap cm mewakili sepuluh meter, sehingga sisi sebenarnya 10a dan 20 meter; luas 200a m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "luas-skala",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "map_area",
+      "sides": [
+        7,
+        2
+      ],
+      "scale": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari titik (0,0), rute menempuh 11 petak timur, 9 utara, 7 barat, lalu 2 selatan. Berapa jumlah koordinat x+y titik akhir?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Perubahan bersih x empat, y b−2. Jumlah koordinat 4+b−2; panjang rute adalah ukuran yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "arah-perpindahan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "coordinate_sum",
+      "steps": [
+        [
+          11,
+          0
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          -7,
+          0
+        ],
+        [
+          0,
+          -2
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram rute memiliki 7 simpul dengan garis penghubung tanpa skala atau label panjang. Mengapa garis paling pendek di gambar belum membuktikan rute nyata terpendek?",
+    "answer": "panjang gambar tidak dinyatakan sebanding dengan jarak nyata.",
+    "wrong": [
+      "diagram tanpa skala tidak mempunyai informasi hubungan.",
+      "semua rute nyata pasti sama panjang.",
+      "jumlah simpul menentukan semua jarak."
+    ],
+    "explanation": "Diagram dapat menunjukkan hubungan antartempat tanpa menyatakan jarak metrik; perlu label atau skala untuk membandingkan panjang nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "diagram-bukan-skala",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  }
+]

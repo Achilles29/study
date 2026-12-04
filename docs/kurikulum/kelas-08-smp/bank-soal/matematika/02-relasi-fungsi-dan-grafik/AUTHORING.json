@@ -1,0 +1,2895 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=2x+3. Berapa f(4)?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Ganti x dengan empat pada rumus fungsi; konstanta tetap ditambahkan.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 2,
+      "b": 3,
+      "x": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-fungsi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x+3. Jika f(x)=10, berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kurangkan konstanta a dari keluaran yang diketahui untuk mendapatkan masukan.",
+    "certificate": {
+      "kind": "affine_inverse",
+      "m": 1,
+      "b": 3,
+      "y": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "cari-input",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi f mengirim setiap anggota domain {1,2,…,3} ke nilai 5. Berapa banyak anggota daerah hasilnya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Daerah hasil memuat nilai keluaran berbeda, bukan banyak masukan. Hanya nilai lima yang muncul.",
+    "certificate": {
+      "kind": "constant_range",
+      "domain": 3,
+      "value": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-konstan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=3x. Pasangan berurutan (3,y) pada grafik mempunyai y berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Komponen kedua adalah hasil fungsi pada masukan a, yakni tiga kali a.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 3,
+      "b": 0,
+      "x": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "pasangan-fungsi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Domain f adalah bilangan bulat 1 sampai 3, termasuk kedua ujung. Ada berapa anggota domain?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Banyak bilangan bulat dalam rentang inklusif dari satu sampai a ialah a.",
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "domain-hingga",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=4x+3. Berapa f(3)−f(2)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Konstanta saling menghapus; perubahan masukan satu memberi perubahan keluaran empat.",
+    "certificate": {
+      "kind": "affine_difference",
+      "m": 4,
+      "b": 3,
+      "x1": 3,
+      "x2": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "beda-nilai",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=2x+4. Berapa f(4)?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Ganti x dengan empat pada rumus fungsi; konstanta tetap ditambahkan.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 2,
+      "b": 4,
+      "x": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-fungsi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x+4. Jika f(x)=11, berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kurangkan konstanta a dari keluaran yang diketahui untuk mendapatkan masukan.",
+    "certificate": {
+      "kind": "affine_inverse",
+      "m": 1,
+      "b": 4,
+      "y": 11
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "cari-input",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi f mengirim setiap anggota domain {1,2,…,4} ke nilai 5. Berapa banyak anggota daerah hasilnya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Daerah hasil memuat nilai keluaran berbeda, bukan banyak masukan. Hanya nilai lima yang muncul.",
+    "certificate": {
+      "kind": "constant_range",
+      "domain": 4,
+      "value": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-konstan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=3x. Pasangan berurutan (4,y) pada grafik mempunyai y berapa?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Komponen kedua adalah hasil fungsi pada masukan a, yakni tiga kali a.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 3,
+      "b": 0,
+      "x": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "pasangan-fungsi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Domain f adalah bilangan bulat 1 sampai 4, termasuk kedua ujung. Ada berapa anggota domain?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Banyak bilangan bulat dalam rentang inklusif dari satu sampai a ialah a.",
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "domain-hingga",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=4x+4. Berapa f(3)−f(2)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Konstanta saling menghapus; perubahan masukan satu memberi perubahan keluaran empat.",
+    "certificate": {
+      "kind": "affine_difference",
+      "m": 4,
+      "b": 4,
+      "x1": 3,
+      "x2": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "beda-nilai",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=2x+5. Berapa f(4)?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Ganti x dengan empat pada rumus fungsi; konstanta tetap ditambahkan.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 2,
+      "b": 5,
+      "x": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-fungsi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x+5. Jika f(x)=12, berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kurangkan konstanta a dari keluaran yang diketahui untuk mendapatkan masukan.",
+    "certificate": {
+      "kind": "affine_inverse",
+      "m": 1,
+      "b": 5,
+      "y": 12
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "cari-input",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi f mengirim setiap anggota domain {1,2,…,5} ke nilai 5. Berapa banyak anggota daerah hasilnya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Daerah hasil memuat nilai keluaran berbeda, bukan banyak masukan. Hanya nilai lima yang muncul.",
+    "certificate": {
+      "kind": "constant_range",
+      "domain": 5,
+      "value": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-konstan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=3x. Pasangan berurutan (5,y) pada grafik mempunyai y berapa?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Komponen kedua adalah hasil fungsi pada masukan a, yakni tiga kali a.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 3,
+      "b": 0,
+      "x": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "pasangan-fungsi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Domain f adalah bilangan bulat 1 sampai 5, termasuk kedua ujung. Ada berapa anggota domain?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Banyak bilangan bulat dalam rentang inklusif dari satu sampai a ialah a.",
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "domain-hingga",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=4x+5. Berapa f(3)−f(2)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Konstanta saling menghapus; perubahan masukan satu memberi perubahan keluaran empat.",
+    "certificate": {
+      "kind": "affine_difference",
+      "m": 4,
+      "b": 5,
+      "x1": 3,
+      "x2": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "beda-nilai",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=2x+6. Berapa f(4)?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Ganti x dengan empat pada rumus fungsi; konstanta tetap ditambahkan.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 2,
+      "b": 6,
+      "x": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-fungsi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x+6. Jika f(x)=13, berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kurangkan konstanta a dari keluaran yang diketahui untuk mendapatkan masukan.",
+    "certificate": {
+      "kind": "affine_inverse",
+      "m": 1,
+      "b": 6,
+      "y": 13
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "cari-input",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi f mengirim setiap anggota domain {1,2,…,6} ke nilai 5. Berapa banyak anggota daerah hasilnya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Daerah hasil memuat nilai keluaran berbeda, bukan banyak masukan. Hanya nilai lima yang muncul.",
+    "certificate": {
+      "kind": "constant_range",
+      "domain": 6,
+      "value": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-konstan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=3x. Pasangan berurutan (6,y) pada grafik mempunyai y berapa?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Komponen kedua adalah hasil fungsi pada masukan a, yakni tiga kali a.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 3,
+      "b": 0,
+      "x": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "pasangan-fungsi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Domain f adalah bilangan bulat 1 sampai 6, termasuk kedua ujung. Ada berapa anggota domain?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Banyak bilangan bulat dalam rentang inklusif dari satu sampai a ialah a.",
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "domain-hingga",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=4x+6. Berapa f(3)−f(2)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Konstanta saling menghapus; perubahan masukan satu memberi perubahan keluaran empat.",
+    "certificate": {
+      "kind": "affine_difference",
+      "m": 4,
+      "b": 6,
+      "x1": 3,
+      "x2": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "beda-nilai",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=2x+7. Berapa f(4)?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Ganti x dengan empat pada rumus fungsi; konstanta tetap ditambahkan.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 2,
+      "b": 7,
+      "x": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-fungsi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x+7. Jika f(x)=14, berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kurangkan konstanta a dari keluaran yang diketahui untuk mendapatkan masukan.",
+    "certificate": {
+      "kind": "affine_inverse",
+      "m": 1,
+      "b": 7,
+      "y": 14
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "cari-input",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi f mengirim setiap anggota domain {1,2,…,7} ke nilai 5. Berapa banyak anggota daerah hasilnya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Daerah hasil memuat nilai keluaran berbeda, bukan banyak masukan. Hanya nilai lima yang muncul.",
+    "certificate": {
+      "kind": "constant_range",
+      "domain": 7,
+      "value": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-konstan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=3x. Pasangan berurutan (7,y) pada grafik mempunyai y berapa?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Komponen kedua adalah hasil fungsi pada masukan a, yakni tiga kali a.",
+    "certificate": {
+      "kind": "affine_eval",
+      "m": 3,
+      "b": 0,
+      "x": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "pasangan-fungsi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Domain f adalah bilangan bulat 1 sampai 7, termasuk kedua ujung. Ada berapa anggota domain?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Banyak bilangan bulat dalam rentang inklusif dari satu sampai a ialah a.",
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "domain-hingga",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=4x+7. Berapa f(3)−f(2)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Konstanta saling menghapus; perubahan masukan satu memberi perubahan keluaran empat.",
+    "certificate": {
+      "kind": "affine_difference",
+      "m": 4,
+      "b": 7,
+      "x1": 3,
+      "x2": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "beda-nilai",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x²−3. Berapa f(−3)?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kuadrat masukan negatif tiga adalah sembilan; kemudian kurangi a.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "a": 1,
+      "b": 0,
+      "c": -3,
+      "x": -3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-negatif",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=2x+1 dan g(x)=x+3. Berapa f(g(3))?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Hitung g(3) dahulu lalu jadikan hasilnya masukan f; urutan tidak boleh dibalik.",
+    "certificate": {
+      "kind": "affine_composition",
+      "f": [
+        2,
+        1
+      ],
+      "g": [
+        1,
+        3
+      ],
+      "x": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Domain mempunyai 3 anggota dan kodomain 2 anggota. Setiap anggota domain harus mempunyai tepat satu keluaran. Ada berapa fungsi yang mungkin?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Setiap masukan bebas memilih salah satu dari dua keluaran; gunakan aturan kali.",
+    "certificate": {
+      "kind": "function_count",
+      "domain": 3,
+      "codomain": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "banyak-fungsi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x² dengan domain bilangan bulat −3 sampai 3. Berapa anggota daerah hasil?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Masukan positif dan negatif yang berlawanan mempunyai kuadrat sama; hasil berbeda 0² sampai a².",
+    "certificate": {
+      "kind": "square_range",
+      "lo": -3,
+      "hi": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "range-kuadrat",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=mx+b, f(1)=5, f(3)=11. Berapa m?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Perubahan keluaran enam untuk perubahan masukan dua memberi m=3.",
+    "certificate": {
+      "kind": "slope_points",
+      "points": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          11
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "rumus-dua-nilai",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x+3 jika x<0, dan f(x)=2x jika x≥0. Berapa f(−2)+f(2)?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Masukan negatif memakai cabang pertama, masukan positif memakai cabang kedua: (a−2)+4.",
+    "certificate": {
+      "kind": "piecewise_sum",
+      "a": 3,
+      "inputs": [
+        -2,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-bertingkat",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x²−4. Berapa f(−3)?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kuadrat masukan negatif tiga adalah sembilan; kemudian kurangi a.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "a": 1,
+      "b": 0,
+      "c": -4,
+      "x": -3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-negatif",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=2x+1 dan g(x)=x+4. Berapa f(g(3))?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Hitung g(3) dahulu lalu jadikan hasilnya masukan f; urutan tidak boleh dibalik.",
+    "certificate": {
+      "kind": "affine_composition",
+      "f": [
+        2,
+        1
+      ],
+      "g": [
+        1,
+        4
+      ],
+      "x": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Domain mempunyai 4 anggota dan kodomain 2 anggota. Setiap anggota domain harus mempunyai tepat satu keluaran. Ada berapa fungsi yang mungkin?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Setiap masukan bebas memilih salah satu dari dua keluaran; gunakan aturan kali.",
+    "certificate": {
+      "kind": "function_count",
+      "domain": 4,
+      "codomain": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "banyak-fungsi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x² dengan domain bilangan bulat −4 sampai 4. Berapa anggota daerah hasil?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Masukan positif dan negatif yang berlawanan mempunyai kuadrat sama; hasil berbeda 0² sampai a².",
+    "certificate": {
+      "kind": "square_range",
+      "lo": -4,
+      "hi": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "range-kuadrat",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=mx+b, f(1)=6, f(3)=12. Berapa m?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Perubahan keluaran enam untuk perubahan masukan dua memberi m=3.",
+    "certificate": {
+      "kind": "slope_points",
+      "points": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          12
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "rumus-dua-nilai",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x+4 jika x<0, dan f(x)=2x jika x≥0. Berapa f(−2)+f(2)?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Masukan negatif memakai cabang pertama, masukan positif memakai cabang kedua: (a−2)+4.",
+    "certificate": {
+      "kind": "piecewise_sum",
+      "a": 4,
+      "inputs": [
+        -2,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-bertingkat",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x²−5. Berapa f(−3)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Kuadrat masukan negatif tiga adalah sembilan; kemudian kurangi a.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "a": 1,
+      "b": 0,
+      "c": -5,
+      "x": -3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-negatif",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=2x+1 dan g(x)=x+5. Berapa f(g(3))?",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "16",
+      "19"
+    ],
+    "explanation": "Hitung g(3) dahulu lalu jadikan hasilnya masukan f; urutan tidak boleh dibalik.",
+    "certificate": {
+      "kind": "affine_composition",
+      "f": [
+        2,
+        1
+      ],
+      "g": [
+        1,
+        5
+      ],
+      "x": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Domain mempunyai 5 anggota dan kodomain 2 anggota. Setiap anggota domain harus mempunyai tepat satu keluaran. Ada berapa fungsi yang mungkin?",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Setiap masukan bebas memilih salah satu dari dua keluaran; gunakan aturan kali.",
+    "certificate": {
+      "kind": "function_count",
+      "domain": 5,
+      "codomain": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "banyak-fungsi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x² dengan domain bilangan bulat −5 sampai 5. Berapa anggota daerah hasil?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Masukan positif dan negatif yang berlawanan mempunyai kuadrat sama; hasil berbeda 0² sampai a².",
+    "certificate": {
+      "kind": "square_range",
+      "lo": -5,
+      "hi": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "range-kuadrat",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=mx+b, f(1)=7, f(3)=13. Berapa m?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Perubahan keluaran enam untuk perubahan masukan dua memberi m=3.",
+    "certificate": {
+      "kind": "slope_points",
+      "points": [
+        [
+          1,
+          7
+        ],
+        [
+          3,
+          13
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "rumus-dua-nilai",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x+5 jika x<0, dan f(x)=2x jika x≥0. Berapa f(−2)+f(2)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Masukan negatif memakai cabang pertama, masukan positif memakai cabang kedua: (a−2)+4.",
+    "certificate": {
+      "kind": "piecewise_sum",
+      "a": 5,
+      "inputs": [
+        -2,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-bertingkat",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x²−6. Berapa f(−3)?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Kuadrat masukan negatif tiga adalah sembilan; kemudian kurangi a.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "a": 1,
+      "b": 0,
+      "c": -6,
+      "x": -3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-negatif",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=2x+1 dan g(x)=x+6. Berapa f(g(3))?",
+    "answer": "19",
+    "wrong": [
+      "20",
+      "18",
+      "21"
+    ],
+    "explanation": "Hitung g(3) dahulu lalu jadikan hasilnya masukan f; urutan tidak boleh dibalik.",
+    "certificate": {
+      "kind": "affine_composition",
+      "f": [
+        2,
+        1
+      ],
+      "g": [
+        1,
+        6
+      ],
+      "x": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Domain mempunyai 6 anggota dan kodomain 2 anggota. Setiap anggota domain harus mempunyai tepat satu keluaran. Ada berapa fungsi yang mungkin?",
+    "answer": "64",
+    "wrong": [
+      "65",
+      "63",
+      "66"
+    ],
+    "explanation": "Setiap masukan bebas memilih salah satu dari dua keluaran; gunakan aturan kali.",
+    "certificate": {
+      "kind": "function_count",
+      "domain": 6,
+      "codomain": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "banyak-fungsi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x² dengan domain bilangan bulat −6 sampai 6. Berapa anggota daerah hasil?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Masukan positif dan negatif yang berlawanan mempunyai kuadrat sama; hasil berbeda 0² sampai a².",
+    "certificate": {
+      "kind": "square_range",
+      "lo": -6,
+      "hi": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "range-kuadrat",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=mx+b, f(1)=8, f(3)=14. Berapa m?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Perubahan keluaran enam untuk perubahan masukan dua memberi m=3.",
+    "certificate": {
+      "kind": "slope_points",
+      "points": [
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          14
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "rumus-dua-nilai",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x+6 jika x<0, dan f(x)=2x jika x≥0. Berapa f(−2)+f(2)?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Masukan negatif memakai cabang pertama, masukan positif memakai cabang kedua: (a−2)+4.",
+    "certificate": {
+      "kind": "piecewise_sum",
+      "a": 6,
+      "inputs": [
+        -2,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-bertingkat",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x²−7. Berapa f(−3)?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Kuadrat masukan negatif tiga adalah sembilan; kemudian kurangi a.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "a": 1,
+      "b": 0,
+      "c": -7,
+      "x": -3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-negatif",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=2x+1 dan g(x)=x+7. Berapa f(g(3))?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Hitung g(3) dahulu lalu jadikan hasilnya masukan f; urutan tidak boleh dibalik.",
+    "certificate": {
+      "kind": "affine_composition",
+      "f": [
+        2,
+        1
+      ],
+      "g": [
+        1,
+        7
+      ],
+      "x": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Domain mempunyai 7 anggota dan kodomain 2 anggota. Setiap anggota domain harus mempunyai tepat satu keluaran. Ada berapa fungsi yang mungkin?",
+    "answer": "128",
+    "wrong": [
+      "129",
+      "127",
+      "130"
+    ],
+    "explanation": "Setiap masukan bebas memilih salah satu dari dua keluaran; gunakan aturan kali.",
+    "certificate": {
+      "kind": "function_count",
+      "domain": 7,
+      "codomain": 2
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "banyak-fungsi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x² dengan domain bilangan bulat −7 sampai 7. Berapa anggota daerah hasil?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Masukan positif dan negatif yang berlawanan mempunyai kuadrat sama; hasil berbeda 0² sampai a².",
+    "certificate": {
+      "kind": "square_range",
+      "lo": -7,
+      "hi": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "range-kuadrat",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=mx+b, f(1)=9, f(3)=15. Berapa m?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Perubahan keluaran enam untuk perubahan masukan dua memberi m=3.",
+    "certificate": {
+      "kind": "slope_points",
+      "points": [
+        [
+          1,
+          9
+        ],
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "rumus-dua-nilai",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x+7 jika x<0, dan f(x)=2x jika x≥0. Berapa f(−2)+f(2)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Masukan negatif memakai cabang pertama, masukan positif memakai cabang kedua: (a−2)+4.",
+    "certificate": {
+      "kind": "piecewise_sum",
+      "a": 7,
+      "inputs": [
+        -2,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-bertingkat",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+3, g(x)=x+5. Berapa f(g(1))−g(f(1))?\n\n[GAMBAR: smp8-tahap1-matematika-02.png]",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kembangkan kedua komposisi. Semua suku sama kecuali tambahan b, sehingga selisihnya b.",
+    "certificate": {
+      "kind": "composition_difference",
+      "f": [
+        2,
+        3
+      ],
+      "g": [
+        1,
+        5
+      ],
+      "x": 1
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi-tidak-komutatif",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    },
+    "new_images": {
+      "smp8-tahap1-matematika-02.png": "/www/wwwroot/study/scripts/smp8_batch1/images/matematika-02.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=−2x+9. Berapa bilangan x yang memenuhi f(x)=x?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Persamaan −2x+3a=x memberi 3x=3a; x=a.",
+    "certificate": {
+      "kind": "fixed_point",
+      "m": -2,
+      "b": 9
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "titik-tetap",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−1. Berapa bilangan bulat dalam domain −3≤x≤3 yang mempunyai f(x)=8?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Persamaan x²−1=8 memberi x=±3. Keduanya termasuk domain karena a≥3.",
+    "certificate": {
+      "kind": "quadratic_preimages",
+      "coeff": [
+        1,
+        0,
+        -1
+      ],
+      "target": 8,
+      "lo": -3,
+      "hi": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "input-kuadrat",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−6x+10. Berapa nilai minimum f pada bilangan real?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+1. Kuadrat tidak negatif dan nol saat x=a.",
+    "certificate": {
+      "kind": "quadratic_min",
+      "coeff": [
+        1,
+        -6,
+        10
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-selalu-positif",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 3 anggota domain dan dua anggota kodomain. Berapa fungsi yang memakai kedua anggota kodomain sebagai keluaran?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kurangi dua fungsi konstan dari semua 2^a fungsi; sisanya memakai kedua keluaran.",
+    "certificate": {
+      "kind": "onto_two",
+      "domain": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-ke-dua-hasil",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=3x+1 hanya menerima x bulat 0 sampai 3. Ada berapa masukan yang menghasilkan nilai genap?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Keluaran genap terjadi bila x ganjil. Hitung anggota ganjil dalam domain yang diberikan.",
+    "certificate": {
+      "kind": "affine_parity_count",
+      "m": 3,
+      "b": 1,
+      "lo": 0,
+      "hi": 3,
+      "parity": 0
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "batas-domain",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+3, g(x)=5x−6. Untuk masukan yang sama, keduanya berpotongan di x berapa?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Samakan 2x+a=5x−2a; hasilnya 3x=3a.",
+    "certificate": {
+      "kind": "affine_intersection_x",
+      "f": [
+        2,
+        3
+      ],
+      "g": [
+        5,
+        -6
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "dua-fungsi-bertemu",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Grafik fungsi linear melalui (3,2) dan (5,8). Berapa masukan yang menghasilkan keluaran 14?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Keluaran naik enam ketika masukan naik dua. Dari keluaran delapan ke empat belas perlu dua langkah masukan lagi.",
+    "certificate": {
+      "kind": "linear_target",
+      "points": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "target": 14
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-dari-grafik",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+4, g(x)=x+6. Berapa f(g(1))−g(f(1))?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kembangkan kedua komposisi. Semua suku sama kecuali tambahan b, sehingga selisihnya b.",
+    "certificate": {
+      "kind": "composition_difference",
+      "f": [
+        2,
+        4
+      ],
+      "g": [
+        1,
+        6
+      ],
+      "x": 1
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi-tidak-komutatif",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=−2x+12. Berapa bilangan x yang memenuhi f(x)=x?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Persamaan −2x+3a=x memberi 3x=3a; x=a.",
+    "certificate": {
+      "kind": "fixed_point",
+      "m": -2,
+      "b": 12
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "titik-tetap",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−1. Berapa bilangan bulat dalam domain −4≤x≤4 yang mempunyai f(x)=8?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Persamaan x²−1=8 memberi x=±3. Keduanya termasuk domain karena a≥3.",
+    "certificate": {
+      "kind": "quadratic_preimages",
+      "coeff": [
+        1,
+        0,
+        -1
+      ],
+      "target": 8,
+      "lo": -4,
+      "hi": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "input-kuadrat",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−8x+17. Berapa nilai minimum f pada bilangan real?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+1. Kuadrat tidak negatif dan nol saat x=a.",
+    "certificate": {
+      "kind": "quadratic_min",
+      "coeff": [
+        1,
+        -8,
+        17
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-selalu-positif",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 4 anggota domain dan dua anggota kodomain. Berapa fungsi yang memakai kedua anggota kodomain sebagai keluaran?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Kurangi dua fungsi konstan dari semua 2^a fungsi; sisanya memakai kedua keluaran.",
+    "certificate": {
+      "kind": "onto_two",
+      "domain": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-ke-dua-hasil",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=3x+1 hanya menerima x bulat 0 sampai 4. Ada berapa masukan yang menghasilkan nilai genap?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Keluaran genap terjadi bila x ganjil. Hitung anggota ganjil dalam domain yang diberikan.",
+    "certificate": {
+      "kind": "affine_parity_count",
+      "m": 3,
+      "b": 1,
+      "lo": 0,
+      "hi": 4,
+      "parity": 0
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "batas-domain",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+4, g(x)=5x−8. Untuk masukan yang sama, keduanya berpotongan di x berapa?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Samakan 2x+a=5x−2a; hasilnya 3x=3a.",
+    "certificate": {
+      "kind": "affine_intersection_x",
+      "f": [
+        2,
+        4
+      ],
+      "g": [
+        5,
+        -8
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "dua-fungsi-bertemu",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Grafik fungsi linear melalui (4,2) dan (6,8). Berapa masukan yang menghasilkan keluaran 14?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Keluaran naik enam ketika masukan naik dua. Dari keluaran delapan ke empat belas perlu dua langkah masukan lagi.",
+    "certificate": {
+      "kind": "linear_target",
+      "points": [
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "target": 14
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-dari-grafik",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+5, g(x)=x+7. Berapa f(g(1))−g(f(1))?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kembangkan kedua komposisi. Semua suku sama kecuali tambahan b, sehingga selisihnya b.",
+    "certificate": {
+      "kind": "composition_difference",
+      "f": [
+        2,
+        5
+      ],
+      "g": [
+        1,
+        7
+      ],
+      "x": 1
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi-tidak-komutatif",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=−2x+15. Berapa bilangan x yang memenuhi f(x)=x?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Persamaan −2x+3a=x memberi 3x=3a; x=a.",
+    "certificate": {
+      "kind": "fixed_point",
+      "m": -2,
+      "b": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "titik-tetap",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−1. Berapa bilangan bulat dalam domain −5≤x≤5 yang mempunyai f(x)=8?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Persamaan x²−1=8 memberi x=±3. Keduanya termasuk domain karena a≥3.",
+    "certificate": {
+      "kind": "quadratic_preimages",
+      "coeff": [
+        1,
+        0,
+        -1
+      ],
+      "target": 8,
+      "lo": -5,
+      "hi": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "input-kuadrat",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−10x+26. Berapa nilai minimum f pada bilangan real?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+1. Kuadrat tidak negatif dan nol saat x=a.",
+    "certificate": {
+      "kind": "quadratic_min",
+      "coeff": [
+        1,
+        -10,
+        26
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-selalu-positif",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 5 anggota domain dan dua anggota kodomain. Berapa fungsi yang memakai kedua anggota kodomain sebagai keluaran?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Kurangi dua fungsi konstan dari semua 2^a fungsi; sisanya memakai kedua keluaran.",
+    "certificate": {
+      "kind": "onto_two",
+      "domain": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-ke-dua-hasil",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=3x+1 hanya menerima x bulat 0 sampai 5. Ada berapa masukan yang menghasilkan nilai genap?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Keluaran genap terjadi bila x ganjil. Hitung anggota ganjil dalam domain yang diberikan.",
+    "certificate": {
+      "kind": "affine_parity_count",
+      "m": 3,
+      "b": 1,
+      "lo": 0,
+      "hi": 5,
+      "parity": 0
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "batas-domain",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+5, g(x)=5x−10. Untuk masukan yang sama, keduanya berpotongan di x berapa?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Samakan 2x+a=5x−2a; hasilnya 3x=3a.",
+    "certificate": {
+      "kind": "affine_intersection_x",
+      "f": [
+        2,
+        5
+      ],
+      "g": [
+        5,
+        -10
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "dua-fungsi-bertemu",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Grafik fungsi linear melalui (5,2) dan (7,8). Berapa masukan yang menghasilkan keluaran 14?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Keluaran naik enam ketika masukan naik dua. Dari keluaran delapan ke empat belas perlu dua langkah masukan lagi.",
+    "certificate": {
+      "kind": "linear_target",
+      "points": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "target": 14
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-dari-grafik",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+6, g(x)=x+8. Berapa f(g(1))−g(f(1))?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Kembangkan kedua komposisi. Semua suku sama kecuali tambahan b, sehingga selisihnya b.",
+    "certificate": {
+      "kind": "composition_difference",
+      "f": [
+        2,
+        6
+      ],
+      "g": [
+        1,
+        8
+      ],
+      "x": 1
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi-tidak-komutatif",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=−2x+18. Berapa bilangan x yang memenuhi f(x)=x?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Persamaan −2x+3a=x memberi 3x=3a; x=a.",
+    "certificate": {
+      "kind": "fixed_point",
+      "m": -2,
+      "b": 18
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "titik-tetap",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−1. Berapa bilangan bulat dalam domain −6≤x≤6 yang mempunyai f(x)=8?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Persamaan x²−1=8 memberi x=±3. Keduanya termasuk domain karena a≥3.",
+    "certificate": {
+      "kind": "quadratic_preimages",
+      "coeff": [
+        1,
+        0,
+        -1
+      ],
+      "target": 8,
+      "lo": -6,
+      "hi": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "input-kuadrat",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−12x+37. Berapa nilai minimum f pada bilangan real?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+1. Kuadrat tidak negatif dan nol saat x=a.",
+    "certificate": {
+      "kind": "quadratic_min",
+      "coeff": [
+        1,
+        -12,
+        37
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-selalu-positif",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 6 anggota domain dan dua anggota kodomain. Berapa fungsi yang memakai kedua anggota kodomain sebagai keluaran?",
+    "answer": "62",
+    "wrong": [
+      "63",
+      "61",
+      "64"
+    ],
+    "explanation": "Kurangi dua fungsi konstan dari semua 2^a fungsi; sisanya memakai kedua keluaran.",
+    "certificate": {
+      "kind": "onto_two",
+      "domain": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-ke-dua-hasil",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=3x+1 hanya menerima x bulat 0 sampai 6. Ada berapa masukan yang menghasilkan nilai genap?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Keluaran genap terjadi bila x ganjil. Hitung anggota ganjil dalam domain yang diberikan.",
+    "certificate": {
+      "kind": "affine_parity_count",
+      "m": 3,
+      "b": 1,
+      "lo": 0,
+      "hi": 6,
+      "parity": 0
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "batas-domain",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+6, g(x)=5x−12. Untuk masukan yang sama, keduanya berpotongan di x berapa?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Samakan 2x+a=5x−2a; hasilnya 3x=3a.",
+    "certificate": {
+      "kind": "affine_intersection_x",
+      "f": [
+        2,
+        6
+      ],
+      "g": [
+        5,
+        -12
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "dua-fungsi-bertemu",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Grafik fungsi linear melalui (6,2) dan (8,8). Berapa masukan yang menghasilkan keluaran 14?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Keluaran naik enam ketika masukan naik dua. Dari keluaran delapan ke empat belas perlu dua langkah masukan lagi.",
+    "certificate": {
+      "kind": "linear_target",
+      "points": [
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "target": 14
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-dari-grafik",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+7, g(x)=x+9. Berapa f(g(1))−g(f(1))?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Kembangkan kedua komposisi. Semua suku sama kecuali tambahan b, sehingga selisihnya b.",
+    "certificate": {
+      "kind": "composition_difference",
+      "f": [
+        2,
+        7
+      ],
+      "g": [
+        1,
+        9
+      ],
+      "x": 1
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "komposisi-tidak-komutatif",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=−2x+21. Berapa bilangan x yang memenuhi f(x)=x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Persamaan −2x+3a=x memberi 3x=3a; x=a.",
+    "certificate": {
+      "kind": "fixed_point",
+      "m": -2,
+      "b": 21
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "titik-tetap",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−1. Berapa bilangan bulat dalam domain −7≤x≤7 yang mempunyai f(x)=8?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Persamaan x²−1=8 memberi x=±3. Keduanya termasuk domain karena a≥3.",
+    "certificate": {
+      "kind": "quadratic_preimages",
+      "coeff": [
+        1,
+        0,
+        -1
+      ],
+      "target": 8,
+      "lo": -7,
+      "hi": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "input-kuadrat",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−14x+50. Berapa nilai minimum f pada bilangan real?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+1. Kuadrat tidak negatif dan nol saat x=a.",
+    "certificate": {
+      "kind": "quadratic_min",
+      "coeff": [
+        1,
+        -14,
+        50
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "nilai-selalu-positif",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 7 anggota domain dan dua anggota kodomain. Berapa fungsi yang memakai kedua anggota kodomain sebagai keluaran?",
+    "answer": "126",
+    "wrong": [
+      "127",
+      "125",
+      "128"
+    ],
+    "explanation": "Kurangi dua fungsi konstan dari semua 2^a fungsi; sisanya memakai kedua keluaran.",
+    "certificate": {
+      "kind": "onto_two",
+      "domain": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-ke-dua-hasil",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=3x+1 hanya menerima x bulat 0 sampai 7. Ada berapa masukan yang menghasilkan nilai genap?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Keluaran genap terjadi bila x ganjil. Hitung anggota ganjil dalam domain yang diberikan.",
+    "certificate": {
+      "kind": "affine_parity_count",
+      "m": 3,
+      "b": 1,
+      "lo": 0,
+      "hi": 7,
+      "parity": 0
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "batas-domain",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=2x+7, g(x)=5x−14. Untuk masukan yang sama, keduanya berpotongan di x berapa?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Samakan 2x+a=5x−2a; hasilnya 3x=3a.",
+    "certificate": {
+      "kind": "affine_intersection_x",
+      "f": [
+        2,
+        7
+      ],
+      "g": [
+        5,
+        -14
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "dua-fungsi-bertemu",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Grafik fungsi linear melalui (7,2) dan (9,8). Berapa masukan yang menghasilkan keluaran 14?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Keluaran naik enam ketika masukan naik dua. Dari keluaran delapan ke empat belas perlu dua langkah masukan lagi.",
+    "certificate": {
+      "kind": "linear_target",
+      "points": [
+        [
+          7,
+          2
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "target": 14
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 2,
+      "design": "fungsi-dari-grafik",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  }
+]

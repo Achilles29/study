@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nOrganisme mana memiliki bulu?",
+    "answer": "A.",
+    "wrong": [
+      "B.",
+      "C.",
+      "D."
+    ],
+    "explanation": "Bulu dinyatakan sebagai ciri A.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 2,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nPasangan yang bertulang belakang ialah …",
+    "answer": "A dan B.",
+    "wrong": [
+      "A dan C.",
+      "B dan D.",
+      "C dan D."
+    ],
+    "explanation": "A serta B sama-sama mempunyai tulang belakang.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 3,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nOrganisme bertubuh lunak tanpa kaki beruas ialah …",
+    "answer": "D.",
+    "wrong": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "explanation": "Ciri itu diberikan untuk D.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 4,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nLangkah pertama untuk X ialah …",
+    "answer": "1b.",
+    "wrong": [
+      "1a.",
+      "2a.",
+      "2b."
+    ],
+    "explanation": "X tidak menghasilkan biji sehingga mengikuti 1b.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 20,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nHasil identifikasi X ialah …",
+    "answer": "R.",
+    "wrong": [
+      "P.",
+      "Q.",
+      "S."
+    ],
+    "explanation": "Dari 1b lanjut ke 3a, hasilnya R.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 21,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nP dibedakan dari Q oleh …",
+    "answer": "letak biji terhadap buah.",
+    "wrong": [
+      "warna daun saja.",
+      "tinggi pot.",
+      "waktu menyiram."
+    ],
+    "explanation": "Cabang 2a dan 2b memakai keberadaan biji di dalam buah.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 22,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nSampel uniseluler berinti sejati ialah …",
+    "answer": "K.",
+    "wrong": [
+      "M saja.",
+      "K dan M.",
+      "semua sampel."
+    ],
+    "explanation": "K disebut satu sel berinti sejati.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 31,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nSampel multiseluler ialah …",
+    "answer": "M.",
+    "wrong": [
+      "K.",
+      "L.",
+      "K dan L."
+    ],
+    "explanation": "M terdiri atas banyak sel yang membentuk jaringan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 32,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nSampel tanpa inti dibatasi membran ialah …",
+    "answer": "L.",
+    "wrong": [
+      "K.",
+      "M.",
+      "K dan M."
+    ],
+    "explanation": "Ciri itu ditetapkan untuk L.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 33,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nSampel yang menyerap hasil penguraian ialah …",
+    "answer": "F.",
+    "wrong": [
+      "G.",
+      "H.",
+      "G dan H."
+    ],
+    "explanation": "Ciri itu diberikan secara langsung untuk F.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 42,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nSampel berklorofil ialah …",
+    "answer": "G.",
+    "wrong": [
+      "F.",
+      "H.",
+      "F dan H."
+    ],
+    "explanation": "G mempunyai klorofil menurut data.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 43,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nSampel tanpa dinding sel ialah …",
+    "answer": "H.",
+    "wrong": [
+      "F.",
+      "G saja.",
+      "semua sampel."
+    ],
+    "explanation": "Ketiadaan dinding sel disebut untuk H.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 44,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nKata yang merupakan nama genus ialah …",
+    "answer": "Mangifera.",
+    "wrong": [
+      "indica.",
+      "odorata.",
+      "kedua kata terakhir sekaligus."
+    ],
+    "explanation": "Nama genus adalah kata pertama pada nama ilmiah dua kata.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 53,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nHuruf awal penunjuk spesies seharusnya …",
+    "answer": "kecil.",
+    "wrong": [
+      "selalu kapital.",
+      "selalu berupa angka.",
+      "tidak ditulis."
+    ],
+    "explanation": "Aturan yang diberikan menetapkan awal huruf kecil pada kata kedua.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 54,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nBagian yang sama pada kedua nama ialah …",
+    "answer": "genus.",
+    "wrong": [
+      "penunjuk spesies.",
+      "seluruh nama spesies.",
+      "nama pengamat."
+    ],
+    "explanation": "Kedua label mempunyai kata pertama Mangifera.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 55,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nTingkat paling khusus dalam urutan itu ialah …",
+    "answer": "spesies.",
+    "wrong": [
+      "kingdom.",
+      "kelas.",
+      "filum."
+    ],
+    "explanation": "Spesies berada paling kanan dalam urutan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 64,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nTingkat tepat di atas genus ialah …",
+    "answer": "famili.",
+    "wrong": [
+      "spesies.",
+      "kingdom.",
+      "ordo."
+    ],
+    "explanation": "Famili mendahului genus pada urutan model.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 65,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nPasangan yang diketahui satu genus ialah …",
+    "answer": "A dan B.",
+    "wrong": [
+      "A dan C.",
+      "B dan C pasti.",
+      "semua pasti satu genus."
+    ],
+    "explanation": "Data secara langsung menyatakan A dan B satu genus.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 66,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nHewan yang mempunyai rambut ialah …",
+    "answer": "Q.",
+    "wrong": [
+      "P.",
+      "R.",
+      "P dan R."
+    ],
+    "explanation": "Data Q mencatat rambut, sedangkan P dan R justru berbulu.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 75,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nPasangan yang mempunyai bulu dan paruh ialah …",
+    "answer": "P dan R.",
+    "wrong": [
+      "P dan Q.",
+      "Q dan R.",
+      "semua hewan."
+    ],
+    "explanation": "P dan R mempunyai karakter itu meskipun kemampuan terbang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 76,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nHewan yang tidak dapat terbang menurut data ialah …",
+    "answer": "R.",
+    "wrong": [
+      "P.",
+      "Q.",
+      "P dan Q."
+    ],
+    "explanation": "Teks menyatakan R tidak dapat terbang.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 77,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nOrganisme tanpa inti sejati yang disebut dalam model ialah …",
+    "answer": "bakteri.",
+    "wrong": [
+      "hewan.",
+      "tumbuhan.",
+      "jamur."
+    ],
+    "explanation": "Teks menempatkan bakteri terpisah berdasarkan ketiadaan inti sejati.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 86,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nCara memperoleh makanan yang dikaitkan dengan jamur ialah …",
+    "answer": "penyerapan.",
+    "wrong": [
+      "menelan selalu.",
+      "fotosintesis selalu.",
+      "tanpa zat makanan."
+    ],
+    "explanation": "Model memberi jamur karakter penyerapan makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 87,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nBukti lebih rinci yang disebut dapat dipakai ialah …",
+    "answer": "bukti molekuler.",
+    "wrong": [
+      "warna label saja.",
+      "harga kandang.",
+      "nama pemilik."
+    ],
+    "explanation": "Teks menyebut bukti molekuler sebagai salah satu pendalaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 88,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nKartu yang menyatakan biji berkeping satu ialah …",
+    "answer": "A.",
+    "wrong": [
+      "B.",
+      "C.",
+      "B dan C."
+    ],
+    "explanation": "Informasi biji A diberikan langsung.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 97,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nAkar pada kartu B ialah …",
+    "answer": "tunggang.",
+    "wrong": [
+      "serabut.",
+      "akar yang belum diamati.",
+      "tanpa akar."
+    ],
+    "explanation": "Kartu B mencatat akar tunggang.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 98,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nData yang belum ada pada C ialah …",
+    "answer": "akar dan keping biji.",
+    "wrong": [
+      "tulang daun.",
+      "warna kartu.",
+      "nama kelompok."
+    ],
+    "explanation": "Kartu C hanya memuat tulang daun sejajar.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 99,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nCiri yang sedang dibandingkan ialah …",
+    "answer": "kaki beruas.",
+    "wrong": [
+      "warna buku.",
+      "panjang label.",
+      "waktu pulang."
+    ],
+    "explanation": "Ciri tersebut disebut sebagai dasar perbedaan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 108,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nApa yang menutupi bagian kaki X?",
+    "answer": "tanah.",
+    "wrong": [
+      "kaca.",
+      "air berwarna.",
+      "kertas."
+    ],
+    "explanation": "Ketidakjelasan disebabkan bagian kaki tertutup tanah.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 109,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nAlat bantu yang dipakai ialah …",
+    "answer": "kaca pembesar.",
+    "wrong": [
+      "termometer.",
+      "jam pasir.",
+      "neraca."
+    ],
+    "explanation": "Alat yang sama disebut dalam pengantar.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 110,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nCiri pertama yang membagi empat organisme menjadi dua kelompok seimbang ialah …",
+    "answer": "ada atau tidaknya tulang belakang.",
+    "wrong": [
+      "warna makanan.",
+      "jumlah sarang.",
+      "waktu pengamatan."
+    ],
+    "explanation": "Tulang belakang memisahkan A–B dari C–D berdasarkan data yang tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 5,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nDi antara organisme tanpa tulang belakang, C dibedakan dari D oleh …",
+    "answer": "kaki beruas.",
+    "wrong": [
+      "kepemilikan rambut.",
+      "kepemilikan bulu.",
+      "jumlah paru-paru."
+    ],
+    "explanation": "C berkaki beruas, sedangkan D tidak; ciri lain tidak dinyatakan sebagai pembeda keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 6,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nKesimpulan yang sah tentang B ialah …",
+    "answer": "B mempunyai rambut dan tulang belakang.",
+    "wrong": [
+      "B pasti hidup di darat.",
+      "B mempunyai bulu.",
+      "B tidak bertulang belakang."
+    ],
+    "explanation": "Kesimpulan benar menggunakan ciri yang memang tercatat, bukan dugaan habitat.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 7,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nUrutan penelusuran X yang benar ialah …",
+    "answer": "1b–3a.",
+    "wrong": [
+      "1a–2a.",
+      "1b–3b.",
+      "1a–2b."
+    ],
+    "explanation": "Setiap pilihan harus sesuai ciri X pada cabang terkait.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 23,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nJika tumbuhan Y berbiji dan bijinya di dalam buah, hasilnya …",
+    "answer": "P.",
+    "wrong": [
+      "Q.",
+      "R.",
+      "S."
+    ],
+    "explanation": "Y berbiji sehingga mengikuti 1a; biji di dalam buah mengarah ke 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 24,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nTumbuhan berbiji yang tidak berada dalam buah mengikuti …",
+    "answer": "1a lalu 2b.",
+    "wrong": [
+      "1b lalu 3a.",
+      "1b lalu 3b.",
+      "1a lalu 3a."
+    ],
+    "explanation": "Berbiji mengarah ke langkah 2, kemudian pilihan biji tidak di dalam buah mengarah Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 25,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nKesamaan K dan M ialah …",
+    "answer": "selnya mempunyai inti sejati.",
+    "wrong": [
+      "keduanya selalu satu sel.",
+      "keduanya tidak memiliki inti.",
+      "keduanya pasti tumbuhan."
+    ],
+    "explanation": "Jumlah sel berbeda, tetapi keduanya mempunyai inti sejati.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 34,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nPengelompokan prokariotik paling sesuai untuk …",
+    "answer": "L.",
+    "wrong": [
+      "K dan M.",
+      "M saja.",
+      "semua sampel."
+    ],
+    "explanation": "Prokariotik tidak memiliki inti sel yang dibatasi membran; ini sesuai ciri L.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 35,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nData yang membedakan K dari M ialah …",
+    "answer": "jumlah sel dan organisasi jaringan.",
+    "wrong": [
+      "keberadaan inti sejati saja.",
+      "nama botol sampel.",
+      "warna meja."
+    ],
+    "explanation": "K satu sel sedangkan M banyak sel berjaringan; keduanya sama-sama berinti sejati.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 36,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nF paling sesuai dengan ciri umum …",
+    "answer": "jamur.",
+    "wrong": [
+      "tumbuhan hijau penghasil biji.",
+      "hewan yang menelan makanan.",
+      "benda tak hidup karena tidak berklorofil."
+    ],
+    "explanation": "Jamur menyerap zat makanan, tidak berklorofil, dan memiliki dinding sel.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 45,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nMengapa tidak berklorofil tidak cukup menyatakan F benda mati?",
+    "answer": "Organisme dapat memperoleh makanan tanpa fotosintesis.",
+    "wrong": [
+      "Semua makhluk hidup wajib berwarna hijau.",
+      "Semua benda mati mempunyai dinding sel.",
+      "Klorofil adalah satu-satunya ciri hidup."
+    ],
+    "explanation": "Banyak organisme heterotrof hidup tanpa klorofil; satu ciri tidak cukup menetapkan mati.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 46,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nPerbedaan cara memperoleh makanan F dan H ialah …",
+    "answer": "F menyerap, H menelan.",
+    "wrong": [
+      "F selalu berfotosintesis, H menyerap.",
+      "F dan H hanya memakai cahaya.",
+      "F menelan, H berfotosintesis."
+    ],
+    "explanation": "Cara memperoleh nutrisi dinyatakan berbeda dalam data.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 47,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nPenulisan kapitalisasi yang sesuai ialah …",
+    "answer": "Mangifera indica.",
+    "wrong": [
+      "mangifera Indica.",
+      "Mangifera Indica.",
+      "MANGIFERA INDICA sebagai bentuk biasa."
+    ],
+    "explanation": "Pilihan benar mengikuti kapital pada genus dan huruf kecil pada penunjuk spesies; pemiringan merupakan langkah format tersendiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 56,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nMengapa indica saja bukan nama ilmiah dua kata yang lengkap?",
+    "answer": "Nama genus belum disertakan.",
+    "wrong": [
+      "Kata itu wajib diganti angka.",
+      "Semua nama harus tiga kata.",
+      "Penunjuk spesies selalu nama tempat."
+    ],
+    "explanation": "Aturan latihan memerlukan dua unsur, bukan kata kedua sendirian.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 57,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nKesimpulan yang sesuai kedua label ialah …",
+    "answer": "genus sama, penunjuk spesies berbeda.",
+    "wrong": [
+      "keduanya pasti individu yang sama.",
+      "keduanya satu spesies karena kata awal sama.",
+      "keduanya tidak mempunyai hubungan kelompok."
+    ],
+    "explanation": "Kesamaan genus menunjukkan kelompok bersama pada tingkat itu, tetapi label spesies berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 58,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nA dan B pasti sama pada tingkat …",
+    "answer": "famili.",
+    "wrong": [
+      "spesies.",
+      "individu.",
+      "umur."
+    ],
+    "explanation": "Anggota satu genus berada dalam famili yang sama pada model hierarkis.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 67,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nMengapa A dan C tidak dapat disebut satu genus?",
+    "answer": "Data menyatakan genus keduanya berbeda.",
+    "wrong": [
+      "Semua anggota famili wajib satu spesies.",
+      "C tidak mempunyai nama.",
+      "Famili lebih khusus daripada spesies."
+    ],
+    "explanation": "Kesamaan famili tidak menghapus perbedaan genus yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 68,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nKelompok yang lebih luas daripada ordo ialah …",
+    "answer": "kelas.",
+    "wrong": [
+      "famili.",
+      "genus.",
+      "spesies."
+    ],
+    "explanation": "Kelas berada di kiri ordo sehingga lebih luas.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 69,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nPengelompokan P dengan R didukung oleh …",
+    "answer": "bulu dan paruh.",
+    "wrong": [
+      "kemampuan terbang yang sama.",
+      "rambut pada keduanya.",
+      "keduanya menyusui menurut teks."
+    ],
+    "explanation": "Dasar yang ditetapkan berupa ciri tubuh; P dan R berbagi ciri tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 78,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nMengapa P dan Q tidak dikelompokkan hanya karena terbang?",
+    "answer": "Kemampuan sama dapat dimiliki kelompok dengan ciri tubuh berbeda.",
+    "wrong": [
+      "Terbang tidak dapat diamati.",
+      "Semua hewan bersayap satu spesies.",
+      "Q tidak disebut mempunyai ciri apa pun."
+    ],
+    "explanation": "Satu fungsi atau kemampuan belum tentu cukup menunjukkan kelompok biologis yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 79,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nQ paling sesuai dengan ciri umum …",
+    "answer": "mamalia.",
+    "wrong": [
+      "burung.",
+      "serangga.",
+      "ikan."
+    ],
+    "explanation": "Rambut dan menyusui merupakan karakter umum mamalia.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 80,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nMengapa model disebut penyederhanaan?",
+    "answer": "Model memilih ciri umum dan tidak memuat seluruh keragaman rinci.",
+    "wrong": [
+      "Model pasti tidak mempunyai kegunaan.",
+      "Semua organisme memiliki ciri persis sama.",
+      "Model menggantikan seluruh pengamatan."
+    ],
+    "explanation": "Penyederhanaan menolong belajar sambil mengakui batas representasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 89,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nKesimpulan yang sesuai mengenai klasifikasi ilmiah ialah …",
+    "answer": "dapat ditinjau ketika bukti dan cara analisis bertambah.",
+    "wrong": [
+      "selalu ditentukan selera pengamat.",
+      "tidak pernah memakai data.",
+      "harus tetap sama meski bukti berubah."
+    ],
+    "explanation": "Klasifikasi ilmiah bersandar pada bukti sehingga dapat direvisi secara beralasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 90,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nJika organisme berinti sejati tidak cocok dengan ciri umum hewan, tumbuhan, atau jamur yang diberikan, langkah awal ialah …",
+    "answer": "mengumpulkan karakter tambahan sebelum memutuskan kelompok.",
+    "wrong": [
+      "memaksanya menjadi hewan karena mudah.",
+      "menyebutnya benda mati tanpa pengamatan.",
+      "menghapus data inti sel."
+    ],
+    "explanation": "Model belum menyediakan seluruh karakter; informasi tambahan diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 91,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nA paling sesuai dengan kelompok …",
+    "answer": "monokotil.",
+    "wrong": [
+      "dikotil.",
+      "tumbuhan tanpa biji.",
+      "jamur."
+    ],
+    "explanation": "Gabungan keping biji satu, akar serabut, dan tulang daun sejajar mendukung monokotil pada model.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 100,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nB paling sesuai dengan kelompok …",
+    "answer": "dikotil.",
+    "wrong": [
+      "monokotil.",
+      "bakteri.",
+      "lumut."
+    ],
+    "explanation": "Keping biji dua dengan akar tunggang dan daun menyirip mendukung dikotil pada model dasar ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 101,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nKesamaan yang sudah diketahui antara A dan C ialah …",
+    "answer": "tulang daun sejajar.",
+    "wrong": [
+      "jumlah keping biji pasti sama.",
+      "akar pasti sama.",
+      "keduanya satu spesies."
+    ],
+    "explanation": "Data C hanya cukup untuk membandingkan tulang daun, bukan karakter yang belum dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 102,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nMengapa hasil kedua pengamat belum harus dianggap bertentangan pasti?",
+    "answer": "Satu pengamat belum yakin karena keterlihatan ciri terbatas.",
+    "wrong": [
+      "Kedua pengamat pasti melihat hal yang sama jelas.",
+      "Kaki beruas tidak dapat diamati siapa pun.",
+      "Semua perbedaan berarti salah satu berbohong."
+    ],
+    "explanation": "Belum yakin bukan pernyataan pasti tidak ada; kondisi pengamatan perlu diperbaiki.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 111,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nLangkah berikut yang paling relevan ialah …",
+    "answer": "buat bagian kaki terlihat dengan prosedur aman.",
+    "wrong": [
+      "pilih hasil menurut usia pengamat.",
+      "ganti warna kartu.",
+      "hapus semua data."
+    ],
+    "explanation": "Peningkatan keterlihatan membantu memutuskan karakter yang sedang dinilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 112,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nManfaat menyepakati definisi ciri ialah …",
+    "answer": "mengurangi perbedaan akibat makna istilah yang tidak sama.",
+    "wrong": [
+      "memastikan semua hasil pasti identik.",
+      "menggantikan kebutuhan mengamati.",
+      "menentukan harga alat."
+    ],
+    "explanation": "Definisi bersama menyamakan apa yang dicari, tetapi tidak menghapus batas alat atau kondisi sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 113,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nJika organisme E bertulang belakang dan berambut tetapi hidup di laut, pengelompokan menurut kriteria latihan ialah …\n[GAMBAR: ipa-03.png]",
+    "answer": "bersama B karena ciri yang dipakai sama.",
+    "wrong": [
+      "bersama D karena habitat air.",
+      "bersama C karena tidak terbang.",
+      "tidak dapat dikelompokkan hanya karena hidup di laut."
+    ],
+    "explanation": "Aturan pengelompokan memakai ciri tubuh, bukan habitat.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 8,
+      "case": 1
+    },
+    "new_images": {
+      "ipa-03.png": "/www/wwwroot/study/scripts/smp7_stage1/images/ipa-03.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nMengapa “semua hewan laut satu kelompok” tidak sesuai latihan?",
+    "answer": "Kriteria habitat menggantikan ciri tubuh yang telah ditetapkan.",
+    "wrong": [
+      "Habitat tidak pernah boleh dipelajari.",
+      "Semua hewan laut pasti bertulang belakang.",
+      "Organisme B pasti tidak dapat hidup di air."
+    ],
+    "explanation": "Pengelompokan harus konsisten dengan tujuan dan karakter yang dinyatakan; habitat dapat dipakai untuk tujuan lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 9,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nData tambahan paling berguna untuk menguji pengelompokan awal ialah …",
+    "answer": "pemeriksaan ulang keberadaan tulang belakang dan penutup tubuh.",
+    "wrong": [
+      "lokasi temuan saja tanpa karakter tubuh.",
+      "nama lokal saja tanpa pemeriksaan spesimen.",
+      "kemampuan bergerak saja tanpa membedakan penutup tubuh."
+    ],
+    "explanation": "Data tambahan perlu memeriksa karakter yang menjadi dasar kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 10,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat organisme model diamati. A memiliki tulang belakang dan bulu; B memiliki tulang belakang dan rambut; C tidak bertulang belakang dan berkaki beruas; D tidak bertulang belakang dan tubuhnya lunak tanpa kaki beruas. Klasifikasi pada latihan ini hanya memakai ciri yang diberikan, bukan habitat.\n\nBatas simpulan dari empat karakter tersebut ialah …",
+    "answer": "pengelompokan ciri awal belum menentukan seluruh hubungan kekerabatan rinci.",
+    "wrong": [
+      "semua anggota kelompok pasti satu spesies.",
+      "semua ciri lain pasti sama.",
+      "kelompok yang sama selalu mempunyai habitat sama."
+    ],
+    "explanation": "Kesamaan beberapa karakter tidak cukup menentukan spesies atau seluruh sejarah kekerabatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 11,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nMengapa langsung memilih R karena daun X hijau tidak sah?",
+    "answer": "Warna hijau tidak digunakan sebagai ciri penentu dalam kunci.",
+    "wrong": [
+      "Semua tumbuhan hijau tidak berdaun.",
+      "Kunci hanya boleh dipakai pada tumbuhan merah.",
+      "R tidak termasuk hasil kunci."
+    ],
+    "explanation": "Hasil bisa kebetulan benar, tetapi jalur bukti harus mengikuti ciri kunci yang ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 26,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nJika informasi biji belum diketahui, tindakan ilmiah ialah …",
+    "answer": "memeriksa ciri biji sebelum menetapkan cabang pertama.",
+    "wrong": [
+      "memilih cabang terpendek.",
+      "menebak dari warna pot.",
+      "langsung menyatakan spesies baru."
+    ],
+    "explanation": "Ketidaklengkapan ciri kunci memerlukan pengamatan tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 27,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nKelemahan bila 2b diubah menjadi “daunnya bagus” ialah …",
+    "answer": "kriterianya subjektif dan tidak menjadi lawan yang jelas dari 2a.",
+    "wrong": [
+      "semua daun tidak boleh diamati.",
+      "langkah 1 otomatis menjadi salah.",
+      "hasil P dan Q pasti sama spesies."
+    ],
+    "explanation": "Dua pilihan pada cabang perlu teramati, jelas, dan saling membedakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 28,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci identifikasi tumbuhan model:\n1a. Menghasilkan biji → langkah 2.\n1b. Tidak menghasilkan biji → langkah 3.\n2a. Biji berada di dalam buah → P.\n2b. Biji tidak berada di dalam buah → Q.\n3a. Memiliki akar, batang, dan daun sejati → R.\n3b. Tidak memiliki ketiganya sebagai organ sejati → S.\nTumbuhan X tidak menghasilkan biji dan memiliki akar, batang, serta daun sejati.\n\nApakah hasil R cukup memastikan nama spesies X?",
+    "answer": "Tidak, R hanya kelompok hasil berdasarkan ciri kunci model ini.",
+    "wrong": [
+      "Ya, setiap kelompok pasti satu spesies.",
+      "Ya, semua tumbuhan tanpa biji satu spesies.",
+      "Tidak, karena kunci tidak pernah berguna."
+    ],
+    "explanation": "Kunci model hanya memisahkan empat kelompok, bukan menyediakan identitas spesies rinci.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 29,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nMengapa bentuk sel saja belum cukup menyebut K sebagai hewan atau tumbuhan?",
+    "answer": "Perlu kombinasi ciri struktur dan nutrisi lainnya.",
+    "wrong": [
+      "Semua sel berbentuk sama selalu satu spesies.",
+      "Inti sejati hanya dimiliki tumbuhan.",
+      "Organisme satu sel tidak dapat diamati."
+    ],
+    "explanation": "Satu atau dua karakter umum belum membedakan seluruh kelompok eukariotik.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 37,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nJika alat ternyata tidak mampu memperlihatkan inti, simpulan tanpa inti perlu …",
+    "answer": "ditinjau karena kegagalan melihat tidak sama dengan bukti tidak ada.",
+    "wrong": [
+      "langsung diperluas ke semua organisme.",
+      "dianggap lebih pasti karena alat sederhana.",
+      "ditentukan dari warna label."
+    ],
+    "explanation": "Kemampuan deteksi alat memengaruhi makna pengamatan negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 38,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nPernyataan mana melampaui data?",
+    "answer": "L pasti menyebabkan penyakit.",
+    "wrong": [
+      "M mempunyai banyak sel.",
+      "K berinti sejati.",
+      "L tidak memiliki inti dibatasi membran pada model."
+    ],
+    "explanation": "Ciri organisasi sel tidak menetapkan apakah organisme patogen.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 39,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamatan sel pada model latihan. Sampel K terdiri atas satu sel dengan inti sejati. Sampel L terdiri atas satu sel tanpa inti yang dibatasi membran. Sampel M terdiri atas banyak sel berinti sejati yang tersusun menjadi jaringan. Alat dan pewarnaan dianggap memadai untuk ciri inti yang dinilai.\n\nPemeriksaan lanjutan paling relevan untuk memperjelas kelompok K ialah …",
+    "answer": "struktur sel dan cara memperoleh makanan.",
+    "wrong": [
+      "harga mikroskop.",
+      "nama pengamat.",
+      "jumlah kursi laboratorium."
+    ],
+    "explanation": "Karakter biologis tambahan membantu pengelompokan; informasi administratif tidak.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 40,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nJika F tumbuh pada roti, simpulan yang paling aman ialah …",
+    "answer": "tempat tumbuh tidak mengubah ciri memperoleh makanan yang diamati.",
+    "wrong": [
+      "F menjadi tumbuhan karena berada pada makanan nabati.",
+      "F pasti satu spesies dengan gandum.",
+      "F tidak lagi memerlukan zat makanan."
+    ],
+    "explanation": "Klasifikasi berdasarkan karakter organisme tidak ditentukan hanya oleh substrat tempat tumbuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 48,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nMengapa sebutan “jamur adalah tumbuhan tanpa klorofil” kurang cermat dalam pengelompokan modern dasar?",
+    "answer": "Jamur berbeda dalam gabungan struktur dan nutrisi.",
+    "wrong": [
+      "Semua jamur tidak tersusun atas sel.",
+      "Jamur selalu menelan makanan seperti hewan.",
+      "Semua tumbuhan tidak berklorofil adalah jamur."
+    ],
+    "explanation": "Pengelompokan jamur tersendiri tidak hanya berdasarkan ada-tidaknya satu pigmen.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 49,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nData tambahan paling relevan untuk membandingkan F dan G ialah …",
+    "answer": "susunan dinding sel dan cara reproduksinya.",
+    "wrong": [
+      "tempat ditemukan saja tanpa memeriksa ciri sel.",
+      "warna wadah sebagai pengganti struktur organisme.",
+      "besar sampel saja tanpa cara reproduksi atau struktur."
+    ],
+    "explanation": "Karakter biologis lain dapat memperkuat pembeda kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 50,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sampel dipelajari. F tidak berklorofil, memperoleh zat makanan dengan menyerap hasil penguraian, dan memiliki dinding sel. G berklorofil dan membuat makanan melalui fotosintesis dalam kondisi yang sesuai. H menelan makanan dan tidak memiliki dinding sel. Latihan membandingkan cara memperoleh makanan dan struktur sel.\n\nKlaim yang tidak didukung ialah …",
+    "answer": "F aman dimakan karena termasuk jamur.",
+    "wrong": [
+      "F tidak berklorofil.",
+      "G berfotosintesis pada kondisi sesuai.",
+      "H tidak memiliki dinding sel."
+    ],
+    "explanation": "Keanggotaan kelompok jamur tidak membuktikan keamanan konsumsi; sampel tidak boleh dicicipi.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 51,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nJika penyunting hanya mengganti odorata menjadi indica, masalahnya ialah …",
+    "answer": "identitas organisme dapat berubah, bukan sekadar format tulisan.",
+    "wrong": [
+      "hanya ukuran huruf berubah.",
+      "nama genus otomatis hilang.",
+      "dua spesies pasti menjadi satu tanpa pemeriksaan."
+    ],
+    "explanation": "Kata kedua membedakan nama spesies, sehingga perubahan isi memerlukan konfirmasi identitas.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 59,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nRevisi format yang tidak mengubah identitas ialah …",
+    "answer": "memiringkan kedua kata sambil mempertahankan ejaannya.",
+    "wrong": [
+      "menukar kata kedua agar terlihat seragam.",
+      "menghapus genus dari semua label.",
+      "mengganti nama ilmiah dengan warna label."
+    ],
+    "explanation": "Pemiringan mengubah penyajian sesuai aturan tanpa mengubah unsur nama.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 60,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nMengapa nama lokal sama belum memastikan spesies sama?",
+    "answer": "Nama lokal dapat berbeda pemakaian antardaerah.",
+    "wrong": [
+      "Semua nama lokal salah.",
+      "Nama ilmiah menggantikan kebutuhan pengamatan sepenuhnya.",
+      "Setiap daerah hanya memiliki satu organisme."
+    ],
+    "explanation": "Nama lokal berguna, tetapi penerapannya perlu ditelusuri ketika identitas spesies menjadi tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 61,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam latihan nama ilmiah, dua label tertulis Mangifera indica dan Mangifera odorata. Aturan yang dipakai: nama dua kata terdiri atas nama genus berawal kapital dan penunjuk spesies berawal huruf kecil; kedua kata dicetak miring dalam naskah cetak. Kesamaan genus tidak berarti kedua organisme satu spesies.\n\nTingkat kepastian yang layak dari label saja ialah …",
+    "answer": "label menyatakan dua nama spesies berbeda; kecocokan spesimen tetap perlu diperiksa.",
+    "wrong": [
+      "label membuktikan kedua spesimen pasti tidak pernah salah ditandai.",
+      "semua individu pasti mempunyai umur sama.",
+      "warna label menentukan hubungan kekerabatan."
+    ],
+    "explanation": "Pembacaan nama dapat pasti, tetapi kebenaran penempelan label merupakan persoalan verifikasi lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 62,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nJika B satu genus dengan A dan C satu famili dengan A, hubungan B dengan C pada model ialah …",
+    "answer": "satu famili dan berbeda genus.",
+    "wrong": [
+      "pasti satu spesies.",
+      "pasti satu individu.",
+      "tidak mungkin satu kingdom."
+    ],
+    "explanation": "Keanggotaan genus A menempatkan B dalam famili A, yang juga memuat C; C berbeda genus dari A.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 70,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nKesalahan dalam kalimat “berbeda spesies berarti berbeda kingdom” ialah …",
+    "answer": "spesies berbeda dapat satu kelompok lebih luas.",
+    "wrong": [
+      "setiap kingdom hanya memuat satu spesies.",
+      "spesies lebih luas daripada kingdom.",
+      "genus tidak termasuk hierarki."
+    ],
+    "explanation": "Perbedaan pada tingkat khusus tidak otomatis berarti berbeda pada semua tingkat lebih luas.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 71,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nData paling khusus yang sudah sama bagi A dan B ialah …",
+    "answer": "genus.",
+    "wrong": [
+      "kingdom saja.",
+      "famili saja.",
+      "spesies."
+    ],
+    "explanation": "Mereka satu genus dan berbeda spesies, sehingga genus merupakan kesamaan paling khusus yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 72,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Urutan tingkat kelompok pada model: kingdom → filum atau divisi → kelas → ordo → famili → genus → spesies. Makin ke kanan, kelompok makin khusus. Tiga organisme mempunyai catatan: A dan B satu genus tetapi berbeda spesies; C satu famili dengan A namun berbeda genus.\n\nMengapa urutan tingkat perlu dipahami sebelum membandingkan organisme?",
+    "answer": "Agar kelompok luas tidak disamakan dengan spesies.",
+    "wrong": [
+      "Agar nama pengamat menentukan kelompok.",
+      "Agar habitat menjadi satu-satunya dasar.",
+      "Agar semua organisme dimasukkan satu spesies."
+    ],
+    "explanation": "Hierarki memberi konteks luas-sempit bagi klaim kesamaan dan perbedaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 73,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nJika R hidup di daerah dingin, apakah otomatis lebih dekat dengan Q?",
+    "answer": "Tidak; habitat saja tidak menggantikan karakter yang dipakai.",
+    "wrong": [
+      "Ya; suhu selalu menentukan genus.",
+      "Ya; semua hewan dingin menyusui.",
+      "Tidak; hewan di daerah dingin tidak dapat dikelompokkan."
+    ],
+    "explanation": "Pengelompokan mengikuti karakter, bukan kesamaan tempat secara tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 81,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nKlaim “semua burung dapat terbang” ditantang oleh data …",
+    "answer": "R berbulu dan berparuh tetapi tidak terbang.",
+    "wrong": [
+      "P dapat terbang.",
+      "Q mempunyai rambut.",
+      "P dan Q mempunyai kemampuan terbang."
+    ],
+    "explanation": "R menunjukkan kombinasi ciri burung dengan ketiadaan terbang, sehingga terbang bukan ciri wajib semua burung.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 82,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nPemeriksaan tambahan yang memperkuat kesimpulan tentang Q ialah …",
+    "answer": "amati pemberian susu tanpa mengganggu hewan.",
+    "wrong": [
+      "memastikan hanya kemampuan terbang yang sudah dicatat.",
+      "membandingkan warna kandang alih-alih ciri organisme.",
+      "memilih nama kelompok dari tempat ditemukannya saja."
+    ],
+    "explanation": "Verifikasi perlu menyasar ciri biologis yang menjadi dasar kelompok dan dilakukan aman.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 83,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua hewan model P dan Q sama-sama dapat terbang. P mempunyai bulu dan paruh. Q mempunyai rambut dan menyusui anaknya. R mempunyai bulu dan paruh tetapi tidak dapat terbang. Pengelompokan awal menggunakan penutup tubuh dan cara merawat anak, bukan kemampuan terbang saja.\n\nSimpulan paling cermat ialah …",
+    "answer": "kombinasi karakter lebih informatif daripada satu kemampuan yang sama.",
+    "wrong": [
+      "semua hewan terbang satu genus.",
+      "perbedaan kemampuan selalu berarti berbeda kingdom.",
+      "satu karakter menjamin identitas semua spesies."
+    ],
+    "explanation": "Data memperlihatkan kesamaan terbang pada P–Q dan kesamaan karakter tubuh pada P–R.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 84,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nPernyataan yang paling tepat membatasi penggunaan model ialah …",
+    "answer": "gunakan aturan model untuk latihan sambil mengakui tidak semua detail klasifikasi tercakup.",
+    "wrong": [
+      "anggap model membuktikan setiap organisme telah dikenal.",
+      "semua bukti baru harus ditolak agar model tetap sederhana.",
+      "kelompok ditentukan warna poster."
+    ],
+    "explanation": "Penggunaan model tidak boleh berubah menjadi klaim kesempurnaan atau penolakan bukti.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 92,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nMengapa organisme baru tidak boleh langsung ditentukan dari satu kemiripan warna?",
+    "answer": "Warna saja belum mencukupi dasar klasifikasi.",
+    "wrong": [
+      "Warna tidak pernah dapat diamati.",
+      "Semua organisme berwarna sama satu spesies.",
+      "Tidak ada organisme mempunyai variasi warna."
+    ],
+    "explanation": "Klasifikasi memerlukan karakter relevan yang memadai, bukan satu kemiripan permukaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 93,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nJika bukti molekuler berbeda dari dugaan berbasis bentuk, sikap ilmiah ialah …",
+    "answer": "periksa mutu kedua bukti dan tinjau hipotesis kekerabatan.",
+    "wrong": [
+      "buang bukti molekuler tanpa membaca.",
+      "ubah bentuk organisme agar cocok dugaan.",
+      "pilih hasil menurut suara terbanyak tanpa data."
+    ],
+    "explanation": "Perbedaan bukti memerlukan evaluasi metode dan kesimpulan, bukan penolakan otomatis.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 94,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada model lima kingdom untuk latihan, bakteri ditempatkan terpisah dari organisme berinti sejati. Jamur memperoleh makanan dengan penyerapan, tumbuhan hijau berfotosintesis, dan hewan menelan makanan. Model ini penyederhanaan belajar; pengelompokan ilmiah dapat memakai bukti lebih rinci, termasuk molekuler.\n\nApa yang tidak dijamin oleh kesamaan kingdom?",
+    "answer": "bahwa kedua organisme satu spesies.",
+    "wrong": [
+      "bahwa ada pengelompokan luas bersama pada model.",
+      "bahwa aturan tingkat perlu dibaca.",
+      "bahwa karakter dapat dibandingkan."
+    ],
+    "explanation": "Kingdom merupakan tingkat luas sehingga mencakup banyak spesies berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 95,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nKeputusan paling cermat mengenai C ialah …",
+    "answer": "dugaan perlu diperkuat data akar dan biji.",
+    "wrong": [
+      "C pasti satu spesies dengan A.",
+      "C pasti jamur karena data belum lengkap.",
+      "C tidak mungkin tumbuhan berbunga."
+    ],
+    "explanation": "Satu karakter memberi petunjuk awal, bukan kepastian semua karakter atau identitas spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 103,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nJika akar C ternyata tidak sesuai dugaan awal, tindakan tepat ialah …",
+    "answer": "periksa ulang ciri dan identitas sampel sebelum menyimpulkan.",
+    "wrong": [
+      "ubah catatan akar agar cocok.",
+      "hapus kartu tanpa mencatat alasan.",
+      "anggap semua tumbuhan mempunyai akar sama."
+    ],
+    "explanation": "Ketidaksesuaian perlu evaluasi data, bukan pemaksaan hasil agar seragam.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 104,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nMengapa nama umum saja kurang cukup untuk mengisi data C?",
+    "answer": "Nama tidak menggantikan pemeriksaan spesimen.",
+    "wrong": [
+      "Nama umum selalu dilarang digunakan.",
+      "Semua nama umum menunjuk satu individu.",
+      "Ciri tumbuhan tidak dapat diamati."
+    ],
+    "explanation": "Kartu memerlukan bukti pada sampel; nama dapat membantu tetapi tidak otomatis memastikan catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 105,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok menyusun kartu tumbuhan. Kartu A: daun bertulang sejajar, akar serabut, biji berkeping satu. Kartu B: daun menyirip, akar tunggang, biji berkeping dua. Kartu C baru memuat daun bertulang sejajar; akar dan bijinya belum diamati. Model memakai gabungan ciri untuk membandingkan tumbuhan berbunga.\n\nBatas model dasar ini yang perlu diingat ialah …",
+    "answer": "keragaman nyata dapat memerlukan ciri lebih rinci.",
+    "wrong": [
+      "semua tumbuhan pasti hanya dibedakan warna daun.",
+      "model menjamin semua daun sejajar memiliki nama spesies sama.",
+      "akar tidak pernah relevan dalam perbandingan."
+    ],
+    "explanation": "Model menggunakan karakter umum dan tidak menjanjikan identifikasi spesies tanpa data rinci.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 106,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nCara mencatat ketidakpastian yang paling tepat ialah …",
+    "answer": "Ciri kaki X belum terkonfirmasi; bagian yang tertutup perlu diperiksa.",
+    "wrong": [
+      "X pasti tidak berkaki karena satu pengamat ragu.",
+      "X pasti satu spesies baru.",
+      "Tidak ada pengamatan yang berguna."
+    ],
+    "explanation": "Catatan membedakan belum teramati jelas dari bukti ketiadaan ciri.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 114,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nJika setelah diperiksa keduanya melihat ruas, perubahan yang tepat ialah …",
+    "answer": "perbarui catatan dengan hasil serta alasan pemeriksaan ulang.",
+    "wrong": [
+      "hapus riwayat keraguan tanpa alasan.",
+      "anggap salah satu pengamat selalu tidak dapat dipercaya.",
+      "ganti aturan menjadi berdasarkan warna tanah."
+    ],
+    "explanation": "Kesimpulan dapat diperbaiki secara terlacak ketika kualitas bukti meningkat.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 115,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nMengapa kesepakatan pengamat saja belum menjamin klasifikasi benar?",
+    "answer": "Keduanya masih dapat memakai data terbatas atau ciri yang salah diamati.",
+    "wrong": [
+      "Dua orang tidak pernah dapat bekerja sama.",
+      "Kaca pembesar selalu menghasilkan data salah.",
+      "Klasifikasi tidak memerlukan bukti."
+    ],
+    "explanation": "Kesepakatan perlu ditopang metode dan data yang memadai, bukan jumlah orang saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 116,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kartu organisme hendak dikelompokkan. Dua pengamat menyepakati definisi “kaki beruas” dan memakai kaca pembesar yang sama. Pengamat pertama menandai kartu X sebagai berkaki beruas; pengamat kedua belum yakin karena bagian kaki tertutup tanah. Mereka belum membersihkan tanah atau memeriksa foto rinci.\n\nKesimpulan paling sesuai proses ilmiah ialah …",
+    "answer": "periksa bukti ketika hasil berbeda.",
+    "wrong": [
+      "hasil pertama selalu harus dipertahankan.",
+      "pengamat kedua wajib meniru tanpa melihat.",
+      "semua ciri boleh diisi dari dugaan."
+    ],
+    "explanation": "Pemeriksaan ulang memperbaiki mutu dasar klasifikasi dan menjaga ketidakpastian yang belum selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "Kurikulum kelas7 ipa materi3",
+      "authoring_file": "scripts/smp7_stage1/ipa-03.txt",
+      "authoring_file_sha256": "d411186513164c67ad4cd0ee519b29be31ce554745fb42d008c5db74e7b1f5ee",
+      "line": 117,
+      "case": 10
+    }
+  }
+]

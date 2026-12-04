@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "subject": "informatika",
+  "material": 2,
+  "questions": 100,
+  "source_sha256": "6d8dee83cb3b6ee63efcd704b3bc3b4bb29ba054dd763d058a47c4b8a746de7b",
+  "sha256_csv": "bd44233829f53f150aac662bf60a9bc31d146d4e202aa897e9bee49db3a1e645",
+  "editorial": [
+    "Telaah 100 butir: data hilang dan nol, rata-rata berbobot, skala grafik, pencilan, sampling, kunci penggabungan, satuan dan laju, hitungan unik lintas waktu, serta publikasi agregat.",
+    "Setelah membaca panduan ONS, memperjelas perbaikan grafik: batang mulai nol, sedangkan detail rentang sempit dapat memakai titik atau garis dengan skala jelas. Tidak menyatakan batang terpotong sebagai rancangan yang disarankan.",
+    "Kurasi kunci: grafik berhasil dibuat bukan bukti data benar; penggandaan join dan total kategori tidak cocok harus diperiksa dari sumber; angka tidak dikoreksi lewat tebakan.",
+    "Kasus privasi merupakan penalaran desain data sintetis, bukan nasihat atau klaim hukum Indonesia; tidak menjanjikan anonimitas hanya karena nama dihapus."
+  ],
+  "selected_numeric_checks": 39,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ]
+}

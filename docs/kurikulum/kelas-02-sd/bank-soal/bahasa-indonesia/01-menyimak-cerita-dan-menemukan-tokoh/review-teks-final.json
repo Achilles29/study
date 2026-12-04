@@ -1,0 +1,148 @@
+{
+  "status": "teks_siap_pembuatan_audio",
+  "sha256_json": "648a171f0695b0e8de25fccfc06d014fb693f260cb787828b45109b7b0fbbb44",
+  "sha256_source": "5f7907f8e80251e0c615f004c304fce0ab95fdb633037fde2fb2267de46fda60",
+  "grade": "sd_2",
+  "subject": "bahasa-indonesia",
+  "unit": 1,
+  "semester": 1,
+  "questions": 100,
+  "difficulty_counts": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "full_candidate_reading": {
+    "completed": true,
+    "sets": 100,
+    "stories": 100,
+    "options": 400,
+    "keys": 100,
+    "explanations": 100,
+    "initial_reviewed_json_sha256": "2d079d81757531fd0856ab9ab4f7463733a15a702008efde871abc8e5b30ff7f"
+  },
+  "revisions_and_rereading": {
+    "complete_sets": [
+      2,
+      21,
+      32,
+      36,
+      38,
+      40,
+      61,
+      62,
+      64,
+      65,
+      70,
+      72,
+      73,
+      76,
+      77,
+      79,
+      84,
+      86,
+      87,
+      90,
+      91,
+      92,
+      93,
+      95,
+      97,
+      98
+    ],
+    "options_read": 104,
+    "precision_rereads": [
+      36,
+      72,
+      77,
+      79,
+      84,
+      91,
+      93
+    ],
+    "notes": [
+      "Draf lama100cerita/400opsi/kunci/bahasan dibaca sebelum penguatan. Kemudian satu pembacaan penuh kandidat akhir JSON2d079d81…1–20/21–40/41–60/61–80/81–100 dilakukan dengan semua cerita,empatopsi,key,danbahasan. Tidak menggantinya dengan cek struktur.",
+      "26set yang berubah dari kandidat itu dibaca ulang lengkap104opsi. Presisi tambahan36/72/77/79/84/91/93 juga dibaca ulang;93 terakhir diperbaiki pengecoh yang terlalu jauh dan rujukan pengantar lama setelah peran menjadi puisi penutup.",
+      "Cerita mudah yang kurang20kata diperluas dengan peristiwa relevan;semut Nuri diperjelas sebagai tokoh fabel, bukan manusia tak jelas naik daun. Seluruh30sedang mengaitkan peran,dua fakta,urutan,pernyataan/bukti,atau rencana dan pelaksanaan. Seluruh40sulit ditulis ulang agar tidak hanya meminta nama/pasangan pelaku literal.",
+      "2kucing terjebak halaman berpagar menjelaskan mengapa membuka pagar menolongnya;21tasnya menjadi tas itu;32kepemilikan buku Lia eksplisit;36tidak mengarang pagi/sore dari sebelum/sesudah sekolah;38Sari juga mungkin melihat sesudah Vino menunjuk, jadi yang dibandingkan adalah laporan peran mendengar/menunjukkan yang tertukar, bukan menyatakan ia tak pernah melihat.",
+      "40rencana memakai selimut diikuti tindakan membentangkan;61Lila mengetahui posisi meja sebelum pergi;62payung benar-benar diserahkan di rumah Rara;64Dito benar-benar mengendarai sesudah diperbaiki;65PakDanu mengambil kartu;70keberangkatan tidak dianggap penerimaan Nisa, metanarasi Cerita berakhir dihapus.",
+      "72daftar peminjam dimasukkan ke cerita dan penyerahan Deni eksplisit;73diganti hubungan tujuan sapu bersih dengan persiapan sebelum masuk agar tidak tiga kali mengulang kehilangan informasi posisi;76kriteria penerima kabar dari pemindah memastikan Rino, bukan sekadar siapa saja yang tahu;77pengecoh diperbaiki dan bahasan sesuaiopsiakhir.",
+      "79Jihan menceritakan Selasa dengan kemarin/tadi, peran pengundang/penyambut tetap;86Mira belum membaca papan;87bukti berupa tindakan yang terlihat, bukan label latihan yang dinyatakan narrator;90sisa air punya konteks percobaan bersama Nenek;91subjek Kinan diperjelas;92instruksi berganti sudut pandang dipindah dari cerita ke pertanyaan agar narasi alami.",
+      "84kemungkinan Wira/Sasa termasuk bersama-sama, bukan memaksakan satu pelaku;93pengantar menjadi puisi penutup;95Nuri secara eksplisit mengembalikan, tidak menyimpulkan pelaku dari kalimat pasif;97pesan kertas disalurkan melalui Jodi dalam ucapan langsung Rika;98bukunya Dini menjadi buku Dini.",
+      "Sebelas model relasi terhingga dibaca/dijalankan untuk posisi yang diketahui tokoh,dua pertukaran,riwayat buku,aliran kabar,hari relatif,kemungkinan pelaku,peran dalam cerita yang dimainkan,rujukan mu/ku,pinjaman berbalasan,dan kirim vs penerimaan. Ini tidak membuktikan seluruh semantik,difficulty empiris,atau pelafalan.",
+      "Audio lama,draf.csv,draf-piper.csv,manifest,rekaman,dan pemutar tidak diubah. Input audio aktual tidak didukung sesi ini; tidak ada pemeriksaan mendengarkan atau klaim heard. Root akan membuat/menilai suara dan staging impor dari JSON final."
+    ]
+  },
+  "targeted_checks": {
+    "hard_sets_read": 40,
+    "bounded_relation_aspects_passed": 11,
+    "bounded_numbers": [
+      61,
+      66,
+      68,
+      76,
+      79,
+      84,
+      85,
+      88,
+      92,
+      96,
+      99
+    ],
+    "word_range": [
+      20,
+      47
+    ],
+    "keys": {
+      "B": 25,
+      "C": 25,
+      "A": 25,
+      "D": 25
+    },
+    "exact_duplicate_stories": 0,
+    "text_similarity_hits_75_percent": [],
+    "scope": "Semantik dan kesulitan dibaca manual. Model hanya aspek relasi terhingga. Skor kemiripan bukan jaminan tidak ada kemiripan makna."
+  },
+  "ready_for_audio_generation": true,
+  "ready_for_database_import": false,
+  "audio": {
+    "owner": "root",
+    "manual_listening_performed": false,
+    "audio_input_supported": false,
+    "old_assets_modified": false,
+    "status": "belum_disahkan_untuk_teks_final"
+  },
+  "limitations": [
+    "Belum diuji empiris kepada murid.",
+    "Pemahaman menyimak baru dapat dilatih bila cerita benar-benar disampaikan melalui suara/pembacaan, bukan sekadar ditampilkan sebagai teks.",
+    "ASR/QC dan validasi media/import dilakukan root; tulisan ini bukan sertifikasi kejelasan semua rekaman."
+  ],
+  "structure_audit_errors": [],
+  "audio_text_revision": {
+    "previous_curated_json_sha256": "6e7c47565e66c0424c64cb1742417b5577af4e886698e67496ce35da8f0b6479",
+    "changed_sets": [
+      6,
+      9,
+      32,
+      36,
+      46,
+      47,
+      93,
+      96
+    ],
+    "purpose": "Mengurangi nama/kata yang rancu pada transkripsi rekaman. Tidak mengubah struktur kompetensi, posisi kunci atau distribusi.",
+    "reread_completed": true,
+    "auditory_review": false,
+    "reread_options": 32,
+    "details": [
+      "6 Ega menjadi Edo;9 Kakek menjadi Paman dan menata menjadi menyusun.",
+      "32 Rara menjadi Mira;36 Rudi menjadi Budi;46 Uli menjadi Maya;47 Sela menjadi Dina.",
+      "93 Rina menjadi Sari agar tidak dekat dengan Vina pada cerita yang sama;96 Rini menjadi Maya.",
+      "Semua rujukan cerita, prompt, empat pilihan dan pembahasan pada delapan set diperbarui dan dibaca ulang lengkap."
+    ],
+    "additional_precision_reread": [
+      46
+    ],
+    "additional_note": "46 memberikan menggantikan menyerahkan pada narasi setelah dua transkripsi memotong kata itu. Makna transfer dan kunci tetap sama; satu set lengkap dibaca ulang."
+  }
+}

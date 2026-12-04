@@ -1,0 +1,198 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "8fcca9679cb4c860395e7ddc92a564b0d575b9f928ddb5ac470b58ac215b4f9d",
+  "alignment": "Pilihan ekonomi, kelangkaan, prioritas, biaya peluang, harga total, tabungan dan batas anggaran rekaan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sosial-olimpiade-ips/07-pilihan-ekonomi-dan-kelangkaan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "eab8c94353e5b1f514fe6bda95e22237edccbc72b1eb46905b214247bc205af8",
+      "expected_answer": "kesempatan bersepeda",
+      "reason": "Alternatiftersediaterbaiksetelahmemilihmembacasesuairankingyangdiberikan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "4b03f8619bbf3a8f5b19b3078a0f74ffad40cdea7ff97029db68fc0edc060644",
+      "expected_answer": "10 ribu",
+      "reason": "50−18−12−10.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "e9d9bfb1139077062fd411571d0e2a67fa8818df0babd7a516ce82b77231f192",
+      "expected_answer": "B",
+      "reason": "Untuk6label,Bbiaya10lebih kecilA12walauAlebih murahperlabel.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "d9bfa544d730ff1d1b94f701e896f48f0cbbf4d00e26f0f7d91d7da9b6093ce0",
+      "expected_answer": "Q,38 ribu",
+      "reason": "P30+12=42lebihbesarQ38.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "a8cfb7059f821101c7c72bb22fc6b33c04834908431323455c73d3a7c139bb86",
+      "expected_answer": "13 ribu",
+      "reason": "6+4+3;janji5belumditerima.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "c04cddc4e84df4c52cf0c330f4712587a528910c2a8f87a0607eb11d8b05f4a5",
+      "expected_answer": "09.00–10.00",
+      "reason": "Irisan[08,10)dan[09,11).",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "0cc60665c91912bbe88ac11ec4b305ca8b233ed741b6624c074cb37d1d4c77aa",
+      "expected_answer": "14 ribu dan 16 ribu",
+      "reason": "2×5+4dan2×6+4.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "0c510918395d248bbd21e13741d15d9df008c24e52ae033d55f93bc420b618b9",
+      "expected_answer": "P",
+      "reason": "Syaratakseswajibdipenuhi,P8layak,Q6belummemenuhi.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "d8be77494a1762e5b1b7a7e64c56acc5d97c768217d89588116e32a5881c77f4",
+      "expected_answer": "2 ribu",
+      "reason": "Danabebas10−buku8.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "22fc109e6ca3bac6d36a93403d4c491ff66b8066d01064858cd88dd355763800",
+      "expected_answer": "dua paket B,20 ribu",
+      "reason": "Enumerasisemua kombinasi layak untuk12.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "b1e06466da6fd217c71707f3cac3d5fbf4b0fff1ef67e110da2d15162abeb3a4",
+      "expected_answer": "satu A dan satu B,22 ribu",
+      "reason": "Enumerasikebutuhan14menolak2Bkarena12.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "19fc5905d79a95e5c075ff615f90fd36539fea1bd5b9b47eeb69dc0b0072e0b4",
+      "expected_answer": "4 ribu",
+      "reason": "Selisih42−38.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "5e76bb55bd43b2de83b2502dc6cf6acb0409cb33da41540c4c44ca3ca6de854e",
+      "expected_answer": "P,30 ribu",
+      "reason": "OngkosditanggungpihaklainmenjadikanP30.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "5bec4ab5f44fcaa09b2130e791409ed5739c2286dc787a178b77e090262ac797",
+      "expected_answer": "7 ribu",
+      "reason": "Target20−tersimpan13.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "059679984d518df0ece22242b9402b2ed0d3cafd340f11dca156c93861de7d50",
+      "expected_answer": "2 ribu",
+      "reason": "Bantuan5sudahditerimabarumembuat18.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "acbabad116d33f12040a72f215e596e22b257f06fcc50826e05c04774a0b72b3",
+      "expected_answer": "A 08.00–10.00, B 10.00–12.00",
+      "reason": "Durasi2jammasing-masing,Bdalamrentangdan tidakbertabrakan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "eae4b860afed3ae715d9ccf1b58588a26d8c651a3955887060036d36beb00ca7",
+      "expected_answer": "Q dengan total 7",
+      "reason": "Qsetelahpenyesuaian6+1=7layakdanlebihmurah8.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "417 dasar yang relevan dipilih dari paket sosial terbit dan dipertahankan dengan ID serta isi sumber; asal lebih awal tetap tercatat.",
+    "383 butir baru ditelaah saat penulisan dan kurasi; bukti praaksara, fakta sejarah versus ilustrasi, migrasi, peran ekonomi dan batas simpulan diperiksa.",
+    "Sebelas gambar berbeda dibuka dan dicocokkan dengan teks, angka, label dan kunci.",
+    "Seluruh 800 butir ekspor diikat ke sumber; 96 pemeriksaan terarah dan 42 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat lama dengan P ada dikeluarkan dan diganti baru, tanpa mengubah sumber bersama.",
+    "Masyarakat praaksara seluruhnya baru; fakta sejarah Indonesia dibedakan dari kartu atau kasus rekaan.",
+    "Kasus migrasi diperbaiki: tiga perpindahan dari dua orang tidak disamakan dengan dua kedatangan yang memang dapat berasal dari dua orang berbeda.",
+    "Pertanyaan kotak sesudah perbaikan diperjelas agar menanyakan kekurangan kini, bukan seluruh tambahan dari keadaan awal.",
+    "Pengertian praaksara diperjelas menjadi sebelum penggunaan tulisan, bukan meninggalkan penggunaan tulisan.",
+    "Pengecoh tak relevan, spasi angka serta rujukan urutan kesukaan diperbaiki; rujukan itu tidak diarahkan ke posisi opsi.",
+    "Kotak peristiwa1945 yang mendekati tepi gambar digeser agar seluruh bingkai dan label terlihat."
+  ],
+  "limits": [
+    "417 dasar dipakai bersama tanpa perubahan, bukan800 butir baru.",
+    "Pengayaan melengkapi dimensi sosial IPAS, bukan penetapan mata pelajaran wajib baru.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau kisi-kisi seleksi olimpiade tertentu.",
+    "Kasus rekaan, skema letak serta urutan sumber tidak menjadi arsip sejarah nyata atau peta navigasi.",
+    "Kegiatan investigasi, wawancara dengan persetujuan, penalaran terbuka dan penilaian proses tetap diperlukan.",
+    "Integritas data dan model terpilih tidak menjamin ketiadaan mutlak kekeliruan semantik atau bahwa semua antarmuka sudah diuji."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Keamanan akun dan rekayasa sosial melalui pesan rekaan; verifikasi independen dan pendampingan.",
+  "new_author_files": [
+    "digital-06.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "digital-06.txt",
+      "line": 62,
+      "question_sha256": "69e7d48a03a111a1616b35abc71cc2a2f8d566de6b5ef528b2f26bbf02f7d58d",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 67,
+      "question_sha256": "0d7ed1febba55b2376d093a519a4a9930de6d27af8e5b8245e466d2f59ff74ee",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 71,
+      "question_sha256": "ce6424d414360f1c828d1c57012f8c476a0dc6ee912218b02dea83dddb0fc034",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 78,
+      "question_sha256": "a96ab0b2f76dc64e75e04e40ebd4016c62feb399e4ee3e1ba9fa9a6e84fd5291",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 82,
+      "question_sha256": "13f50252d9b4fa830203dd8bf9b499cad7d706120c60215e3bc7a3977de71a03",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 93,
+      "question_sha256": "4e1e984886d5b0a9f8c0ec5a32b77b33c247b41197026fc76739245d601fdca8",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 99,
+      "question_sha256": "9d52b297f379c9986e520cf2e84eab6707ae2d8acd5a632be535641289a7fc8a",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

@@ -1,0 +1,2620 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga sebangun memiliki sisi bersesuaian 3 dan 6 cm. Jika sisi lain pada segitiga kecil 5 cm, berapa sisi pasangannya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Faktor panjang 2 diterapkan pada sisi bersesuaian, bukan pada sudut.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 5,
+      "original": 3,
+      "image": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bangun B merupakan pembesaran bangun A dengan faktor 3. Keliling A=10 cm. Berapa keliling B?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Semua sisi dikalikan faktor sama sehingga keliling juga dikalikan tiga.",
+    "certificate": {
+      "kind": "mul",
+      "a": 3,
+      "b": 10
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "keliling-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua persegi bersisi 3 cm dan 6 cm. Berapa rasio luas besar terhadap kecil?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Faktor panjang dua memberi faktor luas empat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga ABC sebangun DEF, dengan A↔D dan B↔E. Jika sudut A=33°, berapa sudut D?",
+    "answer": "33",
+    "wrong": [
+      "34",
+      "32",
+      "35"
+    ],
+    "explanation": "Sudut bersesuaian pada bangun sebangun sama besar.",
+    "certificate": {
+      "kind": "identity",
+      "a": 33
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sudut-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gambar benda berskala 1:3. Panjang pada gambar 4 cm. Berapa panjang sebenarnya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Panjang nyata sama dengan ukuran gambar dikalikan penyebut skala.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "skala-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga kongruen memiliki sisi bersesuaian x dan 8 cm. Berapa x?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Kongruensi mempertahankan bentuk dan ukuran sehingga sisi bersesuaian sama panjang.",
+    "certificate": {
+      "kind": "identity",
+      "a": 8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruen-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga sebangun memiliki sisi bersesuaian 4 dan 8 cm. Jika sisi lain pada segitiga kecil 5 cm, berapa sisi pasangannya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Faktor panjang 2 diterapkan pada sisi bersesuaian, bukan pada sudut.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 5,
+      "original": 4,
+      "image": 8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bangun B merupakan pembesaran bangun A dengan faktor 3. Keliling A=11 cm. Berapa keliling B?",
+    "answer": "33",
+    "wrong": [
+      "34",
+      "32",
+      "35"
+    ],
+    "explanation": "Semua sisi dikalikan faktor sama sehingga keliling juga dikalikan tiga.",
+    "certificate": {
+      "kind": "mul",
+      "a": 3,
+      "b": 11
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "keliling-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua persegi bersisi 4 cm dan 8 cm. Berapa rasio luas besar terhadap kecil?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Faktor panjang dua memberi faktor luas empat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga ABC sebangun DEF, dengan A↔D dan B↔E. Jika sudut A=34°, berapa sudut D?",
+    "answer": "34",
+    "wrong": [
+      "35",
+      "33",
+      "36"
+    ],
+    "explanation": "Sudut bersesuaian pada bangun sebangun sama besar.",
+    "certificate": {
+      "kind": "identity",
+      "a": 34
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sudut-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gambar benda berskala 1:4. Panjang pada gambar 4 cm. Berapa panjang sebenarnya?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Panjang nyata sama dengan ukuran gambar dikalikan penyebut skala.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "skala-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga kongruen memiliki sisi bersesuaian x dan 9 cm. Berapa x?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Kongruensi mempertahankan bentuk dan ukuran sehingga sisi bersesuaian sama panjang.",
+    "certificate": {
+      "kind": "identity",
+      "a": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruen-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga sebangun memiliki sisi bersesuaian 5 dan 10 cm. Jika sisi lain pada segitiga kecil 5 cm, berapa sisi pasangannya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Faktor panjang 2 diterapkan pada sisi bersesuaian, bukan pada sudut.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 5,
+      "original": 5,
+      "image": 10
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bangun B merupakan pembesaran bangun A dengan faktor 3. Keliling A=12 cm. Berapa keliling B?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Semua sisi dikalikan faktor sama sehingga keliling juga dikalikan tiga.",
+    "certificate": {
+      "kind": "mul",
+      "a": 3,
+      "b": 12
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "keliling-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua persegi bersisi 5 cm dan 10 cm. Berapa rasio luas besar terhadap kecil?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Faktor panjang dua memberi faktor luas empat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga ABC sebangun DEF, dengan A↔D dan B↔E. Jika sudut A=35°, berapa sudut D?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "34",
+      "37"
+    ],
+    "explanation": "Sudut bersesuaian pada bangun sebangun sama besar.",
+    "certificate": {
+      "kind": "identity",
+      "a": 35
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sudut-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gambar benda berskala 1:5. Panjang pada gambar 4 cm. Berapa panjang sebenarnya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Panjang nyata sama dengan ukuran gambar dikalikan penyebut skala.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "skala-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga kongruen memiliki sisi bersesuaian x dan 10 cm. Berapa x?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Kongruensi mempertahankan bentuk dan ukuran sehingga sisi bersesuaian sama panjang.",
+    "certificate": {
+      "kind": "identity",
+      "a": 10
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruen-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga sebangun memiliki sisi bersesuaian 6 dan 12 cm. Jika sisi lain pada segitiga kecil 5 cm, berapa sisi pasangannya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Faktor panjang 2 diterapkan pada sisi bersesuaian, bukan pada sudut.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 5,
+      "original": 6,
+      "image": 12
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bangun B merupakan pembesaran bangun A dengan faktor 3. Keliling A=13 cm. Berapa keliling B?",
+    "answer": "39",
+    "wrong": [
+      "40",
+      "38",
+      "41"
+    ],
+    "explanation": "Semua sisi dikalikan faktor sama sehingga keliling juga dikalikan tiga.",
+    "certificate": {
+      "kind": "mul",
+      "a": 3,
+      "b": 13
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "keliling-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua persegi bersisi 6 cm dan 12 cm. Berapa rasio luas besar terhadap kecil?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Faktor panjang dua memberi faktor luas empat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga ABC sebangun DEF, dengan A↔D dan B↔E. Jika sudut A=36°, berapa sudut D?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Sudut bersesuaian pada bangun sebangun sama besar.",
+    "certificate": {
+      "kind": "identity",
+      "a": 36
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sudut-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gambar benda berskala 1:6. Panjang pada gambar 4 cm. Berapa panjang sebenarnya?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Panjang nyata sama dengan ukuran gambar dikalikan penyebut skala.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "skala-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga kongruen memiliki sisi bersesuaian x dan 11 cm. Berapa x?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Kongruensi mempertahankan bentuk dan ukuran sehingga sisi bersesuaian sama panjang.",
+    "certificate": {
+      "kind": "identity",
+      "a": 11
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruen-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga sebangun memiliki sisi bersesuaian 7 dan 14 cm. Jika sisi lain pada segitiga kecil 5 cm, berapa sisi pasangannya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Faktor panjang 2 diterapkan pada sisi bersesuaian, bukan pada sudut.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 5,
+      "original": 7,
+      "image": 14
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bangun B merupakan pembesaran bangun A dengan faktor 3. Keliling A=14 cm. Berapa keliling B?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Semua sisi dikalikan faktor sama sehingga keliling juga dikalikan tiga.",
+    "certificate": {
+      "kind": "mul",
+      "a": 3,
+      "b": 14
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "keliling-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua persegi bersisi 7 cm dan 14 cm. Berapa rasio luas besar terhadap kecil?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Faktor panjang dua memberi faktor luas empat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga ABC sebangun DEF, dengan A↔D dan B↔E. Jika sudut A=37°, berapa sudut D?",
+    "answer": "37",
+    "wrong": [
+      "38",
+      "36",
+      "39"
+    ],
+    "explanation": "Sudut bersesuaian pada bangun sebangun sama besar.",
+    "certificate": {
+      "kind": "identity",
+      "a": 37
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sudut-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gambar benda berskala 1:7. Panjang pada gambar 4 cm. Berapa panjang sebenarnya?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Panjang nyata sama dengan ukuran gambar dikalikan penyebut skala.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "skala-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua segitiga kongruen memiliki sisi bersesuaian x dan 12 cm. Berapa x?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Kongruensi mempertahankan bentuk dan ukuran sehingga sisi bersesuaian sama panjang.",
+    "certificate": {
+      "kind": "identity",
+      "a": 12
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruen-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun memiliki perbandingan sisi 2:3. Luas kecil 12 cm². Berapa luas besar?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Perbandingan luas 4:9; luas besar 4a×9/4=9a.",
+    "certificate": {
+      "kind": "similar_area_fraction",
+      "area": 12,
+      "small": 2,
+      "large": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-skala-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "D pada AB, E pada AC, dan DE sejajar BC. AD=3, DB=6, BC=12 cm. Berapa DE?\n\n[GAMBAR: triangle.png]",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "AD/AB=a/(3a)=1/3. Kesebangunan memberi DE=12/3=4.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 12,
+      "original": 9,
+      "image": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sejajar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    },
+    "new_images": {
+      "triangle.png": "/www/wwwroot/study/scripts/smp_quality_g9_20261201/images/segitiga.png"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bayangan tiang 3 m sepanjang 6 m. Bayangan pohon pada saat yang sama 18 m, pada tanah datar dengan sinar sejajar. Berapa tinggi pohon?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Rasio tinggi terhadap bayangan 1:2. Terapkan pada bayangan pohon; model memenuhi kesebangunan.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 18,
+      "original": 6,
+      "image": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "tinggi-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun berskala kecil:besar=1:2. Keliling keduanya berjumlah 27 cm. Berapa keliling kecil?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Jika kecil P, besar 2P. Jumlah 3P=9a memberi P=3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 27,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "perimeter-diff-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bangun sebangun mempunyai luas 9 dan 81 cm². Berapa faktor panjang kecil ke besar?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Faktor panjang adalah akar rasio luas: √9=3.",
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "faktor-dari-luas-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "ABC sebangun DEF dengan A↔D,B↔E,C↔F. AB=3, BC=5, DE=9. Berapa EF?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "AB sesuai DE memberi faktor tiga; BC sesuai EF, sehingga EF=3(a+2).",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 5,
+      "original": 3,
+      "image": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "proporsi-urut-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun memiliki perbandingan sisi 2:3. Luas kecil 16 cm². Berapa luas besar?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Perbandingan luas 4:9; luas besar 4a×9/4=9a.",
+    "certificate": {
+      "kind": "similar_area_fraction",
+      "area": 16,
+      "small": 2,
+      "large": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-skala-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "D pada AB, E pada AC, dan DE sejajar BC. AD=4, DB=8, BC=12 cm. Berapa DE?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "AD/AB=a/(3a)=1/3. Kesebangunan memberi DE=12/3=4.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 12,
+      "original": 12,
+      "image": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sejajar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bayangan tiang 4 m sepanjang 8 m. Bayangan pohon pada saat yang sama 18 m, pada tanah datar dengan sinar sejajar. Berapa tinggi pohon?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Rasio tinggi terhadap bayangan 1:2. Terapkan pada bayangan pohon; model memenuhi kesebangunan.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 18,
+      "original": 8,
+      "image": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "tinggi-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun berskala kecil:besar=1:2. Keliling keduanya berjumlah 36 cm. Berapa keliling kecil?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Jika kecil P, besar 2P. Jumlah 3P=9a memberi P=3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 36,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "perimeter-diff-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bangun sebangun mempunyai luas 16 dan 144 cm². Berapa faktor panjang kecil ke besar?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Faktor panjang adalah akar rasio luas: √9=3.",
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "faktor-dari-luas-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "ABC sebangun DEF dengan A↔D,B↔E,C↔F. AB=4, BC=6, DE=12. Berapa EF?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "AB sesuai DE memberi faktor tiga; BC sesuai EF, sehingga EF=3(a+2).",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 6,
+      "original": 4,
+      "image": 12
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "proporsi-urut-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun memiliki perbandingan sisi 2:3. Luas kecil 20 cm². Berapa luas besar?",
+    "answer": "45",
+    "wrong": [
+      "46",
+      "44",
+      "47"
+    ],
+    "explanation": "Perbandingan luas 4:9; luas besar 4a×9/4=9a.",
+    "certificate": {
+      "kind": "similar_area_fraction",
+      "area": 20,
+      "small": 2,
+      "large": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-skala-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "D pada AB, E pada AC, dan DE sejajar BC. AD=5, DB=10, BC=12 cm. Berapa DE?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "AD/AB=a/(3a)=1/3. Kesebangunan memberi DE=12/3=4.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 12,
+      "original": 15,
+      "image": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sejajar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bayangan tiang 5 m sepanjang 10 m. Bayangan pohon pada saat yang sama 18 m, pada tanah datar dengan sinar sejajar. Berapa tinggi pohon?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Rasio tinggi terhadap bayangan 1:2. Terapkan pada bayangan pohon; model memenuhi kesebangunan.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 18,
+      "original": 10,
+      "image": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "tinggi-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun berskala kecil:besar=1:2. Keliling keduanya berjumlah 45 cm. Berapa keliling kecil?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Jika kecil P, besar 2P. Jumlah 3P=9a memberi P=3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 45,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "perimeter-diff-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bangun sebangun mempunyai luas 25 dan 225 cm². Berapa faktor panjang kecil ke besar?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Faktor panjang adalah akar rasio luas: √9=3.",
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "faktor-dari-luas-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "ABC sebangun DEF dengan A↔D,B↔E,C↔F. AB=5, BC=7, DE=15. Berapa EF?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "AB sesuai DE memberi faktor tiga; BC sesuai EF, sehingga EF=3(a+2).",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 7,
+      "original": 5,
+      "image": 15
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "proporsi-urut-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun memiliki perbandingan sisi 2:3. Luas kecil 24 cm². Berapa luas besar?",
+    "answer": "54",
+    "wrong": [
+      "55",
+      "53",
+      "56"
+    ],
+    "explanation": "Perbandingan luas 4:9; luas besar 4a×9/4=9a.",
+    "certificate": {
+      "kind": "similar_area_fraction",
+      "area": 24,
+      "small": 2,
+      "large": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-skala-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "D pada AB, E pada AC, dan DE sejajar BC. AD=6, DB=12, BC=12 cm. Berapa DE?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "AD/AB=a/(3a)=1/3. Kesebangunan memberi DE=12/3=4.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 12,
+      "original": 18,
+      "image": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sejajar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bayangan tiang 6 m sepanjang 12 m. Bayangan pohon pada saat yang sama 18 m, pada tanah datar dengan sinar sejajar. Berapa tinggi pohon?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Rasio tinggi terhadap bayangan 1:2. Terapkan pada bayangan pohon; model memenuhi kesebangunan.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 18,
+      "original": 12,
+      "image": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "tinggi-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun berskala kecil:besar=1:2. Keliling keduanya berjumlah 54 cm. Berapa keliling kecil?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Jika kecil P, besar 2P. Jumlah 3P=9a memberi P=3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 54,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "perimeter-diff-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bangun sebangun mempunyai luas 36 dan 324 cm². Berapa faktor panjang kecil ke besar?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Faktor panjang adalah akar rasio luas: √9=3.",
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "faktor-dari-luas-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "ABC sebangun DEF dengan A↔D,B↔E,C↔F. AB=6, BC=8, DE=18. Berapa EF?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "AB sesuai DE memberi faktor tiga; BC sesuai EF, sehingga EF=3(a+2).",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 8,
+      "original": 6,
+      "image": 18
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "proporsi-urut-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun memiliki perbandingan sisi 2:3. Luas kecil 28 cm². Berapa luas besar?",
+    "answer": "63",
+    "wrong": [
+      "64",
+      "62",
+      "65"
+    ],
+    "explanation": "Perbandingan luas 4:9; luas besar 4a×9/4=9a.",
+    "certificate": {
+      "kind": "similar_area_fraction",
+      "area": 28,
+      "small": 2,
+      "large": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-skala-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "D pada AB, E pada AC, dan DE sejajar BC. AD=7, DB=14, BC=12 cm. Berapa DE?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "AD/AB=a/(3a)=1/3. Kesebangunan memberi DE=12/3=4.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 12,
+      "original": 21,
+      "image": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sejajar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bayangan tiang 7 m sepanjang 14 m. Bayangan pohon pada saat yang sama 18 m, pada tanah datar dengan sinar sejajar. Berapa tinggi pohon?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Rasio tinggi terhadap bayangan 1:2. Terapkan pada bayangan pohon; model memenuhi kesebangunan.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 18,
+      "original": 14,
+      "image": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "tinggi-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua segitiga sebangun berskala kecil:besar=1:2. Keliling keduanya berjumlah 63 cm. Berapa keliling kecil?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Jika kecil P, besar 2P. Jumlah 3P=9a memberi P=3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 63,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "perimeter-diff-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bangun sebangun mempunyai luas 49 dan 441 cm². Berapa faktor panjang kecil ke besar?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Faktor panjang adalah akar rasio luas: √9=3.",
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "faktor-dari-luas-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "ABC sebangun DEF dengan A↔D,B↔E,C↔F. AB=7, BC=9, DE=21. Berapa EF?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "AB sesuai DE memberi faktor tiga; BC sesuai EF, sehingga EF=3(a+2).",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 9,
+      "original": 7,
+      "image": 21
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "proporsi-urut-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "DE sejajar BC dalam segitiga ABC, dengan AD:DB=2:1. Luas ABC=27 cm². Berapa luas daerah di luar ADE tetapi di dalam ABC?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "AD/AB=2/3 sehingga luas ADE=4/9 luas ABC=4a. Sisanya 9a−4a=5a.",
+    "certificate": {
+      "kind": "nested_triangle_area",
+      "whole": 27,
+      "num": 2,
+      "den": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-di-dalam-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga sebangun luasnya berbanding 4:9. Selisih keliling 3 cm. Berapa jumlah kelilingnya?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Rasio keliling 2:3. Selisih satu bagian a, sehingga jumlah lima bagian 5a.",
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-ke-keliling-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "D pada BC. Diketahui AB:AC=2:3 dan AD membagi sudut A sama besar. Untuk latihan ini, gunakan BD/DC=AB/AC. Jika BC=15, berapa BD?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Rasio BD:DC=2:3, total lima bagian. BD mengambil dua bagian dari BC.",
+    "certificate": {
+      "kind": "division_times",
+      "total": 15,
+      "num": 2,
+      "den": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "bisektor-model-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga kecil bersisi 3, 4, 5 cm. Segitiga besar sebangun memiliki keliling 36 cm. Berapa sisi terbesarnya?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Keliling kecil 3a+3; faktor pembesaran tiga. Sisi terbesar a+2 ikut dikalikan tiga.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 5,
+      "original": 12,
+      "image": 36
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sisi-sama-perimeter-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga A ke B diperbesar 3/2, lalu B ke C diperkecil 2/3. Luas A=13 cm². Berapa luas C?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Faktor panjang gabungan satu, sehingga faktor luas juga satu. Dua perubahan tidak dijumlahkan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 13
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "dua-skala-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga kongruen masing-masing mempunyai alas 6 cm dan tinggi 3 cm. Digabung tanpa tumpang tindih. Berapa luas gabungannya?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Luas tiap segitiga 1/2×2a×3=3a. Dua luas berjumlah 6a, tanpa menganggap bentuk gabungan tertentu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruensi-luas-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Foto asli 9×6 cm diperkecil tanpa mengubah proporsi sehingga lebarnya menjadi 3 cm. Berapa panjang barunya?",
+    "answer": "9/2",
+    "wrong": [
+      "11/2",
+      "7/2",
+      "13/2"
+    ],
+    "explanation": "Lebar turun dari 2a ke a, faktor setengah; panjang 3a menjadi 3a/2.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 9,
+      "original": 6,
+      "image": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-panjanglebar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga masing-masing bersudut 40°,60°,80°. Satu memiliki sisi terpanjang 8 cm; sisi terpanjang segitiga lain dua kali itu. Berapa faktor panjang pertama ke kedua?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sudut sama membuktikan kesebangunan, bukan ukuran sama. Data sisi terpanjang memberi faktor dua dan menunjukkan tidak kongruen.",
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "congruence-counter-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "DE sejajar BC dalam segitiga ABC, dengan AD:DB=2:1. Luas ABC=36 cm². Berapa luas daerah di luar ADE tetapi di dalam ABC?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "AD/AB=2/3 sehingga luas ADE=4/9 luas ABC=4a. Sisanya 9a−4a=5a.",
+    "certificate": {
+      "kind": "nested_triangle_area",
+      "whole": 36,
+      "num": 2,
+      "den": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-di-dalam-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga sebangun luasnya berbanding 4:9. Selisih keliling 4 cm. Berapa jumlah kelilingnya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Rasio keliling 2:3. Selisih satu bagian a, sehingga jumlah lima bagian 5a.",
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-ke-keliling-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "D pada BC. Diketahui AB:AC=2:3 dan AD membagi sudut A sama besar. Untuk latihan ini, gunakan BD/DC=AB/AC. Jika BC=20, berapa BD?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Rasio BD:DC=2:3, total lima bagian. BD mengambil dua bagian dari BC.",
+    "certificate": {
+      "kind": "division_times",
+      "total": 20,
+      "num": 2,
+      "den": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "bisektor-model-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga kecil bersisi 4, 5, 6 cm. Segitiga besar sebangun memiliki keliling 45 cm. Berapa sisi terbesarnya?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Keliling kecil 3a+3; faktor pembesaran tiga. Sisi terbesar a+2 ikut dikalikan tiga.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 6,
+      "original": 15,
+      "image": 45
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sisi-sama-perimeter-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga A ke B diperbesar 3/2, lalu B ke C diperkecil 2/3. Luas A=14 cm². Berapa luas C?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Faktor panjang gabungan satu, sehingga faktor luas juga satu. Dua perubahan tidak dijumlahkan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 14
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "dua-skala-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga kongruen masing-masing mempunyai alas 8 cm dan tinggi 3 cm. Digabung tanpa tumpang tindih. Berapa luas gabungannya?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Luas tiap segitiga 1/2×2a×3=3a. Dua luas berjumlah 6a, tanpa menganggap bentuk gabungan tertentu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruensi-luas-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Foto asli 12×8 cm diperkecil tanpa mengubah proporsi sehingga lebarnya menjadi 4 cm. Berapa panjang barunya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Lebar turun dari 2a ke a, faktor setengah; panjang 3a menjadi 3a/2.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 12,
+      "original": 8,
+      "image": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-panjanglebar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga masing-masing bersudut 40°,60°,80°. Satu memiliki sisi terpanjang 9 cm; sisi terpanjang segitiga lain dua kali itu. Berapa faktor panjang pertama ke kedua?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sudut sama membuktikan kesebangunan, bukan ukuran sama. Data sisi terpanjang memberi faktor dua dan menunjukkan tidak kongruen.",
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "congruence-counter-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "DE sejajar BC dalam segitiga ABC, dengan AD:DB=2:1. Luas ABC=45 cm². Berapa luas daerah di luar ADE tetapi di dalam ABC?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "AD/AB=2/3 sehingga luas ADE=4/9 luas ABC=4a. Sisanya 9a−4a=5a.",
+    "certificate": {
+      "kind": "nested_triangle_area",
+      "whole": 45,
+      "num": 2,
+      "den": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-di-dalam-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga sebangun luasnya berbanding 4:9. Selisih keliling 5 cm. Berapa jumlah kelilingnya?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Rasio keliling 2:3. Selisih satu bagian a, sehingga jumlah lima bagian 5a.",
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-ke-keliling-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "D pada BC. Diketahui AB:AC=2:3 dan AD membagi sudut A sama besar. Untuk latihan ini, gunakan BD/DC=AB/AC. Jika BC=25, berapa BD?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Rasio BD:DC=2:3, total lima bagian. BD mengambil dua bagian dari BC.",
+    "certificate": {
+      "kind": "division_times",
+      "total": 25,
+      "num": 2,
+      "den": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "bisektor-model-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga kecil bersisi 5, 6, 7 cm. Segitiga besar sebangun memiliki keliling 54 cm. Berapa sisi terbesarnya?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Keliling kecil 3a+3; faktor pembesaran tiga. Sisi terbesar a+2 ikut dikalikan tiga.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 7,
+      "original": 18,
+      "image": 54
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sisi-sama-perimeter-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga A ke B diperbesar 3/2, lalu B ke C diperkecil 2/3. Luas A=15 cm². Berapa luas C?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Faktor panjang gabungan satu, sehingga faktor luas juga satu. Dua perubahan tidak dijumlahkan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 15
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "dua-skala-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga kongruen masing-masing mempunyai alas 10 cm dan tinggi 3 cm. Digabung tanpa tumpang tindih. Berapa luas gabungannya?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Luas tiap segitiga 1/2×2a×3=3a. Dua luas berjumlah 6a, tanpa menganggap bentuk gabungan tertentu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruensi-luas-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Foto asli 15×10 cm diperkecil tanpa mengubah proporsi sehingga lebarnya menjadi 5 cm. Berapa panjang barunya?",
+    "answer": "15/2",
+    "wrong": [
+      "17/2",
+      "13/2",
+      "19/2"
+    ],
+    "explanation": "Lebar turun dari 2a ke a, faktor setengah; panjang 3a menjadi 3a/2.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 15,
+      "original": 10,
+      "image": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-panjanglebar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga masing-masing bersudut 40°,60°,80°. Satu memiliki sisi terpanjang 10 cm; sisi terpanjang segitiga lain dua kali itu. Berapa faktor panjang pertama ke kedua?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sudut sama membuktikan kesebangunan, bukan ukuran sama. Data sisi terpanjang memberi faktor dua dan menunjukkan tidak kongruen.",
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "congruence-counter-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "DE sejajar BC dalam segitiga ABC, dengan AD:DB=2:1. Luas ABC=54 cm². Berapa luas daerah di luar ADE tetapi di dalam ABC?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "AD/AB=2/3 sehingga luas ADE=4/9 luas ABC=4a. Sisanya 9a−4a=5a.",
+    "certificate": {
+      "kind": "nested_triangle_area",
+      "whole": 54,
+      "num": 2,
+      "den": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-di-dalam-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga sebangun luasnya berbanding 4:9. Selisih keliling 6 cm. Berapa jumlah kelilingnya?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Rasio keliling 2:3. Selisih satu bagian a, sehingga jumlah lima bagian 5a.",
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-ke-keliling-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "D pada BC. Diketahui AB:AC=2:3 dan AD membagi sudut A sama besar. Untuk latihan ini, gunakan BD/DC=AB/AC. Jika BC=30, berapa BD?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Rasio BD:DC=2:3, total lima bagian. BD mengambil dua bagian dari BC.",
+    "certificate": {
+      "kind": "division_times",
+      "total": 30,
+      "num": 2,
+      "den": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "bisektor-model-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga kecil bersisi 6, 7, 8 cm. Segitiga besar sebangun memiliki keliling 63 cm. Berapa sisi terbesarnya?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Keliling kecil 3a+3; faktor pembesaran tiga. Sisi terbesar a+2 ikut dikalikan tiga.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 8,
+      "original": 21,
+      "image": 63
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sisi-sama-perimeter-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga A ke B diperbesar 3/2, lalu B ke C diperkecil 2/3. Luas A=16 cm². Berapa luas C?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Faktor panjang gabungan satu, sehingga faktor luas juga satu. Dua perubahan tidak dijumlahkan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "dua-skala-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga kongruen masing-masing mempunyai alas 12 cm dan tinggi 3 cm. Digabung tanpa tumpang tindih. Berapa luas gabungannya?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Luas tiap segitiga 1/2×2a×3=3a. Dua luas berjumlah 6a, tanpa menganggap bentuk gabungan tertentu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruensi-luas-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Foto asli 18×12 cm diperkecil tanpa mengubah proporsi sehingga lebarnya menjadi 6 cm. Berapa panjang barunya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Lebar turun dari 2a ke a, faktor setengah; panjang 3a menjadi 3a/2.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 18,
+      "original": 12,
+      "image": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-panjanglebar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga masing-masing bersudut 40°,60°,80°. Satu memiliki sisi terpanjang 11 cm; sisi terpanjang segitiga lain dua kali itu. Berapa faktor panjang pertama ke kedua?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sudut sama membuktikan kesebangunan, bukan ukuran sama. Data sisi terpanjang memberi faktor dua dan menunjukkan tidak kongruen.",
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "congruence-counter-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "DE sejajar BC dalam segitiga ABC, dengan AD:DB=2:1. Luas ABC=63 cm². Berapa luas daerah di luar ADE tetapi di dalam ABC?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "34",
+      "37"
+    ],
+    "explanation": "AD/AB=2/3 sehingga luas ADE=4/9 luas ABC=4a. Sisanya 9a−4a=5a.",
+    "certificate": {
+      "kind": "nested_triangle_area",
+      "whole": 63,
+      "num": 2,
+      "den": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-di-dalam-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga sebangun luasnya berbanding 4:9. Selisih keliling 7 cm. Berapa jumlah kelilingnya?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "34",
+      "37"
+    ],
+    "explanation": "Rasio keliling 2:3. Selisih satu bagian a, sehingga jumlah lima bagian 5a.",
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "luas-ke-keliling-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "D pada BC. Diketahui AB:AC=2:3 dan AD membagi sudut A sama besar. Untuk latihan ini, gunakan BD/DC=AB/AC. Jika BC=35, berapa BD?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Rasio BD:DC=2:3, total lima bagian. BD mengambil dua bagian dari BC.",
+    "certificate": {
+      "kind": "division_times",
+      "total": 35,
+      "num": 2,
+      "den": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "bisektor-model-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga kecil bersisi 7, 8, 9 cm. Segitiga besar sebangun memiliki keliling 72 cm. Berapa sisi terbesarnya?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Keliling kecil 3a+3; faktor pembesaran tiga. Sisi terbesar a+2 ikut dikalikan tiga.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 9,
+      "original": 24,
+      "image": 72
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "sisi-sama-perimeter-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga A ke B diperbesar 3/2, lalu B ke C diperkecil 2/3. Luas A=17 cm². Berapa luas C?",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "16",
+      "19"
+    ],
+    "explanation": "Faktor panjang gabungan satu, sehingga faktor luas juga satu. Dua perubahan tidak dijumlahkan.",
+    "certificate": {
+      "kind": "identity",
+      "a": 17
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "dua-skala-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga kongruen masing-masing mempunyai alas 14 cm dan tinggi 3 cm. Digabung tanpa tumpang tindih. Berapa luas gabungannya?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Luas tiap segitiga 1/2×2a×3=3a. Dua luas berjumlah 6a, tanpa menganggap bentuk gabungan tertentu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "kongruensi-luas-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Foto asli 21×14 cm diperkecil tanpa mengubah proporsi sehingga lebarnya menjadi 7 cm. Berapa panjang barunya?",
+    "answer": "21/2",
+    "wrong": [
+      "23/2",
+      "19/2",
+      "25/2"
+    ],
+    "explanation": "Lebar turun dari 2a ke a, faktor setengah; panjang 3a menjadi 3a/2.",
+    "certificate": {
+      "kind": "similar_side",
+      "side": 21,
+      "original": 14,
+      "image": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "rasio-panjanglebar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga masing-masing bersudut 40°,60°,80°. Satu memiliki sisi terpanjang 12 cm; sisi terpanjang segitiga lain dua kali itu. Berapa faktor panjang pertama ke kedua?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Sudut sama membuktikan kesebangunan, bukan ukuran sama. Data sisi terpanjang memberi faktor dua dan menunjukkan tidak kongruen.",
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 4,
+      "design": "congruence-counter-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  }
+]

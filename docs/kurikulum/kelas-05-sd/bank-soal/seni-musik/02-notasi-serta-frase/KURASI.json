@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 50,
+  "shared": 50,
+  "csv_sha256": "347c6e0d8b3e74830f84d8645230f99052e3edf1f3d4c68855754070177f88e9",
+  "alignment": "Notasi serta frase: membaca legenda, durasi, tahan, diam, batas frasa/birama dan susunan frasa tanpa waktu tambahan tersembunyi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/02-notasi-serta-frase/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "442a139e1177c67a79e5b4b54093533026d70a51fd5d1d74dc96bd6c2f9d13fb",
+      "expected_answer": "7",
+      "reason": "Posisi kartu [1 . 2 0|3 2 1 .]; do akhir mulai pada 7.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "4e4c5e3a356a1b3fc1ef61f70e6bb5c1b1b53976e666552cce064c0bbd2ddb88",
+      "expected_answer": "lima",
+      "reason": "Awal pada posisi 1,3,5,6,7; titik serta diam tidak memulai nada.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "8f133aacd1426e573c0cd1c57eadcea75cb75fdd44b2c4162a755db5896dd754",
+      "expected_answer": "0 tetap mempunyai satu ketukan waktu",
+      "reason": "Pergantian nada dengan diam sama nilai tidak mengubah durasi.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "304179667a49bc3e993ed585e9b0752d15a508a4615214b4fb667893267ddbcc",
+      "expected_answer": "A berisi 4 dan 4 posisi, B berisi 3 dan 5",
+      "reason": "Garis salah letak, bukan perbedaan seluruh urutan atau jumlah posisi.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "9ee557162cf58559be9dab089457e3ca144a6d4847753fd4f23dc76cf33dfeae",
+      "expected_answer": "nada yang ditahan berpindah dari mi ke re pertama",
+      "reason": "[2 3 . 2] dibanding [2 . 3 2]; waktu 3 awal nada tetap.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "7e63a4eaecbaeea97323e8737e0b42ac55619efd778b28ecef439a495052624f",
+      "expected_answer": "bunyi pertama pada 2, frasa kedua pada 5",
+      "reason": "Diam awal dihitung; batas frasa tidak menambah waktu.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "aa55ce17845da263ca358d83be938adc7ea180c43019faa30663f098f6236de0",
+      "expected_answer": "[1 0 0 1]",
+      "reason": "Legenda khusus melarang titik melanjutkan diam; dua 0 diperlukan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "7dcdb4090a0294e73e362522ae81387bb792378521f284c06a7cffd73aa59f5c",
+      "expected_answer": "do pembuka A terakhir",
+      "reason": "A1–4 B5–8 A9–12; A mulai do.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai unsur, notasi, komposisi, penyajian serta evaluasi musik sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, pola, waktu dan cakupan bukti dicocokkan dengan konteks.",
+    "Legenda notasi dan aturan khusus kasus disebut; waktu, batas frasa dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Empat puluh dasar lama dikeluarkan untuk memberi ruang cakupan ekspresi, frasa, konteks alat daerah dan dokumentasi.",
+    "Butir dasar dengan pembahasan rujukan urutan opsi dikeluarkan dari paket baru; isi kelas sumber tidak diubah.",
+    "Sejumlah pengecoh baru yang terlalu jauh dari konteks diganti alternatif musikal.",
+    "Sumber nada tahan diperjelas menjadi pianika agar contoh tidak menggantung pada kemampuan alat kayu yang tidak ditentukan.",
+    "Legenda titik, diam, batas frasa dan birama serta aturan kasus penggunaan rekaman dijelaskan dalam konteks."
+  ],
+  "limits": [
+    "Bukan 800 butir baru: 440 dasar memakai ID bersama tanpa mengubah isi sumber.",
+    "Model terpilih serta pemeriksaan integritas tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau diklaim sebagai standar olimpiade tertentu.",
+    "Soal tertulis tidak menggantikan praktik mendengar, bernyanyi, memainkan, mencipta dan menilai musik."
+  ]
+}

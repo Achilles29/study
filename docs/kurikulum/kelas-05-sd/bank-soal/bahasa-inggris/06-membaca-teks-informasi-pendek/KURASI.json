@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "csv_sha256": "14a02fa8d7c8d6afd5b7b07bba84600e9f20e31d0e8360b1cd1bf0fa3b0c47b9",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "question_sha256": "8072171204a644f4183b0abc0e2faa128c84eeb86c8f9dcddc1b642dcbb8bde6",
+      "expected_answer": "Three.",
+      "reason": "Pengulangan satu judul komik tidak menambah judul berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "question_sha256": "53c9f00439f3cac938c5763a7fbec3f3ebe786ba5f16c3baa23270f7458dcd77",
+      "expected_answer": "No, only the full-trip time is given.",
+      "reason": "Waktu perjalanan penuh tidak menentukan masing-masing ruas.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "question_sha256": "e644da25dd6682842e2681941b303447dd73171f04c4728369cedde219e2c4f8",
+      "expected_answer": "No, the school calendar is needed.",
+      "reason": "Hari sekolah terakhir memerlukan kalender sekolah, bukan selalu tanggal terakhir bulan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan soal ditulis dalam sepuluh konteks beragam per materi.",
+    "Pembacaan ulang mencakup rujukan pronomina, urutan, pengecualian, rencana/hasil, satu kunci dan pembahasan.",
+    "Pilihan diacak lalu kunci serta pembahasan dicocokkan ke sumber. Delapan gambar dibuka untuk pemeriksaan visual."
+  ],
+  "limits": [
+    "Pemeriksaan struktur dan jangkar terpilih tidak menjamin semua penafsiran semantik.",
+    "Label kesulitan editorial belum diuji empiris atau disamakan dengan kisi-kisi lomba tertentu.",
+    "Pilihan ganda menguji keputusan membaca/menulis serta respons dialog; praktik lisan, menyimak, dan tulisan bebas tetap diperlukan."
+  ]
+}

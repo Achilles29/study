@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhat is scanned?",
+    "answer": "The book's code",
+    "wrong": [
+      "The reader's lunch",
+      "The shelf's colour",
+      "The repair room's window"
+    ],
+    "explanation": "Kode buku dipindai pada tahap awal proses pengembalian.",
+    "source_line": 2,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhich status comes before “returned”?",
+    "answer": "Borrowed",
+    "wrong": [
+      "Repaired",
+      "Lost forever",
+      "Newly printed"
+    ],
+    "explanation": "Sistem mengubah status dari dipinjam menjadi dikembalikan.",
+    "source_line": 3,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhere does a damaged book go?",
+    "answer": "For repair",
+    "wrong": [
+      "Straight to the available shelf",
+      "To the reader's bag",
+      "To the printer as a new book"
+    ],
+    "explanation": "Kondisi kerusakan mengalihkan buku ke proses perbaikan.",
+    "source_line": 4,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhat happens after scanning and before shelving?",
+    "answer": "The pages are checked.",
+    "wrong": [
+      "A new book is written.",
+      "All records are deleted.",
+      "The code is removed."
+    ],
+    "explanation": "Pemeriksaan halaman menjadi tahap di antara pembaruan status dan penempatan di rak tersedia.",
+    "source_line": 5,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhat does “If” introduce?",
+    "answer": "A condition that changes the next step",
+    "wrong": [
+      "A date in the past",
+      "A comparison of two readers",
+      "A list of all books"
+    ],
+    "explanation": "Penghubung if menandai kondisi kerusakan yang menentukan alur berikutnya.",
+    "source_line": 6,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhich passive sentence matches the process?",
+    "answer": "The pages are checked by the librarian.",
+    "wrong": [
+      "The pages checks the librarian.",
+      "The librarian is check by pages.",
+      "The pages has checking."
+    ],
+    "explanation": "Kalimat pasif menjaga objek pemeriksaan serta pelakunya dengan tata bahasa yang tepat.",
+    "source_line": 7,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhich conclusion is justified?",
+    "answer": "Return status and availability describe different stages.",
+    "wrong": [
+      "Every returned book is immediately available.",
+      "All returned books are damaged.",
+      "Scanning proves the pages are complete."
+    ],
+    "explanation": "Pemeriksaan kondisi diperlukan setelah pembaruan status sehingga dua tahap tidak identik.",
+    "source_line": 8,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhich omitted step would make the explanation misleading?",
+    "answer": "Checking the book's condition before making it available",
+    "wrong": [
+      "Naming the librarian's favourite story",
+      "Describing the weather",
+      "Listing the building's paint colours"
+    ],
+    "explanation": "Tanpa pemeriksaan, pembaca dapat mengira pengembalian langsung sama dengan ketersediaan.",
+    "source_line": 9,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhich sentence best explains the final claim?",
+    "answer": "A book may have arrived back but still need repair.",
+    "wrong": [
+      "All readers return books late.",
+      "Every scan takes an hour.",
+      "A repaired book cannot be read."
+    ],
+    "explanation": "Kalimat kunci menjelaskan perbedaan kedatangan fisik dan kesiapan pakai.",
+    "source_line": 10,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "When a book is returned, the librarian scans its code. The system changes its status from “borrowed” to “returned”. The librarian then checks the pages before placing it on the available shelf. If pages are damaged, the book is sent for repair instead. A returned book is therefore not always ready for another reader immediately.\n\nWhich title captures the complete process?",
+    "answer": "From Return to Availability",
+    "wrong": [
+      "How Readers Write Books",
+      "The History of Paper",
+      "Why Libraries Need Windows"
+    ],
+    "explanation": "Judul mencakup perubahan status, pemeriksaan, dan kesiapan buku.",
+    "source_line": 11,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhat enters the air during evaporation?",
+    "answer": "Water vapour",
+    "wrong": [
+      "Paper pieces",
+      "Soil bricks",
+      "Smoke from every surface"
+    ],
+    "explanation": "Penguapan mengubah air menjadi uap air, bukan asap.",
+    "source_line": 13,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhat forms when vapour condenses?",
+    "answer": "Tiny droplets",
+    "wrong": [
+      "Dry leaves",
+      "Metal grains",
+      "Large stones"
+    ],
+    "explanation": "Pengembunan menghasilkan tetesan kecil dari uap air.",
+    "source_line": 14,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhat can fall from clouds in the process described?",
+    "answer": "Rain",
+    "wrong": [
+      "Printed paper",
+      "Hot sand",
+      "Plastic seeds"
+    ],
+    "explanation": "Bacaan menjelaskan pembentukan dan jatuhnya hujan.",
+    "source_line": 15,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhich order matches the explanation?",
+    "answer": "Evaporation, condensation, growth of droplets, rainfall",
+    "wrong": [
+      "Rainfall, growth, evaporation, condensation always",
+      "Condensation, rainfall, evaporation before vapour",
+      "Growth, rainfall, then all clouds form"
+    ],
+    "explanation": "Urutan kunci mengikuti hubungan proses yang dijelaskan dalam teks.",
+    "source_line": 16,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhat does “These droplets” refer to?",
+    "answer": "The tiny drops formed by condensation",
+    "wrong": [
+      "Drops inside a closed bottle",
+      "Stones on the surface",
+      "All clouds as single objects"
+    ],
+    "explanation": "Rujukan menunjuk tetesan yang baru disebut dalam kalimat sebelumnya.",
+    "source_line": 17,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhy is the simple present used?",
+    "answer": "To explain a general process",
+    "wrong": [
+      "To report one holiday only",
+      "To promise tomorrow's weather",
+      "To describe a completed interview"
+    ],
+    "explanation": "Bentuk kini sederhana lazim untuk proses umum, bukan satu kejadian lampau.",
+    "source_line": 18,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhich claim would overstate the explanation?",
+    "answer": "Every visible cloud must produce rain exactly where it is seen.",
+    "wrong": [
+      "Droplets can grow.",
+      "Cooling can lead to condensation.",
+      "Water can evaporate from surfaces."
+    ],
+    "explanation": "Kalimat terakhir membatasi klaim tentang semua awan dan lokasi hujan.",
+    "source_line": 19,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhich connector best preserves the relationship: “The air cools sufficiently; ___, vapour can condense”?",
+    "answer": "as a result",
+    "wrong": [
+      "in contrast",
+      "despite that",
+      "for example only"
+    ],
+    "explanation": "Hubungan yang dipaparkan ialah kondisi pendinginan dan akibat pengembunan.",
+    "source_line": 20,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhy would replacing “can” with “always does” change the meaning?",
+    "answer": "It would turn a possibility into a universal claim.",
+    "wrong": [
+      "It would only change spelling.",
+      "It would make the process past tense.",
+      "It would name a location."
+    ],
+    "explanation": "Can menyatakan kemungkinan dalam kondisi tertentu, bukan kepastian universal.",
+    "source_line": 21,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Water evaporates from surfaces and enters the air as water vapour. When moist air cools sufficiently, some vapour condenses into tiny droplets. These droplets can form clouds. Droplets may join and grow; when they become large enough, they can fall as rain. Not every cloud produces rain at the place where it is observed.\n\nWhich summary preserves the process without becoming a weather forecast?",
+    "answer": "Evaporation and condensation can lead to growing droplets that may fall as rain.",
+    "wrong": [
+      "Every cloud guarantees rain tomorrow at our school.",
+      "Rain occurs because clouds are made of smoke.",
+      "All water becomes rain as soon as it evaporates."
+    ],
+    "explanation": "Ringkasan kunci menjaga alur umum dan modalitas tanpa meramal cuaca tertentu.",
+    "source_line": 22,
+    "testlet": "rain"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhat is sorted first?",
+    "answer": "Used paper",
+    "wrong": [
+      "Fresh fruit",
+      "Glass bottles only",
+      "Finished dry sheets"
+    ],
+    "explanation": "Pemilahan kertas bekas menjadi tahap pembuka proses.",
+    "source_line": 24,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhat is added before the paper is broken into fibres?",
+    "answer": "Water",
+    "wrong": [
+      "Engine oil",
+      "Dry sand",
+      "Metal powder"
+    ],
+    "explanation": "Teks menyebut pencampuran dengan air sebelum serat dipisahkan.",
+    "source_line": 25,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhere is the wet mixture spread?",
+    "answer": "On a screen",
+    "wrong": [
+      "Inside a book cover",
+      "On a closed computer",
+      "In a ticket machine"
+    ],
+    "explanation": "Saringan menjadi tempat penyebaran campuran basah.",
+    "source_line": 26,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhich step follows drainage in the description?",
+    "answer": "Pressing and drying",
+    "wrong": [
+      "Sorting finished books",
+      "Adding every unsuitable material",
+      "Painting the workshop"
+    ],
+    "explanation": "Penekanan dan pengeringan dilakukan sesudah air mengalir keluar.",
+    "source_line": 27,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhy does the text explain sorting?",
+    "answer": "It connects an early step with the quality of the result.",
+    "wrong": [
+      "It gives the author's birthday.",
+      "It introduces a new unrelated event.",
+      "It cancels the whole procedure."
+    ],
+    "explanation": "Alasan pemilahan dihubungkan dengan bahan yang dapat memengaruhi lembar baru.",
+    "source_line": 28,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhich active sentence matches “The sheet is pressed”?",
+    "answer": "The workers press the sheet.",
+    "wrong": [
+      "The sheet presses the workers.",
+      "The workers are pressed by the sheet.",
+      "The sheet has press workers."
+    ],
+    "explanation": "Perubahan aktif mempertahankan pelaku tindakan dan objek yang dikenai tindakan.",
+    "source_line": 29,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhich missing explanation would most improve the account?",
+    "answer": "How unwanted materials affect the sheet's quality",
+    "wrong": [
+      "The workers' favourite songs",
+      "The colour of every chair",
+      "The workshop's holiday photos"
+    ],
+    "explanation": "Penambahan itu memperjelas hubungan sebab yang menjadi alasan pemilahan.",
+    "source_line": 30,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nA summary omits sorting and says any mixed waste can be used unchanged. Why is it inaccurate?",
+    "answer": "It removes a condition the process explicitly requires.",
+    "wrong": [
+      "It describes the screen's colour.",
+      "It merely shortens a title.",
+      "It gives the same sequence in fewer words."
+    ],
+    "explanation": "Ringkasan mengubah makna ketika menghapus pemilahan dan menambah klaim semua bahan cocok.",
+    "source_line": 31,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhich question cannot be answered from the passage?",
+    "answer": "Exactly how long each sheet takes to dry",
+    "wrong": [
+      "What is mixed with the paper",
+      "What supports the wet mixture",
+      "Why sorting matters"
+    ],
+    "explanation": "Teks tidak memberikan durasi pengeringan yang pasti.",
+    "source_line": 32,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the workshop, used paper is sorted to remove unsuitable materials. It is mixed with water and broken into fibres. The wet mixture is spread on a screen. Water drains away, and the sheet is pressed and dried. Sorting matters because materials mixed with the paper can affect the new sheet.\n\nWhich sentence links the final two stages accurately?",
+    "answer": "After water drains away, the sheet is pressed and dried.",
+    "wrong": [
+      "Before any water is added, the finished sheet is dried again.",
+      "Drying replaces every earlier step.",
+      "Sorting happens only after the sheet is sold."
+    ],
+    "explanation": "Penghubung after menjaga urutan yang dinyatakan tanpa menambah tahapan baru.",
+    "source_line": 33,
+    "testlet": "paper"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWho submits the request?",
+    "answer": "A volunteer",
+    "wrong": [
+      "Every organiser",
+      "A printer",
+      "A librarian from another story"
+    ],
+    "explanation": "Pengaju yang disebut ialah relawan melalui formulir daring.",
+    "source_line": 35,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWhat does the system check first?",
+    "answer": "Whether required fields are complete",
+    "wrong": [
+      "Whether the event has ended",
+      "The applicant's favourite colour",
+      "Every possible future plan"
+    ],
+    "explanation": "Sistem memeriksa kelengkapan isian yang diwajibkan.",
+    "source_line": 36,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWhat happens to incomplete forms?",
+    "answer": "They are returned for correction.",
+    "wrong": [
+      "They are always approved.",
+      "They receive a prize.",
+      "They become final decisions."
+    ],
+    "explanation": "Isian belum lengkap dikembalikan agar diperbaiki.",
+    "source_line": 37,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWhen can approval occur?",
+    "answer": "After an organiser checks the request",
+    "wrong": [
+      "Immediately whenever a number appears",
+      "Before the form is submitted",
+      "Only after every event ends"
+    ],
+    "explanation": "Persetujuan memerlukan pemeriksaan penyelenggara setelah tahap kelengkapan.",
+    "source_line": 38,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWhat does a tracking number confirm?",
+    "answer": "Receipt of a complete form",
+    "wrong": [
+      "Final approval",
+      "Guaranteed funding",
+      "A completed event"
+    ],
+    "explanation": "Nomor pelacakan menunjukkan penerimaan, bukan keputusan akhir.",
+    "source_line": 39,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWhich phrase marks a necessary step?",
+    "answer": "only after",
+    "wrong": [
+      "for instance",
+      "in another country",
+      "at the same colour"
+    ],
+    "explanation": "Ungkapan only after menandai syarat urutan sebelum persetujuan.",
+    "source_line": 40,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nA message says, “You have a tracking number, so your request is approved.” What needs correcting?",
+    "answer": "It confuses receipt with approval.",
+    "wrong": [
+      "It uses the wrong applicant's hobby.",
+      "It gives too much information about timing.",
+      "It correctly explains every stage."
+    ],
+    "explanation": "Dua status dipisahkan secara tegas oleh penjelasan proses.",
+    "source_line": 41,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWhich revision would make the system message clearer?",
+    "answer": "Your form has been received and is awaiting review.",
+    "wrong": [
+      "Your event has already been completed.",
+      "Every request is accepted automatically.",
+      "No organiser will review this form."
+    ],
+    "explanation": "Pesan kunci menyatakan tahap sekarang tanpa menjanjikan keputusan yang belum dibuat.",
+    "source_line": 42,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWhat can happen if the review stage is removed from a summary?",
+    "answer": "Readers may expect approval too early.",
+    "wrong": [
+      "The number of fields must increase.",
+      "The event's venue must change.",
+      "The volunteer's name becomes longer."
+    ],
+    "explanation": "Penghilangan tahap pemeriksaan dapat membuat pengguna salah memahami arti nomor pelacakan.",
+    "source_line": 43,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A volunteer submits a request through an online form. The system checks whether the required fields are complete. Complete forms receive a tracking number, but approval comes only after an organiser checks the request. Incomplete forms are returned for correction. A tracking number shows receipt, not a final decision.\n\nWhich question would help explain a delay after receipt?",
+    "answer": "Has the organiser finished reviewing the request?",
+    "wrong": [
+      "What colour is the submit button?",
+      "How many letters are in volunteer?",
+      "Was the screen bright?"
+    ],
+    "explanation": "Pertanyaan kunci menelusuri tahap yang diperlukan sebelum keputusan akhir.",
+    "source_line": 44,
+    "testlet": "form"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhere is energy stored?",
+    "answer": "In the battery",
+    "wrong": [
+      "In the lamp's name",
+      "In a paper label",
+      "In the darkness itself"
+    ],
+    "explanation": "Baterai menyimpan energi untuk digunakan lampu.",
+    "source_line": 46,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhat does the sensor detect?",
+    "answer": "Darkness",
+    "wrong": [
+      "The price of electricity",
+      "The battery's colour",
+      "The owner's name"
+    ],
+    "explanation": "Sensor cahaya digunakan untuk mendeteksi kondisi gelap pada model.",
+    "source_line": 47,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhen can charging occur according to the passage?",
+    "answer": "During daylight",
+    "wrong": [
+      "Only after the battery is removed",
+      "Only when the label is read",
+      "Whenever there is darkness alone"
+    ],
+    "explanation": "Panel dapat mengisi baterai ketika mendapat kondisi cahaya siang yang disebut.",
+    "source_line": 48,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhat limits how long the lamp may stay on?",
+    "answer": "The amount of stored charge",
+    "wrong": [
+      "The number of words on the label",
+      "The sensor's name",
+      "The colour of night"
+    ],
+    "explanation": "Energi tersimpan membatasi lama penggunaan yang dijelaskan.",
+    "source_line": 49,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhich word introduces a condition of limited operation?",
+    "answer": "If",
+    "wrong": [
+      "Then as a noun",
+      "During as a person",
+      "Model"
+    ],
+    "explanation": "If memperkenalkan kondisi baterai kurang terisi.",
+    "source_line": 50,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhat distinction does the last sentence make?",
+    "answer": "Controlling timing differs from supplying energy.",
+    "wrong": [
+      "The sensor and panel have identical jobs.",
+      "Darkness charges the battery.",
+      "The lamp creates daylight."
+    ],
+    "explanation": "Kalimat akhir membedakan fungsi pengendali dan sumber energi.",
+    "source_line": 51,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhich explanation of a dark lamp fits the passage without being certain?",
+    "answer": "The battery may have too little charge.",
+    "wrong": [
+      "The sensor definitely creates no darkness.",
+      "The lamp must have no panel.",
+      "Every model lamp is broken."
+    ],
+    "explanation": "Teks memberi kemungkinan keterbatasan energi, bukan diagnosis pasti seluruh penyebab.",
+    "source_line": 52,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhich claim would be misleading?",
+    "answer": "A darkness sensor guarantees unlimited energy.",
+    "wrong": [
+      "A battery can store energy.",
+      "Daylight can support charging.",
+      "A sensor can control when the lamp operates."
+    ],
+    "explanation": "Sensor mengatur waktu tetapi tidak menyediakan energi tanpa batas.",
+    "source_line": 53,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhich diagram order matches the energy path described?",
+    "answer": "Panel → battery → lamp",
+    "wrong": [
+      "Sensor → darkness → panel",
+      "Lamp → paper label → battery",
+      "Darkness → battery → daylight"
+    ],
+    "explanation": "Alur energi yang dijelaskan berasal dari panel, disimpan, lalu digunakan lampu.",
+    "source_line": 54,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "This model lamp has a solar panel, a battery, and a light sensor. During daylight, the panel can charge the battery. When the sensor detects darkness, the control unit allows the lamp to use stored energy. If the battery has too little charge, the lamp may not stay on all night. The sensor controls timing; it does not produce energy.\n\nWhy is “may not stay on” more accurate here than “never works”?",
+    "answer": "It expresses a conditional limitation rather than total failure.",
+    "wrong": [
+      "It promises every night will be the same.",
+      "It says the lamp has no battery.",
+      "It removes the condition about charge."
+    ],
+    "explanation": "Modalitas menjaga perbedaan kemungkinan keterbatasan dan kegagalan mutlak.",
+    "source_line": 55,
+    "testlet": "lamp"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nWhat breaks down the material?",
+    "answer": "Decomposers",
+    "wrong": [
+      "The pile's label",
+      "Plastic wrappers alone",
+      "The calendar itself"
+    ],
+    "explanation": "Pengurai menjalankan proses penguraian bahan organik yang disebut.",
+    "source_line": 57,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nWhat kind of material is discussed?",
+    "answer": "Suitable organic material",
+    "wrong": [
+      "Every type of mixed metal",
+      "Only glass",
+      "All waste without sorting"
+    ],
+    "explanation": "Teks membatasi bahan yang sesuai, bukan semua sampah tanpa pemilahan.",
+    "source_line": 58,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nDoes adding waste instantly create finished compost?",
+    "answer": "No, the process takes time.",
+    "wrong": [
+      "Yes, in every case.",
+      "Only if the label is green.",
+      "The passage says no material changes."
+    ],
+    "explanation": "Kalimat akhir menegaskan bahwa hasil berkembang melalui proses, bukan seketika.",
+    "source_line": 59,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nWhat comparison does the text make?",
+    "answer": "Larger and smaller pieces of the same material",
+    "wrong": [
+      "All countries' compost prices",
+      "Two unrelated school years",
+      "Different labels without materials"
+    ],
+    "explanation": "Perbandingan ukuran dibatasi pada bahan yang sama agar maknanya tepat.",
+    "source_line": 60,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nWhat supports activity in the process described?",
+    "answer": "Air and suitable moisture",
+    "wrong": [
+      "Removing all air",
+      "Adding every plastic wrapper",
+      "Changing the pile's name"
+    ],
+    "explanation": "Kondisi pendukung disebut langsung tanpa menyatakan semua kondisi selalu cukup.",
+    "source_line": 61,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nWhich phrase signals a process over time?",
+    "answer": "develops over time",
+    "wrong": [
+      "the same material as a name",
+      "suitable as a person",
+      "large as a date"
+    ],
+    "explanation": "Ungkapan itu menekankan perkembangan bertahap hasil penguraian.",
+    "source_line": 62,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nWhich inference stays within the comparison?",
+    "answer": "Reducing piece size may help breakdown under suitable conditions.",
+    "wrong": [
+      "Every small object becomes compost.",
+      "Moisture alone guarantees instant compost.",
+      "All large pieces take exactly one year."
+    ],
+    "explanation": "Perbandingan mendukung kemungkinan pengaruh ukuran pada bahan sesuai, bukan klaim universal semua benda.",
+    "source_line": 63,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nWhich revision would wrongly remove an important limit?",
+    "answer": "All waste instantly becomes finished compost.",
+    "wrong": [
+      "Suitable materials break down over time.",
+      "Conditions affect decomposer activity.",
+      "Pieces of the same material can differ in size."
+    ],
+    "explanation": "Klaim semua sampah dan seketika bertentangan dengan batas bahan serta waktu.",
+    "source_line": 64,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nA learner asks for an exact completion day. The best response from this passage is ....",
+    "answer": "The passage does not give an exact duration.",
+    "wrong": [
+      "It is always the next day.",
+      "It is exactly thirty days.",
+      "The label determines the day."
+    ],
+    "explanation": "Tidak ada jumlah hari pasti; waktu dapat dipengaruhi kondisi dan bahan.",
+    "source_line": 65,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In a compost pile, decomposers break down suitable organic material. In the process described here, air and suitable moisture help their activity. Large pieces can take longer to break down than smaller pieces of the same material. The result develops over time; adding waste does not instantly produce finished compost.\n\nWhat is the function of the final sentence?",
+    "answer": "To prevent readers from confusing an input with an immediate finished result",
+    "wrong": [
+      "To announce a school holiday",
+      "To give a person's opinion of colours",
+      "To replace the explanation with a story"
+    ],
+    "explanation": "Kalimat penutup mengklarifikasi hubungan masukan bahan dan proses pembentukan hasil.",
+    "source_line": 66,
+    "testlet": "compost"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhere do the droplets form?",
+    "answer": "On the outside surface",
+    "wrong": [
+      "Only inside the straw",
+      "In a paper label",
+      "Under the table in every case"
+    ],
+    "explanation": "Permukaan luar gelas menjadi lokasi tetesan dalam penjelasan.",
+    "source_line": 68,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhere does the vapour described come from?",
+    "answer": "The surrounding air",
+    "wrong": [
+      "Through solid glass from the drink necessarily",
+      "The table's paint",
+      "The reader's notebook"
+    ],
+    "explanation": "Teks secara jelas menjelaskan uap air di udara sekitar.",
+    "source_line": 69,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhat does wiping remove?",
+    "answer": "The droplets already present",
+    "wrong": [
+      "All moisture from the room",
+      "The glass itself",
+      "Every future droplet"
+    ],
+    "explanation": "Mengelap menghilangkan tetesan yang ada, bukan seluruh kondisi pembentukannya.",
+    "source_line": 70,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhich process forms the drops?",
+    "answer": "Condensation",
+    "wrong": [
+      "Printing",
+      "Melting the glass",
+      "Freezing every part of the room"
+    ],
+    "explanation": "Uap yang mengembun menjadi air cair pada permukaan.",
+    "source_line": 71,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhat does “them” in “Wiping them away” refer to?",
+    "answer": "The droplets",
+    "wrong": [
+      "The surrounding people",
+      "The glasses in a factory",
+      "The drinks' labels"
+    ],
+    "explanation": "Rujukan kata ganti mengikuti tetesan yang disebut sebelumnya.",
+    "source_line": 72,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhy can new droplets form after wiping?",
+    "answer": "The relevant conditions may still be present.",
+    "wrong": [
+      "Wiping creates holes in every glass.",
+      "The room has become dry by definition.",
+      "The drops must be painted."
+    ],
+    "explanation": "Tindakan mengelap tidak otomatis mengubah suhu dan kelembapan yang mendukung pengembunan.",
+    "source_line": 73,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhich observation is consistent with the explanation?",
+    "answer": "Drops can form outside a glass even if no drink leaks out.",
+    "wrong": [
+      "Every wet glass must have a hole.",
+      "Wiping prevents condensation forever.",
+      "The air contains only smoke."
+    ],
+    "explanation": "Asal tetesan dari udara menjelaskan kemunculannya tanpa kebocoran minuman.",
+    "source_line": 74,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhich connector best links the last two ideas: “The drops are removed, ___ new ones may form”?",
+    "answer": "but",
+    "wrong": [
+      "because all",
+      "before always",
+      "so that never"
+    ],
+    "explanation": "But menandai perbedaan antara tetesan yang hilang dan kemungkinan pembentukan kembali.",
+    "source_line": 75,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhich summary avoids an unsupported cause?",
+    "answer": "Moist air can produce droplets on a cold surface under suitable conditions.",
+    "wrong": [
+      "Water always passes through solid glass.",
+      "Wiping creates water from nothing.",
+      "All rooms produce identical amounts of water."
+    ],
+    "explanation": "Ringkasan mempertahankan sumber, permukaan, serta batas kondisi yang dijelaskan.",
+    "source_line": 76,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A cold glass is placed in warm, moist air. Water vapour in the surrounding air can cool near the glass and condense on its outside surface. The droplets do not have to come through the glass from the drink. Wiping them away removes the drops, but more may form while the conditions remain suitable.\n\nWhy does “do not have to come through the glass” matter?",
+    "answer": "It challenges an assumed source without claiming that every case has been tested.",
+    "wrong": [
+      "It proves the glass is always empty.",
+      "It states that water cannot be a liquid.",
+      "It gives the exact room temperature."
+    ],
+    "explanation": "Ungkapan membatasi penjelasan asal tetesan tanpa menambah pengukuran atau klaim seluruh keadaan.",
+    "source_line": 77,
+    "testlet": "glass"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nWhat can carry the seeds described?",
+    "answer": "Wind",
+    "wrong": [
+      "A printer",
+      "A library scanner",
+      "A clock"
+    ],
+    "explanation": "Penjelasan membahas penyebaran jenis biji tertentu oleh angin.",
+    "source_line": 79,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nWhat can help them travel?",
+    "answer": "Light structures",
+    "wrong": [
+      "Heavy metal covers",
+      "The plant's written name",
+      "A timetable"
+    ],
+    "explanation": "Ciri ringan membantu perjalanan dalam metode penyebaran yang dijelaskan.",
+    "source_line": 80,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nDoes the passage describe all seeds?",
+    "answer": "No, it describes some seeds.",
+    "wrong": [
+      "Yes, every seed without exception.",
+      "Only seeds made of metal.",
+      "No seeds at all."
+    ],
+    "explanation": "Kata some dan penutup membatasi cakupan pada metode tertentu.",
+    "source_line": 81,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nWhich happens after leaving the plant?",
+    "answer": "The seed may land in another place.",
+    "wrong": [
+      "The seed necessarily becomes a tree at once.",
+      "Every seed returns to the same branch.",
+      "A new seed label is printed."
+    ],
+    "explanation": "Pendaratan merupakan tahap setelah biji terlepas, bukan jaminan langsung tumbuh.",
+    "source_line": 82,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nWhy is “depending on conditions” included?",
+    "answer": "To show that travel distance is not fixed.",
+    "wrong": [
+      "To give an exact distance.",
+      "To name a country.",
+      "To promise every seed survives."
+    ],
+    "explanation": "Frasa itu membatasi kepastian jarak berdasarkan variasi keadaan.",
+    "source_line": 83,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nWhat distinguishes arrival from growth?",
+    "answer": "Growth needs additional suitable conditions.",
+    "wrong": [
+      "Arrival guarantees a mature plant.",
+      "Every landing site is identical.",
+      "Wind supplies every growth need."
+    ],
+    "explanation": "Pendaratan tidak otomatis memenuhi kebutuhan tahap pertumbuhan.",
+    "source_line": 84,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nWhich conclusion is supported?",
+    "answer": "Dispersal can occur without successful growth afterwards.",
+    "wrong": [
+      "Every transported seed becomes a plant.",
+      "All seeds use wind.",
+      "Distance alone determines every outcome."
+    ],
+    "explanation": "Teks memisahkan perjalanan dan kebutuhan lanjutan sehingga keberhasilan tumbuh belum pasti.",
+    "source_line": 85,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nWhich edit would incorrectly broaden the explanation?",
+    "answer": "Replace “Some seeds” with “All seeds”.",
+    "wrong": [
+      "Keep the condition about growth.",
+      "Explain the role of light structures.",
+      "Retain the word “may”."
+    ],
+    "explanation": "Perubahan some menjadi all menghapus batas jenis biji yang dinyatakan.",
+    "source_line": 86,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nA diagram ends with “lands → fully grown plant”. What is missing?",
+    "answer": "The conditions and stages needed for growth",
+    "wrong": [
+      "The name of every wind",
+      "The colour of the diagram",
+      "A promise of identical distance"
+    ],
+    "explanation": "Hubungan langsung itu melompati tahap serta kebutuhan pertumbuhan yang disebut.",
+    "source_line": 87,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Some seeds have light structures that help them travel in the wind. After leaving the plant, a seed may land near or far away, depending on conditions. Reaching a place is only one stage: growth also needs suitable conditions. The passage describes one dispersal method, not the way every seed travels.\n\nWhich title best preserves the scope?",
+    "answer": "How Some Seeds Travel by Wind",
+    "wrong": [
+      "How Every Plant Travels the Same Way",
+      "Why All Seeds Grow Immediately",
+      "A Complete History of All Plants"
+    ],
+    "explanation": "Judul kunci mencakup metode dan batas cakupan tanpa generalisasi yang melampaui teks.",
+    "source_line": 88,
+    "testlet": "seeds"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhat can yeast produce in the process?",
+    "answer": "Gas",
+    "wrong": [
+      "Metal",
+      "Glass",
+      "Printed labels"
+    ],
+    "explanation": "Gas merupakan hasil proses yang dihubungkan dengan pengembangan adonan.",
+    "source_line": 90,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhat traps some of the gas?",
+    "answer": "The dough's structure",
+    "wrong": [
+      "A library shelf",
+      "The oven's written name",
+      "A paper receipt"
+    ],
+    "explanation": "Struktur adonan menahan sebagian gas sehingga volumenya dapat mengembang.",
+    "source_line": 91,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhen can the rising described happen?",
+    "answer": "Before baking",
+    "wrong": [
+      "Only after bread is eaten",
+      "Only after packaging",
+      "Never before cooling"
+    ],
+    "explanation": "Teks secara khusus menyebut pengembangan sebelum pemanggangan.",
+    "source_line": 92,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhat does “causing it to expand” refer to?",
+    "answer": "The dough increasing in size",
+    "wrong": [
+      "The label becoming longer",
+      "The room moving",
+      "The sugar turning into a spoon"
+    ],
+    "explanation": "Kata it merujuk adonan yang mengembang akibat gas tertahan.",
+    "source_line": 93,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhich relationship connects trapped gas and rising?",
+    "answer": "Cause and effect",
+    "wrong": [
+      "Two unrelated dates",
+      "A contrast of countries",
+      "A list of names"
+    ],
+    "explanation": "Penjelasan menunjukkan bagaimana satu mekanisme berhubungan dengan hasil pengembangan.",
+    "source_line": 94,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhy are ingredients and conditions mentioned?",
+    "answer": "They can affect the result and speed.",
+    "wrong": [
+      "They prove all mixtures are identical.",
+      "They give a complete cooking timetable.",
+      "They replace the role of gas."
+    ],
+    "explanation": "Penyebutan faktor membatasi generalisasi hasil dan kecepatannya.",
+    "source_line": 95,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhich claim is not supported?",
+    "answer": "Every dough doubles in exactly the same number of minutes.",
+    "wrong": [
+      "Gas can be trapped.",
+      "Yeast can use sugars.",
+      "Conditions can affect the process."
+    ],
+    "explanation": "Teks tidak memberikan waktu atau faktor pembesaran yang sama untuk seluruh adonan.",
+    "source_line": 96,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhich summary preserves the mechanism?",
+    "answer": "Gas produced through yeast activity can be trapped in dough and help it rise.",
+    "wrong": [
+      "The label pulls the dough upwards.",
+      "All rising happens only after eating.",
+      "Ingredients have no effect on dough."
+    ],
+    "explanation": "Ringkasan kunci mempertahankan hubungan aktivitas, gas, dan struktur adonan.",
+    "source_line": 97,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhat information is needed to compare two rising trials fairly?",
+    "answer": "Comparable ingredients, conditions, and ways of measuring expansion",
+    "wrong": [
+      "Only the bowls' brand names",
+      "Only the cooks' favourite colours",
+      "Different timing without records"
+    ],
+    "explanation": "Perbandingan hasil membutuhkan kondisi dan definisi pengukuran yang jelas.",
+    "source_line": 98,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yeast can use sugars in dough and produce gas. The dough's structure traps some of that gas, causing it to expand. This helps explain why dough can rise before baking. The result depends on the ingredients and conditions; the description does not say that every mixture rises at the same speed.\n\nWhich revision makes the explanation more precise without inventing data?",
+    "answer": "State which conditions were used in the particular trial.",
+    "wrong": [
+      "Add an exact time without measuring it.",
+      "Claim every recipe works identically.",
+      "Delete the limitation about mixtures."
+    ],
+    "explanation": "Penjelasan kondisi memperkuat keterlacakan, berbeda dari menambah angka atau kepastian tanpa dasar.",
+    "source_line": 99,
+    "testlet": "bread"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nWhat is the first status described?",
+    "answer": "Packed",
+    "wrong": [
+      "Delivered",
+      "Returned",
+      "Lost"
+    ],
+    "explanation": "Penjual memberi status packed sebelum kurir mengambil paket.",
+    "source_line": 101,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nWho scans the parcel at collection?",
+    "answer": "A courier",
+    "wrong": [
+      "Every customer",
+      "A school librarian",
+      "A person not mentioned"
+    ],
+    "explanation": "Pemindaian saat pengambilan dilakukan kurir.",
+    "source_line": 102,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nWhat confirms the final stage?",
+    "answer": "Receipt at the destination",
+    "wrong": [
+      "The seller finishing the packaging alone",
+      "A new product photo",
+      "The parcel's colour"
+    ],
+    "explanation": "Status delivered memerlukan konfirmasi penerimaan tujuan.",
+    "source_line": 103,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nWhich order is correct?",
+    "answer": "Packed → collected → delivered",
+    "wrong": [
+      "Delivered → packed → collected",
+      "Collected → delivered → packed",
+      "Packed → delivered → collected always"
+    ],
+    "explanation": "Urutan status mengikuti tahapan penyiapan, pengambilan, dan penerimaan.",
+    "source_line": 104,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nWhat does “only after” communicate?",
+    "answer": "A necessary earlier event",
+    "wrong": [
+      "A choice of colours",
+      "An exact price",
+      "A past holiday"
+    ],
+    "explanation": "Konfirmasi penerimaan menjadi syarat sebelum status akhir ditampilkan.",
+    "source_line": 105,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nWhich statement is accurate?",
+    "answer": "A packed parcel may still be with the seller.",
+    "wrong": [
+      "Every packed parcel has arrived.",
+      "Collected means the recipient has confirmed receipt.",
+      "All three statuses mean the same thing."
+    ],
+    "explanation": "Kalimat akhir menyatakan bahwa selesai dikemas belum berarti paket meninggalkan penjual.",
+    "source_line": 106,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nA report counts every packed parcel as delivered. What error does it make?",
+    "answer": "It treats an earlier stage as proof of completion.",
+    "wrong": [
+      "It separates stages too carefully.",
+      "It measures delivery time exactly.",
+      "It gives the courier's full route."
+    ],
+    "explanation": "Pengemasan dan penerimaan akhir merupakan tahap berbeda dengan bukti berbeda.",
+    "source_line": 107,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nA parcel is marked collected, but receipt is unconfirmed. Which update is justified?",
+    "answer": "It has been collected; delivery is not yet confirmed.",
+    "wrong": [
+      "It has certainly reached the recipient.",
+      "It is definitely still being packed.",
+      "It was never scanned."
+    ],
+    "explanation": "Pernyataan kunci mempertahankan status yang terbukti dan ketidakpastian tahap berikutnya.",
+    "source_line": 108,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nWhich extra record would help investigate a delay after collection?",
+    "answer": "Time and place of courier scans along the route",
+    "wrong": [
+      "The product's advertising slogan",
+      "The seller's favourite song",
+      "The number of letters in parcel"
+    ],
+    "explanation": "Riwayat pemindaian berkaitan langsung dengan tahap perjalanan yang sedang ditelusuri.",
+    "source_line": 109,
+    "testlet": "delivery"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In this delivery system, a seller first marks a parcel “packed”. A courier scans it when collecting it, changing the status to “collected”. The final status, “delivered”, appears only after receipt is confirmed at the destination. A parcel can therefore be packed without having left the seller.\n\nWhy is the last sentence useful to readers?",
+    "answer": "It corrects a possible misunderstanding about the first status.",
+    "wrong": [
+      "It guarantees every parcel is delayed.",
+      "It gives a new destination address.",
+      "It removes the collection stage."
+    ],
+    "explanation": "Penjelasan menekankan perbedaan penyiapan dan pengiriman agar pengguna tidak menafsirkan status terlalu jauh.",
+    "source_line": 110,
+    "testlet": "delivery"
+  }
+]

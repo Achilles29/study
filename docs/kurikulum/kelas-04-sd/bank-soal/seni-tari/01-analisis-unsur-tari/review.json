@@ -1,0 +1,38 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "e6bf37e0d146a51e8429e7b5bbd6ae1cfdc16bf5bb83374c4d41d818a0c7519a",
+  "sha256_images": {
+    "062-1.png": "cc8a4e4f61bf8ad116640955197b05bea77289990bef3f958b45b68d7ebfe62f",
+    "072-1.png": "b2f1c58894f6bfd77f986eed829bb2c82d96dd8d38af8d8d7d61e522919a0e18",
+    "074-1.png": "8d70c307e02915dc2e0ff70e294ac7dbcb8f38362c41842c60a901c7a4121b35",
+    "090-1.png": "28b995145e7e1b354a5c8aacc6f645114e675a2562961630562610865f895f64"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Ruang, waktu, tenaga, arah/level, hubungan unsur dan analisis berdasarkan data pengamatan.",
+    "Butir Fase B memakai ID, versi isi dan opsi terbit yang sama setelah pencocokan topik. Catatan asal setiap butir dapat ditelusuri; tidak mengklon bank kelas 3.",
+    "Pilihan ganda melatih pengetahuan dan penalaran; asesmen praktik/portofolio tetap diperlukan. Tingkat sulit belum dikalibrasi empiris dan bukan klaim silabus olimpiade seni resmi."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "review_date": "2026-11-18",
+  "review_rounds": [
+    "Riset panduan 2025 dan pemetaan delapan materi kelas 4; butir Fase B dipilih berdasarkan topik serta catatan kurasi sumber.",
+    "Draf pelengkap ditinjau untuk syarat, satu kunci, pengecoh dan pembahasan; hitungan yang tidak selaras, izin katalog publik, serta durasi/sumber isyarat diperjelas sebelum ekspor final.",
+    "Audit seluruh 100 baris, opsi berbeda, kunci, 30/30/40, keunikan prompt, marker dan hash media. Pemeriksaan model terbatas serta verifier sumber dijalankan; gambar tahap ini dibuka."
+  ],
+  "verification_report": "../VERIFIKASI-INDEPENDEN.json",
+  "limitations": [
+    "Butir bersama mempertahankan isi dan versi terbit yang telah dikurasi; pemeriksaan tahap ini mencakup kecocokan topik, isi bank terkini, struktur/media, dan menjalankan ulang model sumber.",
+    "Model terbatas dan pemeriksaan editorial tidak menjamin kesulitan empiris atau bebas kesalahan mutlak. Tidak menggantikan praktik/portofolio seni."
+  ],
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

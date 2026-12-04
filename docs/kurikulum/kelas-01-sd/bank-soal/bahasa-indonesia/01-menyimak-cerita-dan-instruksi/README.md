@@ -21,3 +21,25 @@ Semester 1. Berkas `impor.csv` memuat 100 soal pilihan ganda: mudah 30, sedang 3
 2. [Panduan Mata Pelajaran Bahasa Indonesia 2025, bagian Fase A](https://repositori.kemendikdasmen.go.id/33598/1/4.%20Panduan%20Mata%20Pelajaran%20Bahasa%20Indonesia_16_09_2025_Revisi%203.pdf).
 3. [Buku Bahasa Indonesia kelas I edisi revisi, sebagai inspirasi tingkat bahasa](https://repositori.kemendikdasmen.go.id/35871/).
 4. [Panduan Pembelajaran dan Asesmen 2025](https://kurikulum.kemendikdasmen.go.id/file/1755668120_manage_file.pdf).
+
+
+## Revisi mutu 27 November 2026
+
+1. 20 soal diperjelas dengan ID, posisi kunci, kelas dan mapel tetap. Tidak ada soal baru pada materi ini.
+2. Seluruh 100 baris ekspor sesuai database setelah revisi. [Catatan revisi dan checksum](REVISION-QUALITY-20261127.json), [naskah baca](SOAL-DAN-PEMBAHASAN.md).
+3. Naskah mentah awal dan audit lama dipertahankan sebagai riwayat; revisi terbit terkini dicatat terpisah.
+
+
+<!-- language-review-20261204-08 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 100 rekaman MP3 bahasa Indonesia ditambahkan; naskah stimulus tidak ditampilkan pada prompt siswa.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-08.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+## Rekaman menyimak
+
+1. [Manifest rekaman](REVISI-AUDIO.json), [catatan kurasi](REVISI-AUDIO-REVIEW.json), [transkripsi pembanding](REVISI-TRANSKRIPSI.json).
+2. Berkas MP3 tersedia di folder rekaman-revisi-20261204. Semua 100 rujukan audio diuji lewat parser dan renderer native. Transkripsi otomatis mendukung pemeriksaan informasi jawaban; belum ada penilaian pendengaran manusia.

@@ -1,0 +1,5025 @@
+[
+  {
+    "existing": {
+      "id": "80712",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peminjaman buku selama lima hari berturut-turut: 8, 12, 9, 15, 6 buku. Berapa buku dipinjam selama lima hari itu?",
+      "explanation": "Jumlahkan seluruh catatan harian: 8 + 12 + 9 + 15 + 6 = 50.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "c37ee3f504c70907478c7be9693a7b803d3429bdc9b3e85e7d361fe5e8796b5a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322594",
+          "question_id": "80712",
+          "option_text": "51 buku",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322596",
+          "question_id": "80712",
+          "option_text": "55 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322598",
+          "question_id": "80712",
+          "option_text": "49 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322600",
+          "question_id": "80712",
+          "option_text": "50 buku",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 1,
+      "question_id": 80712,
+      "fingerprint": "c37ee3f504c70907478c7be9693a7b803d3429bdc9b3e85e7d361fe5e8796b5a",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80714",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Hasil pengukuran tinggi lima tanaman ialah 15, 21, 18, 26, 12 cm. Berapa selisih tinggi terbesar dan terkecil?",
+      "explanation": "Tertinggi 26 cm, terendah 12 cm. Selisihnya 14 cm.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "c21a6b69a59bd4282fbf374dd21e51dd2477558ecd657c36a19ba179a8920495",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322602",
+          "question_id": "80714",
+          "option_text": "14 cm",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322604",
+          "question_id": "80714",
+          "option_text": "13 cm",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322606",
+          "question_id": "80714",
+          "option_text": "15 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322608",
+          "question_id": "80714",
+          "option_text": "16 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 2,
+      "question_id": 80714,
+      "fingerprint": "c21a6b69a59bd4282fbf374dd21e51dd2477558ecd657c36a19ba179a8920495",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80716",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Data jumlah saudara enam peserta: 2, 3, 2, 4, 2, 3. Angka mana yang paling sering muncul?",
+      "explanation": "Angka 2 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 2.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "589a195e10a16495d2ddfcc238eaac792f87997bd472a3085cc4caefe9a4a19d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322610",
+          "question_id": "80716",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322612",
+          "question_id": "80716",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322614",
+          "question_id": "80716",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322616",
+          "question_id": "80716",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 3,
+      "question_id": 80716,
+      "fingerprint": "589a195e10a16495d2ddfcc238eaac792f87997bd472a3085cc4caefe9a4a19d",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80718",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Suatu kelas berisi 28 murid. Sebanyak 17 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+      "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 28 − 17 = 11.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "08f5a14426493eb4ef1b3aa60085d573ebfc9b0e0dc0ab339f0bc75f7f16ebf5",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322618",
+          "question_id": "80718",
+          "option_text": "10 murid",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322620",
+          "question_id": "80718",
+          "option_text": "13 murid",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322622",
+          "question_id": "80718",
+          "option_text": "12 murid",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322624",
+          "question_id": "80718",
+          "option_text": "11 murid",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 4,
+      "question_id": 80718,
+      "fingerprint": "08f5a14426493eb4ef1b3aa60085d573ebfc9b0e0dc0ab339f0bc75f7f16ebf5",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80720",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada diagram gambar, satu lambang buku mewakili 2 buku. Hari Rabu ditunjukkan oleh 5 lambang penuh. Berapa buku dipinjam pada Rabu?\n[GAMBAR:1]",
+      "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 5 × 2 = 10.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "8cee1a455e1c58034812f11f839a63fa5d6746ea600f5c00847e979012e1a440",
+      "image_json": "{\"storage_key\":\"8e85c93cbaf0995ef618a9045cb7e2e6983c01e2616d3ca118bd48a9844551b0.png\",\"mime_type\":\"image\\/png\",\"byte_size\":14360,\"width\":1000,\"height\":540,\"sha256\":\"09af8dbf46eb9cb4e841ef23db95e5f7edd34661aff0bd86c0b15a451933726c\",\"original_name\":\"piktogram.png\",\"text_markers_version\":1}",
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322626",
+          "question_id": "80720",
+          "option_text": "11 buku",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322628",
+          "question_id": "80720",
+          "option_text": "8 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322630",
+          "question_id": "80720",
+          "option_text": "12 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322632",
+          "question_id": "80720",
+          "option_text": "10 buku",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 5,
+      "question_id": 80720,
+      "fingerprint": "8cee1a455e1c58034812f11f839a63fa5d6746ea600f5c00847e979012e1a440",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80722",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 4 bola merah dan 7 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+      "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 4 + 7 = 11.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "b34309a1366a6cf71c97a17ec50ef894f2b6f2aa24ac01c60b8b0d6740066116",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322634",
+          "question_id": "80722",
+          "option_text": "11 bola",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322636",
+          "question_id": "80722",
+          "option_text": "13 bola",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322638",
+          "question_id": "80722",
+          "option_text": "10 bola",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322640",
+          "question_id": "80722",
+          "option_text": "12 bola",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 6,
+      "question_id": 80722,
+      "fingerprint": "b34309a1366a6cf71c97a17ec50ef894f2b6f2aa24ac01c60b8b0d6740066116",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80724",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peminjaman buku selama lima hari berturut-turut: 9, 13, 10, 16, 7 buku. Berapa buku dipinjam selama lima hari itu?",
+      "explanation": "Jumlahkan seluruh catatan harian: 9 + 13 + 10 + 16 + 7 = 55.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "bc9810044271c39047074961f95983e42aad2866beb732f45690d604955cf55a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322642",
+          "question_id": "80724",
+          "option_text": "54 buku",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322644",
+          "question_id": "80724",
+          "option_text": "60 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322646",
+          "question_id": "80724",
+          "option_text": "55 buku",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "322648",
+          "question_id": "80724",
+          "option_text": "56 buku",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 7,
+      "question_id": 80724,
+      "fingerprint": "bc9810044271c39047074961f95983e42aad2866beb732f45690d604955cf55a",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80726",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Hasil pengukuran tinggi lima tanaman ialah 16, 22, 19, 27, 13 cm. Berapa selisih tinggi terbesar dan terkecil?",
+      "explanation": "Tertinggi 27 cm, terendah 13 cm. Selisihnya 14 cm.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "94fba27ed3ebc4333dd2a12a71d0a27b2bc30523490d731e1599a31bdb785393",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322650",
+          "question_id": "80726",
+          "option_text": "15 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322652",
+          "question_id": "80726",
+          "option_text": "16 cm",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322654",
+          "question_id": "80726",
+          "option_text": "14 cm",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "322656",
+          "question_id": "80726",
+          "option_text": "13 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 8,
+      "question_id": 80726,
+      "fingerprint": "94fba27ed3ebc4333dd2a12a71d0a27b2bc30523490d731e1599a31bdb785393",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80728",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Data jumlah saudara enam peserta: 3, 4, 3, 5, 3, 4. Angka mana yang paling sering muncul?",
+      "explanation": "Angka 3 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 3.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "2e798c26e10a329732975e5e61c2fa02b487abc4ea31520674690eb42659b956",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322658",
+          "question_id": "80728",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322660",
+          "question_id": "80728",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322662",
+          "question_id": "80728",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322664",
+          "question_id": "80728",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 9,
+      "question_id": 80728,
+      "fingerprint": "2e798c26e10a329732975e5e61c2fa02b487abc4ea31520674690eb42659b956",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80730",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Suatu kelas berisi 32 murid. Sebanyak 20 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+      "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 32 − 20 = 12.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "5ffa321ba7bcf718222f3969fdaf74eb02b209faac7c919b2b05d49484e09282",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322666",
+          "question_id": "80730",
+          "option_text": "12 murid",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322668",
+          "question_id": "80730",
+          "option_text": "11 murid",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322670",
+          "question_id": "80730",
+          "option_text": "14 murid",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322672",
+          "question_id": "80730",
+          "option_text": "13 murid",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 10,
+      "question_id": 80730,
+      "fingerprint": "5ffa321ba7bcf718222f3969fdaf74eb02b209faac7c919b2b05d49484e09282",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80732",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada diagram gambar, satu lambang buku mewakili 3 buku. Hari Rabu ditunjukkan oleh 6 lambang penuh. Berapa buku dipinjam pada Rabu?",
+      "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 6 × 3 = 18.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "77ef7175346763b1497e5b05b7a7d0a472d2ca58f1d9bc9a99a87030341ba69f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322674",
+          "question_id": "80732",
+          "option_text": "19 buku",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322676",
+          "question_id": "80732",
+          "option_text": "15 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322678",
+          "question_id": "80732",
+          "option_text": "21 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322680",
+          "question_id": "80732",
+          "option_text": "18 buku",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 11,
+      "question_id": 80732,
+      "fingerprint": "77ef7175346763b1497e5b05b7a7d0a472d2ca58f1d9bc9a99a87030341ba69f",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80734",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 5 bola merah dan 8 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+      "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 5 + 8 = 13.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "cdeacf9f0129dc4a17326348772c3e6f84d68bd39b48849b54d7cd2f739292d4",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322682",
+          "question_id": "80734",
+          "option_text": "13 bola",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322684",
+          "question_id": "80734",
+          "option_text": "12 bola",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322686",
+          "question_id": "80734",
+          "option_text": "14 bola",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322688",
+          "question_id": "80734",
+          "option_text": "15 bola",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 12,
+      "question_id": 80734,
+      "fingerprint": "cdeacf9f0129dc4a17326348772c3e6f84d68bd39b48849b54d7cd2f739292d4",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80736",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peminjaman buku selama lima hari berturut-turut: 10, 14, 11, 17, 8 buku. Berapa buku dipinjam selama lima hari itu?",
+      "explanation": "Jumlahkan seluruh catatan harian: 10 + 14 + 11 + 17 + 8 = 60.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "29c1d808134f74608074e571aa6cb64d886526dc8a675e06b5477221db2cc6e8",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322690",
+          "question_id": "80736",
+          "option_text": "61 buku",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322692",
+          "question_id": "80736",
+          "option_text": "59 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322694",
+          "question_id": "80736",
+          "option_text": "65 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322696",
+          "question_id": "80736",
+          "option_text": "60 buku",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 13,
+      "question_id": 80736,
+      "fingerprint": "29c1d808134f74608074e571aa6cb64d886526dc8a675e06b5477221db2cc6e8",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80738",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Hasil pengukuran tinggi lima tanaman ialah 17, 23, 20, 28, 14 cm. Berapa selisih tinggi terbesar dan terkecil?",
+      "explanation": "Tertinggi 28 cm, terendah 14 cm. Selisihnya 14 cm.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "aea6fea4e8318281e1f6511f3da6f4dbdb3e63c72eabe9d3acd3fa12069ac1b7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322698",
+          "question_id": "80738",
+          "option_text": "14 cm",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322700",
+          "question_id": "80738",
+          "option_text": "15 cm",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322702",
+          "question_id": "80738",
+          "option_text": "13 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322704",
+          "question_id": "80738",
+          "option_text": "16 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 14,
+      "question_id": 80738,
+      "fingerprint": "aea6fea4e8318281e1f6511f3da6f4dbdb3e63c72eabe9d3acd3fa12069ac1b7",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80740",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Data jumlah saudara enam peserta: 4, 5, 4, 6, 4, 5. Angka mana yang paling sering muncul?",
+      "explanation": "Angka 4 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 4.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "82d8f7bed40fc4a1cbcd0be3c10f0d23bb022ecbe0aa6e3c969aaaaeb479ffed",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322706",
+          "question_id": "80740",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322708",
+          "question_id": "80740",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322710",
+          "question_id": "80740",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322712",
+          "question_id": "80740",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 15,
+      "question_id": 80740,
+      "fingerprint": "82d8f7bed40fc4a1cbcd0be3c10f0d23bb022ecbe0aa6e3c969aaaaeb479ffed",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80742",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Suatu kelas berisi 36 murid. Sebanyak 23 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+      "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 36 − 23 = 13.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "91e46d8f5bc90dc8ad6f5c417f8d9e4974ad880e33441bf5ef3259a016f53533",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322714",
+          "question_id": "80742",
+          "option_text": "13 murid",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322716",
+          "question_id": "80742",
+          "option_text": "14 murid",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322718",
+          "question_id": "80742",
+          "option_text": "15 murid",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322720",
+          "question_id": "80742",
+          "option_text": "12 murid",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 16,
+      "question_id": 80742,
+      "fingerprint": "91e46d8f5bc90dc8ad6f5c417f8d9e4974ad880e33441bf5ef3259a016f53533",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80744",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada diagram gambar, satu lambang buku mewakili 4 buku. Hari Rabu ditunjukkan oleh 7 lambang penuh. Berapa buku dipinjam pada Rabu?",
+      "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 7 × 4 = 28.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "1ebcdbcf53836fcdc50a1668baf59cd60480514d7847d9813ebe08c5613bb298",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322722",
+          "question_id": "80744",
+          "option_text": "32 buku",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322724",
+          "question_id": "80744",
+          "option_text": "28 buku",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322726",
+          "question_id": "80744",
+          "option_text": "29 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322728",
+          "question_id": "80744",
+          "option_text": "24 buku",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 17,
+      "question_id": 80744,
+      "fingerprint": "1ebcdbcf53836fcdc50a1668baf59cd60480514d7847d9813ebe08c5613bb298",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80746",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 6 bola merah dan 9 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+      "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 6 + 9 = 15.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "2d5a0d9cc055b0f15897a2ba3c47df3f8d793f4081982ecf21f97e57c6ac6621",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322730",
+          "question_id": "80746",
+          "option_text": "15 bola",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322732",
+          "question_id": "80746",
+          "option_text": "16 bola",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322734",
+          "question_id": "80746",
+          "option_text": "17 bola",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322736",
+          "question_id": "80746",
+          "option_text": "14 bola",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 18,
+      "question_id": 80746,
+      "fingerprint": "2d5a0d9cc055b0f15897a2ba3c47df3f8d793f4081982ecf21f97e57c6ac6621",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80748",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peminjaman buku selama lima hari berturut-turut: 11, 15, 12, 18, 9 buku. Berapa buku dipinjam selama lima hari itu?",
+      "explanation": "Jumlahkan seluruh catatan harian: 11 + 15 + 12 + 18 + 9 = 65.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "c4cc533d74e2fe42a337b7d23e1cd8c4100507ad702320f44768bb8c4e5b5f21",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322738",
+          "question_id": "80748",
+          "option_text": "66 buku",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322740",
+          "question_id": "80748",
+          "option_text": "64 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322742",
+          "question_id": "80748",
+          "option_text": "70 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322744",
+          "question_id": "80748",
+          "option_text": "65 buku",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 19,
+      "question_id": 80748,
+      "fingerprint": "c4cc533d74e2fe42a337b7d23e1cd8c4100507ad702320f44768bb8c4e5b5f21",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80750",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Hasil pengukuran tinggi lima tanaman ialah 18, 24, 21, 29, 15 cm. Berapa selisih tinggi terbesar dan terkecil?",
+      "explanation": "Tertinggi 29 cm, terendah 15 cm. Selisihnya 14 cm.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "074dd8086eb8e05094071e05b6ff3847bf35b9b2b16db51ff3b70505d347efe4",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322746",
+          "question_id": "80750",
+          "option_text": "15 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322748",
+          "question_id": "80750",
+          "option_text": "16 cm",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322750",
+          "question_id": "80750",
+          "option_text": "13 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322752",
+          "question_id": "80750",
+          "option_text": "14 cm",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 20,
+      "question_id": 80750,
+      "fingerprint": "074dd8086eb8e05094071e05b6ff3847bf35b9b2b16db51ff3b70505d347efe4",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80752",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Data jumlah saudara enam peserta: 5, 6, 5, 7, 5, 6. Angka mana yang paling sering muncul?",
+      "explanation": "Angka 5 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "f78f255ac7ef70d45c486a1b80a8767bd9611909ab5d491e4503c5790aa3b18a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322754",
+          "question_id": "80752",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322756",
+          "question_id": "80752",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322758",
+          "question_id": "80752",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "322760",
+          "question_id": "80752",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 21,
+      "question_id": 80752,
+      "fingerprint": "f78f255ac7ef70d45c486a1b80a8767bd9611909ab5d491e4503c5790aa3b18a",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80754",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Suatu kelas berisi 40 murid. Sebanyak 26 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+      "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 40 − 26 = 14.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "2657345ae25a4ca72b47f8cdc3b11355a382cce3f9384d77508dd7884f527cca",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322762",
+          "question_id": "80754",
+          "option_text": "16 murid",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322764",
+          "question_id": "80754",
+          "option_text": "15 murid",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322766",
+          "question_id": "80754",
+          "option_text": "13 murid",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322768",
+          "question_id": "80754",
+          "option_text": "14 murid",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 22,
+      "question_id": 80754,
+      "fingerprint": "2657345ae25a4ca72b47f8cdc3b11355a382cce3f9384d77508dd7884f527cca",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80756",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada diagram gambar, satu lambang buku mewakili 5 buku. Hari Rabu ditunjukkan oleh 8 lambang penuh. Berapa buku dipinjam pada Rabu?",
+      "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 8 × 5 = 40.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "5c80e7f748662b4b0a55641fd697d4ee32f0f12e676b6a1bbb9d90698fff6823",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322770",
+          "question_id": "80756",
+          "option_text": "40 buku",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322772",
+          "question_id": "80756",
+          "option_text": "41 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322774",
+          "question_id": "80756",
+          "option_text": "45 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322776",
+          "question_id": "80756",
+          "option_text": "35 buku",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 23,
+      "question_id": 80756,
+      "fingerprint": "5c80e7f748662b4b0a55641fd697d4ee32f0f12e676b6a1bbb9d90698fff6823",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80758",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 7 bola merah dan 10 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+      "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 7 + 10 = 17.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "57d168650347c02d72c26f3d80a4b60eab486f5afad3f56edc51a2c1d908e89b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322778",
+          "question_id": "80758",
+          "option_text": "16 bola",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322780",
+          "question_id": "80758",
+          "option_text": "17 bola",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322782",
+          "question_id": "80758",
+          "option_text": "19 bola",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322784",
+          "question_id": "80758",
+          "option_text": "18 bola",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 24,
+      "question_id": 80758,
+      "fingerprint": "57d168650347c02d72c26f3d80a4b60eab486f5afad3f56edc51a2c1d908e89b",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80760",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Peminjaman buku selama lima hari berturut-turut: 12, 16, 13, 19, 10 buku. Berapa buku dipinjam selama lima hari itu?",
+      "explanation": "Jumlahkan seluruh catatan harian: 12 + 16 + 13 + 19 + 10 = 70.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "541a6763778b90b650c77b367ced69d0c47915c9d5ba99d9f0461dbd6992a88f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322786",
+          "question_id": "80760",
+          "option_text": "69 buku",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322788",
+          "question_id": "80760",
+          "option_text": "71 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322790",
+          "question_id": "80760",
+          "option_text": "70 buku",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "322792",
+          "question_id": "80760",
+          "option_text": "75 buku",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 25,
+      "question_id": 80760,
+      "fingerprint": "541a6763778b90b650c77b367ced69d0c47915c9d5ba99d9f0461dbd6992a88f",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80762",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Hasil pengukuran tinggi lima tanaman ialah 19, 25, 22, 30, 16 cm. Berapa selisih tinggi terbesar dan terkecil?",
+      "explanation": "Tertinggi 30 cm, terendah 16 cm. Selisihnya 14 cm.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "39f2dd520b80792700f02502b033559de12480982ede58c3ca71fca8beeb46f2",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322794",
+          "question_id": "80762",
+          "option_text": "16 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322796",
+          "question_id": "80762",
+          "option_text": "14 cm",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322798",
+          "question_id": "80762",
+          "option_text": "13 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322800",
+          "question_id": "80762",
+          "option_text": "15 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 26,
+      "question_id": 80762,
+      "fingerprint": "39f2dd520b80792700f02502b033559de12480982ede58c3ca71fca8beeb46f2",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80764",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Data jumlah saudara enam peserta: 6, 7, 6, 8, 6, 7. Angka mana yang paling sering muncul?",
+      "explanation": "Angka 6 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 6.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "eb983c7556be63cdab06139314bc540f5d633c00628cbf6347d9e2d6e7eb3c74",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322802",
+          "question_id": "80764",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322804",
+          "question_id": "80764",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322806",
+          "question_id": "80764",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322808",
+          "question_id": "80764",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 27,
+      "question_id": 80764,
+      "fingerprint": "eb983c7556be63cdab06139314bc540f5d633c00628cbf6347d9e2d6e7eb3c74",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80766",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Suatu kelas berisi 44 murid. Sebanyak 29 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+      "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 44 − 29 = 15.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "e08a8bae1564f8110851fddbc7c4f01aad00d27358c2231a255b782195f1a218",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322810",
+          "question_id": "80766",
+          "option_text": "14 murid",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322812",
+          "question_id": "80766",
+          "option_text": "17 murid",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322814",
+          "question_id": "80766",
+          "option_text": "15 murid",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "322816",
+          "question_id": "80766",
+          "option_text": "16 murid",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 28,
+      "question_id": 80766,
+      "fingerprint": "e08a8bae1564f8110851fddbc7c4f01aad00d27358c2231a255b782195f1a218",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80768",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada diagram gambar, satu lambang buku mewakili 6 buku. Hari Rabu ditunjukkan oleh 9 lambang penuh. Berapa buku dipinjam pada Rabu?",
+      "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 9 × 6 = 54.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "0588cf7969508c7367a1111de7ff55eb67ca375de1065df4973e26cdf9e14400",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322818",
+          "question_id": "80768",
+          "option_text": "54 buku",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322820",
+          "question_id": "80768",
+          "option_text": "48 buku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322822",
+          "question_id": "80768",
+          "option_text": "55 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322824",
+          "question_id": "80768",
+          "option_text": "60 buku",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 29,
+      "question_id": 80768,
+      "fingerprint": "0588cf7969508c7367a1111de7ff55eb67ca375de1065df4973e26cdf9e14400",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80770",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 8 bola merah dan 11 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+      "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 8 + 11 = 19.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "86196128c9a68f685fd85b286b1f5a4f0366f20b54fd260efc6014274af7a6d4",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322826",
+          "question_id": "80770",
+          "option_text": "21 bola",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322828",
+          "question_id": "80770",
+          "option_text": "20 bola",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322830",
+          "question_id": "80770",
+          "option_text": "19 bola",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "322832",
+          "question_id": "80770",
+          "option_text": "18 bola",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 30,
+      "question_id": 80770,
+      "fingerprint": "86196128c9a68f685fd85b286b1f5a4f0366f20b54fd260efc6014274af7a6d4",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80772",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jumlah halaman yang dibaca lima anak adalah 6, 8, 9, 12, 15. Berapa rata-ratanya?",
+      "explanation": "Jumlah seluruh halaman 50. Bagi lima pembaca: 50 ÷ 5 = 10 halaman.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "7d7db806fb941ac10c634711fa2c63594c60c7901b144ce31fc70b8fcd8076a5",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322834",
+          "question_id": "80772",
+          "option_text": "9 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322836",
+          "question_id": "80772",
+          "option_text": "12 halaman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322838",
+          "question_id": "80772",
+          "option_text": "10 halaman",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "322840",
+          "question_id": "80772",
+          "option_text": "11 halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 31,
+      "question_id": 80772,
+      "fingerprint": "7d7db806fb941ac10c634711fa2c63594c60c7901b144ce31fc70b8fcd8076a5",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80774",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lima hasil pengukuran adalah 13, 7, 16, 11, 9 cm. Berapa nilai tengah setelah data diurutkan?",
+      "explanation": "Urutan data 7, 9, 11, 13, 16. Posisi ketiga adalah 11.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "ec0b5a1afb87d12ef11df4c56b19390913caaa133af0c6914edc3d2f0b063195",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322842",
+          "question_id": "80774",
+          "option_text": "13 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322844",
+          "question_id": "80774",
+          "option_text": "11 cm",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322846",
+          "question_id": "80774",
+          "option_text": "12 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322848",
+          "question_id": "80774",
+          "option_text": "10 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 32,
+      "question_id": 80774,
+      "fingerprint": "ec0b5a1afb87d12ef11df4c56b19390913caaa133af0c6914edc3d2f0b063195",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80776",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rata-rata lima catatan ialah 12. Empat catatan yang diketahui adalah 8, 11, 13, 15. Berapa catatan kelima?",
+      "explanation": "Total harus 5 × 12 = 60. Empat data berjumlah 47, sehingga data kelima 13.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "a6761fb882a99bcc0dd41cfd513dcceacd86f82ab6fb7e060d2813fd068c9082",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322850",
+          "question_id": "80776",
+          "option_text": "15",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322852",
+          "question_id": "80776",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322854",
+          "question_id": "80776",
+          "option_text": "14",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322856",
+          "question_id": "80776",
+          "option_text": "13",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 33,
+      "question_id": 80776,
+      "fingerprint": "a6761fb882a99bcc0dd41cfd513dcceacd86f82ab6fb7e060d2813fd068c9082",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80778",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam tabel, nilai 6 diperoleh 2 anak dan nilai 8 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+      "explanation": "Jumlah nilai 2 × 6 + 3 × 8 = 36. Bagi jumlah anak 5, hasilnya 36/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "ffec0701516f380a488fa902e7308729dcd0f478d4adcdcbe55d513b5ffed62a",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322858",
+          "question_id": "80778",
+          "option_text": "46/5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322860",
+          "question_id": "80778",
+          "option_text": "31/5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322862",
+          "question_id": "80778",
+          "option_text": "41/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322864",
+          "question_id": "80778",
+          "option_text": "36/5",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 34,
+      "question_id": 80778,
+      "fingerprint": "ffec0701516f380a488fa902e7308729dcd0f478d4adcdcbe55d513b5ffed62a",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80780",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 3 kartu merah dan 5 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 3 hasil merah dari 8 kartu yang sama mungkin. Bagiannya 3/8 = 3/8.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "be4f94804501794c319d87e020c67724fa1fd1c4e45352aeff4114164eb58d76",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322866",
+          "question_id": "80780",
+          "option_text": "5/8",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322868",
+          "question_id": "80780",
+          "option_text": "3/8",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322870",
+          "question_id": "80780",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322872",
+          "question_id": "80780",
+          "option_text": "11/8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 35,
+      "question_id": 80780,
+      "fingerprint": "be4f94804501794c319d87e020c67724fa1fd1c4e45352aeff4114164eb58d76",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80782",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada 8 anak membaca masing-masing 5 halaman. Ada pula 12 anak lain. Jika rata-rata seluruh 20 anak adalah 7 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+      "explanation": "Total seluruh halaman 7 × 20. Kurangi 8 × 5 halaman kelompok pertama. Sisa 100 halaman milik kelompok kedua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "d7a93d39f152da516e6dddc882302fab1b75d5c86598a54155b83056fe5418a4",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322874",
+          "question_id": "80782",
+          "option_text": "108 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322876",
+          "question_id": "80782",
+          "option_text": "100 halaman",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322878",
+          "question_id": "80782",
+          "option_text": "95 halaman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322880",
+          "question_id": "80782",
+          "option_text": "105 halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 36,
+      "question_id": 80782,
+      "fingerprint": "d7a93d39f152da516e6dddc882302fab1b75d5c86598a54155b83056fe5418a4",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80784",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jumlah halaman yang dibaca lima anak adalah 7, 9, 10, 13, 16. Berapa rata-ratanya?",
+      "explanation": "Jumlah seluruh halaman 55. Bagi lima pembaca: 55 ÷ 5 = 11 halaman.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "c36febe6b89b087b86861d40dafd32a670d2439546a5fdfe05cf61203d7964e3",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322882",
+          "question_id": "80784",
+          "option_text": "13 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322884",
+          "question_id": "80784",
+          "option_text": "11 halaman",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322886",
+          "question_id": "80784",
+          "option_text": "10 halaman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322888",
+          "question_id": "80784",
+          "option_text": "12 halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 37,
+      "question_id": 80784,
+      "fingerprint": "c36febe6b89b087b86861d40dafd32a670d2439546a5fdfe05cf61203d7964e3",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80786",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lima hasil pengukuran adalah 14, 8, 17, 12, 10 cm. Berapa nilai tengah setelah data diurutkan?",
+      "explanation": "Urutan data 8, 10, 12, 14, 17. Posisi ketiga adalah 12.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "269e6273d0ce84c9cfac6c699207376c4051ff555bc33e663f37fa8d57b0ddaf",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322890",
+          "question_id": "80786",
+          "option_text": "14 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322892",
+          "question_id": "80786",
+          "option_text": "12 cm",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322894",
+          "question_id": "80786",
+          "option_text": "13 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322896",
+          "question_id": "80786",
+          "option_text": "11 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 38,
+      "question_id": 80786,
+      "fingerprint": "269e6273d0ce84c9cfac6c699207376c4051ff555bc33e663f37fa8d57b0ddaf",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80788",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rata-rata lima catatan ialah 13. Empat catatan yang diketahui adalah 9, 12, 14, 16. Berapa catatan kelima?",
+      "explanation": "Total harus 5 × 13 = 65. Empat data berjumlah 51, sehingga data kelima 14.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "763c726df34907e367eddfd6f19eb0baffafc15b85baf0559fbb7b1d374db46f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322898",
+          "question_id": "80788",
+          "option_text": "15",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322900",
+          "question_id": "80788",
+          "option_text": "13",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322902",
+          "question_id": "80788",
+          "option_text": "16",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322904",
+          "question_id": "80788",
+          "option_text": "14",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 39,
+      "question_id": 80788,
+      "fingerprint": "763c726df34907e367eddfd6f19eb0baffafc15b85baf0559fbb7b1d374db46f",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80790",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam tabel, nilai 7 diperoleh 2 anak dan nilai 9 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+      "explanation": "Jumlah nilai 2 × 7 + 3 × 9 = 41. Bagi jumlah anak 5, hasilnya 41/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "114c61df56ce47b200ab36b9d8fc0499956f227ab2389ca46050d5ac23f108cc",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322906",
+          "question_id": "80790",
+          "option_text": "46/5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322908",
+          "question_id": "80790",
+          "option_text": "36/5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322910",
+          "question_id": "80790",
+          "option_text": "51/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322912",
+          "question_id": "80790",
+          "option_text": "41/5",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 40,
+      "question_id": 80790,
+      "fingerprint": "114c61df56ce47b200ab36b9d8fc0499956f227ab2389ca46050d5ac23f108cc",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80792",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 4 kartu merah dan 6 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 4 hasil merah dari 10 kartu yang sama mungkin. Bagiannya 4/10 = 2/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "10d6838821e8b4fd81785512dad5f718f2bef52cba81ea4fc430ed792f741ee7",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322914",
+          "question_id": "80792",
+          "option_text": "7/5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322916",
+          "question_id": "80792",
+          "option_text": "2/5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322918",
+          "question_id": "80792",
+          "option_text": "3/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322920",
+          "question_id": "80792",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 41,
+      "question_id": 80792,
+      "fingerprint": "10d6838821e8b4fd81785512dad5f718f2bef52cba81ea4fc430ed792f741ee7",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80794",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada 10 anak membaca masing-masing 5 halaman. Ada pula 15 anak lain. Jika rata-rata seluruh 25 anak adalah 8 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+      "explanation": "Total seluruh halaman 8 × 25. Kurangi 10 × 5 halaman kelompok pertama. Sisa 150 halaman milik kelompok kedua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "75b48f9e325a3ceff8cf8fa70c3135b23766770c16624a45e71036568919b998",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322922",
+          "question_id": "80794",
+          "option_text": "160 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322924",
+          "question_id": "80794",
+          "option_text": "155 halaman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322926",
+          "question_id": "80794",
+          "option_text": "145 halaman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322928",
+          "question_id": "80794",
+          "option_text": "150 halaman",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 42,
+      "question_id": 80794,
+      "fingerprint": "75b48f9e325a3ceff8cf8fa70c3135b23766770c16624a45e71036568919b998",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80796",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jumlah halaman yang dibaca lima anak adalah 8, 10, 11, 14, 17. Berapa rata-ratanya?",
+      "explanation": "Jumlah seluruh halaman 60. Bagi lima pembaca: 60 ÷ 5 = 12 halaman.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "f7b25ee0b62759602ab8cdb5dbd1c9e5346a9610ad22abb83392957b268c3ad1",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322930",
+          "question_id": "80796",
+          "option_text": "13 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322932",
+          "question_id": "80796",
+          "option_text": "11 halaman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322934",
+          "question_id": "80796",
+          "option_text": "12 halaman",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "322936",
+          "question_id": "80796",
+          "option_text": "14 halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 43,
+      "question_id": 80796,
+      "fingerprint": "f7b25ee0b62759602ab8cdb5dbd1c9e5346a9610ad22abb83392957b268c3ad1",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80798",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lima hasil pengukuran adalah 15, 9, 18, 13, 11 cm. Berapa nilai tengah setelah data diurutkan?",
+      "explanation": "Urutan data 9, 11, 13, 15, 18. Posisi ketiga adalah 13.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "4d9113e0cfeb1903bdaaf0afe6dfb738c87304d743072f30c9046265cecab9bf",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322938",
+          "question_id": "80798",
+          "option_text": "13 cm",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322940",
+          "question_id": "80798",
+          "option_text": "15 cm",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322942",
+          "question_id": "80798",
+          "option_text": "12 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322944",
+          "question_id": "80798",
+          "option_text": "14 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 44,
+      "question_id": 80798,
+      "fingerprint": "4d9113e0cfeb1903bdaaf0afe6dfb738c87304d743072f30c9046265cecab9bf",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80800",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rata-rata lima catatan ialah 14. Empat catatan yang diketahui adalah 10, 13, 15, 17. Berapa catatan kelima?",
+      "explanation": "Total harus 5 × 14 = 70. Empat data berjumlah 55, sehingga data kelima 15.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "470fd9349293162f29162b9755e5ffe0c8ef03bb6713db6e00b63feae6c943a2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322946",
+          "question_id": "80800",
+          "option_text": "14",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322948",
+          "question_id": "80800",
+          "option_text": "15",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322950",
+          "question_id": "80800",
+          "option_text": "17",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322952",
+          "question_id": "80800",
+          "option_text": "16",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 45,
+      "question_id": 80800,
+      "fingerprint": "470fd9349293162f29162b9755e5ffe0c8ef03bb6713db6e00b63feae6c943a2",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80802",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam tabel, nilai 8 diperoleh 2 anak dan nilai 10 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+      "explanation": "Jumlah nilai 2 × 8 + 3 × 10 = 46. Bagi jumlah anak 5, hasilnya 46/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "60f05d8909ae1fbd859cf3d67a81588818370a1fb6129433ced1424e0ee48708",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322954",
+          "question_id": "80802",
+          "option_text": "41/5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322956",
+          "question_id": "80802",
+          "option_text": "46/5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322958",
+          "question_id": "80802",
+          "option_text": "51/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322960",
+          "question_id": "80802",
+          "option_text": "56/5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 46,
+      "question_id": 80802,
+      "fingerprint": "60f05d8909ae1fbd859cf3d67a81588818370a1fb6129433ced1424e0ee48708",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80804",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 5 kartu merah dan 7 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 5 hasil merah dari 12 kartu yang sama mungkin. Bagiannya 5/12 = 5/12.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "54190cf4b9c48cdcecee17edebf88c006211131fb97a6aa67f4ce9604e6832c1",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322962",
+          "question_id": "80804",
+          "option_text": "7/12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322964",
+          "question_id": "80804",
+          "option_text": "5/12",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322966",
+          "question_id": "80804",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322968",
+          "question_id": "80804",
+          "option_text": "17/12",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 47,
+      "question_id": 80804,
+      "fingerprint": "54190cf4b9c48cdcecee17edebf88c006211131fb97a6aa67f4ce9604e6832c1",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80806",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada 12 anak membaca masing-masing 5 halaman. Ada pula 18 anak lain. Jika rata-rata seluruh 30 anak adalah 9 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+      "explanation": "Total seluruh halaman 9 × 30. Kurangi 12 × 5 halaman kelompok pertama. Sisa 210 halaman milik kelompok kedua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "415bff50d44f2e811bf05b07757f5f289e01a2d10fefcaf935180c4f163da57f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322970",
+          "question_id": "80806",
+          "option_text": "210 halaman",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "322972",
+          "question_id": "80806",
+          "option_text": "205 halaman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322974",
+          "question_id": "80806",
+          "option_text": "222 halaman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322976",
+          "question_id": "80806",
+          "option_text": "215 halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 48,
+      "question_id": 80806,
+      "fingerprint": "415bff50d44f2e811bf05b07757f5f289e01a2d10fefcaf935180c4f163da57f",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80808",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jumlah halaman yang dibaca lima anak adalah 9, 11, 12, 15, 18. Berapa rata-ratanya?",
+      "explanation": "Jumlah seluruh halaman 65. Bagi lima pembaca: 65 ÷ 5 = 13 halaman.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "f97ad89e3a476503f91c2f2fdf2f6875efd8fe14021770db7ebb7d3979a6f5af",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322978",
+          "question_id": "80808",
+          "option_text": "15 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322980",
+          "question_id": "80808",
+          "option_text": "13 halaman",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322982",
+          "question_id": "80808",
+          "option_text": "12 halaman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322984",
+          "question_id": "80808",
+          "option_text": "14 halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 49,
+      "question_id": 80808,
+      "fingerprint": "f97ad89e3a476503f91c2f2fdf2f6875efd8fe14021770db7ebb7d3979a6f5af",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80810",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lima hasil pengukuran adalah 16, 10, 19, 14, 12 cm. Berapa nilai tengah setelah data diurutkan?",
+      "explanation": "Urutan data 10, 12, 14, 16, 19. Posisi ketiga adalah 14.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "12f6a4a0c87a4eca066f36a23738970aec76553228071385d4fa6db6f8b63d7b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322986",
+          "question_id": "80810",
+          "option_text": "13 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322988",
+          "question_id": "80810",
+          "option_text": "14 cm",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322990",
+          "question_id": "80810",
+          "option_text": "15 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322992",
+          "question_id": "80810",
+          "option_text": "16 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 50,
+      "question_id": 80810,
+      "fingerprint": "12f6a4a0c87a4eca066f36a23738970aec76553228071385d4fa6db6f8b63d7b",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80812",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rata-rata lima catatan ialah 15. Empat catatan yang diketahui adalah 11, 14, 16, 18. Berapa catatan kelima?",
+      "explanation": "Total harus 5 × 15 = 75. Empat data berjumlah 59, sehingga data kelima 16.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "00ccc3620ee9204863b1c2ed14b1b03ee03ded16c2dee17c8478d2130e1a534e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "322994",
+          "question_id": "80812",
+          "option_text": "17",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322996",
+          "question_id": "80812",
+          "option_text": "18",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "322998",
+          "question_id": "80812",
+          "option_text": "16",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323000",
+          "question_id": "80812",
+          "option_text": "15",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 51,
+      "question_id": 80812,
+      "fingerprint": "00ccc3620ee9204863b1c2ed14b1b03ee03ded16c2dee17c8478d2130e1a534e",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80814",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam tabel, nilai 9 diperoleh 2 anak dan nilai 11 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+      "explanation": "Jumlah nilai 2 × 9 + 3 × 11 = 51. Bagi jumlah anak 5, hasilnya 51/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "ba41186bd62b89ddd474973d897bc70801c447080c961d40b6408f28d081dd41",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323002",
+          "question_id": "80814",
+          "option_text": "61/5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323004",
+          "question_id": "80814",
+          "option_text": "46/5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323006",
+          "question_id": "80814",
+          "option_text": "51/5",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323008",
+          "question_id": "80814",
+          "option_text": "56/5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 52,
+      "question_id": 80814,
+      "fingerprint": "ba41186bd62b89ddd474973d897bc70801c447080c961d40b6408f28d081dd41",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80816",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 6 kartu merah dan 8 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 6 hasil merah dari 14 kartu yang sama mungkin. Bagiannya 6/14 = 3/7.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "ae38a77f4dde70808c560bfde8451834669306cbc13f2fc3cf2da84f9e697ccb",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323010",
+          "question_id": "80816",
+          "option_text": "4/7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323012",
+          "question_id": "80816",
+          "option_text": "10/7",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323014",
+          "question_id": "80816",
+          "option_text": "3/7",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323016",
+          "question_id": "80816",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 53,
+      "question_id": 80816,
+      "fingerprint": "ae38a77f4dde70808c560bfde8451834669306cbc13f2fc3cf2da84f9e697ccb",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80818",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada 14 anak membaca masing-masing 5 halaman. Ada pula 21 anak lain. Jika rata-rata seluruh 35 anak adalah 10 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+      "explanation": "Total seluruh halaman 10 × 35. Kurangi 14 × 5 halaman kelompok pertama. Sisa 280 halaman milik kelompok kedua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "a4f32901dd2f213a7d753f3b85456e805075b0c2129862f22afe99604f9beddb",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323018",
+          "question_id": "80818",
+          "option_text": "294 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323020",
+          "question_id": "80818",
+          "option_text": "275 halaman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323022",
+          "question_id": "80818",
+          "option_text": "280 halaman",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323024",
+          "question_id": "80818",
+          "option_text": "285 halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 54,
+      "question_id": 80818,
+      "fingerprint": "a4f32901dd2f213a7d753f3b85456e805075b0c2129862f22afe99604f9beddb",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80820",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jumlah halaman yang dibaca lima anak adalah 10, 12, 13, 16, 19. Berapa rata-ratanya?",
+      "explanation": "Jumlah seluruh halaman 70. Bagi lima pembaca: 70 ÷ 5 = 14 halaman.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "4760b479d0b62fc71f2ca04322bd86f74f69822df6d79cad51e93e045af4f18e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323026",
+          "question_id": "80820",
+          "option_text": "16 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323028",
+          "question_id": "80820",
+          "option_text": "13 halaman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323030",
+          "question_id": "80820",
+          "option_text": "14 halaman",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323032",
+          "question_id": "80820",
+          "option_text": "15 halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 55,
+      "question_id": 80820,
+      "fingerprint": "4760b479d0b62fc71f2ca04322bd86f74f69822df6d79cad51e93e045af4f18e",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80822",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lima hasil pengukuran adalah 17, 11, 20, 15, 13 cm. Berapa nilai tengah setelah data diurutkan?",
+      "explanation": "Urutan data 11, 13, 15, 17, 20. Posisi ketiga adalah 15.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "4c38e33558d184589f2ae068c182090428ab823cf6b391577c5d7333a78e6b3e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323034",
+          "question_id": "80822",
+          "option_text": "14 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323036",
+          "question_id": "80822",
+          "option_text": "15 cm",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "323038",
+          "question_id": "80822",
+          "option_text": "17 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "323040",
+          "question_id": "80822",
+          "option_text": "16 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 56,
+      "question_id": 80822,
+      "fingerprint": "4c38e33558d184589f2ae068c182090428ab823cf6b391577c5d7333a78e6b3e",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80824",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rata-rata lima catatan ialah 16. Empat catatan yang diketahui adalah 12, 15, 17, 19. Berapa catatan kelima?",
+      "explanation": "Total harus 5 × 16 = 80. Empat data berjumlah 63, sehingga data kelima 17.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "4b5625cc6138850258ab3fd32f44549f3026d83b1de37421e3daa761c991d3ec",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323042",
+          "question_id": "80824",
+          "option_text": "18",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323044",
+          "question_id": "80824",
+          "option_text": "16",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323046",
+          "question_id": "80824",
+          "option_text": "17",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323048",
+          "question_id": "80824",
+          "option_text": "19",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 57,
+      "question_id": 80824,
+      "fingerprint": "4b5625cc6138850258ab3fd32f44549f3026d83b1de37421e3daa761c991d3ec",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80826",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam tabel, nilai 10 diperoleh 2 anak dan nilai 12 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+      "explanation": "Jumlah nilai 2 × 10 + 3 × 12 = 56. Bagi jumlah anak 5, hasilnya 56/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "858dc0ccb78c31fcb521612ed34860000b6518681bd79d27130cd12f56fb6865",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323050",
+          "question_id": "80826",
+          "option_text": "56/5",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "323052",
+          "question_id": "80826",
+          "option_text": "66/5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323054",
+          "question_id": "80826",
+          "option_text": "51/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "323056",
+          "question_id": "80826",
+          "option_text": "61/5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 58,
+      "question_id": 80826,
+      "fingerprint": "858dc0ccb78c31fcb521612ed34860000b6518681bd79d27130cd12f56fb6865",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80828",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 7 kartu merah dan 9 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 7 hasil merah dari 16 kartu yang sama mungkin. Bagiannya 7/16 = 7/16.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "6caffe173c8188f968460896270c9ae7a9fbd2d77135bcce7c89ef73797dfe5b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323058",
+          "question_id": "80828",
+          "option_text": "23/16",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323060",
+          "question_id": "80828",
+          "option_text": "9/16",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323062",
+          "question_id": "80828",
+          "option_text": "7/16",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323064",
+          "question_id": "80828",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 59,
+      "question_id": 80828,
+      "fingerprint": "6caffe173c8188f968460896270c9ae7a9fbd2d77135bcce7c89ef73797dfe5b",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "existing": {
+      "id": "80830",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada 16 anak membaca masing-masing 5 halaman. Ada pula 24 anak lain. Jika rata-rata seluruh 40 anak adalah 11 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+      "explanation": "Total seluruh halaman 11 × 40. Kurangi 16 × 5 halaman kelompok pertama. Sisa 360 halaman milik kelompok kedua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "95407d7db49e36e6e0e8d73233e688267d9b62165407b448e83c8513ed5e9de0",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "323066",
+          "question_id": "80830",
+          "option_text": "376 halaman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323068",
+          "question_id": "80830",
+          "option_text": "355 halaman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323070",
+          "question_id": "80830",
+          "option_text": "365 halaman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "323072",
+          "question_id": "80830",
+          "option_text": "360 halaman",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/matematika/08-data-serta-peluang-sederhana",
+      "number": 60,
+      "question_id": 80830,
+      "fingerprint": "95407d7db49e36e6e0e8d73233e688267d9b62165407b448e83c8513ed5e9de0",
+      "content_version": 1,
+      "source_subject": "matematika",
+      "target_subject": "matematika",
+      "target_grade": "sd_6",
+      "target_material": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A berisi 4 peserta dengan rata-rata nilai 7. Kelompok B berisi 6 peserta dengan rata-rata 12. Semua nilai tepat, bukan pembulatan. Pertanyaan perubahan kelompok dimulai dari data awal kecuali disebutkan lain.\n\nJumlah seluruh nilai A dan B?",
+    "answer": "100",
+    "wrong": [
+      "19",
+      "95",
+      "120"
+    ],
+    "explanation": "A 4×7=28 dan B 6×12=72, total 100.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 1,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A berisi 4 peserta dengan rata-rata nilai 7. Kelompok B berisi 6 peserta dengan rata-rata 12. Semua nilai tepat, bukan pembulatan. Pertanyaan perubahan kelompok dimulai dari data awal kecuali disebutkan lain.\n\nRata-rata gabungan?",
+    "answer": "10",
+    "wrong": [
+      "19/2",
+      "12",
+      "7"
+    ],
+    "explanation": "Total 100 dibagi 10 peserta=10.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A berisi 4 peserta dengan rata-rata nilai 7. Kelompok B berisi 6 peserta dengan rata-rata 12. Semua nilai tepat, bukan pembulatan. Pertanyaan perubahan kelompok dimulai dari data awal kecuali disebutkan lain.\n\nSeorang peserta baru ditambah agar rata-rata 11 peserta menjadi 11. Nilainya harus berapa?",
+    "answer": "21",
+    "wrong": [
+      "11",
+      "10",
+      "20"
+    ],
+    "explanation": "Total baru 121; peserta baru bernilai 121−100=21.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A berisi 4 peserta dengan rata-rata nilai 7. Kelompok B berisi 6 peserta dengan rata-rata 12. Semua nilai tepat, bukan pembulatan. Pertanyaan perubahan kelompok dimulai dari data awal kecuali disebutkan lain.\n\nMengapa(7+12)/2 tidak memberi rata-rata gabungan yang tepat?",
+    "answer": "jumlah anggota kedua kelompok tidak sama",
+    "wrong": [
+      "rata-rata tidak dapat dijumlah pada keadaan apa pun",
+      "semua nilai peserta wajib sama",
+      "angka 12 selalu harus dibuang"
+    ],
+    "explanation": "Rata-rata tiap kelompok harus diberi bobot sesuai banyak anggotanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A berisi 4 peserta dengan rata-rata nilai 7. Kelompok B berisi 6 peserta dengan rata-rata 12. Semua nilai tepat, bukan pembulatan. Pertanyaan perubahan kelompok dimulai dari data awal kecuali disebutkan lain.\n\nDari kelompok B seorang bernilai 17 keluar. Rata-rata lima peserta B tersisa?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Jumlah B 72 dikurangi 17 menjadi 55;55/5=11.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel frekuensi mempunyai nilai 2 sebanyak 3 kali, nilai 4 sebanyak 2 kali, nilai 6 sebanyak 5 kali. Frekuensi berarti banyak kemunculan. Median untuk jumlah data genap adalah rata-rata dua data tengah setelah diurutkan.\n\nBanyak data?",
+    "answer": "10 data",
+    "wrong": [
+      "3 data",
+      "12 data",
+      "30 data"
+    ],
+    "explanation": "3+2+5=10, bukan jumlah nilai yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel frekuensi mempunyai nilai 2 sebanyak 3 kali, nilai 4 sebanyak 2 kali, nilai 6 sebanyak 5 kali. Frekuensi berarti banyak kemunculan. Median untuk jumlah data genap adalah rata-rata dua data tengah setelah diurutkan.\n\nRata-rata?",
+    "answer": "4,4",
+    "wrong": [
+      "4",
+      "5",
+      "8,8"
+    ],
+    "explanation": "Jumlah berbobot 2×3+4×2+6×5=44;44/10=4,4.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel frekuensi mempunyai nilai 2 sebanyak 3 kali, nilai 4 sebanyak 2 kali, nilai 6 sebanyak 5 kali. Frekuensi berarti banyak kemunculan. Median untuk jumlah data genap adalah rata-rata dua data tengah setelah diurutkan.\n\nMedian?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "2"
+    ],
+    "explanation": "Data ke 5 bernilai 4 dan ke 6 bernilai 6. Rata-ratanya 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel frekuensi mempunyai nilai 2 sebanyak 3 kali, nilai 4 sebanyak 2 kali, nilai 6 sebanyak 5 kali. Frekuensi berarti banyak kemunculan. Median untuk jumlah data genap adalah rata-rata dua data tengah setelah diurutkan.\n\nModus?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "4",
+      "2"
+    ],
+    "explanation": "Nilai 6 paling sering muncul, yakni 5 kali.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel frekuensi mempunyai nilai 2 sebanyak 3 kali, nilai 4 sebanyak 2 kali, nilai 6 sebanyak 5 kali. Frekuensi berarti banyak kemunculan. Median untuk jumlah data genap adalah rata-rata dua data tengah setelah diurutkan.\n\nJangkauan?",
+    "answer": "4",
+    "wrong": [
+      "10",
+      "5",
+      "6"
+    ],
+    "explanation": "Nilai terbesar 6 dikurangi terkecil 2 sama dengan 4.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nPeluang kedua bola merah?",
+    "answer": "1/5",
+    "wrong": [
+      "1/4",
+      "1/2",
+      "2/5"
+    ],
+    "explanation": "Tiga dari enam untuk pertama, lalu dua dari lima untuk kedua:6/30=1/5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nPeluang sedikitnya satu bola biru?",
+    "answer": "3/5",
+    "wrong": [
+      "2/5",
+      "1/3",
+      "4/5"
+    ],
+    "explanation": "Tanpa biru berarti dua dari 4 bola nonbiru:4/6×3/5=2/5. Peluang komplemennya 3/5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nPeluang warna kedua bola berbeda?",
+    "answer": "11/15",
+    "wrong": [
+      "4/15",
+      "2/3",
+      "3/5"
+    ],
+    "explanation": "Sama warna: merah 6/30 dan biru 2/30, total 4/15. Berbeda 1−4/15=11/15.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nPeluang salah satu dari dua bola hijau?",
+    "answer": "1/3",
+    "wrong": [
+      "1/6",
+      "2/5",
+      "1/2"
+    ],
+    "explanation": "Hijau hanya satu; urutan mengandung hijau ada 10 dari 30, jadi 1/3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nJika bola pertamadikembalikan sebelum ambil kedua, peluang keduanya merah?",
+    "answer": "1/4",
+    "wrong": [
+      "1/5",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Setiap pengambilan peluang merah 1/2; hasil 1/2×1/2=1/4.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang jumlah kedua hasil 7?",
+    "answer": "1/6",
+    "wrong": [
+      "1/12",
+      "1/3",
+      "7/36"
+    ],
+    "explanation": "Enam pasangan:1/6,2/5,3/4,4/3,5/2,6/1 dari 36.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang hasil kali kedua angka genap?",
+    "answer": "3/4",
+    "wrong": [
+      "1/2",
+      "1/4",
+      "5/6"
+    ],
+    "explanation": "Produk ganjil hanya jika keduanya ganjil, peluang 1/4. Komplemennya 3/4.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang selisih kedua hasil tepat 1?",
+    "answer": "5/18",
+    "wrong": [
+      "5/36",
+      "1/6",
+      "1/3"
+    ],
+    "explanation": "Ada 10 pasangan bertetangga dua arah, jadi 10/36=5/18.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang sedikitnya satu hasil 6?",
+    "answer": "11/36",
+    "wrong": [
+      "1/3",
+      "1/6",
+      "1/36"
+    ],
+    "explanation": "Lempar pertama 6 ada 6 pasangan, kedua 6 ada 6, pasangan 6/6 terhitung dua kali; total 11.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang satu hasil genap dan satu ganjil?",
+    "answer": "1/2",
+    "wrong": [
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "explanation": "Genap-ganjil 9 pasangan dan ganjil-genap 9, total 18/36.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data panjang dalam cm adalah 4,5,5,6,30. Semua angka dipertahankan saat menghitung data awal. Pertanyaan penghapusan atau penggantian selalu mulai dari data awal, bukan hasil pertanyaan sebelumnya.\n\nRata-rata data awal?",
+    "answer": "10 cm",
+    "wrong": [
+      "5 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "explanation": "Jumlah kelima ukuran 50 cm. Rata-rata adalah 50/5=10 cm, bukan nilai tengah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data panjang dalam cm adalah 4,5,5,6,30. Semua angka dipertahankan saat menghitung data awal. Pertanyaan penghapusan atau penggantian selalu mulai dari data awal, bukan hasil pertanyaan sebelumnya.\n\nMedian data awal?",
+    "answer": "5 cm",
+    "wrong": [
+      "10 cm",
+      "6 cm",
+      "4 cm"
+    ],
+    "explanation": "Data terurut sudah diberikan; yang ketiga 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data panjang dalam cm adalah 4,5,5,6,30. Semua angka dipertahankan saat menghitung data awal. Pertanyaan penghapusan atau penggantian selalu mulai dari data awal, bukan hasil pertanyaan sebelumnya.\n\nJika 30 dikeluarkan, rata-rata empat data tersisa?",
+    "answer": "5 cm",
+    "wrong": [
+      "4 cm",
+      "6 cm",
+      "10 cm"
+    ],
+    "explanation": "Setelah 30 dikeluarkan, tersisa 4,5,5,6. Jumlah 20 dibagi empat data memberi 5 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data panjang dalam cm adalah 4,5,5,6,30. Semua angka dipertahankan saat menghitung data awal. Pertanyaan penghapusan atau penggantian selalu mulai dari data awal, bukan hasil pertanyaan sebelumnya.\n\nJika 30 diganti 10, rata-rata lima data baru?",
+    "answer": "6 cm",
+    "wrong": [
+      "5 cm",
+      "8 cm",
+      "10 cm"
+    ],
+    "explanation": "Mengganti 30 dengan 10 membuat jumlah 4+5+5+6+10=30. Rata-ratanya 30/5=6 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data panjang dalam cm adalah 4,5,5,6,30. Semua angka dipertahankan saat menghitung data awal. Pertanyaan penghapusan atau penggantian selalu mulai dari data awal, bukan hasil pertanyaan sebelumnya.\n\nApa yang keliru pada “rata-rata 10 berarti setiap data minimal 10”?",
+    "answer": "rata-rata tidak menetapkan batas bawah semua anggota",
+    "wrong": [
+      "setiap rata-rata selalu sama dengan data terkecil",
+      "semua data harus diganti menjadi 10",
+      "angka 30 tidak boleh dipakai sama sekali"
+    ],
+    "explanation": "Empat nilai 4,5,5,6 berada di bawah 10 meskipun rata-rata 10.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram batang rekaan menunjukkan P 40 benda dan Q 50 benda. Sumbu vertikal dimulai 35 bukan nol, sehingga tinggi batang yang tampak setara 5 dan 15 satuan. Pembaca harus membedakan tinggi gambar yang terpotong dari jumlah asli.\n\nSelisih jumlah Q dan P?\n[GAMBAR: sumbu-terpotong.png]",
+    "answer": "10 benda",
+    "wrong": [
+      "15 benda",
+      "5 benda",
+      "30 benda"
+    ],
+    "explanation": "50−40=10 benda, bukan selisih rasio tinggi gambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 6,
+      "line": 32
+    },
+    "new_images": {
+      "sumbu-terpotong.png": "/www/wwwroot/study/scripts/sd6_stage1/images/sumbu-terpotong.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram batang rekaan menunjukkan P 40 benda dan Q 50 benda. Sumbu vertikal dimulai 35 bukan nol, sehingga tinggi batang yang tampak setara 5 dan 15 satuan. Pembaca harus membedakan tinggi gambar yang terpotong dari jumlah asli.\n\nKenaikan jumlah P ke Qsebagai persen jumlah P?",
+    "answer": "25%",
+    "wrong": [
+      "20%",
+      "50%",
+      "200%"
+    ],
+    "explanation": "Kenaikan 10 dari 40 setara 25%.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram batang rekaan menunjukkan P 40 benda dan Q 50 benda. Sumbu vertikal dimulai 35 bukan nol, sehingga tinggi batang yang tampak setara 5 dan 15 satuan. Pembaca harus membedakan tinggi gambar yang terpotong dari jumlah asli.\n\nTinggi batang tampak Q berapa kali tinggi tampak P pada sumbu terpotong?",
+    "answer": "3",
+    "wrong": [
+      "5/4",
+      "2",
+      "10"
+    ],
+    "explanation": "Tinggi 15 dibagi 5=3. Ini rasio gambar setelah pemotongan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram batang rekaan menunjukkan P 40 benda dan Q 50 benda. Sumbu vertikal dimulai 35 bukan nol, sehingga tinggi batang yang tampak setara 5 dan 15 satuan. Pembaca harus membedakan tinggi gambar yang terpotong dari jumlah asli.\n\nApakah jumlah Q tiga kali P?",
+    "answer": "tidak, rasio jumlah sebenarnya 50:40=5:4",
+    "wrong": [
+      "ya, karena tinggi tampak 15:5",
+      "ya, karena selisih 10",
+      "tidak, karena kedua jumlah sama"
+    ],
+    "explanation": "Sumbu terpotong dapat memperbesar kesan perbandingan tinggi.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diagram batang rekaan menunjukkan P 40 benda dan Q 50 benda. Sumbu vertikal dimulai 35 bukan nol, sehingga tinggi batang yang tampak setara 5 dan 15 satuan. Pembaca harus membedakan tinggi gambar yang terpotong dari jumlah asli.\n\nJika digambar dari nol dengan 1 cm untuk 10 benda, selisih tinggi kedua batang?",
+    "answer": "1 cm",
+    "wrong": [
+      "3 cm",
+      "10 cm",
+      "2 cm"
+    ],
+    "explanation": "P 4 cm dan Q 5 cm, selisih 1 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nBanyak anggota kedua klub sekaligus?",
+    "answer": "5 murid",
+    "wrong": [
+      "3 murid",
+      "7 murid",
+      "6 murid"
+    ],
+    "explanation": "12+11−18=5 orang terhitung pada kedua kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nBanyak yang hanya klub A?",
+    "answer": "7 murid",
+    "wrong": [
+      "12 murid",
+      "5 murid",
+      "6 murid"
+    ],
+    "explanation": "12 dikurangi 5 yang juga B, tersisa 7.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nBanyak yang hanya klub B?",
+    "answer": "6 murid",
+    "wrong": [
+      "11 murid",
+      "5 murid",
+      "7 murid"
+    ],
+    "explanation": "11 dikurangi 5 yang juga A, tersisa 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nBanyak yang tak ikut keduanya?",
+    "answer": "2 murid",
+    "wrong": [
+      "5 murid",
+      "3 murid",
+      "0 murid"
+    ],
+    "explanation": "Sedikitnya satu klub diikuti 18 dari 20 murid. Yang tidak mengikuti kedua klub ada 20−18=2.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nPeluang terpilih murid yang ikut kedua klub?",
+    "answer": "1/4",
+    "wrong": [
+      "1/5",
+      "1/2",
+      "3/5"
+    ],
+    "explanation": "Ada 5 dari 20 murid, jadi 1/4.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nPeluang merah pada cara I?",
+    "answer": "5/8",
+    "wrong": [
+      "2/3",
+      "1/2",
+      "3/4"
+    ],
+    "explanation": "Setengah×1/2 ditambah setengah×3/4=1/4+3/8=5/8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nPeluang merah pada cara II?",
+    "answer": "2/3",
+    "wrong": [
+      "5/8",
+      "1/2",
+      "3/4"
+    ],
+    "explanation": "Gabungan 4 merah dari 6 bola memberi 2/3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nJika selalu memilih Q, peluang merah?",
+    "answer": "3/4",
+    "wrong": [
+      "5/8",
+      "2/3",
+      "1/2"
+    ],
+    "explanation": "Q mempunyai 3 merah dari 4 bola.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nJika P dipilih dengan peluang 1/3 dan Q 2/3, peluang merah?",
+    "answer": "2/3",
+    "wrong": [
+      "5/8",
+      "3/4",
+      "1/2"
+    ],
+    "explanation": "1/3×1/2+2/3×3/4=1/6+1/2=2/3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nSelisih peluang merah cara II dengan cara I?",
+    "answer": "1/24",
+    "wrong": [
+      "1/8",
+      "1/12",
+      "1/6"
+    ],
+    "explanation": "2/3−5/8=16/24−15/24=1/24.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Representasi data, rata-rata sebagai pendalaman, ukuran pemusatan, peluang awal dan batas sampel.",
+      "authoring_file": "scripts/sd6_stage1/matematika-08.txt",
+      "authoring_file_sha256": "399fd5325c6f9a6dd11236dc9932b6d4f74fc2241e0b377112407fe7d1fd44ba",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

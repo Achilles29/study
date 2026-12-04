@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhat does Lina propose?",
+    "answer": "A quiet period after lunch",
+    "wrong": [
+      "Closing the room forever",
+      "Removing all books",
+      "Adding a lunch shop"
+    ],
+    "explanation": "Usulan Lina berkaitan waktu tenang, bukan penutupan perpustakaan.",
+    "source_line": 2,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhat evidence does Lina give?",
+    "answer": "Three readers reported difficulty concentrating.",
+    "wrong": [
+      "Every reader completed a survey.",
+      "The room had no visitors.",
+      "All groups stopped reading."
+    ],
+    "explanation": "Alasannya berasal dari tiga pengalaman yang disebut, bukan sensus semua pembaca.",
+    "source_line": 3,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhat need does Arif mention?",
+    "answer": "A place to discuss books",
+    "wrong": [
+      "A new sports field",
+      "More lunch menus",
+      "A larger car park"
+    ],
+    "explanation": "Arif menambahkan kebutuhan kelompok berdiskusi tentang bacaan.",
+    "source_line": 4,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhich phrase signals partial agreement?",
+    "answer": "I agree ... but ...",
+    "wrong": [
+      "Could we as an address",
+      "Yesterday as a name",
+      "After lunch as a person"
+    ],
+    "explanation": "Konstruksi itu menerima satu kebutuhan sambil menambahkan pertimbangan lain.",
+    "source_line": 5,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhat does Arif suggest trying?",
+    "answer": "Separate quiet and discussion times",
+    "wrong": [
+      "One rule allowing noise all day",
+      "No reading at all",
+      "A permanent ban on every group"
+    ],
+    "explanation": "Usul membagi waktu mencoba menampung dua kebutuhan.",
+    "source_line": 6,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhich sentence expresses Lina's opinion rather than her reported evidence?",
+    "answer": "The room should have a quiet period.",
+    "wrong": [
+      "Three readers spoke yesterday.",
+      "Conversation was mentioned.",
+      "The exchange includes two speakers."
+    ],
+    "explanation": "Kata should menandai rekomendasi kebijakan, berbeda dari catatan keterangan.",
+    "source_line": 7,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhich summary avoids misrepresenting Arif?",
+    "answer": "He accepts the need for quiet and proposes time for discussion too.",
+    "wrong": [
+      "He wants readers to stop concentrating.",
+      "He rejects every quiet period.",
+      "He says no one likes books."
+    ],
+    "explanation": "Arif tidak menolak tujuan Lina; ia menawarkan pengaturan untuk kebutuhan tambahan.",
+    "source_line": 8,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhat limits Lina's evidence?",
+    "answer": "Three reports do not establish every reader's preference.",
+    "wrong": [
+      "Readers cannot report difficulties.",
+      "Opinions never need reasons.",
+      "Three means all visitors."
+    ],
+    "explanation": "Keterangan kelompok kecil berguna sebagai petunjuk, tetapi belum mewakili seluruh pengguna.",
+    "source_line": 9,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhich trial measure best tests Arif's proposal?",
+    "answer": "Whether both quiet readers and discussion groups can use the room satisfactorily",
+    "wrong": [
+      "The speakers' favourite colours",
+      "Only the number of posters",
+      "The length of the rule's title"
+    ],
+    "explanation": "Evaluasi perlu menguji dua kebutuhan yang menjadi dasar kompromi.",
+    "source_line": 10,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lina: I think the reading room should have a quiet period after lunch. Yesterday, three readers said conversation made it hard to concentrate.\nArif: I agree that readers need quiet, but groups also need somewhere to discuss books. Could we try a quiet half-hour followed by a discussion period?\n\nWhich response challenges the idea respectfully?",
+    "answer": "Could we also ask readers who visit at other times before deciding?",
+    "wrong": [
+      "You are a bad person for wanting quiet.",
+      "Only my friends may answer.",
+      "Anyone who disagrees should leave."
+    ],
+    "explanation": "Pertanyaan kunci memeriksa cakupan bukti tanpa menyerang pribadi.",
+    "source_line": 11,
+    "testlet": "quiet"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhat does Nadia want to add?",
+    "answer": "Another refill tap",
+    "wrong": [
+      "A new classroom",
+      "A bus stop",
+      "More rubbish bins"
+    ],
+    "explanation": "Usul Nadia menambah titik isi ulang untuk mengurangi antrean.",
+    "source_line": 13,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhen is the queue long?",
+    "answer": "At break",
+    "wrong": [
+      "Only after midnight",
+      "During a holiday not mentioned",
+      "Every Sunday evening"
+    ],
+    "explanation": "Waktu antrean yang disebut adalah jam istirahat.",
+    "source_line": 14,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhat problem does Bima mention?",
+    "answer": "The existing tap is sometimes closed for servicing.",
+    "wrong": [
+      "There is no tap anywhere.",
+      "No one uses water.",
+      "All pupils have left."
+    ],
+    "explanation": "Bima mempertanyakan ketersediaan operasi titik yang sudah ada.",
+    "source_line": 15,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhat does “might” communicate?",
+    "answer": "A possibility, not a guaranteed result",
+    "wrong": [
+      "A completed event",
+      "An exact measurement",
+      "A command without conditions"
+    ],
+    "explanation": "Modal might membatasi kepastian manfaat penambahan keran.",
+    "source_line": 16,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhat is Bima's first proposed step?",
+    "answer": "Record queue times and tap availability",
+    "wrong": [
+      "Buy every available tap immediately",
+      "Stop all maintenance",
+      "Ignore the queue"
+    ],
+    "explanation": "Pengamatan proses diusulkan sebelum memilih tindakan lebih lanjut.",
+    "source_line": 17,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nHow does Bima's reply relate to Nadia's idea?",
+    "answer": "It adds a factor to investigate before deciding.",
+    "wrong": [
+      "It denies that queues exist.",
+      "It changes the topic to reading.",
+      "It guarantees no extra tap is useful."
+    ],
+    "explanation": "Jawaban tidak menolak kemungkinan manfaat, tetapi menambah syarat penilaian.",
+    "source_line": 18,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhich argument is strongest from the available information?",
+    "answer": "Queue length may reflect both capacity and operating time.",
+    "wrong": [
+      "A second tap will certainly end every queue.",
+      "Servicing proves no one needs water.",
+      "One long queue proves the exact cause."
+    ],
+    "explanation": "Dua faktor yang disebut perlu diperiksa sebelum menyatakan satu penyebab atau solusi pasti.",
+    "source_line": 19,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhich paraphrase would be a straw man of Bima's view?",
+    "answer": "Bima wants pupils to have no refill service.",
+    "wrong": [
+      "Bima asks for observation.",
+      "Bima notes temporary closure.",
+      "Bima says an extra tap might help."
+    ],
+    "explanation": "Bima meminta kajian, bukan menghendaki penghentian seluruh layanan.",
+    "source_line": 20,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhich evidence would most support Nadia's proposal?",
+    "answer": "Long queues persist even when the existing tap works normally and demand is recorded.",
+    "wrong": [
+      "A poster is brightly coloured.",
+      "The tap has a short name.",
+      "One pupil likes two taps."
+    ],
+    "explanation": "Bukti kebutuhan kapasitas saat layanan normal lebih terkait manfaat titik tambahan.",
+    "source_line": 21,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nadia: We should add another refill tap because the queue is long at break.\nBima: A second tap might help, but the present one is often closed while its filter is serviced. We should first record when the queue forms and whether the tap is working.\n\nWhich conclusion preserves uncertainty?",
+    "answer": "Check when and why queues form, then compare repair and added-capacity options.",
+    "wrong": [
+      "Every queue is caused by maintenance.",
+      "A new tap is already approved.",
+      "Recording data will replace all repairs forever."
+    ],
+    "explanation": "Kesimpulan menghubungkan pengamatan dengan penentuan alternatif, bukan mengunci sebab sejak awal.",
+    "source_line": 22,
+    "testlet": "water"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhat advantage does Sari mention?",
+    "answer": "Submitting from home",
+    "wrong": [
+      "No homework ever",
+      "A free phone for everyone",
+      "No deadlines"
+    ],
+    "explanation": "Sari menjelaskan kemudahan lokasi pengumpulan.",
+    "source_line": 24,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhat do Dito and his brother share?",
+    "answer": "One phone",
+    "wrong": [
+      "A school bus",
+      "A library building",
+      "A classroom projector"
+    ],
+    "explanation": "Perangkat yang dipakai bergantian menjadi batas akses mereka.",
+    "source_line": 25,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhen does the difficulty occur?",
+    "answer": "When both deadlines coincide",
+    "wrong": [
+      "Only when there is no homework",
+      "Every time Sari reads",
+      "Only during school holidays"
+    ],
+    "explanation": "Kondisi benturan waktu dinyatakan dengan if.",
+    "source_line": 26,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nDoes Dito reject online homework completely?",
+    "answer": "No, he recognises its benefit and explains an access problem.",
+    "wrong": [
+      "Yes, he says it never helps anyone.",
+      "He says there is no internet anywhere.",
+      "He refuses every possible task."
+    ],
+    "explanation": "Jawaban mengandung penerimaan manfaat sekaligus keterangan hambatan tertentu.",
+    "source_line": 27,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhich phrase introduces the problem condition?",
+    "answer": "If both deadlines are at the same time",
+    "wrong": [
+      "It works well as a title",
+      "From home as a name",
+      "My brother as a date"
+    ],
+    "explanation": "If memperkenalkan keadaan yang membuat penggunaan perangkat berbenturan.",
+    "source_line": 28,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhich solution does Dito suggest?",
+    "answer": "A wider time window or another submission method",
+    "wrong": [
+      "A ban on his brother's study",
+      "Removing all homework records",
+      "Making every deadline earlier"
+    ],
+    "explanation": "Usul menanggapi keterbatasan waktu akses, bukan menghapus tujuan belajar.",
+    "source_line": 29,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhich inference is supported?",
+    "answer": "A task can be convenient for some users while creating a timing barrier for others.",
+    "wrong": [
+      "Every pupil has a separate phone.",
+      "Dito cannot learn any subject.",
+      "Sari's experience proves no one has barriers."
+    ],
+    "explanation": "Dua pengalaman berbeda memperlihatkan manfaat dan hambatan yang dapat berjalan bersama.",
+    "source_line": 30,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhich response addresses the reason Dito gives?",
+    "answer": "Let's check shared-device access before fixing a single narrow deadline.",
+    "wrong": [
+      "You dislike learning because you share a phone.",
+      "Everyone should submit at the exact same minute.",
+      "Your brother's work does not count."
+    ],
+    "explanation": "Tanggapan kunci menanggapi kendala yang dinyatakan tanpa menebak motivasi atau merendahkan pengguna.",
+    "source_line": 31,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhich claim is stronger than the evidence allows?",
+    "answer": "Online homework is equally accessible to every pupil.",
+    "wrong": [
+      "Sari finds it convenient.",
+      "Dito shares a device.",
+      "Coinciding deadlines can cause waiting."
+    ],
+    "explanation": "Teks hanya memberi pengalaman tertentu dan justru menunjukkan akses yang tidak seragam.",
+    "source_line": 32,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sari: Online homework is convenient because I can submit it from home.\nDito: It works well for me too, but my brother and I share one phone. If both deadlines are at the same time, one of us has to wait. Could the teacher allow a wider submission window or another method?\n\nWhat is the best shared goal for the discussion?",
+    "answer": "Keep workable submission while reducing avoidable access barriers.",
+    "wrong": [
+      "Choose one speaker to blame.",
+      "Make devices a reward for agreeing.",
+      "Remove all ways to submit."
+    ],
+    "explanation": "Tujuan gabungan mempertahankan fungsi tugas sambil memperbaiki hambatan pelaksanaannya.",
+    "source_line": 33,
+    "testlet": "phones"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhat benefit does Riko describe?",
+    "answer": "Dividing tasks can save time.",
+    "wrong": [
+      "Every member learns the same way automatically.",
+      "No checking is needed.",
+      "Reports never require charts."
+    ],
+    "explanation": "Manfaat yang diklaim berkaitan pembagian tugas dan efisiensi waktu.",
+    "source_line": 35,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhat mismatch occurred in the report?",
+    "answer": "Weekly chart totals and daily totals in the explanation",
+    "wrong": [
+      "Two identical titles",
+      "A missing classroom",
+      "Different colours of the same unit only"
+    ],
+    "explanation": "Kesalahan terletak pada satuan waktu data yang tidak konsisten.",
+    "source_line": 36,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhat result does Maya report?",
+    "answer": "The message was confusing despite quick completion.",
+    "wrong": [
+      "The report won a prize.",
+      "Every part was correct.",
+      "No work was submitted."
+    ],
+    "explanation": "Maya membedakan kecepatan selesai dari kejelasan hasil.",
+    "source_line": 37,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhat does “but” mark in Maya's first sentence?",
+    "answer": "A limitation added to partial agreement",
+    "wrong": [
+      "A new character's name",
+      "A finished measurement",
+      "A rule about dates"
+    ],
+    "explanation": "Maya menerima manfaat pembagian sambil mengingatkan kebutuhan pemeriksaan integrasi.",
+    "source_line": 38,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhich revision addresses the actual problem?",
+    "answer": "Use consistent time units in the chart and explanation.",
+    "wrong": [
+      "Add more team members without checking.",
+      "Change only the cover colour.",
+      "Remove the date from every source."
+    ],
+    "explanation": "Penyamaan unit menanggapi penyebab kebingungan yang disebut.",
+    "source_line": 39,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhat does “the parts” refer to?",
+    "answer": "Different sections prepared by group members",
+    "wrong": [
+      "All classroom desks",
+      "Two unrelated reports",
+      "Only the chart's colours"
+    ],
+    "explanation": "Rujukan menunjuk bagian tugas yang dibagi lalu perlu dirangkai.",
+    "source_line": 40,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhich conclusion best combines the views?",
+    "answer": "Division can improve speed, while integration checks protect clarity.",
+    "wrong": [
+      "Fast completion proves every part fits.",
+      "Group work never saves time.",
+      "Charts should be forbidden in all reports."
+    ],
+    "explanation": "Kesimpulan mengakui manfaat sekaligus kebutuhan pengendalian mutu yang didukung pengalaman.",
+    "source_line": 41,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhich response distorts Maya's argument?",
+    "answer": "Maya says members should never divide tasks.",
+    "wrong": [
+      "Maya wants matching units.",
+      "Maya notes a past inconsistency.",
+      "Maya values a final check."
+    ],
+    "explanation": "Maya tidak menolak pembagian; ia meminta pemeriksaan hubungan antarbagian.",
+    "source_line": 42,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhich further evidence would test the proposed improvement?",
+    "answer": "Whether readers interpret the revised chart and explanation consistently",
+    "wrong": [
+      "How many files the group owns",
+      "The printer's brand",
+      "The colour of the meeting room"
+    ],
+    "explanation": "Evaluasi menilai apakah revisi mengurangi kebingungan pembaca sesuai masalah awal.",
+    "source_line": 43,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Riko: Group work saves time because members can divide tasks.\nMaya: Division helps, but we should still check how the parts fit together. In our last report, the chart used weekly totals while the explanation described daily totals. We finished quickly, but our message was confusing.\n\nWhat hidden assumption in Riko's statement does Maya question?",
+    "answer": "That finishing separate parts quickly is enough for a successful whole",
+    "wrong": [
+      "That tasks can sometimes be divided",
+      "That people can work together",
+      "That a report may have several sections"
+    ],
+    "explanation": "Maya menambahkan bahwa keberhasilan keseluruhan membutuhkan kesesuaian, bukan kecepatan tiap bagian saja.",
+    "source_line": 44,
+    "testlet": "teamwork"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhat criterion does Ari emphasise?",
+    "answer": "Price",
+    "wrong": [
+      "Colour",
+      "Seat material",
+      "Driver's hobby"
+    ],
+    "explanation": "Ari mengutamakan biaya tiket sebagai dasar pilihan awal.",
+    "source_line": 46,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhen does the entry slot start?",
+    "answer": "Ten",
+    "wrong": [
+      "Nine",
+      "Eleven",
+      "Nine-thirty"
+    ],
+    "explanation": "Waktu masuk ditetapkan pukul sepuluh.",
+    "source_line": 47,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhat arrival is scheduled for Q?",
+    "answer": "Nine-thirty",
+    "wrong": [
+      "Eleven-thirty",
+      "Noon",
+      "Eight"
+    ],
+    "explanation": "Q dijadwalkan tiba setengah jam sebelum slot mulai.",
+    "source_line": 48,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhy is P's arrival range relevant?",
+    "answer": "It includes times after the entry slot starts.",
+    "wrong": [
+      "It guarantees arrival before nine.",
+      "It changes the exhibition's address.",
+      "It gives the return fare."
+    ],
+    "explanation": "Rentang hingga sebelas menunjukkan risiko tidak tiba sebelum pukul sepuluh.",
+    "source_line": 49,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nDoes Lala say cost is unimportant?",
+    "answer": "No, she adds timing risk to cost.",
+    "wrong": [
+      "Yes, she rejects every price comparison.",
+      "She gives no reason.",
+      "She says Q is free."
+    ],
+    "explanation": "Ungkapan cost matters menunjukkan penerimaan satu kriteria sebelum menambah kriteria lain.",
+    "source_line": 50,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhich word best describes Lala's approach?",
+    "answer": "Weighing alternatives",
+    "wrong": [
+      "Ignoring evidence",
+      "Changing the topic",
+      "Reporting a completed journey"
+    ],
+    "explanation": "Lala membandingkan biaya dan ketidakpastian waktu sebelum perjalanan diputuskan.",
+    "source_line": 51,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhich choice is most consistent with the stated priority of reaching the slot?",
+    "answer": "Consider Q's earlier scheduled arrival while checking reliability and total cost.",
+    "wrong": [
+      "Assume the cheapest bus always meets the slot.",
+      "Treat P's latest arrival as nine.",
+      "Ignore the entry time entirely."
+    ],
+    "explanation": "Q lebih selaras dengan waktu sasaran, tetapi jadwal bukan jaminan mutlak tanpa pemeriksaan kondisi.",
+    "source_line": 52,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhich claim would go beyond the information?",
+    "answer": "Q can never be delayed.",
+    "wrong": [
+      "Q has a scheduled arrival.",
+      "P has a range of arrival times.",
+      "The entry begins at ten."
+    ],
+    "explanation": "Jadwal kedatangan tidak membuktikan tidak ada kemungkinan keterlambatan.",
+    "source_line": 53,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhat additional information would improve the comparison?",
+    "answer": "Past reliability and any costs of missing the entry slot",
+    "wrong": [
+      "The buses' advertising slogans",
+      "The number of letters in their names",
+      "The driver's favourite music only"
+    ],
+    "explanation": "Informasi tersebut berkaitan dengan ketidakpastian dan konsekuensi yang menjadi alasan Lala.",
+    "source_line": 54,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ari: We should choose the cheapest bus for the exhibition trip.\nLala: Cost matters, but Bus P's arrival time is between nine and eleven. Our entry slot starts at ten. Bus Q costs more but is scheduled to arrive at nine-thirty. We should compare the chance of missing the slot as well as the fare.\n\nWhich summary preserves the disagreement accurately?",
+    "answer": "Ari prioritises fare; Lala wants fare assessed together with arrival risk.",
+    "wrong": [
+      "Ari wants to cancel the trip.",
+      "Lala says transport prices do not exist.",
+      "Both agree to ignore the exhibition schedule."
+    ],
+    "explanation": "Ringkasan membedakan penekanan kriteria tanpa menambahkan penolakan atau kesepakatan yang tidak ada.",
+    "source_line": 55,
+    "testlet": "transport"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhat does the writer support?",
+    "answer": "Repeated use with care",
+    "wrong": [
+      "Buying every new trend",
+      "Stopping all drinking",
+      "Throwing bottles away daily"
+    ],
+    "explanation": "Dukungan diarahkan pada pemakaian berulang yang nyata.",
+    "source_line": 57,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhat behaviour does the writer question?",
+    "answer": "Buying a new bottle for every trend",
+    "wrong": [
+      "Keeping a bottle usable",
+      "Repairing an item",
+      "Looking after belongings"
+    ],
+    "explanation": "Pembelian berulang karena tren dapat melemahkan manfaat pemakaian ulang.",
+    "source_line": 58,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhat should the campaign include?",
+    "answer": "Care and repair",
+    "wrong": [
+      "Shopping only",
+      "A ban on all questions",
+      "No practical information"
+    ],
+    "explanation": "Usul kampanye melampaui pembelian barang baru.",
+    "source_line": 59,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhat function does “therefore” serve?",
+    "answer": "It links the recommendation to the reasons before it.",
+    "wrong": [
+      "It introduces an unrelated place.",
+      "It lists all possible impacts.",
+      "It changes the topic to weather."
+    ],
+    "explanation": "Penghubung menunjukkan simpulan atau tindakan yang ditarik dari alasan sebelumnya.",
+    "source_line": 60,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhat condition limits the writer's support?",
+    "answer": "The bottles should actually be used repeatedly.",
+    "wrong": [
+      "They must always be new.",
+      "They must be the most expensive.",
+      "They must match every trend."
+    ],
+    "explanation": "Dukungan bersyarat menekankan perilaku pemakaian, bukan label produk saja.",
+    "source_line": 61,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhat information is absent?",
+    "answer": "A complete environmental-impact calculation",
+    "wrong": [
+      "The campaign recommendation",
+      "The concern about trends",
+      "The value of care"
+    ],
+    "explanation": "Penutup secara eksplisit membatasi jenis bukti yang tersedia.",
+    "source_line": 62,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhich conclusion stays within the argument?",
+    "answer": "A reuse campaign should address how items are used and maintained.",
+    "wrong": [
+      "Every reusable bottle is better in every condition.",
+      "Every purchase is always harmful.",
+      "Repair has no relation to useful life."
+    ],
+    "explanation": "Argumen menilai praktik penggunaan tanpa bukti untuk klaim universal semua dampak.",
+    "source_line": 63,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhich evidence would most strengthen the practical recommendation?",
+    "answer": "Records showing how long pupils keep and use their bottles",
+    "wrong": [
+      "A famous person's favourite colour",
+      "The longest product name",
+      "Only the number of launch photos"
+    ],
+    "explanation": "Data umur dan pola pemakaian berkaitan langsung dengan alasan care and repair.",
+    "source_line": 64,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhich counterpoint should the writer consider fairly?",
+    "answer": "Some damaged bottles may need replacement rather than continued use.",
+    "wrong": [
+      "No item can ever be repaired.",
+      "Trends prove environmental benefits.",
+      "All users have identical needs."
+    ],
+    "explanation": "Kondisi barang merupakan batas relevan agar dukungan pemakaian lama tidak menjadi perintah tanpa pertimbangan fungsi.",
+    "source_line": 65,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A student writes: “Reusable bottles are a sensible option when we actually keep using them. Buying a new bottle for every trend would weaken that benefit. Our campaign should therefore include care and repair, not just another shopping event.” The writer does not provide a full calculation of environmental impacts.\n\nWhich revision would overstate the original position?",
+    "answer": "No pupil should ever replace any bottle for any reason.",
+    "wrong": [
+      "Campaigns can include care.",
+      "Actual use matters.",
+      "Trends can encourage extra purchases."
+    ],
+    "explanation": "Larangan mutlak penggantian jauh lebih luas dari kritik terhadap pembelian karena tren.",
+    "source_line": 66,
+    "testlet": "bottles"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWhat addition is proposed?",
+    "answer": "Translated captions",
+    "wrong": [
+      "Removing all objects",
+      "Cancelling local stories",
+      "Selling every exhibit"
+    ],
+    "explanation": "Usul penulis ialah keterangan terjemahan yang membantu pengunjung memahami cerita.",
+    "source_line": 68,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWho should help check the captions?",
+    "answer": "The makers",
+    "wrong": [
+      "Only the ticket sellers",
+      "People who have never seen the objects",
+      "Only the youngest visitors"
+    ],
+    "explanation": "Pembuat memiliki pengetahuan terkait makna karya yang perlu dijaga.",
+    "source_line": 69,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWho may benefit from translation?",
+    "answer": "Visitors who do not speak the local language",
+    "wrong": [
+      "Only people who already wrote the captions",
+      "Nobody visiting the exhibition",
+      "Only the building owner"
+    ],
+    "explanation": "Terjemahan menjawab hambatan pemahaman bahasa pengunjung tertentu.",
+    "source_line": 70,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWhat two goals does the writer combine?",
+    "answer": "Access and accurate meaning",
+    "wrong": [
+      "Speed and silence only",
+      "Profit and fewer exhibits only",
+      "Larger letters and shorter opening hours"
+    ],
+    "explanation": "Penulis ingin informasi terjangkau tanpa mengubah makna karya.",
+    "source_line": 71,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWhat is the role of the second sentence?",
+    "answer": "To explain why the proposed captions matter",
+    "wrong": [
+      "To announce a completed translation",
+      "To reject all local language",
+      "To list every object"
+    ],
+    "explanation": "Kalimat memberi alasan berdasarkan kemungkinan pengunjung kehilangan pemahaman cerita.",
+    "source_line": 72,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWhich phrase expresses the writer's recommendation?",
+    "answer": "The captions should be checked.",
+    "wrong": [
+      "Visitors may miss stories.",
+      "The objects have makers.",
+      "The exhibition has captions as a topic."
+    ],
+    "explanation": "Should menandai saran tindakan dalam argumen.",
+    "source_line": 73,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWhich reply most constructively extends the idea?",
+    "answer": "Could we also test whether visitors understand the checked captions?",
+    "wrong": [
+      "Translation proves the local language has no value.",
+      "The makers should not be asked.",
+      "All captions must be identical in length."
+    ],
+    "explanation": "Pertanyaan menguji apakah tujuan akses tercapai setelah ketepatan isi diperiksa.",
+    "source_line": 74,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWhich assumption does the recommendation address?",
+    "answer": "Translation can lose meaning unless context is checked.",
+    "wrong": [
+      "Every maker uses the same story.",
+      "Visitors always understand every object.",
+      "A shorter caption is automatically accurate."
+    ],
+    "explanation": "Pemeriksaan oleh pembuat ditujukan pada risiko pergeseran makna saat memperluas akses bahasa.",
+    "source_line": 75,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWhich summary keeps the argument balanced?",
+    "answer": "Add translations for access and verify them with makers to preserve meaning.",
+    "wrong": [
+      "Replace every local story with a popular slogan.",
+      "Keep only the easiest language regardless of meaning.",
+      "Remove all captions to prevent mistakes."
+    ],
+    "explanation": "Ringkasan mempertahankan alasan manfaat dan pengendalian ketepatan.",
+    "source_line": 76,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "I support adding translated captions to the cultural exhibition. Visitors who do not speak the local language may otherwise miss the stories behind the objects. The captions should be checked with the makers so that easier access does not come at the cost of changing the meaning.\n\nWhich evidence is insufficient by itself to prove success?",
+    "answer": "The number of translated captions printed",
+    "wrong": [
+      "Visitor understanding after reading",
+      "Makers' checks of key meanings",
+      "Feedback about confusing wording"
+    ],
+    "explanation": "Banyaknya keluaran tidak membuktikan keterpahaman atau ketepatan makna.",
+    "source_line": 77,
+    "testlet": "festival"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nWhat advantage does the coach mention?",
+    "answer": "A fixed time is easy to remember.",
+    "wrong": [
+      "All members have free evenings.",
+      "Training needs no space.",
+      "A schedule cannot change."
+    ],
+    "explanation": "Alasan awal berkaitan kemudahan mengingat jadwal.",
+    "source_line": 79,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nHow many members have a clash?",
+    "answer": "Four",
+    "wrong": [
+      "Two",
+      "Ten",
+      "All members"
+    ],
+    "explanation": "Nisa menyebut empat anggota dengan pelajaran lain pada waktu itu.",
+    "source_line": 80,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nHow long will the proposed trial last?",
+    "answer": "A month",
+    "wrong": [
+      "A day",
+      "A year",
+      "An hour"
+    ],
+    "explanation": "Pelatih mengusulkan pengujian jadwal selama satu bulan.",
+    "source_line": 81,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nWhat does Nisa ask the group to compare?",
+    "answer": "Two possible sessions",
+    "wrong": [
+      "Every member's grades",
+      "Two unrelated sports rules",
+      "Different team colours"
+    ],
+    "explanation": "Usul diarahkan pada pilihan waktu yang dapat memenuhi kebutuhan anggota.",
+    "source_line": 82,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nHow does the coach respond?",
+    "answer": "By proposing consultation and a trial",
+    "wrong": [
+      "By rejecting every question",
+      "By declaring a final schedule without data",
+      "By cancelling all training"
+    ],
+    "explanation": "Tanggapan membuka pengumpulan masukan dan uji sebelum penetapan lebih lanjut.",
+    "source_line": 83,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nWhich expression softens Nisa's suggestion?",
+    "answer": "Could we compare ...?",
+    "wrong": [
+      "Four members as a name",
+      "At that time as a title",
+      "A month as a command"
+    ],
+    "explanation": "Could we menyampaikan saran sebagai ajakan diskusi, bukan paksaan.",
+    "source_line": 84,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nWhich evaluation would best test the new schedule?",
+    "answer": "Attendance patterns and remaining clashes during the trial",
+    "wrong": [
+      "The number of posters only",
+      "The coach's favourite day alone",
+      "The colours used in the survey"
+    ],
+    "explanation": "Pengujian perlu mengukur hambatan waktu dan partisipasi yang melatarbelakangi usul.",
+    "source_line": 85,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nWhich claim incorrectly broadens Nisa's point?",
+    "answer": "No fixed schedule can ever be useful.",
+    "wrong": [
+      "Four members have a clash.",
+      "Alternative sessions deserve comparison.",
+      "Availability should be checked."
+    ],
+    "explanation": "Nisa mengakui manfaat waktu tetap dan hanya mempertanyakan pilihan yang berbenturan.",
+    "source_line": 86,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nWhy is a trial more informative than immediate certainty?",
+    "answer": "It provides evidence about how the schedule works in practice.",
+    "wrong": [
+      "It guarantees no future conflict.",
+      "It removes all need for feedback.",
+      "It proves every member shares one preference."
+    ],
+    "explanation": "Uji mengamati pelaksanaan tanpa menyatakan hasil pasti sebelum dicoba.",
+    "source_line": 87,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Coach: A fixed training time is easy to remember.\nNisa: That helps, but four members have another lesson at that time. Could we compare two possible sessions before choosing?\nCoach: We can ask members about availability, then test a schedule for a month.\n\nWhich combined position emerges?",
+    "answer": "Keep a memorable schedule while checking whether members can actually attend.",
+    "wrong": [
+      "Choose the most memorable time even if all members miss it.",
+      "Never set any schedule.",
+      "Treat every absence as lack of interest."
+    ],
+    "explanation": "Diskusi menghubungkan kemudahan organisasi dengan kesempatan partisipasi nyata.",
+    "source_line": 88,
+    "testlet": "club"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nHow many respondents liked the seats?",
+    "answer": "Eight",
+    "wrong": [
+      "Ten",
+      "Two",
+      "Eighty"
+    ],
+    "explanation": "Delapan dari sepuluh responden memberikan tanggapan positif.",
+    "source_line": 90,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWho took part in the first survey?",
+    "answer": "Gardening-club pupils",
+    "wrong": [
+      "Every school user",
+      "Only visitors from another town",
+      "All teachers and parents"
+    ],
+    "explanation": "Sampel terbatas pada peserta klub berkebun.",
+    "source_line": 91,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWhat does the writer recommend?",
+    "answer": "Seek feedback from other users",
+    "wrong": [
+      "Hide the first survey",
+      "Remove every seat immediately",
+      "Call the survey a census"
+    ],
+    "explanation": "Usul memperluas cakupan masukan sebelum membuat klaim untuk seluruh sekolah.",
+    "source_line": 92,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWhat does “encouraging, but” show?",
+    "answer": "A positive sign with a limitation",
+    "wrong": [
+      "A complete rejection of all results",
+      "An exact guarantee",
+      "A change to a new topic"
+    ],
+    "explanation": "Penulis mengakui nilai temuan sekaligus membatasi generalisasinya.",
+    "source_line": 93,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWhy mention different access needs?",
+    "answer": "Suitability may differ among users.",
+    "wrong": [
+      "All users sit in exactly the same way.",
+      "Access is unrelated to seats.",
+      "Only club members need furniture."
+    ],
+    "explanation": "Tujuan perlu dinilai untuk variasi pengguna, bukan satu kelompok saja.",
+    "source_line": 94,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWhich is the proportion among respondents?",
+    "answer": "80%",
+    "wrong": [
+      "8%",
+      "20%",
+      "100%"
+    ],
+    "explanation": "Delapan dibagi sepuluh dikalikan seratus menghasilkan 80% pada responden tersebut.",
+    "source_line": 95,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWhich headline matches the argument most accurately?",
+    "answer": "Positive Early Feedback; Wider User Check Needed",
+    "wrong": [
+      "All School Users Approve the Seats",
+      "Seats Proven Useless",
+      "No Pupil Likes the Courtyard"
+    ],
+    "explanation": "Judul menjaga hasil positif dan batas cakupan penelitian.",
+    "source_line": 96,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWhich reply addresses the sampling limitation?",
+    "answer": "Let's invite users outside the club through several accessible channels.",
+    "wrong": [
+      "Let's ask the same club members repeatedly.",
+      "Let's keep only favourable responses.",
+      "Let's assume nonrespondents agree."
+    ],
+    "explanation": "Perbaikan menargetkan kelompok yang belum terwakili, bukan menambah pengulangan kelompok sama.",
+    "source_line": 97,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWhat is wrong with “80% of the whole school approves”?",
+    "answer": "The sample result is presented as a population result without sufficient support.",
+    "wrong": [
+      "The arithmetic 8/10 is impossible.",
+      "The article never mentions seats.",
+      "All opinions must be identical."
+    ],
+    "explanation": "Hitungan responden benar, tetapi keluasan klaim tidak didukung pemilihan sampelnya.",
+    "source_line": 98,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "An article argues: “Eight of the ten respondents liked the new courtyard seats. This is encouraging, but we surveyed only pupils who attended the gardening club. Before calling the seats suitable for the whole school, we should seek feedback from other users, including those with different access needs.”\n\nWhich counterevidence should be considered?",
+    "answer": "Some users cannot approach the seats comfortably.",
+    "wrong": [
+      "The seats have a short name.",
+      "The survey was printed on white paper.",
+      "A club member likes the school's logo."
+    ],
+    "explanation": "Hambatan akses berkaitan langsung dengan klaim kesesuaian untuk berbagai pengguna.",
+    "source_line": 99,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhen does Dewi want feedback?",
+    "answer": "Before the final draft",
+    "wrong": [
+      "Only after publication",
+      "Before anyone writes a word",
+      "Only a year later"
+    ],
+    "explanation": "Waktu tersebut dipilih agar ada kesempatan revisi.",
+    "source_line": 101,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhat quality does Fajar request?",
+    "answer": "Specific comments",
+    "wrong": [
+      "Longer insults",
+      "Only praise",
+      "No explanation"
+    ],
+    "explanation": "Fajar memberi syarat bahwa komentar harus menjelaskan masalah secara terarah.",
+    "source_line": 102,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhich example does Fajar criticise?",
+    "answer": "“Bad paragraph”",
+    "wrong": [
+      "A note about an unclear reference",
+      "A clear revision question",
+      "A cited example"
+    ],
+    "explanation": "Ungkapan umum itu tidak memberi petunjuk bagian yang perlu diubah.",
+    "source_line": 103,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhat does “provided” mean here?",
+    "answer": "On the condition that",
+    "wrong": [
+      "At a particular address",
+      "Because it already happened",
+      "Without any requirement"
+    ],
+    "explanation": "Provided memperkenalkan syarat persetujuan Fajar.",
+    "source_line": 104,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhy is early feedback useful according to Dewi?",
+    "answer": "It leaves time for revision.",
+    "wrong": [
+      "It guarantees no draft has errors.",
+      "It removes the need to write.",
+      "It makes every comment correct."
+    ],
+    "explanation": "Alasan berhubungan dengan kesempatan memperbaiki, bukan jaminan hasil sempurna.",
+    "source_line": 105,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhich comment is most specific?",
+    "answer": "The word “they” could refer to two groups; name the intended group.",
+    "wrong": [
+      "This is bad.",
+      "Write better.",
+      "I do not like it."
+    ],
+    "explanation": "Komentar kunci menunjukkan lokasi, sifat masalah, dan arah perbaikan.",
+    "source_line": 106,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhich summary combines both positions?",
+    "answer": "Give feedback while revision is still possible, and make it specific enough to guide changes.",
+    "wrong": [
+      "Any early comment is helpful regardless of content.",
+      "Feedback should only label writers as good or bad.",
+      "Final drafts must never be reviewed."
+    ],
+    "explanation": "Ringkasan menggabungkan waktu dan mutu komentar sebagai dua syarat manfaat.",
+    "source_line": 107,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhich response misrepresents Fajar?",
+    "answer": "Fajar refuses all feedback.",
+    "wrong": [
+      "Fajar wants clear guidance.",
+      "Fajar values a relevant example.",
+      "Fajar agrees with a condition."
+    ],
+    "explanation": "Fajar menerima prinsip umpan balik awal tetapi mensyaratkan ketepatan isi.",
+    "source_line": 108,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhat evidence would best test the proposed approach?",
+    "answer": "Whether writers can identify and improve the issues raised before submission",
+    "wrong": [
+      "How many adjectives the comments contain",
+      "How expensive the pen is",
+      "How many times feedback is photographed"
+    ],
+    "explanation": "Penilaian perlu melihat penggunaan komentar untuk revisi, bukan sekadar jumlah atau tampilan.",
+    "source_line": 109,
+    "testlet": "feedback"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dewi: We should give feedback before the final draft, because writers then have time to revise.\nFajar: I agree, provided the comments are specific. “Bad paragraph” does not tell me what to change. A comment pointing out an unclear reference would be more useful.\n\nWhich conclusion is too broad?",
+    "answer": "Early feedback always produces a perfect final draft.",
+    "wrong": [
+      "Early feedback can create revision time.",
+      "Specific comments can guide action.",
+      "Vague criticism may be hard to use."
+    ],
+    "explanation": "Argumen memberi alasan manfaat bersyarat, bukan jaminan kesempurnaan semua tulisan.",
+    "source_line": 110,
+    "testlet": "feedback"
+  }
+]

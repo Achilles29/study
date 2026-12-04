@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "07f548a0b1e3287b58bf51f48dd2eb38a630f885e1c211731e8454e8691e316c",
+  "alignment": "Lari, lompat, lempar: aba-aba, kendali lintasan, estafet modifikasi, tolakan, pendaratan dan arah sektor.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pjok/04-lari-lompat-serta-lempar/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "d8352ac52d3d3b35c8efe24c3b0c1ad629ac81c07821445d8b144fae760bfa6e",
+      "expected_answer": "pelaksanaan tidak mengikuti kondisi mulai yang sama",
+      "reason": "Mendahului aba-aba tidak sepadan dengan syarat mulai yang benar.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "15d13162cf1336ce4594983bb9456c69836d4a886f8f6eb685f5676a8f3a3963",
+      "expected_answer": "penguasaan berhasil, syarat area belum terpenuhi",
+      "reason": "Penguasaan penanda dan syarat lokasi penyerahan dibedakan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "c4f662e0619494ec602f71fd16ca3f01182f4850e55dd341fcbfb4576eb58215",
+      "expected_answer": "teknik yang sesuai bergantung pada jenis tugas yang dilakukan",
+      "reason": "Tugas dua kaki tidak dijadikan aturan universal semua jenis lompat.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "fae894abd2fc4f723facbfbaa78e5c9b86b7ed86f17073eb01bf4fc7e90d0f27",
+      "expected_answer": "3,0 m",
+      "reason": "Maksimum dari percobaan sah 2,8 dan 3,0 adalah 3,0; 3,1 tidak memenuhi syarat.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai teknik/keputusan gerak, bukan matematika yang hanya dilabeli olahraga.",
+    "Sembilan gambar berbeda dibuka; bentuk, data, label, dan panah dicocokkan dengan konteks.",
+    "Aturan modifikasi disebut dalam soal; satuan data, keadaan pengukuran dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dasar atletik ditulis baru untuk menghindari naskah satuan menempel serta dominasi hitungan pada sumber lama.",
+    "Satu dasar bola besar diganti agar bahasa pilihan jawaban natural.",
+    "Kalimat tentang laju bola kecil diperjelas.",
+    "Larangan lari membawa bola dan posisi C di luar zona akhir ditegaskan agar kunci strategi tidak menambahkan asumsi.",
+    "Penjelasan waktu peralihan ritmik diperjelas.",
+    "Kepala panah diagram dukungan ditempatkan di luar lingkaran pemain agar terlihat."
+  ],
+  "limits": [
+    "Dasar bersama mempertahankan ID dan isi, bukan salinan; paket bukan 800 butir baru.",
+    "Pemeriksaan otomatis dan model terpilih tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau dijamin sebagai kisi-kisi lomba tertentu.",
+    "Soal pengetahuan tidak menggantikan praktik gerak dengan guru; data latihan bukan diagnosis atau resep latihan universal."
+  ]
+}

@@ -1,0 +1,2642 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 6 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Ada a nomor genap dari total 2a kartu.",
+    "certificate": {
+      "kind": "number_probability",
+      "maximum": 6,
+      "mod": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "kartu-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak memuat 3 merah dan 6 biru, ukuran sama dan pemilihan seragam. Berapa peluang merah?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Bagian merah a dari total 3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 3,
+      "b": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "merah-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peluang kejadian A pada model adalah 1/3. Berapa peluang bukan A?",
+    "answer": "2/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kejadian dan komplemennya berjumlah peluang satu.",
+    "certificate": {
+      "kind": "complement",
+      "p": "1/3"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "komplemen-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu dadu adil enam sisi dilempar 1 kali dan kartu 1 sampai 3 dipilih independen. Ada berapa pasangan hasil yang mungkin?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Aturan kali memberi enam pilihan dadu kali a pilihan kartu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "ruang-dadu-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 8 dipilih seragam. Berapa peluang nomornya lebih kecil dari 9?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Semua nomor yang tersedia memenuhi syarat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 1
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "pasti-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 8 dipilih seragam. Berapa peluang memperoleh nomor 9?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Nomor yang ditanya tidak ada dalam ruang sampel.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "mustahil-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 8 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Ada a nomor genap dari total 2a kartu.",
+    "certificate": {
+      "kind": "number_probability",
+      "maximum": 8,
+      "mod": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "kartu-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak memuat 4 merah dan 8 biru, ukuran sama dan pemilihan seragam. Berapa peluang merah?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Bagian merah a dari total 3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 4,
+      "b": 12
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "merah-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peluang kejadian A pada model adalah 1/4. Berapa peluang bukan A?",
+    "answer": "3/4",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kejadian dan komplemennya berjumlah peluang satu.",
+    "certificate": {
+      "kind": "complement",
+      "p": "1/4"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "komplemen-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu dadu adil enam sisi dilempar 1 kali dan kartu 1 sampai 4 dipilih independen. Ada berapa pasangan hasil yang mungkin?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Aturan kali memberi enam pilihan dadu kali a pilihan kartu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "ruang-dadu-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 9 dipilih seragam. Berapa peluang nomornya lebih kecil dari 10?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Semua nomor yang tersedia memenuhi syarat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 1
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "pasti-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 9 dipilih seragam. Berapa peluang memperoleh nomor 10?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Nomor yang ditanya tidak ada dalam ruang sampel.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "mustahil-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 10 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Ada a nomor genap dari total 2a kartu.",
+    "certificate": {
+      "kind": "number_probability",
+      "maximum": 10,
+      "mod": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "kartu-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak memuat 5 merah dan 10 biru, ukuran sama dan pemilihan seragam. Berapa peluang merah?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Bagian merah a dari total 3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 5,
+      "b": 15
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "merah-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peluang kejadian A pada model adalah 1/5. Berapa peluang bukan A?",
+    "answer": "4/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kejadian dan komplemennya berjumlah peluang satu.",
+    "certificate": {
+      "kind": "complement",
+      "p": "1/5"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "komplemen-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu dadu adil enam sisi dilempar 1 kali dan kartu 1 sampai 5 dipilih independen. Ada berapa pasangan hasil yang mungkin?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Aturan kali memberi enam pilihan dadu kali a pilihan kartu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "ruang-dadu-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 10 dipilih seragam. Berapa peluang nomornya lebih kecil dari 11?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Semua nomor yang tersedia memenuhi syarat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 1
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "pasti-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 10 dipilih seragam. Berapa peluang memperoleh nomor 11?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Nomor yang ditanya tidak ada dalam ruang sampel.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "mustahil-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 12 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Ada a nomor genap dari total 2a kartu.",
+    "certificate": {
+      "kind": "number_probability",
+      "maximum": 12,
+      "mod": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "kartu-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak memuat 6 merah dan 12 biru, ukuran sama dan pemilihan seragam. Berapa peluang merah?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Bagian merah a dari total 3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 6,
+      "b": 18
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "merah-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peluang kejadian A pada model adalah 1/6. Berapa peluang bukan A?",
+    "answer": "5/6",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kejadian dan komplemennya berjumlah peluang satu.",
+    "certificate": {
+      "kind": "complement",
+      "p": "1/6"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "komplemen-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu dadu adil enam sisi dilempar 1 kali dan kartu 1 sampai 6 dipilih independen. Ada berapa pasangan hasil yang mungkin?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Aturan kali memberi enam pilihan dadu kali a pilihan kartu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "ruang-dadu-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 11 dipilih seragam. Berapa peluang nomornya lebih kecil dari 12?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Semua nomor yang tersedia memenuhi syarat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 1
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "pasti-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 11 dipilih seragam. Berapa peluang memperoleh nomor 12?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Nomor yang ditanya tidak ada dalam ruang sampel.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "mustahil-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 14 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Ada a nomor genap dari total 2a kartu.",
+    "certificate": {
+      "kind": "number_probability",
+      "maximum": 14,
+      "mod": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "kartu-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak memuat 7 merah dan 14 biru, ukuran sama dan pemilihan seragam. Berapa peluang merah?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Bagian merah a dari total 3a.",
+    "certificate": {
+      "kind": "division",
+      "a": 7,
+      "b": 21
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "merah-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peluang kejadian A pada model adalah 1/7. Berapa peluang bukan A?",
+    "answer": "6/7",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kejadian dan komplemennya berjumlah peluang satu.",
+    "certificate": {
+      "kind": "complement",
+      "p": "1/7"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "komplemen-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu dadu adil enam sisi dilempar 1 kali dan kartu 1 sampai 7 dipilih independen. Ada berapa pasangan hasil yang mungkin?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Aturan kali memberi enam pilihan dadu kali a pilihan kartu.",
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "ruang-dadu-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 12 dipilih seragam. Berapa peluang nomornya lebih kecil dari 13?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Semua nomor yang tersedia memenuhi syarat.",
+    "certificate": {
+      "kind": "identity",
+      "a": 1
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "pasti-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu 1 sampai 12 dipilih seragam. Berapa peluang memperoleh nomor 13?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Nomor yang ditanya tidak ada dalam ruang sampel.",
+    "certificate": {
+      "kind": "identity",
+      "a": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "mustahil-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kotak masing-masing memuat 3 merah dan 3 biru. Dipilih satu dari tiap kotak secara seragam dan independen. Berapa peluang keduanya merah?",
+    "answer": "1/4",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah tiap kotak 1/2. Karena independen, hasil kali 1/4.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-indep-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 3 merah dan 3 biru. Dua diambil tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "1/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah pertama 1/2, lalu (a−1)/(2a−1). Pengambilan kedua bergantung hasil pertama.",
+    "certificate": {
+      "kind": "two_red",
+      "red": 3,
+      "blue": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tanpa-kembali-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua koin adil dilempar bersamaan dalam percobaan ke-3. Berapa peluang tepat satu gambar?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Dari empat pasangan setara, AG dan GA memenuhi; GG dan AA tidak.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-koin-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kartu 1 sampai 18 dipilih seragam. Berapa peluang nomornya habis dibagi 2 atau 3?",
+    "answer": "2/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kelipatan dua ada 3a, tiga 2a, irisan enam a. Gabungan 4a dari 6a.",
+    "certificate": {
+      "kind": "number_union",
+      "maximum": 18,
+      "mods": [
+        2,
+        3
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "atau-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua dadu adil dilempar. Berapa peluang jumlahnya 5?",
+    "answer": "1/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Daftarkan pasangan berurutan yang jumlahnya sesuai; setiap pasangan peluang 1/36.",
+    "certificate": {
+      "kind": "dice_total",
+      "total": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "sum-dadu-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 3 merah dan 6 biru. Bola diambil, dikembalikan, lalu diacak dan diambil lagi. Berapa peluang dua biru?",
+    "answer": "4/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pengembalian menjaga peluang biru 2/3 pada kedua pengambilan yang independen.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dengan-kembali-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kotak masing-masing memuat 4 merah dan 4 biru. Dipilih satu dari tiap kotak secara seragam dan independen. Berapa peluang keduanya merah?",
+    "answer": "1/4",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah tiap kotak 1/2. Karena independen, hasil kali 1/4.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-indep-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 4 merah dan 4 biru. Dua diambil tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "3/14",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah pertama 1/2, lalu (a−1)/(2a−1). Pengambilan kedua bergantung hasil pertama.",
+    "certificate": {
+      "kind": "two_red",
+      "red": 4,
+      "blue": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tanpa-kembali-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua koin adil dilempar bersamaan dalam percobaan ke-4. Berapa peluang tepat satu gambar?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Dari empat pasangan setara, AG dan GA memenuhi; GG dan AA tidak.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-koin-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kartu 1 sampai 24 dipilih seragam. Berapa peluang nomornya habis dibagi 2 atau 3?",
+    "answer": "2/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kelipatan dua ada 3a, tiga 2a, irisan enam a. Gabungan 4a dari 6a.",
+    "certificate": {
+      "kind": "number_union",
+      "maximum": 24,
+      "mods": [
+        2,
+        3
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "atau-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua dadu adil dilempar. Berapa peluang jumlahnya 6?",
+    "answer": "5/36",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Daftarkan pasangan berurutan yang jumlahnya sesuai; setiap pasangan peluang 1/36.",
+    "certificate": {
+      "kind": "dice_total",
+      "total": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "sum-dadu-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 4 merah dan 8 biru. Bola diambil, dikembalikan, lalu diacak dan diambil lagi. Berapa peluang dua biru?",
+    "answer": "4/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pengembalian menjaga peluang biru 2/3 pada kedua pengambilan yang independen.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dengan-kembali-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kotak masing-masing memuat 5 merah dan 5 biru. Dipilih satu dari tiap kotak secara seragam dan independen. Berapa peluang keduanya merah?",
+    "answer": "1/4",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah tiap kotak 1/2. Karena independen, hasil kali 1/4.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-indep-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 5 merah dan 5 biru. Dua diambil tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "2/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah pertama 1/2, lalu (a−1)/(2a−1). Pengambilan kedua bergantung hasil pertama.",
+    "certificate": {
+      "kind": "two_red",
+      "red": 5,
+      "blue": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tanpa-kembali-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua koin adil dilempar bersamaan dalam percobaan ke-5. Berapa peluang tepat satu gambar?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Dari empat pasangan setara, AG dan GA memenuhi; GG dan AA tidak.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-koin-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kartu 1 sampai 30 dipilih seragam. Berapa peluang nomornya habis dibagi 2 atau 3?",
+    "answer": "2/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kelipatan dua ada 3a, tiga 2a, irisan enam a. Gabungan 4a dari 6a.",
+    "certificate": {
+      "kind": "number_union",
+      "maximum": 30,
+      "mods": [
+        2,
+        3
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "atau-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua dadu adil dilempar. Berapa peluang jumlahnya 7?",
+    "answer": "1/6",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Daftarkan pasangan berurutan yang jumlahnya sesuai; setiap pasangan peluang 1/36.",
+    "certificate": {
+      "kind": "dice_total",
+      "total": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "sum-dadu-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 5 merah dan 10 biru. Bola diambil, dikembalikan, lalu diacak dan diambil lagi. Berapa peluang dua biru?",
+    "answer": "4/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pengembalian menjaga peluang biru 2/3 pada kedua pengambilan yang independen.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dengan-kembali-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kotak masing-masing memuat 6 merah dan 6 biru. Dipilih satu dari tiap kotak secara seragam dan independen. Berapa peluang keduanya merah?",
+    "answer": "1/4",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah tiap kotak 1/2. Karena independen, hasil kali 1/4.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-indep-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 6 merah dan 6 biru. Dua diambil tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "5/22",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah pertama 1/2, lalu (a−1)/(2a−1). Pengambilan kedua bergantung hasil pertama.",
+    "certificate": {
+      "kind": "two_red",
+      "red": 6,
+      "blue": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tanpa-kembali-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua koin adil dilempar bersamaan dalam percobaan ke-6. Berapa peluang tepat satu gambar?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Dari empat pasangan setara, AG dan GA memenuhi; GG dan AA tidak.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-koin-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kartu 1 sampai 36 dipilih seragam. Berapa peluang nomornya habis dibagi 2 atau 3?",
+    "answer": "2/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kelipatan dua ada 3a, tiga 2a, irisan enam a. Gabungan 4a dari 6a.",
+    "certificate": {
+      "kind": "number_union",
+      "maximum": 36,
+      "mods": [
+        2,
+        3
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "atau-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua dadu adil dilempar. Berapa peluang jumlahnya 8?",
+    "answer": "5/36",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Daftarkan pasangan berurutan yang jumlahnya sesuai; setiap pasangan peluang 1/36.",
+    "certificate": {
+      "kind": "dice_total",
+      "total": 8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "sum-dadu-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 6 merah dan 12 biru. Bola diambil, dikembalikan, lalu diacak dan diambil lagi. Berapa peluang dua biru?",
+    "answer": "4/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pengembalian menjaga peluang biru 2/3 pada kedua pengambilan yang independen.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dengan-kembali-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kotak masing-masing memuat 7 merah dan 7 biru. Dipilih satu dari tiap kotak secara seragam dan independen. Berapa peluang keduanya merah?",
+    "answer": "1/4",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah tiap kotak 1/2. Karena independen, hasil kali 1/4.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-indep-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 7 merah dan 7 biru. Dua diambil tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "3/13",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Peluang merah pertama 1/2, lalu (a−1)/(2a−1). Pengambilan kedua bergantung hasil pertama.",
+    "certificate": {
+      "kind": "two_red",
+      "red": 7,
+      "blue": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tanpa-kembali-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua koin adil dilempar bersamaan dalam percobaan ke-7. Berapa peluang tepat satu gambar?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Dari empat pasangan setara, AG dan GA memenuhi; GG dan AA tidak.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-koin-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kartu 1 sampai 42 dipilih seragam. Berapa peluang nomornya habis dibagi 2 atau 3?",
+    "answer": "2/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Kelipatan dua ada 3a, tiga 2a, irisan enam a. Gabungan 4a dari 6a.",
+    "certificate": {
+      "kind": "number_union",
+      "maximum": 42,
+      "mods": [
+        2,
+        3
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "atau-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua dadu adil dilempar. Berapa peluang jumlahnya 9?",
+    "answer": "1/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Daftarkan pasangan berurutan yang jumlahnya sesuai; setiap pasangan peluang 1/36.",
+    "certificate": {
+      "kind": "dice_total",
+      "total": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "sum-dadu-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak berisi 7 merah dan 14 biru. Bola diambil, dikembalikan, lalu diacak dan diambil lagi. Berapa peluang dua biru?",
+    "answer": "4/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pengembalian menjaga peluang biru 2/3 pada kedua pengambilan yang independen.",
+    "certificate": {
+      "kind": "product_probability",
+      "p": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dengan-kembali-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 3 merah dan 2 biru dipilih dua tanpa pengembalian secara seragam. Berapa peluang setidaknya satu merah?",
+    "answer": "9/10",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Gunakan komplemen dua biru, yang hanya mempunyai satu pasangan dari C(a+2,2).",
+    "certificate": {
+      "kind": "at_least_one_red",
+      "red": 3,
+      "blue": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "minimal-satu-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu 1 sampai 18 dipilih seragam. Diketahui nomor genap. Berapa peluang nomor itu kelipatan 3?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Ruang sampel menjadi 3a bilangan genap; yang juga kelipatan tiga ada a kelipatan enam.",
+    "certificate": {
+      "kind": "conditional_numbers",
+      "maximum": 18,
+      "condition_mod": 2,
+      "target_mod": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "bersyarat-genap-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 3 merah dan 4 biru. Dipilih dua tanpa pengembalian. Berapa peluang warnanya berbeda?",
+    "answer": "4/7",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pasangan beda warna berjumlah a(a+1), dibagi seluruh pasangan dua bola.",
+    "certificate": {
+      "kind": "different_colors",
+      "red": 3,
+      "blue": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "satu-tiap-warna-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil dilempar dan diketahui jumlah 6. Berapa peluang mata pertama 2?",
+    "answer": "1/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Batasi ke pasangan dengan jumlah yang diketahui; kemudian hitung yang komponen pertama 2.",
+    "certificate": {
+      "kind": "conditional_dice",
+      "total": 6,
+      "first": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "diketahui-satu-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 3 merah dan 3 biru. Dipilih tiga sekaligus secara seragam. Berapa peluang semuanya biru?",
+    "answer": "1/20",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Tepat satu himpunan tiga biru tersedia. Penyebut seluruh kombinasi tiga dari a+3 bola.",
+    "certificate": {
+      "kind": "all_blue_three",
+      "red": 3,
+      "blue": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tiga-tanpa-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kartu berbeda dipilih berurutan dari nomor 1 sampai 6, tanpa pengembalian. Berapa peluang nomor pertama lebih kecil daripada kedua?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Setiap pasangan urutan menaik dipasangkan dengan urutan menurun. Tidak ada hasil sama karena tanpa pengembalian.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "urutan-kartu-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 9 siswa, 4 anggota A, 5 anggota B, dan 2 anggota keduanya. Satu anggota B dipilih seragam. Berapa peluang ia anggota A?",
+    "answer": "2/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Syarat B membuat penyebut 5, dengan irisan 2. Jumlah seluruh kelas tidak menjadi penyebut.",
+    "certificate": {
+      "kind": "division",
+      "a": 2,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "syarat-himpun-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak A dipilih dengan peluang 1/2, B juga 1/2. Peluang merah dari A=1/3, dari B=2/3. Setelah kotak dipilih, satu bola diambil. Berapa peluang memperoleh merah?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Jumlahkan peluang dua jalur yang saling lepas: (1/2)(1/a)+(1/2)(2/a).",
+    "certificate": {
+      "kind": "total_probability",
+      "weights": [
+        "1/2",
+        "1/2"
+      ],
+      "p": [
+        "1/3",
+        "2/3"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-tahap-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 4 merah dan 2 biru dipilih dua tanpa pengembalian secara seragam. Berapa peluang setidaknya satu merah?",
+    "answer": "14/15",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Gunakan komplemen dua biru, yang hanya mempunyai satu pasangan dari C(a+2,2).",
+    "certificate": {
+      "kind": "at_least_one_red",
+      "red": 4,
+      "blue": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "minimal-satu-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu 1 sampai 24 dipilih seragam. Diketahui nomor genap. Berapa peluang nomor itu kelipatan 3?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Ruang sampel menjadi 3a bilangan genap; yang juga kelipatan tiga ada a kelipatan enam.",
+    "certificate": {
+      "kind": "conditional_numbers",
+      "maximum": 24,
+      "condition_mod": 2,
+      "target_mod": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "bersyarat-genap-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 4 merah dan 5 biru. Dipilih dua tanpa pengembalian. Berapa peluang warnanya berbeda?",
+    "answer": "5/9",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pasangan beda warna berjumlah a(a+1), dibagi seluruh pasangan dua bola.",
+    "certificate": {
+      "kind": "different_colors",
+      "red": 4,
+      "blue": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "satu-tiap-warna-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil dilempar dan diketahui jumlah 7. Berapa peluang mata pertama 2?",
+    "answer": "1/6",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Batasi ke pasangan dengan jumlah yang diketahui; kemudian hitung yang komponen pertama 2.",
+    "certificate": {
+      "kind": "conditional_dice",
+      "total": 7,
+      "first": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "diketahui-satu-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 4 merah dan 3 biru. Dipilih tiga sekaligus secara seragam. Berapa peluang semuanya biru?",
+    "answer": "1/35",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Tepat satu himpunan tiga biru tersedia. Penyebut seluruh kombinasi tiga dari a+3 bola.",
+    "certificate": {
+      "kind": "all_blue_three",
+      "red": 4,
+      "blue": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tiga-tanpa-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kartu berbeda dipilih berurutan dari nomor 1 sampai 7, tanpa pengembalian. Berapa peluang nomor pertama lebih kecil daripada kedua?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Setiap pasangan urutan menaik dipasangkan dengan urutan menurun. Tidak ada hasil sama karena tanpa pengembalian.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "urutan-kartu-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 10 siswa, 4 anggota A, 5 anggota B, dan 2 anggota keduanya. Satu anggota B dipilih seragam. Berapa peluang ia anggota A?",
+    "answer": "2/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Syarat B membuat penyebut 5, dengan irisan 2. Jumlah seluruh kelas tidak menjadi penyebut.",
+    "certificate": {
+      "kind": "division",
+      "a": 2,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "syarat-himpun-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak A dipilih dengan peluang 1/2, B juga 1/2. Peluang merah dari A=1/4, dari B=2/4. Setelah kotak dipilih, satu bola diambil. Berapa peluang memperoleh merah?",
+    "answer": "3/8",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Jumlahkan peluang dua jalur yang saling lepas: (1/2)(1/a)+(1/2)(2/a).",
+    "certificate": {
+      "kind": "total_probability",
+      "weights": [
+        "1/2",
+        "1/2"
+      ],
+      "p": [
+        "1/4",
+        "1/2"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-tahap-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 5 merah dan 2 biru dipilih dua tanpa pengembalian secara seragam. Berapa peluang setidaknya satu merah?",
+    "answer": "20/21",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Gunakan komplemen dua biru, yang hanya mempunyai satu pasangan dari C(a+2,2).",
+    "certificate": {
+      "kind": "at_least_one_red",
+      "red": 5,
+      "blue": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "minimal-satu-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu 1 sampai 30 dipilih seragam. Diketahui nomor genap. Berapa peluang nomor itu kelipatan 3?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Ruang sampel menjadi 3a bilangan genap; yang juga kelipatan tiga ada a kelipatan enam.",
+    "certificate": {
+      "kind": "conditional_numbers",
+      "maximum": 30,
+      "condition_mod": 2,
+      "target_mod": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "bersyarat-genap-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 5 merah dan 6 biru. Dipilih dua tanpa pengembalian. Berapa peluang warnanya berbeda?",
+    "answer": "6/11",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pasangan beda warna berjumlah a(a+1), dibagi seluruh pasangan dua bola.",
+    "certificate": {
+      "kind": "different_colors",
+      "red": 5,
+      "blue": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "satu-tiap-warna-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil dilempar dan diketahui jumlah 8. Berapa peluang mata pertama 2?",
+    "answer": "1/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Batasi ke pasangan dengan jumlah yang diketahui; kemudian hitung yang komponen pertama 2.",
+    "certificate": {
+      "kind": "conditional_dice",
+      "total": 8,
+      "first": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "diketahui-satu-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 5 merah dan 3 biru. Dipilih tiga sekaligus secara seragam. Berapa peluang semuanya biru?",
+    "answer": "1/56",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Tepat satu himpunan tiga biru tersedia. Penyebut seluruh kombinasi tiga dari a+3 bola.",
+    "certificate": {
+      "kind": "all_blue_three",
+      "red": 5,
+      "blue": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tiga-tanpa-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kartu berbeda dipilih berurutan dari nomor 1 sampai 8, tanpa pengembalian. Berapa peluang nomor pertama lebih kecil daripada kedua?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Setiap pasangan urutan menaik dipasangkan dengan urutan menurun. Tidak ada hasil sama karena tanpa pengembalian.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "urutan-kartu-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 11 siswa, 4 anggota A, 5 anggota B, dan 2 anggota keduanya. Satu anggota B dipilih seragam. Berapa peluang ia anggota A?",
+    "answer": "2/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Syarat B membuat penyebut 5, dengan irisan 2. Jumlah seluruh kelas tidak menjadi penyebut.",
+    "certificate": {
+      "kind": "division",
+      "a": 2,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "syarat-himpun-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak A dipilih dengan peluang 1/2, B juga 1/2. Peluang merah dari A=1/5, dari B=2/5. Setelah kotak dipilih, satu bola diambil. Berapa peluang memperoleh merah?",
+    "answer": "3/10",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Jumlahkan peluang dua jalur yang saling lepas: (1/2)(1/a)+(1/2)(2/a).",
+    "certificate": {
+      "kind": "total_probability",
+      "weights": [
+        "1/2",
+        "1/2"
+      ],
+      "p": [
+        "1/5",
+        "2/5"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-tahap-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 6 merah dan 2 biru dipilih dua tanpa pengembalian secara seragam. Berapa peluang setidaknya satu merah?",
+    "answer": "27/28",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Gunakan komplemen dua biru, yang hanya mempunyai satu pasangan dari C(a+2,2).",
+    "certificate": {
+      "kind": "at_least_one_red",
+      "red": 6,
+      "blue": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "minimal-satu-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu 1 sampai 36 dipilih seragam. Diketahui nomor genap. Berapa peluang nomor itu kelipatan 3?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Ruang sampel menjadi 3a bilangan genap; yang juga kelipatan tiga ada a kelipatan enam.",
+    "certificate": {
+      "kind": "conditional_numbers",
+      "maximum": 36,
+      "condition_mod": 2,
+      "target_mod": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "bersyarat-genap-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 6 merah dan 7 biru. Dipilih dua tanpa pengembalian. Berapa peluang warnanya berbeda?",
+    "answer": "7/13",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pasangan beda warna berjumlah a(a+1), dibagi seluruh pasangan dua bola.",
+    "certificate": {
+      "kind": "different_colors",
+      "red": 6,
+      "blue": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "satu-tiap-warna-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil dilempar dan diketahui jumlah 9. Berapa peluang mata pertama 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Batasi ke pasangan dengan jumlah yang diketahui; kemudian hitung yang komponen pertama 2.",
+    "certificate": {
+      "kind": "conditional_dice",
+      "total": 9,
+      "first": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "diketahui-satu-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 6 merah dan 3 biru. Dipilih tiga sekaligus secara seragam. Berapa peluang semuanya biru?",
+    "answer": "1/84",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Tepat satu himpunan tiga biru tersedia. Penyebut seluruh kombinasi tiga dari a+3 bola.",
+    "certificate": {
+      "kind": "all_blue_three",
+      "red": 6,
+      "blue": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tiga-tanpa-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kartu berbeda dipilih berurutan dari nomor 1 sampai 9, tanpa pengembalian. Berapa peluang nomor pertama lebih kecil daripada kedua?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Setiap pasangan urutan menaik dipasangkan dengan urutan menurun. Tidak ada hasil sama karena tanpa pengembalian.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "urutan-kartu-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 12 siswa, 4 anggota A, 5 anggota B, dan 2 anggota keduanya. Satu anggota B dipilih seragam. Berapa peluang ia anggota A?",
+    "answer": "2/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Syarat B membuat penyebut 5, dengan irisan 2. Jumlah seluruh kelas tidak menjadi penyebut.",
+    "certificate": {
+      "kind": "division",
+      "a": 2,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "syarat-himpun-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak A dipilih dengan peluang 1/2, B juga 1/2. Peluang merah dari A=1/6, dari B=2/6. Setelah kotak dipilih, satu bola diambil. Berapa peluang memperoleh merah?",
+    "answer": "1/4",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Jumlahkan peluang dua jalur yang saling lepas: (1/2)(1/a)+(1/2)(2/a).",
+    "certificate": {
+      "kind": "total_probability",
+      "weights": [
+        "1/2",
+        "1/2"
+      ],
+      "p": [
+        "1/6",
+        "1/3"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-tahap-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 7 merah dan 2 biru dipilih dua tanpa pengembalian secara seragam. Berapa peluang setidaknya satu merah?",
+    "answer": "35/36",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Gunakan komplemen dua biru, yang hanya mempunyai satu pasangan dari C(a+2,2).",
+    "certificate": {
+      "kind": "at_least_one_red",
+      "red": 7,
+      "blue": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "minimal-satu-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu 1 sampai 42 dipilih seragam. Diketahui nomor genap. Berapa peluang nomor itu kelipatan 3?",
+    "answer": "1/3",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Ruang sampel menjadi 3a bilangan genap; yang juga kelipatan tiga ada a kelipatan enam.",
+    "certificate": {
+      "kind": "conditional_numbers",
+      "maximum": 42,
+      "condition_mod": 2,
+      "target_mod": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "bersyarat-genap-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 7 merah dan 8 biru. Dipilih dua tanpa pengembalian. Berapa peluang warnanya berbeda?",
+    "answer": "8/15",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Pasangan beda warna berjumlah a(a+1), dibagi seluruh pasangan dua bola.",
+    "certificate": {
+      "kind": "different_colors",
+      "red": 7,
+      "blue": 8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "satu-tiap-warna-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil dilempar dan diketahui jumlah 10. Berapa peluang mata pertama 2?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "1/2",
+      "1/3"
+    ],
+    "explanation": "Batasi ke pasangan dengan jumlah yang diketahui; kemudian hitung yang komponen pertama 2.",
+    "certificate": {
+      "kind": "conditional_dice",
+      "total": 10,
+      "first": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "diketahui-satu-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 7 merah dan 3 biru. Dipilih tiga sekaligus secara seragam. Berapa peluang semuanya biru?",
+    "answer": "1/120",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Tepat satu himpunan tiga biru tersedia. Penyebut seluruh kombinasi tiga dari a+3 bola.",
+    "certificate": {
+      "kind": "all_blue_three",
+      "red": 7,
+      "blue": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "tiga-tanpa-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kartu berbeda dipilih berurutan dari nomor 1 sampai 10, tanpa pengembalian. Berapa peluang nomor pertama lebih kecil daripada kedua?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "1/3"
+    ],
+    "explanation": "Setiap pasangan urutan menaik dipasangkan dengan urutan menurun. Tidak ada hasil sama karena tanpa pengembalian.",
+    "certificate": {
+      "kind": "identity",
+      "a": "1/2"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "urutan-kartu-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 13 siswa, 4 anggota A, 5 anggota B, dan 2 anggota keduanya. Satu anggota B dipilih seragam. Berapa peluang ia anggota A?",
+    "answer": "2/5",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Syarat B membuat penyebut 5, dengan irisan 2. Jumlah seluruh kelas tidak menjadi penyebut.",
+    "certificate": {
+      "kind": "division",
+      "a": 2,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "syarat-himpun-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak A dipilih dengan peluang 1/2, B juga 1/2. Peluang merah dari A=1/7, dari B=2/7. Setelah kotak dipilih, satu bola diambil. Berapa peluang memperoleh merah?",
+    "answer": "3/14",
+    "wrong": [
+      "0",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Jumlahkan peluang dua jalur yang saling lepas: (1/2)(1/a)+(1/2)(2/a).",
+    "certificate": {
+      "kind": "total_probability",
+      "weights": [
+        "1/2",
+        "1/2"
+      ],
+      "p": [
+        "1/7",
+        "2/7"
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 8,
+      "design": "dua-tahap-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  }
+]

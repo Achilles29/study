@@ -1,0 +1,4855 @@
+[
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91304",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jika tombol ditekan, tokoh melompat. Tombol belum ditekan dan tidak ada pemicu lain. Tokoh bagaimana?",
+      "explanation": "Peristiwa yang memicu tindakan belum terjadi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "98c01d3d8f8ff5b33dac46b8ebd2f252973570d7518a704477d524e99c1c399b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364444",
+          "question_id": "91304",
+          "option_text": "belum melompat",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364446",
+          "question_id": "91304",
+          "option_text": "melompat sekali otomatis",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364448",
+          "question_id": "91304",
+          "option_text": "melompat empat kali",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364450",
+          "question_id": "91304",
+          "option_text": "terus melompat tanpa henti",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91304",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91304",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91304,
+      "content_version": 1,
+      "fingerprint": "98c01d3d8f8ff5b33dac46b8ebd2f252973570d7518a704477d524e99c1c399b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 4,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91310",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kondisi “hujan DAN ada payung” benar ketika apa?",
+      "explanation": "DAN menuntut kedua syarat terpenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "ca223f72fcdfef34e09263e3e3d96cf1d69c5e746983a54d25b37034f0161275",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364468",
+          "question_id": "91310",
+          "option_text": "tidak hujan, hanya payung ada",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364470",
+          "question_id": "91310",
+          "option_text": "tidak hujan dan payung tidak ada",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364472",
+          "question_id": "91310",
+          "option_text": "hujan dan payung keduanya ada",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364474",
+          "question_id": "91310",
+          "option_text": "hanya hujan, payung tidak ada",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91310",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91310",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91310,
+      "content_version": 1,
+      "fingerprint": "ca223f72fcdfef34e09263e3e3d96cf1d69c5e746983a54d25b37034f0161275",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 7,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91312",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam aturan “jika kartu merah, cap; selain itu lewati”, kartu biru mendapat tindakan apa?",
+      "explanation": "Biru tidak memenuhi kondisi merah sehingga cabang selain itu berlaku.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "a6ae3174d0d910b963ecc1a5e6f4ef69e5a16bd8da8e7a62a3d9d82ed4842c5c",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364476",
+          "question_id": "91312",
+          "option_text": "cap sekali",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364478",
+          "question_id": "91312",
+          "option_text": "ganti kartu menjadi merah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364480",
+          "question_id": "91312",
+          "option_text": "lewati",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364482",
+          "question_id": "91312",
+          "option_text": "cap dua kali",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91312",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91312",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91312,
+      "content_version": 1,
+      "fingerprint": "a6ae3174d0d910b963ecc1a5e6f4ef69e5a16bd8da8e7a62a3d9d82ed4842c5c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 8,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91320",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tokoh harus maju jika jalan terbuka. Apa yang perlu dibaca sebelum memutuskan maju?",
+      "explanation": "Kondisi keputusan memerlukan informasi tentang jalan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "d09c52040bbf9c526fc424ec0bfa436caf4ecda4c3a2ef6618f94c3966e8b30f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364508",
+          "question_id": "91320",
+          "option_text": "posisi akhir yang belum dijalankan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364510",
+          "question_id": "91320",
+          "option_text": "keadaan jalan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364512",
+          "question_id": "91320",
+          "option_text": "jumlah langkah program tanpa kondisi jalan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364514",
+          "question_id": "91320",
+          "option_text": "hasil putaran lama tanpa memeriksa jalan kini",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91320",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91320",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91320,
+      "content_version": 1,
+      "fingerprint": "d09c52040bbf9c526fc424ec0bfa436caf4ecda4c3a2ef6618f94c3966e8b30f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 12,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91322",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi capDua membuat dua cap. Jika dipanggil dua kali, jumlah cap menjadi berapa?",
+      "explanation": "Dua cap per panggilan dikali dua panggilan menghasilkan empat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "4de9c8c05093ae53d812c7d67ff3efc854a496b1608352c6f557fc48861aa31d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364516",
+          "question_id": "91322",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364518",
+          "question_id": "91322",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364520",
+          "question_id": "91322",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364522",
+          "question_id": "91322",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91322",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91322",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91322,
+      "content_version": 1,
+      "fingerprint": "4de9c8c05093ae53d812c7d67ff3efc854a496b1608352c6f557fc48861aa31d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 13,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91326",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Syarat “skor lebih dari 7” belum terpenuhi oleh nilai mana?",
+      "explanation": "Lebih dari tujuh tidak memasukkan tujuh sendiri.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "1695dc3b93e9a8e0bd207611f214aa38158308bc788c780334e210346bf78e3a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364532",
+          "question_id": "91326",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364534",
+          "question_id": "91326",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364536",
+          "question_id": "91326",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364538",
+          "question_id": "91326",
+          "option_text": "7",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91326",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91326",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91326,
+      "content_version": 1,
+      "fingerprint": "1695dc3b93e9a8e0bd207611f214aa38158308bc788c780334e210346bf78e3a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 15,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91332",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah cabang hanya dijalankan saat syarat benar. Saat syarat salah dan tak ada cabang lain, apa yang terjadi?",
+      "explanation": "Cabang bersyarat tidak dijalankan bila syaratnya salah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "fea5f1075a27383e86e5103456327ada72a9d23454e96ac7e30e704b8d0487a0",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364556",
+          "question_id": "91332",
+          "option_text": "isi cabang itu dilewati",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364558",
+          "question_id": "91332",
+          "option_text": "syarat otomatis diubah benar",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364560",
+          "question_id": "91332",
+          "option_text": "isi cabang dijalankan dua kali",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364562",
+          "question_id": "91332",
+          "option_text": "seluruh program pasti dihapus",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91332",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91332",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91332,
+      "content_version": 1,
+      "fingerprint": "fea5f1075a27383e86e5103456327ada72a9d23454e96ac7e30e704b8d0487a0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 18,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91336",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kondisi “ada kartu merah ATAU biru” berarti cukup tersedia apa?",
+      "explanation": "ATAU inklusif benar jika salah satu atau kedua syarat terpenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "8e6df4a3249176d66564d4f49cf1f045ffe9285fa1cffdb32ec3b26c65916b0a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364572",
+          "question_id": "91336",
+          "option_text": "warna hijau saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364574",
+          "question_id": "91336",
+          "option_text": "tidak ada kartu sama sekali",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364576",
+          "question_id": "91336",
+          "option_text": "kedua warna wajib sekaligus",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364578",
+          "question_id": "91336",
+          "option_text": "sedikitnya salah satu warna itu",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91336",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91336",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91336,
+      "content_version": 1,
+      "fingerprint": "8e6df4a3249176d66564d4f49cf1f045ffe9285fa1cffdb32ec3b26c65916b0a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 20,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91344",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah program visual memakai dua blok terpisah: “jika merah” dan “jika bulat”. Kartu merah bulat dapat memenuhi berapa kondisi?",
+      "explanation": "Karena terpisah, kedua kondisi dapat benar untuk kartu yang sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "d7a7c80ab15c6c661ecbc04b2bd2d8419535e54ab2b24ce0e5bf8c67493566df",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364604",
+          "question_id": "91344",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364606",
+          "question_id": "91344",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364608",
+          "question_id": "91344",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364610",
+          "question_id": "91344",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91344",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91344",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91344,
+      "content_version": 1,
+      "fingerprint": "d7a7c80ab15c6c661ecbc04b2bd2d8419535e54ab2b24ce0e5bf8c67493566df",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 24,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memberi nilai 1 jika x≥3, selain itu 0. Masukan x=3. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Tanda ≥ mencakup nilai tepat pada batas; cabang bernilai satu dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-tunggal",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "branch",
+      "threshold": 3,
+      "x": 3,
+      "ge": 1,
+      "lt": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nilai x=3 lolos bila x>0 dan x<5. Program menulis 1 jika lolos, 0 jika tidak. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "a positif dan lebih kecil dari b, jadi kedua syarat benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-dan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_flag",
+      "x": 3,
+      "lo": 0,
+      "hi": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima x dari 1 sampai 3, termasuk kedua batas. Untuk x=4, keluaran lolos=1 atau gagal=0. Apa keluarannya?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Masukan satu lebih besar dari batas atas sehingga tidak termasuk interval penerimaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "batas-di-luar",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "closed_interval",
+      "x": 4,
+      "lo": 1,
+      "hi": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memberi nilai 1 jika x≥4, selain itu 0. Masukan x=4. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Tanda ≥ mencakup nilai tepat pada batas; cabang bernilai satu dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-tunggal",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "branch",
+      "threshold": 4,
+      "x": 4,
+      "ge": 1,
+      "lt": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nilai x=4 lolos bila x>0 dan x<6. Program menulis 1 jika lolos, 0 jika tidak. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "a positif dan lebih kecil dari b, jadi kedua syarat benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-dan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_flag",
+      "x": 4,
+      "lo": 0,
+      "hi": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima x dari 1 sampai 4, termasuk kedua batas. Untuk x=5, keluaran lolos=1 atau gagal=0. Apa keluarannya?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Masukan satu lebih besar dari batas atas sehingga tidak termasuk interval penerimaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "batas-di-luar",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "closed_interval",
+      "x": 5,
+      "lo": 1,
+      "hi": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memberi nilai 1 jika x≥5, selain itu 0. Masukan x=5. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Tanda ≥ mencakup nilai tepat pada batas; cabang bernilai satu dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-tunggal",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "branch",
+      "threshold": 5,
+      "x": 5,
+      "ge": 1,
+      "lt": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nilai x=5 lolos bila x>0 dan x<7. Program menulis 1 jika lolos, 0 jika tidak. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "a positif dan lebih kecil dari b, jadi kedua syarat benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-dan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_flag",
+      "x": 5,
+      "lo": 0,
+      "hi": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima x dari 1 sampai 5, termasuk kedua batas. Untuk x=6, keluaran lolos=1 atau gagal=0. Apa keluarannya?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Masukan satu lebih besar dari batas atas sehingga tidak termasuk interval penerimaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "batas-di-luar",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "closed_interval",
+      "x": 6,
+      "lo": 1,
+      "hi": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memberi nilai 1 jika x≥6, selain itu 0. Masukan x=6. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Tanda ≥ mencakup nilai tepat pada batas; cabang bernilai satu dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-tunggal",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "branch",
+      "threshold": 6,
+      "x": 6,
+      "ge": 1,
+      "lt": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nilai x=6 lolos bila x>0 dan x<8. Program menulis 1 jika lolos, 0 jika tidak. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "a positif dan lebih kecil dari b, jadi kedua syarat benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-dan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_flag",
+      "x": 6,
+      "lo": 0,
+      "hi": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima x dari 1 sampai 6, termasuk kedua batas. Untuk x=7, keluaran lolos=1 atau gagal=0. Apa keluarannya?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Masukan satu lebih besar dari batas atas sehingga tidak termasuk interval penerimaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "batas-di-luar",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "closed_interval",
+      "x": 7,
+      "lo": 1,
+      "hi": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memberi nilai 1 jika x≥7, selain itu 0. Masukan x=7. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Tanda ≥ mencakup nilai tepat pada batas; cabang bernilai satu dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-tunggal",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "branch",
+      "threshold": 7,
+      "x": 7,
+      "ge": 1,
+      "lt": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nilai x=7 lolos bila x>0 dan x<9. Program menulis 1 jika lolos, 0 jika tidak. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "a positif dan lebih kecil dari b, jadi kedua syarat benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-dan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_flag",
+      "x": 7,
+      "lo": 0,
+      "hi": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima x dari 1 sampai 7, termasuk kedua batas. Untuk x=8, keluaran lolos=1 atau gagal=0. Apa keluarannya?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Masukan satu lebih besar dari batas atas sehingga tidak termasuk interval penerimaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "batas-di-luar",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "closed_interval",
+      "x": 8,
+      "lo": 1,
+      "hi": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memberi nilai 1 jika x≥8, selain itu 0. Masukan x=8. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Tanda ≥ mencakup nilai tepat pada batas; cabang bernilai satu dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-tunggal",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "branch",
+      "threshold": 8,
+      "x": 8,
+      "ge": 1,
+      "lt": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nilai x=8 lolos bila x>0 dan x<10. Program menulis 1 jika lolos, 0 jika tidak. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "a positif dan lebih kecil dari b, jadi kedua syarat benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-dan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_flag",
+      "x": 8,
+      "lo": 0,
+      "hi": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima x dari 1 sampai 8, termasuk kedua batas. Untuk x=9, keluaran lolos=1 atau gagal=0. Apa keluarannya?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Masukan satu lebih besar dari batas atas sehingga tidak termasuk interval penerimaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "batas-di-luar",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "closed_interval",
+      "x": 9,
+      "lo": 1,
+      "hi": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memberi nilai 1 jika x≥9, selain itu 0. Masukan x=9. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Tanda ≥ mencakup nilai tepat pada batas; cabang bernilai satu dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-tunggal",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "branch",
+      "threshold": 9,
+      "x": 9,
+      "ge": 1,
+      "lt": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nilai x=9 lolos bila x>0 dan x<11. Program menulis 1 jika lolos, 0 jika tidak. Apa keluarannya?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "a positif dan lebih kecil dari b, jadi kedua syarat benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kondisi-dan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_flag",
+      "x": 9,
+      "lo": 0,
+      "hi": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima x dari 1 sampai 9, termasuk kedua batas. Untuk x=10, keluaran lolos=1 atau gagal=0. Apa keluarannya?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Masukan satu lebih besar dari batas atas sehingga tidak termasuk interval penerimaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "batas-di-luar",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "closed_interval",
+      "x": 10,
+      "lo": 1,
+      "hi": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91362",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kondisi A: skor paling sedikit 5. Kondisi B: skor paling banyak 8. Nilai mana memenuhi A DAN B?",
+      "explanation": "Rentang bersama adalah lima sampai delapan, termasuk batasnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "002d3c302b3349e9a32b18196659b623e042b14cb2ee0599711ec345d1b876e0",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364676",
+          "question_id": "91362",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364678",
+          "question_id": "91362",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364680",
+          "question_id": "91362",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364682",
+          "question_id": "91362",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91362",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91362",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91362,
+      "content_version": 1,
+      "fingerprint": "002d3c302b3349e9a32b18196659b623e042b14cb2ee0599711ec345d1b876e0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 33,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91364",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nilai awal 4. Jika nilai kurang dari 5, tambah 2; selain itu kurangi 1. Cabang hanya dipilih sekali. Hasil?",
+      "explanation": "Kondisi pada nilai empat benar, sehingga hanya cabang tambah dua dijalankan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "a666614e4d5a06c5c08bc90240b725d28709cecba9b53762769b778043541be2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364684",
+          "question_id": "91364",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364686",
+          "question_id": "91364",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364688",
+          "question_id": "91364",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364690",
+          "question_id": "91364",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91364",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91364",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91364,
+      "content_version": 1,
+      "fingerprint": "a666614e4d5a06c5c08bc90240b725d28709cecba9b53762769b778043541be2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 34,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91366",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pemeriksaan terpisah: jika skor kurang dari 5 tambah 2; kemudian jika skor lebih dari 5 tambah 1. Skor mulai 4. Hasil?",
+      "explanation": "Skor menjadi enam pada pemeriksaan pertama, lalu tujuh pada pemeriksaan kedua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "8dc94c820ea9da1f50fe50da06d958cf77ad448f27411fc183902d8115973c74",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364692",
+          "question_id": "91366",
+          "option_text": "7",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364694",
+          "question_id": "91366",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364696",
+          "question_id": "91366",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364698",
+          "question_id": "91366",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91366",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91366",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91366,
+      "content_version": 1,
+      "fingerprint": "8dc94c820ea9da1f50fe50da06d958cf77ad448f27411fc183902d8115973c74",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 35,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91380",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Syarat masuk ialah punya kartu ATAU didampingi petugas. Nisa tidak punya kartu tetapi didampingi. Keputusannya?",
+      "explanation": "ATAU cukup satu syarat, dan pendampingan telah memenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "4458c184e7ae141544d1eddca7983d363d8d516da7dc0cee741873882b17821c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364748",
+          "question_id": "91380",
+          "option_text": "boleh masuk menurut aturan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364750",
+          "question_id": "91380",
+          "option_text": "belum dapat dinilai meski kedua status diketahui",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364752",
+          "question_id": "91380",
+          "option_text": "ditolak karena tidak punya kartu saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364754",
+          "question_id": "91380",
+          "option_text": "ditolak karena harus keduanya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91380",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91380",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91380,
+      "content_version": 1,
+      "fingerprint": "4458c184e7ae141544d1eddca7983d363d8d516da7dc0cee741873882b17821c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 42,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91396",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi majuDua berisi dua kali maju satu. Menggantinya dengan satu kali maju dua sah dalam model jika apa?",
+      "explanation": "Kesetaraan memerlukan perilaku sama pada cakupan keadaan yang menjadi tugas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "ab509a09861a33c1f4b09b276f9496962d82d4ccfb823f968941aa54708883fa",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364812",
+          "question_id": "91396",
+          "option_text": "pernah cocok pada satu posisi saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364814",
+          "question_id": "91396",
+          "option_text": "nama bloknya lebih singkat saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364816",
+          "question_id": "91396",
+          "option_text": "kedua cara mempunyai akibat yang sama pada semua keadaan yang diizinkan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364818",
+          "question_id": "91396",
+          "option_text": "gambar tokohnya sama saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91396",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91396",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91396,
+      "content_version": 1,
+      "fingerprint": "ab509a09861a33c1f4b09b276f9496962d82d4ccfb823f968941aa54708883fa",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 50,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91400",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kondisi skor kurang dari 4 ATAU skor lebih dari 7 digunakan untuk menolak. Nilai mana tidak ditolak?",
+      "explanation": "Lima berada di antara empat dan tujuh, sehingga kedua syarat penolakan salah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "4f96e3a5847c34cf3eb630aeb9715ebd210a0adf1fe2c5d9598377c4c70efbc0",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364828",
+          "question_id": "91400",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364830",
+          "question_id": "91400",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364832",
+          "question_id": "91400",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364834",
+          "question_id": "91400",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91400",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91400",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91400,
+      "content_version": 1,
+      "fingerprint": "4f96e3a5847c34cf3eb630aeb9715ebd210a0adf1fe2c5d9598377c4c70efbc0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 52,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91406",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Syarat tombol aktif ialah program siap DAN tidak sibuk. Status siap benar, sibuk benar. Tombol aktif?",
+      "explanation": "Syarat tidak sibuk salah, sehingga gabungan DAN tidak terpenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "e57e9a6acec93c57c6c13db14ca3d8173915c5dffbc59040b5bb2feadac8589e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364852",
+          "question_id": "91406",
+          "option_text": "selalu aktif tanpa membaca status",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364854",
+          "question_id": "91406",
+          "option_text": "ya, karena sibuk juga benar",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364856",
+          "question_id": "91406",
+          "option_text": "tidak",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364858",
+          "question_id": "91406",
+          "option_text": "ya, karena siap sudah benar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91406",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91406",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91406,
+      "content_version": 1,
+      "fingerprint": "e57e9a6acec93c57c6c13db14ca3d8173915c5dffbc59040b5bb2feadac8589e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 55,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91410",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi reset menetapkan skor 0, bukan menguranginya satu. Jika skor 7 dan reset dipanggil dua kali, hasil?",
+      "explanation": "Penetapan nol berulang tetap nol, tidak menghitung banyak panggilan sebagai pengurangan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "a06cab077f5918fe39442cdbe186514090477b3e513ba8bb0a4e0d101bb84a3b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364868",
+          "question_id": "91410",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364870",
+          "question_id": "91410",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364872",
+          "question_id": "91410",
+          "option_text": "0",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364874",
+          "question_id": "91410",
+          "option_text": "14",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91410",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91410",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91410,
+      "content_version": 1,
+      "fingerprint": "a06cab077f5918fe39442cdbe186514090477b3e513ba8bb0a4e0d101bb84a3b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 57,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika x<3, keluaran 2; jika tidak dan x<5, keluaran 4; selain itu 8. Untuk x=4, apa keluarannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat pertama salah, syarat kedua benar karena a+1<b=a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-bertingkat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "multi_branch",
+      "bounds": [
+        3,
+        5
+      ],
+      "values": [
+        2,
+        4,
+        8
+      ],
+      "x": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk x bilangan 1–12, tanda lolos diberikan jika habis dibagi 2 atau 3, termasuk keduanya. Berapa masukan lolos?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Daftarkan nomor yang memenuhi sedikitnya satu syarat dan jangan hitung ganda kelipatan 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "atau-inklusif",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "divisibility_union",
+      "N": 12,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menolak x<3 atau x>5. Ada berapa bilangan bulat x yang diterima?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Yang diterima ialah a≤x≤b, termasuk kedua ujung interval.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "negasi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 3,
+      "hi": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika x<4, keluaran 2; jika tidak dan x<6, keluaran 4; selain itu 8. Untuk x=5, apa keluarannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat pertama salah, syarat kedua benar karena a+1<b=a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-bertingkat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "multi_branch",
+      "bounds": [
+        4,
+        6
+      ],
+      "values": [
+        2,
+        4,
+        8
+      ],
+      "x": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk x bilangan 1–13, tanda lolos diberikan jika habis dibagi 2 atau 3, termasuk keduanya. Berapa masukan lolos?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Daftarkan nomor yang memenuhi sedikitnya satu syarat dan jangan hitung ganda kelipatan 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "atau-inklusif",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "divisibility_union",
+      "N": 13,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menolak x<4 atau x>6. Ada berapa bilangan bulat x yang diterima?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Yang diterima ialah a≤x≤b, termasuk kedua ujung interval.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "negasi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 4,
+      "hi": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika x<5, keluaran 2; jika tidak dan x<7, keluaran 4; selain itu 8. Untuk x=6, apa keluarannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat pertama salah, syarat kedua benar karena a+1<b=a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-bertingkat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "multi_branch",
+      "bounds": [
+        5,
+        7
+      ],
+      "values": [
+        2,
+        4,
+        8
+      ],
+      "x": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk x bilangan 1–14, tanda lolos diberikan jika habis dibagi 2 atau 3, termasuk keduanya. Berapa masukan lolos?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Daftarkan nomor yang memenuhi sedikitnya satu syarat dan jangan hitung ganda kelipatan 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "atau-inklusif",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "divisibility_union",
+      "N": 14,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menolak x<5 atau x>7. Ada berapa bilangan bulat x yang diterima?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Yang diterima ialah a≤x≤b, termasuk kedua ujung interval.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "negasi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 5,
+      "hi": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika x<6, keluaran 2; jika tidak dan x<8, keluaran 4; selain itu 8. Untuk x=7, apa keluarannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat pertama salah, syarat kedua benar karena a+1<b=a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-bertingkat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "multi_branch",
+      "bounds": [
+        6,
+        8
+      ],
+      "values": [
+        2,
+        4,
+        8
+      ],
+      "x": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk x bilangan 1–15, tanda lolos diberikan jika habis dibagi 2 atau 3, termasuk keduanya. Berapa masukan lolos?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Daftarkan nomor yang memenuhi sedikitnya satu syarat dan jangan hitung ganda kelipatan 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "atau-inklusif",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "divisibility_union",
+      "N": 15,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menolak x<6 atau x>8. Ada berapa bilangan bulat x yang diterima?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Yang diterima ialah a≤x≤b, termasuk kedua ujung interval.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "negasi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 6,
+      "hi": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika x<7, keluaran 2; jika tidak dan x<9, keluaran 4; selain itu 8. Untuk x=8, apa keluarannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat pertama salah, syarat kedua benar karena a+1<b=a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-bertingkat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "multi_branch",
+      "bounds": [
+        7,
+        9
+      ],
+      "values": [
+        2,
+        4,
+        8
+      ],
+      "x": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk x bilangan 1–16, tanda lolos diberikan jika habis dibagi 2 atau 3, termasuk keduanya. Berapa masukan lolos?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Daftarkan nomor yang memenuhi sedikitnya satu syarat dan jangan hitung ganda kelipatan 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "atau-inklusif",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "divisibility_union",
+      "N": 16,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menolak x<7 atau x>9. Ada berapa bilangan bulat x yang diterima?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Yang diterima ialah a≤x≤b, termasuk kedua ujung interval.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "negasi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 7,
+      "hi": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika x<8, keluaran 2; jika tidak dan x<10, keluaran 4; selain itu 8. Untuk x=9, apa keluarannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat pertama salah, syarat kedua benar karena a+1<b=a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-bertingkat",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "multi_branch",
+      "bounds": [
+        8,
+        10
+      ],
+      "values": [
+        2,
+        4,
+        8
+      ],
+      "x": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk x bilangan 1–17, tanda lolos diberikan jika habis dibagi 2 atau 3, termasuk keduanya. Berapa masukan lolos?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Daftarkan nomor yang memenuhi sedikitnya satu syarat dan jangan hitung ganda kelipatan 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "atau-inklusif",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "divisibility_union",
+      "N": 17,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menolak x<8 atau x>10. Ada berapa bilangan bulat x yang diterima?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Yang diterima ialah a≤x≤b, termasuk kedua ujung interval.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "negasi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 8,
+      "hi": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika x<9, keluaran 2; jika tidak dan x<11, keluaran 4; selain itu 8. Untuk x=10, apa keluarannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat pertama salah, syarat kedua benar karena a+1<b=a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-bertingkat",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "multi_branch",
+      "bounds": [
+        9,
+        11
+      ],
+      "values": [
+        2,
+        4,
+        8
+      ],
+      "x": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk x bilangan 1–18, tanda lolos diberikan jika habis dibagi 2 atau 3, termasuk keduanya. Berapa masukan lolos?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Daftarkan nomor yang memenuhi sedikitnya satu syarat dan jangan hitung ganda kelipatan 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "atau-inklusif",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "divisibility_union",
+      "N": 18,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menolak x<9 atau x>11. Ada berapa bilangan bulat x yang diterima?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Yang diterima ialah a≤x≤b, termasuk kedua ujung interval.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "negasi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 9,
+      "hi": 11
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika x<10, keluaran 2; jika tidak dan x<12, keluaran 4; selain itu 8. Untuk x=11, apa keluarannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat pertama salah, syarat kedua benar karena a+1<b=a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-bertingkat",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "multi_branch",
+      "bounds": [
+        10,
+        12
+      ],
+      "values": [
+        2,
+        4,
+        8
+      ],
+      "x": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91418",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nBerapa bintang dan lingkaran dihasilkan seluruhnya?\n[GAMBAR:1]",
+      "explanation": "Jumlah bintang mengikuti dua tambah satu putaran; lingkaran sekali per panggilan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "fa18860c66f1a89b40ff207093ffd256d879b1dc68edb10bac881d028f1def67",
+      "image_json": "{\"storage_key\":\"cb3b76d6b6c4af39b6ab610dbf8308916f29347344db99264e7f1cb2f3468364.png\",\"mime_type\":\"image\\/png\",\"byte_size\":33741,\"width\":1120,\"height\":680,\"sha256\":\"b0af6d0bdc9a7f165a5f4153a7807ce90dae862d901d6bc3a44df4ab2502a6be\",\"original_name\":\"fungsi-motif.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364900",
+          "question_id": "91418",
+          "option_text": "3 bintang, 3 lingkaran",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364902",
+          "question_id": "91418",
+          "option_text": "3 bintang, 2 lingkaran",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364904",
+          "question_id": "91418",
+          "option_text": "6 bintang, 1 lingkaran",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364906",
+          "question_id": "91418",
+          "option_text": "2 bintang, 2 lingkaran",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91418",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91418,
+      "content_version": 1,
+      "fingerprint": "fa18860c66f1a89b40ff207093ffd256d879b1dc68edb10bac881d028f1def67",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 61,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91420",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nDi petak mana lingkaran pertama dibuat?",
+      "explanation": "Dua perpindahan dari petak satu membawa mesin ke petak tiga sebelum lingkaran.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "95498f55c36ca5befba2eeced9a12b8f2a134b95b16ffa384d3b120635ca4022",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364908",
+          "question_id": "91420",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364910",
+          "question_id": "91420",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364912",
+          "question_id": "91420",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364914",
+          "question_id": "91420",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91420",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91420,
+      "content_version": 1,
+      "fingerprint": "95498f55c36ca5befba2eeced9a12b8f2a134b95b16ffa384d3b120635ca4022",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 62,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91422",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nDi petak mana ada lingkaran sekaligus bintang?",
+      "explanation": "Panggilan kedua mulai di petak tiga, mencap bintang di atas lingkaran yang sudah ada.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "76f82ee0a61f07b6cb8c75923be8b9558ceec8560e12c7a610b6b2a466b3451e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364916",
+          "question_id": "91422",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364918",
+          "question_id": "91422",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364920",
+          "question_id": "91422",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364922",
+          "question_id": "91422",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91422",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91422,
+      "content_version": 1,
+      "fingerprint": "76f82ee0a61f07b6cb8c75923be8b9558ceec8560e12c7a610b6b2a466b3451e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 63,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91424",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nPosisi akhir mesin?",
+      "explanation": "Total perpindahan tiga petak; titik awal satu sehingga akhir empat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "c468ec7f8cd1fcab9f10cee38697cbc2a3c43175cc47b01acf1ae1aff9cad5a0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364924",
+          "question_id": "91424",
+          "option_text": "petak 5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364926",
+          "question_id": "91424",
+          "option_text": "petak 2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364928",
+          "question_id": "91424",
+          "option_text": "petak 3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364930",
+          "question_id": "91424",
+          "option_text": "petak 4",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91424",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91424,
+      "content_version": 1,
+      "fingerprint": "c468ec7f8cd1fcab9f10cee38697cbc2a3c43175cc47b01acf1ae1aff9cad5a0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 64,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91426",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nJika lingkaran keliru dimasukkan ke dalam pengulangan, jumlah lingkaran menjadi berapa?",
+      "explanation": "Lingkaran ikut setiap putaran, total dua tambah satu, bukan sekali per panggilan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "e47f3fd6626da740b20b603a192c36163902d3ee885016ceae2f1ff96be86f8c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364932",
+          "question_id": "91426",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364934",
+          "question_id": "91426",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364936",
+          "question_id": "91426",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364938",
+          "question_id": "91426",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91426",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91426,
+      "content_version": 1,
+      "fingerprint": "e47f3fd6626da740b20b603a192c36163902d3ee885016ceae2f1ff96be86f8c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 65,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91428",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nDua tekan saat JALAN sebelum pemeriksaan membuat berapa permintaan tersimpan?",
+      "explanation": "Penyimpanan berbentuk satu penanda, bukan antrean jumlah tekan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "c1842c3c833ccdd507b5aad74747cd464af0ea55ee530b8ff80d3f38f89b0e41",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364940",
+          "question_id": "91428",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364942",
+          "question_id": "91428",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364944",
+          "question_id": "91428",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364946",
+          "question_id": "91428",
+          "option_text": "1",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91428",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91428,
+      "content_version": 1,
+      "fingerprint": "c1842c3c833ccdd507b5aad74747cd464af0ea55ee530b8ff80d3f38f89b0e41",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 66,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91430",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nTekan baru saat TUNGGU berakibat apa?",
+      "explanation": "Tombol hanya diterima pada keadaan JALAN.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "ca58af2a14802db8b62996648e8dbc36b55a21f95d4f18adf87375bb6cb13888",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364948",
+          "question_id": "91430",
+          "option_text": "langsung kembali JALAN",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364950",
+          "question_id": "91430",
+          "option_text": "menambah satu fase lagi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364952",
+          "question_id": "91430",
+          "option_text": "diabaikan menurut aturan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364954",
+          "question_id": "91430",
+          "option_text": "memulai dua penyeberangan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91430",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91430,
+      "content_version": 1,
+      "fingerprint": "ca58af2a14802db8b62996648e8dbc36b55a21f95d4f18adf87375bb6cb13888",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 67,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91432",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nSesudah memasuki MENYEBERANG, satu putaran berlalu. Keadaan sebelum putaran kedua selesai?",
+      "explanation": "Durasi fase dua putaran belum selesai setelah satu putaran.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "de2d19c0d37d8bb51f47ed86fe73dffd5671f79ed269a874565c8435b12e5282",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364956",
+          "question_id": "91432",
+          "option_text": "sudah JALAN",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364958",
+          "question_id": "91432",
+          "option_text": "kembali TUNGGU",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364960",
+          "question_id": "91432",
+          "option_text": "semua keadaan aktif",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364962",
+          "question_id": "91432",
+          "option_text": "masih MENYEBERANG",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91432",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91432,
+      "content_version": 1,
+      "fingerprint": "de2d19c0d37d8bb51f47ed86fe73dffd5671f79ed269a874565c8435b12e5282",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 68,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91434",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nMengapa status permintaan harus dihapus saat masuk TUNGGU?",
+      "explanation": "Penghapusan memisahkan satu permintaan yang sudah dilayani dari permintaan berikutnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "773563cd2be80bf5fbc990ac21a139e300501a76fe9d45d123a5a90dda0afbfa",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364964",
+          "question_id": "91434",
+          "option_text": "agar durasi menjadi nol",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364966",
+          "question_id": "91434",
+          "option_text": "agar tombol tak pernah berfungsi lagi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364968",
+          "question_id": "91434",
+          "option_text": "agar permintaan yang sama tidak memicu siklus baru setelah kembali",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364970",
+          "question_id": "91434",
+          "option_text": "agar semua catatan pengguna dikumpulkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91434",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91434,
+      "content_version": 1,
+      "fingerprint": "773563cd2be80bf5fbc990ac21a139e300501a76fe9d45d123a5a90dda0afbfa",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 69,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91436",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nPerubahan menerima tekan pada semua fase memerlukan apa sebelum menghitung perilaku?",
+      "explanation": "Mengubah penerimaan peristiwa tanpa aturan penyimpanan membuat transisi belum lengkap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "084336b6ab8bba4e6e03625181abbdea12c8b9290facc0154aa4056a13b8b31d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364972",
+          "question_id": "91436",
+          "option_text": "aturan apakah tekan disimpan, diabaikan, atau mengganti permintaan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364974",
+          "question_id": "91436",
+          "option_text": "hanya mengganti nama fase tanpa aturan peristiwa",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364976",
+          "question_id": "91436",
+          "option_text": "anggapan tekan selama fase selalu hilang tanpa aturan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364978",
+          "question_id": "91436",
+          "option_text": "anggapan semua tekan langsung memulai penyeberangan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91436",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91436,
+      "content_version": 1,
+      "fingerprint": "084336b6ab8bba4e6e03625181abbdea12c8b9290facc0154aa4056a13b8b31d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 70,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91438",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nNilai setelah dua putaran?",
+      "explanation": "Putaran pertama menghasilkan empat, kedua tujuh; pembatasan tidak mengurangi nilai tujuh.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "3598b2ef67c4b78fe36134f64a214e9ef4ad45f79633b79205768aad5a0b52bb",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364980",
+          "question_id": "91438",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364982",
+          "question_id": "91438",
+          "option_text": "7",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364984",
+          "question_id": "91438",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364986",
+          "question_id": "91438",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91438",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91438,
+      "content_version": 1,
+      "fingerprint": "3598b2ef67c4b78fe36134f64a214e9ef4ad45f79633b79205768aad5a0b52bb",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 71,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91440",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nNilai akhir setelah tiga putaran?",
+      "explanation": "Putaran ketiga naik menjadi sepuluh lalu dibatasi tujuh.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "cac682fa6a50617a6c6b501cc0a9cd349400b6c55dbdf2864d71191fcd882f11",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364988",
+          "question_id": "91440",
+          "option_text": "7",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364990",
+          "question_id": "91440",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364992",
+          "question_id": "91440",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364994",
+          "question_id": "91440",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91440",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91440,
+      "content_version": 1,
+      "fingerprint": "cac682fa6a50617a6c6b501cc0a9cd349400b6c55dbdf2864d71191fcd882f11",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 72,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91442",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nJika batas diletakkan sebelum naik pada setiap putaran, nilai akhir?",
+      "explanation": "Jejaknya satu→empat→tujuh→sepuluh; pemeriksaan batas terakhir terjadi sebelum penambahan terakhir.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "66e2a7f1bd24756434fa76db8a0d790cb7a6ca9be0647da927b97ea4d1aa1854",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364996",
+          "question_id": "91442",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364998",
+          "question_id": "91442",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365000",
+          "question_id": "91442",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365002",
+          "question_id": "91442",
+          "option_text": "10",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91442",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91442,
+      "content_version": 1,
+      "fingerprint": "66e2a7f1bd24756434fa76db8a0d790cb7a6ca9be0647da927b97ea4d1aa1854",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 73,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91444",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nApa fungsi parameter k pada naik(k)?",
+      "explanation": "Parameter memberi variasi besar perubahan, bukan penetapan nilai awal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "2cc5a0d37ff3de03be41e2eb3ca2379bc25956f1cbe1e5ceae4205ff02982501",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "365004",
+          "question_id": "91444",
+          "option_text": "menentukan batas wajib selalu tujuh",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365006",
+          "question_id": "91444",
+          "option_text": "menetapkan skor awal ulang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365008",
+          "question_id": "91444",
+          "option_text": "menentukan besar tambahan pada panggilan itu",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365010",
+          "question_id": "91444",
+          "option_text": "menghitung jumlah nama fungsi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91444",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91444,
+      "content_version": 1,
+      "fingerprint": "2cc5a0d37ff3de03be41e2eb3ca2379bc25956f1cbe1e5ceae4205ff02982501",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 74,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91446",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nUji mana paling langsung membedakan naik-lalu-batas dari batas-lalu-naik?",
+      "explanation": "Awal enam memberi tujuh pada urutan benar tetapi sembilan pada urutan terbalik.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "585eacef8cb7bf40ff87389653df4246eaf4bdb6be6ab1df7df470b098971e67",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "365012",
+          "question_id": "91446",
+          "option_text": "skor awal 1 dengan naik(1)",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365014",
+          "question_id": "91446",
+          "option_text": "skor awal 6 dengan naik(3)",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "365016",
+          "question_id": "91446",
+          "option_text": "skor awal 2 dengan naik(1)",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365018",
+          "question_id": "91446",
+          "option_text": "skor awal 0 dengan naik(1)",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91446",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91446,
+      "content_version": 1,
+      "fingerprint": "585eacef8cb7bf40ff87389653df4246eaf4bdb6be6ab1df7df470b098971e67",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 75,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91456",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot di (0,0) menghadap utara. Utara menambah y, timur menambah x. Fungsi sudut(): maju 2 petak, putar kanan seperempat putaran di tempat. Program memanggil sudut() empat kali. Tidak ada penghalang.\n\nJika putar kanan dilakukan sebelum maju di dalam fungsi, bagaimana akhir empat panggilan?",
+      "explanation": "Empat sisi tetap tertutup, tetapi urutan arah lintasan berubah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "bfe31f2395853bb1a69309ae2738529d1312ef7c438d4537b18ffa32ad381c88",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "365052",
+          "question_id": "91456",
+          "option_text": "tidak bergerak sama sekali",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365054",
+          "question_id": "91456",
+          "option_text": "tetap kembali awal, tetapi jalur dimulai ke timur",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "365056",
+          "question_id": "91456",
+          "option_text": "berakhir empat petak utara",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365058",
+          "question_id": "91456",
+          "option_text": "selalu menghadap selatan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91456",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91456,
+      "content_version": 1,
+      "fingerprint": "bfe31f2395853bb1a69309ae2738529d1312ef7c438d4537b18ffa32ad381c88",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 80,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91458",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nHasil P setelah semua kartu?",
+      "explanation": "Kontribusi tiap kartu pada P adalah tiga, satu, dua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "9bd53ebade5631cd0b1e8de4998125d041b45cef57421b2d9265db220ff4722b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "365060",
+          "question_id": "91458",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365062",
+          "question_id": "91458",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "365064",
+          "question_id": "91458",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365066",
+          "question_id": "91458",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91458",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91458,
+      "content_version": 1,
+      "fingerprint": "9bd53ebade5631cd0b1e8de4998125d041b45cef57421b2d9265db220ff4722b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 81,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91460",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nHasil Q setelah semua kartu?",
+      "explanation": "Pada kartu merah-bulat, Q menjalankan cabang merah saja, sehingga kontribusinya dua,satu,dua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "4694703f32f3e8a1fe85f2daec56306f4a85b04fe530a12e8fd6b4624ac94ea0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "365068",
+          "question_id": "91460",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365070",
+          "question_id": "91460",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365072",
+          "question_id": "91460",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365074",
+          "question_id": "91460",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91460",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91460,
+      "content_version": 1,
+      "fingerprint": "4694703f32f3e8a1fe85f2daec56306f4a85b04fe530a12e8fd6b4624ac94ea0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 82,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91462",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nKartu mana menyebabkan perbedaan P dan Q?",
+      "explanation": "Hanya kartu yang memenuhi kedua kondisi mendapat dua tindakan pada P.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "df5babc611a874c2d6595fa2afbb6d361ba369662cc720af52c98ab4280a97bd",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "365076",
+          "question_id": "91462",
+          "option_text": "merah-kotak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365078",
+          "question_id": "91462",
+          "option_text": "biru-bulat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365080",
+          "question_id": "91462",
+          "option_text": "semua kartu memberi selisih sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365082",
+          "question_id": "91462",
+          "option_text": "merah-bulat",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91462",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91462,
+      "content_version": 1,
+      "fingerprint": "df5babc611a874c2d6595fa2afbb6d361ba369662cc720af52c98ab4280a97bd",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 83,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91464",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nJika tujuan memberi bonus bentuk pada setiap kartu bulat, termasuk merah, aturan mana sesuai?",
+      "explanation": "P memeriksa bentuk terpisah, sehingga merah-bulat tetap memperoleh bonus bentuk.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "d770818aafefb1bd9e9cc880803d63cb6477fc5377f95a74729f5d00de2c58b6",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "365084",
+          "question_id": "91464",
+          "option_text": "Q",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365086",
+          "question_id": "91464",
+          "option_text": "tidak keduanya untuk semua kartu",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365088",
+          "question_id": "91464",
+          "option_text": "P",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365090",
+          "question_id": "91464",
+          "option_text": "keduanya selalu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91464",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91464,
+      "content_version": 1,
+      "fingerprint": "d770818aafefb1bd9e9cc880803d63cb6477fc5377f95a74729f5d00de2c58b6",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "number": 84,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 3,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x mula-mula 3. Jalankan berurutan: jika x≥3, x←x+2; lalu jika x>4, x←2x. Kedua if terpisah. Berapa x akhir?\n\n[GAMBAR: smp7-tahap5-informatika-kompetitif-03.png]",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Setelah if pertama x=a+2. Kondisi kedua memakai nilai baru, benar, sehingga x digandakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-if",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_if",
+      "start": 3,
+      "threshold": 3,
+      "increment": 2,
+      "second_threshold": 4,
+      "multiplier": 2
+    },
+    "new_images": {
+      "smp7-tahap5-informatika-kompetitif-03.png": "/www/wwwroot/study/scripts/smp7_stage5/images/informatika-kompetitif-03.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 1≤x≤25, program menerima bilangan yang habis dibagi 2 atau 3 tetapi bukan keduanya. Berapa nilai diterima?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Ambil kelipatan 2 atau 3 lalu keluarkan semua kelipatan 6. Bilangan yang memenuhi kedua syarat tidak diterima.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "xor-dari-syarat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "exclusive_divisibility",
+      "N": 25,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan seharusnya menerima 3≤x≤5. Program salah memakai 3<x<5. Ada berapa masukan bulat yang seharusnya diterima tetapi ditolak?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tepat dua titik batas a dan b hilang. Titik bagian dalam tetap diproses sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kasus-batas",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "boundary_misses",
+      "lo": 3,
+      "hi": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung satu poin untuk x≥3 dan satu poin lagi untuk x≤5. Kedua if dijalankan terpisah. Ada berapa bilangan bulat mendapat dua poin?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Dua poin diberikan pada irisan kedua syarat, yakni seluruh bilangan bulat a sampai b.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-tumpang",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 3,
+      "hi": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x mula-mula 4. Jalankan berurutan: jika x≥4, x←x+2; lalu jika x>5, x←2x. Kedua if terpisah. Berapa x akhir?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Setelah if pertama x=a+2. Kondisi kedua memakai nilai baru, benar, sehingga x digandakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-if",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_if",
+      "start": 4,
+      "threshold": 4,
+      "increment": 2,
+      "second_threshold": 5,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 1≤x≤26, program menerima bilangan yang habis dibagi 2 atau 3 tetapi bukan keduanya. Berapa nilai diterima?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Ambil kelipatan 2 atau 3 lalu keluarkan semua kelipatan 6. Bilangan yang memenuhi kedua syarat tidak diterima.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "xor-dari-syarat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "exclusive_divisibility",
+      "N": 26,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan seharusnya menerima 4≤x≤6. Program salah memakai 4<x<6. Ada berapa masukan bulat yang seharusnya diterima tetapi ditolak?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tepat dua titik batas a dan b hilang. Titik bagian dalam tetap diproses sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kasus-batas",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "boundary_misses",
+      "lo": 4,
+      "hi": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung satu poin untuk x≥4 dan satu poin lagi untuk x≤6. Kedua if dijalankan terpisah. Ada berapa bilangan bulat mendapat dua poin?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Dua poin diberikan pada irisan kedua syarat, yakni seluruh bilangan bulat a sampai b.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-tumpang",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 4,
+      "hi": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x mula-mula 5. Jalankan berurutan: jika x≥5, x←x+2; lalu jika x>6, x←2x. Kedua if terpisah. Berapa x akhir?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Setelah if pertama x=a+2. Kondisi kedua memakai nilai baru, benar, sehingga x digandakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-if",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_if",
+      "start": 5,
+      "threshold": 5,
+      "increment": 2,
+      "second_threshold": 6,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 1≤x≤27, program menerima bilangan yang habis dibagi 2 atau 3 tetapi bukan keduanya. Berapa nilai diterima?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Ambil kelipatan 2 atau 3 lalu keluarkan semua kelipatan 6. Bilangan yang memenuhi kedua syarat tidak diterima.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "xor-dari-syarat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "exclusive_divisibility",
+      "N": 27,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan seharusnya menerima 5≤x≤7. Program salah memakai 5<x<7. Ada berapa masukan bulat yang seharusnya diterima tetapi ditolak?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tepat dua titik batas a dan b hilang. Titik bagian dalam tetap diproses sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kasus-batas",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "boundary_misses",
+      "lo": 5,
+      "hi": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung satu poin untuk x≥5 dan satu poin lagi untuk x≤7. Kedua if dijalankan terpisah. Ada berapa bilangan bulat mendapat dua poin?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Dua poin diberikan pada irisan kedua syarat, yakni seluruh bilangan bulat a sampai b.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-tumpang",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 5,
+      "hi": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x mula-mula 6. Jalankan berurutan: jika x≥6, x←x+2; lalu jika x>7, x←2x. Kedua if terpisah. Berapa x akhir?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Setelah if pertama x=a+2. Kondisi kedua memakai nilai baru, benar, sehingga x digandakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-if",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_if",
+      "start": 6,
+      "threshold": 6,
+      "increment": 2,
+      "second_threshold": 7,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 1≤x≤28, program menerima bilangan yang habis dibagi 2 atau 3 tetapi bukan keduanya. Berapa nilai diterima?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Ambil kelipatan 2 atau 3 lalu keluarkan semua kelipatan 6. Bilangan yang memenuhi kedua syarat tidak diterima.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "xor-dari-syarat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "exclusive_divisibility",
+      "N": 28,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan seharusnya menerima 6≤x≤8. Program salah memakai 6<x<8. Ada berapa masukan bulat yang seharusnya diterima tetapi ditolak?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tepat dua titik batas a dan b hilang. Titik bagian dalam tetap diproses sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kasus-batas",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "boundary_misses",
+      "lo": 6,
+      "hi": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung satu poin untuk x≥6 dan satu poin lagi untuk x≤8. Kedua if dijalankan terpisah. Ada berapa bilangan bulat mendapat dua poin?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Dua poin diberikan pada irisan kedua syarat, yakni seluruh bilangan bulat a sampai b.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-tumpang",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 6,
+      "hi": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x mula-mula 7. Jalankan berurutan: jika x≥7, x←x+2; lalu jika x>8, x←2x. Kedua if terpisah. Berapa x akhir?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Setelah if pertama x=a+2. Kondisi kedua memakai nilai baru, benar, sehingga x digandakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "dua-if",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_if",
+      "start": 7,
+      "threshold": 7,
+      "increment": 2,
+      "second_threshold": 8,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 1≤x≤29, program menerima bilangan yang habis dibagi 2 atau 3 tetapi bukan keduanya. Berapa nilai diterima?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Ambil kelipatan 2 atau 3 lalu keluarkan semua kelipatan 6. Bilangan yang memenuhi kedua syarat tidak diterima.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "xor-dari-syarat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "exclusive_divisibility",
+      "N": 29,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan seharusnya menerima 7≤x≤9. Program salah memakai 7<x<9. Ada berapa masukan bulat yang seharusnya diterima tetapi ditolak?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tepat dua titik batas a dan b hilang. Titik bagian dalam tetap diproses sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "kasus-batas",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "boundary_misses",
+      "lo": 7,
+      "hi": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung satu poin untuk x≥7 dan satu poin lagi untuk x≤9. Kedua if dijalankan terpisah. Ada berapa bilangan bulat mendapat dua poin?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Dua poin diberikan pada irisan kedua syarat, yakni seluruh bilangan bulat a sampai b.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 3,
+      "design": "cabang-tumpang",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 7,
+      "hi": 9
+    }
+  }
+]

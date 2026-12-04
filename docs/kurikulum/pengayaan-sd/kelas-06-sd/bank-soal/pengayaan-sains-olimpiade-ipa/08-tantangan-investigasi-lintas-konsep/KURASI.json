@@ -1,0 +1,305 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "subject": "pengayaan-sains-olimpiade-ipa",
+  "material": 8,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "282c33b5e8e48739562cac850f86a832c6e41a45b0afa24ffdefc701b426a15a",
+  "alignment": "Penyelidikan lintas konsep fisika/biologi/bumi dengan model, data, penyebab alternatif, prediksi pembeda dan keputusan berbukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/08-tantangan-investigasi-lintas-konsep/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "terang-sejuk 6",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "P 6 liter",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "3 satuan",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "belum; kadar",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "penguapan air luar",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tumbuhan-terang 22",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "6 dari 10",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "B",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "4 cm di sejuk dan 3 cm",
+      "independent_reason": "Within-temperature contrasts, not pooled groups with mixed heat conditions.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "expected_meaning": "P 6 liter, Q 10 liter",
+      "independent_reason": "Rain depth-area volume then capture fraction, not percent alone.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "P",
+      "independent_reason": "60%>50%despite lower absolute captured volume from smaller area.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "Q saja",
+      "independent_reason": "Volume target8admits10but not6.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 2,
+      "offset": 5,
+      "expected_meaning": "5",
+      "independent_reason": "Half depth at same area/capture halves10Lto5L.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "expected_meaning": "3",
+      "independent_reason": "Fill only available6Lspace at2Lper energy, do not require full panel6.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "4",
+      "independent_reason": "Full9Lminus irrigation5L.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 3,
+      "offset": 3,
+      "expected_meaning": "air yang tersimpan",
+      "independent_reason": "Reservoir stores water; absent battery does not store unused electrical surplus.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 3,
+      "offset": 4,
+      "expected_meaning": "5",
+      "independent_reason": "Cloudy1energy pumps2Lonto initial3, enough5.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "2 satuan per liter",
+      "independent_reason": "Given final volume3Lretains6salt units, meets≤2bound.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 4,
+      "offset": 3,
+      "expected_meaning": "3 satuan per liter",
+      "independent_reason": "Only1Laddition gives2L,6/2=3above bound2.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "air luar keluar",
+      "independent_reason": "Evaporation outside sealed inner bottle changes total mass without losing inner contents.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "hasil bersih",
+      "independent_reason": "Net oxygen increase can coexist with respiratory consumption; not all fluxes separated.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 7,
+      "offset": 2,
+      "expected_meaning": "3 di sejuk dan 5 di hangat",
+      "independent_reason": "Compare same temperature across oxygen treatments; contrast magnitudes differ.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "expected_meaning": "B",
+      "independent_reason": "All four simultaneous constraints, not lower cost or more water alone.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "sama-sama memenuhi",
+      "independent_reason": "RevisedA31equals inclusive temperature boundary; B10equals inclusive cost boundary.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "prompt_anchor": "Pot awal",
+      "expected_meaning": "19",
+      "independent_reason": "20+8−5−4=19; unresolved subcomponents not mislabeled measured.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "prompt_anchor": "Kotak dingin A",
+      "expected_meaning": "A:15/20",
+      "independent_reason": "Compare3/4versus2/3by cross-product45>40.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "prompt_anchor": "Massa larutan tersisa",
+      "expected_meaning": "96",
+      "independent_reason": "100−4=96with salt retained.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "prompt_anchor": "Dua pengukuran masing-masing",
+      "expected_meaning": "4 dan 3",
+      "independent_reason": "Normalize4/1 and 6/2liters/hour.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "prompt_anchor": "Sumber tambahan memberi",
+      "expected_meaning": "cukup tepat 6",
+      "independent_reason": "4+3−control1=6.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-7.json",
+  "editorial_findings_fixed": [
+    "30 dasar energi yang sudah masuk kelas6 dikeluarkan sebelum ekspor; diganti30dasar sumberdaya/efisiensi baru.",
+    "Kata antarpetak dan poros sebagai garis khayal diperbaiki.",
+    "Satu soal rotasi tidak lagi merujuk gambar yang tidak disertakan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan pada seluruh naskah baru.",
+    "Neraca energi panel membedakan surplus tak tertampung, isi awal dan kapasitas.",
+    "Pemisahan kode P/Q/Z dari kata kerja dirapikan setelah penyederhanaan opsi.",
+    "Gambar rangkaian diberi jarak antara kotak baterai dan sakelar B agar tidak terlihat bertumpuk.",
+    "Dua bahan sama-sama menghantar tidak disamakan nilai konduktivitasnya.",
+    "Ungkapan kemiringan belahan selatan diperjelas sebagai condong, bukan perubahan jarak.",
+    "Satuan per jam/per menit dan tanda baca perbandingan pasokan dirapikan.",
+    "210 pilihan benar yang bertele-tele diringkas secara eksplisit; syarat jawaban dipertahankan dan dibaca kembali bersama konteks."
+  ],
+  "source_review_limits": "270 dasar dipilih dari paket sains kelas5terkurasi. Pemetaan, ID/versi dan seluruh isi sumber diikat; pembacaan ulang sumber terarah terutama ukuran, fisiologi, jejaring, massa serta6butir bergambar. Tidak mengklaim audit manual baru seluruh opsi270dasar.",
+  "limits": [
+    "Pengayaan ProjectPintar melengkapi IPAS, bukan mapel wajib nasional terpisah.",
+    "Silabus OSNSD2026dibaca untuk cakupan;8unit bukan seluruh silabus dan label sulit belum dikalibrasi peserta/seleksi.",
+    "320soal sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data tubuh, cuaca, kadar, batas kebutuhan dan energi merupakan rekaan/aturan model yang dinyatakan, bukan diagnosis, target aktivitas atau ambang nyata universal.",
+    "Kegiatan memakai model, data atau demonstrasi pendamping; tidak mengarahkan peserta menatap Matahari, memakai stopkontak, mencicipi sampel, memanaskan sendiri atau membebani tubuh.",
+    "Pemeriksaan sumber, model, ekspor serta baca balik melengkapi kurasi; tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/08-tantangan-investigasi-lintas-konsep/gambar/dua-atap-tangkapan.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 8,
+      "name": "dua-atap-tangkapan.png",
+      "sha256": "6145164113219728e65c2dfef70e71450f7e364eefdbdfbd276f30afe47a7001"
+    }
+  ]
+}

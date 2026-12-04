@@ -1,0 +1,26 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "a027d6e1cfb6229962acd470647921853dc46382f91cb38f7d15a597317e2b96",
+  "sha256_images": {},
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Sistem tubuh di rancangan ini dibatasi fungsi dan perawatan pancaindra, tanggapan, akses belajar serta kebiasaan sehat sesuai CP Fase B.",
+    "70 butir Fase B dipilih dari pengayaan pancaindra yang telah dikurasi; 30 butir baru menambah keselamatan, kebersihan, akses dan pembandingan bukti.",
+    "Soal tidak mengajarkan diagnosis atau pengobatan mandiri."
+  ],
+  "new_items": 30,
+  "shared_phase_b_items": 70,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Butir bersama Fase B diambil dari naskah yang sudah dikurasi, memakai isi terbaru bank terbit; asal dan nomor soal tercatat satu per satu.",
+    "Butir baru dibaca bersama empat opsi, kunci dan pembahasan; konteks, batas klaim dan data yang diperlukan diperiksa.",
+    "Distribusi 30/30/40, keunikan prompt dan empat opsi, hash berkas gambar serta kecocokan data sumber diperiksa sebelum impor.",
+    "Hitungan peta dan soal baru yang dapat dienumerasi diperiksa terpisah pada VERIFIKASI-INDEPENDEN.json."
+  ]
+}

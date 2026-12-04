@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "4fbed1d71187e31f3579d8181a19ab49941ad0aa5b2c8a42883f21ee69e729fc",
+  "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/01-struktur-argumen-dan-asumsi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "39d048ce1a4b7cfaad025a29ccd4a21175aab237847e0b2d33d1d4fedc0b6277",
+      "expected_answer": "gelas akan dikumpulkan dan digunakan lagi, bukan tetap dibuang setelah acara",
+      "reason": "Pengurangan gelas terbuang bergantung pada terlaksananya pemakaian ulang.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "26be1c5018bb6ff3a52949a98373f6e1eaae54e988c5da1a02b745df4874f306",
+      "expected_answer": "belum dapat dipastikan boleh dibawa pulang dari tercatat saja",
+      "reason": "Izin menuju tercatat tidak menyatakan arah balik; buku baca di tempat juga dapat tercatat.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "8b2e46946cf5d9e4bdc246b4a653ab75272cfd2cf3c4400d8b5f296164265e8d",
+      "expected_answer": "dua belas kursi layak dan tersedia bersama pada waktu kunjungan",
+      "reason": "Hitungan fisik memerlukan kelayakan dan kecocokan waktu.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "30b643feeaa99d9da1843adb6a538af17e97250944a7aaf50344df75d4bfa711",
+      "expected_answer": "masing-masing baru mempunyai bukti untuk satu dari dua syarat wajib",
+      "reason": "Ruang dan kehadiran keduanya wajib, satu saja belum cukup.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "41d1618c646742da87e58f2aa08005ca9772c48cf9e2529aa7da8cfcc08d51ba",
+      "expected_answer": "keadaan C dianggap sama meski belum terlihat",
+      "reason": "Bagian yang tertutup belum diketahui, bukan teramati kosong.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "80b89696caf68c0c5658f8221bceaa8e92b36899bca869b2d7deda853e960380",
+      "expected_answer": "Sita bukan anggota P",
+      "reason": "Semua P berlencana dan Sita tidak; keanggotaan P akan bertentangan dengan aturan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "3cdd402437452d5bb7f37a1fa95282c294a40b4354e281ac73f5f5491317f9c8",
+      "expected_answer": "premis bahwa semua kartu K mempunyai sudut",
+      "reason": "Satu lingkaran di K membantah premis umum, tidak menentukan bentuk R.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "f528671d0f5ae9d792071ae1c2e0e637d23262657fe2a5ed544304e1a8406930",
+      "expected_answer": "satu aspek pada pagi yang diamati, belum seluruh tujuan",
+      "reason": "Bukti cahaya pagi tidak mencakup siang atau kapasitas.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan kunci kandidat dasar dipilih menurut kesesuaian isi;320 dasar bersama dipertahankan tanpa perubahan.",
+    "Penulisan serta revisi480 butir baru memeriksa syarat, cakupan, data, arti urutan, kunci, penjelasan dan kejelasan bahasa.",
+    "Sembilan gambar berbeda dibuka serta dicocokkan dengan teks.",
+    "Seluruh800 butir ekspor diikat ke sumber; model dan pemeriksaan terarah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Kasus transformasi data diganti agar tidak mengulang pasangan data bermedian sama pada dasar.",
+    "Naskah baru divariasikan dari bentuk isian yang terlalu berulang, lalu dibaca kembali; daftar menu yang sempat hilang saat revisi dipulihkan.",
+    "Spasi di sekitar angka pada unit data, kausalitas dan representasi diperbaiki.",
+    "Empat puluh tanggapan pada kasus kutipan ditegaskan berasal dari empat puluh peserta, masing-masing satu tanggapan.",
+    "Unit sumber digital hanya memakai20 dasar umum;60 calon lain pada pola diganti seluruhnya baru dan40 dasar tambahan sumber ditulis khusus konteks digital."
+  ],
+  "limits": [
+    "320 butir dasar memakai ID bersama tanpa perubahan, bukan800 butir baru.",
+    "Rancangan adalah pengayaan aplikasi untuk satu tahun kelas5, bukan mapel wajib nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau terhadap kisi-kisi olimpiade tertentu.",
+    "Pilihan ganda perlu dilengkapi diskusi, praktik investigasi, karya dan penilaian proses.",
+    "Pemeriksaan integritas dan model terpilih tidak membuktikan seluruh kemungkinan kekeliruan semantik atau seluruh antarmuka aplikasi telah diuji."
+  ]
+}

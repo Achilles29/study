@@ -1,0 +1,9 @@
+# Riset: Kreasi pola musik — kelas 3, semester 2
+
+1. Materi mengikuti urutan keenam dalam [peta Seni Musik kelas 3](../../../seni-musik.md). Pembagian bab dan semester adalah rancangan Project Pintar. CP nasional memberi capaian Fase B untuk kelas 3–4, bukan daftar bab nasional yang seragam.
+2. [Panduan Mata Pelajaran Seni Musik 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf), bagian capaian Fase B dan pemetaan materi, mendukung eksplorasi gagasan, pengembangan pola sederhana, perbandingan bunyi, dan refleksi. Pemetaan ritme dengan hitungan serta percobaan bunyi konkret menjadi dasar konteks soal.
+3. Pengulangan, variasi, bunyi-diam, durasi, urutan, dan hubungan bagian dipakai pada skala kecil yang dapat ditulis atau dicoba. Tepuk/ketuk adalah sumber bunyi pendek; soal durasi panjang memakai bunyi yang ditahan atau simbol durasi, bukan tuntutan mempertahankan bunyi tepuk.
+4. Tantangan sulit merupakan pengayaan nalar dalam lingkup kreasi: merancang motif di bawah beberapa batas, menyusun kemungkinan, membalik/menukar gagasan, memeriksa batas antarmotif, mendiagnosis catatan, dan memilih revisi berdasarkan data. Enumerasi bukan materi rumus kombinatorika yang wajib dihafal kelas 3.
+5. Identitas T/K/D diterangkan di setiap soal yang membutuhkan simbol tersebut. Kartu satu ketukan dibedakan dari kartu bunyi panjang yang mempunyai nilai durasi tertulis. Jeda merupakan waktu yang tetap dihitung.
+6. Pengujian pilihan kreatif dinilai terhadap tujuan yang diberikan. Paket tidak menganggap satu suasana, satu sumber bunyi, atau banyak alat tertentu selalu lebih baik untuk semua karya. Hasil beberapa pendengar juga tidak dianggap membuktikan selera semua orang.
+7. Diakses 10 November 2026. Tidak menyalin lirik atau soal dari panduan. Paket tidak memerlukan gambar atau audio luar; seluruh data yang diperlukan dituliskan di soal.

@@ -1,0 +1,4018 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 3 bola merah dan 5 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "3/8",
+    "wrong": [
+      "11/24",
+      "7/24",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 3,
+      "b": 5,
+      "value": "3/8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–6 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "7/12",
+      "5/12",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 6,
+      "value": "1/2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 30 percobaan, suatu hasil muncul 9 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 9,
+      "trials": 30,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 4 bola merah dan 6 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "2/5",
+    "wrong": [
+      "29/60",
+      "19/60",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 4,
+      "b": 6,
+      "value": "2/5"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–7 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "3/7",
+    "wrong": [
+      "43/84",
+      "29/84",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 7,
+      "value": "3/7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 40 percobaan, suatu hasil muncul 12 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 12,
+      "trials": 40,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 5 bola merah dan 7 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "5/12",
+    "wrong": [
+      "1/2",
+      "1/3",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 5,
+      "b": 7,
+      "value": "5/12"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–8 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "7/12",
+      "5/12",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 8,
+      "value": "1/2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 50 percobaan, suatu hasil muncul 15 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 15,
+      "trials": 50,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 6 bola merah dan 8 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "3/7",
+    "wrong": [
+      "43/84",
+      "29/84",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 6,
+      "b": 8,
+      "value": "3/7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–9 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "4/9",
+    "wrong": [
+      "19/36",
+      "13/36",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 9,
+      "value": "4/9"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 60 percobaan, suatu hasil muncul 18 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 18,
+      "trials": 60,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 7 bola merah dan 9 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "7/16",
+    "wrong": [
+      "25/48",
+      "17/48",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 7,
+      "b": 9,
+      "value": "7/16"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–10 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "7/12",
+      "5/12",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 10,
+      "value": "1/2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 70 percobaan, suatu hasil muncul 21 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 21,
+      "trials": 70,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 8 bola merah dan 10 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "4/9",
+    "wrong": [
+      "19/36",
+      "13/36",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 8,
+      "b": 10,
+      "value": "4/9"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–11 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "5/11",
+    "wrong": [
+      "71/132",
+      "49/132",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 11,
+      "value": "5/11"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 80 percobaan, suatu hasil muncul 24 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 24,
+      "trials": 80,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 9 bola merah dan 11 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "9/20",
+    "wrong": [
+      "8/15",
+      "11/30",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 9,
+      "b": 11,
+      "value": "9/20"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–12 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "7/12",
+      "5/12",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 12,
+      "value": "1/2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 90 percobaan, suatu hasil muncul 27 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 27,
+      "trials": 90,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 10 bola merah dan 12 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "5/11",
+    "wrong": [
+      "71/132",
+      "49/132",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 10,
+      "b": 12,
+      "value": "5/11"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–13 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "6/13",
+    "wrong": [
+      "85/156",
+      "59/156",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 13,
+      "value": "6/13"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 100 percobaan, suatu hasil muncul 30 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 30,
+      "trials": 100,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 11 bola merah dan 13 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "11/24",
+    "wrong": [
+      "13/24",
+      "3/8",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 11,
+      "b": 13,
+      "value": "11/24"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–14 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "7/12",
+      "5/12",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 14,
+      "value": "1/2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 110 percobaan, suatu hasil muncul 33 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 33,
+      "trials": 110,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 12 bola merah dan 14 biru sama ukuran. Satu bola dipilih seragam. Berapa peluang merah?",
+    "answer": "6/13",
+    "wrong": [
+      "85/156",
+      "59/156",
+      "0"
+    ],
+    "explanation": "Jumlah bola merah dibagi jumlah semua bola karena setiap bola sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "bola",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_color",
+      "r": 12,
+      "b": 14,
+      "value": "6/13"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1–15 dipilih seragam. Berapa peluang nomor genap?",
+    "answer": "7/15",
+    "wrong": [
+      "11/20",
+      "23/60",
+      "0"
+    ],
+    "explanation": "Banyak nomor genap adalah pembagian bulat batas atas dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nomor-genap",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "prob_even",
+      "N": 15,
+      "value": "7/15"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 120 percobaan, suatu hasil muncul 36 kali. Berapa frekuensi relatif hasil itu?",
+    "answer": "3/10",
+    "wrong": [
+      "23/60",
+      "13/60",
+      "0"
+    ],
+    "explanation": "Frekuensi relatif memakai jumlah kemunculan dibagi jumlah percobaan, bukan jaminan percobaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "frekuensi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_frequency",
+      "wins": 36,
+      "trials": 120,
+      "value": "3/10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "80780",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 3 kartu merah dan 5 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 3 hasil merah dari 8 kartu yang sama mungkin. Bagiannya 3/8 = 3/8.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "be4f94804501794c319d87e020c67724fa1fd1c4e45352aeff4114164eb58d76",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "322866",
+          "question_id": "80780",
+          "option_text": "5/8",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322868",
+          "question_id": "80780",
+          "option_text": "3/8",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322870",
+          "question_id": "80780",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322872",
+          "question_id": "80780",
+          "option_text": "11/8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "80780",
+          "subject_id": "1",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "80780",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 80780,
+      "content_version": 1,
+      "fingerprint": "be4f94804501794c319d87e020c67724fa1fd1c4e45352aeff4114164eb58d76",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 35,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "80792",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 4 kartu merah dan 6 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 4 hasil merah dari 10 kartu yang sama mungkin. Bagiannya 4/10 = 2/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "10d6838821e8b4fd81785512dad5f718f2bef52cba81ea4fc430ed792f741ee7",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "322914",
+          "question_id": "80792",
+          "option_text": "7/5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322916",
+          "question_id": "80792",
+          "option_text": "2/5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322918",
+          "question_id": "80792",
+          "option_text": "3/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322920",
+          "question_id": "80792",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "80792",
+          "subject_id": "1",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "80792",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 80792,
+      "content_version": 1,
+      "fingerprint": "10d6838821e8b4fd81785512dad5f718f2bef52cba81ea4fc430ed792f741ee7",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 41,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "80804",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 5 kartu merah dan 7 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 5 hasil merah dari 12 kartu yang sama mungkin. Bagiannya 5/12 = 5/12.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "54190cf4b9c48cdcecee17edebf88c006211131fb97a6aa67f4ce9604e6832c1",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "322962",
+          "question_id": "80804",
+          "option_text": "7/12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "322964",
+          "question_id": "80804",
+          "option_text": "5/12",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "322966",
+          "question_id": "80804",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "322968",
+          "question_id": "80804",
+          "option_text": "17/12",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "80804",
+          "subject_id": "1",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "80804",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 80804,
+      "content_version": 1,
+      "fingerprint": "54190cf4b9c48cdcecee17edebf88c006211131fb97a6aa67f4ce9604e6832c1",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 47,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "80816",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 6 kartu merah dan 8 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 6 hasil merah dari 14 kartu yang sama mungkin. Bagiannya 6/14 = 3/7.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "ae38a77f4dde70808c560bfde8451834669306cbc13f2fc3cf2da84f9e697ccb",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "323010",
+          "question_id": "80816",
+          "option_text": "4/7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323012",
+          "question_id": "80816",
+          "option_text": "10/7",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323014",
+          "question_id": "80816",
+          "option_text": "3/7",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323016",
+          "question_id": "80816",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "80816",
+          "subject_id": "1",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "80816",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 80816,
+      "content_version": 1,
+      "fingerprint": "ae38a77f4dde70808c560bfde8451834669306cbc13f2fc3cf2da84f9e697ccb",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 53,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "80828",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam kantong ada 7 kartu merah dan 9 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+      "explanation": "Ada 7 hasil merah dari 16 kartu yang sama mungkin. Bagiannya 7/16 = 7/16.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/matematika/08-data-serta-peluang-sederhana; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 17:42:59",
+      "updated_at": "2026-11-19 17:42:59",
+      "answer_key": null,
+      "fingerprint": "6caffe173c8188f968460896270c9ae7a9fbd2d77135bcce7c89ef73797dfe5b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "323058",
+          "question_id": "80828",
+          "option_text": "23/16",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "323060",
+          "question_id": "80828",
+          "option_text": "9/16",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "323062",
+          "question_id": "80828",
+          "option_text": "7/16",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "323064",
+          "question_id": "80828",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "80828",
+          "subject_id": "1",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "80828",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 80828,
+      "content_version": 1,
+      "fingerprint": "6caffe173c8188f968460896270c9ae7a9fbd2d77135bcce7c89ef73797dfe5b",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 59,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 3/8. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "5/8",
+    "wrong": [
+      "17/24",
+      "13/24",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "3/8",
+      "value": "5/8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Koin adil dilempar 3 kali secara independen. Berapa peluang semuanya sisi angka?",
+    "answer": "1/8",
+    "wrong": [
+      "5/24",
+      "1/24",
+      "0"
+    ],
+    "explanation": "Satu urutan seluruh angka dari 2^n urutan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-koin",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "all_heads",
+      "n": 3,
+      "value": "1/8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 3 tiket merah dan 5 putih. Diambil dua kali secara seragam, tiket pertama dikembalikan sebelum pengambilan kedua. Berapa peluang keduanya merah?",
+    "answer": "9/64",
+    "wrong": [
+      "43/192",
+      "11/192",
+      "0"
+    ],
+    "explanation": "Dengan pengembalian, peluang merah tiap kali sama dan pengambilan independen; kalikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-ambil",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_replace",
+      "r": 3,
+      "b": 5,
+      "value": "9/64"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 4/10. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "3/5",
+    "wrong": [
+      "41/60",
+      "31/60",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "2/5",
+      "value": "3/5"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Koin adil dilempar 4 kali secara independen. Berapa peluang semuanya sisi angka?",
+    "answer": "1/16",
+    "wrong": [
+      "7/48",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu urutan seluruh angka dari 2^n urutan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-koin",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "all_heads",
+      "n": 4,
+      "value": "1/16"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 4 tiket merah dan 6 putih. Diambil dua kali secara seragam, tiket pertama dikembalikan sebelum pengambilan kedua. Berapa peluang keduanya merah?",
+    "answer": "4/25",
+    "wrong": [
+      "73/300",
+      "23/300",
+      "0"
+    ],
+    "explanation": "Dengan pengembalian, peluang merah tiap kali sama dan pengambilan independen; kalikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-ambil",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_replace",
+      "r": 4,
+      "b": 6,
+      "value": "4/25"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 5/12. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "7/12",
+    "wrong": [
+      "2/3",
+      "1/2",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "5/12",
+      "value": "7/12"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Koin adil dilempar 5 kali secara independen. Berapa peluang semuanya sisi angka?",
+    "answer": "1/32",
+    "wrong": [
+      "11/96",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu urutan seluruh angka dari 2^n urutan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-koin",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "all_heads",
+      "n": 5,
+      "value": "1/32"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 5 tiket merah dan 7 putih. Diambil dua kali secara seragam, tiket pertama dikembalikan sebelum pengambilan kedua. Berapa peluang keduanya merah?",
+    "answer": "25/144",
+    "wrong": [
+      "37/144",
+      "13/144",
+      "0"
+    ],
+    "explanation": "Dengan pengembalian, peluang merah tiap kali sama dan pengambilan independen; kalikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-ambil",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_replace",
+      "r": 5,
+      "b": 7,
+      "value": "25/144"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 6/14. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "4/7",
+    "wrong": [
+      "55/84",
+      "41/84",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "3/7",
+      "value": "4/7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Koin adil dilempar 6 kali secara independen. Berapa peluang semuanya sisi angka?",
+    "answer": "1/64",
+    "wrong": [
+      "19/192",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu urutan seluruh angka dari 2^n urutan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-koin",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "all_heads",
+      "n": 6,
+      "value": "1/64"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 6 tiket merah dan 8 putih. Diambil dua kali secara seragam, tiket pertama dikembalikan sebelum pengambilan kedua. Berapa peluang keduanya merah?",
+    "answer": "9/49",
+    "wrong": [
+      "157/588",
+      "59/588",
+      "0"
+    ],
+    "explanation": "Dengan pengembalian, peluang merah tiap kali sama dan pengambilan independen; kalikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-ambil",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_replace",
+      "r": 6,
+      "b": 8,
+      "value": "9/49"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 7/16. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "9/16",
+    "wrong": [
+      "31/48",
+      "23/48",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "7/16",
+      "value": "9/16"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Koin adil dilempar 7 kali secara independen. Berapa peluang semuanya sisi angka?",
+    "answer": "1/128",
+    "wrong": [
+      "35/384",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu urutan seluruh angka dari 2^n urutan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-koin",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "all_heads",
+      "n": 7,
+      "value": "1/128"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 7 tiket merah dan 9 putih. Diambil dua kali secara seragam, tiket pertama dikembalikan sebelum pengambilan kedua. Berapa peluang keduanya merah?",
+    "answer": "49/256",
+    "wrong": [
+      "211/768",
+      "83/768",
+      "0"
+    ],
+    "explanation": "Dengan pengembalian, peluang merah tiap kali sama dan pengambilan independen; kalikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-ambil",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_replace",
+      "r": 7,
+      "b": 9,
+      "value": "49/256"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 8/18. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "5/9",
+    "wrong": [
+      "23/36",
+      "17/36",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "4/9",
+      "value": "5/9"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Koin adil dilempar 8 kali secara independen. Berapa peluang semuanya sisi angka?",
+    "answer": "1/256",
+    "wrong": [
+      "67/768",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu urutan seluruh angka dari 2^n urutan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-koin",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "all_heads",
+      "n": 8,
+      "value": "1/256"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 8 tiket merah dan 10 putih. Diambil dua kali secara seragam, tiket pertama dikembalikan sebelum pengambilan kedua. Berapa peluang keduanya merah?",
+    "answer": "16/81",
+    "wrong": [
+      "91/324",
+      "37/324",
+      "0"
+    ],
+    "explanation": "Dengan pengembalian, peluang merah tiap kali sama dan pengambilan independen; kalikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-ambil",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_replace",
+      "r": 8,
+      "b": 10,
+      "value": "16/81"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 9/20. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "11/20",
+    "wrong": [
+      "19/30",
+      "7/15",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "9/20",
+      "value": "11/20"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Koin adil dilempar 9 kali secara independen. Berapa peluang semuanya sisi angka?",
+    "answer": "1/512",
+    "wrong": [
+      "131/1536",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu urutan seluruh angka dari 2^n urutan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-koin",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "all_heads",
+      "n": 9,
+      "value": "1/512"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 9 tiket merah dan 11 putih. Diambil dua kali secara seragam, tiket pertama dikembalikan sebelum pengambilan kedua. Berapa peluang keduanya merah?",
+    "answer": "81/400",
+    "wrong": [
+      "343/1200",
+      "143/1200",
+      "0"
+    ],
+    "explanation": "Dengan pengembalian, peluang merah tiap kali sama dan pengambilan independen; kalikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-ambil",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_replace",
+      "r": 9,
+      "b": 11,
+      "value": "81/400"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 10/22. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "6/11",
+    "wrong": [
+      "83/132",
+      "61/132",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "5/11",
+      "value": "6/11"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Koin adil dilempar 10 kali secara independen. Berapa peluang semuanya sisi angka?",
+    "answer": "1/1024",
+    "wrong": [
+      "259/3072",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu urutan seluruh angka dari 2^n urutan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-koin",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "all_heads",
+      "n": 10,
+      "value": "1/1024"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 10 tiket merah dan 12 putih. Diambil dua kali secara seragam, tiket pertama dikembalikan sebelum pengambilan kedua. Berapa peluang keduanya merah?",
+    "answer": "25/121",
+    "wrong": [
+      "421/1452",
+      "179/1452",
+      "0"
+    ],
+    "explanation": "Dengan pengembalian, peluang merah tiap kali sama dan pengambilan independen; kalikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-ambil",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_replace",
+      "r": 10,
+      "b": 12,
+      "value": "25/121"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peluang suatu kejadian pada model adalah 11/24. Berapa peluang kejadian itu tidak terjadi?",
+    "answer": "13/24",
+    "wrong": [
+      "5/8",
+      "11/24",
+      "0"
+    ],
+    "explanation": "Peluang komplemen adalah 1 dikurangi peluang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "komplemen",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "complement_probability",
+      "p": "11/24",
+      "value": "13/24"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93360",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nPeluang kedua bola merah?",
+      "explanation": "Tiga dari enam untuk pertama, lalu dua dari lima untuk kedua:6/30=1/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "556c317943f5d4178ad26a6eb0450df8efda22e4203d0cfbdf6b2c5adb59a92f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372668",
+          "question_id": "93360",
+          "option_text": "2/5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372670",
+          "question_id": "93360",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372672",
+          "question_id": "93360",
+          "option_text": "1/5",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "372674",
+          "question_id": "93360",
+          "option_text": "1/4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93360",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93360,
+      "content_version": 1,
+      "fingerprint": "556c317943f5d4178ad26a6eb0450df8efda22e4203d0cfbdf6b2c5adb59a92f",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 71,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93362",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nPeluang sedikitnya satu bola biru?",
+      "explanation": "Tanpa biru berarti dua dari 4 bola nonbiru:4/6×3/5=2/5. Peluang komplemennya 3/5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "1df0c85f72c5b363aae82bce5572aed354239b488a07939c053eb0616048fdc0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372676",
+          "question_id": "93362",
+          "option_text": "1/3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372678",
+          "question_id": "93362",
+          "option_text": "3/5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "372680",
+          "question_id": "93362",
+          "option_text": "4/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372682",
+          "question_id": "93362",
+          "option_text": "2/5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93362",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93362,
+      "content_version": 1,
+      "fingerprint": "1df0c85f72c5b363aae82bce5572aed354239b488a07939c053eb0616048fdc0",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 72,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93364",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nPeluang warna kedua bola berbeda?",
+      "explanation": "Sama warna: merah 6/30 dan biru 2/30, total 4/15. Berbeda 1−4/15=11/15.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "a8d9d5c40488a858b6b0064b2ac25bec021c0a34ea414a3385b6960ad47f814d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372684",
+          "question_id": "93364",
+          "option_text": "4/15",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372686",
+          "question_id": "93364",
+          "option_text": "3/5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372688",
+          "question_id": "93364",
+          "option_text": "2/3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372690",
+          "question_id": "93364",
+          "option_text": "11/15",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93364",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93364,
+      "content_version": 1,
+      "fingerprint": "a8d9d5c40488a858b6b0064b2ac25bec021c0a34ea414a3385b6960ad47f814d",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 73,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93366",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nPeluang salah satu dari dua bola hijau?",
+      "explanation": "Hijau hanya satu; urutan mengandung hijau ada 10 dari 30, jadi 1/3.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "0f4a867e872764f237ab4f4ce95d2246ffa8dc38d7ba90b029e55bc2c5a1d068",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372692",
+          "question_id": "93366",
+          "option_text": "1/6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372694",
+          "question_id": "93366",
+          "option_text": "1/3",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "372696",
+          "question_id": "93366",
+          "option_text": "2/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372698",
+          "question_id": "93366",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93366",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93366,
+      "content_version": 1,
+      "fingerprint": "0f4a867e872764f237ab4f4ce95d2246ffa8dc38d7ba90b029e55bc2c5a1d068",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 74,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93368",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi 3 bola merah,2 biru,1 hijau. Setiap bola individu sama mungkin terambil. Dua bola diambil berurutan tanpa pengembalian kecuali pertanyaan terakhir. Bola yang warnanya sama tetap merupakan benda berbeda.\n\nJika bola pertamadikembalikan sebelum ambil kedua, peluang keduanya merah?",
+      "explanation": "Setiap pengambilan peluang merah 1/2; hasil 1/2×1/2=1/4.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "198c352111929f2d829b37829a450cd54299c445a00bbded53b103486deb8843",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372700",
+          "question_id": "93368",
+          "option_text": "1/5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372702",
+          "question_id": "93368",
+          "option_text": "1/4",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "372704",
+          "question_id": "93368",
+          "option_text": "1/3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372706",
+          "question_id": "93368",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93368",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93368,
+      "content_version": 1,
+      "fingerprint": "198c352111929f2d829b37829a450cd54299c445a00bbded53b103486deb8843",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 75,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93370",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang jumlah kedua hasil 7?",
+      "explanation": "Enam pasangan:1/6,2/5,3/4,4/3,5/2,6/1 dari 36.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "17c21c21e2c121d79a772459705f7ed26585821661da26477be93cc14388a6a4",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372708",
+          "question_id": "93370",
+          "option_text": "7/36",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372710",
+          "question_id": "93370",
+          "option_text": "1/3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372712",
+          "question_id": "93370",
+          "option_text": "1/6",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "372714",
+          "question_id": "93370",
+          "option_text": "1/12",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93370",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93370,
+      "content_version": 1,
+      "fingerprint": "17c21c21e2c121d79a772459705f7ed26585821661da26477be93cc14388a6a4",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 76,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93372",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang hasil kali kedua angka genap?",
+      "explanation": "Produk ganjil hanya jika keduanya ganjil, peluang 1/4. Komplemennya 3/4.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "5bb6ba2cb911cc5eb77883d4ab230c086f4739a9a315de1d66cf8dc53c3e11a3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372716",
+          "question_id": "93372",
+          "option_text": "1/4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372718",
+          "question_id": "93372",
+          "option_text": "3/4",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "372720",
+          "question_id": "93372",
+          "option_text": "5/6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372722",
+          "question_id": "93372",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93372",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93372,
+      "content_version": 1,
+      "fingerprint": "5bb6ba2cb911cc5eb77883d4ab230c086f4739a9a315de1d66cf8dc53c3e11a3",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 77,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93374",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang selisih kedua hasil tepat 1?",
+      "explanation": "Ada 10 pasangan bertetangga dua arah, jadi 10/36=5/18.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "83662f699141c889dd1e107536cdd78d259d92c171ad56da464e75124cd4487f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372724",
+          "question_id": "93374",
+          "option_text": "5/36",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372726",
+          "question_id": "93374",
+          "option_text": "5/18",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "372728",
+          "question_id": "93374",
+          "option_text": "1/3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372730",
+          "question_id": "93374",
+          "option_text": "1/6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93374",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93374,
+      "content_version": 1,
+      "fingerprint": "83662f699141c889dd1e107536cdd78d259d92c171ad56da464e75124cd4487f",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 78,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93376",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang sedikitnya satu hasil 6?",
+      "explanation": "Lempar pertama 6 ada 6 pasangan, kedua 6 ada 6, pasangan 6/6 terhitung dua kali; total 11.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "27e52eb0ad4c3f19bc90341d326ab1cb311893717dd363fc4fedbab8c045fdd7",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372732",
+          "question_id": "93376",
+          "option_text": "1/3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372734",
+          "question_id": "93376",
+          "option_text": "1/36",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372736",
+          "question_id": "93376",
+          "option_text": "1/6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372738",
+          "question_id": "93376",
+          "option_text": "11/36",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93376",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93376,
+      "content_version": 1,
+      "fingerprint": "27e52eb0ad4c3f19bc90341d326ab1cb311893717dd363fc4fedbab8c045fdd7",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 79,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93378",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah dadu adil bernomor 1 sampai 6 dilempar dua kali, hasil lemparan saling bebas. Ada 36 pasangan hasil berurutan yang sama mungkin. Selisih berarti nilai mutlak, bukan hasil negatif.\n\nPeluang satu hasil genap dan satu ganjil?",
+      "explanation": "Genap-ganjil 9 pasangan dan ganjil-genap 9, total 18/36.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "a2036acd9f12b6eb691bd712d62d2fe7aa4f6352ec50d25a197bf9c814698373",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372740",
+          "question_id": "93378",
+          "option_text": "1/2",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "372742",
+          "question_id": "93378",
+          "option_text": "1/4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372744",
+          "question_id": "93378",
+          "option_text": "3/4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372746",
+          "question_id": "93378",
+          "option_text": "1/3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93378",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93378,
+      "content_version": 1,
+      "fingerprint": "a2036acd9f12b6eb691bd712d62d2fe7aa4f6352ec50d25a197bf9c814698373",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 80,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93400",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nBanyak anggota kedua klub sekaligus?",
+      "explanation": "12+11−18=5 orang terhitung pada kedua kelompok.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "f2a7afdc8c23376c57ea7578965873735497759bcfac4230e7f809c05a186b89",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372828",
+          "question_id": "93400",
+          "option_text": "5 murid",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "372830",
+          "question_id": "93400",
+          "option_text": "3 murid",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372832",
+          "question_id": "93400",
+          "option_text": "7 murid",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372834",
+          "question_id": "93400",
+          "option_text": "6 murid",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93400",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93400,
+      "content_version": 1,
+      "fingerprint": "f2a7afdc8c23376c57ea7578965873735497759bcfac4230e7f809c05a186b89",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 91,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93402",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nBanyak yang hanya klub A?",
+      "explanation": "12 dikurangi 5 yang juga B, tersisa 7.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "4c70330fbfca4f00e54359851982d6d1c4f21cf1da05383596a86105b2b83b6a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372836",
+          "question_id": "93402",
+          "option_text": "12 murid",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372838",
+          "question_id": "93402",
+          "option_text": "7 murid",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "372840",
+          "question_id": "93402",
+          "option_text": "6 murid",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372842",
+          "question_id": "93402",
+          "option_text": "5 murid",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93402",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93402,
+      "content_version": 1,
+      "fingerprint": "4c70330fbfca4f00e54359851982d6d1c4f21cf1da05383596a86105b2b83b6a",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 92,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93404",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nBanyak yang hanya klub B?",
+      "explanation": "11 dikurangi 5 yang juga A, tersisa 6.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "a5efa0e32e440ccb27f9d1c141da932292b3fe84bcdee8949c887f770f286e9a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372844",
+          "question_id": "93404",
+          "option_text": "6 murid",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "372846",
+          "question_id": "93404",
+          "option_text": "5 murid",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372848",
+          "question_id": "93404",
+          "option_text": "7 murid",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372850",
+          "question_id": "93404",
+          "option_text": "11 murid",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93404",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93404,
+      "content_version": 1,
+      "fingerprint": "a5efa0e32e440ccb27f9d1c141da932292b3fe84bcdee8949c887f770f286e9a",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 93,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93406",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nBanyak yang tak ikut keduanya?",
+      "explanation": "Sedikitnya satu klub diikuti 18 dari 20 murid. Yang tidak mengikuti kedua klub ada 20−18=2.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "896e8231f482f3a23a4205f9d14e3d5dee9160ff714e501117b0581ef6a131d0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372852",
+          "question_id": "93406",
+          "option_text": "0 murid",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372854",
+          "question_id": "93406",
+          "option_text": "5 murid",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372856",
+          "question_id": "93406",
+          "option_text": "3 murid",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372858",
+          "question_id": "93406",
+          "option_text": "2 murid",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93406",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93406,
+      "content_version": 1,
+      "fingerprint": "896e8231f482f3a23a4205f9d14e3d5dee9160ff714e501117b0581ef6a131d0",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 94,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93408",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dari 20 murid,12 mengikuti klub A,11 klub B, dan 18 mengikuti sedikitnya salah satu. Murid boleh ikut kedua klub. Semua 20 termasuk dalam pencatatan. Jika memilih seorang secara acak, setiap murid sama mungkin.\n\nPeluang terpilih murid yang ikut kedua klub?",
+      "explanation": "Ada 5 dari 20 murid, jadi 1/4.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "0ebef4f4bcb31385bf75b53debffb02ae1d06f97b2d3260310a369b14c534e19",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372860",
+          "question_id": "93408",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372862",
+          "question_id": "93408",
+          "option_text": "3/5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372864",
+          "question_id": "93408",
+          "option_text": "1/5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372866",
+          "question_id": "93408",
+          "option_text": "1/4",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93408",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93408,
+      "content_version": 1,
+      "fingerprint": "0ebef4f4bcb31385bf75b53debffb02ae1d06f97b2d3260310a369b14c534e19",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 95,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93410",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nPeluang merah pada cara I?",
+      "explanation": "Setengah×1/2 ditambah setengah×3/4=1/4+3/8=5/8.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "57e62a5724457aa1470746bca41dd59c84b5c82a3692bb6b5d1b440e51e5a059",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372868",
+          "question_id": "93410",
+          "option_text": "3/4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372870",
+          "question_id": "93410",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372872",
+          "question_id": "93410",
+          "option_text": "5/8",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "372874",
+          "question_id": "93410",
+          "option_text": "2/3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93410",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93410,
+      "content_version": 1,
+      "fingerprint": "57e62a5724457aa1470746bca41dd59c84b5c82a3692bb6b5d1b440e51e5a059",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 96,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93412",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nPeluang merah pada cara II?",
+      "explanation": "Gabungan 4 merah dari 6 bola memberi 2/3.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "bd91cf742b6907b8d670f7ad591c56ca5475380c5e692564b286bfda9ee74c71",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372876",
+          "question_id": "93412",
+          "option_text": "2/3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "372878",
+          "question_id": "93412",
+          "option_text": "3/4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372880",
+          "question_id": "93412",
+          "option_text": "5/8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372882",
+          "question_id": "93412",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93412",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93412,
+      "content_version": 1,
+      "fingerprint": "bd91cf742b6907b8d670f7ad591c56ca5475380c5e692564b286bfda9ee74c71",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 97,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93414",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nJika selalu memilih Q, peluang merah?",
+      "explanation": "Q mempunyai 3 merah dari 4 bola.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "2f2ea3dfa3b113d6702bb7afb9d69048ca7c27dadbcabfcb993e0d7410d1308d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372884",
+          "question_id": "93414",
+          "option_text": "3/4",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "372886",
+          "question_id": "93414",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372888",
+          "question_id": "93414",
+          "option_text": "5/8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372890",
+          "question_id": "93414",
+          "option_text": "2/3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93414",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93414,
+      "content_version": 1,
+      "fingerprint": "2f2ea3dfa3b113d6702bb7afb9d69048ca7c27dadbcabfcb993e0d7410d1308d",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 98,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93416",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nJika P dipilih dengan peluang 1/3 dan Q 2/3, peluang merah?",
+      "explanation": "1/3×1/2+2/3×3/4=1/6+1/2=2/3.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "218477d25e4d0c9205734966b81dd843bd695d2929493df688b115f13f8f8d6a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372892",
+          "question_id": "93416",
+          "option_text": "1/2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372894",
+          "question_id": "93416",
+          "option_text": "2/3",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "372896",
+          "question_id": "93416",
+          "option_text": "3/4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372898",
+          "question_id": "93416",
+          "option_text": "5/8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93416",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93416,
+      "content_version": 1,
+      "fingerprint": "218477d25e4d0c9205734966b81dd843bd695d2929493df688b115f13f8f8d6a",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 99,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "93418",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong P berisi 1 bola merah dan 1 biru; Q 3 merah dan 1 biru. Dalam cara I, kantong dipilih dengan peluang sama 1/2, lalu satu bola di dalamnya diambil acak seragam. Cara II mencampur semua bola dahulu lalu memilih satu acak. Tidak ada penggantian jumlah bola antarpertanyaan.\n\nSelisih peluang merah cara II dengan cara I?",
+      "explanation": "2/3−5/8=16/24−15/24=1/24.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/matematika/08-data-rata-rata-dan-peluang-awal; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 00:12:06",
+      "updated_at": "2026-11-23 00:12:06",
+      "answer_key": null,
+      "fingerprint": "668c88bd70d9043bc6615f51e28855e561ad3b5e1155c02d13b3ae9be9323f7f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "372900",
+          "question_id": "93418",
+          "option_text": "1/8",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "372902",
+          "question_id": "93418",
+          "option_text": "1/6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "372904",
+          "question_id": "93418",
+          "option_text": "1/12",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "372906",
+          "question_id": "93418",
+          "option_text": "1/24",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "93418",
+          "subject_id": "1",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "matematika",
+          "subject_name": "Matematika",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 93418,
+      "content_version": 1,
+      "fingerprint": "668c88bd70d9043bc6615f51e28855e561ad3b5e1155c02d13b3ae9be9323f7f",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/08-data-rata-rata-dan-peluang-awal",
+      "number": 100,
+      "source_subject": "matematika",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak memuat 3 bola merah dan 5 biru sama ukuran. Dua bola dipilih seragam tanpa pengembalian. Berapa peluang keduanya merah?\n\n[GAMBAR: smp7-tahap5-matematika-olimpiade-06.png]",
+    "answer": "3/28",
+    "wrong": [
+      "4/21",
+      "1/42",
+      "0"
+    ],
+    "explanation": "Pada pengambilan kedua jumlah merah dan total masing-masing berkurang satu jika pengambilan pertama merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tanpa-kembali",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_no_replace",
+      "r": 3,
+      "b": 5,
+      "value": "3/28"
+    },
+    "new_images": {
+      "smp7-tahap5-matematika-olimpiade-06.png": "/www/wwwroot/study/scripts/smp7_stage5/images/matematika-olimpiade-06.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar independen. Berapa peluang jumlahnya 2?",
+    "answer": "1/36",
+    "wrong": [
+      "1/9",
+      "0",
+      "1"
+    ],
+    "explanation": "Ada 1 pasangan terurut berjumlah 2 dari 36 pasangan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jumlah-dadu",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "dice_sum",
+      "target": 2,
+      "value": "1/36"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bola diambil seragam tanpa pengembalian dari 3 merah dan 5 biru. Berapa peluang warnanya berbeda?",
+    "answer": "15/28",
+    "wrong": [
+      "13/21",
+      "19/42",
+      "0"
+    ],
+    "explanation": "Ada urutan merah–biru dan biru–merah. Jumlahkan peluang dua urutan saling lepas itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-warna",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_different",
+      "r": 3,
+      "b": 5,
+      "value": "15/28"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 4 kali independen. Berapa peluang tepat satu angka?",
+    "answer": "1/4",
+    "wrong": [
+      "1/3",
+      "1/6",
+      "0"
+    ],
+    "explanation": "Satu angka dapat menempati 4 posisi; tiap urutan mempunyai peluang 1/2^4.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tepat-satu",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "exact_one_head",
+      "n": 4,
+      "value": "1/4"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak memuat 4 bola merah dan 6 biru sama ukuran. Dua bola dipilih seragam tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "2/15",
+    "wrong": [
+      "13/60",
+      "1/20",
+      "0"
+    ],
+    "explanation": "Pada pengambilan kedua jumlah merah dan total masing-masing berkurang satu jika pengambilan pertama merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tanpa-kembali",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_no_replace",
+      "r": 4,
+      "b": 6,
+      "value": "2/15"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar independen. Berapa peluang jumlahnya 3?",
+    "answer": "1/18",
+    "wrong": [
+      "5/36",
+      "0",
+      "1"
+    ],
+    "explanation": "Ada 2 pasangan terurut berjumlah 3 dari 36 pasangan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jumlah-dadu",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "dice_sum",
+      "target": 3,
+      "value": "1/18"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bola diambil seragam tanpa pengembalian dari 4 merah dan 6 biru. Berapa peluang warnanya berbeda?",
+    "answer": "8/15",
+    "wrong": [
+      "37/60",
+      "9/20",
+      "0"
+    ],
+    "explanation": "Ada urutan merah–biru dan biru–merah. Jumlahkan peluang dua urutan saling lepas itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-warna",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_different",
+      "r": 4,
+      "b": 6,
+      "value": "8/15"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 5 kali independen. Berapa peluang tepat satu angka?",
+    "answer": "5/32",
+    "wrong": [
+      "23/96",
+      "7/96",
+      "0"
+    ],
+    "explanation": "Satu angka dapat menempati 5 posisi; tiap urutan mempunyai peluang 1/2^5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tepat-satu",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "exact_one_head",
+      "n": 5,
+      "value": "5/32"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak memuat 5 bola merah dan 7 biru sama ukuran. Dua bola dipilih seragam tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "5/33",
+    "wrong": [
+      "31/132",
+      "3/44",
+      "0"
+    ],
+    "explanation": "Pada pengambilan kedua jumlah merah dan total masing-masing berkurang satu jika pengambilan pertama merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tanpa-kembali",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_no_replace",
+      "r": 5,
+      "b": 7,
+      "value": "5/33"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar independen. Berapa peluang jumlahnya 4?",
+    "answer": "1/12",
+    "wrong": [
+      "1/6",
+      "0",
+      "1"
+    ],
+    "explanation": "Ada 3 pasangan terurut berjumlah 4 dari 36 pasangan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jumlah-dadu",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "dice_sum",
+      "target": 4,
+      "value": "1/12"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bola diambil seragam tanpa pengembalian dari 5 merah dan 7 biru. Berapa peluang warnanya berbeda?",
+    "answer": "35/66",
+    "wrong": [
+      "27/44",
+      "59/132",
+      "0"
+    ],
+    "explanation": "Ada urutan merah–biru dan biru–merah. Jumlahkan peluang dua urutan saling lepas itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-warna",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_different",
+      "r": 5,
+      "b": 7,
+      "value": "35/66"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 6 kali independen. Berapa peluang tepat satu angka?",
+    "answer": "3/32",
+    "wrong": [
+      "17/96",
+      "1/96",
+      "0"
+    ],
+    "explanation": "Satu angka dapat menempati 6 posisi; tiap urutan mempunyai peluang 1/2^6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tepat-satu",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "exact_one_head",
+      "n": 6,
+      "value": "3/32"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak memuat 6 bola merah dan 8 biru sama ukuran. Dua bola dipilih seragam tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "15/91",
+    "wrong": [
+      "271/1092",
+      "89/1092",
+      "0"
+    ],
+    "explanation": "Pada pengambilan kedua jumlah merah dan total masing-masing berkurang satu jika pengambilan pertama merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tanpa-kembali",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_no_replace",
+      "r": 6,
+      "b": 8,
+      "value": "15/91"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar independen. Berapa peluang jumlahnya 5?",
+    "answer": "1/9",
+    "wrong": [
+      "7/36",
+      "1/36",
+      "0"
+    ],
+    "explanation": "Ada 4 pasangan terurut berjumlah 5 dari 36 pasangan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jumlah-dadu",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "dice_sum",
+      "target": 5,
+      "value": "1/9"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bola diambil seragam tanpa pengembalian dari 6 merah dan 8 biru. Berapa peluang warnanya berbeda?",
+    "answer": "48/91",
+    "wrong": [
+      "667/1092",
+      "485/1092",
+      "0"
+    ],
+    "explanation": "Ada urutan merah–biru dan biru–merah. Jumlahkan peluang dua urutan saling lepas itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-warna",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_different",
+      "r": 6,
+      "b": 8,
+      "value": "48/91"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 7 kali independen. Berapa peluang tepat satu angka?",
+    "answer": "7/128",
+    "wrong": [
+      "53/384",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu angka dapat menempati 7 posisi; tiap urutan mempunyai peluang 1/2^7.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tepat-satu",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "exact_one_head",
+      "n": 7,
+      "value": "7/128"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak memuat 7 bola merah dan 9 biru sama ukuran. Dua bola dipilih seragam tanpa pengembalian. Berapa peluang keduanya merah?",
+    "answer": "7/40",
+    "wrong": [
+      "31/120",
+      "11/120",
+      "0"
+    ],
+    "explanation": "Pada pengambilan kedua jumlah merah dan total masing-masing berkurang satu jika pengambilan pertama merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tanpa-kembali",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_red_no_replace",
+      "r": 7,
+      "b": 9,
+      "value": "7/40"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar independen. Berapa peluang jumlahnya 6?",
+    "answer": "5/36",
+    "wrong": [
+      "2/9",
+      "1/18",
+      "0"
+    ],
+    "explanation": "Ada 5 pasangan terurut berjumlah 6 dari 36 pasangan sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jumlah-dadu",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "dice_sum",
+      "target": 6,
+      "value": "5/36"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bola diambil seragam tanpa pengembalian dari 7 merah dan 9 biru. Berapa peluang warnanya berbeda?",
+    "answer": "21/40",
+    "wrong": [
+      "73/120",
+      "53/120",
+      "0"
+    ],
+    "explanation": "Ada urutan merah–biru dan biru–merah. Jumlahkan peluang dua urutan saling lepas itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "dua-warna",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "two_different",
+      "r": 7,
+      "b": 9,
+      "value": "21/40"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 8 kali independen. Berapa peluang tepat satu angka?",
+    "answer": "1/32",
+    "wrong": [
+      "11/96",
+      "0",
+      "1"
+    ],
+    "explanation": "Satu angka dapat menempati 8 posisi; tiap urutan mempunyai peluang 1/2^8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tepat-satu",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "exact_one_head",
+      "n": 8,
+      "value": "1/32"
+    }
+  }
+]

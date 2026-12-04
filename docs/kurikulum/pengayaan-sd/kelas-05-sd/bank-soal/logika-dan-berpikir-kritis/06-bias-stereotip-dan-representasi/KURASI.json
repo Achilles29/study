@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "e2e7a3d5dac62e4628a995e89b97ce327e6058ca9c7377aef983de09df7e623a",
+  "alignment": "Bias/stereotip/representasi: siapa terwakili, pertanyaan menggiring, stereotip dari ciri kelompok, kesempatan respons serta revisi survei.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/06-bias-stereotip-dan-representasi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "acd8160a884a4baf547746fa64bbf33430f5dcff2e3d51fd98f6c583b84146b3",
+      "expected_answer": "sepuluh responden itu memilih menggambar",
+      "reason": "Data mencakup sepuluh klub gambar, bukan seluruh30.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "c383039d93fc8eb10a04757bc8750e1c1570601e4f67ffbaef8a30bcf0409367",
+      "expected_answer": "kalimat menggiring dan pilihan belum menampung penilaian lain atau belum mencoba",
+      "reason": "Bahasa dan pilihan respons sama-sama membatasi pengukuran.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "2c6e35bb72f8891d51c730400ae1d3e7fef93fe38e6ac030de4223849304e6f2",
+      "expected_answer": "temuan terbatas dijadikan sifat semua anggota dua regu",
+      "reason": "EmpatP dan satuQ belum mencakup semua dua regu.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "2e0a1a60b22cc0acee4b8965739354c0c8ebd8eb52a7e73eb58ed786735c9132",
+      "expected_answer": "belum, enam pilihan B dapat membuat B 11 melampaui A 9",
+      "reason": "Skenario nonrespons seluruhnyaB membalik hasil.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "748a750efffecbc125d22e569de4d99fd127922b5bd4f3a1bd5776738c6e1a18",
+      "expected_answer": "murid yang tidak datang justru karena hambatan akses",
+      "reason": "Survei di taman melewatkan pengalaman orang yang tak dapat datang.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "5d2636665c294d66016bff7c7d1c61ead8d7d3732c2af3960aa5b8eeeee97a76",
+      "expected_answer": "12 dari 20 dan 6 dari 8",
+      "reason": "Penyebut sasaran20 dan sampel8 berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "ee86d975c49232cfafd6b89ffd024b705ea50d8239334d6b7db11be3415e0309",
+      "expected_answer": "definisi kegiatan yang dihitung berbeda",
+      "reason": "Membuka buku dan menuntaskan buku bukan ukuran sama.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "411613873228134fc3966002eee67c37401ada86b8eaf5aa8632b4ad214844f9",
+      "expected_answer": "kepuasan seluruh 40 peserta",
+      "reason": "Lima kutipan tidak mewakili semua, terlebih negatif dan netral diketahui ada.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan kunci kandidat dasar dipilih menurut kesesuaian isi;320 dasar bersama dipertahankan tanpa perubahan.",
+    "Penulisan serta revisi480 butir baru memeriksa syarat, cakupan, data, arti urutan, kunci, penjelasan dan kejelasan bahasa.",
+    "Sembilan gambar berbeda dibuka serta dicocokkan dengan teks.",
+    "Seluruh800 butir ekspor diikat ke sumber; model dan pemeriksaan terarah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Kasus transformasi data diganti agar tidak mengulang pasangan data bermedian sama pada dasar.",
+    "Naskah baru divariasikan dari bentuk isian yang terlalu berulang, lalu dibaca kembali; daftar menu yang sempat hilang saat revisi dipulihkan.",
+    "Spasi di sekitar angka pada unit data, kausalitas dan representasi diperbaiki.",
+    "Empat puluh tanggapan pada kasus kutipan ditegaskan berasal dari empat puluh peserta, masing-masing satu tanggapan.",
+    "Unit sumber digital hanya memakai20 dasar umum;60 calon lain pada pola diganti seluruhnya baru dan40 dasar tambahan sumber ditulis khusus konteks digital."
+  ],
+  "limits": [
+    "320 butir dasar memakai ID bersama tanpa perubahan, bukan800 butir baru.",
+    "Rancangan adalah pengayaan aplikasi untuk satu tahun kelas5, bukan mapel wajib nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau terhadap kisi-kisi olimpiade tertentu.",
+    "Pilihan ganda perlu dilengkapi diskusi, praktik investigasi, karya dan penilaian proses.",
+    "Pemeriksaan integritas dan model terpilih tidak membuktikan seluruh kemungkinan kekeliruan semantik atau seluruh antarmuka aplikasi telah diuji."
+  ]
+}

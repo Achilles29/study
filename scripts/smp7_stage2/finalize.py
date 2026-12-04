@@ -1,0 +1,63 @@
+from pathlib import Path
+from collections import Counter
+import csv,json,hashlib,re,os
+from PIL import Image,ImageChops
+from package import destination,ROOT
+HERE=Path(__file__).resolve().parent;BASE=ROOT/'docs/kurikulum/kelas-07-smp/bank-soal';BACK=Path('/root/backups/smp7-stage2-20261129')
+old=json.loads((BACK/'before.json').read_text());new=json.loads((BACK/'after.json').read_text());before={int(q['id']):q for q in old['questions']};after={int(q['id']):q for q in new['questions']}
+assert len(before)==54261 and len(after)==55701,(len(before),len(after))
+shared=set();newids=set();ids=[];fingerprints=[];unique_media=set();refs=0;materials=[]
+for s in ['bahasa-inggris','pendidikan-pancasila','ips']:
+ for n in range(1,9):
+  p=destination(s,n);rows=list(csv.DictReader((p/'impor.csv').open(encoding='utf-8-sig')));receipt=json.loads((p/'import-receipt.json').read_text());review=json.loads((p/'review.json').read_text());origin=json.loads((p/'ASAL-BUTIR.json').read_text());assert receipt['status']=='published'and receipt['readback_exact_matches']==100
+  digest=hashlib.sha256((p/'impor.csv').read_bytes()).hexdigest();assert digest==receipt['sha256_csv']==review['sha256_csv']
+  for row,ident,fp,source in zip(rows,receipt['question_ids'],receipt['fingerprints'],origin):
+   ident=int(ident);q=after[ident];assert q['status']=='published'and q['fingerprint']==fp and q['explanation']==row['bahasan']
+   assert q['question_difficulty']=={'mudah':'easy','sedang':'medium','sulit':'hard'}[row['kesulitan']]
+   scopes=[a for a in q['scopes']if a['grade']=='smp_7'and a['subject']=={'pendidikan-pancasila':'ppkn'}.get(s,s)];assert len(scopes)==1 and scopes[0]['difficulty']==row['tingkat']and scopes[0]['subject_status']=='active'
+   names=[x for x in row['gambar'].split('|')if x]
+   def canonical(txt):return re.sub(r'\[GAMBAR:\s*([^]]+)\]',lambda m:'[GAMBAR:'+str(names.index(m[1].strip())+1)+']',txt)
+   assert q['prompt']==canonical(row['soal'])and len(q['options'])==4
+   for letter,o in zip('abcd',q['options']):assert o['option_text']==canonical(row[letter])and int(o['is_correct'])==int(letter.upper()==row['kunci'])
+   if source['kind']=='shared_reviewed_foundation':
+    assert ident==source['question_id']and int(q['content_version'])==source['content_version']and fp==source['fingerprint'];shared.add(ident)
+   else:assert ident not in before and int(q['content_version'])==1;newids.add(ident)
+   bundle=json.loads(q['image_json'])if q['image_json']else None;attachments=([bundle]+bundle.get('additional_images',[]))if bundle else[];assert len(attachments)==len(names)
+   for name,im in zip(names,attachments):
+    src=p/'gambar'/name;stored=Path('/www/study-private/lesson-images')/im['storage_key'];assert hashlib.sha256(src.read_bytes()).hexdigest()==review['sha256_images'][name];assert hashlib.sha256(stored.read_bytes()).hexdigest()==im['sha256']
+    with Image.open(src)as a,Image.open(stored)as b:assert a.size==b.size and ImageChops.difference(a.convert('RGB'),b.convert('RGB')).getbbox()is None
+    unique_media.add(im['sha256']);refs+=1
+   ids.append(ident);fingerprints.append(fp)
+  materials.append({'subject':s,'number':n,'folder':str(p.relative_to(ROOT)),'questions':100,'new':receipt['new'],'shared':receipt['reused'],'exact_matches':100,'sha256_csv':digest})
+  review.update(import_status='published',readback_exact_matches=100);(p/'review.json').write_text(json.dumps(review,ensure_ascii=False,indent=2)+'\n')
+assert len(ids)==len(set(ids))==len(set(fingerprints))==2400
+assert len(newids)==1440 and len(shared)==960 and not(newids&shared)
+assert set(after)-set(before)==newids
+# Every old question, all ordered options, all prior scopes and metadata must remain exact.
+for ident,q in before.items():
+ current=after[ident]
+ for k,v in q.items():
+  if k=='scopes':
+   # Existing grade7 stage1 scopes are part of the immutable baseline too.
+   assert all(x in current[k] for x in v),(ident,k,'old scope removed or modified')
+   additions=[x for x in current[k] if x not in v]
+   assert bool(additions)==(ident in shared),(ident,k,'unexpected scope addition')
+   assert len(additions)==(1 if ident in shared else 0),(ident,k)
+   assert all(x['grade']=='smp_7' and x['subject'] in ['bahasa-inggris','ppkn','ips'] for x in additions),(ident,k)
+
+  else:assert current[k]==v,(ident,k,v,current[k])
+grade7=[(int(q['id']),s['subject'])for q in new['questions']for s in q['scopes']if s['grade']=='smp_7'];assert len(grade7)==4800 and len(set(grade7))==4800
+preserved=Counter()
+for q in before.values():
+ for grade in {s['grade']for s in q['scopes']}:preserved[grade]+=1
+report={'status':'complete','date':'2026-11-29','grade':'smp_7','active_materials':24,'exact_database_content_matches':2400,'cumulative_grade7_active_questions':4800,'cumulative_grade7_completed_subjects':6,'new_questions':1440,'shared_foundation_questions':960,'difficulty':{'mudah':720,'sedang':720,'sulit':960},'source_questions_preserved_exactly':len(before),'prior_grade_unique_counts_preserved':dict(preserved),'images':{'distinct':len(unique_media),'references':refs,'pixels_match':True},'reasoning_checks':84,'materials':materials,'limitations':['Kesulitan editorial belum dikalibrasi peserta atau olimpiade tertentu.','Sebagian pertanyaan berbagi 208 bacaan atau kasus baru; bukan 2.400 konteks independen.','960 dasar memakai ID bersama dari sumber SD terkurasi dan diposisikan sebagai prasyarat.','Pilihan ganda tidak menggantikan praktik, diskusi, karya, atau asesmen proses; seluruh antarmuka tidak diuji pada pekerjaan konten ini.']}
+BASE.mkdir(parents=True,exist_ok=True);(BASE/'AUDIT-TAHAP-2.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+(BASE/'VERIFIKASI-ISI-TAHAP-2.json').write_text((HERE/'CONTENT-VERIFICATION.json').read_text())
+progress=ROOT/'docs/kurikulum/bank-soal-progres.csv';raw=progress.read_bytes()
+with progress.open(encoding='utf-8-sig',newline='')as f:r=csv.DictReader(f);headers=r.fieldnames;allrows=list(r)
+selected=[r for r in allrows if r['kelas']=='kelas-07-smp'and r['jalur']=='inti'and r['mapel']in['bahasa-inggris','pendidikan-pancasila','ips']];assert len(selected)==24
+for row in selected:assert (ROOT/row['folder']/'import-receipt.json').exists();row['status']='aktif'
+tmp=progress.with_suffix('.csv.smp7-stage2.tmp')
+with tmp.open('w',encoding='utf-8',newline='')as f:w=csv.DictWriter(f,fieldnames=headers);w.writeheader();w.writerows(allrows)
+assert progress.read_bytes()==raw,'Concurrent change: reread first';os.replace(tmp,progress)
+print(json.dumps({k:report[k]for k in['status','exact_database_content_matches','new_questions','shared_foundation_questions','source_questions_preserved_exactly','images']},ensure_ascii=False))

@@ -1,0 +1,2922 @@
+{
+  "date": "2026-11-27",
+  "status": "screened",
+  "snapshot_sha256": "34642dd9bfc75b33998c2a6eb9d152a5623ea3ec40f287f7229eb4ccc2c69a30",
+  "unique_bank_questions": 52401,
+  "published_unique_questions": 51538,
+  "published_multiple_choice": 51321,
+  "published_essay": 217,
+  "automatic_arithmetic_checks": 290,
+  "arithmetic_checks": [
+    {
+      "id": 964,
+      "expression": "12 + 5",
+      "expected": "17",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 966,
+      "expression": "19 - 4",
+      "expected": "15",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1250,
+      "expression": "12 x 8",
+      "expected": "96",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1254,
+      "expression": "1.000 - 375",
+      "expected": "625",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1262,
+      "expression": "3/4 + 1/4",
+      "expected": "1",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1268,
+      "expression": "144 : 12",
+      "expected": "12",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1282,
+      "expression": "25 x 4",
+      "expected": "100",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1286,
+      "expression": "3,5 + 2,4",
+      "expected": "59/10",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1294,
+      "expression": "7 x 9",
+      "expected": "63",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1306,
+      "expression": "100 - 45 + 20",
+      "expected": "75",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1310,
+      "expression": "9 x 6",
+      "expected": "54",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1312,
+      "expression": "250 + 175",
+      "expected": "425",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1314,
+      "expression": "500 - 285",
+      "expected": "215",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1324,
+      "expression": "1/2 + 1/4",
+      "expected": "3/4",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1326,
+      "expression": "6 x 7",
+      "expected": "42",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1328,
+      "expression": "81 : 9",
+      "expected": "9",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1340,
+      "expression": "3 x 4 x 2",
+      "expected": "24",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1348,
+      "expression": "9 + 9 + 9 + 9",
+      "expected": "36",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1656,
+      "expression": "33 - 12 + 7",
+      "expected": "28",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1684,
+      "expression": "15 + 25 - 14",
+      "expected": "26",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 1888,
+      "expression": "100 - 49",
+      "expected": "51",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2622,
+      "expression": "25 + 37",
+      "expected": "62",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2624,
+      "expression": "32 + 19",
+      "expected": "51",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2644,
+      "expression": "32 - 16",
+      "expected": "16",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2686,
+      "expression": "45 – 23",
+      "expected": "22",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2688,
+      "expression": "30 + 21 – 5",
+      "expected": "46",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2690,
+      "expression": "45 – 11 – 23",
+      "expected": "11",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2714,
+      "expression": "17 + 42",
+      "expected": "59",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2722,
+      "expression": "18 + 27",
+      "expected": "45",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 2724,
+      "expression": "58 - 19",
+      "expected": "39",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3088,
+      "expression": "51 - 47",
+      "expected": "4",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3312,
+      "expression": "98 ÷ 7",
+      "expected": "14",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3314,
+      "expression": "14 ÷ 2",
+      "expected": "7",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3316,
+      "expression": "52 ÷ 2",
+      "expected": "26",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3318,
+      "expression": "24 ÷ 6",
+      "expected": "4",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3320,
+      "expression": "99 ÷ 3",
+      "expected": "33",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3322,
+      "expression": "32 ÷ 4",
+      "expected": "8",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3324,
+      "expression": "48 ÷ 4",
+      "expected": "12",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3326,
+      "expression": "62 ÷ 2",
+      "expected": "31",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3328,
+      "expression": "72 ÷ 6",
+      "expected": "12",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3330,
+      "expression": "85 ÷ 5",
+      "expected": "17",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3332,
+      "expression": "42 ÷ 2",
+      "expected": "21",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3334,
+      "expression": "49 ÷ 7",
+      "expected": "7",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3336,
+      "expression": "36 ÷ 6",
+      "expected": "6",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3338,
+      "expression": "78 ÷ 6",
+      "expected": "13",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3340,
+      "expression": "12 ÷ 6",
+      "expected": "2",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3342,
+      "expression": "12 ÷ 3",
+      "expected": "4",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3344,
+      "expression": "69 ÷ 3",
+      "expected": "23",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3346,
+      "expression": "80 ÷ 8",
+      "expected": "10",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3348,
+      "expression": "92 ÷ 4",
+      "expected": "23",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3350,
+      "expression": "87 ÷ 3",
+      "expected": "29",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3352,
+      "expression": "72 ÷ 4",
+      "expected": "18",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3354,
+      "expression": "33 ÷ 3",
+      "expected": "11",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3356,
+      "expression": "72 ÷ 2",
+      "expected": "36",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3358,
+      "expression": "42 ÷ 6",
+      "expected": "7",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3360,
+      "expression": "56 ÷ 8",
+      "expected": "7",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3362,
+      "expression": "44 ÷ 2",
+      "expected": "22",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3364,
+      "expression": "84 ÷ 2",
+      "expected": "42",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3366,
+      "expression": "91 ÷ 7",
+      "expected": "13",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3368,
+      "expression": "94 ÷ 2",
+      "expected": "47",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3370,
+      "expression": "72 ÷ 8",
+      "expected": "9",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3372,
+      "expression": "56 ÷ 4",
+      "expected": "14",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3374,
+      "expression": "27 ÷ 3",
+      "expected": "9",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3376,
+      "expression": "40 ÷ 5",
+      "expected": "8",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3378,
+      "expression": "80 ÷ 4",
+      "expected": "20",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3380,
+      "expression": "35 ÷ 7",
+      "expected": "5",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3382,
+      "expression": "88 ÷ 8",
+      "expected": "11",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3384,
+      "expression": "68 ÷ 4",
+      "expected": "17",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3386,
+      "expression": "75 ÷ 5",
+      "expected": "15",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3388,
+      "expression": "84 ÷ 4",
+      "expected": "21",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3390,
+      "expression": "25 ÷ 5",
+      "expected": "5",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3392,
+      "expression": "60 ÷ 6",
+      "expected": "10",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3394,
+      "expression": "44 ÷ 4",
+      "expected": "11",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3396,
+      "expression": "24 ÷ 2",
+      "expected": "12",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3398,
+      "expression": "72 ÷ 9",
+      "expected": "8",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3400,
+      "expression": "60 ÷ 3",
+      "expected": "20",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3402,
+      "expression": "60 ÷ 5",
+      "expected": "12",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3404,
+      "expression": "56 ÷ 7",
+      "expected": "8",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3406,
+      "expression": "39 ÷ 3",
+      "expected": "13",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3408,
+      "expression": "60 ÷ 2",
+      "expected": "30",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3410,
+      "expression": "21 ÷ 3",
+      "expected": "7",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3412,
+      "expression": "96 ÷ 4",
+      "expected": "24",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3414,
+      "expression": "84 ÷ 6",
+      "expected": "14",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3416,
+      "expression": "16 ÷ 8",
+      "expected": "2",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3418,
+      "expression": "64 ÷ 8",
+      "expected": "8",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3420,
+      "expression": "84 ÷ 3",
+      "expected": "28",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3422,
+      "expression": "48 ÷ 2",
+      "expected": "24",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3424,
+      "expression": "45 ÷ 9",
+      "expected": "5",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3426,
+      "expression": "30 ÷ 3",
+      "expected": "10",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3428,
+      "expression": "34 ÷ 2",
+      "expected": "17",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3430,
+      "expression": "50 ÷ 2",
+      "expected": "25",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3432,
+      "expression": "46 ÷ 2",
+      "expected": "23",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3434,
+      "expression": "28 ÷ 4",
+      "expected": "7",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3436,
+      "expression": "96 ÷ 3",
+      "expected": "32",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3438,
+      "expression": "20 ÷ 2",
+      "expected": "10",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3440,
+      "expression": "64 ÷ 2",
+      "expected": "32",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3442,
+      "expression": "12 ÷ 4",
+      "expected": "3",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3444,
+      "expression": "57 ÷ 3",
+      "expected": "19",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3446,
+      "expression": "90 ÷ 3",
+      "expected": "30",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3448,
+      "expression": "36 ÷ 4",
+      "expected": "9",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3450,
+      "expression": "18 ÷ 2",
+      "expected": "9",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3452,
+      "expression": "80 ÷ 2",
+      "expected": "40",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3454,
+      "expression": "78 ÷ 2",
+      "expected": "39",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3456,
+      "expression": "58 ÷ 2",
+      "expected": "29",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3458,
+      "expression": "77 ÷ 7",
+      "expected": "11",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3460,
+      "expression": "28 ÷ 2",
+      "expected": "14",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3462,
+      "expression": "26 ÷ 2",
+      "expected": "13",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3464,
+      "expression": "63 ÷ 7",
+      "expected": "9",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3466,
+      "expression": "56 ÷ 2",
+      "expected": "28",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3468,
+      "expression": "54 ÷ 6",
+      "expected": "9",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3470,
+      "expression": "24 ÷ 8",
+      "expected": "3",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3472,
+      "expression": "93 ÷ 3",
+      "expected": "31",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3474,
+      "expression": "60 ÷ 4",
+      "expected": "15",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3476,
+      "expression": "80 ÷ 5",
+      "expected": "16",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3478,
+      "expression": "54 ÷ 3",
+      "expected": "18",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3480,
+      "expression": "14 ÷ 7",
+      "expected": "2",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3482,
+      "expression": "82 ÷ 2",
+      "expected": "41",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3484,
+      "expression": "24 ÷ 3",
+      "expected": "8",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3486,
+      "expression": "30 ÷ 2",
+      "expected": "15",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3488,
+      "expression": "40 ÷ 4",
+      "expected": "10",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3490,
+      "expression": "75 ÷ 3",
+      "expected": "25",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3492,
+      "expression": "55 ÷ 5",
+      "expected": "11",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3494,
+      "expression": "90 ÷ 5",
+      "expected": "18",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3496,
+      "expression": "90 ÷ 9",
+      "expected": "10",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3498,
+      "expression": "70 ÷ 7",
+      "expected": "10",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3500,
+      "expression": "20 ÷ 5",
+      "expected": "4",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3502,
+      "expression": "84 ÷ 7",
+      "expected": "12",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3504,
+      "expression": "36 ÷ 9",
+      "expected": "4",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3506,
+      "expression": "63 ÷ 3",
+      "expected": "21",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3508,
+      "expression": "88 ÷ 2",
+      "expected": "44",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3510,
+      "expression": "32 ÷ 2",
+      "expected": "16",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3512,
+      "expression": "8 × 7",
+      "expected": "56",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3514,
+      "expression": "7 × 6",
+      "expected": "42",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3516,
+      "expression": "2 × 2",
+      "expected": "4",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3518,
+      "expression": "2 × 9",
+      "expected": "18",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3520,
+      "expression": "5 × 5",
+      "expected": "25",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3522,
+      "expression": "3 × 9",
+      "expected": "27",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3524,
+      "expression": "8 × 2",
+      "expected": "16",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3526,
+      "expression": "2 × 7",
+      "expected": "14",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3528,
+      "expression": "6 × 2",
+      "expected": "12",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3530,
+      "expression": "6 × 1",
+      "expected": "6",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3532,
+      "expression": "8 × 10",
+      "expected": "80",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3534,
+      "expression": "9 × 5",
+      "expected": "45",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3536,
+      "expression": "9 × 7",
+      "expected": "63",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3538,
+      "expression": "7 × 5",
+      "expected": "35",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3540,
+      "expression": "8 × 9",
+      "expected": "72",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3542,
+      "expression": "5 × 4",
+      "expected": "20",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3544,
+      "expression": "6 × 4",
+      "expected": "24",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3546,
+      "expression": "9 × 10",
+      "expected": "90",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3548,
+      "expression": "5 × 3",
+      "expected": "15",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3550,
+      "expression": "4 × 5",
+      "expected": "20",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3552,
+      "expression": "1 × 8",
+      "expected": "8",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3554,
+      "expression": "5 × 9",
+      "expected": "45",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3556,
+      "expression": "2 × 3",
+      "expected": "6",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3558,
+      "expression": "6 × 9",
+      "expected": "54",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3560,
+      "expression": "3 × 7",
+      "expected": "21",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3562,
+      "expression": "8 × 1",
+      "expected": "8",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3564,
+      "expression": "8 × 8",
+      "expected": "64",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3566,
+      "expression": "3 × 8",
+      "expected": "24",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3568,
+      "expression": "7 × 8",
+      "expected": "56",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3570,
+      "expression": "4 × 7",
+      "expected": "28",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3572,
+      "expression": "6 × 7",
+      "expected": "42",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3576,
+      "expression": "9 × 4",
+      "expected": "36",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3578,
+      "expression": "9 × 3",
+      "expected": "27",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3580,
+      "expression": "5 × 1",
+      "expected": "5",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3582,
+      "expression": "7 × 2",
+      "expected": "14",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3584,
+      "expression": "6 × 3",
+      "expected": "18",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3586,
+      "expression": "2 × 6",
+      "expected": "12",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3588,
+      "expression": "1 × 7",
+      "expected": "7",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3590,
+      "expression": "9 × 8",
+      "expected": "72",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3592,
+      "expression": "8 × 3",
+      "expected": "24",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3594,
+      "expression": "4 × 10",
+      "expected": "40",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3596,
+      "expression": "9 × 9",
+      "expected": "81",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3598,
+      "expression": "1 × 2",
+      "expected": "2",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3602,
+      "expression": "8 × 6",
+      "expected": "48",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3604,
+      "expression": "3 × 1",
+      "expected": "3",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3606,
+      "expression": "6 × 8",
+      "expected": "48",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3608,
+      "expression": "8 × 5",
+      "expected": "40",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3612,
+      "expression": "3 × 3",
+      "expected": "9",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3614,
+      "expression": "2 × 4",
+      "expected": "8",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3616,
+      "expression": "4 × 3",
+      "expected": "12",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3618,
+      "expression": "5 × 6",
+      "expected": "30",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3620,
+      "expression": "1 × 3",
+      "expected": "3",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3622,
+      "expression": "7 × 9",
+      "expected": "63",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3624,
+      "expression": "3 × 2",
+      "expected": "6",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3626,
+      "expression": "4 × 9",
+      "expected": "36",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3628,
+      "expression": "6 × 10",
+      "expected": "60",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3630,
+      "expression": "9 × 1",
+      "expected": "9",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3636,
+      "expression": "4 × 2",
+      "expected": "8",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3638,
+      "expression": "1 × 9",
+      "expected": "9",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3640,
+      "expression": "4 × 4",
+      "expected": "16",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3642,
+      "expression": "5 × 7",
+      "expected": "35",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3644,
+      "expression": "2 × 10",
+      "expected": "20",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3646,
+      "expression": "5 × 2",
+      "expected": "10",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3648,
+      "expression": "4 × 6",
+      "expected": "24",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3652,
+      "expression": "5 × 8",
+      "expected": "40",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3654,
+      "expression": "2 × 8",
+      "expected": "16",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3656,
+      "expression": "7 × 10",
+      "expected": "70",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3658,
+      "expression": "4 × 1",
+      "expected": "4",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3660,
+      "expression": "7 × 4",
+      "expected": "28",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3662,
+      "expression": "1 × 5",
+      "expected": "5",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3664,
+      "expression": "1 × 4",
+      "expected": "4",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3666,
+      "expression": "7 × 3",
+      "expected": "21",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3668,
+      "expression": "1 × 6",
+      "expected": "6",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3670,
+      "expression": "7 × 7",
+      "expected": "49",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3674,
+      "expression": "7 × 1",
+      "expected": "7",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3676,
+      "expression": "5 × 10",
+      "expected": "50",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3678,
+      "expression": "6 × 6",
+      "expected": "36",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3680,
+      "expression": "9 × 2",
+      "expected": "18",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3682,
+      "expression": "8 × 4",
+      "expected": "32",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3684,
+      "expression": "3 × 5",
+      "expected": "15",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3686,
+      "expression": "9 × 6",
+      "expected": "54",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3688,
+      "expression": "3 × 6",
+      "expected": "18",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3690,
+      "expression": "6 × 5",
+      "expected": "30",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3692,
+      "expression": "2 × 5",
+      "expected": "10",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3696,
+      "expression": "3 × 10",
+      "expected": "30",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3700,
+      "expression": "2 × 1",
+      "expected": "2",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3704,
+      "expression": "3 × 4",
+      "expected": "12",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3706,
+      "expression": "1 × 10",
+      "expected": "10",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3708,
+      "expression": "1 × 1",
+      "expected": "1",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3710,
+      "expression": "4 × 8",
+      "expected": "32",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3712,
+      "expression": "10 ÷ 5",
+      "expected": "2",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3714,
+      "expression": "9 ÷ 3",
+      "expected": "3",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3716,
+      "expression": "5 ÷ 1",
+      "expected": "5",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3722,
+      "expression": "32 ÷ 8",
+      "expected": "4",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3726,
+      "expression": "16 ÷ 4",
+      "expected": "4",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3732,
+      "expression": "10 ÷ 2",
+      "expected": "5",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3738,
+      "expression": "48 ÷ 6",
+      "expected": "8",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3744,
+      "expression": "16 ÷ 2",
+      "expected": "8",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3748,
+      "expression": "18 ÷ 9",
+      "expected": "2",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3752,
+      "expression": "9 ÷ 1",
+      "expected": "9",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3756,
+      "expression": "40 ÷ 8",
+      "expected": "5",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3760,
+      "expression": "7 ÷ 1",
+      "expected": "7",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3764,
+      "expression": "6 ÷ 2",
+      "expected": "3",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3770,
+      "expression": "18 ÷ 6",
+      "expected": "3",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3774,
+      "expression": "8 ÷ 8",
+      "expected": "1",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3776,
+      "expression": "24 ÷ 4",
+      "expected": "6",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3778,
+      "expression": "50 ÷ 5",
+      "expected": "10",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3780,
+      "expression": "27 ÷ 9",
+      "expected": "3",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3788,
+      "expression": "6 ÷ 6",
+      "expected": "1",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3792,
+      "expression": "3 ÷ 1",
+      "expected": "3",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3800,
+      "expression": "10 ÷ 1",
+      "expected": "10",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3802,
+      "expression": "5 ÷ 5",
+      "expected": "1",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3804,
+      "expression": "15 ÷ 5",
+      "expected": "3",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3808,
+      "expression": "2 ÷ 1",
+      "expected": "2",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3814,
+      "expression": "20 ÷ 4",
+      "expected": "5",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3816,
+      "expression": "2 ÷ 2",
+      "expected": "1",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3820,
+      "expression": "8 ÷ 4",
+      "expected": "2",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3824,
+      "expression": "4 ÷ 4",
+      "expected": "1",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3826,
+      "expression": "1 ÷ 1",
+      "expected": "1",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3832,
+      "expression": "4 ÷ 1",
+      "expected": "4",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3834,
+      "expression": "42 ÷ 7",
+      "expected": "6",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3838,
+      "expression": "30 ÷ 6",
+      "expected": "5",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3840,
+      "expression": "28 ÷ 7",
+      "expected": "4",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3842,
+      "expression": "6 ÷ 1",
+      "expected": "6",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3844,
+      "expression": "18 ÷ 3",
+      "expected": "6",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3850,
+      "expression": "12 ÷ 2",
+      "expected": "6",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3852,
+      "expression": "54 ÷ 9",
+      "expected": "6",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3854,
+      "expression": "4 ÷ 2",
+      "expected": "2",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3856,
+      "expression": "48 ÷ 8",
+      "expected": "6",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3858,
+      "expression": "15 ÷ 3",
+      "expected": "5",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3860,
+      "expression": "6 ÷ 3",
+      "expected": "2",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3862,
+      "expression": "7 ÷ 7",
+      "expected": "1",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3870,
+      "expression": "81 ÷ 9",
+      "expected": "9",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3872,
+      "expression": "8 ÷ 1",
+      "expected": "8",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3886,
+      "expression": "30 ÷ 5",
+      "expected": "6",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3890,
+      "expression": "45 ÷ 5",
+      "expected": "9",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3892,
+      "expression": "63 ÷ 9",
+      "expected": "7",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3898,
+      "expression": "9 ÷ 9",
+      "expected": "1",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3902,
+      "expression": "21 ÷ 7",
+      "expected": "3",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3904,
+      "expression": "35 ÷ 5",
+      "expected": "7",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3906,
+      "expression": "8 ÷ 2",
+      "expected": "4",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3910,
+      "expression": "3 ÷ 3",
+      "expected": "1",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3978,
+      "expression": "9 + 2",
+      "expected": "11",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3980,
+      "expression": "5 + 4",
+      "expected": "9",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 3992,
+      "expression": "23 − 13",
+      "expected": "10",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 4010,
+      "expression": "100 - 23",
+      "expected": "77",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 4038,
+      "expression": "9 x 9 – 1",
+      "expected": "80",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6072,
+      "expression": "0 + 2",
+      "expected": "2",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6084,
+      "expression": "7 + 4",
+      "expected": "11",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6096,
+      "expression": "3 + 8",
+      "expected": "11",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6108,
+      "expression": "10 + 4",
+      "expected": "14",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6120,
+      "expression": "6 + 2",
+      "expected": "8",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6270,
+      "expression": "1 − 0",
+      "expected": "1",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6282,
+      "expression": "19 − 12",
+      "expected": "7",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6294,
+      "expression": "17 − 8",
+      "expected": "9",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6306,
+      "expression": "15 − 12",
+      "expected": "3",
+      "key_index": 1,
+      "matching_indexes": [
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 6318,
+      "expression": "13 − 10",
+      "expected": "3",
+      "key_index": 3,
+      "matching_indexes": [
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 18436,
+      "expression": "15 − 7",
+      "expected": "8",
+      "key_index": 0,
+      "matching_indexes": [
+        0
+      ],
+      "status": "passed"
+    },
+    {
+      "id": 18438,
+      "expression": "11 − 4",
+      "expected": "7",
+      "key_index": 2,
+      "matching_indexes": [
+        2
+      ],
+      "status": "passed"
+    }
+  ],
+  "flags": {},
+  "conflicting_key_groups": [],
+  "distinct_image_files_checked": 1193,
+  "question_image_references": 2047,
+  "image_integrity_errors": [],
+  "limits": [
+    "Structural screening is not manual semantic review of all51,683published questions.",
+    "Exact arithmetic covers only fully parsed numeric expressions with bare numeric choices; word problems, punctuation grouping and pictures require separate reading.",
+    "Case distinctions are preserved because capitalization may be the skill tested. Letter references are read in context, not automatically treated as option letters."
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-24",
+  "status": "passed",
+  "subject": "koding-dan-kecerdasan-artifisial",
+  "material": 6,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "ecd785bb9e451cb9e2fbd76cdf0e6b19cbc6a8f7f64e23c757a93bb32696b9d5",
+  "alignment": "Evaluasi keluaran AI: cocokkan sumber, hitung ulang, periksa cakupan, rujukan dan kelengkapan sebelum menggunakan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial/06-mengevaluasi-keluaran-ai/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "ubah total menjadi 9",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "belum terverifikasi",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "Rabu pukul 13.00",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "hasil putaran ketiga",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "sedikitnya tiga kotak terlihat",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "menghilangkan pengecualian",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "penyalinan angka rak A",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "X",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "expected": "ubah total menjadi 9",
+      "reason": "Source ledger has4,3,2; A maximum and C=2 are already correct.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 1,
+      "offset": 4,
+      "expected": "didukung oleh 4 + 3",
+      "reason": "Subset A+B totals7 without excluding C from overall total.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "expected": "hasil putaran ketiga",
+      "reason": "Compare given AI trace4,6,10 with actual4,6,8.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 4,
+      "offset": 2,
+      "expected": "8;",
+      "reason": "Three additions2 starting at2, not four additions.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "expected": "penyalinan angka rak A",
+      "reason": "Arithmetic on copied21 is consistent; first fault is source12→21.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "case": 7,
+      "offset": 2,
+      "expected": "24",
+      "reason": "Correct source values sum24.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-4.json",
+  "editorial_findings_fixed": [
+    "Spasi angka, arah, koordinat dan satuan pada dua naskah awal diperbaiki secara terbatas.",
+    "Dua soal algoritma dasar dikembangkan menjadi penelusuran keadaan pena dan lintasan antara, bukan menyalin pertanyaan dasar.",
+    "Makna cabang selain itu diperjelas sebagai nilai yang mencapai cabang tersebut, bukan ungkapan lolos yang ambigu.",
+    "Uji perbedaan AND/OR dan negasi diperjelas dengan laporan masukan–keputusan agar tidak memiliki dua opsi benar.",
+    "Pengecoh pada sejumlah soal dipusatkan pada kegagalan pemeriksaan yang relevan; dua pilihan benar yang terlalu panjang diimbangi pilihan alternatif bermakna.",
+    "Opsi petugas membantu C diganti mengerjakan C agar tidak menyiratkan dua petugas pada tahap yang dibatasi satu petugas.",
+    "Label nomor dan bentuk pada diagram kartu dipisahkan setelah bertumpuk pada pratinjau."
+  ],
+  "source_review_limits": "420 dasar berasal dari paket kelas5 yang sudah terkurasi. Seluruh prompt dan kunci dasar dibaca untuk pemetaan prasyarat; isi, urutan opsi, kunci, penjelasan, ID dan versi diikat ke sumber tanpa diedit. Pemeriksaan tambahan hitungan dan kedua gambar dasar dilakukan. Tidak mengklaim penulisan atau kurasi manual penuh baru seluruh opsi dasar.",
+  "limits": [
+    "Label sulit editorial memakai penalaran kasus FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "320 sulit memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Koding dan KA adalah mapel pilihan; delapan materi mengikuti urutan tahunan aplikasi, bukan bab nasional baku.",
+    "Simulasi program dan model dalam soal memiliki aturan eksplisit; bukan klaim perilaku semua produk AI atau platform pemrograman.",
+    "Aturan izin dan batas tugas dinyatakan dalam kasus; pembahasan bukan penetapan hukum umum atas hak cipta hasil AI.",
+    "Pilihan ganda melengkapi, tidak menggantikan, praktik proyek, pemrograman visual dan penggunaan AI yang didampingi.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial/06-mengevaluasi-keluaran-ai/gambar/catatan-dan-ringkasan.png",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 6,
+      "name": "catatan-dan-ringkasan.png",
+      "sha256": "3233ca9de4f7c4ec54a0df16357eae4dd5d35c05b7c9da079ebc24e9cf587536"
+    }
+  ]
+}

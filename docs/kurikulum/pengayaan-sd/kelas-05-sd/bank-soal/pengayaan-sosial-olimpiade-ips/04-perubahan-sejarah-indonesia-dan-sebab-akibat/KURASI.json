@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "91874f5fc321bdc912f6d5b21b00f0a1cbd6c53d09e6d6deb26334a9c7cbcb37",
+  "alignment": "Perubahan sejarah Indonesia: kronologi, kesinambungan/perubahan, sumber, faktor latar/pemicu dan sebab yang majemuk.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sosial-olimpiade-ips/04-perubahan-sejarah-indonesia-dan-sebab-akibat/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "a52554b8f69497dd07481bc0bdfdd29edee0d49bed9a35258c9a08033d2c3914",
+      "expected_answer": "Budi Utomo–Sumpah Pemuda–Proklamasi",
+      "reason": "Urutan1908,1928,1945; diperiksa pada sumber resmi.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "76b629ea2f0375db978dd07b17a3ef08e4b07390e8cef326d37ebb52e2587953",
+      "expected_answer": "keputusan kongres didahului proses pengorganisasian",
+      "reason": "PertemuanMeidanAgustus mendahului kongresOktober.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "1c7cf360e593365c68744b6b4f2348e1190ccb3c2309b5539680d844015c68ee",
+      "expected_answer": "pembacaan Proklamasi",
+      "reason": "ANRI menempatkan pembacaan setelah penyusunan teks.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "c91bacdcc89019f9bf2b98d46634d41858d634fc61d0e7371e0d9574b22363c7",
+      "expected_answer": "B adalah salinan digital dari A, bukan dokumen peristiwa baru pada 2025",
+      "reason": "Tanggal pemindaian dibedakan dari dokumen asal dan peristiwa.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "542826cb1c0214efb7e3099ddf7bc0e54e4079b1886a3128d2cbbf0fb2a5be91",
+      "expected_answer": "akses, sarana dan produksi dapat bersama-sama terkait perkembangan P",
+      "reason": "Ilustrasi tidak memberi satu faktor sebagai sebab tunggal.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "c56900937d7733798a3a142751868c8a3521b37ca09f92d5bbbf71c403118e2c",
+      "expected_answer": "jalan baru mendahului perluasan pasar dan catatan kenaikan kiriman",
+      "reason": "1915<1918<1920, tetapi urutan belum seluruh sebab.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "bc88c5f11404322019a66eec5b41526beb3d5537bed49c962665da8b05921e65",
+      "expected_answer": "akses media dan jaringan komunikasi dapat berbeda",
+      "reason": "Tanggal peristiwa berbeda dari tanggal kabar sampai.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "6dbfd7e3ce4ec9acf2c6c486a45c4c3bec1f58f4a6ca39491980008c4a548c58",
+      "expected_answer": "jumlah naik, tetapi bagian terhadap seluruh rumah tangga turun",
+      "reason": "10→14naik,10/20>14/40.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "e688e243dada80dad1dd3c2a7fbb5b5060ccbe4ccf75084e7c31fb45f70d71a5",
+      "expected_answer": "20 tahun",
+      "reason": "Selisihbilangantahun1928−1908.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "417 dasar yang relevan dipilih dari paket sosial terbit dan dipertahankan dengan ID serta isi sumber; asal lebih awal tetap tercatat.",
+    "383 butir baru ditelaah saat penulisan dan kurasi; bukti praaksara, fakta sejarah versus ilustrasi, migrasi, peran ekonomi dan batas simpulan diperiksa.",
+    "Sebelas gambar berbeda dibuka dan dicocokkan dengan teks, angka, label dan kunci.",
+    "Seluruh 800 butir ekspor diikat ke sumber; 96 pemeriksaan terarah dan 42 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat lama dengan P ada dikeluarkan dan diganti baru, tanpa mengubah sumber bersama.",
+    "Masyarakat praaksara seluruhnya baru; fakta sejarah Indonesia dibedakan dari kartu atau kasus rekaan.",
+    "Kasus migrasi diperbaiki: tiga perpindahan dari dua orang tidak disamakan dengan dua kedatangan yang memang dapat berasal dari dua orang berbeda.",
+    "Pertanyaan kotak sesudah perbaikan diperjelas agar menanyakan kekurangan kini, bukan seluruh tambahan dari keadaan awal.",
+    "Pengertian praaksara diperjelas menjadi sebelum penggunaan tulisan, bukan meninggalkan penggunaan tulisan.",
+    "Pengecoh tak relevan, spasi angka serta rujukan urutan kesukaan diperbaiki; rujukan itu tidak diarahkan ke posisi opsi.",
+    "Kotak peristiwa1945 yang mendekati tepi gambar digeser agar seluruh bingkai dan label terlihat."
+  ],
+  "limits": [
+    "417 dasar dipakai bersama tanpa perubahan, bukan800 butir baru.",
+    "Pengayaan melengkapi dimensi sosial IPAS, bukan penetapan mata pelajaran wajib baru.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau kisi-kisi seleksi olimpiade tertentu.",
+    "Kasus rekaan, skema letak serta urutan sumber tidak menjadi arsip sejarah nyata atau peta navigasi.",
+    "Kegiatan investigasi, wawancara dengan persetujuan, penalaran terbuka dan penilaian proses tetap diperlukan.",
+    "Integritas data dan model terpilih tidak menjamin ketiadaan mutlak kekeliruan semantik atau bahwa semua antarmuka sudah diuji."
+  ]
+}

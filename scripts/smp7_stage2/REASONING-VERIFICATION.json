@@ -1,0 +1,610 @@
+{
+  "status": "passed",
+  "checks": 84,
+  "scope": "Independent computations and explicit answer bindings for selected numeric/constraint/history cases; not a proof of all semantic answers.",
+  "details": [
+    {
+      "check": "library duty and bus margin",
+      "calculation": {
+        "finish": "2.45",
+        "stop": "2.55",
+        "margin_minutes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "bahasa-inggris/2/66: answer binding",
+      "calculation": "At 2.45.",
+      "status": "passed"
+    },
+    {
+      "check": "bahasa-inggris/2/67: answer binding",
+      "calculation": "At 2.55.",
+      "status": "passed"
+    },
+    {
+      "check": "Mina replacement keeps three sessions",
+      "calculation": "3 × 20 = 60 minutes",
+      "status": "passed"
+    },
+    {
+      "check": "bahasa-inggris/2/77: answer binding",
+      "calculation": "Sixty minutes.",
+      "status": "passed"
+    },
+    {
+      "check": "canteen closed but club not started",
+      "calculation": {
+        "arrival": "7.17"
+      },
+      "status": "passed"
+    },
+    {
+      "check": "bahasa-inggris/2/82: answer binding",
+      "calculation": "He reaches it at 7.17, before the meeting.",
+      "status": "passed"
+    },
+    {
+      "check": "bahasa-inggris/2/91: answer binding",
+      "calculation": "Monday, Wednesday, Friday.",
+      "status": "passed"
+    },
+    {
+      "check": "presentation before/after rehearsal",
+      "calculation": {
+        "planned_seconds": 120,
+        "rehearsal_seconds": 140
+      },
+      "status": "passed"
+    },
+    {
+      "check": "bahasa-inggris/8/66: answer binding",
+      "calculation": "Two minutes twenty seconds.",
+      "status": "passed"
+    },
+    {
+      "check": "scale conversion",
+      "calculation": {
+        "km": "3",
+        "B_cm": "6"
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/61: answer binding",
+      "calculation": "3 km.",
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/62: answer binding",
+      "calculation": "6 cm.",
+      "status": "passed"
+    },
+    {
+      "check": "route criteria together",
+      "calculation": [
+        "B"
+      ],
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/71: answer binding",
+      "calculation": "B.",
+      "status": "passed"
+    },
+    {
+      "check": "coordinate comparisons",
+      "calculation": {
+        "P": [
+          -7,
+          110
+        ],
+        "Q": [
+          -7,
+          112
+        ],
+        "R": [
+          -5,
+          110
+        ]
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/81: answer binding",
+      "calculation": "Timur.",
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/82: answer binding",
+      "calculation": "utara.",
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/83: answer binding",
+      "calculation": "P dan R.",
+      "status": "passed"
+    },
+    {
+      "check": "permitted maritime route",
+      "calculation": "permitted 18 km, geometric shortest 12 km",
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/86: answer binding",
+      "calculation": "18 km.",
+      "status": "passed"
+    },
+    {
+      "check": "population versus mean density",
+      "calculation": {
+        "A_people_per_km2": "200",
+        "B_people_per_km2": "100"
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/96: answer binding",
+      "calculation": "A.",
+      "status": "passed"
+    },
+    {
+      "check": "ips/2/97: answer binding",
+      "calculation": "Enam.",
+      "status": "passed"
+    },
+    {
+      "check": "dot symbol count",
+      "calculation": "3000 / 500 = 6",
+      "status": "passed"
+    },
+    {
+      "check": "opportunity cost ranking",
+      "calculation": {
+        "sepeda": 3,
+        "rak": 2,
+        "film": 1
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/3/34: answer binding",
+      "calculation": "manfaat menata rak yang dilepas.",
+      "status": "passed"
+    },
+    {
+      "check": "opportunity cost changes with ranking",
+      "calculation": {
+        "sepeda": "3",
+        "rak": "2",
+        "film": "5/2"
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/3/65: answer binding",
+      "calculation": "manfaat menonton film.",
+      "status": "passed"
+    },
+    {
+      "check": "loan covers original need but not extended need",
+      "calculation": {
+        "loan_days": 7,
+        "original_need": 5,
+        "extended_need": 10
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/3/37: answer binding",
+      "calculation": "B, bila kewajiban pinjam dipenuhi.",
+      "status": "passed"
+    },
+    {
+      "check": "ips/3/69: answer binding",
+      "calculation": "memastikan perpanjangan atau akses pengganti.",
+      "status": "passed"
+    },
+    {
+      "check": "card material constraint",
+      "calculation": {
+        "required_sheets": 30,
+        "stock": 20
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/3/77: answer binding",
+      "calculation": "20 lembar belum cukup untuk 15 kartu.",
+      "status": "passed"
+    },
+    {
+      "check": "unit price differs from affordable package",
+      "calculation": {
+        "unit_A": "4000",
+        "unit_B": "3500",
+        "remaining_A": 5000
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/3/49: answer binding",
+      "calculation": "B.",
+      "status": "passed"
+    },
+    {
+      "check": "ips/3/50: answer binding",
+      "calculation": "A.",
+      "status": "passed"
+    },
+    {
+      "check": "supply chain sequential durations",
+      "calculation": {
+        "A_days": 3,
+        "B_days": 5,
+        "B_without_wait": 2
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/4/71: answer binding",
+      "calculation": "A, tiga hari dibanding lima hari.",
+      "status": "passed"
+    },
+    {
+      "check": "ips/4/74: answer binding",
+      "calculation": "dua hari.",
+      "status": "passed"
+    },
+    {
+      "check": "quorum and majority are distinct",
+      "calculation": {
+        "present": 6,
+        "quorum": 6,
+        "A": 3,
+        "B": 2,
+        "abstain": 1
+      },
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/5/61: answer binding",
+      "calculation": "Ya, enam wakil hadir.",
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/5/62: answer binding",
+      "calculation": "Belum; tiga bukan lebih dari separuh enam.",
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 0/6",
+      "calculation": {
+        "votes": 0,
+        "present": 6,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 1/6",
+      "calculation": {
+        "votes": 1,
+        "present": 6,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 2/6",
+      "calculation": {
+        "votes": 2,
+        "present": 6,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 3/6",
+      "calculation": {
+        "votes": 3,
+        "present": 6,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 4/6",
+      "calculation": {
+        "votes": 4,
+        "present": 6,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 5/6",
+      "calculation": {
+        "votes": 5,
+        "present": 6,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 6/6",
+      "calculation": {
+        "votes": 6,
+        "present": 6,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 0/7",
+      "calculation": {
+        "votes": 0,
+        "present": 7,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 1/7",
+      "calculation": {
+        "votes": 1,
+        "present": 7,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 2/7",
+      "calculation": {
+        "votes": 2,
+        "present": 7,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 3/7",
+      "calculation": {
+        "votes": 3,
+        "present": 7,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 4/7",
+      "calculation": {
+        "votes": 4,
+        "present": 7,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 5/7",
+      "calculation": {
+        "votes": 5,
+        "present": 7,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 6/7",
+      "calculation": {
+        "votes": 6,
+        "present": 7,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 7/7",
+      "calculation": {
+        "votes": 7,
+        "present": 7,
+        "minimum_yes": 4
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 0/8",
+      "calculation": {
+        "votes": 0,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 1/8",
+      "calculation": {
+        "votes": 1,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 2/8",
+      "calculation": {
+        "votes": 2,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 3/8",
+      "calculation": {
+        "votes": 3,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 4/8",
+      "calculation": {
+        "votes": 4,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 5/8",
+      "calculation": {
+        "votes": 5,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 6/8",
+      "calculation": {
+        "votes": 6,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 7/8",
+      "calculation": {
+        "votes": 7,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "strict majority 8/8",
+      "calculation": {
+        "votes": 8,
+        "present": 8,
+        "minimum_yes": 5
+      },
+      "status": "passed"
+    },
+    {
+      "check": "meeting proposal constraints",
+      "calculation": [
+        "B"
+      ],
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/5/66: answer binding",
+      "calculation": "B.",
+      "status": "passed"
+    },
+    {
+      "check": "equitable device shifts",
+      "calculation": {
+        "shifts": 2,
+        "elapsed": 20,
+        "remaining": 10
+      },
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/7/46: answer binding",
+      "calculation": "dua giliran, masing-masing enam orang selama sepuluh menit.",
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/7/48: answer binding",
+      "calculation": "sepuluh menit.",
+      "status": "passed"
+    },
+    {
+      "check": "two minute device handover remains feasible",
+      "calculation": "0–10; 12–22, six members per shift",
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/7/83: answer binding",
+      "calculation": "Enam orang pada menit 0–10, enam lainnya pada menit 12–22.",
+      "status": "passed"
+    },
+    {
+      "check": "morning survey fraction",
+      "calculation": "14/20 = 70% of sampled morning respondents only",
+      "status": "passed"
+    },
+    {
+      "check": "ips/8/61: answer binding",
+      "calculation": "14 dari 20 responden pagi memilih pembukaan lebih awal.",
+      "status": "passed"
+    },
+    {
+      "check": "waste project conjunction",
+      "calculation": [
+        "B"
+      ],
+      "status": "passed"
+    },
+    {
+      "check": "ips/8/71: answer binding",
+      "calculation": "B.",
+      "status": "passed"
+    },
+    {
+      "check": "water totals versus per visitor",
+      "calculation": {
+        "before_litres_per_visitor": "10",
+        "after": "10",
+        "total_drop": "20%"
+      },
+      "status": "passed"
+    },
+    {
+      "check": "ips/8/76: answer binding",
+      "calculation": "sama, masing-masing 10 liter.",
+      "status": "passed"
+    },
+    {
+      "check": "three-stage history chronology",
+      "calculation": [
+        [
+          1945,
+          6,
+          1
+        ],
+        [
+          1945,
+          6,
+          22
+        ],
+        [
+          1945,
+          8,
+          18
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/1/1: answer binding",
+      "calculation": "penyampaian gagasan Pancasila oleh Sukarno.",
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/1/2: answer binding",
+      "calculation": "Panitia Sembilan.",
+      "status": "passed"
+    },
+    {
+      "check": "pendidikan-pancasila/1/3: answer binding",
+      "calculation": "18 Agustus 1945.",
+      "status": "passed"
+    }
+  ]
+}

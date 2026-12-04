@@ -1,0 +1,39 @@
+{
+  "title": "Identitas dan keluarga",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "C": 25,
+    "A": 25,
+    "D": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.6992,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "b484837c18f0e68fc7985a8e5252b11afa734ce344e1dd3aa661a2e30bdde533",
+  "author_review_rounds": 4,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1 menulis100butir orisinal30mudah/30sedang/40sulit sesuai materi01semester1 dan membaca ulang sumber resmiCP FaseB. Menjaga ranah perkenalan serta keluarga dan tidak menuntut tenses atau tata bahasa di luar kebutuhan teks sederhana."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2 kurasi100stimulus–kunci,khusus40hard seluruhopsi: nama tidak dipakai untuk menebak gender,gender32/68/80/91/99 diperjelas atau rujukannya dibuat netral.12/15/26 mempertegas fungsi salam/perkenalan diri agar takada jawaban kedua.66meminta2informasi belum ada,67memisahkan2ulangtahun,76melacak3pasangtanya-jawab,89menilai pertanyaan pembeda2pasangkartu;64/79/83 ditulis ulang agar tidak sekadar ulang pola silsilah nama baru."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3 membaca ulang pasangan soal–kunci dan seluruh keterangan gender/keluarga setelah revisi. Menelaah87 dengan contoh struktur orangtua yang menunjukkan2relasisaudara belum menjamin relasiketiga; penjelasan satu/duaorangtua dimasukkan agar syarat jelas. Uji alternatif76/89 tepat1jawaban. Memverifikasi100kunci,opsi,dan bahasan CSV sama dengan naskah; opsiunikcasefold,30/30/40,25kuncitiaphuruf,rujukanopsiposisional0,dan spasi petik diperiksa."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 atas auditArts100soal:79mengatakan namaSari sebagai jawaban,kabur pembacaSari yang menjawab dihilangkan;86bahasan merujuk isiopsi bukan terakhir;87 berbagi setidaknyasatuorangtua diperjelas beserta countermodel.46bahasan mempertegas ibuBima bersaudara denganRina,7givingtheirownname.91pengecoh singulartheir yang dapat sah diganti mybrother,dan naratorguru bukananggotakeluarga ditetapkan agar rujukannya tidak ambigu. Seluruh100bahasan dipindai lagi untuk rujukan pilihanposisionaltermasukterakhir."
+    }
+  ]
+}

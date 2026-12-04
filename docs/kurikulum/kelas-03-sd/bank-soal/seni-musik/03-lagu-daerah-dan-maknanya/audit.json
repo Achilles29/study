@@ -1,0 +1,30 @@
+{
+  "kelas": "sd_3",
+  "mapel": "seni-musik",
+  "materi": "Lagu daerah dan maknanya",
+  "semester": 1,
+  "jumlah": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "sha256_csv": "f940cf491154e7244fbe6cea74593ba6be5b50a63da2685173c519197035144d",
+  "key_distribution": {
+    "C": 25,
+    "A": 25,
+    "B": 25,
+    "D": 25
+  },
+  "hard_max_character_similarity": 0.4841,
+  "images": 0,
+  "source_fact_anchors": 9,
+  "finite_models": 4,
+  "manual_review": [
+    "Fakta daerah dan makna enam lagu dicek dari sumber resmi; teks hipotetis dilabeli.",
+    "Kunci tiap butir diuji terhadap tokoh, hubungan tindakan, sumber, dan batas klaim; tidak ada lirik yang disalin.",
+    "Sepuluh kasus berulang diganti; seluruh120pengecoh sulit ditinjau/ditulisulang agar tidak sekadar kartun atau klaim ekstrem.",
+    "Rootreview menemukan mismatch pengecoh89–93 setelah penulisan ulang; seluruh100baris dibaca ulang untuk kecocokanstem/opsi/bahasan, kelima pasangan diperbaiki.",
+    "Mudah1tidaklagi membocorkanAceh;hard65memadukan tema+kemampuanbahasa;70menguji duaklaimkonvers;85menganalisis negasi/waktukejadian;91menghitung pasangan duaatribut."
+  ]
+}

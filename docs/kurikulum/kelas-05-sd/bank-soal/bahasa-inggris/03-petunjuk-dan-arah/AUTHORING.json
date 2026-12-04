@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhere does the route start?",
+    "answer": "The school gate.",
+    "wrong": [
+      "The bridge.",
+      "The library.",
+      "The sports field."
+    ],
+    "explanation": "Rute dimulai di gerbang sekolah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 2,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhere should you turn left?",
+    "answer": "At the fountain.",
+    "wrong": [
+      "At the gate.",
+      "On the bridge.",
+      "Inside the library."
+    ],
+    "explanation": "Belok kiri dilakukan di air mancur.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 3,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhat does the bridge lead to?",
+    "answer": "The sports field.",
+    "wrong": [
+      "The library.",
+      "The kitchen.",
+      "The shop."
+    ],
+    "explanation": "Jembatan menuju lapangan olahraga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 4,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhich way do you turn at the fountain?",
+    "answer": "Left.",
+    "wrong": [
+      "Right.",
+      "Back towards the gate.",
+      "Across the bridge."
+    ],
+    "explanation": "Instruksi menyatakan turn left.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 5,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhere is the library after the turn?",
+    "answer": "The first building on the right.",
+    "wrong": [
+      "The second building on the left.",
+      "Across the bridge.",
+      "Behind the starting gate."
+    ],
+    "explanation": "Letak perpustakaan diberikan setelah belokan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 6,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhat does “Do not cross” mean?",
+    "answer": "Stay off that crossing.",
+    "wrong": [
+      "Cross twice.",
+      "Run across quickly.",
+      "Wait inside the bridge."
+    ],
+    "explanation": "Do not melarang tindakan menyeberang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 7,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhich route follows all the instructions?",
+    "answer": "Gate, fountain, left turn, first building on the right.",
+    "wrong": [
+      "Gate, fountain, right turn, bridge.",
+      "Bridge, sports field, right turn, gate.",
+      "Gate, first building, bridge, fountain."
+    ],
+    "explanation": "Urutan dan arah harus keduanya tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 8,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nA pupil turns right at the fountain. What is the earliest error?",
+    "answer": "The turn at the fountain.",
+    "wrong": [
+      "Starting at the gate.",
+      "Walking towards the fountain.",
+      "Looking for a building."
+    ],
+    "explanation": "Tindakan sebelumnya sesuai; kesalahan pertama adalah arah belok.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 9,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhich instruction is about avoiding the wrong destination?",
+    "answer": "Do not cross the bridge.",
+    "wrong": [
+      "Start at the school gate.",
+      "Walk straight to the fountain.",
+      "Look at the first building."
+    ],
+    "explanation": "Larangan jembatan mencegah menuju lapangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 10,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "From the school gate, walk straight to the fountain. Turn left at the fountain. The library is the first building on your right. Do not cross the bridge; it leads to the sports field.\n\nWhat is missing if we want the walking distance?",
+    "answer": "The lengths of the route sections.",
+    "wrong": [
+      "The starting point.",
+      "The turning point.",
+      "The destination."
+    ],
+    "explanation": "Jarak bagian rute tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 11,
+      "case": 1,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nWhat are you making?",
+    "answer": "A bookmark.",
+    "wrong": [
+      "A boat.",
+      "A hat.",
+      "A basket."
+    ],
+    "explanation": "Bookmark ialah pembatas buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 13,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nWhat should you fold?",
+    "answer": "The paper strip.",
+    "wrong": [
+      "The desk.",
+      "The pencil.",
+      "The name."
+    ],
+    "explanation": "Strip kertas merupakan benda yang dilipat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 14,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nWhere should you write your name?",
+    "answer": "Below the line.",
+    "wrong": [
+      "Above the window.",
+      "On the desk.",
+      "Behind the door."
+    ],
+    "explanation": "Below the line berarti di bawah garis.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 15,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nWhat comes immediately after folding?",
+    "answer": "Pressing the fold flat.",
+    "wrong": [
+      "Cutting the strip.",
+      "Writing a name.",
+      "Drawing before opening."
+    ],
+    "explanation": "Kalimat kedua memerintahkan menekan lipatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 16,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nShould you cut the paper?",
+    "answer": "No.",
+    "wrong": [
+      "Yes, into four pieces.",
+      "Yes, before folding.",
+      "Yes, after every step."
+    ],
+    "explanation": "Larangan memotong dinyatakan jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 17,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nWhen do you draw the line?",
+    "answer": "After opening the strip.",
+    "wrong": [
+      "Before folding anything.",
+      "After cutting.",
+      "Before pressing the fold."
+    ],
+    "explanation": "Open it, then draw memberikan urutannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 18,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nWhich order is correct?",
+    "answer": "Fold, press, open, draw, write.",
+    "wrong": [
+      "Press, cut, fold, write, open.",
+      "Write, draw, fold, cut, press.",
+      "Open, cut, write, fold, draw."
+    ],
+    "explanation": "Semua langkah sesuai instruksi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 19,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nWhat does “it” in “Open it” refer to?",
+    "answer": "The folded paper strip.",
+    "wrong": [
+      "The name.",
+      "The line already drawn.",
+      "The room."
+    ],
+    "explanation": "It merujuk benda yang telah dilipat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 20,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nA pupil draws on the closed strip before opening it. Which step was skipped?",
+    "answer": "Opening the strip before drawing.",
+    "wrong": [
+      "Writing after drawing.",
+      "Folding the strip.",
+      "Pressing the fold."
+    ],
+    "explanation": "Instruksi mengharuskan kertas dibuka sebelum garis dibuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 21,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "To make a paper bookmark, fold the strip in half. Press the fold flat. Open it, then draw a line along the fold. Write your name below the line. Do not cut the strip in this activity.\n\nWhich extra step conflicts with the instructions?",
+    "answer": "Cut the strip after drawing.",
+    "wrong": [
+      "Write below the line.",
+      "Press the fold flat.",
+      "Open before drawing."
+    ],
+    "explanation": "Memotong bertentangan dengan larangan eksplisit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 22,
+      "case": 2,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nWhere does the left path go?",
+    "answer": "The pond.",
+    "wrong": [
+      "The greenhouse.",
+      "The school gate.",
+      "The kitchen."
+    ],
+    "explanation": "The left path goes to the pond menyatakan jalur kiri menuju kolam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 24,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nWhere is the plant exhibition reached today?",
+    "answer": "By the right path.",
+    "wrong": [
+      "By the closed left path.",
+      "Through the pond.",
+      "Behind the sign only."
+    ],
+    "explanation": "Pengunjung diarahkan memakai jalur kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 25,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nWhich path is closed today?",
+    "answer": "The pond path.",
+    "wrong": [
+      "The greenhouse path.",
+      "Both paths.",
+      "Neither path."
+    ],
+    "explanation": "Penutupan berlaku untuk jalur kolam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 26,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nWhat does “closed today” tell visitors?",
+    "answer": "Do not use that path today.",
+    "wrong": [
+      "The path is open all day.",
+      "The pond has disappeared.",
+      "The exhibition is cancelled."
+    ],
+    "explanation": "Closed melarang penggunaan hari ini; tidak menyatakan pembatalan acara.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 27,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nAt the split, which way should an exhibition visitor turn?",
+    "answer": "Right.",
+    "wrong": [
+      "Left.",
+      "Into the pond.",
+      "Back without reading."
+    ],
+    "explanation": "Right path menuju lokasi pameran.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 28,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nWhich sentence gives a direction rather than a description?",
+    "answer": "Use the right path.",
+    "wrong": [
+      "The path splits.",
+      "The left path goes to the pond.",
+      "The right path goes to the greenhouse."
+    ],
+    "explanation": "Use merupakan bentuk perintah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 29,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nWhich conclusion is supported?",
+    "answer": "The exhibition has an open route despite the pond-path closure.",
+    "wrong": [
+      "The whole garden is closed.",
+      "The exhibition is in the pond.",
+      "Both routes must be used."
+    ],
+    "explanation": "Penutupan satu jalur tidak menutup jalur pameran yang diberi petunjuk.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 30,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nA visitor follows the left path because it looks shorter. What was ignored?",
+    "answer": "The closure notice.",
+    "wrong": [
+      "The greenhouse's colour.",
+      "The exhibition's price.",
+      "The gardener's name."
+    ],
+    "explanation": "Keterangan tutup mengesampingkan pilihan jalur kiri hari ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 31,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nDoes the notice prove the pond path will be closed tomorrow?",
+    "answer": "No, it only states today.",
+    "wrong": [
+      "Yes, forever.",
+      "Yes, every Friday.",
+      "No, it is open today."
+    ],
+    "explanation": "Today membatasi informasi pada hari ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 32,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The garden path splits at a sign. The left path goes to the pond. The right path goes to the greenhouse. A notice says “Pond path closed today. Use the right path for the plant exhibition.”\n\nWhich message passes on the instructions accurately?",
+    "answer": "For the exhibition, turn right; the pond path is closed today.",
+    "wrong": [
+      "Turn left for every event; both paths are open.",
+      "The whole garden is closed forever.",
+      "Cross the pond to reach the exhibition."
+    ],
+    "explanation": "Pesan mempertahankan tujuan, arah, dan batas waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 33,
+      "case": 3,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhat should you wash first?",
+    "answer": "Your hands.",
+    "wrong": [
+      "The serving plate with juice.",
+      "The adult's bag.",
+      "The tablecloth only."
+    ],
+    "explanation": "Instruksi pertama ialah mencuci tangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 35,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhat do you use with clean running water?",
+    "answer": "Soap.",
+    "wrong": [
+      "Sand.",
+      "Paint.",
+      "Oil."
+    ],
+    "explanation": "Soap disebut untuk mencuci tangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 36,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWho should cut the fruit?",
+    "answer": "An adult.",
+    "wrong": [
+      "A pet.",
+      "An unattended toddler.",
+      "A visitor without asking."
+    ],
+    "explanation": "Murid diminta meminta bantuan orang dewasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 37,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhere does rinsed fruit go before cutting?",
+    "answer": "In a clean bowl.",
+    "wrong": [
+      "On the floor.",
+      "Inside a bag.",
+      "Under the table."
+    ],
+    "explanation": "Setelah dibilas, buah ditempatkan di mangkuk bersih.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 38,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhen do you put the pieces on the serving plate?",
+    "answer": "After cutting.",
+    "wrong": [
+      "Before washing hands.",
+      "Before rinsing.",
+      "Before asking an adult."
+    ],
+    "explanation": "After cutting menetapkan waktunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 39,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhich instruction asks for help?",
+    "answer": "Ask an adult to cut it.",
+    "wrong": [
+      "Rinse the fruit.",
+      "Wash your hands.",
+      "Put it in a bowl."
+    ],
+    "explanation": "Ask an adult ialah permintaan bantuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 40,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhich sequence matches the whole procedure?",
+    "answer": "Wash hands, rinse fruit, use a clean bowl, ask an adult to cut, serve.",
+    "wrong": [
+      "Cut alone, wash hands, put fruit on the floor, serve.",
+      "Serve whole dirty fruit, then wash hands.",
+      "Rinse fruit, serve, ask for cutting, wash hands last."
+    ],
+    "explanation": "Urutan dan pembagian tugas harus sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 41,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhat does “it” in “cut it” refer to?",
+    "answer": "The fruit.",
+    "wrong": [
+      "The soap.",
+      "The bowl.",
+      "The running water."
+    ],
+    "explanation": "It kembali kepada buah yang disiapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 42,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhich instruction would contradict the text?",
+    "answer": "Cut the fruit yourself without asking.",
+    "wrong": [
+      "Use a clean bowl.",
+      "Rinse before cutting.",
+      "Serve after cutting."
+    ],
+    "explanation": "Teks meminta bantuan orang dewasa untuk memotong.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 43,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wash your hands with soap and clean running water before preparing the fruit. Rinse the fruit, then put it in a clean bowl. Ask an adult to cut it. Add the pieces to the serving plate after cutting.\n\nWhich title best represents the directions?",
+    "answer": "Preparing Fruit to Serve.",
+    "wrong": [
+      "Growing a Fruit Tree.",
+      "Buying a Kitchen.",
+      "Painting a Plate."
+    ],
+    "explanation": "Instruksi membahas persiapan buah untuk disajikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 44,
+      "case": 4,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhat must visitors collect?",
+    "answer": "A visitor card.",
+    "wrong": [
+      "A paintbrush.",
+      "A lunch box.",
+      "A train ticket."
+    ],
+    "explanation": "Card diambil di pintu masuk.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 46,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhich arrows lead to Room Two?",
+    "answer": "Blue.",
+    "wrong": [
+      "Green.",
+      "Red.",
+      "Yellow."
+    ],
+    "explanation": "Panah biru menuju Ruang Dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 47,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhere should visitors return the card?",
+    "answer": "At the exit.",
+    "wrong": [
+      "Inside Room Two.",
+      "At home.",
+      "On a bus."
+    ],
+    "explanation": "Pengembalian dilakukan di pintu keluar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 48,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhat do green arrows show?",
+    "answer": "The way out.",
+    "wrong": [
+      "The way to Room Two.",
+      "Where to buy cards.",
+      "Where to leave bags."
+    ],
+    "explanation": "To leave berarti untuk keluar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 49,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhat does “Keep it with you” mean?",
+    "answer": "Carry the card during the visit.",
+    "wrong": [
+      "Leave the card at the entrance.",
+      "Give it to a stranger.",
+      "Drop it in Room Two."
+    ],
+    "explanation": "Pengunjung harus menyimpan kartu selama kunjungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 50,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhich location comes first in the visit?",
+    "answer": "The entrance.",
+    "wrong": [
+      "The exit.",
+      "Room Two after entry.",
+      "The card-return point at the exit."
+    ],
+    "explanation": "Kartu pertama diambil di pintu masuk.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 51,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhich colour sequence fits a visit to Room Two followed by leaving?\n[GAMBAR: museum-arrows.png]",
+    "answer": "Blue, then green.",
+    "wrong": [
+      "Green, then blue.",
+      "Blue, then blue only.",
+      "Red, then yellow."
+    ],
+    "explanation": "Warna arah bergantung pada tujuan saat itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 52,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    },
+    "new_images": {
+      "museum-arrows.png": "/www/wwwroot/study/scripts/sd5_stage2/images/museum-arrows.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nA visitor gives the card back in Room Two. What was misunderstood?",
+    "answer": "The return location.",
+    "wrong": [
+      "The card's name.",
+      "The number of arrows.",
+      "The entrance's colour."
+    ],
+    "explanation": "Bacaan melarang pengembalian di Ruang Dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 53,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhich instruction must continue during the visit, not happen only once at entry?",
+    "answer": "Keep the card with you.",
+    "wrong": [
+      "Collect a card.",
+      "Enter the entrance.",
+      "Return the card at the exit."
+    ],
+    "explanation": "Membawa kartu merupakan keadaan selama kunjungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 54,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the museum entrance, collect a visitor card. Keep it with you. Follow the blue arrows to Room Two. To leave, follow the green arrows. Return the card at the exit, not at Room Two.\n\nWhich detail cannot be answered?",
+    "answer": "The card's colour.",
+    "wrong": [
+      "Where to collect it.",
+      "Which arrows lead out.",
+      "Where to return it."
+    ],
+    "explanation": "Warna kartu tidak sama dengan warna panah; tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 55,
+      "case": 5,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhich street should you follow?",
+    "answer": "Pine Street.",
+    "wrong": [
+      "River Road.",
+      "Hill Street.",
+      "Market Lane."
+    ],
+    "explanation": "Nama jalan diberikan langsung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 57,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhere should you cross?",
+    "answer": "At the marked crossing.",
+    "wrong": [
+      "Anywhere between cars.",
+      "Inside the bakery.",
+      "Behind the bank."
+    ],
+    "explanation": "Instruksi menyebut penyeberangan bertanda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 58,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhat is opposite the bakery?",
+    "answer": "The post office.",
+    "wrong": [
+      "The school.",
+      "The pond.",
+      "The station."
+    ],
+    "explanation": "Opposite berarti berseberangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 59,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhere is the bank relative to the post office?",
+    "answer": "Next to it.",
+    "wrong": [
+      "Inside it.",
+      "Above it.",
+      "Far behind it."
+    ],
+    "explanation": "Bank berada di samping kantor pos.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 60,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhich building is the crossing beside?",
+    "answer": "The bakery.",
+    "wrong": [
+      "The school.",
+      "The library.",
+      "The museum."
+    ],
+    "explanation": "Letak penyeberangan dekat toko roti.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 61,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nHow should the reader interpret “on its left”?",
+    "answer": "While facing the post office.",
+    "wrong": [
+      "While facing away from every building.",
+      "From an unspecified moving bus.",
+      "Always according to the map's top edge."
+    ],
+    "explanation": "Sudut pandang ditetapkan agar kiri tidak rancu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 62,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhich route reaches the bank using the stated crossing?",
+    "answer": "Follow Pine Street, cross beside the bakery, find the post office, go to its left.",
+    "wrong": [
+      "Cross anywhere, leave Pine Street, look behind the school.",
+      "Enter the bakery and climb above it.",
+      "Go right from the post office while facing it."
+    ],
+    "explanation": "Urutan serta sudut pandang mengikuti instruksi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 63,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhich pair is explicitly opposite each other?",
+    "answer": "The bakery and the post office.",
+    "wrong": [
+      "The bank and the post office.",
+      "The bank and the crossing.",
+      "The school and the bakery."
+    ],
+    "explanation": "Hanya pasangan toko roti–kantor pos dinyatakan berseberangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 64,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhat cannot be concluded from “next to”?",
+    "answer": "The buildings have the same owner.",
+    "wrong": [
+      "The bank is beside the post office.",
+      "The post office has a neighbouring bank.",
+      "The bank is not inside the post office."
+    ],
+    "explanation": "Kedekatan tempat tidak menjelaskan pemilik.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 65,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Walk along Pine Street until you reach the bakery. Cross at the marked crossing beside the bakery. The post office is opposite the bakery. The bank is next to the post office, on its left when you face the post office.\n\nWhy is the facing direction included?",
+    "answer": "To make the left-side instruction unambiguous.",
+    "wrong": [
+      "To tell us the bank's opening hours.",
+      "To name the baker.",
+      "To prove the road is empty."
+    ],
+    "explanation": "Kiri bergantung pada arah hadap.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 66,
+      "case": 6,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWhere should pupils stand?",
+    "answer": "Behind the yellow line.",
+    "wrong": [
+      "On the camera.",
+      "In the centre gap.",
+      "Outside the gate."
+    ],
+    "explanation": "Behind menyatakan di belakang garis.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 68,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWho needs the centre gap?",
+    "answer": "The photographer.",
+    "wrong": [
+      "The baker.",
+      "The driver.",
+      "The gardener."
+    ],
+    "explanation": "Celah tengah disediakan untuk fotografer.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 69,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWhat should pupils look at after “Ready”?",
+    "answer": "The camera.",
+    "wrong": [
+      "Their bags.",
+      "The ceiling.",
+      "The gate."
+    ],
+    "explanation": "Instruksi mengarahkan pandangan ke kamera.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 70,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWhich signal allows pupils to move away?",
+    "answer": "“Finished”.",
+    "wrong": [
+      "“Ready”.",
+      "Any loud noise.",
+      "A friend waving."
+    ],
+    "explanation": "Hanya Finished merupakan aba-aba meninggalkan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 71,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWhat does “leave the gap clear” mean?",
+    "answer": "Do not block the gap.",
+    "wrong": [
+      "Put bags in the gap.",
+      "Stand in the gap.",
+      "Draw on the gap."
+    ],
+    "explanation": "Clear berarti jalur tetap tidak terhalang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 72,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWho gives the two signals?",
+    "answer": "The teacher.",
+    "wrong": [
+      "Every pupil separately.",
+      "A passer-by.",
+      "The camera itself."
+    ],
+    "explanation": "Teacher disebut sebagai pemberi aba-aba.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 73,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nA pupil moves away at “Ready”. Which distinction was missed?",
+    "answer": "Ready means look at the camera; Finished means move away.",
+    "wrong": [
+      "Both words mean go home.",
+      "Ready means block the gap.",
+      "Finished means start looking."
+    ],
+    "explanation": "Kedua aba-aba memiliki fungsi berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 74,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWhich plan satisfies both position rules?",
+    "answer": "Stand behind the line and keep the centre gap empty.",
+    "wrong": [
+      "Stand on the line and block the gap.",
+      "Stand in front of the line with bags in the gap.",
+      "Stand anywhere after hearing Ready."
+    ],
+    "explanation": "Dua aturan posisi berlaku bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 75,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWhich instruction gives a condition that must happen before leaving?",
+    "answer": "Wait until the teacher says “Finished”.",
+    "wrong": [
+      "Wear any colour.",
+      "Bring a notebook.",
+      "Count all pupils."
+    ],
+    "explanation": "Only after menetapkan syarat waktu keluar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 76,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "For the class photo, stand behind the yellow line. Leave the centre gap clear for the photographer. When the teacher says “Ready”, look at the camera. Move away only after the teacher says “Finished”.\n\nWhich detail is not stated?",
+    "answer": "How many pupils are in the photo.",
+    "wrong": [
+      "Where pupils stand.",
+      "Who needs the gap.",
+      "Which signal means the photo is finished."
+    ],
+    "explanation": "Jumlah murid tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 77,
+      "case": 7,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nHow many books go on the tray at once?",
+    "answer": "One.",
+    "wrong": [
+      "Two.",
+      "Three.",
+      "All of them."
+    ],
+    "explanation": "One book membatasi jumlah setiap giliran.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 79,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nHow should the book lie?",
+    "answer": "Flat.",
+    "wrong": [
+      "On its narrow edge.",
+      "Hanging from a string.",
+      "Standing on the cover."
+    ],
+    "explanation": "Flat berarti mendatar; buku tidak diletakkan berdiri atau menggantung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 80,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nHow should the book be pushed?",
+    "answer": "Gently.",
+    "wrong": [
+      "With a kick.",
+      "As hard as possible.",
+      "With closed eyes."
+    ],
+    "explanation": "Gently berarti perlahan tanpa paksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 81,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nWhat needs checking before pushing the book?",
+    "answer": "Loose paper inside it.",
+    "wrong": [
+      "The writer's age.",
+      "The colour of the door.",
+      "The reader's shoes."
+    ],
+    "explanation": "Lembaran lepas perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 82,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nWhen may another book be added?",
+    "answer": "When the tray is empty.",
+    "wrong": [
+      "While the first book blocks the tray.",
+      "Before checking the first book.",
+      "Whenever two books fit tightly."
+    ],
+    "explanation": "Until menyatakan harus menunggu kondisi kosong.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 83,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nWhat does “another book” mean?",
+    "answer": "A further book after the first.",
+    "wrong": [
+      "The same book's cover.",
+      "Only a loose paper.",
+      "A different tray."
+    ],
+    "explanation": "Another berarti satu buku berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 84,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nWhich order follows the process?",
+    "answer": "Place one book, check loose paper, push gently, wait for an empty tray.",
+    "wrong": [
+      "Push two books, kick the tray, check paper later.",
+      "Wait, add all books, place the tray inside a book.",
+      "Check the door, add paper, push every book at once."
+    ],
+    "explanation": "Urutan pemeriksaan dan pemasukan harus benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 85,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nA pupil adds a second book while the first is still on the tray. What should change?",
+    "answer": "Wait for the tray to become empty.",
+    "wrong": [
+      "Push both harder.",
+      "Remove the book's cover.",
+      "Ignore the first book."
+    ],
+    "explanation": "Syarat buku berikutnya belum terpenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 86,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nWhich instruction concerns the manner of an action?",
+    "answer": "Push gently.",
+    "wrong": [
+      "Use one book.",
+      "Wait until empty.",
+      "Check for loose paper."
+    ],
+    "explanation": "Gently menerangkan cara mendorong.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 87,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "To use the book-return slot, place one book flat on the tray. Check that no loose paper is inside it. Push the book gently into the slot. Wait until the tray is empty before adding another book.\n\nWhich claim is not stated?",
+    "answer": "Every returned book is checked for damage automatically.",
+    "wrong": [
+      "Use one book at a time.",
+      "Place the book flat.",
+      "Wait before adding the next book."
+    ],
+    "explanation": "Kemampuan pemeriksaan otomatis tidak dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 88,
+      "case": 8,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nWhere is the door on the map?",
+    "answer": "At the bottom.",
+    "wrong": [
+      "At the top.",
+      "Inside the sink.",
+      "On the board."
+    ],
+    "explanation": "Posisi pintu pada bagian bawah peta.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 90,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nWhat is left of the board on the map?",
+    "answer": "The reading corner.",
+    "wrong": [
+      "The sink.",
+      "The door.",
+      "The stairs."
+    ],
+    "explanation": "Sudut baca berada di kiri papan pada peta.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 91,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nWhat is right of the board?",
+    "answer": "The sink.",
+    "wrong": [
+      "The reading corner.",
+      "The door.",
+      "The cupboard."
+    ],
+    "explanation": "Sink merupakan bak cuci di kanan papan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 92,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nWhich reference should be used for left and right?",
+    "answer": "The map.",
+    "wrong": [
+      "Each reader's changing body position.",
+      "The nearest person's hand.",
+      "A moving bus."
+    ],
+    "explanation": "Petunjuk secara eksplisit memakai acuan peta.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 93,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nWhere is the board on the map?",
+    "answer": "At the top.",
+    "wrong": [
+      "At the bottom.",
+      "Under the door.",
+      "Outside the map."
+    ],
+    "explanation": "Papan ditempatkan di atas pada denah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 94,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nWhich phrase directs someone to the reading corner?",
+    "answer": "Go to the left of the board on the map.",
+    "wrong": [
+      "Go to the right of the board on the map.",
+      "Stand inside the sink.",
+      "Find the bottom-right door described nowhere."
+    ],
+    "explanation": "Arah harus mengikuti letak sudut baca.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 95,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nA pupil turns the map upside down but follows their own left hand. Why might that be wrong?",
+    "answer": "The instructions use the map's original directions.",
+    "wrong": [
+      "The sink changes into a door.",
+      "Reading corners cannot be mapped.",
+      "The board must move physically."
+    ],
+    "explanation": "Acuan dalam bacaan tetap denah, bukan arah tubuh setelah memutar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 96,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nWhich pair is on opposite sides of the board in the map?",
+    "answer": "The reading corner and the sink.",
+    "wrong": [
+      "The door and the bottom.",
+      "The sink and the right side.",
+      "The board and the top."
+    ],
+    "explanation": "Dua fasilitas berada di kiri dan kanan papan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 97,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nCan we say the top of this map is north?",
+    "answer": "No, north is not marked.",
+    "wrong": [
+      "Yes, every drawing's top is north.",
+      "Yes, the door proves it.",
+      "No, north is always at the bottom."
+    ],
+    "explanation": "Tidak ada penanda mata angin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 98,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The classroom map places the door at the bottom and the board at the top. The reading corner is left of the board. The sink is right of the board. Follow the map directions, not the direction you happen to face.\n\nWhich description uses only information given?",
+    "answer": "Door below; board above; reading corner left and sink right of the board.",
+    "wrong": [
+      "Door north; sink west; all rooms outside.",
+      "Door above the board and sink on the left.",
+      "Reading corner at the bottom and door at the top."
+    ],
+    "explanation": "Ringkasan tidak boleh menambah mata angin atau membalik posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 99,
+      "case": 9,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nWhat should happen first?",
+    "answer": "Label the pot.",
+    "wrong": [
+      "Cover the seed.",
+      "Place the pot on the shelf.",
+      "Water an empty shelf."
+    ],
+    "explanation": "Pelabelan mendahului langkah lainnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 101,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nWhere is the seed placed?",
+    "answer": "In a small hole in the soil.",
+    "wrong": [
+      "On the classroom door.",
+      "Under the shelf.",
+      "Inside the label."
+    ],
+    "explanation": "Lubang dibuat di tanah dalam pot.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 102,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nWho gives the watering directions?",
+    "answer": "The teacher.",
+    "wrong": [
+      "The seed.",
+      "The shelf.",
+      "A pet."
+    ],
+    "explanation": "Arahan penyiraman mengikuti guru.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 103,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nWhat goes into the pot before making the hole?",
+    "answer": "Soil.",
+    "wrong": [
+      "A book.",
+      "A clock.",
+      "A ruler as a plant."
+    ],
+    "explanation": "Tanah dimasukkan sebelum lubang dibuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 104,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nHow should the seed be covered?",
+    "answer": "Lightly with soil.",
+    "wrong": [
+      "With a heavy stone.",
+      "With glue.",
+      "With a closed book."
+    ],
+    "explanation": "Lightly with soil menjelaskan cara menutup benih.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 105,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nWhat is the final location described?",
+    "answer": "The labelled shelf.",
+    "wrong": [
+      "A school bag.",
+      "The floor by the exit.",
+      "The playground bin."
+    ],
+    "explanation": "Pot akhirnya ditempatkan pada rak berlabel.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 106,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nWhich pair of steps is in the wrong order?",
+    "answer": "Cover the seed, then put the seed in.",
+    "wrong": [
+      "Label the pot, then add soil.",
+      "Make a hole, then put the seed in.",
+      "Water as directed, then move to the shelf."
+    ],
+    "explanation": "Benih harus dimasukkan sebelum ditutup.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 107,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nA pupil waters first and labels the pot last. What correction preserves the instructions?",
+    "answer": "Label first and water after covering the seed.",
+    "wrong": [
+      "Always water an empty pot first.",
+      "Put the label inside the hole.",
+      "Skip the teacher's directions."
+    ],
+    "explanation": "Urutan label dan air perlu mengikuti prosedur.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 108,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nWhich phrase leaves the amount of water to another instruction?",
+    "answer": "As directed by the teacher.",
+    "wrong": [
+      "Make a small hole.",
+      "Label the pot.",
+      "On the labelled shelf."
+    ],
+    "explanation": "Jumlah air tidak diberikan; rujuk arahan guru.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 109,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Before planting a seed, label the pot. Fill it with soil, make a small hole, and put the seed in. Cover it lightly with soil. Water as directed by the teacher, then place the pot on the labelled shelf.\n\nWhat cannot be answered from these directions alone?",
+    "answer": "Exactly how much water to use.",
+    "wrong": [
+      "What to label.",
+      "Where to put the seed.",
+      "Where to place the pot last."
+    ],
+    "explanation": "Takaran air memerlukan petunjuk guru yang dirujuk.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage2/english-03.txt",
+      "line": 110,
+      "case": 10,
+      "authoring_file_sha256": "574596eb06ed595eabcacdd778c236014ae938a6acf95351e0b1bbaf873af0a8"
+    }
+  }
+]

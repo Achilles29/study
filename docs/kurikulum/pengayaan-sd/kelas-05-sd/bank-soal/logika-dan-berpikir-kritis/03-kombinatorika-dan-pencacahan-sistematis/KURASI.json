@@ -1,0 +1,744 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "cc2a690c148e1cc579c1521aa9ef62f27d48d7a064bf03214f40718e06151bbe",
+  "alignment": "Kombinatorika: pilihan, pasangan/susunan, peran urutan, batasan, daftar sistematis serta pemeriksaan kelengkapan tanpa ganda.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "5f881c9e504086207b957fd8303ef82b0e0f652ed5f103c95c98e473fa930ae3",
+      "expected_answer": "7",
+      "reason": "Daftar pasangan menu yang lolos dua larangan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "89956e6bcfe194619407d02ed6c96f5bb34dc08f566b7f89a14c2a1b9db3aaae",
+      "expected_answer": "9",
+      "reason": "Enumerasi semua permutasi dengan A sebelum B serta C bukan pertama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "3908bfbcc4715d807615f7fd4e6a0927730a5c76bf30f294106e9b26772707da",
+      "expected_answer": "10",
+      "reason": "Enumerasi dua peran dengan larangan orang sama dan syarat ketuaA.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "596c3f8003d236b132437aa933426ec0a47d63b75b99d118d704e4146e2e557b",
+      "expected_answer": "10",
+      "reason": "Enumerasi urutan tiga kanan dan dua atas.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "2f70c4e4767fcfe523f2375207f00e9ff7afd9ddcb363780cc3a767c49c3f705",
+      "expected_answer": "6",
+      "reason": "Permutasi warna identik dihitung sekali tiap urutan posisi.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "d80a34c27ef84aa6e9a358e1fd7a3e01a2bb42b3343bbc840c14b72fd600f220",
+      "expected_answer": "6",
+      "reason": "Enumerasi tiga jumlah positif yang totalnya lima.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "6069b16f0426618be37886cfd4b52df477a552e9ce9e26cc236ebf9db926ee1c",
+      "expected_answer": "7",
+      "reason": "Enumerasi ketersediaan pagi dan siang dengan kegiatan berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "d12322799392d2678779f6f39a3a91e9d95c97d09eaaa69d00451e0af332385f",
+      "expected_answer": "18",
+      "reason": "Enumerasi tiga digit berbeda dan digit pertama bukan0.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "5f881c9e504086207b957fd8303ef82b0e0f652ed5f103c95c98e473fa930ae3",
+      "expected_answer": "7",
+      "reason": "Pasangan menu didaftar terpisah dari naskah penulisan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "75e4acc72367164f5857221bf0bcc8f0f40911a5e84c00c7a866dfbbd675630d",
+      "expected_answer": "2",
+      "reason": "Pasangan menu didaftar terpisah dari naskah penulisan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "3868fd7b86b53ee807a00a26b3e5ea9ff6b0ec558e8c6529d0697819e55d4b7f",
+      "expected_answer": "5",
+      "reason": "Pasangan menu didaftar terpisah dari naskah penulisan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "89956e6bcfe194619407d02ed6c96f5bb34dc08f566b7f89a14c2a1b9db3aaae",
+      "expected_answer": "9",
+      "reason": "Enumerasi seluruh24 urutan; semua syarat diterapkan bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "6ef503ec7a83e191786a94d7c29e87cb9886e50edc40940abe10bb7602c68566",
+      "expected_answer": "6",
+      "reason": "Enumerasi seluruh24 urutan; semua syarat diterapkan bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "7251bba376d8a9b89c84fe0bda9068d1539d63fe50f136fd5cf6dd149c711633",
+      "expected_answer": "4",
+      "reason": "Enumerasi seluruh24 urutan; semua syarat diterapkan bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 4,
+      "question_sha256": "9a19b9da23c3aa4e0481551a717bb1c5671a8843b54c37ff1fce4b68df9d8030",
+      "expected_answer": "2",
+      "reason": "Enumerasi seluruh24 urutan; semua syarat diterapkan bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "3908bfbcc4715d807615f7fd4e6a0927730a5c76bf30f294106e9b26772707da",
+      "expected_answer": "10",
+      "reason": "Enumerasi pembagian peran berbeda orang dengan syarat khususA.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "e3c5459717551edaf8e8fb8c0aeb5727a8cc5e121016d51e79d353df517dadb4",
+      "expected_answer": "7",
+      "reason": "Enumerasi pembagian peran berbeda orang dengan syarat khususA.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "517f9223a955f41bcd5b2d3b139069cf0ac3ad817c6f239f238c9927ad3d0592",
+      "expected_answer": "5",
+      "reason": "Enumerasi pembagian peran berbeda orang dengan syarat khususA.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "596c3f8003d236b132437aa933426ec0a47d63b75b99d118d704e4146e2e557b",
+      "expected_answer": "10",
+      "reason": "Seluruh urutan langkah ditelusuri titik demi titik.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "3c4a3829da18667ccbb8a094b5b66af0cf0ad14db3b5f412c84d40708c3f9f90",
+      "expected_answer": "6",
+      "reason": "Seluruh urutan langkah ditelusuri titik demi titik.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "9d3539e0599adbcd7438c0fac0b8bea14e5ef1091262141f4979a3ecbbf63eb4",
+      "expected_answer": "4",
+      "reason": "Seluruh urutan langkah ditelusuri titik demi titik.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "f8b8585c8fd53d8a0735c8f3a927247a64b1b72a4c30dec8ee7e89fb60e76be1",
+      "expected_answer": "6",
+      "reason": "Seluruh urutan langkah ditelusuri titik demi titik.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 5,
+      "question_sha256": "66f0b0562b77112557c491c7dfcfcaf1f203a08ae09ead1fb74be4ede8bfa465",
+      "expected_answer": "4",
+      "reason": "Seluruh urutan langkah ditelusuri titik demi titik.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "2f70c4e4767fcfe523f2375207f00e9ff7afd9ddcb363780cc3a767c49c3f705",
+      "expected_answer": "6",
+      "reason": "Identitas warna sama dinormalisasi; posisi tetap dibedakan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "eb41fa0641f6a41b0cd7aee86e14441559ab9b38dc9053dcc786fda0204d80ba",
+      "expected_answer": "3",
+      "reason": "Identitas warna sama dinormalisasi; posisi tetap dibedakan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "3cad18e1a50b5f415458be45a194509b6a3181f57ece1e5ebddfaaf6b7f6e72b",
+      "expected_answer": "2",
+      "reason": "Identitas warna sama dinormalisasi; posisi tetap dibedakan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 4,
+      "question_sha256": "cbf5f363b2dda3bbe17f8dbc62264dcf56be5c386d380bf439249e0444738bcd",
+      "expected_answer": "4",
+      "reason": "Identitas warna sama dinormalisasi; posisi tetap dibedakan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "d80a34c27ef84aa6e9a358e1fd7a3e01a2bb42b3343bbc840c14b72fd600f220",
+      "expected_answer": "6",
+      "reason": "Jumlah positif total5 didaftar tanpa membedakan kancing identik.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "b0c9b867e626d8324a8f9fed04660996d26822f8a4d444bcff6bbdd7710093b5",
+      "expected_answer": "5",
+      "reason": "Jumlah positif total5 didaftar tanpa membedakan kancing identik.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "a55463b1106b281709ccb9b1d5b9f3d25db46d45215a9132d6e0f6be858e3964",
+      "expected_answer": "2",
+      "reason": "Jumlah positif total5 didaftar tanpa membedakan kancing identik.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "6069b16f0426618be37886cfd4b52df477a552e9ce9e26cc236ebf9db926ee1c",
+      "expected_answer": "7",
+      "reason": "Ketersediaan kedua sesi dan larangan pengulangan diterapkan bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "96d095ef39b24b7475e13ce4b5c0a805760e6f7a4fff9eeb2164df073097672f",
+      "expected_answer": "3",
+      "reason": "Ketersediaan kedua sesi dan larangan pengulangan diterapkan bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "d656abeb23d322b7c281b1da7983b5febc2265262bf126addc578fd3f398be43",
+      "expected_answer": "4",
+      "reason": "Ketersediaan kedua sesi dan larangan pengulangan diterapkan bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 4,
+      "question_sha256": "1e94f3764561a9ce7a27611d282ab8c7d44e98f3a8cd11b15c36cd1aacb9a0ac",
+      "expected_answer": "6",
+      "reason": "Ketersediaan kedua sesi dan larangan pengulangan diterapkan bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "d12322799392d2678779f6f39a3a91e9d95c97d09eaaa69d00451e0af332385f",
+      "expected_answer": "18",
+      "reason": "Enumerasi digit membedakan bilangan dari kode yang boleh dimulai0.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "3f87737f1a230c8b3812a0fe4ee54bf4635cb5f609c0a55d11b8fd20460ad33e",
+      "expected_answer": "10",
+      "reason": "Enumerasi digit membedakan bilangan dari kode yang boleh dimulai0.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "3eb4620c83941db1aea909653ceb122a10fbc6dd1e85c1e8dfc619c381dc4273",
+      "expected_answer": "12",
+      "reason": "Enumerasi digit membedakan bilangan dari kode yang boleh dimulai0.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 4,
+      "question_sha256": "20511ce2df756a3ede9550b74153ce8c439dbbdab6493693fe57be1e7bc95f9a",
+      "expected_answer": "4",
+      "reason": "Enumerasi digit membedakan bilangan dari kode yang boleh dimulai0.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 5,
+      "question_sha256": "447dfc8b507afed73c024c045ea5a11f74a47d80c46025d7eed640cfdb73534e",
+      "expected_answer": "24",
+      "reason": "Enumerasi digit membedakan bilangan dari kode yang boleh dimulai0.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 1,
+      "question_sha256": "fc871414593d00ceb02253ff0439796b67f910546f4b759ac4c68893b2de0e22",
+      "expected_answer": "6",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 4,
+      "question_sha256": "eff218871e4ddc0aaee1f514381a6fe6fbe0e922d69149046badd74889f24e99",
+      "expected_answer": "3",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 7,
+      "question_sha256": "8648a9aa43057a79bc40fa79167a372741e843a698efcdc97f6b1d2a3916b86a",
+      "expected_answer": "6",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 8,
+      "question_sha256": "05a301a063c399d49f06da20c1c4d9a9096d2f0b5fb9d97d98a5a7633ae94a51",
+      "expected_answer": "4",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 9,
+      "question_sha256": "4b930596aa187e4ebe86a2c1fa4096421bdaf4c8dffbf74ee4652ba03e707fd6",
+      "expected_answer": "4",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 11,
+      "question_sha256": "67703551c9fbc85e0f5d6ac8dd996aacbb2cd69fbf508543dc8f183392076362",
+      "expected_answer": "1",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 12,
+      "question_sha256": "f24c1a364d5bc917ce085efd8998d429741815c56b5ba696466b9e457ea47ce1",
+      "expected_answer": "2",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 13,
+      "question_sha256": "80d21c061a2fba73bd45af9669533eb750a60b62ef0f4af113421968d29f7a6a",
+      "expected_answer": "3",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 15,
+      "question_sha256": "6974ac6ed01d12d36a242d54aa0a84f9b967482ab20a4743155f547f9ff92f86",
+      "expected_answer": "6",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 16,
+      "question_sha256": "041a9906adb36018873d8fc470ee5004a4877af15f9bb3979eccb107337cda52",
+      "expected_answer": "2",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 19,
+      "question_sha256": "9410793c327e9aab7c61b1e764618656ad42d298789eaebd89ca34fd5877d37f",
+      "expected_answer": "3",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 20,
+      "question_sha256": "882e1d19ffee8d5336cadfd1825ed39061bd51a2adadf60d042518e2481b75f4",
+      "expected_answer": "2",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 22,
+      "question_sha256": "36b825c5deeafbb5f60cd842b64cf2dc4b4d3c1272ac84dd7e82b43cbd8d9023",
+      "expected_answer": "1",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 24,
+      "question_sha256": "99d17991ebd83f1cec7c0cbe83e9ee5cb41569c44f790c78814d10374d521e2e",
+      "expected_answer": "2",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 26,
+      "question_sha256": "c53dd0fb86d1bf7f6ec8d159af699c7186633259ccbd204d2b6c6c6e852f2309",
+      "expected_answer": "4",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 31,
+      "question_sha256": "b325512343d2186c9cc8d0ffcbafaa1e1aab56514d94ce3de1de0dff8b2496a2",
+      "expected_answer": "6",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 32,
+      "question_sha256": "0c8abc90f36c825cd2bc6b5e8a321da15214f44d700e83537e0b4cbf0d22b0a5",
+      "expected_answer": "12",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 33,
+      "question_sha256": "fc16bf9502dc9e7a26f9e0b2c735408698b87f1787e27afb7b010c2adfb982bc",
+      "expected_answer": "6",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 34,
+      "question_sha256": "8fb1b9e994b27122d589e8d734e78ed08c0e4d54ee30bacd8a41c6886b20de1a",
+      "expected_answer": "9",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 35,
+      "question_sha256": "3e95e219dade074292eea694e6b44335ec0b16b52a74e54f13ffd80495c81e31",
+      "expected_answer": "2",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 36,
+      "question_sha256": "b617a26efe9c5335747c7c01a57d384a4a446ee99ea95d2aecf096ba4889d4a2",
+      "expected_answer": "5",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 38,
+      "question_sha256": "bc933151369aa5d131de559b7bcc146ee08298e0743d89fa0436b60dbf192963",
+      "expected_answer": "2",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 39,
+      "question_sha256": "eadd9a6b89e5d5fb223f28b0b4e5d36ad81b64274c7353ad1186925f353292ee",
+      "expected_answer": "6",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 40,
+      "question_sha256": "8739339493a34da3c3ef4c9ddf20ca111ba84023e4a14a3a70aaa222a462dabd",
+      "expected_answer": "4",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 41,
+      "question_sha256": "dfd78fd75c10fa7b8468a5cb1333089ad9f12fe9b4d05d740b2d1f37b49fe0aa",
+      "expected_answer": "4",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 42,
+      "question_sha256": "9e6d35295e2cda7e57e931941be8c991424b84f2f7885764ec307b9d5dede3e8",
+      "expected_answer": "6",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 45,
+      "question_sha256": "6d804e74e2b3bb946e31962db88dc7a07587cab48f14b36426ef0ed4b638ecd2",
+      "expected_answer": "3",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 46,
+      "question_sha256": "98cbdfa922ba757a54e422a8fa97287cf668561e1e9f101650335b22ad24175e",
+      "expected_answer": "6",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 47,
+      "question_sha256": "72a8c57ae8c528dcd64307998cd1855b8ce84dec06e94e8dc1fd1706f170e1d7",
+      "expected_answer": "5",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 48,
+      "question_sha256": "74d3cf8e5805a8742d45ed779b492ff8e93189cea8973f0a10bca6a96d24cc43",
+      "expected_answer": "3",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 49,
+      "question_sha256": "b526c1c780ad58d5e6358086945f84fce5f4f1a243c302c2d22991e3f5ae250f",
+      "expected_answer": "3",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 50,
+      "question_sha256": "fcfa8a827c0b755b738a9503f3684cac822545b8936c56f82eee11ed7463ddd5",
+      "expected_answer": "5",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 51,
+      "question_sha256": "d857bd23025c378c8364ea070106b22c20c28b915370912bf00cfaf413534922",
+      "expected_answer": "4",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 52,
+      "question_sha256": "0844433fd29b6b3256766eef7974c878f361c14b0b5f8fde15090bd14899435a",
+      "expected_answer": "2",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 56,
+      "question_sha256": "0d70a9fea404b6fbca524b8555de449562db1aed1fdd3762d85033dc477f6af0",
+      "expected_answer": "4",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 57,
+      "question_sha256": "80636635bc579a19a87fbcb0265c41c429ddf71ec604e52c6a3ea774328a24f5",
+      "expected_answer": "3",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 58,
+      "question_sha256": "7aef810eb31bc51aaa12b3441ce23040b768e2fb36187189565a5a2cabe7b4cf",
+      "expected_answer": "4",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 59,
+      "question_sha256": "1b4614268ee6877c9f16eed5d1e9f9fc4266daa7f2d55c9a2bf582feae7676dd",
+      "expected_answer": "2",
+      "reason": "Hitung pilihan, susunan atau pembagian sesuai syarat dasar, terpisah dari ekspor.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 5,
+      "question_sha256": "f37a11ffbbd2c72de2e30e91af4c4c26ae011e741a0f96f093a681aff009aac0",
+      "expected_answer": "susu-pisang",
+      "reason": "Empat menu dikurangi daftar tiga yang disebut pada stem; daftar tetap ada setelah penyuntingan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan kunci kandidat dasar dipilih menurut kesesuaian isi;320 dasar bersama dipertahankan tanpa perubahan.",
+    "Penulisan serta revisi480 butir baru memeriksa syarat, cakupan, data, arti urutan, kunci, penjelasan dan kejelasan bahasa.",
+    "Sembilan gambar berbeda dibuka serta dicocokkan dengan teks.",
+    "Seluruh800 butir ekspor diikat ke sumber; model dan pemeriksaan terarah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Kasus transformasi data diganti agar tidak mengulang pasangan data bermedian sama pada dasar.",
+    "Naskah baru divariasikan dari bentuk isian yang terlalu berulang, lalu dibaca kembali; daftar menu yang sempat hilang saat revisi dipulihkan.",
+    "Spasi di sekitar angka pada unit data, kausalitas dan representasi diperbaiki.",
+    "Empat puluh tanggapan pada kasus kutipan ditegaskan berasal dari empat puluh peserta, masing-masing satu tanggapan.",
+    "Unit sumber digital hanya memakai20 dasar umum;60 calon lain pada pola diganti seluruhnya baru dan40 dasar tambahan sumber ditulis khusus konteks digital."
+  ],
+  "limits": [
+    "320 butir dasar memakai ID bersama tanpa perubahan, bukan800 butir baru.",
+    "Rancangan adalah pengayaan aplikasi untuk satu tahun kelas5, bukan mapel wajib nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau terhadap kisi-kisi olimpiade tertentu.",
+    "Pilihan ganda perlu dilengkapi diskusi, praktik investigasi, karya dan penilaian proses.",
+    "Pemeriksaan integritas dan model terpilih tidak membuktikan seluruh kemungkinan kekeliruan semantik atau seluruh antarmuka aplikasi telah diuji."
+  ]
+}

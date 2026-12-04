@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "6cc1774f84954ad7ba3acff47ee6fab32ceb494a9ea1f2b276a6f332738040c6",
+  "alignment": "Hak belajar, penghormatan, akses, kewajiban dan tanggung jawab sebagai dasar penalaran hak anak.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/03-hak-anak-serta-tanggung-jawab/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "bf4536b177777d073a327e3c23166cc0bce107e675d484dbe550f27256d5c7c7",
+      "expected_answer": "memberi akses penjelasan agar Nino dapat mengerjakan bagiannya",
+      "reason": "Dukungan menjaga kesempatan belajar dan tanggung jawab mengerjakan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "6c9fbefb6caaf44e574afc4637c50d1f9c4b0a8705fb75c28600070621994fad",
+      "expected_answer": "mengatur dokumentasi tanpa mencabut kesempatan ikut kegiatan",
+      "reason": "Dokumentasi dapat disesuaikan tanpa mencabut partisipasi.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "4528e506cc88c9f24c5fc6ebe9b206b8d967473ec89fe174ede9d128342396d4",
+      "expected_answer": "alasan usulanmu belum menjawab kebutuhan waktu",
+      "reason": "Kritik menyasar isi, bukan cara bicara atau identitas orang.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Soal dasar, kunci dan kaitan dengan materi ditinjau dari isi bank terkini; gambar sumber dibuka.",
+    "Kasus sulit ditulis khusus kelas 5, ditinjau kembali untuk batas simpulan, hak, tanggung jawab, kesetaraan dan satu kunci.",
+    "Semua sebelas gambar berbeda paket diperiksa; tiga gambar dasar tetap memakai sumber yang sama.",
+    "Draf status papan informasi diperjelas agar jawaban kemajuan tidak menambahkan fakta yang belum disebut."
+  ],
+  "limits": [
+    "Dasar bersama dipakai untuk penguatan prasyarat; bukan 800 butir baru.",
+    "Pemeriksaan otomatis tidak menjamin semua penafsiran semantik; kurasi membaca tetap diperlukan.",
+    "Label sulit belum dikalibrasi empiris atau dipastikan sebagai kisi-kisi lomba tertentu.",
+    "Paket mengikuti delapan topik rancangan kelas 5; bukan klaim seluruh CP dua tahun Fase C telah tercakup."
+  ]
+}

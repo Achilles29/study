@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "new_model_checks": 10,
+  "checks": [
+    {
+      "file": "digital-06.txt",
+      "line": 62,
+      "question_sha256": "69e7d48a03a111a1616b35abc71cc2a2f8d566de6b5ef528b2f26bbf02f7d58d",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 67,
+      "question_sha256": "0d7ed1febba55b2376d093a519a4a9930de6d27af8e5b8245e466d2f59ff74ee",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 71,
+      "question_sha256": "ce6424d414360f1c828d1c57012f8c476a0dc6ee912218b02dea83dddb0fc034",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 78,
+      "question_sha256": "a96ab0b2f76dc64e75e04e40ebd4016c62feb399e4ee3e1ba9fa9a6e84fd5291",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 82,
+      "question_sha256": "13f50252d9b4fa830203dd8bf9b499cad7d706120c60215e3bc7a3977de71a03",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 93,
+      "question_sha256": "4e1e984886d5b0a9f8c0ec5a32b77b33c247b41197026fc76739245d601fdca8",
+      "result": "passed"
+    },
+    {
+      "file": "digital-06.txt",
+      "line": 99,
+      "question_sha256": "9d52b297f379c9986e520cf2e84eab6707ae2d8acd5a632be535641289a7fc8a",
+      "result": "passed"
+    },
+    {
+      "file": "digital-08.txt",
+      "line": 20,
+      "question_sha256": "0e46afcd029828f8945e5d4f41c6a21de6bfc41aae1eb04490a0ac8d20312a0d",
+      "result": "passed"
+    },
+    {
+      "file": "digital-08.txt",
+      "line": 21,
+      "question_sha256": "ff608b3d381bfd13a17a7a0fcfeb781d72f5cedb6c858553fbe0ac52d2fd9d08",
+      "result": "passed"
+    },
+    {
+      "file": "digital-08.txt",
+      "line": 22,
+      "question_sha256": "ceac61cc809467f3fdadcfc89e4f709429171967d1d6979d2b0bedbdfb52b25d",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/01-sistem-komputer-dan-periferal",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/02-menyimpan-mengelola-dan-menamai-data",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/03-pencarian-dan-kata-kunci",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/04-mengecek-informasi-dan-sumber",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/06-data-dan-visualisasi-dasar",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/05-jaringan-dan-berbagi-secara-aman",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/07-karya-digital-dan-hak-cipta",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/08-etika-privasi-dan-keseimbangan-layar",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

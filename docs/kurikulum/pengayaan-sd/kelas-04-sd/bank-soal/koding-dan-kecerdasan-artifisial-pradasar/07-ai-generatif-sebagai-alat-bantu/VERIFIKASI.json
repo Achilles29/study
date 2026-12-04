@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "AI generatif: pola, keluaran rekaan, pemeriksaan sumber, proses revisi serta peran manusia.",
+  "new_author_files": [
+    "code-07.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "code-07.txt",
+      "line": 65,
+      "question_sha256": "833bcbcde72726eedd7330a4a2b701b90747153a644180ecab8042cf04c134ae",
+      "result": "passed"
+    },
+    {
+      "file": "code-07.txt",
+      "line": 67,
+      "question_sha256": "9cfa5db48d43b81dc4259a692a450bef330f11e5a8dbe2f894ee9f7297f09251",
+      "result": "passed"
+    },
+    {
+      "file": "code-07.txt",
+      "line": 70,
+      "question_sha256": "9c52c1a5a59ff057405b3ee9472f6107f90756f1fec33860c09f790e5e4e3a7e",
+      "result": "passed"
+    },
+    {
+      "file": "code-07.txt",
+      "line": 78,
+      "question_sha256": "80489d947904a1585886ec071570e7310480b9c6cd648d7a89c7ffeb39e3f4b4",
+      "result": "passed"
+    },
+    {
+      "file": "code-07.txt",
+      "line": 80,
+      "question_sha256": "fc36a916f86807474ffb05e168532975659ba4d2841e0ad65844b505b21ac067",
+      "result": "passed"
+    },
+    {
+      "file": "code-07.txt",
+      "line": 86,
+      "question_sha256": "d9db1954c419e3603caf571667e5b5812243a2146c64aefbbb9a5e0ed4db303e",
+      "result": "passed"
+    },
+    {
+      "file": "code-07.txt",
+      "line": 89,
+      "question_sha256": "3bcb9a184f2e167b6f527e53f10a8d5857ed191db7509f25154be0b38140727b",
+      "result": "passed"
+    },
+    {
+      "file": "code-07.txt",
+      "line": 94,
+      "question_sha256": "d5f494fd69d5e75b8fcae2b5b2dd4631d56054fa548eb4d88f91d6c3b38f1ced",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

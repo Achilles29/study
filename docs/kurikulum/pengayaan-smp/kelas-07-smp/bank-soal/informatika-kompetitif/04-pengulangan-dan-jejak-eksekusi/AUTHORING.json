@@ -1,0 +1,4626 @@
+[
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91302",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Perintah “ulangi 4 kali: cap satu bintang” menghasilkan berapa bintang?",
+      "explanation": "Satu cap dijalankan pada masing-masing empat pengulangan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "0a811a442615cc5aeafae85e20ff1de53051fd0c06144668f24ba732600770b5",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364436",
+          "question_id": "91302",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364438",
+          "question_id": "91302",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364440",
+          "question_id": "91302",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364442",
+          "question_id": "91302",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91302",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91302",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91302,
+      "content_version": 1,
+      "fingerprint": "0a811a442615cc5aeafae85e20ff1de53051fd0c06144668f24ba732600770b5",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 3,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91314",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pengulangan dengan jumlah nol tidak menjalankan isinya. Berapa kali bunyi muncul dari “ulangi 0 kali: bunyi”?",
+      "explanation": "Aturan menyatakan tidak ada putaran ketika jumlah nol.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "fefb3092f21ff0e96eec36b025421dc0093c3f34a48ca91fed5cabb367c0e1f8",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364484",
+          "question_id": "91314",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364486",
+          "question_id": "91314",
+          "option_text": "tak berhingga",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364488",
+          "question_id": "91314",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364490",
+          "question_id": "91314",
+          "option_text": "0",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91314",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91314",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91314,
+      "content_version": 1,
+      "fingerprint": "fefb3092f21ff0e96eec36b025421dc0093c3f34a48ca91fed5cabb367c0e1f8",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 9,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91334",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada fungsi tambahDua, skor diperbarui dengan menambah 2. Skor awal 0, satu panggilan memberi nilai berapa?",
+      "explanation": "Panggilan menerapkan satu penambahan dua pada nilai awal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "cc4b5caae8d31c8fcbc5c4d6d050b85757075198ad6b18596ff3dc898976d2df",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364564",
+          "question_id": "91334",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364566",
+          "question_id": "91334",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364568",
+          "question_id": "91334",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364570",
+          "question_id": "91334",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91334",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91334",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91334,
+      "content_version": 1,
+      "fingerprint": "cc4b5caae8d31c8fcbc5c4d6d050b85757075198ad6b18596ff3dc898976d2df",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 19,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91338",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Bagian dalam tanda kurung pada “ulangi 3 kali [maju, cap]” dijalankan bagaimana?",
+      "explanation": "Seluruh isi kelompok merupakan satu putaran.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "1525943c74ba9f687adcec2c0c83697b612f5e47ed58436a54c6abb420e7e69a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364580",
+          "question_id": "91338",
+          "option_text": "cap sekali sebelum seluruh gerak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364582",
+          "question_id": "91338",
+          "option_text": "maju tiga kali tanpa cap",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364584",
+          "question_id": "91338",
+          "option_text": "maju lalu cap pada setiap putaran",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364586",
+          "question_id": "91338",
+          "option_text": "maju sekali, cap tiga kali",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91338",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91338",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91338,
+      "content_version": 1,
+      "fingerprint": "1525943c74ba9f687adcec2c0c83697b612f5e47ed58436a54c6abb420e7e69a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 21,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91352",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Urutan A–B diulang tiga kali. Simbol terakhir yang dihasilkan apa?",
+      "explanation": "Setiap putaran berakhir B, termasuk putaran terakhir.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "03e3b79c84ecf061880a9e00dd5a8aa181e0f0169009e4841cfa26ff719509f6",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364636",
+          "question_id": "91352",
+          "option_text": "C",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364638",
+          "question_id": "91352",
+          "option_text": "B",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364640",
+          "question_id": "91352",
+          "option_text": "tidak ada simbol",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364642",
+          "question_id": "91352",
+          "option_text": "A",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91352",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91352",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91352,
+      "content_version": 1,
+      "fingerprint": "03e3b79c84ecf061880a9e00dd5a8aa181e0f0169009e4841cfa26ff719509f6",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 28,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "91356",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Blok selesai dipasang setelah pengulangan. Kapan blok itu dijalankan pada urutan biasa?",
+      "explanation": "Posisinya di luar kelompok sesudah pengulangan menentukan waktu pelaksanaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "8e09ca17954acaa46ff001a3c51b7183511c559f4cff0b7b106a0973fa16da3d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "364652",
+          "question_id": "91356",
+          "option_text": "di tengah setiap putaran",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364654",
+          "question_id": "91356",
+          "option_text": "sesudah seluruh pengulangan berakhir",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364656",
+          "question_id": "91356",
+          "option_text": "hanya jika nama fungsi berubah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364658",
+          "question_id": "91356",
+          "option_text": "sebelum putaran pertama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91356",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91356",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91356,
+      "content_version": 1,
+      "fingerprint": "8e09ca17954acaa46ff001a3c51b7183511c559f4cff0b7b106a0973fa16da3d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 30,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=0. Ulangi x←x+3 tepat 3 kali. Berapa x akhir?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Tiga penambahan a memberi 3a; nilai awal nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "ulang-tambah",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 0,
+      "increment": 3,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan memproses i=1,2,…,3, termasuk kedua batas. Berapa putaran?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Rentang inklusif 1 sampai a memiliki a anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "rentang-inklusif",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor awal 1, bertambah 2 pada setiap putaran. Setelah 3 putaran, berapa skor?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Skor awal dihitung sekali, lalu tambahkan dua sebanyak a putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "mulai-satu",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 1,
+      "increment": 2,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=0. Ulangi x←x+4 tepat 3 kali. Berapa x akhir?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Tiga penambahan a memberi 3a; nilai awal nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "ulang-tambah",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 0,
+      "increment": 4,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan memproses i=1,2,…,4, termasuk kedua batas. Berapa putaran?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Rentang inklusif 1 sampai a memiliki a anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "rentang-inklusif",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor awal 1, bertambah 2 pada setiap putaran. Setelah 4 putaran, berapa skor?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Skor awal dihitung sekali, lalu tambahkan dua sebanyak a putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "mulai-satu",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 1,
+      "increment": 2,
+      "times": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=0. Ulangi x←x+5 tepat 3 kali. Berapa x akhir?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Tiga penambahan a memberi 3a; nilai awal nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "ulang-tambah",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 0,
+      "increment": 5,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan memproses i=1,2,…,5, termasuk kedua batas. Berapa putaran?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Rentang inklusif 1 sampai a memiliki a anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "rentang-inklusif",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor awal 1, bertambah 2 pada setiap putaran. Setelah 5 putaran, berapa skor?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Skor awal dihitung sekali, lalu tambahkan dua sebanyak a putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "mulai-satu",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 1,
+      "increment": 2,
+      "times": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=0. Ulangi x←x+6 tepat 3 kali. Berapa x akhir?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Tiga penambahan a memberi 3a; nilai awal nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "ulang-tambah",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 0,
+      "increment": 6,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan memproses i=1,2,…,6, termasuk kedua batas. Berapa putaran?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Rentang inklusif 1 sampai a memiliki a anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "rentang-inklusif",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor awal 1, bertambah 2 pada setiap putaran. Setelah 6 putaran, berapa skor?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Skor awal dihitung sekali, lalu tambahkan dua sebanyak a putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "mulai-satu",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 1,
+      "increment": 2,
+      "times": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=0. Ulangi x←x+7 tepat 3 kali. Berapa x akhir?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Tiga penambahan a memberi 3a; nilai awal nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "ulang-tambah",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 0,
+      "increment": 7,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan memproses i=1,2,…,7, termasuk kedua batas. Berapa putaran?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Rentang inklusif 1 sampai a memiliki a anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "rentang-inklusif",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor awal 1, bertambah 2 pada setiap putaran. Setelah 7 putaran, berapa skor?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Skor awal dihitung sekali, lalu tambahkan dua sebanyak a putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "mulai-satu",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 1,
+      "increment": 2,
+      "times": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=0. Ulangi x←x+8 tepat 3 kali. Berapa x akhir?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Tiga penambahan a memberi 3a; nilai awal nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "ulang-tambah",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 0,
+      "increment": 8,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan memproses i=1,2,…,8, termasuk kedua batas. Berapa putaran?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Rentang inklusif 1 sampai a memiliki a anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "rentang-inklusif",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor awal 1, bertambah 2 pada setiap putaran. Setelah 8 putaran, berapa skor?",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "16",
+      "19"
+    ],
+    "explanation": "Skor awal dihitung sekali, lalu tambahkan dua sebanyak a putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "mulai-satu",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 1,
+      "increment": 2,
+      "times": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=0. Ulangi x←x+9 tepat 3 kali. Berapa x akhir?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Tiga penambahan a memberi 3a; nilai awal nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "ulang-tambah",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 0,
+      "increment": 9,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan memproses i=1,2,…,9, termasuk kedua batas. Berapa putaran?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Rentang inklusif 1 sampai a memiliki a anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "rentang-inklusif",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor awal 1, bertambah 2 pada setiap putaran. Setelah 9 putaran, berapa skor?",
+    "answer": "19",
+    "wrong": [
+      "20",
+      "18",
+      "21"
+    ],
+    "explanation": "Skor awal dihitung sekali, lalu tambahkan dua sebanyak a putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "mulai-satu",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 1,
+      "increment": 2,
+      "times": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=0. Ulangi x←x+10 tepat 3 kali. Berapa x akhir?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Tiga penambahan a memberi 3a; nilai awal nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "ulang-tambah",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 0,
+      "increment": 10,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan memproses i=1,2,…,10, termasuk kedua batas. Berapa putaran?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Rentang inklusif 1 sampai a memiliki a anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "rentang-inklusif",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "interval_count",
+      "lo": 1,
+      "hi": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor awal 1, bertambah 2 pada setiap putaran. Setelah 10 putaran, berapa skor?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Skor awal dihitung sekali, lalu tambahkan dua sebanyak a putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "mulai-satu",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "loop_add",
+      "start": 1,
+      "increment": 2,
+      "times": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91358",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor awal 2. Ulangi dua kali [tambah 3, lalu kurangi 1]. Nilai akhir?",
+      "explanation": "Setiap putaran menambah bersih dua; dari dua menjadi empat lalu enam.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "9fc0bd42351c3dec52ec872756d2637d71401088a3bd54713eaa80438cd23ba0",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364660",
+          "question_id": "91358",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364662",
+          "question_id": "91358",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364664",
+          "question_id": "91358",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364666",
+          "question_id": "91358",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91358",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91358",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91358,
+      "content_version": 1,
+      "fingerprint": "9fc0bd42351c3dec52ec872756d2637d71401088a3bd54713eaa80438cd23ba0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 31,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91374",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah fungsi dipanggil dari dua tempat. Ada kesalahan yang sama pada isi fungsi itu. Perbaikan yang menjaga penggunaan ulang dilakukan di mana?",
+      "explanation": "Perbaikan definisi dipakai semua panggilan, tetapi dampaknya tetap perlu diuji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "eb4b593ea2740a0c2ca6cea570f768eeee5e28f0d88078a2c0f835116eeda94c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364724",
+          "question_id": "91374",
+          "option_text": "perbaiki satu salinan panggilan dengan menyalin seluruh isi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364726",
+          "question_id": "91374",
+          "option_text": "ubah masukan semua panggilan agar bug tidak terlihat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364728",
+          "question_id": "91374",
+          "option_text": "hapus uji dari panggilan yang gagal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364730",
+          "question_id": "91374",
+          "option_text": "pada definisi fungsi, lalu uji kedua panggilan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91374",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91374",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91374,
+      "content_version": 1,
+      "fingerprint": "eb4b593ea2740a0c2ca6cea570f768eeee5e28f0d88078a2c0f835116eeda94c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 39,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91376",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program mengulang [cap, maju] tiga kali dari petak 1. Cap hanya pada posisi saat perintah cap terjadi. Petak yang dicap?",
+      "explanation": "Setiap putaran mencap sebelum bergerak; posisi akhir empat tidak mendapat cap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "daaa6c93101fbd2f0c0febdc2e415ceca4f75812fa64a21955004370468f6a7a",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364732",
+          "question_id": "91376",
+          "option_text": "1, 2, dan 3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364734",
+          "question_id": "91376",
+          "option_text": "petak 1 tiga kali",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364736",
+          "question_id": "91376",
+          "option_text": "1 dan 4 saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364738",
+          "question_id": "91376",
+          "option_text": "2, 3, dan 4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91376",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91376",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91376,
+      "content_version": 1,
+      "fingerprint": "daaa6c93101fbd2f0c0febdc2e415ceca4f75812fa64a21955004370468f6a7a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 40,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91388",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi ulangKata(kata,n) menampilkan kata sebanyak n kali. Mana panggilan yang menghasilkan “air” dua kali?",
+      "explanation": "Masukan isi dan jumlah harus sama-sama sesuai sasaran.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "c1d75b7776644a6d4f75bfafefc800348871b173a1da8d7e96f41b19be2811fa",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364780",
+          "question_id": "91388",
+          "option_text": "ulangKata(\"dua\",2)",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364782",
+          "question_id": "91388",
+          "option_text": "ulangKata(\"air\",0)",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364784",
+          "question_id": "91388",
+          "option_text": "ulangKata(\"air\",2)",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364786",
+          "question_id": "91388",
+          "option_text": "ulangKata(\"dua\",1)",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91388",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91388",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91388,
+      "content_version": 1,
+      "fingerprint": "c1d75b7776644a6d4f75bfafefc800348871b173a1da8d7e96f41b19be2811fa",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 45,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91390",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada tiga putaran, program memeriksa kartu berikutnya: merah, biru, merah. Merah menambah skor 2, lainnya menambah 0. Skor awal 1. Hasil?",
+      "explanation": "Dua kartu merah menambah empat pada skor awal satu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "60ac88941f7a2f0424108571934059663629122dfe4de4dd8a213bedad759438",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364788",
+          "question_id": "91390",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364790",
+          "question_id": "91390",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364792",
+          "question_id": "91390",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364794",
+          "question_id": "91390",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91390",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91390",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91390,
+      "content_version": 1,
+      "fingerprint": "60ac88941f7a2f0424108571934059663629122dfe4de4dd8a213bedad759438",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 46,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91394",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah pengulangan harus berhenti ketika hitungan mencapai 4. Hitungan mulai 0, tetapi tak pernah diperbarui. Apa yang perlu diperiksa?",
+      "explanation": "Tanpa pembaruan, kondisi berbasis hitungan tidak mendekati batas berhenti.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "bd20e42da60960db5283deca44aedc756e7011f4e38d88fcbc1b765b0b61a44b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364804",
+          "question_id": "91394",
+          "option_text": "hanya nilai batas tanpa pembaruan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364806",
+          "question_id": "91394",
+          "option_text": "hanya jumlah blok di luar putaran",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364808",
+          "question_id": "91394",
+          "option_text": "langkah pembaruan hitungan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364810",
+          "question_id": "91394",
+          "option_text": "hanya penamaan fungsi tanpa perubahan nilai",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91394",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91394",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91394,
+      "content_version": 1,
+      "fingerprint": "bd20e42da60960db5283deca44aedc756e7011f4e38d88fcbc1b765b0b61a44b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 48,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91398",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program mengulang dua kali [panggil capTiga]. capTiga mencap tiga kali. Total cap?",
+      "explanation": "Pengulangan luar memanggil fungsi dua kali, masing-masing menghasilkan tiga cap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "e17e3a9f200d6556545f0e504f19c27e3b76b00fe3b30a6e3275004050c2a96e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364820",
+          "question_id": "91398",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364822",
+          "question_id": "91398",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364824",
+          "question_id": "91398",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364826",
+          "question_id": "91398",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91398",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91398",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91398,
+      "content_version": 1,
+      "fingerprint": "e17e3a9f200d6556545f0e504f19c27e3b76b00fe3b30a6e3275004050c2a96e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 50,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91404",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada dua blok “ketika mulai”, tetapi aturan urutan antarblok tidak dijelaskan. Keduanya menulis variabel yang sama. Apa yang perlu ditentukan sebelum menghitung hasil akhir?",
+      "explanation": "Tanpa aturan penjadwalan, pembaruan yang bersaing dapat memberi hasil berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "ce66f68b9e0863f1803c188087f9cccb2572deecf0f12399465a933eea614aa5",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364844",
+          "question_id": "91404",
+          "option_text": "urutan atau aturan pelaksanaan kedua blok",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364846",
+          "question_id": "91404",
+          "option_text": "hanya jumlah blok tanpa urutannya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364848",
+          "question_id": "91404",
+          "option_text": "hanya nilai dari salah satu blok",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364850",
+          "question_id": "91404",
+          "option_text": "hanya nama variabel tanpa aturan pembaruan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91404",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91404",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91404,
+      "content_version": 1,
+      "fingerprint": "ce66f68b9e0863f1803c188087f9cccb2572deecf0f12399465a933eea614aa5",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 53,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "91408",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tokoh mulai menghadap utara. Ulangi dua kali [putar kanan, maju satu]. Jalur geraknya ke mana?",
+      "explanation": "Hadap berubah sebelum gerak pada tiap putaran: timur kemudian selatan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "2f76373818fac857dae2ff77fdf62ff98bbc71625746a2c43d9a0f7a64d52037",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "364860",
+          "question_id": "91408",
+          "option_text": "selatan lalu timur",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364862",
+          "question_id": "91408",
+          "option_text": "barat lalu selatan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364864",
+          "question_id": "91408",
+          "option_text": "utara lalu utara",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364866",
+          "question_id": "91408",
+          "option_text": "timur lalu selatan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91408",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91408",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91408,
+      "content_version": 1,
+      "fingerprint": "2f76373818fac857dae2ff77fdf62ff98bbc71625746a2c43d9a0f7a64d52037",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 55,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0; untuk i=1 sampai 3 inklusif, lakukan s←s+i. Berapa s akhir?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah bilangan bulat 1 sampai a adalah a(a+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "jumlah-indeks",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_indices",
+      "N": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x=1. Ulangi tiga kali: x←x+3, lalu x←2x. Berapa x akhir?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Telusuri tiga putaran: 8, 22, 50. Urutan tambah lalu kali tidak dapat dibalik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "dua-operasi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "affine_loop",
+      "start": 1,
+      "plus": 3,
+      "mul": 2,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0. Untuk i=1 sampai 8, tambahkan i ke s hanya bila i genap. Berapa hasilnya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Daftar indeks genap dalam rentang lalu jumlahkan nilainya, bukan sekadar menghitung banyak indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "saring-loop",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0; untuk i=1 sampai 4 inklusif, lakukan s←s+i. Berapa s akhir?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Jumlah bilangan bulat 1 sampai a adalah a(a+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "jumlah-indeks",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_indices",
+      "N": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x=1. Ulangi tiga kali: x←x+4, lalu x←2x. Berapa x akhir?",
+    "answer": "64",
+    "wrong": [
+      "65",
+      "63",
+      "66"
+    ],
+    "explanation": "Telusuri tiga putaran: 10, 28, 64. Urutan tambah lalu kali tidak dapat dibalik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "dua-operasi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "affine_loop",
+      "start": 1,
+      "plus": 4,
+      "mul": 2,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0. Untuk i=1 sampai 9, tambahkan i ke s hanya bila i genap. Berapa hasilnya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Daftar indeks genap dalam rentang lalu jumlahkan nilainya, bukan sekadar menghitung banyak indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "saring-loop",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0; untuk i=1 sampai 5 inklusif, lakukan s←s+i. Berapa s akhir?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Jumlah bilangan bulat 1 sampai a adalah a(a+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "jumlah-indeks",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_indices",
+      "N": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x=1. Ulangi tiga kali: x←x+5, lalu x←2x. Berapa x akhir?",
+    "answer": "78",
+    "wrong": [
+      "79",
+      "77",
+      "80"
+    ],
+    "explanation": "Telusuri tiga putaran: 12, 34, 78. Urutan tambah lalu kali tidak dapat dibalik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "dua-operasi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "affine_loop",
+      "start": 1,
+      "plus": 5,
+      "mul": 2,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0. Untuk i=1 sampai 10, tambahkan i ke s hanya bila i genap. Berapa hasilnya?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Daftar indeks genap dalam rentang lalu jumlahkan nilainya, bukan sekadar menghitung banyak indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "saring-loop",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0; untuk i=1 sampai 6 inklusif, lakukan s←s+i. Berapa s akhir?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Jumlah bilangan bulat 1 sampai a adalah a(a+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "jumlah-indeks",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_indices",
+      "N": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x=1. Ulangi tiga kali: x←x+6, lalu x←2x. Berapa x akhir?",
+    "answer": "92",
+    "wrong": [
+      "93",
+      "91",
+      "94"
+    ],
+    "explanation": "Telusuri tiga putaran: 14, 40, 92. Urutan tambah lalu kali tidak dapat dibalik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "dua-operasi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "affine_loop",
+      "start": 1,
+      "plus": 6,
+      "mul": 2,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0. Untuk i=1 sampai 11, tambahkan i ke s hanya bila i genap. Berapa hasilnya?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Daftar indeks genap dalam rentang lalu jumlahkan nilainya, bukan sekadar menghitung banyak indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "saring-loop",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 11
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0; untuk i=1 sampai 7 inklusif, lakukan s←s+i. Berapa s akhir?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Jumlah bilangan bulat 1 sampai a adalah a(a+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "jumlah-indeks",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_indices",
+      "N": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x=1. Ulangi tiga kali: x←x+7, lalu x←2x. Berapa x akhir?",
+    "answer": "106",
+    "wrong": [
+      "107",
+      "105",
+      "108"
+    ],
+    "explanation": "Telusuri tiga putaran: 16, 46, 106. Urutan tambah lalu kali tidak dapat dibalik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "dua-operasi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "affine_loop",
+      "start": 1,
+      "plus": 7,
+      "mul": 2,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0. Untuk i=1 sampai 12, tambahkan i ke s hanya bila i genap. Berapa hasilnya?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Daftar indeks genap dalam rentang lalu jumlahkan nilainya, bukan sekadar menghitung banyak indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "saring-loop",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0; untuk i=1 sampai 8 inklusif, lakukan s←s+i. Berapa s akhir?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Jumlah bilangan bulat 1 sampai a adalah a(a+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "jumlah-indeks",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_indices",
+      "N": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x=1. Ulangi tiga kali: x←x+8, lalu x←2x. Berapa x akhir?",
+    "answer": "120",
+    "wrong": [
+      "121",
+      "119",
+      "122"
+    ],
+    "explanation": "Telusuri tiga putaran: 18, 52, 120. Urutan tambah lalu kali tidak dapat dibalik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "dua-operasi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "affine_loop",
+      "start": 1,
+      "plus": 8,
+      "mul": 2,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0. Untuk i=1 sampai 13, tambahkan i ke s hanya bila i genap. Berapa hasilnya?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Daftar indeks genap dalam rentang lalu jumlahkan nilainya, bukan sekadar menghitung banyak indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "saring-loop",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 13
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0; untuk i=1 sampai 9 inklusif, lakukan s←s+i. Berapa s akhir?",
+    "answer": "45",
+    "wrong": [
+      "46",
+      "44",
+      "47"
+    ],
+    "explanation": "Jumlah bilangan bulat 1 sampai a adalah a(a+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "jumlah-indeks",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_indices",
+      "N": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x=1. Ulangi tiga kali: x←x+9, lalu x←2x. Berapa x akhir?",
+    "answer": "134",
+    "wrong": [
+      "135",
+      "133",
+      "136"
+    ],
+    "explanation": "Telusuri tiga putaran: 20, 58, 134. Urutan tambah lalu kali tidak dapat dibalik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "dua-operasi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "affine_loop",
+      "start": 1,
+      "plus": 9,
+      "mul": 2,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "s=0. Untuk i=1 sampai 14, tambahkan i ke s hanya bila i genap. Berapa hasilnya?",
+    "answer": "56",
+    "wrong": [
+      "57",
+      "55",
+      "58"
+    ],
+    "explanation": "Daftar indeks genap dalam rentang lalu jumlahkan nilainya, bukan sekadar menghitung banyak indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "saring-loop",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102540",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program dimulai dengan x=1. Ulangi tiga kali: tambah x dengan 2, lalu jika x lebih dari 4, kurangi x dengan 1. Pemeriksaan dilakukan sesudah penambahan pada setiap putaran, bukan sekali di akhir.\n\nNilai x sesudah setiap putaran ialah ....\n[GAMBAR:1]",
+      "explanation": "Putaran pertama menghasilkan 3; kedua 5 dikurangi menjadi 4; ketiga 6 dikurangi menjadi 5.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "e34153f331555e36b9f78173dd704e11b683948328f6f407f3db246889a1ab46",
+      "image_json": "{\"storage_key\":\"8353293097dd376956dcf6d3fb233ec5fc04982fad2ef0f2be6d4a09b7d85e5c.png\",\"mime_type\":\"image\\/png\",\"byte_size\":37320,\"width\":1120,\"height\":680,\"sha256\":\"476948532d7bfedfa16f51320ea72c282bf651086b567a5290ba5b787fc83d1c\",\"original_name\":\"program-loop-dan-kondisi.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408746",
+          "question_id": "102540",
+          "option_text": "3, 4, 5",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408747",
+          "question_id": "102540",
+          "option_text": "2, 3, 4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408748",
+          "question_id": "102540",
+          "option_text": "3, 4, 6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408749",
+          "question_id": "102540",
+          "option_text": "3, 5, 7",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102540",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102540,
+      "content_version": 1,
+      "fingerprint": "e34153f331555e36b9f78173dd704e11b683948328f6f407f3db246889a1ab46",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 61,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102541",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program dimulai dengan x=1. Ulangi tiga kali: tambah x dengan 2, lalu jika x lebih dari 4, kurangi x dengan 1. Pemeriksaan dilakukan sesudah penambahan pada setiap putaran, bukan sekali di akhir.\n\nBerapa kali perintah pengurangan dijalankan?",
+      "explanation": "Pengurangan aktif pada nilai sementara 5 dan 6. Nilai 3 pada putaran pertama belum melebihi 4.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "3fa64424d2b2f12c19d1b2ceed4057e3c83b1f5a2d4027afe27bd17666001d01",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408750",
+          "question_id": "102541",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408751",
+          "question_id": "102541",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408752",
+          "question_id": "102541",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408753",
+          "question_id": "102541",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102541",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102541,
+      "content_version": 1,
+      "fingerprint": "3fa64424d2b2f12c19d1b2ceed4057e3c83b1f5a2d4027afe27bd17666001d01",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 62,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102542",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program dimulai dengan x=1. Ulangi tiga kali: tambah x dengan 2, lalu jika x lebih dari 4, kurangi x dengan 1. Pemeriksaan dilakukan sesudah penambahan pada setiap putaran, bukan sekali di akhir.\n\nJika pemeriksaan dipindah menjadi sekali sesudah loop, hasil akhir ialah ....",
+      "explanation": "Tiga penambahan menghasilkan 7, baru sekali dikurangi menjadi 6. Pemindahan cabang mengubah perilaku program.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "acf10c959656deddb0c716d9a9c3a2469c0e246c5f291d48ef3fc411c9b33001",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408754",
+          "question_id": "102542",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408755",
+          "question_id": "102542",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408756",
+          "question_id": "102542",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408757",
+          "question_id": "102542",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102542",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102542,
+      "content_version": 1,
+      "fingerprint": "acf10c959656deddb0c716d9a9c3a2469c0e246c5f291d48ef3fc411c9b33001",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 63,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102543",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program dimulai dengan x=1. Ulangi tiga kali: tambah x dengan 2, lalu jika x lebih dari 4, kurangi x dengan 1. Pemeriksaan dilakukan sesudah penambahan pada setiap putaran, bukan sekali di akhir.\n\nMengapa nilai tepat 4 tidak memicu syarat yang tertulis?",
+      "explanation": "Lebih dari berbeda dari sedikitnya. Batas perlu dibaca sesuai operator, bukan diasumsikan inklusif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "35174043ae3d46811d390cd63754020f93e3deac4e978a9ab4a48c527ac9c31d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408758",
+          "question_id": "102543",
+          "option_text": "4 bukan bilangan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408759",
+          "question_id": "102543",
+          "option_text": "pengurangan selalu aktif",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408760",
+          "question_id": "102543",
+          "option_text": "setiap syarat mencakup batasnya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408761",
+          "question_id": "102543",
+          "option_text": "syaratnya lebih dari 4",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102543",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102543,
+      "content_version": 1,
+      "fingerprint": "35174043ae3d46811d390cd63754020f93e3deac4e978a9ab4a48c527ac9c31d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 64,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102544",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program dimulai dengan x=1. Ulangi tiga kali: tambah x dengan 2, lalu jika x lebih dari 4, kurangi x dengan 1. Pemeriksaan dilakukan sesudah penambahan pada setiap putaran, bukan sekali di akhir.\n\nUji yang paling langsung membedakan “lebih dari 4” dan “sedikitnya 4” pada satu pemeriksaan ialah ....",
+      "explanation": "Kedua operator sama-sama menolak 3 dan menerima 5/6. Hanya pada batas 4 perilakunya berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "9c76b9c1c5a86a68216d3d84615d4fc2435faad267cc1a137f79bf2d33cadfd1",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408762",
+          "question_id": "102544",
+          "option_text": "nilai sementara 6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408763",
+          "question_id": "102544",
+          "option_text": "nilai sementara 3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408764",
+          "question_id": "102544",
+          "option_text": "nilai sementara 5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408765",
+          "question_id": "102544",
+          "option_text": "nilai sementara 4",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102544",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102544,
+      "content_version": 1,
+      "fingerprint": "9c76b9c1c5a86a68216d3d84615d4fc2435faad267cc1a137f79bf2d33cadfd1",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 65,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102545",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi tanda(n) menggambar satu bintang, lalu mengulang n kali menggambar satu titik. Fungsi tidak mengganti n dan tidak memanggil dirinya sendiri. Program memanggil tanda(2), kemudian tanda(0). Semua gambar tetap terlihat sampai program berakhir.\n\nJumlah akhir gambar ialah ....",
+      "explanation": "Setiap panggilan selalu membuat satu bintang. Panggilan pertama membuat dua titik; panggilan kedua mengulang titik nol kali.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "7669675bc6aca3c7d0d188b5df374e028f42430fde91a87c93d554dc061fbd04",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408766",
+          "question_id": "102545",
+          "option_text": "2 bintang dan 2 titik",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408767",
+          "question_id": "102545",
+          "option_text": "2 bintang dan 0 titik",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408768",
+          "question_id": "102545",
+          "option_text": "1 bintang dan 2 titik",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408769",
+          "question_id": "102545",
+          "option_text": "4 bintang dan 2 titik",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102545",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102545,
+      "content_version": 1,
+      "fingerprint": "7669675bc6aca3c7d0d188b5df374e028f42430fde91a87c93d554dc061fbd04",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 66,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102546",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi tanda(n) menggambar satu bintang, lalu mengulang n kali menggambar satu titik. Fungsi tidak mengganti n dan tidak memanggil dirinya sendiri. Program memanggil tanda(2), kemudian tanda(0). Semua gambar tetap terlihat sampai program berakhir.\n\nMengapa tanda(0) tetap menghasilkan gambar?",
+      "explanation": "Perintah sebelum loop tetap berjalan, sedangkan hanya bagian di dalam loop yang dilewati saat jumlah ulang nol.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "8f1272930958b394f36de1a6457a8fc4cc67c054b2f26b2d2dda862c7cdc42dd",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408770",
+          "question_id": "102546",
+          "option_text": "parameter selalu diubah menjadi satu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408771",
+          "question_id": "102546",
+          "option_text": "bintang berada di luar pengulangan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408772",
+          "question_id": "102546",
+          "option_text": "pemanggilan pertama diulang otomatis",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408773",
+          "question_id": "102546",
+          "option_text": "nol berarti pengulangan selamanya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102546",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102546,
+      "content_version": 1,
+      "fingerprint": "8f1272930958b394f36de1a6457a8fc4cc67c054b2f26b2d2dda862c7cdc42dd",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 67,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102547",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi tanda(n) menggambar satu bintang, lalu mengulang n kali menggambar satu titik. Fungsi tidak mengganti n dan tidak memanggil dirinya sendiri. Program memanggil tanda(2), kemudian tanda(0). Semua gambar tetap terlihat sampai program berakhir.\n\nJika program memanggil tanda(1) empat kali, banyak titik ialah ....",
+      "explanation": "Empat panggilan masing-masing membuat satu titik. Jumlah bintang yang juga empat bukan bagian hitungan titik.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "0e651fff796a302e30937af52d10e4f478e9fd872a86e93a6fe816d08328e8e4",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408774",
+          "question_id": "102547",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408775",
+          "question_id": "102547",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408776",
+          "question_id": "102547",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408777",
+          "question_id": "102547",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102547",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102547,
+      "content_version": 1,
+      "fingerprint": "0e651fff796a302e30937af52d10e4f478e9fd872a86e93a6fe816d08328e8e4",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 68,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102548",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi tanda(n) menggambar satu bintang, lalu mengulang n kali menggambar satu titik. Fungsi tidak mengganti n dan tidak memanggil dirinya sendiri. Program memanggil tanda(2), kemudian tanda(0). Semua gambar tetap terlihat sampai program berakhir.\n\nSatu perubahan ingin membuat setiap bintang menjadi kotak pada seluruh panggilan. Tempat perubahan paling terarah ialah ....",
+      "explanation": "Perilaku bersama ditulis pada definisi. Setelah perubahan, seluruh tempat pemanggilan perlu diuji kembali.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "504c59ddde2de2330380194fb199a11e69ea86a1316173f510a5bb8812f2e292",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408778",
+          "question_id": "102548",
+          "option_text": "jumlah panggilan menjadi nol",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408779",
+          "question_id": "102548",
+          "option_text": "nama semua variabel tanpa isi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408780",
+          "question_id": "102548",
+          "option_text": "definisi fungsi tanda",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408781",
+          "question_id": "102548",
+          "option_text": "hanya gambar terakhir di layar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102548",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102548,
+      "content_version": 1,
+      "fingerprint": "504c59ddde2de2330380194fb199a11e69ea86a1316173f510a5bb8812f2e292",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 69,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102549",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Fungsi tanda(n) menggambar satu bintang, lalu mengulang n kali menggambar satu titik. Fungsi tidak mengganti n dan tidak memanggil dirinya sendiri. Program memanggil tanda(2), kemudian tanda(0). Semua gambar tetap terlihat sampai program berakhir.\n\nUji setelah mengubah fungsi sebaiknya mencakup ....",
+      "explanation": "Nilai nol menguji bagian tanpa titik, sedangkan nilai positif menguji loop. Keduanya memakai definisi yang telah berubah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "ff81df36d4741ad1e2094a939a5f4b962fb49c3547bb4be93613354d0cd486cb",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408782",
+          "question_id": "102549",
+          "option_text": "hanya melihat nama fungsi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408783",
+          "question_id": "102549",
+          "option_text": "menghitung panjang nama parameter",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408784",
+          "question_id": "102549",
+          "option_text": "menghapus semua panggilan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408785",
+          "question_id": "102549",
+          "option_text": "panggilan n=0 dan n lebih dari 0",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102549",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102549,
+      "content_version": 1,
+      "fingerprint": "ff81df36d4741ad1e2094a939a5f4b962fb49c3547bb4be93613354d0cd486cb",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 70,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102550",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Permainan memiliki skor awal 0 dan level 1. Setiap bintang menambah 2, setiap awan mengurangi 1 tetapi skor tidak boleh negatif. Sesudah tiap kejadian, jika skor sedikitnya 4, level menjadi 2. Level yang sudah naik tidak turun. Urutan kejadian: awan, bintang, bintang, awan.\n\nKeadaan akhir skor/level ialah ....",
+      "explanation": "Awan awal dibatasi menjadi 0, dua bintang memberi 2 lalu 4 sehingga naik level, awan terakhir membuat 3 tanpa menurunkan level.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "8e12183d65cb503d161e96d3f079206e467ec0efc910a23cb9025a72760a9fcc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408786",
+          "question_id": "102550",
+          "option_text": "2 dan 1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408787",
+          "question_id": "102550",
+          "option_text": "3 dan 1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408788",
+          "question_id": "102550",
+          "option_text": "3 dan 2",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408789",
+          "question_id": "102550",
+          "option_text": "4 dan 2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102550",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102550,
+      "content_version": 1,
+      "fingerprint": "8e12183d65cb503d161e96d3f079206e467ec0efc910a23cb9025a72760a9fcc",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 71,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102551",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Permainan memiliki skor awal 0 dan level 1. Setiap bintang menambah 2, setiap awan mengurangi 1 tetapi skor tidak boleh negatif. Sesudah tiap kejadian, jika skor sedikitnya 4, level menjadi 2. Level yang sudah naik tidak turun. Urutan kejadian: awan, bintang, bintang, awan.\n\nPada kejadian mana level pertama kali naik?",
+      "explanation": "Sesudah bintang kedua, yakni kejadian ketiga, skor mencapai batas 4 untuk pertama kali.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "106e10893050a939ba2f388c40728d831ac22b78b472a29ed9e6e70d8a2c00c7",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408790",
+          "question_id": "102551",
+          "option_text": "kejadian ketiga",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408791",
+          "question_id": "102551",
+          "option_text": "kejadian keempat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408792",
+          "question_id": "102551",
+          "option_text": "kejadian pertama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408793",
+          "question_id": "102551",
+          "option_text": "kejadian kedua",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102551",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102551,
+      "content_version": 1,
+      "fingerprint": "106e10893050a939ba2f388c40728d831ac22b78b472a29ed9e6e70d8a2c00c7",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 72,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102552",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Permainan memiliki skor awal 0 dan level 1. Setiap bintang menambah 2, setiap awan mengurangi 1 tetapi skor tidak boleh negatif. Sesudah tiap kejadian, jika skor sedikitnya 4, level menjadi 2. Level yang sudah naik tidak turun. Urutan kejadian: awan, bintang, bintang, awan.\n\nVersi yang membolehkan awan awal membuat skor −1 akan memberi skor akhir ....",
+      "explanation": "Jejak tanpa pembatas adalah −1,1,3,2. Ini menunjukkan pengaruh aturan skor minimum, bukan kesalahan hitung pada versi semula.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "840db55142163ef4a22542c7cc33d9e06a64203e58fe53a6c6d52b0f188f658b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408794",
+          "question_id": "102552",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408795",
+          "question_id": "102552",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408796",
+          "question_id": "102552",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408797",
+          "question_id": "102552",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102552",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102552,
+      "content_version": 1,
+      "fingerprint": "840db55142163ef4a22542c7cc33d9e06a64203e58fe53a6c6d52b0f188f658b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 73,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102553",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Permainan memiliki skor awal 0 dan level 1. Setiap bintang menambah 2, setiap awan mengurangi 1 tetapi skor tidak boleh negatif. Sesudah tiap kejadian, jika skor sedikitnya 4, level menjadi 2. Level yang sudah naik tidak turun. Urutan kejadian: awan, bintang, bintang, awan.\n\nJika tujuan baru level selalu mengikuti skor kini, apa yang perlu ditambahkan?",
+      "explanation": "Aturan semula hanya menaikkan level. Kebutuhan level dapat turun memerlukan perilaku cabang yang belum ada.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "9a6ef860d3d32121ea8284a8114a7c34e8d4979ee7c94633e056f97e21598d4f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408798",
+          "question_id": "102553",
+          "option_text": "aturan saat skor kembali di bawah 4",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408799",
+          "question_id": "102553",
+          "option_text": "bintang menjadi tiga poin tanpa alasan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408800",
+          "question_id": "102553",
+          "option_text": "nama level diganti",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408801",
+          "question_id": "102553",
+          "option_text": "semua kejadian awan dihapus",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102553",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102553,
+      "content_version": 1,
+      "fingerprint": "9a6ef860d3d32121ea8284a8114a7c34e8d4979ee7c94633e056f97e21598d4f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 74,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102554",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Permainan memiliki skor awal 0 dan level 1. Setiap bintang menambah 2, setiap awan mengurangi 1 tetapi skor tidak boleh negatif. Sesudah tiap kejadian, jika skor sedikitnya 4, level menjadi 2. Level yang sudah naik tidak turun. Urutan kejadian: awan, bintang, bintang, awan.\n\nReset permainan perlu mengembalikan ....",
+      "explanation": "Kedua variabel memengaruhi awal permainan. Menyisakan salah satunya membuat ulangan tidak memiliki kondisi awal yang dinyatakan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "b592e2a8ba0b773621c2acb6325225feb33bb8b23b58dbac606819e3d66c6130",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408802",
+          "question_id": "102554",
+          "option_text": "skor saja, level lama dipertahankan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408803",
+          "question_id": "102554",
+          "option_text": "jumlah gambar pada judul saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408804",
+          "question_id": "102554",
+          "option_text": "level saja, skor lama dipertahankan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408805",
+          "question_id": "102554",
+          "option_text": "skor 0 dan level 1",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102554",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102554,
+      "content_version": 1,
+      "fingerprint": "b592e2a8ba0b773621c2acb6325225feb33bb8b23b58dbac606819e3d66c6130",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 75,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102560",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program memiliki variabel bersama total=0. Modul tambah(n) menambahkan n ke total lalu selesai. Modul ganda menggandakan total saat dipanggil. Program menjalankan tambah(3), ganda, tambah(2) secara berurutan tanpa tumpang tindih.\n\nNilai total akhir ialah ....",
+      "explanation": "Jejak total 0→3→6→8. Modul ganda bekerja pada nilai saat itu, bukan pada semua penambahan kelak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "d9f1ec74d2254247a09d1fba10be14cae8f20588b5a22db476f828013ec1185d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408826",
+          "question_id": "102560",
+          "option_text": "8",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408827",
+          "question_id": "102560",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408828",
+          "question_id": "102560",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408829",
+          "question_id": "102560",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102560",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102560,
+      "content_version": 1,
+      "fingerprint": "d9f1ec74d2254247a09d1fba10be14cae8f20588b5a22db476f828013ec1185d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 81,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102561",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program memiliki variabel bersama total=0. Modul tambah(n) menambahkan n ke total lalu selesai. Modul ganda menggandakan total saat dipanggil. Program menjalankan tambah(3), ganda, tambah(2) secara berurutan tanpa tumpang tindih.\n\nMenukar dua panggilan terakhir memberi hasil ....",
+      "explanation": "Urutan baru menambah 3 lalu 2 menjadi 5, kemudian menggandakan menjadi 10.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:32",
+      "updated_at": "2026-11-27 13:23:32",
+      "answer_key": null,
+      "fingerprint": "8675d82c4c64608b174ab254081ee45237a412badc65a180e3e08a4ed914b2d5",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408830",
+          "question_id": "102561",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408831",
+          "question_id": "102561",
+          "option_text": "10",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408832",
+          "question_id": "102561",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408833",
+          "question_id": "102561",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102561",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102561,
+      "content_version": 1,
+      "fingerprint": "8675d82c4c64608b174ab254081ee45237a412badc65a180e3e08a4ed914b2d5",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 82,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102562",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program memiliki variabel bersama total=0. Modul tambah(n) menambahkan n ke total lalu selesai. Modul ganda menggandakan total saat dipanggil. Program menjalankan tambah(3), ganda, tambah(2) secara berurutan tanpa tumpang tindih.\n\nApa yang perlu dicatat pada deskripsi modul ini?",
+      "explanation": "Perubahan keadaan bersama memengaruhi panggilan lain. Efek itu perlu jelas agar susunan modul tidak menghasilkan kejutan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "5be7b04715cdd261999f966a8459dcf1993a729ea5c1df94fcff15e42951976b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408834",
+          "question_id": "102562",
+          "option_text": "modul hanya mengganti judul",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408835",
+          "question_id": "102562",
+          "option_text": "modul mengubah variabel bersama total",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408836",
+          "question_id": "102562",
+          "option_text": "parameter n tidak pernah dipakai",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408837",
+          "question_id": "102562",
+          "option_text": "total selalu kembali nol sesudah panggilan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102562",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102562,
+      "content_version": 1,
+      "fingerprint": "5be7b04715cdd261999f966a8459dcf1993a729ea5c1df94fcff15e42951976b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 83,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102563",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program memiliki variabel bersama total=0. Modul tambah(n) menambahkan n ke total lalu selesai. Modul ganda menggandakan total saat dipanggil. Program menjalankan tambah(3), ganda, tambah(2) secara berurutan tanpa tumpang tindih.\n\nAgar dua uji terpisah dapat dibandingkan, sebelum tiap uji perlu ....",
+      "explanation": "Kondisi awal merupakan bagian pengujian. Sisa total dari uji sebelumnya dapat disangka akibat program yang sedang diuji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "c7344d600de599a9e07c2110df19568bbf3e2e6d3af3cf4b71353f1995a61e53",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408838",
+          "question_id": "102563",
+          "option_text": "memakai total akhir uji sebelumnya",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408839",
+          "question_id": "102563",
+          "option_text": "mengatur total kembali 0",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408840",
+          "question_id": "102563",
+          "option_text": "menghapus hasil harapan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408841",
+          "question_id": "102563",
+          "option_text": "mengganti nama n saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102563",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102563,
+      "content_version": 1,
+      "fingerprint": "c7344d600de599a9e07c2110df19568bbf3e2e6d3af3cf4b71353f1995a61e53",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 84,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102564",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program memiliki variabel bersama total=0. Modul tambah(n) menambahkan n ke total lalu selesai. Modul ganda menggandakan total saat dipanggil. Program menjalankan tambah(3), ganda, tambah(2) secara berurutan tanpa tumpang tindih.\n\nJika tambah(0) dijalankan saat total 8, hasilnya ....",
+      "explanation": "Menambahkan nol tidak sama dengan mereset. Modul hanya melakukan operasi yang didefinisikan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "81254eb61e1713fd1e66382e98abd86788b7a47b830641a3f616a367d4d107dc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408842",
+          "question_id": "102564",
+          "option_text": "menjadi 16",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408843",
+          "question_id": "102564",
+          "option_text": "menjadi 1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408844",
+          "question_id": "102564",
+          "option_text": "tetap 8",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408845",
+          "question_id": "102564",
+          "option_text": "menjadi 0",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102564",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102564,
+      "content_version": 1,
+      "fingerprint": "81254eb61e1713fd1e66382e98abd86788b7a47b830641a3f616a367d4d107dc",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas",
+      "number": 85,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 4,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk i=1 sampai 3, bagian dalam berjalan j=1 sampai i. Setiap pasangan i,j menambah skor satu. Berapa skor akhir dari nol?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Putaran dalam berjumlah 1+2+…+a karena batasnya mengikuti i.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "loop-bersarang",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "triangular_loop",
+      "N": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=0; selama x<3, lakukan x←x+3. Berapa x saat berhenti?\n\n[GAMBAR: smp7-tahap5-informatika-kompetitif-04.png]",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Nilai terakhir adalah kelipatan 3 terkecil yang sekurang-kurangnya batas, bukan selalu sama dengan batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "while-melampaui",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_increment",
+      "start": 0,
+      "threshold": 3,
+      "step": 3
+    },
+    "new_images": {
+      "smp7-tahap5-informatika-kompetitif-04.png": "/www/wwwroot/study/scripts/smp7_stage5/images/informatika-kompetitif-04.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=3, y=1. Ulangi tiga kali secara berurutan: x←x+y; y←x−y. Penetapan kedua memakai x yang baru. Berapa x akhir?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Telusuri pasangan nilai sesudah setiap penetapan. Pembaruan ini bukan pertukaran serentak dari nilai lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "pembaruan-berurutan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_pair_loop",
+      "x": 3,
+      "y": 1,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "i=0. Selama i<3, tambah i satu. Berapa kali kondisi i<3 diperiksa, termasuk pemeriksaan terakhir yang salah?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Ada a putaran yang berjalan, lalu satu pemeriksaan tambahan untuk berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "hitung-kondisi-loop",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_checks",
+      "limit": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk i=1 sampai 4, bagian dalam berjalan j=1 sampai i. Setiap pasangan i,j menambah skor satu. Berapa skor akhir dari nol?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Putaran dalam berjumlah 1+2+…+a karena batasnya mengikuti i.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "loop-bersarang",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "triangular_loop",
+      "N": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=0; selama x<4, lakukan x←x+3. Berapa x saat berhenti?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Nilai terakhir adalah kelipatan 3 terkecil yang sekurang-kurangnya batas, bukan selalu sama dengan batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "while-melampaui",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_increment",
+      "start": 0,
+      "threshold": 4,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=4, y=1. Ulangi tiga kali secara berurutan: x←x+y; y←x−y. Penetapan kedua memakai x yang baru. Berapa x akhir?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Telusuri pasangan nilai sesudah setiap penetapan. Pembaruan ini bukan pertukaran serentak dari nilai lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "pembaruan-berurutan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_pair_loop",
+      "x": 4,
+      "y": 1,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "i=0. Selama i<4, tambah i satu. Berapa kali kondisi i<4 diperiksa, termasuk pemeriksaan terakhir yang salah?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Ada a putaran yang berjalan, lalu satu pemeriksaan tambahan untuk berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "hitung-kondisi-loop",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_checks",
+      "limit": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk i=1 sampai 5, bagian dalam berjalan j=1 sampai i. Setiap pasangan i,j menambah skor satu. Berapa skor akhir dari nol?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Putaran dalam berjumlah 1+2+…+a karena batasnya mengikuti i.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "loop-bersarang",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "triangular_loop",
+      "N": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=0; selama x<5, lakukan x←x+3. Berapa x saat berhenti?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Nilai terakhir adalah kelipatan 3 terkecil yang sekurang-kurangnya batas, bukan selalu sama dengan batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "while-melampaui",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_increment",
+      "start": 0,
+      "threshold": 5,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=5, y=1. Ulangi tiga kali secara berurutan: x←x+y; y←x−y. Penetapan kedua memakai x yang baru. Berapa x akhir?",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "16",
+      "19"
+    ],
+    "explanation": "Telusuri pasangan nilai sesudah setiap penetapan. Pembaruan ini bukan pertukaran serentak dari nilai lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "pembaruan-berurutan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_pair_loop",
+      "x": 5,
+      "y": 1,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "i=0. Selama i<5, tambah i satu. Berapa kali kondisi i<5 diperiksa, termasuk pemeriksaan terakhir yang salah?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Ada a putaran yang berjalan, lalu satu pemeriksaan tambahan untuk berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "hitung-kondisi-loop",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_checks",
+      "limit": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk i=1 sampai 6, bagian dalam berjalan j=1 sampai i. Setiap pasangan i,j menambah skor satu. Berapa skor akhir dari nol?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Putaran dalam berjumlah 1+2+…+a karena batasnya mengikuti i.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "loop-bersarang",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "triangular_loop",
+      "N": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=0; selama x<6, lakukan x←x+3. Berapa x saat berhenti?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Nilai terakhir adalah kelipatan 3 terkecil yang sekurang-kurangnya batas, bukan selalu sama dengan batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "while-melampaui",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_increment",
+      "start": 0,
+      "threshold": 6,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=6, y=1. Ulangi tiga kali secara berurutan: x←x+y; y←x−y. Penetapan kedua memakai x yang baru. Berapa x akhir?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Telusuri pasangan nilai sesudah setiap penetapan. Pembaruan ini bukan pertukaran serentak dari nilai lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "pembaruan-berurutan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_pair_loop",
+      "x": 6,
+      "y": 1,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "i=0. Selama i<6, tambah i satu. Berapa kali kondisi i<6 diperiksa, termasuk pemeriksaan terakhir yang salah?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Ada a putaran yang berjalan, lalu satu pemeriksaan tambahan untuk berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "hitung-kondisi-loop",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_checks",
+      "limit": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk i=1 sampai 7, bagian dalam berjalan j=1 sampai i. Setiap pasangan i,j menambah skor satu. Berapa skor akhir dari nol?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Putaran dalam berjumlah 1+2+…+a karena batasnya mengikuti i.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "loop-bersarang",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "triangular_loop",
+      "N": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=0; selama x<7, lakukan x←x+3. Berapa x saat berhenti?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Nilai terakhir adalah kelipatan 3 terkecil yang sekurang-kurangnya batas, bukan selalu sama dengan batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "while-melampaui",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_increment",
+      "start": 0,
+      "threshold": 7,
+      "step": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x=7, y=1. Ulangi tiga kali secara berurutan: x←x+y; y←x−y. Penetapan kedua memakai x yang baru. Berapa x akhir?",
+    "answer": "23",
+    "wrong": [
+      "24",
+      "22",
+      "25"
+    ],
+    "explanation": "Telusuri pasangan nilai sesudah setiap penetapan. Pembaruan ini bukan pertukaran serentak dari nilai lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "pembaruan-berurutan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sequential_pair_loop",
+      "x": 7,
+      "y": 1,
+      "times": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "i=0. Selama i<7, tambah i satu. Berapa kali kondisi i<7 diperiksa, termasuk pemeriksaan terakhir yang salah?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Ada a putaran yang berjalan, lalu satu pemeriksaan tambahan untuk berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 4,
+      "design": "hitung-kondisi-loop",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "while_checks",
+      "limit": 7
+    }
+  }
+]

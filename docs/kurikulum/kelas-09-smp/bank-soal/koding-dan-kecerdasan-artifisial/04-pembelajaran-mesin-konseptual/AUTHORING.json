@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nLabel pada contoh belajar berfungsi sebagai ...",
+    "answer": "Kategori acuan yang ingin diperkirakan",
+    "wrong": [
+      "Nama perangkat keras",
+      "Jumlah seluruh kartu",
+      "Urutan pengambilan foto saja"
+    ],
+    "explanation": "Label menyediakan kategori acuan, sedangkan ciri masukan menjelaskan sifat kartu yang dipakai untuk mempelajari hubungan.",
+    "source_line": 2,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nPanjang kartu merupakan ...",
+    "answer": "Ciri masukan",
+    "wrong": [
+      "Hasil akhir yang selalu benar",
+      "Identitas pembuat program",
+      "Banyak model yang tersedia"
+    ],
+    "explanation": "Panjang adalah informasi yang dipakai untuk memperkirakan kategori, bukan otomatis label atau ukuran kebenaran.",
+    "source_line": 3,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nMenghasilkan perkiraan dengan pola yang sudah dipilih merupakan tahap ...",
+    "answer": "Pemakaian model atau inferensi",
+    "wrong": [
+      "Pengukuran label ulang oleh petugas",
+      "Penghapusan seluruh data",
+      "Pembaruan otomatis pada semua sistem"
+    ],
+    "explanation": "Inferensi memakai model saat ini untuk masukan. Proses itu dibedakan dari pembentukan atau perubahan model.",
+    "source_line": 4,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nTim menulis sendiri aturan “panjang minimal 7 berarti P” tanpa memilihnya dari contoh. Aturan itu ...",
+    "answer": "Dapat menjadi program berbasis aturan, belum membuktikan proses belajar dari data",
+    "wrong": [
+      "Pasti pembelajaran mesin karena memakai bilangan",
+      "Tidak dapat dijalankan komputer",
+      "Selalu lebih tepat dari semua pola lain"
+    ],
+    "explanation": "Keberadaan kondisi tidak dengan sendirinya membuktikan pembelajaran. Perlu diketahui bagaimana aturan diperoleh dan diperbarui.",
+    "source_line": 5,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nModel memberi P untuk kartu baru, sementara petugas kemudian memberi label K. Kejadian ini menunjukkan ...",
+    "answer": "Perkiraan dapat berbeda dari acuan dan perlu ditinjau",
+    "wrong": [
+      "Label petugas pasti harus diubah menjadi P",
+      "Model langsung belajar ulang tanpa langkah tambahan",
+      "Semua contoh lama harus dihapus"
+    ],
+    "explanation": "Keluaran adalah perkiraan, bukan jaminan benar. Perbedaan perlu ditelusuri sesuai mutu data dan proses pembaruan.",
+    "source_line": 6,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nAgar koreksi kartu baru dapat digunakan pada proses belajar berikutnya, tim perlu ...",
+    "answer": "Memeriksa koreksi dan memasukkannya melalui alur data yang jelas",
+    "wrong": [
+      "Menganggap model sudah berubah hanya karena koreksi ditampilkan",
+      "Mengganti nama berkas tanpa memeriksa isinya",
+      "Membiarkan kategori berganti tanpa catatan"
+    ],
+    "explanation": "Pembaruan membutuhkan pengelolaan contoh dan proses yang ditetapkan; tidak diasumsikan terjadi dari setiap pemakaian.",
+    "source_line": 7,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nDua program memberikan label sama pada lima kartu. Mengapa belum cukup menyatakan keduanya belajar dengan cara sama?",
+    "answer": "Keluaran terbatas tidak menjelaskan asal aturan atau perilaku pada masukan lain",
+    "wrong": [
+      "Label sama selalu membuktikan kode dan data identik",
+      "Semua program dengan label K dan P pasti pembelajaran mesin",
+      "Cara memperoleh pola tidak pernah memengaruhi tafsir"
+    ],
+    "explanation": "Perilaku pada beberapa contoh berbeda dari proses pembentukannya. Bisa ada aturan manual atau model berbeda yang sementara memberi jawaban sama.",
+    "source_line": 8,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nPengenal tampak tepat pada contoh yang dipakai belajar. Bukti yang masih diperlukan untuk menilai pemakaian baru ialah ...",
+    "answer": "Hasil pada contoh relevan yang tidak digunakan untuk memilih pola",
+    "wrong": [
+      "Tampilan ulang contoh belajar yang sama dengan nama baru",
+      "Hanya ukuran berkas model",
+      "Hanya banyaknya syarat dalam aturan"
+    ],
+    "explanation": "Tepat pada data yang telah dilihat belum menunjukkan kemampuan pada kasus baru; pemeriksaan perlu sesuai cakupan penggunaan yang dituju.",
+    "source_line": 9,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nJika petugas label juga kadang keliru, mengapa perbedaan model dan label tidak langsung membuktikan model salah?",
+    "answer": "Mutu acuan serta masukan perlu diperiksa sebelum menyimpulkan sumber kesalahan",
+    "wrong": [
+      "Model harus selalu dianggap lebih benar daripada petugas",
+      "Semua label menjadi tidak berguna",
+      "Kesamaan model dan label selalu membuktikan kebenaran dunia nyata"
+    ],
+    "explanation": "Acuan merupakan bagian proses yang perlu dijaga kualitasnya. Perbedaan memberi alasan menyelidiki, bukan memilih pihak benar tanpa bukti.",
+    "source_line": 10,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat pengenal kartu berdasarkan contoh yang sudah diberi label. Setiap kartu memiliki panjang dalam satuan yang sama dan label K atau P dari petugas. Proses belajar memilih pola dari contoh; saat pemakaian, pola yang sudah dipilih menghasilkan perkiraan label untuk kartu baru. Kartu baru belum menjadi contoh belajar kecuali dimasukkan melalui proses pembaruan yang ditetapkan.\n\nPernyataan tentang pembelajaran mesin yang paling sesuai kasus ialah ...",
+    "answer": "Pola dipilih dari data untuk membuat perkiraan dengan batas cakupan yang perlu diuji",
+    "wrong": [
+      "Model memahami semua makna kartu seperti manusia hanya dari labelnya",
+      "Setiap perkiraan baru otomatis mengubah model dalam semua rancangan",
+      "Banyak contoh selalu menghilangkan seluruh kesalahan"
+    ],
+    "explanation": "Penjelasan membedakan proses belajar, pemakaian, dan keterbatasan bukti tanpa menganggap sistem memiliki jaminan atau perilaku pembaruan universal.",
+    "source_line": 11,
+    "testlet": "belajar"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nSistem A merupakan contoh ...",
+    "answer": "Regresi",
+    "wrong": [
+      "Klasifikasi kategori tetap",
+      "Pengelompokan tanpa label",
+      "Penyusunan abjad nama"
+    ],
+    "explanation": "Sasaran A berupa jumlah numerik, sesuai definisi regresi yang diberikan pada stimulus.",
+    "source_line": 13,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nSistem B merupakan contoh ...",
+    "answer": "Klasifikasi",
+    "wrong": [
+      "Regresi jumlah buku",
+      "Pengelompokan tanpa kategori awal",
+      "Pengurutan waktu saja"
+    ],
+    "explanation": "B memilih salah satu kategori sasaran yang sudah didefinisikan, bukan memperkirakan besaran numerik.",
+    "source_line": 14,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nSistem C terutama mencari ...",
+    "answer": "Kelompok catatan dengan kemiripan",
+    "wrong": [
+      "Kategori acuan yang sudah diberikan pada semua baris",
+      "Jumlah buku besok yang pasti",
+      "Label kerusakan yang telah diverifikasi"
+    ],
+    "explanation": "Tidak ada label kelompok awal pada rancangan C; kelompok dibentuk menurut ciri dan definisi kemiripan.",
+    "source_line": 15,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nModel menghasilkan angka 2 sebagai kode kategori. Apakah itu otomatis regresi?",
+    "answer": "Tidak, makna hasil dapat tetap kategori meskipun ditulis sebagai angka",
+    "wrong": [
+      "Ya, semua angka keluaran pasti besaran numerik",
+      "Ya, kode kategori tidak memiliki makna",
+      "Tidak, karena regresi tidak pernah memakai bilangan"
+    ],
+    "explanation": "Bentuk representasi tidak sama dengan sasaran. Kode dua bisa menamai kategori, bukan menunjukkan ukuran dengan operasi yang bermakna.",
+    "source_line": 16,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nSistem A menghasilkan 12,5 buku. Tindakan produk yang diperlukan bergantung pada ...",
+    "answer": "Cara hasil perkiraan akan dipakai dan aturan penyajian atau pembulatannya",
+    "wrong": [
+      "Anggapan semua hasil desimal pasti bug",
+      "Kewajiban mengubah tugas menjadi klasifikasi",
+      "Nama model yang paling pendek"
+    ],
+    "explanation": "Perkiraan numerik dapat berupa desimal; keputusan jumlah nyata memerlukan aturan penggunaan yang jelas tanpa menyebutnya jumlah buku fisik pecahan.",
+    "source_line": 17,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nKelompok hasil C diberi nomor 1 dan 2. Nomor itu belum otomatis berarti ...",
+    "answer": "Kelompok baik dan buruk",
+    "wrong": [
+      "Dua pengenal kelompok",
+      "Hasil pembagian menurut ciri",
+      "Label untuk membedakan kelompok"
+    ],
+    "explanation": "Makna penilaian seperti baik atau buruk tidak terkandung dalam nomor kelompok tanpa dasar tambahan.",
+    "source_line": 18,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nTim mengganti tugas B menjadi perkiraan biaya perbaikan. Apa yang berubah?",
+    "answer": "Sasaran bergeser dari kategori ke nilai numerik",
+    "wrong": [
+      "Klasifikasi tetap sama hanya karena alatnya sama",
+      "Semua label lama otomatis cukup menentukan biaya tepat",
+      "Kebutuhan data tidak perlu ditinjau"
+    ],
+    "explanation": "Objek yang sama dapat memiliki sasaran berbeda. Perubahan keluaran memerlukan peninjauan data dan cara mengukur keberhasilannya.",
+    "source_line": 19,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nC menghasilkan kelompok yang rapi. Mengapa itu belum membuktikan kelompoknya berguna bagi sekolah?",
+    "answer": "Kemiripan yang dipakai belum tentu terkait tujuan keputusan yang diperlukan",
+    "wrong": [
+      "Kelompok tanpa label selalu tidak dapat digunakan",
+      "Kerapian tampilan membuktikan makna kelompok sudah benar",
+      "Nomor kelompok otomatis menyatakan prioritas kebijakan"
+    ],
+    "explanation": "Kelompok matematis atau visual perlu ditafsirkan dalam konteks. Pola yang tampak jelas belum menjamin relevansi untuk setiap keputusan.",
+    "source_line": 20,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nSatu proyek memerlukan kategori perangkat dan perkiraan biaya. Rancangan yang sesuai ialah ...",
+    "answer": "Jelaskan kedua sasaran dan data acuannya, lalu nilai masing-masing hasil",
+    "wrong": [
+      "Pakai satu angka tanpa menjelaskan apakah kode atau biaya",
+      "Anggap kategori yang sama selalu memiliki biaya identik",
+      "Hapus salah satu kebutuhan karena perangkatnya sama"
+    ],
+    "explanation": "Dua sasaran dapat ditangani dalam rancangan yang jelas, tetapi makna hasil dan pembuktian kinerjanya tidak boleh dicampurkan.",
+    "source_line": 21,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sekolah merancang tiga sistem: A memperkirakan banyak buku yang akan dipinjam besok sebagai bilangan; B memperkirakan kategori “perlu perbaikan” atau “siap” untuk perangkat; C mengelompokkan catatan penggunaan yang mirip tanpa label kelompok awal. Pada latihan ini, regresi memperkirakan nilai numerik, klasifikasi kategori yang didefinisikan, dan pengelompokan mencari kelompok kemiripan.\n\nMengapa istilah klasifikasi tidak dapat ditentukan dari warna grafik hasil saja?",
+    "answer": "Jenis tugas ditentukan makna sasaran dan proses, bukan dekorasi penyajian",
+    "wrong": [
+      "Grafik berwarna selalu pengelompokan",
+      "Grafik tanpa warna selalu regresi",
+      "Warna menggantikan kebutuhan mengetahui label"
+    ],
+    "explanation": "Visualisasi membantu komunikasi, tetapi definisi sasaran tetap diperlukan untuk memahami jenis masalah pembelajaran.",
+    "source_line": 22,
+    "testlet": "tugas"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nBanyak contoh belajar ialah ...",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "8"
+    ],
+    "explanation": "Ada empat pasangan panjang-label, meskipun hanya dua nama kategori.",
+    "source_line": 24,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nNilai t merupakan ...",
+    "answer": "Parameter ambang aturan",
+    "wrong": [
+      "Label setiap kartu",
+      "Jumlah contoh yang pasti salah",
+      "Nama alat pengukur"
+    ],
+    "explanation": "t menentukan batas keputusan calon model, bukan jumlah kelas atau hasil pemeriksaan.",
+    "source_line": 25,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nMenurut t=5, panjang 6 diperkirakan ...",
+    "answer": "P",
+    "wrong": [
+      "K",
+      "Tidak memiliki keluaran",
+      "Selalu label salah"
+    ],
+    "explanation": "Enam minimal lima sehingga aturan memberi P, tanpa menyatakan apakah acuan dunia nyata kartu itu memang P.",
+    "source_line": 26,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nCalon yang tidak salah pada empat contoh belajar ialah ...",
+    "answer": "Ketiganya: t=3,5,7",
+    "wrong": [
+      "Hanya t=3",
+      "Hanya t=5",
+      "Hanya t=7"
+    ],
+    "explanation": "Semua ambang berada di atas dua dan tidak melebihi tujuh, sehingga memisahkan empat contoh dengan benar.",
+    "source_line": 27,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nUntuk panjang 4, hasil t=3 dan t=7 berturut-turut ialah ...",
+    "answer": "P lalu K",
+    "wrong": [
+      "K lalu P",
+      "P lalu P",
+      "K lalu K"
+    ],
+    "explanation": "Empat mencapai ambang tiga tetapi belum mencapai tujuh; calon yang sama baik pada data belajar dapat berbeda pada masukan baru.",
+    "source_line": 28,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nUntuk panjang 7, ketiga calon memberi ...",
+    "answer": "P",
+    "wrong": [
+      "K",
+      "Dua K dan satu P",
+      "Tiga keluaran yang tidak dapat dihitung"
+    ],
+    "explanation": "Tujuh minimal tiga, lima, maupun tujuh, sehingga seluruh aturan menghasilkan P.",
+    "source_line": 29,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nMengapa data belajar ini belum menentukan satu ambang terbaik yang unik?",
+    "answer": "Semua calon memiliki biaya belajar sama nol tetapi berbeda pada bagian rentang yang belum dicontohkan",
+    "wrong": [
+      "Ambang selalu harus tepat sama dengan satu nilai contoh",
+      "Nilai tengah lima pasti terbukti benar di semua tempat",
+      "Empat contoh tidak dapat dipakai menghitung kesalahan"
+    ],
+    "explanation": "Data menyisakan beberapa aturan yang sama-sama cocok. Pemilihan tambahan perlu dasar yang dijelaskan, bukan klaim bahwa kecocokan sudah menentukan satu kebenaran.",
+    "source_line": 30,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nContoh terverifikasi baru panjang 4 berlabel P ditambahkan. Calon yang kini tetap tanpa salah ialah ...",
+    "answer": "t=3 saja",
+    "wrong": [
+      "t=5 saja",
+      "t=7 saja",
+      "Ketiganya"
+    ],
+    "explanation": "Pada panjang empat, hanya ambang tiga menghasilkan P. Dua calon lainnya memberi K sehingga masing-masing memiliki satu kesalahan baru.",
+    "source_line": 31,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nJika contoh baru panjang 6 justru berlabel K, sementara empat contoh awal tetap, calon yang tanpa salah ialah ...",
+    "answer": "t=7 saja",
+    "wrong": [
+      "t=3 saja",
+      "t=5 saja",
+      "Tidak ada calon"
+    ],
+    "explanation": "Panjang enam berada di bawah ambang tujuh tetapi melewati tiga dan lima. Jadi hanya t tujuh mempertahankan label K pada contoh tambahan itu.",
+    "source_line": 32,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Contoh belajar satu ciri: panjang 1 dan 2 berlabel K; panjang 7 dan 8 berlabel P. Tim memilih salah satu aturan calon: “jika panjang minimal t, beri P; selain itu K”, dengan t hanya boleh 3, 5, atau 7. Biaya belajar dihitung sebagai banyak label yang salah pada empat contoh. Semua nilai adalah bilangan dalam satuan yang sama.\n[GAMBAR: calon-ambang-belajar.png]\n\nPanjang 4 diberi P dan panjang 6 diberi K sekaligus, bersama empat contoh awal. Apa kesimpulannya untuk himpunan calon?",
+    "answer": "Tidak ada calon yang cocok pada semua contoh",
+    "wrong": [
+      "t=3 cocok sempurna",
+      "t=5 cocok sempurna",
+      "t=7 cocok sempurna"
+    ],
+    "explanation": "Ambang tiga menerima empat dan enam sebagai P; ambang tujuh menolak keduanya; lima salah pada kedua contoh baru. Himpunan calon tidak memuat solusi tanpa kesalahan.",
+    "source_line": 33,
+    "testlet": "ambang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nNilai acuan ketika x=2 ialah ...",
+    "answer": "5",
+    "wrong": [
+      "2",
+      "3",
+      "7"
+    ],
+    "explanation": "Pasangan kedua menyatakan x dua dan y lima; posisi dalam pasangan harus dibedakan.",
+    "source_line": 35,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nKeluaran ketiga calon berupa ...",
+    "answer": "Perkiraan nilai numerik y",
+    "wrong": [
+      "Nama kelompok yang tidak berurutan",
+      "Kode warna perangkat",
+      "Daftar seluruh contoh tanpa proses"
+    ],
+    "explanation": "Rumus menghasilkan besaran numerik yang dibandingkan dengan nilai acuan, sesuai tugas perkiraan numerik.",
+    "source_line": 36,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nPerkiraan A untuk x=3 ialah ...",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "9",
+      "5"
+    ],
+    "explanation": "Dua kali tiga ditambah satu menghasilkan tujuh.",
+    "source_line": 37,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nPerkiraan B untuk x=2 ialah ...",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "4",
+      "3"
+    ],
+    "explanation": "Calon B menggunakan tiga kali x, sehingga pada dua hasilnya enam.",
+    "source_line": 38,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nKesalahan mutlak B pada x=2 ialah ...",
+    "answer": "1",
+    "wrong": [
+      "−1",
+      "5",
+      "6"
+    ],
+    "explanation": "Perkiraan enam berbeda satu dari acuan lima. Kesalahan mutlak dinyatakan tanpa tanda negatif.",
+    "source_line": 39,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nCalon yang cocok tepat pada ketiga contoh ialah ...",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "C",
+      "Ketiganya"
+    ],
+    "explanation": "A menghasilkan tiga, lima, tujuh; B dan C tidak cocok pada seluruh tiga pasangan.",
+    "source_line": 40,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nBiaya B pada ketiga contoh ialah ...",
+    "answer": "3",
+    "wrong": [
+      "0",
+      "1",
+      "6"
+    ],
+    "explanation": "B memperkirakan tiga,enam,sembilan dengan kesalahan nol,satu,dua. Jumlahnya tiga.",
+    "source_line": 41,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nBiaya C pada ketiga contoh ialah ...",
+    "answer": "3",
+    "wrong": [
+      "0",
+      "1",
+      "2"
+    ],
+    "explanation": "C menghasilkan tiga,empat,lima, dengan kesalahan nol,satu,dua. Jumlah biaya sama dengan B meskipun arah penyimpangannya berbeda.",
+    "source_line": 42,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nA dipakai memperkirakan x=10. Pernyataan yang tepat ialah ...",
+    "answer": "Rumus memberi 21, tetapi ketepatan di luar rentang contoh belum terbukti",
+    "wrong": [
+      "Rumus memberi 21 sehingga acuan nyata pasti 21",
+      "Rumus tidak dapat dihitung karena x lebih besar dari tiga",
+      "Rumus selalu harus berubah menjadi B pada x besar"
+    ],
+    "explanation": "Menghitung keluaran berbeda dari membuktikan ketepatan pada kondisi baru. Rentang belajar hanya satu sampai tiga pada contoh ini.",
+    "source_line": 43,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi perkiraan memakai satu ciri x. Tiga contoh belajar adalah (1,3),(2,5),(3,7), dengan angka kedua sebagai nilai acuan y. Calon A memakai y=2x+1; B memakai y=3x; C memakai y=x+2. Kesalahan mutlak satu contoh ialah selisih besar antara perkiraan dan acuan tanpa tanda negatif. Biaya calon adalah jumlah kesalahan mutlak ketiga contoh.\n\nB dan C memiliki biaya sama. Apa yang belum dapat disimpulkan?",
+    "answer": "Keduanya memberi perkiraan yang sama pada setiap masukan",
+    "wrong": [
+      "Keduanya berbiaya tiga pada data ini",
+      "Keduanya cocok pada pasangan pertama",
+      "Keduanya memiliki contoh yang meleset"
+    ],
+    "explanation": "Jumlah kesalahan yang sama tidak berarti pola prediksi identik; pada x dua B memberi enam dan C empat.",
+    "source_line": 44,
+    "testlet": "garis"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nJarak q=6 dari contoh panjang 5 ialah ...",
+    "answer": "1",
+    "wrong": [
+      "5",
+      "6",
+      "11"
+    ],
+    "explanation": "Selisih mutlak enam dan lima adalah satu, bukan jumlah kedua nilai.",
+    "source_line": 46,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nLabel contoh panjang 12 ialah ...",
+    "answer": "K",
+    "wrong": [
+      "P",
+      "12",
+      "A0"
+    ],
+    "explanation": "Contoh A12 didefinisikan sebagai panjang dua belas dengan kategori K; angka panjang bukan labelnya.",
+    "source_line": 47,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nTiga tetangga berarti ...",
+    "answer": "Tiga contoh terdekat menurut jarak yang didefinisikan",
+    "wrong": [
+      "Tiga label baru yang dibuat acak",
+      "Tiga kali menyalin contoh pertama",
+      "Semua contoh dengan angka terbesar"
+    ],
+    "explanation": "Pemilihan didasarkan kemiripan yang dioperasionalkan sebagai jarak, kemudian label diputuskan dengan aturan mayoritas.",
+    "source_line": 48,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nPerkiraan satu tetangga untuk q=6 ialah ...",
+    "answer": "P",
+    "wrong": [
+      "K",
+      "Tidak ada karena enam belum pernah muncul",
+      "Selalu label A0"
+    ],
+    "explanation": "Contoh panjang lima paling dekat dengan selisih satu, sehingga labelnya P dipakai.",
+    "source_line": 49,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nTiga contoh terdekat untuk q=6 berurutan ialah ...",
+    "answer": "B5, B9, A2",
+    "wrong": [
+      "B5, A2, B9",
+      "A2, A0, B5",
+      "A12, B9, B5"
+    ],
+    "explanation": "Jaraknya satu ke B5, tiga ke B9, empat ke A2; contoh lain lebih jauh.",
+    "source_line": 50,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nPerkiraan tiga tetangga untuk q=6 ialah ...",
+    "answer": "P",
+    "wrong": [
+      "K",
+      "Tiga kategori sekaligus",
+      "Tidak ada mayoritas"
+    ],
+    "explanation": "Dua dari tiga contoh terdekat berlabel P, satu K, sehingga mayoritas P.",
+    "source_line": 51,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nUntuk q=11, perkiraan satu tetangga dan tiga tetangga berturut-turut ialah ...",
+    "answer": "K lalu P",
+    "wrong": [
+      "P lalu K",
+      "K lalu K",
+      "P lalu P"
+    ],
+    "explanation": "Tetangga terdekat A12 berjarak satu memberi K. Tiga terdekat A12,B9,B5 memiliki dua P sehingga model tiga tetangga memberi P.",
+    "source_line": 52,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nApa yang diperlihatkan perbedaan pada q=11?",
+    "answer": "Pilihan banyak tetangga dapat mengubah keputusan pada data yang sama",
+    "wrong": [
+      "Salah satu aturan pasti dihitung keliru",
+      "Model tiga tetangga selalu benar pada semua kasus",
+      "Model satu tetangga tidak memakai data"
+    ],
+    "explanation": "Dua rancangan memakai aturan keputusan berbeda. Perbedaan keluaran tidak menentukan mana tepat tanpa acuan atau pemeriksaan yang sesuai.",
+    "source_line": 53,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nUntuk q=7, B5 dan B9 sama-sama berjarak dua. Pada model satu tetangga, contoh terpilih ialah ...",
+    "answer": "B5",
+    "wrong": [
+      "B9",
+      "A2",
+      "A12"
+    ],
+    "explanation": "Jarak seri dipecahkan menurut kode alfabetis; B5 mendahului B9. Keduanya kebetulan berlabel P, tetapi aturan memilih contoh tetap jelas.",
+    "source_line": 54,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi pengenal memakai contoh panjang berlabel: A0=(0,K), A2=(2,K), B5=(5,P), B9=(9,P), A12=(12,K). Untuk kartu baru q, jarak adalah selisih mutlak panjang. Model satu tetangga mengambil label contoh terdekat. Jika jarak sama, pilih kode alfabetis terkecil. Model tiga tetangga memilih tiga terdekat lalu mengambil label mayoritas; aturan seri urutan jarak tetap sama.\n\nJika panjang q ditulis dalam sentimeter tetapi contoh dalam meter tanpa konversi, masalahnya ialah ...",
+    "answer": "Jarak angka tidak lagi mewakili perbandingan besaran yang sepadan",
+    "wrong": [
+      "Semua contoh otomatis berubah menjadi K",
+      "Jumlah tetangga otomatis menjadi lima",
+      "Seluruh jarak tetap sama karena kedua satuan berupa panjang"
+    ],
+    "explanation": "Metode kemiripan memerlukan satuan yang selaras. Kesamaan jenis besaran tidak mengizinkan angka bersatuan berbeda langsung dikurangkan.",
+    "source_line": 55,
+    "testlet": "tetangga"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nBanyak pusat awal ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "4",
+      "8"
+    ],
+    "explanation": "Simulasi menetapkan pusat L dan R, dua perwakilan kelompok awal.",
+    "source_line": 57,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nNilai 1 mula-mula masuk ...",
+    "answer": "L",
+    "wrong": [
+      "R",
+      "Keduanya",
+      "Tidak ada kelompok"
+    ],
+    "explanation": "Jarak satu ke L dua adalah satu, sedangkan ke R delapan tujuh; L lebih dekat.",
+    "source_line": 58,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nNomor atau nama kelompok pada simulasi ini ...",
+    "answer": "Membedakan kelompok tanpa otomatis memberi nilai moral",
+    "wrong": [
+      "Selalu berarti peringkat prestasi",
+      "Pasti menunjukkan label benar yang sudah tersedia",
+      "Menentukan harga tiap data"
+    ],
+    "explanation": "L dan R adalah pengenal kelompok; makna seperti baik atau buruk memerlukan dasar lain yang tidak diberikan.",
+    "source_line": 59,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nAnggota R setelah pembagian pertama ialah ...",
+    "answer": "8 dan 9",
+    "wrong": [
+      "1 dan 2",
+      "2 dan 8",
+      "1 dan 9"
+    ],
+    "explanation": "Delapan serta sembilan lebih dekat ke pusat delapan daripada ke pusat dua.",
+    "source_line": 60,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nPusat L yang baru ialah ...",
+    "answer": "1,5",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Anggota L satu dan dua memberi rata-rata satu koma lima.",
+    "source_line": 61,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nPusat R yang baru ialah ...",
+    "answer": "8,5",
+    "wrong": [
+      "8",
+      "9",
+      "17"
+    ],
+    "explanation": "Anggota R delapan dan sembilan dirata-ratakan menjadi delapan koma lima.",
+    "source_line": 62,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nDengan pusat baru, nilai tambahan 5 masuk ...",
+    "answer": "L karena jarak seri dan aturan memilih L",
+    "wrong": [
+      "R karena lima selalu masuk kelompok terbesar",
+      "Keduanya tanpa aturan",
+      "Tidak bisa dihitung meskipun jarak diketahui"
+    ],
+    "explanation": "Jarak lima ke satu koma lima dan delapan koma lima sama tiga koma lima; aturan seri menetapkan L.",
+    "source_line": 63,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nMengapa hasil kelompok dapat berubah jika pusat awal diganti?",
+    "answer": "Pembagian ditentukan jarak terhadap pusat yang dipakai, sehingga awal merupakan bagian proses",
+    "wrong": [
+      "Pusat awal hanya dekorasi yang tidak digunakan",
+      "Setiap pengelompokan selalu menghasilkan kelompok identik",
+      "Data tanpa label tidak dapat dibandingkan jaraknya"
+    ],
+    "explanation": "Proses yang didefinisikan bergantung pada pusat. Perubahan awal dapat mengubah anggota dan pembaruan berikutnya; tidak diklaim selalu berubah pada setiap kasus.",
+    "source_line": 64,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nJika satu kelompok tidak memiliki anggota pada rancangan yang lebih luas, apa yang harus ditambahkan?",
+    "answer": "Aturan menangani pusat kelompok kosong sebelum menghitung rata-ratanya",
+    "wrong": [
+      "Pembagian nol dianggap otomatis sama dengan pusat nol",
+      "Kelompok kosong pasti berarti semua data salah label",
+      "Hapus seluruh data tanpa penjelasan"
+    ],
+    "explanation": "Rata-rata membutuhkan anggota. Kasus yang tidak muncul pada contoh tetap memerlukan definisi bila rancangan diperluas agar perilakunya jelas.",
+    "source_line": 65,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi pengelompokan memiliki data satu dimensi [1,2,8,9]. Dua pusat awal L=2 dan R=8. Setiap nilai masuk pusat terdekat berdasarkan selisih mutlak; jika seri pilih L. Setelah pembagian, pusat baru adalah rata-rata anggota kelompok. Tidak ada label “baik” atau “buruk” sebelumnya. Semua kelompok pada putaran yang dibahas memiliki anggota.\n\nTim menyebut L sebagai “perlu bantuan” hanya karena anggotanya bernilai rendah. Mengapa perlu pemeriksaan tambahan?",
+    "answer": "Makna nilai dan tujuan penggunaan harus mendukung tafsir itu, bukan sekadar posisi kelompok",
+    "wrong": [
+      "Pusat lebih kecil selalu membuktikan kebutuhan manusia yang sama",
+      "Nama kelompok otomatis menjadi label acuan",
+      "Semua kelompok numerik boleh langsung dipakai untuk keputusan apa pun"
+    ],
+    "explanation": "Pengelompokan menunjukkan kemiripan menurut ciri, bukan secara otomatis kategori keputusan yang sah untuk semua konteks.",
+    "source_line": 66,
+    "testlet": "kelompok"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nKetepatan kedua cara pada contoh belajar ialah ...",
+    "answer": "20 dari 20",
+    "wrong": [
+      "10 dari 20",
+      "4 dari 10",
+      "8 dari 10"
+    ],
+    "explanation": "Stimulus menyatakan keduanya tepat pada dua puluh contoh yang sudah digunakan untuk belajar.",
+    "source_line": 68,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nCara yang memberi K untuk ciri baru tanpa aturan lain ialah ...",
+    "answer": "H",
+    "wrong": [
+      "P",
+      "Keduanya selalu",
+      "Tidak ada"
+    ],
+    "explanation": "Perilaku bawaan H untuk ciri yang belum pernah dilihat didefinisikan sebagai K.",
+    "source_line": 69,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nBanyak contoh baru pada uji ialah ...",
+    "answer": "10",
+    "wrong": [
+      "20",
+      "4",
+      "8"
+    ],
+    "explanation": "Sepuluh adalah jumlah kesempatan evaluasi baru, sedangkan empat dan delapan merupakan banyak yang tepat.",
+    "source_line": 70,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nProporsi tepat H pada contoh baru ialah ...",
+    "answer": "40 persen",
+    "wrong": [
+      "4 persen",
+      "20 persen",
+      "80 persen"
+    ],
+    "explanation": "Empat dibagi sepuluh menghasilkan empat puluh persen pada uji ini.",
+    "source_line": 71,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nProporsi tepat P pada contoh baru ialah ...",
+    "answer": "80 persen",
+    "wrong": [
+      "8 persen",
+      "40 persen",
+      "100 persen"
+    ],
+    "explanation": "Delapan dari sepuluh setara delapan puluh persen, berbeda dari hasil belajar yang seratus persen.",
+    "source_line": 72,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nPada uji baru yang tersedia, cara yang lebih banyak tepat ialah ...",
+    "answer": "P",
+    "wrong": [
+      "H",
+      "Keduanya sama",
+      "Tidak dapat dibandingkan karena jumlah uji sama"
+    ],
+    "explanation": "P tepat delapan dibanding H empat dari sepuluh kesempatan yang sama; klaim dibatasi pada uji tersebut.",
+    "source_line": 73,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nApa kelemahan memilih H hanya karena ia sempurna pada data belajar?",
+    "answer": "Kesempurnaan pada contoh yang diingat belum menunjukkan kemampuan pada contoh baru",
+    "wrong": [
+      "H tidak pernah menyimpan satu pun label",
+      "P selalu pasti lebih tepat pada semua lingkungan",
+      "Semua data belajar harus diabaikan"
+    ],
+    "explanation": "Perbedaan uji baru menunjukkan perlunya menilai generalisasi, bukan hanya kecocokan pada yang telah dipakai membentuk model.",
+    "source_line": 74,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nMengapa hasil P 80 persen belum boleh dijadikan jaminan untuk seluruh benda?",
+    "answer": "Ukuran serta cakupan sepuluh contoh membatasi kesimpulan",
+    "wrong": [
+      "Persen delapan puluh tidak dapat dihitung",
+      "Setiap uji terpisah selalu tidak sah",
+      "P pasti salah pada semua contoh di luar sepuluh"
+    ],
+    "explanation": "Hasil relevan memberi bukti terbatas. Kinerja pada variasi lain perlu diuji sesuai tujuan penggunaan, bukan diasumsikan universal.",
+    "source_line": 75,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nTim memperbaiki P berkali-kali berdasarkan sepuluh contoh baru yang sama. Peran kumpulan itu berubah menjadi ...",
+    "answer": "Bahan pemilihan atau penyetelan, sehingga evaluasi akhir perlu data terpisah yang sesuai",
+    "wrong": [
+      "Bukti akhir yang tetap tidak terpengaruh semua penyetelan",
+      "Data yang otomatis tidak memiliki label",
+      "Jaminan ketepatan seratus persen pada semua tempat"
+    ],
+    "explanation": "Penggunaan berulang untuk memilih perbaikan dapat membuat rancangan menyesuaikan kumpulan tersebut. Perlu menjaga pemisahan peran evaluasi akhir.",
+    "source_line": 76,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan dua cara memperkirakan label benda. Cara H menyimpan semua pasangan ciri-label yang pernah dilihat dan mengembalikan label itu bila persis sama; untuk ciri baru ia selalu memberi K. Cara P memakai pola umum dari contoh. Dalam uji belajar keduanya tepat 20 dari 20. Pada 10 contoh baru yang relevan dan terpisah, H tepat 4 dan P tepat 8. Angka ini hanya hasil uji yang disebut.\n\nApakah menghafal selalu salah untuk seluruh kebutuhan program?",
+    "answer": "Tidak; kesesuaiannya bergantung tujuan, tetapi klaim pada ciri baru perlu bukti yang relevan",
+    "wrong": [
+      "Ya, semua penyimpanan pasangan selalu dilarang",
+      "Tidak, sehingga semua sistem hafalan pasti memahami ciri baru",
+      "Ya, karena ketepatan data belajar tidak pernah memiliki arti"
+    ],
+    "explanation": "Penyimpanan bisa memenuhi tugas pencarian tepat tertentu. Masalah muncul ketika keberhasilan itu disamakan dengan kemampuan umum yang belum diuji.",
+    "source_line": 77,
+    "testlet": "hafal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nSkor 30 menghasilkan ...",
+    "answer": "K",
+    "wrong": [
+      "P",
+      "Tinjauan",
+      "Tidak ada aturan"
+    ],
+    "explanation": "Tiga puluh di bawah empat puluh sehingga kebijakan memberi K.",
+    "source_line": 79,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nSkor 60 menghasilkan ...",
+    "answer": "P",
+    "wrong": [
+      "K",
+      "Tinjauan",
+      "Selalu gagal"
+    ],
+    "explanation": "Batas minimal enam puluh termasuk enam puluh, sehingga kategori P dipilih.",
+    "source_line": 80,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nSkor 50 menghasilkan ...",
+    "answer": "Tinjauan",
+    "wrong": [
+      "K",
+      "P",
+      "Nilai acuan pasti 50"
+    ],
+    "explanation": "Lima puluh berada di rentang empat puluh sampai lima puluh sembilan yang memerlukan tinjauan.",
+    "source_line": 81,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nSkor tepat 40 diperlakukan sebagai ...",
+    "answer": "Tinjauan",
+    "wrong": [
+      "K",
+      "P",
+      "Kesalahan input"
+    ],
+    "explanation": "K hanya untuk di bawah empat puluh. Nilai empat puluh sudah masuk rentang tinjauan.",
+    "source_line": 82,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nPada skor [20,39,40,59,60,90], banyak yang ditinjau ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Hanya empat puluh dan lima puluh sembilan berada pada rentang tinjauan; dua rendah K dan dua tinggi P.",
+    "source_line": 83,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nMengapa skor 90 tidak boleh langsung disebut peluang benar 90 persen?",
+    "answer": "Makna peluang terkalibrasi belum diberikan atau dibuktikan",
+    "wrong": [
+      "Skor besar selalu berarti keluaran salah",
+      "Semua skor 0–100 selalu persen kebenaran",
+      "Angka skor tidak dapat dipakai kebijakan apa pun"
+    ],
+    "explanation": "Rentang numerik saja tidak menetapkan makna statistik. Kebijakan dapat memakai skor tanpa menganggapnya jaminan persentase benar.",
+    "source_line": 84,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nJika batas P dinaikkan dari 60 menjadi 70 sementara K tetap di bawah 40, skor yang berubah dari P ke tinjauan ialah ...",
+    "answer": "60 sampai 69",
+    "wrong": [
+      "40 sampai 59",
+      "70 sampai 100",
+      "0 sampai 39"
+    ],
+    "explanation": "Rentang enam puluh hingga enam puluh sembilan semula P, tetapi tidak lagi memenuhi batas baru dan kini masuk tinjauan yang diperluas.",
+    "source_line": 85,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nPerubahan batas kebijakan tanpa mengubah model berarti ...",
+    "answer": "Skor model dapat tetap sama meski keputusan akhir beberapa contoh berubah",
+    "wrong": [
+      "Seluruh parameter model pasti sudah dilatih ulang",
+      "Semua skor otomatis bertambah sepuluh",
+      "Label acuan lama harus diganti mengikuti keputusan"
+    ],
+    "explanation": "Lapisan keputusan memakai skor sebagai masukan. Mengubah batas tidak dengan sendirinya mengubah cara model menghasilkan skor.",
+    "source_line": 86,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nMengapa mengirim kasus ragu untuk tinjauan belum menjamin keputusan akhir benar?",
+    "answer": "Tinjauan tetap memerlukan informasi, prosedur, dan mutu pemeriksaan",
+    "wrong": [
+      "Semua petugas pasti selalu keliru",
+      "Kasus ditinjau otomatis menjadi label P",
+      "Kebijakan angka tidak dapat dipakai bersama petugas"
+    ],
+    "explanation": "Pelibatan petugas adalah mekanisme proses, bukan jaminan tanpa batas. Mutu langkah lanjutan juga perlu dinilai.",
+    "source_line": 87,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem pengenal menghasilkan skor bilangan bulat 0–100. Kebijakan latihan: skor di bawah 40 memberi K; skor minimal 60 memberi P; skor 40 sampai 59 dikirim untuk tinjauan petugas. Skor tidak dinyatakan sebagai peluang terkalibrasi bahwa keluaran benar. Model dan kebijakan keputusan dicatat terpisah.\n\nPemilihan rentang tinjauan perlu mempertimbangkan ...",
+    "answer": "Tujuan, konsekuensi kesalahan, kapasitas petugas, dan bukti kinerja",
+    "wrong": [
+      "Hanya membuat jumlah kategori sama banyak",
+      "Hanya skor terbesar pada satu contoh",
+      "Keinginan agar grafik selalu seratus persen"
+    ],
+    "explanation": "Kebijakan merupakan keputusan penggunaan yang perlu didukung konteks serta bukti, bukan semata bentuk distribusi skor.",
+    "source_line": 88,
+    "testlet": "tinjau"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nCiri yang sesuai sasaran sesungguhnya ialah ...",
+    "answer": "Bentuk kartu",
+    "wrong": [
+      "Warna latar saja",
+      "Nama berkas",
+      "Nomor kamera saja"
+    ],
+    "explanation": "Tujuan membedakan lingkaran dan persegi tidak ditentukan oleh warna latarnya.",
+    "source_line": 90,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nKombinasi yang belum dicontohkan ialah ...",
+    "answer": "Lingkaran berlatar merah",
+    "wrong": [
+      "Lingkaran berlatar biru",
+      "Persegi berlatar merah",
+      "Seluruh kartu yang memiliki bentuk"
+    ],
+    "explanation": "Dua kombinasi baru belum ada; di antara opsi yang disebut hanya lingkaran merah merupakan salah satunya.",
+    "source_line": 91,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nMengapa kedua calon tepat pada data awal?",
+    "answer": "Bentuk dan warna latar selalu berpasangan dengan label yang sama pada contoh itu",
+    "wrong": [
+      "Kedua ciri pasti memiliki makna sama di semua tempat",
+      "Latar otomatis menentukan bentuk fisik",
+      "Tidak ada data yang memiliki label"
+    ],
+    "explanation": "Keterkaitan pada sampel membuat aturan berbeda dapat tampak sama tepat meskipun sasaran penggunaannya berbeda.",
+    "source_line": 92,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nUji yang langsung membedakan dua calon ialah ...",
+    "answer": "Lingkaran berlatar merah dengan label bentuk terverifikasi",
+    "wrong": [
+      "Salinan lingkaran biru yang sama",
+      "Persegi merah lain tanpa variasi latar",
+      "Nama berkas baru untuk gambar lama"
+    ],
+    "explanation": "Bentuk lingkaran memberi A menurut tujuan, sedangkan calon berbasis merah akan cenderung B sesuai aturan awalnya; contoh memisahkan petunjuk yang semula beriringan.",
+    "source_line": 93,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nMenambah banyak contoh dengan pasangan bentuk-latar lama saja ...",
+    "answer": "Belum mengisi kombinasi yang hilang",
+    "wrong": [
+      "Pasti memisahkan kedua aturan",
+      "Mengubah sasaran menjadi warna tanpa keputusan",
+      "Menjamin semua latar baru tercakup"
+    ],
+    "explanation": "Ukuran bertambah tidak otomatis menciptakan variasi yang diperlukan untuk membedakan hipotesis.",
+    "source_line": 94,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nJika calon warna memberi B pada lingkaran merah, terhadap tujuan bentuk hasilnya ...",
+    "answer": "Tidak sesuai label A yang dibutuhkan",
+    "wrong": [
+      "Sesuai karena latar merah lebih penting secara otomatis",
+      "Tidak dapat ditentukan meskipun bentuk dan tujuan jelas",
+      "Harus mengubah bentuk kartu menjadi persegi"
+    ],
+    "explanation": "Sasaran dinyatakan bentuk, sehingga lingkaran tetap A walaupun warna latarnya berbeda dari contoh awal.",
+    "source_line": 95,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nApa yang dapat disimpulkan dari dua calon yang sama-sama cocok pada data awal?",
+    "answer": "Kecocokan belajar belum mengidentifikasi ciri yang benar-benar sesuai tujuan",
+    "wrong": [
+      "Kedua ciri pasti dapat dipertukarkan di semua kondisi",
+      "Warna sudah terbukti menyebabkan bentuk",
+      "Tidak ada cara merancang pemeriksaan lanjutan"
+    ],
+    "explanation": "Beberapa pola dapat menjelaskan sampel yang sama. Variasi relevan dan acuan sasaran diperlukan untuk menilai generalisasi.",
+    "source_line": 96,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nSetelah satu lingkaran merah berhasil, mengapa persegi biru masih layak diuji?",
+    "answer": "Kombinasi lain yang hilang menguji apakah ketergantungan pada latar benar-benar berkurang",
+    "wrong": [
+      "Satu contoh baru otomatis membuktikan seluruh kombinasi",
+      "Persegi tidak termasuk tujuan sistem",
+      "Semua contoh dengan warna biru pasti A"
+    ],
+    "explanation": "Satu keberhasilan tidak menjamin pola untuk kombinasi lain. Uji diarahkan pada variasi yang belum tercakup.",
+    "source_line": 97,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nTim menghapus kolom latar dari tabel tetapi foto masih memuat latar. Mengapa petunjuk latar belum tentu hilang?",
+    "answer": "Informasi warna tetap dapat berada pada masukan gambar",
+    "wrong": [
+      "Nama kolom selalu menentukan seluruh informasi piksel",
+      "Semua foto tanpa kolom latar otomatis hanya berisi bentuk",
+      "Hapus tabel membuat model pasti tidak dapat membaca gambar"
+    ],
+    "explanation": "Menghilangkan satu metadata tidak sama dengan menghapus ciri pada representasi lain yang tetap dipakai sistem.",
+    "source_line": 98,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Contoh kartu belajar: semua lingkaran berlatar biru diberi label A dan semua persegi berlatar merah diberi label B. Belum ada lingkaran berlatar merah atau persegi berlatar biru. Tujuan sistem sesungguhnya membedakan bentuk lingkaran dari persegi, terlepas dari latar. Dua calon memakai bentuk saja atau warna latar saja; keduanya tepat pada contoh yang tersedia.\n\nPerbaikan data yang lebih relevan ialah ...",
+    "answer": "Tambahkan variasi bentuk-latar yang sesuai penggunaan dan uji terpisah menurut kombinasi",
+    "wrong": [
+      "Ulangi hanya pasangan lama lebih banyak lalu klaim seluruh variasi lengkap",
+      "Ganti nama label agar model warna terlihat benar",
+      "Pilih calon dari hasil satu gambar tanpa mengetahui acuan bentuk"
+    ],
+    "explanation": "Rancangan data perlu membantu membedakan ciri sasaran dari hubungan kebetulan, kemudian dibuktikan pada contoh yang relevan dan terpisah.",
+    "source_line": 99,
+    "testlet": "cirisemu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nBatas keputusan v1 ialah ...",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "2"
+    ],
+    "explanation": "Versi awal menggunakan ambang lima; perubahan menjadi empat baru terjadi pada v2.",
+    "source_line": 101,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nMasukan 4 pada v1 menghasilkan ...",
+    "answer": "K",
+    "wrong": [
+      "P",
+      "Tidak ada keluaran",
+      "Versi baru otomatis"
+    ],
+    "explanation": "Empat kurang dari lima, sehingga aturan awal memberi K meskipun kemudian ada koreksi acuan.",
+    "source_line": 102,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nBatas keputusan v2 ialah ...",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "0"
+    ],
+    "explanation": "Versi kedua didefinisikan menggunakan minimal empat sebagai batas P.",
+    "source_line": 103,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nPada masukan [4,6], keluaran v2 ialah ...",
+    "answer": "P,P",
+    "wrong": [
+      "K,P",
+      "P,K",
+      "K,K"
+    ],
+    "explanation": "Keduanya minimal empat sehingga v2 mengelompokkan kedua nilai sebagai P.",
+    "source_line": 104,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nNilai yang berubah kategori antara kedua versi di antara [3,4,5,6] ialah ...",
+    "answer": "4 saja",
+    "wrong": [
+      "3 saja",
+      "5 dan 6",
+      "Semua nilai"
+    ],
+    "explanation": "Tiga tetap K; lima serta enam tetap P; hanya empat melewati batas baru tetapi belum melewati batas lama.",
+    "source_line": 105,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nMengapa v1 tetap disimpan?",
+    "answer": "Untuk menelusuri hasil lama dan membandingkan perilaku versi",
+    "wrong": [
+      "Agar semua pengguna harus selalu memakai v1",
+      "Karena model tidak pernah boleh berubah",
+      "Agar label koreksi dihapus"
+    ],
+    "explanation": "Riwayat membantu menjelaskan hasil pada waktu berbeda dan mengevaluasi perubahan tanpa menyamarkan sumber keputusan lama.",
+    "source_line": 106,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nSatu koreksi 4 menjadi P belum membuktikan v2 lebih baik pada semua contoh karena ...",
+    "answer": "Perubahan batas dapat memengaruhi contoh lain yang perlu diperiksa",
+    "wrong": [
+      "Batas empat pasti selalu lebih buruk",
+      "Semua koreksi petugas harus diabaikan",
+      "Keluaran dua versi tidak pernah dapat dibandingkan"
+    ],
+    "explanation": "Perbaikan pada satu kasus tidak otomatis menjamin dampak pada seluruh cakupan. Pemeriksaan regresi dan data relevan tetap diperlukan.",
+    "source_line": 107,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nKumpulan baru menunjukkan nilai 4 lain berlabel K dengan ciri masukan identik. Apa yang perlu ditinjau?",
+    "answer": "Mutu label, kelengkapan ciri, dan kemungkinan satu ciri belum cukup membedakan kondisi",
+    "wrong": [
+      "Ubah semua label K menjadi P tanpa pemeriksaan",
+      "Anggap satu ambang pasti memisahkan kedua kasus identik dengan hasil berbeda",
+      "Hapus kedua catatan tanpa jejak"
+    ],
+    "explanation": "Konflik dapat berasal dari acuan atau informasi yang belum memadai. Aturan deterministik satu ciri tidak dapat memberi dua kategori untuk masukan identik tanpa pembeda tambahan.",
+    "source_line": 108,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nSetelah v2 aktif, laporan lama dari v1 tetap dibaca sebagai hasil saat itu. Informasi penting ialah ...",
+    "answer": "Versi model dan waktu keputusan",
+    "wrong": [
+      "Hanya warna judul laporan",
+      "Hanya jumlah total pengguna",
+      "Nama perangkat yang tidak terkait versi"
+    ],
+    "explanation": "Penelusuran keputusan memerlukan tahu model yang berlaku, agar perbedaan hasil tidak disalahartikan sebagai data yang berubah diam-diam.",
+    "source_line": 109,
+    "testlet": "pembaruan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model v1 memakai aturan “nilai minimal 5 menjadi P, selain itu K”. Dalam pemakaian, masukan [4,6] menghasilkan K,P. Petugas memberi koreksi terverifikasi bahwa 4 seharusnya P. Proses pembaruan kemudian memilih v2 dengan batas minimal 4. Model baru diaktifkan hanya setelah pemeriksaan yang ditetapkan. Riwayat v1 tetap disimpan.\n\nPernyataan yang paling tepat tentang koreksi dan pembaruan ialah ...",
+    "answer": "Koreksi yang terverifikasi dapat menjadi bahan belajar; perubahan model tetap memerlukan proses dan evaluasi",
+    "wrong": [
+      "Setiap koreksi langsung menjamin model sempurna",
+      "Sekali model diperbarui tidak perlu pengamatan lagi",
+      "Semua keluaran lama harus ditulis ulang seolah berasal dari v2"
+    ],
+    "explanation": "Pembelajaran dan pengelolaan versi menghubungkan data baru dengan perubahan yang dapat diperiksa, bukan jaminan bebas salah atau penghapusan riwayat.",
+    "source_line": 110,
+    "testlet": "pembaruan"
+  }
+]

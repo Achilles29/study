@@ -1,0 +1,2630 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 3 cm mempunyai keliling kπ cm. Berapa k?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Keliling 2πr; koefisien π adalah 2r.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "circumference",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "keliling-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 3 cm mempunyai luas kπ cm². Berapa k?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Luas πr²; angka yang diminta adalah kuadrat jari-jari.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "area",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "luas-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 3 cm dan tinggi 4 cm mempunyai volume kπ cm³. Berapa k?\n\n[GAMBAR: cylinder.png]",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Volume tabung πr²h; kalikan kuadrat jari-jari dengan tinggi.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "volume",
+      "r": 3,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-volume-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    },
+    "new_images": {
+      "cylinder.png": "/www/wwwroot/study/scripts/smp_quality_g9_20261201/images/tabung.png"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 2 cm dan tinggi 3 cm memiliki luas selimut kπ cm². Berapa k?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Selimut 2πrh tidak mencakup alas dan tutup.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "lateral",
+      "r": 2,
+      "h": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "selimut-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bola berjari-jari 3 cm mempunyai luas permukaan kπ cm². Gunakan L=4πr². Berapa k?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Masukkan jari-jari ke rumus yang diberikan; jangan memakai rumus volume.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "area",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Diameter lingkaran 6 cm. Berapa jari-jarinya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jari-jari setengah diameter, bukan dua kali diameter.",
+    "certificate": {
+      "kind": "division",
+      "a": 6,
+      "b": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "diameter-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 4 cm mempunyai keliling kπ cm. Berapa k?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Keliling 2πr; koefisien π adalah 2r.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "circumference",
+      "r": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "keliling-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 4 cm mempunyai luas kπ cm². Berapa k?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Luas πr²; angka yang diminta adalah kuadrat jari-jari.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "area",
+      "r": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "luas-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 4 cm dan tinggi 4 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "64",
+    "wrong": [
+      "65",
+      "63",
+      "66"
+    ],
+    "explanation": "Volume tabung πr²h; kalikan kuadrat jari-jari dengan tinggi.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "volume",
+      "r": 4,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-volume-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 2 cm dan tinggi 4 cm memiliki luas selimut kπ cm². Berapa k?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Selimut 2πrh tidak mencakup alas dan tutup.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "lateral",
+      "r": 2,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "selimut-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bola berjari-jari 4 cm mempunyai luas permukaan kπ cm². Gunakan L=4πr². Berapa k?",
+    "answer": "64",
+    "wrong": [
+      "65",
+      "63",
+      "66"
+    ],
+    "explanation": "Masukkan jari-jari ke rumus yang diberikan; jangan memakai rumus volume.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "area",
+      "r": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Diameter lingkaran 8 cm. Berapa jari-jarinya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jari-jari setengah diameter, bukan dua kali diameter.",
+    "certificate": {
+      "kind": "division",
+      "a": 8,
+      "b": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "diameter-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 5 cm mempunyai keliling kπ cm. Berapa k?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Keliling 2πr; koefisien π adalah 2r.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "circumference",
+      "r": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "keliling-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 5 cm mempunyai luas kπ cm². Berapa k?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Luas πr²; angka yang diminta adalah kuadrat jari-jari.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "area",
+      "r": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "luas-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 5 cm dan tinggi 4 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Volume tabung πr²h; kalikan kuadrat jari-jari dengan tinggi.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "volume",
+      "r": 5,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-volume-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 2 cm dan tinggi 5 cm memiliki luas selimut kπ cm². Berapa k?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Selimut 2πrh tidak mencakup alas dan tutup.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "lateral",
+      "r": 2,
+      "h": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "selimut-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bola berjari-jari 5 cm mempunyai luas permukaan kπ cm². Gunakan L=4πr². Berapa k?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Masukkan jari-jari ke rumus yang diberikan; jangan memakai rumus volume.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "area",
+      "r": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Diameter lingkaran 10 cm. Berapa jari-jarinya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Jari-jari setengah diameter, bukan dua kali diameter.",
+    "certificate": {
+      "kind": "division",
+      "a": 10,
+      "b": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "diameter-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 6 cm mempunyai keliling kπ cm. Berapa k?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Keliling 2πr; koefisien π adalah 2r.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "circumference",
+      "r": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "keliling-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 6 cm mempunyai luas kπ cm². Berapa k?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Luas πr²; angka yang diminta adalah kuadrat jari-jari.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "area",
+      "r": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "luas-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 6 cm dan tinggi 4 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "144",
+    "wrong": [
+      "145",
+      "143",
+      "146"
+    ],
+    "explanation": "Volume tabung πr²h; kalikan kuadrat jari-jari dengan tinggi.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "volume",
+      "r": 6,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-volume-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 2 cm dan tinggi 6 cm memiliki luas selimut kπ cm². Berapa k?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Selimut 2πrh tidak mencakup alas dan tutup.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "lateral",
+      "r": 2,
+      "h": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "selimut-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bola berjari-jari 6 cm mempunyai luas permukaan kπ cm². Gunakan L=4πr². Berapa k?",
+    "answer": "144",
+    "wrong": [
+      "145",
+      "143",
+      "146"
+    ],
+    "explanation": "Masukkan jari-jari ke rumus yang diberikan; jangan memakai rumus volume.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "area",
+      "r": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Diameter lingkaran 12 cm. Berapa jari-jarinya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jari-jari setengah diameter, bukan dua kali diameter.",
+    "certificate": {
+      "kind": "division",
+      "a": 12,
+      "b": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "diameter-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 7 cm mempunyai keliling kπ cm. Berapa k?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Keliling 2πr; koefisien π adalah 2r.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "circumference",
+      "r": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "keliling-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lingkaran berjari-jari 7 cm mempunyai luas kπ cm². Berapa k?",
+    "answer": "49",
+    "wrong": [
+      "50",
+      "48",
+      "51"
+    ],
+    "explanation": "Luas πr²; angka yang diminta adalah kuadrat jari-jari.",
+    "certificate": {
+      "kind": "circle_coefficient",
+      "measure": "area",
+      "r": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "luas-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 7 cm dan tinggi 4 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "196",
+    "wrong": [
+      "197",
+      "195",
+      "198"
+    ],
+    "explanation": "Volume tabung πr²h; kalikan kuadrat jari-jari dengan tinggi.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "volume",
+      "r": 7,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-volume-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabung berjari-jari 2 cm dan tinggi 7 cm memiliki luas selimut kπ cm². Berapa k?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Selimut 2πrh tidak mencakup alas dan tutup.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "lateral",
+      "r": 2,
+      "h": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "selimut-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bola berjari-jari 7 cm mempunyai luas permukaan kπ cm². Gunakan L=4πr². Berapa k?",
+    "answer": "196",
+    "wrong": [
+      "197",
+      "195",
+      "198"
+    ],
+    "explanation": "Masukkan jari-jari ke rumus yang diberikan; jangan memakai rumus volume.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "area",
+      "r": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Diameter lingkaran 14 cm. Berapa jari-jarinya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jari-jari setengah diameter, bukan dua kali diameter.",
+    "certificate": {
+      "kind": "division",
+      "a": 14,
+      "b": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "diameter-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kerucut berjari-jari 3 cm dan tinggi 6 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Volume kerucut sepertiga πr²h; tinggi tegak berbeda dari garis pelukis.",
+    "certificate": {
+      "kind": "cone_volume_coefficient",
+      "r": 3,
+      "h": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung tertutup berjari-jari 3 cm dan tinggi 5 cm mempunyai luas total kπ cm². Berapa k?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Jumlahkan dua alas 2πr² dan selimut 2πrh.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "total",
+      "r": 3,
+      "h": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-total-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 90° pada lingkaran berjari-jari 6 cm mempunyai panjang busur kπ cm. Berapa k?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Busur seperempat keliling: 90/360×2π×2a=aπ.",
+    "certificate": {
+      "kind": "arc_coefficient",
+      "r": 6,
+      "angle": 90
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "busur-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 120° berjari-jari 9 cm memiliki luas kπ cm². Berapa k?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Luas juring sepertiga luas lingkaran berjari-jari 3a.",
+    "certificate": {
+      "kind": "sector_coefficient",
+      "r": 9,
+      "angle": 120
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bola berjari-jari 3 cm mempunyai volume kπ cm³. Berapa k? Gunakan V=4πr³/3; dalam varian ini benda ditempatkan di kotak sisi 9 cm.",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Volume bergantung jari-jari bola, bukan ukuran kotak selama tidak menanyakan ruang sisa.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "volume",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-volume-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung berjari-jari 3 cm mempunyai volume 63π cm³. Berapa tingginya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Bagi volume dengan luas alas πa²; faktor π dan a² saling menghilangkan.",
+    "certificate": {
+      "kind": "division",
+      "a": 63,
+      "b": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tinggi-tabung-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kerucut berjari-jari 4 cm dan tinggi 6 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Volume kerucut sepertiga πr²h; tinggi tegak berbeda dari garis pelukis.",
+    "certificate": {
+      "kind": "cone_volume_coefficient",
+      "r": 4,
+      "h": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung tertutup berjari-jari 4 cm dan tinggi 5 cm mempunyai luas total kπ cm². Berapa k?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Jumlahkan dua alas 2πr² dan selimut 2πrh.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "total",
+      "r": 4,
+      "h": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-total-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 90° pada lingkaran berjari-jari 8 cm mempunyai panjang busur kπ cm. Berapa k?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Busur seperempat keliling: 90/360×2π×2a=aπ.",
+    "certificate": {
+      "kind": "arc_coefficient",
+      "r": 8,
+      "angle": 90
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "busur-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 120° berjari-jari 12 cm memiliki luas kπ cm². Berapa k?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Luas juring sepertiga luas lingkaran berjari-jari 3a.",
+    "certificate": {
+      "kind": "sector_coefficient",
+      "r": 12,
+      "angle": 120
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bola berjari-jari 3 cm mempunyai volume kπ cm³. Berapa k? Gunakan V=4πr³/3; dalam varian ini benda ditempatkan di kotak sisi 10 cm.",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Volume bergantung jari-jari bola, bukan ukuran kotak selama tidak menanyakan ruang sisa.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "volume",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-volume-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung berjari-jari 4 cm mempunyai volume 112π cm³. Berapa tingginya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Bagi volume dengan luas alas πa²; faktor π dan a² saling menghilangkan.",
+    "certificate": {
+      "kind": "division",
+      "a": 112,
+      "b": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tinggi-tabung-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kerucut berjari-jari 5 cm dan tinggi 6 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Volume kerucut sepertiga πr²h; tinggi tegak berbeda dari garis pelukis.",
+    "certificate": {
+      "kind": "cone_volume_coefficient",
+      "r": 5,
+      "h": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung tertutup berjari-jari 5 cm dan tinggi 5 cm mempunyai luas total kπ cm². Berapa k?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Jumlahkan dua alas 2πr² dan selimut 2πrh.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "total",
+      "r": 5,
+      "h": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-total-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 90° pada lingkaran berjari-jari 10 cm mempunyai panjang busur kπ cm. Berapa k?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Busur seperempat keliling: 90/360×2π×2a=aπ.",
+    "certificate": {
+      "kind": "arc_coefficient",
+      "r": 10,
+      "angle": 90
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "busur-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 120° berjari-jari 15 cm memiliki luas kπ cm². Berapa k?",
+    "answer": "75",
+    "wrong": [
+      "76",
+      "74",
+      "77"
+    ],
+    "explanation": "Luas juring sepertiga luas lingkaran berjari-jari 3a.",
+    "certificate": {
+      "kind": "sector_coefficient",
+      "r": 15,
+      "angle": 120
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bola berjari-jari 3 cm mempunyai volume kπ cm³. Berapa k? Gunakan V=4πr³/3; dalam varian ini benda ditempatkan di kotak sisi 11 cm.",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Volume bergantung jari-jari bola, bukan ukuran kotak selama tidak menanyakan ruang sisa.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "volume",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-volume-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung berjari-jari 5 cm mempunyai volume 175π cm³. Berapa tingginya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Bagi volume dengan luas alas πa²; faktor π dan a² saling menghilangkan.",
+    "certificate": {
+      "kind": "division",
+      "a": 175,
+      "b": 25
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tinggi-tabung-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kerucut berjari-jari 6 cm dan tinggi 6 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Volume kerucut sepertiga πr²h; tinggi tegak berbeda dari garis pelukis.",
+    "certificate": {
+      "kind": "cone_volume_coefficient",
+      "r": 6,
+      "h": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung tertutup berjari-jari 6 cm dan tinggi 5 cm mempunyai luas total kπ cm². Berapa k?",
+    "answer": "132",
+    "wrong": [
+      "133",
+      "131",
+      "134"
+    ],
+    "explanation": "Jumlahkan dua alas 2πr² dan selimut 2πrh.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "total",
+      "r": 6,
+      "h": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-total-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 90° pada lingkaran berjari-jari 12 cm mempunyai panjang busur kπ cm. Berapa k?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Busur seperempat keliling: 90/360×2π×2a=aπ.",
+    "certificate": {
+      "kind": "arc_coefficient",
+      "r": 12,
+      "angle": 90
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "busur-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 120° berjari-jari 18 cm memiliki luas kπ cm². Berapa k?",
+    "answer": "108",
+    "wrong": [
+      "109",
+      "107",
+      "110"
+    ],
+    "explanation": "Luas juring sepertiga luas lingkaran berjari-jari 3a.",
+    "certificate": {
+      "kind": "sector_coefficient",
+      "r": 18,
+      "angle": 120
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bola berjari-jari 3 cm mempunyai volume kπ cm³. Berapa k? Gunakan V=4πr³/3; dalam varian ini benda ditempatkan di kotak sisi 12 cm.",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Volume bergantung jari-jari bola, bukan ukuran kotak selama tidak menanyakan ruang sisa.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "volume",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-volume-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung berjari-jari 6 cm mempunyai volume 252π cm³. Berapa tingginya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Bagi volume dengan luas alas πa²; faktor π dan a² saling menghilangkan.",
+    "certificate": {
+      "kind": "division",
+      "a": 252,
+      "b": 36
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tinggi-tabung-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kerucut berjari-jari 7 cm dan tinggi 6 cm mempunyai volume kπ cm³. Berapa k?",
+    "answer": "98",
+    "wrong": [
+      "99",
+      "97",
+      "100"
+    ],
+    "explanation": "Volume kerucut sepertiga πr²h; tinggi tegak berbeda dari garis pelukis.",
+    "certificate": {
+      "kind": "cone_volume_coefficient",
+      "r": 7,
+      "h": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung tertutup berjari-jari 7 cm dan tinggi 5 cm mempunyai luas total kπ cm². Berapa k?",
+    "answer": "168",
+    "wrong": [
+      "169",
+      "167",
+      "170"
+    ],
+    "explanation": "Jumlahkan dua alas 2πr² dan selimut 2πrh.",
+    "certificate": {
+      "kind": "cylinder_coefficient",
+      "measure": "total",
+      "r": 7,
+      "h": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tabung-total-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 90° pada lingkaran berjari-jari 14 cm mempunyai panjang busur kπ cm. Berapa k?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Busur seperempat keliling: 90/360×2π×2a=aπ.",
+    "certificate": {
+      "kind": "arc_coefficient",
+      "r": 14,
+      "angle": 90
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "busur-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Juring 120° berjari-jari 21 cm memiliki luas kπ cm². Berapa k?",
+    "answer": "147",
+    "wrong": [
+      "148",
+      "146",
+      "149"
+    ],
+    "explanation": "Luas juring sepertiga luas lingkaran berjari-jari 3a.",
+    "certificate": {
+      "kind": "sector_coefficient",
+      "r": 21,
+      "angle": 120
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bola berjari-jari 3 cm mempunyai volume kπ cm³. Berapa k? Gunakan V=4πr³/3; dalam varian ini benda ditempatkan di kotak sisi 13 cm.",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Volume bergantung jari-jari bola, bukan ukuran kotak selama tidak menanyakan ruang sisa.",
+    "certificate": {
+      "kind": "sphere_coefficient",
+      "measure": "volume",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "bola-volume-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabung berjari-jari 7 cm mempunyai volume 343π cm³. Berapa tingginya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Bagi volume dengan luas alas πa²; faktor π dan a² saling menghilangkan.",
+    "certificate": {
+      "kind": "division",
+      "a": 343,
+      "b": 49
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "tinggi-tabung-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung luar berjari-jari 4 cm dan tinggi 4 cm diberi rongga silinder tembus berjari-jari 3 cm. Volume bahan kπ cm³. Berapa k?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Kurangi dua volume dengan tinggi sama: 4((a+1)²−a²)π. Ini volume bahan, bukan luas permukaan dalam.",
+    "certificate": {
+      "kind": "hollow_cylinder_coefficient",
+      "outer": 4,
+      "inner": 3,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rongga-tabung-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah bola berjari-jari 3 cm ditutup bidang lingkaran alas. Luas total kπ cm². Berapa k?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Permukaan lengkung setengah bola 2πr² ditambah alas πr² memberi 3πr².",
+    "certificate": {
+      "kind": "hemisphere_closed_coefficient",
+      "r": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "hemisfer-tertutup-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung tinggi 4 cm dan kerucut tinggi 3 cm mempunyai jari-jari sama 3 cm, digabung pada satu alas penuh. Volume gabungan kπ cm³. Berapa k?",
+    "answer": "45",
+    "wrong": [
+      "46",
+      "44",
+      "47"
+    ],
+    "explanation": "Volume tabung 4a²π dan kerucut a²π. Karena tidak tumpang tindih isi, jumlahnya 5a²π.",
+    "certificate": {
+      "kind": "cylinder_cone_volume",
+      "r": 3,
+      "cylinder_h": 4,
+      "cone_h": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "gabung-kerucut-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kerucut mempunyai jari-jari 9 cm dan tinggi 12 cm. Luas selimut kπ cm². Berapa k?",
+    "answer": "135",
+    "wrong": [
+      "136",
+      "134",
+      "137"
+    ],
+    "explanation": "Garis pelukis √((3a)²+(4a)²)=5a. Selimut πrs=15a²π; tinggi bukan garis pelukis.",
+    "certificate": {
+      "kind": "cone_lateral_coefficient",
+      "r": 9,
+      "h": 12
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-selimut-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bola berjari-jari 3 cm diperbesar sehingga jari-jari tiga kali semula. Berapa rasio volume baru terhadap volume lama?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Volume berskala pangkat tiga rasio panjang; 3³=27, bukan 9.",
+    "certificate": {
+      "kind": "power",
+      "a": 3,
+      "exponent": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "faktor-volume-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bola berjari-jari 3 cm tercelup penuh dalam tabung berjari-jari 6 cm, tanpa tumpah. Berapa kenaikan tinggi air dalam cm?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Volume bola 36π. Kenaikan tinggi sama dengan volume itu dibagi luas alas π(a+3)².",
+    "certificate": {
+      "kind": "sphere_cylinder_rise",
+      "sphere_r": 3,
+      "cylinder_r": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "air-bola-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Juring 90° berjari-jari 6 cm memiliki keliling berupa dua radius ditambah busur. Jika π=22/7, berapa kelilingnya dalam cm?",
+    "answer": "150/7",
+    "wrong": [
+      "157/7",
+      "143/7",
+      "164/7"
+    ],
+    "explanation": "Dua radius berjumlah 4a dan busur seperempat keliling aπ. Keliling juring tidak sama dengan panjang busur saja.",
+    "certificate": {
+      "kind": "sector_perimeter",
+      "r": 6,
+      "angle": 90,
+      "pi": "22/7"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-keliling-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua tabung bervolume sama. Jari-jari A dua kali B; tinggi A=3 cm. Berapa tinggi B?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Luas alas A empat kali B. Agar volume sama, tinggi B empat kali A.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rasio-tinggi-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung luar berjari-jari 5 cm dan tinggi 4 cm diberi rongga silinder tembus berjari-jari 4 cm. Volume bahan kπ cm³. Berapa k?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Kurangi dua volume dengan tinggi sama: 4((a+1)²−a²)π. Ini volume bahan, bukan luas permukaan dalam.",
+    "certificate": {
+      "kind": "hollow_cylinder_coefficient",
+      "outer": 5,
+      "inner": 4,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rongga-tabung-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah bola berjari-jari 4 cm ditutup bidang lingkaran alas. Luas total kπ cm². Berapa k?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Permukaan lengkung setengah bola 2πr² ditambah alas πr² memberi 3πr².",
+    "certificate": {
+      "kind": "hemisphere_closed_coefficient",
+      "r": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "hemisfer-tertutup-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung tinggi 4 cm dan kerucut tinggi 3 cm mempunyai jari-jari sama 4 cm, digabung pada satu alas penuh. Volume gabungan kπ cm³. Berapa k?",
+    "answer": "80",
+    "wrong": [
+      "81",
+      "79",
+      "82"
+    ],
+    "explanation": "Volume tabung 4a²π dan kerucut a²π. Karena tidak tumpang tindih isi, jumlahnya 5a²π.",
+    "certificate": {
+      "kind": "cylinder_cone_volume",
+      "r": 4,
+      "cylinder_h": 4,
+      "cone_h": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "gabung-kerucut-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kerucut mempunyai jari-jari 12 cm dan tinggi 16 cm. Luas selimut kπ cm². Berapa k?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Garis pelukis √((3a)²+(4a)²)=5a. Selimut πrs=15a²π; tinggi bukan garis pelukis.",
+    "certificate": {
+      "kind": "cone_lateral_coefficient",
+      "r": 12,
+      "h": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-selimut-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bola berjari-jari 4 cm diperbesar sehingga jari-jari tiga kali semula. Berapa rasio volume baru terhadap volume lama?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Volume berskala pangkat tiga rasio panjang; 3³=27, bukan 9.",
+    "certificate": {
+      "kind": "power",
+      "a": 3,
+      "exponent": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "faktor-volume-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bola berjari-jari 3 cm tercelup penuh dalam tabung berjari-jari 7 cm, tanpa tumpah. Berapa kenaikan tinggi air dalam cm?",
+    "answer": "36/49",
+    "wrong": [
+      "85/49",
+      "-13/49",
+      "134/49"
+    ],
+    "explanation": "Volume bola 36π. Kenaikan tinggi sama dengan volume itu dibagi luas alas π(a+3)².",
+    "certificate": {
+      "kind": "sphere_cylinder_rise",
+      "sphere_r": 3,
+      "cylinder_r": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "air-bola-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Juring 90° berjari-jari 8 cm memiliki keliling berupa dua radius ditambah busur. Jika π=22/7, berapa kelilingnya dalam cm?",
+    "answer": "200/7",
+    "wrong": [
+      "207/7",
+      "193/7",
+      "214/7"
+    ],
+    "explanation": "Dua radius berjumlah 4a dan busur seperempat keliling aπ. Keliling juring tidak sama dengan panjang busur saja.",
+    "certificate": {
+      "kind": "sector_perimeter",
+      "r": 8,
+      "angle": 90,
+      "pi": "22/7"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-keliling-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua tabung bervolume sama. Jari-jari A dua kali B; tinggi A=4 cm. Berapa tinggi B?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Luas alas A empat kali B. Agar volume sama, tinggi B empat kali A.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rasio-tinggi-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung luar berjari-jari 6 cm dan tinggi 4 cm diberi rongga silinder tembus berjari-jari 5 cm. Volume bahan kπ cm³. Berapa k?",
+    "answer": "44",
+    "wrong": [
+      "45",
+      "43",
+      "46"
+    ],
+    "explanation": "Kurangi dua volume dengan tinggi sama: 4((a+1)²−a²)π. Ini volume bahan, bukan luas permukaan dalam.",
+    "certificate": {
+      "kind": "hollow_cylinder_coefficient",
+      "outer": 6,
+      "inner": 5,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rongga-tabung-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah bola berjari-jari 5 cm ditutup bidang lingkaran alas. Luas total kπ cm². Berapa k?",
+    "answer": "75",
+    "wrong": [
+      "76",
+      "74",
+      "77"
+    ],
+    "explanation": "Permukaan lengkung setengah bola 2πr² ditambah alas πr² memberi 3πr².",
+    "certificate": {
+      "kind": "hemisphere_closed_coefficient",
+      "r": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "hemisfer-tertutup-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung tinggi 4 cm dan kerucut tinggi 3 cm mempunyai jari-jari sama 5 cm, digabung pada satu alas penuh. Volume gabungan kπ cm³. Berapa k?",
+    "answer": "125",
+    "wrong": [
+      "126",
+      "124",
+      "127"
+    ],
+    "explanation": "Volume tabung 4a²π dan kerucut a²π. Karena tidak tumpang tindih isi, jumlahnya 5a²π.",
+    "certificate": {
+      "kind": "cylinder_cone_volume",
+      "r": 5,
+      "cylinder_h": 4,
+      "cone_h": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "gabung-kerucut-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kerucut mempunyai jari-jari 15 cm dan tinggi 20 cm. Luas selimut kπ cm². Berapa k?",
+    "answer": "375",
+    "wrong": [
+      "376",
+      "374",
+      "377"
+    ],
+    "explanation": "Garis pelukis √((3a)²+(4a)²)=5a. Selimut πrs=15a²π; tinggi bukan garis pelukis.",
+    "certificate": {
+      "kind": "cone_lateral_coefficient",
+      "r": 15,
+      "h": 20
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-selimut-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bola berjari-jari 5 cm diperbesar sehingga jari-jari tiga kali semula. Berapa rasio volume baru terhadap volume lama?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Volume berskala pangkat tiga rasio panjang; 3³=27, bukan 9.",
+    "certificate": {
+      "kind": "power",
+      "a": 3,
+      "exponent": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "faktor-volume-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bola berjari-jari 3 cm tercelup penuh dalam tabung berjari-jari 8 cm, tanpa tumpah. Berapa kenaikan tinggi air dalam cm?",
+    "answer": "9/16",
+    "wrong": [
+      "25/16",
+      "-7/16",
+      "41/16"
+    ],
+    "explanation": "Volume bola 36π. Kenaikan tinggi sama dengan volume itu dibagi luas alas π(a+3)².",
+    "certificate": {
+      "kind": "sphere_cylinder_rise",
+      "sphere_r": 3,
+      "cylinder_r": 8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "air-bola-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Juring 90° berjari-jari 10 cm memiliki keliling berupa dua radius ditambah busur. Jika π=22/7, berapa kelilingnya dalam cm?",
+    "answer": "250/7",
+    "wrong": [
+      "257/7",
+      "243/7",
+      "264/7"
+    ],
+    "explanation": "Dua radius berjumlah 4a dan busur seperempat keliling aπ. Keliling juring tidak sama dengan panjang busur saja.",
+    "certificate": {
+      "kind": "sector_perimeter",
+      "r": 10,
+      "angle": 90,
+      "pi": "22/7"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-keliling-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua tabung bervolume sama. Jari-jari A dua kali B; tinggi A=5 cm. Berapa tinggi B?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Luas alas A empat kali B. Agar volume sama, tinggi B empat kali A.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rasio-tinggi-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung luar berjari-jari 7 cm dan tinggi 4 cm diberi rongga silinder tembus berjari-jari 6 cm. Volume bahan kπ cm³. Berapa k?",
+    "answer": "52",
+    "wrong": [
+      "53",
+      "51",
+      "54"
+    ],
+    "explanation": "Kurangi dua volume dengan tinggi sama: 4((a+1)²−a²)π. Ini volume bahan, bukan luas permukaan dalam.",
+    "certificate": {
+      "kind": "hollow_cylinder_coefficient",
+      "outer": 7,
+      "inner": 6,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rongga-tabung-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah bola berjari-jari 6 cm ditutup bidang lingkaran alas. Luas total kπ cm². Berapa k?",
+    "answer": "108",
+    "wrong": [
+      "109",
+      "107",
+      "110"
+    ],
+    "explanation": "Permukaan lengkung setengah bola 2πr² ditambah alas πr² memberi 3πr².",
+    "certificate": {
+      "kind": "hemisphere_closed_coefficient",
+      "r": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "hemisfer-tertutup-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung tinggi 4 cm dan kerucut tinggi 3 cm mempunyai jari-jari sama 6 cm, digabung pada satu alas penuh. Volume gabungan kπ cm³. Berapa k?",
+    "answer": "180",
+    "wrong": [
+      "181",
+      "179",
+      "182"
+    ],
+    "explanation": "Volume tabung 4a²π dan kerucut a²π. Karena tidak tumpang tindih isi, jumlahnya 5a²π.",
+    "certificate": {
+      "kind": "cylinder_cone_volume",
+      "r": 6,
+      "cylinder_h": 4,
+      "cone_h": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "gabung-kerucut-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kerucut mempunyai jari-jari 18 cm dan tinggi 24 cm. Luas selimut kπ cm². Berapa k?",
+    "answer": "540",
+    "wrong": [
+      "541",
+      "539",
+      "542"
+    ],
+    "explanation": "Garis pelukis √((3a)²+(4a)²)=5a. Selimut πrs=15a²π; tinggi bukan garis pelukis.",
+    "certificate": {
+      "kind": "cone_lateral_coefficient",
+      "r": 18,
+      "h": 24
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-selimut-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bola berjari-jari 6 cm diperbesar sehingga jari-jari tiga kali semula. Berapa rasio volume baru terhadap volume lama?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Volume berskala pangkat tiga rasio panjang; 3³=27, bukan 9.",
+    "certificate": {
+      "kind": "power",
+      "a": 3,
+      "exponent": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "faktor-volume-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bola berjari-jari 3 cm tercelup penuh dalam tabung berjari-jari 9 cm, tanpa tumpah. Berapa kenaikan tinggi air dalam cm?",
+    "answer": "4/9",
+    "wrong": [
+      "13/9",
+      "-5/9",
+      "22/9"
+    ],
+    "explanation": "Volume bola 36π. Kenaikan tinggi sama dengan volume itu dibagi luas alas π(a+3)².",
+    "certificate": {
+      "kind": "sphere_cylinder_rise",
+      "sphere_r": 3,
+      "cylinder_r": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "air-bola-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Juring 90° berjari-jari 12 cm memiliki keliling berupa dua radius ditambah busur. Jika π=22/7, berapa kelilingnya dalam cm?",
+    "answer": "300/7",
+    "wrong": [
+      "307/7",
+      "293/7",
+      "314/7"
+    ],
+    "explanation": "Dua radius berjumlah 4a dan busur seperempat keliling aπ. Keliling juring tidak sama dengan panjang busur saja.",
+    "certificate": {
+      "kind": "sector_perimeter",
+      "r": 12,
+      "angle": 90,
+      "pi": "22/7"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-keliling-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua tabung bervolume sama. Jari-jari A dua kali B; tinggi A=6 cm. Berapa tinggi B?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Luas alas A empat kali B. Agar volume sama, tinggi B empat kali A.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rasio-tinggi-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung luar berjari-jari 8 cm dan tinggi 4 cm diberi rongga silinder tembus berjari-jari 7 cm. Volume bahan kπ cm³. Berapa k?",
+    "answer": "60",
+    "wrong": [
+      "61",
+      "59",
+      "62"
+    ],
+    "explanation": "Kurangi dua volume dengan tinggi sama: 4((a+1)²−a²)π. Ini volume bahan, bukan luas permukaan dalam.",
+    "certificate": {
+      "kind": "hollow_cylinder_coefficient",
+      "outer": 8,
+      "inner": 7,
+      "h": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rongga-tabung-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah bola berjari-jari 7 cm ditutup bidang lingkaran alas. Luas total kπ cm². Berapa k?",
+    "answer": "147",
+    "wrong": [
+      "148",
+      "146",
+      "149"
+    ],
+    "explanation": "Permukaan lengkung setengah bola 2πr² ditambah alas πr² memberi 3πr².",
+    "certificate": {
+      "kind": "hemisphere_closed_coefficient",
+      "r": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "hemisfer-tertutup-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabung tinggi 4 cm dan kerucut tinggi 3 cm mempunyai jari-jari sama 7 cm, digabung pada satu alas penuh. Volume gabungan kπ cm³. Berapa k?",
+    "answer": "245",
+    "wrong": [
+      "246",
+      "244",
+      "247"
+    ],
+    "explanation": "Volume tabung 4a²π dan kerucut a²π. Karena tidak tumpang tindih isi, jumlahnya 5a²π.",
+    "certificate": {
+      "kind": "cylinder_cone_volume",
+      "r": 7,
+      "cylinder_h": 4,
+      "cone_h": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "gabung-kerucut-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kerucut mempunyai jari-jari 21 cm dan tinggi 28 cm. Luas selimut kπ cm². Berapa k?",
+    "answer": "735",
+    "wrong": [
+      "736",
+      "734",
+      "737"
+    ],
+    "explanation": "Garis pelukis √((3a)²+(4a)²)=5a. Selimut πrs=15a²π; tinggi bukan garis pelukis.",
+    "certificate": {
+      "kind": "cone_lateral_coefficient",
+      "r": 21,
+      "h": 28
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "kerucut-selimut-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bola berjari-jari 7 cm diperbesar sehingga jari-jari tiga kali semula. Berapa rasio volume baru terhadap volume lama?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Volume berskala pangkat tiga rasio panjang; 3³=27, bukan 9.",
+    "certificate": {
+      "kind": "power",
+      "a": 3,
+      "exponent": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "faktor-volume-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bola berjari-jari 3 cm tercelup penuh dalam tabung berjari-jari 10 cm, tanpa tumpah. Berapa kenaikan tinggi air dalam cm?",
+    "answer": "9/25",
+    "wrong": [
+      "34/25",
+      "-16/25",
+      "59/25"
+    ],
+    "explanation": "Volume bola 36π. Kenaikan tinggi sama dengan volume itu dibagi luas alas π(a+3)².",
+    "certificate": {
+      "kind": "sphere_cylinder_rise",
+      "sphere_r": 3,
+      "cylinder_r": 10
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "air-bola-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Juring 90° berjari-jari 14 cm memiliki keliling berupa dua radius ditambah busur. Jika π=22/7, berapa kelilingnya dalam cm?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Dua radius berjumlah 4a dan busur seperempat keliling aπ. Keliling juring tidak sama dengan panjang busur saja.",
+    "certificate": {
+      "kind": "sector_perimeter",
+      "r": 14,
+      "angle": 90,
+      "pi": "22/7"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "juring-keliling-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua tabung bervolume sama. Jari-jari A dua kali B; tinggi A=7 cm. Berapa tinggi B?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Luas alas A empat kali B. Agar volume sama, tinggi B empat kali A.",
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 5,
+      "design": "rasio-tinggi-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  }
+]

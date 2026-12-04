@@ -64,7 +64,7 @@ class Guest_practice_model extends CI_Model
    $ids=array_column($this->rows("SELECT q.id FROM st_questions q JOIN st_bank_questions b ON b.question_id=q.id WHERE ".$this->eligible()." AND EXISTS(SELECT 1 FROM st_bank_scopes s WHERE s.question_id=q.id AND s.grade_id=? AND s.subject_id=?) ORDER BY RAND() LIMIT ".$count,array($values['grade_id'],$values['subject_id'])),'id');
    if(count($ids)!==$count)return array('ok'=>FALSE,'code'=>409,'reason'=>'no_questions');
    $snapshot=array();
-   foreach($ids as $id){$q=$this->Bank_model->get($id);if(!$q||count($q['options'])!==4||array_sum(array_column($q['options'],'is_correct'))!==1)return array('ok'=>FALSE,'code'=>409,'reason'=>'no_questions');
+   foreach($ids as $id){$q=$this->Bank_model->get($id);if(!$q||!in_array(count($q['options']),array(3,4),TRUE)||array_sum(array_column($q['options'],'is_correct'))!==1)return array('ok'=>FALSE,'code'=>409,'reason'=>'no_questions');
     if($q['image'])foreach(array_merge(array($q['image']),$q['image']['additional_images']??array()) as $image)if($this->lesson_image_store->read($image)===FALSE)return array('ok'=>FALSE,'code'=>409,'reason'=>'no_questions');
     shuffle($q['options']);$snapshot[(string)$id]=array('prompt'=>$q['prompt'],'explanation'=>(string)$q['explanation'],'options'=>array_map(static function($o){return array('text'=>$o['option_text'],'correct'=>(bool)$o['is_correct']);},$q['options']),'image'=>$q['image']);
    }
@@ -91,7 +91,7 @@ class Guest_practice_model extends CI_Model
    if($r['status']==='completed')return array('ok'=>TRUE);
    $questions=json_decode($r['snapshot_json'],TRUE,512,JSON_THROW_ON_ERROR);$correct=0;$clean=array();
    if(count($answers)!==count($questions))return array('ok'=>FALSE,'code'=>400);
-   foreach($questions as $qid=>$question){$choice=$answers[$qid]??NULL;if(!is_string($choice)||!preg_match('/\A[0-3]\z/',$choice))return array('ok'=>FALSE,'code'=>400);$clean[$qid]=(int)$choice;if($question['options'][(int)$choice]['correct'])$correct++;}
+   foreach($questions as $qid=>$question){$choice=$answers[$qid]??NULL;if(!is_string($choice)||!preg_match('/\A[0-3]\z/',$choice)||!isset($question['options'][(int)$choice]))return array('ok'=>FALSE,'code'=>400);$clean[$qid]=(int)$choice;if($question['options'][(int)$choice]['correct'])$correct++;}
    $this->db->where('id',$id)->update('st_guest_practice_attempts',array('status'=>'completed','answers_json'=>json_encode($clean,JSON_THROW_ON_ERROR),'score'=>(int)round(100*$correct/count($questions)),'finished_at'=>gmdate('Y-m-d H:i:s')));
    return array('ok'=>TRUE);
   });

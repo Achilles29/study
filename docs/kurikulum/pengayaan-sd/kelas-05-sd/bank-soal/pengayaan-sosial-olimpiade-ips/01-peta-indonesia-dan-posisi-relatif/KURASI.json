@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 42,
+  "shared": 58,
+  "csv_sha256": "c1e19f89d91c61e09ada4421b8da38e50ec75e90e59d9b0235ec635efe4feeb2",
+  "alignment": "Peta Indonesia, posisi relatif, arah, pulau/perairan, skala dan mobilitas antartempat dengan syarat moda/rute.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-peta-indonesia-dan-posisi-relatif/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "6bcebe242c3a88ee0d2255b04c588c53faa68ace3e3d125a7f828163d53cf69c",
+      "expected_answer": "utara melintasi Laut Jawa",
+      "reason": "Kalimantan di utara Jawa; laut di antaranya dinyatakan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "1898cac33860a20002ac5a797f25ca3810c8a76b0110c566b7761001c02fc14b",
+      "expected_answer": "pesawat saja",
+      "reason": "Waktu kapal8>5, pesawat4<=5dan biaya300<=320.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "208fa2ca2bfbd82de7a214c298cb148fb05a8d8784c1e741e17403630f16f728",
+      "expected_answer": "P 80 km, Q 60 km",
+      "reason": "Skala2juta cm setara20kmpercm.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "1054d38efe895d4d552220f854eb72f83d26d4016b5af5e2ec6349df40857a45",
+      "expected_answer": "langsung A–C,7 jam",
+      "reason": "LewatB3+2+3=8; langsung7.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "14f7a4735596f145a7043cb3d7504dbf0641131b64633a11d8e3869a47dcbba1",
+      "expected_answer": "sambungan darat B–gudang Q belum diketahui kelayakannya",
+      "reason": "Kapal hanya menghubungkan satu tahap rantai mobilitas.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "30e1d6e448f2ec6ffe3a071c58242a17de825d6ffb0a432b01a83061cda9f7e2",
+      "expected_answer": "P dan Q termasuk kategori layanan reguler pada peta itu",
+      "reason": "Warna mengikuti legenda layanan, bukan kedalaman atau kapasitas.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "3645f083d8c83e8ddd63de065221858fdd312a0f9ee2357f8b6d8acd49ee5bc3",
+      "expected_answer": "50 km",
+      "reason": "Tiga selang mendatar dan dua tegak, tiap10km.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "cf8dabaca5e398ee4c9ab403dc067e33826b745edff6c6f21eed866d6e9dc153",
+      "expected_answer": "Q saja",
+      "reason": "Biaya dan kapasitas wajib diperiksa bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "283e142a0974c48498cafcfa8599ba2bd9ce47a37872bdbbc24d279e2c2e7d4c",
+      "expected_answer": "kapal",
+      "reason": "Waktu8kini<=9danbiaya120terendah.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "2650726c0b99e047bc7a9c1304b9504cb2327ff2465a7c140456c8ad206bf242",
+      "expected_answer": "melalui B,6 jam",
+      "reason": "Tunggubaru0memberi3+0+3.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "08a2d687e7a909246aefc79952801b2397a97cd53a9f5ef543fd99db012dac38",
+      "expected_answer": "30 km lebih timur dan 20 km lebih utara pada acuan grid",
+      "reason": "Selisihkoordinat(3,2), bukanjarakjalansebagaiarah tunggal.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "4cdf10a893d5d444052a8b5343e59fedd7c6a61ae7b611cdb582bd64c9bc564e",
+      "expected_answer": "P",
+      "reason": "Muatan4membuatPtermurahyangcukup.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 0,
+      "basic_index": 2,
+      "question_sha256": "7db5aa519ebd03d25fdd0e50df440974621f5cac3ea5041a9648ad373bc81904",
+      "expected_answer": "6 jam",
+      "reason": "Duajam+satumenunggu+tigajam.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "417 dasar yang relevan dipilih dari paket sosial terbit dan dipertahankan dengan ID serta isi sumber; asal lebih awal tetap tercatat.",
+    "383 butir baru ditelaah saat penulisan dan kurasi; bukti praaksara, fakta sejarah versus ilustrasi, migrasi, peran ekonomi dan batas simpulan diperiksa.",
+    "Sebelas gambar berbeda dibuka dan dicocokkan dengan teks, angka, label dan kunci.",
+    "Seluruh 800 butir ekspor diikat ke sumber; 96 pemeriksaan terarah dan 42 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat lama dengan P ada dikeluarkan dan diganti baru, tanpa mengubah sumber bersama.",
+    "Masyarakat praaksara seluruhnya baru; fakta sejarah Indonesia dibedakan dari kartu atau kasus rekaan.",
+    "Kasus migrasi diperbaiki: tiga perpindahan dari dua orang tidak disamakan dengan dua kedatangan yang memang dapat berasal dari dua orang berbeda.",
+    "Pertanyaan kotak sesudah perbaikan diperjelas agar menanyakan kekurangan kini, bukan seluruh tambahan dari keadaan awal.",
+    "Pengertian praaksara diperjelas menjadi sebelum penggunaan tulisan, bukan meninggalkan penggunaan tulisan.",
+    "Pengecoh tak relevan, spasi angka serta rujukan urutan kesukaan diperbaiki; rujukan itu tidak diarahkan ke posisi opsi.",
+    "Kotak peristiwa1945 yang mendekati tepi gambar digeser agar seluruh bingkai dan label terlihat."
+  ],
+  "limits": [
+    "417 dasar dipakai bersama tanpa perubahan, bukan800 butir baru.",
+    "Pengayaan melengkapi dimensi sosial IPAS, bukan penetapan mata pelajaran wajib baru.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau kisi-kisi seleksi olimpiade tertentu.",
+    "Kasus rekaan, skema letak serta urutan sumber tidak menjadi arsip sejarah nyata atau peta navigasi.",
+    "Kegiatan investigasi, wawancara dengan persetujuan, penalaran terbuka dan penilaian proses tetap diperlukan.",
+    "Integritas data dan model terpilih tidak menjamin ketiadaan mutlak kekeliruan semantik atau bahwa semua antarmuka sudah diuji."
+  ]
+}

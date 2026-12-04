@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Pengukuran dan 30 pelengkap uji adil: variabel, ulangan, pembanding serta pelaporan.",
+  "new_author_files": [
+    "science-01.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "science-01.txt",
+      "line": 20,
+      "question_sha256": "26925962df92562712279e0c54ec45d418d63f478e544e81484214b2d43e1dc6",
+      "result": "passed"
+    },
+    {
+      "file": "science-01.txt",
+      "line": 21,
+      "question_sha256": "b9f518e8c1ac3c2ed351c8d9c2fca7822176db2b1a50587415714446a2e30fde",
+      "result": "passed"
+    },
+    {
+      "file": "science-01.txt",
+      "line": 24,
+      "question_sha256": "f0a84999f1d7140b637616c3bd293b2d42f4f36482b22fc0c7079b966355dfcb",
+      "result": "passed"
+    },
+    {
+      "file": "science-01.txt",
+      "line": 25,
+      "question_sha256": "b3e737c94a74679d792f8af22f9d6400fd20c9f84af20866548209a91602c0fc",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-pertanyaan-ilmiah-dan-pengukuran",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

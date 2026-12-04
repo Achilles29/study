@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-17",
+  "status": "passed",
+  "recordings": 20,
+  "questions": 100,
+  "human_auditory_review": false,
+  "method": "Perbandingan semantik seluruh paparan, soal, opsi/kunci dan transkripsi small; sepuluh juga dibandingkan dengan medium. Hash, encoding, decode dan durasi diperiksa.",
+  "asr": {
+    "small": {
+      "recordings": 20,
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "medium": {
+      "recordings": 10,
+      "cases": [
+        2,
+        4,
+        7,
+        9,
+        10,
+        12,
+        14,
+        16,
+        17,
+        19
+      ]
+    }
+  },
+  "findings": [
+    "Skrip 2 diperjelas menjadi shelf in my bedroom, 4 menjadi small houses, 7 menjadi one storybook, 16 memakai nama Alex, 19 memakai kalimat konfirmasi terpisah. Rekaman dibuat ulang dan kedua transkripsi mutakhir dibandingkan.",
+    "Variasi gray/grey, centimetres/centimeters, ejaan its/it's dan kata bilangan/digit tidak mengubah fakta suara. Small sempat membaca bigger sebagai bitter dan menghilangkan akhiran checked; medium menangkap kedua bagian sesuai sumber.",
+    "Angka waktu, negasi, rencana hujan, posisi baru/lama, peran Alex/Rose/Tom, tiga kartu siap dari lima serta batas satu foto/satu pemeriksaan dipastikan cocok dengan kunci."
+  ],
+  "voice": "Piper en_US-ljspeech-high",
+  "length_scale": 1.12,
+  "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/high/MODEL_CARD",
+  "dataset": "https://keithito.com/LJ-Speech-Dataset/",
+  "dataset_license": "Public domain, as stated by model card and dataset publisher.",
+  "limits": [
+    "Belum didengarkan peninjau manusia; ASR dan pembacaan teknis tidak menjamin pelafalan sempurna.",
+    "Pilihan ganda menilai pemahaman/penyusunan dan pemilihan respons presentasi; penampilan berbicara murid perlu asesmen langsung."
+  ]
+}

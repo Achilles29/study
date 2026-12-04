@@ -649,7 +649,9 @@ def main():
              "10. Struktur memakai asumsi 36 minggu per tahun pada kelas 1–5 SD, 7–8 SMP, 10–11 SMA; 32 minggu pada kelas 6 SD, 9 SMP, dan 12 SMA.",
              "11. Berkas ini adalah **peta isi**, belum menjadi modul ajar lengkap, soal, atau pembahasan. Pemeriksaan sumber dan kelayakan pedagogis tetap diperlukan sebelum publikasi materi.",
              "12. Peta ini dihasilkan dari `scripts/generate_curriculum_docs.py`; perubahan urutan dan topik sebaiknya dilakukan di sumber tersebut lalu digenerasi ulang agar seluruh kelas tetap konsisten.",
-             "", "## Kelas dan berkas", ""]
+             "", "## Jalur pengayaan", "",
+             "Peta tambahan disimpan terpisah agar tidak tertukar dengan mata pelajaran inti: [pengayaan SD](pengayaan-sd/README.md), [pengayaan SMP](pengayaan-smp/README.md), dan [pengayaan SMA](pengayaan-sma/README.md). Daftar materi bank soal untuk kelas 2–12, termasuk pengayaan, tercatat di [progres bank soal](bank-soal-progres.md).", "",
+             "## Kelas dan berkas", ""]
     for grade in range(1, 13):
         subjects = sorted(subject for (g, subject) in plans if g == grade)
         intro += [f"### Kelas {class_number(grade)} {stage(grade)}", "", f"{len(subjects)} berkas:", ""]

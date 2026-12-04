@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "ebca3e480155f05ade373f2a5e19bd8dbcbee7f1ccc7493c150236024455f472",
+  "alignment": "Iringan dan dinamika: sumber bunyi, aksen, tempo, durasi pose, pergiliran, tanda dan sinkronisasi gerak-bunyi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-tari/04-iringan-dan-dinamika/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "25b68791ed723585e8791746990833df7487d84af09ccda6e0ff5f88ef12e543",
+      "expected_answer": "3–5",
+      "reason": "A1–5∩B3–7=3–5; baru, berbeda dari dasar1–4∩3–6.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "4bd749a2368b1d52e41f0bb65564ff54212083ebe603183edd741c0e60cd576a",
+      "expected_answer": "8–10",
+      "reason": "PoseA6–10∩B{1,2,8,9,10}=8–10.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "a4d2ff7be79288bb09358670f25e864b5d2ddc1ff1f82133debefa1d769208cc",
+      "expected_answer": "1, 5, 9",
+      "reason": "Awal tiga kelompok4hitungan, bukan akhir4,8,12.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "1f902a8265c29b3a05fd5a8628f4f8fb61124e2a41b51f31a868f7242bd8d320",
+      "expected_answer": "kesamaan waktu dua isyarat",
+      "reason": "Makna sama belum cukup bila visualterlambat.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "2f62f10bfb9633724449936c87ed015f34fff8eafe5c6ad6195ab89fa43181f1",
+      "expected_answer": "7",
+      "reason": "A1–4 pose5–6 Bmulai7.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "74b7bd16a3eb057f52c83bbe635c89c1fa646e98ad10a9ca2e77de2b24945f59",
+      "expected_answer": "7–10",
+      "reason": "Empathitunganmulai7 mengisi7,8,9,10.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 5,
+      "question_sha256": "1786d5b18ba5af294a314605e3ea9a948236315f88d078c2435dacf247ea82e7",
+      "expected_answer": "6",
+      "reason": "A1–4 pose5 laluB6.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai gerak/makna, tradisi, kendali, iringan, komposisi, properti/kostum, pentas serta ulasan tari sesuai materi.",
+    "Dua belas gambar berbeda dibuka; label, arah, jangkauan, rentang waktu, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan gerak, model ruang, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Teknik gerak aman dan properti/kostum ditulis baru seluruhnya agar cakupan sesuai.",
+    "Satu soal dasar properti yang semula menyebut model tadi dilengkapi seluruh datanya agar mandiri.",
+    "Rentang waktu, motif bergiliran, dan rute baru dibedakan dari model dasar sumber untuk menghindari pengulangan butir.",
+    "Acuan penonton, arah tubuh versus perjalanan, serta ruang pusat versus sapuan dijelaskan.",
+    "Model titik dan petak dibatasi sebagai skema penalaran, bukan jaminan keselamatan atau ukuran universal."
+  ],
+  "limits": [
+    "Paket bukan 800 butir baru: 360 dasar memakai ID bersama dengan isi tetap.",
+    "Model terpilih dan integritas tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar lomba tertentu.",
+    "Soal tertulis tidak menggantikan praktik menari, pendampingan, refleksi dan penilaian proses."
+  ]
+}

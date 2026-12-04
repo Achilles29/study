@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "bb7cbb474afb2da0de5b4497af3c82e55e0d03bcedf42f3090a2e2fad8d55274",
+  "alignment": "Pencarian dan misinformasi: kata kunci, sumber asal, bukti, tanggal, cakupan klaim, independensi sumber dan perbaikan informasi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/03-pencarian-evaluasi-dan-misinformasi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "2f0fd9399788778ee6f1d8a10cd4897ecc36c4ed08bea126fa3ac42ae5ac8147",
+      "expected_answer": "2",
+      "reason": "A dan D mengumpulkan data; B/C bergantung A.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "f95a53ea7141783729f29e3cdf7b33fba32172f05c34450c07a7fbce0aa4bdf4",
+      "expected_answer": "08.00 menurut P",
+      "reason": "Kunjungan8Juni sebelum awal berlakuQ10Juni.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "d2b47b3ec3c7409ebaba985debbedded84a3cc310f31c1631a25cbdbfb4687be",
+      "expected_answer": "menghilangkan pembatas sehingga cakupan dan makna berubah",
+      "reason": "Tidak semua diubah menjadi semua, bertentangan dengan sumber yang membatasi.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "b907c94f00dc13154d52bef71b9eaf6bd1b56af086f5d19c379dfcfd1cd07b50",
+      "expected_answer": "P saja",
+      "reason": "Hanya P punya ketiga tag pada katalog dengan aturan semua kata.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "49466b342de9a239cd7a557db3da4f8faa4efba1210b8aa502454022b262ec4f",
+      "expected_answer": "jumlah anak berbeda dan ketuntasan menonton",
+      "reason": "Tiga perangkat30penayangan tidak menyatakan orang unik/selesai.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "8f551dee4649249e844b9dbddf236f68ac0190409aa3a8e63788f6e391e318c7",
+      "expected_answer": "waktu dan keadaan pengambilan yang membatasi makna foto",
+      "reason": "FotoP dibatasi keadaan pagi sebelum penataan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "2d6006fb865a54de1da59514b6285cb83d008ec74678261dc956c593e2471ec3",
+      "expected_answer": "tidak, kebutuhan 32 lembar melebihi 24",
+      "reason": "8kelompok×4lembar=32.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "ac00393f32c20bdc4a40280d9d76de9b3c52bfc11cca4046d34ef13f5d8e477a",
+      "expected_answer": "Ruang B",
+      "reason": "V2 koreksi panitia yang berlaku untuk kegiatan sama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "d206902738d3e9dcbda6b999a2a3ffa918e381fc1d73fe5eaf16ff47a95b620e",
+      "expected_answer": "samakan pertanyaan serta periksa definisi unit hitung",
+      "reason": "Kunjungan dan orang unik tidak selalu sama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "a28cfd316ba919daed9bddc08f164e10ed7426ad06a87563dddac031b9abf01f",
+      "expected_answer": "Q, mulai 09.00",
+      "reason": "Pada11Juni berlakuQsejak10Juni.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "7821ad29a7b81579fecdfab8c9e838ccb0135193a83c5eff11b67857ca83412d",
+      "expected_answer": "belum dapat dipastikan ditunda oleh syarat hujan",
+      "reason": "Syarat hujan belum diketahui; melukis tetap di aula.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "0ad7d8323fb899710b798caf772bd5bcd38cd7a6f09e20bddb4aee9da71119f0",
+      "expected_answer": "P dan R",
+      "reason": "Kedua kartu mempunyai burung dan kota tanpa pembatas tahun.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "b88073537e8dad62e5964fe1ff70d0974313b44f16990c3ca0f264fb236bf852",
+      "expected_answer": "R",
+      "reason": "Tugas2025memilihR, bukan sekadar tahun terbaru.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "df4059d74440272a140538508146a78b9188c17114d59b4fabbe2fabde7f7470",
+      "expected_answer": "3",
+      "reason": "Tiga kode perangkat berbeda; jumlah orang tidak dicatat.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 4,
+      "question_sha256": "3027501dcd920b2ad50b59ab7e2358e450e5836729c0afa9c99b19e5a7408721",
+      "expected_answer": "24 lembar cukup untuk 6 kelompok jika masing-masing memakai 4",
+      "reason": "6×4=24; batas contoh tetap disebut.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai sistem, kolaborasi berkas, evaluasi sumber, representasi data, layanan/identitas, keamanan, desain serta dampak sosial sesuai materi.",
+    "Sebelas gambar berbeda dibuka; alur, cabang versi, asal informasi, piktogram, jaringan, jalur konfirmasi, urutan serta skor minat dicocokkan dengan konteks.",
+    "Aturan model dan legenda disebut; kebutuhan fungsi, penyerahan versi, cakupan bukti, satuan, hak/izin dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

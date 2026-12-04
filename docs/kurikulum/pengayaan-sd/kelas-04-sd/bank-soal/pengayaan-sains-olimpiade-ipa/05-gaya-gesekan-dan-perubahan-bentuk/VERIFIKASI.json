@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "70 gaya/gerak/pengamatan dan 30 pelengkap gesekan, permukaan serta perubahan bentuk.",
+  "new_author_files": [
+    "science-05.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "science-05.txt",
+      "line": 19,
+      "question_sha256": "ecb72baed9870e08198d08fc52f73107bfdf19109424287b3b9f6366bda4a348",
+      "result": "passed"
+    },
+    {
+      "file": "science-05.txt",
+      "line": 21,
+      "question_sha256": "9b9e76a45f05bbd1314a49bf92c4b64a089d8243191ad7a07dcc400c9c4d008b",
+      "result": "passed"
+    },
+    {
+      "file": "science-05.txt",
+      "line": 23,
+      "question_sha256": "9dec6eb72985d438a54d09f6a4784d4e68fb8579c29d38ab35e3fdc250a7fc3b",
+      "result": "passed"
+    },
+    {
+      "file": "science-05.txt",
+      "line": 24,
+      "question_sha256": "9481428510b79200f05c4ce38eb7b6f22747f2fc988e51abf440060c95ac1115",
+      "result": "passed"
+    },
+    {
+      "file": "science-05.txt",
+      "line": 27,
+      "question_sha256": "e1e6c6e9d735ae00d5daa6bbbd64c22a1e948a502ff5e5edbdea12b5888a45d0",
+      "result": "passed"
+    },
+    {
+      "file": "science-05.txt",
+      "line": 29,
+      "question_sha256": "4d4e657d23f96d1bc4f71d662645c74ee0ff49a7b0113f7179560d616a5cccda",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/pengayaan-sains-olimpiade-ipa/07-gaya-gerak-dan-pancaindra",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

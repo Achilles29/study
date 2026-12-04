@@ -1,0 +1,67 @@
+{
+  "title": "Benda serta tempat sekolah",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "C": 25,
+    "D": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.7539,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "053cfa24c1d4ccde17c359e32e01e79ecba273b91054e55d3b13ddbe64319d20",
+  "author_review_rounds": 4,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1 penulisan100soal setelah membaca panduan resmi DescribingLocation FaseBhalaman33–35.30mudah kosakata/posisi,30sedang relasi ganda dan fungsi pertanyaan,40sulit rantai petunjuk,perubahan terbatas,dan pemeriksaan data. Dua diagram SVGdigambar sendiri lalu dirender menjadi PNG1200x720 menggunakanChromeheadless."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2 membaca100pasangan stimulus–kunci serta semua40setopsihard.53tidak menyimpulkan dua posisi pasti berbeda hanya dari dua acuan;70memisahkan posisi tas dari posisi pemilik;79batasbuka9pagi–12siang ditegaskan;82duaopsi semakna diganti pengecoh berbeda;85dua tas dibedakan dekat/jauh pintu;91eliminasi tiga warna dan92jumlahbuku versusmejaberisi ditulis untuk menaikkan penalaran. Image12/24/37/45/72/83 dicocokkan dengan duaPNG yang keduanya dibuka dan diperiksa visual."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3 membaca pascarevisi dan memverifikasi100kunci,opsi,serta bahasan CSV sama naskah. Empatalternatif susunan61/65/96 dan dialog76 diuji;91semuapermutasi warna menghasilkan1susunan;92enamriwayat yangdiizinkan semuanya3buku pada2meja. Enammarker gambar cocok kolomgambar,duaPNG valid1200x720,manifestsha256rawdibuat. Metadata30/30/40,kunci25tiaphuruf,opsiunik,duplikatprompt0,dan rujukanposisional0 diperiksa."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 atas auditArts100/40+2PNG dan spotroot:54spasisays,78premis ucapan netral,92spasi kolon diperbaiki.87ditulis ulang menjadi rantai penggaris–warna kotak–pemilik meja(3orang),94perintahterbaru instead mengganti targetbuku,95dialogue3orang lalu laporanDito melacak4kepemilikan,99duatahap pemindahan antara3lokasi dengan totaltetap. Semuaempatsetopsi+bahasan dibaca ulang. DuaPNG tidak diubah dan checksum mediakembali diverifikasi. Validasiakhir enam marker memeriksa ekstensi.png tanpa spasi dan kesesuaian setiapbasename dengan kolomgambar;penulis menambah validasibasenamemediasebelumserialisasi agar kesalahan format tidak dapat lolos diam-diam."
+    }
+  ],
+  "sha256_images": {
+    "03-meja-kelas.png": "80272b36044438773b3230da8dc1b5f54e7fb3d602994a63ea77eb030093ff6a",
+    "03-ruang-sekolah.png": "244e32f57d6f1b4d82544556ad18d9361a3fb51a56a3edf2faf96a7a7d3f410b"
+  },
+  "image_metadata": {
+    "03-meja-kelas.png": {
+      "width": 1200,
+      "height": 720,
+      "mode": "RGB"
+    },
+    "03-ruang-sekolah.png": {
+      "width": 1200,
+      "height": 720,
+      "mode": "RGB"
+    }
+  },
+  "image_questions": [
+    12,
+    24,
+    37,
+    45,
+    72,
+    83
+  ],
+  "svg_sources": {
+    "03-meja-kelas.svg": "eed51fad894c6eb3f85bf12fba0304c588cc61af047f08287dc085ee949e3062",
+    "03-ruang-sekolah.svg": "267397fae1ca7aadd3c928fb48ab65077ea19a43541485f49e093b6f3b76af21"
+  }
+}

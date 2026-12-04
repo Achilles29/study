@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-17",
+  "status": "passed",
+  "checks": [
+    {
+      "case": "quarter-past-four",
+      "result": 255,
+      "expected": 255,
+      "passed": true
+    },
+    {
+      "case": "quarter-to-five",
+      "result": 285,
+      "expected": 285,
+      "passed": true
+    },
+    {
+      "case": "talk-delay-start-finish",
+      "result": [
+        555,
+        615
+      ],
+      "expected": [
+        555,
+        615
+      ],
+      "passed": true
+    },
+    {
+      "case": "prep-latest",
+      "result": 580,
+      "expected": 580,
+      "passed": true
+    },
+    {
+      "case": "fast-clock-correction",
+      "result": 615,
+      "expected": 615,
+      "passed": true
+    },
+    {
+      "case": "full-events-nonoverlap",
+      "result": [
+        "AC"
+      ],
+      "expected": [
+        "AC"
+      ],
+      "passed": true
+    },
+    {
+      "case": "trip-stages",
+      "result": 555,
+      "expected": 555,
+      "passed": true
+    },
+    {
+      "case": "trip-delayed",
+      "result": 565,
+      "expected": 565,
+      "passed": true
+    },
+    {
+      "case": "parallel-display",
+      "result": 601,
+      "expected": 601,
+      "passed": true
+    },
+    {
+      "case": "serial-display",
+      "result": 603,
+      "expected": 603,
+      "passed": true
+    },
+    {
+      "case": "longer-title",
+      "result": 602,
+      "expected": 602,
+      "passed": true
+    },
+    {
+      "case": "arrival-order",
+      "result": [
+        "Ana",
+        "Cara",
+        "Ben"
+      ],
+      "expected": [
+        "Ana",
+        "Cara",
+        "Ben"
+      ],
+      "passed": true
+    },
+    {
+      "case": "bells-joint-after-start",
+      "result": [
+        24
+      ],
+      "expected": [
+        24
+      ],
+      "passed": true
+    },
+    {
+      "case": "bells-joint-inclusive",
+      "result": [
+        0,
+        24
+      ],
+      "expected": [
+        0,
+        24
+      ],
+      "passed": true
+    },
+    {
+      "case": "garden-required-route",
+      "result": 11,
+      "expected": 11,
+      "passed": true
+    },
+    {
+      "case": "midnight-journey",
+      "result": 45,
+      "expected": 45,
+      "passed": true
+    },
+    {
+      "case": "fruit-card-pairs",
+      "result": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "case": "changed-food-order-cost",
+      "result": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "case": "fruit-story-orders",
+      "result": [
+        "ABCD",
+        "BACD"
+      ],
+      "expected": [
+        "ABCD",
+        "BACD"
+      ],
+      "passed": true
+    },
+    {
+      "case": "birds-shelf-after-move",
+      "result": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "case": "equal-steps-position-and-count",
+      "result": [
+        1,
+        3
+      ],
+      "expected": [
+        1,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "case": "presentation-prep-latest",
+      "result": 565,
+      "expected": 565,
+      "passed": true
+    }
+  ],
+  "limits": "Verifikasi terbatas pada hitungan/logika kasus; bukan bukti seluruh kualitas bahasa atau kecakapan lisan murid."
+}

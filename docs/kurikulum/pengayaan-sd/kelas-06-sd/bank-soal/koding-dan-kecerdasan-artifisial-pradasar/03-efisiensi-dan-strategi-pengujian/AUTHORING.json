@@ -1,0 +1,3645 @@
+[
+  {
+    "existing": {
+      "id": "35442",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Bidak diminta tiba di bintang, tetapi setelah seluruh petunjuk dijalankan ia berhenti satu petak sebelumnya. Sebelum mengubah petunjuk, yang perlu dibandingkan ialah ...",
+      "explanation": "Pengujian membandingkan tujuan dengan hasil nyata. Selisih satu petak memberi petunjuk tentang langkah yang perlu ditelusuri, bukan langsung membuktikan semua bagian salah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "cb3681257c8ce9d12f71a8d9d6320b9f8312cb158f8e5ef8deb9eb49cff5529f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141762",
+          "question_id": "35442",
+          "option_text": "hanya banyak kata pada judul petunjuk",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141764",
+          "question_id": "35442",
+          "option_text": "hasil yang diinginkan dengan hasil yang benar-benar terjadi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141766",
+          "question_id": "35442",
+          "option_text": "hanya warna bidak tanpa melihat letaknya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141768",
+          "question_id": "35442",
+          "option_text": "hanya waktu anak lain selesai tanpa membaca rutenya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 1,
+      "question_id": 35442,
+      "fingerprint": "cb3681257c8ce9d12f71a8d9d6320b9f8312cb158f8e5ef8deb9eb49cff5529f",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35444",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam pembelajaran koding, mencari dan memperbaiki kesalahan pada petunjuk disebut ...",
+      "explanation": "Debugging memuat pencarian sebab serta perbaikan. Mengulang atau menyalin tanpa memahami perbedaan hasil belum merupakan pemeriksaan kesalahan yang terarah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "b61a80e0dd1b592be3279745eea7b83f9a0a07db228bf95c8bc735e3e4f6c068",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141770",
+          "question_id": "35444",
+          "option_text": "debugging",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141772",
+          "question_id": "35444",
+          "option_text": "menjalankan ulang tanpa memeriksa hasil",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141774",
+          "question_id": "35444",
+          "option_text": "mengganti tujuan agar semua hasil dianggap tepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141776",
+          "question_id": "35444",
+          "option_text": "menyalin hasil teman tanpa membaca petunjuk",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 2,
+      "question_id": 35444,
+      "fingerprint": "b61a80e0dd1b592be3279745eea7b83f9a0a07db228bf95c8bc735e3e4f6c068",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35446",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk menguji rute yang sudah diperbaiki dari awal, bidak perlu ...",
+      "explanation": "Keadaan awal yang sama membantu membandingkan petunjuk lama dan baru. Memulai dari target atau tempat berbeda tanpa ketentuan akan mengubah tugas pengujiannya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "2bf3b0c1b91173b068e1175ad88f6e697d40cab8e78fee60ec9623dd0091344c",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141778",
+          "question_id": "35446",
+          "option_text": "dikembalikan ke posisi dan hadap awal yang ditentukan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141780",
+          "question_id": "35446",
+          "option_text": "diletakkan di target sebelum petunjuk dijalankan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141782",
+          "question_id": "35446",
+          "option_text": "tetap di tempat salah terakhir tanpa mencatat perubahan awal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141784",
+          "question_id": "35446",
+          "option_text": "diubah arah hadapnya secara acak agar uji lebih cepat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 3,
+      "question_id": 35446,
+      "fingerprint": "2bf3b0c1b91173b068e1175ad88f6e697d40cab8e78fee60ec9623dd0091344c",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35448",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan program ialah menambah 1 pada nilai awal. Awal 4, hasil yang diharapkan ialah ...",
+      "explanation": "Hasil yang diharapkan dihitung dari aturan tujuan: empat ditambah satu. Tanpa sasaran yang jelas, hasil nyata belum dapat dinilai sesuai atau tidak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "6d3106d7a57fb131a80a809e14a8dbf63095e487200ab1397111d0b40442298b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141786",
+          "question_id": "35448",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141788",
+          "question_id": "35448",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141790",
+          "question_id": "35448",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141792",
+          "question_id": "35448",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 4,
+      "question_id": 35448,
+      "fingerprint": "6d3106d7a57fb131a80a809e14a8dbf63095e487200ab1397111d0b40442298b",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35450",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program cap harus membuat tiga bintang, tetapi membuat empat. Keterangan masalah yang paling tepat ialah ...",
+      "explanation": "Catatan masalah perlu sesuai bukti. Jumlah yang diketahui berlebih satu; bentuk cap atau keadaan tidak dijalankan tidak ditunjukkan oleh data.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "796d3c1d9dbe4f4180d2f71cc49ebf6092fe1ec4eeea975761e6e4c2583e032d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141794",
+          "question_id": "35450",
+          "option_text": "semua cap pasti salah bentuk meski belum diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141796",
+          "question_id": "35450",
+          "option_text": "jumlah cap lebih satu dari target",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141798",
+          "question_id": "35450",
+          "option_text": "hasil sudah tepat karena empat lebih banyak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141800",
+          "question_id": "35450",
+          "option_text": "perintah tidak pernah dijalankan walau empat cap terlihat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 5,
+      "question_id": 35450,
+      "fingerprint": "796d3c1d9dbe4f4180d2f71cc49ebf6092fe1ec4eeea975761e6e4c2583e032d",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35452",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nala sudah mengganti satu langkah yang diduga salah. Langkah berikutnya yang membantu ialah ...",
+      "explanation": "Perbaikan adalah dugaan yang perlu diperiksa. Uji ulang menunjukkan apakah perubahan memperbaiki masalah dan tetap menjaga bagian lain sesuai tujuan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "92dc3fcb39a222215fa706b1368faf6f3cfee8dbe5cc403e1794a44b15501325",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141802",
+          "question_id": "35452",
+          "option_text": "mengganti tiga bagian lain sebelum melihat hasil revisi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141804",
+          "question_id": "35452",
+          "option_text": "jalankan kembali dan bandingkan hasil dengan tujuan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141806",
+          "question_id": "35452",
+          "option_text": "langsung menyatakan seluruh program benar tanpa uji",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141808",
+          "question_id": "35452",
+          "option_text": "menghapus catatan hasil lama agar tidak dapat dibandingkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 6,
+      "question_id": 35452,
+      "fingerprint": "92dc3fcb39a222215fa706b1368faf6f3cfee8dbe5cc403e1794a44b15501325",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35454",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program harus menerima bilangan 0 sampai 5 dan menolak yang di luar rentang itu. Saat diuji dengan 6, mesin justru menerima. Catatan yang tepat ialah ...",
+      "explanation": "Enam berada di atas batas lima, sehingga tujuan meminta penolakan. Diterima adalah hasil nyata yang berbeda dari harapan. Kejadian pada enam tidak sekaligus membuktikan perilaku angka lain yang belum diuji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "21e866227cfa3d3cd686fdef024b703e5e592eedd8494c1a38e3250f69de2f33",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141810",
+          "question_id": "35454",
+          "option_text": "semua angka 0 sampai 5 pasti juga ditolak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141812",
+          "question_id": "35454",
+          "option_text": "uji gagal karena 6 seharusnya ditolak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141814",
+          "question_id": "35454",
+          "option_text": "angka harapan diganti menjadi diterima agar cocok",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141816",
+          "question_id": "35454",
+          "option_text": "uji lulus karena 6 dekat dengan 5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 7,
+      "question_id": 35454,
+      "fingerprint": "21e866227cfa3d3cd686fdef024b703e5e592eedd8494c1a38e3250f69de2f33",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35456",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penguji berkata “jelek”, tanpa menyebut bagian yang gagal. Umpan balik yang lebih berguna ialah ...",
+      "explanation": "Letak kejadian serta perbedaan arah memberi informasi yang dapat ditelusuri dan diperbaiki. Penilaian umum saja belum menunjukkan tindakan mana terkait masalah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "145f46c52e66aee0afb384bf2487243f87dcac32192a762cf74538c38709b5bf",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141818",
+          "question_id": "35456",
+          "option_text": "program pasti jelek karena tulisannya pendek",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141820",
+          "question_id": "35456",
+          "option_text": "setelah langkah kedua bidak ke kiri, padahal sasaran membutuhkan kanan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141822",
+          "question_id": "35456",
+          "option_text": "hasilnya tidak bagus menurutku, tetapi aku tidak mencatat apa pun",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141824",
+          "question_id": "35456",
+          "option_text": "semua petunjuk harus diganti tanpa dibaca",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 8,
+      "question_id": 35456,
+      "fingerprint": "145f46c52e66aee0afb384bf2487243f87dcac32192a762cf74538c38709b5bf",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35458",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rangkaian panjang sulit diikuti. Agar lokasi kesalahan lebih mudah dicari, penguji dapat ...",
+      "explanation": "Bagian kecil membuat perubahan keadaan lebih mudah diamati. Penelusuran tetap memakai arti simbol dan urutan yang disepakati agar catatan dapat dibandingkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "f1230c0905866afb485cb1d56c5eda9ddf33a133565fc71b168ef4fee15a6dbd",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141826",
+          "question_id": "35458",
+          "option_text": "menandai semua langkah salah sebelum dijalankan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141828",
+          "question_id": "35458",
+          "option_text": "melompati semua bagian tengah dan hanya menebak akhir",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141830",
+          "question_id": "35458",
+          "option_text": "menelusuri bagian kecil secara berurutan sambil mencatat hasilnya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "141832",
+          "question_id": "35458",
+          "option_text": "mengubah arti setiap simbol selama uji berlangsung",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 9,
+      "question_id": 35458,
+      "fingerprint": "f1230c0905866afb485cb1d56c5eda9ddf33a133565fc71b168ef4fee15a6dbd",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35460",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu contoh uji sudah menghasilkan jawaban sesuai. Kesimpulan yang didukung ialah ...",
+      "explanation": "Keberhasilan satu contoh merupakan bukti terbatas. Masukan lain, terutama keadaan berbeda atau batas, masih dapat mengungkap masalah yang belum terlihat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "90d27812da79afce5b6248199dea1910e21b501084b1a736d352c7894dc7d330",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141834",
+          "question_id": "35460",
+          "option_text": "tidak ada program lain yang dapat menghasilkan jawaban sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141836",
+          "question_id": "35460",
+          "option_text": "program pasti sesuai pada semua masukan yang belum dicoba",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141838",
+          "question_id": "35460",
+          "option_text": "semua perbaikan berikutnya pasti tidak perlu diperiksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141840",
+          "question_id": "35460",
+          "option_text": "program sesuai pada contoh yang sudah dicoba itu",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 10,
+      "question_id": 35460,
+      "fingerprint": "90d27812da79afce5b6248199dea1910e21b501084b1a736d352c7894dc7d330",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35462",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada denah, M berarti maju satu petak dan K berputar kanan di tempat. Penguji memperlakukan K sebagai melangkah kanan. Yang perlu diperjelas dahulu ialah ...",
+      "explanation": "Masalah dapat muncul dari pelaksanaan legenda yang keliru, bukan hanya susunan kartu. K harus dijalankan sebagai putaran di tempat sebelum hasil rute dinilai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "f78cf6aab634a732a8ab10d52c0e11c8e464853e2b7ba828af6b934781efab94",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141842",
+          "question_id": "35462",
+          "option_text": "target dipindah ke tempat penguji berhenti",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141844",
+          "question_id": "35462",
+          "option_text": "arti K dan cara menjalankan perintah itu",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141846",
+          "question_id": "35462",
+          "option_text": "semua putaran diganti langkah agar lebih cepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141848",
+          "question_id": "35462",
+          "option_text": "jumlah M dihapus tanpa melihat tujuan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 11,
+      "question_id": 35462,
+      "fingerprint": "f78cf6aab634a732a8ab10d52c0e11c8e464853e2b7ba828af6b934781efab94",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35464",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Hasil uji dicatat hanya “berhasil”, tanpa masukan yang dipakai. Informasi yang perlu ditambahkan agar uji dapat diulang ialah ...",
+      "explanation": "Uji ulang memerlukan bahan dan aturan yang sama. Mengetahui nama atau nomor tanpa masukan serta versi petunjuk belum cukup mereproduksi kejadian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "de6a397d7b0edb79f6626d3a7ed7267db372cc471382ee7d5ce4fbdde086dbe7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141850",
+          "question_id": "35464",
+          "option_text": "nomor uji baru tanpa rincian apa pun",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141852",
+          "question_id": "35464",
+          "option_text": "hanya nama anak yang menulis paling rapi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141854",
+          "question_id": "35464",
+          "option_text": "masukan, keadaan awal, dan petunjuk versi yang digunakan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "141856",
+          "question_id": "35464",
+          "option_text": "hanya banyak huruf pada kata berhasil",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 12,
+      "question_id": 35464,
+      "fingerprint": "de6a397d7b0edb79f6626d3a7ed7267db372cc471382ee7d5ce4fbdde086dbe7",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91498",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan uji menyebut “masukan 2, harapan 4, aktual 5”. Bagian mana menunjukkan hasil yang benar-benar muncul?",
+      "explanation": "Aktual adalah hasil pelaksanaan, bukan hasil tujuan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "94e169e2b3dddc390af7db991d85fc856a07aeb8dfe8a099929eeb4563b66c34",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365220",
+          "question_id": "91498",
+          "option_text": "nama penguji",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365222",
+          "question_id": "91498",
+          "option_text": "aktual 5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "365224",
+          "question_id": "91498",
+          "option_text": "harapan 4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365226",
+          "question_id": "91498",
+          "option_text": "masukan 2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 13,
+      "question_id": 91498,
+      "fingerprint": "94e169e2b3dddc390af7db991d85fc856a07aeb8dfe8a099929eeb4563b66c34",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91500",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Agar teman dapat mengulangi temuan bug, apa yang perlu disertakan?",
+      "explanation": "Langkah reproduksi membantu orang lain memunculkan masalah yang sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "372e70433e5ea5af808372c76d814cba7663ee6cc0fe160cfd8cacf6004dc8c8",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365228",
+          "question_id": "91500",
+          "option_text": "langkah untuk memunculkan masalah",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "365230",
+          "question_id": "91500",
+          "option_text": "hasil akhir tanpa masukan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365232",
+          "question_id": "91500",
+          "option_text": "versi program tanpa langkah pemicu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365234",
+          "question_id": "91500",
+          "option_text": "masukan tanpa keadaan awal yang memicu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 14,
+      "question_id": 91500,
+      "fingerprint": "372e70433e5ea5af808372c76d814cba7663ee6cc0fe160cfd8cacf6004dc8c8",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91502",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sesudah mengganti satu blok, Bima menyimpan versi baru. Mengapa versi lama tetap berguna?",
+      "explanation": "Versi lama membantu menelusuri bagian yang berubah dan dampaknya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "16d35cb50951b6d5d5afb60393bdc0788c35564e9a3caf2c8930ba1d9ab4225e",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365236",
+          "question_id": "91502",
+          "option_text": "sebagai pembanding perubahan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "365238",
+          "question_id": "91502",
+          "option_text": "untuk menyembunyikan kesalahan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365240",
+          "question_id": "91502",
+          "option_text": "untuk mengganti tujuan diam-diam",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365242",
+          "question_id": "91502",
+          "option_text": "sebagai bukti semua uji lolos",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 15,
+      "question_id": 91502,
+      "fingerprint": "16d35cb50951b6d5d5afb60393bdc0788c35564e9a3caf2c8930ba1d9ab4225e",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91504",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan menerima angka 1 sampai 9. Angka 1 merupakan jenis masukan apa?",
+      "explanation": "Satu adalah nilai terkecil yang masih diterima.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "b56fd513b14b331855a6313c94d23f3f3bbebd9fccf76541f002468e43ef1a22",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365244",
+          "question_id": "91504",
+          "option_text": "data yang tidak dapat diuji",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365246",
+          "question_id": "91504",
+          "option_text": "nilai batas atas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365248",
+          "question_id": "91504",
+          "option_text": "nilai di luar rentang",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365250",
+          "question_id": "91504",
+          "option_text": "nilai batas bawah",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 16,
+      "question_id": 91504,
+      "fingerprint": "b56fd513b14b331855a6313c94d23f3f3bbebd9fccf76541f002468e43ef1a22",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91506",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penguji menulis “tombol simpan tidak merespons setelah diklik”. Informasi tambahan yang paling membantu?",
+      "explanation": "Perilaku dapat bergantung pada versi serta keadaan yang terbentuk sebelumnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "c235cb329fc26dc0599a980b9e2ef94e2f6c4db803e277f80291be8bee8ea13f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365252",
+          "question_id": "91506",
+          "option_text": "hanya hasil uji versi lain",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365254",
+          "question_id": "91506",
+          "option_text": "hanya komentar bahwa tombol buruk",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365256",
+          "question_id": "91506",
+          "option_text": "versi program dan urutan tindakan sebelumnya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365258",
+          "question_id": "91506",
+          "option_text": "hanya jumlah tombol tanpa tindakan pemicu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 17,
+      "question_id": 91506,
+      "fingerprint": "c235cb329fc26dc0599a980b9e2ef94e2f6c4db803e277f80291be8bee8ea13f",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91508",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Menguji ulang fungsi yang dulu berhasil setelah perbaikan disebut apa dalam latihan ini?",
+      "explanation": "Uji regresi memeriksa apakah perubahan merusak perilaku yang sebelumnya sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "d3b618137114d86114b38be36b2aa17e60f5a9ef68c44d68b12a5b461ab0c982",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365260",
+          "question_id": "91508",
+          "option_text": "penghapusan tujuan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365262",
+          "question_id": "91508",
+          "option_text": "penambahan hiasan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365264",
+          "question_id": "91508",
+          "option_text": "uji regresi",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365266",
+          "question_id": "91508",
+          "option_text": "penggantian pengguna",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 18,
+      "question_id": 91508,
+      "fingerprint": "d3b618137114d86114b38be36b2aa17e60f5a9ef68c44d68b12a5b461ab0c982",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91510",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program menerima 8 padahal harus menolak. Status kasus uji ini?",
+      "explanation": "Hasil nyata tidak sesuai harapan penolakan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "dd68c6a1dd642b07694ee7f22f815d4af21640b09edf3fdc88955b0880e6e786",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365268",
+          "question_id": "91510",
+          "option_text": "belum dijalankan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365270",
+          "question_id": "91510",
+          "option_text": "gagal",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "365272",
+          "question_id": "91510",
+          "option_text": "lolos",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365274",
+          "question_id": "91510",
+          "option_text": "tidak memiliki hasil",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 19,
+      "question_id": 91510,
+      "fingerprint": "dd68c6a1dd642b07694ee7f22f815d4af21640b09edf3fdc88955b0880e6e786",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91512",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebelum mencari kesalahan pada hitungan, Nita membaca jejak nilai per langkah. Yang sedang dilakukan ialah apa?",
+      "explanation": "Jejak memperlihatkan bagaimana nilai berubah selama pelaksanaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "175be7c60495f57d8051b82c5364f61ea4a85ee4ccf9d36402d57b9fab46e041",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365276",
+          "question_id": "91512",
+          "option_text": "penggantian perangkat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365278",
+          "question_id": "91512",
+          "option_text": "penerbitan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365280",
+          "question_id": "91512",
+          "option_text": "penelusuran",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365282",
+          "question_id": "91512",
+          "option_text": "pengumpulan izin",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 20,
+      "question_id": 91512,
+      "fingerprint": "175be7c60495f57d8051b82c5364f61ea4a85ee4ccf9d36402d57b9fab46e041",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91514",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dokumentasi menyatakan tombol merah menghapus, tetapi program kini menjadikannya batal. Bagian mana perlu diperbarui?",
+      "explanation": "Dokumentasi harus sesuai perilaku versi saat ini.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "37e775c3e3f2aab89b971efefbdd76f5e1b04654ba91cdef1e399a46248df40b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365284",
+          "question_id": "91514",
+          "option_text": "hanya judul bab",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365286",
+          "question_id": "91514",
+          "option_text": "hanya tanggal lahir pengguna",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365288",
+          "question_id": "91514",
+          "option_text": "keterangan fungsi tombol",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365290",
+          "question_id": "91514",
+          "option_text": "hanya foto penulis",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 21,
+      "question_id": 91514,
+      "fingerprint": "37e775c3e3f2aab89b971efefbdd76f5e1b04654ba91cdef1e399a46248df40b",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91516",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu perbaikan belum diuji. Status yang jujur?",
+      "explanation": "Perubahan belum membuktikan keberhasilan tanpa pemeriksaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "281ba1fee2a8261c67ccd7b5ae45765578d154fc2c17c998d1dcdee4ba5c53ad",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365292",
+          "question_id": "91516",
+          "option_text": "sudah diubah, hasil belum diperiksa",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "365294",
+          "question_id": "91516",
+          "option_text": "seluruh program bebas bug",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365296",
+          "question_id": "91516",
+          "option_text": "semua masalah pasti selesai",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365298",
+          "question_id": "91516",
+          "option_text": "tidak perlu catatan perubahan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 22,
+      "question_id": 91516,
+      "fingerprint": "281ba1fee2a8261c67ccd7b5ae45765578d154fc2c17c998d1dcdee4ba5c53ad",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91518",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kasus kosong pada program penghitung daftar berarti apa?",
+      "explanation": "Kosong berkaitan dengan tidak adanya anggota, bukan nilai anggota tertentu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "3b35ebf07ca8adf326e23b4c68e2f8665a604689af3ddf4a32e0fc356ed21754",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365300",
+          "question_id": "91518",
+          "option_text": "daftar yang judulnya pendek",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365302",
+          "question_id": "91518",
+          "option_text": "daftar tanpa anggota",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "365304",
+          "question_id": "91518",
+          "option_text": "daftar dengan satu spasi sebagai anggota",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365306",
+          "question_id": "91518",
+          "option_text": "daftar dengan satu angka nol",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 23,
+      "question_id": 91518,
+      "fingerprint": "3b35ebf07ca8adf326e23b4c68e2f8665a604689af3ddf4a32e0fc356ed21754",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91520",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Laporan bug perlu membedakan harapan dan aktual agar apa?",
+      "explanation": "Perbedaan itu memberi dasar diagnosis yang dapat diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "0f5698f69dbf8b3aa0d80f94e7739f2ddc50b6336e58d0db7f47d52e2e341257",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365308",
+          "question_id": "91520",
+          "option_text": "semua pengguna dianggap sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365310",
+          "question_id": "91520",
+          "option_text": "pengujian tidak perlu diulang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365312",
+          "question_id": "91520",
+          "option_text": "selisih perilaku terlihat",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365314",
+          "question_id": "91520",
+          "option_text": "program otomatis diperbaiki",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 24,
+      "question_id": 91520,
+      "fingerprint": "0f5698f69dbf8b3aa0d80f94e7739f2ddc50b6336e58d0db7f47d52e2e341257",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91522",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua orang memakai versi berbeda saat membandingkan hasil. Apa yang perlu dicatat?",
+      "explanation": "Versi dapat menjelaskan perbedaan perilaku walau masukan sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "7f4e307d37c66f993797130c6e70d4cc8374b7e2031540168f89bf6885a6fcb4",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365316",
+          "question_id": "91522",
+          "option_text": "hasil akhir tanpa identitas versi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365318",
+          "question_id": "91522",
+          "option_text": "anggapan semua versi pasti sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365320",
+          "question_id": "91522",
+          "option_text": "versi masing-masing",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365322",
+          "question_id": "91522",
+          "option_text": "jumlah uji tanpa versi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 25,
+      "question_id": 91522,
+      "fingerprint": "7f4e307d37c66f993797130c6e70d4cc8374b7e2031540168f89bf6885a6fcb4",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91524",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk memeriksa cabang “tidak ada hasil”, data uji perlu memiliki keadaan apa?",
+      "explanation": "Kasus uji harus membuat cabang sasaran dijalankan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "bf623888862caf8bd1e87eb8a0f582313a0bf6755530fb3548f4cd176d4cecfc",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365324",
+          "question_id": "91524",
+          "option_text": "pencarian menemukan banyak kecocokan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365326",
+          "question_id": "91524",
+          "option_text": "pencarian tidak menemukan kecocokan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "365328",
+          "question_id": "91524",
+          "option_text": "pencarian menemukan satu kecocokan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365330",
+          "question_id": "91524",
+          "option_text": "pencarian berhenti sebelum dijalankan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 26,
+      "question_id": 91524,
+      "fingerprint": "bf623888862caf8bd1e87eb8a0f582313a0bf6755530fb3548f4cd176d4cecfc",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91526",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan “hasil 12” belum menyebut hasil seharusnya. Apa yang belum dapat diputuskan?",
+      "explanation": "Lolos/gagal membutuhkan pembandingan dengan harapan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "e35e859ad990888a09c81292952fa414ce3986db32caf9f43cb6354a84ff7223",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365332",
+          "question_id": "91526",
+          "option_text": "bahwa angka yang tercatat 12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365334",
+          "question_id": "91526",
+          "option_text": "bahwa ada hasil yang dilaporkan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365336",
+          "question_id": "91526",
+          "option_text": "apakah uji sesuai tujuan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365338",
+          "question_id": "91526",
+          "option_text": "bahwa hasil berupa angka",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 27,
+      "question_id": 91526,
+      "fingerprint": "e35e859ad990888a09c81292952fa414ce3986db32caf9f43cb6354a84ff7223",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91528",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Saat menelusuri program, mengubah beberapa blok sekaligus dapat menyulitkan apa?",
+      "explanation": "Banyak perubahan bersamaan membuat pengaruh masing-masing lebih sulit dipisahkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "e67be394fc5f11d6901d96c25c8871b170b4cc2c761a407cb09d2de2b6c85a4a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365340",
+          "question_id": "91528",
+          "option_text": "menentukan perubahan yang menyebabkan hasil baru",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "365342",
+          "question_id": "91528",
+          "option_text": "mengetahui bahwa ada hasil sesudah perubahan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365344",
+          "question_id": "91528",
+          "option_text": "mengetahui bahwa beberapa blok telah berubah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365346",
+          "question_id": "91528",
+          "option_text": "mengetahui bahwa versi baru disimpan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 28,
+      "question_id": 91528,
+      "fingerprint": "e67be394fc5f11d6901d96c25c8871b170b4cc2c761a407cb09d2de2b6c85a4a",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91530",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Komentar kode menjelaskan alasan pembatasan skor. Komentar itu terutama membantu siapa?",
+      "explanation": "Komentar menjelaskan maksud kepada pembaca; tidak otomatis menjalankan pembatasan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "644d40532c6fb7b8f2684894f5cd766169589d25b40ab610252869b8099fad09",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365348",
+          "question_id": "91530",
+          "option_text": "jaringan mengirim paket",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365350",
+          "question_id": "91530",
+          "option_text": "sensor mengukur air",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365352",
+          "question_id": "91530",
+          "option_text": "pembaca yang meninjau aturan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "365354",
+          "question_id": "91530",
+          "option_text": "printer memilih kertas",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 29,
+      "question_id": 91530,
+      "fingerprint": "644d40532c6fb7b8f2684894f5cd766169589d25b40ab610252869b8099fad09",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "existing": {
+      "id": "91532",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Uji dihentikan sebelum program selesai. Catatan yang tepat?",
+      "explanation": "Status pelaksanaan perlu jujur; hasil akhir belum diperoleh.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "3a20c7052df724a86d5db0867d508674094291f294b1beab85ea976b9426aa1a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "365356",
+          "question_id": "91532",
+          "option_text": "hasil akhir pasti sesuai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "365358",
+          "question_id": "91532",
+          "option_text": "hasil akhir pasti nol",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "365360",
+          "question_id": "91532",
+          "option_text": "semua cabang sudah diuji",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "365362",
+          "question_id": "91532",
+          "option_text": "pelaksanaan belum selesai",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "number": 30,
+      "question_id": 91532,
+      "fingerprint": "3a20c7052df724a86d5db0867d508674094291f294b1beab85ea976b9426aa1a",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_6",
+      "target_material": 3,
+      "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar P, Q, R, S diperiksa dari kiri hingga R ditemukan. Berapa anggota dilihat?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "P dan Q belum cocok; R anggota ketiga cocok dan pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pencarian berurutan pada lima kode tidak menemukan target. Jika setiap kode harus diperiksa, banyak pemeriksaan ialah ....",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "1"
+    ],
+    "explanation": "Tidak ada kecocokan yang mengizinkan berhenti lebih awal. Seluruh lima kode harus dilihat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar kosong tidak boleh langsung dibaca anggota pertamanya karena ....",
+    "answer": "posisi pertama tidak tersedia",
+    "wrong": [
+      "posisinya selalu berisi nol",
+      "semua daftar harus lima anggota",
+      "anggota pertama pasti target"
+    ],
+    "explanation": "Pemeriksaan keberadaan anggota mendahului akses pada posisi tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode yang sama muncul pada posisi 2 dan 5. Tujuan mencari kemunculan terakhir. Jawaban yang diminta ialah ....",
+    "answer": "5",
+    "wrong": [
+      "2",
+      "3",
+      "7"
+    ],
+    "explanation": "Spesifikasi memilih posisi paling akhir, bukan posisi pertama ditemukan atau jumlah kemunculan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Loop mengunjungi anggota pertama sampai terakhir sekali. Daftar bertambah dari 3 menjadi 6 anggota. Banyak kunjungan ....",
+    "answer": "menjadi dua kali",
+    "wrong": [
+      "tetap tiga",
+      "menjadi tiga kali",
+      "menjadi nol"
+    ],
+    "explanation": "Satu kunjungan per anggota memberi 3 lalu 6. Ini hitungan kerja pada aturan yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rencana A memakai 4 langkah persiapan dan 3 langkah kerja. Rencana B tanpa persiapan memakai 8 langkah kerja. Untuk sekali tugas, yang lebih sedikit ialah ....",
+    "answer": "A: 7 dibanding B 8",
+    "wrong": [
+      "B: 3 dibanding A 4",
+      "sama-sama 8",
+      "A: 4 dibanding B 3"
+    ],
+    "explanation": "Jumlahkan persiapan dan kerja sebelum membandingkan biaya total.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Algoritma baru hanya diuji pada daftar yang sudah urut, padahal masukan boleh acak. Kekurangannya ialah ....",
+    "answer": "masukan acak belum teruji",
+    "wrong": [
+      "jumlah nama penguji kurang",
+      "algoritma pasti salah pada semua masukan",
+      "daftar urut tidak boleh diuji"
+    ],
+    "explanation": "Cakupan masukan harus sesuai penggunaan. Uji urut berguna tetapi tidak menggantikan variasi acak.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program harus menerima umur 10 sampai 12, termasuk kedua batas. Uji yang tepat memeriksa penolakan tepat di luar batas ialah ....",
+    "answer": "9 dan 13",
+    "wrong": [
+      "10 dan 12",
+      "11 dua kali",
+      "10 dan 11"
+    ],
+    "explanation": "Sembilan serta tiga belas berada satu unit di luar rentang yang diterima.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program salah hanya ketika jumlah nol. Menambah contoh jumlah 8 dan 9 ....",
+    "answer": "pemicu nol belum dicoba",
+    "wrong": [
+      "pasti menguji kondisi nol",
+      "mengubah nol menjadi sembilan",
+      "menjamin semua bug hilang"
+    ],
+    "explanation": "Masukan perlu benar-benar mencapai pemicu, bukan sekadar memperbanyak uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu perbaikan diuji dengan masukan lama yang pernah lolos. Tujuannya ialah ....",
+    "answer": "memeriksa efek samping perubahan",
+    "wrong": [
+      "menghapus kebutuhan uji bug lama",
+      "membuat semua hasil sama",
+      "mengganti keluaran harapan"
+    ],
+    "explanation": "Uji regresi membantu menemukan perilaku yang rusak akibat revisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua versi menghasilkan angka sama, tetapi satu mengurutkan nama keliru. Jika spesifikasi memerlukan angka dan urutan, hasilnya ....",
+    "answer": "hasil belum setara pada semua syarat",
+    "wrong": [
+      "pasti setara karena angka sama",
+      "versi keduanya harus dibuang",
+      "urutan bukan keluaran"
+    ],
+    "explanation": "Kebenaran perlu mencakup semua komponen yang diminta.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saat satu uji gagal, langkah awal yang membantu ialah ....",
+    "answer": "bandingkan jejak dan harapan",
+    "wrong": [
+      "ganti semua blok sekaligus",
+      "hapus masukan gagal",
+      "ubah kunci agar mengikuti hasil"
+    ],
+    "explanation": "Perbandingan terarah membantu menemukan titik penyimpangan sebelum memperbaiki.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catatan “cepat” belum cukup membandingkan algoritma bila ....",
+    "answer": "ukuran kerja tidak sebanding",
+    "wrong": [
+      "nama program berbeda",
+      "keduanya punya judul",
+      "warna tombol sama"
+    ],
+    "explanation": "Ukuran kerja dan kondisi masukan harus sebanding agar klaim bermakna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Algoritma boleh berhenti setelah target pertama ditemukan. Target berada pada anggota pertama dari 20. Pemeriksaan cukup ....",
+    "answer": "1",
+    "wrong": [
+      "20",
+      "19",
+      "2"
+    ],
+    "explanation": "Tujuan hanya satu kecocokan sehingga tidak perlu meneruskan sesudah anggota pertama cocok.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tujuan berubah menjadi menghitung semua kemunculan target. Berhenti pada kecocokan pertama kini ....",
+    "answer": "kemunculan lain dapat terlewat",
+    "wrong": [
+      "selalu tetap benar",
+      "membuat semua target hilang",
+      "menghapus daftar otomatis"
+    ],
+    "explanation": "Perubahan tujuan dapat mengubah syarat berhenti, meskipun daftar sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi baru gagal pada masukan berkode kosong. Bukti paling berguna untuk memperbaikinya ialah ....",
+    "answer": "masukan serta jejak gagal",
+    "wrong": [
+      "foto pembuat program",
+      "jumlah baris kode tanpa isi",
+      "nilai tertinggi pada uji lain"
+    ],
+    "explanation": "Data yang dapat direproduksi menarget kondisi gagal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar terurut naik dipakai untuk membuang semua nilai di bawah 8. Jika target 12, tindakan itu ....",
+    "answer": "target 12 tetap dipertahankan",
+    "wrong": [
+      "pasti menghapus 12",
+      "memerlukan semua nilai ganjil",
+      "membuktikan target ada"
+    ],
+    "explanation": "Dua belas lebih besar dari delapan. Mempertahankan sisi yang mungkin memuat target tidak sama dengan memastikan target ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sesudah perbaikan, satu masukan yang pernah gagal kini lolos. Klaim yang tepat ialah ....",
+    "answer": "kasus itu kini lolos",
+    "wrong": [
+      "semua masukan pasti benar",
+      "tak perlu menyimpan versi",
+      "seluruh pengguna pasti terwakili"
+    ],
+    "explanation": "Satu bukti lokal belum menjadi jaminan universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Loop seharusnya berjalan 4 kali, tetapi syaratnya memakai penghitung 1 sampai kurang dari 4. Banyak putaran terjadi ....",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "1"
+    ],
+    "explanation": "Nilai yang lolos adalah 1,2,3. Batas 4 tidak ikut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebelum membandingkan hasil dua uji berkeadaan, perlu ....",
+    "answer": "jaga kondisi awal sebanding",
+    "wrong": [
+      "menghapus seluruh masukan",
+      "menyamakan nama penguji",
+      "memakai hasil sebelumnya diam-diam"
+    ],
+    "explanation": "Keadaan awal berbeda dapat menyebabkan hasil berbeda meski program sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Masukan besar membuat program lambat, sedangkan hasil tetap benar. Masalah yang diuji terutama ....",
+    "answer": "efisiensi pada masukan itu",
+    "wrong": [
+      "salah label jawaban",
+      "kehilangan semua data pasti",
+      "nama variabel"
+    ],
+    "explanation": "Kebenaran hasil dan banyak kerja merupakan dimensi berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menjumlah 3 dan 5, tetapi hasil harapan ditulis 9. Sebelum menyalahkan program perlu ....",
+    "answer": "koreksi harapan menjadi 8",
+    "wrong": [
+      "memaksa keluaran menjadi 9",
+      "menghapus angka 3",
+      "menambah masukan menjadi 4"
+    ],
+    "explanation": "Perhitungan harapan juga dapat salah. Verifikasi terpisah menjaga pengujian tidak mengikuti kunci keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua bug memiliki pemicu yang berbeda. Satu masukan tidak memenuhi pemicu keduanya. Uji itu ....",
+    "answer": "belum memeriksa kedua bug",
+    "wrong": [
+      "menjamin keduanya hilang",
+      "membuat kedua pemicu sama",
+      "selalu tidak berguna untuk hal lain"
+    ],
+    "explanation": "Kegunaan uji dinilai menurut cakupan tertentu; pemicu yang tidak hadir tetap belum diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Algoritma mengurangi calon dari 8 menjadi 4 lalu 2 lalu 1. Jika terus berkurang sampai habis, ini membantu menilai ....",
+    "answer": "kemajuan menuju akhir",
+    "wrong": [
+      "warna hasil",
+      "identitas pembuat",
+      "jumlah akun pengguna"
+    ],
+    "explanation": "Ukuran calon yang menurun dan dibatasi mendukung alasan penghentian.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar tetap akan dicari berkali-kali. Biaya menyiapkan indeks dapat ....",
+    "answer": "sepadan dengan penghematan berikutnya",
+    "wrong": [
+      "dianggap selalu nol",
+      "menjamin indeks tak perlu diuji",
+      "menghilangkan kebutuhan data"
+    ],
+    "explanation": "Persiapan awal mungkin layak bila menghemat pekerjaan berulang; hitung seluruh biaya sesuai kasus.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Menjalankan program dengan keluaran harapan yang belum ditetapkan menyulitkan ....",
+    "answer": "menilai kecocokan hasil",
+    "wrong": [
+      "membaca nama program",
+      "menyimpan warna tampilan",
+      "menekan tombol mulai"
+    ],
+    "explanation": "Kriteria benar perlu jelas agar pengujian tidak hanya mengamati sesuatu terjadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Masukan mengandung dua nama sama tetapi orangnya berbeda. Menghapus satu hanya karena nama sama dapat ....",
+    "answer": "orang sah ikut terhapus",
+    "wrong": [
+      "pasti menghapus duplikasi",
+      "memperbaiki semua identitas",
+      "mengubah nama menjadi angka"
+    ],
+    "explanation": "Aturan identitas perlu membedakan orang, bukan menyamakan nama secara otomatis.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim hanya menguji kondisi berhasil. Uji tambahan yang relevan ialah ....",
+    "answer": "masukan kurang dan target tak ada",
+    "wrong": [
+      "mengganti warna judul saja",
+      "mengulang kasus sama tanpa tujuan",
+      "menghapus semua hasil gagal"
+    ],
+    "explanation": "Kondisi gagal yang wajar perlu keluaran aman dan dapat dipahami.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program cepat tetapi kehilangan satu data wajib. Penilaian yang tepat ialah ....",
+    "answer": "belum memenuhi kebenaran hasil",
+    "wrong": [
+      "sudah terbaik karena tercepat",
+      "data wajib boleh diabaikan",
+      "semua ukuran tidak dapat dinilai"
+    ],
+    "explanation": "Penghematan kerja tidak menggantikan syarat hasil lengkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan membandingkan jumlah langkah perlu menyebut ....",
+    "answer": "ukuran kerja dan masukan",
+    "wrong": [
+      "warna meja penguji",
+      "nama terpanjang dalam daftar",
+      "hanya pemenang tanpa angka"
+    ],
+    "explanation": "Pembaca perlu dapat mengulang ukuran yang dipakai dan memahami batas perbandingan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "authoring_file_sha256": "7095870d611493b92df5843fbc0ec53eb25ae7ba468e0b89627adc67f0045bb5",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nUntuk target 14, jumlah pemeriksaan L dan B ialah ....\n[GAMBAR: daftar-terurut.png]",
+    "answer": "7 dan 3",
+    "wrong": [
+      "7 dan 2",
+      "6 dan 3",
+      "8 dan 4"
+    ],
+    "explanation": "L mencapai anggota ketujuh. B memeriksa 8, lalu 12, lalu 14, sehingga tiga pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "daftar-terurut.png": "/www/wwwroot/study/scripts/sd6_stage9/images/daftar-terurut.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nUntuk target 2, jumlah pemeriksaan L dan B ialah ....",
+    "answer": "1 dan 3",
+    "wrong": [
+      "1 dan 1",
+      "3 dan 1",
+      "2 dan 4"
+    ],
+    "explanation": "L langsung menemukannya. B memeriksa 8,4,2. Cara yang lebih hemat pada satu target belum tentu lebih hemat pada semua target.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nJika urutan daftar diacak, B tidak boleh langsung dipakai dengan aturan sama karena ....",
+    "answer": "urutan menjadi dasar membuang sisi",
+    "wrong": [
+      "setiap nilai harus genap",
+      "L tidak dapat mencari daftar acak",
+      "target selalu harus di tengah"
+    ],
+    "explanation": "Keputusan membuang sisi kiri/kanan didasarkan pada keterurutan. Tanpa itu, target dapat berada pada sisi yang dibuang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nUntuk target 15 yang tidak ada, B memeriksa ....",
+    "answer": "8, 12, 14, 16",
+    "wrong": [
+      "8, 12, 16 saja",
+      "2 sampai 16 semuanya",
+      "14 lalu 15"
+    ],
+    "explanation": "Dari 8 ke bagian lebih besar, tengah kiri berikut 12, lalu 14, lalu 16. Sesudah 16, bagian calon habis tanpa menemukan 15.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nPernyataan efisiensi yang sesuai contoh ialah ....",
+    "answer": "bergantung target dan syarat data",
+    "wrong": [
+      "B selalu satu pemeriksaan",
+      "L selalu kalah pada setiap target",
+      "daftar terurut tidak berpengaruh"
+    ],
+    "explanation": "Target 2 menguntungkan L, sedangkan target 14 lebih hemat B. Perbandingan harus menyebut masukan dan cara menghitung kerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nPaket uji yang mencakup ketiga pemicu ialah ....",
+    "answer": "P, Q dan R",
+    "wrong": [
+      "P, Q dan S",
+      "Q, R dan S",
+      "P dan S"
+    ],
+    "explanation": "P memicu A, Q memicu B, R memicu C. S tidak mempunyai salah satu pemicu yang ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nMengapa menjalankan S sepuluh kali tidak menggantikan Q?",
+    "answer": "pemicu jumlah tepat 4 tidak muncul",
+    "wrong": [
+      "banyak uji selalu mengubah jumlah kode",
+      "S pasti kosong setelah diulang",
+      "bug B hanya muncul pada uji pertama"
+    ],
+    "explanation": "Pengulangan masukan yang sama tidak menambah cakupan nilai batas yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nUji baru T berisi empat kode dengan pengulangan. Jika hanya menilai pemicu, minimum paket kini ialah ....",
+    "answer": "P dan T",
+    "wrong": [
+      "T saja",
+      "P dan S",
+      "Q saja"
+    ],
+    "explanation": "T sekaligus memuat pemicu B/C, tetapi tidak kosong. P menutup pemicu A sehingga dua uji cukup.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nMengapa setelah T gagal mungkin masih diperlukan Q dan R?",
+    "answer": "mengisolasi pemicu masing-masing",
+    "wrong": [
+      "T membuktikan semua kode salah",
+      "Q dan R menambah durasi saja",
+      "bug tidak boleh muncul bersamaan"
+    ],
+    "explanation": "T membantu menemukan kegagalan, tetapi dua pemicu bersama belum mengisolasi sumber. Q/R menguji masing-masing secara terarah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nCatatan hasil yang tepat perlu mencantumkan ....",
+    "answer": "masukan, harapan dan hasil",
+    "wrong": [
+      "hanya jumlah uji terbanyak",
+      "nama penguji tanpa jejak",
+      "kata berhasil pada semua baris"
+    ],
+    "explanation": "Kecocokan hasil harus dapat diperiksa ulang. Banyak uji tanpa masukan dan harapan tidak menunjukkan kompetensi yang telah diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nUntuk satu pencarian, biaya L dan S ialah ....",
+    "answer": "7 dan 15",
+    "wrong": [
+      "7 dan 3",
+      "19 dan 3",
+      "12 dan 15"
+    ],
+    "explanation": "S harus membayar persiapan 12 ditambah pencarian 3. Mengabaikan persiapan membuat perbandingan tidak lengkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nUntuk empat pencarian pada daftar sama, biaya L dan S ialah ....",
+    "answer": "28 dan 24",
+    "wrong": [
+      "28 dan 60",
+      "16 dan 24",
+      "7 dan 15"
+    ],
+    "explanation": "L 4×7=28. S menyiapkan sekali lalu 4×3, total 12+12=24.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nBanyak pencarian paling sedikit agar S lebih hemat ialah ....",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ],
+    "explanation": "Pada tiga pencarian keduanya 21. Baru empat memberi L 28 dan S 24, sehingga syarat lebih hemat terpenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nJika daftar selalu berubah sehingga persiapan S harus diulang tiap pencarian, S menurut biaya kasus ....",
+    "answer": "tetap lebih mahal dari L",
+    "wrong": [
+      "tetap hanya 3 langkah total",
+      "mengurutkan tanpa biaya",
+      "selalu seri dengan L"
+    ],
+    "explanation": "Setiap pencarian S kini 12+3=15, lebih banyak dari L 7. Manfaat persiapan bersama bergantung daftar tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nApakah angka ini membuktikan waktu setiap komputer nyata sama?",
+    "answer": "tidak; ini biaya langkah model",
+    "wrong": [
+      "ya; satu langkah selalu satu detik",
+      "ya; semua pengurutan berbiaya 12",
+      "tidak; hitungan tak pernah berguna"
+    ],
+    "explanation": "Ukuran model membantu penalaran. Durasi nyata bergantung operasi, alat dan data, yang belum diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nJawaban yang dibutuhkan uji P ialah ....",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "5"
+    ],
+    "explanation": "B muncul pada posisi 2,3,4. Menemukan B saja belum memenuhi syarat memilih yang pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nVersi lama mengembalikan posisi 3 untuk P. Penilaiannya ialah ....",
+    "answer": "gagal syarat kemunculan pertama",
+    "wrong": [
+      "seluruh hasil sudah benar",
+      "daftar tidak berisi B",
+      "posisi harus dimulai dari nol tanpa aturan"
+    ],
+    "explanation": "Kesalahan terletak pada spesifikasi keluaran, bukan keberadaan target. Aturan indeks yang diberikan tetap berlaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nPerbaikan yang sesuai ketika B ditemukan ialah ....",
+    "answer": "telusuri kemungkinan B di kiri",
+    "wrong": [
+      "langsung berhenti pada setiap B",
+      "hapus semua B setelahnya saja",
+      "ganti target menjadi C"
+    ],
+    "explanation": "Untuk mencari kemunculan pertama, pencarian harus memastikan tidak ada kemunculan lebih awal. Menghapus bagian kanan saja tidak menyelesaikan syarat itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nMengapa Q perlu diuji kembali setelah perbaikan?",
+    "answer": "mencari nilai lain dapat terganggu",
+    "wrong": [
+      "C harus selalu memberi posisi 2",
+      "Q menggantikan seluruh uji P",
+      "regresi hanya berarti nama versi"
+    ],
+    "explanation": "Perbaikan satu cabang dapat memengaruhi pencarian lain. Uji yang sebelumnya lolos membantu memeriksa efek samping.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nHasil untuk R menurut tujuan pencarian ialah ....",
+    "answer": "tidak ditemukan; tanpa akses anggota",
+    "wrong": [
+      "posisi 1 pasti",
+      "nilai B dibuat otomatis",
+      "anggota terakhir daftar lama"
+    ],
+    "explanation": "Daftar kosong tidak memiliki posisi sah untuk dibaca. Pemeriksaan kosong perlu dilakukan sebelum mengakses anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program memproses bilangan 1 sampai n, termasuk n, lalu berhenti. Versi V memakai syarat i<n dengan i awal 1 dan i bertambah satu setiap putaran. Semua masukan n adalah bilangan bulat tidak negatif. Untuk n=0, spesifikasi meminta tidak memproses bilangan apa pun.\n\nMasukan n=3 membuat V memproses ....",
+    "answer": "1 dan 2",
+    "wrong": [
+      "1, 2 dan 3",
+      "0, 1 dan 2",
+      "3 saja"
+    ],
+    "explanation": "Syarat ketat i<3 menolak i=3, sehingga anggota terakhir yang seharusnya termasuk justru terlewat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program memproses bilangan 1 sampai n, termasuk n, lalu berhenti. Versi V memakai syarat i<n dengan i awal 1 dan i bertambah satu setiap putaran. Semua masukan n adalah bilangan bulat tidak negatif. Untuk n=0, spesifikasi meminta tidak memproses bilangan apa pun.\n\nPerubahan syarat paling langsung untuk rentang itu ialah ....",
+    "answer": "i≤n",
+    "wrong": [
+      "i>n",
+      "i=n saja",
+      "i<0"
+    ],
+    "explanation": "Dengan awal 1, syarat i≤n mengizinkan anggota n dan berhenti setelahnya. Untuk n=0, syarat awal sudah salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program memproses bilangan 1 sampai n, termasuk n, lalu berhenti. Versi V memakai syarat i<n dengan i awal 1 dan i bertambah satu setiap putaran. Semua masukan n adalah bilangan bulat tidak negatif. Untuk n=0, spesifikasi meminta tidak memproses bilangan apa pun.\n\nPasangan uji yang langsung menguji kosong dan satu anggota ialah ....",
+    "answer": "n=0 dan n=1",
+    "wrong": [
+      "n=3 dan n=4",
+      "n=5 dan n=6",
+      "n=2 dua kali"
+    ],
+    "explanation": "Nol memeriksa tanpa putaran; satu memeriksa apakah batas akhir sekaligus anggota pertama ikut diproses.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program memproses bilangan 1 sampai n, termasuk n, lalu berhenti. Versi V memakai syarat i<n dengan i awal 1 dan i bertambah satu setiap putaran. Semua masukan n adalah bilangan bulat tidak negatif. Untuk n=0, spesifikasi meminta tidak memproses bilangan apa pun.\n\nJika kenaikan i dihapus saat syarat masih benar, masalah yang dapat terjadi ialah ....",
+    "answer": "loop dapat tak pernah berhenti",
+    "wrong": [
+      "selalu satu putaran tepat",
+      "n berubah menjadi nol otomatis",
+      "batas akhir langsung terlewati"
+    ],
+    "explanation": "Nilai pengendali tetap, sehingga syarat benar dapat bertahan tanpa kemajuan. Penghentian memerlukan perubahan yang membawa ke batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program memproses bilangan 1 sampai n, termasuk n, lalu berhenti. Versi V memakai syarat i<n dengan i awal 1 dan i bertambah satu setiap putaran. Semua masukan n adalah bilangan bulat tidak negatif. Untuk n=0, spesifikasi meminta tidak memproses bilangan apa pun.\n\nSetelah syarat diperbaiki, hasil untuk n=0 ialah ....",
+    "answer": "tidak ada yang diproses",
+    "wrong": [
+      "angka 0 diproses satu kali",
+      "angka 1 diproses satu kali",
+      "program wajib gagal"
+    ],
+    "explanation": "Awal i=1 tidak memenuhi i≤0. Pemeriksaan sebelum isi loop menjaga kasus kosong.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pencarian antrean membaca token 4, 7, STOP, 9. STOP adalah penanda akhir, bukan data. Algoritma benar memeriksa penanda sebelum menambah penghitung data. Penghitung awal 0; pembacaan berhenti pada STOP. Token sesudah STOP tidak termasuk kelompok data ini.\n\nJumlah data pada kelompok ini ialah ....",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Hanya 4 dan 7 yang dihitung. Penanda tidak menjadi data dan 9 belum termasuk kelompok yang diproses.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pencarian antrean membaca token 4, 7, STOP, 9. STOP adalah penanda akhir, bukan data. Algoritma benar memeriksa penanda sebelum menambah penghitung data. Penghitung awal 0; pembacaan berhenti pada STOP. Token sesudah STOP tidak termasuk kelompok data ini.\n\nVersi menambah hitungan sebelum mengecek STOP akan menghasilkan ....",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "0"
+    ],
+    "explanation": "Versi itu terlanjur menghitung token penanda sebagai satu anggota tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pencarian antrean membaca token 4, 7, STOP, 9. STOP adalah penanda akhir, bukan data. Algoritma benar memeriksa penanda sebelum menambah penghitung data. Penghitung awal 0; pembacaan berhenti pada STOP. Token sesudah STOP tidak termasuk kelompok data ini.\n\nUji paling singkat untuk menonjolkan bug tersebut ialah ....",
+    "answer": "token pertama STOP",
+    "wrong": [
+      "empat angka tanpa penanda",
+      "dua angka berbeda",
+      "mengulang data 4"
+    ],
+    "explanation": "Kelompok kosong seharusnya memberi 0. Bug menghasilkan 1 segera ketika penanda pertama dibaca.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pencarian antrean membaca token 4, 7, STOP, 9. STOP adalah penanda akhir, bukan data. Algoritma benar memeriksa penanda sebelum menambah penghitung data. Penghitung awal 0; pembacaan berhenti pada STOP. Token sesudah STOP tidak termasuk kelompok data ini.\n\nMengapa tidak meneruskan pembacaan ke 9?",
+    "answer": "STOP menutup kelompok ini",
+    "wrong": [
+      "9 bukan angka sah",
+      "penghitung selalu maksimum 2",
+      "semua data harus genap"
+    ],
+    "explanation": "Makna penanda menentukan akhir kelompok. Batas bukan karena nilai data sesudahnya terlalu besar atau ganjil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pencarian antrean membaca token 4, 7, STOP, 9. STOP adalah penanda akhir, bukan data. Algoritma benar memeriksa penanda sebelum menambah penghitung data. Penghitung awal 0; pembacaan berhenti pada STOP. Token sesudah STOP tidak termasuk kelompok data ini.\n\nJika penanda belum datang, laporan yang hati-hati ialah ....",
+    "answer": "baru jumlah sementara",
+    "wrong": [
+      "jumlah akhir pasti lengkap",
+      "semua token harus dihapus",
+      "token terakhir pasti penanda"
+    ],
+    "explanation": "Tanpa batas akhir teramati, hasil masih sementara. Algoritma perlu mengatur penantian atau batas waktu, bukan mengarang kelengkapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi A dan B diuji pada tiga masukan yang sama. A lolos P/Q tetapi gagal R. B lolos P/R tetapi gagal Q. B mengubah dua bagian sekaligus: penjumlahan dan penyaring. Tim belum menguji kedua perubahan secara terpisah.\n\nPernyataan yang didukung ialah ....",
+    "answer": "R pulih, Q menjadi gagal",
+    "wrong": [
+      "B lebih baik pada seluruh masukan",
+      "A gagal pada semua masukan",
+      "penyaring pasti satu-satunya sebab"
+    ],
+    "explanation": "Perbandingan per kasus menunjukkan perbaikan dan regresi. Dua perubahan bersama belum mengisolasi penyebab kegagalan Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi A dan B diuji pada tiga masukan yang sama. A lolos P/Q tetapi gagal R. B lolos P/R tetapi gagal Q. B mengubah dua bagian sekaligus: penjumlahan dan penyaring. Tim belum menguji kedua perubahan secara terpisah.\n\nUji berikut paling membantu mencari sebab Q ialah ....",
+    "answer": "uji Q dengan satu perubahan",
+    "wrong": [
+      "ulang P saja sepuluh kali",
+      "hapus hasil Q",
+      "pilih versi dari warna layar"
+    ],
+    "explanation": "Membandingkan perubahan terpisah mengurangi perancuan sebab. Uji Q langsung menarget fungsi yang kini gagal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi A dan B diuji pada tiga masukan yang sama. A lolos P/Q tetapi gagal R. B lolos P/R tetapi gagal Q. B mengubah dua bagian sekaligus: penjumlahan dan penyaring. Tim belum menguji kedua perubahan secara terpisah.\n\nMengapa tetap menjalankan R setelah memperbaiki Q?",
+    "answer": "memeriksa R tetap berfungsi",
+    "wrong": [
+      "R otomatis benar selamanya",
+      "R mengganti semua kasus lain",
+      "pengujian hanya perlu hasil gagal"
+    ],
+    "explanation": "Perbaikan baru dapat memengaruhi fungsi yang sudah baik. R menjadi bagian uji regresi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi A dan B diuji pada tiga masukan yang sama. A lolos P/Q tetapi gagal R. B lolos P/R tetapi gagal Q. B mengubah dua bagian sekaligus: penjumlahan dan penyaring. Tim belum menguji kedua perubahan secara terpisah.\n\nJika satu perbaikan membuat semua tiga lolos, kesimpulan tepat ialah ....",
+    "answer": "baru tiga masukan terbukti lolos",
+    "wrong": [
+      "terbukti tak pernah punya bug",
+      "tidak perlu versi catatan",
+      "semua pengguna pasti puas"
+    ],
+    "explanation": "Cakupan bukti hanya tiga masukan. Ada kondisi lain yang mungkin belum diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi A dan B diuji pada tiga masukan yang sama. A lolos P/Q tetapi gagal R. B lolos P/R tetapi gagal Q. B mengubah dua bagian sekaligus: penjumlahan dan penyaring. Tim belum menguji kedua perubahan secara terpisah.\n\nCatatan versi yang membantu pemeriksaan ialah ....",
+    "answer": "perubahan tiap bagian dan hasil P/Q/R",
+    "wrong": [
+      "nama pembuat paling singkat",
+      "angka sukses tanpa masukan",
+      "hapus versi lama agar tak dibandingkan"
+    ],
+    "explanation": "Jejak perubahan menghubungkan perilaku baru dengan tindakan yang dilakukan, termasuk kemungkinan efek samping.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan pencarian, tiap putaran menghapus sedikitnya satu kartu calon jika target belum ditemukan. Ada 6 kartu calon awal. Tidak pernah menambah kartu baru. Pemeriksaan target dilakukan sebelum menghapus kartu yang terbukti bukan target. Target mungkin tidak ada.\n\nMengapa pencarian dapat dijamin berhenti pada model ini?",
+    "answer": "calon berkurang sampai habis",
+    "wrong": [
+      "setiap target pasti ada",
+      "semua kartu dibuang sekaligus",
+      "warna kartu selalu berubah"
+    ],
+    "explanation": "Ada paling banyak enam calon untuk dieliminasi. Jika target tidak ditemukan, himpunan akan habis; kemajuan yang dibatasi ini mendukung penghentian.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan pencarian, tiap putaran menghapus sedikitnya satu kartu calon jika target belum ditemukan. Ada 6 kartu calon awal. Tidak pernah menambah kartu baru. Pemeriksaan target dilakukan sebelum menghapus kartu yang terbukti bukan target. Target mungkin tidak ada.\n\nBatas atas banyak putaran yang masih memeriksa calon ialah ....",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "12"
+    ],
+    "explanation": "Paling lambat setiap putaran membuang tepat satu dari enam. Tidak mungkin memeriksa calon pada putaran ketujuh tanpa penambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan pencarian, tiap putaran menghapus sedikitnya satu kartu calon jika target belum ditemukan. Ada 6 kartu calon awal. Tidak pernah menambah kartu baru. Pemeriksaan target dilakukan sebelum menghapus kartu yang terbukti bukan target. Target mungkin tidak ada.\n\nJika satu cabang membiarkan semua calon tetap, jaminan tadi ....",
+    "answer": "jaminan kemajuan tidak utuh",
+    "wrong": [
+      "otomatis tetap berlaku",
+      "membuktikan target ditemukan",
+      "mengubah enam menjadi nol"
+    ],
+    "explanation": "Satu cabang tanpa pengurangan dapat berulang tanpa batas jika tidak menemukan target. Bukti penghentian harus mencakup semua cabang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan pencarian, tiap putaran menghapus sedikitnya satu kartu calon jika target belum ditemukan. Ada 6 kartu calon awal. Tidak pernah menambah kartu baru. Pemeriksaan target dilakukan sebelum menghapus kartu yang terbukti bukan target. Target mungkin tidak ada.\n\nMenghapus kartu yang belum terbukti bukan target dapat ....",
+    "answer": "dapat membuang target yang sah",
+    "wrong": [
+      "menjamin jawaban lebih tepat",
+      "selalu memperbaiki hasil",
+      "membuat semua target muncul"
+    ],
+    "explanation": "Penghentian dan kebenaran berbeda. Pencarian cepat yang membuang calon sah dapat selesai dengan jawaban keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan pencarian, tiap putaran menghapus sedikitnya satu kartu calon jika target belum ditemukan. Ada 6 kartu calon awal. Tidak pernah menambah kartu baru. Pemeriksaan target dilakukan sebelum menghapus kartu yang terbukti bukan target. Target mungkin tidak ada.\n\nKasus target tidak ada terutama menguji ....",
+    "answer": "penghentian tanpa kecocokan",
+    "wrong": [
+      "hanya warna tampilan",
+      "kemampuan menambah kartu",
+      "nama pemain"
+    ],
+    "explanation": "Kasus tanpa kecocokan perlu mempunyai keluaran dan kondisi berhenti yang jelas, bukan menunggu keberhasilan yang tidak mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 3,
+      "skill": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-03.txt",
+      "authoring_file_sha256": "dd4e4f39b4a51afa59a115098897b48d734cd56f43e41f6a97ca0fa1d392fcd1",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

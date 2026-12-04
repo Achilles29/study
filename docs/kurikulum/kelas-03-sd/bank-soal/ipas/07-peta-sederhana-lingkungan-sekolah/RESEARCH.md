@@ -1,0 +1,9 @@
+# Riset materi 07 — Peta sederhana lingkungan sekolah
+
+1. [Panduan IPAS resmi revisi 4, 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_03_10_2025_Revisi%204.pdf) menempatkan pemahaman lokasi melalui peta dalam Fase B. Panduan memberi contoh alur, bukan pembakuan semester seluruh sekolah. Paket mengikuti materi sekolah sederhana yang tercantum pada `docs/kurikulum/kelas-03-sd/ipas.md`, semester 2 kelas III.
+2. [Badan Informasi Geospasial — Atlas Junior, edisi 2019](https://big.go.id/uploads/ebook/EBookGeospasial/21/FAIsi_AtlasJuniorBIGEdisi2019.pdf) diperiksa untuk unsur pembacaan peta: judul, legenda, petunjuk arah, lokasi, dan contoh lingkungan dekat anak. Simbol tidak ditebak sebagai makna universal.
+3. [Bahan resmi Kemendikdasmen tentang komponen peta](https://repositori.kemendikdasmen.go.id/5942/1/KK%20C.pdf) memeriksa fungsi legenda serta orientasi. Utara tidak harus di atas kertas; orientasi mengikuti penunjuk arah.
+4. Soal membatasi materi pada empat arah utama, petak bernomor dengan aturan eksplisit, posisi relatif, patokan, akses pintu, jalur terbuka atau tertutup, serta pembaruan informasi. Tidak menuntut koordinat geografis, skala pecahan formal, rumus diagonal, atau navigasi jalan raya sendiri.
+5. Pengayaan sulit menggunakan gabungan petunjuk arah, dua pelaku, rute kembali, simpul jalan tekstual, singgah wajib, perbedaan jarak tempuh dengan posisi akhir, dan informasi versi peta. Ukuran tiap petak dijelaskan ketika diperlukan.
+6. Semua denah model diberikan sebagai keterangan tekstual yang lengkap. Tidak ada kalimat yang meminta melihat ilustrasi yang tidak disertakan. Huruf tempat dan kode petak dijelaskan pada soal masing-masing.
+7. Situasi sekolah serta angka jarak adalah rekaan untuk penalaran. Penutupan jalan atau akses tidak dijadikan tantangan menerobos; anak memilih jalur yang memang disebut tersedia.

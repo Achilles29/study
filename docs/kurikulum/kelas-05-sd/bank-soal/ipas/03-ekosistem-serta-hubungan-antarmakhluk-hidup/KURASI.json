@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "subject": "ipas",
+  "grade": "sd_5",
+  "material": "Ekosistem serta hubungan antarmakhluk hidup",
+  "semester": "1",
+  "questions": 100,
+  "csv_sha256": "bafc2b52e9c24e8fc08e05629496188f7c3ba84fa8d31cc5fa90de0c23cbf0da",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/ipas/03-ekosistem-serta-hubungan-antarmakhluk-hidup/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "scope_bound_items": 100,
+  "numeric_certificates": 0,
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 3,
+      "question_sha256": "fa7e9d1ecb095d983c11ba3568960e65231d0bf38e8b4e63f27b700efebcfc2a",
+      "expected_answer": "P 6 per m², Q 4 per m²",
+      "calculation": "(12//2,24//6)",
+      "factual_source": null,
+      "result": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Mapel dan materi dicocokkan dengan rancangan kelas 5/Fase C.",
+    "Naskah, pilihan, satu kunci dan pembahasan ditinjau saat penulisan dan kurasi ulang.",
+    "Keadaan angka/syarat dan keterbacaan gambar diperiksa; kesalahan draf dicatat pada acuan kurasi."
+  ],
+  "limits": [
+    "Checks document bounded calculations, explicit factual anchors, and editorial curation; not an absolute guarantee or empirical difficulty calibration."
+  ]
+}

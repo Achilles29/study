@@ -1,0 +1,294 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "882c8f490210997e8b0e5ae3b568c5fef2c90ab26e55ac0c07547bf79728a195",
+  "alignment": "Pola/aturan/kontra contoh: dugaan pola, syarat aturan, kasus pembeda, pengecualian dan pembatasan klaim umum.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/02-pola-aturan-dan-kontra-contoh/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "cbf21a4c3eba087aba2f2ba0c242387b5009805ca15bf9055fd5e4f363a3f130",
+      "expected_answer": "10 dan 12",
+      "reason": "Dua aturan memberi lanjutan yang berbeda setelah awalan sama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "371f3e0f8c16a1f0f191727336ccfa21b4c325f959e049d21d789c2a31a5ad0b",
+      "expected_answer": "0",
+      "reason": "Dua kali nol tetap nol, sehingga tidak lebih besar.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "c62e823d3f8b41f80b44b1a15ebaceab06e3a4dce8686241e7d2dba1c8535e68",
+      "expected_answer": "10 dan 8",
+      "reason": "Hitung sisi terbuka pada dua susunan empat ubin.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "8819e3149c8b875b050c6bee1c1589f96a0c96aa3013928e5559c7ab4c7237e2",
+      "expected_answer": "R dan N2",
+      "reason": "Hanya merah atau angka yang tidak lebih dari tiga berpotensi melanggar implikasi.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "b108397b411dd798733c89945a4a8221ded693b7ec9c0c54dcb5482d0b134a89",
+      "expected_answer": "biru",
+      "reason": "Posisi18 setara posisi3 dalam putaran lima.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "3f157faab17a1a37854bc7f7f4defeb75789305d4f95b0b95a2250453b319983",
+      "expected_answer": "15",
+      "reason": "Jumlah baris1 sampai5.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "caa325adff1fb680f85462151e190974f7bb6e510bfa9b9504364c221b11914b",
+      "expected_answer": "dua titik sisa dapat menjadi satu pasangan, sementara pasangan lain tetap lengkap",
+      "reason": "Dua sisa dari dua ganjil dapat dipasangkan, tanpa sisa akhir.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "0179d2a52069eedf80c60b136fd2e417bfe13ca13ec1c4905cac59396be3b2d3",
+      "expected_answer": "2 dan 5",
+      "reason": "Periksa AND versus OR pada seluruh lima kartu.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "c62e823d3f8b41f80b44b1a15ebaceab06e3a4dce8686241e7d2dba1c8535e68",
+      "expected_answer": "10 dan 8",
+      "reason": "Hitung sisi terbuka secara langsung.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "9ae9ec87d2f7d1a2d4d552031262d6390aaf3c1ddf314aec623b1f374a8585ac",
+      "expected_answer": "8",
+      "reason": "Hitung sisi terbuka tiga ubin.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "b108397b411dd798733c89945a4a8221ded693b7ec9c0c54dcb5482d0b134a89",
+      "expected_answer": "biru",
+      "reason": "Indeks posisi dalam unit5.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "0e7f4e76b412eb4016b49eec44676a8b27b6594bd4ec3777352163e1dc0bc058",
+      "expected_answer": "kuning lalu merah",
+      "reason": "Sambungan putaran keempat dan kelima.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "3f157faab17a1a37854bc7f7f4defeb75789305d4f95b0b95a2250453b319983",
+      "expected_answer": "15",
+      "reason": "Lima baris titik.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "aa95879c758be30259c340c09238c1831bb1768c4a23b3b5b6259ea7bc0fedb8",
+      "expected_answer": "5",
+      "reason": "Baris tambahan tahap5.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 2,
+      "question_sha256": "57b79e8715614916350a2774622222344c6461343875b0514ecac0eb8a380179",
+      "expected_answer": "15",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 6,
+      "question_sha256": "073f2c372caafccd83039e63ac20296b2f67e1b5dbd40a0e17665dfe0b218cf2",
+      "expected_answer": "tepuk",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 7,
+      "question_sha256": "4fb2647fc7ff37c950b05ced6ae8f2fc75e68a8ab0b97799a2a685e0b34d5908",
+      "expected_answer": "3",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 13,
+      "question_sha256": "f3445e9f55300905e33f81ee6239e280a5960b30d60e5d0a4e5a23741e95c27d",
+      "expected_answer": "A",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 14,
+      "question_sha256": "a5b363ba541a5bfecfd6c20cb251bf268f757bd6e00941d10b2421e421a06ac6",
+      "expected_answer": "Q",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 31,
+      "question_sha256": "e8fa4fdc3f8c20adf230537b1d42c10829b5587f56dde90517e7b06d0242c12e",
+      "expected_answer": "15",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 32,
+      "question_sha256": "bd154be406705cbb4488a30504c13294ef004d6b622e20cd4b7488dfd05ef81f",
+      "expected_answer": "1, 3, 5, 7",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 33,
+      "question_sha256": "8f68276b793bcdf0cb539da888b3372dce91a719248b6bae9453e062df6f8dd1",
+      "expected_answer": "P, Q, R",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 35,
+      "question_sha256": "8e24ad4be1020bbf83c63990ac9bcb34f16b78dbcc832dfc220b8cc36f9716a8",
+      "expected_answer": "B",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 40,
+      "question_sha256": "06df440e2882cc12a0319b296b7770fc33af5362ff6e0977d3640937fc614dcd",
+      "expected_answer": "4",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 41,
+      "question_sha256": "88cabfe9c1fed1d7352b93f6a1c8f11c4154af8f7ba58e2bfa9a5c76f9a991cf",
+      "expected_answer": "32",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 46,
+      "question_sha256": "f61156b9b9553f3623fff2db6f6e0637e36b906bf82aa64e8261edd6cde0bde9",
+      "expected_answer": "4 dan 8",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 48,
+      "question_sha256": "ae7ffedcd51bb177c34cf7e479063c89b596715c8bfd8d261ccbc2856868cb76",
+      "expected_answer": "lingkaran dan persegi",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 52,
+      "question_sha256": "618c53d067777f1e82352949b6e3dcc002b26366df86a4d808a2f108d788e222",
+      "expected_answer": "2, 3, 5, 8",
+      "reason": "Periksa aturan eksplisit, syarat logis, indeks putaran atau batas nilai.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan kunci kandidat dasar dipilih menurut kesesuaian isi;320 dasar bersama dipertahankan tanpa perubahan.",
+    "Penulisan serta revisi480 butir baru memeriksa syarat, cakupan, data, arti urutan, kunci, penjelasan dan kejelasan bahasa.",
+    "Sembilan gambar berbeda dibuka serta dicocokkan dengan teks.",
+    "Seluruh800 butir ekspor diikat ke sumber; model dan pemeriksaan terarah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Kasus transformasi data diganti agar tidak mengulang pasangan data bermedian sama pada dasar.",
+    "Naskah baru divariasikan dari bentuk isian yang terlalu berulang, lalu dibaca kembali; daftar menu yang sempat hilang saat revisi dipulihkan.",
+    "Spasi di sekitar angka pada unit data, kausalitas dan representasi diperbaiki.",
+    "Empat puluh tanggapan pada kasus kutipan ditegaskan berasal dari empat puluh peserta, masing-masing satu tanggapan.",
+    "Unit sumber digital hanya memakai20 dasar umum;60 calon lain pada pola diganti seluruhnya baru dan40 dasar tambahan sumber ditulis khusus konteks digital."
+  ],
+  "limits": [
+    "320 butir dasar memakai ID bersama tanpa perubahan, bukan800 butir baru.",
+    "Rancangan adalah pengayaan aplikasi untuk satu tahun kelas5, bukan mapel wajib nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau terhadap kisi-kisi olimpiade tertentu.",
+    "Pilihan ganda perlu dilengkapi diskusi, praktik investigasi, karya dan penilaian proses.",
+    "Pemeriksaan integritas dan model terpilih tidak membuktikan seluruh kemungkinan kekeliruan semantik atau seluruh antarmuka aplikasi telah diuji."
+  ]
+}

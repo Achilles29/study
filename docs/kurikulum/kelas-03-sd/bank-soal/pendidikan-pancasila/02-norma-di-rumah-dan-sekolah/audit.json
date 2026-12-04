@@ -1,0 +1,211 @@
+{
+  "title": "Norma di rumah dan sekolah",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "maximum_prompt_similarity": 0.5556,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "7259392fc0a9a30e18c08d2a24bfad4326c9d8aba215a21180803b67d7c72731",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca 100 stimulus–kunci–bahasan dan seluruh opsi, memeriksa kesesuaian aturan rumah/sekolah pada Fase B. Menandai pola berulang, pengecoh tak relevan, soal sulit yang hanya menyalin satu fakta, dan perbedaan dimintai penjelasan dengan menerima penjelasan."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: menulis ulang substansial lebih dari separuh butir sulit; membaca ulang seluruh 40 set sulit dalam dua bagian dan menyelaraskan opsi serta pembahasan. Memperkuat tugas pembandingan draf, status bukti, urutan minimal, lingkup izin, pembaruan aturan, dan informasi yang belum cukup; mengganti satu sedang yang menduplikasi konteks dua rumah."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: membaca ulang 60 stimulus–kunci–bahasan serta seluruh 40 set sulit sesudah revisi, lalu membaca khusus opsi dan bahasan 26 butir yang berubah lagi. Memeriksa kecocokan seluruh100baris naskah→CSV dan menjalankan19model terpisah; rincian audit.json. Pemeriksaan panjang opsi hanya indikator untuk menghindari petunjuk panjang, bukan pengganti pembacaan semantik."
+    }
+  ],
+  "source_csv_exact_matches": 100,
+  "independent_models": {
+    "63": {
+      "result": [
+        "K",
+        "N"
+      ],
+      "expected": [
+        "K",
+        "N"
+      ],
+      "method": "buku kembali AND (lampu padam OR (petugas datang AND guru setuju))"
+    },
+    "64": {
+      "result": 3,
+      "expected": 3,
+      "method": "Empat unsur letak/catatan kuas dan palet; satu tindakan mengganti satu unsur"
+    },
+    "67": {
+      "result": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "method": "Evaluasi implikasi dibawa pulang→berizin, bukan kebalikannya"
+    },
+    "68": {
+      "result": [
+        "L",
+        "M"
+      ],
+      "expected": [
+        "L",
+        "M"
+      ],
+      "method": "Evaluasi dua draf pada tiga kejadian lokasi/warna/izin"
+    },
+    "70": {
+      "result": [
+        2,
+        650
+      ],
+      "expected": [
+        2,
+        650
+      ],
+      "method": "Rabu indeks0; batas hari ketiga indeks2 sebelum11.00; pilih waktu paling akhir yang diberikan"
+    },
+    "77": {
+      "result": 2,
+      "expected": 2,
+      "method": "Nomor tetap; yang sudah dilayani1dan3,2kembali sebelum4dipanggil"
+    },
+    "81": {
+      "result": 2,
+      "expected": 2,
+      "method": "Satu ketidaksesuaian lokasiA dan satu ketidaksesuaian tutupB; C tidak diubah"
+    },
+    "82": {
+      "result": 3,
+      "expected": 3,
+      "method": "Tiga unsur terkonfirmasi dan satu tidak diketahui; tidak diketahui berbeda dari salah"
+    },
+    "84": {
+      "result": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "method": "Terapkan batas menurut waktu foto"
+    },
+    "85": {
+      "result": 902,
+      "expected": 902,
+      "method": "Waktu kemas dan perjalanan berurutan"
+    },
+    "87": {
+      "result": [
+        0
+      ],
+      "expected": [
+        0
+      ],
+      "method": "Tiga syarat pengecualian diuji bersama"
+    },
+    "88": {
+      "result": [
+        3,
+        2,
+        3
+      ],
+      "expected": [
+        3,
+        2,
+        3
+      ],
+      "method": "Lima contohbenar,dua belumalasan,tiga belumcontoh"
+    },
+    "90": {
+      "result": 2,
+      "expected": 2,
+      "method": "Waktu tahap berurutan15menit; pindahminimum2menit pemilihan lebihdulu"
+    },
+    "92": {
+      "result": [
+        3,
+        2
+      ],
+      "expected": [
+        3,
+        2
+      ],
+      "method": "Dedup pinjamanOki dan bedakan izin dari pengambilan"
+    },
+    "94": {
+      "result": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "method": "Hasil pemeriksaan petugasdua; laporan/foto bukan pemeriksaan alatlain"
+    },
+    "96": {
+      "result": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true
+      ],
+      "method": "Batas pemakaian dan pengembalian berbeda"
+    },
+    "97": {
+      "result": 5,
+      "expected": 5,
+      "method": "Yang memenuhi dua unsur hanya irisan3; komplemen dalam8adalah5"
+    },
+    "98": {
+      "result": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false
+      ],
+      "method": "Syaratawalizin khususmembaca dan batasakhir tidakberubah"
+    },
+    "100": {
+      "result": [
+        0
+      ],
+      "expected": [
+        0
+      ],
+      "method": "Uji keempat rumusan pada tiga keputusan petugas"
+    }
+  },
+  "model_checked_questions": 19,
+  "cross_audit_revisions": {
+    "63": "Diganti dari penukaran kartu menjadi evaluasi aturan dan pengecualian berlapis pada empat kasus",
+    "73": "Cakupan semua alat pinjaman, beda kuas pinjaman/pribadi, serta batas izin penggantian",
+    "95": "Ringkasan tindakan diperbarui menurut kondisi bahan sisa berbeda yang ditetapkan guru"
+  }
+}

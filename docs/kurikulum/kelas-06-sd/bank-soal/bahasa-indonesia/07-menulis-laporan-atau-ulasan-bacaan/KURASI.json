@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "bahasa-indonesia",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "2df2503d67eef7538d8fda87092d2ed5eeed9fa82a0f5c90fde3885018396cdc",
+  "alignment": "Laporan pengamatan dan ulasan bacaan, struktur, fakta-opini, penilaian serta bukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/bahasa-indonesia/07-menulis-laporan-atau-ulasan-bacaan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "petak dan waktu",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "aspek karya",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "42 kunjungan",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "kebutuhan pembaca",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tampak lebih jernih",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "saling bertentangan",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "Hari Hujan",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "pembuat foto",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [],
+  "math_verification": "../../VERIFIKASI-ISI-TAHAP-1.json",
+  "editorial_findings_fixed": [
+    "Batas ruas jalan diperjelas: hanya D terlarang; A dan B tetap dapat diinjak.",
+    "84 pembahasan numerik diperjelas;108 set opsi numerik dan58 set opsi kontekstual diperbaiki.",
+    "Kata yang menyatu dan pemisahan kata tak tepat diperbaiki pada naskah baru saja.",
+    "Rasio setara 4:6 bukan pengecoh sah sebelum tugas menyebut bentuk paling sederhana; syarat itu kini eksplisit.",
+    "Gambar rangkaian diberi titik kontak sakelar utama; seluruh gambar dibuka bersama konteks."
+  ],
+  "source_review_limits": "1.120 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Label sulit adalah editorial dan belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru memakai192konteks, lima pertanyaan menilai aspek berbeda setiap konteks.",
+    "Sebagian pendalaman seperti peluang berurutan, rata-rata dan volume mengikuti rancangan aplikasi, bukan daftar bab nasional baku kelas6.",
+    "Pilihan ganda tidak menggantikan praktik, menyimak, karya tulis, presentasi atau pemeriksaan kesehatan.",
+    "Pemeriksaan otomatis mendukung pembacaan, tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/bahasa-indonesia/07-menulis-laporan-atau-ulasan-bacaan/gambar/007-1.png",
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "name": "007-1.png",
+      "sha256": "d5db02b4609c894c3f4ddede30a9cc579be589a293d22cf486adb100d0baaa34"
+    },
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/bahasa-indonesia/07-menulis-laporan-atau-ulasan-bacaan/gambar/jendela-pengamatan.png",
+      "subject": "bahasa-indonesia",
+      "material": 7,
+      "name": "jendela-pengamatan.png",
+      "sha256": "2df419ebf416d5ff522e70d54514252f90853d84800bfddd375fcfda69a6bb20"
+    }
+  ]
+}

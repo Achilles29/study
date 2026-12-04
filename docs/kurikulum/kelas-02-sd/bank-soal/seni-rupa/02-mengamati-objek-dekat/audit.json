@@ -1,0 +1,98 @@
+{
+  "status": "lulus_pemeriksaan_penulis",
+  "sha256_csv": "70f89084422873f968d47a64d8da8ca8f03a5a50d9bdf28402660653cf4402d7",
+  "sha256_images": {
+    "02-cangkir-contoh.png": "6c4705caa4068c39eb8bfe61e998c497776f7793f53aaf84002e418428d9ee23",
+    "02-daun-perbandingan.png": "3b30db60eb6b8bbf3bde77a73320ff5504cc041650f4a3075c650429a7c921a4"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "A": 25,
+    "B": 25,
+    "D": 25,
+    "C": 25
+  },
+  "structure_errors": [],
+  "finite_models": {
+    "passed": 14,
+    "total": 14
+  },
+  "actual_full_read": {
+    "actual_completed": true,
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100,
+    "basis": "CSV setelah pengacakan pilihan",
+    "batches": [
+      "1–35",
+      "36–70",
+      "71–100"
+    ]
+  },
+  "changed_sets_reread": [
+    6,
+    8,
+    10,
+    16,
+    18,
+    24,
+    25,
+    27,
+    33,
+    38,
+    40,
+    47,
+    51,
+    61,
+    63,
+    65,
+    67,
+    69,
+    73,
+    75,
+    78,
+    81,
+    84,
+    87,
+    96,
+    98,
+    99
+  ],
+  "targeted_final_rounds": [
+    [
+      25,
+      61,
+      63,
+      69,
+      78,
+      81,
+      84
+    ],
+    [
+      63,
+      78,
+      84,
+      87,
+      98
+    ]
+  ],
+  "image_references": {
+    "4": "02-cangkir-contoh.png",
+    "12": "02-daun-perbandingan.png",
+    "21": "02-cangkir-contoh.png",
+    "32": "02-cangkir-contoh.png",
+    "38": "02-daun-perbandingan.png",
+    "48": "02-cangkir-contoh.png",
+    "62": "02-daun-perbandingan.png",
+    "66": "02-cangkir-contoh.png",
+    "77": "02-daun-perbandingan.png",
+    "87": "02-daun-perbandingan.png"
+  },
+  "manual_note": "Pembacaan semua set dan opsi aktual; model/struktur tidak diklaim sebagai kesempurnaan isi."
+}

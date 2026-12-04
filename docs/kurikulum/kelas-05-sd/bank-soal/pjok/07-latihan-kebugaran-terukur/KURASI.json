@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "ecc5449229e48578a1e252c84d7109f7fac137ef1378b87a4bbede7589af9ed1",
+  "alignment": "Kebugaran terukur: satuan laju, frekuensi/durasi/intensitas, mutu gerak, keadaan uji dan peningkatan bertahap.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pjok/07-latihan-kebugaran-terukur/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "9c2105d29664ffad504839c68ec78e1acaa0057b8782444d62dba894ebaa9d5e",
+      "expected_answer": "P 72 dan Q 48 denyut per menit",
+      "reason": "24×60/20=72; 24×60/30=48, tanpa diagnosis.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "22662a02e25de332dc06493a51137c792323e3ce99b39107512654f86b5cb7af",
+      "expected_answer": "total durasi yang direncanakan",
+      "reason": "3×15=45; frekuensi berbeda dan hasil kesehatan tidak dinyatakan sama.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "8b574e5fb69d089d9ee13f126c060fcca29d962046d4fb914d03c0f6fab73a39",
+      "expected_answer": "menghentikan aktivitas dan meminta penilaian serta bantuan guru",
+      "reason": "Keluhan pusing memerlukan penghentian serta bantuan pendamping.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 5,
+      "question_sha256": "88c51d7aa081a3f3672a63f9cb8feab7e69b5eab83841d64e42c80b25cf14613",
+      "expected_answer": "waktu uji kedua lebih lama pada kondisi yang juga berubah",
+      "reason": "Fakta waktu dibedakan dari dugaan sebab pada kondisi yang berubah.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "model": "nadi satu menit",
+      "calculation": "43+41",
+      "result": 84,
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "model": "waktu tumpang tindih",
+      "calculation": "10 menit, enam menit bagian dari sepuluh",
+      "result": 10,
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai teknik/keputusan gerak, bukan matematika yang hanya dilabeli olahraga.",
+    "Sembilan gambar berbeda dibuka; bentuk, data, label, dan panah dicocokkan dengan konteks.",
+    "Aturan modifikasi disebut dalam soal; satuan data, keadaan pengukuran dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dasar atletik ditulis baru untuk menghindari naskah satuan menempel serta dominasi hitungan pada sumber lama.",
+    "Satu dasar bola besar diganti agar bahasa pilihan jawaban natural.",
+    "Kalimat tentang laju bola kecil diperjelas.",
+    "Larangan lari membawa bola dan posisi C di luar zona akhir ditegaskan agar kunci strategi tidak menambahkan asumsi.",
+    "Penjelasan waktu peralihan ritmik diperjelas.",
+    "Kepala panah diagram dukungan ditempatkan di luar lingkaran pemain agar terlihat."
+  ],
+  "limits": [
+    "Dasar bersama mempertahankan ID dan isi, bukan salinan; paket bukan 800 butir baru.",
+    "Pemeriksaan otomatis dan model terpilih tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau dijamin sebagai kisi-kisi lomba tertentu.",
+    "Soal pengetahuan tidak menggantikan praktik gerak dengan guru; data latihan bukan diagnosis atau resep latihan universal."
+  ]
+}

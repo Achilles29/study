@@ -42,8 +42,8 @@ class Question_image_upload
    $total += $file['size'];
    if ($total > self::MAX_TOTAL_BYTES) { throw new RuntimeException('Total gambar maksimal 32 MiB per impor. Perkecil gambar atau bagi impor menjadi beberapa berkas soal.'); }
    $dimensions = @getimagesize($file['tmp_name']);
-   if (!$dimensions || !in_array($dimensions['mime'] ?? '', array('image/png','image/jpeg'), TRUE) || $dimensions[0] > Lesson_image_store::MAX_DIMENSION || $dimensions[1] > Lesson_image_store::MAX_DIMENSION || $dimensions[0] * $dimensions[1] > Lesson_image_store::MAX_PIXELS) {
-    throw new RuntimeException('Gambar harus PNG/JPEG, maksimal 4096 piksel per sisi dan 4 juta piksel per gambar.');
+   if (!$dimensions || !in_array($dimensions['mime'] ?? '', array('image/png','image/jpeg'), TRUE) || $dimensions[0] < 1 || $dimensions[1] < 1 || $dimensions[0] > Lesson_image_store::MAX_INPUT_DIMENSION || $dimensions[1] > Lesson_image_store::MAX_INPUT_DIMENSION || $dimensions[0] * $dimensions[1] > Lesson_image_store::MAX_INPUT_PIXELS) {
+    throw new RuntimeException('Gambar harus PNG/JPEG, maksimal 8192 piksel per sisi dan 16 juta piksel. Gambar besar akan diperkecil otomatis.');
    }
    $pixels += $dimensions[0] * $dimensions[1];
    if ($pixels > self::MAX_TOTAL_PIXELS) { throw new RuntimeException('Total resolusi gambar melebihi 64 juta piksel. Perkecil gambar atau bagi impor agar pemrosesan tetap aman.'); }

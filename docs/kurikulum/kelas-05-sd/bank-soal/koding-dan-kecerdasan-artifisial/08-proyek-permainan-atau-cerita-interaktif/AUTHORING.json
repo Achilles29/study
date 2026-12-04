@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok ingin membuat cerita yang berubah sesuai pilihan pembaca. Rancangan awal yang paling berkaitan ialah ....",
+    "answer": "bagan pilihan dan akibatnya pada cerita",
+    "wrong": [
+      "daftar gambar dua akhir tanpa hubungan pilihan",
+      "susunan musik tiap adegan tanpa masukan pembaca",
+      "rancangan judul dan kredit tanpa alur cabang"
+    ],
+    "explanation": "Interaksi memerlukan hubungan pilihan pengguna dan kejadian yang mengikutinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum membuat permainan menangkap buah, kelompok perlu menyepakati ....",
+    "answer": "tujuan pemain dan aturan mendapat nilai",
+    "wrong": [
+      "tampilan layar akhir saja tanpa aturan mencapainya",
+      "jumlah gambar buah tanpa cara menghitung nilai",
+      "pilihan musik tanpa perilaku permainan"
+    ],
+    "explanation": "Tujuan serta aturan menjadi acuan rancangan dan pengujian perilaku permainan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu adegan memuat tempat, tokoh, dan kejadian utama. Kartu itu membantu ....",
+    "answer": "merencanakan alur sebelum diprogram",
+    "wrong": [
+      "mencatat hasil uji seolah program sudah dibuat",
+      "menentukan semua adegan harus selalu tampil bersamaan",
+      "menghapus kebutuhan menuliskan hubungan antarkejadian"
+    ],
+    "explanation": "Rancangan adegan memberi gambaran isi serta hubungan yang akan diwujudkan dalam program.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tombol bertuliskan Mulai seharusnya melakukan tindakan yang sesuai dengan ....",
+    "answer": "memulai permainan menurut aturan",
+    "wrong": [
+      "mengulang adegan terakhir tanpa menyiapkan awal",
+      "langsung menampilkan hasil tanpa mulai bermain",
+      "mengakhiri permainan yang belum dimulai"
+    ],
+    "explanation": "Nama tombol perlu sesuai tindakannya agar pengguna dapat memahami pilihan yang dibuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam cerita interaktif, klik “ke taman” merupakan ....",
+    "answer": "masukan pembaca yang memicu cabang cerita",
+    "wrong": [
+      "hasil akhir yang tidak dipengaruhi pembaca",
+      "perubahan judul tanpa perpindahan adegan",
+      "perintah mengatur ulang semua pilihan menjadi sama"
+    ],
+    "explanation": "Pilihan pembaca merupakan masukan. Program perlu menanggapinya sesuai alur yang dirancang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk mengetahui apakah tombol berfungsi, penguji perlu ....",
+    "answer": "mengklik dan mengamati responsnya",
+    "wrong": [
+      "membaca labelnya tanpa melakukan klik",
+      "menghitung jumlah tombol pada gambar rancangan",
+      "mencocokkan warna tombol saja"
+    ],
+    "explanation": "Interaksi baru dapat dinilai dengan mencoba masukan serta mencocokkan hasilnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Permainan baru harus dimulai dengan tiga nyawa. Blok pengaturan awal perlu menetapkan ....",
+    "answer": "nyawa menjadi 3",
+    "wrong": [
+      "nyawa bertambah 3 setiap gerak",
+      "nama nyawa menjadi tiga",
+      "nyawa dihapus dari seluruh program"
+    ],
+    "explanation": "Nilai awal perlu ditetapkan, bukan ditambahkan terus-menerus pada keadaan lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua anak mengerjakan proyek yang sama. Pembagian tugas perlu memuat ....",
+    "answer": "siapa menyiapkan bagian apa dan cara menggabungkannya",
+    "wrong": [
+      "hanya siapa yang lebih dahulu menyimpan file",
+      "siapa membuat judul tanpa bagian lain",
+      "daftar anggota tanpa pembagian hasil pekerjaan"
+    ],
+    "explanation": "Tanggung jawab dan hubungan hasil membantu kerja sama serta penggabungan bagian proyek.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat pemain kalah, proyek menampilkan pesan “coba lagi” dan tombol Ulang. Tujuan tombol itu ialah ....",
+    "answer": "memulai percobaan baru sesuai keadaan awal",
+    "wrong": [
+      "melanjutkan keadaan kalah tanpa perubahan",
+      "menambah nilai pada hasil lama lalu memakai layar sama",
+      "mengganti judul percobaan tanpa menyiapkan keadaan"
+    ],
+    "explanation": "Ulang memberi jalan untuk mencoba lagi dengan pengaturan yang ditentukan proyek.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks petunjuk perlu cukup jelas agar ....",
+    "answer": "pemain mengetahui cara berinteraksi",
+    "wrong": [
+      "semua pemain pasti selalu menang",
+      "pengujian perilaku tidak diperlukan lagi",
+      "semua masukan dianggap benar"
+    ],
+    "explanation": "Petunjuk membantu memahami masukan dan tujuan, tetapi tidak menjamin hasil permainan atau menggantikan uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok menyimpan versi V1 sebelum mencoba alur baru V2. Manfaatnya ialah ....",
+    "answer": "ada acuan untuk membandingkan dan memulihkan rancangan",
+    "wrong": [
+      "V2 pasti bebas kesalahan",
+      "V1 otomatis berubah mengikuti V2",
+      "hasil uji V1 langsung berlaku untuk V2"
+    ],
+    "explanation": "Penyimpanan versi membantu penelusuran perubahan; kualitas versi baru tetap perlu diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam proyek, bunyi dapat dimatikan pemain. Informasi penting sebaiknya juga tersedia sebagai ....",
+    "answer": "teks atau tanda visual yang jelas artinya",
+    "wrong": [
+      "bunyi kedua yang lebih keras",
+      "nama file suara saja",
+      "warna yang tidak dijelaskan"
+    ],
+    "explanation": "Informasi visual membantu pengguna tanpa mengandalkan suara yang dimatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tokoh Kucing mengajak pembaca memilih pintu. Bagian yang perlu dirancang untuk tiap pintu ialah ....",
+    "answer": "kejadian setelah pilihan tersebut",
+    "wrong": [
+      "gambar pintu tanpa tujuan cabang",
+      "judul akhir tanpa jalan untuk mencapainya",
+      "urutan kredit sebelum semua pilihan"
+    ],
+    "explanation": "Cabang cerita memerlukan tanggapan terhadap pilihan, tanpa mengumpulkan identitas yang tidak diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan uji menyebut tombol Selesai tidak merespons. Catatan yang membantu perbaikan juga memuat ....",
+    "answer": "cara memunculkan masalah dan hasil yang diharapkan",
+    "wrong": [
+      "nama penguji saja tanpa tindakan yang dicoba",
+      "warna tombol saja tanpa respons yang terjadi",
+      "jumlah blok seluruh proyek tanpa langkah pemicu"
+    ],
+    "explanation": "Langkah pemicu serta harapan perilaku membuat masalah dapat ditelusuri dan dicoba kembali.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah proyek memakai gambar karya anggota kelompok. Kredit sebaiknya menyebut ....",
+    "answer": "pembuat gambar yang sebenarnya",
+    "wrong": [
+      "pemilik akun sebagai pembuat seluruh bahan",
+      "tokoh yang terlihat pada gambar sebagai pembuat nyata",
+      "anggota yang terakhir mengunggah sebagai pembuat tunggal"
+    ],
+    "explanation": "Catatan kontribusi mengikuti pekerjaan yang benar-benar dilakukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tokoh tersembunyi pada adegan kedua tetapi harus muncul pada adegan pertama setiap permainan baru. Pengaturan awal perlu ....",
+    "answer": "menampilkan kembali tokoh itu",
+    "wrong": [
+      "hanya mengganti judul file",
+      "menghapus seluruh adegan kedua",
+      "membiarkan keterlihatan dari percobaan sebelumnya"
+    ],
+    "explanation": "Keadaan yang berubah selama permainan perlu dipulihkan bila awal baru mensyaratkannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pemain memilih jawaban salah lalu diberi penjelasan singkat. Tanggapan itu dapat membantu ....",
+    "answer": "memahami alasan dan mencoba kembali sesuai aturan",
+    "wrong": [
+      "membuktikan semua pilihan berikutnya pasti benar",
+      "menggantikan seluruh usaha mencoba lagi",
+      "menjamin pemain langsung mendapat nilai penuh"
+    ],
+    "explanation": "Umpan balik yang jelas memberi informasi tentang pilihan, bukan penilaian umum terhadap pemain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagian terkecil proyek yang dapat dicoba lebih dulu ialah ....",
+    "answer": "satu interaksi lengkap dari tombol hingga respons",
+    "wrong": [
+      "seluruh daftar judul tanpa perilaku",
+      "dua gambar akhir yang belum terhubung masukan",
+      "banyak tokoh yang belum menerima perintah"
+    ],
+    "explanation": "Satu interaksi yang sudah utuh memberi kesempatan menilai perilaku sebelum proyek diperluas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok ingin menampilkan pemenang ketika skor mencapai target. Apa yang harus jelas?",
+    "answer": "nilai target dan kapan skor diperiksa",
+    "wrong": [
+      "warna tampilan skor tanpa batas nilai",
+      "nama layar menang tanpa syarat pembukaannya",
+      "gambar target tanpa hubungan dengan skor"
+    ],
+    "explanation": "Kondisi menang memerlukan batas serta waktu pemeriksaan yang dapat ditelusuri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat mengubah aturan, kelompok perlu memperbarui ....",
+    "answer": "program dan petunjuk yang terpengaruh",
+    "wrong": [
+      "hanya layar pembuka meski aturan bermain berubah",
+      "hasil uji lama tanpa mencoba versi baru",
+      "catatan nama pembuat meski kontribusinya tetap"
+    ],
+    "explanation": "Perilaku dan keterangan kepada pengguna harus tetap sesuai setelah aturan direvisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Masukan yang sesuai untuk menguji tombol pilihan cerita ialah ....",
+    "answer": "klik pilihan yang tersedia",
+    "wrong": [
+      "mengganti nama folder tanpa membuka cerita",
+      "memutar suara penutup tanpa memilih tombol",
+      "membuka daftar gambar tanpa menjalankan alur"
+    ],
+    "explanation": "Tombol diuji melalui peristiwa yang memang dirancang memicunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gambar latar tidak terlihat karena berada pada adegan yang belum dipilih. Langkah awal pemeriksaan ialah ....",
+    "answer": "periksa perpindahan ke adegan yang dimaksud",
+    "wrong": [
+      "mengubah skor agar latar dianggap benar",
+      "mengganti nama gambar tanpa melihat perpindahan",
+      "menghapus kredit gambar tanpa menjalankan cerita"
+    ],
+    "explanation": "Masalah berkaitan dengan pemilihan adegan, sehingga hubungan alur dan latar perlu ditinjau dahulu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu tombol dipakai untuk kembali ke menu. Label yang paling sesuai ialah ....",
+    "answer": "Menu",
+    "wrong": [
+      "Menang",
+      "Tambah Nilai",
+      "Keluar Akun"
+    ],
+    "explanation": "Label memberi petunjuk tindakan yang akan terjadi, sehingga Menu paling cocok dengan fungsi tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum proyek dibagikan, bahan dari pihak lain perlu ....",
+    "answer": "ditinjau izin serta keterangannya sesuai tujuan berbagi",
+    "wrong": [
+      "diganti nama filenya agar dianggap karya sendiri",
+      "dipasang tanpa sumber jika ukurannya kecil",
+      "dianggap bebas pakai karena dapat diunduh"
+    ],
+    "explanation": "Ketersediaan file tidak otomatis menyatakan izin untuk semua penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tujuan “pemain dapat memilih dua akhir cerita” perlu diuji dengan ....",
+    "answer": "mencoba jalan menuju tiap akhir",
+    "wrong": [
+      "menghitung dua kostum tanpa menjalankan cerita",
+      "membaca judul halaman awal saja",
+      "memeriksa suara pembuka saja"
+    ],
+    "explanation": "Dua akhir harus benar-benar dapat dicapai melalui pilihan yang dirancang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ketika proyek gagal dibuka, apa yang perlu dipastikan lebih dahulu?",
+    "answer": "berkas yang benar tersimpan dan dapat diakses",
+    "wrong": [
+      "file yang ukurannya terbesar pasti versi benar",
+      "gambar sampul terlihat tajam meski file belum dibuka",
+      "jumlah tokoh sama dengan rancangan meski proyek tidak tersedia"
+    ],
+    "explanation": "Sebelum menilai interaksi, proyek perlu tersedia dalam berkas yang dapat dibuka.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok menuliskan tujuan, hasil uji, dan perubahan setelahnya. Catatan itu membantu ....",
+    "answer": "menjelaskan proses pengembangan",
+    "wrong": [
+      "menjamin semua pemain menyukai proyek",
+      "mengganti bukti uji dengan daftar rencana saja",
+      "menetapkan semua perubahan pasti memperbaiki hasil"
+    ],
+    "explanation": "Hubungan tujuan, bukti, dan revisi menjelaskan alasan keputusan selama pengembangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Penguji menemukan kalimat petunjuk yang tidak dipahami. Tindakan yang sesuai ialah ....",
+    "answer": "tanyakan bagian yang membingungkan lalu perbaiki dan coba lagi",
+    "wrong": [
+      "menganggap penguji tidak perlu membaca",
+      "menghapus semua petunjuk tanpa mencoba",
+      "mengulang petunjuk sama tanpa meninjau bagian sulit"
+    ],
+    "explanation": "Masalah keterbacaan perlu ditelusuri dari pengalaman pengguna dan diperiksa setelah revisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu objek bintang dipakai sebagai benda yang dikumpulkan. Aturan perlu menentukan ....",
+    "answer": "kapan bintang dihitung sebagai terkumpul",
+    "wrong": [
+      "kapan musik pembuka selesai tanpa aturan ambil",
+      "di mana kredit pembuat ditempatkan saja",
+      "berapa kostum tersedia tanpa pemicu pengambilan"
+    ],
+    "explanation": "Keputusan nilai bergantung pada peristiwa pengambilan yang jelas, bukan data pribadi pemain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek akhir sudah berjalan sesuai uji yang direncanakan. Laporan yang jujur menyebut ....",
+    "answer": "uji yang dilakukan dan batas yang belum diperiksa",
+    "wrong": [
+      "semua kemungkinan pasti tanpa masalah",
+      "seluruh perangkat di dunia telah diuji",
+      "setiap pemain pasti memahami tanpa petunjuk"
+    ],
+    "explanation": "Laporan dibatasi bukti yang tersedia, sambil tetap menjelaskan keberhasilan pada pengujian yang dilakukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Cerita bercabang ke hutan atau sungai. Hanya cabang hutan dicoba. Tujuan dua cabang dapat dimainkan ....",
+    "answer": "belum seluruhnya diperiksa",
+    "wrong": [
+      "sudah pasti tercapai karena ada dua tombol",
+      "gagal karena satu cabang pernah dicoba",
+      "tidak perlu diuji bila gambar sungai terlihat"
+    ],
+    "explanation": "Keberadaan tombol atau gambar belum membuktikan perilaku cabang sungai berjalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ulang mengatur skor nol tetapi tidak memulihkan nyawa yang sudah habis. Tujuan awal menyebut tiga nyawa. Perbaikan perlu ....",
+    "answer": "mengatur nyawa tiga pada awal baru juga",
+    "wrong": [
+      "hanya mengganti judul tombol Ulang",
+      "menghapus angka skor dari tampilan saja",
+      "memakai nilai nyawa dari permainan sebelumnya"
+    ],
+    "explanation": "Pengaturan ulang harus mencakup keadaan yang diperlukan untuk percobaan baru, bukan skor saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua tombol menjalankan tindakan berbeda tetapi sama-sama berlabel Lanjut. Pengguna bingung memilih. Perbaikan yang terarah ialah ....",
+    "answer": "beri label sesuai akibat pilihan masing-masing",
+    "wrong": [
+      "perkecil kedua tombol tanpa mengubah label",
+      "ganti suara latar saja",
+      "hapus petunjuk arti pilihan"
+    ],
+    "explanation": "Perbedaan tindakan perlu terlihat melalui label atau keterangan yang jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saat skor 5, program masih meminta satu poin lagi meski target menang paling sedikit 5. Kondisi yang perlu ditinjau ialah ....",
+    "answer": "batas menang menyertakan nilai 5",
+    "wrong": [
+      "warna layar awal",
+      "nama tokoh utama",
+      "jumlah gambar kredit"
+    ],
+    "explanation": "Masalah terjadi pada nilai tepat batas, sehingga perbandingan kondisi perlu dicocokkan dengan tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klik Mulai mengawali cerita, tetapi klik kedua juga membuat adegan pembuka bertumpuk. Kebutuhan perbaikan yang sesuai ialah ....",
+    "answer": "tentukan penanganan klik saat cerita sudah berjalan",
+    "wrong": [
+      "menjalankan pembuka sekali lagi untuk setiap klik tanpa batas",
+      "memakai hasil uji satu klik sebagai bukti klik berulang",
+      "mengubah label Mulai tanpa mengubah penerimaan klik"
+    ],
+    "explanation": "Keadaan proyek perlu menentukan apakah klik baru diterima, diabaikan, atau dipakai mengulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pemain harus mengambil kunci sebelum membuka peti. Uji yang membedakan syarat tersebut perlu mencoba ....",
+    "answer": "membuka sebelum dan sesudah mengambil kunci",
+    "wrong": [
+      "dua kali membuka setelah sudah berkunci saja",
+      "mengubah judul peti",
+      "hanya melihat gambar kunci"
+    ],
+    "explanation": "Kedua keadaan diperlukan untuk memeriksa penolakan sebelum syarat dan penerimaan sesudahnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A menyelesaikan tokoh, B menyelesaikan tombol. Sesudah digabung, tombol mengirim pesan Buka tetapi tokoh menunggu pesan Jalan. Masalahnya ialah ....",
+    "answer": "nama penghubung antarbagiannya tidak cocok",
+    "wrong": [
+      "semua gambar harus dibuat orang yang sama",
+      "dua bagian harus selalu disimpan terpisah agar tidak bertemu",
+      "nama file kedua bagian harus identik tanpa meninjau pesan"
+    ],
+    "explanation": "Bagian yang bekerja sendiri perlu menggunakan kesepakatan pesan yang sama saat digabung.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program memakai suara sebagai satu-satunya tanda waktu habis. Untuk pemain tanpa akses suara, perlu ....",
+    "answer": "tanda visual yang jelas dan dapat dipahami",
+    "wrong": [
+      "suara lebih pendek tanpa tanda lain",
+      "menghapus pilihan mematikan suara",
+      "mengubah kredit pembuat"
+    ],
+    "explanation": "Informasi penting perlu disampaikan melalui cara akses yang tersedia bagi pemain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok mengubah skor target serta kecepatan gerak sekaligus. Pemain kemudian lebih sering menang. Klaim yang tepat ialah ....",
+    "answer": "hasil berubah setelah dua perubahan; pengaruh masing-masing belum terpisah",
+    "wrong": [
+      "hanya target pasti menjadi penyebab",
+      "hanya kecepatan pasti menjadi penyebab",
+      "dua perubahan tidak dapat memengaruhi permainan"
+    ],
+    "explanation": "Perubahan bersama tidak langsung mengisolasi sebab satu unsur.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi V2 memperbaiki tombol Ulang. Uji berikut sebaiknya juga mencakup ....",
+    "answer": "awal baru setelah menang dan setelah kalah",
+    "wrong": [
+      "judul yang sama dibaca berulang",
+      "warna file di folder saja",
+      "menu awal tanpa pernah menang atau kalah"
+    ],
+    "explanation": "Jalur sebelum pengaturan ulang dapat meninggalkan keadaan berbeda, sehingga dua jalur tersebut relevan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek mencatat skor pada tampilan, tetapi akhir cerita memakai variabel nilai yang berbeda dan belum berubah. Yang perlu diperiksa ialah ....",
+    "answer": "variabel mana menjadi acuan keputusan dan bagaimana diperbarui",
+    "wrong": [
+      "nama variabel terpanjang dipakai tanpa menelusuri perubahan",
+      "semua angka di layar dianggap sudah sama",
+      "gambar akhir diubah tanpa meninjau kondisi"
+    ],
+    "explanation": "Angka yang terlihat tidak cukup jika kondisi membaca variabel lain yang tidak mengikuti nilai tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penguji mengatakan “tombol sulit”. Catatan yang lebih berguna ialah ....",
+    "answer": "tombol apa, tindakan yang dicoba, dan kesulitan yang terjadi",
+    "wrong": [
+      "nama penguji saja",
+      "kesimpulan semua tombol salah",
+      "jumlah tombol tanpa jenis kesulitan"
+    ],
+    "explanation": "Rincian memungkinkan kelompok mereproduksi masalah dan memilih perbaikan yang berkaitan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Cerita memberi akhir sama untuk pilihan A dan B, padahal rancangan meminta akibat berbeda. Apa yang perlu ditelusuri?",
+    "answer": "hubungan setiap pilihan dengan adegan tujuan",
+    "wrong": [
+      "ukuran kredit pembuat",
+      "jenis kabel layar",
+      "nama folder gambar"
+    ],
+    "explanation": "Dua cabang bisa mengarah ke adegan sama akibat hubungan yang keliru, meski tombolnya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu bintang harus memberi satu poin. Program menambah poin terus selama tokoh menyentuh bintang yang sama. Perbaikan perlu ....",
+    "answer": "menandai bintang sudah diambil atau menonaktifkan penghitungan berikutnya",
+    "wrong": [
+      "memperbesar angka target tanpa mengubah penghitungan",
+      "menambah gambar bintang di latar",
+      "mengganti judul permainan"
+    ],
+    "explanation": "Aturan satu kali memerlukan keadaan yang mencegah pengambilan ulang pada objek yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tujuan proyek ialah dimainkan tanpa meminta identitas. Formulir awal masih mewajibkan alamat rumah. Yang sesuai ialah ....",
+    "answer": "hapus permintaan yang tidak diperlukan sebelum berbagi",
+    "wrong": [
+      "ganti warna kolom alamat tanpa menghapus kewajiban mengisi",
+      "pindahkan kolom alamat ke layar akhir",
+      "minta alamat teman sebagai pengganti"
+    ],
+    "explanation": "Pengumpulan informasi harus mengikuti kebutuhan proyek; perubahan tampilan tidak menghilangkan kewajiban memasukkan data.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Gambar pengganti lebih besar dan menutup tombol yang sebelumnya terlihat. Setelah pergantian bahan, perlu ....",
+    "answer": "uji tata letak dan fungsi tombol kembali",
+    "wrong": [
+      "anggap gambar tidak dapat memengaruhi interaksi",
+      "hapus kredit gambar lama saja",
+      "ubah skor tanpa melihat layar"
+    ],
+    "explanation": "Pergantian bahan dapat mengubah keterlihatan atau akses interaksi meskipun kodenya tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua versi disimpan dengan nama sama di tempat yang berbeda. Penguji tidak tahu yang mana versi perbaikan. Langkah yang membantu ialah ....",
+    "answer": "beri penanda versi dan catat perubahan pada salinan yang diuji",
+    "wrong": [
+      "hapus semua penanda versi dan tanggal",
+      "pakai file terbesar tanpa melihat isinya",
+      "gabungkan semua hasil uji tanpa membedakan versi"
+    ],
+    "explanation": "Versi dan perubahan perlu ditelusuri agar hasil uji terkait dengan program yang benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saat tombol Kembali dipakai, program seharusnya menuju menu tanpa menghapus hasil yang sudah dicapai. Uji perlu memeriksa ....",
+    "answer": "tujuan layar dan nilai hasil sesudah kembali",
+    "wrong": [
+      "layar tujuan saja",
+      "jumlah huruf pada label Kembali",
+      "warna judul awal saja"
+    ],
+    "explanation": "Ada dua kebutuhan terpisah: perpindahan layar dan pemeliharaan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tokoh mengatakan “pintu terbuka” tetapi gambar masih tertutup. Hal yang perlu dicocokkan ialah ....",
+    "answer": "pesan teks dan keadaan visual pada peristiwa yang sama",
+    "wrong": [
+      "nama tokoh pada kredit saja",
+      "jumlah gambar pintu di folder saja",
+      "warna tombol yang tidak memicu pintu"
+    ],
+    "explanation": "Umpan balik perlu konsisten agar pengguna tidak menerima dua keadaan yang bertentangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok ingin mengetahui apakah petunjuk baru lebih mudah dipahami. Perbandingan yang terarah ialah ....",
+    "answer": "coba tugas sama dengan petunjuk lama dan baru sambil mencatat kesulitan",
+    "wrong": [
+      "ganti petunjuk, aturan, dan tombol sekaligus tanpa catatan",
+      "hitung kata saja lalu jamin semua pengguna paham",
+      "tanya apakah warna favorit penguji berubah"
+    ],
+    "explanation": "Menjaga tugas sebanding membantu menelaah pengaruh petunjuk, dengan bukti pengalaman pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam cerita, pilihan pintu satu menuju A, pilihan dua menuju B. Tombol satu ternyata mengirim kode dua. Perbaikan paling langsung ialah ....",
+    "answer": "cocokkan kode tombol satu dengan adegan A",
+    "wrong": [
+      "ganti nama adegan B tanpa mengubah tujuan tombol",
+      "hapus keterangan tombol tetapi pertahankan kode salah",
+      "ubah ukuran gambar tanpa mengubah kode"
+    ],
+    "explanation": "Hubungan masukan dan tujuan perlu dibetulkan pada penghubung yang keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setelah kalah, tombol gerak masih menambah skor. Jika aturan menyebut permainan berhenti saat kalah, perlu ....",
+    "answer": "batasi pemrosesan gerak dan nilai berdasarkan keadaan permainan",
+    "wrong": [
+      "tingkatkan target skor saja",
+      "ubah gambar layar kalah tanpa aturan",
+      "hapus teks nilai dari layar"
+    ],
+    "explanation": "Menutupi skor tidak menghentikan perubahan nilai. Kondisi perlu mengendalikan perilaku setelah selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kredit sudah ditulis, tetapi gambar mempunyai izin hanya untuk kelas. Publikasi terbuka ....",
+    "answer": "masih perlu peninjauan izin tujuan baru",
+    "wrong": [
+      "langsung boleh karena ada kredit",
+      "boleh jika gambar dikecilkan",
+      "boleh jika nama file diubah"
+    ],
+    "explanation": "Kredit menyatakan sumber, sedangkan izin menentukan penggunaan yang dicakup.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uji pertama lolos; sesudah satu blok dipindah, perilaku akhir berubah. Apa yang berguna untuk menelusurinya?",
+    "answer": "bandingkan urutan blok dan jejak sebelum serta sesudah perubahan",
+    "wrong": [
+      "hapus versi awal yang masih menjadi acuan",
+      "anggap hasil uji lama berlaku pada semua versi",
+      "ganti judul tanpa mencoba"
+    ],
+    "explanation": "Perubahan urutan dapat mengubah keadaan yang dibaca atau tindakan yang dilakukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek memakai bilah merah untuk salah dan hijau untuk benar. Tidak ada kata atau simbol lain. Perbaikan akses yang sesuai ialah ....",
+    "answer": "tambahkan teks atau bentuk yang membedakan hasil",
+    "wrong": [
+      "buat merah dan hijau lebih terang tanpa tanda lain",
+      "hapus seluruh hasil benar dan salah",
+      "andalkan pemain menebak arti warna"
+    ],
+    "explanation": "Informasi tidak sebaiknya bergantung pada pembedaan warna saja; kata atau bentuk memberi acuan tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Permainan memerlukan jawaban dikirim sekali per soal. Menekan Kirim dua kali menambah nilai dua kali. Yang perlu dirancang ialah ....",
+    "answer": "penanda jawaban sudah diproses untuk soal itu",
+    "wrong": [
+      "tambah jeda suara tetapi tetap proses semua klik",
+      "perbesar tombol Kirim tanpa penanda keadaan",
+      "ganti label tombol saja"
+    ],
+    "explanation": "Keadaan sudah diproses dapat mencegah peristiwa ulang memberi nilai tambahan pada soal sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan baru memberi dua poin per bintang, tetapi petunjuk masih menyebut satu. Yang perlu dilakukan ialah ....",
+    "answer": "selaraskan petunjuk dengan aturan lalu uji penghitungan",
+    "wrong": [
+      "ubah gambar bintang tanpa melihat nilai",
+      "hapus catatan perubahan dan biarkan petunjuk lama",
+      "ganti nama bintang saja"
+    ],
+    "explanation": "Perubahan aturan perlu terlihat dalam perilaku dan penjelasan agar pemain memahami perolehan nilainya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok hanya melihat satu pemain mencoba proyek. Laporan yang tepat ialah ....",
+    "answer": "hasil uji satu pemain dicatat; pengalaman pengguna lain belum diketahui",
+    "wrong": [
+      "semua anak pasti memperoleh pengalaman sama",
+      "proyek pasti tidak dapat dimainkan orang lain",
+      "hasil uji tidak boleh digunakan sama sekali"
+    ],
+    "explanation": "Satu uji memberi bukti terbatas yang tetap berguna, tanpa mewakili semua pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setelah kembali ke menu, musik adegan lama tetap berbunyi dan bertumpuk dengan musik menu. Kebutuhan perbaikan ialah ....",
+    "answer": "atur pergantian atau penghentian bunyi saat berpindah adegan",
+    "wrong": [
+      "ganti nama menu tanpa mengatur bunyi",
+      "tambahkan musik ketiga",
+      "hilangkan angka skor dari tampilan"
+    ],
+    "explanation": "Suara merupakan bagian keadaan adegan yang perlu ditangani pada perpindahan, bukan sekadar tampilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi akhir harus menunjukkan dua akhir cerita dan tombol Ulang yang memulihkan awal. Pengujian yang paling sesuai ialah ....",
+    "answer": "jalankan tiap akhir lalu coba Ulang dari masing-masing",
+    "wrong": [
+      "lihat menu awal saja",
+      "jalankan satu akhir tanpa Ulang",
+      "hitung banyak gambar tanpa menjalankan alur"
+    ],
+    "explanation": "Seluruh kebutuhan itu mencakup dua jalur serta pengaturan ulang dari keadaan akhir yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08-dasar.txt",
+      "authoring_file_sha256": "bd8c237173fcedf03badb65012ab649e512c5760be66251a7d3df13407d2dcd0",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Permainan mempunyai tiga keadaan: Menu, Bermain, Selesai. Mulai hanya diterima di Menu dan mengatur skor 0 sebelum menjadi Bermain. Ambil hanya diterima di Bermain dan menambah skor 1. Tamat mengubah Bermain menjadi Selesai. Ulang dari Selesai kembali ke Menu tanpa menambah skor. Urutan masukan: Mulai–Ambil–Tamat–Ambil–Ulang–Mulai–Ambil. Awalnya Menu dengan skor 0.\n\nKeadaan dan skor akhir ialah ....\n[GAMBAR: keadaan-permainan.png]",
+    "answer": "Bermain, skor 1",
+    "wrong": [
+      "Bermain, skor 2",
+      "Menu, skor 1",
+      "Selesai, skor 2"
+    ],
+    "explanation": "Ambil setelah Tamat diabaikan. Mulai kedua mengatur skor nol, lalu Ambil terakhir menghasilkan satu dalam keadaan Bermain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "keadaan-permainan.png": "/www/wwwroot/study/scripts/sd5_stage8/images/keadaan-permainan.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Permainan mempunyai tiga keadaan: Menu, Bermain, Selesai. Mulai hanya diterima di Menu dan mengatur skor 0 sebelum menjadi Bermain. Ambil hanya diterima di Bermain dan menambah skor 1. Tamat mengubah Bermain menjadi Selesai. Ulang dari Selesai kembali ke Menu tanpa menambah skor. Urutan masukan: Mulai–Ambil–Tamat–Ambil–Ulang–Mulai–Ambil. Awalnya Menu dengan skor 0.\n\nMasukan mana yang diabaikan pada urutan tersebut?",
+    "answer": "Ambil tepat setelah Tamat",
+    "wrong": [
+      "Ambil pertama setelah Mulai",
+      "Ulang setelah Selesai",
+      "Mulai setelah kembali ke Menu"
+    ],
+    "explanation": "Saat Selesai, Ambil tidak diterima. Masukan lain disebut sesuai keadaan penerimanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Permainan mempunyai tiga keadaan: Menu, Bermain, Selesai. Mulai hanya diterima di Menu dan mengatur skor 0 sebelum menjadi Bermain. Ambil hanya diterima di Bermain dan menambah skor 1. Tamat mengubah Bermain menjadi Selesai. Ulang dari Selesai kembali ke Menu tanpa menambah skor. Urutan masukan: Mulai–Ambil–Tamat–Ambil–Ulang–Mulai–Ambil. Awalnya Menu dengan skor 0.\n\nJika pengaturan skor 0 pada Mulai dihapus, skor akhir menjadi ....",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "0"
+    ],
+    "explanation": "Skor pertama satu tidak dihapus setelah Ulang dan Mulai. Ambil terakhir menambah satu menjadi dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Permainan mempunyai tiga keadaan: Menu, Bermain, Selesai. Mulai hanya diterima di Menu dan mengatur skor 0 sebelum menjadi Bermain. Ambil hanya diterima di Bermain dan menambah skor 1. Tamat mengubah Bermain menjadi Selesai. Ulang dari Selesai kembali ke Menu tanpa menambah skor. Urutan masukan: Mulai–Ambil–Tamat–Ambil–Ulang–Mulai–Ambil. Awalnya Menu dengan skor 0.\n\nApa yang perlu diuji selain lintasan urutan itu?",
+    "answer": "Mulai saat sudah Bermain dan Ambil saat Menu",
+    "wrong": [
+      "hanya warna teks pada skor akhir",
+      "jumlah huruf pada nama keadaan",
+      "nama pembuat sebelum bermain"
+    ],
+    "explanation": "Masukan yang tidak sesuai keadaan juga perlu dicoba untuk memastikan batas penerimaan benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Permainan mempunyai tiga keadaan: Menu, Bermain, Selesai. Mulai hanya diterima di Menu dan mengatur skor 0 sebelum menjadi Bermain. Ambil hanya diterima di Bermain dan menambah skor 1. Tamat mengubah Bermain menjadi Selesai. Ulang dari Selesai kembali ke Menu tanpa menambah skor. Urutan masukan: Mulai–Ambil–Tamat–Ambil–Ulang–Mulai–Ambil. Awalnya Menu dengan skor 0.\n\nMengapa tombol Ulang dan Mulai bukan tindakan yang sama pada rancangan ini?",
+    "answer": "Ulang mengembalikan Menu, Mulai mengatur skor dan memulai Bermain",
+    "wrong": [
+      "keduanya selalu menambah satu",
+      "Ulang langsung memilih pemenang",
+      "Mulai hanya mengubah warna layar"
+    ],
+    "explanation": "Masing-masing mempunyai keadaan asal serta akibat berbeda. Menggabungkannya dapat mengubah alur yang disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Cerita dimulai di Desa dengan variabel bekal=1. Pilihan Taman menambah bekal 2 lalu menuju Simpang. Pilihan Pasar menambah bekal 1 lalu menuju Simpang. Di Simpang, jika bekal paling sedikit 3, tokoh menuju Bukit; selain itu menuju Pondok. Hanya satu pilihan awal dijalankan pada tiap permainan.\n\nAkhir setelah memilih Taman ialah ....",
+    "answer": "Bukit dengan bekal 3",
+    "wrong": [
+      "Pondok dengan bekal 3",
+      "Bukit dengan bekal 2",
+      "Pondok dengan bekal 1"
+    ],
+    "explanation": "Bekal satu ditambah dua menjadi tiga, memenuhi syarat menuju Bukit.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Cerita dimulai di Desa dengan variabel bekal=1. Pilihan Taman menambah bekal 2 lalu menuju Simpang. Pilihan Pasar menambah bekal 1 lalu menuju Simpang. Di Simpang, jika bekal paling sedikit 3, tokoh menuju Bukit; selain itu menuju Pondok. Hanya satu pilihan awal dijalankan pada tiap permainan.\n\nAkhir setelah memilih Pasar ialah ....",
+    "answer": "Pondok dengan bekal 2",
+    "wrong": [
+      "Bukit dengan bekal 2",
+      "Pondok dengan bekal 3",
+      "Bukit dengan bekal 3"
+    ],
+    "explanation": "Bekal menjadi dua, di bawah batas tiga, sehingga menuju Pondok.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Cerita dimulai di Desa dengan variabel bekal=1. Pilihan Taman menambah bekal 2 lalu menuju Simpang. Pilihan Pasar menambah bekal 1 lalu menuju Simpang. Di Simpang, jika bekal paling sedikit 3, tokoh menuju Bukit; selain itu menuju Pondok. Hanya satu pilihan awal dijalankan pada tiap permainan.\n\nJika syarat keliru memakai “bekal lebih dari 3”, yang berubah ialah ....",
+    "answer": "pilihan Taman tidak lagi mencapai Bukit",
+    "wrong": [
+      "pilihan Pasar menjadi mencapai Bukit",
+      "kedua pilihan menambah bekal lebih banyak",
+      "Desa tidak dapat ditampilkan"
+    ],
+    "explanation": "Bekal Taman tepat tiga, sehingga ditolak syarat ketat. Pasar tetap di bawah batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Cerita dimulai di Desa dengan variabel bekal=1. Pilihan Taman menambah bekal 2 lalu menuju Simpang. Pilihan Pasar menambah bekal 1 lalu menuju Simpang. Di Simpang, jika bekal paling sedikit 3, tokoh menuju Bukit; selain itu menuju Pondok. Hanya satu pilihan awal dijalankan pada tiap permainan.\n\nUji yang membuktikan kedua akhir dapat dicapai pada rancangan awal ialah ....",
+    "answer": "permainan baru memilih Taman dan permainan baru memilih Pasar",
+    "wrong": [
+      "Taman lalu Pasar pada satu permainan tanpa aturan tambahan",
+      "dua kali Taman tanpa mengatur awal",
+      "melihat dua gambar akhir di folder"
+    ],
+    "explanation": "Setiap uji perlu memulai bekal satu dan memilih satu cabang, sesuai aturan cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Cerita dimulai di Desa dengan variabel bekal=1. Pilihan Taman menambah bekal 2 lalu menuju Simpang. Pilihan Pasar menambah bekal 1 lalu menuju Simpang. Di Simpang, jika bekal paling sedikit 3, tokoh menuju Bukit; selain itu menuju Pondok. Hanya satu pilihan awal dijalankan pada tiap permainan.\n\nJika permainan kedua tidak mengatur bekal kembali 1, ....",
+    "answer": "pilihan yang sama dapat memberi hasil berbeda karena sisa keadaan lama",
+    "wrong": [
+      "cerita pasti tetap identik pada setiap putaran",
+      "semua gambar otomatis terhapus",
+      "pemain tidak dapat menekan pilihan apa pun"
+    ],
+    "explanation": "Keadaan tersisa dapat mengubah kondisi yang dibaca. Pengaturan awal diperlukan untuk uji yang sebanding.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerita, A berbicara “Silakan” selama 2 detik lalu mengirim pesan Jawab dan menunggu. B menerima pesan, menunggu 1 detik, berbicara “Terima kasih” selama 2 detik, lalu mengganti latar ke Taman. A baru mengucapkan “Ayo” setelah seluruh rangkaian penerima selesai. Tidak ada penerima lain atau jeda tambahan.\n\nLatar Taman muncul setelah ....",
+    "answer": "5 detik sejak awal Silakan",
+    "wrong": [
+      "2 detik sejak awal Silakan",
+      "3 detik sejak awal Silakan",
+      "4 detik sejak awal Silakan"
+    ],
+    "explanation": "Silakan dua detik, tunggu B satu, lalu ucapan B dua. Latar berubah setelah jumlah lima detik.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerita, A berbicara “Silakan” selama 2 detik lalu mengirim pesan Jawab dan menunggu. B menerima pesan, menunggu 1 detik, berbicara “Terima kasih” selama 2 detik, lalu mengganti latar ke Taman. A baru mengucapkan “Ayo” setelah seluruh rangkaian penerima selesai. Tidak ada penerima lain atau jeda tambahan.\n\nUcapan Ayo mulai ketika ....",
+    "answer": "rangkaian B selesai dan latar sudah Taman",
+    "wrong": [
+      "B baru menerima pesan",
+      "A belum selesai Silakan",
+      "B masih menjalankan waktu tunggunya"
+    ],
+    "explanation": "A menunggu seluruh rangkaian B, termasuk penggantian latar setelah ucapannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerita, A berbicara “Silakan” selama 2 detik lalu mengirim pesan Jawab dan menunggu. B menerima pesan, menunggu 1 detik, berbicara “Terima kasih” selama 2 detik, lalu mengganti latar ke Taman. A baru mengucapkan “Ayo” setelah seluruh rangkaian penerima selesai. Tidak ada penerima lain atau jeda tambahan.\n\nJika A mengirim tanpa menunggu lalu langsung Ayo, masalah yang dapat muncul ialah ....",
+    "answer": "Ayo mendahului pergantian latar yang dirancang",
+    "wrong": [
+      "B selalu kehilangan pesan",
+      "Taman muncul sebelum Silakan dimulai",
+      "B berbicara empat detik lebih lama otomatis"
+    ],
+    "explanation": "Tanpa tunggu, urutan Ayo terhadap penyelesaian B tidak lagi mengikuti rancangan semula.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerita, A berbicara “Silakan” selama 2 detik lalu mengirim pesan Jawab dan menunggu. B menerima pesan, menunggu 1 detik, berbicara “Terima kasih” selama 2 detik, lalu mengganti latar ke Taman. A baru mengucapkan “Ayo” setelah seluruh rangkaian penerima selesai. Tidak ada penerima lain atau jeda tambahan.\n\nMengapa hanya menyamakan panjang waktu dua ucapan belum cukup?",
+    "answer": "ada waktu tunggu serta hubungan urutan yang juga memengaruhi alur",
+    "wrong": [
+      "semua ucapan harus dibuat sama teksnya",
+      "penggantian latar tidak termasuk rangkaian",
+      "pesan tidak dapat menghubungkan tokoh"
+    ],
+    "explanation": "Alur ditentukan rangkaian tindakan lengkap, bukan durasi bicara saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam cerita, A berbicara “Silakan” selama 2 detik lalu mengirim pesan Jawab dan menunggu. B menerima pesan, menunggu 1 detik, berbicara “Terima kasih” selama 2 detik, lalu mengganti latar ke Taman. A baru mengucapkan “Ayo” setelah seluruh rangkaian penerima selesai. Tidak ada penerima lain atau jeda tambahan.\n\nUji gabungan perlu mencatat ....",
+    "answer": "waktu ucapan, penerimaan pesan, serta perpindahan latar",
+    "wrong": [
+      "nama masing-masing berkas gambar saja",
+      "warna tombol di menu yang tidak dipakai",
+      "jumlah kata pada kredit"
+    ],
+    "explanation": "Bagian yang terhubung perlu ditelusuri bersama untuk memastikan urutan serta hubungan waktunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rancangan permainan kunci: awal kunci=tidak, peti=tertutup. Ambil Kunci mengubah kunci menjadi ya. Buka Peti hanya membuka peti jika kunci ya. Ulang mengatur keduanya kembali ke awal. Ada empat uji: P Buka Peti dari awal; Q Ambil Kunci lalu Buka Peti; R jalankan Q lalu Ulang; S Ambil Kunci lalu Ulang lalu Buka Peti.\n\nHasil akhir S yang sesuai ialah ....",
+    "answer": "peti tertutup dan kunci tidak",
+    "wrong": [
+      "peti terbuka dan kunci ya",
+      "peti terbuka dan kunci tidak",
+      "peti tertutup dan kunci ya"
+    ],
+    "explanation": "Ulang menghapus keadaan telah mengambil kunci. Buka sesudahnya tidak memenuhi syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rancangan permainan kunci: awal kunci=tidak, peti=tertutup. Ambil Kunci mengubah kunci menjadi ya. Buka Peti hanya membuka peti jika kunci ya. Ulang mengatur keduanya kembali ke awal. Ada empat uji: P Buka Peti dari awal; Q Ambil Kunci lalu Buka Peti; R jalankan Q lalu Ulang; S Ambil Kunci lalu Ulang lalu Buka Peti.\n\nUji yang memeriksa penolakan sebelum kunci diambil ialah ....",
+    "answer": "P",
+    "wrong": [
+      "Q",
+      "R saja setelah langkah Ulang",
+      "Q dan R tanpa melihat keadaan awal"
+    ],
+    "explanation": "P mencoba membuka saat kunci masih tidak, sehingga langsung menilai penolakan tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rancangan permainan kunci: awal kunci=tidak, peti=tertutup. Ambil Kunci mengubah kunci menjadi ya. Buka Peti hanya membuka peti jika kunci ya. Ulang mengatur keduanya kembali ke awal. Ada empat uji: P Buka Peti dari awal; Q Ambil Kunci lalu Buka Peti; R jalankan Q lalu Ulang; S Ambil Kunci lalu Ulang lalu Buka Peti.\n\nJika Ulang hanya menutup peti tetapi lupa mengatur kunci, uji S akan ....",
+    "answer": "membuka peti karena kunci lama masih ya",
+    "wrong": [
+      "tetap menolak karena peti sempat tertutup",
+      "menghapus tombol Ambil Kunci",
+      "mengubah kunci menjadi tidak secara otomatis"
+    ],
+    "explanation": "Sesudah Ambil Kunci, nilai ya tetap tersimpan jika tidak diatur ulang. Buka berikutnya diterima keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rancangan permainan kunci: awal kunci=tidak, peti=tertutup. Ambil Kunci mengubah kunci menjadi ya. Buka Peti hanya membuka peti jika kunci ya. Ulang mengatur keduanya kembali ke awal. Ada empat uji: P Buka Peti dari awal; Q Ambil Kunci lalu Buka Peti; R jalankan Q lalu Ulang; S Ambil Kunci lalu Ulang lalu Buka Peti.\n\nMengapa Q yang berhasil belum membuktikan Ulang benar?",
+    "answer": "Q tidak menjalankan pengaturan ulang",
+    "wrong": [
+      "Q memakai dua tindakan yang tidak berhubungan",
+      "Q selalu dimulai dari keadaan selesai",
+      "Q tidak pernah membuka peti"
+    ],
+    "explanation": "Uji Q menilai jalur mengambil lalu membuka, bukan pemulihan keadaan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rancangan permainan kunci: awal kunci=tidak, peti=tertutup. Ambil Kunci mengubah kunci menjadi ya. Buka Peti hanya membuka peti jika kunci ya. Ulang mengatur keduanya kembali ke awal. Ada empat uji: P Buka Peti dari awal; Q Ambil Kunci lalu Buka Peti; R jalankan Q lalu Ulang; S Ambil Kunci lalu Ulang lalu Buka Peti.\n\nCatatan uji yang cukup perlu memuat ....",
+    "answer": "keadaan awal, urutan masukan, keadaan akhir yang diharapkan dan nyata",
+    "wrong": [
+      "hanya kata berhasil tanpa jalur",
+      "warna peti tanpa keadaan kunci",
+      "judul proyek tanpa versi"
+    ],
+    "explanation": "Rincian ini membantu membedakan syarat buka dari kesalahan sisa keadaan dan menelusuri perbaikannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan kuis adalah menilai pemahaman gambar, bukan kecepatan menekan tombol. Versi V1 memberi waktu sangat singkat dan menjelaskan salah hanya melalui bunyi. V2 memberi waktu yang dapat disesuaikan serta pesan teks penjelas. Isi dan kunci gambar tidak diubah.\n\nPerubahan V2 yang paling terkait dengan tujuan ialah ....",
+    "answer": "mengurangi hambatan waktu dan akses suara yang bukan sasaran utama",
+    "wrong": [
+      "mengubah jawaban benar agar semua menang",
+      "menambah soal yang belum diperiksa",
+      "menghapus kesempatan membaca gambar"
+    ],
+    "explanation": "Jika kecepatan bukan sasaran, batas waktu dan cara akses perlu mendukung penilaian pemahaman, bukan mendominasinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan kuis adalah menilai pemahaman gambar, bukan kecepatan menekan tombol. Versi V1 memberi waktu sangat singkat dan menjelaskan salah hanya melalui bunyi. V2 memberi waktu yang dapat disesuaikan serta pesan teks penjelas. Isi dan kunci gambar tidak diubah.\n\nApakah skor V1 dan V2 langsung setara sebagai ukuran kemampuan setiap pemain?",
+    "answer": "belum, kondisi pengerjaan berubah dan perlu dicatat",
+    "wrong": [
+      "ya, karena nama file berbeda saja",
+      "ya, pesan teks tidak mungkin memengaruhi pengerjaan",
+      "tidak, karena gambar pasti ikut berubah"
+    ],
+    "explanation": "Waktu serta akses umpan balik dapat memengaruhi pengalaman. Kondisi perlu dijelaskan saat membandingkan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan kuis adalah menilai pemahaman gambar, bukan kecepatan menekan tombol. Versi V1 memberi waktu sangat singkat dan menjelaskan salah hanya melalui bunyi. V2 memberi waktu yang dapat disesuaikan serta pesan teks penjelas. Isi dan kunci gambar tidak diubah.\n\nYang masih perlu diuji pada V2 ialah ....",
+    "answer": "apakah pesan sesuai tiap hasil dan penyesuaian waktu bekerja",
+    "wrong": [
+      "apakah semua pemain memiliki telepon sama",
+      "apakah nama pembuat bertambah",
+      "apakah seluruh pengguna selalu mendapat skor penuh"
+    ],
+    "explanation": "Perubahan harus benar-benar berjalan dan informasinya sesuai, bukan hanya tercantum pada rancangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan kuis adalah menilai pemahaman gambar, bukan kecepatan menekan tombol. Versi V1 memberi waktu sangat singkat dan menjelaskan salah hanya melalui bunyi. V2 memberi waktu yang dapat disesuaikan serta pesan teks penjelas. Isi dan kunci gambar tidak diubah.\n\nJika satu pesan salah ternyata menyebut jawaban soal sebelumnya, ....",
+    "answer": "hubungan soal aktif dengan umpan balik perlu diperbaiki",
+    "wrong": [
+      "cukup mengeraskan suara tanpa mengubah teks",
+      "kunci semua soal harus diganti menjadi sama",
+      "waktu diperpanjang agar pesan lama menjadi benar"
+    ],
+    "explanation": "Informasi perlu mengacu pada soal yang sedang dijawab. Waktu atau volume tidak memperbaiki salah rujukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan kuis adalah menilai pemahaman gambar, bukan kecepatan menekan tombol. Versi V1 memberi waktu sangat singkat dan menjelaskan salah hanya melalui bunyi. V2 memberi waktu yang dapat disesuaikan serta pesan teks penjelas. Isi dan kunci gambar tidak diubah.\n\nLaporan perbaikan yang sesuai ialah ....",
+    "answer": "kondisi akses diubah; pengujian fungsi serta pengalaman pemain masih dicatat",
+    "wrong": [
+      "V2 menjamin seluruh pemain mempunyai kemampuan sama",
+      "V1 pasti tidak menilai hal apa pun",
+      "tambahan teks menggantikan semua pemeriksaan kunci"
+    ],
+    "explanation": "Manfaat dan batas perubahan dijelaskan berdasarkan tujuan dan bukti yang tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada kuis tiga soal, variabel sudahDijawab awalnya tidak untuk soal aktif. Kirim memberi satu poin hanya jika jawaban benar DAN sudahDijawab tidak, lalu mengubah sudahDijawab menjadi ya, baik jawaban benar maupun salah. Lanjut berpindah ke soal berikut dan mengatur sudahDijawab tidak. Skor awal nol.\n\nJawaban benar dikirim dua kali pada soal pertama sebelum Lanjut. Tambahan poin ialah ....",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Kirim pertama memberi poin dan menandai sudah dijawab. Kirim kedua tidak memenuhi syarat belum dijawab.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada kuis tiga soal, variabel sudahDijawab awalnya tidak untuk soal aktif. Kirim memberi satu poin hanya jika jawaban benar DAN sudahDijawab tidak, lalu mengubah sudahDijawab menjadi ya, baik jawaban benar maupun salah. Lanjut berpindah ke soal berikut dan mengatur sudahDijawab tidak. Skor awal nol.\n\nJawaban salah dikirim, lalu diperbaiki menjadi benar tanpa Lanjut. Tambahan poin menurut aturan ialah ....",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "bergantung banyak klik kedua"
+    ],
+    "explanation": "Kiriman salah tetap menandai soal sudah dijawab. Perbaikan pada soal sama tidak mendapat kiriman bernilai baru dalam aturan ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada kuis tiga soal, variabel sudahDijawab awalnya tidak untuk soal aktif. Kirim memberi satu poin hanya jika jawaban benar DAN sudahDijawab tidak, lalu mengubah sudahDijawab menjadi ya, baik jawaban benar maupun salah. Lanjut berpindah ke soal berikut dan mengatur sudahDijawab tidak. Skor awal nol.\n\nMengapa pengaturan sudahDijawab pada Lanjut diperlukan?",
+    "answer": "agar soal baru dapat menerima satu kiriman yang sah",
+    "wrong": [
+      "agar skor selalu menjadi nol",
+      "agar soal lama memberi poin lagi tanpa berpindah",
+      "agar semua jawaban otomatis benar"
+    ],
+    "explanation": "Penanda berlaku per soal, sehingga perlu dipulihkan ketika soal aktif berganti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada kuis tiga soal, variabel sudahDijawab awalnya tidak untuk soal aktif. Kirim memberi satu poin hanya jika jawaban benar DAN sudahDijawab tidak, lalu mengubah sudahDijawab menjadi ya, baik jawaban benar maupun salah. Lanjut berpindah ke soal berikut dan mengatur sudahDijawab tidak. Skor awal nol.\n\nJika Lanjut lupa mengubah penanda, akibat setelah soal pertama dijawab ialah ....",
+    "answer": "soal berikut dapat ditolak meskipun belum pernah dijawab",
+    "wrong": [
+      "skor otomatis bertambah pada semua soal",
+      "soal pertama terbuka kembali",
+      "jawaban benar berubah menjadi salah di kunci"
+    ],
+    "explanation": "Nilai ya tertinggal dan membuat syarat belum dijawab salah pada soal baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada kuis tiga soal, variabel sudahDijawab awalnya tidak untuk soal aktif. Kirim memberi satu poin hanya jika jawaban benar DAN sudahDijawab tidak, lalu mengubah sudahDijawab menjadi ya, baik jawaban benar maupun salah. Lanjut berpindah ke soal berikut dan mengatur sudahDijawab tidak. Skor awal nol.\n\nUntuk meninjau apakah aturan sesuai tujuan guru, hal yang perlu dibahas ialah ....",
+    "answer": "apakah kuis memang membatasi satu kiriman atau membolehkan mencoba lagi",
+    "wrong": [
+      "warna tombol Kirim saja",
+      "jumlah kostum tokoh pembuka",
+      "nama file suara penutup"
+    ],
+    "explanation": "Aturan teknis dapat berjalan tepat tetapi perlu sesuai tujuan kesempatan menjawab yang disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta klik mempunyai dua tombol terpisah: Lanjut dan Ulang. Lanjut aktif hanya ketika cerita belum selesai; Ulang aktif hanya ketika sudah selesai. Klik diproses satu per satu berdasarkan keadaan saat itu. Keadaan awal belum selesai. Klik Lanjut pertama menyelesaikan cerita; klik Ulang mengembalikan belum selesai. Urutan: Lanjut–Lanjut–Ulang–Lanjut.\n\nBanyak klik Lanjut yang benar-benar dijalankan ialah ....",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Lanjut pertama berjalan lalu membuat selesai. Lanjut kedua diabaikan. Setelah Ulang, Lanjut terakhir diterima.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta klik mempunyai dua tombol terpisah: Lanjut dan Ulang. Lanjut aktif hanya ketika cerita belum selesai; Ulang aktif hanya ketika sudah selesai. Klik diproses satu per satu berdasarkan keadaan saat itu. Keadaan awal belum selesai. Klik Lanjut pertama menyelesaikan cerita; klik Ulang mengembalikan belum selesai. Urutan: Lanjut–Lanjut–Ulang–Lanjut.\n\nKeadaan akhir ialah ....",
+    "answer": "sudah selesai",
+    "wrong": [
+      "belum selesai",
+      "menu tanpa keadaan",
+      "belum pernah berubah"
+    ],
+    "explanation": "Lanjut terakhir diterima pada keadaan belum selesai, lalu kembali menyelesaikan cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta klik mempunyai dua tombol terpisah: Lanjut dan Ulang. Lanjut aktif hanya ketika cerita belum selesai; Ulang aktif hanya ketika sudah selesai. Klik diproses satu per satu berdasarkan keadaan saat itu. Keadaan awal belum selesai. Klik Lanjut pertama menyelesaikan cerita; klik Ulang mengembalikan belum selesai. Urutan: Lanjut–Lanjut–Ulang–Lanjut.\n\nJika kedua tombol selalu aktif tanpa pemeriksaan keadaan, ....",
+    "answer": "masukan berulang dapat menjalankan tindakan yang seharusnya dibatasi",
+    "wrong": [
+      "semua klik otomatis tetap mengikuti rancangan",
+      "Lanjut kedua tidak mungkin diterima",
+      "Ulang tidak dapat dikenali sebagai tombol"
+    ],
+    "explanation": "Batas keadaan yang mencegah tindakan tidak tepat telah dihapus, sehingga perlu penanganan lain bila ingin aturan sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta klik mempunyai dua tombol terpisah: Lanjut dan Ulang. Lanjut aktif hanya ketika cerita belum selesai; Ulang aktif hanya ketika sudah selesai. Klik diproses satu per satu berdasarkan keadaan saat itu. Keadaan awal belum selesai. Klik Lanjut pertama menyelesaikan cerita; klik Ulang mengembalikan belum selesai. Urutan: Lanjut–Lanjut–Ulang–Lanjut.\n\nUji satu klik saja dari awal belum memeriksa ....",
+    "answer": "penanganan klik berikutnya setelah keadaan berubah",
+    "wrong": [
+      "apakah Lanjut pertama dapat diterima",
+      "keadaan awal yang ditentukan",
+      "nama tombol yang diklik"
+    ],
+    "explanation": "Masalah dapat muncul dari urutan beberapa masukan dan keadaan baru, bukan dari satu klik awal saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peta klik mempunyai dua tombol terpisah: Lanjut dan Ulang. Lanjut aktif hanya ketika cerita belum selesai; Ulang aktif hanya ketika sudah selesai. Klik diproses satu per satu berdasarkan keadaan saat itu. Keadaan awal belum selesai. Klik Lanjut pertama menyelesaikan cerita; klik Ulang mengembalikan belum selesai. Urutan: Lanjut–Lanjut–Ulang–Lanjut.\n\nPesan visual yang sesuai untuk Lanjut saat sudah selesai ialah ....",
+    "answer": "cerita selesai; gunakan Ulang untuk mulai lagi",
+    "wrong": [
+      "lanjut selalu akan menambah adegan baru",
+      "akun Anda telah keluar",
+      "jawaban Anda pasti salah"
+    ],
+    "explanation": "Pesan mengaitkan keadaan dan pilihan yang tersedia, tanpa menyatakan tindakan atau penilaian lain yang tidak terjadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "V1 seharusnya memberi satu poin per bintang dan menang pada skor paling sedikit 3, tetapi bintang yang sama bisa dihitung berulang. V2 memperbaiki pengambilan satu kali, namun kondisi menang keliru diubah menjadi skor lebih dari 3. Ada tiga bintang berbeda, masing-masing hanya dapat diambil sekali dalam satu permainan.\n\nJika semua tiga bintang diambil pada V2, hasilnya ....",
+    "answer": "skor 3 tetapi belum menang menurut kondisi keliru",
+    "wrong": [
+      "skor 3 dan menang sesuai kondisi V2",
+      "skor 4 karena pengambilan sekali",
+      "skor tetap 0 karena bintang berbeda"
+    ],
+    "explanation": "Tiga pengambilan menghasilkan tiga, tetapi lebih dari tiga masih salah. Target tidak dapat dicapai dengan hanya tiga bintang itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "V1 seharusnya memberi satu poin per bintang dan menang pada skor paling sedikit 3, tetapi bintang yang sama bisa dihitung berulang. V2 memperbaiki pengambilan satu kali, namun kondisi menang keliru diubah menjadi skor lebih dari 3. Ada tiga bintang berbeda, masing-masing hanya dapat diambil sekali dalam satu permainan.\n\nUji yang membuktikan perbaikan pengambilan satu kali ialah ....",
+    "answer": "mencoba mengambil bintang sama dua kali dan memeriksa tambahan poin",
+    "wrong": [
+      "mengambil tiga bintang berbeda saja",
+      "melihat gambar layar Menang",
+      "mengganti nama V2 menjadi final"
+    ],
+    "explanation": "Uji perlu memicu pengulangan pada objek yang sama untuk menilai pembatasan yang diperbaiki.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "V1 seharusnya memberi satu poin per bintang dan menang pada skor paling sedikit 3, tetapi bintang yang sama bisa dihitung berulang. V2 memperbaiki pengambilan satu kali, namun kondisi menang keliru diubah menjadi skor lebih dari 3. Ada tiga bintang berbeda, masing-masing hanya dapat diambil sekali dalam satu permainan.\n\nUji yang menemukan kesalahan baru kondisi menang ialah ....",
+    "answer": "mengambil ketiga bintang berbeda hingga skor tepat 3",
+    "wrong": [
+      "mengambil satu bintang lalu berhenti",
+      "menekan menu tanpa bermain",
+      "mencoba keluar akun"
+    ],
+    "explanation": "Nilai tepat target membedakan paling sedikit tiga dari lebih dari tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "V1 seharusnya memberi satu poin per bintang dan menang pada skor paling sedikit 3, tetapi bintang yang sama bisa dihitung berulang. V2 memperbaiki pengambilan satu kali, namun kondisi menang keliru diubah menjadi skor lebih dari 3. Ada tiga bintang berbeda, masing-masing hanya dapat diambil sekali dalam satu permainan.\n\nPerbaikan berikut yang sesuai seluruh tujuan ialah ....",
+    "answer": "pertahankan satu kali ambil dan pulihkan syarat paling sedikit 3",
+    "wrong": [
+      "kembalikan pengambilan berulang agar skor bisa 4",
+      "tambah skor awal menjadi 1 tanpa mengubah tujuan",
+      "hapus layar Menang dari rancangan"
+    ],
+    "explanation": "Dua kebutuhan harus dipenuhi bersama: pembatasan per objek dan batas kemenangan yang benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "V1 seharusnya memberi satu poin per bintang dan menang pada skor paling sedikit 3, tetapi bintang yang sama bisa dihitung berulang. V2 memperbaiki pengambilan satu kali, namun kondisi menang keliru diubah menjadi skor lebih dari 3. Ada tiga bintang berbeda, masing-masing hanya dapat diambil sekali dalam satu permainan.\n\nKesimpulan tentang V2 ialah ....",
+    "answer": "satu masalah sudah diperbaiki, tetapi perubahan lain menimbulkan masalah baru",
+    "wrong": [
+      "semua tujuan selesai karena satu bug hilang",
+      "V2 sama persis dengan V1",
+      "perbaikan tidak pernah dapat diuji"
+    ],
+    "explanation": "Penilaian perlu memisahkan kebutuhan yang lolos dan yang gagal. Uji bagian terhubung membantu menemukan perubahan yang merusak perilaku lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage8/kka-08.txt",
+      "authoring_file_sha256": "3ff7d467f297c124651a25348b909e50d3447920b04e9369db47e7ee4682e6e5",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

@@ -27,7 +27,7 @@
       const active = data.last_seen_at && utc(data.server_time) - utc(data.last_seen_at) <= 25000;
       cards.forEach(card => {
         const id = card.dataset.liveQuestion;
-        const selected = data.answers[id];
+        const selected = data.answers[id];const essay=card.querySelector('[data-live-essay]');if(essay)essay.textContent=selected??'Belum dijawab.';
         if (selected !== null && selected !== undefined) answered++;
         card.querySelectorAll('[data-live-option]').forEach(option => {
           const chosen = selected !== null && Number(option.dataset.liveOption) === Number(selected);

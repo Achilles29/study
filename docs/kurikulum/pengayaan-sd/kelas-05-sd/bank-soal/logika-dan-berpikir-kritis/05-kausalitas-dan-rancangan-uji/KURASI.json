@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "06d75be60ad2cb6cc5f58add6019013dbbdb46330ae3c5f4a66e0f0fba9a40ed",
+  "alignment": "Kausalitas/rancangan uji: hubungan kejadian versus sebab, pembanding, variabel pengganggu, pengulangan dan batas generalisasi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/05-kausalitas-dan-rancangan-uji/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "54b23db0c354952fc3fc6d94a1d58de195c554f6d7222cd5c89cd2e0c864c8a8",
+      "expected_answer": "kemampuan awal dan lama belajar",
+      "reason": "Dua faktor berubah bersama dengan metode.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "208d4252c6247ff643cc1dde481a1164eb5d77e9b64974c82f07a20d98748d1b",
+      "expected_answer": "lima uji P belum mewakili lima benda P yang berbeda",
+      "reason": "Banyak pembacaan pada satu unit bukan banyak unit.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "edba0bc4489ccc07c10bd108e122e51dc0a012b379420a52d6dbb241cd12792e",
+      "expected_answer": "retak pada kasus ini mendahului pemasangan label",
+      "reason": "Label sesudah09.00 tidak menyebabkan awal retak sebelumnya.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "36cbfdce00442d2ea8a4a171d6f5e2bf6ebacbc4d0c1db2774f998bec07c8b11",
+      "expected_answer": "pemilihan kelompok dapat membawa perbedaan kemampuan yang sudah ada",
+      "reason": "Pemilihan sendiri dapat mencampur kemampuan awal.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "5c97bc88608163e8857f86500c94a6a30c6b3d226edf9d2e4ef717cdb643965f",
+      "expected_answer": "kriteria rapi yang jelas dan cara mengurangi pengaruh kesukaan penilai",
+      "reason": "Ukuran hasil serta cara menilai perlu diperbaiki bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "6f7acab451e88ca65fa09c97d645fe75809770646e662613db2bc196f7830140",
+      "expected_answer": "masing-masing 3",
+      "reason": "Selisih sebelum sesudah sama-sama tiga.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "2cbd0617d6b5abfef2560d6a69f683e11110cb7d7cab625bf871a1f8622afb27",
+      "expected_answer": "pameran mendatangkan pengunjung, lalu keramaian mendorong petugas menambah kipas",
+      "reason": "Konteks dan urutan memberi alternatif terhadap arah sebab awal.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "85a0eed1fc254d38c40fe01818bfb149b5e0eb059bcd8464fc1aa723c67175b9",
+      "expected_answer": "M datar 2 dengan M lipat 5",
+      "reason": "Bahan tetap, bentuk berubah.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "8dc83deb297f88ec038a738beea808ca726ab5f5a679007a7e90629191075e2e",
+      "expected_answer": "0",
+      "reason": "Selisih dua besar penurunan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan kunci kandidat dasar dipilih menurut kesesuaian isi;320 dasar bersama dipertahankan tanpa perubahan.",
+    "Penulisan serta revisi480 butir baru memeriksa syarat, cakupan, data, arti urutan, kunci, penjelasan dan kejelasan bahasa.",
+    "Sembilan gambar berbeda dibuka serta dicocokkan dengan teks.",
+    "Seluruh800 butir ekspor diikat ke sumber; model dan pemeriksaan terarah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Kasus transformasi data diganti agar tidak mengulang pasangan data bermedian sama pada dasar.",
+    "Naskah baru divariasikan dari bentuk isian yang terlalu berulang, lalu dibaca kembali; daftar menu yang sempat hilang saat revisi dipulihkan.",
+    "Spasi di sekitar angka pada unit data, kausalitas dan representasi diperbaiki.",
+    "Empat puluh tanggapan pada kasus kutipan ditegaskan berasal dari empat puluh peserta, masing-masing satu tanggapan.",
+    "Unit sumber digital hanya memakai20 dasar umum;60 calon lain pada pola diganti seluruhnya baru dan40 dasar tambahan sumber ditulis khusus konteks digital."
+  ],
+  "limits": [
+    "320 butir dasar memakai ID bersama tanpa perubahan, bukan800 butir baru.",
+    "Rancangan adalah pengayaan aplikasi untuk satu tahun kelas5, bukan mapel wajib nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau terhadap kisi-kisi olimpiade tertentu.",
+    "Pilihan ganda perlu dilengkapi diskusi, praktik investigasi, karya dan penilaian proses.",
+    "Pemeriksaan integritas dan model terpilih tidak membuktikan seluruh kemungkinan kekeliruan semantik atau seluruh antarmuka aplikasi telah diuji."
+  ]
+}

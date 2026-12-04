@@ -1,0 +1,10 @@
+# Riset — Gerak berirama, kelas 3 SD
+
+1. **Pemetaan.** `docs/kurikulum/kelas-03-sd/pjok.md` menempatkan gerak berirama pada awal semester 2. Urutan materi serta semester adalah rancangan Project Pintar; CP nasional menetapkan capaian fase.
+2. **Acuan utama.** [Panduan Mata Pelajaran PJOK 2025, BSKAP](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf) dipakai untuk konsep tubuh, ruang, penggabungan keterampilan, strategi sederhana, serta partisipasi kelompok pada Fase B.
+3. **Contoh operasional fase.** [Modul resmi Aktivitas Gerak Berirama Fase B](https://static.perangkat-ajar.belajar.id/Modul%20Ajar%20Pendidikan%20Jasmani%2C%20Olahraga%2C%20dan%20Kesehatan%20%28PJOK%29%20-%20Aktivitas%20Gerak%20Berirama%20-%20Fase%20B.pdf) menjelaskan variasi langkah dan ayunan, dengan hitungan maupun pengiring musik. Modul contoh berlabel kelas IV; paket ini mengambil lingkup fasenya dan menyederhanakan konteks untuk awal Fase B kelas III, sesuai kurikulum lokal.
+4. **Ruang soal.** Menyesuaikan saat gerak, arah dan bagian tubuh; membedakan waktu bersama dengan gerak berurutan; menjaga pola saat tempo berubah; membaca batas pergantian serta bagian diam; dan mengamati kerja sama. Keras bunyi tidak disamakan dengan cepat ketukan.
+5. **Pengayaan.** Soal sulit menggabungkan dua pola, perubahan keadaan, pembaruan petunjuk, pengaturan ruang, penelusuran maju-mundur, atau bukti hasil. Angka kecil dan pengembangan urutan dijelaskan dalam bahasan; rumus KPK formal bukan prasyarat.
+6. **Batas penerapan.** Tidak memaksakan jangkauan lengan, tempo tinggi, jumlah latihan wajib, atau target fisik seragam. Angka waktu dalam soal adalah model perhitungan. Tidak diklaim sebagai standar resmi olimpiade PJOK.
+7. **Media.** Semua kartu gerak dan catatan suara dijabarkan dengan kata-kata. Tidak ada gambar atau audio yang harus dicari untuk menentukan jawaban.
+8. **Tanggal riset dan akses:** 10 November 2026. Sumber fase dan modul dibuka sebelum penulisan paket.

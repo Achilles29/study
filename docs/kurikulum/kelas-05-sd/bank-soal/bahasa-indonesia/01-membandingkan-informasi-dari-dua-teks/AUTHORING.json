@@ -1,0 +1,2202 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nApa pokok bahasan kedua teks?",
+    "answer": "aturan peminjaman buku",
+    "wrong": [
+      "jadwal ujian kelompok",
+      "cara memperbaiki buku",
+      "pendaftaran petugas baru"
+    ],
+    "explanation": "Kedua teks menjelaskan kapan dan berapa buku boleh dipinjam.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 2,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nBerapa lama buku boleh dibawa pulang menurut Teks A?",
+    "answer": "tujuh hari",
+    "wrong": [
+      "dua hari",
+      "satu bulan",
+      "hingga proyek selesai"
+    ],
+    "explanation": "Teks A menyebut batas peminjaman tujuh hari secara langsung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 3,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nSiapa yang boleh mendapat tambahan satu buku?",
+    "answer": "murid yang mengerjakan proyek kelompok dan mendapat persetujuan",
+    "wrong": [
+      "setiap pengunjung perpustakaan",
+      "hanya petugas hari Rabu",
+      "murid yang terlambat mengembalikan"
+    ],
+    "explanation": "Teks B memuat dua syarat, yaitu proyek kelompok dan persetujuan petugas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 4,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nInformasi apa yang tetap sama pada kedua teks?",
+    "answer": "hari peminjaman",
+    "wrong": [
+      "jumlah buku untuk semua murid",
+      "nama petugas",
+      "lama proyek kelompok"
+    ],
+    "explanation": "Kedua teks menyebut Senin dan Rabu sebagai hari peminjaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 5,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nApa fungsi Teks B terhadap Teks A?",
+    "answer": "menambahkan ketentuan khusus",
+    "wrong": [
+      "membatalkan seluruh aturan",
+      "mengubah dua hari layanan",
+      "menjelaskan alasan keterlambatan"
+    ],
+    "explanation": "Aturan tambahan hanya berlaku bagi peminjam tertentu, sementara hari layanan tetap.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 6,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nKata “tetap” pada Teks B menegaskan bahwa ....",
+    "answer": "hari layanan tidak berubah",
+    "wrong": [
+      "semua ketentuan tidak mungkin berubah",
+      "proyek harus selesai Rabu",
+      "petugas selalu orang yang sama"
+    ],
+    "explanation": "Yang langsung diterangkan oleh kata tetap ialah jadwal Senin dan Rabu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 7,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nRangkuman mana yang paling lengkap dan tepat?",
+    "answer": "Layanan dua hari sepekan; ada tambahan buku bersyarat untuk proyek kelompok.",
+    "wrong": [
+      "Mulai pekan depan semua murid harus meminjam tiga buku.",
+      "Proyek kelompok menggantikan peminjaman biasa.",
+      "Peminjaman hanya dibuka selama tujuh hari setiap bulan."
+    ],
+    "explanation": "Rangkuman benar mempertahankan jadwal dan tidak menghapus syarat penambahan buku.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 8,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nPernyataan mana yang belum dapat dipastikan dari kedua teks?",
+    "answer": "apakah masa pinjam buku tambahan juga tujuh hari",
+    "wrong": [
+      "apakah layanan dibuka pada Senin",
+      "apakah proyek kelompok disebut",
+      "apakah tambahan memerlukan persetujuan"
+    ],
+    "explanation": "Masa pinjam khusus buku tambahan tidak dinyatakan; tiga informasi lainnya tertulis.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 9,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nJudul yang dapat menaungi kedua teks ialah ....",
+    "answer": "Aturan Umum dan Tambahan Peminjaman Buku",
+    "wrong": [
+      "Semua Murid Kini Wajib Meminjam Tiga Buku",
+      "Perpustakaan Menghapus Jadwal Lama",
+      "Petugas Baru pada Hari Rabu"
+    ],
+    "explanation": "Judul tersebut mencakup aturan dasar serta penambahan bersyarat tanpa mengarang kebijakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 10,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Perpustakaan sekolah membuka peminjaman pada Senin dan Rabu. Setiap murid boleh membawa pulang dua buku selama tujuh hari.\nTeks B: Mulai pekan depan, peminjaman tetap berlangsung pada Senin dan Rabu. Murid yang mengerjakan proyek kelompok boleh meminjam satu buku tambahan dengan persetujuan petugas.\n\nSeorang pembaca menyimpulkan “jumlah buku setiap peminjam bertambah”. Kekeliruan simpulan itu ialah ....",
+    "answer": "mengabaikan batas penerima dan persetujuan",
+    "wrong": [
+      "salah membaca hari Senin sebagai Rabu",
+      "mengurangi masa pinjam menjadi dua hari",
+      "menganggap buku tidak boleh dibawa pulang"
+    ],
+    "explanation": "Teks B tidak memberikan tambahan secara otomatis kepada seluruh peminjam.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 11,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nKegiatan apa yang dibahas kedua teks?",
+    "answer": "bazar sekolah",
+    "wrong": [
+      "perbaikan tas",
+      "lomba di halaman",
+      "pameran jam"
+    ],
+    "explanation": "Bazar disebut sebagai kegiatan utama pada kedua pemberitahuan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 13,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nDi mana lokasi terakhir bazar menurut Teks B?",
+    "answer": "aula",
+    "wrong": [
+      "halaman",
+      "ruang guru",
+      "perpustakaan"
+    ],
+    "explanation": "Pemberitahuan Minggu menetapkan aula sebagai lokasi pengganti.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 14,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nApa yang diminta untuk dibawa pengunjung?",
+    "answer": "tas belanja sendiri",
+    "wrong": [
+      "alat perbaikan",
+      "kursi lipat",
+      "jam dinding"
+    ],
+    "explanation": "Anjuran membawa tas terdapat pada kedua teks.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 15,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nMengapa informasi lokasi dalam kedua teks berbeda?",
+    "answer": "ada perubahan tempat setelah pengumuman pertama",
+    "wrong": [
+      "kedua teks membahas bazar berbeda",
+      "pengunjung boleh memilih dua tempat",
+      "penulis lupa nama sekolah"
+    ],
+    "explanation": "Urutan Jumat lalu Minggu dan kata dipindahkan menunjukkan pembaruan rencana.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 16,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nBagian mana yang mengalami perubahan?",
+    "answer": "tempat kegiatan",
+    "wrong": [
+      "anjuran membawa tas",
+      "jam mulai menurut Teks B",
+      "jenis kegiatan"
+    ],
+    "explanation": "Yang diperbarui ialah lokasi, sedangkan anjuran dan jam dinyatakan tetap.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 17,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nInformasi pukul sembilan terdapat ....",
+    "answer": "secara jelas hanya pada Teks B",
+    "wrong": [
+      "secara jelas pada kedua teks",
+      "hanya pada Teks A",
+      "pada bagian alasan membawa tas"
+    ],
+    "explanation": "Teks A tidak mencantumkan jam. Teks B menyebut pukul sembilan serta merujuk rencana sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 18,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nRingkasan gabungan yang tepat ialah ....",
+    "answer": "Bazar pindah ke aula, tetap mulai pukul sembilan dan pengunjung diminta membawa tas.",
+    "wrong": [
+      "Bazar dibatalkan karena halaman diperbaiki.",
+      "Bazar tetap di halaman, tetapi jamnya diganti.",
+      "Pengunjung diminta datang Jumat membawa alat perbaikan."
+    ],
+    "explanation": "Ringkasan tersebut memakai informasi terbaru dan mempertahankan ketentuan yang tidak berubah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 19,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nJika hanya membaca Teks A, apa yang mungkin keliru dilakukan pengunjung?",
+    "answer": "datang ke halaman sebagai lokasi bazar",
+    "wrong": [
+      "membawa tas sendiri",
+      "mencari kegiatan bernama bazar",
+      "mengira pengumuman itu dibuat Jumat"
+    ],
+    "explanation": "Lokasi pada pengumuman awal sudah diperbarui oleh pemberitahuan Minggu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 20,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nMengapa perbedaan lokasi tidak cukup untuk menyebut salah satu penulis berbohong?",
+    "answer": "kedua teks diterbitkan pada tahap rencana yang berbeda",
+    "wrong": [
+      "semua pengumuman selalu benar",
+      "lokasi kegiatan tidak dapat diperiksa",
+      "kata aula sama artinya dengan halaman"
+    ],
+    "explanation": "Perubahan rencana yang dijelaskan merupakan alasan wajar bagi perbedaan informasi waktu berbeda.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 21,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Pengumuman Jumat menyebut bazar akan berlangsung di halaman sekolah. Pengunjung diminta membawa tas belanja sendiri.\nTeks B: Pemberitahuan Minggu menyatakan bazar dipindahkan ke aula karena halaman sedang diperbaiki. Anjuran membawa tas belanja sendiri tetap berlaku. Kegiatan dimulai pukul sembilan seperti rencana sebelumnya.\n\nPertanyaan mana yang jawabannya tidak tersedia?",
+    "answer": "bagaimana pengunjung yang sulit menaiki tangga dapat masuk aula",
+    "wrong": [
+      "mengapa bazar dipindah",
+      "apa anjuran untuk pengunjung",
+      "pukul berapa kegiatan dimulai"
+    ],
+    "explanation": "Akses menuju aula tidak dibahas. Pertanyaan lain dijawab langsung oleh gabungan teks.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 22,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nSiapa yang menyatakan senang menyiram?",
+    "answer": "Mira",
+    "wrong": [
+      "semua kelompok",
+      "petugas kebun",
+      "seluruh guru"
+    ],
+    "explanation": "Pernyataan perasaan itu dikutip sebagai tulisan Mira.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 24,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nBerapa lama kegiatan menurut catatan guru?",
+    "answer": "dua puluh menit",
+    "wrong": [
+      "satu pekan",
+      "dua jam",
+      "tiga puluh menit"
+    ],
+    "explanation": "Durasi dua puluh menit tertulis pada Teks B.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 25,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nApa yang dilakukan selain menyiram?",
+    "answer": "mencatat perubahan tanaman",
+    "wrong": [
+      "menjual hasil kebun",
+      "mengganti seluruh tanaman",
+      "mengukur jam sekolah"
+    ],
+    "explanation": "Teks B menyebut penyiraman dan pencatatan perubahan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 26,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nPerbedaan utama cara menyampaikan isi kedua teks ialah ....",
+    "answer": "A menonjolkan pengalaman pribadi, B mencatat kegiatan dan tindak lanjut",
+    "wrong": [
+      "A memberi jadwal resmi, B berisi puisi",
+      "A memuat keputusan guru, B menolaknya",
+      "A dan B sama-sama mengatasnamakan semua murid"
+    ],
+    "explanation": "Ungkapan saya senang dan saya berharap bersifat pribadi; catatan guru mencakup pelaksanaan serta rencana.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 27,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nHarapan Mira mengenai jadwal berarti ....",
+    "answer": "usulan pribadi yang belum menjadi keputusan",
+    "wrong": [
+      "jadwal resmi sudah diperpanjang",
+      "semua murid meminta hal sama",
+      "guru menolak kegiatan kebun"
+    ],
+    "explanation": "Kata berharap tidak menyatakan keputusan atau kesepakatan seluruh peserta.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 28,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nApa langkah guru sebelum menentukan jadwal berikutnya?",
+    "answer": "meminta tanggapan semua kelompok",
+    "wrong": [
+      "mengikuti Mira tanpa bertanya",
+      "menghapus catatan tanaman",
+      "menghentikan seluruh penyiraman"
+    ],
+    "explanation": "Rencana mengumpulkan tanggapan tertulis pada akhir Teks B.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 29,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nSimpulan yang paling hati-hati ialah ....",
+    "answer": "Mira menyukai kegiatan itu; keputusan jadwal masih menunggu tanggapan kelompok.",
+    "wrong": [
+      "Seluruh kelas menyukai penyiraman sehingga jadwal pasti diperpanjang.",
+      "Guru tidak menyukai kegiatan karena hanya berlangsung dua puluh menit.",
+      "Murid lain menolak usulan Mira."
+    ],
+    "explanation": "Teks memberi bukti perasaan Mira dan proses keputusan, bukan pendapat seluruh kelas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 30,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nPernyataan “semua murid meminta waktu tambahan” tidak dapat digunakan karena ....",
+    "answer": "satu pengalaman pribadi tidak mewakili tanggapan semua murid",
+    "wrong": [
+      "perasaan tidak boleh ditulis",
+      "catatan guru selalu lebih panjang",
+      "nama murid seharusnya tidak muncul"
+    ],
+    "explanation": "Cakupan pernyataan Mira hanya dirinya, sementara tanggapan kelompok belum terkumpul.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 31,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nBagaimana kedua teks saling melengkapi?",
+    "answer": "pengalaman seorang peserta menambah sudut pandang pada catatan kegiatan",
+    "wrong": [
+      "Teks B membuktikan setiap harapan pasti terkabul",
+      "Teks A mengganti durasi yang tertulis pada B",
+      "kedua teks memberi angka pertumbuhan yang sama"
+    ],
+    "explanation": "Gabungan kedua teks menghadirkan pengalaman pribadi serta catatan pelaksanaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 32,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Seusai kelas merawat kebun, Mira menulis, “Saya senang menyiram karena dapat melihat daun baru. Saya berharap jadwal kebun diperpanjang.”\nTeks B: Catatan guru menyebut kegiatan kebun berlangsung dua puluh menit. Murid bergiliran menyiram dan mencatat perubahan tanaman. Pekan berikutnya, guru akan meminta tanggapan semua kelompok sebelum menentukan jadwal.\n\nInformasi tambahan paling berguna untuk menilai dukungan atas perpanjangan jadwal ialah ....",
+    "answer": "tanggapan kelompok lain dengan pertanyaan yang sama",
+    "wrong": [
+      "warna buku catatan Mira",
+      "jumlah huruf pada nama guru",
+      "jenis pena yang dipakai"
+    ],
+    "explanation": "Tanggapan peserta lain relevan terhadap seberapa luas dukungan usulan itu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 33,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nApa yang disediakan saat kerja bakti?",
+    "answer": "air isi ulang",
+    "wrong": [
+      "botol gratis untuk semua warga",
+      "meja belajar baru",
+      "pengiriman air ke rumah"
+    ],
+    "explanation": "Tempat isi ulang disebut pada pengumuman dan laporan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 35,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nKapan layanan direncanakan tersedia?",
+    "answer": "pukul delapan hingga sebelas",
+    "wrong": [
+      "sepanjang malam",
+      "mulai hari Minggu",
+      "setiap jam selama sebulan"
+    ],
+    "explanation": "Rentang waktu tertulis pada Teks A.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 36,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nApa yang ditambahkan panitia menurut laporan?",
+    "answer": "satu meja",
+    "wrong": [
+      "satu hari kegiatan",
+      "botol untuk setiap rumah",
+      "pukul layanan tambahan"
+    ],
+    "explanation": "Teks B secara jelas menyebut tambahan satu meja.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 37,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nPerbedaan tujuan kedua teks adalah ....",
+    "answer": "A mengajak dan memberi petunjuk, B melaporkan pelaksanaan",
+    "wrong": [
+      "A melaporkan hasil, B memberi undangan",
+      "keduanya mengumumkan pembatalan",
+      "keduanya memberi daftar jumlah botol"
+    ],
+    "explanation": "Pengumuman mengarahkan warga sebelum kegiatan; laporan menyampaikan yang terjadi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 38,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nMengapa meja ditambah?",
+    "answer": "antrean sempat panjang",
+    "wrong": [
+      "warga diminta belajar",
+      "air tidak boleh diisi",
+      "kerja bakti pindah hari"
+    ],
+    "explanation": "Alasan penambahan meja dinyatakan langsung dalam Teks B.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 39,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nInformasi yang hanya ada pada laporan ialah ....",
+    "answer": "penyesuaian meja saat pelaksanaan",
+    "wrong": [
+      "anjuran membawa botol",
+      "jam layanan yang direncanakan",
+      "lokasi balai warga"
+    ],
+    "explanation": "Penyesuaian itu terjadi saat kegiatan dan tidak tercantum pada pengumuman awal.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 40,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nSimpulan mana yang didukung gabungan teks?",
+    "answer": "Layanan yang diumumkan memang digunakan, lalu panitia menyesuaikan penataan.",
+    "wrong": [
+      "Semua warga membawa botol dan tidak ada yang antre.",
+      "Tambahan meja membuktikan botol yang diisi berjumlah seratus.",
+      "Kerja bakti dihentikan setelah meja ditambah."
+    ],
+    "explanation": "Laporan mengonfirmasi penggunaan layanan dan perubahan penataan tanpa memberi jumlah pengisian.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 41,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nMengapa jumlah botol yang diisi tidak dapat ditentukan?",
+    "answer": "laporan tidak menyediakan pencatatan jumlah itu",
+    "wrong": [
+      "jam layanan selalu sama dengan jumlah botol",
+      "jumlah meja pasti menunjukkan jumlah botol",
+      "pengumuman melarang penghitungan"
+    ],
+    "explanation": "Ketiadaan catatan jumlah tidak boleh diisi dengan tebakan dari durasi atau banyak meja.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 42,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nSeorang murid menulis “rencana tidak berubah sama sekali”. Bagian mana yang perlu diperbaiki?",
+    "answer": "penataan berubah dengan tambahan meja",
+    "wrong": [
+      "hari Sabtu seharusnya diganti Minggu",
+      "isi ulang seharusnya disebut penjualan botol",
+      "balai warga seharusnya diganti sekolah"
+    ],
+    "explanation": "Penambahan meja menunjukkan penyesuaian nyata, meskipun layanan utamanya tetap berlangsung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 43,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Papan pengumuman mengajak warga membawa botol minum saat kerja bakti Sabtu. Air isi ulang tersedia di balai warga pukul delapan hingga sebelas.\nTeks B: Laporan panitia menyebut tempat isi ulang digunakan selama kerja bakti Sabtu. Panitia menambah satu meja karena antrean sempat panjang. Laporan tidak mencatat jumlah botol yang diisi.\n\nJudul laporan gabungan yang paling tepat adalah ....",
+    "answer": "Layanan Isi Ulang: Rencana dan Penyesuaian Saat Kerja Bakti",
+    "wrong": [
+      "Seratus Botol Habis dalam Tiga Jam",
+      "Semua Warga Menolak Membawa Botol",
+      "Kerja Bakti Berubah Menjadi Lomba Meja"
+    ],
+    "explanation": "Judul tersebut merangkum dua jenis informasi tanpa menambahkan angka atau peristiwa baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 44,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nBerapa anggota klub memilih cerpen?",
+    "answer": "sembilan",
+    "wrong": [
+      "dua belas",
+      "empat belas",
+      "tiga puluh"
+    ],
+    "explanation": "Teks A mencatat sembilan pilihan cerpen dari dua belas anggota.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 46,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nSurvei mana yang melibatkan seluruh 30 murid kelas?",
+    "answer": "survei pada Teks B",
+    "wrong": [
+      "survei pada Teks A",
+      "kedua survei pasti sama",
+      "tidak ada survei yang disebut"
+    ],
+    "explanation": "Cakupan 30 murid kelas hanya dinyatakan pada Teks B.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 47,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nJenis bacaan apa yang mendapat pilihan terbanyak di Teks B?",
+    "answer": "cerpen",
+    "wrong": [
+      "komik",
+      "puisi",
+      "novel"
+    ],
+    "explanation": "Empat belas pilihan cerpen lebih banyak daripada sepuluh komik dan enam puisi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 48,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nPerbedaan penting kedua survei adalah ....",
+    "answer": "jumlah dan kelompok respondennya",
+    "wrong": [
+      "ejaan kata cerpen",
+      "cara menyebut satu pilihan",
+      "hari penerbitan koran"
+    ],
+    "explanation": "Satu survei mencakup klub baca, yang lain kelas; jumlah pesertanya juga berbeda.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 49,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nMengapa angka sembilan dan empat belas tidak boleh langsung dipakai untuk menyatakan klub kurang menyukai cerpen?",
+    "answer": "jumlah responden kedua kelompok berbeda",
+    "wrong": [
+      "angka yang lebih besar selalu salah",
+      "anggota klub tidak boleh membaca cerpen",
+      "survei kelas tidak memiliki pilihan lain"
+    ],
+    "explanation": "Jumlah pemilih perlu dibaca bersama besar dan cakupan kelompoknya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 50,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nKeterangan setelah membahas cerpen pada Teks A berfungsi sebagai ....",
+    "answer": "konteks pelaksanaan survei",
+    "wrong": [
+      "bukti bahwa jawaban dipaksa",
+      "pernyataan bahwa cerpen menang selamanya",
+      "alasan menghapus sembilan jawaban"
+    ],
+    "explanation": "Keterangan itu membantu pembaca memahami situasi survei, tetapi tidak membuktikan adanya paksaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 51,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nRingkasan yang tidak melampaui data ialah ....",
+    "answer": "Cerpen mendapat pilihan terbanyak pada dua survei dengan peserta berbeda.",
+    "wrong": [
+      "Semua murid hanya ingin membaca cerpen.",
+      "Anggota klub adalah orang yang sama persis dengan seluruh kelas.",
+      "Pilihan komik pasti menurun sejak cerpen dibahas."
+    ],
+    "explanation": "Kedua hasil mendukung peringkat cerpen pada masing-masing kelompok, bukan kesimpulan lain tentang semua murid atau perubahan waktu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 52,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nPernyataan mana yang belum dapat dipastikan?",
+    "answer": "berapa anggota klub juga termasuk responden survei kelas",
+    "wrong": [
+      "berapa pemilih puisi di kelas",
+      "bacaan terpilih terbanyak di klub",
+      "berapa responden survei kelas"
+    ],
+    "explanation": "Hubungan keanggotaan dua kelompok tidak dijelaskan, sedangkan tiga informasi lain tertulis.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 53,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nMenggabungkan angka 9 dan 14 menjadi “23 murid berbeda memilih cerpen” berisiko karena ....",
+    "answer": "orang yang sama mungkin terhitung dalam kedua survei",
+    "wrong": [
+      "pilihan cerpen tidak dapat dijumlahkan dalam keadaan apa pun",
+      "jumlah pilihan komik lebih besar",
+      "setiap murid memilih dua bacaan"
+    ],
+    "explanation": "Tanpa informasi identitas kelompok, tidak diketahui apakah ada responden yang sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 54,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Dalam survei terhadap 12 anggota klub baca, 9 memilih cerpen untuk pertemuan berikutnya. Survei dilakukan setelah klub membahas satu cerpen.\nTeks B: Dalam survei kelas yang diikuti 30 murid, 14 memilih cerpen, 10 memilih komik, dan 6 memilih puisi. Setiap murid memilih satu jenis bacaan.\n\nJudul yang paling tepat menjaga perbedaan cakupan ialah ....",
+    "answer": "Pilihan Bacaan pada Survei Klub dan Survei Kelas",
+    "wrong": [
+      "Seluruh Sekolah Memilih Cerpen",
+      "Komik Tak Lagi Dibaca Sejak Pertemuan Klub",
+      "Survei Dua Belas Kelas dengan Hasil Sama"
+    ],
+    "explanation": "Judul tersebut mempertahankan dua kelompok yang benar-benar disebut dalam teks.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 55,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nTempat apa yang dibahas kedua teks?",
+    "answer": "rumah budaya",
+    "wrong": [
+      "pasar bahan bangunan",
+      "kebun sekolah",
+      "tempat peminjaman sepeda"
+    ],
+    "explanation": "Kedua teks membahas ruang dan karya di rumah budaya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 57,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nDi ruang mana Jati paling lama berada?",
+    "answer": "ruang anyaman",
+    "wrong": [
+      "ruang tenun",
+      "sudut cerita rakyat",
+      "ruang makan"
+    ],
+    "explanation": "Pengalaman Jati di ruang anyaman disebut langsung dalam Teks B.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 58,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nApa yang membantu Jati membedakan dua keranjang?",
+    "answer": "label mengenai bahan",
+    "wrong": [
+      "harga tiket",
+      "jadwal kunjungan",
+      "nama teman satu rombongan"
+    ],
+    "explanation": "Label bahan memberi informasi yang tidak langsung tampak dari bentuk keranjang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 59,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nPerbedaan penekanan kedua teks ialah ....",
+    "answer": "A memperkenalkan isi tempat, B menceritakan pengalaman seorang pengunjung",
+    "wrong": [
+      "A memuat pengalaman Jati, B memberi daftar semua ruang",
+      "A melarang kunjungan, B mengatur penjualan",
+      "kedua teks memberi petunjuk membuat keranjang"
+    ],
+    "explanation": "Brosur memberi gambaran umum, sedangkan tulisan Jati berfokus pada pengalaman pribadinya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 60,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nPersamaan informasi yang dapat ditemukan adalah ....",
+    "answer": "adanya ruang anyaman dan label karya",
+    "wrong": [
+      "semua pengunjung memilih keranjang yang sama",
+      "ruang tenun paling ramai",
+      "semua label memuat harga"
+    ],
+    "explanation": "Dua unsur tersebut muncul pada kedua teks; keterangan lainnya tidak disebut.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 61,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nKata “dirinya” pada Teks B mengacu kepada ....",
+    "answer": "Jati",
+    "wrong": [
+      "penulis brosur",
+      "pembuat label",
+      "setiap pengunjung"
+    ],
+    "explanation": "Rangkaian kalimat Teks B menyebut pengalaman dan bantuan yang diterima Jati.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 62,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nApa simpulan yang dapat dibentuk tanpa mengatasnamakan semua pengunjung?",
+    "answer": "Label bahan berguna bagi Jati saat mengamati keranjang.",
+    "wrong": [
+      "Label pasti memberi manfaat yang sama bagi siapa pun.",
+      "Rumah budaya hanya memajang keranjang.",
+      "Jati menilai semua ruang lain tidak menarik."
+    ],
+    "explanation": "Simpulan pertama tetap sesuai dengan pengalaman satu orang yang benar-benar diceritakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 63,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nMengapa Teks B tidak dapat menggantikan seluruh fungsi brosur?",
+    "answer": "pengalaman Jati tidak menjelaskan semua ruang yang diperkenalkan brosur",
+    "wrong": [
+      "pengalaman pribadi tidak boleh diterbitkan",
+      "keranjang bukan bagian karya budaya",
+      "brosur selalu memuat penilaian lebih benar"
+    ],
+    "explanation": "Kedua teks memiliki cakupan berbeda; satu pengalaman tidak menyediakan gambaran lengkap tempat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 64,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nKalimat yang tepat untuk menggabungkan isi keduanya ialah ....",
+    "answer": "Rumah budaya memiliki beberapa ruang, dan Jati terbantu oleh label bahan saat mengamati anyaman.",
+    "wrong": [
+      "Rumah budaya hanya punya ruang anyaman karena Jati paling lama di sana.",
+      "Semua pengunjung harus mengikuti pilihan ruang Jati.",
+      "Label bahan membuat ruang tenun ditutup."
+    ],
+    "explanation": "Gabungan pertama menghubungkan informasi umum dengan pengalaman khusus tanpa mengubah cakupan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 65,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Brosur rumah budaya memperkenalkan ruang tenun, ruang anyaman, dan sudut cerita rakyat. Pengunjung dapat membaca label pada setiap karya.\nTeks B: Setelah berkunjung, Jati menulis bahwa ia paling lama berada di ruang anyaman. Label yang menjelaskan bahan membantu dirinya membedakan dua keranjang yang sekilas tampak serupa.\n\nJika ingin mengetahui pengalaman pengunjung lain, sumber tambahan yang paling sesuai ialah ....",
+    "answer": "catatan kunjungan dari beberapa pengunjung lain",
+    "wrong": [
+      "daftar warna dinding ruang",
+      "ukuran kertas brosur",
+      "urutan huruf dalam nama Jati"
+    ],
+    "explanation": "Sumber yang langsung memuat pengalaman pengunjung lain relevan dengan pertanyaan itu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 66,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nBerapa poster dibuat klub?",
+    "answer": "enam",
+    "wrong": [
+      "empat",
+      "dua",
+      "sepuluh"
+    ],
+    "explanation": "Jumlah yang dibuat disebut pada Teks A, bukan jumlah yang sedang ditampilkan di satu tempat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 68,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nBerapa poster tampil pada papan informasi Jumat?",
+    "answer": "empat",
+    "wrong": [
+      "enam",
+      "dua",
+      "delapan"
+    ],
+    "explanation": "Teks B membatasi empat poster pada papan informasi saat Jumat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 69,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nDi mana dua poster lainnya berada?",
+    "answer": "ruang kelas",
+    "wrong": [
+      "tempat sampah",
+      "rumah anggota",
+      "ruang perbaikan"
+    ],
+    "explanation": "Teks B menyatakan dua poster dipindahkan sementara ke ruang kelas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 70,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nApakah kedua teks pasti bertentangan mengenai jumlah poster?",
+    "answer": "tidak, jumlah yang dibuat berbeda dari jumlah yang tampil pada satu papan",
+    "wrong": [
+      "ya, enam selalu sama dengan empat",
+      "ya, poster di kelas tidak dihitung sebagai poster",
+      "tidak, karena kedua teks menghapus semua jumlah"
+    ],
+    "explanation": "Objek hitung dan tempat pencatatan berbeda; keenam poster masih dapat tetap ada.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 71,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nInformasi apa yang menjelaskan selisih jumlah enam dan empat?",
+    "answer": "dua poster dipakai sementara di kelas",
+    "wrong": [
+      "ejaan poster diperiksa bersama",
+      "poster bertema kebersihan",
+      "papan informasi dibuat Jumat"
+    ],
+    "explanation": "Pemindahan dua poster menjelaskan mengapa hanya empat berada pada papan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 72,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nKata “sementara” menunjukkan bahwa pemindahan ....",
+    "answer": "tidak dinyatakan sebagai pemindahan tetap",
+    "wrong": [
+      "pasti berakhir sore itu",
+      "berlangsung tepat dua hari",
+      "berarti poster dibuang"
+    ],
+    "explanation": "Kata sementara membedakan keadaan sesaat dari keadaan permanen, tanpa menetapkan lama tertentu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 73,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nSimpulan “dua poster hilang” perlu ditolak karena ....",
+    "answer": "Teks B menjelaskan lokasi kedua poster dan menyebut semuanya disimpan",
+    "wrong": [
+      "angka dua tidak boleh dipakai",
+      "poster yang dipindahkan pasti rusak",
+      "Teks A tidak menyebut nama anggota"
+    ],
+    "explanation": "Keterangan keberadaan poster secara langsung bertentangan dengan simpulan hilang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 74,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nRingkasan paling tepat adalah ....",
+    "answer": "Enam poster dibuat; empat tampil di papan Jumat dan dua dipakai sementara di kelas.",
+    "wrong": [
+      "Klub mengurangi hasil karya menjadi empat dan membuang sisanya.",
+      "Enam poster baru dibuat setelah papan Jumat dibuka.",
+      "Empat poster salah ejaan sehingga dipindahkan."
+    ],
+    "explanation": "Ringkasan tersebut mempertahankan jumlah total serta pembagian tempat tanpa mengarang sebab baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 75,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nInformasi apa yang masih perlu ditanyakan untuk mengetahui kapan semua poster kembali ke koridor?",
+    "answer": "kapan kegiatan membaca di kelas selesai dan poster dikembalikan",
+    "wrong": [
+      "berapa anggota memeriksa ejaan",
+      "apa tema kebersihan yang dipilih",
+      "siapa pembuat papan informasi"
+    ],
+    "explanation": "Tanggal pengembalian belum diberikan; itu informasi yang langsung berkaitan dengan pertanyaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 76,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Klub membuat enam poster tentang kebersihan. Poster dipasang di koridor setelah anggota memeriksa ejaannya bersama.\nTeks B: Papan informasi Jumat menampilkan empat poster klub. Dua poster lain sementara dipindahkan ke ruang kelas untuk kegiatan membaca. Semua poster masih disimpan sekolah.\n\nPelajaran membaca dua teks dari kasus ini adalah ....",
+    "answer": "periksa apa, di mana, dan kapan suatu angka dicatat sebelum menyebutnya bertentangan",
+    "wrong": [
+      "anggap angka terakhir selalu menghapus angka sebelumnya",
+      "pilih jumlah terbesar sebagai satu-satunya yang benar",
+      "abaikan tempat pencatatan jika bendanya sama"
+    ],
+    "explanation": "Perbedaan cakupan tempat dan waktu dapat menjelaskan dua angka yang sekilas berbeda.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 77,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nSiapa yang menyukai sisi barat?",
+    "answer": "Sinta",
+    "wrong": [
+      "Rudi",
+      "semua murid",
+      "petugas jalan"
+    ],
+    "explanation": "Pilihan Sinta disebut jelas dalam Teks A.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 79,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nApa alasan Rudi menyukai sisi timur?",
+    "answer": "trotoarnya lebih lebar",
+    "wrong": [
+      "pohon di barat ditebang",
+      "ia tidak pernah membawa barang",
+      "sekolah pindah ke timur"
+    ],
+    "explanation": "Teks B mengaitkan kenyamanan Rudi dengan lebar trotoar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 80,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nApa yang sama-sama dibahas?",
+    "answer": "pengalaman berjalan menuju sekolah",
+    "wrong": [
+      "aturan membawa alat gambar",
+      "jenis pohon di kebun",
+      "jadwal masuk kelas"
+    ],
+    "explanation": "Kedua penulis menilai sisi jalan pada rute menuju sekolah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 81,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nMengapa penilaian mereka berbeda?",
+    "answer": "mereka menekankan kebutuhan kenyamanan yang berbeda",
+    "wrong": [
+      "salah satu pasti tidak pernah berjalan",
+      "arah barat sama dengan arah timur",
+      "trotoar tidak berhubungan dengan perjalanan"
+    ],
+    "explanation": "Sinta menekankan peneduh, Rudi menekankan ruang berjalan saat membawa kotak.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 82,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nBagian mana yang menunjukkan alasan, bukan sekadar penilaian?",
+    "answer": "trotoarnya lebih lebar",
+    "wrong": [
+      "lebih menyenangkan",
+      "lebih nyaman",
+      "kedua tulisan adalah pendapat"
+    ],
+    "explanation": "Keterangan lebar menjadi dasar yang digunakan Rudi untuk penilaiannya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 83,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nBagaimana sebaiknya frasa “lebih nyaman” dibaca pada Teks B?",
+    "answer": "sebagai penilaian Rudi dalam keadaan yang ia alami",
+    "wrong": [
+      "sebagai ukuran resmi untuk semua pengguna",
+      "sebagai larangan memakai sisi barat",
+      "sebagai laporan lebar dalam sentimeter"
+    ],
+    "explanation": "Teks menegaskan bahwa tulisan merupakan pendapat pribadi, bukan pengukuran umum.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 84,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nSimpulan gabungan yang adil bagi kedua penulis ialah ....",
+    "answer": "Sisi yang disukai berbeda karena aspek kenyamanan yang dipertimbangkan tidak sama.",
+    "wrong": [
+      "Rudi membuktikan pengalaman Sinta tidak pernah terjadi.",
+      "Sinta melarang siapa pun memakai sisi timur.",
+      "Semua pengguna harus membawa kotak agar nyaman."
+    ],
+    "explanation": "Simpulan pertama mengakui dua pengalaman dan alasan tanpa meniadakan salah satunya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 85,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nApa yang belum tersedia untuk menentukan sisi mana lebih lebar secara terukur?",
+    "answer": "hasil pengukuran lebar kedua trotoar",
+    "wrong": [
+      "nama kedua penulis",
+      "arah sisi yang mereka sukai",
+      "jenis barang yang dibawa Rudi"
+    ],
+    "explanation": "Perbandingan terukur membutuhkan data lebar, bukan hanya ungkapan pengalaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 86,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nJika kedua teks dipakai untuk merancang perbaikan jalan, ringkasan kebutuhan yang tepat ialah ....",
+    "answer": "pertimbangkan peneduh serta ruang berjalan",
+    "wrong": [
+      "perbanyak kotak alat gambar",
+      "hapus seluruh pohon agar kedua sisi sama",
+      "ikuti satu penulis tanpa membaca alasan lainnya"
+    ],
+    "explanation": "Dua alasan memberi dua kebutuhan yang dapat dipertimbangkan bersama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 87,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Sinta menilai jalan menuju sekolah lebih menyenangkan sejak ada pohon peneduh di sisi barat. Ia biasa berjalan lewat sisi itu pada pagi hari.\nTeks B: Rudi merasa sisi timur lebih nyaman untuk berjalan karena trotoarnya lebih lebar. Ia biasanya membawa kotak alat gambar. Kedua tulisan merupakan pendapat pribadi tentang rute yang sama.\n\nPernyataan mana yang melampaui isi teks?",
+    "answer": "sisi barat aman bagi semua orang pada setiap waktu",
+    "wrong": [
+      "Sinta biasa berjalan pagi",
+      "Rudi membawa kotak alat gambar",
+      "kedua tulisan membahas rute sama"
+    ],
+    "explanation": "Teks tidak menilai keselamatan semua pengguna dan semua waktu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 88,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nApa yang belum selesai pada Senin?",
+    "answer": "penataan panggung",
+    "wrong": [
+      "penulisan seluruh naskah",
+      "pendaftaran penonton",
+      "pembagian nilai"
+    ],
+    "explanation": "Keadaan penataan panggung disebut langsung dalam Teks A.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 90,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nKapan percobaan adegan terakhir dijadwalkan dalam pesan terbaru?",
+    "answer": "Selasa sore",
+    "wrong": [
+      "Rabu pagi",
+      "Senin malam",
+      "Kamis sore"
+    ],
+    "explanation": "Pesan Selasa menetapkan percobaan pada Selasa sore.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 91,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nSiapa yang perlu memberi kabar?",
+    "answer": "anggota yang tidak dapat hadir",
+    "wrong": [
+      "semua penonton baru",
+      "petugas kebun",
+      "pembaca naskah yang sudah hadir"
+    ],
+    "explanation": "Permintaan itu secara khusus ditujukan kepada anggota yang berhalangan hadir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 92,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nApa penyebab jadwal dimajukan?",
+    "answer": "penataan selesai lebih cepat",
+    "wrong": [
+      "panggung tidak akan dipakai",
+      "semua anggota sudah menonton",
+      "adegan terakhir dihapus"
+    ],
+    "explanation": "Hubungan sebab perubahan dinyatakan pada Teks B.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 93,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nBagaimana kedudukan jadwal Rabu setelah pesan Selasa?",
+    "answer": "rencana awal yang telah diperbarui",
+    "wrong": [
+      "satu-satunya jadwal yang boleh dibaca",
+      "bukti bahwa koordinator tidak hadir",
+      "jadwal untuk penonton umum"
+    ],
+    "explanation": "Urutan pesan dan penjelasan perubahan menunjukkan bahwa jadwal baru menggantikan rencana awal.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 94,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nKata “akan” pada kedua teks menyatakan ....",
+    "answer": "rencana sesudah waktu penulisan",
+    "wrong": [
+      "kejadian yang sudah pasti selesai",
+      "jumlah anggota kelompok",
+      "lamanya penataan panggung"
+    ],
+    "explanation": "Akan menandai rencana atau peristiwa yang belum terjadi pada saat pesan dibuat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 95,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nRangkuman yang tepat untuk anggota kelompok adalah ....",
+    "answer": "Penataan telah selesai; percobaan adegan terakhir dimajukan ke Selasa sore, dan yang berhalangan perlu memberi kabar.",
+    "wrong": [
+      "Penataan belum selesai sehingga latihan Rabu dibatalkan tanpa pengganti.",
+      "Semua anggota wajib memberi kabar bahwa mereka sudah menonton.",
+      "Adegan terakhir sudah dicoba pada Senin."
+    ],
+    "explanation": "Rangkuman pertama menjaga alasan perubahan, jadwal terbaru, dan tindak lanjut yang diminta.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 96,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nMengapa pesan koordinator lebih tepat dipakai untuk menentukan jadwal terbaru?",
+    "answer": "pesan itu lebih baru dan menjelaskan perubahan rencana",
+    "wrong": [
+      "pesan pendek pasti lebih benar",
+      "nama hari Selasa selalu lebih penting",
+      "catatan latihan tidak boleh dibaca"
+    ],
+    "explanation": "Kebaruan pesan dan kaitan langsung dengan perubahan relevan, bukan panjang tulisan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 97,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nInformasi mana yang tidak tersedia pada kedua teks?",
+    "answer": "jam tepat dimulainya percobaan Selasa sore",
+    "wrong": [
+      "status penataan pada Senin",
+      "alasan perubahan jadwal",
+      "permintaan bagi anggota berhalangan"
+    ],
+    "explanation": "Sore memberi rentang umum, bukan jam tertentu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 98,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Catatan latihan Senin menyebut kelompok drama belum selesai menata panggung. Mereka berencana mencoba adegan terakhir pada Rabu setelah penataan rampung.\nTeks B: Pesan Selasa dari koordinator menyebut penataan selesai lebih cepat. Adegan terakhir akan dicoba Selasa sore; anggota yang tidak dapat hadir diminta memberi kabar.\n\nKalimat “latihan pasti berjalan tanpa masalah” tidak tepat sebagai simpulan karena ....",
+    "answer": "selesainya penataan tidak menjamin semua bagian latihan lancar",
+    "wrong": [
+      "koordinator menyatakan latihan gagal",
+      "anggota dilarang memberi kabar",
+      "Rabu tidak termasuk hari latihan"
+    ],
+    "explanation": "Teks menjelaskan kesiapan penataan dan rencana, bukan menjamin semua keadaan saat pelaksanaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 99,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nApa yang dihitung pada Teks A?",
+    "answer": "kunjungan",
+    "wrong": [
+      "nama peserta berbeda",
+      "judul cerita",
+      "jumlah petugas"
+    ],
+    "explanation": "Teks A secara jelas menggunakan satuan kunjungan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 101,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nApa yang dihitung pada Teks B?",
+    "answer": "peserta berbeda dalam kegiatan bercerita",
+    "wrong": [
+      "seluruh kunjungan selama sebulan",
+      "jumlah buku yang dipinjam",
+      "banyak sesi pagi"
+    ],
+    "explanation": "Teks B menyebut daftar nama peserta berbeda pada satu kegiatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 102,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nKapan kegiatan bercerita berlangsung?",
+    "answer": "Sabtu sore",
+    "wrong": [
+      "Jumat sore",
+      "Sabtu pagi",
+      "Minggu pagi"
+    ],
+    "explanation": "Waktu kegiatan tercantum pada Teks B.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 103,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nMengapa 40 tidak langsung berarti 40 orang berbeda?",
+    "answer": "satu orang dapat menghasilkan lebih dari satu kunjungan",
+    "wrong": [
+      "semua peserta hadir sore",
+      "taman baca hanya buka pagi",
+      "nama orang tidak pernah dicatat"
+    ],
+    "explanation": "Aturan pencatatan pada Teks A memungkinkan orang yang sama dihitung kembali.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 104,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nPerbedaan utama kedua jumlah ialah ....",
+    "answer": "satuan hitung dan cakupan kegiatannya",
+    "wrong": [
+      "ejaan hari Sabtu",
+      "lokasi yang pasti berbeda",
+      "semua nama peserta"
+    ],
+    "explanation": "Kunjungan sepanjang hari berbeda dari peserta unik dalam satu kegiatan sore.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 105,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nApa persamaan kedua teks?",
+    "answer": "keduanya mencatat kegiatan di taman baca yang sama pada Sabtu",
+    "wrong": [
+      "keduanya menghitung orang dengan cara identik",
+      "keduanya mencatat semua peserta pagi",
+      "keduanya menyatakan 40 nama berbeda"
+    ],
+    "explanation": "Lokasi dan harinya sama, tetapi cara menghitung serta cakupannya berbeda.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 106,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nSimpulan gabungan paling tepat ialah ....",
+    "answer": "Taman baca mencatat 40 kunjungan Sabtu dan 26 peserta berbeda pada kegiatan bercerita sore.",
+    "wrong": [
+      "Sebanyak 14 orang pasti hanya datang pagi.",
+      "Jumlah pengunjung berbeda pasti 66 orang.",
+      "Semua yang berkunjung Sabtu pasti ikut bercerita."
+    ],
+    "explanation": "Simpulan pertama mempertahankan dua catatan dengan satuan masing-masing.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 107,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nMengapa 40 − 26 tidak dapat langsung diartikan jumlah orang yang tidak ikut bercerita?",
+    "answer": "kunjungan bukan jumlah orang unik dan keikutsertaan belum dipetakan",
+    "wrong": [
+      "pengurangan tidak boleh digunakan dalam laporan",
+      "26 peserta pasti datang dua kali",
+      "semua pengunjung adalah petugas"
+    ],
+    "explanation": "Selisih dua satuan/cakupan berbeda tidak otomatis bermakna jumlah orang yang tidak ikut.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 108,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nData tambahan apa yang diperlukan untuk menghitung pengunjung berbeda sepanjang Sabtu?",
+    "answer": "daftar pengunjung yang telah digabung tanpa menghitung nama sama berulang",
+    "wrong": [
+      "jumlah halaman buku cerita",
+      "warna kartu peserta",
+      "durasi satu cerita"
+    ],
+    "explanation": "Penghitungan orang berbeda membutuhkan pencatatan identitas yang tidak digandakan; data tidak perlu ditampilkan terbuka.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 109,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Teks A: Laporan taman baca mencatat 40 kunjungan pada Sabtu. Satu orang dapat dicatat lebih dari sekali jika datang pada pagi dan sore.\nTeks B: Daftar kegiatan bercerita Sabtu berisi nama 26 peserta berbeda. Kegiatan itu berlangsung pada sore hari di taman baca yang sama.\n\nJudul yang tidak menyesatkan adalah ....",
+    "answer": "Kunjungan Taman Baca dan Peserta Bercerita pada Sabtu",
+    "wrong": [
+      "Enam Puluh Enam Orang Pasti Hadir Sabtu",
+      "Empat Puluh Orang Semuanya Mengikuti Cerita",
+      "Empat Belas Orang Menolak Bercerita"
+    ],
+    "explanation": "Judul tersebut menjaga jenis catatan; tiga judul lain menambahkan simpulan yang tidak didukung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-01.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "membandingkan informasi dua teks",
+      "proof": null,
+      "line": 110,
+      "case": 10
+    }
+  }
+]

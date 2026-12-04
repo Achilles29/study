@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Data sosial/wilayah: cakupan, perbandingan, skala, perubahan dan cerita yang seimbang.",
+  "new_author_files": [],
+  "new_model_checks": [],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-data-sosial-dan-cerita-yang-berimbang",
+      "status": "passed",
+      "script_sha256": "07f72a64c82addc531b17daf43344d67eac69562dd5a5af55161687e59eb31b8",
+      "output": "61 OK ([0, 1, 3, 4], 8, 0)\n62 OK {2, 3}\n63 OK (0, 5, {0, 1, 2, 3, 4, 5})\n64 OK (5, 3, False, True, True)\n65 OK (8, 6, True)\n66 OK [(3, 2, 9, 13)]\n67 OK (7, 6, 7)\n68 OK (4, 5)\n69 OK (Fraction(10, 1), Fraction(15, 1))\n71 OK 4\n72 OK (3, 8)\n73 OK {2: {6}, 3: {4}, 4: {3}, 5: {12}}\n74 OK {12, 13, 14}\n75 OK (6, [(10, 8, 6)])\n76 OK [(0, 2), (1, 3), (2, 4), (3, 5)]\n77 OK (39, 24)\n78 OK (2, 6)\n79 OK [(4, 9, 7), (5, 8, 7), (5, 9, 6)]\n80 OK (66, 10, 1920)\n81 OK [(1, 5, 2), (2, 3, 3), (3, 1, 4)]\n82 OK ([('ACE', 2), ('ACF', 1), ('ADE', 1), ('BCE', 1), ('BCF', 1)], 6)\n83 OK (1, 10)\n84 OK {8, 6, 7}\n85 OK (21, 24, True, True)\n86 OK (5, 'BC')\n87 OK (8, {7})\n88 OK (4, 48)\n89 OK (Fraction(2, 1), Fraction(3, 1))\n90 OK [6, 8]\n91 OK ({'A': 4, 'B': 3, 'C': 2}, {'A': 10, 'B': 10, 'C': 7})\n92 OK (9, 10, Fraction(3, 1), Fraction(2, 1))\n93 OK (7, 7, 8, 6)\n95 OK (True, True, 4, 5)\n96 OK {0: 1, 1: 4, 2: 1}\n97 OK 7\n98 OK 10\n99 OK {'P1': 2, 'P2': 2, 'Q1': 1, 'Q2': 1, 'Q3': 1, 'Q4': 1}\n100 OK (set(), 3)\n38 bounded aspects passed;70/94 require manual semantic review. Models do not certify difficulty, general survey validity, or complete wording."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

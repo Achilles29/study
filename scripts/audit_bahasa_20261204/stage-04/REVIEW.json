@@ -1,0 +1,44 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "8b865478050f35a1c21c27b02ac48f1adf6f7fd5d6c67b270f0790aefe4b9296",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "All100 original prompts/options/keys/explanations read; all100 replacements read.",
+  "selected_post_reading_corrections": {
+    "54": "Tambah beberapa syarat posisi agar bukan sekadar menyalin ejaan lengkap.",
+    "63": "Ubah hasil akhir menjadi kata jari yang familier.",
+    "65": "Gunakan rangkaian kapal→kapa→kata dan sebut hasil antara sebagai tulisan.",
+    "72": "Betulkan pilihan pembalikan: upsa harus menukar s/a untuk menjadi upas; cocokkan penjelasan.",
+    "86": "Gunakan paku→saku→suku agar hasil akhir familier.",
+    "87": "Jelaskan Rita sebagai nama orang.",
+    "88": "Gunakan satu sebagai hasil akhir yang familier."
+  },
+  "images": {
+    "source_image_references": 0,
+    "new_images": 0,
+    "reason": "Fokus kartu huruf/suku ditampilkan langsung sebagai teks, tanpa ilustrasi dekoratif.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_url": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/4.%20Panduan%20Mata%20Pelajaran%20Bahasa%20Indonesia_16_09_2025_Revisi%203.pdf",
+    "pdf_sha256": "61cfd4020251df77c98686ac6f5cdd02bab0569e642a23dbe89d36137a498532",
+    "actually_read": "PDF extracted lines683–729 and local class1 semester1 topic3. EYD V vowel page lines57–73 and word breaking section1 lines90–156 read. Use CV/basic words, not advanced affix exceptions.",
+    "other_primary_urls": [
+      "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-huruf/huruf-vokal/",
+      "https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/pemenggalan-kata/"
+    ],
+    "limits": "No phonetic e-pronunciation distinctions or formal phoneme counting; constructed strings explicitly called tulisan, not taught as vocabulary. No empirical Olympiad calibration."
+  },
+  "limits": [
+    "One additional material manually reauthored/re-read; the rest of the bank remains in the review queue.",
+    "Hard difficulty is editorial letter/syllable reasoning with multiple constraints, not empirical Olympiad certification.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty tags preserved. No media changes."
+  ],
+  "reference_checks": {
+    "file": "UJI-HURUF.json",
+    "sha256": "020afcf751e9a8013e47648dc0b66b29498cf5fbd0165e2b5754306444bbce7f",
+    "selected_checks": 60,
+    "all_40_hard_included": true
+  }
+}

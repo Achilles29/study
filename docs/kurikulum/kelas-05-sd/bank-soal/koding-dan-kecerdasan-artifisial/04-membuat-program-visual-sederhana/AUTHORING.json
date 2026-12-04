@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam program visual, blok “ketika bendera diklik” berada di atas rangkaian gerak. Apa perannya?",
+    "answer": "menentukan peristiwa yang memulai rangkaian",
+    "wrong": [
+      "mengulang rangkaian selama bendera masih terlihat",
+      "memastikan semua blok gerak hanya berjalan sekali sepanjang proyek",
+      "mengakhiri rangkaian ketika bendera tidak disentuh"
+    ],
+    "explanation": "Blok peristiwa mengaitkan rangkaian dengan pemicunya. Gerak di bawahnya dijalankan setelah pemicu terjadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tokoh adalah gambar yang dapat diberi perintah di panggung program. Istilah yang sering dipakai untuk tokoh itu ialah ....",
+    "answer": "sprite",
+    "wrong": [
+      "latar",
+      "variabel",
+      "kategori data"
+    ],
+    "explanation": "Sprite merupakan objek yang dapat diprogram, sedangkan latar menggambarkan tempat dan variabel menyimpan nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perintah tersusun “ucap Halo; geser kanan”. Jika dikerjakan dari atas ke bawah, tindakan pertama ialah ....",
+    "answer": "mengucapkan Halo",
+    "wrong": [
+      "bergeser ke kanan",
+      "menjalankan ucapan dan gerak bersamaan",
+      "menunggu klik kedua sebelum mengucap Halo"
+    ],
+    "explanation": "Urutan blok menentukan tindakan awal. Tidak ada perintah lain sebelum ucapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Blok “ulangi 4 kali [bunyi ketuk]” menjalankan bunyi ketuk sebanyak ....",
+    "answer": "4",
+    "wrong": [
+      "1",
+      "3",
+      "5"
+    ],
+    "explanation": "Isi pengulangan dijalankan empat kali sesuai angka pada blok.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tokoh berada di x=2. Dalam model ini “ubah x sebesar 3” menambah nilai x. Nilai x sesudahnya ....",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "2",
+      "6"
+    ],
+    "explanation": "Perintah perubahan menambah tiga pada nilai yang sudah dua: 2+3=5.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Blok “atur skor menjadi 0” digunakan saat memulai permainan baru. Fungsinya ialah ....",
+    "answer": "mengembalikan nilai skor ke nol",
+    "wrong": [
+      "menambah skor satu",
+      "menyembunyikan tulisan tanpa mengubah skor",
+      "mengganti nama skor menjadi nol"
+    ],
+    "explanation": "Mengatur menjadi menetapkan nilai, bukan penambahan atau perubahan tampilan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program berbunyi “jika menyentuh bintang, tambah skor 1”. Bintang tidak tersentuh saat diperiksa. Apa yang terjadi pada skor dari blok itu?",
+    "answer": "tidak ditambah",
+    "wrong": [
+      "ditambah satu",
+      "diatur menjadi nol",
+      "dikurangi satu"
+    ],
+    "explanation": "Tindakan di dalam jika hanya dijalankan ketika kondisinya benar. Tidak ada perintah lain untuk skor.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Blok “tunggu 2 detik” di antara dua ucapan membuat ....",
+    "answer": "rangkaian menunggu sebelum melanjutkan ucapan berikut",
+    "wrong": [
+      "ucapan berikut muncul dua kali",
+      "tokoh berpindah dua petak",
+      "seluruh proyek dihapus setelah dua detik"
+    ],
+    "explanation": "Tunggu memberi jeda pada rangkaian itu, bukan pengulangan atau perpindahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rangkaian menunggu tombol spasi. Tombol panah ditekan sekali, tanpa pemicu lain. Rangkaian tersebut ....",
+    "answer": "belum dimulai oleh tombol itu",
+    "wrong": [
+      "pasti berjalan sekali",
+      "berjalan dua kali",
+      "langsung selesai"
+    ],
+    "explanation": "Pemicu yang diminta adalah spasi, sehingga tombol lain tidak memenuhi peristiwa awal yang disebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perintah “sembunyikan tokoh” paling langsung mengubah ....",
+    "answer": "keterlihatan tokoh",
+    "wrong": [
+      "nilai skor",
+      "nama proyek",
+      "banyak blok"
+    ],
+    "explanation": "Perintah ini mengatur tampilan tokoh, bukan otomatis menghapus objek atau mengubah variabel.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Latar berganti dari taman ke pantai. Jika tidak ada blok lain, yang dapat dipastikan ialah ....",
+    "answer": "gambar tempat pada panggung berubah",
+    "wrong": [
+      "semua skor kembali nol",
+      "semua tokoh berpindah",
+      "semua bunyi berhenti"
+    ],
+    "explanation": "Pergantian latar hanya memastikan perubahan latar. Efek lain membutuhkan perintah atau aturan tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Blok “saat tokoh ini diklik” paling sesuai untuk ....",
+    "answer": "memulai tanggapan ketika gambar tokoh dipilih dengan klik",
+    "wrong": [
+      "menghitung seluruh klik di perangkat",
+      "mengubah semua tombol menjadi tokoh",
+      "menjalankan ucapan tanpa peristiwa"
+    ],
+    "explanation": "Blok tersebut menghubungkan klik pada objek tertentu dengan rangkaian tanggapannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nilai bernama nyawa dapat berubah selama permainan. Tempat menyimpan nilai itu disebut ....",
+    "answer": "variabel",
+    "wrong": [
+      "latar",
+      "kostum",
+      "pemicu"
+    ],
+    "explanation": "Variabel menyimpan nilai yang dapat dibaca atau diubah oleh program.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tokoh menghadap kanan. Perintah “maju 10 langkah” di model ini bergerak mengikuti hadap tanpa berputar. Tokoh ....",
+    "answer": "bergerak ke kanan",
+    "wrong": [
+      "berputar ke kiri di tempat",
+      "bergerak ke atas",
+      "tetap di tempat"
+    ],
+    "explanation": "Arah maju mengikuti hadap yang sudah ditentukan, yaitu kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk memperbaiki salah angka pada satu blok, tindakan yang paling terarah ialah ....",
+    "answer": "ubah angka itu lalu uji kembali bagian terkait",
+    "wrong": [
+      "ubah semua angka sebelum menelusuri blok terkait",
+      "tambahkan pengulangan agar kesalahan tidak terlihat",
+      "lanjutkan dari hasil lama tanpa mencoba perubahan"
+    ],
+    "explanation": "Perbaikan dipusatkan pada penyebab yang diketahui dan diperiksa melalui uji ulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua blok berada pada rangkaian yang sama: “atur skor 0”, lalu “tambah skor 1”. Skor setelah keduanya ialah ....",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "2",
+      "bergantung skor sebelum diatur"
+    ],
+    "explanation": "Pengaturan nol menghapus pengaruh nilai lama, kemudian tambahan satu menghasilkan satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah tombol hendak membuat tokoh menjawab saat diklik. Yang perlu dihubungkan ialah ....",
+    "answer": "pemicu klik tombol dengan blok tanggapan",
+    "wrong": [
+      "pemicu klik dengan gambar tombol tanpa tindakan",
+      "blok tanggapan dengan judul file saja",
+      "posisi tombol dengan nilai skor tanpa pemicu"
+    ],
+    "explanation": "Interaksi membutuhkan hubungan peristiwa pengguna dan tindakan yang dipicu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program mengulang [ucap satu kata] sebanyak nol kali. Aturan model menyebut nol melewati isi pengulangan. Ucapan itu ....",
+    "answer": "tidak dijalankan",
+    "wrong": [
+      "dijalankan sekali",
+      "dijalankan tanpa henti",
+      "dijalankan sebelum pemicu"
+    ],
+    "explanation": "Nol berarti tidak ada pelaksanaan isi, sesuai ketentuan model yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di mana sebaiknya perintah “tampilkan petunjuk” ditempatkan jika petunjuk wajib muncul sebelum gerak pertama pada rangkaian yang sama?",
+    "answer": "di atas blok gerak pertama setelah pemicu",
+    "wrong": [
+      "di bawah semua gerak",
+      "di dalam perintah yang tidak pernah dipicu",
+      "pada judul file saja"
+    ],
+    "explanation": "Urutan dalam satu rangkaian dapat memastikan petunjuk ditampilkan sebelum gerak.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ketika kondisi “skor = 5” diperiksa dan skor bernilai 5, hasil pemeriksaannya ....",
+    "answer": "benar",
+    "wrong": [
+      "salah",
+      "berubah menjadi 6",
+      "menghapus nilai skor"
+    ],
+    "explanation": "Perbandingan menghasilkan nilai benar atau salah. Nilai yang sama membuat syarat benar tanpa mengubah skor.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tokoh memakai kostum burung lalu beralih ke kostum kupu-kupu. Perubahan yang langsung diminta ialah ....",
+    "answer": "bentuk tampilan tokoh",
+    "wrong": [
+      "latar tempat tokoh bergerak",
+      "letak tokoh pada panggung",
+      "nilai langkah yang disimpan"
+    ],
+    "explanation": "Kostum mengatur penampilan objek. Posisi atau skor tidak otomatis berubah dari perintah itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perintah “hentikan rangkaian ini” berarti ....",
+    "answer": "rangkaian tersebut tidak melanjutkan blok berikutnya",
+    "wrong": [
+      "semua gambar proyek dihapus",
+      "nilai semua variabel menjadi nol",
+      "panggung berganti ke halaman awal"
+    ],
+    "explanation": "Batas penghentian disebut khusus rangkaian ini. Efek lain tidak boleh ditambahkan tanpa aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk menyimpan keadaan sebelum mencoba perubahan besar, murid sebaiknya ....",
+    "answer": "menyimpan salinan versi yang dapat dibuka kembali",
+    "wrong": [
+      "mengganti nama versi tanpa menyimpan isinya",
+      "menyimpan hanya hasil tampilan akhir",
+      "menimpa satu-satunya salinan sebelum perubahan dicoba"
+    ],
+    "explanation": "Salinan versi memberi acuan yang dapat dipulihkan dan dibandingkan setelah percobaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Syarat “tombol A sedang ditekan” membedakan ....",
+    "answer": "keadaan tombol saat diperiksa",
+    "wrong": [
+      "jumlah semua tekanan tombol sejak proyek dibuat",
+      "nama tombol yang terakhir digambar",
+      "tindakan yang akan dipilih pada percobaan berikutnya"
+    ],
+    "explanation": "Syarat membaca keadaan masukan, bukan atribut lain yang tidak berkaitan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menampilkan angka yang disimpan pada skor. Jika skor berubah dari 2 ke 3 dan tampilan membaca nilai terbaru, angka terlihat ialah ....",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "5"
+    ],
+    "explanation": "Tampilan mengambil nilai terbaru, sehingga menunjukkan tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu blok gerak salah ditempel pada tokoh B, padahal seharusnya untuk A. Yang perlu diperiksa ialah ....",
+    "answer": "objek pemilik rangkaian",
+    "wrong": [
+      "urutan gerak latar",
+      "angka jarak pada tokoh A tanpa melihat pemiliknya",
+      "pemicu A saja tanpa memeriksa rangkaian B"
+    ],
+    "explanation": "Blok dijalankan oleh objek yang memiliki rangkaian itu. Penempatannya perlu dicocokkan dengan tokoh yang dituju.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program tidak berjalan karena belum ada peristiwa pemicu yang diminta. Langkah uji yang tepat ialah ....",
+    "answer": "lakukan pemicu yang ditetapkan",
+    "wrong": [
+      "jalankan blok terakhir saja lalu anggap seluruh rangkaian sudah dicoba",
+      "ubah jarak gerak sebelum mencoba pemicu",
+      "atur ulang skor saja tanpa menjalankan pemicu"
+    ],
+    "explanation": "Sebelum menyimpulkan blok tindakan salah, pemicu rangkaian perlu benar-benar terjadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Blok “jika benar lakukan A; selain itu lakukan B” memilih ....",
+    "answer": "A ketika syarat benar, B ketika syarat salah",
+    "wrong": [
+      "A dan B pada setiap pemeriksaan",
+      "A hanya ketika syarat salah",
+      "B dahulu, lalu A jika masih ada waktu"
+    ],
+    "explanation": "Dua cabang dipilih berdasarkan hasil kondisi, bukan keduanya otomatis dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengujian program perlu membandingkan hasil dengan ....",
+    "answer": "tujuan dan aturan yang telah ditentukan",
+    "wrong": [
+      "hasil tampilan saja tanpa memperhatikan aturan",
+      "banyak blok tanpa menelusuri urutannya",
+      "rangkaian lain yang tujuannya belum disamakan"
+    ],
+    "explanation": "Hasil sesuai dinilai terhadap kebutuhan proyek, bukan atribut tampilan atau tugas lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Blok gerak dihapus dari rangkaian, sementara ucapan tetap ada. Apa yang perlu diuji setelah perubahan?",
+    "answer": "apakah perilaku baru sesuai tujuan yang direvisi",
+    "wrong": [
+      "menganggap lebih sedikit blok selalu memenuhi tujuan",
+      "mencocokkan judul saja karena ucapan masih tersedia",
+      "memakai hasil uji versi sebelum blok dihapus"
+    ],
+    "explanation": "Perubahan perilaku harus diperiksa terhadap tujuan. Lebih sedikit blok belum otomatis lebih tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Skor awal 8. Rangkaian “atur skor 2; tambah skor 3; tambah skor 1” berakhir pada ....",
+    "answer": "6",
+    "wrong": [
+      "14",
+      "4",
+      "5"
+    ],
+    "explanation": "Pengaturan menjadi dua menggantikan delapan. Kemudian 2+3+1=6.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program “ulangi 3 kali [geser kanan 2; geser kiri 1]” dimulai di petak 4 pada baris cukup luas. Petak akhirnya ....",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "10",
+      "4"
+    ],
+    "explanation": "Setiap putaran berpindah bersih satu ke kanan. Tiga putaran dari empat berakhir di tujuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu ucapan berada setelah pengulangan empat gerak. Agar ucapan juga terjadi setiap putaran, blok ucapan perlu ....",
+    "answer": "dipindahkan ke dalam kelompok pengulangan",
+    "wrong": [
+      "diletakkan setelah blok berhenti",
+      "ditulis di judul proyek",
+      "dihubungkan ke latar tanpa pemicu"
+    ],
+    "explanation": "Hanya blok di dalam kelompok ikut diulang setiap putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Blok “tambah skor 1” berada pada pemicu klik, tanpa pengaturan ulang. Skor awal 0, tokoh diklik tiga kali terpisah. Skor akhir ....",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "0",
+      "4"
+    ],
+    "explanation": "Setiap peristiwa menambah satu pada nilai yang tetap tersimpan di antara klik.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu rangkaian memeriksa pintu hanya saat bendera diklik. Pintu tertutup saat itu, lalu dibuka tanpa klik baru. Pemeriksaan ....",
+    "answer": "tidak otomatis terjadi lagi",
+    "wrong": [
+      "langsung berulang tiap detik",
+      "pasti membaca keadaan baru",
+      "mengubah pintu menjadi tertutup"
+    ],
+    "explanation": "Tanpa pengulangan atau pemicu baru, satu pemeriksaan tidak dijalankan kembali karena keadaan berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tokoh diminta melangkah tiga kali lalu menyapa sekali. Pilihan yang tepat ialah ....",
+    "answer": "ulangi 3 kali [langkah]; sapa",
+    "wrong": [
+      "ulangi 3 kali [langkah; sapa]",
+      "sapa; ulangi 3 kali [langkah]",
+      "ulangi 3 kali [sapa]; langkah"
+    ],
+    "explanation": "Sapaan diletakkan sesudah pengulangan sehingga hanya sekali dan urutannya benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua pemicu menambah skor: A menambah 1, B menambah 2. Dari skor 0, urutan A–B–A diproses tuntas satu per satu. Hasilnya ....",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "2",
+      "5"
+    ],
+    "explanation": "Nilai berubah 0–1–3–4 menurut urutan yang disebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tokoh selalu mulai dari posisi hasil percobaan sebelumnya sehingga uji sulit dibandingkan. Perbaikan paling langsung ialah ....",
+    "answer": "atur posisi awal yang sama sebelum tiap percobaan",
+    "wrong": [
+      "ubah warna tokoh pada setiap uji tanpa mengatur posisi",
+      "mulai tiap uji dari tempat yang tersisa",
+      "bandingkan hanya gambar akhir tanpa mencatat posisi awal"
+    ],
+    "explanation": "Keadaan awal yang konsisten membantu memisahkan pengaruh perubahan program dari sisa percobaan sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program memakai “skor lebih dari 5” untuk menang, tetapi tujuan menyebut “paling sedikit 5”. Uji yang langsung menemukan beda itu ialah skor ....",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "8"
+    ],
+    "explanation": "Pada nilai lima, syarat tujuan benar dan syarat program salah. Nilai di atas lima memenuhi keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Blok pemeriksaan bernilai salah, tetapi tindakan selain itu tidak ada. Yang dapat dipastikan ialah ....",
+    "answer": "tindakan di bagian jika dilewati",
+    "wrong": [
+      "program memilih tindakan lawan secara otomatis",
+      "semua rangkaian berhenti",
+      "skor kembali nol"
+    ],
+    "explanation": "Jika tanpa cabang lain hanya melewati isinya saat kondisi salah; tidak menciptakan tindakan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rangkaian “ucap A selama 2 detik; ucap B selama 1 detik” dijalankan berurutan tanpa jeda lain. B mulai setelah ....",
+    "answer": "2 detik",
+    "wrong": [
+      "1 detik",
+      "3 detik",
+      "0 detik"
+    ],
+    "explanation": "Ucapan pertama berlangsung dua detik sebelum rangkaian melanjutkan ucapan kedua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tokoh mulai terlihat, lalu menjalankan “sembunyikan; tunggu; tampilkan”. Pada bagian tunggu, tokoh ....",
+    "answer": "tidak terlihat tetapi belum dihapus",
+    "wrong": [
+      "tetap terlihat dengan ucapan terakhir",
+      "muncul kembali secara otomatis sebelum waktu tunggu selesai",
+      "berpindah ke posisi awal karena disembunyikan"
+    ],
+    "explanation": "Perintah sembunyikan mengubah keterlihatan. Tampilkan sesudah tunggu mengembalikannya tanpa membuat objek baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program berhenti satu gerak sebelum sasaran. Jejak blok menunjukkan pengulangan hanya dua kali, padahal perlu tiga gerak sama. Perbaikan yang terarah ialah ....",
+    "answer": "ubah banyak pengulangan menjadi tiga lalu uji",
+    "wrong": [
+      "ganti semua kostum",
+      "ubah nama sasaran",
+      "tambahkan suara setelah berhenti"
+    ],
+    "explanation": "Jejak menunjukkan kekurangan jumlah pelaksanaan pada bagian gerak yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam model, “geser kanan 4” memindahkan posisi tanpa mengubah hadap. “putar kanan” mengubah hadap tanpa berpindah. Menukarnya akan ....",
+    "answer": "mengubah jenis efek program",
+    "wrong": [
+      "tetap memindahkan empat petak tanpa mengubah hadap",
+      "melakukan perpindahan dan putaran sekaligus pada kedua blok",
+      "hanya mengubah nama blok tanpa mengubah tindakan"
+    ],
+    "explanation": "Kesamaan kata kanan tidak membuat gerak tempat dan putaran mempunyai arti sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua syarat terpisah ialah “jika merah, bunyi A” lalu “jika bulat, bunyi B”. Objek merah-bulat menghasilkan ....",
+    "answer": "A lalu B",
+    "wrong": [
+      "A saja",
+      "B saja",
+      "tanpa bunyi"
+    ],
+    "explanation": "Kedua kondisi diperiksa terpisah dan sama-sama benar, sehingga dua tindakan dijalankan sesuai urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada jika–selain itu, warna merah menghasilkan A dan warna lain B. Kartu biru menghasilkan ....",
+    "answer": "B saja",
+    "wrong": [
+      "A saja",
+      "A lalu B",
+      "B lalu A"
+    ],
+    "explanation": "Syarat merah salah sehingga hanya cabang selain itu yang dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Skor ditampilkan nol saat mulai, tetapi klik pertama membuatnya 6 karena nilai tersimpan masih 5. Dugaan masalah yang sesuai ialah ....",
+    "answer": "tampilan awal tidak disertai pengaturan nilai skor",
+    "wrong": [
+      "blok tambah satu selalu menambah enam",
+      "tokoh memiliki terlalu banyak kostum",
+      "pemicu klik tidak pernah berjalan"
+    ],
+    "explanation": "Tulisan nol tidak otomatis mengubah nilai variabel. Nilai lima yang tersimpan menjadi enam setelah penambahan satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk menilai perbaikan blok kondisi, uji sebaiknya mencakup ....",
+    "answer": "masukan yang membuat syarat benar dan yang membuatnya salah",
+    "wrong": [
+      "dua masukan yang sama-sama benar saja",
+      "masukan terakhir dari satu percobaan yang berhasil",
+      "hanya keadaan awal tanpa memicu pemeriksaan"
+    ],
+    "explanation": "Dua hasil kondisi perlu dicoba agar perilaku di kedua sisi syarat dapat diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua program menghasilkan posisi akhir sama, tetapi satu melewati penghalang. Jika tujuan juga melarang penghalang, ....",
+    "answer": "posisi akhir saja belum cukup untuk menyatakan benar",
+    "wrong": [
+      "keduanya benar karena tujuan akhir sama",
+      "keduanya salah karena jumlah blok berbeda",
+      "penghalang dapat diabaikan saat pengujian"
+    ],
+    "explanation": "Batas lintasan merupakan bagian kebutuhan, sehingga jejak perjalanan juga perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Blok ulang berisi “tambah skor 2”. Skor awal 1, diulang tiga kali. Nilai akhir ....",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "5",
+      "8"
+    ],
+    "explanation": "Tambahan dua terjadi tiga kali, sehingga 1+2+2+2=7.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program A mengatur skor 0 pada awal proyek. Program B mengaturnya 0 pada setiap klik sebelum menambah satu. Sesudah dua klik, skor B ....",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Setiap klik menghapus nilai sebelumnya lalu menambah satu; skor tidak terkumpul menjadi dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tokoh A sudah memiliki perintah bicara. Untuk membuat B bicara berbeda pada pemicu yang sama, yang perlu dilakukan ialah ....",
+    "answer": "buat rangkaian B dengan isi ucapan yang dimaksud",
+    "wrong": [
+      "ubah nama A menjadi B tanpa membuat rangkaian B",
+      "salin gambar B tetapi biarkan tanpa rangkaian ucapan",
+      "tempel ucapan baru di bawah penghentian rangkaian A"
+    ],
+    "explanation": "Perilaku masing-masing objek perlu diperintah pada objek yang tepat. Nama atau latar saja tidak membuat ucapan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah perintah “tunggu sampai tombol A ditekan” sedang menunggu. Tombol B ditekan. Menurut syarat itu, ....",
+    "answer": "rangkaian masih menunggu A",
+    "wrong": [
+      "rangkaian melanjutkan karena ada tombol apa pun",
+      "tombol A dianggap sudah ditekan",
+      "seluruh proyek dimulai ulang"
+    ],
+    "explanation": "Kondisi yang ditunggu khusus tombol A, bukan sembarang masukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu kesalahan diperbaiki dan uji terkait berhasil. Langkah pemeriksaan berikut yang paling berguna ialah ....",
+    "answer": "coba kembali bagian yang dapat terpengaruh perubahan",
+    "wrong": [
+      "menganggap hasil satu uji sudah mencakup semua bagian",
+      "hanya membuka versi lama yang belum diperbaiki",
+      "mengganti semua blok yang belum pernah bermasalah"
+    ],
+    "explanation": "Perubahan dapat berpengaruh pada bagian terhubung. Keberhasilan satu uji tidak otomatis mencakup semuanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rangkaian berisi [bunyi A; bunyi B] dua kali. Bunyi yang ketiga ialah ....",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "A dan B bersamaan",
+      "tidak ada bunyi ketiga"
+    ],
+    "explanation": "Urutannya A–B–A–B karena seluruh pasangan diulang dua kali.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tokoh mulai di x=10 lalu “atur x=3; ubah x sebesar 2”. Nilai akhir x ....",
+    "answer": "5",
+    "wrong": [
+      "15",
+      "3",
+      "12"
+    ],
+    "explanation": "Atur mengganti nilai sepuluh menjadi tiga. Ubah menambah dua sehingga menjadi lima.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bendera diklik dua kali pada percobaan terpisah. Setiap percobaan mengatur skor 0 lalu menambah 4. Skor akhir percobaan kedua ....",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "0",
+      "2"
+    ],
+    "explanation": "Setiap percobaan dimulai dari nol sesuai blok pengaturan, sehingga hasilnya tidak menumpuk antarpercobaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program ingin menanggapi klik pada tombol Mulai, tetapi pemicunya terpasang “saat tokoh Kelinci diklik”. Apa yang perlu diperbaiki?",
+    "answer": "pemicu dan objek yang menerima klik",
+    "wrong": [
+      "angka skor akhir tanpa mencoba pemicu",
+      "ukuran gambar tombol tanpa melihat peristiwanya",
+      "nama file proyek tanpa melihat objek penerima"
+    ],
+    "explanation": "Kebutuhan menyebut tombol Mulai, sehingga rangkaian perlu dihubungkan dengan klik objek tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setelah “hentikan rangkaian ini”, masih ada blok ucapan dalam rangkaian yang sama. Jika penghentian dijalankan, ucapan itu ....",
+    "answer": "tidak dilanjutkan",
+    "wrong": [
+      "selalu muncul lebih cepat",
+      "muncul dua kali",
+      "berubah menjadi pemicu baru"
+    ],
+    "explanation": "Penghentian mencegah rangkaian melanjutkan blok setelahnya; blok tersebut tidak otomatis dipindahkan ke tempat lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek diminta bisa dipahami tanpa bunyi. Tombol hanya memberi bunyi saat jawaban salah. Penambahan yang sesuai ialah ....",
+    "answer": "pesan visual yang menjelaskan hasil dan kesempatan mencoba lagi",
+    "wrong": [
+      "bunyi yang lebih keras tanpa pesan visual",
+      "warna yang belum dijelaskan artinya",
+      "kedipan singkat tanpa keterangan hasil"
+    ],
+    "explanation": "Pesan visual memberi informasi yang dapat diakses tanpa mengandalkan pendengaran atau menebak arti warna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04-dasar.txt",
+      "authoring_file_sha256": "977299e8209eec93b54c1e6dbc2b5ffe807bc08fd6f21d078f9dd65034f4d985",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor sebelum program adalah 9. Program P: atur skor 0; ulangi 3 kali [tambah skor 2]. Program Q: ulangi 3 kali [atur skor 0; tambah skor 2]. Setiap blok diselesaikan berurutan.\n\nSkor akhir P dan Q berturut-turut ialah ....\n[GAMBAR: letak-blok.png]",
+    "answer": "6 dan 2",
+    "wrong": [
+      "6 dan 6",
+      "2 dan 6",
+      "15 dan 2"
+    ],
+    "explanation": "P mengatur nol sekali lalu menambah enam. Q mengatur nol pada setiap putaran sehingga setiap putaran berakhir dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "letak-blok.png": "/www/wwwroot/study/scripts/sd5_stage8/images/letak-blok.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor sebelum program adalah 9. Program P: atur skor 0; ulangi 3 kali [tambah skor 2]. Program Q: ulangi 3 kali [atur skor 0; tambah skor 2]. Setiap blok diselesaikan berurutan.\n\nPada Q, skor tepat sebelum tambahan dua pada putaran ketiga ialah ....",
+    "answer": "0",
+    "wrong": [
+      "2",
+      "4",
+      "6"
+    ],
+    "explanation": "Blok atur nol berada di dalam pengulangan dan dijalankan lagi pada awal putaran ketiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor sebelum program adalah 9. Program P: atur skor 0; ulangi 3 kali [tambah skor 2]. Program Q: ulangi 3 kali [atur skor 0; tambah skor 2]. Setiap blok diselesaikan berurutan.\n\nPerbaikan Q agar skor terkumpul menjadi enam ialah ....",
+    "answer": "pindahkan atur skor 0 ke sebelum pengulangan",
+    "wrong": [
+      "pindahkan tambah skor 2 ke sesudah pengulangan",
+      "ganti angka pengulangan menjadi enam saja",
+      "tambahkan atur skor 0 setelah pengulangan"
+    ],
+    "explanation": "Pengaturan awal perlu sekali; penambahan dua tetap terjadi tiga kali tanpa dihapus di tengah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor sebelum program adalah 9. Program P: atur skor 0; ulangi 3 kali [tambah skor 2]. Program Q: ulangi 3 kali [atur skor 0; tambah skor 2]. Setiap blok diselesaikan berurutan.\n\nJika P dijalankan lagi dari awal tanpa mengubah blok, hasil akhirnya ....",
+    "answer": "tetap 6",
+    "wrong": [
+      "menjadi 12",
+      "menjadi 15",
+      "menjadi 0"
+    ],
+    "explanation": "Setiap pelaksanaan P diawali pengaturan nol, sehingga skor lama tidak memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor sebelum program adalah 9. Program P: atur skor 0; ulangi 3 kali [tambah skor 2]. Program Q: ulangi 3 kali [atur skor 0; tambah skor 2]. Setiap blok diselesaikan berurutan.\n\nJejak yang membedakan P dan Q paling awal terlihat ....",
+    "answer": "sesudah pengaturan nol pada putaran kedua Q",
+    "wrong": [
+      "sebelum program dijalankan",
+      "sesudah tambahan dua yang pertama",
+      "sesudah pengaturan nol pertama"
+    ],
+    "explanation": "Keduanya mencapai dua pada tambahan pertama. Q berikutnya menghapus dua menjadi nol, sedangkan P melanjutkan penambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tokoh mulai di x=0. Blok “ubah x sebesar 1” menambah satu. Program: ulangi 4 kali [ubah x sebesar 1; jika x=2, bunyikan bel]. Kondisi diperiksa sekali setiap putaran, sesudah perubahan x; bel tidak mengubah x.\n\nBel berbunyi sebanyak ....",
+    "answer": "1 kali",
+    "wrong": [
+      "2 kali",
+      "3 kali",
+      "4 kali"
+    ],
+    "explanation": "Nilai x saat diperiksa berturut-turut 1, 2, 3, 4. Hanya satu nilai sama dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tokoh mulai di x=0. Blok “ubah x sebesar 1” menambah satu. Program: ulangi 4 kali [ubah x sebesar 1; jika x=2, bunyikan bel]. Kondisi diperiksa sekali setiap putaran, sesudah perubahan x; bel tidak mengubah x.\n\nJika pemeriksaan dipindah sebelum perubahan x, bel berbunyi pada putaran ....",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Nilai sebelum perubahan berturut-turut 0, 1, 2, 3. Dua baru diperiksa pada putaran ketiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tokoh mulai di x=0. Blok “ubah x sebesar 1” menambah satu. Program: ulangi 4 kali [ubah x sebesar 1; jika x=2, bunyikan bel]. Kondisi diperiksa sekali setiap putaran, sesudah perubahan x; bel tidak mengubah x.\n\nPada program awal, posisi akhir x ialah ....",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ],
+    "explanation": "Empat putaran masing-masing menambah satu pada nol. Kondisi dan bel tidak menghentikan gerak.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tokoh mulai di x=0. Blok “ubah x sebesar 1” menambah satu. Program: ulangi 4 kali [ubah x sebesar 1; jika x=2, bunyikan bel]. Kondisi diperiksa sekali setiap putaran, sesudah perubahan x; bel tidak mengubah x.\n\nJika syarat diubah menjadi x paling sedikit 2, banyak bunyi pada program awal ialah ....",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Pemeriksaan pada 2, 3, dan 4 sama-sama memenuhi batas paling sedikit dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tokoh mulai di x=0. Blok “ubah x sebesar 1” menambah satu. Program: ulangi 4 kali [ubah x sebesar 1; jika x=2, bunyikan bel]. Kondisi diperiksa sekali setiap putaran, sesudah perubahan x; bel tidak mengubah x.\n\nUji dengan hanya mencatat posisi akhir akan kehilangan informasi tentang ....",
+    "answer": "putaran saat bel berbunyi",
+    "wrong": [
+      "nilai x sesudah empat tambahan",
+      "nilai awal x yang telah ditetapkan",
+      "banyak putaran pada instruksi"
+    ],
+    "explanation": "Beberapa susunan kondisi dapat berakhir di x=4 dengan waktu atau jumlah bunyi berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu tokoh menjalankan: tampilkan; ucap “Mulai” selama 2 detik; sembunyikan; tunggu 1 detik; tampilkan; ucap “Selesai” selama 1 detik. Semua blok berurutan, ucapan berlangsung sampai durasinya habis, dan tidak ada rangkaian lain. Waktu nol adalah saat program mulai.\n\nPada selang setelah detik 2 dan sebelum detik 3, tokoh ....",
+    "answer": "tersembunyi dan sedang menunggu",
+    "wrong": [
+      "terlihat sambil mengucap Mulai",
+      "terlihat sambil mengucap Selesai",
+      "sudah dihapus dari proyek"
+    ],
+    "explanation": "Ucapan Mulai berakhir pada detik dua, lalu tokoh disembunyikan selama satu detik tunggu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu tokoh menjalankan: tampilkan; ucap “Mulai” selama 2 detik; sembunyikan; tunggu 1 detik; tampilkan; ucap “Selesai” selama 1 detik. Semua blok berurutan, ucapan berlangsung sampai durasinya habis, dan tidak ada rangkaian lain. Waktu nol adalah saat program mulai.\n\nUcapan Selesai mulai pada detik ....",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "Dua detik ucapan awal ditambah satu detik tunggu mendahului ucapan akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu tokoh menjalankan: tampilkan; ucap “Mulai” selama 2 detik; sembunyikan; tunggu 1 detik; tampilkan; ucap “Selesai” selama 1 detik. Semua blok berurutan, ucapan berlangsung sampai durasinya habis, dan tidak ada rangkaian lain. Waktu nol adalah saat program mulai.\n\nJika tunggu 1 detik dipindah sebelum sembunyikan, yang berubah ialah ....",
+    "answer": "tokoh tetap terlihat selama waktu tunggu",
+    "wrong": [
+      "ucapan akhir dimulai satu detik lebih lambat dari semula",
+      "total durasi menjadi lima detik",
+      "tokoh tidak pernah ditampilkan kembali"
+    ],
+    "explanation": "Durasi tetap empat detik. Yang berubah adalah keadaan terlihat pada selang tunggu itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu tokoh menjalankan: tampilkan; ucap “Mulai” selama 2 detik; sembunyikan; tunggu 1 detik; tampilkan; ucap “Selesai” selama 1 detik. Semua blok berurutan, ucapan berlangsung sampai durasinya habis, dan tidak ada rangkaian lain. Waktu nol adalah saat program mulai.\n\nPerintah mana menjaga tokoh muncul lagi sesudah waktu tunggu?",
+    "answer": "tampilkan yang kedua",
+    "wrong": [
+      "tampilkan yang pertama",
+      "ucap Mulai",
+      "sembunyikan"
+    ],
+    "explanation": "Tampilkan pertama terjadi sebelum sembunyikan. Perintah kedua yang memulihkan keterlihatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu tokoh menjalankan: tampilkan; ucap “Mulai” selama 2 detik; sembunyikan; tunggu 1 detik; tampilkan; ucap “Selesai” selama 1 detik. Semua blok berurutan, ucapan berlangsung sampai durasinya habis, dan tidak ada rangkaian lain. Waktu nol adalah saat program mulai.\n\nJika program berhenti tepat setelah tunggu pada susunan awal, tokoh akhirnya ....",
+    "answer": "tetap tersembunyi",
+    "wrong": [
+      "terlihat sambil mengucap Selesai",
+      "mempunyai dua salinan",
+      "kembali mengucap Mulai"
+    ],
+    "explanation": "Perintah tampilkan kedua belum dijalankan, sehingga keadaan terakhir masih tersembunyi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model dua tokoh, A menjalankan “ucap Salam 2 detik; kirim pesan Gilir dan tunggu; ucap Penutup 1 detik”. B, saat menerima Gilir, mengucap Balas selama 3 detik lalu selesai. “Kirim dan tunggu” membuat A menunggu seluruh rangkaian penerima selesai. Tidak ada penerima lain.\n\nA paling cepat mulai Penutup setelah ....",
+    "answer": "5 detik sejak awal Salam",
+    "wrong": [
+      "2 detik sejak awal Salam",
+      "3 detik sejak awal Salam",
+      "6 detik sejak awal Salam"
+    ],
+    "explanation": "Salam berlangsung dua detik, lalu A menunggu Balas tiga detik. Penutup mulai pada detik lima.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model dua tokoh, A menjalankan “ucap Salam 2 detik; kirim pesan Gilir dan tunggu; ucap Penutup 1 detik”. B, saat menerima Gilir, mengucap Balas selama 3 detik lalu selesai. “Kirim dan tunggu” membuat A menunggu seluruh rangkaian penerima selesai. Tidak ada penerima lain.\n\nRangkaian mana menjamin Penutup tidak mendahului selesainya Balas?",
+    "answer": "pengiriman pesan yang menunggu penerima selesai",
+    "wrong": [
+      "pengiriman biasa yang langsung melanjutkan A",
+      "pemicu A dan B terpisah tanpa hubungan",
+      "menempatkan Penutup sebelum pengiriman"
+    ],
+    "explanation": "Hubungan tunggu memberikan urutan yang diperlukan, bukan sekadar dugaan lama respons.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model dua tokoh, A menjalankan “ucap Salam 2 detik; kirim pesan Gilir dan tunggu; ucap Penutup 1 detik”. B, saat menerima Gilir, mengucap Balas selama 3 detik lalu selesai. “Kirim dan tunggu” membuat A menunggu seluruh rangkaian penerima selesai. Tidak ada penerima lain.\n\nB diberi tambahan tunggu 1 detik sebelum Balas. Awal Penutup menjadi ....",
+    "answer": "detik 6",
+    "wrong": [
+      "detik 5",
+      "detik 4",
+      "detik 3"
+    ],
+    "explanation": "Rangkaian penerima sekarang memerlukan 1+3=4 detik. Ditambah Salam dua detik menjadi enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model dua tokoh, A menjalankan “ucap Salam 2 detik; kirim pesan Gilir dan tunggu; ucap Penutup 1 detik”. B, saat menerima Gilir, mengucap Balas selama 3 detik lalu selesai. “Kirim dan tunggu” membuat A menunggu seluruh rangkaian penerima selesai. Tidak ada penerima lain.\n\nJika A tidak lagi menunggu penerima dan langsung mengucap Penutup setelah mengirim, ....",
+    "answer": "Penutup dapat bertumpang tindih dengan Balas",
+    "wrong": [
+      "Balas pasti dihapus",
+      "Penutup pasti tetap mulai pada detik lima",
+      "pesan tidak dapat diterima B"
+    ],
+    "explanation": "Tanpa tunggu, A dapat melanjutkan saat B masih menjalankan responsnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model dua tokoh, A menjalankan “ucap Salam 2 detik; kirim pesan Gilir dan tunggu; ucap Penutup 1 detik”. B, saat menerima Gilir, mengucap Balas selama 3 detik lalu selesai. “Kirim dan tunggu” membuat A menunggu seluruh rangkaian penerima selesai. Tidak ada penerima lain.\n\nApa yang perlu diuji jika tokoh C juga menerima Gilir dengan respons 4 detik?",
+    "answer": "awal Penutup terhadap selesainya seluruh penerima",
+    "wrong": [
+      "warna pakaian A sebagai pengganti durasi",
+      "nama pesan cukup tanpa mencoba penerima",
+      "ucapan Salam dihapus agar semua pasti tepat"
+    ],
+    "explanation": "Aturan tunggu berlaku untuk semua penerima, sehingga penambahan penerima dapat memengaruhi kapan A melanjutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemain mengklik tombol Nilai sekali untuk setiap jawaban. Pada tiap klik, program menambah skor 2, lalu jika skor paling sedikit 6 menampilkan Menang. Skor dimulai 1. Tiga klik diproses tuntas satu per satu. Tidak ada pengaturan ulang di antara klik.\n\nSkor yang dibaca kondisi pada tiga klik ialah ....",
+    "answer": "3, 5, 7",
+    "wrong": [
+      "1, 3, 5",
+      "2, 4, 6",
+      "3, 6, 9"
+    ],
+    "explanation": "Tambahan dua terjadi sebelum kondisi, sehingga nilai yang diperiksa berturut-turut tiga, lima, tujuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemain mengklik tombol Nilai sekali untuk setiap jawaban. Pada tiap klik, program menambah skor 2, lalu jika skor paling sedikit 6 menampilkan Menang. Skor dimulai 1. Tiga klik diproses tuntas satu per satu. Tidak ada pengaturan ulang di antara klik.\n\nMenang pertama kali ditampilkan pada klik ....",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "tidak pernah"
+    ],
+    "explanation": "Nilai tiga dan lima belum mencapai enam. Klik ketiga menghasilkan tujuh yang memenuhi paling sedikit enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemain mengklik tombol Nilai sekali untuk setiap jawaban. Pada tiap klik, program menambah skor 2, lalu jika skor paling sedikit 6 menampilkan Menang. Skor dimulai 1. Tiga klik diproses tuntas satu per satu. Tidak ada pengaturan ulang di antara klik.\n\nJika syarat keliru ditulis “skor = 6”, hasil ketiga klik ialah ....",
+    "answer": "Menang belum tampil meskipun skor melewati enam",
+    "wrong": [
+      "Menang tampil pada klik ketiga",
+      "Menang tampil pada klik kedua",
+      "skor berhenti tepat enam"
+    ],
+    "explanation": "Urutan skor tidak pernah tepat enam. Persamaan tidak sama dengan syarat paling sedikit.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemain mengklik tombol Nilai sekali untuk setiap jawaban. Pada tiap klik, program menambah skor 2, lalu jika skor paling sedikit 6 menampilkan Menang. Skor dimulai 1. Tiga klik diproses tuntas satu per satu. Tidak ada pengaturan ulang di antara klik.\n\nUji mana membedakan “=6” dan “paling sedikit 6”?",
+    "answer": "kondisi diperiksa saat skor 7",
+    "wrong": [
+      "kondisi diperiksa saat skor 6",
+      "kondisi diperiksa saat skor 5",
+      "kondisi diperiksa saat skor 3"
+    ],
+    "explanation": "Tujuh diterima batas bawah tetapi tidak oleh persamaan. Enam diterima keduanya, sedangkan tiga dan lima ditolak keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemain mengklik tombol Nilai sekali untuk setiap jawaban. Pada tiap klik, program menambah skor 2, lalu jika skor paling sedikit 6 menampilkan Menang. Skor dimulai 1. Tiga klik diproses tuntas satu per satu. Tidak ada pengaturan ulang di antara klik.\n\nJika aturan tujuan menyebut cukup mencapai atau melewati 6, perbaikan yang tepat ialah ....",
+    "answer": "gunakan perbandingan paling sedikit 6",
+    "wrong": [
+      "paksa setiap tambahan menjadi 1 tanpa meninjau tujuan skor",
+      "hapus tampilan Menang",
+      "ganti angka awal menjadi 6 agar uji langsung lulus"
+    ],
+    "explanation": "Syarat perlu sesuai tujuan. Mengubah keadaan awal hanya untuk meluluskan satu uji tidak memperbaiki perbandingan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tombol bergerak mengikuti aturan: ketika tombol panah diklik, jika keadaan Aktif maka geser satu petak; jika tidak Aktif, abaikan klik. Tombol Mulai membuat Aktif dan mengatur posisi 0. Tombol Jeda membuat tidak Aktif tanpa mengubah posisi. Awalnya tidak Aktif dengan posisi 0. Urutan klik: panah, Mulai, panah, panah, Jeda, panah.\n\nPosisi akhir ialah ....",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Panah sebelum Mulai serta setelah Jeda diabaikan. Hanya dua panah saat Aktif yang menggeser.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tombol bergerak mengikuti aturan: ketika tombol panah diklik, jika keadaan Aktif maka geser satu petak; jika tidak Aktif, abaikan klik. Tombol Mulai membuat Aktif dan mengatur posisi 0. Tombol Jeda membuat tidak Aktif tanpa mengubah posisi. Awalnya tidak Aktif dengan posisi 0. Urutan klik: panah, Mulai, panah, panah, Jeda, panah.\n\nJika Mulai diklik lagi setelah urutan itu, posisi menjadi ....",
+    "answer": "0 dan keadaan Aktif",
+    "wrong": [
+      "2 dan keadaan Aktif",
+      "2 dan tidak Aktif",
+      "3 dan keadaan Aktif"
+    ],
+    "explanation": "Mulai mempunyai dua tindakan: mengaktifkan dan mengatur ulang posisi nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tombol bergerak mengikuti aturan: ketika tombol panah diklik, jika keadaan Aktif maka geser satu petak; jika tidak Aktif, abaikan klik. Tombol Mulai membuat Aktif dan mengatur posisi 0. Tombol Jeda membuat tidak Aktif tanpa mengubah posisi. Awalnya tidak Aktif dengan posisi 0. Urutan klik: panah, Mulai, panah, panah, Jeda, panah.\n\nAgar tersedia tombol Lanjut yang mempertahankan posisi, perintahnya perlu ....",
+    "answer": "membuat Aktif tanpa mengatur posisi 0",
+    "wrong": [
+      "mengatur posisi 0 tanpa membuat Aktif",
+      "menggeser satu petak tanpa membuat Aktif",
+      "menjalankan kembali seluruh urutan sebelumnya"
+    ],
+    "explanation": "Lanjut berbeda dari Mulai karena tidak menghapus kemajuan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tombol bergerak mengikuti aturan: ketika tombol panah diklik, jika keadaan Aktif maka geser satu petak; jika tidak Aktif, abaikan klik. Tombol Mulai membuat Aktif dan mengatur posisi 0. Tombol Jeda membuat tidak Aktif tanpa mengubah posisi. Awalnya tidak Aktif dengan posisi 0. Urutan klik: panah, Mulai, panah, panah, Jeda, panah.\n\nJejak yang cukup menjelaskan panah yang diabaikan memuat ....",
+    "answer": "urutan klik, keadaan Aktif, dan posisi",
+    "wrong": [
+      "posisi akhir saja",
+      "banyak gambar panah di layar",
+      "nama file proyek saja"
+    ],
+    "explanation": "Klik yang sama dapat berpengaruh atau diabaikan menurut keadaan saat diproses.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tombol bergerak mengikuti aturan: ketika tombol panah diklik, jika keadaan Aktif maka geser satu petak; jika tidak Aktif, abaikan klik. Tombol Mulai membuat Aktif dan mengatur posisi 0. Tombol Jeda membuat tidak Aktif tanpa mengubah posisi. Awalnya tidak Aktif dengan posisi 0. Urutan klik: panah, Mulai, panah, panah, Jeda, panah.\n\nJika syarat Aktif dihapus dari tombol panah, posisi akhir urutan semula menjadi ....",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "0"
+    ],
+    "explanation": "Panah pertama sempat membuat satu tetapi Mulai mengatur ulang nol. Dua panah berikut dan satu setelah Jeda menghasilkan tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian berbeda berjalan pada satu pemicu. Rangkaian P mengatur skor 0. Rangkaian Q menambah skor 1. Skor sebelum pemicu adalah 5. Dalam simulasi ini masing-masing rangkaian berjalan sampai selesai, tetapi tidak ditetapkan P atau Q yang lebih dahulu.\n\nHasil akhir yang masih mungkin ialah ....",
+    "answer": "0 atau 1",
+    "wrong": [
+      "hanya 1",
+      "hanya 6",
+      "5 atau 6"
+    ],
+    "explanation": "Jika P lalu Q, hasil satu. Jika Q lalu P, tambahan dihapus menjadi nol. Urutan belum dijamin.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian berbeda berjalan pada satu pemicu. Rangkaian P mengatur skor 0. Rangkaian Q menambah skor 1. Skor sebelum pemicu adalah 5. Dalam simulasi ini masing-masing rangkaian berjalan sampai selesai, tetapi tidak ditetapkan P atau Q yang lebih dahulu.\n\nMengapa jawaban pasti 1 belum didukung aturan?",
+    "answer": "urutan dua rangkaian belum ditentukan",
+    "wrong": [
+      "tambahan satu selalu gagal",
+      "pengaturan skor tidak pernah berjalan",
+      "skor awal tidak diketahui"
+    ],
+    "explanation": "Kedua rangkaian berjalan, tetapi keadaan terakhir bergantung pada urutannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian berbeda berjalan pada satu pemicu. Rangkaian P mengatur skor 0. Rangkaian Q menambah skor 1. Skor sebelum pemicu adalah 5. Dalam simulasi ini masing-masing rangkaian berjalan sampai selesai, tetapi tidak ditetapkan P atau Q yang lebih dahulu.\n\nSusunan yang menjamin hasil 1 ialah ....",
+    "answer": "satukan atur 0 lalu tambah 1 dalam satu rangkaian berurutan",
+    "wrong": [
+      "satukan tambah 1 lalu atur 0",
+      "biarkan dua rangkaian tanpa aturan tambahan",
+      "ubah skor awal menjadi 0 tanpa mengatur urutan"
+    ],
+    "explanation": "Satu rangkaian menentukan bahwa pengaturan mendahului penambahan. Nilai awal saja tidak menyelesaikan masalah urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian berbeda berjalan pada satu pemicu. Rangkaian P mengatur skor 0. Rangkaian Q menambah skor 1. Skor sebelum pemicu adalah 5. Dalam simulasi ini masing-masing rangkaian berjalan sampai selesai, tetapi tidak ditetapkan P atau Q yang lebih dahulu.\n\nJika hanya satu uji menghasilkan 1, laporan yang tepat ialah ....",
+    "answer": "uji itu menghasilkan 1, tetapi urutan lain belum dilarang",
+    "wrong": [
+      "semua pelaksanaan pasti menghasilkan 1",
+      "rangkaian P tidak dijalankan",
+      "nilai awal pasti bukan 5"
+    ],
+    "explanation": "Hasil satu pelaksanaan tidak menambahkan jaminan urutan yang tidak ada pada aturan model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian berbeda berjalan pada satu pemicu. Rangkaian P mengatur skor 0. Rangkaian Q menambah skor 1. Skor sebelum pemicu adalah 5. Dalam simulasi ini masing-masing rangkaian berjalan sampai selesai, tetapi tidak ditetapkan P atau Q yang lebih dahulu.\n\nUji penelusuran yang membahas seluruh kemungkinan model ialah ....",
+    "answer": "jalankan urutan P–Q dan Q–P secara terpisah",
+    "wrong": [
+      "jalankan P saja lalu simpulkan keduanya",
+      "ganti warna kedua rangkaian",
+      "ulangi Q tanpa pernah menjalankan P"
+    ],
+    "explanation": "Hanya dua urutan tersebut mungkin dalam model rangkaian utuh yang diberikan. Keduanya perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Layar menyimpan variabel kata. Blok “atur kata menjadi ...” mengganti isinya. Blok “tambahkan teks ... di akhir kata” menyambung tanpa spasi otomatis. Program: atur kata menjadi “LA”; ulangi 2 kali [tambahkan teks “RI”]; tambahkan teks “!” di luar pengulangan.\n\nIsi akhir kata ialah ....",
+    "answer": "LARIRI!",
+    "wrong": [
+      "LARI!",
+      "LARIR!I",
+      "RIRILA!"
+    ],
+    "explanation": "Awalnya LA, lalu RI disambung dua kali menjadi LARIRI. Tanda seru ditambah sekali pada akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Layar menyimpan variabel kata. Blok “atur kata menjadi ...” mengganti isinya. Blok “tambahkan teks ... di akhir kata” menyambung tanpa spasi otomatis. Program: atur kata menjadi “LA”; ulangi 2 kali [tambahkan teks “RI”]; tambahkan teks “!” di luar pengulangan.\n\nJika blok tanda seru ikut dimasukkan pada akhir isi pengulangan, hasilnya ....",
+    "answer": "LARI!RI!",
+    "wrong": [
+      "LARIRI!",
+      "LA!!RIRI",
+      "LARI!!"
+    ],
+    "explanation": "Setiap putaran kini menambah RI lalu !, sehingga dua pasangan sambungan muncul setelah LA.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Layar menyimpan variabel kata. Blok “atur kata menjadi ...” mengganti isinya. Blok “tambahkan teks ... di akhir kata” menyambung tanpa spasi otomatis. Program: atur kata menjadi “LA”; ulangi 2 kali [tambahkan teks “RI”]; tambahkan teks “!” di luar pengulangan.\n\nJika “atur kata LA” dipindah ke awal isi pengulangan bersama RI, lalu tanda seru tetap di luar, hasilnya ....",
+    "answer": "LARI!",
+    "wrong": [
+      "LARIRI!",
+      "LALA!",
+      "RI!RI!"
+    ],
+    "explanation": "Setiap putaran menghapus isi sebelumnya menjadi LA, lalu menyambung RI. Setelah dua putaran, isi LARI ditambah !.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Layar menyimpan variabel kata. Blok “atur kata menjadi ...” mengganti isinya. Blok “tambahkan teks ... di akhir kata” menyambung tanpa spasi otomatis. Program: atur kata menjadi “LA”; ulangi 2 kali [tambahkan teks “RI”]; tambahkan teks “!” di luar pengulangan.\n\nMengapa membandingkan panjang teks saja belum cukup untuk memeriksa kebenaran hasil?",
+    "answer": "urutan huruf dapat berbeda meski panjang sama",
+    "wrong": [
+      "panjang teks tidak pernah dapat dihitung",
+      "tanda seru tidak boleh menjadi teks",
+      "dua teks panjang sama pasti identik"
+    ],
+    "explanation": "Tujuan menyangkut susunan teks. Panjang yang cocok belum menjamin huruf serta urutannya cocok.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Layar menyimpan variabel kata. Blok “atur kata menjadi ...” mengganti isinya. Blok “tambahkan teks ... di akhir kata” menyambung tanpa spasi otomatis. Program: atur kata menjadi “LA”; ulangi 2 kali [tambahkan teks “RI”]; tambahkan teks “!” di luar pengulangan.\n\nPengujian paling langsung untuk aturan sambungan ialah ....",
+    "answer": "cocokkan isi variabel setelah setiap blok dengan jejak yang diharapkan",
+    "wrong": [
+      "dengarkan suara perangkat saja",
+      "hitung kostum tokoh",
+      "ubah nama variabel tanpa menjalankan program"
+    ],
+    "explanation": "Jejak isi menunjukkan kapan penggantian atau penyambungan berbeda dari rancangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage8/kka-04.txt",
+      "authoring_file_sha256": "bd51bb1f98cb03137ee8f3beee92cc86930e689ef6495a6e019c87388e421d02",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

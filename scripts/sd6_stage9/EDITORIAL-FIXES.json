@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-27",
+  "corrections": [
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "line": 11,
+      "prompt": "Dua versi menghasilkan angka sama, tetapi satu mengurutkan nama keliru. Jika spesifikasi memerlukan angka dan urutan, hasilnya ....",
+      "before": "syarat keluaran belum seluruhnya sama",
+      "after": "hasil belum setara pada semua syarat"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-03-dasar.txt",
+      "line": 25,
+      "prompt": "Daftar tetap akan dicari berkali-kali. Biaya menyiapkan indeks dapat ....",
+      "before": "dihemat pada pencarian berulang",
+      "after": "sepadan dengan penghematan berikutnya"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-04.txt",
+      "line": 6,
+      "prompt": "Catatan gangguan yang paling tepat ialah ....",
+      "before": "akses luar gagal; jalur lokal hidup",
+      "after": "akses luar gagal; lokal masih berfungsi"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-04.txt",
+      "line": 15,
+      "prompt": "Apa batas hasil pemulihan Senin?",
+      "before": "perubahan setelah Senin bisa hilang",
+      "after": "perubahan setelah cadangan mungkin belum ikut"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "line": 24,
+      "prompt": "Tabel hasil uji perlu memuat prediksi dan label rujukan supaya ....",
+      "before": "membandingkan prediksi dan rujukan",
+      "after": "kecocokan dapat diperiksa"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "line": 57,
+      "prompt": "Catatan satu model tidak memuat versi data. Dampaknya ialah ....",
+      "before": "menghubungkan hasil dan sumber",
+      "after": "asal hasil sulit ditelusuri"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "line": 17,
+      "prompt": "Dari seluruh keluaran yang diprediksi satu, banyak yang benar ialah ....",
+      "before": "kondisi dan dampak salah",
+      "after": "5 dari 7"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "line": 40,
+      "prompt": "Perbedaan bagian benar A antara tenang dan bising ialah ....",
+      "before": "masukan uji sebanding",
+      "after": "30 poin persentase"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "line": 41,
+      "prompt": "Mengapa memakai rekaman uji sama membantu membandingkan A/B?",
+      "before": "cakupan hasilnya terbatas",
+      "after": "masukan uji sebanding"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "line": 7,
+      "prompt": "Pengawasan manusia membantu bila ....",
+      "before": "menilai serta mengoreksi bukti",
+      "after": "meninjau hasil berdasarkan bukti"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "line": 13,
+      "prompt": "Menilai dampak penggunaan AI perlu mendengar ....",
+      "before": "pihak yang terdampak",
+      "after": "pihak yang berpotensi terdampak"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "line": 17,
+      "prompt": "Bagian pengguna yang sulit mengakses sistem perlu ....",
+      "before": "menelaah pola kesalahan",
+      "after": "ikut dinilai kebutuhannya"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-07.txt",
+      "line": 20,
+      "prompt": "Catatan kontribusi yang tepat ialah ....",
+      "before": "AI memberi judul; isi ditulis tim",
+      "after": "AI memberi ide judul; isi oleh tim"
+    },
+    {
+      "file": "koding-dan-kecerdasan-artifisial-pradasar-08.txt",
+      "line": 45,
+      "prompt": "Urutan kerja berikut yang sesuai ialah ....",
+      "before": "perbaiki akses dan baca, lalu uji",
+      "after": "perbaiki hak akses dan keterbacaan, lalu uji"
+    }
+  ],
+  "findings": [
+    "Pemeriksaan ulang sesudah peringkasan opsi menemukan tiga pemetaan revisi pada materi5yang meleset dari soal, satu pada dasar6serta satu frasa yang membalik dampak pada dasar5. Semua diperbaiki sebelum ekspor/impor.",
+    "Beberapa peringkasan lainnya diperjelas agar tidak mengubah syarat hasil, makna pengawasan atau kontribusi AI.",
+    "Spasi antara angka/satuan dan label kelompok dirapikan pada naskah baru saja.",
+    "Kasus tinjauan proyek membedakan kesalahan yang diketahui sesudah uji dari status yang tersedia saat penerapan.",
+    "Satu dasar loop yang ambigu dikeluarkan setelah pembacaan ulang, diganti satu medium baru; komposisi final471baru/329dasar.",
+    "Pembahasan satu soal ragu diperluas agar menjelaskan penyebut dan batas hasil, bukan hanya persamaan.",
+    "Pilihan pecahan setara pada satu soal hasil gabungan diganti agar tidak memberi dua bentuk yang dapat dibaca bermakna sama."
+  ],
+  "excluded_foundation": {
+    "material": 2,
+    "source_number": 43,
+    "question_id": 91382,
+    "reason": "Frasa setiap putaran dimulai dari nilai0dapat ditafsirkan reset pada tiap putaran. Sumber terbit tidak diubah; dikeluarkan dari target dan diganti satu medium baru beraturan eksplisit."
+  }
+}

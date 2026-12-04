@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Urutan kartu berulang sebagai merah–biru–kuning, lalu kembali merah–biru–kuning. Bagian mana yang diulang utuh?",
+    "answer": "merah–biru–kuning",
+    "wrong": [
+      "merah–biru",
+      "biru–kuning",
+      "merah–kuning"
+    ],
+    "explanation": "Satu putaran memuat ketiga warna pada urutan yang sama sebelum kembali ke awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan bilangan dimulai dari 3 dan selalu menambah 4. Berapa bilangan berikutnya sesudah 3, 7, 11?",
+    "answer": "15",
+    "wrong": [
+      "12",
+      "14",
+      "16"
+    ],
+    "explanation": "Setiap langkah menambah empat, sehingga sesudah sebelas menjadi lima belas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah dugaan berbunyi “semua kartu di kotak ini merah”. Bukti apa yang cukup untuk menyangkal dugaan itu?",
+    "answer": "satu kartu biru dari kotak itu",
+    "wrong": [
+      "tiga kartu merah dari kotak lain",
+      "kotak mempunyai tutup biru",
+      "nama kotak belum ditulis"
+    ],
+    "explanation": "Klaim semua merah dibantah oleh satu anggota dalam cakupan yang tidak merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Empat contoh cocok dengan dugaan pola. Apa yang sudah dapat dinyatakan dari kecocokan empat contoh?",
+    "answer": "dugaan cocok pada empat contoh yang diuji",
+    "wrong": [
+      "dugaan pasti satu-satunya aturan yang mungkin",
+      "semua contoh lain pasti cocok",
+      "pengujian lain tidak perlu"
+    ],
+    "explanation": "Kecocokan beberapa contoh mendukung dugaan, tetapi tidak otomatis membuktikan seluruh kemungkinan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan “jika kartu bertitik, beri cap” berlaku. Bagaimana menilai kartu bertitik yang tidak diberi cap?",
+    "answer": "contoh yang tidak mengikuti aturan",
+    "wrong": [
+      "bukti semua kartu tanpa titik harus diberi cap",
+      "kartu yang tidak berkaitan dengan aturan",
+      "bukti cap selalu diberikan"
+    ],
+    "explanation": "Syarat awal terpenuhi, tetapi tindakan yang diwajibkan tidak dilakukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pola gerak ialah tepuk–diam–diam, diulang utuh. Apa tindakan keempat?",
+    "answer": "tepuk",
+    "wrong": [
+      "diam",
+      "tepuk dan diam sekaligus",
+      "belum ada tindakan"
+    ],
+    "explanation": "Tiga tindakan pertama mengisi satu putaran. Tindakan keempat kembali ke awal putaran berikut.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan meminta menambah dua kancing setiap tahap. Tahap awal mempunyai 1. Berapa kancing pada tahap berikutnya?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "Tambahan dua pada satu menghasilkan tiga, sesuai aturan yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaimnya “setiap kotak besar berlabel”. Apa yang perlu dicari untuk membantahnya?",
+    "answer": "kotak besar yang tidak berlabel",
+    "wrong": [
+      "kotak kecil yang berlabel",
+      "dua label dengan warna sama",
+      "kotak kecil yang ukurannya sama"
+    ],
+    "explanation": "Penyangkal harus memenuhi syarat kotak besar tetapi gagal pada kewajiban label.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ditemukan bunga putih, sehingga klaim “semua bunga merah” diperbaiki menjadi “sebagian bunga merah”. Kapan perbaikan itu dapat sesuai bukti?",
+    "answer": "dapat sesuai jika masih ada bunga merah yang telah diperiksa",
+    "wrong": [
+      "selalu salah karena kata semua harus dipertahankan",
+      "membuktikan bunga putih berubah menjadi merah",
+      "membuktikan tidak ada bunga merah"
+    ],
+    "explanation": "Sebagian memerlukan setidaknya satu bunga merah, sedangkan pengecualian putih membantah semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 5, 8, 11, 14 mengikuti aturan tambah 3. Bagaimana memeriksa apakah satu langkahnya sesuai?",
+    "answer": "membandingkan selisih dua bilangan yang berurutan",
+    "wrong": [
+      "menjumlahkan banyak huruf pada nama angka",
+      "melihat warna kartu angka",
+      "menghapus bilangan terakhir"
+    ],
+    "explanation": "Selisih berurutan menunjukkan apakah langkah mengikuti penambahan tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dugaan “setiap pasangan mempunyai jumlah genap” dipakai untuk pasangan angka tertentu. Pasangan mana membantah dugaan itu?",
+    "answer": "2 dan 3",
+    "wrong": [
+      "2 dan 4",
+      "1 dan 3",
+      "4 dan 6"
+    ],
+    "explanation": "Dua ditambah tiga menjadi lima yang ganjil, sedangkan pasangan lain berjumlah genap.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan hanya menyebut kartu berbintang. Kartu tanpa bintang belum diberi ketentuan. Bagaimana memperlakukan kartu tanpa bintang menurut informasi yang tersedia?",
+    "answer": "jangan menambahkan perlakuan yang tidak disebut tanpa memeriksa aturan lain",
+    "wrong": [
+      "anggap pasti mendapat cap yang sama",
+      "anggap pasti dilarang di semua tempat",
+      "ubah kartu menjadi berbintang agar aturan lengkap"
+    ],
+    "explanation": "Tidak adanya aturan untuk suatu kasus berbeda dari kepastian tindakan tertentu.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pola A–B–C–A–B–C dilanjutkan dengan aturan putaran sama. Huruf apa yang muncul berikutnya?",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Setelah C, putaran baru kembali ke A menurut aturan yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "P kecil-merah, Q besar-merah, R besar-biru. Kartu mana membantah klaim “semua kartu merah kecil”?",
+    "answer": "Q",
+    "wrong": [
+      "P",
+      "R",
+      "P dan R saja"
+    ],
+    "explanation": "Q merah tetapi tidak kecil. R tidak merah sehingga bukan penyangkal syarat merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua cara menjelaskan contoh awal berbeda. Kasus seperti apa yang membantu membedakan dua penjelasan tersebut?",
+    "answer": "memberi prediksi berbeda menurut dua cara itu",
+    "wrong": [
+      "sama-sama diterima keduanya saja",
+      "namanya paling panjang",
+      "belum mempunyai ciri yang dapat diperiksa"
+    ],
+    "explanation": "Kasus pembeda dapat menunjukkan dugaan mana cocok dengan acuan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada satu pengecualian yang sah terhadap klaim semua dalam cakupan yang sama. Apa yang dapat digugurkannya?",
+    "answer": "menggugurkan klaim umum dalam cakupan yang sama",
+    "wrong": [
+      "membuktikan semua anggota pasti berlawanan",
+      "menentukan jumlah semua anggota lain",
+      "mengubah seluruh pengamatan sebelumnya menjadi salah"
+    ],
+    "explanation": "Pengecualian membantah universal, tetapi tidak otomatis menentukan keadaan anggota lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan panjang pita paling sedikit 5 cm. Apakah pita tepat 5 cm memenuhi batas?",
+    "answer": "memenuhi batas",
+    "wrong": [
+      "tidak memenuhi karena harus lebih dari 5",
+      "belum dapat dinilai meski satuan sama",
+      "hanya memenuhi jika warnanya merah"
+    ],
+    "explanation": "Paling sedikit mencakup nilai batas, berbeda dari lebih dari.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa legenda yang menjelaskan arti simbol membantu orang mengikuti pola berulang?",
+    "answer": "menjelaskan arti simbol agar aturan dapat diikuti",
+    "wrong": [
+      "menjamin semua dugaan pasti benar",
+      "menghilangkan kebutuhan memperhatikan urutan",
+      "mengubah jumlah benda secara otomatis"
+    ],
+    "explanation": "Arti yang jelas memungkinkan orang lain memeriksa dan menjalankan pola yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bilangan 4, 7, 10 ditulis tanpa aturan lanjutan. Bagaimana menyebut dugaan lanjutan 13 tanpa menganggapnya satu-satunya aturan?",
+    "answer": "13 mengikuti dugaan tambah 3, jika dugaan itu yang dipakai",
+    "wrong": [
+      "13 pasti satu-satunya lanjutan semua aturan",
+      "13 membuktikan semua pola harus bertambah",
+      "13 tidak mungkin muncul pada aturan apa pun"
+    ],
+    "explanation": "Awalan terbatas dapat cocok dengan lebih dari satu aturan. Dugaan perlu dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaimnya “setiap buku pada rak A utuh”. Apakah buku rusak pada rak B membantahnya?",
+    "answer": "belum membantah klaim yang dibatasi rak A",
+    "wrong": [
+      "langsung membuktikan semua buku A rusak",
+      "membuat rak A tidak dapat diperiksa",
+      "membuktikan semua buku A utuh"
+    ],
+    "explanation": "Penyangkal harus termasuk cakupan klaim yang dinilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan permainan menyebut semua segitiga diberi nomor. Bagaimana menilai kartu segitiga bernomor 2?",
+    "answer": "sesuai aturan pada contoh itu",
+    "wrong": [
+      "membuktikan semua kartu bernomor segitiga",
+      "membantah aturan",
+      "menentukan nomor semua segitiga lain"
+    ],
+    "explanation": "Contoh itu memenuhi kewajiban nomor, tetapi tidak membalik hubungan atau menentukan semua anggota lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mulai dari dua balok, setiap tahap menambah satu balok. Berapa banyak balok pada tiga tahap pertama?",
+    "answer": "2, 3, 4",
+    "wrong": [
+      "2, 4, 6",
+      "1, 2, 3",
+      "2, 3, 5"
+    ],
+    "explanation": "Tahap awal dua, lalu dua tambahan satu menghasilkan tiga dan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaimnya “tidak satu pun kartu biru mempunyai lubang”. Contoh mana yang membantahnya?",
+    "answer": "kartu biru berlubang",
+    "wrong": [
+      "kartu merah tanpa lubang",
+      "kartu biru tanpa lubang",
+      "kotak biru berisi kartu merah"
+    ],
+    "explanation": "Klaim melarang gabungan biru dan berlubang. Satu contoh gabungan itu cukup membantahnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa yang perlu dilakukan pada pengujian contoh lama jika definisi kelompok diubah?",
+    "answer": "ditinjau menurut definisi baru yang berlaku",
+    "wrong": [
+      "dianggap otomatis selalu sama",
+      "dihapus tanpa catatan",
+      "diganti berdasarkan nama pembuat"
+    ],
+    "explanation": "Keanggotaan dapat berubah ketika aturan berubah meskipun bendanya tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Unit A–A–B diulang utuh tanpa perubahan. Bagaimana urutan dua putarannya?",
+    "answer": "A–A–B–A–A–B",
+    "wrong": [
+      "A–B–A–B",
+      "A–A–A–B–B–B",
+      "A–A–B–B"
+    ],
+    "explanation": "Seluruh unit tiga huruf diulang dua kali tanpa menukar urutannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa usulan aturan pola yang diperoleh dari beberapa pengamatan masih disebut dugaan?",
+    "answer": "masih perlu diuji atau dijelaskan alasan keberlakuannya",
+    "wrong": [
+      "tidak boleh diperiksa sama sekali",
+      "pasti salah pada semua contoh",
+      "selalu berasal dari tebakan tanpa dasar"
+    ],
+    "explanation": "Dugaan dapat berdasar pengamatan, tetapi statusnya berbeda dari pembuktian lengkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Informasi apa diperlukan untuk menentukan apakah sebuah contoh melanggar aturan?",
+    "answer": "syarat dan hasil yang diwajibkan aturan",
+    "wrong": [
+      "nama penguji saja",
+      "banyak warna pada kertas",
+      "ukuran judul lembar"
+    ],
+    "explanation": "Pelanggaran ditentukan oleh hubungan antara syarat dan ketentuan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pola ditulis kanan–atas, berulang dengan arti panah tetap pada kertas. Bagaimana empat perpindahan pertama menurut pola itu?",
+    "answer": "kanan–atas–kanan–atas",
+    "wrong": [
+      "kanan–kanan–atas–atas",
+      "atas–kanan–atas–kanan",
+      "kanan–atas–atas–kanan"
+    ],
+    "explanation": "Putaran dua arah yang sama dijalankan dua kali, tanpa perubahan arti panah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa yang ditunjukkan oleh satu contoh yang cocok dengan aturan?",
+    "answer": "aturan cocok pada contoh itu",
+    "wrong": [
+      "seluruh contoh yang belum dilihat pasti cocok",
+      "aturan lain tidak mungkin cocok",
+      "tidak ada lagi yang bisa diuji"
+    ],
+    "explanation": "Kecocokan terbatas tidak menyatakan keunikan maupun keberlakuan universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua penulis memakai istilah besar dengan batas berbeda. Apa yang perlu diperjelas sebelum membandingkan dua klaim tersebut?",
+    "answer": "samakan atau jelaskan arti besar pada masing-masing",
+    "wrong": [
+      "pilih penulis yang lebih cepat",
+      "anggap kata sama pasti batasnya sama",
+      "hapus semua angka ukuran"
+    ],
+    "explanation": "Makna istilah memengaruhi siapa yang termasuk cakupan klaim.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dugaan “semua bilangan yang berakhir 5 lebih besar dari 20” diuji dengan 15, 25, 35. Dari 15, 25, dan 35, mana yang membantah dugaan itu?",
+    "answer": "15",
+    "wrong": [
+      "25",
+      "35",
+      "25 dan 35"
+    ],
+    "explanation": "Lima belas berakhir lima tetapi tidak lebih besar dua puluh. Dua contoh lain cocok, bukan penyangkal.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan A menambah 2 dari awal 1. Aturan B juga menambah 2 pada tiga langkah pertama, lalu menambah 4. Bagaimana empat nilai awal kedua aturan?",
+    "answer": "1, 3, 5, 7",
+    "wrong": [
+      "1, 3, 5, 9",
+      "1, 2, 3, 4",
+      "1, 5, 9, 13"
+    ],
+    "explanation": "Tiga langkah tambah dua menghasilkan empat nilai yang sama. Perbedaan baru muncul pada langkah berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan memilih semua kartu merah ATAU besar, termasuk keduanya. P merah-kecil, Q biru-besar, R merah-besar, S biru-kecil. Kartu mana yang terpilih?",
+    "answer": "P, Q, R",
+    "wrong": [
+      "R saja",
+      "P dan Q saja",
+      "P, Q, R, S"
+    ],
+    "explanation": "Satu ciri cukup dan gabungannya juga diterima. Hanya S tidak mempunyai kedua ciri yang diizinkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaimnya “setiap peserta yang memakai topi anggota regu A”. Contoh mana membantahnya?",
+    "answer": "pemakai topi yang bukan anggota A",
+    "wrong": [
+      "anggota A yang memakai topi",
+      "anggota A yang tidak memakai topi",
+      "peserta tanpa topi yang bukan A"
+    ],
+    "explanation": "Penyangkal memenuhi kondisi memakai topi tetapi tidak memenuhi keanggotaan yang diklaim.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Unit [A; B; B; C] diulang utuh tiga kali. Huruf apa pada posisi 10?",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "tidak ada posisi 10"
+    ],
+    "explanation": "Posisi 9–12 merupakan putaran ketiga. Posisi sepuluh adalah huruf kedua unit, yaitu B.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua model menerima contoh merah-bulat dan menolak biru-kotak. Model P memakai warna merah, Q memakai bentuk bulat. Contoh mana dapat membedakan model P dan Q?",
+    "answer": "merah-kotak",
+    "wrong": [
+      "merah-bulat",
+      "biru-kotak",
+      "salinan merah-bulat"
+    ],
+    "explanation": "Merah-kotak diterima P tetapi ditolak Q. Dua contoh awal memberi hasil sama pada keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan menyebut setiap kotak tertutup berlabel. Apakah temuan kotak berlabel tetapi terbuka membantahnya?",
+    "answer": "tidak membantah aturan karena syarat tertutup tidak dipenuhi",
+    "wrong": [
+      "langsung membantah aturan",
+      "membuktikan semua berlabel tertutup",
+      "mengubah arti label pada semua kotak"
+    ],
+    "explanation": "Aturan tidak menyatakan semua yang berlabel harus tertutup. Arah hubungan perlu dijaga.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga kartu berurutan bernilai 2, 5, 8 menurut aturan tambah 3. Satu nilai baru 12 ditempatkan sesudah 8. Bagaimana memperbaiki nilai sesudah 8 jika aturan tetap?",
+    "answer": "ganti 12 dengan 11 jika aturan tetap",
+    "wrong": [
+      "ganti semua nilai menjadi 12",
+      "anggap 12 sesuai karena lebih besar",
+      "hapus angka 2 agar aturan otomatis benar"
+    ],
+    "explanation": "Tambahan tiga dari delapan menghasilkan sebelas, sehingga dua belas melanggar aturan yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar lengkap empat benda diperiksa. Tiga merah, satu kuning. Apa yang dapat disimpulkan tentang empat benda dalam daftar?",
+    "answer": "tidak semua empat benda merah",
+    "wrong": [
+      "semua empat benda kuning",
+      "tidak ada benda merah",
+      "semua benda di luar daftar juga kuning"
+    ],
+    "explanation": "Satu kuning membantah semua merah dalam empat benda itu, tanpa menentukan keadaan benda lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan P menerima nomor paling sedikit 4, Q menerima nomor lebih dari 4. Nomor mana langsung membedakan P dan Q?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "7"
+    ],
+    "explanation": "Empat diterima P karena batas termasuk, tetapi ditolak Q yang memakai perbandingan ketat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bilangan 2, 4, 8, 16 mengikuti aturan gandakan. Berapa bilangan berikutnya?",
+    "answer": "32",
+    "wrong": [
+      "18",
+      "24",
+      "30"
+    ],
+    "explanation": "Aturan eksplisit menggandakan enam belas menjadi tiga puluh dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "P mengulang [merah; biru] tiga kali. Q menaruh tiga merah lalu tiga biru. Apa persamaan dan perbedaan hasil P dan Q?",
+    "answer": "sama jumlah tiap warna tetapi berbeda urutan",
+    "wrong": [
+      "sama urutan serta jumlah",
+      "berbeda jumlah semua warna",
+      "hanya mempunyai dua kartu"
+    ],
+    "explanation": "P berselang-seling, Q mengelompokkan warna. Jumlah tiga tiap warna tetap sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaimnya “makin panjang nama buku selalu makin tebal bukunya”. Pasangan seperti apa yang paling langsung membantahnya?",
+    "answer": "buku berjudul lebih panjang tetapi lebih tipis pada pasangan yang dibandingkan",
+    "wrong": [
+      "dua buku dengan judul panjang dan sama tebal",
+      "buku tebal berjudul panjang saja",
+      "judul pendek tanpa ukuran ketebalan"
+    ],
+    "explanation": "Klaim hubungan selalu membutuhkan penyangkal yang menunjukkan urutan panjang dan ketebalan tidak sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua dugaan berbeda sama-sama cocok pada sepuluh contoh. Apa yang paling membantu selanjutnya?",
+    "answer": "cari contoh yang prediksinya berbeda dan periksa acuannya",
+    "wrong": [
+      "tambah salinan contoh yang sama saja",
+      "pilih dugaan bernama paling pendek",
+      "nyatakan kedua dugaan pasti sama untuk semua kasus"
+    ],
+    "explanation": "Kasus pembeda menguji perbedaan yang belum tampak, bukan hanya mengulang dukungan yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan hanya berlaku pada kartu di meja ini. Apakah kartu berbeda di luar meja menjadi penyangkal dalam cakupan itu?",
+    "answer": "belum menjadi penyangkal aturan dalam cakupan tersebut",
+    "wrong": [
+      "selalu membatalkan semua temuan meja",
+      "membuktikan aturan meja pasti benar",
+      "harus dipindah ke meja agar aturan salah"
+    ],
+    "explanation": "Batas cakupan menentukan relevansi suatu contoh.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan menerima angka genap yang kurang dari 9. Dari 4, 7, 8, dan 10, mana yang diterima?",
+    "answer": "4 dan 8",
+    "wrong": [
+      "4, 8, 10",
+      "7 dan 8",
+      "8 saja"
+    ],
+    "explanation": "Empat dan delapan memenuhi genap serta batas kurang sembilan. Sepuluh gagal pada batas, tujuh pada genap.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Semua peserta P mendapat tanda. Tanda juga boleh diberikan kepada non-P. Apa yang masih dibutuhkan untuk menyimpulkan seseorang P hanya dari tanda?",
+    "answer": "diperlukan syarat tambahan yang membatasi penerima tanda",
+    "wrong": [
+      "cukup melihat bentuk tandanya",
+      "pasti sah tanpa tambahan",
+      "harus mengabaikan seluruh aturan"
+    ],
+    "explanation": "Hubungan P menuju tanda belum memberikan arah tanda menuju P.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pola lingkaran–persegi–persegi diulang utuh. Apa bentuk pada posisi 7 dan 8, berturut-turut?",
+    "answer": "lingkaran dan persegi",
+    "wrong": [
+      "persegi dan lingkaran",
+      "dua lingkaran",
+      "dua segitiga"
+    ],
+    "explanation": "Setelah enam posisi atau dua putaran lengkap, posisi tujuh kembali lingkaran dan delapan persegi.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penulis menyatakan “semua buah pada baki matang” setelah memeriksa dua dari enam buah. Bagaimana melengkapi pengujian seluruh baki?",
+    "answer": "periksa empat yang belum dilihat dengan kriteria matang yang sama",
+    "wrong": [
+      "ulang memotret dua buah pertama saja",
+      "periksa warna baki",
+      "anggap buah yang belum dilihat mengikuti mayoritas"
+    ],
+    "explanation": "Klaim seluruh baki memerlukan cakupan yang sesuai, dengan kriteria konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan lama kecil berarti kurang dari 6, aturan baru paling banyak 6. Bagaimana kedudukan benda bernilai 6 pada aturan baru?",
+    "answer": "baru masuk kategori kecil pada aturan baru",
+    "wrong": [
+      "selalu masuk kedua aturan",
+      "tidak masuk kedua aturan",
+      "berubah ukurannya menjadi 5"
+    ],
+    "explanation": "Perubahan batas memengaruhi keanggotaan nilai enam, bukan ukuran benda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Contoh P memenuhi syarat A tetapi tidak memenuhi B. Aturan mana yang paling langsung disangkal?",
+    "answer": "jika A maka B",
+    "wrong": [
+      "jika B maka A dengan syarat awal B benar",
+      "semua bukan A adalah bukan B sebagai kebalikan langsung",
+      "tidak ada aturan yang dapat dinilai"
+    ],
+    "explanation": "A benar dan B salah adalah pola penyangkal bagi jika A maka B. Pada pilihan lain, syarat awal yang diperlukan tidak terpenuhi atau klaimnya tidak setara.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rangkaian bertambah dengan selisih 1, lalu 2, lalu 3, dan selanjutnya selisih naik satu. Berapa empat nilai pertama mulai dari 2?",
+    "answer": "2, 3, 5, 8",
+    "wrong": [
+      "2, 4, 6, 8",
+      "2, 3, 4, 5",
+      "2, 5, 8, 11"
+    ],
+    "explanation": "Tambahan berturut-turut satu, dua, tiga memberi tiga, lima, delapan sesudah awal dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua klaim memakai kata selalu. Yang satu merujuk tiga putaran tertentu, yang lain semua putaran mendatang. Apa yang perlu diperjelas sebelum menilai buktinya?",
+    "answer": "jelaskan cakupan waktu yang dimaksud tiap klaim",
+    "wrong": [
+      "anggap keduanya sama karena katanya sama",
+      "hitung banyak huruf selalu",
+      "pilih klaim yang lebih panjang"
+    ],
+    "explanation": "Kata umum dapat mempunyai cakupan yang berbeda. Dukungan untuk tiga putaran tidak otomatis mencakup masa depan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam koleksi terbatas, semua lima kartu diperiksa dan mempunyai titik. Klaim apa yang didukung oleh pemeriksaan lengkap tersebut?",
+    "answer": "kelima kartu itu bertitik saat diperiksa",
+    "wrong": [
+      "semua kartu di luar koleksi juga bertitik",
+      "semua titik di dunia ada pada lima kartu itu",
+      "tidak ada kartu lain yang mungkin dibuat"
+    ],
+    "explanation": "Pemeriksaan lengkap mendukung universal pada cakupan terbatas yang benar-benar diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Apa langkah yang tepat setelah menemukan satu kontra contoh terhadap klaim semua A adalah B?",
+    "answer": "periksa keabsahan contohnya lalu revisi atau batasi aturan sesuai bukti",
+    "wrong": [
+      "hapus contoh agar aturan tetap benar",
+      "ubah label contoh tanpa acuan",
+      "anggap semua A pasti bukan B"
+    ],
+    "explanation": "Penyangkal perlu benar-benar memenuhi A dan gagal B. Jika sah, klaim umum perlu diperbaiki tanpa generalisasi berlawanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam aturan rute, belok tidak memindahkan posisi. Seseorang menganggap belok kanan sama dengan geser kanan. Apa yang perlu disamakan sebelum membandingkan hasil polanya?",
+    "answer": "samakan arti tindakan yang digunakan",
+    "wrong": [
+      "pilih hasil yang lebih jauh",
+      "anggap kata kanan menjamin tindakan sama",
+      "hapus semua belokan"
+    ],
+    "explanation": "Kesamaan nama arah belum menjamin kesamaan operasi. Makna aturan menentukan hasil penelusuran.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Klaimnya “jumlah dua bilangan selalu genap”. Contoh mana membantahnya?",
+    "answer": "menyangkal dugaan karena jumlahnya 8 yang genap",
+    "wrong": [
+      "mendukung karena keduanya ganjil",
+      "tidak dapat dihitung",
+      "membuktikan semua bilangan ganjil sama"
+    ],
+    "explanation": "Syarat dua bilangan ganjil terpenuhi, tetapi hasil tidak ganjil. Ini kontra contoh yang sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pola harus berakhir B. Petunjuk mengulang A–B tiga kali lalu menambah A. Bagian petunjuk mana membuat pola tidak berakhir B?",
+    "answer": "tambahan A setelah pengulangan",
+    "wrong": [
+      "huruf B pada tiap putaran",
+      "jumlah tiga yang selalu dilarang",
+      "huruf A pertama saja"
+    ],
+    "explanation": "Tiga putaran berakhir B, tetapi tambahan di luar kelompok mengubah huruf terakhir menjadi A.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan menerima tepat salah satu tanda bintang atau bulan. Apakah kartu yang memuat keduanya diterima?",
+    "answer": "ditolak menurut batas tepat satu",
+    "wrong": [
+      "diterima karena mempunyai paling sedikit satu",
+      "diterima dua kali",
+      "belum dapat dinilai meski semua tanda diketahui"
+    ],
+    "explanation": "Tepat satu tidak sama dengan paling sedikit satu. Dua tanda melanggar batas yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan diperjelas setelah ditemukan pengecualian. Apa yang perlu dicatat agar revisinya dapat ditelusuri?",
+    "answer": "aturan semula, contoh penyangkal, dan cakupan aturan hasil revisi",
+    "wrong": [
+      "nama penulis saja",
+      "jumlah salinan aturan",
+      "warna kertas sebelum direvisi"
+    ],
+    "explanation": "Jejak revisi menghubungkan perubahan gagasan dengan bukti yang membuatnya diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02-dasar.txt",
+      "authoring_file_sha256": "8d273e1e032f17d2a671760af7f1de96d521bbc3184ab70ec85a857fc7e57307",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Awalan bilangan adalah 2, 4, 6, 8. P memakai aturan selalu tambah 2. Q menambah 2 sampai mencapai 8, lalu selalu tambah 4. Keduanya diajukan sebagai aturan yang mungkin; belum ada petunjuk lain tentang cara awalan dibuat.\n\nBerapa prediksi nilai berikutnya menurut P dan Q, berturut-turut?",
+    "answer": "10 dan 12",
+    "wrong": [
+      "10 dan 10",
+      "12 dan 10",
+      "12 dan 12"
+    ],
+    "explanation": "P meneruskan tambahan dua; Q mulai tambahan empat setelah delapan. Keduanya cocok dengan awalan tetapi berbeda pada lanjutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 1,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Awalan bilangan adalah 2, 4, 6, 8. P memakai aturan selalu tambah 2. Q menambah 2 sampai mencapai 8, lalu selalu tambah 4. Keduanya diajukan sebagai aturan yang mungkin; belum ada petunjuk lain tentang cara awalan dibuat.\n\nMengapa awalan itu belum menentukan satu aturan saja?",
+    "answer": "ada setidaknya dua aturan yang cocok tetapi memberi lanjutan berbeda",
+    "wrong": [
+      "bilangan genap tidak dapat berpola",
+      "semua aturan harus mempunyai nama sama",
+      "empat bilangan tidak boleh dibandingkan"
+    ],
+    "explanation": "P dan Q merupakan dua kemungkinan nyata. Kecocokan pada awalan tidak membuktikan keunikan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Awalan bilangan adalah 2, 4, 6, 8. P memakai aturan selalu tambah 2. Q menambah 2 sampai mencapai 8, lalu selalu tambah 4. Keduanya diajukan sebagai aturan yang mungkin; belum ada petunjuk lain tentang cara awalan dibuat.\n\nNilai berikutnya dikonfirmasi 12. Bagaimana kedudukan kedua aturan sekarang?",
+    "answer": "Q masih cocok dan P tidak cocok dengan catatan tambahan",
+    "wrong": [
+      "P dan Q sama-sama tetap cocok",
+      "semua aturan lain pasti mustahil",
+      "awalan 2 harus dihapus"
+    ],
+    "explanation": "P memprediksi sepuluh sehingga bertentangan dengan dua belas. Q cocok, tetapi belum terbukti satu-satunya aturan lain yang mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Awalan bilangan adalah 2, 4, 6, 8. P memakai aturan selalu tambah 2. Q menambah 2 sampai mencapai 8, lalu selalu tambah 4. Keduanya diajukan sebagai aturan yang mungkin; belum ada petunjuk lain tentang cara awalan dibuat.\n\nJika secara tegas diminta memakai P, berapa nilai sesudah 8?",
+    "answer": "10",
+    "wrong": [
+      "12",
+      "14",
+      "16"
+    ],
+    "explanation": "Aturan eksplisit menghilangkan keraguan aturan mana yang dipakai: delapan ditambah dua menjadi sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Awalan bilangan adalah 2, 4, 6, 8. P memakai aturan selalu tambah 2. Q menambah 2 sampai mencapai 8, lalu selalu tambah 4. Keduanya diajukan sebagai aturan yang mungkin; belum ada petunjuk lain tentang cara awalan dibuat.\n\nBagaimana melaporkan hubungan dua aturan dengan awalan itu secara cermat?",
+    "answer": "dua aturan cocok pada awalan; informasi tambahan dibutuhkan untuk menentukan yang dimaksud",
+    "wrong": [
+      "semua awalan genap wajib mengikuti P",
+      "Q salah hanya karena berbeda dari kebiasaan",
+      "tidak ada dugaan yang dapat diuji"
+    ],
+    "explanation": "Dugaan dapat diuji lewat prediksi pembeda, sambil mengakui awalan terbatas belum menentukan maksud pembuatnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kancing boleh berupa bilangan cacah, termasuk 0. Seseorang mengklaim “menggandakan jumlah selalu membuatnya lebih besar”. Aturan menggandakan berarti membuat dua kali jumlah awal, bukan menambah dua.\n\nJumlah awal berapa yang menjadi kontra contoh?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Dua kali nol tetap nol, sehingga tidak lebih besar. Satu, dua, dan tiga menjadi lebih besar setelah digandakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kancing boleh berupa bilangan cacah, termasuk 0. Seseorang mengklaim “menggandakan jumlah selalu membuatnya lebih besar”. Aturan menggandakan berarti membuat dua kali jumlah awal, bukan menambah dua.\n\nBagian mana dari klaim yang dibantah oleh kasus nol?",
+    "answer": "kata selalu pada cakupan yang mencakup 0",
+    "wrong": [
+      "bahwa dua kali 3 adalah 6",
+      "bahwa semua jumlah positif yang dicoba bertambah",
+      "bahwa penggandaan dapat dihitung"
+    ],
+    "explanation": "Penyangkal harus dibaca terhadap cakupan. Nol menggagalkan klaim universal, bukan seluruh hasil penggandaan lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kancing boleh berupa bilangan cacah, termasuk 0. Seseorang mengklaim “menggandakan jumlah selalu membuatnya lebih besar”. Aturan menggandakan berarti membuat dua kali jumlah awal, bukan menambah dua.\n\nBagaimana membatasi jumlah awal agar kasus nol tidak lagi menjadi penyangkal?",
+    "answer": "batasi jumlah awal pada bilangan cacah positif",
+    "wrong": [
+      "tetap mencakup 0 tetapi ganti warna kancing",
+      "anggap 0 lebih besar dari dirinya sendiri",
+      "hapus arti menggandakan"
+    ],
+    "explanation": "Untuk jumlah positif, dua kali jumlah memuat jumlah awal ditambah jumlah positif yang sama, sehingga lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kancing boleh berupa bilangan cacah, termasuk 0. Seseorang mengklaim “menggandakan jumlah selalu membuatnya lebih besar”. Aturan menggandakan berarti membuat dua kali jumlah awal, bukan menambah dua.\n\nMengapa mencoba 1, 2, 3 saja tidak menemukan masalah awal?",
+    "answer": "kasus 0 yang masih termasuk cakupan belum diuji",
+    "wrong": [
+      "ketiganya tidak bisa digandakan",
+      "hasil ketiganya sama dengan nol",
+      "angka 3 berada di luar bilangan cacah"
+    ],
+    "explanation": "Pemilihan kasus perlu memperhatikan batas cakupan, bukan hanya contoh yang biasa muncul.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kancing boleh berupa bilangan cacah, termasuk 0. Seseorang mengklaim “menggandakan jumlah selalu membuatnya lebih besar”. Aturan menggandakan berarti membuat dua kali jumlah awal, bukan menambah dua.\n\nMengapa menggandakan jumlah cacah positif membuatnya lebih besar?",
+    "answer": "dua salinan jumlah positif memuat satu salinan awal dan tambahan positif yang sama",
+    "wrong": [
+      "nama bilangan menjadi lebih panjang",
+      "angka hasil selalu ditulis dengan warna sama",
+      "nol dianggap tidak pernah ada pada aturan awal"
+    ],
+    "explanation": "Penjelasan memberi hubungan umum sesuai syarat positif, bukan hanya daftar beberapa contoh.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ubin persegi berukuran sama disusun tanpa tumpang tindih. Sisi yang saling menempel tidak termasuk batas luar. Susunan P berupa 4 ubin berjajar, Q berupa persegi 2×2 dari 4 ubin, R berupa 3 ubin berjajar. Panjang tiap sisi ubin satu satuan.\n\nBerapa panjang batas luar P dan Q, berturut-turut?",
+    "answer": "10 dan 8",
+    "wrong": [
+      "8 dan 8",
+      "10 dan 10",
+      "8 dan 10"
+    ],
+    "explanation": "Baris empat merupakan persegi panjang 4×1 dengan batas sepuluh. Persegi 2×2 mempunyai batas delapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ubin persegi berukuran sama disusun tanpa tumpang tindih. Sisi yang saling menempel tidak termasuk batas luar. Susunan P berupa 4 ubin berjajar, Q berupa persegi 2×2 dari 4 ubin, R berupa 3 ubin berjajar. Panjang tiap sisi ubin satu satuan.\n\nApa yang dibuktikan perbandingan P dan Q tentang banyak ubin saja?",
+    "answer": "jumlah ubin sama belum menentukan panjang batas luar yang sama",
+    "wrong": [
+      "semua susunan empat ubin mempunyai batas sepuluh",
+      "setiap persegi panjang mempunyai empat ubin",
+      "batas luar tidak dapat dihitung"
+    ],
+    "explanation": "Keduanya memakai empat ubin, tetapi bentuk susunan serta sisi yang saling menempel berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ubin persegi berukuran sama disusun tanpa tumpang tindih. Sisi yang saling menempel tidak termasuk batas luar. Susunan P berupa 4 ubin berjajar, Q berupa persegi 2×2 dari 4 ubin, R berupa 3 ubin berjajar. Panjang tiap sisi ubin satu satuan.\n\nBerapa panjang batas luar R?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "10",
+      "12"
+    ],
+    "explanation": "Baris tiga membentuk persegi panjang 3×1, sehingga batas luarnya 3+1+3+1=8.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ubin persegi berukuran sama disusun tanpa tumpang tindih. Sisi yang saling menempel tidak termasuk batas luar. Susunan P berupa 4 ubin berjajar, Q berupa persegi 2×2 dari 4 ubin, R berupa 3 ubin berjajar. Panjang tiap sisi ubin satu satuan.\n\nPasangan mana membantah klaim “lebih banyak ubin selalu berarti batas luar lebih panjang”?",
+    "answer": "Q dengan 4 ubin dan R dengan 3 ubin yang batasnya sama",
+    "wrong": [
+      "P dan Q hanya karena jumlah ubinnya sama",
+      "P sendiri tanpa pembanding",
+      "R dan salinan R yang identik"
+    ],
+    "explanation": "Klaim lebih panjang mengharuskan kenaikan ketat. Q lebih banyak ubin daripada R tetapi keduanya mempunyai batas delapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ubin persegi berukuran sama disusun tanpa tumpang tindih. Sisi yang saling menempel tidak termasuk batas luar. Susunan P berupa 4 ubin berjajar, Q berupa persegi 2×2 dari 4 ubin, R berupa 3 ubin berjajar. Panjang tiap sisi ubin satu satuan.\n\nSelain banyak ubin, informasi apa yang dibutuhkan untuk menilai panjang batasnya?",
+    "answer": "cara ubin saling menempel atau bentuk batasnya",
+    "wrong": [
+      "warna satu ubin tanpa bentuk susunan",
+      "nama pembuat saja",
+      "urutan nomor pada kotak ubin"
+    ],
+    "explanation": "Banyak sisi dalam yang saling bertemu memengaruhi bagian yang tersisa sebagai batas luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu mempunyai dua sisi: satu warna merah atau biru, satu angka. R menunjukkan merah, B menunjukkan biru, N2 menunjukkan 2, N5 menunjukkan 5. Sisi sebaliknya belum terlihat. Aturan yang diuji: setiap kartu yang sisi warnanya merah mempunyai angka lebih dari 3. Hanya ada empat kartu ini dalam uji.\n\nKartu mana perlu dibalik untuk memeriksa semua kemungkinan pelanggaran?\n[GAMBAR: empat-kartu.png]",
+    "answer": "R dan N2",
+    "wrong": [
+      "R dan N5",
+      "B dan N5",
+      "R, B, N5 saja"
+    ],
+    "explanation": "R bisa menyembunyikan angka 3 atau kurang. N2 bisa menyembunyikan merah. Biru bebas menurut aturan, dan angka 5 cocok baik bila merah maupun biru.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 4,
+      "line": 20
+    },
+    "new_images": {
+      "empat-kartu.png": "/www/wwwroot/study/scripts/sd5_stage10/images/empat-kartu.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu mempunyai dua sisi: satu warna merah atau biru, satu angka. R menunjukkan merah, B menunjukkan biru, N2 menunjukkan 2, N5 menunjukkan 5. Sisi sebaliknya belum terlihat. Aturan yang diuji: setiap kartu yang sisi warnanya merah mempunyai angka lebih dari 3. Hanya ada empat kartu ini dalam uji.\n\nMengapa N5 tidak wajib dibalik untuk mencari pelanggaran aturan itu?",
+    "answer": "angka 5 memenuhi syarat lebih dari 3 jika belakangnya merah, dan biru tidak dibatasi",
+    "wrong": [
+      "angka 5 pasti di belakang biru",
+      "semua kartu angka diabaikan",
+      "aturan hanya berlaku pada kartu berhuruf"
+    ],
+    "explanation": "Kedua kemungkinan warna pada N5 tidak melanggar hubungan yang sedang diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu mempunyai dua sisi: satu warna merah atau biru, satu angka. R menunjukkan merah, B menunjukkan biru, N2 menunjukkan 2, N5 menunjukkan 5. Sisi sebaliknya belum terlihat. Aturan yang diuji: setiap kartu yang sisi warnanya merah mempunyai angka lebih dari 3. Hanya ada empat kartu ini dalam uji.\n\nR ternyata berangka 4 dan N2 ternyata biru. Apa hasil pemeriksaan keempat kartu?",
+    "answer": "tidak ditemukan pelanggaran aturan pada keempat kartu itu",
+    "wrong": [
+      "semua kartu lain di luar uji pasti mengikuti",
+      "semua kartu biru pasti bernomor 2",
+      "semua angka lebih dari 3 pasti merah"
+    ],
+    "explanation": "Dua kartu yang dapat melanggar ternyata sesuai; B dan N5 tidak dapat menjadi pelanggaran menurut sisi yang sudah terlihat. Cakupan tetap empat kartu.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu mempunyai dua sisi: satu warna merah atau biru, satu angka. R menunjukkan merah, B menunjukkan biru, N2 menunjukkan 2, N5 menunjukkan 5. Sisi sebaliknya belum terlihat. Aturan yang diuji: setiap kartu yang sisi warnanya merah mempunyai angka lebih dari 3. Hanya ada empat kartu ini dalam uji.\n\nApa artinya bagi aturan jika N2 ternyata merah?",
+    "answer": "itu kontra contoh karena merah berpasangan angka 2",
+    "wrong": [
+      "aturan tetap cocok karena kartu disebut N2",
+      "semua merah otomatis berubah biru",
+      "R pasti juga bernomor 2"
+    ],
+    "explanation": "Contoh tersebut memenuhi syarat merah tetapi gagal pada angka lebih dari tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu mempunyai dua sisi: satu warna merah atau biru, satu angka. R menunjukkan merah, B menunjukkan biru, N2 menunjukkan 2, N5 menunjukkan 5. Sisi sebaliknya belum terlihat. Aturan yang diuji: setiap kartu yang sisi warnanya merah mempunyai angka lebih dari 3. Hanya ada empat kartu ini dalam uji.\n\nAturan tambahan mana berbeda dari aturan awal?",
+    "answer": "setiap angka lebih dari 3 harus berada pada kartu merah",
+    "wrong": [
+      "setiap merah harus mempunyai angka lebih dari 3",
+      "kartu merah berangka 2 melanggar",
+      "biru berangka 2 tidak melanggar syarat awal"
+    ],
+    "explanation": "Pernyataan pertama membalik hubungan. Aturan awal tidak melarang biru dengan angka lebih dari tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pola warna berulang utuh: merah–biru–biru–kuning–kuning. Urutan dimulai dari merah dan tidak berubah. Setiap posisi berisi tepat satu warna.\n\nWarna apa yang menempati posisi 18?",
+    "answer": "biru",
+    "wrong": [
+      "merah",
+      "kuning",
+      "belum ditentukan"
+    ],
+    "explanation": "Lima belas posisi mengisi tiga putaran. Posisi 18 adalah posisi ketiga pada putaran keempat, yaitu biru.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pola warna berulang utuh: merah–biru–biru–kuning–kuning. Urutan dimulai dari merah dan tidak berubah. Setiap posisi berisi tepat satu warna.\n\nApa warna pada posisi 20 dan 21, berturut-turut?",
+    "answer": "kuning lalu merah",
+    "wrong": [
+      "merah lalu kuning",
+      "dua kuning",
+      "dua biru"
+    ],
+    "explanation": "Posisi dua puluh menutup putaran keempat dengan kuning; posisi dua puluh satu memulai putaran kelima dengan merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pola warna berulang utuh: merah–biru–biru–kuning–kuning. Urutan dimulai dari merah dan tidak berubah. Setiap posisi berisi tepat satu warna.\n\nDari pilihan posisi berikut, mana yang sudah membantah klaim “setiap posisi ganjil merah”?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "6",
+      "11"
+    ],
+    "explanation": "Posisi tiga ganjil tetapi biru. Posisi satu dan sebelas merah, sedangkan enam bukan ganjil.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pola warna berulang utuh: merah–biru–biru–kuning–kuning. Urutan dimulai dari merah dan tidak berubah. Setiap posisi berisi tepat satu warna.\n\nApakah ada tiga warna sama berturut-turut pada pola ini?",
+    "answer": "tidak, kelompok biru dan kuning paling panjang dua, termasuk sambungan putaran",
+    "wrong": [
+      "ya, selalu tiga merah pada sambungan",
+      "ya, karena kuning terakhir menyatu dengan kuning awal putaran berikut",
+      "belum bisa diperiksa meski unit dan sambungan jelas"
+    ],
+    "explanation": "Unit dimulai merah dan berakhir dua kuning, sehingga sambungan juga tidak membentuk tiga warna sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pola warna berulang utuh: merah–biru–biru–kuning–kuning. Urutan dimulai dari merah dan tidak berubah. Setiap posisi berisi tepat satu warna.\n\nJika dimulai dari biru pertama dalam unit yang sama, bagaimana urutan satu putaran?",
+    "answer": "biru–biru–kuning–kuning–merah",
+    "wrong": [
+      "biru–kuning–merah–biru–kuning",
+      "biru–merah–kuning–kuning–biru",
+      "biru–biru–merah–kuning–kuning"
+    ],
+    "explanation": "Menggeser titik awal mempertahankan urutan melingkar unit, bukan mengacak warna di dalamnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tumpukan titik tahap 1 memiliki satu baris berisi 1 titik. Tahap berikut menambah satu baris baru dengan 1 titik lebih banyak daripada baris terakhir. Baris lama tetap. Jadi tahap 2 memuat baris 1 dan 2; tahap 3 memuat baris 1, 2, 3. Aturan ini tetap dipakai.\n\nBerapa jumlah titik pada tahap 5?",
+    "answer": "15",
+    "wrong": [
+      "10",
+      "20",
+      "25"
+    ],
+    "explanation": "Tahap lima mempunyai baris 1+2+3+4+5=15 titik.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tumpukan titik tahap 1 memiliki satu baris berisi 1 titik. Tahap berikut menambah satu baris baru dengan 1 titik lebih banyak daripada baris terakhir. Baris lama tetap. Jadi tahap 2 memuat baris 1 dan 2; tahap 3 memuat baris 1, 2, 3. Aturan ini tetap dipakai.\n\nBerapa titik yang bertambah dari tahap 4 ke tahap 5?",
+    "answer": "5",
+    "wrong": [
+      "1",
+      "4",
+      "15"
+    ],
+    "explanation": "Yang ditambahkan hanya baris baru berisi lima titik, bukan seluruh tumpukan lama lagi.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tumpukan titik tahap 1 memiliki satu baris berisi 1 titik. Tahap berikut menambah satu baris baru dengan 1 titik lebih banyak daripada baris terakhir. Baris lama tetap. Jadi tahap 2 memuat baris 1 dan 2; tahap 3 memuat baris 1, 2, 3. Aturan ini tetap dipakai.\n\nMengapa dugaan “jumlah selalu bertambah satu” tidak sesuai aturan?",
+    "answer": "banyak titik pada baris tambahan ikut naik menurut tahap",
+    "wrong": [
+      "baris lama semuanya dihapus",
+      "setiap tahap selalu berjumlah sama",
+      "titik tidak dapat dihitung per baris"
+    ],
+    "explanation": "Tambahan berturut-turut dua, tiga, empat, lima dan seterusnya, bukan satu setiap kali.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tumpukan titik tahap 1 memiliki satu baris berisi 1 titik. Tahap berikut menambah satu baris baru dengan 1 titik lebih banyak daripada baris terakhir. Baris lama tetap. Jadi tahap 2 memuat baris 1 dan 2; tahap 3 memuat baris 1, 2, 3. Aturan ini tetap dipakai.\n\nTahap 4 tercatat 9 titik. Pemeriksaan apa yang paling langsung menemukan kesalahannya?",
+    "answer": "cocokkan empat baris 1, 2, 3, 4 yang seharusnya berjumlah 10",
+    "wrong": [
+      "ganti nomor tahap menjadi 3 agar sesuai",
+      "hapus seluruh tahap sebelumnya",
+      "anggap semua aturan pertambahan salah"
+    ],
+    "explanation": "Aturan eksplisit memberi jumlah sepuluh. Perlu menelusuri satu titik yang terlewat atau kesalahan hitung, bukan menyesuaikan label sembarang.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tumpukan titik tahap 1 memiliki satu baris berisi 1 titik. Tahap berikut menambah satu baris baru dengan 1 titik lebih banyak daripada baris terakhir. Baris lama tetap. Jadi tahap 2 memuat baris 1 dan 2; tahap 3 memuat baris 1, 2, 3. Aturan ini tetap dipakai.\n\nMengapa nilai tahap 5 dapat ditetapkan di sini, berbeda dari awalan tanpa aturan?",
+    "answer": "cara menambah baris dinyatakan untuk setiap tahap",
+    "wrong": [
+      "lima selalu menjadi satu-satunya lanjutan semua pola",
+      "titik tidak mempunyai warna",
+      "hasil 15 paling sering ditemukan"
+    ],
+    "explanation": "Ketentuan umum yang jelas menyediakan cara menentukan tahap berikut, bukan sekadar menebak dari beberapa angka.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan ganjil dalam model digambarkan sebagai beberapa pasangan titik dan satu titik sisa. Bilangan genap terdiri atas pasangan lengkap tanpa sisa. Dua bilangan ganjil dijumlahkan dengan menggabungkan semua titiknya.\n\nMengapa jumlah dua bilangan ganjil genap?",
+    "answer": "dua titik sisa dapat menjadi satu pasangan, sementara pasangan lain tetap lengkap",
+    "wrong": [
+      "salah satu bilangan ganjil harus dihapus",
+      "semua nama bilangan berakhir huruf sama",
+      "banyak pasangan selalu nol"
+    ],
+    "explanation": "Masing-masing membawa satu sisa; dua sisa membentuk pasangan baru. Tidak ada titik tersisa setelah penggabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan ganjil dalam model digambarkan sebagai beberapa pasangan titik dan satu titik sisa. Bilangan genap terdiri atas pasangan lengkap tanpa sisa. Dua bilangan ganjil dijumlahkan dengan menggabungkan semua titiknya.\n\nBagaimana kedudukan contoh 3+5=8 dibanding penjelasan dengan pasangan titik?",
+    "answer": "contoh pendukung, sedangkan penjelasan pasangan menunjukkan alasan umumnya",
+    "wrong": [
+      "bukti bahwa semua hasil jumlah pasti 8",
+      "kontra contoh aturan ganjil tambah ganjil genap",
+      "satu-satunya pasangan ganjil yang boleh dijumlah"
+    ],
+    "explanation": "Satu contoh menunjukkan kecocokan, bukan seluruh cakupan. Struktur pasangan berlaku pada setiap dua bilangan ganjil yang digambarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan ganjil dalam model digambarkan sebagai beberapa pasangan titik dan satu titik sisa. Bilangan genap terdiri atas pasangan lengkap tanpa sisa. Dua bilangan ganjil dijumlahkan dengan menggabungkan semua titiknya.\n\nJika yang digabung adalah ganjil dan genap, bagaimana sisanya dan jenis jumlahnya?",
+    "answer": "satu titik sehingga jumlah ganjil",
+    "wrong": [
+      "dua titik sehingga jumlah pasti genap",
+      "tidak ada karena semua sisa dihapus",
+      "bergantung pada warna titik saja"
+    ],
+    "explanation": "Bilangan genap tidak membawa sisa untuk memasangkan satu sisa dari bilangan ganjil.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan ganjil dalam model digambarkan sebagai beberapa pasangan titik dan satu titik sisa. Bilangan genap terdiri atas pasangan lengkap tanpa sisa. Dua bilangan ganjil dijumlahkan dengan menggabungkan semua titiknya.\n\nContoh mana membantah klaim “jumlah dua bilangan selalu genap”?",
+    "answer": "2+3=5",
+    "wrong": [
+      "3+5=8",
+      "2+4=6",
+      "1+1=2"
+    ],
+    "explanation": "Dua dan tiga menghasilkan ganjil. Klaim lebih luas ini berbeda dari aturan yang membatasi kedua bilangan ganjil.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan ganjil dalam model digambarkan sebagai beberapa pasangan titik dan satu titik sisa. Bilangan genap terdiri atas pasangan lengkap tanpa sisa. Dua bilangan ganjil dijumlahkan dengan menggabungkan semua titiknya.\n\nMengapa syarat “dua bilangan ganjil” penting dalam alasan pasangan titik?",
+    "answer": "menentukan cakupan tempat alasan dua sisa dapat dipakai",
+    "wrong": [
+      "mengharuskan kedua bilangan sama besar",
+      "menetapkan jumlah selalu sepuluh",
+      "melarang penggunaan gambar titik"
+    ],
+    "explanation": "Syarat memastikan masing-masing bilangan mempunyai tepat satu sisa pada model, dasar bagi alasan penggabungannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan lama memilih kartu bernomor genap dan lebih dari 4. Aturan baru memilih kartu genap atau lebih dari 4, termasuk yang memenuhi keduanya. Koleksi lengkap bernomor 2, 3, 5, 6, 8. Kedua aturan hanya dinilai pada lima kartu tersebut.\n\nKartu mana diterima aturan baru tetapi tidak diterima aturan lama?",
+    "answer": "2 dan 5",
+    "wrong": [
+      "3 dan 5",
+      "6 dan 8",
+      "2, 6, 8"
+    ],
+    "explanation": "Lama menerima 6 dan 8. Baru juga menerima 2 karena genap dan 5 karena lebih dari empat; tiga tidak memenuhi keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan lama memilih kartu bernomor genap dan lebih dari 4. Aturan baru memilih kartu genap atau lebih dari 4, termasuk yang memenuhi keduanya. Koleksi lengkap bernomor 2, 3, 5, 6, 8. Kedua aturan hanya dinilai pada lima kartu tersebut.\n\nMengapa kartu 6 dan 8 tidak dapat membedakan kedua aturan?",
+    "answer": "keduanya memenuhi dua syarat sehingga diterima pada kedua aturan",
+    "wrong": [
+      "keduanya selalu ditolak",
+      "keduanya bukan genap",
+      "nilai lebih dari 4 tidak dapat diperiksa"
+    ],
+    "explanation": "Kasus yang memenuhi gabungan sama-sama diterima oleh DAN dan ATAU inklusif.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan lama memilih kartu bernomor genap dan lebih dari 4. Aturan baru memilih kartu genap atau lebih dari 4, termasuk yang memenuhi keduanya. Koleksi lengkap bernomor 2, 3, 5, 6, 8. Kedua aturan hanya dinilai pada lima kartu tersebut.\n\nApakah menguji hanya 6 dan 8 cukup untuk menyebut kedua aturan setara pada seluruh koleksi?",
+    "answer": "belum didukung untuk seluruh koleksi",
+    "wrong": [
+      "sudah pasti benar untuk semua bilangan",
+      "membuktikan kartu 2 harus dihapus",
+      "membuat kartu 3 memenuhi aturan"
+    ],
+    "explanation": "Kasus pembeda dua atau lima masih ada dalam koleksi dan belum dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan lama memilih kartu bernomor genap dan lebih dari 4. Aturan baru memilih kartu genap atau lebih dari 4, termasuk yang memenuhi keduanya. Koleksi lengkap bernomor 2, 3, 5, 6, 8. Kedua aturan hanya dinilai pada lima kartu tersebut.\n\nKartu mana ditolak oleh kedua aturan?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "5",
+      "6"
+    ],
+    "explanation": "Tiga tidak genap dan tidak lebih dari empat, sehingga gagal pada kedua bentuk syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan lama memilih kartu bernomor genap dan lebih dari 4. Aturan baru memilih kartu genap atau lebih dari 4, termasuk yang memenuhi keduanya. Koleksi lengkap bernomor 2, 3, 5, 6, 8. Kedua aturan hanya dinilai pada lima kartu tersebut.\n\nBagaimana memeriksa seluruh koleksi tanpa melewatkan hasil kedua aturan?",
+    "answer": "periksa tiap nomor terhadap dua syarat lalu catat hasil kedua aturan",
+    "wrong": [
+      "pilih hanya nomor yang paling besar",
+      "menghitung nama aturan tanpa kartu",
+      "menguji salinan 6 berulang kali saja"
+    ],
+    "explanation": "Daftar sistematis mencakup lima kartu dan dua keputusan, sehingga kasus yang membedakan tidak tertutup oleh pengulangan contoh sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage10/logic-02.txt",
+      "authoring_file_sha256": "b0b196efbf76f3a9cd0f80136629f6b07a73a37ae5325e59ca434c53dd4b989a",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

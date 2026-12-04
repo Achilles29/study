@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-25",
+  "status": "passed",
+  "subject": "logika-dan-berpikir-kritis",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "5dfd8db289c1171e61fec34f4b1715691bda67b77c39dbe68c8b47fcf93e2b9c",
+  "alignment": "Konfirmasi selektif, popularitas, framing, paparan/rekomendasi berbasis aturan dan penilaian klaim digital yang berbukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/06-bias-kognitif-dan-penalaran-digital/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "memilih bukti",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "asal informasinya",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "data sama",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "Q, P, R",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "sampel dipilih",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "32 dari hitungan",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "perbaiki denah",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "Q",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "expected": "5 berhasil",
+      "reason": "All8 valid trials comprise5 success and3 difficulty.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "expected": "data sama",
+      "reason": "Two frames partition same10 requests.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "expected": "Q, P, R",
+      "reason": "Explicit fictional ranking rule, not a real-platform claim.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 4,
+      "offset": 3,
+      "expected": "11",
+      "reason": "One additional share tiesP/Q; no unstated tiebreak rule.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "expected": "32",
+      "reason": "Verified count is evidence; averaging unsupported guess50 with32 does not recover true count.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-6.json",
+  "editorial_findings_fixed": [
+    "Batas kedatangan hari paket diperjelas agar belum tiba sebelum tenggat tidak disamakan dengan terlambat.",
+    "Dua opsi pecahan setara dihindari pada hitungan responden: 8/14 menjadi satu-satunya pilihan nilai yang cocok.",
+    "Aturan ambilan merata pada dua soal dasar peluang dipertegas.",
+    "Dua pengecoh pecahan 1/2 dan2/4 yang senilai pada satu soal diganti agar tidak menjadi pilihan berulang.",
+    "Kasus tim dua orang diberi larangan pasangan C–D sehingga mengembangkan dasar pencacahan kelas5, bukan mengulang pertanyaan dasar enam pasangan.",
+    "Ringkasan pilihan klaim semua lengkap gugur diperjelas agar tidak terbaca seluruh bukti gugur.",
+    "117 pilihan benar baru diringkas; pilihan yang terlalu padat kemudian diperhalus kembali pada 38 butir. Dua salinan tambahan pada kasus jawaban unik diperjelas."
+  ],
+  "source_review_limits": "390 dasar dipilih dari paket logika kelas5 yang telah terkurasi. Pemilihan topik, prompt, opsi, kunci, penjelasan, ID dan versi diikat ke sumber; pembacaan ulang dilakukan terarah terutama pada pencacahan, statistik dan6butir bergambar. Tidak mengklaim kurasi manual penuh baru seluruh opsi390dasar.",
+  "limits": [
+    "Jalur pengayaan lintas mata pelajaran Project Pintar, bukan mapel Logika wajib nasional atau daftar bab pemerintah.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau seleksi olimpiade tertentu;320butir sulit baru berbagi64konteks.",
+    "Pencacahan, pecahan peluang, nilai tengah dan rentang memakai model kecil serta definisi yang dinyatakan, tanpa klaim semua merupakan bab wajib kelas6.",
+    "Hubungan, sebab, aturan dan algoritma rekomendasi dibatasi oleh kasus rekaan yang diberikan; bukan klaim faktual tentang semua layanan atau dampak kesehatan.",
+    "Sanggahan menilai alasan, versi dan bukti; penilaian moral atau pribadi tidak dijadikan pengganti kriteria soal.",
+    "Pilihan ganda melengkapi diskusi, eksperimen aman, benda konkret dan proyek; pemeriksaan tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/06-bias-kognitif-dan-penalaran-digital/gambar/aturan-rekomendasi.png",
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 6,
+      "name": "aturan-rekomendasi.png",
+      "sha256": "9784935235d1c2b1225ed6b395b9e8b7a283839246ef2e950e654a038a9c9054"
+    }
+  ]
+}

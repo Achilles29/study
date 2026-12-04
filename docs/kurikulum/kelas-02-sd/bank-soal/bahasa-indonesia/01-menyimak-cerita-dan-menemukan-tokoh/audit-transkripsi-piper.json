@@ -1,0 +1,1793 @@
+{
+  "model": "whisper.cpp ggml-small multilingual",
+  "language": "id",
+  "catatan": "Alat bantu; perbedaan tidak selalu berarti rekaman salah dan kecocokan tidak membuktikan kualitas suara.",
+  "records": [
+    {
+      "level": "mudah",
+      "number": 1,
+      "story": "Pagi itu Dira membawa payung merah. Saat hujan turun, ia mengajak Wulan berjalan di bawah payungnya.",
+      "transcript": "Pagi itu Dira membawa payung merah. Saat hujan turun, ia mengajak ulan berjalan di bawah payungnya.",
+      "similarity": 0.9375,
+      "changes": [
+        {
+          "source": "wulan",
+          "recognized": "ulan"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 2,
+      "story": "Kucing kecil tersangkut di dekat pagar. Rafi memanggil Bu Sari, lalu Bu Sari membuka pagar agar kucing itu bisa keluar.",
+      "transcript": "Kucing kecil tersangkut di dekat pagar. Rafi memanggil busari, lalu busari membuka pagar agar kucing itu bisa keluar.",
+      "similarity": 0.8421,
+      "changes": [
+        {
+          "source": "bu sari",
+          "recognized": "busari"
+        },
+        {
+          "source": "bu sari",
+          "recognized": "busari"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 3,
+      "story": "Nenek mengajari Nino menanam biji. “Tanam bijinya pelan-pelan, ya,” kata Nenek kepada Nino. Nino menggali lubang kecil lalu memasukkan biji kacang ke dalamnya.",
+      "transcript": "\"Nenek mengajari Nino menanam biji. Tanam bijinya pelan-pelan. Ya, kata Nenek kepada Nino. Nino menggali lubang kecil lalu memasukkan biji kacang ke dalamnya.\"",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "mudah",
+      "number": 4,
+      "story": "Sasa mencari pita birunya sejak pagi. Di bawah meja, Tio melihat sesuatu yang biru. Ia mengangkatnya dan menyerahkannya kepada Sasa. Ternyata itulah pita yang dicari.",
+      "transcript": "Sasa mencari pita birunya sejak pagi. Di bawah meja, Tio melihat sesuatu yang biru. Ia mengangkatnya dan menyerahkannya kepada sasa. Ternyata itulah pita yang dicari.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "mudah",
+      "number": 5,
+      "story": "Sebelum berangkat sekolah, Maya memberi makan ikannya. Kakaknya mengisi air minum untuk burung. Ayah membuka jendela ruang tamu.",
+      "transcript": "Sebelum berangkat sekolah, Maya memberi makan ikannya. Kakaknya menisi air minum untuk burung. Ayah membuka jendela ruang tamu.",
+      "similarity": 0.9444,
+      "changes": [
+        {
+          "source": "mengisi",
+          "recognized": "menisi"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 6,
+      "story": "“Buku ini milik siapa?” tanya petugas perpustakaan. “Punyaku, Bu,” jawab Ega. Ia segera mengambil buku yang tertinggal di meja.",
+      "transcript": "Buku ini milik siapa? Tanya petugas perpustakaan, punya kubut jawab EGA. Ia segera mengambil buku yang tertinggal di meja.",
+      "similarity": 0.8947,
+      "changes": [
+        {
+          "source": "punyaku bu",
+          "recognized": "punya kubut"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 7,
+      "story": "Arin ingin menggambar taman. Lio membuat gambar sungai, sedangkan Puti memilih menggambar gunung. Mereka memajang gambar di dinding kelas.",
+      "transcript": "Arin ingin mengambar taman. Leo membuat gambar sungai sedangkan putih memilih mengambar gunung. Mereka memajang gambar di dinding kelas.",
+      "similarity": 0.7895,
+      "changes": [
+        {
+          "source": "menggambar",
+          "recognized": "mengambar"
+        },
+        {
+          "source": "lio",
+          "recognized": "leo"
+        },
+        {
+          "source": "puti",
+          "recognized": "putih"
+        },
+        {
+          "source": "menggambar",
+          "recognized": "mengambar"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 8,
+      "story": "Bola kain bergulir melewati kaki Bimo. Lala mengejarnya sampai halaman, lalu mengembalikan bola itu kepada Bimo.",
+      "transcript": "bola kain bergulir melewati kaki bimu lala mengejarnya sampai halaman lalu mengembalikan bola itu kepada bimu",
+      "similarity": 0.875,
+      "changes": [
+        {
+          "source": "bimo",
+          "recognized": "bimu"
+        },
+        {
+          "source": "bimo",
+          "recognized": "bimu"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 9,
+      "story": "Ibu menyiapkan adonan. Setelah itu, Kakek memasukkan loyang ke dalam oven. Nisa menunggu di meja sambil menata piring.",
+      "transcript": "Ibu menyiapkan adonan. Setelah itu, kakak memasukkan loyang ke dalam oven. Nisa menunggu di meja sambil menata piring.",
+      "similarity": 0.9444,
+      "changes": [
+        {
+          "source": "kakek",
+          "recognized": "kakak"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 10,
+      "story": "“Sepatuku basah,” kata Aji kepada Rani. Rani menggeser keset agar Aji bisa mengelap sepatunya sebelum masuk.",
+      "transcript": "\"Sepatuku basah,\" kata Ajie kepada Rani. Rani menggeser keset agar Ajie bisa menelap sepatunya sebelum masuk.",
+      "similarity": 0.8125,
+      "changes": [
+        {
+          "source": "aji",
+          "recognized": "ajie"
+        },
+        {
+          "source": "aji",
+          "recognized": "ajie"
+        },
+        {
+          "source": "mengelap",
+          "recognized": "menelap"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 11,
+      "story": "Di kebun sekolah, guru membagikan penyiram tanaman. Dinda menyiram cabai. Udin menyiram bunga matahari. Setelah selesai, mereka meletakkan alat di rak.",
+      "transcript": "Di kebun sekolah guru membagikan penyeram tanaman, binda menyeram cabai. Udim menyeram bunga matahari. Setelah selesai, mereka meletakan alat dirak.",
+      "similarity": 0.6341,
+      "changes": [
+        {
+          "source": "penyiram",
+          "recognized": "penyeram"
+        },
+        {
+          "source": "dinda menyiram",
+          "recognized": "binda menyeram"
+        },
+        {
+          "source": "udin menyiram",
+          "recognized": "udim menyeram"
+        },
+        {
+          "source": "meletakkan",
+          "recognized": "meletakan"
+        },
+        {
+          "source": "di rak",
+          "recognized": "dirak"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 12,
+      "story": "Lani lupa membawa pensil. “Pakai pensilku saja,” ujar Bagas sambil menyerahkan pensil cadangannya. Lani pun dapat menulis.",
+      "transcript": "Lani lupa membawa pensil. Pake pensilku saja ujar baga sambil menyerahkan pensil cadangannya. Lani pun dapat menulis.",
+      "similarity": 0.8824,
+      "changes": [
+        {
+          "source": "pakai",
+          "recognized": "pake"
+        },
+        {
+          "source": "bagas",
+          "recognized": "baga"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 13,
+      "story": "Di halte, Rina duduk di samping neneknya. Bus datang tak lama kemudian. Nenek berdiri lebih dulu, dan Rina membantu membawa tas Nenek.",
+      "transcript": "Di hal te, Rina duduk di samping neneknya. Bus datang tak lama kemudian. Nenek berdiri lebih dulu dan Rina membantu membawa tas nenek.",
+      "similarity": 0.9333,
+      "changes": [
+        {
+          "source": "halte",
+          "recognized": "hal te"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 14,
+      "story": "Kiki menempel gambar bintang pada kartu. Setelah itu, Tono menuliskan nama penerima di bagian depan kartu. Mereka membuat kartu untuk Pak Amir.",
+      "transcript": "Kiki menampal gambar bintang pada kartu. Setelah itu, Tonno menuliskan nama penerima di bagian depan kartu. Mereka membuat kartu untuk Pak Amir.",
+      "similarity": 0.9091,
+      "changes": [
+        {
+          "source": "menempel",
+          "recognized": "menampal"
+        },
+        {
+          "source": "tono",
+          "recognized": "tonno"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 15,
+      "story": "“Aku sudah selesai menyapu,” kata Sinta. “Kalau begitu, aku akan membuang sampahnya,” jawab Reno. Mereka segera merapikan alat kebersihan.",
+      "transcript": "Aku sudah selesai menyapu kata \"sinta\", kalau begitu aku akan membuang sampahnya jawab reno. Mereka segera merapikan alat kebersihan.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "mudah",
+      "number": 16,
+      "story": "Di tepi kolam, seekor bebek mencari anaknya. Katak menunjuk ke balik rumpun rumput. Anak bebek itu ternyata sedang tidur di sana.",
+      "transcript": "Di tepi kolam, sekor bebet mencari anaknya. Katak menunjuk ke balik rumpun rumput, anak bebet itu ternyata sedang tidur di sana.",
+      "similarity": 0.8571,
+      "changes": [
+        {
+          "source": "seekor bebek",
+          "recognized": "sekor bebet"
+        },
+        {
+          "source": "bebek",
+          "recognized": "bebet"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 17,
+      "story": "“Rasanya terlalu asin,” kata Ayah setelah mencicipi sup. Ibu menambahkan sedikit air, lalu mengaduknya lagi.",
+      "transcript": "Tasannya terlalu asin kata ayah setelah mencici pisuk Ibu menambahkan sedikit air lalu mengaduknya lagi",
+      "similarity": 0.8,
+      "changes": [
+        {
+          "source": "rasanya",
+          "recognized": "tasannya"
+        },
+        {
+          "source": "mencicipi sup",
+          "recognized": "mencici pisuk"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 18,
+      "story": "Sebelum latihan, Bela mengikat rambutnya. Joni memompa bola, sedangkan Sari mengambil botol minum untuk tim. Mereka siap bermain di halaman.",
+      "transcript": "Sebelum latihan belah mengikat rambutnya, Johnny memompah bola sedangkan sarin mengambil botol minum untuk tim. Mereka siap bermain di halaman.",
+      "similarity": 0.8,
+      "changes": [
+        {
+          "source": "bela",
+          "recognized": "belah"
+        },
+        {
+          "source": "joni memompa",
+          "recognized": "johnny memompah"
+        },
+        {
+          "source": "sari",
+          "recognized": "sarin"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 19,
+      "story": "Nuri kecil ingin menyeberangi genangan. Kura-kura datang membawa daun lebar, lalu mendorong daun itu ke dekat Nuri. Nuri naik ke atas daun dan berhasil menyeberang.",
+      "transcript": "Nuri kecil ingin menyeberangi genangan. Kura-kura datang membawa daun lebar lalu mendorong daun itu kedekat Nuri. Nuri naik ke atas daun dan berhasil menyeberang.",
+      "similarity": 0.9412,
+      "changes": [
+        {
+          "source": "ke dekat",
+          "recognized": "kedekat"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 20,
+      "story": "“Aku membuat label untuk pot-pot ini,” ujar Nanda. Riko membawa spidol, lalu membantu menuliskan nama tanaman pada label.",
+      "transcript": "aku membuat label untuk pot-pot ini, ujar nanda Riko membawa spidol, lalu membantu menuliskan nama tanaman pada label",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "mudah",
+      "number": 21,
+      "story": "Tas milik Soni tertinggal di kelas. Putri melihat tas itu setelah pelajaran usai. Ia memberi tahu Pak Rudi agar tasnya disimpan di ruang guru.",
+      "transcript": "Tas milik Sony tertinggal di kelas. Putri melihat tas itu setelah pelajaran usai. Ia memberitahu Pak Rudi agar tasnya disimpan di ruang guru.",
+      "similarity": 0.8936,
+      "changes": [
+        {
+          "source": "soni",
+          "recognized": "sony"
+        },
+        {
+          "source": "memberi tahu",
+          "recognized": "memberitahu"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 22,
+      "story": "Pagi ini Awan membuat kapal dari kertas. Mika melipat pesawat kertas. Adik mereka mengamati kedua hasil lipatan itu di atas meja.",
+      "transcript": "Pagi ini awan membuat kapal dari kertas. Mika melipat pesawat kertas, adik mereka mengamati kedua hasil lipatan itu di atas meja.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "mudah",
+      "number": 23,
+      "story": "“Bolehkah aku duduk di sini?” tanya Caca kepada Nino. Nino menggeser tasnya dari kursi. Caca pun duduk di sebelahnya.",
+      "transcript": "Bolehkah aku duduk di sini? Tanya caca kepada Nino. Nino menggesertasnya dari kursi. Caca pun duduk di sebelahnya.",
+      "similarity": 0.9189,
+      "changes": [
+        {
+          "source": "menggeser tasnya",
+          "recognized": "menggesertasnya"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 24,
+      "story": "Ketika lampu padam, Bibi menyalakan senter. Faris memegang buku, sedangkan Lala mendekat agar dapat melihat gambar di dalamnya.",
+      "transcript": "Ketika lampu padam, bibi menyalakan senter. Faris memagang buku sedangkan lala mendekat agar dapat melihat gambar di dalamnya.",
+      "similarity": 0.9444,
+      "changes": [
+        {
+          "source": "memegang",
+          "recognized": "memagang"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 25,
+      "story": "Pak Tono memberi Mira benih bunga. Sesampainya di rumah, Mira menanam benih itu dalam pot. Ia menyiramnya setiap pagi.",
+      "transcript": "Pak Tonno memberi Mira benih bunga. Sesampengnya di rumah, Mira menanam benih itu dalam pot, ia menyeramnya setiap pagi.",
+      "similarity": 0.8421,
+      "changes": [
+        {
+          "source": "tono",
+          "recognized": "tonno"
+        },
+        {
+          "source": "sesampainya",
+          "recognized": "sesampengnya"
+        },
+        {
+          "source": "menyiramnya",
+          "recognized": "menyeramnya"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 26,
+      "story": "“Hari ini giliranmu memilih lagu,” kata Salma. Dito memilih lagu tentang pelangi. Mereka menyanyikannya sambil bertepuk tangan.",
+      "transcript": "Hari ini Giliranu memilih lagu kata Salma, dito memilih lagu tentang pelangi. Mereka menyanyikannya sambil bertepuk tangan.",
+      "similarity": 0.9412,
+      "changes": [
+        {
+          "source": "giliranmu",
+          "recognized": "giliranu"
+        }
+      ]
+    },
+    {
+      "level": "mudah",
+      "number": 27,
+      "story": "Sepeda Dina berhenti karena rantainya lepas. Kak Niko membantunya memasang kembali rantai itu. Dina memegang sepeda agar tidak jatuh.",
+      "transcript": "Sepeda Dina berhenti karena rantainya lepas Kak Niko membantunya memasang kembali rantai itu Dina memegang sepeda agar tidak jatuh",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "mudah",
+      "number": 28,
+      "story": "Di perpustakaan, Umi menemukan buku tentang paus. Ia ingin menunjukkannya kepada Arga yang menyukai hewan laut. Arga membacanya bersama Umi.",
+      "transcript": "Di perpustakaan Umi menemukan buku tentang paus. Ia ingin menunjukkannya kepada Arga yang menyukai hewan laut. Arga membacanya bersama Umi.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "mudah",
+      "number": 29,
+      "story": "Sore itu, Nala dan Jihan melihat hujan dari teras. Jihan membawa dua cangkir teh hangat. Nala mengambil piring kecil berisi biskuit.",
+      "transcript": "Sore itu, Nala dan Jihan melihat hujan dari teras. Jihan membawa dua cangkir teh hangat, Nala mengambil piring kecil berisi biskuit.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "mudah",
+      "number": 30,
+      "story": "Doni dan Rere bermain petak umpet. Doni menghitung di dekat pohon, sedangkan Rere bersembunyi di belakang bangku. Setelah menghitung, Doni mulai mencari.",
+      "transcript": "Donnie dan Rere bermain petak umpet. Donnie menghitung di dekat pohon sedangkan Rere bersembunyi di belakang bangku. Setelah menghitung, Donnie mulai mencari.",
+      "similarity": 0.8636,
+      "changes": [
+        {
+          "source": "doni",
+          "recognized": "donnie"
+        },
+        {
+          "source": "doni",
+          "recognized": "donnie"
+        },
+        {
+          "source": "doni",
+          "recognized": "donnie"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 1,
+      "story": "Di kebun, Rani menemukan sarung tangan merah di dekat pot. Ia menunjukkannya kepada Dito. “Itu milikku,” kata Dito. Rani lalu mengambil sarung tangan birunya sendiri dari bangku.",
+      "transcript": "Di kebun Tani menemukan sarung tangan merah di dekat pot, ia menunjukannya kepada Dito. Itu miliku, kata Dito. Tani lalu mengambil sarung tangan birunya sendiri dari banku.",
+      "similarity": 0.8148,
+      "changes": [
+        {
+          "source": "rani",
+          "recognized": "tani"
+        },
+        {
+          "source": "menunjukkannya",
+          "recognized": "menunjukannya"
+        },
+        {
+          "source": "milikku",
+          "recognized": "miliku"
+        },
+        {
+          "source": "rani",
+          "recognized": "tani"
+        },
+        {
+          "source": "bangku",
+          "recognized": "banku"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 2,
+      "story": "Bima hendak mengembalikan buku kepada Lia. Ia bertemu Rara di gerbang dan menitipkan buku itu. Setelah sampai di kelas, Rara menyerahkannya kepada Lia.",
+      "transcript": "Bima hendak mengembalikan buku kepada Lia. Ia bertemu rara di gerbang dan menitipkan buku itu. Setelah sampai dikelas, tarah menyerahkannya kepada Lia.",
+      "similarity": 0.8889,
+      "changes": [
+        {
+          "source": "di kelas rara",
+          "recognized": "dikelas tarah"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 3,
+      "story": "“Terima kasih sudah mengambilkan sapuku, Nak,” kata Kakek kepada Seno. “Sama-sama, Kek. Nanti Dina akan membantuku menyapu halaman,” jawab Seno.",
+      "transcript": "Terima kasih sudah mengambilkan sapuku nak katak kek kepada senu. Sama-sama kek nanti dina akan membantu ku menyapuh halaman, jawab senu.",
+      "similarity": 0.6977,
+      "changes": [
+        {
+          "source": "kata kakek",
+          "recognized": "katak kek"
+        },
+        {
+          "source": "seno",
+          "recognized": "senu"
+        },
+        {
+          "source": "membantuku menyapu",
+          "recognized": "membantu ku menyapuh"
+        },
+        {
+          "source": "seno",
+          "recognized": "senu"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 4,
+      "story": "Di perpustakaan, Nisa memilih buku tentang burung, lalu meminjamkannya kepada Fina untuk dilihat sebentar. Fina menemukan gambar burung dengan ekor panjang dan menunjukkannya kepada Nisa.",
+      "transcript": "Di perpustakaan, Nisa memilih buku tentang burung, lalu meminjamkannya kepada Vina untuk dilihat sebentar. Vina menemukan gambar burung dengan ekor panjang dan menunjukkannya kepada Nisa.",
+      "similarity": 0.92,
+      "changes": [
+        {
+          "source": "fina",
+          "recognized": "vina"
+        },
+        {
+          "source": "fina",
+          "recognized": "vina"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 5,
+      "story": "Payung Riko tertinggal di kelas. Ketika hujan turun, Dela menawarkan payungnya agar Riko bisa pulang bersamanya. Riko menerima tawaran itu. Mereka pulang bersama sambil memegang payung Dela.",
+      "transcript": "Payung Riko tertinggal dikelas. Ketika hujan turun, Dela menawarkan payungnya agar Riko bisa pulang bersamanya. Hiko menerima tawaran itu. Mereka pulang bersama sambil memegang payung Dela.",
+      "similarity": 0.9057,
+      "changes": [
+        {
+          "source": "di kelas",
+          "recognized": "dikelas"
+        },
+        {
+          "source": "riko",
+          "recognized": "hiko"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 6,
+      "story": "Lala menyiram tanaman sebelum berangkat. Sepulang sekolah, ia melihat daun yang jatuh di sekitar pot. Kakaknya, Rudi, mengumpulkan daun-daun itu, dan Lala membawa keranjangnya.",
+      "transcript": "Lala menyeram tanaman sebelum berangkat. Sepulang sekolah, ia melihat daun yang jatuh di sekitar port. Kakaknya, Gudi mengumpulkan daun-daun itu dan Lala membawa keranjangnya.",
+      "similarity": 0.88,
+      "changes": [
+        {
+          "source": "menyiram",
+          "recognized": "menyeram"
+        },
+        {
+          "source": "pot",
+          "recognized": "port"
+        },
+        {
+          "source": "rudi",
+          "recognized": "gudi"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 7,
+      "story": "Saat membuat kartu, Feri menggunting kertas. Tia menyiapkan lem. Setelah Feri selesai, ia meminta Tia menempelkan bentuk yang telah diguntingnya.",
+      "transcript": "Saat membuat kartu, Fairy menggunting kertas. Tia menyiapkan lamp. Setelah Fairy selesai, ia meminta Tia menempelkan bentuk yang telah diguntingnya.",
+      "similarity": 0.85,
+      "changes": [
+        {
+          "source": "feri",
+          "recognized": "fairy"
+        },
+        {
+          "source": "lem",
+          "recognized": "lamp"
+        },
+        {
+          "source": "feri",
+          "recognized": "fairy"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 8,
+      "story": "“Aku mendengar suara anak kucing di belakang rumahmu,” kata Sari kepada Vino. Mereka memeriksa tempat itu. Vino melihat anak kucing di bawah bangku dan menunjukkannya kepada Sari.",
+      "transcript": "Aku mendengar suara anak kucing di belakang rumahmu kata sarik kepada Vino. Mereka memeriksa tempat itu. Vino melihat anak kucing dibawah bangku dan menunjukkannya kepada Sari.",
+      "similarity": 0.9057,
+      "changes": [
+        {
+          "source": "sari",
+          "recognized": "sarik"
+        },
+        {
+          "source": "di bawah",
+          "recognized": "dibawah"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 9,
+      "story": "Adik ingin bermain congklak, tetapi papan congklaknya berada di rak atas. Kakak menurunkannya dan meletakkannya di meja. Setelah itu Adik mengambil biji-bijinya dari kotak.",
+      "transcript": "Adik ingin bermain coklat, tetapi papain coklatnya berada di rata atas. Kakak menurunkannya dan melatakannya di meja. Setelah itu Adik mengambil biji-bijinya dari kotak.",
+      "similarity": 0.8,
+      "changes": [
+        {
+          "source": "congklak",
+          "recognized": "coklat"
+        },
+        {
+          "source": "papan congklaknya",
+          "recognized": "papain coklatnya"
+        },
+        {
+          "source": "rak",
+          "recognized": "rata"
+        },
+        {
+          "source": "meletakkannya",
+          "recognized": "melatakannya"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 10,
+      "story": "Raka dan Meli menyiapkan acara baca cerita. Raka mengatur kursi. Meli memilih buku yang akan dibacakan. Sebelum teman-teman datang, Raka meminjam selimut kecil milik Meli untuk diletakkan di atas kursi.",
+      "transcript": "Raka dan Meli menyiapkan acara baca cerita. Raka mengatur kursi. Meli memilih buku yang akan dibacakkan. Sebelum teman-teman datang, Raka meminjam selimut kecil milik Meli untuk diletakkan di atas kursi.",
+      "similarity": 0.9677,
+      "changes": [
+        {
+          "source": "dibacakan",
+          "recognized": "dibacakkan"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 11,
+      "story": "Bu Tini kehilangan kacamatanya. Tio melihat kacamata itu di samping buku resep, tetapi tangannya sedang penuh. Ia memberi tahu Nara. Nara mengambil kacamata itu dan menyerahkannya kepada Bu Tini.",
+      "transcript": "Butini kehilangan kacamatannya. Tio melihat kacamata itu di samping buku reset, tetapi tangannya sedang penuh. Ia memberitahu Nara. Nara mengambil kacamata itu dan menyerahkannya kepada Butini.",
+      "similarity": 0.7636,
+      "changes": [
+        {
+          "source": "bu tini",
+          "recognized": "butini"
+        },
+        {
+          "source": "kacamatanya",
+          "recognized": "kacamatannya"
+        },
+        {
+          "source": "resep",
+          "recognized": "reset"
+        },
+        {
+          "source": "memberi tahu",
+          "recognized": "memberitahu"
+        },
+        {
+          "source": "bu tini",
+          "recognized": "butini"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 12,
+      "story": "Pintu pagar berderit saat Nino membukanya. Ayah mengambil minyak untuk engsel, lalu meminta Nino menggerakkan pagar perlahan. Setelah engsel diberi minyak, bunyinya berkurang.",
+      "transcript": "Pintu pagar berdiri saat Nino membukanya. Ayah mengambil minyak untuk Ensel lalu meminta Nino menggerakan pagar perlahan. Setelah Ensel diberi minyak, bunyinya berkurang.",
+      "similarity": 0.8261,
+      "changes": [
+        {
+          "source": "berderit",
+          "recognized": "berdiri"
+        },
+        {
+          "source": "engsel",
+          "recognized": "ensel"
+        },
+        {
+          "source": "menggerakkan",
+          "recognized": "menggerakan"
+        },
+        {
+          "source": "engsel",
+          "recognized": "ensel"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 13,
+      "story": "Di meja ada jeruk milik Dini dan apel milik Kiki. Dini menyerahkan jeruknya kepada Kiki sebagai bekal. Kiki memasukkan apel dan jeruk itu ke dalam tasnya.",
+      "transcript": "Di meja ada jeruk milik dini dan apel milik kiki. Dini menyerahkan jeruknya kepada kiki sebagai bekal. Kiki memasukkan apel dan jeruk itu ke dalam tasnya.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "sedang",
+      "number": 14,
+      "story": "“Apakah tutupnya sudah rapat?” tanya Raka. “Sudah,” jawab Maya sambil mengangkat kotak bekal. Raka lalu memasukkan botol minum ke dalam tasnya sendiri.",
+      "transcript": "Apakah tutupnya sudah rapat? Tanya Raka. Sudah, jawab Maya sambil mengangkat kotak bekal. Raka lalu memasukkan botol minum ke dalam tasnya sendiri.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "sedang",
+      "number": 15,
+      "story": "Seekor semut membawa remah ke sarang. Di tengah jalan, remah itu tersangkut ranting. Belalang mengangkat ranting, sehingga semut dapat melanjutkan perjalanan.",
+      "transcript": "Seekor semut membawa remah kesarang, di tengah jalan temah itu tersangkut ranting. Belala mengangkat ranting, sehingga semut dapat melanjutkan perjalanan.",
+      "similarity": 0.8293,
+      "changes": [
+        {
+          "source": "ke sarang",
+          "recognized": "kesarang"
+        },
+        {
+          "source": "remah",
+          "recognized": "temah"
+        },
+        {
+          "source": "belalang",
+          "recognized": "belala"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 16,
+      "story": "Uli ingin mengirim kartu kepada Nenek. Ia meminta Ayah menuliskan alamat. Ayah menuliskan alamat pada kartu. Uli lalu menyerahkan kartu itu kepada petugas pos. Petugas itu menempelkan cap pada kartu.",
+      "transcript": "Huli ingin menyirim kartu kepada nenek. Ia meminta ayah menuliskan alamat. Ayah menuliskan alamat pada kartu. Huli lalu menyerahkan kartu itu kepada petugas pause. Petugas itu menempelkan cap pada kartu.",
+      "similarity": 0.8667,
+      "changes": [
+        {
+          "source": "uli",
+          "recognized": "huli"
+        },
+        {
+          "source": "mengirim",
+          "recognized": "menyirim"
+        },
+        {
+          "source": "uli",
+          "recognized": "huli"
+        },
+        {
+          "source": "pos",
+          "recognized": "pause"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 17,
+      "story": "“Aku akan mencuci apel ini,” ujar Ibu. Sela mengambil pisau plastik dan menunggu. Ibu mencuci apel itu, lalu Sela memotongnya bersama Ibu.",
+      "transcript": "Aku akan mencuci apel ini ujar ibu selama mengambil pisau plastik dan menunggu. Ibu mencuci apel itu lalu selama memotongnya bersama ibu.",
+      "similarity": 0.9091,
+      "changes": [
+        {
+          "source": "sela",
+          "recognized": "selama"
+        },
+        {
+          "source": "sela",
+          "recognized": "selama"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 18,
+      "story": "Jaya menulis namanya pada kotak bekal. Arum menghias kotaknya sendiri dengan gambar bunga. Saat berkemas, Jaya sempat mengangkat kotak Arum, lalu mengembalikannya karena melihat gambar bunga itu.",
+      "transcript": "Jaya menulis namanya pada kotak bekal. Arum menghias kotaknya sendiri dengan gambar bunga. Saat baik kemas, Jaya sempat mengangkat kotak Arum, lalu mengembalikannya karena melihat gambar bunga itu.",
+      "similarity": 0.9455,
+      "changes": [
+        {
+          "source": "berkemas",
+          "recognized": "baik kemas"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 19,
+      "story": "Nita dan Luki mencari buku resep. “Aku menemukan buku bersampul hijau,” kata Luki. Nita membuka buku itu dan melihat gambar kue pada halaman pertama.",
+      "transcript": "\"Nita dan Luki mencari buku reset. Aku menemukan buku bersampu hijau Kataluki. Nita membuka buku itu dan melihat gambar Kuwe pada halaman pertama.\"",
+      "similarity": 0.8085,
+      "changes": [
+        {
+          "source": "resep",
+          "recognized": "reset"
+        },
+        {
+          "source": "bersampul",
+          "recognized": "bersampu"
+        },
+        {
+          "source": "kata luki",
+          "recognized": "kataluki"
+        },
+        {
+          "source": "kue",
+          "recognized": "kuwe"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 20,
+      "story": "Saat jalan-jalan, Riri dan Adi mendengar suara burung. Riri melihat ke atas pohon, sedangkan Adi mencari di semak. Seekor burung kecil ternyata hinggap di cabang yang ditunjuk Riri.",
+      "transcript": "Saat jalan-jalan, Firi dan Adi mendengar suara burung. Firi melihat ke atas pohon sedangkan Adi mencari di semak. Seekor burung kecil ternyata hinggap di cabang yang ditunjuk riri.",
+      "similarity": 0.931,
+      "changes": [
+        {
+          "source": "riri",
+          "recognized": "firi"
+        },
+        {
+          "source": "riri",
+          "recognized": "firi"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 21,
+      "story": "Edo menyiapkan adonan kue bersama Kak Sari. Saat tangan Edo berlumur tepung, Kak Sari membuka pintu untuk menerima paket. Ibu yang baru datang membantu Edo membilas tangannya.",
+      "transcript": "Edow menyiapkan adonan kue bersama Kak Sarri. Saat tangan Edow berlumur tepung, Kak Sarri membuka pintu untuk menerima paket. Ibu yang baru datang membantu Edow membilas tangannya.",
+      "similarity": 0.8148,
+      "changes": [
+        {
+          "source": "edo",
+          "recognized": "edow"
+        },
+        {
+          "source": "sari",
+          "recognized": "sarri"
+        },
+        {
+          "source": "edo",
+          "recognized": "edow"
+        },
+        {
+          "source": "sari",
+          "recognized": "sarri"
+        },
+        {
+          "source": "edo",
+          "recognized": "edow"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 22,
+      "story": "“Aku akan mengembalikan guntingmu setelah pelajaran,” kata Beni kepada Lita. Pada waktu istirahat, Lita meminjam pensil Beni. Keduanya berjanji mengembalikan barang yang mereka pinjam.",
+      "transcript": "Aku akan mengembalikan guntungmu setelah pelajaran kata benik kepada Lita. Pada waktu istirahat, Lita meminjam pensil bedi. Keduanya berjanji mengembalikan barang yang mereka pinjam.",
+      "similarity": 0.875,
+      "changes": [
+        {
+          "source": "guntingmu",
+          "recognized": "guntungmu"
+        },
+        {
+          "source": "beni",
+          "recognized": "benik"
+        },
+        {
+          "source": "beni",
+          "recognized": "bedi"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 23,
+      "story": "Di halaman rumah, seekor kelinci mencari wortelnya. Tupai melihatnya di dekat batu dan memberi tahu kelinci. Kelinci mengambil wortel itu sendiri lalu berterima kasih.",
+      "transcript": "Di halaman rumah, Sekor kelinci mencari wortelnya. Tupai melihatnya di dekat batu dan memberi tahuk kelinci. Kelinci mengambil wortel itu sendiri lalu berterima kasih.",
+      "similarity": 0.9167,
+      "changes": [
+        {
+          "source": "seekor",
+          "recognized": "sekor"
+        },
+        {
+          "source": "tahu",
+          "recognized": "tahuk"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 24,
+      "story": "Tami menaruh sepatunya di teras sebelum masuk. Rena menaruh sandalnya di samping sepatu Tami. Setelah bermain, Tami hampir memakai sandal itu, tetapi Rena mengingatkannya.",
+      "transcript": "Tami menaruh sepatunya di teras sebelum masuk. Rena menaruh sandalnya di samping sepatu Tami. Setelah bermain, Tami hampir memakai sandal itu, tetapi Rena mengingatkannya.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "sedang",
+      "number": 25,
+      "story": "“Bisakah kamu membawa buku ini ke ruang seni?” tanya Pak Bima kepada Wira. Wira mengangguk dan membawanya. Di ruang seni, ia menyerahkan buku itu kepada Bu Dian.",
+      "transcript": "Bisakah kamu membawa buku ini ke ruang seni? Tanya Pak Bima kepada Wira. Wira mengangguk dan membawanya. Di ruang seni, ia menyerahkan buku itu kepada budian.",
+      "similarity": 0.9434,
+      "changes": [
+        {
+          "source": "bu dian",
+          "recognized": "budian"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 26,
+      "story": "Pada pagi hari, Vina menanam biji kacang. Setelah itu Riko menyiram tanahnya. Sore hari, Vina kembali untuk melihat pot itu; tanahnya masih basah sehingga ia tidak menyiram lagi.",
+      "transcript": "Pada pagi hari, Vina menanam biji kacang. Setelah itu Rico menyeram tanahnya. Sore hari, Vina kembali untuk melihat port itu tanahnya masih basah sehingga ia tidak menyeram lagi.",
+      "similarity": 0.8571,
+      "changes": [
+        {
+          "source": "riko menyiram",
+          "recognized": "rico menyeram"
+        },
+        {
+          "source": "pot",
+          "recognized": "port"
+        },
+        {
+          "source": "menyiram",
+          "recognized": "menyeram"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 27,
+      "story": "Saat bermain toko-tokoan, Rina menjadi pembeli dan Danu menjadi penjual. Rina memilih roti mainan. Danu membungkusnya, lalu Rina memasukkannya ke keranjang.",
+      "transcript": "Saat bermain toko-tokoan, Pina menjadi pembeli dan Danu menjadi penjual. Hina memilih roti mainan. Danu membungkusnya, lalu Rina memasukannya ke keranjang.",
+      "similarity": 0.8636,
+      "changes": [
+        {
+          "source": "rina",
+          "recognized": "pina"
+        },
+        {
+          "source": "rina",
+          "recognized": "hina"
+        },
+        {
+          "source": "memasukkannya",
+          "recognized": "memasukannya"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 28,
+      "story": "Tasya bertanya kepada Irfan apakah ia telah melihat penggaris kuning. Irfan menunjuk kotak pensil Tasya. Di dalam kotak itu, Tasya menemukan penggaris yang dicarinya.",
+      "transcript": "Tasha bertanya kepada Irfan apakah ia telah melihat penggaris kuning. Irfan menunjuk kota pensil Tasha. Di dalam kota itu, Tasha menemukan penggaris yang dicarinya.",
+      "similarity": 0.7917,
+      "changes": [
+        {
+          "source": "tasya",
+          "recognized": "tasha"
+        },
+        {
+          "source": "kotak",
+          "recognized": "kota"
+        },
+        {
+          "source": "tasya",
+          "recognized": "tasha"
+        },
+        {
+          "source": "kotak",
+          "recognized": "kota"
+        },
+        {
+          "source": "tasya",
+          "recognized": "tasha"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 29,
+      "story": "Bibi akan membuat jus. Ia meminta Lani mencuci mangga dan Riko mengambil gelas. Sesudah gelas tersedia dan mangga bersih, Bibi mulai membuat jus.",
+      "transcript": "Bibi akan membuat jus. Ia memintalkan mencuci mangga dan riko mengambil gelas. Sesudah gelas tersedia dan mangga bersih, Bibi mulai membuat jus.",
+      "similarity": 0.9333,
+      "changes": [
+        {
+          "source": "meminta lani",
+          "recognized": "memintalkan"
+        }
+      ]
+    },
+    {
+      "level": "sedang",
+      "number": 30,
+      "story": "Setelah lomba lari, Tono memberikan botol minumnya kepada Adi yang kehausan. Adi minum sedikit dari botol itu, lalu mengembalikannya kepada Tono.",
+      "transcript": "Setelah lomba lari, tono memberikan botol minumnya kepada adi yang kahausan. Adi minum sedikit dari botol itu, lalu mengbalikannya kepada tono.",
+      "similarity": 0.9048,
+      "changes": [
+        {
+          "source": "kehausan",
+          "recognized": "kahausan"
+        },
+        {
+          "source": "mengembalikannya",
+          "recognized": "mengbalikannya"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 1,
+      "story": "Lila menitipkan kotak pensil kepada Beni karena ia harus mengambil air. Beni meletakkan kotak itu di meja, lalu Nara memindahkannya ke rak agar meja bisa dibersihkan. Setelah kembali, Lila mencari kotaknya. Nara memberi tahu tempatnya, dan Lila mengambil sendiri kotak itu dari rak.",
+      "transcript": "Lila mengitipkan kotak pensil kepada benih karena ia harus mengambil air. Benih meletakkan kotak itu di meja, lalu Nara memindahkannya ke agar meja bisa dibersihkan. Setelah kembali, Lila mencari kotaknya. Nara memberitahu tempatnya dan Lila mengambil sendiri kotak itu dari rak.",
+      "similarity": 0.881,
+      "changes": [
+        {
+          "source": "menitipkan",
+          "recognized": "mengitipkan"
+        },
+        {
+          "source": "beni",
+          "recognized": "benih"
+        },
+        {
+          "source": "beni",
+          "recognized": "benih"
+        },
+        {
+          "source": "rak",
+          "recognized": ""
+        },
+        {
+          "source": "memberi tahu",
+          "recognized": "memberitahu"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 2,
+      "story": "“Aku akan membawa payungmu kembali sore ini,” kata Seno kepada Rara. Siang harinya Rara bertemu Tia dan berkata bahwa payungnya masih dipinjam Seno. Ketika Seno datang sore itu, ia menyerahkan payung tersebut langsung kepada Rara.",
+      "transcript": "\"Aku akan membawa payungmu kembali sore ini kata Seno kepada Rara. Siang harinya Rara bertemu dia dan berkata bahwa payungnya masih dipingjang Seno. Ketika Seno datang sore itu, ia menyerahkan payung tersebut langsung kepada Rara.",
+      "similarity": 0.9429,
+      "changes": [
+        {
+          "source": "tia",
+          "recognized": "dia"
+        },
+        {
+          "source": "dipinjam",
+          "recognized": "dipingjang"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 3,
+      "story": "Tiga anak menyiapkan pojok baca. Adi menata buku di rak. Sasa meletakkan karpet. Luki memasang gambar di dinding. Setelah itu, anak yang menata buku diminta mematikan lampu sebelum mereka keluar.",
+      "transcript": "Tiga anak menyiapkan pojok baca. Adi menata buku dirak, sasa meletakkan kapat. Luki memasang gambar di dinding. Setelah itu, anak yang menata buku diminta mematikan lampu sebelum mereka keluar.",
+      "similarity": 0.9153,
+      "changes": [
+        {
+          "source": "di rak",
+          "recognized": "dirak"
+        },
+        {
+          "source": "karpet",
+          "recognized": "kapat"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 4,
+      "story": "“Kamu boleh memakai sepedaku setelah aku pulang dari pasar,” kata Tami kepada Dito. Dito menunggu di rumah Tami. Sekembalinya dari pasar, Tami menyerahkan sepeda itu kepada Dito, yang kemudian memakainya berkeliling halaman.",
+      "transcript": "\"Kamu boleh memakai sepedaku setelah aku pulang dari pasar, kata Tami kepada Dito. Dito menunggu di rumah Tami. Sekembalinya dari pasar, Tami menyerahkan sepeda itu kepada Dito yang kemudian memakainya berkeliling halaman.\"",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "sulit",
+      "number": 5,
+      "story": "Mila menyembunyikan kartu ulang tahun untuk ayah Riko di dalam buku. Riko melihatnya dan bertanya apa isi kartu itu, tetapi Mila belum mau menjawab. Malam harinya, kartu tersebut diserahkan kepada penerimanya. Ayah Riko bernama Pak Danu.",
+      "transcript": "Mila menyembunyikan kartu ulang tahun untuk ayah Rico di dalam buku. Rico melihatnya dan bertanya apa isi kartu itu, tetapi Mila belum mau menjawab. Malam harinya, kartu tersebut diserahkan kepada penerimannya. Ayah Rico bernama Pak Danu.",
+      "similarity": 0.8889,
+      "changes": [
+        {
+          "source": "riko",
+          "recognized": "rico"
+        },
+        {
+          "source": "riko",
+          "recognized": "rico"
+        },
+        {
+          "source": "penerimanya",
+          "recognized": "penerimannya"
+        },
+        {
+          "source": "riko",
+          "recognized": "rico"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 6,
+      "story": "Seekor tupai, kelinci, dan kura-kura mengumpulkan buah. Tupai menemukan apel, kelinci menemukan pir, dan kura-kura menemukan jambu. Kelinci menukar pirnya dengan jambu milik kura-kura. Setelah pertukaran itu, tupai tetap membawa buah yang ditemukannya.",
+      "transcript": "Seekor tupai kelinci dan kurakura mengumpulkan buah. Tupai menemukan apel, kelinci menemukan pier dan kurakura menemukan jambu. Kelinci menukar piernya dengan jambu milik kurakura. Setelah pertukaran itu, tupai tetap membawa buah yang ditemukannya.",
+      "similarity": 0.8116,
+      "changes": [
+        {
+          "source": "kura kura",
+          "recognized": "kurakura"
+        },
+        {
+          "source": "pir",
+          "recognized": "pier"
+        },
+        {
+          "source": "kura kura",
+          "recognized": "kurakura"
+        },
+        {
+          "source": "pirnya",
+          "recognized": "piernya"
+        },
+        {
+          "source": "kura kura",
+          "recognized": "kurakura"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 7,
+      "story": "Sari meminta Wawan memanggil petugas karena keran terus menetes. Wawan menemui Pak Hasan dan menyampaikan permintaan itu. Pak Hasan datang, lalu meminta Sari menunjukkan keran yang dimaksud.",
+      "transcript": "Sarim meminta wawan memanggil petugas karena keran terus menetes. Wawan menemui pahasan dan menyampaikan permintaan itu. Pahasan datang, lalu meminta Sarim menunjukkan keran yang dimaksud.",
+      "similarity": 0.8077,
+      "changes": [
+        {
+          "source": "sari",
+          "recognized": "sarim"
+        },
+        {
+          "source": "pak hasan",
+          "recognized": "pahasan"
+        },
+        {
+          "source": "pak hasan",
+          "recognized": "pahasan"
+        },
+        {
+          "source": "sari",
+          "recognized": "sarim"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 8,
+      "story": "Buku gambar milik Bima tertukar dengan buku gambar milik Andin. Andin membuka buku yang ia pegang dan melihat nama Bima di halaman pertama. Ia mengembalikannya kepada Bima. Bima kemudian menyerahkan buku yang dipegangnya kepada Andin.",
+      "transcript": "Buku Gambar Milik Bima Tertukar dengan Buku Gambar Milik Andin. Andin membuka buku yang ia pegang dan melihat nama Bima di halaman pertama. Ia mengbalikannya kepada Bima. Bima kemudian menyerahkan buku yang dipegangnya kepada Andin.",
+      "similarity": 0.9714,
+      "changes": [
+        {
+          "source": "mengembalikannya",
+          "recognized": "mengbalikannya"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 9,
+      "story": "Ketika lampu kelas belum menyala, Dara membuka tirai. Cahaya masuk, tetapi bagian belakang kelas masih gelap. Guru meminta anak yang duduk di dekat sakelar menyalakan lampu. Yang duduk di dekat sakelar adalah Fajar, sedangkan Rini duduk di dekat pintu.",
+      "transcript": "Ketika lampu kelas belum menyala, darah membuka tirai. Cahaya masuk, tetapi bagian belakang kelas masih gelap. Guru meminta anak yang duduk di dekat saklar menyalakan lampu. Yang duduk di dekat saklar adalah fajar, sedangkan rini duduk di dekat pintu.",
+      "similarity": 0.9231,
+      "changes": [
+        {
+          "source": "dara",
+          "recognized": "darah"
+        },
+        {
+          "source": "sakelar",
+          "recognized": "saklar"
+        },
+        {
+          "source": "sakelar",
+          "recognized": "saklar"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 10,
+      "story": "“Aku meminjamkan guntingku kepada kakakmu,” kata Nisa kepada Rudi. Kakak Rudi bernama Sela. Setelah selesai, Sela mengembalikan gunting itu langsung kepada pemiliknya.",
+      "transcript": "\"Aku meminjamkan Guntingku kepada kakakmu Katanisa kepada Rudi. Kakak Rudi bernama Selah. Setelah selesai, Selah mengembalikan Gunti itu langsung kepada pemiliknya.\"",
+      "similarity": 0.7907,
+      "changes": [
+        {
+          "source": "kata nisa",
+          "recognized": "katanisa"
+        },
+        {
+          "source": "sela",
+          "recognized": "selah"
+        },
+        {
+          "source": "sela",
+          "recognized": "selah"
+        },
+        {
+          "source": "gunting",
+          "recognized": "gunti"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 11,
+      "story": "Di toko mainan, Farah melihat layang-layang merah. “Yang biru milikku sudah putus,” katanya kepada Ayah. Ayah membeli layang-layang merah itu untuk Farah. Sampai mereka pulang, Farah tidak membeli layang-layang lain.",
+      "transcript": "Di toko mainan Farah melihat layang-layang merah yang biru miliku sudah putus katanya kepada Ayah, Ayah membeli layang-layang merah itu untuk Farah. Sampai mereka pulang, Farah tidak membeli layang-layang lain.",
+      "similarity": 0.9697,
+      "changes": [
+        {
+          "source": "milikku",
+          "recognized": "miliku"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 12,
+      "story": "Deni membuat cap daun bersama Siska. Deni menyiapkan cat, sedangkan Siska memilih daun. Saat kertas mereka habis, Siska meminjam beberapa lembar kertas milik Roni. Setelah selesai, Deni membantu Siska mengembalikan sisa kertas kepada pemiliknya.",
+      "transcript": "Deni membuat cap daun bersama Siska. Deni menyiapkan cat sedangkan Siska memilih daun. Saat kertas mereka habis, Siska meminjam beberapa lembar kertas milik Roni. Setelah selesai, Deni membantu Siska mengambalikan sisa kertas kepada pemiliknya.",
+      "similarity": 0.9706,
+      "changes": [
+        {
+          "source": "mengembalikan",
+          "recognized": "mengambalikan"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 13,
+      "story": "Rina dan Dafa mencari sapu. Ibu berkata, “Sapu yang kuletakkan di belakang pintu sudah dipakai Kak Niko. Cobalah cari sapu lain di teras.” Dafa pergi ke teras dan menemukannya. Rina menunggu di dapur.",
+      "transcript": "Hina dan Dafa mencari sapu. Ibu berkata, \"Sapu yang kuletakan di belakang pintu sudah dipakai Kak Niko. Cobalah cari sapu lain diteras.\" Dafa pergi keteras dan menemukannya. Hina menunggu di dapur.",
+      "similarity": 0.8125,
+      "changes": [
+        {
+          "source": "rina",
+          "recognized": "hina"
+        },
+        {
+          "source": "kuletakkan",
+          "recognized": "kuletakan"
+        },
+        {
+          "source": "di teras",
+          "recognized": "diteras"
+        },
+        {
+          "source": "ke teras",
+          "recognized": "keteras"
+        },
+        {
+          "source": "rina",
+          "recognized": "hina"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 14,
+      "story": "“Ini bonekamu, bukan bonekaku,” kata Wina kepada Nala sambil mengangkat boneka kelinci. Nala mengangguk lalu mengambil boneka itu. Wina masih memegang boneka beruang miliknya sendiri.",
+      "transcript": "\"Ini bonekamu bukan bonekaku\" kata Wina kepada Nala sambil mengangkat boneka klinci. Nala mengangguk lalu mengambil boneka itu. Wina masih memanggang boneka beruang miliknya sendiri.",
+      "similarity": 0.92,
+      "changes": [
+        {
+          "source": "kelinci",
+          "recognized": "klinci"
+        },
+        {
+          "source": "memegang",
+          "recognized": "memanggang"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 15,
+      "story": "Pak Arif meminta murid yang membawa kain lap menghapus papan. Dini membawa penghapus, Seno membawa kain lap, dan Bela membawa kapur. Seno kemudian meletakkan kain lapnya di meja.",
+      "transcript": "Pak Arif meminta murid yang membawa kain lap menghapus papan. Dimim membawa penghapus. Senol membawa kain lap dan Belam membawa kapur. Senol kemudian meletakkan kain lapnya di meja.",
+      "similarity": 0.8571,
+      "changes": [
+        {
+          "source": "dini",
+          "recognized": "dimim"
+        },
+        {
+          "source": "seno",
+          "recognized": "senol"
+        },
+        {
+          "source": "bela",
+          "recognized": "belam"
+        },
+        {
+          "source": "seno",
+          "recognized": "senol"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 16,
+      "story": "Cici meninggalkan topi di bangku. Rino melihatnya dan memberi tahu Lusi. Lusi membawa topi itu ke meja guru. Ketika Cici bertanya, Rino menjelaskan bahwa topinya sudah dibawa Lusi ke meja guru.",
+      "transcript": "Cici meninggalkan topi di banku. Rino melihatnya dan memberitahu Lucy. Lucy membawa topi itu ke meja guru. Ketika Cici bertanya, Rino menjelaskan bahwa topinya sudah dibawa Lucy ke meja guru.",
+      "similarity": 0.8197,
+      "changes": [
+        {
+          "source": "bangku",
+          "recognized": "banku"
+        },
+        {
+          "source": "memberi tahu lusi lusi",
+          "recognized": "memberitahu lucy lucy"
+        },
+        {
+          "source": "lusi",
+          "recognized": "lucy"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 17,
+      "story": "“Aku akan mengajakmu ke perpustakaan setelah Dira selesai latihan,” kata Ibu kepada Kinan. Dira sedang latihan menari, sedangkan Kinan menunggu sambil membaca. Setelah latihan berakhir, mereka bertiga pergi ke perpustakaan.",
+      "transcript": "\"Aku akan mengajakmu ke perpustakaan setelah dirah selesai latihan kata ibu kepada kinan. Dirah sedang latihan menari, sedangkan kinan menunggu sambil membaca. Setelah latihan berakhir, mereka bertiga pergi ke perpustakaan.\"",
+      "similarity": 0.9333,
+      "changes": [
+        {
+          "source": "dira",
+          "recognized": "dirah"
+        },
+        {
+          "source": "dira",
+          "recognized": "dirah"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 18,
+      "story": "Bimo dan Sinta membuat jus buah. Bimo membawa mangga, sedangkan Sinta membawa jeruk. Sinta menyerahkan jeruk itu kepada Bimo. Bimo mencuci kedua buah tersebut sebelum jus dibuat.",
+      "transcript": "Bimo dan Sinta membuat jus buah. Bimo membawa mangga sedangkan Sinta membawa jeruk. Sinta menyerahkan jeruk itu kepada Bimo. Bimo mencuci kedua buah tersebut sebelum jus dibuat.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "sulit",
+      "number": 19,
+      "story": "“Besok aku akan menunggumu di rumah Riko,” kata Nala kepada Jihan. Keesokan harinya Jihan berangkat ke rumah Riko. Nala sudah berada di sana. Riko membukakan pintu untuk Jihan.",
+      "transcript": "Besok aku akan menunggumu di rumah Rico, kata Nala kepada Jihun. Kesokan harinya Jihun berangkat ke rumah Rico. Nala sudah berada di sana. Rico membukakan pintu untuk Jihun.",
+      "similarity": 0.75,
+      "changes": [
+        {
+          "source": "riko",
+          "recognized": "rico"
+        },
+        {
+          "source": "jihan keesokan",
+          "recognized": "jihun kesokan"
+        },
+        {
+          "source": "jihan",
+          "recognized": "jihun"
+        },
+        {
+          "source": "riko",
+          "recognized": "rico"
+        },
+        {
+          "source": "riko",
+          "recognized": "rico"
+        },
+        {
+          "source": "jihan",
+          "recognized": "jihun"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 20,
+      "story": "Udin membawa seutas pita untuk membungkus hadiah. Nuri menerima pita itu darinya dan mengikatkannya pada kotak. Fina kemudian membawa kotak yang sudah berpita kepada guru.",
+      "transcript": "Kudin membawa seutas pita untuk membungkus hadiah. Nurin menerima pita itu darinya dan mengikatkannya pada kotak. Fina kemudian membawa kotak yang sudah berpita kepada guru.",
+      "similarity": 0.92,
+      "changes": [
+        {
+          "source": "udin",
+          "recognized": "kudin"
+        },
+        {
+          "source": "nuri",
+          "recognized": "nurin"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 21,
+      "story": "Dua botol hampir sama. Botol berstiker bintang milik Adit, sedangkan botol tanpa stiker milik Mira. Pada istirahat pertama Adit meminjamkan botolnya kepada Mira karena botol Mira tertinggal di kelas. Setelah minum, Mira mengembalikan botol berstiker itu kepada pemiliknya.",
+      "transcript": "2 botol hampir sama, botol berstiker bintang milik adit sedangkan botol tanpa stiker milik mira. Pada istirahat pertama adit meminjamkan botolnya kepada mira karena botol mira tertinggal dikelas. Setelah minum, mira mengembalikan botol berstiker itu kepada pemiliknya.",
+      "similarity": 0.9459,
+      "changes": [
+        {
+          "source": "dua",
+          "recognized": ""
+        },
+        {
+          "source": "di kelas",
+          "recognized": "dikelas"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 22,
+      "story": "“Aku ingin menunjukkan gambar ini kepada Nenek,” kata Arga. “Aku bisa mengantarmu setelah Ayah pulang,” jawab Kak Rani. Sambil menunggu Ayah, Rani menyiapkan tasnya. Ayah pulang sebelum sore, lalu Rani mengantar Arga ke rumah Nenek.",
+      "transcript": "\"Aku ingin menunjukkan gambar ini kepada nenek kata Arga. Aku bisa mengantarmu setelah ayah pulang, jawabkan Rani. Sambil menunggu ayah, Rani menyiapkan tasnya. Ayah pulang sebelum sore, lalu Rani mengantar Arga ke rumah nenek.\"",
+      "similarity": 0.9565,
+      "changes": [
+        {
+          "source": "jawab kak",
+          "recognized": "jawabkan"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 23,
+      "story": "Di dekat kolam, seekor bebek melihat topi di rerumputan. Ia memberi tahu kambing, yang kemudian membawa topi itu kepada kelinci. “Terima kasih, topiku tadi tertiup angin,” kata kelinci.",
+      "transcript": "Didekat kolam, seekor bebek melihat topi di rumputan. Ia memberitahu Kambing yang kemudian membawa topi itu kepada kelinci. Terima kasih, topiku tadi tertiup angin kata kelinci.",
+      "similarity": 0.8519,
+      "changes": [
+        {
+          "source": "di dekat",
+          "recognized": "didekat"
+        },
+        {
+          "source": "rerumputan",
+          "recognized": "rumputan"
+        },
+        {
+          "source": "memberi tahu",
+          "recognized": "memberitahu"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 24,
+      "story": "Tiga anak menggambar bersama. Rina memakai pensil, Wira memakai krayon, dan Sasa memakai cat air. Ketika mereka selesai, kuas cat air sudah dicuci dan diletakkan di rak.",
+      "transcript": "Tiga anak menggambar bersama. Rina memakai pensil, Wiram memakai krayon, dan Sasa memakai cat air. Ketika mereka selesai, kuas cat air sudah dicuci dan diletakkan di rak.",
+      "similarity": 0.963,
+      "changes": [
+        {
+          "source": "wira",
+          "recognized": "wiram"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 25,
+      "story": "Kiki bertanya kepada Tono, “Apakah Rara sudah menerima bukumu?” Tono menjawab bahwa Rara sudah meminjamnya kemarin. Hari ini Rara mengembalikan buku itu kepada Tono.",
+      "transcript": "Kiki bertanya kepada Tonno apakah Rara sudah menerima bukumu? Tonno menjawab bahwa Rara sudah meminjamnya kemarin. Hari ini Rara mengembalikan buku itu kepada Tonno.",
+      "similarity": 0.875,
+      "changes": [
+        {
+          "source": "tono",
+          "recognized": "tonno"
+        },
+        {
+          "source": "tono",
+          "recognized": "tonno"
+        },
+        {
+          "source": "tono",
+          "recognized": "tonno"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 26,
+      "story": "Rudi mencari kartunya di kelas. Mira berkata bahwa kartu itu sempat dilihat Beni di bawah kursi. Beni menyerahkan kartu tersebut kepada Bu Nita agar tidak hilang. Ketika Rudi bertanya, Bu Nita menyerahkan kartu itu kepadanya.",
+      "transcript": "Hudi mencari kartunya dikelas. Mira berkata bahwa kartu itu sempat dilihat ben'I di bawah kusi. Ben'I menyerahkan kartu tersebut kepada bunita agar tidak hilang. Ketika Hudi bertanya, \"Bunita menyerahkan kartu itu kepadanya.\"",
+      "similarity": 0.6957,
+      "changes": [
+        {
+          "source": "rudi",
+          "recognized": "hudi"
+        },
+        {
+          "source": "di kelas",
+          "recognized": "dikelas"
+        },
+        {
+          "source": "beni",
+          "recognized": "ben i"
+        },
+        {
+          "source": "kursi beni",
+          "recognized": "kusi ben i"
+        },
+        {
+          "source": "bu nita",
+          "recognized": "bunita"
+        },
+        {
+          "source": "rudi",
+          "recognized": "hudi"
+        },
+        {
+          "source": "bu nita",
+          "recognized": "bunita"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 27,
+      "story": "Di dapur, Nisa dan Riko menyiapkan bekal. Nisa mencuci tomat; Riko memotong roti. Setelah itu, Ibu memasukkan tomat dan roti ke kotak bekal. Kotak itu lalu dibawa Nisa ke sekolah.",
+      "transcript": "Di dapur, Nisa dan Rico menyiapkan bekal. Nisa mencucit tomat Rico memotong roti. Setelah itu, Ibu memasukkan tomat dan roti ke kotak bekal. Kotak itu lalu dibawa Nisa ke sekolah.",
+      "similarity": 0.9,
+      "changes": [
+        {
+          "source": "riko",
+          "recognized": "rico"
+        },
+        {
+          "source": "mencuci",
+          "recognized": "mencucit"
+        },
+        {
+          "source": "riko",
+          "recognized": "rico"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 28,
+      "story": "Maya mengatakan kepada Sari bahwa ia meminjam buku cerita milik Danu. Sari bertanya kapan buku itu akan dikembalikan. “Besok aku menyerahkannya kepada Danu,” jawab Maya.",
+      "transcript": "Maya mengatakan kepada Sarip bahwa ia meminjam buku cerita milik Danu. Sarip bertanya kapan buku itu akan dikembalikan. Besok aku menyerakannya kepada Danu, jawab Maya.",
+      "similarity": 0.88,
+      "changes": [
+        {
+          "source": "sari",
+          "recognized": "sarip"
+        },
+        {
+          "source": "sari",
+          "recognized": "sarip"
+        },
+        {
+          "source": "menyerahkannya",
+          "recognized": "menyerakannya"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 29,
+      "story": "Pagi hari Awan menaruh botol di tas. Botol milik Sinta tertinggal di meja. Ketika keluar kelas, Sinta membawa botol di meja itu ke halaman. Setelah istirahat, Awan mengeluarkan botolnya dari tas untuk minum.",
+      "transcript": "Pagi hari awan menaruh botol di tas. Botol milik sinta tertinggal di meja. Ketika keluar kelas, sinta membawa botol di meja itu ke halaman. Setelah istirahat, awan mengawarkan botolnya dari tas untuk minum.",
+      "similarity": 0.9697,
+      "changes": [
+        {
+          "source": "mengeluarkan",
+          "recognized": "mengawarkan"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 30,
+      "story": "Lala berkata kepada Dito, “Aku sudah bertanya kepada Nenek tentang resep ini.” Dito lalu menulis resep yang Lala sampaikan. Sore harinya mereka memasak hidangan itu bersama Nenek.",
+      "transcript": "Lala berkata kepada Dito, \"Aku sudah bertanya kepada nenek tentang resep ini.\" Dito lalu menulis resep yang Lala sampaikan, \"Sore, harinya mereka memasak hidangan itu bersama nenek.\"",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "level": "sulit",
+      "number": 31,
+      "story": "Pak Budi meminta anak yang menemukan kunci memanggilnya. Kinan menemukan kunci di taman dan memberikannya kepada Rafi untuk dijaga. Kemudian Kinan pergi memanggil Pak Budi, sementara Rafi menunggu di taman dengan kunci itu.",
+      "transcript": "Pak Budi meminta anak yang menemukan kunci memanggilnya. Kinan menemukan kunci ditaman dan memberikannya kepada Rafi untuk dijaga. Kemudian kinan pergi memanggil Pak Budi sementara Rafi menunggu ditaman dengan kunci itu.",
+      "similarity": 0.9062,
+      "changes": [
+        {
+          "source": "di taman",
+          "recognized": "ditaman"
+        },
+        {
+          "source": "di taman",
+          "recognized": "ditaman"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 32,
+      "story": "“Aku mengembalikan bukumu kepada kakakmu kemarin,” kata Maya kepada Tia. Kakak Tia bernama Danu. Hari ini Danu menyerahkan buku itu kepada pemiliknya.",
+      "transcript": "Aku mengambalikan bukumu kepada kakakmu kemarin kata maya kepada Tia, kakak Tia bernama Danu. Hari ini Danu menyerahkan buku itu kepada pemiliknya.",
+      "similarity": 0.9545,
+      "changes": [
+        {
+          "source": "mengembalikan",
+          "recognized": "mengambalikan"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 33,
+      "story": "Ada tiga kotak. Rina menaruh pita pada kotak biru, Seno menulis nama pada kotak merah, dan Vina menggambar bintang pada kotak kuning. Setelah itu, Seno membawa kotak yang bergambar bintang ke meja.",
+      "transcript": "Ada 3 kota. Vina menaruh pita pada kotak biru. Senol menulis nama pada kotak merah dan Vina menggambar bintang pada kotak kuning. Setelah itu Senol membawa kotak yang bergambar bintang ke meja.",
+      "similarity": 0.8571,
+      "changes": [
+        {
+          "source": "tiga kotak rina",
+          "recognized": "kota vina"
+        },
+        {
+          "source": "seno",
+          "recognized": "senol"
+        },
+        {
+          "source": "seno",
+          "recognized": "senol"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 34,
+      "story": "Seekor semut meninggalkan remahnya di atas batu. Kupu-kupu melihat remah itu, tetapi tidak memindahkannya. Ketika semut kembali, remah sudah ada di dekat sarang.",
+      "transcript": "Seekor semut meninggalkan damahnya di atas batu. Kupu-kupu melihat remah itu, tetapi tidak memindahkannya. Ketika semut kembali, damah sudah ada di dekat sarang.",
+      "similarity": 0.9167,
+      "changes": [
+        {
+          "source": "remahnya",
+          "recognized": "damahnya"
+        },
+        {
+          "source": "remah",
+          "recognized": "damah"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 35,
+      "story": "“Bolehkah Nuri meminjam bukuku sampai Jumat?” tanya Arum kepada Ibu. Ibu mengangguk. Nuri membaca buku itu pada Kamis dan mengembalikannya kepada Arum pada Jumat pagi.",
+      "transcript": "Bolehkah Nuri meminjam buku-kuku sampai jumat tanya Arum kepada Ibu? Ibu menganggut. Nuri membaca buku itu pada kamis dan mengbalikannya kepada Arum pada jumat pagi.",
+      "similarity": 0.8627,
+      "changes": [
+        {
+          "source": "bukuku",
+          "recognized": "buku kuku"
+        },
+        {
+          "source": "mengangguk",
+          "recognized": "menganggut"
+        },
+        {
+          "source": "mengembalikannya",
+          "recognized": "mengbalikannya"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 36,
+      "story": "Rini meminjam buku tentang kereta milik Tono. Sementara itu, Tono meminjam buku tentang kapal milik Rini. Esok harinya mereka saling mengembalikan kedua buku kepada pemilik masing-masing.",
+      "transcript": "Vinny meminjam buku tentang kereta milik Tonu. Sementara itu, Tonu meminjam buku tentang kapal milik Rinny. Esok harinya, mereka saling mengembalikan kedua buku kepada pemilik masing-masing.",
+      "similarity": 0.8519,
+      "changes": [
+        {
+          "source": "rini",
+          "recognized": "vinny"
+        },
+        {
+          "source": "tono",
+          "recognized": "tonu"
+        },
+        {
+          "source": "tono",
+          "recognized": "tonu"
+        },
+        {
+          "source": "rini",
+          "recognized": "rinny"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 37,
+      "story": "Sela meminta Jodi memberi tahu Rika bahwa kegiatan menggambar akan dimulai. Jodi menemui Rika di ruang musik dan menyampaikan pesan tersebut. Rika kemudian mengajak Lala menuju ruang gambar.",
+      "transcript": "Selam meminta Jodi memberitahu Rika bahwa kegiatan menggambar akan dimulai. Jodi menemui Rika di ruang musik dan menyampaikan pesan tersebut. Rika kemudian mengajak Lala menuju ruang gambar.",
+      "similarity": 0.9091,
+      "changes": [
+        {
+          "source": "sela",
+          "recognized": "selam"
+        },
+        {
+          "source": "memberi tahu",
+          "recognized": "memberitahu"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 38,
+      "story": "Di meja ada tiga buah topi. Topi merah milik Dini, topi biru milik Arum, dan topi hijau milik Bima. Karena hujan, Arum meminjam topi merah dari Dini; Bima tetap memakai topi miliknya sendiri.",
+      "transcript": "Di meja ada 3 buah topi, topi merah milik dini, topi biru milik arung, dan topi hijau milik bima. Karena hujan, arung meminjam topi merah dari dini, bima tetap memakai topi miliknya sendiri.",
+      "similarity": 0.9231,
+      "changes": [
+        {
+          "source": "tiga",
+          "recognized": ""
+        },
+        {
+          "source": "arum",
+          "recognized": "arung"
+        },
+        {
+          "source": "arum",
+          "recognized": "arung"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 39,
+      "story": "Ratna membuat undangan untuk Kakek. Adiknya, Ari, membuat kartu untuk Nenek. Ibu menuliskan alamat pada kedua amplop. Ayah membawa amplop undangan Kakek ke kantor pos, sedangkan Ibu membawa kartu untuk Nenek saat berkunjung.",
+      "transcript": "Ratna membuat undangan untuk kakek. Adiknya hari membuat kartu untuk nenek. Ibu menuliskan alamat pada kedua amplok. Ayah membawa amplok undangan kakek ke kantor pos sedangkan ibu membawa kartu untuk nenek saat berkunjung.",
+      "similarity": 0.9091,
+      "changes": [
+        {
+          "source": "ari",
+          "recognized": "hari"
+        },
+        {
+          "source": "amplop",
+          "recognized": "amplok"
+        },
+        {
+          "source": "amplop",
+          "recognized": "amplok"
+        }
+      ]
+    },
+    {
+      "level": "sulit",
+      "number": 40,
+      "story": "Sebuah kelas menyiapkan pertunjukan. Ani memilih cerita, Beni membuat gambar panggung, dan Caca menyiapkan musik. Guru meminta pemilih cerita dan pembuat gambar panggung bekerja bersama untuk menata panggung.",
+      "transcript": "Sebuah kelas menyiapkan pertunjukan. Ani memilih cerita, beni membuat gambar panggung, dan caca menyiapkan musik. Guru meminta pemilih cerita dan pembuat gambar panggung bekerja bersama untuk menatap panggung.",
+      "similarity": 0.9643,
+      "changes": [
+        {
+          "source": "menata",
+          "recognized": "menatap"
+        }
+      ]
+    }
+  ]
+}

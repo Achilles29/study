@@ -1,0 +1,9 @@
+# Riset sebelum penulisan — Perangkat, program, dan data
+
+1. Kurikulum lokal kelas 2 dibaca sebelum menulis: pengayaan Fase A, semester 1 unit 1. Fokus perangkat fisik, instruksi program, isi data, dan ketergantungan tiga bagian. Pengayaan ini bukan Informatika wajib nasional kelas 2.
+2. [Teach Computing: IT around us, Year 2](https://teachcomputing.org/curriculum/key-stage-1/computing-systems-and-networks-it-around-us), halaman unit serta enam judul pelajaran dibaca: teknologi di rumah/sekolah/masyarakat, manfaat, dan penggunaan bertanggung jawab. Unduhan lesson terikat login tidak diklaim dibaca.
+3. [CS Unplugged: Kidbots](https://www.csunplugged.org/en/topics/kidbots/), bagian utama dan daftar kelompok usia dibaca: program berupa instruksi; merencanakan, menguji, memperbaiki, serta pembagian peran dapat diajarkan tanpa perangkat. Soal ditulis asli, tidak menyalin aktivitas atau contohnya.
+4. [Kemendikdasmen: FAQ Koding dan KA](https://kodingka.kemendikdasmen.go.id/soal-sering-ditanya/), pertanyaan pilihan/wajib dibaca. Status pilihan pada kelas 5–6 tidak diubah menjadi kewajiban kelas 2. Halaman juga memuat sejumlah jawaban historis pengembangan regulasi; tidak digunakan untuk menafsirkan hukum terbaru.
+5. CSTA 2026 halaman visi dan halaman penampil standar dibuka. Halaman kedua masih Loading standards; detail standar kelas 2 tidak diklaim terbaca. Acuan unit utama tetap kurikulum lokal dan sumber usia awal di atas.
+6. Kasus perangkat memakai fungsi yang disebutkan, bukan klaim seluruh model produk sama. Perangkat gabungan diurai menurut fungsi. Anak tidak diminta membongkar komponen, membuat akun, membeli perangkat, atau menyebarkan data pribadi.
+7. Kasus sulit memakai aturan kecil dan konkret: membedakan benda dari isi, melacak perubahan instruksi versus data, menguji kecukupan paket, dan menilai batas bukti. Tidak memakai spesifikasi komputer atau istilah pemrograman lanjut sebagai syarat kesulitan.

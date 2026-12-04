@@ -1,0 +1,11 @@
+# Riset pengujian dan debugging
+
+1. Acuan lokal: [kurikulum pengayaan kelas 3](../../../koding-dan-kecerdasan-artifisial-pradasar.md), materi 5 semester 2. Statusnya pengayaan lokal kelas 3, bukan klaim bahwa Koding dan KA adalah mata pelajaran wajib kelas 3.
+2. [CS Unplugged — Kidbots di rumah](https://www.csunplugged.org/en/at-home/kidbots/) dan [Rescue Mission](https://www.csunplugged.org/en/topics/kidbots/rescue-mission/) diperiksa untuk instruksi tepat, keadaan awal yang jelas, uji bertahap, dan perbaikan berdasarkan umpan balik. Beberapa rute dapat sama-sama benar jika memenuhi tujuan.
+3. [Scratch Foundation — Debugging](https://www.scratchfoundation.org/learn/learning-library/debugging) dan [panduan debugging resmi enam halaman](https://cms.scratchfoundation.org/assets/7ff137a6-71c6-4ef2-9cd4-a02034c731bf) dibaca untuk langkah kecil, pengamatan nilai, jeda sementara, urutan/pengulangan, penyimpanan versi, serta bantuan teman. Dokumen primer yang dibaca adalah panduan yang ditautkan pustaka saat riset, bukan menganggap alamat PDF lama masih identik.
+4. Riset dilakukan sebelum penyusunan; diakses 10 November 2026. Seluruh situasi, angka, opsi, pembahasan, serta denah disusun asli, tidak menyalin soal referensi.
+5. Pengujian tidak disederhanakan menjadi hasil akhir saja. Sebagian sasaran juga memuat urutan, posisi, arah hadap, jumlah tiap bagian, atau larangan melewati batas selama proses.
+6. Keberhasilan satu uji tidak menjamin seluruh masukan. Sebaliknya, bila model secara eksplisit hanya mempunyai beberapa pasangan keadaan dan semuanya diuji dengan keluaran lengkap, kesimpulan dibatasi model itu.
+7. Soal 79 sengaja memberi sasaran yang tidak dapat dipenuhi sekaligus dan meminta siswa mengenalinya; pertentangan dinyatakan sebagai bahan penalaran, bukan kesalahan naskah yang dibiarkan tanpa pembahasan.
+8. Kurasi mengganti 7 yang terlalu dekat dengan 33; memperjelas 14 dan 28; mengganti dua gagasan sulit yang hampir mengulang kasus lain; memperjelas kelompok pembacaan pada 71 dan izin perubahan susunan pada 92.
+9. Semua 40 soal sulit mempunyai model independen. Model pemeriksaan juga mencocokkan teks jawaban benar pada CSV setelah pengacakan opsi. Batasnya tetap model di stimulus; penilaian bahasa dan kecocokan jenjang memerlukan pembacaan manusia/pemeriksa silang.

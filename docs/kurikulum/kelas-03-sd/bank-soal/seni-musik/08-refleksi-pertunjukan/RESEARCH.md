@@ -1,0 +1,9 @@
+# Riset: Refleksi pertunjukan — kelas 3, semester 2
+
+1. Paket mengikuti materi kedelapan dalam [peta Seni Musik kelas 3](../../../seni-musik.md). Pembagian semester dan bab merupakan rancangan Project Pintar, bukan bab baku nasional.
+2. Dasar utamanya [Panduan Mata Pelajaran Seni Musik 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf), capaian Fase B halaman cetak 11–12 dan pemetaan Fase B. Umpan balik terhadap praktik musik disertai istilah musik menjadi dasar pembahasan nada, irama, tempo, dan hubungan kuat bunyi.
+3. Lingkup soal mencakup hasil bunyi, pengalaman pemain, minat/perasaan, tanggung jawab alat, umpan balik yang menghargai, dan rencana latihan. Aspek bunyi diperiksa dari data yang tersedia, sedangkan perasaan tetap sah dicatat sebagai pengalaman yang berbeda dari ukuran bunyi.
+4. Tantangan sulit menautkan beberapa catatan, memeriksa batas simpulan, menguraikan dua sasaran, menghitung kesempatan/perubahan sederhana, menyusun laporan, serta merancang uji atau prioritas dengan batas tertulis. Tidak memerlukan teori musik tingkat lanjut, persentase, atau istilah statistika formal.
+5. Angka hasil uji dan sasaran pendengar merupakan data kasus, bukan rubrik nasional. Perkiraan manfaat latihan juga disebut sebagai perkiraan hipotetis, bukan janji tentang hasil nyata semua pemain.
+6. Perbandingan sebelum-sesudah tidak otomatis menyatakan satu sebab tunggal bila beberapa hal berubah. Pernyataan selera beberapa penonton tidak diperluas menjadi pendapat seluruh penonton. Sumber yang didengar sendiri dibedakan dari laporan orang lain.
+7. Riset diperiksa 10 November 2026. Seluruh skenario dan soal ditulis sendiri; tidak ada kutipan lirik. Tidak memerlukan gambar atau rekaman luar, karena semua pengamatan yang diperlukan telah tersedia dalam teks.

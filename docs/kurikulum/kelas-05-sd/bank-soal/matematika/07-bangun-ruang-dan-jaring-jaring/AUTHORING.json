@@ -1,0 +1,2532 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Balok tersusun dari kubus satuan: 4 kubus sepanjangnya, 3 kubus selebarnya, dan 2 lapisan ke atas. Berapa kubus satuan seluruhnya?",
+    "answer": "24 kubus",
+    "wrong": [
+      "36 kubus",
+      "12 kubus",
+      "25 kubus"
+    ],
+    "explanation": "Setiap lapisan berisi 4 × 3 = 12 kubus. Ada 2 lapisan, jadi total 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus satuan",
+      "proof": {
+        "expression": "4*3*2",
+        "expected": "24",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kubus besar memiliki 3 kubus satuan pada setiap rusuk. Berapa kubus satuan yang menyusunnya?",
+    "answer": "27 kubus",
+    "wrong": [
+      "36 kubus",
+      "18 kubus",
+      "30 kubus"
+    ],
+    "explanation": "Ada 3 lapisan dan tiap lapisan 3 × 3 kubus. Total 3 × 3 × 3 = 27.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus berlapis",
+      "proof": {
+        "expression": "3**3",
+        "expected": "27",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak penuh berisi 60 kubus satuan. Alasnya memuat 5 baris, masing-masing 3 kubus. Ada berapa lapisan kubus di dalam kotak?",
+    "answer": "4 lapisan",
+    "wrong": [
+      "5 lapisan",
+      "6 lapisan",
+      "3 lapisan"
+    ],
+    "explanation": "Isi satu lapisan 5 × 3 = 15 kubus. Banyak lapisan 60 ÷ 15 = 4.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tinggi tumpukan",
+      "proof": {
+        "expression": "60//(5*3)",
+        "expected": "4",
+        "unit": " lapisan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kerangka balok berukuran panjang 6 cm, lebar 4 cm, dan tinggi 3 cm. Berapa jumlah panjang seluruh 12 rusuknya?",
+    "answer": "52 cm",
+    "wrong": [
+      "56 cm",
+      "48 cm",
+      "60 cm"
+    ],
+    "explanation": "Ada empat rusuk untuk setiap ukuran. Jumlah panjangnya 4 × (6 + 4 + 3) = 52 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kerangka balok",
+      "proof": {
+        "expression": "4*(6+4+3)",
+        "expected": "52",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kubus kertas dengan rusuk 4 cm memiliki enam sisi. Jika seluruh sisinya dibentangkan tanpa tumpang tindih, berapa jumlah luasnya?",
+    "answer": "96 cm²",
+    "wrong": [
+      "112 cm²",
+      "80 cm²",
+      "100 cm²"
+    ],
+    "explanation": "Tiap sisi berupa persegi seluas 16 cm². Enam sisi luasnya 6 × 16 = 96 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "luas enam sisi",
+      "proof": {
+        "expression": "6*4**2",
+        "expected": "96",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Susunan balok penuh memiliki alas 4 kubus × 2 kubus dan tinggi 3 kubus. Dilihat tepat dari atas, berapa persegi satuan yang tampak?",
+    "answer": "8 persegi",
+    "wrong": [
+      "11 persegi",
+      "7 persegi",
+      "12 persegi"
+    ],
+    "explanation": "Tampak atas menunjukkan alas sepanjang 4 dan selebar 2. Tinggi tidak menambah banyak persegi pada tampak atas; jumlahnya 8.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tampak atas",
+      "proof": {
+        "expression": "4*2",
+        "expected": "8",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Balok tersusun dari kubus satuan: 5 kubus sepanjangnya, 4 kubus selebarnya, dan 3 lapisan ke atas. Berapa kubus satuan seluruhnya?",
+    "answer": "60 kubus",
+    "wrong": [
+      "80 kubus",
+      "40 kubus",
+      "61 kubus"
+    ],
+    "explanation": "Setiap lapisan berisi 5 × 4 = 20 kubus. Ada 3 lapisan, jadi total 60.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus satuan",
+      "proof": {
+        "expression": "5*4*3",
+        "expected": "60",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kubus besar memiliki 4 kubus satuan pada setiap rusuk. Berapa kubus satuan yang menyusunnya?",
+    "answer": "64 kubus",
+    "wrong": [
+      "80 kubus",
+      "48 kubus",
+      "68 kubus"
+    ],
+    "explanation": "Ada 4 lapisan dan tiap lapisan 4 × 4 kubus. Total 4 × 4 × 4 = 64.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus berlapis",
+      "proof": {
+        "expression": "4**3",
+        "expected": "64",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak penuh berisi 90 kubus satuan. Alasnya memuat 6 baris, masing-masing 3 kubus. Ada berapa lapisan kubus di dalam kotak?",
+    "answer": "5 lapisan",
+    "wrong": [
+      "6 lapisan",
+      "7 lapisan",
+      "4 lapisan"
+    ],
+    "explanation": "Isi satu lapisan 6 × 3 = 18 kubus. Banyak lapisan 90 ÷ 18 = 5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tinggi tumpukan",
+      "proof": {
+        "expression": "90//(6*3)",
+        "expected": "5",
+        "unit": " lapisan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kerangka balok berukuran panjang 7 cm, lebar 4 cm, dan tinggi 3 cm. Berapa jumlah panjang seluruh 12 rusuknya?",
+    "answer": "56 cm",
+    "wrong": [
+      "60 cm",
+      "52 cm",
+      "64 cm"
+    ],
+    "explanation": "Ada empat rusuk untuk setiap ukuran. Jumlah panjangnya 4 × (7 + 4 + 3) = 56 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kerangka balok",
+      "proof": {
+        "expression": "4*(7+4+3)",
+        "expected": "56",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kubus kertas dengan rusuk 5 cm memiliki enam sisi. Jika seluruh sisinya dibentangkan tanpa tumpang tindih, berapa jumlah luasnya?",
+    "answer": "150 cm²",
+    "wrong": [
+      "175 cm²",
+      "125 cm²",
+      "155 cm²"
+    ],
+    "explanation": "Tiap sisi berupa persegi seluas 25 cm². Enam sisi luasnya 6 × 25 = 150 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "luas enam sisi",
+      "proof": {
+        "expression": "6*5**2",
+        "expected": "150",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Susunan balok penuh memiliki alas 5 kubus × 3 kubus dan tinggi 3 kubus. Dilihat tepat dari atas, berapa persegi satuan yang tampak?",
+    "answer": "15 persegi",
+    "wrong": [
+      "18 persegi",
+      "14 persegi",
+      "20 persegi"
+    ],
+    "explanation": "Tampak atas menunjukkan alas sepanjang 5 dan selebar 3. Tinggi tidak menambah banyak persegi pada tampak atas; jumlahnya 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tampak atas",
+      "proof": {
+        "expression": "5*3",
+        "expected": "15",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Balok tersusun dari kubus satuan: 6 kubus sepanjangnya, 5 kubus selebarnya, dan 4 lapisan ke atas. Berapa kubus satuan seluruhnya?",
+    "answer": "120 kubus",
+    "wrong": [
+      "150 kubus",
+      "90 kubus",
+      "121 kubus"
+    ],
+    "explanation": "Setiap lapisan berisi 6 × 5 = 30 kubus. Ada 4 lapisan, jadi total 120.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus satuan",
+      "proof": {
+        "expression": "6*5*4",
+        "expected": "120",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kubus besar memiliki 5 kubus satuan pada setiap rusuk. Berapa kubus satuan yang menyusunnya?",
+    "answer": "125 kubus",
+    "wrong": [
+      "150 kubus",
+      "100 kubus",
+      "130 kubus"
+    ],
+    "explanation": "Ada 5 lapisan dan tiap lapisan 5 × 5 kubus. Total 5 × 5 × 5 = 125.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus berlapis",
+      "proof": {
+        "expression": "5**3",
+        "expected": "125",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak penuh berisi 126 kubus satuan. Alasnya memuat 7 baris, masing-masing 3 kubus. Ada berapa lapisan kubus di dalam kotak?",
+    "answer": "6 lapisan",
+    "wrong": [
+      "7 lapisan",
+      "8 lapisan",
+      "5 lapisan"
+    ],
+    "explanation": "Isi satu lapisan 7 × 3 = 21 kubus. Banyak lapisan 126 ÷ 21 = 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tinggi tumpukan",
+      "proof": {
+        "expression": "126//(7*3)",
+        "expected": "6",
+        "unit": " lapisan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kerangka balok berukuran panjang 8 cm, lebar 4 cm, dan tinggi 3 cm. Berapa jumlah panjang seluruh 12 rusuknya?",
+    "answer": "60 cm",
+    "wrong": [
+      "64 cm",
+      "56 cm",
+      "68 cm"
+    ],
+    "explanation": "Ada empat rusuk untuk setiap ukuran. Jumlah panjangnya 4 × (8 + 4 + 3) = 60 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kerangka balok",
+      "proof": {
+        "expression": "4*(8+4+3)",
+        "expected": "60",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kubus kertas dengan rusuk 6 cm memiliki enam sisi. Jika seluruh sisinya dibentangkan tanpa tumpang tindih, berapa jumlah luasnya?",
+    "answer": "216 cm²",
+    "wrong": [
+      "252 cm²",
+      "180 cm²",
+      "222 cm²"
+    ],
+    "explanation": "Tiap sisi berupa persegi seluas 36 cm². Enam sisi luasnya 6 × 36 = 216 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "luas enam sisi",
+      "proof": {
+        "expression": "6*6**2",
+        "expected": "216",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Susunan balok penuh memiliki alas 6 kubus × 4 kubus dan tinggi 3 kubus. Dilihat tepat dari atas, berapa persegi satuan yang tampak?",
+    "answer": "24 persegi",
+    "wrong": [
+      "27 persegi",
+      "23 persegi",
+      "30 persegi"
+    ],
+    "explanation": "Tampak atas menunjukkan alas sepanjang 6 dan selebar 4. Tinggi tidak menambah banyak persegi pada tampak atas; jumlahnya 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tampak atas",
+      "proof": {
+        "expression": "6*4",
+        "expected": "24",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Balok tersusun dari kubus satuan: 7 kubus sepanjangnya, 6 kubus selebarnya, dan 5 lapisan ke atas. Berapa kubus satuan seluruhnya?",
+    "answer": "210 kubus",
+    "wrong": [
+      "252 kubus",
+      "168 kubus",
+      "211 kubus"
+    ],
+    "explanation": "Setiap lapisan berisi 7 × 6 = 42 kubus. Ada 5 lapisan, jadi total 210.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus satuan",
+      "proof": {
+        "expression": "7*6*5",
+        "expected": "210",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kubus besar memiliki 6 kubus satuan pada setiap rusuk. Berapa kubus satuan yang menyusunnya?",
+    "answer": "216 kubus",
+    "wrong": [
+      "252 kubus",
+      "180 kubus",
+      "222 kubus"
+    ],
+    "explanation": "Ada 6 lapisan dan tiap lapisan 6 × 6 kubus. Total 6 × 6 × 6 = 216.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus berlapis",
+      "proof": {
+        "expression": "6**3",
+        "expected": "216",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak penuh berisi 168 kubus satuan. Alasnya memuat 8 baris, masing-masing 3 kubus. Ada berapa lapisan kubus di dalam kotak?",
+    "answer": "7 lapisan",
+    "wrong": [
+      "8 lapisan",
+      "9 lapisan",
+      "6 lapisan"
+    ],
+    "explanation": "Isi satu lapisan 8 × 3 = 24 kubus. Banyak lapisan 168 ÷ 24 = 7.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tinggi tumpukan",
+      "proof": {
+        "expression": "168//(8*3)",
+        "expected": "7",
+        "unit": " lapisan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kerangka balok berukuran panjang 9 cm, lebar 4 cm, dan tinggi 3 cm. Berapa jumlah panjang seluruh 12 rusuknya?",
+    "answer": "64 cm",
+    "wrong": [
+      "68 cm",
+      "60 cm",
+      "72 cm"
+    ],
+    "explanation": "Ada empat rusuk untuk setiap ukuran. Jumlah panjangnya 4 × (9 + 4 + 3) = 64 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kerangka balok",
+      "proof": {
+        "expression": "4*(9+4+3)",
+        "expected": "64",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kubus kertas dengan rusuk 7 cm memiliki enam sisi. Jika seluruh sisinya dibentangkan tanpa tumpang tindih, berapa jumlah luasnya?",
+    "answer": "294 cm²",
+    "wrong": [
+      "343 cm²",
+      "245 cm²",
+      "301 cm²"
+    ],
+    "explanation": "Tiap sisi berupa persegi seluas 49 cm². Enam sisi luasnya 6 × 49 = 294 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "luas enam sisi",
+      "proof": {
+        "expression": "6*7**2",
+        "expected": "294",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Susunan balok penuh memiliki alas 7 kubus × 5 kubus dan tinggi 3 kubus. Dilihat tepat dari atas, berapa persegi satuan yang tampak?",
+    "answer": "35 persegi",
+    "wrong": [
+      "38 persegi",
+      "34 persegi",
+      "42 persegi"
+    ],
+    "explanation": "Tampak atas menunjukkan alas sepanjang 7 dan selebar 5. Tinggi tidak menambah banyak persegi pada tampak atas; jumlahnya 35.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tampak atas",
+      "proof": {
+        "expression": "7*5",
+        "expected": "35",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Balok tersusun dari kubus satuan: 8 kubus sepanjangnya, 7 kubus selebarnya, dan 6 lapisan ke atas. Berapa kubus satuan seluruhnya?",
+    "answer": "336 kubus",
+    "wrong": [
+      "392 kubus",
+      "280 kubus",
+      "337 kubus"
+    ],
+    "explanation": "Setiap lapisan berisi 8 × 7 = 56 kubus. Ada 6 lapisan, jadi total 336.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus satuan",
+      "proof": {
+        "expression": "8*7*6",
+        "expected": "336",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kubus besar memiliki 7 kubus satuan pada setiap rusuk. Berapa kubus satuan yang menyusunnya?",
+    "answer": "343 kubus",
+    "wrong": [
+      "392 kubus",
+      "294 kubus",
+      "350 kubus"
+    ],
+    "explanation": "Ada 7 lapisan dan tiap lapisan 7 × 7 kubus. Total 7 × 7 × 7 = 343.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus berlapis",
+      "proof": {
+        "expression": "7**3",
+        "expected": "343",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kotak penuh berisi 216 kubus satuan. Alasnya memuat 9 baris, masing-masing 3 kubus. Ada berapa lapisan kubus di dalam kotak?",
+    "answer": "8 lapisan",
+    "wrong": [
+      "9 lapisan",
+      "10 lapisan",
+      "7 lapisan"
+    ],
+    "explanation": "Isi satu lapisan 9 × 3 = 27 kubus. Banyak lapisan 216 ÷ 27 = 8.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tinggi tumpukan",
+      "proof": {
+        "expression": "216//(9*3)",
+        "expected": "8",
+        "unit": " lapisan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kerangka balok berukuran panjang 10 cm, lebar 4 cm, dan tinggi 3 cm. Berapa jumlah panjang seluruh 12 rusuknya?",
+    "answer": "68 cm",
+    "wrong": [
+      "72 cm",
+      "64 cm",
+      "76 cm"
+    ],
+    "explanation": "Ada empat rusuk untuk setiap ukuran. Jumlah panjangnya 4 × (10 + 4 + 3) = 68 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kerangka balok",
+      "proof": {
+        "expression": "4*(10+4+3)",
+        "expected": "68",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kubus kertas dengan rusuk 8 cm memiliki enam sisi. Jika seluruh sisinya dibentangkan tanpa tumpang tindih, berapa jumlah luasnya?",
+    "answer": "384 cm²",
+    "wrong": [
+      "448 cm²",
+      "320 cm²",
+      "392 cm²"
+    ],
+    "explanation": "Tiap sisi berupa persegi seluas 64 cm². Enam sisi luasnya 6 × 64 = 384 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "luas enam sisi",
+      "proof": {
+        "expression": "6*8**2",
+        "expected": "384",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Susunan balok penuh memiliki alas 8 kubus × 6 kubus dan tinggi 3 kubus. Dilihat tepat dari atas, berapa persegi satuan yang tampak?",
+    "answer": "48 persegi",
+    "wrong": [
+      "51 persegi",
+      "47 persegi",
+      "56 persegi"
+    ],
+    "explanation": "Tampak atas menunjukkan alas sepanjang 8 dan selebar 6. Tinggi tidak menambah banyak persegi pada tampak atas; jumlahnya 48.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "tampak atas",
+      "proof": {
+        "expression": "8*6",
+        "expected": "48",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tersusun 6 × 4 × 3 kubus satuan. Sebanyak 2 kubus di salah satu sudut atas diambil. Berapa kubus yang masih ada?",
+    "answer": "70 kubus",
+    "wrong": [
+      "72 kubus",
+      "68 kubus",
+      "71 kubus"
+    ],
+    "explanation": "Isi awal 6 × 4 × 3 = 72. Kurangi kubus yang diambil: 72 − 2 = 70.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengurai bangun",
+      "proof": {
+        "expression": "6*4*3-2",
+        "expected": "70",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat kolom kubus berdiri berjajar pada alas yang sama, tanpa kolom tersembunyi. Tingginya berturut-turut 1, 3, 2, 4 kubus. Berapa kubus dalam seluruh susunan?",
+    "answer": "10 kubus",
+    "wrong": [
+      "11 kubus",
+      "12 kubus",
+      "9 kubus"
+    ],
+    "explanation": "Jumlahkan isi keempat kolom: 1 + 3 + 2 + 4 = 10. Tidak hanya menghitung kubus yang terlihat dari samping.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "menghitung kolom",
+      "proof": {
+        "expression": "sum([1, 3, 2, 4])",
+        "expected": "10",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak bagian dalam berukuran 8 cm × 6 cm × 4 cm diisi penuh kubus bersisi 2 cm tanpa celah. Berapa kubus yang masuk?",
+    "answer": "24 kubus",
+    "wrong": [
+      "26 kubus",
+      "22 kubus",
+      "30 kubus"
+    ],
+    "explanation": "Sepanjang tiga arah muat 4, 3, dan 2 kubus. Total 4 × 3 × 2 = 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengisi kotak",
+      "proof": {
+        "expression": "(8//2)*(6//2)*(4//2)",
+        "expected": "24",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kubus besar tersusun dari 4 × 4 × 4 kubus satuan. Seluruh lapisan paling atas diangkat. Berapa kubus tersisa?",
+    "answer": "48 kubus",
+    "wrong": [
+      "64 kubus",
+      "32 kubus",
+      "49 kubus"
+    ],
+    "explanation": "Satu lapisan berisi 16. Setelah diangkat tersisa 3 lapisan, jadi total 16 × 3 = 48.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "satu lapisan hilang",
+      "proof": {
+        "expression": "4**3-4**2",
+        "expected": "48",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tampak dari depan selebar 2 dan setinggi 4 kubus. Dari samping terlihat kedalaman 3 kubus dan tinggi yang sama. Berapa kubus satuan pembentuk balok?",
+    "answer": "24 kubus",
+    "wrong": [
+      "32 kubus",
+      "18 kubus",
+      "25 kubus"
+    ],
+    "explanation": "Lebar 2, kedalaman 3, tinggi 4; ketiganya dikalikan, bukan menjumlah dua tampak yang saling bertumpang tindih. Total 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dimensi dari tampak",
+      "proof": {
+        "expression": "2*3*4",
+        "expected": "24",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tersusun 7 × 4 × 3 kubus satuan. Sebanyak 4 kubus di salah satu sudut atas diambil. Berapa kubus yang masih ada?",
+    "answer": "80 kubus",
+    "wrong": [
+      "84 kubus",
+      "76 kubus",
+      "81 kubus"
+    ],
+    "explanation": "Isi awal 7 × 4 × 3 = 84. Kurangi kubus yang diambil: 84 − 4 = 80.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengurai bangun",
+      "proof": {
+        "expression": "7*4*3-4",
+        "expected": "80",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat kolom kubus berdiri berjajar pada alas yang sama, tanpa kolom tersembunyi. Tingginya berturut-turut 2, 4, 3, 5 kubus. Berapa kubus dalam seluruh susunan?",
+    "answer": "14 kubus",
+    "wrong": [
+      "15 kubus",
+      "16 kubus",
+      "13 kubus"
+    ],
+    "explanation": "Jumlahkan isi keempat kolom: 2 + 4 + 3 + 5 = 14. Tidak hanya menghitung kubus yang terlihat dari samping.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "menghitung kolom",
+      "proof": {
+        "expression": "sum([2, 4, 3, 5])",
+        "expected": "14",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak bagian dalam berukuran 10 cm × 6 cm × 4 cm diisi penuh kubus bersisi 2 cm tanpa celah. Berapa kubus yang masuk?",
+    "answer": "30 kubus",
+    "wrong": [
+      "32 kubus",
+      "28 kubus",
+      "36 kubus"
+    ],
+    "explanation": "Sepanjang tiga arah muat 5, 3, dan 2 kubus. Total 5 × 3 × 2 = 30.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengisi kotak",
+      "proof": {
+        "expression": "(10//2)*(6//2)*(4//2)",
+        "expected": "30",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kubus besar tersusun dari 5 × 5 × 5 kubus satuan. Seluruh lapisan paling atas diangkat. Berapa kubus tersisa?",
+    "answer": "100 kubus",
+    "wrong": [
+      "125 kubus",
+      "75 kubus",
+      "101 kubus"
+    ],
+    "explanation": "Satu lapisan berisi 25. Setelah diangkat tersisa 4 lapisan, jadi total 25 × 4 = 100.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "satu lapisan hilang",
+      "proof": {
+        "expression": "5**3-5**2",
+        "expected": "100",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tampak dari depan selebar 3 dan setinggi 5 kubus. Dari samping terlihat kedalaman 4 kubus dan tinggi yang sama. Berapa kubus satuan pembentuk balok?",
+    "answer": "60 kubus",
+    "wrong": [
+      "75 kubus",
+      "48 kubus",
+      "61 kubus"
+    ],
+    "explanation": "Lebar 3, kedalaman 4, tinggi 5; ketiganya dikalikan, bukan menjumlah dua tampak yang saling bertumpang tindih. Total 60.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dimensi dari tampak",
+      "proof": {
+        "expression": "3*4*5",
+        "expected": "60",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tersusun 8 × 4 × 3 kubus satuan. Sebanyak 6 kubus di salah satu sudut atas diambil. Berapa kubus yang masih ada?",
+    "answer": "90 kubus",
+    "wrong": [
+      "96 kubus",
+      "84 kubus",
+      "91 kubus"
+    ],
+    "explanation": "Isi awal 8 × 4 × 3 = 96. Kurangi kubus yang diambil: 96 − 6 = 90.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengurai bangun",
+      "proof": {
+        "expression": "8*4*3-6",
+        "expected": "90",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat kolom kubus berdiri berjajar pada alas yang sama, tanpa kolom tersembunyi. Tingginya berturut-turut 3, 5, 4, 6 kubus. Berapa kubus dalam seluruh susunan?",
+    "answer": "18 kubus",
+    "wrong": [
+      "19 kubus",
+      "20 kubus",
+      "17 kubus"
+    ],
+    "explanation": "Jumlahkan isi keempat kolom: 3 + 5 + 4 + 6 = 18. Tidak hanya menghitung kubus yang terlihat dari samping.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "menghitung kolom",
+      "proof": {
+        "expression": "sum([3, 5, 4, 6])",
+        "expected": "18",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak bagian dalam berukuran 12 cm × 6 cm × 4 cm diisi penuh kubus bersisi 2 cm tanpa celah. Berapa kubus yang masuk?",
+    "answer": "36 kubus",
+    "wrong": [
+      "38 kubus",
+      "34 kubus",
+      "42 kubus"
+    ],
+    "explanation": "Sepanjang tiga arah muat 6, 3, dan 2 kubus. Total 6 × 3 × 2 = 36.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengisi kotak",
+      "proof": {
+        "expression": "(12//2)*(6//2)*(4//2)",
+        "expected": "36",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kubus besar tersusun dari 6 × 6 × 6 kubus satuan. Seluruh lapisan paling atas diangkat. Berapa kubus tersisa?",
+    "answer": "180 kubus",
+    "wrong": [
+      "216 kubus",
+      "144 kubus",
+      "181 kubus"
+    ],
+    "explanation": "Satu lapisan berisi 36. Setelah diangkat tersisa 5 lapisan, jadi total 36 × 5 = 180.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "satu lapisan hilang",
+      "proof": {
+        "expression": "6**3-6**2",
+        "expected": "180",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tampak dari depan selebar 4 dan setinggi 6 kubus. Dari samping terlihat kedalaman 5 kubus dan tinggi yang sama. Berapa kubus satuan pembentuk balok?",
+    "answer": "120 kubus",
+    "wrong": [
+      "144 kubus",
+      "100 kubus",
+      "121 kubus"
+    ],
+    "explanation": "Lebar 4, kedalaman 5, tinggi 6; ketiganya dikalikan, bukan menjumlah dua tampak yang saling bertumpang tindih. Total 120.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dimensi dari tampak",
+      "proof": {
+        "expression": "4*5*6",
+        "expected": "120",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tersusun 9 × 4 × 3 kubus satuan. Sebanyak 8 kubus di salah satu sudut atas diambil. Berapa kubus yang masih ada?",
+    "answer": "100 kubus",
+    "wrong": [
+      "108 kubus",
+      "92 kubus",
+      "101 kubus"
+    ],
+    "explanation": "Isi awal 9 × 4 × 3 = 108. Kurangi kubus yang diambil: 108 − 8 = 100.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengurai bangun",
+      "proof": {
+        "expression": "9*4*3-8",
+        "expected": "100",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat kolom kubus berdiri berjajar pada alas yang sama, tanpa kolom tersembunyi. Tingginya berturut-turut 4, 6, 5, 7 kubus. Berapa kubus dalam seluruh susunan?",
+    "answer": "22 kubus",
+    "wrong": [
+      "23 kubus",
+      "24 kubus",
+      "21 kubus"
+    ],
+    "explanation": "Jumlahkan isi keempat kolom: 4 + 6 + 5 + 7 = 22. Tidak hanya menghitung kubus yang terlihat dari samping.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "menghitung kolom",
+      "proof": {
+        "expression": "sum([4, 6, 5, 7])",
+        "expected": "22",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak bagian dalam berukuran 14 cm × 6 cm × 4 cm diisi penuh kubus bersisi 2 cm tanpa celah. Berapa kubus yang masuk?",
+    "answer": "42 kubus",
+    "wrong": [
+      "44 kubus",
+      "40 kubus",
+      "48 kubus"
+    ],
+    "explanation": "Sepanjang tiga arah muat 7, 3, dan 2 kubus. Total 7 × 3 × 2 = 42.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengisi kotak",
+      "proof": {
+        "expression": "(14//2)*(6//2)*(4//2)",
+        "expected": "42",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kubus besar tersusun dari 7 × 7 × 7 kubus satuan. Seluruh lapisan paling atas diangkat. Berapa kubus tersisa?",
+    "answer": "294 kubus",
+    "wrong": [
+      "343 kubus",
+      "245 kubus",
+      "295 kubus"
+    ],
+    "explanation": "Satu lapisan berisi 49. Setelah diangkat tersisa 6 lapisan, jadi total 49 × 6 = 294.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "satu lapisan hilang",
+      "proof": {
+        "expression": "7**3-7**2",
+        "expected": "294",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tampak dari depan selebar 5 dan setinggi 7 kubus. Dari samping terlihat kedalaman 6 kubus dan tinggi yang sama. Berapa kubus satuan pembentuk balok?",
+    "answer": "210 kubus",
+    "wrong": [
+      "245 kubus",
+      "180 kubus",
+      "211 kubus"
+    ],
+    "explanation": "Lebar 5, kedalaman 6, tinggi 7; ketiganya dikalikan, bukan menjumlah dua tampak yang saling bertumpang tindih. Total 210.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dimensi dari tampak",
+      "proof": {
+        "expression": "5*6*7",
+        "expected": "210",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tersusun 10 × 4 × 3 kubus satuan. Sebanyak 10 kubus di salah satu sudut atas diambil. Berapa kubus yang masih ada?",
+    "answer": "110 kubus",
+    "wrong": [
+      "120 kubus",
+      "100 kubus",
+      "111 kubus"
+    ],
+    "explanation": "Isi awal 10 × 4 × 3 = 120. Kurangi kubus yang diambil: 120 − 10 = 110.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengurai bangun",
+      "proof": {
+        "expression": "10*4*3-10",
+        "expected": "110",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat kolom kubus berdiri berjajar pada alas yang sama, tanpa kolom tersembunyi. Tingginya berturut-turut 5, 7, 6, 8 kubus. Berapa kubus dalam seluruh susunan?",
+    "answer": "26 kubus",
+    "wrong": [
+      "27 kubus",
+      "28 kubus",
+      "25 kubus"
+    ],
+    "explanation": "Jumlahkan isi keempat kolom: 5 + 7 + 6 + 8 = 26. Tidak hanya menghitung kubus yang terlihat dari samping.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "menghitung kolom",
+      "proof": {
+        "expression": "sum([5, 7, 6, 8])",
+        "expected": "26",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kotak bagian dalam berukuran 16 cm × 6 cm × 4 cm diisi penuh kubus bersisi 2 cm tanpa celah. Berapa kubus yang masuk?",
+    "answer": "48 kubus",
+    "wrong": [
+      "50 kubus",
+      "46 kubus",
+      "54 kubus"
+    ],
+    "explanation": "Sepanjang tiga arah muat 8, 3, dan 2 kubus. Total 8 × 3 × 2 = 48.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "mengisi kotak",
+      "proof": {
+        "expression": "(16//2)*(6//2)*(4//2)",
+        "expected": "48",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kubus besar tersusun dari 8 × 8 × 8 kubus satuan. Seluruh lapisan paling atas diangkat. Berapa kubus tersisa?",
+    "answer": "448 kubus",
+    "wrong": [
+      "512 kubus",
+      "384 kubus",
+      "449 kubus"
+    ],
+    "explanation": "Satu lapisan berisi 64. Setelah diangkat tersisa 7 lapisan, jadi total 64 × 7 = 448.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "satu lapisan hilang",
+      "proof": {
+        "expression": "8**3-8**2",
+        "expected": "448",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok penuh tampak dari depan selebar 6 dan setinggi 8 kubus. Dari samping terlihat kedalaman 7 kubus dan tinggi yang sama. Berapa kubus satuan pembentuk balok?",
+    "answer": "336 kubus",
+    "wrong": [
+      "384 kubus",
+      "294 kubus",
+      "337 kubus"
+    ],
+    "explanation": "Lebar 6, kedalaman 7, tinggi 8; ketiganya dikalikan, bukan menjumlah dua tampak yang saling bertumpang tindih. Total 336.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dimensi dari tampak",
+      "proof": {
+        "expression": "6*7*8",
+        "expected": "336",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seluruh permukaan kubus besar dicat, lalu dipisah menjadi 3 × 3 × 3 kubus satuan. Berapa kubus kecil yang tepat dua sisinya terkena cat?",
+    "answer": "12 kubus",
+    "wrong": [
+      "20 kubus",
+      "4 kubus",
+      "24 kubus"
+    ],
+    "explanation": "Kubus dengan dua sisi dicat terletak di sepanjang 12 rusuk, selain sudut. Tiap rusuk menyumbang 1 kubus, total 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat dua sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,2)for c in xyz)==2 for xyz in product(range(3),repeat=3))",
+        "expected": "12",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus dengan 3 kubus kecil pada setiap rusuk dicat di seluruh bagian luar. Setelah dipisah, berapa kubus kecil yang tepat satu sisinya dicat?",
+    "answer": "6 kubus",
+    "wrong": [
+      "12 kubus",
+      "5 kubus",
+      "18 kubus"
+    ],
+    "explanation": "Kubus itu berada di bagian tengah setiap bidang, bukan pada rusuk. Setiap bidang menyumbang (3 − 2)² kubus; enam bidang menghasilkan 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat satu sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,2)for c in xyz)==1 for xyz in product(range(3),repeat=3))",
+        "expected": "6",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar berukuran 4 × 4 × 4 kubus satuan. Semua kubus kecil yang memiliki sedikitnya satu sisi pada permukaan luar diambil. Berapa kubus yang diambil?",
+    "answer": "56 kubus",
+    "wrong": [
+      "57 kubus",
+      "55 kubus",
+      "64 kubus"
+    ],
+    "explanation": "Kubus yang tidak diambil membentuk bagian dalam berukuran (4 − 2)³. Yang diambil 4³ − (4 − 2)³ = 56.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus lapisan luar",
+      "proof": {
+        "expression": "sum(any(c in (0,3)for c in xyz)for xyz in product(range(4),repeat=3))",
+        "expected": "56",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Susunan bertingkat memiliki lapisan atas 1 × 1 kubus, lapisan di bawahnya 2 × 2, lalu 3 × 3, hingga alas 3 × 3. Tidak ada rongga. Berapa kubus seluruhnya?",
+    "answer": "14 kubus",
+    "wrong": [
+      "23 kubus",
+      "11 kubus",
+      "15 kubus"
+    ],
+    "explanation": "Isi tiap lapisan adalah 1², 2², hingga 3². Jumlahkan semuanya sehingga diperoleh 14.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "piramida bertingkat",
+      "proof": {
+        "expression": "sum(k*k for k in range(1,4))",
+        "expected": "14",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar bersisi 3 satuan tersusun penuh dari kubus satuan. Satu kubus kecil di tengah salah satu bidang luar diambil; kubus itu bukan di rusuk. Berapa luas seluruh permukaan bangun yang tersisa, termasuk cekungannya?",
+    "answer": "58 satuan luas",
+    "wrong": [
+      "59 satuan luas",
+      "57 satuan luas",
+      "54 satuan luas"
+    ],
+    "explanation": "Satu bidang luar seluas 1 hilang, tetapi lima bidang baru terbuka pada cekungan. Luas bertambah 4, sehingga 6 × 3² + 4 = 58.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "perubahan permukaan",
+      "proof": {
+        "expression": "6*3**2-1+5",
+        "expected": "58",
+        "unit": " satuan luas",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok 8 × 7 × 6 kubus satuan dicat pada seluruh permukaan luar, kemudian dibongkar. Berapa kubus kecil yang sama sekali tidak terkena cat?",
+    "answer": "120 kubus",
+    "wrong": [
+      "121 kubus",
+      "119 kubus",
+      "140 kubus"
+    ],
+    "explanation": "Kubus tanpa cat hanya di bagian dalam: (8 − 2) × (7 − 2) × (6 − 2) = 120. Lapisan batas dari keenam arah tidak disertakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "bagian tidak dicat",
+      "proof": {
+        "expression": "sum(0<x<7 and 0<y<6 and 0<z<5 for x in range(8)for y in range(7)for z in range(6))",
+        "expected": "120",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kubus sama besar, masing-masing bersisi 3 cm, direkatkan pada satu bidang penuh. Berapa luas permukaan luar bangun gabungannya?",
+    "answer": "90 cm²",
+    "wrong": [
+      "99 cm²",
+      "81 cm²",
+      "108 cm²"
+    ],
+    "explanation": "Semula ada 12 bidang persegi. Dua bidang yang direkatkan menjadi bagian dalam. Jadi luas luar 10 × 3² = 90 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dua balok digabung",
+      "proof": {
+        "expression": "12*3**2-2*3**2",
+        "expected": "90",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seluruh permukaan kubus besar dicat, lalu dipisah menjadi 4 × 4 × 4 kubus satuan. Berapa kubus kecil yang tepat dua sisinya terkena cat?",
+    "answer": "24 kubus",
+    "wrong": [
+      "32 kubus",
+      "16 kubus",
+      "36 kubus"
+    ],
+    "explanation": "Kubus dengan dua sisi dicat terletak di sepanjang 12 rusuk, selain sudut. Tiap rusuk menyumbang 2 kubus, total 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat dua sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,3)for c in xyz)==2 for xyz in product(range(4),repeat=3))",
+        "expected": "24",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus dengan 4 kubus kecil pada setiap rusuk dicat di seluruh bagian luar. Setelah dipisah, berapa kubus kecil yang tepat satu sisinya dicat?",
+    "answer": "24 kubus",
+    "wrong": [
+      "30 kubus",
+      "23 kubus",
+      "36 kubus"
+    ],
+    "explanation": "Kubus itu berada di bagian tengah setiap bidang, bukan pada rusuk. Setiap bidang menyumbang (4 − 2)² kubus; enam bidang menghasilkan 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat satu sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,3)for c in xyz)==1 for xyz in product(range(4),repeat=3))",
+        "expected": "24",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar berukuran 5 × 5 × 5 kubus satuan. Semua kubus kecil yang memiliki sedikitnya satu sisi pada permukaan luar diambil. Berapa kubus yang diambil?",
+    "answer": "98 kubus",
+    "wrong": [
+      "99 kubus",
+      "97 kubus",
+      "106 kubus"
+    ],
+    "explanation": "Kubus yang tidak diambil membentuk bagian dalam berukuran (5 − 2)³. Yang diambil 5³ − (5 − 2)³ = 98.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus lapisan luar",
+      "proof": {
+        "expression": "sum(any(c in (0,4)for c in xyz)for xyz in product(range(5),repeat=3))",
+        "expected": "98",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Susunan bertingkat memiliki lapisan atas 1 × 1 kubus, lapisan di bawahnya 2 × 2, lalu 3 × 3, hingga alas 4 × 4. Tidak ada rongga. Berapa kubus seluruhnya?",
+    "answer": "30 kubus",
+    "wrong": [
+      "46 kubus",
+      "26 kubus",
+      "31 kubus"
+    ],
+    "explanation": "Isi tiap lapisan adalah 1², 2², hingga 4². Jumlahkan semuanya sehingga diperoleh 30.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "piramida bertingkat",
+      "proof": {
+        "expression": "sum(k*k for k in range(1,5))",
+        "expected": "30",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar bersisi 4 satuan tersusun penuh dari kubus satuan. Satu kubus kecil di tengah salah satu bidang luar diambil; kubus itu bukan di rusuk. Berapa luas seluruh permukaan bangun yang tersisa, termasuk cekungannya?",
+    "answer": "100 satuan luas",
+    "wrong": [
+      "101 satuan luas",
+      "99 satuan luas",
+      "96 satuan luas"
+    ],
+    "explanation": "Satu bidang luar seluas 1 hilang, tetapi lima bidang baru terbuka pada cekungan. Luas bertambah 4, sehingga 6 × 4² + 4 = 100.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "perubahan permukaan",
+      "proof": {
+        "expression": "6*4**2-1+5",
+        "expected": "100",
+        "unit": " satuan luas",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok 9 × 7 × 6 kubus satuan dicat pada seluruh permukaan luar, kemudian dibongkar. Berapa kubus kecil yang sama sekali tidak terkena cat?",
+    "answer": "140 kubus",
+    "wrong": [
+      "141 kubus",
+      "139 kubus",
+      "160 kubus"
+    ],
+    "explanation": "Kubus tanpa cat hanya di bagian dalam: (9 − 2) × (7 − 2) × (6 − 2) = 140. Lapisan batas dari keenam arah tidak disertakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "bagian tidak dicat",
+      "proof": {
+        "expression": "sum(0<x<8 and 0<y<6 and 0<z<5 for x in range(9)for y in range(7)for z in range(6))",
+        "expected": "140",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kubus sama besar, masing-masing bersisi 4 cm, direkatkan pada satu bidang penuh. Berapa luas permukaan luar bangun gabungannya?",
+    "answer": "160 cm²",
+    "wrong": [
+      "176 cm²",
+      "144 cm²",
+      "192 cm²"
+    ],
+    "explanation": "Semula ada 12 bidang persegi. Dua bidang yang direkatkan menjadi bagian dalam. Jadi luas luar 10 × 4² = 160 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dua balok digabung",
+      "proof": {
+        "expression": "12*4**2-2*4**2",
+        "expected": "160",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seluruh permukaan kubus besar dicat, lalu dipisah menjadi 5 × 5 × 5 kubus satuan. Berapa kubus kecil yang tepat dua sisinya terkena cat?",
+    "answer": "36 kubus",
+    "wrong": [
+      "44 kubus",
+      "28 kubus",
+      "48 kubus"
+    ],
+    "explanation": "Kubus dengan dua sisi dicat terletak di sepanjang 12 rusuk, selain sudut. Tiap rusuk menyumbang 3 kubus, total 36.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat dua sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,4)for c in xyz)==2 for xyz in product(range(5),repeat=3))",
+        "expected": "36",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus dengan 5 kubus kecil pada setiap rusuk dicat di seluruh bagian luar. Setelah dipisah, berapa kubus kecil yang tepat satu sisinya dicat?",
+    "answer": "54 kubus",
+    "wrong": [
+      "60 kubus",
+      "53 kubus",
+      "66 kubus"
+    ],
+    "explanation": "Kubus itu berada di bagian tengah setiap bidang, bukan pada rusuk. Setiap bidang menyumbang (5 − 2)² kubus; enam bidang menghasilkan 54.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat satu sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,4)for c in xyz)==1 for xyz in product(range(5),repeat=3))",
+        "expected": "54",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar berukuran 6 × 6 × 6 kubus satuan. Semua kubus kecil yang memiliki sedikitnya satu sisi pada permukaan luar diambil. Berapa kubus yang diambil?",
+    "answer": "152 kubus",
+    "wrong": [
+      "153 kubus",
+      "151 kubus",
+      "160 kubus"
+    ],
+    "explanation": "Kubus yang tidak diambil membentuk bagian dalam berukuran (6 − 2)³. Yang diambil 6³ − (6 − 2)³ = 152.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus lapisan luar",
+      "proof": {
+        "expression": "sum(any(c in (0,5)for c in xyz)for xyz in product(range(6),repeat=3))",
+        "expected": "152",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Susunan bertingkat memiliki lapisan atas 1 × 1 kubus, lapisan di bawahnya 2 × 2, lalu 3 × 3, hingga alas 5 × 5. Tidak ada rongga. Berapa kubus seluruhnya?",
+    "answer": "55 kubus",
+    "wrong": [
+      "80 kubus",
+      "50 kubus",
+      "56 kubus"
+    ],
+    "explanation": "Isi tiap lapisan adalah 1², 2², hingga 5². Jumlahkan semuanya sehingga diperoleh 55.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "piramida bertingkat",
+      "proof": {
+        "expression": "sum(k*k for k in range(1,6))",
+        "expected": "55",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar bersisi 5 satuan tersusun penuh dari kubus satuan. Satu kubus kecil di tengah salah satu bidang luar diambil; kubus itu bukan di rusuk. Berapa luas seluruh permukaan bangun yang tersisa, termasuk cekungannya?",
+    "answer": "154 satuan luas",
+    "wrong": [
+      "155 satuan luas",
+      "153 satuan luas",
+      "150 satuan luas"
+    ],
+    "explanation": "Satu bidang luar seluas 1 hilang, tetapi lima bidang baru terbuka pada cekungan. Luas bertambah 4, sehingga 6 × 5² + 4 = 154.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "perubahan permukaan",
+      "proof": {
+        "expression": "6*5**2-1+5",
+        "expected": "154",
+        "unit": " satuan luas",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok 10 × 7 × 6 kubus satuan dicat pada seluruh permukaan luar, kemudian dibongkar. Berapa kubus kecil yang sama sekali tidak terkena cat?",
+    "answer": "160 kubus",
+    "wrong": [
+      "161 kubus",
+      "159 kubus",
+      "180 kubus"
+    ],
+    "explanation": "Kubus tanpa cat hanya di bagian dalam: (10 − 2) × (7 − 2) × (6 − 2) = 160. Lapisan batas dari keenam arah tidak disertakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "bagian tidak dicat",
+      "proof": {
+        "expression": "sum(0<x<9 and 0<y<6 and 0<z<5 for x in range(10)for y in range(7)for z in range(6))",
+        "expected": "160",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kubus sama besar, masing-masing bersisi 5 cm, direkatkan pada satu bidang penuh. Berapa luas permukaan luar bangun gabungannya?",
+    "answer": "250 cm²",
+    "wrong": [
+      "275 cm²",
+      "225 cm²",
+      "300 cm²"
+    ],
+    "explanation": "Semula ada 12 bidang persegi. Dua bidang yang direkatkan menjadi bagian dalam. Jadi luas luar 10 × 5² = 250 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dua balok digabung",
+      "proof": {
+        "expression": "12*5**2-2*5**2",
+        "expected": "250",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seluruh permukaan kubus besar dicat, lalu dipisah menjadi 6 × 6 × 6 kubus satuan. Berapa kubus kecil yang tepat dua sisinya terkena cat?",
+    "answer": "48 kubus",
+    "wrong": [
+      "56 kubus",
+      "40 kubus",
+      "60 kubus"
+    ],
+    "explanation": "Kubus dengan dua sisi dicat terletak di sepanjang 12 rusuk, selain sudut. Tiap rusuk menyumbang 4 kubus, total 48.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat dua sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,5)for c in xyz)==2 for xyz in product(range(6),repeat=3))",
+        "expected": "48",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus dengan 6 kubus kecil pada setiap rusuk dicat di seluruh bagian luar. Setelah dipisah, berapa kubus kecil yang tepat satu sisinya dicat?",
+    "answer": "96 kubus",
+    "wrong": [
+      "102 kubus",
+      "95 kubus",
+      "108 kubus"
+    ],
+    "explanation": "Kubus itu berada di bagian tengah setiap bidang, bukan pada rusuk. Setiap bidang menyumbang (6 − 2)² kubus; enam bidang menghasilkan 96.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat satu sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,5)for c in xyz)==1 for xyz in product(range(6),repeat=3))",
+        "expected": "96",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar berukuran 7 × 7 × 7 kubus satuan. Semua kubus kecil yang memiliki sedikitnya satu sisi pada permukaan luar diambil. Berapa kubus yang diambil?",
+    "answer": "218 kubus",
+    "wrong": [
+      "219 kubus",
+      "217 kubus",
+      "226 kubus"
+    ],
+    "explanation": "Kubus yang tidak diambil membentuk bagian dalam berukuran (7 − 2)³. Yang diambil 7³ − (7 − 2)³ = 218.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus lapisan luar",
+      "proof": {
+        "expression": "sum(any(c in (0,6)for c in xyz)for xyz in product(range(7),repeat=3))",
+        "expected": "218",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Susunan bertingkat memiliki lapisan atas 1 × 1 kubus, lapisan di bawahnya 2 × 2, lalu 3 × 3, hingga alas 6 × 6. Tidak ada rongga. Berapa kubus seluruhnya?",
+    "answer": "91 kubus",
+    "wrong": [
+      "127 kubus",
+      "85 kubus",
+      "92 kubus"
+    ],
+    "explanation": "Isi tiap lapisan adalah 1², 2², hingga 6². Jumlahkan semuanya sehingga diperoleh 91.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "piramida bertingkat",
+      "proof": {
+        "expression": "sum(k*k for k in range(1,7))",
+        "expected": "91",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar bersisi 6 satuan tersusun penuh dari kubus satuan. Satu kubus kecil di tengah salah satu bidang luar diambil; kubus itu bukan di rusuk. Berapa luas seluruh permukaan bangun yang tersisa, termasuk cekungannya?",
+    "answer": "220 satuan luas",
+    "wrong": [
+      "221 satuan luas",
+      "219 satuan luas",
+      "216 satuan luas"
+    ],
+    "explanation": "Satu bidang luar seluas 1 hilang, tetapi lima bidang baru terbuka pada cekungan. Luas bertambah 4, sehingga 6 × 6² + 4 = 220.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "perubahan permukaan",
+      "proof": {
+        "expression": "6*6**2-1+5",
+        "expected": "220",
+        "unit": " satuan luas",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok 11 × 7 × 6 kubus satuan dicat pada seluruh permukaan luar, kemudian dibongkar. Berapa kubus kecil yang sama sekali tidak terkena cat?",
+    "answer": "180 kubus",
+    "wrong": [
+      "181 kubus",
+      "179 kubus",
+      "200 kubus"
+    ],
+    "explanation": "Kubus tanpa cat hanya di bagian dalam: (11 − 2) × (7 − 2) × (6 − 2) = 180. Lapisan batas dari keenam arah tidak disertakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "bagian tidak dicat",
+      "proof": {
+        "expression": "sum(0<x<10 and 0<y<6 and 0<z<5 for x in range(11)for y in range(7)for z in range(6))",
+        "expected": "180",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kubus sama besar, masing-masing bersisi 6 cm, direkatkan pada satu bidang penuh. Berapa luas permukaan luar bangun gabungannya?",
+    "answer": "360 cm²",
+    "wrong": [
+      "396 cm²",
+      "324 cm²",
+      "432 cm²"
+    ],
+    "explanation": "Semula ada 12 bidang persegi. Dua bidang yang direkatkan menjadi bagian dalam. Jadi luas luar 10 × 6² = 360 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dua balok digabung",
+      "proof": {
+        "expression": "12*6**2-2*6**2",
+        "expected": "360",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seluruh permukaan kubus besar dicat, lalu dipisah menjadi 7 × 7 × 7 kubus satuan. Berapa kubus kecil yang tepat dua sisinya terkena cat?",
+    "answer": "60 kubus",
+    "wrong": [
+      "68 kubus",
+      "52 kubus",
+      "72 kubus"
+    ],
+    "explanation": "Kubus dengan dua sisi dicat terletak di sepanjang 12 rusuk, selain sudut. Tiap rusuk menyumbang 5 kubus, total 60.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat dua sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,6)for c in xyz)==2 for xyz in product(range(7),repeat=3))",
+        "expected": "60",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus dengan 7 kubus kecil pada setiap rusuk dicat di seluruh bagian luar. Setelah dipisah, berapa kubus kecil yang tepat satu sisinya dicat?",
+    "answer": "150 kubus",
+    "wrong": [
+      "156 kubus",
+      "149 kubus",
+      "162 kubus"
+    ],
+    "explanation": "Kubus itu berada di bagian tengah setiap bidang, bukan pada rusuk. Setiap bidang menyumbang (7 − 2)² kubus; enam bidang menghasilkan 150.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus dicat satu sisi",
+      "proof": {
+        "expression": "sum(sum(c in (0,6)for c in xyz)==1 for xyz in product(range(7),repeat=3))",
+        "expected": "150",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar berukuran 8 × 8 × 8 kubus satuan. Semua kubus kecil yang memiliki sedikitnya satu sisi pada permukaan luar diambil. Berapa kubus yang diambil?",
+    "answer": "296 kubus",
+    "wrong": [
+      "297 kubus",
+      "295 kubus",
+      "304 kubus"
+    ],
+    "explanation": "Kubus yang tidak diambil membentuk bagian dalam berukuran (8 − 2)³. Yang diambil 8³ − (8 − 2)³ = 296.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "kubus lapisan luar",
+      "proof": {
+        "expression": "sum(any(c in (0,7)for c in xyz)for xyz in product(range(8),repeat=3))",
+        "expected": "296",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Susunan bertingkat memiliki lapisan atas 1 × 1 kubus, lapisan di bawahnya 2 × 2, lalu 3 × 3, hingga alas 7 × 7. Tidak ada rongga. Berapa kubus seluruhnya?",
+    "answer": "140 kubus",
+    "wrong": [
+      "189 kubus",
+      "133 kubus",
+      "141 kubus"
+    ],
+    "explanation": "Isi tiap lapisan adalah 1², 2², hingga 7². Jumlahkan semuanya sehingga diperoleh 140.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "piramida bertingkat",
+      "proof": {
+        "expression": "sum(k*k for k in range(1,8))",
+        "expected": "140",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kubus besar bersisi 7 satuan tersusun penuh dari kubus satuan. Satu kubus kecil di tengah salah satu bidang luar diambil; kubus itu bukan di rusuk. Berapa luas seluruh permukaan bangun yang tersisa, termasuk cekungannya?",
+    "answer": "298 satuan luas",
+    "wrong": [
+      "299 satuan luas",
+      "297 satuan luas",
+      "294 satuan luas"
+    ],
+    "explanation": "Satu bidang luar seluas 1 hilang, tetapi lima bidang baru terbuka pada cekungan. Luas bertambah 4, sehingga 6 × 7² + 4 = 298.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "perubahan permukaan",
+      "proof": {
+        "expression": "6*7**2-1+5",
+        "expected": "298",
+        "unit": " satuan luas",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok 12 × 7 × 6 kubus satuan dicat pada seluruh permukaan luar, kemudian dibongkar. Berapa kubus kecil yang sama sekali tidak terkena cat?",
+    "answer": "200 kubus",
+    "wrong": [
+      "201 kubus",
+      "199 kubus",
+      "220 kubus"
+    ],
+    "explanation": "Kubus tanpa cat hanya di bagian dalam: (12 − 2) × (7 − 2) × (6 − 2) = 200. Lapisan batas dari keenam arah tidak disertakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "bagian tidak dicat",
+      "proof": {
+        "expression": "sum(0<x<11 and 0<y<6 and 0<z<5 for x in range(12)for y in range(7)for z in range(6))",
+        "expected": "200",
+        "unit": " kubus",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kubus sama besar, masing-masing bersisi 7 cm, direkatkan pada satu bidang penuh. Berapa luas permukaan luar bangun gabungannya?",
+    "answer": "490 cm²",
+    "wrong": [
+      "539 cm²",
+      "441 cm²",
+      "588 cm²"
+    ],
+    "explanation": "Semula ada 12 bidang persegi. Dua bidang yang direkatkan menjadi bagian dalam. Jadi luas luar 10 × 7² = 490 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math07.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "dua balok digabung",
+      "proof": {
+        "expression": "12*7**2-2*7**2",
+        "expected": "490",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring-jaring pada gambar dilipat menjadi kubus. Sisi manakah yang berhadapan dengan sisi 1?\n[GAMBAR: jaring-1.png]",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–3, 2–5, 4–6. Sisi berhadapan dengan 1 bernomor 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (0, 2), (1, 1), (2, 1), (3, 1)],[1, 2, 3, 4, 5, 6],[1])",
+        "expected": "3",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-1.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-1.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring-jaring ini dirakit menjadi kubus. Jumlahkan nomor sisi yang berhadapan dengan sisi 1 dan nomor sisi yang berhadapan dengan sisi 2. Berapa hasilnya?\n[GAMBAR: jaring-1.png]",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–3, 2–5, 4–6. Yang dijumlahkan 3 dan 5, sehingga hasilnya 8.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (0, 2), (1, 1), (2, 1), (3, 1)],[1, 2, 3, 4, 5, 6],[1, 2])",
+        "expected": "8",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-1.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-1.png"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring-jaring pada gambar dilipat menjadi kubus. Sisi manakah yang berhadapan dengan sisi 1?\n[GAMBAR: jaring-2.png]",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–5, 2–4, 3–6. Sisi berhadapan dengan 1 bernomor 5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (0, 2), (1, 2), (1, 3), (1, 4)],[2, 3, 4, 5, 6, 1],[1])",
+        "expected": "5",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-2.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-2.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring-jaring ini dirakit menjadi kubus. Jumlahkan nomor sisi yang berhadapan dengan sisi 1 dan nomor sisi yang berhadapan dengan sisi 2. Berapa hasilnya?\n[GAMBAR: jaring-2.png]",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–5, 2–4, 3–6. Yang dijumlahkan 5 dan 4, sehingga hasilnya 9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (0, 2), (1, 2), (1, 3), (1, 4)],[2, 3, 4, 5, 6, 1],[1, 2])",
+        "expected": "9",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-2.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-2.png"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring-jaring pada gambar dilipat menjadi kubus. Sisi manakah yang berhadapan dengan sisi 1?\n[GAMBAR: jaring-3.png]",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–5, 2–4, 3–6. Sisi berhadapan dengan 1 bernomor 5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (1, 1), (1, 2), (1, 3), (2, 1)],[3, 4, 5, 6, 1, 2],[1])",
+        "expected": "5",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-3.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-3.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring-jaring ini dirakit menjadi kubus. Jumlahkan nomor sisi yang berhadapan dengan sisi 1 dan nomor sisi yang berhadapan dengan sisi 2. Berapa hasilnya?\n[GAMBAR: jaring-3.png]",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–5, 2–4, 3–6. Yang dijumlahkan 5 dan 4, sehingga hasilnya 9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (1, 1), (1, 2), (1, 3), (2, 1)],[3, 4, 5, 6, 1, 2],[1, 2])",
+        "expected": "9",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-3.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-3.png"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring-jaring pada gambar dilipat menjadi kubus. Sisi manakah yang berhadapan dengan sisi 1?\n[GAMBAR: jaring-4.png]",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–4, 2–6, 3–5. Sisi berhadapan dengan 1 bernomor 4.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (1, 1), (1, 2), (1, 3), (2, 2)],[4, 5, 6, 1, 2, 3],[1])",
+        "expected": "4",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-4.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-4.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring-jaring ini dirakit menjadi kubus. Jumlahkan nomor sisi yang berhadapan dengan sisi 1 dan nomor sisi yang berhadapan dengan sisi 2. Berapa hasilnya?\n[GAMBAR: jaring-4.png]",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–4, 2–6, 3–5. Yang dijumlahkan 4 dan 6, sehingga hasilnya 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (1, 1), (1, 2), (1, 3), (2, 2)],[4, 5, 6, 1, 2, 3],[1, 2])",
+        "expected": "10",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-4.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-4.png"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaring-jaring pada gambar dilipat menjadi kubus. Sisi manakah yang berhadapan dengan sisi 1?\n[GAMBAR: jaring-5.png]",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–3, 2–5, 4–6. Sisi berhadapan dengan 1 bernomor 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (1, 1), (1, 2), (1, 3), (2, 3)],[5, 6, 1, 2, 3, 4],[1])",
+        "expected": "3",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-5.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-5.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaring-jaring ini dirakit menjadi kubus. Jumlahkan nomor sisi yang berhadapan dengan sisi 1 dan nomor sisi yang berhadapan dengan sisi 2. Berapa hasilnya?\n[GAMBAR: jaring-5.png]",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Sesudah dilipat, pasangan sisi berhadapan adalah 1–3, 2–5, 4–6. Yang dijumlahkan 3 dan 5, sehingga hasilnya 8.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/nets.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 7,
+      "skill": "jaring-jaring dan sisi berhadapan",
+      "proof": {
+        "expression": "net_answer([(0, 0), (0, 1), (1, 1), (1, 2), (1, 3), (2, 3)],[5, 6, 1, 2, 3, 4],[1, 2])",
+        "expected": "8",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "jaring-5.png": "/www/wwwroot/study/scripts/sd5_stage1/images/jaring-5.png"
+    }
+  }
+]

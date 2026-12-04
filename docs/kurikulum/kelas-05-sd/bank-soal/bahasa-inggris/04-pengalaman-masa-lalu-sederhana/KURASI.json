@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "csv_sha256": "bff5277e98f2ca12cc4e2224840bacfb289bed8ca1c8413364dffa6dadc75f03",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/04-pengalaman-masa-lalu-sederhana/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "question_sha256": "c43dbfff098f1d4c3570474cedf1a5f89a766c9b739c81ec186a9b47ffc1c5fb",
+      "expected_answer": "Three.",
+      "reason": "Tiga pot × satu benih = tiga benih.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "question_sha256": "2c357ce9f7ae18f8f36ffa089d9166057ea63c2ae61068028f58532301680db5",
+      "expected_answer": "The teacher personally found the card.",
+      "reason": "Orang yang mengembalikan tidak otomatis dinyatakan penemu kartu.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "question_sha256": "6c06768d5cad40bb337e0eedd9c1baa3e0e8932f86ec0b8bad101a0ad0026e1f",
+      "expected_answer": "No, returning happened Friday.",
+      "reason": "Berkemas dan pengembalian merupakan kejadian berbeda.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan soal ditulis dalam sepuluh konteks beragam per materi.",
+    "Pembacaan ulang mencakup rujukan pronomina, urutan, pengecualian, rencana/hasil, satu kunci dan pembahasan.",
+    "Pilihan diacak lalu kunci serta pembahasan dicocokkan ke sumber. Delapan gambar dibuka untuk pemeriksaan visual."
+  ],
+  "limits": [
+    "Pemeriksaan struktur dan jangkar terpilih tidak menjamin semua penafsiran semantik.",
+    "Label kesulitan editorial belum diuji empiris atau disamakan dengan kisi-kisi lomba tertentu.",
+    "Pilihan ganda menguji keputusan membaca/menulis serta respons dialog; praktik lisan, menyimak, dan tulisan bebas tetap diperlukan."
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "fe2c2362a2ff22ff89804e8aa957a77f5e35771a1eb56bd8fad00ed3cbf1301d",
+  "alignment": "Sifat bahan, perubahan wujud, kekekalan massa dan urutan pemisahan campuran berdasarkan sifat terukur.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/05-materi-sifat-dan-pemisahan-campuran/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "10e76f4b554c4489dc0c7ee5bc0513f24d063b180d7b83efa6cb34257ffaefd8",
+      "expected_answer": "ambil besi dengan magnet, larutkan garam, saring pasir, lalu uapkan air dari larutan",
+      "reason": "Kemagnetan, kelarutan, filtrasi dan penguapan dipakai sesuai komponen.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "bdd01929193e5a3734eb4c8c54505dfc7708fabf982b80d9a070bf745a88d914",
+      "expected_answer": "20 g",
+      "reason": "Total30 dikurangi air keluar10.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "8fe04df6fd40c179de75621c1997b6c1f14b024e02953952acbde7b0973560c4",
+      "expected_answer": "pengambilan permukaan dengan alat sesuai",
+      "reason": "P tetap padat tak larut dan mengapung.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "8f06576f4b6320102e6f605f6039c690e7283a276aa2019c2b83535dfc406e25",
+      "expected_answer": "kerikil",
+      "reason": "4mm>2mm; pasir0,5 dan garam0,3 lolos model ayakan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "a91b1f9ecca2e6166ef8f2a3f5f434b617137aaadce3702f6671488c2840d7d3",
+      "expected_answer": "3 g",
+      "reason": "13g ditambahkan, kapasitas10g memberi3g tak larut.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "73ffbfe5f4661a4ba7662d6953dafc3eab7184a37952e29d9980bc66c3ace1e3",
+      "expected_answer": "ada komponen warna yang dapat dipisahkan dengan metode ini",
+      "reason": "Dua bercak mendukung komponen terpisah, bukan identifikasi molekul lengkap.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "51909bbefd9cbc59c1f71a643cecdf9b1daa5c090f834c88260b91b27eddde20",
+      "expected_answer": "agar air gas mengembun menjadi tetes cair",
+      "reason": "Pelarut yang diuapkan ditampung dengan pengembunan, bukan dibuat baru.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "6ed2d3bc9ce0c6d75165d526f092ba6c854f480403575df8b1f243b00c185171",
+      "expected_answer": "warna belum memberi semua sifat pemisahan yang dibutuhkan",
+      "reason": "Pemilihan metode perlu sifat pembeda yang relevan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "b90f45cff9ee67bd23e591f9dce7a29e49286b01ab32e8dd1c669ff670bcc65f",
+      "expected_answer": "garam 3 g, air 17 g",
+      "reason": "Garam tidak keluar, hanya air10g keluar.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "c0103785d0a9d143a373efaad46500a78923eab74ee825b95fec1af54d23d93f",
+      "expected_answer": "garam saja",
+      "reason": "Hanya0,3mmlebihkecil0,4mm.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "57715ca119ac8a3ecaceaa8f49b3d9510539b753a19fc5a4ef7de9a00dfcc765",
+      "expected_answer": "10 g",
+      "reason": "Larutan memuat10gterlarut,3gpadatan ditahan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 5,
+      "question_sha256": "5d52b340d3caf352786d71f30329813e3eb873fa6fed8bd8233ada9bd3e6d44f",
+      "expected_answer": "3 g",
+      "reason": "Kapasitasakhir10gdan total13g.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Kandidat dasar dipilih dari IPAS dan pengayaan sains kelas4 menurut kesesuaian materi;307 butir bersama dipertahankan tanpa perubahan.",
+    "493 butir baru ditinjau saat penulisan dan kurasi; syarat model, fungsi organ, bahan versus energi, lintasan, sifat bahan dan batas simpulan diperiksa.",
+    "Dua belas gambar berbeda dibuka dan dicocokkan dengan angka, label, arah serta kunci.",
+    "Seluruh800 butir ekspor diikat ke sumber;105 pemeriksaan terarah dan31 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Enam belas kandidat lama dengan salah ketik P ada pada soal atau pembahasan dikeluarkan dan diganti baru, tanpa mengubah butir bersama.",
+    "Unit fotosintesis serta cahaya/bunyi seluruhnya baru; dasar sistem organ dibatasi23 butir agar tidak didominasi pengenalan indra.",
+    "Satu dasar awan yang promptnya sudah ada pada bank kelas5 dikeluarkan dan diganti butir tentang alat ukur cuaca.",
+    "Spasi kata, angka dan satuan diperbaiki; pengecoh yang hanya menyinggung nama atau warna tak relevan diganti kekeliruan konsep yang berkaitan.",
+    "Satuan bunyi linear simulasi dibedakan dari desibel; lintasan gema pergi-pulang dibedakan dari jarak dinding.",
+    "Batas sistem massa/energi, kapasitas larut rekaan, syarat batu terendam dan model bayangan diberikan eksplisit."
+  ],
+  "limits": [
+    "307 dasar memakai ID bersama, bukan800 butir baru.",
+    "Pengayaan aplikasi melengkapi IPAS; sumber internasional tidak dianggap penetapan jenjang kurikulum Indonesia.",
+    "Kesulitan editorial belum dikalibrasi pada peserta atau kisi-kisi olimpiade tertentu.",
+    "Data rekaan, model sederhana dan gambar memiliki batas yang disebut; angka bukan diagnosis atau petunjuk menguji diri hingga tidak nyaman.",
+    "Praktik aman, investigasi dan penilaian proses tetap diperlukan.",
+    "Integritas ekspor serta model terpilih tidak membuktikan ketiadaan mutlak semua kesalahan semantik atau bahwa semua antarmuka telah diuji."
+  ]
+}

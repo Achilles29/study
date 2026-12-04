@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "384e4b27eac3894236aef519349d32ba9ae88a0e96bc10258e759f896bb9dcc0",
+  "alignment": "Gerak dan makna: ruang, waktu, tenaga, hubungan aksi-respons, gagasan dan batas tafsir dalam konteks karya.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-tari/01-gerak-dan-makna/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "6c1a4e36e12ed4698b08bb7931a5da5bf48907eb2bcb14287a753802d9285d7d",
+      "expected_answer": "rentangan lebih lebar, tetap ringan dan mengalir dalam empat hitungan sama",
+      "reason": "Hanya ruang berubah; kualitas serta waktu tetap.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "4b15c595f68cb3286c9cac06b4afcb8d922b3d715da51c12a3a4e46ebaebcee7",
+      "expected_answer": "foto membuktikan seluruh alur pencarian dan pertemuan",
+      "reason": "Satu pose tidak mencakup urutan cerita.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "998396cbeecc1f38839a9fbc9c5e0707223d18345db42a8642dc0eea7926a7e9",
+      "expected_answer": "tenaga juga berbeda",
+      "reason": "Dua unsur berubah bersama; sebab ruang saja belum terpisah.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "555b560e05aa23b0fbd2a344238fb7a362dcbf02659d048b50e0cdd9d34e116f",
+      "expected_answer": "level tubuh naik, tetapi jangkauan tangan justru mengecil",
+      "reason": "Arah perubahan dua aspek ruang tidak disamakan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "3328151b80a421057ff8c35ebf518003fa6c0a6cf31d66b4c8c8b8dc72cd3122",
+      "expected_answer": "bagian berbagi menjadi menyimpan menurut kode karya",
+      "reason": "Makna rekaan dibatasi karya, bukan semua tradisi.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai gerak/makna, tradisi, kendali, iringan, komposisi, properti/kostum, pentas serta ulasan tari sesuai materi.",
+    "Dua belas gambar berbeda dibuka; label, arah, jangkauan, rentang waktu, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan gerak, model ruang, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Teknik gerak aman dan properti/kostum ditulis baru seluruhnya agar cakupan sesuai.",
+    "Satu soal dasar properti yang semula menyebut model tadi dilengkapi seluruh datanya agar mandiri.",
+    "Rentang waktu, motif bergiliran, dan rute baru dibedakan dari model dasar sumber untuk menghindari pengulangan butir.",
+    "Acuan penonton, arah tubuh versus perjalanan, serta ruang pusat versus sapuan dijelaskan.",
+    "Model titik dan petak dibatasi sebagai skema penalaran, bukan jaminan keselamatan atau ukuran universal."
+  ],
+  "limits": [
+    "Paket bukan 800 butir baru: 360 dasar memakai ID bersama dengan isi tetap.",
+    "Model terpilih dan integritas tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar lomba tertentu.",
+    "Soal tertulis tidak menggantikan praktik menari, pendampingan, refleksi dan penilaian proses."
+  ]
+}

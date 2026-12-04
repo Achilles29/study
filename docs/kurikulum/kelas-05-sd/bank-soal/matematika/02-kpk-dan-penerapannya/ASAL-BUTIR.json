@@ -1,0 +1,1502 @@
+[
+  {
+    "number": 1,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan persekutuan",
+    "proof": {
+      "expression": "next(n for n in range(1,49)if n%6==0 and n%8==0)",
+      "expected": "24",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 2,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kejadian berulang",
+    "proof": {
+      "expression": "min(n for n in range(1,49)if n%6==n%8==0)",
+      "expected": "24",
+      "unit": " detik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 3,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan ke-n",
+    "proof": {
+      "expression": "[n for n in range(1,73)if n%6==0 and n%8==0][2]",
+      "expected": "72",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 4,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung kelipatan",
+    "proof": {
+      "expression": "sum(n%6==0 and n%8==0 for n in range(1,120))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 5,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ukuran terkecil",
+    "proof": {
+      "expression": "next(n for n in range(1,49)if n%6==0 and n%8==0)",
+      "expected": "24",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 6,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "waktu pada jam",
+    "proof": {
+      "expression": "next(n for n in range(1,49)if n%6==0 and n%8==0)",
+      "expected": "24",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 7,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan persekutuan",
+    "proof": {
+      "expression": "next(n for n in range(1,97)if n%8==0 and n%12==0)",
+      "expected": "24",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 8,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kejadian berulang",
+    "proof": {
+      "expression": "min(n for n in range(1,97)if n%8==n%12==0)",
+      "expected": "24",
+      "unit": " detik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 9,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan ke-n",
+    "proof": {
+      "expression": "[n for n in range(1,73)if n%8==0 and n%12==0][2]",
+      "expected": "72",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 10,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung kelipatan",
+    "proof": {
+      "expression": "sum(n%8==0 and n%12==0 for n in range(1,120))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 11,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ukuran terkecil",
+    "proof": {
+      "expression": "next(n for n in range(1,97)if n%8==0 and n%12==0)",
+      "expected": "24",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 12,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "waktu pada jam",
+    "proof": {
+      "expression": "next(n for n in range(1,97)if n%8==0 and n%12==0)",
+      "expected": "24",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 13,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan persekutuan",
+    "proof": {
+      "expression": "next(n for n in range(1,109)if n%9==0 and n%12==0)",
+      "expected": "36",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 14,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kejadian berulang",
+    "proof": {
+      "expression": "min(n for n in range(1,109)if n%9==n%12==0)",
+      "expected": "36",
+      "unit": " detik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 15,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan ke-n",
+    "proof": {
+      "expression": "[n for n in range(1,109)if n%9==0 and n%12==0][2]",
+      "expected": "108",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 16,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung kelipatan",
+    "proof": {
+      "expression": "sum(n%9==0 and n%12==0 for n in range(1,180))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 17,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ukuran terkecil",
+    "proof": {
+      "expression": "next(n for n in range(1,109)if n%9==0 and n%12==0)",
+      "expected": "36",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 18,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "waktu pada jam",
+    "proof": {
+      "expression": "next(n for n in range(1,109)if n%9==0 and n%12==0)",
+      "expected": "36",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 19,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan persekutuan",
+    "proof": {
+      "expression": "next(n for n in range(1,151)if n%10==0 and n%15==0)",
+      "expected": "30",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 20,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kejadian berulang",
+    "proof": {
+      "expression": "min(n for n in range(1,151)if n%10==n%15==0)",
+      "expected": "30",
+      "unit": " detik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 21,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan ke-n",
+    "proof": {
+      "expression": "[n for n in range(1,91)if n%10==0 and n%15==0][2]",
+      "expected": "90",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 22,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung kelipatan",
+    "proof": {
+      "expression": "sum(n%10==0 and n%15==0 for n in range(1,150))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 23,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ukuran terkecil",
+    "proof": {
+      "expression": "next(n for n in range(1,151)if n%10==0 and n%15==0)",
+      "expected": "30",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 24,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "waktu pada jam",
+    "proof": {
+      "expression": "next(n for n in range(1,151)if n%10==0 and n%15==0)",
+      "expected": "30",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 25,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan persekutuan",
+    "proof": {
+      "expression": "next(n for n in range(1,217)if n%12==0 and n%18==0)",
+      "expected": "36",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 26,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kejadian berulang",
+    "proof": {
+      "expression": "min(n for n in range(1,217)if n%12==n%18==0)",
+      "expected": "36",
+      "unit": " detik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 27,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan ke-n",
+    "proof": {
+      "expression": "[n for n in range(1,109)if n%12==0 and n%18==0][2]",
+      "expected": "108",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 28,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung kelipatan",
+    "proof": {
+      "expression": "sum(n%12==0 and n%18==0 for n in range(1,180))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 29,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ukuran terkecil",
+    "proof": {
+      "expression": "next(n for n in range(1,217)if n%12==0 and n%18==0)",
+      "expected": "36",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 30,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "waktu pada jam",
+    "proof": {
+      "expression": "next(n for n in range(1,217)if n%12==0 and n%18==0)",
+      "expected": "36",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 31,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga jadwal",
+    "proof": {
+      "expression": "next(n for n in range(1,217)if n%4==n%6==n%9==0)",
+      "expected": "36",
+      "unit": " hari",
+      "format": "default"
+    }
+  },
+  {
+    "number": 32,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung pertemuan",
+    "proof": {
+      "expression": "sum(t%4==t%6==0 for t in range(52))",
+      "expected": "5",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 33,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "awal berbeda",
+    "proof": {
+      "expression": "next(t for t in range(1,1000)if t%4==0 and t>=2 and(t-2)%6==0)",
+      "expected": "8",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 34,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ambang jumlah",
+    "proof": {
+      "expression": "next(n for n in range(37,60)if n%4==n%6==0)",
+      "expected": "48",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 35,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "rentang terbuka",
+    "proof": {
+      "expression": "sum(n%4==n%6==0 for n in range(13,72))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 36,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan dan banyak bagian",
+    "proof": {
+      "expression": "next(n for n in range(1,25)if n%4==n%6==0)//4+next(n for n in range(1,25)if n%4==n%6==0)//6",
+      "expected": "5",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 37,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga jadwal",
+    "proof": {
+      "expression": "next(n for n in range(1,901)if n%6==n%10==n%15==0)",
+      "expected": "30",
+      "unit": " hari",
+      "format": "default"
+    }
+  },
+  {
+    "number": 38,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung pertemuan",
+    "proof": {
+      "expression": "sum(t%6==t%10==0 for t in range(124))",
+      "expected": "5",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 39,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "awal berbeda",
+    "proof": {
+      "expression": "next(t for t in range(1,1000)if t%6==0 and t>=2 and(t-2)%10==0)",
+      "expected": "12",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 40,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ambang jumlah",
+    "proof": {
+      "expression": "next(n for n in range(91,150)if n%6==n%10==0)",
+      "expected": "120",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 41,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "rentang terbuka",
+    "proof": {
+      "expression": "sum(n%6==n%10==0 for n in range(31,180))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 42,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan dan banyak bagian",
+    "proof": {
+      "expression": "next(n for n in range(1,61)if n%6==n%10==0)//6+next(n for n in range(1,61)if n%6==n%10==0)//10",
+      "expected": "8",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 43,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga jadwal",
+    "proof": {
+      "expression": "next(n for n in range(1,1729)if n%8==n%12==n%18==0)",
+      "expected": "72",
+      "unit": " hari",
+      "format": "default"
+    }
+  },
+  {
+    "number": 44,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung pertemuan",
+    "proof": {
+      "expression": "sum(t%8==t%12==0 for t in range(100))",
+      "expected": "5",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 45,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "awal berbeda",
+    "proof": {
+      "expression": "next(t for t in range(1,1000)if t%8==0 and t>=4 and(t-4)%12==0)",
+      "expected": "16",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 46,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ambang jumlah",
+    "proof": {
+      "expression": "next(n for n in range(73,120)if n%8==n%12==0)",
+      "expected": "96",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 47,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "rentang terbuka",
+    "proof": {
+      "expression": "sum(n%8==n%12==0 for n in range(25,144))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 48,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan dan banyak bagian",
+    "proof": {
+      "expression": "next(n for n in range(1,97)if n%8==n%12==0)//8+next(n for n in range(1,97)if n%8==n%12==0)//12",
+      "expected": "5",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 49,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga jadwal",
+    "proof": {
+      "expression": "next(n for n in range(1,2701)if n%9==n%15==n%20==0)",
+      "expected": "180",
+      "unit": " hari",
+      "format": "default"
+    }
+  },
+  {
+    "number": 50,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung pertemuan",
+    "proof": {
+      "expression": "sum(t%9==t%15==0 for t in range(184))",
+      "expected": "5",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 51,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "awal berbeda",
+    "proof": {
+      "expression": "next(t for t in range(1,1000)if t%9==0 and t>=3 and(t-3)%15==0)",
+      "expected": "18",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 52,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ambang jumlah",
+    "proof": {
+      "expression": "next(n for n in range(136,225)if n%9==n%15==0)",
+      "expected": "180",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 53,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "rentang terbuka",
+    "proof": {
+      "expression": "sum(n%9==n%15==0 for n in range(46,270))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 54,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan dan banyak bagian",
+    "proof": {
+      "expression": "next(n for n in range(1,136)if n%9==n%15==0)//9+next(n for n in range(1,136)if n%9==n%15==0)//15",
+      "expected": "8",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 55,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga jadwal",
+    "proof": {
+      "expression": "next(n for n in range(1,2941)if n%10==n%14==n%21==0)",
+      "expected": "210",
+      "unit": " hari",
+      "format": "default"
+    }
+  },
+  {
+    "number": 56,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "menghitung pertemuan",
+    "proof": {
+      "expression": "sum(t%10==t%14==0 for t in range(284))",
+      "expected": "5",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 57,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "awal berbeda",
+    "proof": {
+      "expression": "next(t for t in range(1,1000)if t%10==0 and t>=6 and(t-6)%14==0)",
+      "expected": "20",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 58,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "ambang jumlah",
+    "proof": {
+      "expression": "next(n for n in range(211,350)if n%10==n%14==0)",
+      "expected": "280",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 59,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "rentang terbuka",
+    "proof": {
+      "expression": "sum(n%10==n%14==0 for n in range(71,420))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 60,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kelipatan dan banyak bagian",
+    "proof": {
+      "expression": "next(n for n in range(1,141)if n%10==n%14==0)//10+next(n for n in range(1,141)if n%10==n%14==0)//14",
+      "expected": "12",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 61,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "next(n for n in range(1,1000)if n%4==2 and n%7==3)",
+      "expected": "10",
+      "unit": " manik-manik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 62,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kurang sedikit dari kelipatan",
+    "proof": {
+      "expression": "next(n for n in range(11,2000)if(n+2)%4==(n+2)%6==(n+2)%9==0)",
+      "expected": "34",
+      "unit": " stiker",
+      "format": "default"
+    }
+  },
+  {
+    "number": 63,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pasangan pembentuk KPK",
+    "proof": {
+      "expression": "sum(lcm(a,b)==60 for a in range(1,61)for b in range(a+1,61))",
+      "expected": "22",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 64,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tepat satu kejadian",
+    "proof": {
+      "expression": "sum((t%6==0)!=(t%10==0)for t in range(1,151))",
+      "expected": "30",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 65,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "hubungan FPB dan KPK",
+    "proof": {
+      "expression": "next(n for n in range(1,37)if gcd(12,n)==6 and lcm(12,n)==36)",
+      "expected": "18",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 66,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "jadwal dengan pengecualian",
+    "proof": {
+      "expression": "sum(t%4==t%9==0 and t!=72 for t in range(1,145))",
+      "expected": "3",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 67,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga syarat pembagian",
+    "proof": {
+      "expression": "next(n for n in range(200,20000)if n%7==n%12==0 and n%5==3)",
+      "expected": "588",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 68,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pertemuan sesudah jeda",
+    "proof": {
+      "expression": "next(t for t in range(24,5000)if(t-3)%4==0 and(t-2)%7==0)",
+      "expected": "51",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 69,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "next(n for n in range(1,1000)if n%5==3 and n%8==4)",
+      "expected": "28",
+      "unit": " manik-manik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 70,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kurang sedikit dari kelipatan",
+    "proof": {
+      "expression": "next(n for n in range(11,2000)if(n+2)%5==(n+2)%6==(n+2)%8==0)",
+      "expected": "118",
+      "unit": " stiker",
+      "format": "default"
+    }
+  },
+  {
+    "number": 71,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pasangan pembentuk KPK",
+    "proof": {
+      "expression": "sum(lcm(a,b)==72 for a in range(1,73)for b in range(a+1,73))",
+      "expected": "17",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 72,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tepat satu kejadian",
+    "proof": {
+      "expression": "sum((t%7==0)!=(t%11==0)for t in range(1,386))",
+      "expected": "80",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 73,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "hubungan FPB dan KPK",
+    "proof": {
+      "expression": "next(n for n in range(1,73)if gcd(18,n)==6 and lcm(18,n)==72)",
+      "expected": "24",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 74,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "jadwal dengan pengecualian",
+    "proof": {
+      "expression": "sum(t%5==t%10==0 and t!=20 for t in range(1,41))",
+      "expected": "3",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 75,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga syarat pembagian",
+    "proof": {
+      "expression": "next(n for n in range(200,20000)if n%8==n%13==0 and n%5==3)",
+      "expected": "208",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 76,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pertemuan sesudah jeda",
+    "proof": {
+      "expression": "next(t for t in range(30,5000)if(t-4)%5==0 and(t-2)%9==0)",
+      "expected": "74",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 77,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "next(n for n in range(1,1000)if n%7==4 and n%9==5)",
+      "expected": "32",
+      "unit": " manik-manik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 78,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kurang sedikit dari kelipatan",
+    "proof": {
+      "expression": "next(n for n in range(11,2000)if(n+2)%6==(n+2)%8==(n+2)%9==0)",
+      "expected": "70",
+      "unit": " stiker",
+      "format": "default"
+    }
+  },
+  {
+    "number": 79,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pasangan pembentuk KPK",
+    "proof": {
+      "expression": "sum(lcm(a,b)==84 for a in range(1,85)for b in range(a+1,85))",
+      "expected": "22",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 80,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tepat satu kejadian",
+    "proof": {
+      "expression": "sum((t%8==0)!=(t%12==0)for t in range(1,121))",
+      "expected": "15",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 81,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "hubungan FPB dan KPK",
+    "proof": {
+      "expression": "next(n for n in range(1,121)if gcd(24,n)==6 and lcm(24,n)==120)",
+      "expected": "30",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 82,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "jadwal dengan pengecualian",
+    "proof": {
+      "expression": "sum(t%6==t%11==0 and t!=132 for t in range(1,265))",
+      "expected": "3",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 83,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga syarat pembagian",
+    "proof": {
+      "expression": "next(n for n in range(200,20000)if n%9==n%14==0 and n%5==3)",
+      "expected": "378",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 84,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pertemuan sesudah jeda",
+    "proof": {
+      "expression": "next(t for t in range(63,5000)if(t-6)%7==0 and(t-2)%10==0)",
+      "expected": "132",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 85,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "next(n for n in range(1,1000)if n%8==5 and n%11==6)",
+      "expected": "61",
+      "unit": " manik-manik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 86,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kurang sedikit dari kelipatan",
+    "proof": {
+      "expression": "next(n for n in range(11,2000)if(n+2)%7==(n+2)%8==(n+2)%10==0)",
+      "expected": "278",
+      "unit": " stiker",
+      "format": "default"
+    }
+  },
+  {
+    "number": 87,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pasangan pembentuk KPK",
+    "proof": {
+      "expression": "sum(lcm(a,b)==90 for a in range(1,91)for b in range(a+1,91))",
+      "expected": "22",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 88,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tepat satu kejadian",
+    "proof": {
+      "expression": "sum((t%9==0)!=(t%13==0)for t in range(1,586))",
+      "expected": "100",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 89,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "hubungan FPB dan KPK",
+    "proof": {
+      "expression": "next(n for n in range(1,181)if gcd(30,n)==6 and lcm(30,n)==180)",
+      "expected": "36",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 90,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "jadwal dengan pengecualian",
+    "proof": {
+      "expression": "sum(t%7==t%12==0 and t!=168 for t in range(1,337))",
+      "expected": "3",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 91,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga syarat pembagian",
+    "proof": {
+      "expression": "next(n for n in range(200,20000)if n%11==n%16==0 and n%5==3)",
+      "expected": "528",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 92,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pertemuan sesudah jeda",
+    "proof": {
+      "expression": "next(t for t in range(48,5000)if(t-7)%8==0 and(t-2)%9==0)",
+      "expected": "119",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 93,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "next(n for n in range(1,1000)if n%9==6 and n%10==7)",
+      "expected": "87",
+      "unit": " manik-manik",
+      "format": "default"
+    }
+  },
+  {
+    "number": 94,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "kurang sedikit dari kelipatan",
+    "proof": {
+      "expression": "next(n for n in range(11,2000)if(n+2)%8==(n+2)%9==(n+2)%10==0)",
+      "expected": "358",
+      "unit": " stiker",
+      "format": "default"
+    }
+  },
+  {
+    "number": 95,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pasangan pembentuk KPK",
+    "proof": {
+      "expression": "sum(lcm(a,b)==120 for a in range(1,121)for b in range(a+1,121))",
+      "expected": "31",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 96,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tepat satu kejadian",
+    "proof": {
+      "expression": "sum((t%10==0)!=(t%14==0)for t in range(1,351))",
+      "expected": "50",
+      "unit": " menit",
+      "format": "default"
+    }
+  },
+  {
+    "number": 97,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "hubungan FPB dan KPK",
+    "proof": {
+      "expression": "next(n for n in range(1,253)if gcd(36,n)==6 and lcm(36,n)==252)",
+      "expected": "42",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 98,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "jadwal dengan pengecualian",
+    "proof": {
+      "expression": "sum(t%8==t%13==0 and t!=208 for t in range(1,417))",
+      "expected": "3",
+      "unit": " kali",
+      "format": "default"
+    }
+  },
+  {
+    "number": 99,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "tiga syarat pembagian",
+    "proof": {
+      "expression": "next(n for n in range(200,20000)if n%12==n%17==0 and n%5==3)",
+      "expected": "408",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 100,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 2,
+    "skill": "pertemuan sesudah jeda",
+    "proof": {
+      "expression": "next(t for t in range(36,5000)if(t-8)%9==0 and(t-2)%11==0)",
+      "expected": "134",
+      "unit": " menit",
+      "format": "default"
+    }
+  }
+]

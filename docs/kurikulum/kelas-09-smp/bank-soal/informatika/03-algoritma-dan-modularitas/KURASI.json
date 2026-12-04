@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "subject": "informatika",
+  "material": 3,
+  "questions": 100,
+  "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+  "sha256_csv": "844c18c73e81f496825ac8cf44c13be24b791a1fc87794436d9f841b0d250517",
+  "editorial": [
+    "Materi algoritma/modularitas memakai pseudocode yang didefinisikan, jenis masukan, urutan tugas, keadaan sementara, batas, antrean, kelompok berurutan, penggabungan terurut, interval, serta kontrak pemanggil.",
+    "Kurasi menemukan potensi ketidakjelasan pilihan pada soal kelompok akhir: butir 79 diperjelas agar meminta masukan tidak kosong yang kehilangan seluruh kelompok. Pengecoh lain yang hanya kehilangan kelompok terakhir tidak lagi dapat dianggap jawaban setara.",
+    "Urutan antrean dan tanda terlihat, pasangan posisi versus pasangan nilai, penggandaan pasangan berarah, penugasan berurutan, serta interval setengah terbuka diperiksa dengan penelusuran dan enumerasi kecil.",
+    "Simbol himpunan pada stimulus diganti kata-kata supaya tidak menyerupai placeholder. Grafik panah dilihat langsung dan cocok dengan semua jalur satu arah; tidak ditafsirkan sebagai urutan keluaran."
+  ],
+  "selected_numeric_checks": 48,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ]
+}

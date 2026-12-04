@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "pendidikan-pancasila",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "6e6cf6e3a4e979b32016b327df76e243b8950ec6f4eada9bdcb39292a74287e4",
+  "alignment": "Wilayah kabupaten/kota/provinsi dalam NKRI, kedaulatan menurut UUD serta kerja sama antardaerah.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/07-wilayah-serta-kedaulatan-indonesia/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "bagian provinsi",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "negara yang terpisah",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "satu negara",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "batas negara",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tidak membuktikan",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tanggung jawab sipil",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "simbol nasional",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "tanggal, asal",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "expected": "sama-sama",
+      "reason": "Two sibling administrative areas in one fictional province, not a city nested in a kabupaten.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/07-wilayah-serta-kedaulatan-indonesia/gambar/004-1.png",
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "name": "004-1.png",
+      "sha256": "efc6621d6b930fa3296e3770df1501888c2a59ad837df596e3ae56a4a4ea4be4"
+    },
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/07-wilayah-serta-kedaulatan-indonesia/gambar/pendidikan-pancasila-07-diagram.png",
+      "subject": "pendidikan-pancasila",
+      "material": 7,
+      "name": "pendidikan-pancasila-07-diagram.png",
+      "sha256": "ebb9829f7c8ecd20b338652b897dd3865c649c4b20155c6dc20f801fbe5e7c1e"
+    }
+  ]
+}

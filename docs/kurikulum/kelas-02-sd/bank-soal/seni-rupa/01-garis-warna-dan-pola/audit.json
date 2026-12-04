@@ -1,0 +1,84 @@
+{
+  "status": "lulus_pemeriksaan_penulis",
+  "sha256_csv": "a8d10a0765dfda1f7aeba12f5367aed68e158da9da506d12005a5d764b46edb5",
+  "sha256_images": {
+    "01-enam-bidang.png": "41a14426972491309267b79cfb91f532a318d70fadf0380f4395f1f764dfcfa2",
+    "01-lintasan-garis.png": "bf3fcf33916c88c54f89eb4c75cd6fb53eac54be947551f01e51f712edc594a6",
+    "01-ragam-garis.png": "e654ce22da59e36cd50714c636cfedb07cf2b893e9dafddbd575d1abd1eb4dae"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "C": 25,
+    "B": 25,
+    "A": 25,
+    "D": 25
+  },
+  "structure_errors": [],
+  "finite_models": {
+    "passed": 16,
+    "total": 16
+  },
+  "actual_full_read": {
+    "actual_completed": true,
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100,
+    "basis": "CSV setelah pengacakan pilihan",
+    "batches": [
+      "1–35",
+      "36–70",
+      "71–100"
+    ]
+  },
+  "changed_sets_reread": [
+    4,
+    9,
+    18,
+    21,
+    26,
+    28,
+    32,
+    33,
+    34,
+    38,
+    41,
+    63,
+    67,
+    71,
+    75,
+    86,
+    88,
+    93,
+    99,
+    100
+  ],
+  "extra_precision_reread": [
+    9,
+    63,
+    71,
+    93,
+    100
+  ],
+  "image_references": {
+    "4": "01-ragam-garis.png",
+    "13": "01-enam-bidang.png",
+    "21": "01-ragam-garis.png",
+    "33": "01-ragam-garis.png",
+    "37": "01-enam-bidang.png",
+    "43": "01-lintasan-garis.png",
+    "51": "01-enam-bidang.png",
+    "61": "01-enam-bidang.png",
+    "64": "01-lintasan-garis.png",
+    "69": "01-lintasan-garis.png",
+    "77": "01-enam-bidang.png",
+    "84": "01-lintasan-garis.png",
+    "94": "01-enam-bidang.png"
+  },
+  "manual_note": "Pembacaan semua set dan opsi dilakukan; audit/model tidak diklaim sebagai kesempurnaan isi."
+}

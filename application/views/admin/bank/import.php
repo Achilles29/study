@@ -5,19 +5,20 @@
  <details class="feature-card mb-4" id="import-templates">
   <summary class="fw-bold py-1">Butuh format berkas? Unduh template &amp; lihat panduan</summary>
   <div class="d-flex flex-wrap gap-2 mt-3">
-   <?php foreach(array('naskah'=>'TXT naskah','naskah-gambar'=>'TXT dengan gambar','txt'=>'TXT berlabel','docx'=>'Word','xlsx'=>'Excel','csv'=>'CSV') as $ext=>$label): ?>
+   <?php foreach(array('pdf'=>'PDF contoh MTK (32 soal)','naskah'=>'TXT naskah','naskah-gambar'=>'TXT dengan gambar','txt'=>'TXT berlabel','docx'=>'Word','xlsx'=>'Excel','csv'=>'CSV') as $ext=>$label): ?>
     <a class="btn <?php echo $ext==='naskah'?'btn-primary':'btn-outline-primary'; ?>" href="<?php echo site_url('kelola/bank-soal/template/'.$ext); ?>"><i class="bi bi-download me-2" aria-hidden="true"></i><?php echo $label; ?></a>
    <?php endforeach; ?>
   </div>
+  <p class="mt-3"><strong>PDF:</strong> gunakan susunan seperti contoh MTK: soal bernomor satu kolom, tiga pilihan A–C atau empat A–D, bagian Uraian, dan Kunci Jawaban. Bagian Pembahasan bernomor juga dibaca otomatis. Pilihan ganda kompleks, benar/salah per pernyataan, dan isian singkat diimpor sebagai jawaban tertulis (uraian) yang dinilai manual oleh pengelola; kunci lengkap dipertahankan dan konversi ditandai di pratinjau. Judul berbahasa Inggris juga didukung: <em>Multiple Choice</em>, <em>Written Response</em>, <em>Answer Key</em>, dan <em>Sample Answers</em>. Gambar dan diagram di dalam soal diambil otomatis, tanpa lampiran terpisah. PDF hasil pindai perlu OCR terlebih dahulu. Periksa semua hasil sebelum konfirmasi; kunci tidak ditebak. Pilih kelas dan mapel di bawah.</p>
   <p class="mt-3">TXT naskah: judul boleh di awal, soal <code>1. Pertanyaan</code>, pilihan <code>a. Jawaban</code> sampai <code>d.</code>, lalu <code>KUNCI JAWABAN</code> dengan isi <code>1.a 2.b 3.c</code>. Pilih mapel dan kelas di bawah; tulisan “Level 1” tidak otomatis berarti kelas 1.</p>
   <details><summary class="fw-bold">Ketentuan berkas, pembahasan dan gambar</summary>
    <ul class="mt-2">
-    <li>Maksimal 500 soal / 3 MiB. TXT harus UTF-8. Empat pilihan A–D berbeda, satu kunci A/B/C/D. Kunci <code>-</code> berarti belum lengkap, bukan jawaban benar.</li>
+    <li>Maksimal 500 soal / 3 MiB. TXT harus UTF-8. Pilihan ganda harus memiliki pilihan berbeda dan satu kunci yang tersedia. PDF mendukung A–C atau A–D; TXT naskah tetap mengikuti empat pilihan pada contoh. Kunci <code>-</code> berarti belum lengkap, bukan jawaban benar.</li>
     <li>Pembahasan opsional: tambahkan <code>PEMBAHASAN: ...</code> sesudah pilihan pada TXT naskah. Pembahasan kosong diberi pengingat, tidak dibuat otomatis.</li>
-    <li>Gambar otomatis: unggah <code>soal7.jpg</code> untuk nomor 7 tanpa menulis nama di soal; gambar tampil di atas teks. Untuk posisi tertentu/pilihan jawaban, tulis <code>[GAMBAR: nama.png]</code>. Galeri lama <code>GAMBAR: satu.png | dua.png</code> tetap didukung. Unggah gambar terpisah; teks rujukan PDF bukan lampiran.</li>
+    <li>Gambar otomatis: unggah <code>soal7.jpg</code> untuk nomor 7 tanpa menulis nama di soal; gambar tampil di atas teks. Untuk posisi tertentu/pilihan jawaban, tulis <code>[GAMBAR: nama.png]</code>. Galeri lama <code>GAMBAR: satu.png | dua.png</code> tetap didukung. Untuk TXT/Word/Excel/CSV, unggah gambar terpisah. PDF mengambil gambar langsung dari halaman.</li>
     <li>Header <code>BAGIAN A - MUDAH</code>, <code>SEDANG</code>, atau <code>SULIT</code> mengisi tag kesulitan soal berikutnya. Ini tidak mengubah klasifikasi Dasar/Lanjutan. Tanpa header, tag boleh kosong atau diisi lewat pilihan di bawah.</li>
     <li>Untuk baris isi yang menyerupai nomor, pilihan, label atau judul kunci, awali dengan backslash (<code>\</code>) agar dibaca sebagai teks biasa.</li>
-    <li>TXT berlabel lama tetap memakai <code>MAPEL:</code>, <code>SOAL:</code>, <code>KUNCI:</code> dan pemisah <code>---</code>; tambahkan <code>KESULITAN:</code> bila perlu. Word/Excel/CSV boleh memakai kolom akhir <code>kesulitan</code> (A–L di Excel). Berkas lama tanpa kolom itu tetap diterima. Rumus Excel dan gambar tempelan Word/Excel ditolak.</li>
+    <li>TXT berlabel lama tetap memakai <code>MAPEL:</code>, <code>SOAL:</code>, <code>KUNCI:</code> dan pemisah <code>---</code>; tambahkan <code>KESULITAN:</code> bila perlu. Word/Excel/CSV boleh memakai kolom akhir <code>kesulitan</code> (A–M di Excel). Kolom akhir <code>jenis</code> dapat diisi <code>pilihan_ganda</code> atau <code>uraian</code>. Untuk uraian, kosongkan A–D dan isi KUNCI dengan contoh jawaban. TXT berlabel menggunakan <code>JENIS: uraian</code>. Berkas lama tanpa kolom tambahan tetap diterima. Rumus Excel dan gambar tempelan Word/Excel ditolak.</li>
    </ul>
   </details>
  </details>
@@ -51,7 +52,7 @@
  <?php endif; ?>
  <?php echo form_open_multipart('kelola/bank-soal/impor'.($exam!==''?'?ujian='.(int)$exam:''),array('class'=>'feature-card')); ?>
   <h2 class="h5 mb-3"><i class="bi bi-file-earmark-arrow-up me-2" aria-hidden="true"></i>1. Pilih berkas</h2>
-  <div class="mb-3"><label class="form-label fw-semibold" for="document">Dokumen soal</label><input class="form-control" type="file" name="document" id="document" accept=".docx,.xlsx,.txt,.csv" aria-describedby="file-help" required><p class="small text-secondary mt-1" id="file-help">TXT, Word (.docx), Excel (.xlsx), atau CSV · maksimal 500 soal / 3 MiB. Pilih ulang berkas jika mengirim kembali.</p></div>
+  <div class="mb-3"><label class="form-label fw-semibold" for="document">Dokumen soal</label><input class="form-control" type="file" name="document" id="document" accept=".pdf,.docx,.xlsx,.txt,.csv" aria-describedby="file-help" required><p class="small text-secondary mt-1" id="file-help">PDF, TXT, Word (.docx), Excel (.xlsx), atau CSV · maksimal 500 soal / 3 MiB. Pilih ulang berkas jika mengirim kembali.</p></div>
   <fieldset class="mb-4">
    <legend class="h6">Lampiran gambar <span class="fw-normal text-secondary">(opsional)</span></legend>
    <label class="visually-hidden" for="images">Pilih lampiran gambar</label>
@@ -69,7 +70,7 @@
    <ul>
     <li>Komputer: tahan <kbd>Ctrl</kbd> (atau <kbd>Command</kbd> di Mac) sambil klik gambar; gunakan <kbd>Shift</kbd> untuk memilih rentang. Jika seluruh isi folder diperlukan, gunakan <kbd>Ctrl+A</kbd> / <kbd>Command+A</kbd>.</li>
     <li>Ponsel: pilih beberapa berkas, biasanya dengan menekan lama gambar lalu memilih gambar lainnya, sesuai aplikasi pemilih berkas.</li>
-    <li>Maksimal 4096 piksel per sisi, 4 juta piksel per gambar dan 64 juta piksel total. Perkecil gambar atau bagi impor jika melebihi batas.</li>
+    <li>Gambar hingga 8192 piksel per sisi dan 16 juta piksel diterima, lalu diperkecil otomatis agar sesuai batas tampilan. Total gambar dalam satu impor maksimal 64 juta piksel. Perkecil atau bagi impor jika melebihi batas.</li>
    </ul>
    <ol>
     <li>Untuk gambar biasa, beri nama sesuai nomor, misalnya <code>soal7.jpg</code>. Tidak perlu mencantumkan nama ini di teks soal.</li>

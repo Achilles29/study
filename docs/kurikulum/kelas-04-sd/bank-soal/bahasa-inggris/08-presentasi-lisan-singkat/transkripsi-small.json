@@ -1,0 +1,246 @@
+{
+  "recognizer": "whisper.cpp small, English, 3 threads",
+  "human_auditory_review": false,
+  "records": [
+    {
+      "case": 1,
+      "audio_sha256": "5f6441e6fde07733d8115d42097b8d35cd4f3aa703649176ec68511255df0f54",
+      "story_sha256": "e24123352623d0a8a1925284f52fd66f3028b2758b4f953beaf43864637285e3",
+      "story": "Hello, everyone. Today I am talking about our school garden. We grow beans in small pots. Our group checks the pots on Tuesday. We write plant names on cards. Thank you for listening.",
+      "transcript": "Hello everyone. Today I am talking about our school garden. We grow beans in small pots. Our group checks the pots on Tuesday. We write plant names on cards. Thank you for listening.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 2,
+      "audio_sha256": "0c14c1ec75e888c54880b42a90c886df7fd53705e7c999e997e9e52ac85755b7",
+      "story_sha256": "1145d3b1181417f5762ea5dba610256f345737294c0b1f432851c4712b3249a7",
+      "story": "This is my toy cat. It is gray and white. Its name is Snow. I keep it on a shelf in my bedroom. My sister made its small blue scarf. I like it very much.",
+      "transcript": "This is my toy cat. It is grey and white. Its name is Snow. I keep it on a shelf in my bedroom. My sister made it's small blue scarf. I like it very much.",
+      "similarity": 0.9296,
+      "changes": [
+        {
+          "source": "gray",
+          "recognized": "grey"
+        },
+        {
+          "source": "its",
+          "recognized": "it s"
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "audio_sha256": "d43d167ed31f1987e51b8c6dc76c7d48ce8bd61dfb44a120f77f094679e10969",
+      "story_sha256": "a0afa8f861ed34f808c957a5ad7fd8378273775b1dd2625a7ff755cdecd0e3f0",
+      "story": "Good morning. This poster is about our paper project. We use the clean side of old paper for our first drawings. We keep our final pictures in a blue folder. The picture team and the word team work together.",
+      "transcript": "Good morning. This poster is about our paper project. We use the clean side of old paper for our first drawings. We keep our final pictures in a blue folder, the picture team, and the word team work together.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 4,
+      "audio_sha256": "61d2a51eb8c2f5b5ce5ad0b9b13e3a66b83bc9faef4f54c56e2f6db05cbc21db",
+      "story_sha256": "663b14a3abd7e3993add26239528ecad0a2a339cb8713474ef3189ecc0a4dfd8",
+      "story": "My hobby is drawing. After school, I often draw small houses. I use pencils, not paint. On Saturday I draw with my cousin. We show our pictures to each other.",
+      "transcript": "My hobby is drawing. After school, I often draw small houses. I use pencils, not paint. On Saturday, I draw with my cousin. We show our pictures to each other.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 5,
+      "audio_sha256": "f3eefc09af0b5197f8f7b90fbe2d15c2685133e532316a40c4c43cad512d0bce",
+      "story_sha256": "237d7a10c5fa0337fe95213c60ea3853587923c2e47373773d3306d358b456c0",
+      "story": "Our class has a reading corner. It is near the window. There are storybooks and animal books. On Wednesday we read there after lunch. We return each book to the right box when we finish.",
+      "transcript": "Our class has a reading corner. It is near the window. There are storybooks and animal books. On Wednesday we read there after lunch. We return each book to the right box when we finish.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 6,
+      "audio_sha256": "457004b9c95154e1c0dbf59186475d493efd67369010c0966a1216fc7011cd16",
+      "story_sha256": "8d7e247b99650ed81e7b928a350d03a8ac51f02cac7e5d6a1dd2f14e67d52683",
+      "story": "Here is my lunch poster. It shows rice, fish, carrots and a banana. I draw a cup of water beside the plate. The big words say, Enjoy your lunch. My friend helped me draw the cup.",
+      "transcript": "Here is my lunch poster. It shows rice, fish, carrots, and a banana. I draw a cup of water beside the plate. The big words say, \"Enjoy your lunch.\" My friend helped me draw the cup.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 7,
+      "audio_sha256": "0c3a72759a454865ece44ecb4012c2ede7b73be98b9053ca1596bcf658776ea9",
+      "story_sha256": "3244a3ca7090e72ad39035d1b11c212199aa17f2e34ba7bcc0101cc82e2dc320",
+      "story": "Welcome to our book club. We meet in the garden on Friday at ten. If it rains, we meet in the hall at the same time. Bring one storybook. I will explain the club game after everyone sits down.",
+      "transcript": "Welcome to our book club. We meet in the garden on Friday at 10. If it rains, we meet in the hall at the same time. Bring one storybook. I will explain the club game after everyone sits down.",
+      "similarity": 0.9744,
+      "changes": [
+        {
+          "source": "ten",
+          "recognized": "10"
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "audio_sha256": "c289e0cb4b24e2c1766554c0d9b8f0a36d0206f129d9bd21a745b256032bfbf5",
+      "story_sha256": "8b804320f2acf5b0917ab4215cfae449a3a1953df2e2793861c8f0dfbfaabb82",
+      "story": "I want to show you our lost-and-found box. At first, a red cap was under a chair. Our teacher put it in this box. The box is now beside the office door. Please ask the teacher before taking anything.",
+      "transcript": "I want to show you our lost and found box. At first, a red cap was under a chair. Our teacher put it in this box. The box is now beside the office door. Please ask the teacher before taking anything.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 9,
+      "audio_sha256": "22c3eae0e95d64cd5feaa3275026d26a5948d3db42a469a8a9a1e0d41163087d",
+      "story_sha256": "9995064186c2cf1c58e05a34a7ae4d3ed2104ac285bc96c867f2358d9c01be09",
+      "story": "This is our class poster. Ben made the picture. Anna checked the words with our teacher. I am reading the poster to you. We wrote all three names under it. Reading the words does not mean I made every part.",
+      "transcript": "This is our class poster. Ben made the picture. Anna, check the words with our teacher. I am reading the poster to you. We wrote all three names under it. Reading the words does not mean I made every part.",
+      "similarity": 0.975,
+      "changes": [
+        {
+          "source": "checked",
+          "recognized": "check"
+        }
+      ]
+    },
+    {
+      "case": 10,
+      "audio_sha256": "c9b4f4103ccad8f293a691e0415b1f498f9d0459c5a497ad0b189d963e172bfd",
+      "story_sha256": "d73847ea901a94346cb215840bdd7d943948a6da0e84ff326480114d9fa98f63",
+      "story": "Our group watched one bean plant. On Monday it was six centimetres tall. On Friday it was nine centimetres tall. We measured from the same mark on the pot. This is one plant, so our poster does not say that every bean plant grows in the same way.",
+      "transcript": "Our group watched one bean plant. On Monday, it was six centimeters tall. On Friday, it was nine centimeters tall. We measured from the same mark on the pot. This is one plant, so our poster does not say that every bean plant grows in the same way.",
+      "similarity": 0.9583,
+      "changes": [
+        {
+          "source": "centimetres",
+          "recognized": "centimeters"
+        },
+        {
+          "source": "centimetres",
+          "recognized": "centimeters"
+        }
+      ]
+    },
+    {
+      "case": 11,
+      "audio_sha256": "46452384b0563afecac56595acc93b8c6fa9e2e7f8d0f4d4fe60af7f2dff25bc",
+      "story_sha256": "3c0ff63e1d6711d432ccd4f33e466dde4005ff7e55f70ee76f9c134d4a56ef92",
+      "story": "I am presenting our picnic plan. Each person brings their own lunch and a bottle of water. We meet at the school gate. Our teacher will check the place before we go. This is a plan for next week, not a report about a trip we already had.",
+      "transcript": "I am presenting our picnic plan. Each person brings their own lunch and a bottle of water. We meet at the school gate. Our teacher will check the place before we go. This is a plan for next week, not a report about a trip we already had.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 12,
+      "audio_sha256": "2b044320379a5c539725e73d58c1ff116992a31bc52a6f7d3687ed669fe2b046",
+      "story_sha256": "d7faa3a54c57dd30b2b4a1d6f05d08c85b0f4d161615e24ea36c470598e65629",
+      "story": "Here is the first version of my reading poster. The picture is large, but the words are too small for the back row. I will make the words bigger. The date and place are already correct. I do not need to change those parts.",
+      "transcript": "Here is the first version of my reading poster. The picture is large, but the words are too small for the back row. I will make the words bitter. The date and place are already correct. I do not need to change those parts.",
+      "similarity": 0.9773,
+      "changes": [
+        {
+          "source": "bigger",
+          "recognized": "bitter"
+        }
+      ]
+    },
+    {
+      "case": 13,
+      "audio_sha256": "b6c80b953dabe90a71e785b994a674e59259331357b7cecb5c9b3012e00c1bb5",
+      "story_sha256": "08b40f32b68e6441fdeaa2f484fc28e41c3df7bb05b5fbb41090be27a8edf72c",
+      "story": "Our map has changed. The reading table is now beside the window. The old card says it is beside the door. The book box is still beside the door. Please use the new map for the table, but keep the same rule for returning books.",
+      "transcript": "Our map has changed. The reading table is now beside the window. The old card says it is beside the door. The book box is still beside the door. Please use the new map for the table, but keep the same rule for returning books.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 14,
+      "audio_sha256": "d42ce00071affdc3071c48c6187b4447208dbcfa648a9103709ee37a80976637",
+      "story_sha256": "37b2603dbbbbc8ff69b2e3e704a5757408c85ebbe88b5b3ada55f529253d6722",
+      "story": "I took a photo of our reading group at ten in the morning. Four pupils are in the photo. Two more pupils joined at eleven, after I took it. The photo shows our group at ten. It does not show everyone who came during the whole morning.",
+      "transcript": "I took a photo of our reading group at 10 in the morning. Four pupils are in the photo. Two more pupils joined at 11 after I took it. The photo shows our group at 10. It does not show everyone who came during the whole morning.",
+      "similarity": 0.9362,
+      "changes": [
+        {
+          "source": "ten",
+          "recognized": "10"
+        },
+        {
+          "source": "eleven",
+          "recognized": "11"
+        },
+        {
+          "source": "ten",
+          "recognized": "10"
+        }
+      ]
+    },
+    {
+      "case": 15,
+      "audio_sha256": "11d91f658676a754dd4687c7c3306ac602a75e227a306d3fc07d5587e23b069a",
+      "story_sha256": "544d1c9e5f931719d9ad2079adf529a2f6ff3902ccc3eca4e8def39bee42da68",
+      "story": "Our group made five book cards today. All five have pictures, but only three have been checked by the teacher. Those three are ready to use. The other two are waiting for a word check. We keep the ready cards and waiting cards in different boxes.",
+      "transcript": "Our group made five book cards today. All five have pictures, but only three have been checked by the teacher. Those three are ready to use. The other two are waiting for a word check. We keep the ready cards and waiting cards in different boxes.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 16,
+      "audio_sha256": "3cebcd90c71d4c2ae745a1a47972b80258595f93b1eda87147095df35de59a70",
+      "story_sha256": "a9f20140f5506e140d51ae2f08354dd25fc67319704a6db74ad1139e80913cc2",
+      "story": "We need one picture reader and one poster holder at the same time. Alex can do both jobs. Rose can read the picture words. Tom can hold the poster. One person cannot do both jobs at once. We will ask who is ready before we begin.",
+      "transcript": "We need one picture reader and one poster holder at the same time. Alex can do both jobs. Rose can read the picture words. Tom can hold the poster. One person cannot do both jobs at once. We will ask who is ready before we begin.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 17,
+      "audio_sha256": "96378dd0c1b79da3de8377f35e5c03ab51906425cc9e2e5dee683d07f5baab97",
+      "story_sha256": "03b8bf8cf6a1be383373ce4f8c1a55f443f696b2285ab673bceb0064a3066b4a",
+      "story": "Our short talk starts at nine thirty. We need five minutes to put up the pictures before it starts. The room opens at nine twenty. Putting up the pictures is not part of the talk. The pictures must be ready by the start of the talk.",
+      "transcript": "Our short talk starts at 9.30. We need five minutes to put up the pictures before it starts. The room opens at 9.20. Putting up the pictures is not part of the talk. The pictures must be ready by the start of the talk.",
+      "similarity": 0.913,
+      "changes": [
+        {
+          "source": "nine thirty",
+          "recognized": "9 30"
+        },
+        {
+          "source": "nine twenty",
+          "recognized": "9 20"
+        }
+      ]
+    },
+    {
+      "case": 18,
+      "audio_sha256": "9555a84fe9f41584f3c1350b1fc82118b5dce4f6a49acb6ca888d353c893ce7c",
+      "story_sha256": "7c1a36ec4c43f6faecaffa938546ba6ec7855b8b171e15a71df5053a268cf3b8",
+      "story": "Here is our new plan for the show. We still meet on Thursday at two. The place changes from the garden to the hall. Bring the same picture card as before. Only the place changes. Please tell anyone who has only seen the old plan.",
+      "transcript": "Here is our new plan for the show. We still meet on Thursday at 2. The place changes from the garden to the hall. Bring the same picture card as before. Only the place changes. Please tell anyone who has only seen the old plan.",
+      "similarity": 0.9778,
+      "changes": [
+        {
+          "source": "two",
+          "recognized": "2"
+        }
+      ]
+    },
+    {
+      "case": 19,
+      "audio_sha256": "cff8fcb80630190b02f492d042f203f7efcf5a74a5ce92151280784d10b1c4cd",
+      "story_sha256": "7b7a0e68573b7d18748ec0f0d6a39219fe56b214555555c0dc259165380f7166",
+      "story": "I want to tell you about our class trip. We plan to go on Monday, but the bus time is not confirmed yet. The school gate is our meeting place. Our teacher will confirm the time. Then I will share it with you. Please wait for our teacher's message.",
+      "transcript": "I want to tell you about our class trip. We plan to go on Monday, but the bus time is not confirmed yet. The school gate is our meeting place. Our teacher will confirm the time. Then I will share it with you. Please wait for our teacher's message.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 20,
+      "audio_sha256": "315653e10c1138656b5f125195f1f3f5857100f839ee7abeda431e929125d3a9",
+      "story_sha256": "c86e3c01d55b6ad29840fb899f2f61b1dec2d96feb7fbeb2ebf7469596fcd328",
+      "story": "One visitor said our poster was easy to read. Our teacher checked it from the back row that morning and could read the big words. We wrote both comments in our report. We did not say that every visitor could read every word from every place.",
+      "transcript": "One visitor said our poster was easy to read. Our teacher checked it from the back row that morning and could read the big words. We wrote both comments in our report. We did not say that every visitor could read every word from every place.",
+      "similarity": 1.0,
+      "changes": []
+    }
+  ]
+}

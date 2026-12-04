@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "c605bf6ae45eab44f2e1d962dc13b350e1e3b7b045ea2d73ca6c3d7a2f0ad1c6",
+  "alignment": "Proyek kesepakatan kelas sebagai dasar identifikasi kebutuhan, pembagian tugas, uji coba, dan refleksi masalah bersama.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "97bf7170571bb1aa7d75e291a5044781b4b691ec4bfa3c982a0b0aa98eb5aa0a",
+      "expected_answer": "setelah isi diperiksa dan izin diperoleh",
+      "reason": "Kesiapan pemasangan memerlukan pemeriksaan DAN izin.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "1a1b2038f2ef4a94c52cb396bde9162f6478e589444386bc80933f0119f4c1dd",
+      "expected_answer": "belum memenuhi seluruh syarat pemasangan",
+      "reason": "Satu syarat terpenuhi belum cukup.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 5,
+      "question_sha256": "c4503f1661ed3268a0602e0ba69b6a151e517aaa48035d7f3a3d6ec81c58c336",
+      "expected_answer": "tulisan selesai, pemeriksaan dan izin masih ditunggu",
+      "reason": "Konteks diperjelas bahwa tulisan sudah selesai; status dua syarat lainnya belum selesai.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "27b963ed3e0485480f2aaccc330fc779d4712a549ff43eed82b127646183b58f",
+      "expected_answer": "jumlah lembar, tema, dan orang yang mengusulkan",
+      "reason": "Lembar, tema, dan pengusul merupakan unit yang berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "model": "checked AND permission",
+      "truth_table": [
+        {
+          "checked": false,
+          "permission": false,
+          "ready": false
+        },
+        {
+          "checked": false,
+          "permission": true,
+          "ready": false
+        },
+        {
+          "checked": true,
+          "permission": false,
+          "ready": false
+        },
+        {
+          "checked": true,
+          "permission": true,
+          "ready": true
+        }
+      ],
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Soal dasar, kunci dan kaitan dengan materi ditinjau dari isi bank terkini; gambar sumber dibuka.",
+    "Kasus sulit ditulis khusus kelas 5, ditinjau kembali untuk batas simpulan, hak, tanggung jawab, kesetaraan dan satu kunci.",
+    "Semua sebelas gambar berbeda paket diperiksa; tiga gambar dasar tetap memakai sumber yang sama.",
+    "Draf status papan informasi diperjelas agar jawaban kemajuan tidak menambahkan fakta yang belum disebut."
+  ],
+  "limits": [
+    "Dasar bersama dipakai untuk penguatan prasyarat; bukan 800 butir baru.",
+    "Pemeriksaan otomatis tidak menjamin semua penafsiran semantik; kurasi membaca tetap diperlukan.",
+    "Label sulit belum dikalibrasi empiris atau dipastikan sebagai kisi-kisi lomba tertentu.",
+    "Paket mengikuti delapan topik rancangan kelas 5; bukan klaim seluruh CP dua tahun Fase C telah tercakup."
+  ]
+}

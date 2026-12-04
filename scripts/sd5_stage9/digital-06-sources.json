@@ -1,0 +1,4202 @@
+[
+  {
+    "existing": {
+      "id": "74060",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan tak dikenal meminta kata sandi agar hadiah dikirim. Tindakan yang tepat ialah ....\n[GAMBAR:1]",
+      "explanation": "Hadiah tidak menjadi alasan membagikan rahasia akun. Pesan diperiksa dengan bantuan pendamping tanpa memberikan kata sandi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "057d12bce651af4c780c8cf5a39abd2847158c1a29aa57462ad0e6205edfea8b",
+      "image_json": "{\"storage_key\":\"4bd8944cebc9f66320f886259d35560702e05d423feb51c8763e161c8d532391.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23402,\"width\":1100,\"height\":560,\"sha256\":\"40a993d205ac0176e1622961492caa5ad807e3b5ddeaa34816c26668f6a25e29\",\"original_name\":\"pesan-hadiah.png\",\"text_markers_version\":1}",
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296234",
+          "question_id": "74060",
+          "option_text": "coba kata sandi teman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296236",
+          "question_id": "74060",
+          "option_text": "teruskan kepada semua teman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296238",
+          "question_id": "74060",
+          "option_text": "kirim karena ada hadiah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296240",
+          "question_id": "74060",
+          "option_text": "jangan kirim rahasia itu; minta bantuan pendamping",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 1,
+      "question_id": 74060,
+      "fingerprint": "057d12bce651af4c780c8cf5a39abd2847158c1a29aa57462ad0e6205edfea8b",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74062",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kode sekali pakai untuk masuk akun perlu diperlakukan sebagai ....",
+      "explanation": "Kode dapat membantu membuka akses. Orang yang mengaku petugas di pesan belum berhak memintanya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "4c063861e90820f54e6ca6c6866ad0bf067489bbb2031a1c503f710aabec6736",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296242",
+          "question_id": "74062",
+          "option_text": "nomor umum untuk dibagikan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296244",
+          "question_id": "74062",
+          "option_text": "judul tugas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296246",
+          "question_id": "74062",
+          "option_text": "bukti bahwa semua pesan benar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296248",
+          "question_id": "74062",
+          "option_text": "rahasia yang tidak diberikan kepada pengirim pesan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 2,
+      "question_id": 74062,
+      "fingerprint": "4c063861e90820f54e6ca6c6866ad0bf067489bbb2031a1c503f710aabec6736",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74064",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tulisan “segera klik atau akun hilang” membuat Raka panik. Desakan itu sebaiknya ....",
+      "explanation": "Tekanan waktu dapat dipakai untuk mendorong tindakan tanpa berpikir. Pemeriksaan tidak dilakukan lewat petunjuk mencurigakan itu sendiri.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "7dc33d8c9fd04fe44bd13ce8cdbc6bb926f3cbecab3de1dea3193fa0a72d3405",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296250",
+          "question_id": "74064",
+          "option_text": "dibalas dengan alamat rumah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296252",
+          "question_id": "74064",
+          "option_text": "diteruskan agar semua panik",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296254",
+          "question_id": "74064",
+          "option_text": "langsung dipercaya tanpa pemeriksaan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296256",
+          "question_id": "74064",
+          "option_text": "menjadi alasan berhenti dan memeriksa melalui saluran yang dikenal",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 3,
+      "question_id": 74064,
+      "fingerprint": "7dc33d8c9fd04fe44bd13ce8cdbc6bb926f3cbecab3de1dea3193fa0a72d3405",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74066",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan memakai logo sekolah. Logo saja ....",
+      "explanation": "Gambar logo dapat disalin. Identitas dan maksud pesan perlu dikonfirmasi melalui saluran yang sudah dikenal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "c8572cc05b53d99f628298cb60433b5b3aef99042648c965f7f6cc757af0081f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296258",
+          "question_id": "74066",
+          "option_text": "mengizinkan meminta kata sandi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296260",
+          "question_id": "74066",
+          "option_text": "menjamin semua tautan aman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296262",
+          "question_id": "74066",
+          "option_text": "belum membuktikan pengirimnya benar dari sekolah",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296264",
+          "question_id": "74066",
+          "option_text": "membuktikan hadiah nyata",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 4,
+      "question_id": 74066,
+      "fingerprint": "c8572cc05b53d99f628298cb60433b5b3aef99042648c965f7f6cc757af0081f",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74068",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Di komputer bersama, layar masih menunjukkan akun pengguna sebelumnya. Sebelum memakai, yang tepat ialah ....",
+      "explanation": "Perangkat bersama tidak memberi izin memakai akun orang lain. Sesi perlu dikelola sesuai pendampingan dan akses masing-masing.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "98dbdd66a17fc5560379a1d90f2657b398ec23bbaed9ae7da236e3b164684839",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296266",
+          "question_id": "74068",
+          "option_text": "minta pendamping menutup sesi lama dan memakai akses yang sesuai",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296268",
+          "question_id": "74068",
+          "option_text": "minta kata sandinya agar bisa diteruskan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296270",
+          "question_id": "74068",
+          "option_text": "ubah semua pekerjaannya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296272",
+          "question_id": "74068",
+          "option_text": "gunakan akun itu untuk membaca pesan pribadinya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 5,
+      "question_id": 74068,
+      "fingerprint": "98dbdd66a17fc5560379a1d90f2657b398ec23bbaed9ae7da236e3b164684839",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74070",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aplikasi rekaan meminta kata sandi melalui kolom komentar umum. Yang perlu dilakukan ialah ....",
+      "explanation": "Komentar umum bukan tempat rahasia akun. Membagi hanya sebagian pun tidak membuat permintaan itu layak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "f0aa50d6206e1fee4eadbbc739d4610425a6e01acf4b60275ffc50b55270cf1e",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296274",
+          "question_id": "74070",
+          "option_text": "isi agar akun cepat selesai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296276",
+          "question_id": "74070",
+          "option_text": "beri separuh kata sandi lalu sisanya nanti",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296278",
+          "question_id": "74070",
+          "option_text": "jangan isi dan laporkan kepada pendamping",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296280",
+          "question_id": "74070",
+          "option_text": "isi milik teman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 6,
+      "question_id": 74070,
+      "fingerprint": "f0aa50d6206e1fee4eadbbc739d4610425a6e01acf4b60275ffc50b55270cf1e",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74072",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Teman menerima lampiran dari orang tak dikenal yang mengaku memberi soal lomba. Langkah awal ialah ....",
+      "explanation": "Lampiran tak dikenal dapat berisiko. Mengganti nama tidak memeriksa isi atau keaslian sumber.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "e3c2d483f475afb6e1cea38f7ce065425699435a7da637496f162cf1520b651f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296282",
+          "question_id": "74072",
+          "option_text": "buka untuk membuktikan aman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296284",
+          "question_id": "74072",
+          "option_text": "ubah nama file lalu buka",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296286",
+          "question_id": "74072",
+          "option_text": "teruskan tanpa memeriksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296288",
+          "question_id": "74072",
+          "option_text": "jangan membuka sembarang lampiran; periksa lewat pendamping dan sumber lomba yang dikenal",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 7,
+      "question_id": 74072,
+      "fingerprint": "e3c2d483f475afb6e1cea38f7ce065425699435a7da637496f162cf1520b651f",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74074",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan meminta agar kejadian dirahasiakan dari guru dan keluarga. Dalam situasi mencurigakan ini, anak sebaiknya ....",
+      "explanation": "Larangan mencari bantuan dapat menjadi bagian tekanan. Anak tetap boleh meminta pertolongan tanpa dipermalukan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "1c267ca840f2eb1240eb0d46d6f1fad4afe02c2e2f9fc034641aafcf2d848d89",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296290",
+          "question_id": "74074",
+          "option_text": "tetap mencari bantuan orang dewasa tepercaya",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296292",
+          "question_id": "74074",
+          "option_text": "meneruskan ancaman ke teman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296294",
+          "question_id": "74074",
+          "option_text": "membagikan rahasia akun sebagai bukti patuh",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296296",
+          "question_id": "74074",
+          "option_text": "menurut agar pengirim tidak marah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 8,
+      "question_id": 74074,
+      "fingerprint": "1c267ca840f2eb1240eb0d46d6f1fad4afe02c2e2f9fc034641aafcf2d848d89",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74076",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kata sandi akun latihan tidak perlu dibagikan kepada teman karena ....",
+      "explanation": "Pembatasan akses melindungi akun tanpa menuduh semua teman. Kerja sama dilakukan melalui cara yang diizinkan, bukan membagi rahasia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "c1f3cde5bee1b26c3504fec3c1b05d8a7a6783cf31ee7a714a506a5b9e10d9e2",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296298",
+          "question_id": "74076",
+          "option_text": "kata sandi berubah menjadi publik saat dipinjam",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296300",
+          "question_id": "74076",
+          "option_text": "berbagi selalu menambah keamanan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296302",
+          "question_id": "74076",
+          "option_text": "semua teman pasti berniat buruk",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296304",
+          "question_id": "74076",
+          "option_text": "setiap orang memakai akses yang menjadi haknya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 9,
+      "question_id": 74076,
+      "fingerprint": "c1f3cde5bee1b26c3504fec3c1b05d8a7a6783cf31ee7a714a506a5b9e10d9e2",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74078",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu alamat situs pada pesan tampak berbeda sedikit dari alamat yang biasa digunakan. Respons yang tepat ialah ....",
+      "explanation": "Perbedaan alamat perlu diperiksa. Tujuan tidak dibuktikan aman dengan menyerahkan data atau meminta teman mencoba risiko yang sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "e5586bcd4db35ec479c8bbaebb7207a4b5d6327774fb1c3a6f7731c912c2bfc6",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296306",
+          "question_id": "74078",
+          "option_text": "isi semua data untuk mencoba",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296308",
+          "question_id": "74078",
+          "option_text": "berhenti dan cek tujuan melalui saluran yang telah dikenal",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296310",
+          "question_id": "74078",
+          "option_text": "teruskan agar orang lain menguji",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296312",
+          "question_id": "74078",
+          "option_text": "anggap perbedaan tidak berarti apa pun",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 10,
+      "question_id": 74078,
+      "fingerprint": "e5586bcd4db35ec479c8bbaebb7207a4b5d6327774fb1c3a6f7731c912c2bfc6",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74080",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tanda gembok pada sambungan situs ....",
+      "explanation": "Keamanan sambungan dan kejujuran pengelola adalah dua hal berbeda. Identitas serta tujuan tetap diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "b7b24a030db5648ba66ddf4cea4644d3c34c293174aa50da9d24eb89d6591e4c",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296314",
+          "question_id": "74080",
+          "option_text": "membuktikan situs milik sekolah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296316",
+          "question_id": "74080",
+          "option_text": "mengizinkan meminta semua rahasia",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296318",
+          "question_id": "74080",
+          "option_text": "menjamin semua hadiah nyata",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296320",
+          "question_id": "74080",
+          "option_text": "tidak sendiri membuktikan pengelola situs jujur",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 11,
+      "question_id": 74080,
+      "fingerprint": "b7b24a030db5648ba66ddf4cea4644d3c34c293174aa50da9d24eb89d6591e4c",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74082",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Anak terlanjur memberi kode kepada pengirim mencurigakan. Tindakan berikut yang tepat ialah ....",
+      "explanation": "Bantuan cepat memungkinkan pemeriksaan serta pemulihan. Menambah rahasia atau menyembunyikan kejadian dapat memperpanjang masalah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "20e3e5829b5dab0260ecaaa6efbb483041c67f01999bda79dfc982713184759b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296322",
+          "question_id": "74082",
+          "option_text": "kirim kode lain agar masalah selesai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296324",
+          "question_id": "74082",
+          "option_text": "segera beri tahu pendamping agar akses diamankan melalui saluran resmi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296326",
+          "question_id": "74082",
+          "option_text": "minta pengirim merahasiakan saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296328",
+          "question_id": "74082",
+          "option_text": "sembunyikan karena takut dimarahi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 12,
+      "question_id": 74082,
+      "fingerprint": "20e3e5829b5dab0260ecaaa6efbb483041c67f01999bda79dfc982713184759b",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74084",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Undangan grup baru meminta foto kartu identitas keluarga untuk melihat jadwal tugas. Permintaan itu ....",
+      "explanation": "Data sangat rinci tidak dibenarkan hanya oleh klaim jadwal. Kebutuhan dan identitas peminta perlu diperiksa sebelum ada pembagian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "b2e4b7fdb3a5c09c27309d47b6625efc0fc346b95afd93eb1371301346cabed7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296330",
+          "question_id": "74084",
+          "option_text": "pasti wajib karena disebut tugas",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296332",
+          "question_id": "74084",
+          "option_text": "tidak sesuai kebutuhan melihat jadwal dan perlu ditinjau pendamping",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296334",
+          "question_id": "74084",
+          "option_text": "boleh dipenuhi dengan identitas teman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296336",
+          "question_id": "74084",
+          "option_text": "aman bila fotonya terang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 13,
+      "question_id": 74084,
+      "fingerprint": "b2e4b7fdb3a5c09c27309d47b6625efc0fc346b95afd93eb1371301346cabed7",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74086",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebelum mengirim hasil tugas ke guru, kolom penerima perlu diperiksa agar ....",
+      "explanation": "Penerima benar adalah bagian keamanan berbagi. Tidak otomatis membuat isi benar, tetapi menghindari pembagian ke pihak yang salah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "252c80c6a8aeccabf5a026f9e5ea4123439ece534422e9382208b10e2316859e",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296338",
+          "question_id": "74086",
+          "option_text": "kata sandi menjadi lebih panjang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296340",
+          "question_id": "74086",
+          "option_text": "kiriman sampai ke pihak yang memang dituju dan diizinkan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296342",
+          "question_id": "74086",
+          "option_text": "gambar berubah kualitas otomatis",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296344",
+          "question_id": "74086",
+          "option_text": "semua orang dapat melihat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 14,
+      "question_id": 74086,
+      "fingerprint": "252c80c6a8aeccabf5a026f9e5ea4123439ece534422e9382208b10e2316859e",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74088",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Seseorang mengaku teman dan meminta masuk dengan akun Nisa. Cara memeriksa permintaan ialah ....",
+      "explanation": "Nama tampilan bisa ditiru. Konfirmasi melalui saluran terpisah yang sebelumnya dikenal lebih relevan daripada bertanya pada peminta yang sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "860f5f19b61c21d7b2f7209448255af06c05473e28c6040c4a57e51ea6066b9d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296346",
+          "question_id": "74088",
+          "option_text": "hubungi teman melalui cara lain yang sudah dikenal bersama pendamping",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296348",
+          "question_id": "74088",
+          "option_text": "kirim kode ke akun yang sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296350",
+          "question_id": "74088",
+          "option_text": "minta pengirim menebak kata sandi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296352",
+          "question_id": "74088",
+          "option_text": "percaya hanya dari nama tampilan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 15,
+      "question_id": 74088,
+      "fingerprint": "860f5f19b61c21d7b2f7209448255af06c05473e28c6040c4a57e51ea6066b9d",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74090",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tangkapan layar berisi masalah akun sekaligus nomor telepon keluarga. Sebelum mengirim laporan, perlu ....",
+      "explanation": "Laporan dapat memerlukan bukti, tetapi tidak seluruh data pribadi. Pendamping membantu menyiapkan bagian yang sesuai kepada pihak yang tepat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "317abcd5cf1e2b11a802b6656c5cf5d0fb1b9c9483d666c352b9dace428ea0e9",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296354",
+          "question_id": "74090",
+          "option_text": "batasi pada bukti relevan dengan bantuan pendamping, tanpa rincian pribadi yang tidak diperlukan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296356",
+          "question_id": "74090",
+          "option_text": "hapus bukti lalu mengarang isi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296358",
+          "question_id": "74090",
+          "option_text": "tambahkan kata sandi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296360",
+          "question_id": "74090",
+          "option_text": "sebarkan semua agar banyak yang membantu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 16,
+      "question_id": 74090,
+      "fingerprint": "317abcd5cf1e2b11a802b6656c5cf5d0fb1b9c9483d666c352b9dace428ea0e9",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74092",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan menjanjikan hadiah jika diteruskan ke 20 orang. Raka sebaiknya ....",
+      "explanation": "Penerusan dapat memperluas pesan yang belum diperiksa. Hadiah dan ancaman tidak menjadi alasan membagikan data atau menekan teman.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "52781214438edeb5ffc4a38faa5b14187d02cf64629b5968ebce540dece2a6e4",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296362",
+          "question_id": "74092",
+          "option_text": "tidak ikut meneruskan tekanan itu dan memeriksanya bersama pendamping",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296364",
+          "question_id": "74092",
+          "option_text": "mengirim semua kontak keluarga",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296366",
+          "question_id": "74092",
+          "option_text": "meneruskan dulu baru memeriksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296368",
+          "question_id": "74092",
+          "option_text": "memberi kode masuk sebagai ganti meneruskan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 17,
+      "question_id": 74092,
+      "fingerprint": "52781214438edeb5ffc4a38faa5b14187d02cf64629b5968ebce540dece2a6e4",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74094",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Akun bersama untuk demonstrasi dikelola guru. Anak perlu mengikuti ....",
+      "explanation": "Penggunaan akun demonstrasi berbeda dari mengambil akses pribadi orang lain. Pendamping mengatur cara yang sesuai tujuan belajar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "62f8a8d63e94105cb9cc7455bf78982ffe51cf2a37ea8703289635766a06b1d5",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296370",
+          "question_id": "74094",
+          "option_text": "tebakan kata sandi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296372",
+          "question_id": "74094",
+          "option_text": "permintaan semua pengirim baru",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296374",
+          "question_id": "74094",
+          "option_text": "aturan akses yang dijelaskan guru tanpa membuka rahasia pengguna lain",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296376",
+          "question_id": "74094",
+          "option_text": "cara mengambil alih akun teman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 18,
+      "question_id": 74094,
+      "fingerprint": "62f8a8d63e94105cb9cc7455bf78982ffe51cf2a37ea8703289635766a06b1d5",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74096",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu pesan meminta “konfirmasi” dengan mengirim kata sandi lama dan baru. Yang tepat ialah ....",
+      "explanation": "Rahasia lama maupun baru tidak diberikan kepada peminta di pesan. Pemeriksaan serta perubahan akses dilakukan lewat saluran yang benar bersama pendamping.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "eac936d01bc7cd19bbbf000645e558a069ec4da4d2f7bdad4d99c1f07409cf74",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296378",
+          "question_id": "74096",
+          "option_text": "jangan membalas rahasia, gunakan jalur bantuan yang dikenal",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296380",
+          "question_id": "74096",
+          "option_text": "kirim keduanya jika ada logo",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296382",
+          "question_id": "74096",
+          "option_text": "kirim yang baru saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296384",
+          "question_id": "74096",
+          "option_text": "kirim yang lama saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 19,
+      "question_id": 74096,
+      "fingerprint": "eac936d01bc7cd19bbbf000645e558a069ec4da4d2f7bdad4d99c1f07409cf74",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74098",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pengirim berkata “saya petugas” tanpa bukti yang diperiksa. Kalimat itu merupakan ....",
+      "explanation": "Mengaku suatu peran tidak membuktikan kewenangan. Perlu konfirmasi independen yang sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "932103b454c33504b7ec8473b085ef395b1d9139f5faa2fa55251055610346ad",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296386",
+          "question_id": "74098",
+          "option_text": "izin pasti membuka semua akun",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296388",
+          "question_id": "74098",
+          "option_text": "perintah yang tak boleh ditanya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296390",
+          "question_id": "74098",
+          "option_text": "klaim identitas, bukan konfirmasi otomatis",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296392",
+          "question_id": "74098",
+          "option_text": "bukti semua tautan aman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 20,
+      "question_id": 74098,
+      "fingerprint": "932103b454c33504b7ec8473b085ef395b1d9139f5faa2fa55251055610346ad",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74100",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Memakai ulang satu kata sandi pada banyak akun dapat membuat ....",
+      "explanation": "Satu rahasia yang diketahui dapat dicoba pada akun lain yang memakai rahasia tersebut. Pengelolaan akun dilakukan dengan pendampingan yang tepat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "accffcd434400632f29ccfdc8c85586fe1d95620f92f08d8c2123ab1b92e7126",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296394",
+          "question_id": "74100",
+          "option_text": "semua akun pasti selalu aman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296396",
+          "question_id": "74100",
+          "option_text": "semua akun otomatis terhapus",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296398",
+          "question_id": "74100",
+          "option_text": "kebocoran satu rahasia berdampak pada akses lain yang memakai rahasia sama",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296400",
+          "question_id": "74100",
+          "option_text": "nama pengguna menjadi sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 21,
+      "question_id": 74100,
+      "fingerprint": "accffcd434400632f29ccfdc8c85586fe1d95620f92f08d8c2123ab1b92e7126",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74102",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pembaruan keamanan perangkat dikelola pendamping. Anak menerima pop-up tak dikenal yang meminta unduhan segera. Ia sebaiknya ....",
+      "explanation": "Pesan pembaruan palsu dapat menyerupai kebutuhan nyata. Sumber serta proses pembaruan diverifikasi melalui pihak yang mengelola perangkat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "c6afca07e11799fb09d5bc4fb204422862d03de1a75a8b3f5e18cc75aaecf026",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296402",
+          "question_id": "74102",
+          "option_text": "memberi rahasia akun agar pop-up hilang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296404",
+          "question_id": "74102",
+          "option_text": "minta semua teman mengunduh",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296406",
+          "question_id": "74102",
+          "option_text": "mengunduh dari pop-up tanpa cek",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296408",
+          "question_id": "74102",
+          "option_text": "tanyakan kepada pendamping dan gunakan pembaruan melalui jalur yang dikenal",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 22,
+      "question_id": 74102,
+      "fingerprint": "c6afca07e11799fb09d5bc4fb204422862d03de1a75a8b3f5e18cc75aaecf026",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74104",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Layar menunjukkan kiriman gagal, bukan terkirim. Sebelum mengulang dengan data pribadi, yang perlu dipahami ialah ....",
+      "explanation": "Status pengiriman tidak otomatis menjadi permintaan data pribadi. Penyebab serta kebutuhan pengulangan diperiksa melalui cara yang sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "273e8ccb6766c16ba0e0291a78aa0b0d37b51c1c69c8b1c7e93995c94aef971b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296410",
+          "question_id": "74104",
+          "option_text": "status gagal belum membuktikan kiriman diterima atau perlu data tambahan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296412",
+          "question_id": "74104",
+          "option_text": "semua penerima sudah membaca",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296414",
+          "question_id": "74104",
+          "option_text": "rahasia akun harus dilampirkan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296416",
+          "question_id": "74104",
+          "option_text": "alamat rumah wajib ditambahkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 23,
+      "question_id": 74104,
+      "fingerprint": "273e8ccb6766c16ba0e0291a78aa0b0d37b51c1c69c8b1c7e93995c94aef971b",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74106",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Anak melihat pesan mengancam. Bantuan pertama yang sesuai ialah ....",
+      "explanation": "Pendamping membantu memutus tekanan dan memilih langkah pelaporan. Balasan atau penerusan dapat memperluas masalah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "3e430c2cc3b426d71b3eaa7d78b9614f7099a30f286fd6c0943686260311c88c",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296418",
+          "question_id": "74106",
+          "option_text": "buka semua lampiran untuk menenangkan pengirim",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296420",
+          "question_id": "74106",
+          "option_text": "balas dengan ancaman lebih keras",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296422",
+          "question_id": "74106",
+          "option_text": "ceritakan kepada pendamping tepercaya tanpa membalas ancaman",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296424",
+          "question_id": "74106",
+          "option_text": "teruskan ancaman ke semua teman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 24,
+      "question_id": 74106,
+      "fingerprint": "3e430c2cc3b426d71b3eaa7d78b9614f7099a30f286fd6c0943686260311c88c",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74108",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nama pengguna dan kode rahasia mempunyai fungsi berbeda. Yang menjadi rahasia akses ialah ....",
+      "explanation": "Identitas atau label tidak sama dengan rahasia pembuka akses. Data yang memang publik tidak dijadikan alasan membuka rahasia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "fd1f1dafb74aa8344bac21b9143dacf46b97d89817ee5b4b96dc3d4d35db4b27",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296426",
+          "question_id": "74108",
+          "option_text": "nama folder umum",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296428",
+          "question_id": "74108",
+          "option_text": "tanggal acara yang sudah diumumkan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296430",
+          "question_id": "74108",
+          "option_text": "kode rahasia",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296432",
+          "question_id": "74108",
+          "option_text": "judul tugas",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 25,
+      "question_id": 74108,
+      "fingerprint": "fd1f1dafb74aa8344bac21b9143dacf46b97d89817ee5b4b96dc3d4d35db4b27",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74110",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Surat bantuan akun yang benar-benar diperlukan sebaiknya diperiksa melalui ....",
+      "explanation": "Pemeriksaan independen menghindari peminta mencurigakan menjadi satu-satunya pihak yang mengesahkan dirinya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "da89bc5af5b445139790d1a051a0bcd3f6f82821d5ded42b141d48fe989c64b6",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296434",
+          "question_id": "74110",
+          "option_text": "balasan pada akun yang sama saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296436",
+          "question_id": "74110",
+          "option_text": "teman yang belum tahu sumbernya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296438",
+          "question_id": "74110",
+          "option_text": "kontak atau layanan resmi yang sudah dikenal, bukan nomor dari pesan mencurigakan saja",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296440",
+          "question_id": "74110",
+          "option_text": "nomor apa pun yang dikirim peminta",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 26,
+      "question_id": 74110,
+      "fingerprint": "da89bc5af5b445139790d1a051a0bcd3f6f82821d5ded42b141d48fe989c64b6",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74112",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah QR code dari orang tak dikenal meminta data akun. QR code itu ....",
+      "explanation": "QR dapat mengantar ke suatu tujuan seperti tautan. Bentuk media tidak membuktikan sumber atau kebutuhan datanya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "859aad64b4cec0585eb4024e743110880ae73296659ca6f62556710a5fee808d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296442",
+          "question_id": "74112",
+          "option_text": "selalu lebih aman dari tautan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296444",
+          "question_id": "74112",
+          "option_text": "tetap perlu pemeriksaan tujuan, bukan dianggap aman karena bentuknya gambar",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296446",
+          "question_id": "74112",
+          "option_text": "tidak bisa menuju situs",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296448",
+          "question_id": "74112",
+          "option_text": "membuktikan pengirim sekolah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 27,
+      "question_id": 74112,
+      "fingerprint": "859aad64b4cec0585eb4024e743110880ae73296659ca6f62556710a5fee808d",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74114",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Di layar umum, anak hendak memotret bukti tugas yang juga memperlihatkan rahasia teman. Yang tepat ialah ....",
+      "explanation": "Tujuan bukti tugas tidak memerlukan pembukaan rahasia teman. Persiapan yang sesuai membatasi informasi yang ikut terbawa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "f7f94243f4dc1d885df1c9ece399d0b00d3d6c04bf039b9aba0c6e4c1463c5a4",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296450",
+          "question_id": "74114",
+          "option_text": "membuka rahasia lain untuk melengkapi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296452",
+          "question_id": "74114",
+          "option_text": "minta pendamping membantu menyiapkan bukti tanpa rahasia itu",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296454",
+          "question_id": "74114",
+          "option_text": "menyalin rahasia ke judul",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296456",
+          "question_id": "74114",
+          "option_text": "memotret dan membagikan semuanya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 28,
+      "question_id": 74114,
+      "fingerprint": "f7f94243f4dc1d885df1c9ece399d0b00d3d6c04bf039b9aba0c6e4c1463c5a4",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74116",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan mengatakan “jangan tanya siapa pun karena ini rahasia hadiah”. Hal yang perlu diingat ialah ....",
+      "explanation": "Tekanan merahasiakan tidak membuat permintaan layak dipercaya. Pendamping tepercaya dapat membantu memeriksanya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "60be3ed652732324a67a294a5549e4e470cce962e0503eb061058f00fe763aec",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296458",
+          "question_id": "74116",
+          "option_text": "semua orang dewasa dilarang tahu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296460",
+          "question_id": "74116",
+          "option_text": "larangan pengirim menghapus hak mencari bantuan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296462",
+          "question_id": "74116",
+          "option_text": "anak tetap boleh meminta bantuan saat merasa tidak aman atau bingung",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296464",
+          "question_id": "74116",
+          "option_text": "hadiah pasti nyata",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 29,
+      "question_id": 74116,
+      "fingerprint": "60be3ed652732324a67a294a5549e4e470cce962e0503eb061058f00fe763aec",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74118",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebelum memakai informasi dari pesan, membedakan “mengaku dari guru” dan “sudah dikonfirmasi guru” membantu ....",
+      "explanation": "Klaim perlu pemeriksaan yang relevan. Pembedaan tidak menuduh semua orang, tetapi mencegah kepercayaan otomatis tanpa dasar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "9c794c06577449115468003b9bda00080f99ee356878e5c48816576d14383eca",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296466",
+          "question_id": "74118",
+          "option_text": "memisahkan klaim dari bukti identitas",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296468",
+          "question_id": "74118",
+          "option_text": "menghapus kebutuhan konteks",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296470",
+          "question_id": "74118",
+          "option_text": "membuat semua tautan aman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296472",
+          "question_id": "74118",
+          "option_text": "menganggap semua pesan guru palsu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 30,
+      "question_id": 74118,
+      "fingerprint": "9c794c06577449115468003b9bda00080f99ee356878e5c48816576d14383eca",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74120",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan berlogo sekolah meminta kode masuk dalam lima menit. Jadwal resmi sekolah tidak menyebut kegiatan itu. Rencana yang tepat ialah ....",
+      "explanation": "Logo dan desakan belum mengesahkan permintaan. Konfirmasi melalui jalur dikenal menanggapi ketidakcocokan tanpa membuka rahasia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "6b0fdc54782d994e0d293a430d5e59fa59aac61d16703d74ce8b2bbca20be503",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296474",
+          "question_id": "74120",
+          "option_text": "tunda tindakan, jangan kirim kode, konfirmasi lewat kontak sekolah yang sudah dikenal",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296476",
+          "question_id": "74120",
+          "option_text": "minta teman mencoba dulu",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296478",
+          "question_id": "74120",
+          "option_text": "kirim agar tidak terlambat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296480",
+          "question_id": "74120",
+          "option_text": "balas dengan kata sandi sebagai pengganti kode",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 31,
+      "question_id": 74120,
+      "fingerprint": "6b0fdc54782d994e0d293a430d5e59fa59aac61d16703d74ce8b2bbca20be503",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74122",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Akun yang biasa dipakai teman tiba-tiba meminta uang dan rahasia masuk. Apa yang belum boleh dianggap pasti?",
+      "explanation": "Akun atau nama sama dapat dipakai pihak lain. Keadaan itu tidak membuktikan siapa yang sedang mengendalikan akun.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "73f248594de3f9bf5265b0be8280511ba4873828fbaed6122dc4f9a56cfa9a41",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296482",
+          "question_id": "74122",
+          "option_text": "nama tampilan akun sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296484",
+          "question_id": "74122",
+          "option_text": "ada permintaan rahasia",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296486",
+          "question_id": "74122",
+          "option_text": "pengirim yang mengendalikan akun masih teman yang sama",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296488",
+          "question_id": "74122",
+          "option_text": "pesan perlu diperiksa",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 32,
+      "question_id": 74122,
+      "fingerprint": "73f248594de3f9bf5265b0be8280511ba4873828fbaed6122dc4f9a56cfa9a41",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74124",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua calon langkah: P membalas peminta untuk menanyakan apakah ia resmi; Q menghubungi petugas melalui kontak lama yang diketahui. Yang lebih independen ialah ....",
+      "explanation": "P hanya meminta peminta mengesahkan dirinya sendiri. Q memakai saluran yang tidak berasal semata dari pesan yang diragukan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "5b211f7ae93b1d836ae2474563c523daa6c1a254c8a65c32f1f093fdf311a88d",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296490",
+          "question_id": "74124",
+          "option_text": "keduanya pasti sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296492",
+          "question_id": "74124",
+          "option_text": "Q",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296494",
+          "question_id": "74124",
+          "option_text": "P",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296496",
+          "question_id": "74124",
+          "option_text": "tidak perlu pemeriksaan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 33,
+      "question_id": 74124,
+      "fingerprint": "5b211f7ae93b1d836ae2474563c523daa6c1a254c8a65c32f1f093fdf311a88d",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74126",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tugas hanya perlu gambar tumbuhan, tetapi formulir baru meminta tanggal lahir dan lokasi rumah. Sebelum mengisi, perlu ....",
+      "explanation": "Kebutuhan data harus terkait tujuan dan sumber diperiksa. Tidak semua permintaan formulir layak diikuti hanya karena tersedia kolom.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "d9e7530feb5b0729d0f6976ed3c726850632e08c72ebe6716c2fb1a52be8852f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296498",
+          "question_id": "74126",
+          "option_text": "anggap semua kolom selalu wajib dan benar",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296500",
+          "question_id": "74126",
+          "option_text": "tinjau kebutuhan serta identitas layanan bersama pendamping",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296502",
+          "question_id": "74126",
+          "option_text": "ganti data dengan milik teman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296504",
+          "question_id": "74126",
+          "option_text": "kirim agar bisa melihat hasil",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 34,
+      "question_id": 74126,
+      "fingerprint": "d9e7530feb5b0729d0f6976ed3c726850632e08c72ebe6716c2fb1a52be8852f",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74128",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Anak menutup gambar kata sandi dengan kotak warna pada dokumen, tetapi teks asli masih berada di belakangnya dan ikut dikirim. Penilaian tepat ialah ....",
+      "explanation": "Tampilan dan isi berkas berbeda. Pendamping perlu membantu menyiapkan salinan yang benar-benar tidak memuat data yang tak boleh dibagi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "3971170eb8d4b167dce6e63e41a10479329776b382dc625af26d7c64cdf552aa",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296506",
+          "question_id": "74128",
+          "option_text": "tampak tertutup belum berarti rahasia hilang dari berkas",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296508",
+          "question_id": "74128",
+          "option_text": "sudah aman untuk semua pembaca",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296510",
+          "question_id": "74128",
+          "option_text": "rahasia berubah menjadi milik publik",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296512",
+          "question_id": "74128",
+          "option_text": "tidak ada data di berkas",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 35,
+      "question_id": 74128,
+      "fingerprint": "3971170eb8d4b167dce6e63e41a10479329776b382dc625af26d7c64cdf552aa",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74130",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan pertama memberi hadiah, kedua mengancam akun ditutup, keduanya meminta kode. Persamaan yang relevan ialah ....",
+      "explanation": "Cara membujuk berbeda, tujuan rahasia sama. Identitas dan kewenangan belum terbukti dari dua taktik tersebut.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "786965ce93c22f6d0232863a22ffac0291ad6621b25bd846bc5fa5d7a5e12c65",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296514",
+          "question_id": "74130",
+          "option_text": "hadiah menjamin yang pertama benar",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296516",
+          "question_id": "74130",
+          "option_text": "keduanya mencoba memperoleh rahasia melalui tekanan atau imbalan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296518",
+          "question_id": "74130",
+          "option_text": "keduanya pasti dikirim sekolah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296520",
+          "question_id": "74130",
+          "option_text": "ancaman menjamin yang kedua berwenang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 36,
+      "question_id": 74130,
+      "fingerprint": "786965ce93c22f6d0232863a22ffac0291ad6621b25bd846bc5fa5d7a5e12c65",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74132",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Raka sudah menekan tautan tetapi belum memasukkan data. Tindakan berikut yang tepat ialah ....",
+      "explanation": "Tidak memasukkan data membatasi apa yang diketahui terjadi, tetapi bukan jaminan semua aman. Pemeriksaan dan bantuan tetap relevan tanpa menambah pembagian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "bdd05553c248c091d7bd4ec3da0457f13779abbd3eed8325db298fd790f2b66d",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296522",
+          "question_id": "74132",
+          "option_text": "kirim tautan ke semua teman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296524",
+          "question_id": "74132",
+          "option_text": "berhenti melanjutkan, beri tahu pendamping dan minta pemeriksaan perangkat/akun yang sesuai",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296526",
+          "question_id": "74132",
+          "option_text": "isi data agar kunjungan selesai",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296528",
+          "question_id": "74132",
+          "option_text": "anggap pasti aman karena belum ada gejala",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 37,
+      "question_id": 74132,
+      "fingerprint": "bdd05553c248c091d7bd4ec3da0457f13779abbd3eed8325db298fd790f2b66d",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74134",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu laporan masalah akun diminta lewat formulir resmi yang telah dikonfirmasi. Lampiran memuat kode rahasia yang tidak dibutuhkan. Apa yang perlu dibenahi?",
+      "explanation": "Penerima resmi tidak otomatis memerlukan semua rincian. Kebutuhan isi dan saluran yang benar diperiksa terpisah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "4d0edb5a9b403fd3cc0be04ed932f8f596fe977f9aac2ba5234b235470afa4ce",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296530",
+          "question_id": "74134",
+          "option_text": "biarkan karena kanal sudah resmi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296532",
+          "question_id": "74134",
+          "option_text": "hapus semua laporan meski masalah nyata",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296534",
+          "question_id": "74134",
+          "option_text": "tambahkan rahasia akun lain",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296536",
+          "question_id": "74134",
+          "option_text": "lampiran disiapkan ulang tanpa rahasia tersebut bersama pendamping",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 38,
+      "question_id": 74134,
+      "fingerprint": "4d0edb5a9b403fd3cc0be04ed932f8f596fe977f9aac2ba5234b235470afa4ce",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74136",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam model akun latihan, izin membaca folder P tidak memberi izin folder Q. Pengguna hanya mendapat P. Tindakan yang sesuai ialah ....",
+      "explanation": "Izin mempunyai batas. Kebutuhan tambahan diselesaikan melalui pengelola, bukan memakai akses orang lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "aff78ec1a2e4f4ae1423693a5f4dee3c2f169cd97aba6d74693585707fe2f90f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296538",
+          "question_id": "74136",
+          "option_text": "meminjam rahasia teman untuk Q",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296540",
+          "question_id": "74136",
+          "option_text": "pakai P sesuai tujuan, minta pendamping bila Q memang diperlukan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296542",
+          "question_id": "74136",
+          "option_text": "mencoba mengambil akses Q diam-diam",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296544",
+          "question_id": "74136",
+          "option_text": "menganggap satu izin berarti semua",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 39,
+      "question_id": 74136,
+      "fingerprint": "aff78ec1a2e4f4ae1423693a5f4dee3c2f169cd97aba6d74693585707fe2f90f",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74138",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan lama yang benar diteruskan lagi, tetapi jadwal dan petugasnya sudah berganti. Sebelum bertindak, perlu ....",
+      "explanation": "Keaslian masa lalu tidak memastikan berlaku kini. Pemeriksaan tanggal dan pembaruan berbeda dari permintaan rahasia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "2fe6079ee3e466592c191c4faf1f951a35945950e7a064587df24e1803544a2f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296546",
+          "question_id": "74138",
+          "option_text": "ganti tanggal sendiri",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296548",
+          "question_id": "74138",
+          "option_text": "anggap pernah benar berarti selalu berlaku",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296550",
+          "question_id": "74138",
+          "option_text": "kirim rahasia untuk memperbarui",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296552",
+          "question_id": "74138",
+          "option_text": "periksa masa berlaku serta pembaruan melalui saluran dikenal",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 40,
+      "question_id": 74138,
+      "fingerprint": "2fe6079ee3e466592c191c4faf1f951a35945950e7a064587df24e1803544a2f",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74140",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga pesan: P hanya jadwal yang cocok pengumuman, Q meminta kode masuk, R meminta alamat keluarga yang tak terkait tugas. Yang perlu ditinjau khusus sebelum ada data dibagi ialah ....",
+      "explanation": "Q meminta rahasia akses, R meminta data berlebihan untuk tujuan. Kecocokan jadwal P tidak mengesahkan permintaan pada pesan lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "8769af257d2e1318e14a4937c0a4975fae7aec6630528f1d3e2b4b5d78b56ae5",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296554",
+          "question_id": "74140",
+          "option_text": "Q dan R",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296556",
+          "question_id": "74140",
+          "option_text": "semua pasti benar",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296558",
+          "question_id": "74140",
+          "option_text": "P saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296560",
+          "question_id": "74140",
+          "option_text": "Q saja, R pasti wajar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 41,
+      "question_id": 74140,
+      "fingerprint": "8769af257d2e1318e14a4937c0a4975fae7aec6630528f1d3e2b4b5d78b56ae5",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74142",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "P ada gawai bersama, satu anak menyimpan rahasia akun di judul berkas yang dibaca semua anggota kelas. Perbaikan yang tepat ialah ....",
+      "explanation": "Rahasia sudah terpampang sehingga penanganan perlu lebih dari tampilan. Pendamping membantu pemulihan serta penyimpanan yang sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "e5e0318d4d05bc300a6ec69b384eac6910bfcec2845b4d77d022da9ab887b8f7",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296562",
+          "question_id": "74142",
+          "option_text": "salin rahasia ke folder umum lain",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296564",
+          "question_id": "74142",
+          "option_text": "beri tahu pendamping untuk mengamankan rahasia yang terekspos dan gunakan nama berkas tanpa rahasia",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296566",
+          "question_id": "74142",
+          "option_text": "ganti warna judul saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296568",
+          "question_id": "74142",
+          "option_text": "sembunyikan ikon tetapi biarkan data",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 42,
+      "question_id": 74142,
+      "fingerprint": "e5e0318d4d05bc300a6ec69b384eac6910bfcec2845b4d77d022da9ab887b8f7",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74144",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pengirim mendesak anak menjawab sekarang sebelum sempat bertanya. Mengapa menunda untuk memeriksa penting?",
+      "explanation": "Desakan adalah sinyal untuk berhati-hati, bukan bukti tunggal semua pesan palsu. Pemeriksaan tetap menggunakan konteks serta saluran yang dikenal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "639e46fbe892a541feeefd1af88f0e4922a6c917aa8112f0829be8a43d909590",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296570",
+          "question_id": "74144",
+          "option_text": "guru tidak boleh memberi tenggat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296572",
+          "question_id": "74144",
+          "option_text": "semua pesan yang cepat pasti palsu",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296574",
+          "question_id": "74144",
+          "option_text": "keputusan tidak dipaksa oleh tekanan waktu tanpa konfirmasi",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296576",
+          "question_id": "74144",
+          "option_text": "menunda selalu membuat semua akun aman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 43,
+      "question_id": 74144,
+      "fingerprint": "639e46fbe892a541feeefd1af88f0e4922a6c917aa8112f0829be8a43d909590",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74146",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tautan menuju halaman mirip sekolah, tetapi alamat berbeda dan formulir meminta kode akun. Apakah kemiripan halaman cukup?",
+      "explanation": "Kesamaan visual bukan bukti pengelola sama. Alamat, tujuan dan kebutuhan data diperiksa tanpa memasukkan rahasia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "fce72914b6dfb4cac474fd8b7993168b4a4f3c392b3c3f1a9466643d1845e309",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296578",
+          "question_id": "74146",
+          "option_text": "ya, jika gambar besar",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296580",
+          "question_id": "74146",
+          "option_text": "ya, selama judul benar",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296582",
+          "question_id": "74146",
+          "option_text": "ya, karena warna sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296584",
+          "question_id": "74146",
+          "option_text": "belum; tampilan dapat disalin dan permintaan perlu dikonfirmasi terpisah",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 44,
+      "question_id": 74146,
+      "fingerprint": "fce72914b6dfb4cac474fd8b7993168b4a4f3c392b3c3f1a9466643d1845e309",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74148",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua anak melapor setelah salah mengirim data. Respons pendamping yang mendukung pelaporan ialah ....",
+      "explanation": "Dukungan membantu informasi kejadian tersampaikan dan pemulihan dilakukan. Mempermalukan dapat menghalangi bantuan tanpa menyelesaikan masalah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "c23443dd5de6ff3a8b17b33a15f0d462617f40907a5fa8675fb9468d126f5631",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296586",
+          "question_id": "74148",
+          "option_text": "minta mereka mengirim rahasia tambahan ke pengirim",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296588",
+          "question_id": "74148",
+          "option_text": "sebut mereka bodoh agar jera",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296590",
+          "question_id": "74148",
+          "option_text": "dengarkan tanpa mempermalukan dan bantu langkah pemulihan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296592",
+          "question_id": "74148",
+          "option_text": "larang bercerita lagi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 45,
+      "question_id": 74148,
+      "fingerprint": "c23443dd5de6ff3a8b17b33a15f0d462617f40907a5fa8675fb9468d126f5631",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74150",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Di model, penerima X hanya berizin melihat tugas, Y berizin tugas serta nama samaran. Berkas memuat tugas, nama samaran, alamat rumah. Salinan untuk X perlu ....",
+      "explanation": "Batas izin X hanya tugas. Berkas induk dapat memuat lebih banyak daripada yang boleh dikirim kepada penerima tertentu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "ee25e9ab04a1c765ab5978d84fa673ae840d6f152dc272e3e547b44cf3c5e827",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296594",
+          "question_id": "74150",
+          "option_text": "semua data karena berasal dari berkas sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296596",
+          "question_id": "74150",
+          "option_text": "nama samaran dan alamat tanpa tugas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296598",
+          "question_id": "74150",
+          "option_text": "hanya tugas yang diperlukan, bukan seluruh isi induk",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296600",
+          "question_id": "74150",
+          "option_text": "alamat saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 46,
+      "question_id": 74150,
+      "fingerprint": "ee25e9ab04a1c765ab5978d84fa673ae840d6f152dc272e3e547b44cf3c5e827",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74152",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan masuk menyebut nama anak yang benar. Hal itu ....",
+      "explanation": "Mengetahui nama tidak sama dengan mempunyai kewenangan akses. Identitas dan permintaan tetap perlu diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "1d974436090403fda31bb2e066547218a43964188d8313812c0a1819a58acd9b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296602",
+          "question_id": "74152",
+          "option_text": "belum membuktikan pengirim berhak meminta rahasia",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296604",
+          "question_id": "74152",
+          "option_text": "menghapus kebutuhan konfirmasi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296606",
+          "question_id": "74152",
+          "option_text": "membuktikan semua lampiran aman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296608",
+          "question_id": "74152",
+          "option_text": "menjamin pengirim keluarga",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 47,
+      "question_id": 74152,
+      "fingerprint": "1d974436090403fda31bb2e066547218a43964188d8313812c0a1819a58acd9b",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74154",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu teman menyarankan memeriksa melalui nomor yang tercantum di pesan mencurigakan itu sendiri. Kekurangannya ialah ....",
+      "explanation": "Nomor dari pesan sama belum memberi sumber pembanding. Kontak yang sebelumnya diketahui lebih relevan untuk verifikasi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "cdcef1a65f6257ae2d2e689d6821875d19aeda9cc0c636442fed89d7d9ba96ad",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296610",
+          "question_id": "74154",
+          "option_text": "nomor tidak pernah dapat dipakai untuk bantuan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296612",
+          "question_id": "74154",
+          "option_text": "saluran itu juga dapat dikendalikan peminta, belum pemeriksaan independen",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296614",
+          "question_id": "74154",
+          "option_text": "semua nomor telepon palsu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296616",
+          "question_id": "74154",
+          "option_text": "konfirmasi tidak dibutuhkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 48,
+      "question_id": 74154,
+      "fingerprint": "cdcef1a65f6257ae2d2e689d6821875d19aeda9cc0c636442fed89d7d9ba96ad",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74156",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu aturan rekaan mengizinkan mengirim jumlah buku, tetapi melarang daftar nama. Pengguna ingin melampirkan foto daftar agar cepat. Keputusan sesuai ialah ....",
+      "explanation": "Adanya informasi yang boleh dibagi di dalam dokumen tidak mengizinkan semua isi dokumen. Salinan disiapkan sesuai batas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "d4b61ba2de48f94c85dd5d0ebc7f81b81aab535f2d216e9f6fc0e0ffabaaf636",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296618",
+          "question_id": "74156",
+          "option_text": "tutup sebagian nama tanpa memeriksa salinan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296620",
+          "question_id": "74156",
+          "option_text": "kirim foto karena jumlah ada di dalamnya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296622",
+          "question_id": "74156",
+          "option_text": "buat ringkasan jumlah tanpa daftar nama",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296624",
+          "question_id": "74156",
+          "option_text": "ubah nama berkas jadi jumlah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 49,
+      "question_id": 74156,
+      "fingerprint": "d4b61ba2de48f94c85dd5d0ebc7f81b81aab535f2d216e9f6fc0e0ffabaaf636",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74158",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pengirim meminta memasang aplikasi tak dikenal agar hadiah terbuka. Anak belum mendapat izin pengelola perangkat. Yang tepat ialah ....",
+      "explanation": "Klaim hadiah tidak memberikan izin pemasangan. Pengelola membantu memeriksa kebutuhan dan sumber tanpa meminta teman menanggung risiko.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "926fd881542db7c4237c43517e2519a38abc3e2082917870414f44237d14fdcd",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296626",
+          "question_id": "74158",
+          "option_text": "pasang lalu hapus jika ragu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296628",
+          "question_id": "74158",
+          "option_text": "berikan kode untuk menghindari pemasangan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296630",
+          "question_id": "74158",
+          "option_text": "jangan memasang, bahas melalui pendamping",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296632",
+          "question_id": "74158",
+          "option_text": "minta teman memasang lebih dahulu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 50,
+      "question_id": 74158,
+      "fingerprint": "926fd881542db7c4237c43517e2519a38abc3e2082917870414f44237d14fdcd",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74160",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Setelah dilaporkan, pesan mencurigakan tidak perlu diteruskan ke grup umum karena ....",
+      "explanation": "Pelaporan kepada pihak tepat berbeda dari penyebaran umum. Bukti relevan ditangani bersama pendamping sesuai kebutuhan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "d5b1a9316833d0afdd8f288045b81e7d06ce5615cbdaccd81dfa65b42075c57e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296634",
+          "question_id": "74160",
+          "option_text": "pengirim pasti menjadi aman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296636",
+          "question_id": "74160",
+          "option_text": "semua bukti harus dihapus seketika tanpa arahan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296638",
+          "question_id": "74160",
+          "option_text": "tidak ada pihak yang boleh tahu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296640",
+          "question_id": "74160",
+          "option_text": "penerusan dapat memperluas tautan/tekanan dan membuka bukti pribadi",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 51,
+      "question_id": 74160,
+      "fingerprint": "d5b1a9316833d0afdd8f288045b81e7d06ce5615cbdaccd81dfa65b42075c57e",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74162",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sistem latihan memberi kode berbeda tiap permintaan masuk. Pengirim meminta kode terbaru meskipun kode lama sudah kedaluwarsa. Respons tepat ialah ....",
+      "explanation": "Kode baru tetap rahasia akses. Status kode lama tidak mengubah kewenangan peminta.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "1c9967de6be355051827850abd5b1e5570e7090979d0c3e2cf319c763239bed0",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296642",
+          "question_id": "74162",
+          "option_text": "ganti nama akun pengirim",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296644",
+          "question_id": "74162",
+          "option_text": "kirim semua kode agar jelas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296646",
+          "question_id": "74162",
+          "option_text": "boleh karena lama tak berlaku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296648",
+          "question_id": "74162",
+          "option_text": "tetap jangan membagikan kode terbaru; kode lama kedaluwarsa tidak memberi izin meminta yang baru",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 52,
+      "question_id": 74162,
+      "fingerprint": "1c9967de6be355051827850abd5b1e5570e7090979d0c3e2cf319c763239bed0",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74164",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan pertama cocok informasi pengumuman, tetapi berikutnya meminta rahasia yang tak pernah diminta sekolah. Yang perlu dipahami ialah ....",
+      "explanation": "Kebenaran beberapa informasi dapat dipakai untuk membangun kepercayaan. Tiap permintaan sensitif tetap diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "38e62e2ef5a9ca142d8cc5841486744b0d9ab87a241c3f07a87e82934a34dd60",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296650",
+          "question_id": "74164",
+          "option_text": "rahasia menjadi publik setelah ada pengumuman",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296652",
+          "question_id": "74164",
+          "option_text": "seluruh pengumuman sekolah pasti palsu",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296654",
+          "question_id": "74164",
+          "option_text": "bagian awal benar belum mengesahkan semua permintaan berikutnya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296656",
+          "question_id": "74164",
+          "option_text": "sekali benar berarti seluruhnya benar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 53,
+      "question_id": 74164,
+      "fingerprint": "38e62e2ef5a9ca142d8cc5841486744b0d9ab87a241c3f07a87e82934a34dd60",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74166",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "P ada simulasi, guru mengizinkan demonstrasi tanpa akun pribadi. Sebuah layar baru meminta anak membuat akun dengan data keluarga. Langkah tepat ialah ....",
+      "explanation": "Izin demonstrasi terbatas tidak mencakup pembuatan akun pribadi yang baru muncul. Kegiatan disesuaikan lewat pendamping.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "f2f349692d57617c7dbb9dbd32989edb86eeb8b04b1fddd152f55095f57785cb",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296658",
+          "question_id": "74166",
+          "option_text": "anggap rencana guru otomatis mengizinkan apa pun",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296660",
+          "question_id": "74166",
+          "option_text": "lanjut karena semua layar wajib diikuti",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296662",
+          "question_id": "74166",
+          "option_text": "hentikan langkah itu dan minta alternatif sesuai rencana pendamping",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "296664",
+          "question_id": "74166",
+          "option_text": "pakai data teman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 54,
+      "question_id": 74166,
+      "fingerprint": "f2f349692d57617c7dbb9dbd32989edb86eeb8b04b1fddd152f55095f57785cb",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74168",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga unsur perlu diperiksa sebelum berbagi: isi yang diperlukan, penerima, dan izin. Hanya penerima sudah benar. Statusnya ....",
+      "explanation": "Keakraban atau penerima benar tidak menggantikan kebutuhan isi dan izin. Pemeriksaan beberapa aspek harus dilakukan bersama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "d28fad8331085b640d9ef7642bf483e4161f8d5dbc0de7d4b4352092f59cffec",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296666",
+          "question_id": "74168",
+          "option_text": "belum lengkap, dua unsur lain masih perlu diperiksa",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296668",
+          "question_id": "74168",
+          "option_text": "pasti salah semua",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296670",
+          "question_id": "74168",
+          "option_text": "sudah aman pada semua aspek",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296672",
+          "question_id": "74168",
+          "option_text": "tidak perlu izin bila penerima dikenal",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 55,
+      "question_id": 74168,
+      "fingerprint": "d28fad8331085b640d9ef7642bf483e4161f8d5dbc0de7d4b4352092f59cffec",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74170",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu bukti P berisi waktu kejadian, Q isi permintaan, R rahasia akun asli. Laporan awal kepada pendamping paling sesuai memakai ....",
+      "explanation": "Waktu dan permintaan dapat membantu memahami kejadian. Rahasia asli tidak perlu disebarkan sebagai bukti bahwa suatu permintaan terjadi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "632566780690514fa03bc2198317e9f69188ca92b8a49f4c286569d1b922abae",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296674",
+          "question_id": "74170",
+          "option_text": "R saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296676",
+          "question_id": "74170",
+          "option_text": "P dan Q secukupnya, tanpa menyalin rahasia R",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296678",
+          "question_id": "74170",
+          "option_text": "nama teman yang tidak terkait",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296680",
+          "question_id": "74170",
+          "option_text": "semua dibagikan umum",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 56,
+      "question_id": 74170,
+      "fingerprint": "632566780690514fa03bc2198317e9f69188ca92b8a49f4c286569d1b922abae",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74172",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pop-up menyebut perangkat pasti rusak jika tidak segera membayar. Dari teks itu saja, yang dapat dipastikan ialah ....",
+      "explanation": "Teks ancaman bukan pemeriksaan teknis. Pendamping dapat memeriksa perangkat melalui pengelola yang dikenal tanpa membayar atau membuka data karena tekanan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "ff25073db4a5f2af62000f8e45ed74182822e597f0d833d9476c1a83c333ffc6",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296682",
+          "question_id": "74172",
+          "option_text": "pembayaran pasti memperbaiki",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296684",
+          "question_id": "74172",
+          "option_text": "pengirim pasti petugas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296686",
+          "question_id": "74172",
+          "option_text": "perangkat pasti rusak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296688",
+          "question_id": "74172",
+          "option_text": "ada klaim ancaman, bukan diagnosis perangkat terkonfirmasi",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 57,
+      "question_id": 74172,
+      "fingerprint": "ff25073db4a5f2af62000f8e45ed74182822e597f0d833d9476c1a83c333ffc6",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74174",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu anak ingin membantu teman lupa akses dengan menebak rahasianya. Alternatif yang tepat ialah ....",
+      "explanation": "Tujuan membantu tidak memberi izin mengambil akses. Pemulihan memakai pengelola serta proses yang sesuai, bukan tebakan atau akun pihak lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "28516e2a19a33c11b66aba45ab8a39b19c0963100da0d8c408838155e6f240c4",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296690",
+          "question_id": "74174",
+          "option_text": "menebak sampai berhasil",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296692",
+          "question_id": "74174",
+          "option_text": "bantu menghubungi pengelola untuk pemulihan resmi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296694",
+          "question_id": "74174",
+          "option_text": "meminjam akses orang lain",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296696",
+          "question_id": "74174",
+          "option_text": "menyalin akun guru",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 58,
+      "question_id": 74174,
+      "fingerprint": "28516e2a19a33c11b66aba45ab8a39b19c0963100da0d8c408838155e6f240c4",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74176",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pesan mempunyai ejaan rapi dan tanpa kesalahan. Apakah itu bukti cukup bahwa permintaan kode sah?",
+      "explanation": "Bahasa rapi tidak membuktikan keaslian. Sebaliknya juga tidak otomatis membuat palsu; identitas dan kebutuhan permintaan tetap diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "32127485a375f066e896816fde98809e569d2e0cdf4f84096289f58b215d05e3",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296698",
+          "question_id": "74176",
+          "option_text": "ya, jika judul pendek",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "296700",
+          "question_id": "74176",
+          "option_text": "tidak; kerapian bahasa berbeda dari kewenangan meminta rahasia",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "296702",
+          "question_id": "74176",
+          "option_text": "tidak, semua bahasa rapi palsu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296704",
+          "question_id": "74176",
+          "option_text": "ya, semua penipuan selalu salah eja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 59,
+      "question_id": 74176,
+      "fingerprint": "32127485a375f066e896816fde98809e569d2e0cdf4f84096289f58b215d05e3",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  },
+  {
+    "existing": {
+      "id": "74178",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "P ada model, satu tautan hanya boleh dibuka guru pada perangkat uji terkelola. Anak ingin mencoba sendiri di gawai keluarga. Yang sesuai batas ialah ....",
+      "explanation": "Batas pengujian menyebut pihak dan lingkungan tertentu. Data palsu tidak menjamin kunjungan atau unduhan aman pada perangkat lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:36",
+      "updated_at": "2026-11-18 10:22:36",
+      "answer_key": null,
+      "fingerprint": "cbab014ad9296c8495e2863aa0b43b4023f2ae97bfe9d01ec9e2e50a18787f75",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "informatika-dan-literasi-digital",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "296706",
+          "question_id": "74178",
+          "option_text": "serahkan pemeriksaan kepada guru sesuai prosedur yang disepakati",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "296708",
+          "question_id": "74178",
+          "option_text": "kirim data palsu agar pasti aman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "296710",
+          "question_id": "74178",
+          "option_text": "minta adik mencoba",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "296712",
+          "question_id": "74178",
+          "option_text": "coba sendiri karena penasaran",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial",
+      "number": 60,
+      "question_id": 74178,
+      "fingerprint": "cbab014ad9296c8495e2863aa0b43b4023f2ae97bfe9d01ec9e2e50a18787f75",
+      "content_version": 1,
+      "source_subject": "informatika-dan-literasi-digital",
+      "target_subject": "informatika-dan-literasi-digital",
+      "target_grade": "sd_5",
+      "target_material": 6,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping."
+    }
+  }
+]

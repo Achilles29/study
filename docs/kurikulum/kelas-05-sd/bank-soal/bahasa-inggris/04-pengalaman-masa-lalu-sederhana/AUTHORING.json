@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWho did Lia visit?",
+    "answer": "Her aunt.",
+    "wrong": [
+      "Her teacher.",
+      "Her neighbour.",
+      "Her uncle."
+    ],
+    "explanation": "Aunt disebut sebagai orang yang dikunjungi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 2,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWhat did they make?",
+    "answer": "Banana cakes.",
+    "wrong": [
+      "Vegetable soup.",
+      "Paper boats.",
+      "Orange juice."
+    ],
+    "explanation": "Makanan yang dibuat ialah kue pisang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 3,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWhen did they make the cakes?",
+    "answer": "In the morning.",
+    "wrong": [
+      "At midnight.",
+      "After dinner.",
+      "On Monday afternoon."
+    ],
+    "explanation": "Waktu pembuatan disebut pagi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 4,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWhat did Lia do after lunch?",
+    "answer": "She washed the bowls.",
+    "wrong": [
+      "She visited school.",
+      "She picked bananas.",
+      "She fed a cat."
+    ],
+    "explanation": "Setelah makan siang, Lia mencuci mangkuk.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 5,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWho were the cakes taken home for?",
+    "answer": "Her brother.",
+    "wrong": [
+      "Her teacher.",
+      "The baker.",
+      "Her aunt's neighbour."
+    ],
+    "explanation": "For her brother menyatakan penerima yang dituju.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 6,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWhich word in the text is a past form of “take”?",
+    "answer": "Took.",
+    "wrong": [
+      "Make.",
+      "Wash.",
+      "Visit."
+    ],
+    "explanation": "Took ialah bentuk lampau take.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 7,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWhich order is supported?",
+    "answer": "Visit her aunt, make cakes, wash bowls, take cakes home.",
+    "wrong": [
+      "Make cakes, go home, visit her aunt, wash bowls.",
+      "Wash bowls after dinner, make cakes next Monday.",
+      "Take cakes home before visiting her aunt."
+    ],
+    "explanation": "Urutan mengikuti kunjungan dan kegiatan yang diceritakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 8,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWhich sentence changes an event in the text?",
+    "answer": "Lia made cakes for her aunt at school.",
+    "wrong": [
+      "Lia visited her aunt last Sunday.",
+      "Lia washed bowls after lunch.",
+      "Lia took two cakes home."
+    ],
+    "explanation": "Sekolah dan kegiatan untuk bibi tidak dinyatakan; lokasi kunjungan berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 9,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWhat can we say about her brother?",
+    "answer": "Lia brought cakes intended for him.",
+    "wrong": [
+      "He helped bake all morning.",
+      "He visited the aunt with Lia.",
+      "He washed the bowls."
+    ],
+    "explanation": "Niat membawa untuk saudara tidak membuktikan ia ikut berkunjung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 10,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Last Sunday, Lia visited her aunt. They made banana cakes in the morning. Lia washed the bowls after lunch. She took two cakes home for her brother.\n\nWhich title fits the recount?",
+    "answer": "A Sunday Visit and Some Cakes.",
+    "wrong": [
+      "How Bananas Grow.",
+      "Our Plans for Next Sunday.",
+      "My First Day at School."
+    ],
+    "explanation": "Judul mewakili kejadian lampau dalam bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 11,
+      "case": 1,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nHow did Beni travel?",
+    "answer": "By bicycle.",
+    "wrong": [
+      "By train.",
+      "By boat.",
+      "By plane."
+    ],
+    "explanation": "Cycled berarti bersepeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 13,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nWho went with him?",
+    "answer": "His father.",
+    "wrong": [
+      "His sister.",
+      "His aunt.",
+      "His teacher."
+    ],
+    "explanation": "With his father menunjukkan bahwa Beni bepergian bersama ayahnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 14,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nWhere did they wait?",
+    "answer": "Under a shelter.",
+    "wrong": [
+      "In the pond.",
+      "Inside a train.",
+      "At school."
+    ],
+    "explanation": "Mereka berteduh di shelter.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 15,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nWhat happened before they reached the pond?",
+    "answer": "Rain started.",
+    "wrong": [
+      "They swam.",
+      "They fed fish.",
+      "The pond closed forever."
+    ],
+    "explanation": "Hujan turun sebelum kolam dicapai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 16,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nWhen did they go home?",
+    "answer": "When the rain stopped.",
+    "wrong": [
+      "Before leaving home.",
+      "While still cycling to the park first.",
+      "After swimming in the pond."
+    ],
+    "explanation": "When menghubungkan kepulangan dan berhentinya hujan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 17,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nDid they visit the pond?",
+    "answer": "No, they did not.",
+    "wrong": [
+      "Yes, twice.",
+      "Yes, after swimming.",
+      "Only the father did."
+    ],
+    "explanation": "Kalimat terakhir menegaskan tidak sampai berkunjung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 18,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nWhich summary separates the plan from the result?",
+    "answer": "They went towards the pond but returned home without visiting it.",
+    "wrong": [
+      "They visited the pond and swam all day.",
+      "They stayed home and never cycled.",
+      "They went to school after a dry trip."
+    ],
+    "explanation": "Tujuan awal tidak sama dengan hasil kunjungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 19,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nWhich event must come between the rain starting and going home?",
+    "answer": "Waiting under a shelter.",
+    "wrong": [
+      "Swimming in the pond.",
+      "Buying a new bicycle.",
+      "Visiting the pond."
+    ],
+    "explanation": "Berteduh terjadi selama hujan sebelum pulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 20,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nBeni writes “We saw fish in the pond.” What is the problem?",
+    "answer": "The account says they did not visit the pond.",
+    "wrong": [
+      "Fish cannot live in ponds.",
+      "His father was not there.",
+      "They travelled by boat."
+    ],
+    "explanation": "Detail melihat ikan tidak didukung oleh kejadian dalam bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 21,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yesterday, Beni cycled to the park with his father. Rain started before they reached the pond. They waited under a shelter, then went home when the rain stopped. They did not visit the pond.\n\nWhich past-tense question matches the account?",
+    "answer": "Where did they wait?",
+    "wrong": [
+      "Where do they waits?",
+      "Where did they waited?",
+      "Where were they wait?"
+    ],
+    "explanation": "Did diikuti kata kerja dasar wait.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 22,
+      "case": 2,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nWhat did the class plant?",
+    "answer": "Beans.",
+    "wrong": [
+      "Mango trees.",
+      "Roses.",
+      "Rice."
+    ],
+    "explanation": "Beans disebut sebagai benih yang ditanam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 24,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nHow many pots did the writer label?",
+    "answer": "Three.",
+    "wrong": [
+      "One.",
+      "Two.",
+      "Six."
+    ],
+    "explanation": "Penulis memberi label tiga pot.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 25,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nWho filled the pots with soil?",
+    "answer": "Seno.",
+    "wrong": [
+      "The writer alone.",
+      "Lia.",
+      "Beni."
+    ],
+    "explanation": "Seno filled them with soil menjelaskan bahwa Seno memasukkan tanah ke dalam pot.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 26,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nWhen did they check the pots?",
+    "answer": "On Monday.",
+    "wrong": [
+      "On Thursday.",
+      "At midnight Friday.",
+      "Before planting."
+    ],
+    "explanation": "Pemeriksaan dilakukan Senin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 27,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nHow many seeds were planted in these pots?",
+    "answer": "Three.",
+    "wrong": [
+      "One.",
+      "Six.",
+      "Nine."
+    ],
+    "explanation": "Satu benih pada masing-masing dari tiga pot.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 28,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nWhat does “yet” add to “no shoots were visible”?",
+    "answer": "Shoots were not visible at that time.",
+    "wrong": [
+      "Shoots never grow anywhere.",
+      "The pots were empty from the start.",
+      "The seeds were all removed."
+    ],
+    "explanation": "Yet membatasi hasil pengamatan saat itu, bukan kepastian selamanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 29,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nWhich sentence reports the result without guessing?",
+    "answer": "No shoots could be seen when they checked on Monday.",
+    "wrong": [
+      "Every seed was dead.",
+      "All seeds had already grown tall.",
+      "Seno forgot every pot."
+    ],
+    "explanation": "Pengamatan tidak cukup untuk menyatakan semua benih mati.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 30,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nWhich summary keeps the different roles?",
+    "answer": "The writer labelled pots, Seno added soil, and the group planted seeds.",
+    "wrong": [
+      "Seno labelled every pot and the writer bought beans.",
+      "The writer planted no seeds because Seno stayed home.",
+      "The class checked shoots before planting."
+    ],
+    "explanation": "Peran berbeda harus dipertahankan dalam ringkasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 31,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nWhich statement about the interval is supported?",
+    "answer": "The check happened after planting, across the weekend.",
+    "wrong": [
+      "They checked before Friday.",
+      "They checked exactly one hour later.",
+      "They planted every Monday forever."
+    ],
+    "explanation": "Jumat mendahului Senin berikutnya dalam urutan cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 32,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On Friday, our class planted beans. I labelled three pots while Seno filled them with soil. We planted one seed in each pot. On Monday, we checked the pots, but no shoots were visible yet.\n\nWhat remains unknown?",
+    "answer": "Whether shoots appeared after Monday.",
+    "wrong": [
+      "Who added soil.",
+      "When planting happened.",
+      "How many pots were labelled."
+    ],
+    "explanation": "Tidak ada tindak lanjut setelah pemeriksaan Senin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 33,
+      "case": 3,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWhat did Nara lose?",
+    "answer": "Her library card.",
+    "wrong": [
+      "Her lunch.",
+      "Her shoes.",
+      "Her bicycle."
+    ],
+    "explanation": "Benda hilang ialah kartu perpustakaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 35,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWho returned it?",
+    "answer": "A teacher.",
+    "wrong": [
+      "Her brother.",
+      "A baker.",
+      "A driver."
+    ],
+    "explanation": "A teacher returned the card menyebut guru sebagai orang yang mengembalikan kartu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 36,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWhere was the card found?",
+    "answer": "Beside the reading corner.",
+    "wrong": [
+      "Inside Nara's bag.",
+      "Under her desk.",
+      "At the swimming pool."
+    ],
+    "explanation": "Tempat ditemukan disebut sudut baca.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 37,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nDid Nara find the card in her bag?",
+    "answer": "No.",
+    "wrong": [
+      "Yes, immediately.",
+      "Yes, the next month.",
+      "Only half of it."
+    ],
+    "explanation": "Pencarian tas dan meja tidak membuahkan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 38,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWhen was the card returned?",
+    "answer": "The next morning.",
+    "wrong": [
+      "The previous week.",
+      "Before she lost it.",
+      "That night at midnight."
+    ],
+    "explanation": "The next morning berarti pagi berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 39,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWhat does “it” refer to at the end?",
+    "answer": "The library card.",
+    "wrong": [
+      "The desk.",
+      "The bag.",
+      "The teacher."
+    ],
+    "explanation": "It merujuk kartu yang hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 40,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWhich account correctly separates searching from finding?",
+    "answer": "Nara searched her bag and desk; the card was found near the reading corner.",
+    "wrong": [
+      "The card was found in her bag because she searched there.",
+      "The teacher lost a desk inside Nara's bag.",
+      "Nara returned a teacher's card before losing hers."
+    ],
+    "explanation": "Lokasi pencarian tidak boleh disamakan dengan lokasi penemuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 41,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWhich claim is not supported?",
+    "answer": "The teacher personally found the card.",
+    "wrong": [
+      "A teacher returned the card.",
+      "Nara searched in two places.",
+      "The card was beside the reading corner."
+    ],
+    "explanation": "Pengembali tidak selalu penemu; pelaku penemuan tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 42,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWhich event happened last in the story?",
+    "answer": "The teacher returned the card.",
+    "wrong": [
+      "Nara lost the card.",
+      "Nara checked her bag.",
+      "Nara checked her desk."
+    ],
+    "explanation": "Pengembalian merupakan akhir rangkaian cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 43,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Last month, Nara lost her library card. She looked in her bag and desk but did not find it. The next morning, a teacher returned the card. It had been found beside the reading corner.\n\nWhich sentence uses the correct past negative?",
+    "answer": "She did not find it in her bag.",
+    "wrong": [
+      "She did not found it in her bag.",
+      "She does not found it yesterday.",
+      "She not finding it yesterday."
+    ],
+    "explanation": "Did not diikuti find, bukan found.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 44,
+      "case": 4,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nWhat did the writer forget?",
+    "answer": "The poem's first line.",
+    "wrong": [
+      "The school address.",
+      "A dance costume.",
+      "The partner's name."
+    ],
+    "explanation": "Yang terlupa adalah baris pertama puisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 46,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nWho helped?",
+    "answer": "The writer's partner.",
+    "wrong": [
+      "The bus driver.",
+      "A shopkeeper.",
+      "A gardener."
+    ],
+    "explanation": "Rekan penulis memberi kata pembuka agar penulis dapat mengingat baris puisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 47,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nWhat did the writer do afterwards?",
+    "answer": "Thanked the partner.",
+    "wrong": [
+      "Left before speaking.",
+      "Changed schools.",
+      "Threw away the poem."
+    ],
+    "explanation": "Penulis mengucapkan terima kasih.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 48,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nHow did the partner speak?",
+    "answer": "Quietly.",
+    "wrong": [
+      "With a shout.",
+      "Angrily.",
+      "Through a whistle."
+    ],
+    "explanation": "Quietly menjelaskan suara bantuan yang pelan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 49,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nWhat happened after the opening word was given?",
+    "answer": "The writer remembered and continued.",
+    "wrong": [
+      "The poem was cancelled.",
+      "The partner left the stage forever.",
+      "The writer forgot the school."
+    ],
+    "explanation": "Bantuan kata awal memicu ingatan dan kelanjutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 50,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nWhat is the past form of “thank” used here?",
+    "answer": "Thanked.",
+    "wrong": [
+      "Thanking.",
+      "Thanks.",
+      "To thank."
+    ],
+    "explanation": "Thanked menunjukkan ucapan terima kasih yang sudah terjadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 51,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nWhich detail explains how the problem was solved?",
+    "answer": "The opening word helped the writer recall the line.",
+    "wrong": [
+      "The school was large.",
+      "The show had a title.",
+      "The poem used paper."
+    ],
+    "explanation": "Hubungan bantuan dan ingatan menjelaskan penyelesaian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 52,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nWhich retelling changes the partner's behaviour?",
+    "answer": "She shouted angrily at the writer.",
+    "wrong": [
+      "She smiled.",
+      "She gave the opening word.",
+      "She helped quietly."
+    ],
+    "explanation": "Bacaan menggambarkan bantuan tenang, bukan bentakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 53,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nCan we conclude the writer never forgot a line again?",
+    "answer": "No, later performances are not described.",
+    "wrong": [
+      "Yes, one success proves it.",
+      "Yes, the partner promised it.",
+      "No, the writer never continued."
+    ],
+    "explanation": "Satu pengalaman tidak menjamin semua pertunjukan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 54,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "During the school show, I forgot the first line of my poem. My partner smiled and said the opening word quietly. I remembered the line and continued. Afterwards, I thanked her for helping me.\n\nWhich ending stays close to the account?",
+    "answer": "I thanked my partner after finishing.",
+    "wrong": [
+      "I won every future competition.",
+      "I never needed anyone again.",
+      "The audience left before I continued."
+    ],
+    "explanation": "Ucapan terima kasih sesudah penampilan dinyatakan dalam cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 55,
+      "case": 5,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nHow did they travel?",
+    "answer": "By train.",
+    "wrong": [
+      "By ship.",
+      "By bicycle.",
+      "On foot all the way."
+    ],
+    "explanation": "Kereta adalah alat perjalanan yang disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 57,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWho kept the tickets?",
+    "answer": "Mum.",
+    "wrong": [
+      "Grandpa.",
+      "The writer.",
+      "A neighbour."
+    ],
+    "explanation": "Mum kept the tickets menyatakan tiket disimpan Ibu selama perjalanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 58,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWhere did they have lunch?",
+    "answer": "On the train.",
+    "wrong": [
+      "At Grandpa's house.",
+      "In the car.",
+      "At school."
+    ],
+    "explanation": "Lokasi makan siang di dalam kereta.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 59,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWho carried a small bag?",
+    "answer": "The writer.",
+    "wrong": [
+      "Mum alone.",
+      "Grandpa.",
+      "The station clock."
+    ],
+    "explanation": "I menunjukkan penulis membawa tas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 60,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWhere did Grandpa meet them?",
+    "answer": "Outside the station in the next town.",
+    "wrong": [
+      "Inside their classroom.",
+      "On their home street.",
+      "Before they boarded at home."
+    ],
+    "explanation": "Tempat temu adalah luar stasiun kota tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 61,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWhich word is the past form of “meet”?",
+    "answer": "Met.",
+    "wrong": [
+      "Meets.",
+      "Meeting.",
+      "To meet."
+    ],
+    "explanation": "Met merupakan bentuk lampau meet.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 62,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWhich sequence is supported?",
+    "answer": "Station, train lunch, arrival in the next town, meeting Grandpa.",
+    "wrong": [
+      "Meet Grandpa at home, eat at school, board a ship.",
+      "Lunch at Grandpa's, train to school, carry no bags.",
+      "Leave the next town, meet Grandpa before the journey."
+    ],
+    "explanation": "Urutan perjalanan mengikuti lokasi dan waktu yang diceritakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 63,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWhich statement wrongly changes who did what?",
+    "answer": "Grandpa kept the tickets during the journey.",
+    "wrong": [
+      "Mum kept the tickets.",
+      "The writer carried a bag.",
+      "Grandpa met them at the destination."
+    ],
+    "explanation": "Tiket disimpan Ibu, bukan Kakek.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 64,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWhich fact is not given?",
+    "answer": "How long the train journey took.",
+    "wrong": [
+      "The travel day.",
+      "Who met them.",
+      "Where they ate lunch."
+    ],
+    "explanation": "Lama perjalanan tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 65,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "We travelled by train on Saturday. At the station, I carried a small bag, and Mum kept the tickets. We ate lunch on the train. At the next town, Grandpa met us outside the station.\n\nWhich summary adds no unsupported detail?",
+    "answer": "The family took a train and met Grandpa at the destination station.",
+    "wrong": [
+      "The family flew to Grandpa and ate dinner on a plane.",
+      "Grandpa rode with them from the first station.",
+      "They travelled for exactly five hours."
+    ],
+    "explanation": "Ringkasan mempertahankan kendaraan dan pertemuan tanpa mengarang durasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 66,
+      "case": 6,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhere did practice begin?",
+    "answer": "Outside.",
+    "wrong": [
+      "In the hall.",
+      "In the library.",
+      "At the station."
+    ],
+    "explanation": "Awal latihan berada di luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 68,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhat blew across the field?",
+    "answer": "Cones.",
+    "wrong": [
+      "Books.",
+      "Tickets.",
+      "Lunch boxes."
+    ],
+    "explanation": "Angin menerbangkan kerucut penanda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 69,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhere did the group move?",
+    "answer": "Into the hall.",
+    "wrong": [
+      "Into the pond.",
+      "Onto the road.",
+      "To the bakery."
+    ],
+    "explanation": "The coach moved the group into the hall menyatakan tempat latihan dipindah ke aula.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 70,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhy did the coach change the location?",
+    "answer": "Strong wind affected the field.",
+    "wrong": [
+      "The hall was a football.",
+      "Every cone was a ticket.",
+      "The pupils had finished lunch."
+    ],
+    "explanation": "Angin kuat mengganggu penanda lapangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 71,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhat did they practise in the hall?",
+    "answer": "Short passes.",
+    "wrong": [
+      "Only long kicks.",
+      "Swimming.",
+      "High jumps onto desks."
+    ],
+    "explanation": "Jenis latihan diganti menjadi umpan pendek.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 72,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhat does “instead of” show?",
+    "answer": "One activity replaced another.",
+    "wrong": [
+      "Both activities happened at once.",
+      "No change happened.",
+      "The coach forgot all activities."
+    ],
+    "explanation": "Instead of menandai penggantian kegiatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 73,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhich report distinguishes the original and changed plans?",
+    "answer": "Outdoor practice changed to indoor short passing because of wind.",
+    "wrong": [
+      "The group stayed outside for long kicks all day.",
+      "Practice was cancelled before it began.",
+      "Wind blew inside the bakery during swimming."
+    ],
+    "explanation": "Lokasi dan tugas berubah setelah kendala muncul.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 74,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nDid the location change mean all practice stopped?",
+    "answer": "No, practice continued with short passes.",
+    "wrong": [
+      "Yes, nobody practised again.",
+      "Yes, the hall was empty all day.",
+      "No, they continued long kicks outside."
+    ],
+    "explanation": "Perubahan lokasi diikuti latihan yang disesuaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 75,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhich statement invents an outcome?",
+    "answer": "Every pupil became a better player that day.",
+    "wrong": [
+      "The group moved into the hall.",
+      "The wind moved cones.",
+      "Short passes replaced long kicks."
+    ],
+    "explanation": "Hasil kemampuan setiap murid tidak dinilai dalam bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 76,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Yesterday's football practice began outside. After ten minutes, strong wind blew cones across the field. The coach moved the group into the hall. They practised short passes there instead of long kicks.\n\nWhich past question is correctly formed?",
+    "answer": "Why did the coach move the group?",
+    "wrong": [
+      "Why did the coach moved the group?",
+      "Why does the coach moved yesterday?",
+      "Why the coach move did?"
+    ],
+    "explanation": "Did diikuti move dan susunan pertanyaan yang tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 77,
+      "case": 7,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWhen was the book borrowed?",
+    "answer": "Tuesday.",
+    "wrong": [
+      "Friday.",
+      "Sunday.",
+      "Thursday."
+    ],
+    "explanation": "Peminjaman dilakukan Selasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 79,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWhat kind of book was it?",
+    "answer": "A picture book.",
+    "wrong": [
+      "An atlas.",
+      "A dictionary.",
+      "A cookbook."
+    ],
+    "explanation": "Picture book berarti buku bergambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 80,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWhen was it returned?",
+    "answer": "Friday morning.",
+    "wrong": [
+      "Thursday night.",
+      "Saturday noon.",
+      "Monday afternoon."
+    ],
+    "explanation": "Pengembalian terjadi Jumat pagi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 81,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWhy was the book put in the bag on Thursday?",
+    "answer": "To avoid forgetting it.",
+    "wrong": [
+      "To hide it forever.",
+      "To sell it.",
+      "To change its title."
+    ],
+    "explanation": "Penulis menjelaskan tujuan persiapan tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 82,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWhy did the library close later on Friday?",
+    "answer": "For a school event.",
+    "wrong": [
+      "For a train journey.",
+      "For swimming lessons.",
+      "For a family dinner."
+    ],
+    "explanation": "Acara sekolah menjadi alasan penutupan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 83,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWas the book returned by its due date?",
+    "answer": "Yes.",
+    "wrong": [
+      "No, it was two days late.",
+      "No, it was never returned.",
+      "Only the cover was returned."
+    ],
+    "explanation": "Tanggal jatuh tempo dan tanggal kembali sama-sama Jumat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 84,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWhich order is accurate?",
+    "answer": "Borrow Tuesday, pack Thursday, return Friday.",
+    "wrong": [
+      "Pack Friday, borrow Thursday, return Tuesday.",
+      "Return Tuesday, borrow Friday, pack Sunday.",
+      "Borrow Thursday, return Sunday, pack Friday."
+    ],
+    "explanation": "Tiga hari harus dipasangkan dengan kegiatan masing-masing.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 85,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nDoes packing the book on Thursday mean it was returned that day?",
+    "answer": "No, returning happened Friday.",
+    "wrong": [
+      "Yes, packing and returning are identical.",
+      "Yes, the library closed Thursday.",
+      "No, the book was never packed."
+    ],
+    "explanation": "Persiapan dan pengembalian ialah tindakan berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 86,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWhich detail shows a reason for acting before the library closed?",
+    "answer": "The library would close for an event.",
+    "wrong": [
+      "The book had pictures.",
+      "Tuesday comes before Friday.",
+      "The bag had a colour."
+    ],
+    "explanation": "Penutupan acara menjelaskan perlunya mengembalikan sebelum tutup.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 87,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "I borrowed a picture book on Tuesday. The return date was Friday. On Thursday, I put it in my bag to avoid forgetting it. I returned it on Friday morning, before the library closed for a school event.\n\nWhat is not stated?",
+    "answer": "The exact closing time.",
+    "wrong": [
+      "The due day.",
+      "The borrowing day.",
+      "The day the book was packed."
+    ],
+    "explanation": "Jam pasti penutupan tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 88,
+      "case": 8,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWho drew the pictures?",
+    "answer": "Dita.",
+    "wrong": [
+      "Eko.",
+      "The writer.",
+      "The teacher."
+    ],
+    "explanation": "Dita bertugas menggambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 90,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWhat did Eko check?",
+    "answer": "Spelling.",
+    "wrong": [
+      "The train times.",
+      "The food price.",
+      "The weather."
+    ],
+    "explanation": "Eko checked the spelling menjelaskan perannya memeriksa ketepatan ejaan tulisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 91,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWhat was missing at first?",
+    "answer": "The title.",
+    "wrong": [
+      "All pictures.",
+      "Every caption.",
+      "The paper."
+    ],
+    "explanation": "Judul belum ada sebelum penyerahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 92,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWho wrote the captions?",
+    "answer": "The writer.",
+    "wrong": [
+      "Eko.",
+      "The headteacher.",
+      "A visitor."
+    ],
+    "explanation": "I mengacu pada penulis cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 93,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWhen was the missing title noticed?",
+    "answer": "Before submission.",
+    "wrong": [
+      "After the poster was destroyed.",
+      "Before the group existed.",
+      "After next week's event."
+    ],
+    "explanation": "Before handing it in berarti sebelum diserahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 94,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWhat happened after Dita added the title?",
+    "answer": "The group submitted the poster.",
+    "wrong": [
+      "Eko lost all the pictures.",
+      "The group started a train journey.",
+      "The writer removed the captions."
+    ],
+    "explanation": "Then menghubungkan penambahan judul dengan penyerahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 95,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWhich account correctly keeps all three initial roles?\n[GAMBAR: poster-roles.png]",
+    "answer": "Dita drew, the writer wrote, and Eko checked.",
+    "wrong": [
+      "Eko drew, Dita checked, and the writer disappeared.",
+      "The writer did everything alone.",
+      "Dita only submitted blank paper."
+    ],
+    "explanation": "Pembagian peran disebutkan berbeda untuk tiap orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 96,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    },
+    "new_images": {
+      "poster-roles.png": "/www/wwwroot/study/scripts/sd5_stage2/images/poster-roles.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWas the title still missing when they submitted the poster?",
+    "answer": "No, it had been added first.",
+    "wrong": [
+      "Yes, they ignored it.",
+      "Yes, Eko removed it.",
+      "The poster was never submitted."
+    ],
+    "explanation": "Perbaikan dilakukan sebelum hasil diserahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 97,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWhich statement is unsupported?",
+    "answer": "The poster won first prize.",
+    "wrong": [
+      "The group checked spelling.",
+      "Dita added a title.",
+      "The group made the poster last week."
+    ],
+    "explanation": "Tidak ada hasil lomba dalam cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 98,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Our group made a poster last week. Dita drew the pictures, I wrote the captions, and Eko checked the spelling. We noticed a missing title before handing it in. Dita added the title, and then we submitted it.\n\nWhich sentence gives an accurate ending?",
+    "answer": "We added what was missing before submitting our work.",
+    "wrong": [
+      "We submitted a title before making any pictures.",
+      "We never finished because nobody helped.",
+      "We won a prize before checking spelling."
+    ],
+    "explanation": "Akhir cerita menekankan perbaikan lalu penyerahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 99,
+      "case": 9,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nWhere did the class go?",
+    "answer": "The beach.",
+    "wrong": [
+      "The mountains.",
+      "A factory.",
+      "A station."
+    ],
+    "explanation": "Kunjungan berlangsung di pantai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 101,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nWhat did they plan to collect?",
+    "answer": "Shells.",
+    "wrong": [
+      "Tickets.",
+      "Leaves.",
+      "Stamps."
+    ],
+    "explanation": "Rencana awal ialah mengumpulkan kerang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 102,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nWhat did they draw instead?",
+    "answer": "Boats.",
+    "wrong": [
+      "Trains.",
+      "Classrooms.",
+      "Trees."
+    ],
+    "explanation": "Kegiatan pengganti ialah menggambar perahu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 103,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nWhy did they stay on the marked path?",
+    "answer": "The tide was high.",
+    "wrong": [
+      "The boats were books.",
+      "Lunch was cancelled.",
+      "The class had no teacher."
+    ],
+    "explanation": "Air pasang menjadi alasan pembatasan jalur.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 104,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nHow did the writer feel at first?",
+    "answer": "Disappointed.",
+    "wrong": [
+      "Proud of a prize.",
+      "Angry at every friend.",
+      "Asleep."
+    ],
+    "explanation": "Disappointed berarti kecewa.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 105,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nDid the writer enjoy any part of the changed activity?",
+    "answer": "Yes, drawing with friends.",
+    "wrong": [
+      "No, nothing at all.",
+      "Only collecting shells.",
+      "Only riding a train."
+    ],
+    "explanation": "Penulis kemudian menikmati kegiatan menggambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 106,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nWhich summary separates intention from action?",
+    "answer": "They planned shell collecting but stayed on the path and drew boats.",
+    "wrong": [
+      "They collected shells in high water and never drew.",
+      "They planned boats but collected train tickets.",
+      "They stayed at school because the beach closed forever."
+    ],
+    "explanation": "Rencana dan pelaksanaan harus dibedakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 107,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nWhich pair shows the change in the writer's feelings?",
+    "answer": "Disappointed at first, then enjoying the drawing.",
+    "wrong": [
+      "Happy at first, then angry at everyone.",
+      "Asleep first, then frightened forever.",
+      "Proud first, then refusing every activity."
+    ],
+    "explanation": "But menghubungkan rasa kecewa dengan kenikmatan kegiatan pengganti.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 108,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nCan we say the class collected shells that afternoon?",
+    "answer": "No, that action is not reported as completed.",
+    "wrong": [
+      "Yes, every plan always happens.",
+      "Yes, drawing means collecting.",
+      "No, shells cannot exist on beaches."
+    ],
+    "explanation": "Rencana tidak membuktikan tindakan terlaksana.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 109,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On our beach visit, we planned to collect shells after lunch. The tide was high, so our teacher kept us on the marked path. We drew the boats instead. I felt disappointed at first but enjoyed drawing with my friends.\n\nWhich sentence keeps the teacher's role accurate?",
+    "answer": "The teacher kept the pupils on the marked path because of the tide.",
+    "wrong": [
+      "The teacher asked pupils to enter high water.",
+      "The teacher left before lunch and never returned.",
+      "The teacher collected every shell alone."
+    ],
+    "explanation": "Tindakan guru dan alasannya dinyatakan dalam teks.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 4,
+      "authoring_file": "scripts/sd5_stage2/english-04.txt",
+      "line": 110,
+      "case": 10,
+      "authoring_file_sha256": "40c50e646debacdd9da55d6ff58db2c41c3768a90b70e5a5389c893521e34ec7"
+    }
+  }
+]

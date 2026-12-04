@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-26",
+  "official_documents": {
+    "struktur": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/1752637369_manage_file.pdf",
+      "sha256": "2fab2e91fc07efd3243b83c6bec383b6997083079fcada9b13359f4aff357325",
+      "bytes": 630960,
+      "read_scope": "Teks hasil ekstraksi baris1130–1200: struktur kelasVI memuat IPAS, bukan Sains Olimpiade sebagai mapel wajib tersendiri."
+    },
+    "cp": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+      "sha256": "f8e5f478de4dc1790bfc800104135f992c8fe6cb2d8f770f46b616932a2aec34",
+      "bytes": 14936309,
+      "read_scope": "Teks baris5445–5545: CP IPAS FaseC dan keterampilan proses; mencakup sistem organ, ekosistem, energi/iklim, tata surya serta penyelidikan."
+    },
+    "panduan-ipas": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_03_10_2025_Revisi%204.pdf",
+      "sha256": "8be08fe56768e3046ca88833e73ae6c0c19e7a1ea46b8f8562bde79949c4ab45",
+      "bytes": 3386428,
+      "read_scope": "Teks baris570–640: CP serta keterampilan proses FaseC, bukan keseluruhan panduan untuk semua fase."
+    },
+    "osn-1": {
+      "url": "https://drive.google.com/file/d/1Bb9BcNWePIgTkcFaVTewyrD0FIgDFUET/view",
+      "discovered_from": "https://s.id/SilabusOSNdikdas via official Puspresnas letter 0919/B/H3/PN.00/2026",
+      "sha256": "51e5bbeca87fee7142053baf75e044de3444563e8341e378d1ff9485cbf0a93a",
+      "bytes": 6901443,
+      "read_scope": "Unduhan ternyata silabus SMP; hanya judul diperiksa untuk membedakan jenjang. Tidak dipakai untuk menetapkan materi SD."
+    },
+    "osn-2": {
+      "url": "https://drive.google.com/file/d/1ilofWCiZm5HIOdQtFEU2EQKPF6v6yx1k/view",
+      "discovered_from": "https://s.id/SilabusOSNdikdas via official Puspresnas letter 0919/B/H3/PN.00/2026",
+      "sha256": "459bced0fee078c77d486d231ae8da7abd29bf5a3a72b59192d8fcced0ac0605",
+      "bytes": 13606268,
+      "read_scope": "Silabus resmi SD2026 dari microsite yang ditautkan surat Puspresnas. Dibaca teks600–875 dan916–1026: metode, mekanisme organisme, ekologi, wujud, listrik/magnet, kalor, energi, bumi/tata surya serta daftar perluasan atom. Tidak mengklaim seluruh cabang silabus tercakup paket8unit."
+    }
+  },
+  "official_discovery": {
+    "letter": "https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran_pengumuman/2790228_1779583744_Surat-Informasi_update.pdf",
+    "letter_read": "24 Mei2026, nomor0919/B/H3/PN.00/2026, butir4 menunjuk microsite silabus. Ketentuan lomba tidak diterapkan sebagai aturan aplikasi.",
+    "microsite": "https://s.id/SilabusOSNdikdas",
+    "note": "Laman event Puspresnas tidak memberi teks/tautan terbaca. Tujuan unduhan ditemukan dalam data halaman microsite resmi, bukan memakai salinan pihak ketiga."
+  },
+  "primary_sources_read": [
+    {
+      "url": "https://science.nasa.gov/moon/moon-phases/",
+      "read_scope": "Bagian fase, teks299–355: bagian terang, fase baru/purnama/perbani serta kemiringan orbit.",
+      "applied": "Geometri sisi terang dan pandangan; diagram/angka/periode28hari latihan disusun sendiri dan diberi batas, bukan kalender fase nyata."
+    },
+    {
+      "url": "https://www.weather.gov/cle/seasons",
+      "read_scope": "Teks154–173: solstis, kemiringan poros, jarak dan musim, orientasi poros sepanjang tahun.",
+      "applied": "Model musim kedua belahan; tidak menyamakan empat musim dengan seluruh pola hujan Indonesia atau angka siang universal."
+    },
+    {
+      "url": "https://www.eia.gov/energyexplained/what-is-energy/",
+      "read_scope": "Teks281–305: bentuk, perubahan serta sumber primer/sekunder, terbarukan/tidak terbarukan.",
+      "applied": "Alur energi dan pengelompokan sumber; seluruh tabel pasokan rekaan."
+    },
+    {
+      "url": "https://www.eia.gov/energyexplained/electricity/batteries-circuits-and-transformers.php",
+      "read_scope": "Bagian290–295 tentang lintasan lengkap dan sakelar; bagian kimia baterai/transformator tidak dijadikan materi baru.",
+      "applied": "Topologi jalur, pembukaan sakelar dan fungsi beban pada baterai kelas yang sesuai."
+    },
+    {
+      "url": "https://www.eia.gov/energyexplained/electricity/magnets-and-electricity.php",
+      "read_scope": "Bagian288kutub tarik/tolak dan300generator; tidak memakai uraian spin atom yang terlalu disederhanakan.",
+      "applied": "Identifikasi kutub, beda tarikan/penolakan, perubahan gerak ke listrik."
+    },
+    {
+      "url": "https://www.eia.gov/energyexplained/use-of-energy/efficiency-and-conservation.php",
+      "read_scope": "Teks281–291: efisiensi teknis dibanding pengurangan pemakaian.",
+      "applied": "Masukan-keluaran setara, lama pemakaian, batas sumber serta simpanan."
+    },
+    {
+      "url": "https://www.nhlbi.nih.gov/health/lungs",
+      "read_scope": "Teks94–100: pertukaran gas, hubungan darah dan pengaturan napas.",
+      "applied": "Fungsi berbeda paru-paru/jantung/darah; angka rekaan tidak menjadi target kesehatan atau diagnosis."
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "read_scope": "Teks166–190: penyaringan darah, pembuangan sisa serta keseimbangan air; tidak mengambil angka dewasa sebagai standar anak.",
+      "applied": "Hubungan ginjal/darah/urine serta neraca air sebagai model satuan rekaan."
+    },
+    {
+      "url": "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs",
+      "read_scope": "Teks150–175: makna panah dan dampak langsung/tidak langsung. Frasa produsen membuat energi tidak diadopsi harfiah.",
+      "applied": "Jejaring rekaan, sumber makanan alternatif dan batas prediksi populasi; tumbuhan memanfaatkan cahaya untuk membuat bahan makanan."
+    },
+    {
+      "url": "https://www.noaa.gov/education/resource-collections/climate/climate-change-impacts",
+      "read_scope": "Teks246–249 dan323–329: dampak tidak seragam, perubahan habitat/rentang, perbedaan kemampuan merespons.",
+      "applied": "Respons organisme dan keputusan konservasi terbatas konteks; tidak menggunakan angka global bertanggal sebagai data terbaru soal."
+    },
+    {
+      "url": "https://www.acs.org/content/dam/acsorg/education/k-8/inquiry-in-action/fifth-grade/g5-l4.1-bkgd.pdf",
+      "read_scope": "Dua halaman Teacher Background, terutama0–28 tentang massa tertutup, wujud dan pelarutan.",
+      "applied": "Batas sistem serta sumber tambahan massa; tidak menyalin aktivitas pemanasan/reaksi untuk dilakukan anak tanpa pendamping."
+    }
+  ],
+  "mapping": {
+    "new": 530,
+    "shared": 270,
+    "new_hard": 320,
+    "contexts": 64,
+    "semesters": {
+      "1": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "2": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "grade5_prerequisites": "Unit1/2/3/5 masing-masing60dasar; unit7hanya nomor16–30dan46–60sebanyak30. Tiga puluh dasar lain unit7sudah masuk IPAS kelas6 sehingga dikeluarkan. Unit4/6/8seluruhnya baru; unit7ditambah30dasar sumber daya/efisiensi baru.",
+    "preservation": "Isi, ID, opsi, kunci, penjelasan dan versi dasar terbit tetap. Materi terbit lain tidak direvisi."
+  },
+  "limits": [
+    "Delapan unit mengikuti pengayaan tahunan ProjectPintar, melengkapi IPAS dan hanya sebagian cakupan silabusOSNSD.",
+    "Silabus2026dipakai untuk cakupan, bukan bukti label sulit telah dikalibrasi pada peserta/seleksi.",
+    "Data tubuh, kadar air/oksigen/suhu, energi dan batas biaya merupakan latihan rekaan, bukan standar klinis atau ambang alam universal.",
+    "Seluruh eksperimen bersumber listrik kelas, panas, air dan organisme menggunakan simulasi/data atau demonstrasi pendamping; tidak meminta anak mencoba konsumsi sampel, stopkontak, tatap Matahari atau membebani tubuh."
+  ]
+}

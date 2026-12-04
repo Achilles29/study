@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 50,
+  "shared": 50,
+  "csv_sha256": "0c20ccaa5c59a63f7a053b740badf17f249567a05d724e90058f3c01bf0fda22",
+  "alignment": "Pertunjukan dan dokumentasi: kesiapan musikal, tanda panggung, cakupan dan kualitas rekaman, versi revisi dan kontribusi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/07-pertunjukan-dan-dokumentasi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "334c917ce654024a7ba526f29c07851880af94b0864fae745d7a9154cfd1e4b8",
+      "expected_answer": "awal lagu tidak terekam dalam B",
+      "reason": "Kejelasan akhir tidak membuktikan bagian awal yang tidak tersedia.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "16bd41c266da9c6c47816982aaa7ce395ef6cee8f49019c2c0cfe1073c3e1fe0",
+      "expected_answer": "siapa yang terlambat melihat tanda tangan pemimpin",
+      "reason": "Audio tidak menunjukkan perilaku visual tertentu.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "8b8dd438da16d8398ecb93b06fc5b6a45ee49f796c7eee2875d280ef81e5836e",
+      "expected_answer": "gunakan untuk evaluasi kelas dan bahas izin terpisah sebelum publikasi",
+      "reason": "Aturan fiktif membedakan tujuan evaluasi dan publikasi; bukan nasihat hukum.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "4619ffb45f6475c39122e78b9ac7f071b3ee76996deef73f57fef24e8cc9bdc2",
+      "expected_answer": "akhir serempak; selera penonton berbeda; perpindahan tengah perlu ditelaah",
+      "reason": "Bukti bunyi, selera dan pengalaman proses dipisahkan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai unsur, notasi, komposisi, penyajian serta evaluasi musik sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, pola, waktu dan cakupan bukti dicocokkan dengan konteks.",
+    "Legenda notasi dan aturan khusus kasus disebut; waktu, batas frasa dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Empat puluh dasar lama dikeluarkan untuk memberi ruang cakupan ekspresi, frasa, konteks alat daerah dan dokumentasi.",
+    "Butir dasar dengan pembahasan rujukan urutan opsi dikeluarkan dari paket baru; isi kelas sumber tidak diubah.",
+    "Sejumlah pengecoh baru yang terlalu jauh dari konteks diganti alternatif musikal.",
+    "Sumber nada tahan diperjelas menjadi pianika agar contoh tidak menggantung pada kemampuan alat kayu yang tidak ditentukan.",
+    "Legenda titik, diam, batas frasa dan birama serta aturan kasus penggunaan rekaman dijelaskan dalam konteks."
+  ],
+  "limits": [
+    "Bukan 800 butir baru: 440 dasar memakai ID bersama tanpa mengubah isi sumber.",
+    "Model terpilih serta pemeriksaan integritas tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau diklaim sebagai standar olimpiade tertentu.",
+    "Soal tertulis tidak menggantikan praktik mendengar, bernyanyi, memainkan, mencipta dan menilai musik."
+  ]
+}

@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nSiapa penulis surat?",
+    "answer": "Nisa.",
+    "wrong": [
+      "Raka.",
+      "penjaga kebun.",
+      "pengirim tanpa nama."
+    ],
+    "explanation": "Nama Nisa berada pada bagian penutup sebagai pengirim.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 6,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nBarang apa yang diterima penulis?",
+    "answer": "buku.",
+    "wrong": [
+      "serai.",
+      "peta.",
+      "pot."
+    ],
+    "explanation": "Kalimat pertama menyebut kiriman buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 7,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nApa yang ingin dicoba Nisa?",
+    "answer": "menanam serai.",
+    "wrong": [
+      "membuat rak.",
+      "mengirim pot.",
+      "menjual buku."
+    ],
+    "explanation": "Keinginan itu dinyatakan setelah membaca bagian tentang kebun.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 8,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nSurat ditujukan kepada …",
+    "answer": "kepala perpustakaan.",
+    "wrong": [
+      "semua pembeli buku.",
+      "penjaga pasar.",
+      "pembaca tanpa identitas."
+    ],
+    "explanation": "Penerima disebut pada pengantar surat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 21,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nKegiatan yang diajukan ialah …",
+    "answer": "diskusi buku.",
+    "wrong": [
+      "lomba lari.",
+      "pameran tanaman.",
+      "perbaikan atap."
+    ],
+    "explanation": "Isi menyatakan penggunaan ruang untuk diskusi buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 22,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nSiapa pendamping kegiatan?",
+    "answer": "Bu Laras.",
+    "wrong": [
+      "Damar.",
+      "kepala pasar.",
+      "Nisa."
+    ],
+    "explanation": "Rencana peserta menyebut pendamping Bu Laras.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 23,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nSiapa yang diundang sebagai narasumber?",
+    "answer": "Ibu Sari.",
+    "wrong": [
+      "semua guru kota.",
+      "penjaga aula.",
+      "anggota kelas 9."
+    ],
+    "explanation": "Penerima peran narasumber disebut Ibu Sari.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 33,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nDi mana kegiatan direncanakan?",
+    "answer": "aula sekolah.",
+    "wrong": [
+      "balai pasar.",
+      "halaman rumah penulis.",
+      "peron stasiun."
+    ],
+    "explanation": "Lokasi terdapat pada kalimat pertama undangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 34,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nTema pertemuan berkaitan dengan …",
+    "answer": "mengembangkan cerita dari pengamatan.",
+    "wrong": [
+      "mengukur kedalaman laut.",
+      "membuat jadwal pertandingan.",
+      "mengelola tiket kereta."
+    ],
+    "explanation": "Tema ditulis secara langsung pada bagian akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 35,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nApa yang belum dikembalikan Lina?",
+    "answer": "buku Tari.",
+    "wrong": [
+      "tas ayah.",
+      "sepeda.",
+      "seragam."
+    ],
+    "explanation": "Permintaan maaf berkaitan dengan buku milik Tari.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 47,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nDi mana buku tertinggal?",
+    "answer": "tas yang dibawa ayah.",
+    "wrong": [
+      "rak perpustakaan.",
+      "ruang olahraga.",
+      "meja kantin."
+    ],
+    "explanation": "Teks menyebut tas yang dibawa ayah ke tempat kerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 48,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nKapan Lina merencanakan pengembalian?",
+    "answer": "besok pagi sebelum pelajaran.",
+    "wrong": [
+      "bulan depan.",
+      "kemarin malam.",
+      "setelah libur semester."
+    ],
+    "explanation": "Waktu itu dinyatakan jelas dalam rencana Lina.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 49,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nLembaga yang hendak dikunjungi ialah …",
+    "answer": "Taman Baca Melati.",
+    "wrong": [
+      "Klub Baca Pagi.",
+      "Perpustakaan Kota.",
+      "Aula Sekolah."
+    ],
+    "explanation": "Nama taman baca disebut pada alamat penerima.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 62,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nBerapa jumlah siswa yang direncanakan?",
+    "answer": "20 siswa.",
+    "wrong": [
+      "dua siswa.",
+      "14 siswa.",
+      "22 siswa."
+    ],
+    "explanation": "Isi membedakan 20 siswa dan dua pendamping.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 63,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nApa yang diminta kepada pengelola?",
+    "answer": "kabar waktu yang tersedia.",
+    "wrong": [
+      "penjualan semua buku.",
+      "penggantian nama lembaga.",
+      "pembatalan semua kegiatan."
+    ],
+    "explanation": "Permohonan akhir meminta pilihan waktu tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 64,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nBerapa lama ruang tersedia dalam jawaban?",
+    "answer": "satu jam.",
+    "wrong": [
+      "dua jam.",
+      "tiga jam.",
+      "lima jam."
+    ],
+    "explanation": "Waktu 13.00 sampai 14.00 berdurasi satu jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 74,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nBerapa peserta yang dapat ditampung menurut jawaban?",
+    "answer": "18 peserta.",
+    "wrong": [
+      "25 peserta.",
+      "tujuh peserta.",
+      "tiga peserta."
+    ],
+    "explanation": "Jawaban menyebut 18 peserta, berbeda dari permohonan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 75,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nKapan batas konfirmasi yang diminta?",
+    "answer": "sebelum 7 November.",
+    "wrong": [
+      "sesudah 10 November.",
+      "3 Desember.",
+      "15 November."
+    ],
+    "explanation": "Tenggat itu dinyatakan pada kalimat akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 76,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nKarya yang dibaca pengirim ialah …",
+    "answer": "puisi.",
+    "wrong": [
+      "laporan cuaca.",
+      "daftar belanja.",
+      "peta perjalanan."
+    ],
+    "explanation": "Pengirim menyebut membaca puisimu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 86,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nBagian mana yang belum dipahami?",
+    "answer": "rujukan ia pada bait terakhir.",
+    "wrong": [
+      "warna sampul.",
+      "jumlah penjual buku.",
+      "tanggal pembuatan kertas."
+    ],
+    "explanation": "Pertanyaan dinyatakan khusus tentang siapa yang dimaksud ia.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 87,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nApa yang belum akan dilakukan tanpa izin?",
+    "answer": "membagikan naskah kepada teman lain.",
+    "wrong": [
+      "membaca pertanyaan sendiri.",
+      "menulis sapaan.",
+      "mengingat kata hujan."
+    ],
+    "explanation": "Kalimat akhir menetapkan batas berbagi naskah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 88,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nObjek yang dilaporkan ialah …",
+    "answer": "meja nomor 4.",
+    "wrong": [
+      "semua rak.",
+      "lampu halaman.",
+      "pintu utama."
+    ],
+    "explanation": "Surat secara khusus menyebut meja nomor 4.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 98,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nApa yang diamati penulis?",
+    "answer": "salah satu kaki meja bergoyang.",
+    "wrong": [
+      "seluruh meja patah.",
+      "atap runtuh.",
+      "lantai hilang."
+    ],
+    "explanation": "Gejala yang dilaporkan ialah kaki bergoyang ketika buku diletakkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 99,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nApa permintaan kepada pengelola?",
+    "answer": "memeriksa meja sebelum dipakai lagi.",
+    "wrong": [
+      "menghukum semua petugas.",
+      "mengganti nama taman baca.",
+      "membeli seluruh buku."
+    ],
+    "explanation": "Permintaan langsung menyebut pemeriksaan meja.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 100,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nSurat ditujukan kepada …",
+    "answer": "wali kelas.",
+    "wrong": [
+      "penjual obat.",
+      "panitia pasar.",
+      "penjaga stasiun."
+    ],
+    "explanation": "Penerima ditetapkan pada pengantar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 109,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nAlasan ketidakhadiran yang disebut ialah …",
+    "answer": "pemeriksaan terjadwal.",
+    "wrong": [
+      "lomba menggambar.",
+      "liburan tanpa jadwal.",
+      "perbaikan rumah."
+    ],
+    "explanation": "Draf menyatakan pemeriksaan terjadwal, tanpa rincian diagnosis.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 110,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nRencana setelah kembali ialah …",
+    "answer": "meminjam catatan pelajaran.",
+    "wrong": [
+      "menghapus semua tugas.",
+      "meninggalkan kelas.",
+      "membatalkan seluruh pelajaran."
+    ],
+    "explanation": "Kalimat kedua menyebut rencana melengkapi catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 111,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nTempat yang diminta kedua versi ialah …",
+    "answer": "aula.",
+    "wrong": [
+      "lapangan.",
+      "laboratorium.",
+      "kantin."
+    ],
+    "explanation": "A dan B sama-sama menyebut aula.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 122,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nKegiatan yang dijelaskan versi B ialah …",
+    "answer": "latihan membaca puisi.",
+    "wrong": [
+      "lomba renang.",
+      "penjualan hasil kebun.",
+      "perbaikan komputer."
+    ],
+    "explanation": "Tujuan penggunaan terdapat dalam versi B.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 123,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nVersi mana menyebut jam penggunaan?",
+    "answer": "B.",
+    "wrong": [
+      "A.",
+      "keduanya tidak.",
+      "A saja dan B tidak."
+    ],
+    "explanation": "Hanya B mencantumkan 13.00–14.00.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 124,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nTujuan utama surat ialah …",
+    "answer": "berterima kasih dan bertukar kabar bacaan.",
+    "wrong": [
+      "meminta izin memakai ruang sekolah.",
+      "mengumumkan jadwal seluruh perpustakaan.",
+      "melaporkan hasil panen secara resmi."
+    ],
+    "explanation": "Surat berisi penghargaan atas kiriman dan pertanyaan pribadi tentang buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 9,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nSapaan dan penutup menunjukkan hubungan …",
+    "answer": "akrab antarpersonal.",
+    "wrong": [
+      "perintah atasan kepada seluruh pegawai.",
+      "tagihan lembaga kepada pelanggan.",
+      "pengumuman tanpa penerima tertentu."
+    ],
+    "explanation": "Nama langsung, aku, dan salam mendukung hubungan pribadi yang akrab.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 10,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nKalimat yang mengundang balasan ialah …",
+    "answer": "Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.",
+    "wrong": [
+      "Aku sudah menerima kiriman bukumu.",
+      "Bagian tentang kebun membuatku tertarik.",
+      "Terima kasih sudah memilihkan bacaan."
+    ],
+    "explanation": "Kalimat tersebut meminta informasi baru dari penerima.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 11,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nTanggal 12 Agustus merupakan …",
+    "answer": "batas permintaan konfirmasi.",
+    "wrong": [
+      "tanggal kegiatan yang sudah terlaksana.",
+      "tanggal penutupan perpustakaan.",
+      "tanggal penerbitan buku."
+    ],
+    "explanation": "Permintaan konfirmasi sebelum tanggal itu dibedakan dari kegiatan pada 18 Agustus.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 24,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nBagian “mengajukan penggunaan” menunjukkan …",
+    "answer": "permohonan, belum kepastian izin.",
+    "wrong": [
+      "izin telah terbit otomatis.",
+      "ruang sudah dipakai kemarin.",
+      "surat penolakan resmi."
+    ],
+    "explanation": "Pengajuan merupakan permintaan kepada pihak yang menentukan ketersediaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 25,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nKalimat tentang merapikan kursi berfungsi …",
+    "answer": "menyatakan tanggung jawab pemohon.",
+    "wrong": [
+      "menetapkan harga sewa.",
+      "mengganti waktu kegiatan.",
+      "mengundang seluruh warga."
+    ],
+    "explanation": "Pernyataan itu menjelaskan komitmen setelah penggunaan ruang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 26,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nTujuan tanggal 2 September ialah …",
+    "answer": "memberi batas jawaban kesediaan.",
+    "wrong": [
+      "menetapkan waktu mulai sesi.",
+      "menyatakan hari lahir narasumber.",
+      "mengganti tanggal kegiatan."
+    ],
+    "explanation": "Tenggat jawaban dibedakan dari pelaksanaan 9 September.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 36,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nInformasi “anggota klub kelas 7” membantu narasumber …",
+    "answer": "menyesuaikan bahan dengan peserta.",
+    "wrong": [
+      "menghitung harga semua buku.",
+      "menetapkan luas aula tanpa pengukuran.",
+      "memastikan semua siswa pasti hadir."
+    ],
+    "explanation": "Sasaran peserta relevan dengan tingkat dan bentuk materi yang disampaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 37,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nKalimat yang menjadi inti undangan ialah …",
+    "answer": "Kami mengundang Ibu Sari menjadi narasumber.",
+    "wrong": [
+      "Tema pertemuan ditulis pada akhir.",
+      "Jawaban disampaikan melalui pengurus.",
+      "Peserta terdiri atas anggota klub."
+    ],
+    "explanation": "Inti undangan menyatakan pihak yang diundang dan peran yang diminta.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 38,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nFungsi keterangan tentang tas ayah ialah …",
+    "answer": "menjelaskan penyebab keterlambatan.",
+    "wrong": [
+      "menghapus kewajiban mengembalikan.",
+      "menetapkan Tari sebagai pihak bersalah.",
+      "mengundang ayah ke sekolah."
+    ],
+    "explanation": "Alasan memberi konteks, tetapi Lina tetap mengakui kewajiban dan menawarkan waktu pengembalian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 50,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nKalimat terakhir menunjukkan …",
+    "answer": "kesediaan menyesuaikan rencana dengan kebutuhan penerima.",
+    "wrong": [
+      "penolakan menerima kabar Tari.",
+      "larangan meminta buku kembali.",
+      "kepastian Tari tidak memerlukan buku."
+    ],
+    "explanation": "Lina membuka kemungkinan cara lain bila pengembalian lebih cepat diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 51,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nNada surat paling dekat dengan …",
+    "answer": "meminta maaf dan menawarkan penyelesaian.",
+    "wrong": [
+      "menagih utang dengan ancaman.",
+      "mengumumkan aturan lembaga.",
+      "mempromosikan buku baru."
+    ],
+    "explanation": "Isi mencakup permintaan maaf, alasan, dan rencana perbaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 52,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nPenulisan sapaan yang sesuai ialah …",
+    "answer": "Ibu Rani.",
+    "wrong": [
+      "ibu rani.",
+      "Ibu rani.",
+      "ibu Rani."
+    ],
+    "explanation": "Sapaan Ibu yang menyertai nama dan unsur nama orang ditulis dengan huruf kapital.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 65,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nPerbaikan bentuk terimakasih ialah …",
+    "answer": "terima kasih.",
+    "wrong": [
+      "terima-kasih.",
+      "Terimakasih sebagai satu kata.",
+      "terimah kasih."
+    ],
+    "explanation": "Bentuk baku terima kasih ditulis terpisah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 66,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nKeterangan dua pendamping sebaiknya …",
+    "answer": "dipertahankan karena memengaruhi jumlah orang yang datang.",
+    "wrong": [
+      "dihapus karena pendamping tidak menggunakan ruang.",
+      "diubah menjadi dua puluh tanpa konfirmasi.",
+      "diganti nama semua buku."
+    ],
+    "explanation": "Pendamping termasuk rombongan dan relevan untuk perencanaan kunjungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 67,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nHubungan surat jawaban dan permohonan ialah …",
+    "answer": "jawaban menawarkan pilihan dengan waktu dan kapasitas berbeda.",
+    "wrong": [
+      "jawaban menyetujui seluruh rincian awal tanpa perubahan.",
+      "jawaban melarang kegiatan untuk selamanya.",
+      "jawaban hanya membahas harga buku."
+    ],
+    "explanation": "Dua rincian penting diubah sehingga pengirim perlu menilai pilihan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 77,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nIsi yang perlu ditanggapi pemohon ialah …",
+    "answer": "kesediaan menyesuaikan durasi dan jumlah peserta.",
+    "wrong": [
+      "warna tirai ruangan.",
+      "riwayat perbaikan seluruh gedung.",
+      "judul buku favorit pengelola."
+    ],
+    "explanation": "Pilihan baru membatasi satu jam dan 18 orang, sehingga kedua unsur perlu dikonfirmasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 78,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nKata pilihan ini merujuk pada …",
+    "answer": "ruang pada waktu dan kapasitas yang ditawarkan.",
+    "wrong": [
+      "seluruh jadwal sepanjang tahun.",
+      "jumlah peserta awal tanpa perubahan.",
+      "tanggal penulisan semua surat."
+    ],
+    "explanation": "Rujukan menunjuk tawaran yang baru dijelaskan dalam jawaban.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 79,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nNada pertanyaan pengirim ialah …",
+    "answer": "terbuka dan menghargai kesediaan penulis.",
+    "wrong": [
+      "menuduh penulis pasti tidak mampu.",
+      "memerintah penulis menghapus karya.",
+      "mengumumkan semua rahasia penulis."
+    ],
+    "explanation": "Jika berkenan dan bolehkah meminta ruang penjelasan dengan santun.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 89,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nFungsi menyebut hujan dan jendela ialah …",
+    "answer": "memberi tanggapan khusus berdasarkan bagian karya.",
+    "wrong": [
+      "menentukan tempat tinggal penulis.",
+      "menyatakan semua puisi harus bertema hujan.",
+      "mengubah puisi menjadi pengumuman."
+    ],
+    "explanation": "Rincian menunjukkan pengirim membaca bagian tertentu, bukan sekadar memuji umum.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 90,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nKata belum pada kalimat terakhir menunjukkan …",
+    "answer": "tindakan berbagi belum dilakukan dan masih bergantung izin.",
+    "wrong": [
+      "naskah sudah dibagikan kepada semua teman.",
+      "izin tidak lagi diperlukan.",
+      "puisi tidak dapat dibaca sama sekali."
+    ],
+    "explanation": "Belum menyatakan status tindakan, sedangkan tanpa izin membatasi kebolehannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 91,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nMengapa nomor meja penting?",
+    "answer": "Membantu pengelola menemukan objek yang harus diperiksa.",
+    "wrong": [
+      "Menentukan siapa yang bersalah.",
+      "Membuktikan semua meja rusak.",
+      "Mengganti perlunya keterangan keadaan."
+    ],
+    "explanation": "Identitas objek mendukung tindak lanjut konkret, bukan penetapan penyebab atau pelaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 101,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nPernyataan yang membedakan fakta dan batas pengetahuan ialah …",
+    "answer": "penulis tidak mengetahui penyebab kerusakan.",
+    "wrong": [
+      "penulis memindahkan buku.",
+      "tanggal penggunaan meja dicatat.",
+      "petugas diberi tahu."
+    ],
+    "explanation": "Kalimat itu secara khusus membatasi apa yang belum dapat disimpulkan dari pengamatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 102,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nNada surat paling tepat digambarkan …",
+    "answer": "melaporkan keadaan dan meminta tindak lanjut.",
+    "wrong": [
+      "mengancam tanpa menyebut masalah.",
+      "mengundang pameran.",
+      "memuji semua fasilitas tanpa rincian."
+    ],
+    "explanation": "Isi terfokus pada gejala teramati dan permintaan pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 103,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nKata besok perlu diperjelas menjadi …",
+    "answer": "tanggal ketidakhadiran yang pasti.",
+    "wrong": [
+      "kata nanti saja.",
+      "nama semua bulan.",
+      "jumlah seluruh hari sekolah."
+    ],
+    "explanation": "Surat mungkin dibaca pada hari berbeda, sehingga tanggal eksplisit mencegah rujukan waktu bergeser.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 112,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nKelengkapan yang belum ada menurut permintaan sekolah ialah …",
+    "answer": "tanggal dan pengesahan orang tua/wali.",
+    "wrong": [
+      "nama seluruh teman sekelas.",
+      "harga catatan pelajaran.",
+      "foto setiap halaman buku."
+    ],
+    "explanation": "Pengantar secara eksplisit menetapkan dua kelengkapan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 113,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nKalimat rencana meminjam catatan menunjukkan …",
+    "answer": "upaya mengikuti kembali materi yang tertinggal.",
+    "wrong": [
+      "izin otomatis untuk tidak mengerjakan tugas.",
+      "kepastian semua pelajaran dihapus.",
+      "permohonan memindahkan sekolah."
+    ],
+    "explanation": "Rencana tersebut berkaitan dengan pemulihan pembelajaran sesudah tidak hadir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 114,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nPerbedaan utama nada kedua versi ialah …",
+    "answer": "A memaksakan, B mengajukan permohonan dengan ruang kesepakatan.",
+    "wrong": [
+      "A meminta penjelasan, B mengancam.",
+      "keduanya sudah menerima izin resmi.",
+      "keduanya hanya memberi ucapan terima kasih."
+    ],
+    "explanation": "Pilihan kata pokoknya dan jangan berbeda dari memohon serta kesediaan membahas alternatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 125,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nInformasi tambahan B yang membantu penjadwalan ialah …",
+    "answer": "jam mulai dan selesai.",
+    "wrong": [
+      "warna tas pengirim.",
+      "nama seluruh penyair.",
+      "jumlah huruf dalam judul puisi."
+    ],
+    "explanation": "Pengelola memerlukan rentang waktu untuk menilai benturan penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 126,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nKalimat terakhir B menunjukkan …",
+    "answer": "kesediaan berunding jika jadwal belum tersedia.",
+    "wrong": [
+      "penghapusan semua kebutuhan kegiatan.",
+      "ancaman kepada pengguna lain.",
+      "kepastian aula sudah disetujui."
+    ],
+    "explanation": "Pilihan lain dibahas bila waktu yang diminta belum dapat dipenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 127,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nBalasan yang paling menanggapi isi surat ialah …\n[GAMBAR: bahasa-indonesia-06.png]",
+    "answer": "Senang bukunya sampai; sekarang aku membaca cerita tentang perjalanan sungai.",
+    "wrong": [
+      "Saya menetapkan rapat resmi pada bulan depan.",
+      "Seluruh peserta wajib mengisi formulir terlampir.",
+      "Harga serai di pasar belum ditentukan."
+    ],
+    "explanation": "Balasan menyambut kabar buku dan menjawab pertanyaan tentang bacaan saat ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 12,
+      "case": 1
+    },
+    "new_images": {
+      "bahasa-indonesia-06.png": "/www/wwwroot/study/scripts/smp7_stage1/images/bahasa-indonesia-06.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nPerubahan mana membuat surat kehilangan tujuan utamanya?",
+    "answer": "Mengganti terima kasih dan pertanyaan dengan daftar harga.",
+    "wrong": [
+      "Mengganti salam dengan sapaan akrab yang sesuai.",
+      "Menambahkan satu kesan tentang isi buku.",
+      "Memperjelas bagian buku yang disukai."
+    ],
+    "explanation": "Penghapusan dua isi inti mengubah surat penghargaan dan percakapan menjadi daftar harga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 13,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nMengapa “Jika sempat” sesuai konteks pribadi ini?",
+    "answer": "Ungkapan itu memberi kelonggaran waktu untuk membalas.",
+    "wrong": [
+      "Ungkapan itu menetapkan tenggat wajib.",
+      "Ungkapan itu menghapus pertanyaan setelahnya.",
+      "Ungkapan itu membuktikan Nisa tidak ingin balasan."
+    ],
+    "explanation": "Permintaan tetap ada, tetapi disampaikan tanpa tekanan tenggat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 14,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi untuk latihan.\nRaka,\nAku sudah menerima kiriman bukumu. Bagian tentang kebun membuatku ingin mencoba menanam serai di rumah. Terima kasih sudah memilihkan bacaan itu. Jika sempat, ceritakan buku apa yang sedang kamu baca sekarang.\nSalam,\nNisa\n\nSimpulan yang belum dapat dipastikan ialah …",
+    "answer": "Nisa sudah berhasil memanen serai.",
+    "wrong": [
+      "Nisa menerima buku.",
+      "Raka memilihkan bacaan.",
+      "Nisa ingin mengetahui bacaan Raka."
+    ],
+    "explanation": "Surat baru menyebut keinginan mencoba menanam, belum hasil pelaksanaannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 15,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nJawaban mana masih memerlukan tindak lanjut OSIS?",
+    "answer": "Ruang tersedia pada tanggal itu, tetapi hanya pukul 15.00–16.00.",
+    "wrong": [
+      "Permohonan disetujui sesuai waktu dan peserta yang diajukan.",
+      "Kunci dapat diambil Damar sesuai jadwal yang diajukan.",
+      "Pendamping yang disebut dapat mendampingi kegiatan sesuai usul."
+    ],
+    "explanation": "Perubahan waktu perlu disepakati kembali; jawaban lain menerima unsur usulan tanpa perubahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 27,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nJika waktu kegiatan berubah, perbaikan surat yang perlu dilakukan ialah …",
+    "answer": "konfirmasi ulang jadwal kepada perpustakaan dan peserta.",
+    "wrong": [
+      "mengganti nama perpustakaan tanpa memberi tahu siapa pun.",
+      "menghapus semua tanggal agar tidak tampak perubahan.",
+      "menganggap izin lama berlaku pada waktu apa pun."
+    ],
+    "explanation": "Izin penggunaan terikat jadwal; perubahan memerlukan kesepakatan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 28,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nInformasi yang paling membantu penerima menilai kapasitas ruang ialah …",
+    "answer": "jumlah peserta dan pendamping.",
+    "wrong": [
+      "warna tanda tangan ketua.",
+      "jenis sampul buku favorit.",
+      "jumlah halaman surat lain."
+    ],
+    "explanation": "Kapasitas berkaitan dengan banyak orang yang akan menggunakan ruang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 29,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan dari OSIS kepada kepala perpustakaan.\nDengan hormat,\nKami mengajukan penggunaan ruang baca untuk diskusi buku pada 18 Agustus pukul 14.00–15.00. Peserta direncanakan 24 siswa dengan pendamping Bu Laras. Mohon konfirmasi ketersediaan ruang sebelum 12 Agustus. Kami akan mengikuti aturan perpustakaan dan merapikan kursi setelah kegiatan.\nKetua OSIS,\nDamar\n\nPenutup yang mempertahankan kesantunan permohonan ialah …",
+    "answer": "Terima kasih atas perhatian dan pertimbangan Bapak/Ibu.",
+    "wrong": [
+      "Kami pasti memakai ruang meskipun tidak ada jawaban.",
+      "Permohonan ini wajib diterima tanpa pemeriksaan.",
+      "Jika tidak disetujui, semua aturan kami abaikan."
+    ],
+    "explanation": "Penutup mengakui kewenangan penerima dan menghargai pertimbangan atas permohonan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 30,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nKelengkapan yang paling perlu agar cara membalas operasional ialah …",
+    "answer": "nama serta kontak pengurus yang menerima konfirmasi.",
+    "wrong": [
+      "judul tema tanpa menyebut penerima balasan.",
+      "jumlah peserta tanpa jalur menghubungi pengurus.",
+      "nama sekolah saja tanpa kontak atau penanggung jawab."
+    ],
+    "explanation": "Melalui pengurus belum cukup jelas tanpa kontak atau pengurus yang dapat dihubungi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 39,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nJika Ibu Sari tersedia tetapi meminta sesi daring, jawaban pengurus sebaiknya …",
+    "answer": "membahas perubahan bentuk kegiatan sebelum mengonfirmasi kesepakatan baru.",
+    "wrong": [
+      "menganggap semua rincian undangan lama pasti tidak berubah.",
+      "menghapus nama narasumber tanpa pemberitahuan.",
+      "menyatakan Ibu Sari menolak seluruh kegiatan."
+    ],
+    "explanation": "Permintaan daring mengubah bentuk pelaksanaan sehingga perlu persetujuan dan informasi baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 40,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nPerubahan kalimat yang menggeser undangan menjadi perintah ialah …",
+    "answer": "Ibu wajib hadir tanpa mempertimbangkan kesediaan.",
+    "wrong": [
+      "Kami berharap Ibu berkenan hadir.",
+      "Mohon kabar kesediaan sebelum tenggat.",
+      "Kami akan menyesuaikan kebutuhan teknis setelah konfirmasi."
+    ],
+    "explanation": "Wajib hadir tanpa ruang kesediaan menghilangkan sifat permohonan dalam undangan kepada narasumber.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 41,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Undangan latihan dari klub literasi kepada penulis lokal.\nKami mengundang Ibu Sari menjadi narasumber berbagi pengalaman menulis pada 9 September, pukul 10.00–11.00, di aula sekolah. Peserta terdiri atas anggota klub kelas 7. Mohon kesediaan Ibu dikabarkan melalui pengurus paling lambat 2 September. Tema pertemuan: Mengembangkan Cerita dari Pengamatan.\n\nBalasan paling lengkap jika menerima ialah …",
+    "answer": "Saya menerima jadwal dan tema; mohon rincian teknisnya.",
+    "wrong": [
+      "Saya menyukai buku cerita.",
+      "Saya pernah datang ke sekolah tahun lalu.",
+      "Saya membaca pesan ini."
+    ],
+    "explanation": "Balasan menyatakan keputusan serta mengacu pada rincian kegiatan, bukan sekadar pengakuan menerima pesan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 42,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nBalasan yang paling jelas jika Tari perlu buku malam ini ialah …",
+    "answer": "Aku memerlukannya malam ini; bisakah kita mencari cara mengambilnya setelah ayahmu pulang?",
+    "wrong": [
+      "Tidak apa-apa, tetapi aku tidak akan memberi tahu kebutuhanku.",
+      "Kembalikan kapan saja meski aku perlu malam ini.",
+      "Aku menyukai warna tas ayahmu."
+    ],
+    "explanation": "Balasan menyatakan kebutuhan yang relevan dan mengaktifkan tawaran mencari cara lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 53,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nSimpulan yang melampaui isi surat ialah …",
+    "answer": "Lina sengaja menahan buku agar Tari tidak membaca.",
+    "wrong": [
+      "Buku belum kembali kemarin.",
+      "Lina menawarkan pengembalian besok pagi.",
+      "Ayah diperkirakan pulang malam ini."
+    ],
+    "explanation": "Niat menyengaja tidak didukung; surat hanya menjelaskan keadaan dan upaya perbaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 54,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nMengapa rencana waktu lebih membantu daripada hanya kata maaf?",
+    "answer": "Penerima dapat menilai apakah penyelesaian sesuai kebutuhannya.",
+    "wrong": [
+      "Waktu pasti menghapus semua kemungkinan hambatan.",
+      "Permintaan maaf tidak pernah berguna.",
+      "Penerima wajib menerima semua rencana tanpa balasan."
+    ],
+    "explanation": "Rincian waktu membuat tawaran perbaikan dapat ditanggapi, tanpa menjamin seluruh keadaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 55,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi.\nTari,\nMaaf aku belum mengembalikan bukumu kemarin. Buku itu tertinggal di tas yang dibawa ayah ke tempat kerja. Ayah pulang malam ini; aku akan mengembalikannya besok pagi sebelum pelajaran. Kalau kamu membutuhkannya lebih cepat, kabari aku agar kita mencari cara lain.\nLina\n\nJika kepulangan ayah tertunda, tindakan komunikasi yang sesuai ialah …",
+    "answer": "memberi kabar segera dan membicarakan perubahan rencana.",
+    "wrong": [
+      "membiarkan Tari menunggu tanpa informasi.",
+      "menghapus pesan lama agar janji tidak terlihat.",
+      "menyalahkan Tari karena meminjamkan buku."
+    ],
+    "explanation": "Perubahan yang memengaruhi janji perlu disampaikan agar penerima dapat menyesuaikan kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 56,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nPembuka alamat yang lebih ringkas tanpa penumpukan ialah …",
+    "answer": "Yth. Ibu Rani, Pengelola Taman Baca Melati.",
+    "wrong": [
+      "Kepada Yth. Kepada Ibu Rani yang terhormat.",
+      "Ibu siapa saja di taman baca.",
+      "Untuk seluruh orang tanpa nama dan peran."
+    ],
+    "explanation": "Yth. sudah menandai penghormatan pada penerima; penambahan berulang membuat alamat kurang hemat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 68,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nInformasi yang perlu dilengkapi agar permohonan dapat dibalas ialah …",
+    "answer": "identitas dan kontak penanggung jawab rombongan.",
+    "wrong": [
+      "warna tas semua peserta.",
+      "nama toko asal buku.",
+      "judul seluruh bacaan siswa."
+    ],
+    "explanation": "Penerima memerlukan pihak yang jelas untuk memberikan jawaban dan berkoordinasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 69,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nJika penyunting mengganti “20 siswa dan dua pendamping” menjadi “20 peserta termasuk dua pendamping”, akibatnya ialah …",
+    "answer": "jumlah siswa tersirat berkurang menjadi 18.",
+    "wrong": [
+      "jumlah siswa tetap pasti 20.",
+      "jumlah pendamping bertambah menjadi 20.",
+      "seluruh rombongan tetap 22 orang."
+    ],
+    "explanation": "Versi baru menjadikan pendamping bagian dari total 20, sehingga siswa hanya 18. Revisi itu mengubah data, bukan sekadar meringkas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 70,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf surat resmi latihan:\n“kepada Yth. ibu Rani\npengelola Taman Baca Melati\nKami bermaksud mengajukan kunjungan kelompok pada 14 Oktober. Jumlah peserta 20 siswa dan dua pendamping. Kami mohon kabar waktu yang tersedia.\nterimakasih atas perhatian ibu.”\n\nPenyuntingan yang melampaui kewenangan perbaikan bahasa ialah …",
+    "answer": "mengubah tanggal tanpa konfirmasi pengirim.",
+    "wrong": [
+      "memisahkan terima kasih menjadi dua kata.",
+      "mengapitalisasi sapaan Ibu.",
+      "meringkas pengantar alamat yang bertumpuk."
+    ],
+    "explanation": "Tanggal merupakan isi faktual permohonan, bukan sekadar ejaan; mengubahnya memerlukan konfirmasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 71,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nBalasan yang menunjukkan penerimaan jelas ialah …",
+    "answer": "Kami menerima pukul 13.00–14.00 untuk 18 peserta dan akan menyesuaikan rencana.",
+    "wrong": [
+      "Terima kasih, kami tetap datang 25 orang hingga pukul 15.00.",
+      "Surat sudah kami baca, tanpa keputusan lebih lanjut.",
+      "Kami menganggap semua permintaan awal telah disetujui."
+    ],
+    "explanation": "Penerimaan harus mengacu pada tawaran baru, bukan mengabaikan pembatasnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 80,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nJika 25 peserta tidak dapat dikurangi, balasan paling tepat ialah …",
+    "answer": "menanyakan ruang atau jadwal lain yang dapat menampung 25 peserta.",
+    "wrong": [
+      "menyatakan 18 dan 25 berarti jumlah yang sama.",
+      "membawa tujuh peserta tambahan tanpa kabar.",
+      "menghapus ketentuan kapasitas dari surat jawaban."
+    ],
+    "explanation": "Kebutuhan yang belum terpenuhi memerlukan negosiasi pilihan lain secara terbuka.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 81,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nKesalahan membaca yang berisiko membuat pelaksanaan tidak sesuai ialah …",
+    "answer": "menyamakan tawaran baru dengan persetujuan usul awal.",
+    "wrong": [
+      "mencatat perubahan durasi.",
+      "menanyakan tenggat konfirmasi.",
+      "membandingkan kedua jumlah peserta."
+    ],
+    "explanation": "Persetujuan bersyarat yang berbeda rincian tidak sama dengan menerima seluruh permohonan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 82,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan dari pengelola ruang:\nMenanggapi permohonan tanggal 3 November, kami dapat menyediakan ruang pada 10 November pukul 13.00–14.00 untuk 18 peserta. Permohonan awal menyebut pukul 13.00–15.00 dan 25 peserta. Mohon konfirmasi apakah pilihan ini dapat diterima sebelum 7 November.\n\nMengapa menyebut nomor atau tanggal permohonan berguna?",
+    "answer": "Membantu menghubungkan jawaban dengan permohonan yang dimaksud.",
+    "wrong": [
+      "Menggantikan seluruh isi jawaban.",
+      "Menjadikan kapasitas ruang tidak perlu disebut.",
+      "Memastikan semua permohonan pasti diterima."
+    ],
+    "explanation": "Rujukan surat mendukung penelusuran konteks dalam korespondensi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 83,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nBalasan yang paling menanggapi pertanyaan isi ialah …",
+    "answer": "Ia merujuk kakak tokoh; bagian itu akan saya perjelas.",
+    "wrong": [
+      "Puisi itu dicetak di kertas putih.",
+      "Aku akan pulang sore hari.",
+      "Teman-teman boleh memilih sampul buku."
+    ],
+    "explanation": "Balasan menjelaskan rujukan kata yang menjadi kebingungan pembaca.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 92,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nJika penulis hanya mengizinkan satu guru membaca, tindakan sesuai ialah …",
+    "answer": "membagikan hanya kepada guru yang diizinkan, tanpa memperluas penerima.",
+    "wrong": [
+      "menganggap izin itu berlaku untuk semua grup.",
+      "mengganti nama pengarang lalu menyebarkan.",
+      "mencetak naskah untuk seluruh kelas tanpa kabar."
+    ],
+    "explanation": "Izin terbatas harus dipahami sesuai cakupan penerima yang ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 93,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nApa yang membedakan tanggapan ini dari pujian kosong?",
+    "answer": "Pengirim menyebut bagian yang diingat serta pertanyaan yang spesifik.",
+    "wrong": [
+      "Pengirim memastikan puisi pasti paling baik.",
+      "Pengirim menghindari semua rincian karya.",
+      "Pengirim mengumumkan jumlah pengikut penulis."
+    ],
+    "explanation": "Rincian teks dan pertanyaan memberi dasar tanggapan yang dapat ditindaklanjuti.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 94,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Potongan surat pribadi kepada sahabat:\n“Aku senang mendapat kesempatan membaca puisimu. Bagian hujan dan jendela paling kuingat. Aku masih bingung siapa yang dimaksud ‘ia’ pada bait terakhir. Jika kamu berkenan, bolehkah aku bertanya tentang bagian itu? Aku belum akan membagikan naskahmu kepada teman lain tanpa izin.”\n\nSimpulan yang tidak didukung surat ialah …",
+    "answer": "Penulis puisi telah menyetujui penyebaran ke seluruh kelas.",
+    "wrong": [
+      "Pengirim membaca puisi.",
+      "Pengirim mempunyai pertanyaan.",
+      "Pengirim ingin menjaga izin berbagi."
+    ],
+    "explanation": "Surat belum memuat balasan atau persetujuan penulis.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 95,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nTambahan mana menjadi tuduhan tanpa dukungan?",
+    "answer": "Petugas pasti merusakkan meja itu kemarin.",
+    "wrong": [
+      "Meja nomor 4 perlu diperiksa.",
+      "Buku sudah dipindahkan.",
+      "Penyebab kerusakan belum diketahui."
+    ],
+    "explanation": "Surat tidak mempunyai bukti pelaku atau waktu kerusakan, sehingga tuduhan pasti melampaui data.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 104,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nJawaban pengelola paling sesuai ialah …",
+    "answer": "Terima kasih; meja nomor 4 akan kami batasi penggunaannya dan periksa.",
+    "wrong": [
+      "Semua meja pasti aman karena baru dicat.",
+      "Laporan tidak perlu diperiksa karena singkat.",
+      "Penulis wajib menentukan pelaku sebelum kami membaca."
+    ],
+    "explanation": "Jawaban menanggapi objek, keselamatan, dan kebutuhan pemeriksaan tanpa mengarang hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 105,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nMengapa “seluruh taman baca berbahaya” bukan ringkasan tepat?",
+    "answer": "Laporan hanya mengamati satu meja.",
+    "wrong": [
+      "Meja tidak termasuk fasilitas taman baca.",
+      "Semua surat harus berisi pujian.",
+      "Penulis tidak mencatat tanggal."
+    ],
+    "explanation": "Cakupan laporan terbatas, sehingga generalisasi ke seluruh tempat tidak beralasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 106,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat latihan untuk pengelola taman baca:\nKami memakai meja baca pada 6 Desember. Pada meja nomor 4, salah satu kaki bergoyang ketika buku diletakkan. Kami memindahkan buku dan memberi tahu petugas yang bertugas. Mohon meja diperiksa sebelum digunakan lagi. Kami tidak mengetahui penyebab kerusakannya.\n\nBagian yang paling membantu tindakan cepat ialah …",
+    "answer": "nomor meja, gejala, dan permintaan pemeriksaan.",
+    "wrong": [
+      "pendapat tentang warna seragam petugas.",
+      "riwayat semua pengunjung.",
+      "dugaan pelaku yang belum diperiksa."
+    ],
+    "explanation": "Tiga rincian konkret membantu menemukan, menilai, dan menindaklanjuti masalah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 107,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nPenyuntingan paling tepat ialah …",
+    "answer": "perjelas tanggal dan lengkapi pengesahan yang diminta.",
+    "wrong": [
+      "ganti besok dengan lusa tanpa bertanya.",
+      "tambahkan diagnosis yang tidak diketahui.",
+      "hapus seluruh alasan ketidakhadiran."
+    ],
+    "explanation": "Penyuntingan memperjelas fakta waktu dan memenuhi syarat tanpa menciptakan informasi kesehatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 115,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nMengapa diagnosis rinci tidak perlu dikarang?",
+    "answer": "Diagnosis tambahan tidak bersumber pada informasi surat.",
+    "wrong": [
+      "Semua surat tidak boleh mempunyai alasan.",
+      "Pemeriksaan terjadwal selalu berarti sakit berat.",
+      "Wali kelas tidak boleh menerima tanggal."
+    ],
+    "explanation": "Kelengkapan surat harus berdasar informasi yang diketahui, bukan dugaan tentang kesehatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 116,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nJika tanggal belum dipastikan, penyunting sebaiknya …",
+    "answer": "meminta penulis mengonfirmasi tanggal sebelum mencetak surat.",
+    "wrong": [
+      "memilih tanggal secara acak.",
+      "menghapus identitas penerima.",
+      "mengganti alasan dengan kegiatan lain."
+    ],
+    "explanation": "Tanggal merupakan fakta inti izin dan tidak boleh ditentukan sendiri oleh penyunting.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 117,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat izin latihan ditulis siswa kepada wali kelas. Draf: “Saya tidak hadir besok karena mengikuti pemeriksaan terjadwal. Saya akan meminjam catatan pelajaran setelah kembali.” Surat akan dicetak dan mungkin baru dibaca dua hari kemudian. Sekolah meminta tanggal ketidakhadiran dan pengesahan orang tua/wali.\n\nRingkasan yang menjaga isi dan batasnya ialah …",
+    "answer": "Siswa memohon izin pada tanggal yang perlu diperjelas dan merencanakan melengkapi catatan.",
+    "wrong": [
+      "Siswa sudah mendapat izin untuk tidak hadir selama sebulan.",
+      "Wali kelas telah membatalkan semua tugas.",
+      "Orang tua pasti telah menandatangani surat."
+    ],
+    "explanation": "Draf belum memuat tanggal pasti, persetujuan, atau pengesahan yang sudah selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 118,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nMengapa B lebih sesuai sebagai permohonan resmi?",
+    "answer": "B menyatakan tujuan, waktu, dan pertanyaan ketersediaan dengan santun.",
+    "wrong": [
+      "B pasti lebih panjang sehingga selalu benar.",
+      "B tidak perlu menyebut siapa pemohonnya.",
+      "B menggantikan kewenangan pengelola."
+    ],
+    "explanation": "Kelengkapan relevan serta pengakuan ruang keputusan penerima membuat permohonan lebih operasional.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 128,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nPerbaikan A yang mempertahankan maksud tanpa memaksa ialah …",
+    "answer": "Apakah aula dapat kami gunakan pada Jumat untuk kegiatan kami?",
+    "wrong": [
+      "Aula wajib kosong kapan pun kami datang.",
+      "Kami akan memakai aula meski permohonan ditolak.",
+      "Siapa pun dilarang bertanya tentang kegiatan kami."
+    ],
+    "explanation": "Pertanyaan permohonan mempertahankan kebutuhan memakai aula sambil menghormati pengelola.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 129,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nKelengkapan yang masih perlu ditambahkan pada B ialah …",
+    "answer": "tanggal Jumat yang dimaksud dan identitas penanggung jawab.",
+    "wrong": [
+      "tambahan jam yang sama tanpa tanggal kalender.",
+      "daftar peserta tanpa menentukan Jumat yang mana.",
+      "tujuan kegiatan saja tanpa identitas pengirim."
+    ],
+    "explanation": "Hari saja belum menetapkan tanggal spesifik; identitas penanggung jawab dibutuhkan untuk balasan dan koordinasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 130,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua versi permintaan kepada pengelola aula.\nA: “Pokoknya kami memakai aula Jumat. Jangan dipakai orang lain.”\nB: “Kami memohon penggunaan aula pada Jumat pukul 13.00–14.00 untuk latihan membaca puisi. Apakah waktu tersebut tersedia? Jika belum, kami bersedia membahas pilihan lain.”\n\nSimpulan yang belum dapat ditarik dari kedua versi ialah …",
+    "answer": "pengelola telah menyetujui penggunaan aula.",
+    "wrong": [
+      "kedua versi meminta tempat yang sama.",
+      "B lebih terbuka terhadap pilihan waktu lain.",
+      "A tidak menyebut jam pemakaian."
+    ],
+    "explanation": "Teks berisi permintaan, belum balasan atau izin dari pengelola.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi6",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-06.txt",
+      "authoring_file_sha256": "b3114bddffbefb8ebd263748c054278dfe74e92ccd6e95af4b9f268138e49899",
+      "line": 131,
+      "case": 10
+    }
+  }
+]

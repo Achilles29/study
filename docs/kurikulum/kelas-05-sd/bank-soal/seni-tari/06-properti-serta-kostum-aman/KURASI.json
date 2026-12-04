@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "14b8cab1b18549896c7b48ed5c516e0c4e00d3b92a5fd4223bcfe2f4c7af0553",
+  "alignment": "Properti serta kostum aman: fungsi artistik, kecocokan gerak, pandangan, sapuan, serah-terima, kondisi dan penataan benda.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-tari/06-properti-serta-kostum-aman/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "30d44fafefdfc1800e7a7af69f468dd358a70732334a2750f2ea6263f84d626a",
+      "expected_answer": "ketiga kebutuhan tercapai pada kostum yang sama saat diuji",
+      "reason": "CapaianterpisahP/Q bukan bukti gabunganakhir.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "fa9b465b2c4650f675911985875ecb57f3c64b4655c7307406c0d13f99cf2b06",
+      "expected_answer": "5",
+      "reason": "Siappada4 tidakmemindahkan awalB5.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "97e2eb234bf9eeb1fdf817084a49f2a645251031a703d73e820ae1e9ef770e95",
+      "expected_answer": "satu petak",
+      "reason": "5−(1+1)−(1+1)=1.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "811a98a8c457a1df61989525e8fa50be9421aa158377d873b6efc44c3391942b",
+      "expected_answer": "kedua ujung tepat bertemu pada model",
+      "reason": "JangkauanA3+B2=5, bukan deklarasiaman.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "788d0cf8da53f1b08937d0652c3b122d2d92cd311be5e71a5c9c39d0c854f7dd",
+      "expected_answer": "tiga petak",
+      "reason": "Jarakpusat7−2−2=3.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "dd80e3242d7b1619b49eface55b05e6b532b8e9e04ce54f611123d250907c616",
+      "expected_answer": "pengaruh bahan dan potongan belum dipisahkan",
+      "reason": "Dua unsur revisi bersama, bukan sebab tunggal.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai gerak/makna, tradisi, kendali, iringan, komposisi, properti/kostum, pentas serta ulasan tari sesuai materi.",
+    "Dua belas gambar berbeda dibuka; label, arah, jangkauan, rentang waktu, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan gerak, model ruang, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Teknik gerak aman dan properti/kostum ditulis baru seluruhnya agar cakupan sesuai.",
+    "Satu soal dasar properti yang semula menyebut model tadi dilengkapi seluruh datanya agar mandiri.",
+    "Rentang waktu, motif bergiliran, dan rute baru dibedakan dari model dasar sumber untuk menghindari pengulangan butir.",
+    "Acuan penonton, arah tubuh versus perjalanan, serta ruang pusat versus sapuan dijelaskan.",
+    "Model titik dan petak dibatasi sebagai skema penalaran, bukan jaminan keselamatan atau ukuran universal."
+  ],
+  "limits": [
+    "Paket bukan 800 butir baru: 360 dasar memakai ID bersama dengan isi tetap.",
+    "Model terpilih dan integritas tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar lomba tertentu.",
+    "Soal tertulis tidak menggantikan praktik menari, pendampingan, refleksi dan penilaian proses."
+  ]
+}

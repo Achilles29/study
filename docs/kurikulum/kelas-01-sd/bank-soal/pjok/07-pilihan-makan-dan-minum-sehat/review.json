@@ -1,0 +1,38 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "91e78e264de341ff2e03a1349bef676d57d8304ab41c55a633608f5a2814c81e",
+  "sha256_images": {
+    "07-ilustrasi-ditinjau.png": "69b329ad252f008a4cf28a07fab8b7432aa93cf6cdf9ff6833b7273875446237"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "review_notes": [
+    "Pembuka adegan berulang dan pertanyaan generik yang tidak sesuai keterampilan dihapus.",
+    "100 konteks dikelompokkan menurut keterampilan dan dibandingkan dengan kunci; 22 konteks diperjelas karena informasi kurang atau tidak sesuai.",
+    "Kunci kelompok yang sebelumnya kurang lengkap diperluas dengan keselamatan, keluhan, kebersihan wadah, atau kebutuhan bantuan sesuai konteks.",
+    "Pemeriksaan ini bukan klaim olimpiade nasional PJOK atau pembuktian kemampuan praktik anak.",
+    "Ilustrasi baru disusun khusus untuk butir 81 dan dibandingkan dengan informasi pada soal.",
+    "Revisi akhir: seluruh 40 butir sulit pada materi ini ditulis ulang satu per satu, menggantikan empat keluarga jawaban berulang.",
+    "Setiap butir mempunyai kunci dan penjelasan khusus. Seluruh opsi CSV teracak dibandingkan kembali dengan jawaban sumber; native bank memeriksa versi, fingerprint serta cakupan sebelum menyimpan."
+  ],
+  "checks": {
+    "structural_errors": [],
+    "reviewed_context_and_key_families": true,
+    "image_review": "Delapan ilustrasi diperiksa melalui montase; diagram jalur bola dan ragam makanan diperjelas."
+  },
+  "semantic_review_completed": true,
+  "hard_revision": {
+    "status": "complete",
+    "questions": 40,
+    "individually_authored": true,
+    "distinct_explanations": 40,
+    "source_sha256": "fc7f4d55d62db21279504e3cfb20dddf912e1e5d60daa9621450e643733d0a26",
+    "new_csv_correct_options_match_source": 40,
+    "native_readback_exact_matches": 40
+  }
+}

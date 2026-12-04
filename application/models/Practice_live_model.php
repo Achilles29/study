@@ -33,19 +33,20 @@ class Practice_live_model extends CI_Model
 	{
 		if (!$this->enabled_for_attempt($attempt)) return;
 		$previous = array();
-		foreach ($this->db->select('question_id,selected_option_id')->where('attempt_id', (int)$attempt['id'])->get('st_practice_answers')->result_array() as $row) {
-			$previous[(int)$row['question_id']] = $row['selected_option_id'] === NULL ? NULL : (int)$row['selected_option_id'];
+		foreach ($this->db->select('question_id,selected_option_id,answer_text')->where('attempt_id', (int)$attempt['id'])->get('st_practice_answers')->result_array() as $row) {
+			$previous[(int)$row['question_id']] = $row['answer_text']!==NULL?($row['answer_text']===''?NULL:$row['answer_text']):($row['selected_option_id'] === NULL ? NULL : (int)$row['selected_option_id']);
 		}
+		$types=array();foreach($this->db->select('question_id,snapshot_json')->where('session_id',$attempt['session_id'])->get('st_session_questions')->result_array() as $sq){$types[$sq['question_id']]=(json_decode($sq['snapshot_json'],TRUE)['question_type']??'single_choice')==='essay';}
 		$presence = $this->db->where('attempt_id', (int)$attempt['id'])->get('st_practice_live_state')->row_array();
 		foreach ($answers as $question_id => $value) {
-			$selected = $value === '' ? NULL : (int)$value;
+			$essay=$types[$question_id]??FALSE;if($essay)$value=trim($value);$selected = $value === '' ? NULL : ($essay?trim($value):(int)$value);
 			if (($previous[(int)$question_id] ?? NULL) === $selected) continue;
 			$elapsed = NULL;
 			if ($presence && (int)$presence['current_question_id'] === (int)$question_id && $presence['opened_at']) {
 				$seconds = strtotime($now.' UTC') - strtotime($presence['opened_at'].' UTC');
 				if ($seconds >= 0 && $seconds <= 3600) $elapsed = $seconds * 1000;
 			}
-			if (!$this->db->insert('st_practice_answer_events', array('attempt_id'=>(int)$attempt['id'], 'question_id'=>(int)$question_id, 'selected_option_id'=>$selected, 'elapsed_ms'=>$elapsed, 'created_at'=>$now))) throw new RuntimeException('Practice answer event unavailable.');
+			if (!$this->db->insert('st_practice_answer_events', array('attempt_id'=>(int)$attempt['id'], 'question_id'=>(int)$question_id, 'selected_option_id'=>$essay?NULL:$selected,'answer_text'=>$essay?$selected:NULL, 'elapsed_ms'=>$elapsed, 'created_at'=>$now))) throw new RuntimeException('Practice answer event unavailable.');
 		}
 	}
 
@@ -56,21 +57,21 @@ class Practice_live_model extends CI_Model
 
 	public function answers($attempt)
 	{
-		$rows = $this->db->query('SELECT q.question_id, a.selected_option_id FROM st_session_questions q LEFT JOIN st_practice_answers a ON a.attempt_id=? AND a.question_id=q.question_id WHERE q.session_id=? ORDER BY q.sort_order', array((int)$attempt['id'], (int)$attempt['session_id']))->result_array();
+		$rows = $this->db->query('SELECT q.question_id, a.selected_option_id,a.answer_text FROM st_session_questions q LEFT JOIN st_practice_answers a ON a.attempt_id=? AND a.question_id=q.question_id WHERE q.session_id=? ORDER BY q.sort_order', array((int)$attempt['id'], (int)$attempt['session_id']))->result_array();
 		if (count($rows) !== (int)$attempt['question_count']) return NULL;
 		$result = array();
-		foreach ($rows as $row) $result[(int)$row['question_id']] = $row['selected_option_id'] === NULL ? NULL : (int)$row['selected_option_id'];
+		foreach ($rows as $row) $result[(int)$row['question_id']] = $row['answer_text']!==NULL?($row['answer_text']===''?NULL:$row['answer_text']):($row['selected_option_id'] === NULL ? NULL : (int)$row['selected_option_id']);
 		return $result;
 	}
 
 	public function answer_timings($attempt_id)
 	{
-		$rows = $this->db->query('SELECT question_id, selected_option_id, elapsed_ms, created_at FROM st_practice_answer_events WHERE attempt_id=? ORDER BY id', array((int)$attempt_id))->result_array();
+		$rows = $this->db->query('SELECT question_id, selected_option_id, answer_text, elapsed_ms, created_at FROM st_practice_answer_events WHERE attempt_id=? ORDER BY id', array((int)$attempt_id))->result_array();
 		$result = array();
 		foreach ($rows as $row) {
 			$id = (int)$row['question_id'];
 			if (!isset($result[$id])) $result[$id] = array('first_ms'=>NULL, 'changes'=>0, 'last_at'=>NULL, 'has_first'=>FALSE);
-			if ($row['selected_option_id'] !== NULL && !$result[$id]['has_first']) {
+			if (($row['selected_option_id'] !== NULL || ($row['answer_text']??'')!=='') && !$result[$id]['has_first']) {
 				$result[$id]['first_ms'] = $row['elapsed_ms'] === NULL ? NULL : (int)$row['elapsed_ms'];
 				$result[$id]['has_first'] = TRUE;
 			}

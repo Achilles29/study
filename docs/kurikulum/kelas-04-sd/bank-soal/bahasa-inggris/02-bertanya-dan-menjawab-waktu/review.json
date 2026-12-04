@@ -1,0 +1,32 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "8a8e6df2d5827d530ad0f8c68f01012673f37e70e55cb884d86debd1243f7ab2",
+  "sha256_images": {
+    "clock-0730.png": "0e73627460c5a756617873db564e43072484c54520562a972df048c71749a5fa",
+    "clock-0415.png": "350b0c723d5d6a99935c811db173bffb65e229d9ba66ac3aabcf7b374728d4b6",
+    "clock-0445.png": "5c6f3a0ee15f513e9b541ab85cc5b11f7dea6bd2e923ff79dea9dfdbae0f2c3c",
+    "clock-0340.png": "b7e105344fca3ad880d2417332ca42d5c36c9a19b44f074742d29e28e80f7961"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "100 butir baru dalam20konteks waktu, dialog/jadwal, jam berjarum, quarter past/to, urutan kejadian dan perubahan rencana.",
+    "Bahasa dasar Fase B dengan tantangan ketelitian konteks; model perjalanan dinyatakan rekaan, tidak menjadi jadwal layanan nyata.",
+    "Model jadwal menjelaskan waktu perpindahan, durasi dan apakah batas tepat diizinkan agar tidak menyisakan asumsi tersembunyi."
+  ],
+  "new_items": 100,
+  "shared_phase_b_items": 0,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Teks dan empat opsi dibaca bersama kunci/bahasan; status rencana/kejadian, kuantor some/every/only serta lingkup bukti diperiksa.",
+    "Kasus persiapan buah diperjelas bahwa A dan B keduanya wajib selesai sebelum C; dua urutan sah diuji terpisah.",
+    "Jam gambar diperiksa; perhitungan waktu lintas jam/tengah malam, jeda, batas tepat dan jadwal bersamaan diperiksa pada VERIFIKASI-INDEPENDEN.json."
+  ],
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

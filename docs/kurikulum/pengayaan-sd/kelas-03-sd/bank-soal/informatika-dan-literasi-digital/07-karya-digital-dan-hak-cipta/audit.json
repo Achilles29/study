@@ -1,0 +1,67 @@
+{
+  "title": "Karya digital dan hak cipta",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "C": 25,
+    "B": 25,
+    "A": 25,
+    "D": 25
+  },
+  "sha256_csv": "7693614cc090e5598c9a90fba8399c9d97db1a2c2e629d2ec9889b32ebd2e989",
+  "exact_duplicate_prompts": 0,
+  "author_review_rounds": 3,
+  "rounds": [
+    "Riset peta lokal semester2, halaman primer CC dan indeks resmi DJKI; telaah100 naskah atas cakupan izin rekaan, pengakuan peran, dan penyajian dokumen. Memperbaiki draf71: dua pembetulan sama-sama mungkin, sehingga kunci harus menyatakan ketidakpastian, bukan memilih salah satu. Mengganti sejumlah soal sulit yang masih literal menjadi batas ruang, kuota cetakan, kehilangan pembeda sumber, irisan dua keluaran, urutan sunting, serta audit satu isian rusak.",
+    "Membaca seluruh100 set CSV teracak, 400 opsi, kunci, dan bahasan. Memperbaiki pengecoh mudah/sedang agar terkait kekeliruan pemakaian sumber, memperkuat63 menjadi dua relasi tiga pencipta, menegaskan67 tanpa rotasi, dan mengganti90 yang terlalu dekat89 dengan audit enam isian izin. Tiga PNG asli dibuka visual dan dicocokkan ke61/80/92.",
+    "Membaca lagi100 stimulus/kunci/bahasan; semua40 set sulit beserta160 opsi dibaca ulang utuh. Membaca utuh13 set mudah/sedang yang berubah dan8 set akhir setelah koreksi gaya, cakupan37, rujukan penjelasan9/87, serta spasi63/91. Menjalankan26 aspek model terbatas. Semantik dan mutu pengecoh tetap diperiksa manual."
+  ],
+  "sha256_images": {
+    "07-kartu-izin.png": "6544c006a0fc0e262ba6e8d487ce6f3b591e35d5f641e11bf0a33eb5144ed10a",
+    "07-ruang-poster.png": "f615e8f5aba4a1d19b5686e32f1fc2a423ffef320163f5a6f933218e08c97f96",
+    "07-urutan-sunting.png": "b00fe4786e8612adccda881579d1c26d4754db31e2cc5011d0d79ee77081d268"
+  },
+  "bounded_models": {
+    "file": "verify_models.py",
+    "passed": 28,
+    "questions": [
+      61,
+      63,
+      65,
+      67,
+      68,
+      70,
+      71,
+      72,
+      75,
+      76,
+      80,
+      81,
+      83,
+      84,
+      85,
+      86,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      97,
+      98,
+      99,
+      100
+    ],
+    "limits": "Aspek terbatas pada model rekaan. Tidak membuktikan hukum nyata, seluruh bahasa, kesulitan, atau mutu pengecoh."
+  },
+  "cross_review_followup": "Science membaca100set/400opsi,3PNG,26model awal tanpa salah kunci/ganda. Revisi substantif65 urutan minimum dua move-to-front,67 ukuran sebanding maksimum dengan ruang kredit,86 inferensi empat peran dari urutan dan pengecualian,100 tiga langkah dengan refresh menimpa kredit. Penulis membaca ulang empat set hasil ekspor lengkap16opsi/kunci/bahasan;28model diperbarui/dijalankan lulus. Tiga PNG identik.",
+  "status": "menunggu_pembacaan_ulang_silang"
+}

@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nNilai yang dinyatakan sebagai catatan tidak sah ialah ...",
+    "answer": "−1",
+    "wrong": [
+      "0",
+      "2",
+      "3"
+    ],
+    "explanation": "Aturan menyatakan nilai negatif tidak sah; dalam daftar ini hanya minus satu yang negatif.",
+    "source_line": 2,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nFungsi variabel banyak pada alur itu ialah ...",
+    "answer": "Menghitung catatan stok yang sah",
+    "wrong": [
+      "Menyimpan nilai stok terbesar",
+      "Menghitung semua angka negatif saja",
+      "Mengurutkan daftar stok"
+    ],
+    "explanation": "banyak ditambah satu pada setiap nilai yang memenuhi syarat minimal nol, sehingga menghitung catatan sah.",
+    "source_line": 3,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nBagaimana nol diperlakukan?",
+    "answer": "Dihitung sebagai catatan sah dengan kontribusi nol pada total",
+    "wrong": [
+      "Dibuang sebagai data hilang",
+      "Diubah menjadi satu unit stok",
+      "Menghentikan seluruh pengolahan"
+    ],
+    "explanation": "Syarat minimal nol mencakup nol; total tidak bertambah nilainya tetapi banyak tetap bertambah satu.",
+    "source_line": 4,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nNilai akhir total ialah ...",
+    "answer": "10",
+    "wrong": [
+      "9",
+      "11",
+      "15"
+    ],
+    "explanation": "Nilai sah tiga, nol, lima, dan dua dijumlahkan menjadi sepuluh; minus satu dilewati.",
+    "source_line": 5,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nNilai akhir banyak ialah ...",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "10"
+    ],
+    "explanation": "Empat catatan sah meliputi nol. Penghitungan catatan berbeda dari jumlah unit stok.",
+    "source_line": 6,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nRata-rata stok pada catatan sah, total/banyak, ialah ...",
+    "answer": "2,5",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ],
+    "explanation": "Total sepuluh dibagi empat catatan sah menghasilkan dua koma lima.",
+    "source_line": 7,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nPengembang mengganti syarat menjadi x lebih dari 0. Bagaimana pasangan total dan banyak pada data itu berubah?",
+    "answer": "Total tetap 10, banyak menjadi 3",
+    "wrong": [
+      "Total menjadi 9, banyak tetap 4",
+      "Total menjadi 11, banyak menjadi 5",
+      "Total tetap 10, banyak tetap 4"
+    ],
+    "explanation": "Nol tidak menambah total sehingga jumlah tetap sepuluh, tetapi penghapusan nol mengurangi banyak catatan sah yang dihitung menjadi tiga.",
+    "source_line": 8,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nData diganti menjadi [−2,−1]. Langkah tambahan yang diperlukan sebelum menghitung rata-rata ialah ...",
+    "answer": "Periksa apakah banyak nol dan kembalikan status tidak ada data sah",
+    "wrong": [
+      "Bagi total dengan nol lalu sebut hasilnya nol",
+      "Ubah setiap negatif menjadi stok positif tanpa aturan",
+      "Tetapkan banyak selalu sama dengan panjang daftar"
+    ],
+    "explanation": "Tidak ada catatan lolos sehingga total dan banyak nol. Kasus tidak ada penyebut harus ditangani secara eksplisit.",
+    "source_line": 9,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nTim membagi D menjadi dua bagian dan menyimpan pasangan total,banyak setiap bagian. Cara menggabungkan yang mempertahankan rata-rata ialah ...",
+    "answer": "Jumlahkan total kedua bagian dan banyak kedua bagian, lalu bagi jika banyak gabungan tidak nol",
+    "wrong": [
+      "Rata-ratakan dua rata-rata bagian tanpa bobot pada semua pembagian",
+      "Pilih hanya bagian dengan total terbesar",
+      "Jumlahkan total tetapi pertahankan banyak salah satu bagian"
+    ],
+    "explanation": "Pasangan jumlah dan hitungan dapat digabung secara aditif. Rata-rata bagian tanpa bobot belum tentu sesuai ketika ukurannya berbeda.",
+    "source_line": 10,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.\n\nDaftar stok boleh berubah selama proses dan elemen baru masuk ke bagian yang sedang dibaca. Mengapa rancangan awal perlu penjelasan tambahan?",
+    "answer": "Belum jelas apakah hasil harus mewakili potret awal atau juga memasukkan perubahan selama pengolahan",
+    "wrong": [
+      "Semua daftar yang berubah pasti terurut",
+      "Nilai negatif otomatis menjadi sah",
+      "Rata-rata tidak memerlukan batas data"
+    ],
+    "explanation": "Cakupan pembacaan merupakan bagian definisi. Data yang bergerak dapat membuat hasil berbeda jika waktu dan aturan penyertaannya tidak ditetapkan.",
+    "source_line": 11,
+    "testlet": "saring"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nAtribut yang dipakai untuk menentukan transaksi yang sama ialah ...",
+    "answer": "ID",
+    "wrong": [
+      "Nilai saja",
+      "Posisi baris saja",
+      "Jumlah huruf pada judul"
+    ],
+    "explanation": "Kontrak menetapkan satu ID untuk satu transaksi, sehingga pemeriksaan pengulangan berdasarkan ID.",
+    "source_line": 13,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nID yang muncul lebih dari sekali ialah ...",
+    "answer": "A dan B",
+    "wrong": [
+      "A dan C",
+      "B dan C",
+      "Hanya C"
+    ],
+    "explanation": "A ada pada baris pertama dan ketiga, sedangkan B pada baris kedua dan kelima.",
+    "source_line": 14,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nKemunculan A kedua memiliki nilai ...",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ],
+    "explanation": "Pasangan ketiga adalah A dengan nilai empat, sama seperti kemunculan pertama A.",
+    "source_line": 15,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nHasil aturan kemunculan pertama ialah ...",
+    "answer": "[(A,4),(B,3),(C,2)]",
+    "wrong": [
+      "[(A,4),(B,5),(C,2)]",
+      "[(A,8),(B,8),(C,2)]",
+      "[(A,4),(B,3),(A,4),(C,2),(B,5)]"
+    ],
+    "explanation": "Program mempertahankan pertama kali A, B, dan C muncul, lalu melewati kemunculan ID yang sudah dilihat.",
+    "source_line": 16,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nTotal nilai pada hasil sementara itu ialah ...",
+    "answer": "9",
+    "wrong": [
+      "11",
+      "14",
+      "18"
+    ],
+    "explanation": "Hasil pertama memuat empat, tiga, dan dua sehingga total sembilan; konflik B tetap perlu ditangani terpisah.",
+    "source_line": 17,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nKonflik nilai terdapat pada ID ...",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "Tidak ada"
+    ],
+    "explanation": "B memiliki nilai tiga dan lima, sementara pengulangan A tetap bernilai empat.",
+    "source_line": 18,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nMengapa hanya mencatat himpunan ID belum cukup untuk mendeteksi konflik nilai?",
+    "answer": "Program juga perlu menyimpan atau membandingkan nilai sebelumnya untuk ID tersebut",
+    "wrong": [
+      "Himpunan ID otomatis memuat seluruh nilai",
+      "Setiap ID berulang pasti memiliki nilai sama",
+      "Konflik dapat diketahui hanya dari banyak huruf ID"
+    ],
+    "explanation": "Informasi keanggotaan menunjukkan pengulangan, tetapi tidak membedakan pengulangan identik dari nilai yang bertentangan.",
+    "source_line": 19,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nAturan diganti menjadi “kemunculan terakhir menang” tanpa mengurutkan ulang ID pertama. Hasil nilai A,B,C menjadi ...",
+    "answer": "4, 5, 2",
+    "wrong": [
+      "8, 8, 2",
+      "4, 3, 2",
+      "4, 5, 5"
+    ],
+    "explanation": "A terakhir tetap empat, B terakhir lima, dan C dua. Mengganti nilai berbeda dari menjumlahkan seluruh pengulangan.",
+    "source_line": 20,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nMenghapus duplikat berdasarkan pasangan lengkap, bukan ID, akan menyisakan ...",
+    "answer": "Empat pasangan dan konflik B masih ada",
+    "wrong": [
+      "Tiga pasangan tanpa konflik",
+      "Dua pasangan saja",
+      "Lima pasangan tanpa perubahan"
+    ],
+    "explanation": "Pasangan A,4 yang identik dihitung sekali, tetapi B,3 dan B,5 berbeda sebagai pasangan sehingga keduanya masih tersisa.",
+    "source_line": 21,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.\n\nApa tindakan paling tepat sebelum hasil konflik digunakan untuk pembayaran?",
+    "answer": "Tandai konflik dan periksa sumber yang berwenang sesuai aturan penyelesaian, jangan menebak nilai final",
+    "wrong": [
+      "Selalu pilih nilai terbesar tanpa kewenangan",
+      "Ubah semua nilai konflik menjadi nol diam-diam",
+      "Bayar kedua nilai sebagai dua transaksi baru"
+    ],
+    "explanation": "Aturan sementara bukan pembuktian nilai yang benar. Konflik yang memengaruhi tindakan nyata perlu penyelesaian berdasar sumber dan kontrak.",
+    "source_line": 22,
+    "testlet": "transaksi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nBanyak nilai data awal ialah ...",
+    "answer": "5",
+    "wrong": [
+      "2",
+      "4",
+      "15"
+    ],
+    "explanation": "Daftar awal memuat lima catatan jam, bukan empat hasil jendela yang akan dibentuk.",
+    "source_line": 24,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nDua elemen yang dipakai pada i=1 ialah ...",
+    "answer": "2 dan 5",
+    "wrong": [
+      "5 dan 1",
+      "4 dan 3",
+      "2 dan 3"
+    ],
+    "explanation": "Penomoran mulai satu, sehingga D[1] bernilai dua dan D[2] lima.",
+    "source_line": 25,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nApa makna satu hasil pada program itu?",
+    "answer": "Jumlah pengunjung dalam sepasang jam berurutan",
+    "wrong": [
+      "Jumlah orang unik seluruh bulan",
+      "Selisih semua jam terhadap rata-rata",
+      "Nilai terbesar seluruh daftar"
+    ],
+    "explanation": "Setiap langkah menjumlahkan dua catatan yang bersebelahan, bukan menentukan identitas pengunjung.",
+    "source_line": 26,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nDaftar hasil lengkap ialah ...",
+    "answer": "[7,6,5,7]",
+    "wrong": [
+      "[7,5,7]",
+      "[2,7,8,12,15]",
+      "[7,6,5,7,5]"
+    ],
+    "explanation": "Dua tambah lima tujuh, lima tambah satu enam, satu tambah empat lima, dan empat tambah tiga tujuh.",
+    "source_line": 27,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nBanyak jendela dua elemen pada lima data ialah ...",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "5",
+      "10"
+    ],
+    "explanation": "Jendela sah dimulai pada posisi satu hingga empat agar elemen berikutnya masih berada di dalam daftar.",
+    "source_line": 28,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nJendela bernilai paling kecil memakai jam pada posisi ...",
+    "answer": "3 dan 4",
+    "wrong": [
+      "1 dan 2",
+      "2 dan 3",
+      "4 dan 5"
+    ],
+    "explanation": "Jumlah pada posisi tiga dan empat adalah satu tambah empat sama dengan lima, lebih kecil dari hasil lainnya.",
+    "source_line": 29,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nJika pengulangan keliru dilanjutkan sampai i=5, apa masalahnya?",
+    "answer": "Program mencoba membaca D[6] yang tidak ada",
+    "wrong": [
+      "Program otomatis mengulang jam pertama sesuai kontrak",
+      "Hasil kelima pasti nol",
+      "Semua hasil sebelumnya menjadi negatif"
+    ],
+    "explanation": "Batas pengulangan harus mempertimbangkan indeks i+1. Tidak ada aturan kembali ke awal pada stimulus.",
+    "source_line": 30,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nMengapa jumlah semua hasil jendela, yaitu 25, lebih besar daripada jumlah data awal 15?",
+    "answer": "Tiga elemen bagian tengah masuk ke dua jendela masing-masing",
+    "wrong": [
+      "Program pasti menjumlahkan nilai tidak sah",
+      "Setiap elemen selalu dihitung tepat sekali",
+      "Jumlah data awal sebenarnya 25"
+    ],
+    "explanation": "Nilai lima, satu, dan empat masing-masing muncul dua kali, sedangkan dua nilai ujung hanya sekali; jendela saling tumpang tindih.",
+    "source_line": 31,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nJika data pertama berubah dari 2 menjadi 8 sementara lainnya tetap, hasil mana yang berubah?",
+    "answer": "Hanya hasil jendela pertama, dari 7 menjadi 13",
+    "wrong": [
+      "Semua empat hasil bertambah enam",
+      "Hanya hasil terakhir menjadi 13",
+      "Tidak ada karena program mengabaikan ujung"
+    ],
+    "explanation": "Elemen pertama hanya menjadi anggota jendela posisi satu–dua. Nilai ujung tidak muncul dalam jendela lainnya.",
+    "source_line": 32,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.\n[GAMBAR: jendela-dua-data.png]\n\nUntuk daftar sepanjang n minimal 2, cara memperbarui jumlah jendela saat bergeser satu posisi ialah ...",
+    "answer": "Kurangi elemen yang keluar lalu tambahkan elemen baru yang masuk",
+    "wrong": [
+      "Tambahkan seluruh data lagi tanpa mengurangi apa pun",
+      "Kurangi kedua elemen lama lalu pertahankan nol",
+      "Selalu salin hasil pertama untuk semua posisi"
+    ],
+    "explanation": "Dua jendela bertetangga berbagi satu elemen. Pembaruan menjaga elemen bersama dan menukar elemen yang keluar dengan yang masuk.",
+    "source_line": 33,
+    "testlet": "jendela"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nNilai awal total ialah ...",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Inisialisasi total nol dinyatakan sebelum elemen pertama dibaca.",
+    "source_line": 35,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nNilai data pada jam kedua ialah ...",
+    "answer": "0",
+    "wrong": [
+      "2",
+      "3",
+      "4"
+    ],
+    "explanation": "Elemen kedua daftar per jam bernilai nol, berarti jam itu tidak menambah kunjungan pada model.",
+    "source_line": 36,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nKeluaran program berupa ...",
+    "answer": "Daftar jumlah kumulatif setelah tiap jam",
+    "wrong": [
+      "Daftar nama semua pengunjung",
+      "Hanya kunjungan jam terakhir",
+      "Daftar data yang diurutkan"
+    ],
+    "explanation": "Program menyimpan total yang terus diperbarui, sehingga setiap keluaran merangkum awalan data sampai jam tersebut.",
+    "source_line": 37,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nDaftar hasil yang benar ialah ...",
+    "answer": "[3,3,7,9]",
+    "wrong": [
+      "[3,0,4,2]",
+      "[0,3,3,7]",
+      "[3,4,6,9]"
+    ],
+    "explanation": "Sesudah tiga kunjungan total tiga; nol mempertahankan tiga; tambah empat menjadi tujuh; tambah dua menjadi sembilan.",
+    "source_line": 38,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nJumlah kunjungan pada dua jam terakhir ialah ...",
+    "answer": "6",
+    "wrong": [
+      "2",
+      "4",
+      "9"
+    ],
+    "explanation": "Data jam ketiga dan keempat adalah empat dan dua, sehingga enam. Ini dapat pula dihitung 9−3 dari kumulatif.",
+    "source_line": 39,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nMengapa dua nilai kumulatif awal sama-sama 3?",
+    "answer": "Jam kedua tidak menambah kunjungan",
+    "wrong": [
+      "Program tidak membaca jam kedua",
+      "Nilai kedua selalu harus dihapus",
+      "Kumulatif wajib selalu naik ketat"
+    ],
+    "explanation": "Tambahan nol membuat total tetap. Tidak berubah bukan berarti catatan jam tersebut hilang.",
+    "source_line": 40,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nJika program menyimpan total sebelum menambahkan x, bukan sesudahnya, hasil menjadi ...",
+    "answer": "[0,3,3,7]",
+    "wrong": [
+      "[3,3,7,9]",
+      "[0,0,4,6]",
+      "[3,0,4,2]"
+    ],
+    "explanation": "Urutan operasi berubah: simpan keadaan sebelum masing-masing data, yaitu nol, tiga, tiga, tujuh; total akhir sembilan belum masuk hasil.",
+    "source_line": 41,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nProgram ingin memperoleh kunjungan jam keempat hanya dari daftar kumulatif yang benar. Operasi yang tepat ialah ...",
+    "answer": "Nilai keempat dikurangi nilai ketiga, yaitu 9−7",
+    "wrong": [
+      "Nilai keempat ditambah nilai ketiga",
+      "Nilai keempat dibagi empat",
+      "Nilai ketiga dikurangi nilai pertama"
+    ],
+    "explanation": "Selisih dua kumulatif berturut-turut menghilangkan kontribusi jam sebelumnya, menyisakan tambahan pada jam terakhir.",
+    "source_line": 42,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nKumulatif turun pada data kunjungan tak negatif setelah impor. Apa yang patut ditelusuri?",
+    "answer": "Kesalahan urutan, reset penghitung, koreksi data, atau proses impor sesuai konteks",
+    "wrong": [
+      "Kesimpulan bahwa semua kunjungan pasti negatif",
+      "Anggapan penurunan selalu benar tanpa pemeriksaan",
+      "Warna grafik sebagai satu-satunya penentu"
+    ],
+    "explanation": "Pada definisi penjumlahan tak negatif tanpa reset, kumulatif tidak turun. Penurunan menandakan asumsi atau proses perlu diperiksa, bukan langsung ditebak penyebabnya.",
+    "source_line": 43,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.\n\nMengapa total akhir 9 tidak menjamin sembilan orang berbeda datang?",
+    "answer": "Orang yang sama dapat melakukan kunjungan pada beberapa jam",
+    "wrong": [
+      "Penjumlahan selalu salah",
+      "Kumulatif tidak dapat dihitung",
+      "Satu jam hanya boleh memiliki satu orang"
+    ],
+    "explanation": "Program menghitung kunjungan. Identitas unik lintas jam merupakan kebutuhan data dan algoritma yang berbeda.",
+    "source_line": 44,
+    "testlet": "akumulatif"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nAtribut yang menghubungkan pesanan ke tabel harga ialah ...",
+    "answer": "Kode barang",
+    "wrong": [
+      "ID pesanan",
+      "Posisi dalam daftar",
+      "Jumlah barang"
+    ],
+    "explanation": "Harga didefinisikan untuk kode B1 atau B2; ID pesanan mengidentifikasi transaksi, bukan jenis barang.",
+    "source_line": 46,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nJumlah barang pada P1 ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Pesanan pertama berisi jumlah dua untuk barang B1.",
+    "source_line": 47,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nHarga satu unit B2 ialah ...",
+    "answer": "7",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Tabel harga menetapkan B2 bernilai tujuh per unit pada model ini.",
+    "source_line": 48,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nNilai pesanan P1 ialah ...",
+    "answer": "8",
+    "wrong": [
+      "2",
+      "4",
+      "6"
+    ],
+    "explanation": "Dua unit B1 dengan harga empat menghasilkan delapan satuan biaya.",
+    "source_line": 49,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nNilai total ketiga pesanan ialah ...",
+    "answer": "27",
+    "wrong": [
+      "15",
+      "19",
+      "34"
+    ],
+    "explanation": "P1 bernilai delapan, P2 tujuh, dan P3 dua belas; total dua puluh tujuh.",
+    "source_line": 50,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nJumlah unit B1 dari semua pesanan ialah ...",
+    "answer": "5",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "B1 dipesan dua unit pada P1 dan tiga unit pada P3, sehingga lima unit.",
+    "source_line": 51,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nHarga B1 berubah menjadi 5 sebelum laporan dihitung ulang, B2 tetap 7. Dengan aturan memakai tabel harga saat penghitungan, total baru ialah ...",
+    "answer": "32",
+    "wrong": [
+      "28",
+      "30",
+      "35"
+    ],
+    "explanation": "B1 berjumlah lima unit sehingga naik lima satuan biaya. Total baru lima kali lima ditambah tujuh, yaitu tiga puluh dua.",
+    "source_line": 52,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nJika kebutuhan sebenarnya laporan harga saat transaksi terjadi, rancangan awal belum cukup karena ...",
+    "answer": "Tabel harga kini tidak menyimpan harga historis tiap transaksi",
+    "wrong": [
+      "Jumlah barang tidak pernah boleh dicatat",
+      "ID pesanan harus sama dengan kode barang",
+      "Semua harga lama otomatis dapat ditebak"
+    ],
+    "explanation": "Menghitung ulang dengan harga terkini dapat mengubah makna laporan historis. Perlu menyimpan harga transaksi atau riwayat yang dapat ditelusuri.",
+    "source_line": 53,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nTabel harga ternyata memiliki dua baris B1 yang berbeda. Respons program yang lebih tepat ialah ...",
+    "answer": "Mendeteksi pelanggaran keunikan dan menangani konflik sebelum menghitung total final",
+    "wrong": [
+      "Menjumlahkan kedua harga untuk setiap unit tanpa aturan",
+      "Memilih harga acak tanpa catatan",
+      "Menganggap dua baris berarti dua pesanan baru"
+    ],
+    "explanation": "Kontrak menjanjikan satu harga per kode. Konflik pada referensi tidak boleh diterjemahkan diam-diam menjadi perhitungan yang berbeda.",
+    "source_line": 54,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.\n\nPesanan baru memakai kode B3 yang tidak ada pada tabel. Mengapa harga nol tidak boleh dipakai diam-diam?",
+    "answer": "Kode tak dikenal berbeda dari barang sah yang memang gratis",
+    "wrong": [
+      "Semua barang tidak dikenal pasti gratis",
+      "Tidak ada harga berarti tidak ada pesanan",
+      "Nol tidak boleh menjadi harga pada program apa pun"
+    ],
+    "explanation": "Status tidak ditemukan memerlukan penanganan tersendiri; substitusi nol dapat menghasilkan total seolah sah tetapi salah makna.",
+    "source_line": 55,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nAmbang yang dipakai ialah ...",
+    "answer": "8",
+    "wrong": [
+      "3",
+      "6",
+      "10"
+    ],
+    "explanation": "Delapan adalah batas minimal yang disebut dalam syarat pencarian.",
+    "source_line": 57,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nApa makna hasil nol?",
+    "answer": "Tidak ditemukan pembacaan yang memenuhi syarat",
+    "wrong": [
+      "Pembacaan pertama pasti bernilai nol",
+      "Semua posisi mulai nol",
+      "Sensor pasti rusak"
+    ],
+    "explanation": "Nol merupakan penanda tidak ditemukan pada kontrak yang memakai posisi sah mulai satu.",
+    "source_line": 58,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nArah pembacaan data ialah ...",
+    "answer": "Dari kiri ke kanan",
+    "wrong": [
+      "Dari nilai terbesar ke terkecil",
+      "Dari kanan ke kiri",
+      "Secara acak setiap kali"
+    ],
+    "explanation": "Program mencari kejadian pertama menurut urutan data yang diberikan, bukan berdasarkan pengurutan nilai.",
+    "source_line": 59,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nNilai hasil pada data tersebut ialah ...",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "8"
+    ],
+    "explanation": "Posisi satu bernilai tiga dan dua tujuh belum lolos; posisi tiga bernilai delapan memenuhi minimal delapan.",
+    "source_line": 60,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nBanyak elemen yang diperiksa sampai berhenti ialah ...",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "Program berhenti pada elemen ketiga sehingga tiga pembacaan telah diperiksa.",
+    "source_line": 61,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nJika syarat diubah menjadi lebih dari 8, hasil menjadi ...",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "0"
+    ],
+    "explanation": "Delapan tidak memenuhi syarat ketat, sedangkan sepuluh pada posisi empat memenuhi.",
+    "source_line": 62,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nPerintah berhenti dihapus dan hasil diganti pada setiap kecocokan. Pada syarat awal, hasil akhirnya ialah ...",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "0"
+    ],
+    "explanation": "Kecocokan ada di posisi tiga dan empat. Tanpa berhenti, penyimpanan terakhir menimpa posisi tiga menjadi empat.",
+    "source_line": 63,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nApa perbedaan tujuan versi tanpa berhenti tersebut dengan kontrak awal?",
+    "answer": "Menyimpan posisi kecocokan terakhir, bukan pertama",
+    "wrong": [
+      "Menghitung banyak kecocokan",
+      "Menentukan nilai maksimum seluruh data",
+      "Mengurutkan semua pembacaan"
+    ],
+    "explanation": "Mengganti hasil di setiap kecocokan mempertahankan yang terakhir. Ini bukan hitungan jumlah maupun pencarian maksimum.",
+    "source_line": 64,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nMasukan [9,1,10] membedakan versi pertama dan terakhir karena ...",
+    "answer": "Versi pertama menghasilkan 1 dan versi terakhir 3",
+    "wrong": [
+      "Keduanya menghasilkan 1",
+      "Keduanya menghasilkan 3",
+      "Versi pertama menghasilkan 9 dan terakhir 10"
+    ],
+    "explanation": "Posisi pertama dan ketiga memenuhi ambang. Program mengembalikan posisi, bukan nilai pembacaannya.",
+    "source_line": 65,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.\n\nJika laporan memerlukan seluruh waktu kejadian, perubahan yang sesuai ialah ...",
+    "answer": "Simpan setiap posisi yang lolos ke daftar dan lanjutkan hingga akhir",
+    "wrong": [
+      "Simpan satu posisi lalu tetap berhenti pertama kali",
+      "Kembalikan nilai nol untuk semua data",
+      "Ganti semua pembacaan menjadi ambang delapan"
+    ],
+    "explanation": "Kebutuhan semua kejadian memerlukan pengumpulan seluruh kecocokan, sehingga struktur hasil dan kondisi berhenti harus disesuaikan.",
+    "source_line": 66,
+    "testlet": "pertama"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nBanyak catatan log ialah ...",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "4",
+      "5"
+    ],
+    "explanation": "Daftar memiliki enam elemen kejadian, meskipun hanya tiga kode berbeda.",
+    "source_line": 68,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nBanyak kode berbeda ialah ...",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "6"
+    ],
+    "explanation": "Kode yang muncul ialah A, B, dan C, sehingga terdapat tiga jenis kode.",
+    "source_line": 69,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nNilai awal penghitung untuk kode yang baru pertama ditemukan ialah ...",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "3",
+      "6"
+    ],
+    "explanation": "Program mengisi nol terlebih dahulu, lalu menambah satu untuk kejadian yang sedang dibaca.",
+    "source_line": 70,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nHasil akhir untuk A, B, C berturut-turut ialah ...",
+    "answer": "3, 2, 1",
+    "wrong": [
+      "1, 2, 3",
+      "2, 2, 2",
+      "6, 6, 6"
+    ],
+    "explanation": "A muncul tiga kali, B dua kali, dan C sekali. Jumlah hitungan sama dengan enam kejadian.",
+    "source_line": 71,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nJumlah seluruh nilai pada tabel hitung ialah ...",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "4",
+      "12"
+    ],
+    "explanation": "Setiap kejadian menambah tepat satu nilai hitung, sehingga jumlah akhir sama dengan banyak catatan.",
+    "source_line": 72,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nKode dengan frekuensi terbesar ialah ...",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "C",
+      "Semua sama"
+    ],
+    "explanation": "Frekuensi A tiga, lebih besar daripada B dua dan C satu.",
+    "source_line": 73,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nPengembang keliru mengisi hitung[kode]=0 pada setiap kejadian, bukan hanya saat kode baru. Hasil akhirnya ialah ...",
+    "answer": "A=1, B=1, C=1",
+    "wrong": [
+      "A=3, B=2, C=1",
+      "A=0, B=0, C=0",
+      "A=6, B=6, C=6"
+    ],
+    "explanation": "Setiap kemunculan menghapus hitungan terdahulu lalu menambah satu, sehingga semua kode yang ada berakhir bernilai satu.",
+    "source_line": 74,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nLog dibagi dua menjadi [A,B,A] dan [C,B,A]. Tabel bagian dihitung terpisah. Cara gabung yang tepat ialah ...",
+    "answer": "Jumlahkan hitungan untuk kode yang sama, anggap kode absen pada satu bagian berkontribusi nol",
+    "wrong": [
+      "Pertahankan hanya tabel bagian kedua",
+      "Ganti semua nilai dengan banyak kode unik",
+      "Kalikan hitungan kedua bagian untuk setiap kode"
+    ],
+    "explanation": "Frekuensi kejadian bersifat aditif antarbagian yang tidak tumpang tindih, termasuk kode yang hanya muncul pada satu bagian.",
+    "source_line": 75,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nMengapa memilih kode pertama dalam tabel belum menjamin frekuensi terbesar?",
+    "answer": "Urutan keluaran tidak dijanjikan berdasarkan frekuensi sehingga nilainya tetap perlu dibandingkan",
+    "wrong": [
+      "Tabel hitung tidak boleh dibaca",
+      "Kode pertama selalu yang paling jarang",
+      "Seluruh frekuensi pasti sama"
+    ],
+    "explanation": "Struktur keluaran tidak memiliki kontrak pengurutan; program perlu secara eksplisit memilih nilai maksimum dan mengatur seri bila perlu.",
+    "source_line": 76,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.\n\nJika satu orang dapat menghasilkan beberapa catatan ruang A, apakah hitung[A]=3 berarti tiga orang berbeda?",
+    "answer": "Tidak, program menghitung kejadian tanpa pengenal individu",
+    "wrong": [
+      "Ya, satu kode ruang selalu mewakili satu orang",
+      "Ya, karena jumlahnya bilangan bulat",
+      "Tidak, karena ruang A tidak boleh memiliki pengunjung"
+    ],
+    "explanation": "Makna hitungan mengikuti unit catatan. Individu unik membutuhkan data tambahan dan pengelompokan berdasarkan identitas yang sesuai.",
+    "source_line": 77,
+    "testlet": "hitungkode"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nKriteria utama urutan ialah ...",
+    "answer": "Skor lebih tinggi lebih dahulu",
+    "wrong": [
+      "Waktu lebih lama lebih dahulu",
+      "Kode terpanjang lebih dahulu",
+      "Urutan masukan tidak boleh berubah"
+    ],
+    "explanation": "Aturan secara eksplisit menempatkan skor menurun sebagai kriteria pertama.",
+    "source_line": 79,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nKriteria kedua dipakai ketika ...",
+    "answer": "Skor dua peserta sama",
+    "wrong": [
+      "Kode selalu sama",
+      "Semua waktu hilang",
+      "Hanya satu peserta ada"
+    ],
+    "explanation": "Waktu menjadi pemecah seri skor, bukan menggantikan prioritas utama untuk semua peserta.",
+    "source_line": 80,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nPeserta berskor 9 ialah ...",
+    "answer": "S dan T",
+    "wrong": [
+      "R dan U",
+      "R dan S",
+      "T dan U"
+    ],
+    "explanation": "Data mencatat S sembilan dan T sembilan, sedangkan R serta U delapan.",
+    "source_line": 81,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nUrutan keluaran yang benar ialah ...",
+    "answer": "T, S, U, R",
+    "wrong": [
+      "S, T, R, U",
+      "U, T, R, S",
+      "R, S, T, U"
+    ],
+    "explanation": "Kelompok skor sembilan lebih dahulu dan T lebih cepat dari S. Kelompok skor delapan kemudian, U lebih cepat dari R.",
+    "source_line": 82,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nMengapa U tidak ditempatkan pertama meskipun waktunya paling singkat?",
+    "answer": "Skor merupakan kriteria utama dan U hanya mendapat 8",
+    "wrong": [
+      "Waktu tidak pernah boleh dicatat",
+      "Kode U tidak termasuk peserta",
+      "Semua skor seharusnya sama"
+    ],
+    "explanation": "Pemecah seri waktu hanya bekerja di dalam kelompok skor yang sama, bukan mengalahkan skor lebih tinggi.",
+    "source_line": 83,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nJika T dan S sama-sama memiliki waktu 2, siapa lebih dahulu?",
+    "answer": "S",
+    "wrong": [
+      "T",
+      "Keduanya wajib dihapus",
+      "R"
+    ],
+    "explanation": "Skor dan waktu S serta T lalu sama, sehingga kriteria kode alfabetis memilih S sebelum T.",
+    "source_line": 84,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nPengembang mengurutkan hanya waktu menaik. Apa urutan yang dihasilkan pada data awal?",
+    "answer": "U, T, R, S",
+    "wrong": [
+      "T, S, U, R",
+      "S, R, T, U",
+      "R, U, S, T"
+    ],
+    "explanation": "Waktu satu milik U, dua T, tiga R, dan lima S. Hasil ini berbeda dari prioritas skor yang diminta.",
+    "source_line": 85,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nPeserta V dengan skor 9 waktu 2 ditambahkan. Urutan kelompok skor 9 menjadi ...",
+    "answer": "T, V, S",
+    "wrong": [
+      "V, T, S",
+      "S, T, V",
+      "T, S, V"
+    ],
+    "explanation": "T dan V sama skor serta waktu sehingga T mendahului V menurut kode. S tetap di belakang keduanya karena waktunya lima.",
+    "source_line": 86,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nMengapa memakai skor dan waktu saja belum memberi urutan tunggal untuk T dan V?",
+    "answer": "Keduanya sama pada dua kriteria itu sehingga memerlukan pemecah seri tambahan",
+    "wrong": [
+      "Skor sembilan tidak dapat diurutkan",
+      "Waktu dua tidak sah",
+      "Kode unik tidak boleh digunakan dalam aturan"
+    ],
+    "explanation": "Dua nilai yang setara pada seluruh kriteria yang dipakai belum dapat dibedakan urutannya tanpa aturan tambahan yang relevan.",
+    "source_line": 87,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.\n\nJika tujuan sebenarnya memilih semua peserta dengan skor tertinggi, apakah mengambil satu elemen pertama sudah memenuhi?",
+    "answer": "Belum, karena beberapa peserta dapat berbagi skor tertinggi",
+    "wrong": [
+      "Sudah, karena keluaran terurut tidak boleh memiliki seri",
+      "Belum, karena urutan skor pasti salah",
+      "Sudah, karena waktu menentukan semua yang boleh dipilih"
+    ],
+    "explanation": "Pemeringkatan tunggal dan pemilihan seluruh nilai maksimum merupakan kebutuhan berbeda; hasil terurut masih perlu ditelusuri selama skor tertinggi sama.",
+    "source_line": 88,
+    "testlet": "urutseri"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nNilai yang menjadi penanda berhenti ialah ...",
+    "answer": "−1",
+    "wrong": [
+      "−2",
+      "0",
+      "9"
+    ],
+    "explanation": "Hanya minus satu didefinisikan sebagai penanda, bukan semua bilangan negatif.",
+    "source_line": 90,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nApakah −2 pada daftar merupakan data sah?",
+    "answer": "Ya, karena hanya −1 menjadi penanda",
+    "wrong": [
+      "Tidak, karena semua negatif otomatis dilarang",
+      "Ya, tetapi harus diubah menjadi 2",
+      "Tidak, karena terletak pada posisi kedua"
+    ],
+    "explanation": "Kontrak secara eksplisit membolehkan negatif lain, sehingga minus dua ikut diproses sesuai nilainya.",
+    "source_line": 91,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nApa yang dilakukan terhadap angka 9 pada contoh?",
+    "answer": "Tidak dibaca sebagai data karena terletak sesudah penanda",
+    "wrong": [
+      "Selalu ditambahkan sebelum berhenti",
+      "Diubah menjadi penanda baru",
+      "Dipakai mengganti minus dua"
+    ],
+    "explanation": "Proses berhenti ketika minus satu ditemukan, sehingga elemen sesudahnya tidak masuk pengolahan normal.",
+    "source_line": 92,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nJumlah yang benar untuk contoh ialah ...",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "14",
+      "6"
+    ],
+    "explanation": "Data sebelum penanda adalah empat, minus dua, dan tiga: total lima. Penanda dan sembilan tidak dihitung.",
+    "source_line": 93,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nBanyak data sah yang dijumlahkan ialah ...",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "Tiga elemen mendahului penanda dan semuanya sah menurut definisi, termasuk minus dua.",
+    "source_line": 94,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nJika masukan [−1,4,5], jumlah akhir ialah ...",
+    "answer": "0",
+    "wrong": [
+      "−1",
+      "8",
+      "9"
+    ],
+    "explanation": "Penanda muncul pertama sehingga tidak ada angka yang dijumlahkan dan keadaan awal nol tetap.",
+    "source_line": 95,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nProgram salah memeriksa “jika x negatif, berhenti”. Hasilnya pada contoh awal ialah ...",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "14",
+      "0"
+    ],
+    "explanation": "Program berhenti keliru pada minus dua, sehingga hanya empat yang sudah ditambahkan. Ini berbeda dari penanda khusus minus satu.",
+    "source_line": 96,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nProgram lain menambah x dahulu baru memeriksa apakah x penanda. Hasilnya pada contoh awal ialah ...",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "14",
+      "−1"
+    ],
+    "explanation": "Jumlah sebelum penanda lima, lalu minus satu terlanjur ditambahkan menjadi empat sebelum proses berhenti.",
+    "source_line": 97,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nMengapa dua versi salah itu kebetulan sama-sama menghasilkan 4 belum membuktikan sumber kesalahannya sama?",
+    "answer": "Yang satu berhenti terlalu awal pada −2, yang lain memasukkan −1; jejak prosesnya berbeda",
+    "wrong": [
+      "Hasil sama selalu berarti kode identik",
+      "Minus dua dan minus satu sama maknanya",
+      "Semua program berhenti harus salah"
+    ],
+    "explanation": "Kesamaan satu keluaran tidak menjelaskan alur. Penelusuran dan kasus uji lain diperlukan untuk membedakan kesalahan yang berbeda.",
+    "source_line": 98,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].\n\nMasukan [2,−1,7] paling langsung membedakan dua kesalahan itu karena ...",
+    "answer": "Versi berhenti pada negatif memberi 2, versi menambah penanda dahulu memberi 1",
+    "wrong": [
+      "Kedua versi memberi 9",
+      "Kedua versi memberi 2",
+      "Versi pertama memberi 1, versi kedua 2"
+    ],
+    "explanation": "Tanpa negatif sah sebelum penanda, versi pertama kebetulan benar dan berhenti dengan dua. Versi kedua tetap memasukkan minus satu sehingga menjadi satu.",
+    "source_line": 99,
+    "testlet": "penanda"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nID yang pembacaannya tidak tersedia ialah ...",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "B memiliki penanda hilang, sedangkan ketiga ID lain memiliki bilangan sah.",
+    "source_line": 101,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nNilai nol pada C ialah ...",
+    "answer": "Data sah",
+    "wrong": [
+      "Penanda kegagalan",
+      "Kesalahan yang wajib dihapus",
+      "Nilai enam yang belum diubah"
+    ],
+    "explanation": "Kontrak membolehkan bilangan bulat tak negatif termasuk nol; nol berbeda makna dari pembacaan tidak tersedia.",
+    "source_line": 102,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nMengapa data sumber tidak diubah?",
+    "answer": "Kontrak meminta hasil baru sambil mempertahankan catatan asli",
+    "wrong": [
+      "Semua daftar tidak dapat diubah oleh program",
+      "Data asli tidak pernah berguna",
+      "Hasil harus selalu sama dengan sumber"
+    ],
+    "explanation": "Keutuhan sumber merupakan syarat eksplisit yang membantu penelusuran dan pengolahan ulang sesuai kebutuhan.",
+    "source_line": 103,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nDaftar nilai sah yang dihasilkan ialah ...",
+    "answer": "[3,0,6]",
+    "wrong": [
+      "[3,6]",
+      "[3,0,0,6]",
+      "[0,3,6]"
+    ],
+    "explanation": "Urutan A, C, D dipertahankan dan nol tetap sah; penanda hilang tidak diubah menjadi angka.",
+    "source_line": 104,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nJumlah nilai sah ialah ...",
+    "answer": "9",
+    "wrong": [
+      "3",
+      "6",
+      "10"
+    ],
+    "explanation": "Tiga ditambah nol ditambah enam menghasilkan sembilan; nilai yang hilang tidak dijumlahkan.",
+    "source_line": 105,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nDaftar ID gagal ialah ...",
+    "answer": "[B]",
+    "wrong": [
+      "[C]",
+      "[B,C]",
+      "[]"
+    ],
+    "explanation": "Hanya B tidak memiliki nilai sah pada contoh tersebut, sehingga satu ID masuk daftar gagal.",
+    "source_line": 106,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nPengembang membuang semua nilai yang “kosong atau nol”. Apa akibat pada hasil yang diminta?",
+    "answer": "C salah dikeluarkan meskipun datanya sah, sehingga daftar nilai tidak sesuai kontrak",
+    "wrong": [
+      "Jumlah pasti naik menjadi sepuluh",
+      "B menjadi nilai sah otomatis",
+      "Semua data tersisa pasti tidak sah"
+    ],
+    "explanation": "Pemeriksaan yang menyamakan nol dan ketiadaan menghilangkan data sah. Jumlah tetap sembilan dapat menyamarkan kesalahan daftar dan hitungan.",
+    "source_line": 107,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nJika program juga melaporkan banyak nilai sah, versi yang keliru membuang nol akan memberi ...",
+    "answer": "2, padahal seharusnya 3",
+    "wrong": [
+      "3, sama seperti benar",
+      "4, padahal seharusnya 3",
+      "0, karena seluruh data kosong"
+    ],
+    "explanation": "Nilai tiga dan enam tersisa dua catatan, sedangkan kontrak benar juga memasukkan nol sehingga tiga catatan.",
+    "source_line": 108,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nPengembang mengganti “hilang” dengan nol langsung dalam sumber, lalu menghasilkan jumlah benar 9. Mengapa tetap melanggar kebutuhan?",
+    "answer": "Mengubah sumber dan menghilangkan perbedaan pembacaan gagal dengan nilai nol sah",
+    "wrong": [
+      "Jumlah sembilan membuktikan seluruh kontrak terpenuhi",
+      "Penanda hilang wajib selalu dianggap pengukuran nol",
+      "Sumber tidak disebut dalam kebutuhan"
+    ],
+    "explanation": "Kebenaran total bukan satu-satunya syarat. Makna kegagalan dan keutuhan sumber harus tetap terjaga untuk daftar gagal serta penelusuran.",
+    "source_line": 109,
+    "testlet": "catatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.\n\nHimpunan uji yang paling berguna untuk melengkapi contoh ini ialah ...",
+    "answer": "Daftar kosong, semua gagal, nol sah, dan campuran dengan pemeriksaan sumber tetap utuh",
+    "wrong": [
+      "Hanya banyak daftar positif tanpa penanda hilang",
+      "Hanya satu daftar yang sama diulang tanpa perubahan",
+      "Hanya warna tampilan daftar hasil"
+    ],
+    "explanation": "Kasus batas dan makna data yang berbeda perlu diuji, termasuk efek terhadap sumber, agar kesalahan yang tertutup oleh total tidak terlewat.",
+    "source_line": 110,
+    "testlet": "catatan"
+  }
+]

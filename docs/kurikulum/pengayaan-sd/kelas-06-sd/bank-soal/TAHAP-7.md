@@ -1,0 +1,12 @@
+# Kelas 6 tahap 7 — pengayaan Sains Olimpiade IPA
+
+1. Selesai 26 November 2026: 8 materi/800 soal diimpor dan aktif. Tiap materi 100 soal: 30 mudah, 30 sedang, 40 sulit, kunci dan pembahasan.
+2. Komposisi 530 baru/270 dasar terkurasi bersama. Metode, tubuh, ekosistem dan materi masing-masing 40 baru/60 dasar. Energi 70 baru/30 dasar; listrik/magnet, tata surya dan investigasi seluruhnya baru. Semua 320 sulit baru memakai 64 konteks, lima pertanyaan per konteks.
+3. Tiga puluh dasar energi yang telah masuk IPAS kelas 6 dikeluarkan dan diganti 30 dasar sumber daya/efisiensi baru. Kurasi merapikan angka/satuan, poros, rujukan gambar, makna hantaran serta kemiringan. Sebanyak 210 pilihan benar diringkas. Ada 64 cek makna kasus serta 152 cek perhitungan/model/dasar terarah.
+4. Dua belas gambar berbeda pada 14 butir dibuka dan diperiksa: 8 baru, 4 dasar. Gambar rangkaian diberi jarak agar sakelar dan baterai jelas. Semua hash serta piksel sumber/tersimpan cocok.
+5. Delapan paket lolos preflight sebelum apply. Baca balik 800 isi cocok: prompt, 4 opsi berurutan, kunci, pembahasan, mapel, kelas, tingkat, status, media serta ID/versi dasar. Dua berkas importer tetap persis seperti keadaan awal.
+6. Isi 9.600 cakupan kelas 6 sebelumnya, 11.200 kelas 3, 11.200 kelas 4 serta 12.322 kelas 5 tetap utuh pada bidang yang diperiksa; 47 draft kelas 5 tetap draft. Hanya 8 baris progres sains diaktifkan dan laporan tahap 1–6 dipertahankan.
+7. Kumulatif kelas 6: 10 mapel inti aplikasi/80 materi/8.000 soal ditambah 3 pengayaan/24 materi/2.400 soal. Total 104 materi/10.400 ID unik aktif, 5.290 baru/5.110 dasar bersama. Pengayaan saja 1.320 baru/1.080 dasar.
+8. [Katalog mapel](pengayaan-sains-olimpiade-ipa/README.md), [katalog pengayaan](README.md), [katalog inti](../../../kelas-06-sd/bank-soal/README.md), [riset](RESEARCH-TAHAP-7.md), [audit](AUDIT-TAHAP-7.json), [verifikasi isi](VERIFIKASI-ISI-TAHAP-7.json), [verifikasi berkas](VERIFIKASI-TAHAP-7.json), [preflight](PREFLIGHT-TAHAP-7.json).
+9. Berikutnya pengayaan Sosial Olimpiade IPS kelas 6; kemudian Koding/KA pradasar dengan pemeriksaan tumpang tindih terhadap KKA pilihan. Dua pengayaan/16 materi belum dibuat. Agama/kepercayaan, muatan lokal dan teater tetap dilewati.
+10. Sains Olimpiade merupakan pengayaan yang melengkapi IPAS. Silabus resmi OSN SD 2026 dibaca untuk cakupan, bukan bukti kesulitan terkalibrasi. Delapan unit bukan seluruh silabus. Data rekaan bukan diagnosis atau ambang alam universal; praktik aman, diskusi dan penilaian guru tetap diperlukan.

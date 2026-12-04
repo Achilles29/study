@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Kondisi gabungan ditambah peristiwa serta urutan respons yang didefinisikan.",
+  "new_author_files": [
+    "code-03.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "code-03.txt",
+      "line": 19,
+      "question_sha256": "d98132f5ec030c07e6656f3bc7bf5984b67edcf0e35fc1a68d372a93ee54e0c9",
+      "result": "passed"
+    },
+    {
+      "file": "code-03.txt",
+      "line": 20,
+      "question_sha256": "a78b2780ab517d78816009184cd9e9be4193522d2d5915932cf4af854c3a6bf3",
+      "result": "passed"
+    },
+    {
+      "file": "code-03.txt",
+      "line": 21,
+      "question_sha256": "85616d82494dc64f9fc16d6669cd427835abb9c2beac708cded357dcb22ff944",
+      "result": "passed"
+    },
+    {
+      "file": "code-03.txt",
+      "line": 23,
+      "question_sha256": "52c18219f07502706dfa12aa6885a9e8535a0bcfcc9ce94b466c96c36767479d",
+      "result": "passed"
+    },
+    {
+      "file": "code-03.txt",
+      "line": 24,
+      "question_sha256": "7f2805b1108018af2a37d55401ca1ce4b4a67371c4cffb85d7ab479d72bc67ed",
+      "result": "passed"
+    },
+    {
+      "file": "code-03.txt",
+      "line": 25,
+      "question_sha256": "3fe139a338dc431472925cffd9da908778705ec558a3e5e2aadcca101d7057db",
+      "result": "passed"
+    },
+    {
+      "file": "code-03.txt",
+      "line": 26,
+      "question_sha256": "d70ab973d3304d4d86986d9f9054f341b9702ad58ec8f7011c51032fd150899f",
+      "result": "passed"
+    },
+    {
+      "file": "code-03.txt",
+      "line": 28,
+      "question_sha256": "5ada1ebf63ee9cabb78cdacb0a11b7f3b9af950154af9c929d6ebd4bb4d223d8",
+      "result": "passed"
+    },
+    {
+      "file": "code-03.txt",
+      "line": 30,
+      "question_sha256": "71cbc57bb37f3a3c1b9f192c8c9c6bfafba7c21e1c1cb2428b77ffc0af169899",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-kondisi-dan-logika-pilihan",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

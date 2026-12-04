@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 41,
+  "shared": 59,
+  "csv_sha256": "3801476c79c3abb4b45b5c63d23b3f7a191f2ec2404ad979c9877d02f6b8cb93",
+  "alignment": "Lingkungan dan solusi komunitas: bukti dampak, kebutuhan warga, keterwakilan, akses, kelayakan dan keberlanjutan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-isu-lingkungan-dan-solusi-berbasis-komunitas/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "79799e6222cff84205409d4956c7e4e07009f9473d56fe88000660f51990963c",
+      "expected_answer": "total turun, rata-rata per rumah tangga naik",
+      "reason": "40→30turun;2→3perrumahnaik.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "48dc5d80b3064dd2439011cb6ce292c56104a6c8e24dec80397da131f68dbfe7",
+      "expected_answer": "4 unit",
+      "reason": "16−4−6−2.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "25c4179e885084972221ec107eca23efaf712bab3bc5b2e637068a5c0bf20eab",
+      "expected_answer": "belum ada",
+      "reason": "Pmelebihibiaya,Qkurangtenaga.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "fb2d180991083e311bc991eabbfa775042ba91067ac29ac12cb72d6234515769",
+      "expected_answer": "300 g",
+      "reason": "10kantong×30gram.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "dce8bbf7570d73abd0dd7c8c368d1bd5af405e758bffda10a088528fb3993e15",
+      "expected_answer": "sebagian warga belum mempunyai kesempatan menjawab yang setara",
+      "reason": "Surveidaringtidakmeliputiorangtanpaakses.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "a1e5fcc2def47dd57243848a300c212a9589308044bf3b1c378f50e54f8fb0d5",
+      "expected_answer": "belum, waktu dan beberapa kemungkinan sumber berbeda",
+      "reason": "Observasilokasiberbedahari tidakmengisolasisebab.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "844b3e42f4174c2e41dbbeea8e7f4225bd666409ee52d71ee02c83a14b61513f",
+      "expected_answer": "100 ditanam dan 70 hidup pada pemeriksaan tersebut",
+      "reason": "Kegiatantanambedadaritingkatbertahan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "9032858518b750667464dcb64252ff902b10dfb39b29f1cb1518e1c4a311c5a3",
+      "expected_answer": "50 unit uang",
+      "reason": "200−150,denganaturanpembagianbelumditetapkan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "766bd59301265a049a5284a481c80541c213d1197fd4df1ea71180040d6054cc",
+      "expected_answer": "Q memenuhi syarat biaya dan tenaga",
+      "reason": "Tenaga3+1=4biaya6cukup;hasilmasihperkiraan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "46765f5475c4f3c898ec7ce7ca19e2d22270054a70fe30c58195b86f50a751bc",
+      "expected_answer": "500 pemakaian",
+      "reason": "10×50.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "68c16f190075dc85b7f3021ef5ce817bb4248c86aa8d3f719732998a889803fc",
+      "expected_answer": "0,6 g",
+      "reason": "300/500=0,6,bukansemuadampakdaurhidup.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "417 dasar yang relevan dipilih dari paket sosial terbit dan dipertahankan dengan ID serta isi sumber; asal lebih awal tetap tercatat.",
+    "383 butir baru ditelaah saat penulisan dan kurasi; bukti praaksara, fakta sejarah versus ilustrasi, migrasi, peran ekonomi dan batas simpulan diperiksa.",
+    "Sebelas gambar berbeda dibuka dan dicocokkan dengan teks, angka, label dan kunci.",
+    "Seluruh 800 butir ekspor diikat ke sumber; 96 pemeriksaan terarah dan 42 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat lama dengan P ada dikeluarkan dan diganti baru, tanpa mengubah sumber bersama.",
+    "Masyarakat praaksara seluruhnya baru; fakta sejarah Indonesia dibedakan dari kartu atau kasus rekaan.",
+    "Kasus migrasi diperbaiki: tiga perpindahan dari dua orang tidak disamakan dengan dua kedatangan yang memang dapat berasal dari dua orang berbeda.",
+    "Pertanyaan kotak sesudah perbaikan diperjelas agar menanyakan kekurangan kini, bukan seluruh tambahan dari keadaan awal.",
+    "Pengertian praaksara diperjelas menjadi sebelum penggunaan tulisan, bukan meninggalkan penggunaan tulisan.",
+    "Pengecoh tak relevan, spasi angka serta rujukan urutan kesukaan diperbaiki; rujukan itu tidak diarahkan ke posisi opsi.",
+    "Kotak peristiwa1945 yang mendekati tepi gambar digeser agar seluruh bingkai dan label terlihat."
+  ],
+  "limits": [
+    "417 dasar dipakai bersama tanpa perubahan, bukan800 butir baru.",
+    "Pengayaan melengkapi dimensi sosial IPAS, bukan penetapan mata pelajaran wajib baru.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau kisi-kisi seleksi olimpiade tertentu.",
+    "Kasus rekaan, skema letak serta urutan sumber tidak menjadi arsip sejarah nyata atau peta navigasi.",
+    "Kegiatan investigasi, wawancara dengan persetujuan, penalaran terbuka dan penilaian proses tetap diperlukan.",
+    "Integritas data dan model terpilih tidak menjamin ketiadaan mutlak kekeliruan semantik atau bahwa semua antarmuka sudah diuji."
+  ]
+}

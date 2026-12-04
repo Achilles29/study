@@ -131,12 +131,13 @@ foreach (array('course_quiz', 'parent_assigned') as $session_type)
 	$model->Assignment_model->allowed = FALSE;
 	$attempt = $base_attempt + array('session_type' => $session_type, 'status' => 'graded');
 	practice_read_assert($model->can_read_attempt($attempt, '41') === TRUE, 'Own graded results remain readable after current access is revoked.');
+	$attempt['status']='submitted';practice_read_assert($model->can_read_attempt($attempt,'41')===TRUE,'Own submitted essays remain readable without granting editing; view gates on in_progress.');
 	practice_read_no_dependencies($model);
-	foreach (array('submitted', 'abandoned', 'unknown', '', NULL, TRUE, 1, 'IN_PROGRESS', 'GRADED') as $status)
+	foreach (array('abandoned', 'unknown', '', NULL, TRUE, 1, 'IN_PROGRESS', 'GRADED') as $status)
 	{
 		$model = practice_read_fixture();
 		$attempt['status'] = $status;
-		practice_read_assert($model->can_read_attempt($attempt, 41) === FALSE, 'Only exact in_progress or graded may be read; terminal course attempts must not expose an editable form.');
+		practice_read_assert($model->can_read_attempt($attempt, 41) === FALSE, 'Only exact in_progress, submitted or graded may be read; terminal course attempts must not expose an editable form.');
 		practice_read_no_dependencies($model);
 	}
 }

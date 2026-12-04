@@ -1,0 +1,31 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "0a11e559a20d944a7029ec2608dc2491132dfa84af8cccc8780225e569370ec8",
+  "sha256_images": {
+    "061-1.png": "b613d8e9a40d478946b74ef3118d0d24fa3553423edf8b1e611139339e030d30",
+    "074-1.png": "167697a878d8165ef393c13f98376b90d8257b684e1afaf6fc878bc82ecec114",
+    "077-1.png": "658b64cfbe815f196247d7be9088bd588f61baffb2bb07b9baa73d9afa6dde49",
+    "090-1.png": "c9c74f277c5bf3178cf889feee5d4e6e3e3a6a77878a9ab3bedcc5f3957a5619"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "40 butir kebutuhan dan pilihan ekonomi, 40 butir produksi/perjalanan barang, serta 20 butir baru sumber daya dan pemanfaatan yang bertanggung jawab.",
+    "Cakupan meliputi kebutuhan, keterbatasan sumber, penggunaan bahan kembali, data pemakaian, stok dan batas klaim keberhasilan.",
+    "Harga atau jumlah dalam soal adalah data contoh; tidak diklaim sebagai harga pasar nyata."
+  ],
+  "new_items": 20,
+  "shared_phase_b_items": 80,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Butir bersama Fase B diambil dari naskah yang sudah dikurasi, memakai isi terbaru bank terbit; asal dan nomor soal tercatat satu per satu.",
+    "Butir baru dibaca bersama empat opsi, kunci dan pembahasan; konteks, batas klaim dan data yang diperlukan diperiksa.",
+    "Distribusi 30/30/40, keunikan prompt dan empat opsi, hash berkas gambar serta kecocokan data sumber diperiksa sebelum impor.",
+    "Hitungan peta dan soal baru yang dapat dienumerasi diperiksa terpisah pada VERIFIKASI-INDEPENDEN.json."
+  ]
+}

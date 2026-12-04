@@ -1,0 +1,31 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "97d38bb85450fa32aac03c48d98c54d7d230b5e9fd1f34edfb8cf9b0914e999b",
+  "sha256_images": {
+    "024-1.png": "3bb1138a9498a4d29d3fb2a66e85047182961718a33f7fc175fc7a63fade147d",
+    "049-1.png": "3bb1138a9498a4d29d3fb2a66e85047182961718a33f7fc175fc7a63fade147d",
+    "061-1.png": "84b3f1259b16a8b46e05cbe10d51e653e7e1f1cd4cca772a4c5101f38fcc40c4",
+    "066-1.png": "78548a9b9b156654fce590ffecef64b83990b49aa91e2e0cb89834a6eae0bb8a",
+    "081-1.png": "6208fcbfb953934ec6af66b7a12172ba68d5634714090f779edac28be0a6d9fc"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Praktik budaya, pewarisan keterampilan, perbedaan keluarga, sumber informasi, variasi praktik dan pelestarian yang menghormati pemiliknya.",
+    "100 butir Fase B terkurasi. Soal tidak menyimpulkan seluruh daerah dari satu contoh keluarga."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Butir bersama Fase B diambil dari naskah yang sudah dikurasi, memakai isi terbaru bank terbit; asal dan nomor soal tercatat satu per satu.",
+    "Butir baru dibaca bersama empat opsi, kunci dan pembahasan; konteks, batas klaim dan data yang diperlukan diperiksa.",
+    "Distribusi 30/30/40, keunikan prompt dan empat opsi, hash berkas gambar serta kecocokan data sumber diperiksa sebelum impor.",
+    "Hitungan peta dan soal baru yang dapat dienumerasi diperiksa terpisah pada VERIFIKASI-INDEPENDEN.json."
+  ]
+}

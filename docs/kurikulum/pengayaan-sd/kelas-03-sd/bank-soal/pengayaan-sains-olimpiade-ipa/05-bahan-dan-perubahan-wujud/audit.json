@@ -1,0 +1,83 @@
+{
+  "kelas": "sd_3",
+  "mapel": "pengayaan-sains-olimpiade-ipa",
+  "materi": "Bahan dan perubahan wujud",
+  "semester": 2,
+  "jumlah_soal": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "checksum_csv": "b8f101d5dd51535f6bafba4da42e1b6176a8ab7d3c28fa72b20345ab14d3ea1a",
+  "opsi": "empat opsi berbeda; tepat satu kunci per butir",
+  "sebaran_kunci": {
+    "A": 25,
+    "C": 25,
+    "B": 25,
+    "D": 25
+  },
+  "gambar": {
+    "jumlah_aset_png": 1,
+    "butir": [
+      18,
+      37,
+      80
+    ],
+    "sumber": "Satu diagram SVG baru dirender menjadi PNG dan diperiksa visual."
+  },
+  "review_status": "Kurasi penulis selesai; menunggu tinjauan silang pengelola utama.",
+  "sha256_csv": "b8f101d5dd51535f6bafba4da42e1b6176a8ab7d3c28fa72b20345ab14d3ea1a",
+  "manual_review": {
+    "rounds": [
+      {
+        "round": 1,
+        "scope": "100 stimulus, 400 opsi, kunci dan pembahasan dibaca dari CSV; perbaikan materi, pengecoh dan angka dilakukan bertahap.",
+        "changes": "62/69/73 diperkuat; 53/54 divariasikan; 92 diperjelas cakupan pengamatan langsung; 77 membuang rujukan posisi pilihan; 75/76 diperjelas asumsi."
+      },
+      {
+        "round": 2,
+        "scope": "100 stimulus, kunci dan pembahasan dibaca ulang dalam empat bagian 1–25/26–50/51–75/76–100.",
+        "changes": "73 diperjelas dua kasus secara bersama membantah dua klaim."
+      },
+      {
+        "round": 3,
+        "scope": "40 set sulit, 30 set sedang dan tujuh set mudah 6/9/12/16/24/28/29 dibaca; PNG dibuka ulang; revisi akhir 9/73/93 dibaca lengkap.",
+        "changes": "9 pengecoh disesuaikan konsep perubahan bahan; 93 diganti perbandingan keadaan awal–akhir dan perubahan jenis kategori. 37 model dijalankan ulang pada CSV akhir."
+      }
+    ],
+    "limitations": "Tidak mengklaim tiga pembacaan penuh seluruh 100 set; putaran ketiga terarah. Struktur/model bukan audit semantik."
+  },
+  "images_manifest": [
+    {
+      "file": "gambar/05-bacaan-penguapan.png",
+      "sha256": "50cb7c27299e2013cb1408443f5ab1d41b7ef11ed0d8fdddb21a9587089eb0f0",
+      "bytes": 54994,
+      "dimensions": [
+        1200,
+        740
+      ],
+      "butir": [
+        18,
+        37,
+        80
+      ]
+    }
+  ],
+  "model": {
+    "checks": 37,
+    "questions": 37,
+    "manual_only_hard": [
+      73,
+      81,
+      93
+    ],
+    "file": "model-hasil.json"
+  },
+  "cross_review_followup": {
+    "reviewer": "g3_arts",
+    "scope": "full100/400opsi,PNG,37model; reread2/66/74/78/97",
+    "result": "2/66/74/97 sudah disetujui; 78 awal campuran es-cair dan tutup diperjelas sesuai temuan, menunggu verifikasi frasa akhir",
+    "root": "29 set lengkap, PNG, 37 model diperiksa root tanpa temuan hitung baru pada versi sebelumnya"
+  }
+}

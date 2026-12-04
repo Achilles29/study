@@ -1,0 +1,279 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+  "material": 6,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "3ec0360d2344b31ec712f2a0b9a7e6157391628ddb400a7b57e938cf015dea32",
+  "alignment": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/06-bias-ketidakpastian-dan-dampak-ai/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "B saja",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "90 dari 100",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "Q, R dan S",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "11 dan 9",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "6 benar dari 6",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tak terwakili",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "4",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "penyebab belum",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 1,
+      "offset": 3,
+      "expected_meaning": "60",
+      "independent_reason": "Three correct of five dim-condition samples.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 1,
+      "offset": 5,
+      "expected_meaning": "satu redup masih salah",
+      "independent_reason": "Bmeets≥4but not perfection:4/5leavesoneerror.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "0",
+      "independent_reason": "AlwaysAhaszero correct of10trueBexamples.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "B gagal seluruhnya",
+      "independent_reason": "90%aggregate hides complete categoryBfailure.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "expected_meaning": "Q, R dan S",
+      "independent_reason": "Enumerate ORcondition forscorebelow80orunseencondition.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 3,
+      "offset": 4,
+      "expected_meaning": "tidak memicu",
+      "independent_reason": "Exact80withknownconditionfailsbothreviewtriggers,notthereforeguaranteedcorrect.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "11 dan 9",
+      "independent_reason": "Weighted errors under explicit fictionalcosts,not unweightedcounts5/6.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 4,
+      "offset": 3,
+      "expected_meaning": "A saja",
+      "independent_reason": "Added mandatoryfalse-alertcap4excludesB5despitelowerweightedcost.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "60",
+      "independent_reason": "Answercoverage6of10distinctfromaccuracy6of6.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 5,
+      "offset": 3,
+      "expected_meaning": "Q saja",
+      "independent_reason": "Minimum7answers:P6fails,Q10passes;notclaimzeroerrors.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 5,
+      "offset": 4,
+      "expected_meaning": "sesuaikan rencana",
+      "independent_reason": "Review4abstentionsrequiresmorethan3available slots.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 6,
+      "offset": 2,
+      "expected_meaning": "belum menutup",
+      "independent_reason": "More clicksfromsameclubdo not reachmissingafternoonusers.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 6,
+      "offset": 4,
+      "expected_meaning": "minat bukan kemampuan",
+      "independent_reason": "Recommendation preference signal does not measure individualability.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "expected_meaning": "4",
+      "independent_reason": "Flaggedcounttruepositive2plusfalsepositive2.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 7,
+      "offset": 2,
+      "expected_meaning": "1",
+      "independent_reason": "Threeactualneed-reviewminus2flaggedgivesonefalse-negative.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 7,
+      "offset": 3,
+      "expected_meaning": "2 dari 4",
+      "independent_reason": "Precisionof flaggedgroup2/4,notactual-need3/8.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 8,
+      "offset": 2,
+      "expected_meaning": "30",
+      "independent_reason": "90%oldcamera−60%newcamera=30percentagepoints.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "faktor lain tetap",
+      "independent_reason": "To study light,holdcameraandimagesizefixed.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-9.json",
+  "editorial_findings_fixed": [
+    "Pemeriksaan ulang sesudah peringkasan opsi menemukan tiga pemetaan revisi pada materi5yang meleset dari soal, satu pada dasar6serta satu frasa yang membalik dampak pada dasar5. Semua diperbaiki sebelum ekspor/impor.",
+    "Beberapa peringkasan lainnya diperjelas agar tidak mengubah syarat hasil, makna pengawasan atau kontribusi AI.",
+    "Spasi antara angka/satuan dan label kelompok dirapikan pada naskah baru saja.",
+    "Kasus tinjauan proyek membedakan kesalahan yang diketahui sesudah uji dari status yang tersedia saat penerapan.",
+    "Satu dasar loop yang ambigu dikeluarkan setelah pembacaan ulang, diganti satu medium baru; komposisi final471baru/329dasar.",
+    "Pembahasan satu soal ragu diperluas agar menjelaskan penyebut dan batas hasil, bukan hanya persamaan.",
+    "Pilihan pecahan setara pada satu soal hasil gabungan diganti agar tidak memberi dua bentuk yang dapat dibaca bermakna sama."
+  ],
+  "source_review_limits": "329dasar kelas5terkurasi dipertahankan utuh. Pemetaan, ID/versi/isi diikat; pembacaan ulang terarah terutama keadaan program, batas, unit identitas, akses, ringkasan serta satu soal bergambar. Satu dasar ambigu dikeluarkan, bukan diubah. Tidak mengklaim audit manual baru seluruh opsi329dasar.",
+  "limits": [
+    "Delapan unit merupakan pengayaan tahunan ProjectPintar pendukung KKA pilihan FaseC, bukan mapel wajib terpisah atau kisi-kisi seleksi tertentu.",
+    "Label sulit merupakan pengayaan penalaran editorial; belum dikalibrasi pada peserta/lomba.320sulit baru memakai64konteks, lima pertanyaan per konteks.",
+    "Aturan program, biaya langkah, kapasitas, batas dan matriks hasil adalah simulasi eksplisit, bukan jaminan kinerja alat nyata.",
+    "Skor yakin tidak diperlakukan sebagai peluang terkalibrasi; kesepakatan izin serta aturan akses sesuai kasus, bukan kesimpulan hukum universal.",
+    "Kegiatan tidak meminta akun AI pribadi anak, informasi rahasia atau keputusan penting tentang orang dari prediksi model.",
+    "Pemeriksaan sumber, naskah, model, ekspor dan baca balik melengkapi kurasi; bukan jaminan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/06-bias-ketidakpastian-dan-dampak-ai/gambar/dua-jenis-kesalahan.png",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 6,
+      "name": "dua-jenis-kesalahan.png",
+      "sha256": "e45a30fa195483899018076816772cae2c146e1e3f85821b3b049ee3a0cb1875"
+    }
+  ]
+}

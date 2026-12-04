@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 81,
+  "shared": 19,
+  "csv_sha256": "70a102cdeeb81310562eaba732d06e78e4eaa1ac51cf6e39c19b9a0cdd8102ff",
+  "alignment": "Kebutuhan pengguna, kriteria keberhasilan, prototipe, pengujian akses, privasi, risiko, perbaikan, refleksi dan rencana perawatan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/08-proyek-teknologi-yang-bertanggung-jawab/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "adb31f44af149b10cb119e75197fce2a9c538fb7a83b2e85c0d6de0345ecc79e",
+      "expected_answer": "Q",
+      "reason": "Q empat langkah, kode kelompok dan label teks memenuhi semua.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "80a2bf51f4f4ad8738d3f7a58ec8e2b19f91201ace0930d568d9ed764e9c0c86",
+      "expected_answer": "4 dari 6 peserta",
+      "reason": "Empat mandiri; satu dibantu; satu berhenti; semua tercatat.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "b7f98d06f6e56b555fac1837b7b31a3bbcf1e6b4b470b3b1037807351932ee53",
+      "expected_answer": "B",
+      "reason": "Kode-alat-tenggat cukup; identitas berlebih tidak dibutuhkan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "2ec8787034625b4616879c76c0b4acc5f7d9816d99ffb953ebd69e3580484629",
+      "expected_answer": "“Lanjut”, huruf besar, latar polos",
+      "reason": "Hanya label diganti terhadap P.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "38602576decd79b18b0aa971e980b3e483fcbd0bdec7f76fa372795e49de7f37",
+      "expected_answer": "tahan keluaran untuk peninjauan sesuai kebutuhan sebelum laporan",
+      "reason": "Aturan mewajibkan tinjauan salah/ragu.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "3825bc3d447f6b21c7d8aefe2e4fdd4749cfc0b4ee3ae9932b7151234ee8fa65",
+      "expected_answer": "petunjuk bantuan",
+      "reason": "Wajib4+2+1=7 dari8, sisa1.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "630303a6b46938af23baef9a3f0cb14836dbd8f95ce4723a02c13c9909365bc4",
+      "expected_answer": "pratinjau tujuan kirim dan pemulihan hasil terhapus",
+      "reason": "Dua perubahan menyasar salah penerima serta kehilangan hasil.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "86f58d4e43b44bc31e88b057882a6924c0be1ac6c353c06e533c5c7af2228a97",
+      "expected_answer": "uji terbatas dengan pendamping, bug kode kosong masih dicatat",
+      "reason": "Pernyataan kesiapan tidak melampaui uji dan masalah yang diketahui.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "e5b883633581db3543207748c6dd4ea886e10cf57f94c515acef5f586c85c63a",
+      "expected_answer": "tidak, sisa tambahan baru satu jam",
+      "reason": "Petunjuk tetap dikerjakan, sesudah tambahan waktu hanya1tersisa untuk animasi2.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 0,
+      "basic_index": 22,
+      "question_sha256": "36e3a97b78ec207753d80175e7f8ce9c8e863c07d21aaa90b80195e5baeb32ae",
+      "expected_answer": "Q",
+      "reason": "P gagalprivasi,Qmemenuhikeduanya.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "99 dasar relevan dipilih dari paket Koding/KA dan aksesibilitas kelas4 yang sudah terbit; ID serta seluruh isi sumber tetap.",
+    "701 butir baru dibaca saat penulisan dan kurasi; fungsi, keadaan, batas, data uji, makna sumber serta proyek bertanggung jawab diperiksa.",
+    "121 set pengecoh diperbaiki dan satu syarat perencanaan waktu diperjelas sebelum penerbitan.",
+    "Sembilan gambar berbeda dibuka bersama konteksnya; satu gambar sumber sengaja memuat draf salah untuk diaudit.",
+    "Seluruh800 ekspor diikat ke sumber setelah pengacakan;105 pemeriksaan terarah dan38 model/perhitungan terpisah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ]
+}

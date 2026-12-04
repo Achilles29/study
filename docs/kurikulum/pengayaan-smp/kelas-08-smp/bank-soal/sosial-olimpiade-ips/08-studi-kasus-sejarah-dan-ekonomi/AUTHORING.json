@@ -1,0 +1,3422 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar A adalah …. ",
+    "answer": "10",
+    "wrong": [
+      "14",
+      "24",
+      "4"
+    ],
+    "explanation": "Daftar A memuat jumlah awal; angka lain merupakan jumlah berikutnya atau hasil operasi, bukan nilai A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "awal-0",
+      "variant": 1,
+      "case_family": "awal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar B adalah …. ",
+    "answer": "14",
+    "wrong": [
+      "10",
+      "24",
+      "4"
+    ],
+    "explanation": "Daftar B memuat jumlah periode kedua sesuai angka yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akhir-0",
+      "variant": 1,
+      "case_family": "akhir",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nApa unit angka pada kedua daftar?",
+    "answer": "pengiriman",
+    "wrong": [
+      "pedagang unik pasti",
+      "rumah tangga pasti",
+      "persen seluruh penduduk"
+    ],
+    "explanation": "Unit harus diikuti sesuai sumber; satu pelaku dapat melakukan lebih dari satu pengiriman.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "unit-0",
+      "variant": 1,
+      "case_family": "unit",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerubahan jumlah tercatat dari A ke B ialah ….",
+    "answer": "bertambah 4 pengiriman",
+    "wrong": [
+      "berkurang 4 pengiriman",
+      "tetap tepat sama",
+      "bertambah sebanyak semua penduduk"
+    ],
+    "explanation": "Selisihnya (a+4)−a=4; ini perubahan jumlah dalam cakupan daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "arah-0",
+      "variant": 1,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerbandingan dilakukan pada ….",
+    "answer": "bulan yang sama dalam dua tahun berurutan",
+    "wrong": [
+      "dua abad yang tak disebut",
+      "setiap hari sepanjang satu tahun",
+      "seluruh masa kerajaan Nusantara"
+    ],
+    "explanation": "Bacaan menyebut bulan sama pada tahun berurutan, sehingga cakupannya tidak boleh diperluas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "waktu-0",
+      "variant": 1,
+      "case_family": "waktu",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nStatus berkas dalam soal ialah ….",
+    "answer": "latihan rekaan untuk analisis",
+    "wrong": [
+      "arsip asli yang pasti tersimpan di museum",
+      "sensus nyata seluruh negara",
+      "kesaksian langsung semua penduduk"
+    ],
+    "explanation": "Label rekaan harus dipertahankan; angka melatih penalaran tanpa mengklaim dokumentasi historis nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "status-0",
+      "variant": 1,
+      "case_family": "status",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar A adalah …. ",
+    "answer": "12",
+    "wrong": [
+      "16",
+      "28",
+      "4"
+    ],
+    "explanation": "Daftar A memuat jumlah awal; angka lain merupakan jumlah berikutnya atau hasil operasi, bukan nilai A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "awal-1",
+      "variant": 2,
+      "case_family": "awal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar B adalah …. ",
+    "answer": "16",
+    "wrong": [
+      "12",
+      "28",
+      "4"
+    ],
+    "explanation": "Daftar B memuat jumlah periode kedua sesuai angka yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akhir-1",
+      "variant": 2,
+      "case_family": "akhir",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nApa unit angka pada kedua daftar?",
+    "answer": "pengiriman",
+    "wrong": [
+      "pedagang unik pasti",
+      "rumah tangga pasti",
+      "persen seluruh penduduk"
+    ],
+    "explanation": "Unit harus diikuti sesuai sumber; satu pelaku dapat melakukan lebih dari satu pengiriman.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "unit-1",
+      "variant": 2,
+      "case_family": "unit",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerubahan jumlah tercatat dari A ke B ialah ….",
+    "answer": "bertambah 4 pengiriman",
+    "wrong": [
+      "berkurang 4 pengiriman",
+      "tetap tepat sama",
+      "bertambah sebanyak semua penduduk"
+    ],
+    "explanation": "Selisihnya (a+4)−a=4; ini perubahan jumlah dalam cakupan daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "arah-1",
+      "variant": 2,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerbandingan dilakukan pada ….",
+    "answer": "bulan yang sama dalam dua tahun berurutan",
+    "wrong": [
+      "dua abad yang tak disebut",
+      "setiap hari sepanjang satu tahun",
+      "seluruh masa kerajaan Nusantara"
+    ],
+    "explanation": "Bacaan menyebut bulan sama pada tahun berurutan, sehingga cakupannya tidak boleh diperluas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "waktu-1",
+      "variant": 2,
+      "case_family": "waktu",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nStatus berkas dalam soal ialah ….",
+    "answer": "latihan rekaan untuk analisis",
+    "wrong": [
+      "arsip asli yang pasti tersimpan di museum",
+      "sensus nyata seluruh negara",
+      "kesaksian langsung semua penduduk"
+    ],
+    "explanation": "Label rekaan harus dipertahankan; angka melatih penalaran tanpa mengklaim dokumentasi historis nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "status-1",
+      "variant": 2,
+      "case_family": "status",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar A adalah …. ",
+    "answer": "14",
+    "wrong": [
+      "18",
+      "32",
+      "4"
+    ],
+    "explanation": "Daftar A memuat jumlah awal; angka lain merupakan jumlah berikutnya atau hasil operasi, bukan nilai A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "awal-2",
+      "variant": 3,
+      "case_family": "awal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar B adalah …. ",
+    "answer": "18",
+    "wrong": [
+      "14",
+      "32",
+      "4"
+    ],
+    "explanation": "Daftar B memuat jumlah periode kedua sesuai angka yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akhir-2",
+      "variant": 3,
+      "case_family": "akhir",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nApa unit angka pada kedua daftar?",
+    "answer": "pengiriman",
+    "wrong": [
+      "pedagang unik pasti",
+      "rumah tangga pasti",
+      "persen seluruh penduduk"
+    ],
+    "explanation": "Unit harus diikuti sesuai sumber; satu pelaku dapat melakukan lebih dari satu pengiriman.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "unit-2",
+      "variant": 3,
+      "case_family": "unit",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerubahan jumlah tercatat dari A ke B ialah ….",
+    "answer": "bertambah 4 pengiriman",
+    "wrong": [
+      "berkurang 4 pengiriman",
+      "tetap tepat sama",
+      "bertambah sebanyak semua penduduk"
+    ],
+    "explanation": "Selisihnya (a+4)−a=4; ini perubahan jumlah dalam cakupan daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "arah-2",
+      "variant": 3,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerbandingan dilakukan pada ….",
+    "answer": "bulan yang sama dalam dua tahun berurutan",
+    "wrong": [
+      "dua abad yang tak disebut",
+      "setiap hari sepanjang satu tahun",
+      "seluruh masa kerajaan Nusantara"
+    ],
+    "explanation": "Bacaan menyebut bulan sama pada tahun berurutan, sehingga cakupannya tidak boleh diperluas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "waktu-2",
+      "variant": 3,
+      "case_family": "waktu",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nStatus berkas dalam soal ialah ….",
+    "answer": "latihan rekaan untuk analisis",
+    "wrong": [
+      "arsip asli yang pasti tersimpan di museum",
+      "sensus nyata seluruh negara",
+      "kesaksian langsung semua penduduk"
+    ],
+    "explanation": "Label rekaan harus dipertahankan; angka melatih penalaran tanpa mengklaim dokumentasi historis nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "status-2",
+      "variant": 3,
+      "case_family": "status",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar A adalah …. ",
+    "answer": "16",
+    "wrong": [
+      "20",
+      "36",
+      "4"
+    ],
+    "explanation": "Daftar A memuat jumlah awal; angka lain merupakan jumlah berikutnya atau hasil operasi, bukan nilai A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "awal-3",
+      "variant": 4,
+      "case_family": "awal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar B adalah …. ",
+    "answer": "20",
+    "wrong": [
+      "16",
+      "36",
+      "4"
+    ],
+    "explanation": "Daftar B memuat jumlah periode kedua sesuai angka yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akhir-3",
+      "variant": 4,
+      "case_family": "akhir",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nApa unit angka pada kedua daftar?",
+    "answer": "pengiriman",
+    "wrong": [
+      "pedagang unik pasti",
+      "rumah tangga pasti",
+      "persen seluruh penduduk"
+    ],
+    "explanation": "Unit harus diikuti sesuai sumber; satu pelaku dapat melakukan lebih dari satu pengiriman.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "unit-3",
+      "variant": 4,
+      "case_family": "unit",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerubahan jumlah tercatat dari A ke B ialah ….",
+    "answer": "bertambah 4 pengiriman",
+    "wrong": [
+      "berkurang 4 pengiriman",
+      "tetap tepat sama",
+      "bertambah sebanyak semua penduduk"
+    ],
+    "explanation": "Selisihnya (a+4)−a=4; ini perubahan jumlah dalam cakupan daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "arah-3",
+      "variant": 4,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerbandingan dilakukan pada ….",
+    "answer": "bulan yang sama dalam dua tahun berurutan",
+    "wrong": [
+      "dua abad yang tak disebut",
+      "setiap hari sepanjang satu tahun",
+      "seluruh masa kerajaan Nusantara"
+    ],
+    "explanation": "Bacaan menyebut bulan sama pada tahun berurutan, sehingga cakupannya tidak boleh diperluas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "waktu-3",
+      "variant": 4,
+      "case_family": "waktu",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nStatus berkas dalam soal ialah ….",
+    "answer": "latihan rekaan untuk analisis",
+    "wrong": [
+      "arsip asli yang pasti tersimpan di museum",
+      "sensus nyata seluruh negara",
+      "kesaksian langsung semua penduduk"
+    ],
+    "explanation": "Label rekaan harus dipertahankan; angka melatih penalaran tanpa mengklaim dokumentasi historis nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "status-3",
+      "variant": 4,
+      "case_family": "status",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar A adalah …. ",
+    "answer": "18",
+    "wrong": [
+      "22",
+      "40",
+      "4"
+    ],
+    "explanation": "Daftar A memuat jumlah awal; angka lain merupakan jumlah berikutnya atau hasil operasi, bukan nilai A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "awal-4",
+      "variant": 5,
+      "case_family": "awal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pada daftar B adalah …. ",
+    "answer": "22",
+    "wrong": [
+      "18",
+      "40",
+      "4"
+    ],
+    "explanation": "Daftar B memuat jumlah periode kedua sesuai angka yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akhir-4",
+      "variant": 5,
+      "case_family": "akhir",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nApa unit angka pada kedua daftar?",
+    "answer": "pengiriman",
+    "wrong": [
+      "pedagang unik pasti",
+      "rumah tangga pasti",
+      "persen seluruh penduduk"
+    ],
+    "explanation": "Unit harus diikuti sesuai sumber; satu pelaku dapat melakukan lebih dari satu pengiriman.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "unit-4",
+      "variant": 5,
+      "case_family": "unit",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerubahan jumlah tercatat dari A ke B ialah ….",
+    "answer": "bertambah 4 pengiriman",
+    "wrong": [
+      "berkurang 4 pengiriman",
+      "tetap tepat sama",
+      "bertambah sebanyak semua penduduk"
+    ],
+    "explanation": "Selisihnya (a+4)−a=4; ini perubahan jumlah dalam cakupan daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "arah-4",
+      "variant": 5,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nPerbandingan dilakukan pada ….",
+    "answer": "bulan yang sama dalam dua tahun berurutan",
+    "wrong": [
+      "dua abad yang tak disebut",
+      "setiap hari sepanjang satu tahun",
+      "seluruh masa kerajaan Nusantara"
+    ],
+    "explanation": "Bacaan menyebut bulan sama pada tahun berurutan, sehingga cakupannya tidak boleh diperluas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "waktu-4",
+      "variant": 5,
+      "case_family": "waktu",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nStatus berkas dalam soal ialah ….",
+    "answer": "latihan rekaan untuk analisis",
+    "wrong": [
+      "arsip asli yang pasti tersimpan di museum",
+      "sensus nyata seluruh negara",
+      "kesaksian langsung semua penduduk"
+    ],
+    "explanation": "Label rekaan harus dipertahankan; angka melatih penalaran tanpa mengklaim dokumentasi historis nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "status-4",
+      "variant": 5,
+      "case_family": "status",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nBagaimana menghitung persentase kenaikan dari A ke B?",
+    "answer": "4 dibagi 10 lalu dikali 100%",
+    "wrong": [
+      "4 dibagi 14 lalu disebut kenaikan dari A",
+      "10 dikali 14",
+      "jumlah huruf judul dibagi 4"
+    ],
+    "explanation": "Dasar perubahan relatif adalah jumlah awal A, bukan B atau panjang judul.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "persen-0",
+      "variant": 1,
+      "case_family": "persen",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pertambahan pengiriman tidak sama dengan pertambahan jumlah pedagang?",
+    "answer": "pedagang yang sama dapat mengirim beberapa kali",
+    "wrong": [
+      "setiap pengiriman pasti orang baru",
+      "kedua daftar selalu menghitung nama unik",
+      "pengiriman tidak berkaitan kegiatan ekonomi"
+    ],
+    "explanation": "Kejadian dan orang merupakan unit berbeda; perlu daftar identitas unik untuk menghitung pelaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pelaku-0",
+      "variant": 1,
+      "case_family": "pelaku",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pernyataan cakupan wilayah tetap penting?",
+    "answer": "agar perubahan tidak semata disebabkan perluasan wilayah yang dicatat",
+    "wrong": [
+      "agar cuaca otomatis sama",
+      "agar harga pasti tetap",
+      "agar semua sumber independen"
+    ],
+    "explanation": "Konsistensi cakupan membantu perbandingan, meskipun faktor lain masih perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "cakupan-0",
+      "variant": 1,
+      "case_family": "cakupan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nData tambahan mana paling membantu menilai perubahan terkait sarana?",
+    "answer": "wilayah sebanding tanpa perubahan sarana, dengan catatan waktu dan faktor lain",
+    "wrong": [
+      "warna sampul kantor saja",
+      "nama ketua kelas",
+      "jumlah halaman tanpa isi"
+    ],
+    "explanation": "Pembanding dan faktor konteks membantu menilai apakah perubahan melampaui tren lain; desain tetap perlu pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pembanding-0",
+      "variant": 1,
+      "case_family": "pembanding",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nDua daftar berasal dari kantor sama. Apa yang perlu diperhatikan?",
+    "answer": "metode pencatatan mungkin saling terkait dan perlu diperiksa konsistensinya",
+    "wrong": [
+      "keduanya otomatis saksi independen",
+      "asal sama membuktikan semua angka salah",
+      "semua kantor pasti memalsukan"
+    ],
+    "explanation": "Asal bersama bukan vonis salah, tetapi hubungan sumber dan metode perlu ditelusuri.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "asal-0",
+      "variant": 1,
+      "case_family": "asal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJika harga per barang pada tahun 1921 berubah, mengapa jumlah pengiriman belum menunjukkan nilai perdagangan?",
+    "answer": "diperlukan isi, jumlah barang, dan harga yang sebanding",
+    "wrong": [
+      "jumlah pengiriman selalu sama dengan nilai uang",
+      "setiap pengiriman berisi barang identik tanpa bukti",
+      "harga tidak pernah memengaruhi nilai"
+    ],
+    "explanation": "Satu pengiriman bisa berbeda ukuran serta isi; nilai ekonomi tidak diperoleh dari hitungan kejadian saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "harga-0",
+      "variant": 1,
+      "case_family": "harga",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nBagaimana menghitung persentase kenaikan dari A ke B?",
+    "answer": "4 dibagi 12 lalu dikali 100%",
+    "wrong": [
+      "4 dibagi 16 lalu disebut kenaikan dari A",
+      "12 dikali 16",
+      "jumlah huruf judul dibagi 4"
+    ],
+    "explanation": "Dasar perubahan relatif adalah jumlah awal A, bukan B atau panjang judul.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "persen-1",
+      "variant": 2,
+      "case_family": "persen",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pertambahan pengiriman tidak sama dengan pertambahan jumlah pedagang?",
+    "answer": "pedagang yang sama dapat mengirim beberapa kali",
+    "wrong": [
+      "setiap pengiriman pasti orang baru",
+      "kedua daftar selalu menghitung nama unik",
+      "pengiriman tidak berkaitan kegiatan ekonomi"
+    ],
+    "explanation": "Kejadian dan orang merupakan unit berbeda; perlu daftar identitas unik untuk menghitung pelaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pelaku-1",
+      "variant": 2,
+      "case_family": "pelaku",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pernyataan cakupan wilayah tetap penting?",
+    "answer": "agar perubahan tidak semata disebabkan perluasan wilayah yang dicatat",
+    "wrong": [
+      "agar cuaca otomatis sama",
+      "agar harga pasti tetap",
+      "agar semua sumber independen"
+    ],
+    "explanation": "Konsistensi cakupan membantu perbandingan, meskipun faktor lain masih perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "cakupan-1",
+      "variant": 2,
+      "case_family": "cakupan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nData tambahan mana paling membantu menilai perubahan terkait sarana?",
+    "answer": "wilayah sebanding tanpa perubahan sarana, dengan catatan waktu dan faktor lain",
+    "wrong": [
+      "warna sampul kantor saja",
+      "nama ketua kelas",
+      "jumlah halaman tanpa isi"
+    ],
+    "explanation": "Pembanding dan faktor konteks membantu menilai apakah perubahan melampaui tren lain; desain tetap perlu pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pembanding-1",
+      "variant": 2,
+      "case_family": "pembanding",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nDua daftar berasal dari kantor sama. Apa yang perlu diperhatikan?",
+    "answer": "metode pencatatan mungkin saling terkait dan perlu diperiksa konsistensinya",
+    "wrong": [
+      "keduanya otomatis saksi independen",
+      "asal sama membuktikan semua angka salah",
+      "semua kantor pasti memalsukan"
+    ],
+    "explanation": "Asal bersama bukan vonis salah, tetapi hubungan sumber dan metode perlu ditelusuri.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "asal-1",
+      "variant": 2,
+      "case_family": "asal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJika harga per barang pada tahun 1922 berubah, mengapa jumlah pengiriman belum menunjukkan nilai perdagangan?",
+    "answer": "diperlukan isi, jumlah barang, dan harga yang sebanding",
+    "wrong": [
+      "jumlah pengiriman selalu sama dengan nilai uang",
+      "setiap pengiriman berisi barang identik tanpa bukti",
+      "harga tidak pernah memengaruhi nilai"
+    ],
+    "explanation": "Satu pengiriman bisa berbeda ukuran serta isi; nilai ekonomi tidak diperoleh dari hitungan kejadian saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "harga-1",
+      "variant": 2,
+      "case_family": "harga",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nBagaimana menghitung persentase kenaikan dari A ke B?",
+    "answer": "4 dibagi 14 lalu dikali 100%",
+    "wrong": [
+      "4 dibagi 18 lalu disebut kenaikan dari A",
+      "14 dikali 18",
+      "jumlah huruf judul dibagi 4"
+    ],
+    "explanation": "Dasar perubahan relatif adalah jumlah awal A, bukan B atau panjang judul.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "persen-2",
+      "variant": 3,
+      "case_family": "persen",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pertambahan pengiriman tidak sama dengan pertambahan jumlah pedagang?",
+    "answer": "pedagang yang sama dapat mengirim beberapa kali",
+    "wrong": [
+      "setiap pengiriman pasti orang baru",
+      "kedua daftar selalu menghitung nama unik",
+      "pengiriman tidak berkaitan kegiatan ekonomi"
+    ],
+    "explanation": "Kejadian dan orang merupakan unit berbeda; perlu daftar identitas unik untuk menghitung pelaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pelaku-2",
+      "variant": 3,
+      "case_family": "pelaku",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pernyataan cakupan wilayah tetap penting?",
+    "answer": "agar perubahan tidak semata disebabkan perluasan wilayah yang dicatat",
+    "wrong": [
+      "agar cuaca otomatis sama",
+      "agar harga pasti tetap",
+      "agar semua sumber independen"
+    ],
+    "explanation": "Konsistensi cakupan membantu perbandingan, meskipun faktor lain masih perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "cakupan-2",
+      "variant": 3,
+      "case_family": "cakupan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nData tambahan mana paling membantu menilai perubahan terkait sarana?",
+    "answer": "wilayah sebanding tanpa perubahan sarana, dengan catatan waktu dan faktor lain",
+    "wrong": [
+      "warna sampul kantor saja",
+      "nama ketua kelas",
+      "jumlah halaman tanpa isi"
+    ],
+    "explanation": "Pembanding dan faktor konteks membantu menilai apakah perubahan melampaui tren lain; desain tetap perlu pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pembanding-2",
+      "variant": 3,
+      "case_family": "pembanding",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nDua daftar berasal dari kantor sama. Apa yang perlu diperhatikan?",
+    "answer": "metode pencatatan mungkin saling terkait dan perlu diperiksa konsistensinya",
+    "wrong": [
+      "keduanya otomatis saksi independen",
+      "asal sama membuktikan semua angka salah",
+      "semua kantor pasti memalsukan"
+    ],
+    "explanation": "Asal bersama bukan vonis salah, tetapi hubungan sumber dan metode perlu ditelusuri.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "asal-2",
+      "variant": 3,
+      "case_family": "asal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJika harga per barang pada tahun 1923 berubah, mengapa jumlah pengiriman belum menunjukkan nilai perdagangan?",
+    "answer": "diperlukan isi, jumlah barang, dan harga yang sebanding",
+    "wrong": [
+      "jumlah pengiriman selalu sama dengan nilai uang",
+      "setiap pengiriman berisi barang identik tanpa bukti",
+      "harga tidak pernah memengaruhi nilai"
+    ],
+    "explanation": "Satu pengiriman bisa berbeda ukuran serta isi; nilai ekonomi tidak diperoleh dari hitungan kejadian saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "harga-2",
+      "variant": 3,
+      "case_family": "harga",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nBagaimana menghitung persentase kenaikan dari A ke B?",
+    "answer": "4 dibagi 16 lalu dikali 100%",
+    "wrong": [
+      "4 dibagi 20 lalu disebut kenaikan dari A",
+      "16 dikali 20",
+      "jumlah huruf judul dibagi 4"
+    ],
+    "explanation": "Dasar perubahan relatif adalah jumlah awal A, bukan B atau panjang judul.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "persen-3",
+      "variant": 4,
+      "case_family": "persen",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pertambahan pengiriman tidak sama dengan pertambahan jumlah pedagang?",
+    "answer": "pedagang yang sama dapat mengirim beberapa kali",
+    "wrong": [
+      "setiap pengiriman pasti orang baru",
+      "kedua daftar selalu menghitung nama unik",
+      "pengiriman tidak berkaitan kegiatan ekonomi"
+    ],
+    "explanation": "Kejadian dan orang merupakan unit berbeda; perlu daftar identitas unik untuk menghitung pelaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pelaku-3",
+      "variant": 4,
+      "case_family": "pelaku",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pernyataan cakupan wilayah tetap penting?",
+    "answer": "agar perubahan tidak semata disebabkan perluasan wilayah yang dicatat",
+    "wrong": [
+      "agar cuaca otomatis sama",
+      "agar harga pasti tetap",
+      "agar semua sumber independen"
+    ],
+    "explanation": "Konsistensi cakupan membantu perbandingan, meskipun faktor lain masih perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "cakupan-3",
+      "variant": 4,
+      "case_family": "cakupan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nData tambahan mana paling membantu menilai perubahan terkait sarana?",
+    "answer": "wilayah sebanding tanpa perubahan sarana, dengan catatan waktu dan faktor lain",
+    "wrong": [
+      "warna sampul kantor saja",
+      "nama ketua kelas",
+      "jumlah halaman tanpa isi"
+    ],
+    "explanation": "Pembanding dan faktor konteks membantu menilai apakah perubahan melampaui tren lain; desain tetap perlu pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pembanding-3",
+      "variant": 4,
+      "case_family": "pembanding",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nDua daftar berasal dari kantor sama. Apa yang perlu diperhatikan?",
+    "answer": "metode pencatatan mungkin saling terkait dan perlu diperiksa konsistensinya",
+    "wrong": [
+      "keduanya otomatis saksi independen",
+      "asal sama membuktikan semua angka salah",
+      "semua kantor pasti memalsukan"
+    ],
+    "explanation": "Asal bersama bukan vonis salah, tetapi hubungan sumber dan metode perlu ditelusuri.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "asal-3",
+      "variant": 4,
+      "case_family": "asal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJika harga per barang pada tahun 1924 berubah, mengapa jumlah pengiriman belum menunjukkan nilai perdagangan?",
+    "answer": "diperlukan isi, jumlah barang, dan harga yang sebanding",
+    "wrong": [
+      "jumlah pengiriman selalu sama dengan nilai uang",
+      "setiap pengiriman berisi barang identik tanpa bukti",
+      "harga tidak pernah memengaruhi nilai"
+    ],
+    "explanation": "Satu pengiriman bisa berbeda ukuran serta isi; nilai ekonomi tidak diperoleh dari hitungan kejadian saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "harga-3",
+      "variant": 4,
+      "case_family": "harga",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nBagaimana menghitung persentase kenaikan dari A ke B?",
+    "answer": "4 dibagi 18 lalu dikali 100%",
+    "wrong": [
+      "4 dibagi 22 lalu disebut kenaikan dari A",
+      "18 dikali 22",
+      "jumlah huruf judul dibagi 4"
+    ],
+    "explanation": "Dasar perubahan relatif adalah jumlah awal A, bukan B atau panjang judul.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "persen-4",
+      "variant": 5,
+      "case_family": "persen",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pertambahan pengiriman tidak sama dengan pertambahan jumlah pedagang?",
+    "answer": "pedagang yang sama dapat mengirim beberapa kali",
+    "wrong": [
+      "setiap pengiriman pasti orang baru",
+      "kedua daftar selalu menghitung nama unik",
+      "pengiriman tidak berkaitan kegiatan ekonomi"
+    ],
+    "explanation": "Kejadian dan orang merupakan unit berbeda; perlu daftar identitas unik untuk menghitung pelaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pelaku-4",
+      "variant": 5,
+      "case_family": "pelaku",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nMengapa pernyataan cakupan wilayah tetap penting?",
+    "answer": "agar perubahan tidak semata disebabkan perluasan wilayah yang dicatat",
+    "wrong": [
+      "agar cuaca otomatis sama",
+      "agar harga pasti tetap",
+      "agar semua sumber independen"
+    ],
+    "explanation": "Konsistensi cakupan membantu perbandingan, meskipun faktor lain masih perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "cakupan-4",
+      "variant": 5,
+      "case_family": "cakupan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nData tambahan mana paling membantu menilai perubahan terkait sarana?",
+    "answer": "wilayah sebanding tanpa perubahan sarana, dengan catatan waktu dan faktor lain",
+    "wrong": [
+      "warna sampul kantor saja",
+      "nama ketua kelas",
+      "jumlah halaman tanpa isi"
+    ],
+    "explanation": "Pembanding dan faktor konteks membantu menilai apakah perubahan melampaui tren lain; desain tetap perlu pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "pembanding-4",
+      "variant": 5,
+      "case_family": "pembanding",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nDua daftar berasal dari kantor sama. Apa yang perlu diperhatikan?",
+    "answer": "metode pencatatan mungkin saling terkait dan perlu diperiksa konsistensinya",
+    "wrong": [
+      "keduanya otomatis saksi independen",
+      "asal sama membuktikan semua angka salah",
+      "semua kantor pasti memalsukan"
+    ],
+    "explanation": "Asal bersama bukan vonis salah, tetapi hubungan sumber dan metode perlu ditelusuri.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "asal-4",
+      "variant": 5,
+      "case_family": "asal",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJika harga per barang pada tahun 1925 berubah, mengapa jumlah pengiriman belum menunjukkan nilai perdagangan?",
+    "answer": "diperlukan isi, jumlah barang, dan harga yang sebanding",
+    "wrong": [
+      "jumlah pengiriman selalu sama dengan nilai uang",
+      "setiap pengiriman berisi barang identik tanpa bukti",
+      "harga tidak pernah memengaruhi nilai"
+    ],
+    "explanation": "Satu pengiriman bisa berbeda ukuran serta isi; nilai ekonomi tidak diperoleh dari hitungan kejadian saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "harga-4",
+      "variant": 5,
+      "case_family": "harga",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102479",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Festival rekaan menyiapkan 40 produk perajin. Tempat hanya mengizinkan 30 pengunjung per sesi, ada dua sesi. Angkutan produk berkapasitas 25 produk per perjalanan dan boleh dua perjalanan. Pelaku meminta penjelasan asal karya dan jalur warga tetap terbuka. Panitia semula hanya menilai jumlah produk terjual.\n\nUntuk membawa semua produk minimal diperlukan ....",
+      "explanation": "Satu perjalanan 25 kurang dari 40; dua cukup. Kapasitas pengunjung tidak sama dengan kapasitas barang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "3f246e5fa35637834685f53633ab38f6eefb1434c82c60210d3ed86db3532cab",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408502",
+          "question_id": "102479",
+          "option_text": "40 perjalanan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408503",
+          "question_id": "102479",
+          "option_text": "1 perjalanan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408504",
+          "question_id": "102479",
+          "option_text": "2 perjalanan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408505",
+          "question_id": "102479",
+          "option_text": "3 perjalanan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102479",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102479,
+      "content_version": 1,
+      "fingerprint": "3f246e5fa35637834685f53633ab38f6eefb1434c82c60210d3ed86db3532cab",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 81,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102480",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Festival rekaan menyiapkan 40 produk perajin. Tempat hanya mengizinkan 30 pengunjung per sesi, ada dua sesi. Angkutan produk berkapasitas 25 produk per perjalanan dan boleh dua perjalanan. Pelaku meminta penjelasan asal karya dan jalur warga tetap terbuka. Panitia semula hanya menilai jumlah produk terjual.\n\nMengapa penjualan saja belum menilai seluruh keberhasilan?",
+      "explanation": "Tujuan sosial-budaya serta akses tidak diwakili satu angka ekonomi saja.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "bbf8a0ffcb104dc2a8b58b136ea909c60e61db8535f6a678c8d6449a0ae3aef4",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408506",
+          "question_id": "102480",
+          "option_text": "produk terjual tidak pernah memberi informasi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408507",
+          "question_id": "102480",
+          "option_text": "jumlah pengunjung selalu sama dengan barang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408508",
+          "question_id": "102480",
+          "option_text": "semua perajin mempunyai biaya sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408509",
+          "question_id": "102480",
+          "option_text": "akses dan asal karya juga syarat",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102480",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102480,
+      "content_version": 1,
+      "fingerprint": "bbf8a0ffcb104dc2a8b58b136ea909c60e61db8535f6a678c8d6449a0ae3aef4",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 82,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102481",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Festival rekaan menyiapkan 40 produk perajin. Tempat hanya mengizinkan 30 pengunjung per sesi, ada dua sesi. Angkutan produk berkapasitas 25 produk per perjalanan dan boleh dua perjalanan. Pelaku meminta penjelasan asal karya dan jalur warga tetap terbuka. Panitia semula hanya menilai jumlah produk terjual.\n\nJika 50 pengunjung datang dan pembagian sesi sesuai batas, jumlah sesi yang tersedia ....",
+      "explanation": "Dua sesi kapasitas 60, tetapi penjadwalan tetap diperlukan agar tidak lebih 30 bersamaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "906cf8fee90f5b504271c8d4c39e1259f0090bf2553a6cd05646704fe6330ef7",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408510",
+          "question_id": "102481",
+          "option_text": "kurang karena satu sesi 30",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408511",
+          "question_id": "102481",
+          "option_text": "membuat semua jalur boleh ditutup",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408512",
+          "question_id": "102481",
+          "option_text": "cukup bila terjadwal",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408513",
+          "question_id": "102481",
+          "option_text": "pasti memuat semua pada satu waktu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102481",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102481,
+      "content_version": 1,
+      "fingerprint": "906cf8fee90f5b504271c8d4c39e1259f0090bf2553a6cd05646704fe6330ef7",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 83,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102482",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Festival rekaan menyiapkan 40 produk perajin. Tempat hanya mengizinkan 30 pengunjung per sesi, ada dua sesi. Angkutan produk berkapasitas 25 produk per perjalanan dan boleh dua perjalanan. Pelaku meminta penjelasan asal karya dan jalur warga tetap terbuka. Panitia semula hanya menilai jumlah produk terjual.\n\nIzin merekam hanya diberikan untuk dokumentasi kelas. Video iklan festival perlu ....",
+      "explanation": "Kesepakatan konteks mengikat tujuan bahan. Memiliki berkas belum memberi izin promosi tanpa batas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "b98f1acb6d3250b7679a91aa58ab3c235beb0908722286e8140ed27c6f459a3e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408514",
+          "question_id": "102482",
+          "option_text": "persetujuan penggunaan yang sesuai",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408515",
+          "question_id": "102482",
+          "option_text": "mengubah tanggal agar bebas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408516",
+          "question_id": "102482",
+          "option_text": "langsung memakai semua rekaman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408517",
+          "question_id": "102482",
+          "option_text": "cukup menghapus semua nama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102482",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102482,
+      "content_version": 1,
+      "fingerprint": "b98f1acb6d3250b7679a91aa58ab3c235beb0908722286e8140ed27c6f459a3e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 84,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102483",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Festival rekaan menyiapkan 40 produk perajin. Tempat hanya mengizinkan 30 pengunjung per sesi, ada dua sesi. Angkutan produk berkapasitas 25 produk per perjalanan dan boleh dua perjalanan. Pelaku meminta penjelasan asal karya dan jalur warga tetap terbuka. Panitia semula hanya menilai jumlah produk terjual.\n\nEvaluasi yang seimbang mencakup ....",
+      "explanation": "Beberapa pihak dapat merasakan manfaat dan beban berbeda, sehingga perlu cakupan evaluasi yang relevan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "3b07ea6299443d6832313a0e426ee54e7f9ffb4892319ea0845be647b994efe8",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408518",
+          "question_id": "102483",
+          "option_text": "satu penjual tanpa konteks",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408519",
+          "question_id": "102483",
+          "option_text": "perajin, pengunjung dan warga terdampak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408520",
+          "question_id": "102483",
+          "option_text": "hanya penonton paling ramai",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408521",
+          "question_id": "102483",
+          "option_text": "jumlah unggahan saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102483",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102483,
+      "content_version": 1,
+      "fingerprint": "3b07ea6299443d6832313a0e426ee54e7f9ffb4892319ea0845be647b994efe8",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 85,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102484",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kampung rekaan berbagi 20 unit air pada selang tertentu. Kebutuhan dasar hulu 8 dan hilir 6. Usaha hulu meminta tambahan 5; usaha hilir tambahan 4. Kesepakatan mendahulukan dasar kedua kampung, lalu membahas sisa; tidak ada jaminan semua tambahan dipenuhi.\n\nSisa setelah kebutuhan dasar ialah ....\n[GAMBAR:1]",
+      "explanation": "20−8−6=6. Total tambahan 9 melebihi sisa, sehingga perlu pilihan yang dijelaskan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "00eae3d77979ee936d80ed7e56436aa7e4ac017c57e3609b6cc12c26eb7ea190",
+      "image_json": "{\"storage_key\":\"cc172a8779aa53b37f5423f927cc20fc494ce3f5983f80a47565a09e7a32fb90.png\",\"mime_type\":\"image\\/png\",\"byte_size\":40373,\"width\":1120,\"height\":680,\"sha256\":\"3539cd934caf0af10d8bed6b49bfb2cca327b48a6a07ff37c3c2e8018a614ad5\",\"original_name\":\"kebutuhan-air.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408522",
+          "question_id": "102484",
+          "option_text": "11 unit",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408523",
+          "question_id": "102484",
+          "option_text": "6 unit",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408524",
+          "question_id": "102484",
+          "option_text": "14 unit",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408525",
+          "question_id": "102484",
+          "option_text": "9 unit",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102484",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102484,
+      "content_version": 1,
+      "fingerprint": "00eae3d77979ee936d80ed7e56436aa7e4ac017c57e3609b6cc12c26eb7ea190",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 86,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102485",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kampung rekaan berbagi 20 unit air pada selang tertentu. Kebutuhan dasar hulu 8 dan hilir 6. Usaha hulu meminta tambahan 5; usaha hilir tambahan 4. Kesepakatan mendahulukan dasar kedua kampung, lalu membahas sisa; tidak ada jaminan semua tambahan dipenuhi.\n\nApakah seluruh tambahan 5+4 dapat dipenuhi?",
+      "explanation": "Masing-masing tambahan tidak boleh dinilai terpisah terhadap sisa yang sama. Jumlah 9 lebih 6 sebanyak 3.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "da08899a7301be14997d743f27ddcd2f4c0fb3f837503f3465c7671a2bccbe61",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408526",
+          "question_id": "102485",
+          "option_text": "tidak, kurang 3 unit",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408527",
+          "question_id": "102485",
+          "option_text": "ya, karena masing-masing kurang 6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408528",
+          "question_id": "102485",
+          "option_text": "tidak, kurang 9 unit",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408529",
+          "question_id": "102485",
+          "option_text": "ya, jika kebutuhan dasar tak dicatat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102485",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102485,
+      "content_version": 1,
+      "fingerprint": "da08899a7301be14997d743f27ddcd2f4c0fb3f837503f3465c7671a2bccbe61",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 87,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102486",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kampung rekaan berbagi 20 unit air pada selang tertentu. Kebutuhan dasar hulu 8 dan hilir 6. Usaha hulu meminta tambahan 5; usaha hilir tambahan 4. Kesepakatan mendahulukan dasar kedua kampung, lalu membahas sisa; tidak ada jaminan semua tambahan dipenuhi.\n\nMengapa wawancara hulu saja belum cukup?",
+      "explanation": "Keterwakilan pihak pengguna diperlukan untuk memahami dampak serta kriteria pembagian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "46a86c0729aa08983b95accb10be82b733b3de93d1085b3175e588c7c53e5c41",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408530",
+          "question_id": "102486",
+          "option_text": "semua warga hulu sepakat selalu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408531",
+          "question_id": "102486",
+          "option_text": "jumlah 20 mewakili semua pendapat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408532",
+          "question_id": "102486",
+          "option_text": "hilir juga terdampak",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408533",
+          "question_id": "102486",
+          "option_text": "hilir pasti tidak mempunyai kegiatan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102486",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102486,
+      "content_version": 1,
+      "fingerprint": "46a86c0729aa08983b95accb10be82b733b3de93d1085b3175e588c7c53e5c41",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 88,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102487",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kampung rekaan berbagi 20 unit air pada selang tertentu. Kebutuhan dasar hulu 8 dan hilir 6. Usaha hulu meminta tambahan 5; usaha hilir tambahan 4. Kesepakatan mendahulukan dasar kedua kampung, lalu membahas sisa; tidak ada jaminan semua tambahan dipenuhi.\n\nData tambahan untuk rencana beberapa selang ialah ....",
+      "explanation": "Neraca satu selang belum menjamin keberlanjutan pada perubahan musim atau pemakaian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "e57a6b857bdbba5e6b109a5f421e72ed6bfbb94e57175305b6811ade17d37044",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408534",
+          "question_id": "102487",
+          "option_text": "jumlah poster hemat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408535",
+          "question_id": "102487",
+          "option_text": "pasokan dan kebutuhan menurut waktu",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408536",
+          "question_id": "102487",
+          "option_text": "nama kampung berdasarkan alfabet",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408537",
+          "question_id": "102487",
+          "option_text": "warna pipa saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102487",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102487,
+      "content_version": 1,
+      "fingerprint": "e57a6b857bdbba5e6b109a5f421e72ed6bfbb94e57175305b6811ade17d37044",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 89,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102488",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kampung rekaan berbagi 20 unit air pada selang tertentu. Kebutuhan dasar hulu 8 dan hilir 6. Usaha hulu meminta tambahan 5; usaha hilir tambahan 4. Kesepakatan mendahulukan dasar kedua kampung, lalu membahas sisa; tidak ada jaminan semua tambahan dipenuhi.\n\nKeputusan yang paling mudah ditinjau ialah ....",
+      "explanation": "Jejak alasan serta pelaksanaan membantu menilai apakah keputusan mengikuti kesepakatan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "20fdeb4370af4bc3d27097e47314639adca460465d306b369739857efe60b236",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408538",
+          "question_id": "102488",
+          "option_text": "penuhi pihak paling dekat petugas saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408539",
+          "question_id": "102488",
+          "option_text": "ubah kebutuhan setelah pembagian tanpa catatan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408540",
+          "question_id": "102488",
+          "option_text": "anggap yang diam pasti cukup",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408541",
+          "question_id": "102488",
+          "option_text": "dasar, kriteria serta hasil pembagian",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102488",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102488,
+      "content_version": 1,
+      "fingerprint": "20fdeb4370af4bc3d27097e47314639adca460465d306b369739857efe60b236",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 90,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102489",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim mempunyai waktu 6 unit untuk meneliti klaim rekaan: A pasar lama dibuka 1990 sudah didukung arsip bertanggal serta foto yang cocok; memeriksa ulangnya 4 unit. B jalur layanan mencapai semua 5 dusun baru didukung 3 dusun; memeriksa dua sisa 6 unit. Tujuan menutup celah bukti terbesar yang diketahui, bukan memperbanyak dukungan yang sama.\n\nPrioritas sesuai tujuan ialah ....",
+      "explanation": "B memiliki bagian klaim yang belum diperiksa dan waktunya cukup. A sudah mendapat dukungan pada cakupan yang disebut.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "9f497838bef6284e7c42c3f8656538be55563f8e52ba146b439a517051baa23a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408542",
+          "question_id": "102489",
+          "option_text": "isi dusun sisa dari dugaan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408543",
+          "question_id": "102489",
+          "option_text": "salin arsip A lebih banyak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408544",
+          "question_id": "102489",
+          "option_text": "periksa dua dusun sisa untuk B",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408545",
+          "question_id": "102489",
+          "option_text": "ulang A saja lalu sebut semua lengkap",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102489",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102489,
+      "content_version": 1,
+      "fingerprint": "9f497838bef6284e7c42c3f8656538be55563f8e52ba146b439a517051baa23a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 91,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102490",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim mempunyai waktu 6 unit untuk meneliti klaim rekaan: A pasar lama dibuka 1990 sudah didukung arsip bertanggal serta foto yang cocok; memeriksa ulangnya 4 unit. B jalur layanan mencapai semua 5 dusun baru didukung 3 dusun; memeriksa dua sisa 6 unit. Tujuan menutup celah bukti terbesar yang diketahui, bukan memperbanyak dukungan yang sama.\n\nJika satu dusun tidak terlayani, dampak langsungnya ialah ....",
+      "explanation": "Temuan menyangkal klaim menyeluruh B tanpa otomatis menghapus bukti A atau tiga hasil yang lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "a00c61c648abf51c6d4f00d87bc5cb45186e514468255b21d522589f8ffd5ba9",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408546",
+          "question_id": "102490",
+          "option_text": "tiga dusun awal pasti tak terlayani",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408547",
+          "question_id": "102490",
+          "option_text": "seluruh arsip pasti palsu",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408548",
+          "question_id": "102490",
+          "option_text": "tahun pembukaan pasar otomatis salah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408549",
+          "question_id": "102490",
+          "option_text": "klaim semua dusun terlayani perlu dikoreksi",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102490",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102490,
+      "content_version": 1,
+      "fingerprint": "a00c61c648abf51c6d4f00d87bc5cb45186e514468255b21d522589f8ffd5ba9",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 92,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102491",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim mempunyai waktu 6 unit untuk meneliti klaim rekaan: A pasar lama dibuka 1990 sudah didukung arsip bertanggal serta foto yang cocok; memeriksa ulangnya 4 unit. B jalur layanan mencapai semua 5 dusun baru didukung 3 dusun; memeriksa dua sisa 6 unit. Tujuan menutup celah bukti terbesar yang diketahui, bukan memperbanyak dukungan yang sama.\n\nMengapa peta harus dipadukan dengan pemeriksaan pengguna?",
+      "explanation": "Cakupan ruang serta pengalaman akses menjawab sisi berbeda dari klaim layanan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "b2a33340551fc5c83240e0ad5f74688c9e6d45c0c20a6664e8a7e4447598a9fc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408550",
+          "question_id": "102491",
+          "option_text": "peta tidak pernah menyimpan informasi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408551",
+          "question_id": "102491",
+          "option_text": "simbol lokasi belum menjamin layanan dapat dipakai",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408552",
+          "question_id": "102491",
+          "option_text": "tahun arsip menentukan kecepatan jalan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408553",
+          "question_id": "102491",
+          "option_text": "pengguna selalu salah mengingat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102491",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102491,
+      "content_version": 1,
+      "fingerprint": "b2a33340551fc5c83240e0ad5f74688c9e6d45c0c20a6664e8a7e4447598a9fc",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 93,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102492",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim mempunyai waktu 6 unit untuk meneliti klaim rekaan: A pasar lama dibuka 1990 sudah didukung arsip bertanggal serta foto yang cocok; memeriksa ulangnya 4 unit. B jalur layanan mencapai semua 5 dusun baru didukung 3 dusun; memeriksa dua sisa 6 unit. Tujuan menutup celah bukti terbesar yang diketahui, bukan memperbanyak dukungan yang sama.\n\nApabila waktu tinggal 3 unit dan belum selesai, laporan sebaiknya ....",
+      "explanation": "Batas sumber daya tidak membenarkan mengisi data. Hasil parsial masih dapat berguna bila jelas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "29210d623ae02f177c3c22a72a20ea97bd58673dd12fb156d4e7fa820e87dca1",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408554",
+          "question_id": "102492",
+          "option_text": "mengarang jawaban untuk dua dusun",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408555",
+          "question_id": "102492",
+          "option_text": "hapus tiga hasil yang sudah sah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408556",
+          "question_id": "102492",
+          "option_text": "nyatakan cakupan terperiksa dan celah tersisa",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408557",
+          "question_id": "102492",
+          "option_text": "tetap sebut lima dusun lolos",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102492",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102492,
+      "content_version": 1,
+      "fingerprint": "29210d623ae02f177c3c22a72a20ea97bd58673dd12fb156d4e7fa820e87dca1",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 94,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102493",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim mempunyai waktu 6 unit untuk meneliti klaim rekaan: A pasar lama dibuka 1990 sudah didukung arsip bertanggal serta foto yang cocok; memeriksa ulangnya 4 unit. B jalur layanan mencapai semua 5 dusun baru didukung 3 dusun; memeriksa dua sisa 6 unit. Tujuan menutup celah bukti terbesar yang diketahui, bukan memperbanyak dukungan yang sama.\n\nBahan yang memungkinkan pemeriksaan ulang ialah ....",
+      "explanation": "Keterlacakan menghubungkan keputusan prioritas dengan bukti serta keterbatasannya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "8f1e9c17b28a3f410e5ab02bbcb22784368378a8169d6787e52be17325c6360d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408558",
+          "question_id": "102493",
+          "option_text": "kesimpulan tanpa asal",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408559",
+          "question_id": "102493",
+          "option_text": "nama tim paling terkenal",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408560",
+          "question_id": "102493",
+          "option_text": "klaim, sumber dan jejak pemeriksaannya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408561",
+          "question_id": "102493",
+          "option_text": "warna peta saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102493",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102493,
+      "content_version": 1,
+      "fingerprint": "8f1e9c17b28a3f410e5ab02bbcb22784368378a8169d6787e52be17325c6360d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 95,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102494",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rancangan antrean balai rekaan diuji dua pekan. Waktu rata-rata turun 12 ke 8 menit, tetapi jam layanan juga bertambah. Kelompok pengguna tertentu melaporkan papan petunjuk sulit dibaca. Tujuan proyek: waktu layak dan informasi dapat digunakan semua kelompok sasaran. Data belum mencakup bulan berikutnya.\n\nTemuan yang langsung didukung ialah ....",
+      "explanation": "12−8=4, tetapi perubahan jam membuka penjelasan lain. Rata-rata tidak mewakili semua nilai atau akses informasi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "df9ab39cc4e6e36a0a986e77f841480a0232bc0f7155b11e4deb3f8936a9b0e0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408562",
+          "question_id": "102494",
+          "option_text": "papan pasti satu-satunya penyebab",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408563",
+          "question_id": "102494",
+          "option_text": "tidak ada hambatan karena rata-rata turun",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408564",
+          "question_id": "102494",
+          "option_text": "rata-rata turun 4 menit, sebab tunggal belum terpisah",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408565",
+          "question_id": "102494",
+          "option_text": "semua pengguna menunggu tepat 8 menit",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102494",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102494,
+      "content_version": 1,
+      "fingerprint": "df9ab39cc4e6e36a0a986e77f841480a0232bc0f7155b11e4deb3f8936a9b0e0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 96,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102495",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rancangan antrean balai rekaan diuji dua pekan. Waktu rata-rata turun 12 ke 8 menit, tetapi jam layanan juga bertambah. Kelompok pengguna tertentu melaporkan papan petunjuk sulit dibaca. Tujuan proyek: waktu layak dan informasi dapat digunakan semua kelompok sasaran. Data belum mencakup bulan berikutnya.\n\nTanggapan terhadap papan sulit dibaca ialah ....",
+      "explanation": "Manfaat waktu dan hambatan informasi dapat sama-sama benar. Revisi menarget masalah tanpa membuang hasil lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "f055b921764a318e40a0b6d85628c58476781277216732be3bcde2849c342757",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408566",
+          "question_id": "102495",
+          "option_text": "hapus keluhan karena mayoritas lebih cepat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408567",
+          "question_id": "102495",
+          "option_text": "sebut kelompok itu pasti tidak membaca",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408568",
+          "question_id": "102495",
+          "option_text": "perbaiki akses informasi lalu uji bersama pengguna",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408569",
+          "question_id": "102495",
+          "option_text": "batalkan semua hasil waktu yang sah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102495",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102495,
+      "content_version": 1,
+      "fingerprint": "f055b921764a318e40a0b6d85628c58476781277216732be3bcde2849c342757",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 97,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102496",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rancangan antrean balai rekaan diuji dua pekan. Waktu rata-rata turun 12 ke 8 menit, tetapi jam layanan juga bertambah. Kelompok pengguna tertentu melaporkan papan petunjuk sulit dibaca. Tujuan proyek: waktu layak dan informasi dapat digunakan semua kelompok sasaran. Data belum mencakup bulan berikutnya.\n\nUji untuk memisahkan pengaruh papan lebih tepat bila ....",
+      "explanation": "Pembanding terarah membantu menilai satu intervensi, bukan sekadar urutan sesudah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "4bbd80b1ff258af445e74d9e2c3e593adc60117c51c11f6b095be81c0ac62791",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408570",
+          "question_id": "102496",
+          "option_text": "papan, jumlah petugas dan waktu semua diubah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408571",
+          "question_id": "102496",
+          "option_text": "jam dan faktor lain sama",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408572",
+          "question_id": "102496",
+          "option_text": "menambah salinan tabel lama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408573",
+          "question_id": "102496",
+          "option_text": "memilih hanya hari paling sepi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102496",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102496,
+      "content_version": 1,
+      "fingerprint": "4bbd80b1ff258af445e74d9e2c3e593adc60117c51c11f6b095be81c0ac62791",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 98,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102497",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rancangan antrean balai rekaan diuji dua pekan. Waktu rata-rata turun 12 ke 8 menit, tetapi jam layanan juga bertambah. Kelompok pengguna tertentu melaporkan papan petunjuk sulit dibaca. Tujuan proyek: waktu layak dan informasi dapat digunakan semua kelompok sasaran. Data belum mencakup bulan berikutnya.\n\nApakah hasil dua pekan menjamin semua bulan berikut sama?",
+      "explanation": "Hasil terbatas berguna tetapi tidak menjamin universal. Pemantauan perlu sesuai cakupan penerapan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "b4d1370f77c6c186ad6bb9034044c8058f2250669acd8cdf3be2242778267898",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408574",
+          "question_id": "102497",
+          "option_text": "ya; semua rata-rata pasti tetap",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408575",
+          "question_id": "102497",
+          "option_text": "ya; angka 8 menjadi aturan semua warga",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408576",
+          "question_id": "102497",
+          "option_text": "tidak; kondisi serta pengguna bisa berubah",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408577",
+          "question_id": "102497",
+          "option_text": "tidak; dua pekan tidak memberi informasi apa pun",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102497",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102497,
+      "content_version": 1,
+      "fingerprint": "b4d1370f77c6c186ad6bb9034044c8058f2250669acd8cdf3be2242778267898",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 99,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102498",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rancangan antrean balai rekaan diuji dua pekan. Waktu rata-rata turun 12 ke 8 menit, tetapi jam layanan juga bertambah. Kelompok pengguna tertentu melaporkan papan petunjuk sulit dibaca. Tujuan proyek: waktu layak dan informasi dapat digunakan semua kelompok sasaran. Data belum mencakup bulan berikutnya.\n\nRekomendasi akhir yang kuat ialah ....",
+      "explanation": "Keputusan beralasan menggabungkan beberapa bukti serta membuka ruang perbaikan ketika keadaan baru muncul.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "8b8a6660488eb1b8edf6d23f0cd8297c38c1372abcfe462a059af7d162e2ad5d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "408578",
+          "question_id": "102498",
+          "option_text": "sembunyikan perubahan jam layanan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408579",
+          "question_id": "102498",
+          "option_text": "nyatakan semua masalah sudah selesai selamanya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408580",
+          "question_id": "102498",
+          "option_text": "ganti seluruh angka dengan harapan tim",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408581",
+          "question_id": "102498",
+          "option_text": "pertahankan manfaat, perbaiki hambatan dan pantau batasnya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102498",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102498,
+      "content_version": 1,
+      "fingerprint": "8b8a6660488eb1b8edf6d23f0cd8297c38c1372abcfe462a059af7d162e2ad5d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-investigasi-sosial-dan-pemecahan-masalah",
+      "number": 100,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nSeorang siswa menulis bahwa perbaikan jembatan pasar pasti satu-satunya penyebab kenaikan. Kritik terkuat ialah ….",
+    "answer": "data sebelum-sesudah belum memisahkan pengaruh cuaca, harga, dan perubahan lain",
+    "wrong": [
+      "sarana tidak pernah dapat memengaruhi perdagangan",
+      "urutan waktu tidak perlu diperiksa sama sekali",
+      "semua kenaikan harus dianggap salah hitung"
+    ],
+    "explanation": "Urutan sarana lalu kenaikan mendukung dugaan, tetapi tidak mengisolasi sebab; alternatif yang disebut belum diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "sebab-0",
+      "variant": 1,
+      "case_family": "sebab",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJudul laporan yang paling sebanding dengan bukti tentang perbaikan jembatan pasar ialah ….",
+    "answer": "Perubahan Pengiriman dalam Dua Catatan Bulanan dan Batas Penafsirannya",
+    "wrong": [
+      "Bukti Seluruh Pedagang Selalu Kaya",
+      "Seluruh Ekonomi Negara Meningkat karena Satu Sarana",
+      "Sensus Semua Penduduk Selama Satu Abad"
+    ],
+    "explanation": "Judul pertama sesuai unit, waktu, dan batas bukti; lainnya melampaui kelompok serta inferensi data.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "laporan-0",
+      "variant": 1,
+      "case_family": "laporan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nArsip tetangga untuk tahun 1920 belum ditemukan. Kesimpulan yang tepat ialah ….",
+    "answer": "data tetangga belum tersedia, bukan bukti tidak ada perdagangan di sana",
+    "wrong": [
+      "tetangga pasti tidak berpenduduk",
+      "semua kegiatan tetangga bernilai nol",
+      "wilayah tetangga pasti menyalin daftar A"
+    ],
+    "explanation": "Tidak ditemukannya catatan berbeda dari tidak adanya kegiatan; status data hilang harus dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "hilang-0",
+      "variant": 1,
+      "case_family": "hilang",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perbaikan jembatan pasar: daftar A mencatat 10 pengiriman pada satu bulan tahun 1920, daftar B 14 pada bulan yang sama tahun 1921. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pengiriman setelah perbaikan jembatan pasar naik. Apa yang masih diperlukan sebelum menilai kesejahteraan keluarga?",
+    "answer": "penerimaan, biaya, distribusi manfaat, dan kondisi rumah tangga",
+    "wrong": [
+      "hanya tinggi batang grafik",
+      "hanya jumlah pengiriman kantor",
+      "hanya nama pejabat"
+    ],
+    "explanation": "Aktivitas ekonomi agregat tidak langsung mengukur pendapatan bersih atau distribusi kesejahteraan; data keluarga dan biaya diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kesejahteraan-0",
+      "variant": 1,
+      "case_family": "kesejahteraan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nSeorang siswa menulis bahwa pembukaan pelabuhan sungai pasti satu-satunya penyebab kenaikan. Kritik terkuat ialah ….",
+    "answer": "data sebelum-sesudah belum memisahkan pengaruh cuaca, harga, dan perubahan lain",
+    "wrong": [
+      "sarana tidak pernah dapat memengaruhi perdagangan",
+      "urutan waktu tidak perlu diperiksa sama sekali",
+      "semua kenaikan harus dianggap salah hitung"
+    ],
+    "explanation": "Urutan sarana lalu kenaikan mendukung dugaan, tetapi tidak mengisolasi sebab; alternatif yang disebut belum diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "sebab-1",
+      "variant": 2,
+      "case_family": "sebab",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJudul laporan yang paling sebanding dengan bukti tentang pembukaan pelabuhan sungai ialah ….",
+    "answer": "Perubahan Pengiriman dalam Dua Catatan Bulanan dan Batas Penafsirannya",
+    "wrong": [
+      "Bukti Seluruh Pedagang Selalu Kaya",
+      "Seluruh Ekonomi Negara Meningkat karena Satu Sarana",
+      "Sensus Semua Penduduk Selama Satu Abad"
+    ],
+    "explanation": "Judul pertama sesuai unit, waktu, dan batas bukti; lainnya melampaui kelompok serta inferensi data.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "laporan-1",
+      "variant": 2,
+      "case_family": "laporan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nArsip tetangga untuk tahun 1921 belum ditemukan. Kesimpulan yang tepat ialah ….",
+    "answer": "data tetangga belum tersedia, bukan bukti tidak ada perdagangan di sana",
+    "wrong": [
+      "tetangga pasti tidak berpenduduk",
+      "semua kegiatan tetangga bernilai nol",
+      "wilayah tetangga pasti menyalin daftar A"
+    ],
+    "explanation": "Tidak ditemukannya catatan berbeda dari tidak adanya kegiatan; status data hilang harus dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "hilang-1",
+      "variant": 2,
+      "case_family": "hilang",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembukaan pelabuhan sungai: daftar A mencatat 12 pengiriman pada satu bulan tahun 1921, daftar B 16 pada bulan yang sama tahun 1922. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pengiriman setelah pembukaan pelabuhan sungai naik. Apa yang masih diperlukan sebelum menilai kesejahteraan keluarga?",
+    "answer": "penerimaan, biaya, distribusi manfaat, dan kondisi rumah tangga",
+    "wrong": [
+      "hanya tinggi batang grafik",
+      "hanya jumlah pengiriman kantor",
+      "hanya nama pejabat"
+    ],
+    "explanation": "Aktivitas ekonomi agregat tidak langsung mengukur pendapatan bersih atau distribusi kesejahteraan; data keluarga dan biaya diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kesejahteraan-1",
+      "variant": 2,
+      "case_family": "kesejahteraan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nSeorang siswa menulis bahwa penambahan hari pasar pasti satu-satunya penyebab kenaikan. Kritik terkuat ialah ….",
+    "answer": "data sebelum-sesudah belum memisahkan pengaruh cuaca, harga, dan perubahan lain",
+    "wrong": [
+      "sarana tidak pernah dapat memengaruhi perdagangan",
+      "urutan waktu tidak perlu diperiksa sama sekali",
+      "semua kenaikan harus dianggap salah hitung"
+    ],
+    "explanation": "Urutan sarana lalu kenaikan mendukung dugaan, tetapi tidak mengisolasi sebab; alternatif yang disebut belum diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "sebab-2",
+      "variant": 3,
+      "case_family": "sebab",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJudul laporan yang paling sebanding dengan bukti tentang penambahan hari pasar ialah ….",
+    "answer": "Perubahan Pengiriman dalam Dua Catatan Bulanan dan Batas Penafsirannya",
+    "wrong": [
+      "Bukti Seluruh Pedagang Selalu Kaya",
+      "Seluruh Ekonomi Negara Meningkat karena Satu Sarana",
+      "Sensus Semua Penduduk Selama Satu Abad"
+    ],
+    "explanation": "Judul pertama sesuai unit, waktu, dan batas bukti; lainnya melampaui kelompok serta inferensi data.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "laporan-2",
+      "variant": 3,
+      "case_family": "laporan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nArsip tetangga untuk tahun 1922 belum ditemukan. Kesimpulan yang tepat ialah ….",
+    "answer": "data tetangga belum tersedia, bukan bukti tidak ada perdagangan di sana",
+    "wrong": [
+      "tetangga pasti tidak berpenduduk",
+      "semua kegiatan tetangga bernilai nol",
+      "wilayah tetangga pasti menyalin daftar A"
+    ],
+    "explanation": "Tidak ditemukannya catatan berbeda dari tidak adanya kegiatan; status data hilang harus dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "hilang-2",
+      "variant": 3,
+      "case_family": "hilang",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang penambahan hari pasar: daftar A mencatat 14 pengiriman pada satu bulan tahun 1922, daftar B 18 pada bulan yang sama tahun 1923. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pengiriman setelah penambahan hari pasar naik. Apa yang masih diperlukan sebelum menilai kesejahteraan keluarga?",
+    "answer": "penerimaan, biaya, distribusi manfaat, dan kondisi rumah tangga",
+    "wrong": [
+      "hanya tinggi batang grafik",
+      "hanya jumlah pengiriman kantor",
+      "hanya nama pejabat"
+    ],
+    "explanation": "Aktivitas ekonomi agregat tidak langsung mengukur pendapatan bersih atau distribusi kesejahteraan; data keluarga dan biaya diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kesejahteraan-2",
+      "variant": 3,
+      "case_family": "kesejahteraan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nSeorang siswa menulis bahwa pembangunan gudang koperasi pasti satu-satunya penyebab kenaikan. Kritik terkuat ialah ….",
+    "answer": "data sebelum-sesudah belum memisahkan pengaruh cuaca, harga, dan perubahan lain",
+    "wrong": [
+      "sarana tidak pernah dapat memengaruhi perdagangan",
+      "urutan waktu tidak perlu diperiksa sama sekali",
+      "semua kenaikan harus dianggap salah hitung"
+    ],
+    "explanation": "Urutan sarana lalu kenaikan mendukung dugaan, tetapi tidak mengisolasi sebab; alternatif yang disebut belum diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "sebab-3",
+      "variant": 4,
+      "case_family": "sebab",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJudul laporan yang paling sebanding dengan bukti tentang pembangunan gudang koperasi ialah ….",
+    "answer": "Perubahan Pengiriman dalam Dua Catatan Bulanan dan Batas Penafsirannya",
+    "wrong": [
+      "Bukti Seluruh Pedagang Selalu Kaya",
+      "Seluruh Ekonomi Negara Meningkat karena Satu Sarana",
+      "Sensus Semua Penduduk Selama Satu Abad"
+    ],
+    "explanation": "Judul pertama sesuai unit, waktu, dan batas bukti; lainnya melampaui kelompok serta inferensi data.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "laporan-3",
+      "variant": 4,
+      "case_family": "laporan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nArsip tetangga untuk tahun 1923 belum ditemukan. Kesimpulan yang tepat ialah ….",
+    "answer": "data tetangga belum tersedia, bukan bukti tidak ada perdagangan di sana",
+    "wrong": [
+      "tetangga pasti tidak berpenduduk",
+      "semua kegiatan tetangga bernilai nol",
+      "wilayah tetangga pasti menyalin daftar A"
+    ],
+    "explanation": "Tidak ditemukannya catatan berbeda dari tidak adanya kegiatan; status data hilang harus dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "hilang-3",
+      "variant": 4,
+      "case_family": "hilang",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang pembangunan gudang koperasi: daftar A mencatat 16 pengiriman pada satu bulan tahun 1923, daftar B 20 pada bulan yang sama tahun 1924. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pengiriman setelah pembangunan gudang koperasi naik. Apa yang masih diperlukan sebelum menilai kesejahteraan keluarga?",
+    "answer": "penerimaan, biaya, distribusi manfaat, dan kondisi rumah tangga",
+    "wrong": [
+      "hanya tinggi batang grafik",
+      "hanya jumlah pengiriman kantor",
+      "hanya nama pejabat"
+    ],
+    "explanation": "Aktivitas ekonomi agregat tidak langsung mengukur pendapatan bersih atau distribusi kesejahteraan; data keluarga dan biaya diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kesejahteraan-3",
+      "variant": 4,
+      "case_family": "kesejahteraan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nSeorang siswa menulis bahwa perubahan jalur angkutan pasti satu-satunya penyebab kenaikan. Kritik terkuat ialah ….",
+    "answer": "data sebelum-sesudah belum memisahkan pengaruh cuaca, harga, dan perubahan lain",
+    "wrong": [
+      "sarana tidak pernah dapat memengaruhi perdagangan",
+      "urutan waktu tidak perlu diperiksa sama sekali",
+      "semua kenaikan harus dianggap salah hitung"
+    ],
+    "explanation": "Urutan sarana lalu kenaikan mendukung dugaan, tetapi tidak mengisolasi sebab; alternatif yang disebut belum diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "sebab-4",
+      "variant": 5,
+      "case_family": "sebab",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJudul laporan yang paling sebanding dengan bukti tentang perubahan jalur angkutan ialah ….",
+    "answer": "Perubahan Pengiriman dalam Dua Catatan Bulanan dan Batas Penafsirannya",
+    "wrong": [
+      "Bukti Seluruh Pedagang Selalu Kaya",
+      "Seluruh Ekonomi Negara Meningkat karena Satu Sarana",
+      "Sensus Semua Penduduk Selama Satu Abad"
+    ],
+    "explanation": "Judul pertama sesuai unit, waktu, dan batas bukti; lainnya melampaui kelompok serta inferensi data.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "laporan-4",
+      "variant": 5,
+      "case_family": "laporan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nArsip tetangga untuk tahun 1924 belum ditemukan. Kesimpulan yang tepat ialah ….",
+    "answer": "data tetangga belum tersedia, bukan bukti tidak ada perdagangan di sana",
+    "wrong": [
+      "tetangga pasti tidak berpenduduk",
+      "semua kegiatan tetangga bernilai nol",
+      "wilayah tetangga pasti menyalin daftar A"
+    ],
+    "explanation": "Tidak ditemukannya catatan berbeda dari tidak adanya kegiatan; status data hilang harus dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "hilang-4",
+      "variant": 5,
+      "case_family": "hilang",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas latihan sejarah-ekonomi rekaan tentang perubahan jalur angkutan: daftar A mencatat 18 pengiriman pada satu bulan tahun 1924, daftar B 22 pada bulan yang sama tahun 1925. Unitnya pengiriman, bukan pedagang unik. Perubahan sarana terjadi di antara kedua catatan. Wilayah tetangga tidak tercatat; cuaca dan harga juga belum dibandingkan. Kedua daftar berasal dari kantor yang sama dan cakupan wilayah dinyatakan tetap.\n\nJumlah pengiriman setelah perubahan jalur angkutan naik. Apa yang masih diperlukan sebelum menilai kesejahteraan keluarga?",
+    "answer": "penerimaan, biaya, distribusi manfaat, dan kondisi rumah tangga",
+    "wrong": [
+      "hanya tinggi batang grafik",
+      "hanya jumlah pengiriman kantor",
+      "hanya nama pejabat"
+    ],
+    "explanation": "Aktivitas ekonomi agregat tidak langsung mengukur pendapatan bersih atau distribusi kesejahteraan; data keluarga dan biaya diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kesejahteraan-4",
+      "variant": 5,
+      "case_family": "kesejahteraan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  }
+]

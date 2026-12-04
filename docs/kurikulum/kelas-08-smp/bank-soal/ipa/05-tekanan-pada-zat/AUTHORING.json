@@ -1,0 +1,2715 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 60 N bekerja merata pada bidang 3 m². Berapa tekanannya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Tekanan rata-rata adalah gaya tegak lurus dibagi luas bidang kontak.",
+    "certificate": {
+      "kind": "pressure",
+      "force": 60,
+      "area": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-padat",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 50 Pa bekerja pada bidang 3 m². Berapa gaya normal total?",
+    "answer": "150",
+    "wrong": [
+      "151",
+      "149",
+      "152"
+    ],
+    "explanation": "Gaya tekanan = tekanan dikali luas bidang yang dikenai.",
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 50,
+      "area": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-dari-tekanan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 30 N menghasilkan tekanan 10 Pa. Berapa luas bidang kontak dalam m²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Susun ulang P=F/A menjadi A=F/P.",
+    "certificate": {
+      "kind": "contact_area",
+      "force": 30,
+      "pressure": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-kontak",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua alas menahan gaya sama 30 N. Alas P luas dua kali Q. Tekanan rata-rata P dibanding Q ialah …",
+    "answer": "setengahnya.",
+    "wrong": [
+      "dua kali lipat.",
+      "sama besar.",
+      "empat kali lipat."
+    ],
+    "explanation": "Untuk gaya yang sama, tekanan berbanding terbalik dengan luas bidang kontak.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-dan-tekanan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik berada 3 m di bawah permukaan air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa tambahan tekanan hidrostatik di atas tekanan permukaan?",
+    "answer": "30000",
+    "wrong": [
+      "30001",
+      "29999",
+      "30002"
+    ],
+    "explanation": "Tambahan tekanan ρgh. Tekanan atmosfer belum ditambahkan karena yang ditanya hanya tambahan dari air.",
+    "certificate": {
+      "kind": "hydrostatic",
+      "density": 1000,
+      "g": 10,
+      "depth": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kedalaman-hidrostatik",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Percobaan model memakai gaya 3 N dan luas dalam m². Satuan tekanan hasil F/A ialah …",
+    "answer": "pascal atau N/m².",
+    "wrong": [
+      "joule atau N·m.",
+      "watt atau J/s.",
+      "kilogram atau m/s."
+    ],
+    "explanation": "Pascal didefinisikan sebagai satu newton per meter persegi; tidak sama dengan satuan usaha atau daya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "satuan-tekanan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 80 N bekerja merata pada bidang 4 m². Berapa tekanannya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Tekanan rata-rata adalah gaya tegak lurus dibagi luas bidang kontak.",
+    "certificate": {
+      "kind": "pressure",
+      "force": 80,
+      "area": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-padat",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 50 Pa bekerja pada bidang 4 m². Berapa gaya normal total?",
+    "answer": "200",
+    "wrong": [
+      "201",
+      "199",
+      "202"
+    ],
+    "explanation": "Gaya tekanan = tekanan dikali luas bidang yang dikenai.",
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 50,
+      "area": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-dari-tekanan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 40 N menghasilkan tekanan 10 Pa. Berapa luas bidang kontak dalam m²?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Susun ulang P=F/A menjadi A=F/P.",
+    "certificate": {
+      "kind": "contact_area",
+      "force": 40,
+      "pressure": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-kontak",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua alas menahan gaya sama 40 N. Alas P luas dua kali Q. Tekanan rata-rata P dibanding Q ialah …",
+    "answer": "setengahnya.",
+    "wrong": [
+      "dua kali lipat.",
+      "sama besar.",
+      "empat kali lipat."
+    ],
+    "explanation": "Untuk gaya yang sama, tekanan berbanding terbalik dengan luas bidang kontak.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-dan-tekanan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik berada 4 m di bawah permukaan air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa tambahan tekanan hidrostatik di atas tekanan permukaan?",
+    "answer": "40000",
+    "wrong": [
+      "40001",
+      "39999",
+      "40002"
+    ],
+    "explanation": "Tambahan tekanan ρgh. Tekanan atmosfer belum ditambahkan karena yang ditanya hanya tambahan dari air.",
+    "certificate": {
+      "kind": "hydrostatic",
+      "density": 1000,
+      "g": 10,
+      "depth": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kedalaman-hidrostatik",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Percobaan model memakai gaya 4 N dan luas dalam m². Satuan tekanan hasil F/A ialah …",
+    "answer": "pascal atau N/m².",
+    "wrong": [
+      "joule atau N·m.",
+      "watt atau J/s.",
+      "kilogram atau m/s."
+    ],
+    "explanation": "Pascal didefinisikan sebagai satu newton per meter persegi; tidak sama dengan satuan usaha atau daya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "satuan-tekanan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 100 N bekerja merata pada bidang 5 m². Berapa tekanannya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Tekanan rata-rata adalah gaya tegak lurus dibagi luas bidang kontak.",
+    "certificate": {
+      "kind": "pressure",
+      "force": 100,
+      "area": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-padat",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 50 Pa bekerja pada bidang 5 m². Berapa gaya normal total?",
+    "answer": "250",
+    "wrong": [
+      "251",
+      "249",
+      "252"
+    ],
+    "explanation": "Gaya tekanan = tekanan dikali luas bidang yang dikenai.",
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 50,
+      "area": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-dari-tekanan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 50 N menghasilkan tekanan 10 Pa. Berapa luas bidang kontak dalam m²?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Susun ulang P=F/A menjadi A=F/P.",
+    "certificate": {
+      "kind": "contact_area",
+      "force": 50,
+      "pressure": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-kontak",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua alas menahan gaya sama 50 N. Alas P luas dua kali Q. Tekanan rata-rata P dibanding Q ialah …",
+    "answer": "setengahnya.",
+    "wrong": [
+      "dua kali lipat.",
+      "sama besar.",
+      "empat kali lipat."
+    ],
+    "explanation": "Untuk gaya yang sama, tekanan berbanding terbalik dengan luas bidang kontak.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-dan-tekanan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik berada 5 m di bawah permukaan air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa tambahan tekanan hidrostatik di atas tekanan permukaan?",
+    "answer": "50000",
+    "wrong": [
+      "50001",
+      "49999",
+      "50002"
+    ],
+    "explanation": "Tambahan tekanan ρgh. Tekanan atmosfer belum ditambahkan karena yang ditanya hanya tambahan dari air.",
+    "certificate": {
+      "kind": "hydrostatic",
+      "density": 1000,
+      "g": 10,
+      "depth": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kedalaman-hidrostatik",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Percobaan model memakai gaya 5 N dan luas dalam m². Satuan tekanan hasil F/A ialah …",
+    "answer": "pascal atau N/m².",
+    "wrong": [
+      "joule atau N·m.",
+      "watt atau J/s.",
+      "kilogram atau m/s."
+    ],
+    "explanation": "Pascal didefinisikan sebagai satu newton per meter persegi; tidak sama dengan satuan usaha atau daya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "satuan-tekanan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 120 N bekerja merata pada bidang 6 m². Berapa tekanannya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Tekanan rata-rata adalah gaya tegak lurus dibagi luas bidang kontak.",
+    "certificate": {
+      "kind": "pressure",
+      "force": 120,
+      "area": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-padat",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 50 Pa bekerja pada bidang 6 m². Berapa gaya normal total?",
+    "answer": "300",
+    "wrong": [
+      "301",
+      "299",
+      "302"
+    ],
+    "explanation": "Gaya tekanan = tekanan dikali luas bidang yang dikenai.",
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 50,
+      "area": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-dari-tekanan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 60 N menghasilkan tekanan 10 Pa. Berapa luas bidang kontak dalam m²?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Susun ulang P=F/A menjadi A=F/P.",
+    "certificate": {
+      "kind": "contact_area",
+      "force": 60,
+      "pressure": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-kontak",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua alas menahan gaya sama 60 N. Alas P luas dua kali Q. Tekanan rata-rata P dibanding Q ialah …",
+    "answer": "setengahnya.",
+    "wrong": [
+      "dua kali lipat.",
+      "sama besar.",
+      "empat kali lipat."
+    ],
+    "explanation": "Untuk gaya yang sama, tekanan berbanding terbalik dengan luas bidang kontak.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-dan-tekanan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik berada 6 m di bawah permukaan air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa tambahan tekanan hidrostatik di atas tekanan permukaan?",
+    "answer": "60000",
+    "wrong": [
+      "60001",
+      "59999",
+      "60002"
+    ],
+    "explanation": "Tambahan tekanan ρgh. Tekanan atmosfer belum ditambahkan karena yang ditanya hanya tambahan dari air.",
+    "certificate": {
+      "kind": "hydrostatic",
+      "density": 1000,
+      "g": 10,
+      "depth": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kedalaman-hidrostatik",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Percobaan model memakai gaya 6 N dan luas dalam m². Satuan tekanan hasil F/A ialah …",
+    "answer": "pascal atau N/m².",
+    "wrong": [
+      "joule atau N·m.",
+      "watt atau J/s.",
+      "kilogram atau m/s."
+    ],
+    "explanation": "Pascal didefinisikan sebagai satu newton per meter persegi; tidak sama dengan satuan usaha atau daya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "satuan-tekanan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 140 N bekerja merata pada bidang 7 m². Berapa tekanannya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Tekanan rata-rata adalah gaya tegak lurus dibagi luas bidang kontak.",
+    "certificate": {
+      "kind": "pressure",
+      "force": 140,
+      "area": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-padat",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 50 Pa bekerja pada bidang 7 m². Berapa gaya normal total?",
+    "answer": "350",
+    "wrong": [
+      "351",
+      "349",
+      "352"
+    ],
+    "explanation": "Gaya tekanan = tekanan dikali luas bidang yang dikenai.",
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 50,
+      "area": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-dari-tekanan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 70 N menghasilkan tekanan 10 Pa. Berapa luas bidang kontak dalam m²?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Susun ulang P=F/A menjadi A=F/P.",
+    "certificate": {
+      "kind": "contact_area",
+      "force": 70,
+      "pressure": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-kontak",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua alas menahan gaya sama 70 N. Alas P luas dua kali Q. Tekanan rata-rata P dibanding Q ialah …",
+    "answer": "setengahnya.",
+    "wrong": [
+      "dua kali lipat.",
+      "sama besar.",
+      "empat kali lipat."
+    ],
+    "explanation": "Untuk gaya yang sama, tekanan berbanding terbalik dengan luas bidang kontak.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-dan-tekanan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik berada 7 m di bawah permukaan air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa tambahan tekanan hidrostatik di atas tekanan permukaan?",
+    "answer": "70000",
+    "wrong": [
+      "70001",
+      "69999",
+      "70002"
+    ],
+    "explanation": "Tambahan tekanan ρgh. Tekanan atmosfer belum ditambahkan karena yang ditanya hanya tambahan dari air.",
+    "certificate": {
+      "kind": "hydrostatic",
+      "density": 1000,
+      "g": 10,
+      "depth": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kedalaman-hidrostatik",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Percobaan model memakai gaya 7 N dan luas dalam m². Satuan tekanan hasil F/A ialah …",
+    "answer": "pascal atau N/m².",
+    "wrong": [
+      "joule atau N·m.",
+      "watt atau J/s.",
+      "kilogram atau m/s."
+    ],
+    "explanation": "Pascal didefinisikan sebagai satu newton per meter persegi; tidak sama dengan satuan usaha atau daya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "satuan-tekanan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua titik dalam air yang sama berada pada kedalaman 3 m dan 5 m. Gunakan ρ=1000 dan g=10 dalam SI. Berapa selisih tekanannya?",
+    "answer": "20000",
+    "wrong": [
+      "20001",
+      "19999",
+      "20002"
+    ],
+    "explanation": "Tekanan permukaan sama dan saling menghapus pada selisih. Gunakan ρgΔh=1000×10×2.",
+    "certificate": {
+      "kind": "hydrostatic_difference",
+      "density": 1000,
+      "g": 10,
+      "depths": [
+        3,
+        5
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "beda-kedalaman",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Piston ideal berluas 3 cm² dan 15 cm². Gaya 20 N menekan piston kecil; tinggi piston sama, gesekan diabaikan. Berapa gaya pada piston besar?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Tambahan tekanan sama memberi Fbesar/Fkecil=Abesar/Akecil=5.",
+    "certificate": {
+      "kind": "hydraulic_force",
+      "input_force": 20,
+      "input_area": 3,
+      "output_area": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-gaya",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda model terendam seluruhnya dengan volume 3×10^−3 m³ dalam air. Gunakan ρ=1000 kg/m³ dan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, ρgV.",
+    "certificate": {
+      "kind": "buoyancy",
+      "density": 1000,
+      "g": 10,
+      "volume": "3/1000"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "archimedes",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah berbeda bentuk diisi air sampai tinggi sama 3 m dan terbuka pada atmosfer sama. Tekanan air di dasar pada kedalaman sama …",
+    "answer": "sama jika massa jenis dan g sama.",
+    "wrong": [
+      "selalu lebih tinggi pada wadah lebih lebar.",
+      "ditentukan hanya dari seluruh massa air.",
+      "selalu nol karena wadah terbuka."
+    ],
+    "explanation": "Tekanan hidrostatik bergantung kedalaman, massa jenis dan gravitasi; bentuk atau lebar wadah bukan faktor langsungnya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "wadah-berbeda",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Air pada kedalaman 3 m berada di bawah tekanan permukaan 100000 Pa. Dengan ρ=1000 dan g=10, berapa tekanan absolut di titik itu?",
+    "answer": "130000",
+    "wrong": [
+      "130001",
+      "129999",
+      "130002"
+    ],
+    "explanation": "Tekanan absolut adalah tekanan permukaan ditambah tambahan ρgh.",
+    "certificate": {
+      "kind": "absolute_hydrostatic",
+      "surface": 100000,
+      "density": 1000,
+      "g": 10,
+      "depth": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-total",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Gas model tertutup bersuhu tetap mula-mula bertekanan absolut 120 kPa dan volume 6 L. Volume menjadi 3 L tanpa kebocoran. Berapa tekanan absolut baru?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Pada gas ideal bersuhu tetap, P1V1=P2V2. Volume setengah membuat tekanan absolut dua kali.",
+    "certificate": {
+      "kind": "boyle",
+      "P1": 120,
+      "V1": 6,
+      "V2": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "boyle-model",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua titik dalam air yang sama berada pada kedalaman 4 m dan 6 m. Gunakan ρ=1000 dan g=10 dalam SI. Berapa selisih tekanannya?",
+    "answer": "20000",
+    "wrong": [
+      "20001",
+      "19999",
+      "20002"
+    ],
+    "explanation": "Tekanan permukaan sama dan saling menghapus pada selisih. Gunakan ρgΔh=1000×10×2.",
+    "certificate": {
+      "kind": "hydrostatic_difference",
+      "density": 1000,
+      "g": 10,
+      "depths": [
+        4,
+        6
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "beda-kedalaman",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Piston ideal berluas 4 cm² dan 20 cm². Gaya 20 N menekan piston kecil; tinggi piston sama, gesekan diabaikan. Berapa gaya pada piston besar?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Tambahan tekanan sama memberi Fbesar/Fkecil=Abesar/Akecil=5.",
+    "certificate": {
+      "kind": "hydraulic_force",
+      "input_force": 20,
+      "input_area": 4,
+      "output_area": 20
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-gaya",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda model terendam seluruhnya dengan volume 4×10^−3 m³ dalam air. Gunakan ρ=1000 kg/m³ dan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "40",
+    "wrong": [
+      "41",
+      "39",
+      "42"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, ρgV.",
+    "certificate": {
+      "kind": "buoyancy",
+      "density": 1000,
+      "g": 10,
+      "volume": "1/250"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "archimedes",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah berbeda bentuk diisi air sampai tinggi sama 4 m dan terbuka pada atmosfer sama. Tekanan air di dasar pada kedalaman sama …",
+    "answer": "sama jika massa jenis dan g sama.",
+    "wrong": [
+      "selalu lebih tinggi pada wadah lebih lebar.",
+      "ditentukan hanya dari seluruh massa air.",
+      "selalu nol karena wadah terbuka."
+    ],
+    "explanation": "Tekanan hidrostatik bergantung kedalaman, massa jenis dan gravitasi; bentuk atau lebar wadah bukan faktor langsungnya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "wadah-berbeda",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Air pada kedalaman 4 m berada di bawah tekanan permukaan 100000 Pa. Dengan ρ=1000 dan g=10, berapa tekanan absolut di titik itu?",
+    "answer": "140000",
+    "wrong": [
+      "140001",
+      "139999",
+      "140002"
+    ],
+    "explanation": "Tekanan absolut adalah tekanan permukaan ditambah tambahan ρgh.",
+    "certificate": {
+      "kind": "absolute_hydrostatic",
+      "surface": 100000,
+      "density": 1000,
+      "g": 10,
+      "depth": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-total",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Gas model tertutup bersuhu tetap mula-mula bertekanan absolut 120 kPa dan volume 8 L. Volume menjadi 4 L tanpa kebocoran. Berapa tekanan absolut baru?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Pada gas ideal bersuhu tetap, P1V1=P2V2. Volume setengah membuat tekanan absolut dua kali.",
+    "certificate": {
+      "kind": "boyle",
+      "P1": 120,
+      "V1": 8,
+      "V2": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "boyle-model",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua titik dalam air yang sama berada pada kedalaman 5 m dan 7 m. Gunakan ρ=1000 dan g=10 dalam SI. Berapa selisih tekanannya?",
+    "answer": "20000",
+    "wrong": [
+      "20001",
+      "19999",
+      "20002"
+    ],
+    "explanation": "Tekanan permukaan sama dan saling menghapus pada selisih. Gunakan ρgΔh=1000×10×2.",
+    "certificate": {
+      "kind": "hydrostatic_difference",
+      "density": 1000,
+      "g": 10,
+      "depths": [
+        5,
+        7
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "beda-kedalaman",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Piston ideal berluas 5 cm² dan 25 cm². Gaya 20 N menekan piston kecil; tinggi piston sama, gesekan diabaikan. Berapa gaya pada piston besar?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Tambahan tekanan sama memberi Fbesar/Fkecil=Abesar/Akecil=5.",
+    "certificate": {
+      "kind": "hydraulic_force",
+      "input_force": 20,
+      "input_area": 5,
+      "output_area": 25
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-gaya",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda model terendam seluruhnya dengan volume 5×10^−3 m³ dalam air. Gunakan ρ=1000 kg/m³ dan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, ρgV.",
+    "certificate": {
+      "kind": "buoyancy",
+      "density": 1000,
+      "g": 10,
+      "volume": "1/200"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "archimedes",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah berbeda bentuk diisi air sampai tinggi sama 5 m dan terbuka pada atmosfer sama. Tekanan air di dasar pada kedalaman sama …",
+    "answer": "sama jika massa jenis dan g sama.",
+    "wrong": [
+      "selalu lebih tinggi pada wadah lebih lebar.",
+      "ditentukan hanya dari seluruh massa air.",
+      "selalu nol karena wadah terbuka."
+    ],
+    "explanation": "Tekanan hidrostatik bergantung kedalaman, massa jenis dan gravitasi; bentuk atau lebar wadah bukan faktor langsungnya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "wadah-berbeda",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Air pada kedalaman 5 m berada di bawah tekanan permukaan 100000 Pa. Dengan ρ=1000 dan g=10, berapa tekanan absolut di titik itu?",
+    "answer": "150000",
+    "wrong": [
+      "150001",
+      "149999",
+      "150002"
+    ],
+    "explanation": "Tekanan absolut adalah tekanan permukaan ditambah tambahan ρgh.",
+    "certificate": {
+      "kind": "absolute_hydrostatic",
+      "surface": 100000,
+      "density": 1000,
+      "g": 10,
+      "depth": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-total",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Gas model tertutup bersuhu tetap mula-mula bertekanan absolut 120 kPa dan volume 10 L. Volume menjadi 5 L tanpa kebocoran. Berapa tekanan absolut baru?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Pada gas ideal bersuhu tetap, P1V1=P2V2. Volume setengah membuat tekanan absolut dua kali.",
+    "certificate": {
+      "kind": "boyle",
+      "P1": 120,
+      "V1": 10,
+      "V2": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "boyle-model",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua titik dalam air yang sama berada pada kedalaman 6 m dan 8 m. Gunakan ρ=1000 dan g=10 dalam SI. Berapa selisih tekanannya?",
+    "answer": "20000",
+    "wrong": [
+      "20001",
+      "19999",
+      "20002"
+    ],
+    "explanation": "Tekanan permukaan sama dan saling menghapus pada selisih. Gunakan ρgΔh=1000×10×2.",
+    "certificate": {
+      "kind": "hydrostatic_difference",
+      "density": 1000,
+      "g": 10,
+      "depths": [
+        6,
+        8
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "beda-kedalaman",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Piston ideal berluas 6 cm² dan 30 cm². Gaya 20 N menekan piston kecil; tinggi piston sama, gesekan diabaikan. Berapa gaya pada piston besar?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Tambahan tekanan sama memberi Fbesar/Fkecil=Abesar/Akecil=5.",
+    "certificate": {
+      "kind": "hydraulic_force",
+      "input_force": 20,
+      "input_area": 6,
+      "output_area": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-gaya",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda model terendam seluruhnya dengan volume 6×10^−3 m³ dalam air. Gunakan ρ=1000 kg/m³ dan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "60",
+    "wrong": [
+      "61",
+      "59",
+      "62"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, ρgV.",
+    "certificate": {
+      "kind": "buoyancy",
+      "density": 1000,
+      "g": 10,
+      "volume": "3/500"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "archimedes",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah berbeda bentuk diisi air sampai tinggi sama 6 m dan terbuka pada atmosfer sama. Tekanan air di dasar pada kedalaman sama …",
+    "answer": "sama jika massa jenis dan g sama.",
+    "wrong": [
+      "selalu lebih tinggi pada wadah lebih lebar.",
+      "ditentukan hanya dari seluruh massa air.",
+      "selalu nol karena wadah terbuka."
+    ],
+    "explanation": "Tekanan hidrostatik bergantung kedalaman, massa jenis dan gravitasi; bentuk atau lebar wadah bukan faktor langsungnya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "wadah-berbeda",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Air pada kedalaman 6 m berada di bawah tekanan permukaan 100000 Pa. Dengan ρ=1000 dan g=10, berapa tekanan absolut di titik itu?",
+    "answer": "160000",
+    "wrong": [
+      "160001",
+      "159999",
+      "160002"
+    ],
+    "explanation": "Tekanan absolut adalah tekanan permukaan ditambah tambahan ρgh.",
+    "certificate": {
+      "kind": "absolute_hydrostatic",
+      "surface": 100000,
+      "density": 1000,
+      "g": 10,
+      "depth": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-total",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Gas model tertutup bersuhu tetap mula-mula bertekanan absolut 120 kPa dan volume 12 L. Volume menjadi 6 L tanpa kebocoran. Berapa tekanan absolut baru?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Pada gas ideal bersuhu tetap, P1V1=P2V2. Volume setengah membuat tekanan absolut dua kali.",
+    "certificate": {
+      "kind": "boyle",
+      "P1": 120,
+      "V1": 12,
+      "V2": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "boyle-model",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua titik dalam air yang sama berada pada kedalaman 7 m dan 9 m. Gunakan ρ=1000 dan g=10 dalam SI. Berapa selisih tekanannya?",
+    "answer": "20000",
+    "wrong": [
+      "20001",
+      "19999",
+      "20002"
+    ],
+    "explanation": "Tekanan permukaan sama dan saling menghapus pada selisih. Gunakan ρgΔh=1000×10×2.",
+    "certificate": {
+      "kind": "hydrostatic_difference",
+      "density": 1000,
+      "g": 10,
+      "depths": [
+        7,
+        9
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "beda-kedalaman",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Piston ideal berluas 7 cm² dan 35 cm². Gaya 20 N menekan piston kecil; tinggi piston sama, gesekan diabaikan. Berapa gaya pada piston besar?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Tambahan tekanan sama memberi Fbesar/Fkecil=Abesar/Akecil=5.",
+    "certificate": {
+      "kind": "hydraulic_force",
+      "input_force": 20,
+      "input_area": 7,
+      "output_area": 35
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-gaya",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda model terendam seluruhnya dengan volume 7×10^−3 m³ dalam air. Gunakan ρ=1000 kg/m³ dan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "70",
+    "wrong": [
+      "71",
+      "69",
+      "72"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, ρgV.",
+    "certificate": {
+      "kind": "buoyancy",
+      "density": 1000,
+      "g": 10,
+      "volume": "7/1000"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "archimedes",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah berbeda bentuk diisi air sampai tinggi sama 7 m dan terbuka pada atmosfer sama. Tekanan air di dasar pada kedalaman sama …",
+    "answer": "sama jika massa jenis dan g sama.",
+    "wrong": [
+      "selalu lebih tinggi pada wadah lebih lebar.",
+      "ditentukan hanya dari seluruh massa air.",
+      "selalu nol karena wadah terbuka."
+    ],
+    "explanation": "Tekanan hidrostatik bergantung kedalaman, massa jenis dan gravitasi; bentuk atau lebar wadah bukan faktor langsungnya.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "wadah-berbeda",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Air pada kedalaman 7 m berada di bawah tekanan permukaan 100000 Pa. Dengan ρ=1000 dan g=10, berapa tekanan absolut di titik itu?",
+    "answer": "170000",
+    "wrong": [
+      "170001",
+      "169999",
+      "170002"
+    ],
+    "explanation": "Tekanan absolut adalah tekanan permukaan ditambah tambahan ρgh.",
+    "certificate": {
+      "kind": "absolute_hydrostatic",
+      "surface": 100000,
+      "density": 1000,
+      "g": 10,
+      "depth": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-total",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Gas model tertutup bersuhu tetap mula-mula bertekanan absolut 120 kPa dan volume 14 L. Volume menjadi 7 L tanpa kebocoran. Berapa tekanan absolut baru?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Pada gas ideal bersuhu tetap, P1V1=P2V2. Volume setengah membuat tekanan absolut dua kali.",
+    "certificate": {
+      "kind": "boyle",
+      "P1": 120,
+      "V1": 14,
+      "V2": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "boyle-model",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok model berat 120 N mempunyai ukuran 3, 4, dan 2 m. Berapa tekanan rata-rata terkecil ketika diletakkan pada salah satu bidangnya?\n\n[GAMBAR: smp8-tahap1-ipa-05.png]",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Tekanan terkecil memakai bidang terluas. Karena a≥3, bidang a×(a+1) lebih luas daripada dua pilihan lain.",
+    "certificate": {
+      "kind": "minimum_box_pressure",
+      "weight": 120,
+      "sides": [
+        3,
+        4,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "orientasi-balok",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    },
+    "new_images": {
+      "smp8-tahap1-ipa-05.png": "/www/wwwroot/study/scripts/smp8_batch1/images/ipa-05.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston ideal kecil luas 3 cm² turun 10 cm. Piston besar luas 15 cm² naik, cairan tak termampatkan tanpa kebocoran. Berapa kenaikan piston besar?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Volume perpindahan sama: Akecil×10=Abesar×h. Jadi h=2 cm.",
+    "certificate": {
+      "kind": "hydraulic_displacement",
+      "input_area": 3,
+      "input_distance": 10,
+      "output_area": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hidrolik-jarak",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda homogen mengapung setimbang di air dengan 3/4 volumenya tercelup. Massa jenis air 800 kg/m³ pada model. Berapa massa jenis benda?",
+    "answer": "600",
+    "wrong": [
+      "601",
+      "599",
+      "602"
+    ],
+    "explanation": "Berat benda sama dengan gaya apung; rasio massa jenis sama dengan bagian volume yang tercelup.",
+    "certificate": {
+      "kind": "floating_density",
+      "fluid_density": 800,
+      "fraction": "3/4"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "massa-jenis-mengapung",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik P berada 3 m di cairan bermassa jenis 800 kg/m³, Q berada 3 m di cairan 1000 kg/m³. Tekanan permukaan sama dan g=10. Berapa selisih tekanan Q−P?",
+    "answer": "6000",
+    "wrong": [
+      "6001",
+      "5999",
+      "6002"
+    ],
+    "explanation": "Selisih tambahan tekanan = (1000−800)×10×a. Tekanan permukaan saling menghapus.",
+    "certificate": {
+      "kind": "two_fluids_difference",
+      "densities": [
+        800,
+        1000
+      ],
+      "g": 10,
+      "depth": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-dua-cairan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berat benda model di udara 50 N; saat digantung terendam dalam cairan, neraca gaya membaca 23 N. Dengan pengaruh udara diabaikan, berapa gaya apung cairan?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Pembacaan berkurang sebesar gaya apung: 50−(20+a). Benda masih ditahan neraca sehingga tidak diasumsikan mengapung bebas.",
+    "certificate": {
+      "kind": "apparent_weight",
+      "weight": 50,
+      "apparent": 23
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-apung-berat-semu",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wadah model terbuka mempunyai dua lapisan tak bercampur: atas massa jenis 800 kg/m³ setebal 1 m, bawah 1000 setebal 3 m. g=10. Berapa tambahan tekanan di dasar terhadap permukaan?",
+    "answer": "38000",
+    "wrong": [
+      "38001",
+      "37999",
+      "38002"
+    ],
+    "explanation": "Tambahkan kontribusi ρgh setiap lapisan, bukan memakai massa jenis rata-rata tanpa bobot ketebalan.",
+    "certificate": {
+      "kind": "layered_hydrostatic",
+      "densities": [
+        800,
+        1000
+      ],
+      "depths": [
+        1,
+        3
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "dua-lapisan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston besar pada model ideal luas 12 cm² harus memberi sedikitnya 120 N. Luas piston kecil 3 cm². Pada tinggi sama dan tanpa gesekan, berapa gaya minimum di piston kecil?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Keuntungan gaya empat, sehingga gaya kecil minimum 120/4=30 N. Model tidak memberi petunjuk penggunaan alat angkat nyata.",
+    "certificate": {
+      "kind": "hydraulic_input_force",
+      "output_force": 120,
+      "input_area": 3,
+      "output_area": 12
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-batas-gaya",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model memiliki massa 3 kg dan 6 kg. Luas kontak P=3 m² dan Q=12 m². g=10. Berapa rasio tekanan P terhadap Q?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tekanan P=10a/a=10 dan Q=20a/(4a)=5; rasionya dua. Massa lebih besar tidak otomatis berarti tekanan lebih besar.",
+    "certificate": {
+      "kind": "pressure_ratio",
+      "masses": [
+        3,
+        6
+      ],
+      "areas": [
+        3,
+        12
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-dan-massa",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok model berat 120 N mempunyai ukuran 4, 5, dan 2 m. Berapa tekanan rata-rata terkecil ketika diletakkan pada salah satu bidangnya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Tekanan terkecil memakai bidang terluas. Karena a≥3, bidang a×(a+1) lebih luas daripada dua pilihan lain.",
+    "certificate": {
+      "kind": "minimum_box_pressure",
+      "weight": 120,
+      "sides": [
+        4,
+        5,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "orientasi-balok",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston ideal kecil luas 4 cm² turun 10 cm. Piston besar luas 20 cm² naik, cairan tak termampatkan tanpa kebocoran. Berapa kenaikan piston besar?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Volume perpindahan sama: Akecil×10=Abesar×h. Jadi h=2 cm.",
+    "certificate": {
+      "kind": "hydraulic_displacement",
+      "input_area": 4,
+      "input_distance": 10,
+      "output_area": 20
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hidrolik-jarak",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda homogen mengapung setimbang di air dengan 3/4 volumenya tercelup. Massa jenis air 900 kg/m³ pada model. Berapa massa jenis benda?",
+    "answer": "675",
+    "wrong": [
+      "676",
+      "674",
+      "677"
+    ],
+    "explanation": "Berat benda sama dengan gaya apung; rasio massa jenis sama dengan bagian volume yang tercelup.",
+    "certificate": {
+      "kind": "floating_density",
+      "fluid_density": 900,
+      "fraction": "3/4"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "massa-jenis-mengapung",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik P berada 4 m di cairan bermassa jenis 800 kg/m³, Q berada 4 m di cairan 1000 kg/m³. Tekanan permukaan sama dan g=10. Berapa selisih tekanan Q−P?",
+    "answer": "8000",
+    "wrong": [
+      "8001",
+      "7999",
+      "8002"
+    ],
+    "explanation": "Selisih tambahan tekanan = (1000−800)×10×a. Tekanan permukaan saling menghapus.",
+    "certificate": {
+      "kind": "two_fluids_difference",
+      "densities": [
+        800,
+        1000
+      ],
+      "g": 10,
+      "depth": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-dua-cairan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berat benda model di udara 50 N; saat digantung terendam dalam cairan, neraca gaya membaca 24 N. Dengan pengaruh udara diabaikan, berapa gaya apung cairan?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Pembacaan berkurang sebesar gaya apung: 50−(20+a). Benda masih ditahan neraca sehingga tidak diasumsikan mengapung bebas.",
+    "certificate": {
+      "kind": "apparent_weight",
+      "weight": 50,
+      "apparent": 24
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-apung-berat-semu",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wadah model terbuka mempunyai dua lapisan tak bercampur: atas massa jenis 800 kg/m³ setebal 1 m, bawah 1000 setebal 4 m. g=10. Berapa tambahan tekanan di dasar terhadap permukaan?",
+    "answer": "48000",
+    "wrong": [
+      "48001",
+      "47999",
+      "48002"
+    ],
+    "explanation": "Tambahkan kontribusi ρgh setiap lapisan, bukan memakai massa jenis rata-rata tanpa bobot ketebalan.",
+    "certificate": {
+      "kind": "layered_hydrostatic",
+      "densities": [
+        800,
+        1000
+      ],
+      "depths": [
+        1,
+        4
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "dua-lapisan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston besar pada model ideal luas 16 cm² harus memberi sedikitnya 120 N. Luas piston kecil 4 cm². Pada tinggi sama dan tanpa gesekan, berapa gaya minimum di piston kecil?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Keuntungan gaya empat, sehingga gaya kecil minimum 120/4=30 N. Model tidak memberi petunjuk penggunaan alat angkat nyata.",
+    "certificate": {
+      "kind": "hydraulic_input_force",
+      "output_force": 120,
+      "input_area": 4,
+      "output_area": 16
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-batas-gaya",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model memiliki massa 4 kg dan 8 kg. Luas kontak P=4 m² dan Q=16 m². g=10. Berapa rasio tekanan P terhadap Q?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tekanan P=10a/a=10 dan Q=20a/(4a)=5; rasionya dua. Massa lebih besar tidak otomatis berarti tekanan lebih besar.",
+    "certificate": {
+      "kind": "pressure_ratio",
+      "masses": [
+        4,
+        8
+      ],
+      "areas": [
+        4,
+        16
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-dan-massa",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok model berat 120 N mempunyai ukuran 5, 6, dan 2 m. Berapa tekanan rata-rata terkecil ketika diletakkan pada salah satu bidangnya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Tekanan terkecil memakai bidang terluas. Karena a≥3, bidang a×(a+1) lebih luas daripada dua pilihan lain.",
+    "certificate": {
+      "kind": "minimum_box_pressure",
+      "weight": 120,
+      "sides": [
+        5,
+        6,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "orientasi-balok",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston ideal kecil luas 5 cm² turun 10 cm. Piston besar luas 25 cm² naik, cairan tak termampatkan tanpa kebocoran. Berapa kenaikan piston besar?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Volume perpindahan sama: Akecil×10=Abesar×h. Jadi h=2 cm.",
+    "certificate": {
+      "kind": "hydraulic_displacement",
+      "input_area": 5,
+      "input_distance": 10,
+      "output_area": 25
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hidrolik-jarak",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda homogen mengapung setimbang di air dengan 3/4 volumenya tercelup. Massa jenis air 1000 kg/m³ pada model. Berapa massa jenis benda?",
+    "answer": "750",
+    "wrong": [
+      "751",
+      "749",
+      "752"
+    ],
+    "explanation": "Berat benda sama dengan gaya apung; rasio massa jenis sama dengan bagian volume yang tercelup.",
+    "certificate": {
+      "kind": "floating_density",
+      "fluid_density": 1000,
+      "fraction": "3/4"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "massa-jenis-mengapung",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik P berada 5 m di cairan bermassa jenis 800 kg/m³, Q berada 5 m di cairan 1000 kg/m³. Tekanan permukaan sama dan g=10. Berapa selisih tekanan Q−P?",
+    "answer": "10000",
+    "wrong": [
+      "10001",
+      "9999",
+      "10002"
+    ],
+    "explanation": "Selisih tambahan tekanan = (1000−800)×10×a. Tekanan permukaan saling menghapus.",
+    "certificate": {
+      "kind": "two_fluids_difference",
+      "densities": [
+        800,
+        1000
+      ],
+      "g": 10,
+      "depth": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-dua-cairan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berat benda model di udara 50 N; saat digantung terendam dalam cairan, neraca gaya membaca 25 N. Dengan pengaruh udara diabaikan, berapa gaya apung cairan?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Pembacaan berkurang sebesar gaya apung: 50−(20+a). Benda masih ditahan neraca sehingga tidak diasumsikan mengapung bebas.",
+    "certificate": {
+      "kind": "apparent_weight",
+      "weight": 50,
+      "apparent": 25
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-apung-berat-semu",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wadah model terbuka mempunyai dua lapisan tak bercampur: atas massa jenis 800 kg/m³ setebal 1 m, bawah 1000 setebal 5 m. g=10. Berapa tambahan tekanan di dasar terhadap permukaan?",
+    "answer": "58000",
+    "wrong": [
+      "58001",
+      "57999",
+      "58002"
+    ],
+    "explanation": "Tambahkan kontribusi ρgh setiap lapisan, bukan memakai massa jenis rata-rata tanpa bobot ketebalan.",
+    "certificate": {
+      "kind": "layered_hydrostatic",
+      "densities": [
+        800,
+        1000
+      ],
+      "depths": [
+        1,
+        5
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "dua-lapisan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston besar pada model ideal luas 20 cm² harus memberi sedikitnya 120 N. Luas piston kecil 5 cm². Pada tinggi sama dan tanpa gesekan, berapa gaya minimum di piston kecil?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Keuntungan gaya empat, sehingga gaya kecil minimum 120/4=30 N. Model tidak memberi petunjuk penggunaan alat angkat nyata.",
+    "certificate": {
+      "kind": "hydraulic_input_force",
+      "output_force": 120,
+      "input_area": 5,
+      "output_area": 20
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-batas-gaya",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model memiliki massa 5 kg dan 10 kg. Luas kontak P=5 m² dan Q=20 m². g=10. Berapa rasio tekanan P terhadap Q?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tekanan P=10a/a=10 dan Q=20a/(4a)=5; rasionya dua. Massa lebih besar tidak otomatis berarti tekanan lebih besar.",
+    "certificate": {
+      "kind": "pressure_ratio",
+      "masses": [
+        5,
+        10
+      ],
+      "areas": [
+        5,
+        20
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-dan-massa",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok model berat 120 N mempunyai ukuran 6, 7, dan 2 m. Berapa tekanan rata-rata terkecil ketika diletakkan pada salah satu bidangnya?",
+    "answer": "20/7",
+    "wrong": [
+      "27/7",
+      "13/7",
+      "34/7"
+    ],
+    "explanation": "Tekanan terkecil memakai bidang terluas. Karena a≥3, bidang a×(a+1) lebih luas daripada dua pilihan lain.",
+    "certificate": {
+      "kind": "minimum_box_pressure",
+      "weight": 120,
+      "sides": [
+        6,
+        7,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "orientasi-balok",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston ideal kecil luas 6 cm² turun 10 cm. Piston besar luas 30 cm² naik, cairan tak termampatkan tanpa kebocoran. Berapa kenaikan piston besar?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Volume perpindahan sama: Akecil×10=Abesar×h. Jadi h=2 cm.",
+    "certificate": {
+      "kind": "hydraulic_displacement",
+      "input_area": 6,
+      "input_distance": 10,
+      "output_area": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hidrolik-jarak",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda homogen mengapung setimbang di air dengan 3/4 volumenya tercelup. Massa jenis air 1100 kg/m³ pada model. Berapa massa jenis benda?",
+    "answer": "825",
+    "wrong": [
+      "826",
+      "824",
+      "827"
+    ],
+    "explanation": "Berat benda sama dengan gaya apung; rasio massa jenis sama dengan bagian volume yang tercelup.",
+    "certificate": {
+      "kind": "floating_density",
+      "fluid_density": 1100,
+      "fraction": "3/4"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "massa-jenis-mengapung",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik P berada 6 m di cairan bermassa jenis 800 kg/m³, Q berada 6 m di cairan 1000 kg/m³. Tekanan permukaan sama dan g=10. Berapa selisih tekanan Q−P?",
+    "answer": "12000",
+    "wrong": [
+      "12001",
+      "11999",
+      "12002"
+    ],
+    "explanation": "Selisih tambahan tekanan = (1000−800)×10×a. Tekanan permukaan saling menghapus.",
+    "certificate": {
+      "kind": "two_fluids_difference",
+      "densities": [
+        800,
+        1000
+      ],
+      "g": 10,
+      "depth": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-dua-cairan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berat benda model di udara 50 N; saat digantung terendam dalam cairan, neraca gaya membaca 26 N. Dengan pengaruh udara diabaikan, berapa gaya apung cairan?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Pembacaan berkurang sebesar gaya apung: 50−(20+a). Benda masih ditahan neraca sehingga tidak diasumsikan mengapung bebas.",
+    "certificate": {
+      "kind": "apparent_weight",
+      "weight": 50,
+      "apparent": 26
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-apung-berat-semu",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wadah model terbuka mempunyai dua lapisan tak bercampur: atas massa jenis 800 kg/m³ setebal 1 m, bawah 1000 setebal 6 m. g=10. Berapa tambahan tekanan di dasar terhadap permukaan?",
+    "answer": "68000",
+    "wrong": [
+      "68001",
+      "67999",
+      "68002"
+    ],
+    "explanation": "Tambahkan kontribusi ρgh setiap lapisan, bukan memakai massa jenis rata-rata tanpa bobot ketebalan.",
+    "certificate": {
+      "kind": "layered_hydrostatic",
+      "densities": [
+        800,
+        1000
+      ],
+      "depths": [
+        1,
+        6
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "dua-lapisan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston besar pada model ideal luas 24 cm² harus memberi sedikitnya 120 N. Luas piston kecil 6 cm². Pada tinggi sama dan tanpa gesekan, berapa gaya minimum di piston kecil?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Keuntungan gaya empat, sehingga gaya kecil minimum 120/4=30 N. Model tidak memberi petunjuk penggunaan alat angkat nyata.",
+    "certificate": {
+      "kind": "hydraulic_input_force",
+      "output_force": 120,
+      "input_area": 6,
+      "output_area": 24
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-batas-gaya",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model memiliki massa 6 kg dan 12 kg. Luas kontak P=6 m² dan Q=24 m². g=10. Berapa rasio tekanan P terhadap Q?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tekanan P=10a/a=10 dan Q=20a/(4a)=5; rasionya dua. Massa lebih besar tidak otomatis berarti tekanan lebih besar.",
+    "certificate": {
+      "kind": "pressure_ratio",
+      "masses": [
+        6,
+        12
+      ],
+      "areas": [
+        6,
+        24
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-dan-massa",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok model berat 120 N mempunyai ukuran 7, 8, dan 2 m. Berapa tekanan rata-rata terkecil ketika diletakkan pada salah satu bidangnya?",
+    "answer": "15/7",
+    "wrong": [
+      "22/7",
+      "8/7",
+      "29/7"
+    ],
+    "explanation": "Tekanan terkecil memakai bidang terluas. Karena a≥3, bidang a×(a+1) lebih luas daripada dua pilihan lain.",
+    "certificate": {
+      "kind": "minimum_box_pressure",
+      "weight": 120,
+      "sides": [
+        7,
+        8,
+        2
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "orientasi-balok",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston ideal kecil luas 7 cm² turun 10 cm. Piston besar luas 35 cm² naik, cairan tak termampatkan tanpa kebocoran. Berapa kenaikan piston besar?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Volume perpindahan sama: Akecil×10=Abesar×h. Jadi h=2 cm.",
+    "certificate": {
+      "kind": "hydraulic_displacement",
+      "input_area": 7,
+      "input_distance": 10,
+      "output_area": 35
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hidrolik-jarak",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda homogen mengapung setimbang di air dengan 3/4 volumenya tercelup. Massa jenis air 1200 kg/m³ pada model. Berapa massa jenis benda?",
+    "answer": "900",
+    "wrong": [
+      "901",
+      "899",
+      "902"
+    ],
+    "explanation": "Berat benda sama dengan gaya apung; rasio massa jenis sama dengan bagian volume yang tercelup.",
+    "certificate": {
+      "kind": "floating_density",
+      "fluid_density": 1200,
+      "fraction": "3/4"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "massa-jenis-mengapung",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik P berada 7 m di cairan bermassa jenis 800 kg/m³, Q berada 7 m di cairan 1000 kg/m³. Tekanan permukaan sama dan g=10. Berapa selisih tekanan Q−P?",
+    "answer": "14000",
+    "wrong": [
+      "14001",
+      "13999",
+      "14002"
+    ],
+    "explanation": "Selisih tambahan tekanan = (1000−800)×10×a. Tekanan permukaan saling menghapus.",
+    "certificate": {
+      "kind": "two_fluids_difference",
+      "densities": [
+        800,
+        1000
+      ],
+      "g": 10,
+      "depth": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-dua-cairan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berat benda model di udara 50 N; saat digantung terendam dalam cairan, neraca gaya membaca 27 N. Dengan pengaruh udara diabaikan, berapa gaya apung cairan?",
+    "answer": "23",
+    "wrong": [
+      "24",
+      "22",
+      "25"
+    ],
+    "explanation": "Pembacaan berkurang sebesar gaya apung: 50−(20+a). Benda masih ditahan neraca sehingga tidak diasumsikan mengapung bebas.",
+    "certificate": {
+      "kind": "apparent_weight",
+      "weight": 50,
+      "apparent": 27
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "gaya-apung-berat-semu",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wadah model terbuka mempunyai dua lapisan tak bercampur: atas massa jenis 800 kg/m³ setebal 1 m, bawah 1000 setebal 7 m. g=10. Berapa tambahan tekanan di dasar terhadap permukaan?",
+    "answer": "78000",
+    "wrong": [
+      "78001",
+      "77999",
+      "78002"
+    ],
+    "explanation": "Tambahkan kontribusi ρgh setiap lapisan, bukan memakai massa jenis rata-rata tanpa bobot ketebalan.",
+    "certificate": {
+      "kind": "layered_hydrostatic",
+      "densities": [
+        800,
+        1000
+      ],
+      "depths": [
+        1,
+        7
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "dua-lapisan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston besar pada model ideal luas 28 cm² harus memberi sedikitnya 120 N. Luas piston kecil 7 cm². Pada tinggi sama dan tanpa gesekan, berapa gaya minimum di piston kecil?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Keuntungan gaya empat, sehingga gaya kecil minimum 120/4=30 N. Model tidak memberi petunjuk penggunaan alat angkat nyata.",
+    "certificate": {
+      "kind": "hydraulic_input_force",
+      "output_force": 120,
+      "input_area": 7,
+      "output_area": 28
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pascal-batas-gaya",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model memiliki massa 7 kg dan 14 kg. Luas kontak P=7 m² dan Q=28 m². g=10. Berapa rasio tekanan P terhadap Q?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Tekanan P=10a/a=10 dan Q=20a/(4a)=5; rasionya dua. Massa lebih besar tidak otomatis berarti tekanan lebih besar.",
+    "certificate": {
+      "kind": "pressure_ratio",
+      "masses": [
+        7,
+        14
+      ],
+      "areas": [
+        7,
+        28
+      ],
+      "g": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tekanan-dan-massa",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  }
+]

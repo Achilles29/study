@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nApa tujuan pengamatan?",
+    "answer": "melihat penggunaan tempat duduk",
+    "wrong": [
+      "menentukan pemenang membaca",
+      "menghitung harga jendela",
+      "menguji kemampuan menulis"
+    ],
+    "explanation": "Tujuan tertulis sebelum penjelasan cara mencatat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 2,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nKapan pengamatan dilakukan?",
+    "answer": "Selasa pukul 09.00–09.20",
+    "wrong": [
+      "setiap hari selama setahun",
+      "Senin sepanjang malam",
+      "Rabu setelah sekolah tutup"
+    ],
+    "explanation": "Rentang waktu pengamatan dicantumkan pada awal laporan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 3,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nInformasi apa yang tidak ditanyakan kepada pembaca?",
+    "answer": "alasan memilih tempat",
+    "wrong": [
+      "jumlah kursi yang terisi",
+      "letak jendela",
+      "waktu pencatatan"
+    ],
+    "explanation": "Laporan membedakan pencatatan kursi terisi dari penanyaan alasan pilihan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 4,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nBagian yang menjelaskan cara memperoleh data ialah ....",
+    "answer": "mencatat kursi terisi setiap lima menit",
+    "wrong": [
+      "kursi dekat jendela lebih sering digunakan",
+      "alasan pembaca belum diketahui",
+      "tujuan melihat tempat duduk"
+    ],
+    "explanation": "Cara pencatatan termasuk metode, sedangkan pernyataan penggunaan merupakan hasil atau simpulan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 5,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nMengapa kesimpulan diberi kata “sementara”?",
+    "answer": "pengamatan singkat belum mencakup semua waktu dan alasan",
+    "wrong": [
+      "jumlah kursi pasti berubah menjadi nol",
+      "pengamat dilarang menyimpulkan apa pun",
+      "jendela belum pernah dipakai"
+    ],
+    "explanation": "Kata sementara menjaga kesimpulan tetap sesuai cakupan pengamatan yang terbatas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 6,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nPernyataan mana merupakan hasil pengamatan, bukan dugaan alasan?",
+    "answer": "kursi dekat jendela lebih banyak terisi pada tiga pencatatan",
+    "wrong": [
+      "semua pembaca menyukai cahaya terang",
+      "pembaca dekat pintu pasti ingin segera pulang",
+      "jendela membuat setiap orang lebih rajin"
+    ],
+    "explanation": "Hasil pertama diperoleh dari yang dicatat; alasan-alasan pilihan tidak ditanyakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 7,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nKalimat simpulan yang paling tepat untuk laporan adalah ....",
+    "answer": "Dalam waktu yang diamati, kursi dekat jendela lebih sering terisi; penyebabnya belum diketahui.",
+    "wrong": [
+      "Semua orang selalu memilih jendela karena pasti lebih pintar.",
+      "Kursi dekat pintu tidak pernah boleh digunakan.",
+      "Seluruh kursi sekolah harus dipindah besok."
+    ],
+    "explanation": "Pilihan tersebut mempertahankan waktu, hasil, serta batas pengetahuan pengamat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 8,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nJika penulis hendak menambahkan alasan pilihan, tindakan yang paling sesuai ialah ....",
+    "answer": "mengumpulkan tanggapan pembaca dan membedakannya dari catatan kursi",
+    "wrong": [
+      "menebak alasan dari letak tas",
+      "mengganti data kursi agar cocok dengan dugaan",
+      "menghapus waktu pengamatan"
+    ],
+    "explanation": "Alasan memerlukan data tersendiri; tanggapan perlu diberi kedudukan berbeda dari hasil hitung kursi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 9,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nJudul mana paling sesuai dengan cakupan laporan?",
+    "answer": "Penggunaan Kursi Sudut Baca pada Pengamatan Selasa Pagi",
+    "wrong": [
+      "Kebiasaan Semua Pembaca Sepanjang Tahun",
+      "Alasan Pasti Memilih Jendela",
+      "Ruang Baca yang Selalu Kosong"
+    ],
+    "explanation": "Judul tersebut menyebut objek dan waktu yang benar-benar diamati.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 10,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan pengamatan sudut baca, Selasa pukul 09.00–09.20. Tujuan: melihat penggunaan tempat duduk. Pengamat mencatat jumlah kursi yang terisi setiap lima menit tanpa menanyakan alasan pemilihan tempat. Pada tiga pencatatan, kursi dekat jendela lebih banyak terisi daripada kursi dekat pintu. Kesimpulan sementara: dalam pengamatan singkat ini, kursi dekat jendela lebih sering digunakan. Alasan pilihan pembaca belum diketahui.\n\nKalimat yang perlu dihapus jika muncul dalam bagian hasil ialah ....",
+    "answer": "Pengguna kursi dekat pintu tentu tidak menyukai buku.",
+    "wrong": [
+      "Kursi terisi dicatat setiap lima menit.",
+      "Tiga pencatatan menunjukkan lebih banyak kursi dekat jendela terisi.",
+      "Pengamatan berlangsung dua puluh menit."
+    ],
+    "explanation": "Penilaian kesukaan buku tidak diperoleh dari pengamatan tempat duduk dan menghakimi pembaca tanpa bukti.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 11,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nApa yang diukur?",
+    "answer": "tinggi kecambah",
+    "wrong": [
+      "harga pot",
+      "warna penggaris",
+      "jumlah anggota kelas"
+    ],
+    "explanation": "Objek ukur disebut dalam cara pengamatan dan hasil ukuran sentimeter.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 13,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nAlat apa yang digunakan?",
+    "answer": "penggaris",
+    "wrong": [
+      "termometer",
+      "jam pasir sebagai pengukur tinggi",
+      "timbangan"
+    ],
+    "explanation": "Penggaris yang sama dipakai selama pengamatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 14,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nPot mana yang kecambahnya lebih tinggi pada hari terakhir?",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "keduanya dinyatakan sama",
+      "tidak ada hasil ukuran"
+    ],
+    "explanation": "Hasil terakhir menyebut A 8 cm dan B 6 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 15,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nApa fungsi menggunakan waktu dan penggaris yang sama?",
+    "answer": "membantu konsistensi cara pengukuran",
+    "wrong": [
+      "menjamin semua penyebab lain pasti sama",
+      "mengubah A menjadi B",
+      "menghapus kebutuhan mencatat hasil"
+    ],
+    "explanation": "Cara yang konsisten membantu membandingkan ukuran, tetapi tidak membuktikan semua kondisi lain terkendali.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 16,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nInformasi penting apa yang belum dicatat?",
+    "answer": "jumlah air harian",
+    "wrong": [
+      "label kedua pot",
+      "lama pengamatan",
+      "ukuran terakhir"
+    ],
+    "explanation": "Ketiadaan jumlah air disebut secara jelas sebagai batas catatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 17,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nKalimat kesimpulan penulis termasuk ....",
+    "answer": "simpulan yang membedakan hasil dari penyebab",
+    "wrong": [
+      "jaminan semua pot A selalu unggul",
+      "cerita imajinatif tentang penggaris",
+      "daftar harga bahan"
+    ],
+    "explanation": "Penulis menyatakan hasil terukur sambil menahan kesimpulan mengenai sebab.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 18,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nRevisi mana paling tepat untuk kalimat “A lebih tinggi karena pasti lebih banyak disiram”?",
+    "answer": "A lebih tinggi pada pengukuran terakhir; jumlah air belum tercatat sehingga penyebab belum dapat ditentukan.",
+    "wrong": [
+      "A pasti tidak pernah mendapat air.",
+      "B tidak tumbuh karena namanya B.",
+      "Semua penyebab sudah terbukti hanya dari label."
+    ],
+    "explanation": "Pilihan tersebut mengganti kepastian yang tidak didukung dengan hasil dan batas yang benar-benar diketahui.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 19,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nAgar laporan dapat ditelusuri, lampiran paling berguna ialah ....",
+    "answer": "catatan tinggi tiap hari beserta waktu pengukuran",
+    "wrong": [
+      "daftar warna sepatu pengamat",
+      "iklan penjual pot",
+      "cerita kemenangan kelompok"
+    ],
+    "explanation": "Catatan rinci menjadi dasar hasil dan membantu pembaca mengikuti perubahan yang diamati.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 20,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nSusunan bagian laporan yang paling jelas ialah ....",
+    "answer": "tujuan dan cara, hasil pengukuran, simpulan beserta batas",
+    "wrong": [
+      "simpulan pasti, cerita tokoh, harga penggaris",
+      "hasil yang diinginkan, nama pemenang, data yang dihapus",
+      "warna pot, pujian, ajakan membeli"
+    ],
+    "explanation": "Urutan pertama memudahkan pembaca menilai bagaimana data diperoleh dan bagaimana simpulan dibentuk.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 21,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pot kacang diberi label A dan B. Selama lima hari, kelompok mengukur tinggi kecambah pada waktu yang sama dengan penggaris yang sama. Pada hari terakhir, kecambah A setinggi 8 cm dan B 6 cm. Catatan tidak memuat jumlah air yang diberikan setiap hari. Penulis menyimpulkan bahwa A lebih tinggi pada pengukuran terakhir, tetapi belum menentukan penyebab selisihnya.\n\nApa kelemahan judul “Air Membuktikan A Pasti Lebih Tinggi”?",
+    "answer": "judul menyatakan penyebab yang datanya tidak dicatat",
+    "wrong": [
+      "judul tidak memuat nama kelompok",
+      "huruf A tidak boleh digunakan",
+      "judul harus selalu menyebut semua alat"
+    ],
+    "explanation": "Catatan tidak memberikan jumlah air, sehingga hubungan sebab dalam judul belum terbukti.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 22,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nBerapa label yang diperiksa?\n[GAMBAR: hasil-label.png]",
+    "answer": "sepuluh",
+    "wrong": [
+      "tujuh",
+      "tiga",
+      "dua"
+    ],
+    "explanation": "Jumlah objek pemeriksaan disebut pada kalimat pertama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 24,
+      "case": 3
+    },
+    "new_images": {
+      "hasil-label.png": "/www/wwwroot/study/scripts/sd5_stage1/images/hasil-label.png"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nDari jarak berapa label diperiksa?",
+    "answer": "satu meter",
+    "wrong": [
+      "sepuluh meter",
+      "jarak yang berubah setiap label",
+      "tanpa jarak tertentu"
+    ],
+    "explanation": "Jarak satu meter merupakan bagian cara pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 25,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nApa yang tidak diubah selama pemeriksaan?",
+    "answer": "label buku",
+    "wrong": [
+      "jumlah hari dalam pekan",
+      "identitas seluruh buku di sekolah",
+      "ukuran ruang kelas"
+    ],
+    "explanation": "Laporan menyatakan label tidak diubah selama pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 26,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nData “dua hanya dapat dibaca salah satu pengamat” menunjukkan ....",
+    "answer": "hasil kedua pengamat tidak sama pada dua label",
+    "wrong": [
+      "dua label tidak diperiksa",
+      "dua pengamat pasti tidak membaca",
+      "semua label harus dibuang"
+    ],
+    "explanation": "Kalimat itu mencatat perbedaan hasil baca, bukan ketidakadaan pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 27,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nSaran menguji kembali termasuk bagian ....",
+    "answer": "tindak lanjut berdasarkan hasil",
+    "wrong": [
+      "hasil yang sudah terjadi",
+      "tujuan awal yang tak terkait",
+      "daftar alat tulis"
+    ],
+    "explanation": "Pengujian kembali diusulkan untuk masa berikutnya setelah membaca hasil pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 28,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nMengapa penulis tidak tepat menyebut semua label sudah jelas?",
+    "answer": "ada label yang belum terbaca oleh kedua pengamat",
+    "wrong": [
+      "setiap rak harus berisi lebih dari sepuluh buku",
+      "jarak satu meter tidak pernah dapat dipakai",
+      "label tidak termasuk objek bacaan"
+    ],
+    "explanation": "Hasil menunjukkan tiga label memerlukan perhatian, sehingga simpulan semua jelas tidak sesuai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 29,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nKalimat ringkasan yang paling teliti ialah ....",
+    "answer": "Tujuh dari sepuluh label terbaca oleh kedua pengamat; tiga lainnya perlu ditinjau dan diuji kembali.",
+    "wrong": [
+      "Semua pengamat gagal membaca sepuluh label.",
+      "Dua label pasti salah ejaan dan satu pasti hilang.",
+      "Semua label sudah diperbesar sebelum pemeriksaan."
+    ],
+    "explanation": "Ringkasan tersebut mempertahankan hasil dan saran tanpa mengarang penyebab kesulitan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 30,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nApa yang perlu dibedakan saat menulis ulang laporan ini?",
+    "answer": "hasil pemeriksaan saat ini dan perbaikan yang baru disarankan",
+    "wrong": [
+      "nama rak dan warna kertas saja",
+      "pengamat pertama sebagai tokoh utama dan kedua sebagai tokoh lawan",
+      "data terukur dan nama judul buku tanpa melihat tujuan"
+    ],
+    "explanation": "Saran belum merupakan perubahan yang sudah dilakukan atau hasil uji berikutnya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 31,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nJika laporan menyatakan “tiga label sulit dibaca karena hurufnya pasti kecil”, revisi yang tepat ialah ....",
+    "answer": "Tiga label belum terbaca oleh kedua pengamat; ukuran dan penataannya perlu diperiksa.",
+    "wrong": [
+      "Tiga label pasti tidak mempunyai huruf.",
+      "Semua label harus diganti tanpa diperiksa.",
+      "Kedua pengamat pasti tidak pernah membaca buku."
+    ],
+    "explanation": "Penyebab spesifik belum diuji. Revisi mengembalikan kalimat ke hasil dan rencana peninjauan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 32,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok memeriksa sepuluh label buku di rak kelas dari jarak satu meter. Tujuh label dapat dibaca oleh kedua pengamat, dua hanya dapat dibaca salah satu pengamat, dan satu tidak dapat dibaca oleh salah satu pun dari kedua pengamat. Pengamat tidak mengubah label selama pemeriksaan. Mereka menyarankan menguji kembali tiga label yang belum sama-sama terbaca, setelah ukuran dan penataannya ditinjau.\n\nAgar pembaca dapat memeriksa kesesuaian saran, rincian yang paling relevan ditambahkan ialah ....",
+    "answer": "kode setiap label dan hasil baca masing-masing pengamat",
+    "wrong": [
+      "nama lengkap keluarga pengamat",
+      "harga lemari di toko lain",
+      "daftar semua buku yang belum diperiksa"
+    ],
+    "explanation": "Catatan per objek menghubungkan saran peninjauan dengan tiga label yang hasilnya bermasalah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 33,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nKapan kantin diamati?",
+    "answer": "sebelum dan setelah istirahat",
+    "wrong": [
+      "hanya tengah malam",
+      "selama seluruh liburan",
+      "setiap jam sepanjang tahun"
+    ],
+    "explanation": "Dua waktu itu disebut pada awal laporan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 35,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nApa yang digunakan untuk merekam posisi wadah?",
+    "answer": "foto",
+    "wrong": [
+      "daftar nilai",
+      "rekaman lagu",
+      "peta provinsi"
+    ],
+    "explanation": "Pengamat memotret posisi tempat sampah sebagai salah satu cara pencatatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 36,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nApa yang ditemukan setelah istirahat?",
+    "answer": "beberapa bungkus di luar wadah",
+    "wrong": [
+      "seluruh wadah hilang",
+      "nama semua pembuang",
+      "kantin telah dipindahkan"
+    ],
+    "explanation": "Hasil yang benar-benar disebut ialah keberadaan beberapa bungkus di luar wadah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 37,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nMengapa laporan tidak menyebut nama pelaku?",
+    "answer": "pengamat tidak melihat siapa yang meletakkan bungkus",
+    "wrong": [
+      "semua nama telah diketahui",
+      "nama kantin terlalu panjang",
+      "bungkus tidak dapat diamati"
+    ],
+    "explanation": "Tidak ada pengamatan langsung terhadap pelaku, sehingga laporan tidak boleh menebaknya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 38,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nApa kedudukan pemeriksaan letak wadah dalam laporan?",
+    "answer": "saran penyelidikan lanjutan",
+    "wrong": [
+      "fakta bahwa letak pasti satu-satunya sebab",
+      "hasil wawancara yang sudah selesai",
+      "bagian tokoh cerita"
+    ],
+    "explanation": "Laporan baru menyarankan pemeriksaan, bukan menyatakan penyebab telah terbukti.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 39,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nKalimat yang sesuai untuk bagian hasil ialah ....",
+    "answer": "Setelah istirahat terlihat beberapa bungkus di luar wadah.",
+    "wrong": [
+      "Semua murid pasti sengaja mengotori kantin.",
+      "Wadah pasti menolak semua bungkus.",
+      "Petugas tidak pernah bekerja setiap hari."
+    ],
+    "explanation": "Pilihan tersebut menyampaikan yang terlihat tanpa menambahkan penilaian tentang orang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 40,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nRingkasan mana menjaga perbedaan antara pengamatan dan dugaan?",
+    "answer": "Bungkus terlihat di luar wadah; penyebab dan pelakunya belum diketahui sehingga diperlukan pemeriksaan lanjut.",
+    "wrong": [
+      "Seluruh pengunjung kantin telah terbukti membuang sembarangan.",
+      "Letak wadah pasti salah karena bungkus terlihat.",
+      "Tidak ada data karena nama pelaku tidak diketahui."
+    ],
+    "explanation": "Data keberadaan bungkus tetap ada walaupun sebab dan pelaku belum dapat disimpulkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 41,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nApa risiko mencantumkan “semua murid malas membuang sampah” dalam simpulan?",
+    "answer": "menghakimi semua murid berdasarkan catatan yang tidak mengamati perilaku mereka",
+    "wrong": [
+      "membuat waktu pengamatan terlalu jelas",
+      "mempertahankan foto posisi wadah",
+      "memisahkan hasil dan saran"
+    ],
+    "explanation": "Simpulan itu memperluas cakupan dan memberikan sifat kepada orang tanpa data pendukung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 42,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nRincian tambahan paling berguna untuk memperjelas hasil ialah ....",
+    "answer": "banyak bungkus, jenisnya, dan lokasi temuan pada tiap waktu",
+    "wrong": [
+      "warna sepatu pembaca laporan",
+      "lagu yang disukai pengamat",
+      "nama toko jauh dari kantin"
+    ],
+    "explanation": "Rincian objek dan lokasi memperkuat kejelasan apa yang benar-benar diamati.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 43,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamatan kantin dilakukan pada dua waktu: sebelum istirahat dan setelah istirahat. Pengamat memotret posisi tempat sampah dan mencatat benda yang tampak di sekitarnya. Setelah istirahat, ditemukan beberapa bungkus makanan di luar wadah. Mereka tidak melihat siapa yang meletakkannya. Laporan menyarankan memeriksa letak wadah serta kebiasaan pembuangan lebih lanjut sebelum menentukan penyebabnya.\n\nJudul yang paling tepat ialah ....",
+    "answer": "Keadaan Sekitar Tempat Sampah Kantin Sebelum dan Setelah Istirahat",
+    "wrong": [
+      "Bukti Semua Murid Tidak Peduli",
+      "Kantin Tanpa Tempat Sampah Sepanjang Tahun",
+      "Daftar Pelaku yang Sudah Diketahui"
+    ],
+    "explanation": "Judul tersebut sesuai waktu serta objek pengamatan dan tidak memuat tuduhan yang belum dibuktikan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 44,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nApa kegiatan yang dilaporkan?",
+    "answer": "membuat anyaman kertas",
+    "wrong": [
+      "menanam bambu",
+      "mencetak buku",
+      "membangun rak"
+    ],
+    "explanation": "Nama kegiatan disebut pada pembuka.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 46,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nApa tahap setelah menyiapkan potongan?",
+    "answer": "menyisipkan potongan secara bergantian",
+    "wrong": [
+      "langsung membuang contoh",
+      "menjual hasil",
+      "menghapus catatan"
+    ],
+    "explanation": "Urutan tahap dinyatakan secara langsung pada kalimat pertama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 47,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nApa yang disimpan dari setiap tahap?",
+    "answer": "satu contoh",
+    "wrong": [
+      "semua nama toko",
+      "lemari baru",
+      "daftar pemenang"
+    ],
+    "explanation": "Contoh tiap tahap disimpan sebagai dokumentasi proses.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 48,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nMengapa dua anyaman ditata kembali?",
+    "answer": "ada bagian yang sempat renggang",
+    "wrong": [
+      "semua contoh hendak dibuang",
+      "kertas tidak pernah dipotong",
+      "tepi sudah tidak ada"
+    ],
+    "explanation": "Perbaikan menanggapi keadaan renggang yang benar-benar tercatat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 49,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nPenyajian semua tahap membantu pembaca memahami ....",
+    "answer": "proses dan perubahan, bukan hanya hasil akhir",
+    "wrong": [
+      "harga semua bahan di pasar",
+      "siapa murid paling pintar",
+      "kegiatan yang tidak dilakukan"
+    ],
+    "explanation": "Contoh bertahap memperlihatkan perkembangan cara kerja dan perbaikan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 50,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nBagian “bukan hanya hasil paling rapi” menekankan ....",
+    "answer": "pentingnya dokumentasi proses",
+    "wrong": [
+      "larangan membuat hasil rapi",
+      "keharusan menilai rupa seseorang",
+      "ketiadaan hasil kegiatan"
+    ],
+    "explanation": "Laporan menampilkan proses secara lebih lengkap, termasuk contoh yang diperbaiki.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 51,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nKalimat simpulan yang paling sesuai ialah ....",
+    "answer": "Dokumentasi memperlihatkan tahapan pembuatan serta perbaikan pada dua anyaman yang renggang.",
+    "wrong": [
+      "Semua anyaman langsung rapi tanpa penataan ulang.",
+      "Tidak ada contoh tahap awal yang disimpan.",
+      "Setiap pembaca pasti dapat menganyam hanya dengan melihat judul."
+    ],
+    "explanation": "Pilihan tersebut merangkum proses dan perbaikan yang benar-benar dicatat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 52,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nJika laporan hanya menampilkan contoh akhir, informasi apa yang paling berkurang?",
+    "answer": "jejak cara kerja dan perbaikan sebelum hasil akhir",
+    "wrong": [
+      "nama kegiatan pada judul",
+      "kenyataan bahwa kertas dapat dipakai",
+      "jumlah huruf pada kata anyaman"
+    ],
+    "explanation": "Contoh tahap awal dan penataan ulang memberi bukti proses yang tidak tampak dari hasil akhir saja.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 53,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nUntuk memperjelas hubungan data dan foto, keterangan gambar terbaik ialah ....",
+    "answer": "Tahap penyisipan: posisi dua potongan dirapatkan setelah sempat renggang.",
+    "wrong": [
+      "Hasil terbaik pasti mengalahkan semua kelompok lain.",
+      "Kertas ini tidak pernah berubah sejak awal.",
+      "Foto tanpa hubungan dengan langkah yang diceritakan."
+    ],
+    "explanation": "Keterangan pertama menghubungkan gambar dengan tahap dan tindakan yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 54,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan kegiatan membuat anyaman kertas mencatat tiga tahap: menyiapkan potongan, menyisipkan potongan secara bergantian, dan merapikan tepi. Kelompok menyimpan satu contoh dari setiap tahap. Dua anyaman yang sempat renggang diperbaiki dengan menata kembali posisi potongan. Pada akhir kegiatan, semua contoh ditempel bersama catatan cara kerja, bukan hanya hasil paling rapi.\n\nApa kelemahan kalimat “kelompok lain pasti tidak teliti” jika ditambahkan?",
+    "answer": "kelompok lain tidak diamati atau dibandingkan dalam laporan",
+    "wrong": [
+      "kata kelompok terlalu singkat",
+      "kalimat itu menyebut semua tahapan",
+      "hasil rapi tidak boleh dilaporkan"
+    ],
+    "explanation": "Laporan ini tidak memberi dasar penilaian terhadap kelompok lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 55,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nApa objek yang dicatat pengamat?",
+    "answer": "pintu yang dilalui murid",
+    "wrong": [
+      "kecepatan tiap murid",
+      "nilai tiap pelajaran",
+      "ukuran sepatu murid"
+    ],
+    "explanation": "Cara pencatatan membedakan pilihan pintu dari kecepatan berjalan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 57,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nBerapa kali pergantian pelajaran diamati?",
+    "answer": "tiga kali",
+    "wrong": [
+      "dua kali",
+      "satu kali",
+      "lima kali"
+    ],
+    "explanation": "Rentang pengamatan disebut pada awal laporan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 58,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nApa lampiran yang disertakan?",
+    "answer": "denah dan waktu pencatatan",
+    "wrong": [
+      "daftar harga pintu",
+      "hasil ujian",
+      "jadwal libur"
+    ],
+    "explanation": "Denah serta waktu membantu menjelaskan tempat dan kesempatan pengamatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 59,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nMengapa kalimat “pintu dekat tangga selalu digunakan lebih banyak” tidak tepat?",
+    "answer": "pada satu pergantian pintu dekat halaman justru lebih banyak digunakan",
+    "wrong": [
+      "pintu dekat tangga tidak pernah digunakan",
+      "semua murid melalui kedua pintu bersamaan",
+      "jumlah pintu belum disebut"
+    ],
+    "explanation": "Hasil tiga pencatatan tidak menunjukkan keunggulan satu pintu pada setiap kesempatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 60,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nJika diberi subjudul, kalimat tentang tugas pengamat ditempatkan pada bagian ....",
+    "answer": "cara pengamatan",
+    "wrong": [
+      "kesimpulan akhir",
+      "saran perbaikan",
+      "daftar pustaka"
+    ],
+    "explanation": "Kalimat itu menjelaskan data apa yang dikumpulkan dan batas tugas pengamat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 61,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nApa kegunaan waktu tiap pencatatan?",
+    "answer": "memperjelas kesempatan yang sedang dibandingkan",
+    "wrong": [
+      "menentukan nilai murid",
+      "menggantikan seluruh hasil",
+      "membuktikan pintu selalu sama ramai"
+    ],
+    "explanation": "Waktu membantu pembaca menghubungkan hasil dengan tiap pergantian pelajaran.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 62,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nRingkasan yang paling sesuai ialah ....",
+    "answer": "Pintu dekat tangga lebih banyak dilalui pada dua dari tiga pergantian yang diamati.",
+    "wrong": [
+      "Pintu dekat halaman selalu kosong selama tiga hari.",
+      "Semua murid memilih pintu tangga karena berjalan lebih cepat.",
+      "Pintu dekat tangga terbukti paling baik pada semua kegiatan sekolah."
+    ],
+    "explanation": "Ringkasan tersebut mempertahankan jumlah kesempatan dan jenis data yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 63,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nJika hendak menilai kecepatan keluar, apa yang perlu ditambahkan dalam laporan berikutnya?",
+    "answer": "cara pengukuran waktu dan data durasi keluar",
+    "wrong": [
+      "penilaian dari denah saja",
+      "dugaan berdasarkan nama pintu",
+      "jumlah kata pada catatan"
+    ],
+    "explanation": "Pilihan pintu tidak langsung memberi data kecepatan; diperlukan pengukuran yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 64,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nKalimat yang paling tepat menjadi pengantar denah ialah ....",
+    "answer": "Denah berikut menunjukkan posisi kedua pintu yang digunakan dalam pengamatan.",
+    "wrong": [
+      "Denah ini membuktikan pintu tangga selalu lebih baik.",
+      "Semua murid harus mengambil rute yang sama karena ada denah.",
+      "Denah menggantikan kebutuhan mencatat hasil tiap waktu."
+    ],
+    "explanation": "Denah menjelaskan lokasi objek, bukan membuktikan penilaian yang tidak diamati.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 65,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok meninjau penggunaan dua pintu keluar kelas selama tiga kali pergantian pelajaran. Setiap pengamat mencatat pintu yang dilalui murid, bukan kecepatan berjalan. Pintu dekat tangga digunakan lebih banyak pada dua pergantian, sedangkan pintu dekat halaman lebih banyak pada satu pergantian. Laporan menyertakan denah sederhana dan waktu tiap pencatatan. Tidak ada simpulan tentang pintu mana yang selalu lebih baik.\n\nApa yang perlu dijaga ketika laporan dipersingkat?",
+    "answer": "perbedaan hasil pada tiap kesempatan serta batas jenis data",
+    "wrong": [
+      "hanya kalimat pintu tangga lebih banyak",
+      "hanya ukuran gambar denah",
+      "mengubah tiga kesempatan menjadi seluruh tahun"
+    ],
+    "explanation": "Ringkasan tidak boleh menghapus hasil yang berbeda dan mengubah cakupan pengamatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 66,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nBerapa lembar informasi diperiksa?",
+    "answer": "enam",
+    "wrong": [
+      "tiga",
+      "dua",
+      "satu"
+    ],
+    "explanation": "Jumlah objek pengamatan disebut pada pembuka.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 68,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nApa yang diperiksa?",
+    "answer": "keberadaan tanggal kegiatan dan batas pendaftaran",
+    "wrong": [
+      "kebenaran semua jadwal secara menyeluruh",
+      "kesukaan pembaca",
+      "harga papan"
+    ],
+    "explanation": "Laporan membatasi pemeriksaan pada keberadaan dua jenis informasi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 69,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nSiapa yang perlu dihubungi sebelum menambah batas pendaftaran?",
+    "answer": "penyelenggara",
+    "wrong": [
+      "semua penjual alat tulis",
+      "pengunjung yang kebetulan lewat",
+      "pembuat papan lama"
+    ],
+    "explanation": "Saran penambahan dikaitkan dengan konfirmasi jadwal kepada penyelenggara.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 70,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nMengapa tanggal kegiatan tidak otomatis sama dengan batas pendaftaran?",
+    "answer": "keduanya merupakan jenis informasi berbeda",
+    "wrong": [
+      "semua pendaftaran selalu berlangsung setelah acara",
+      "tanggal kegiatan tidak berhubungan dengan acara",
+      "batas pendaftaran tidak boleh ditulis"
+    ],
+    "explanation": "Laporan memperlakukan kedua tanggal sebagai unsur yang perlu dicatat secara terpisah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 71,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nApa batas pemeriksaan yang ditegaskan laporan?",
+    "answer": "adanya informasi belum membuktikan semua jadwal benar",
+    "wrong": [
+      "semua jadwal telah salah",
+      "semua informasi harus dihapus",
+      "pemeriksa sudah menghubungi setiap penyelenggara"
+    ],
+    "explanation": "Keberadaan tulisan dan ketepatan isi adalah dua hal berbeda.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 72,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nBagian saran dimulai dengan gagasan ....",
+    "answer": "menambahkan informasi yang belum lengkap setelah konfirmasi",
+    "wrong": [
+      "menetapkan semua jadwal baru sendiri",
+      "mengubah hasil pengamatan",
+      "mengumumkan kegiatan pasti batal"
+    ],
+    "explanation": "Saran bertolak dari kekurangan informasi dan tetap menjaga kebutuhan konfirmasi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 73,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nKalimat hasil yang paling tepat adalah ....",
+    "answer": "Tiga dari enam lembar belum mencantumkan batas pendaftaran.",
+    "wrong": [
+      "Semua kegiatan tidak menerima pendaftaran.",
+      "Hanya satu kegiatan yang benar-benar ada.",
+      "Tiga lembar pasti dicetak oleh orang yang sama."
+    ],
+    "explanation": "Data tiga lembar lengkap, dua hanya tanggal kegiatan, satu tanpa keduanya, mendukung jumlah lembar yang belum memuat batas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 74,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nApa masalah jika penulis mengisi tanggal yang hilang berdasarkan perkiraan?",
+    "answer": "laporan berubah dari mencatat temuan menjadi mengarang informasi kegiatan",
+    "wrong": [
+      "tanggal tambahan otomatis menjadi data pengamatan",
+      "semua lembar menjadi salah ejaan",
+      "judul laporan harus diganti nama orang"
+    ],
+    "explanation": "Informasi resmi perlu dikonfirmasi; perkiraan penulis bukan temuan atau keputusan penyelenggara.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 75,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nUrutan tindak lanjut yang paling sesuai ialah ....",
+    "answer": "tandai lembar yang belum lengkap, konfirmasi jadwal, lalu tambahkan informasi",
+    "wrong": [
+      "tambahkan tanggal tebakan, baru cari penyelenggara jika ada protes",
+      "hapus semua lembar lengkap lebih dahulu",
+      "anggap tanggal kegiatan sebagai batas tanpa memeriksa"
+    ],
+    "explanation": "Urutan pertama menjaga hubungan antara temuan, konfirmasi, dan perbaikan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 76,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catatan pengamatan papan pengumuman mencakup enam lembar informasi. Tiga memuat tanggal kegiatan dan batas pendaftaran, dua hanya memuat tanggal kegiatan, dan satu tidak memuat keduanya. Pemeriksa mencatat keberadaan informasi, bukan kebenaran semua jadwalnya. Laporan menyarankan penambahan batas pendaftaran pada tiga lembar yang belum mencantumkannya, setelah jadwal dikonfirmasi kepada penyelenggara.\n\nRingkasan yang menjaga batas laporan ialah ....",
+    "answer": "Pemeriksaan menemukan beberapa batas pendaftaran belum tertulis; ketepatan jadwal perlu dikonfirmasi terpisah.",
+    "wrong": [
+      "Pemeriksa membuktikan semua jadwal benar karena tercetak.",
+      "Enam kegiatan pasti batal karena satu lembar tidak bertanggal.",
+      "Semua tanggal sudah ditambahkan saat pemeriksaan awal."
+    ],
+    "explanation": "Pilihan tersebut mempertahankan perbedaan kelengkapan tulisan dan verifikasi jadwal.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 77,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nBagian kegiatan apa yang diamati?",
+    "answer": "pengemasan di meja kemasan kecil",
+    "wrong": [
+      "seluruh proses memanggang",
+      "semua pengiriman ke luar kota",
+      "penanaman gandum"
+    ],
+    "explanation": "Area dan kegiatan pengamatan dijelaskan secara khusus.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 79,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nApa tahap setelah roti dimasukkan ke kemasan?",
+    "answer": "pemberian label",
+    "wrong": [
+      "pemanggangan ulang",
+      "penanaman bahan",
+      "penjualan semua meja"
+    ],
+    "explanation": "Urutan yang dicatat berakhir dengan pemberian label.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 80,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nBerapa lama pengamatan berlangsung?",
+    "answer": "tiga puluh menit",
+    "wrong": [
+      "seluruh hari",
+      "satu pekan",
+      "lima menit"
+    ],
+    "explanation": "Lama pengamatan tercantum setelah penjelasan urutan kerja.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 81,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nMengapa keterangan area pada bagan perlu dicantumkan?",
+    "answer": "agar bagan tidak dianggap mewakili seluruh proses toko",
+    "wrong": [
+      "agar semua meja dianggap sama",
+      "agar label tidak perlu dibaca",
+      "agar waktu pengamatan dihapus"
+    ],
+    "explanation": "Bagan hanya didasarkan pada meja yang diamati, bukan semua kegiatan toko.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 82,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nBagian yang sesuai untuk menyajikan urutan kerja ialah ....",
+    "answer": "hasil pengamatan berupa tahapan",
+    "wrong": [
+      "daftar tokoh khayalan",
+      "opini tentang rasa roti",
+      "perkiraan penghasilan tahunan"
+    ],
+    "explanation": "Urutan tersebut diperoleh dari pencatatan kegiatan yang terlihat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 83,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nJudul yang paling sesuai adalah ....",
+    "answer": "Urutan Pengemasan pada Meja Kemasan Kecil",
+    "wrong": [
+      "Seluruh Proses Roti dari Ladang hingga Rumah",
+      "Perbandingan Semua Toko Roti di Kota",
+      "Cara Memanggang Roti di Semua Oven"
+    ],
+    "explanation": "Judul tersebut sesuai area dan proses yang benar-benar diamati.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 84,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nKalimat mana menjaga perbedaan hasil dan cakupan?",
+    "answer": "Selama tiga puluh menit, tiga tahap pengemasan terlihat pada meja yang diamati.",
+    "wrong": [
+      "Semua pekerja di semua meja pasti selalu mengikuti urutan yang sama.",
+      "Pengamatan meja kecil membuktikan cara memanggang telah benar.",
+      "Seluruh toko tidak mempunyai proses lain."
+    ],
+    "explanation": "Kalimat tersebut tidak memperluas pengamatan satu area menjadi seluruh toko atau semua waktu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 85,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nApa yang perlu dilakukan sebelum menambahkan uraian tentang pemanggangan?",
+    "answer": "mengamati atau memperoleh sumber yang sesuai dan menjelaskan asal informasinya",
+    "wrong": [
+      "menganggap pemanggangan sama dengan pelabelan",
+      "menyalin dugaan pengunjung sebagai hasil pengamatan sendiri",
+      "menghapus batas tiga puluh menit"
+    ],
+    "explanation": "Uraian baru memerlukan dasar dan asal data yang jelas, tidak boleh disamarkan sebagai pengamatan yang sudah dilakukan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 86,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nBagan yang paling sesuai dengan catatan ialah ....",
+    "answer": "menghitung roti siap kemas → memasukkan ke kemasan → memberi label",
+    "wrong": [
+      "memberi label → menanam gandum → menghitung pengunjung",
+      "memanggang → mengirim ke kota lain → membuat kemasan, semuanya diamati",
+      "memberi label → menghitung seluruh roti sebelum dibuat"
+    ],
+    "explanation": "Pilihan tersebut mengikuti tiga tahap yang benar-benar dicatat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 87,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Saat mengamati kegiatan pengemasan di toko roti, murid mencatat urutan kerja: roti yang telah siap dikemas dihitung, dimasukkan ke kemasan, kemudian diberi label. Pengamatan berlangsung hanya pada meja kemasan kecil selama tiga puluh menit. Laporan tidak menggambarkan proses memanggang atau meja lain. Penulis melampirkan bagan urutan dengan keterangan bahwa bagan itu sesuai area yang diamati.\n\nKalimat “roti selalu dikemas dengan cepat” perlu diperbaiki karena ....",
+    "answer": "laporan tidak memberi pengukuran kecepatan atau seluruh waktu kerja",
+    "wrong": [
+      "kata roti tidak boleh masuk laporan",
+      "area meja tidak dapat diamati",
+      "label harus selalu dibuang"
+    ],
+    "explanation": "Pengamatan urutan tidak otomatis mendukung ukuran cepat atau kebiasaan pada semua waktu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 88,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nApa objek utama yang diamati?",
+    "answer": "rak payung dan keadaan di sekitarnya",
+    "wrong": [
+      "seluruh jadwal hujan kota",
+      "nilai murid",
+      "harga semua payung"
+    ],
+    "explanation": "Laporan mencatat isi rak dan air di bawahnya pada dua waktu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 90,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nBerapa payung terlihat setelah hujan?",
+    "answer": "enam",
+    "wrong": [
+      "dua",
+      "empat",
+      "delapan"
+    ],
+    "explanation": "Jumlah enam tercantum pada hasil pengamatan sesudah hujan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 91,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nInformasi apa yang tidak dicatat?",
+    "answer": "pemilik dan arus peminjaman tiap payung",
+    "wrong": [
+      "jumlah payung sebelum hujan",
+      "keberadaan air di bawah rak",
+      "jumlah payung setelah hujan"
+    ],
+    "explanation": "Laporan secara jelas membatasi data yang dikumpulkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 92,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nApa yang tepat disebut perubahan berdasarkan dua pencatatan?",
+    "answer": "jumlah payung terlihat bertambah",
+    "wrong": [
+      "semua payung awal pasti dipinjam",
+      "seluruh pemilik datang bersamaan",
+      "tidak ada air di bawah rak"
+    ],
+    "explanation": "Dua data jumlah mendukung perubahan jumlah yang terlihat, bukan riwayat setiap payung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 93,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nMengapa arus peminjaman belum dapat dihitung?",
+    "answer": "tidak ada catatan keluar-masuk setiap payung",
+    "wrong": [
+      "jumlah payung tidak pernah dicatat",
+      "semua payung pasti milik pengamat",
+      "hujan selalu terjadi pada jam yang sama"
+    ],
+    "explanation": "Selisih isi rak tidak menunjukkan seluruh perpindahan yang mungkin terjadi di antaranya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 94,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nApa fungsi kata “terlihat” pada simpulan?",
+    "answer": "membatasi hasil pada keadaan yang diamati",
+    "wrong": [
+      "menyatakan pengamat mengetahui semua pemilik",
+      "mengganti jumlah menjadi perkiraan bebas",
+      "menentukan merek payung"
+    ],
+    "explanation": "Kata terlihat menjaga simpulan tetap sesuai pengamatan langsung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 95,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nKalimat mana kurang tepat ditempatkan pada hasil?",
+    "answer": "Enam orang pasti mengembalikan payung yang sama-sama dipinjam pagi itu.",
+    "wrong": [
+      "Sesudah hujan terdapat enam payung di rak.",
+      "Air tampak menetes di bawah rak.",
+      "Sebelum hujan ada dua payung."
+    ],
+    "explanation": "Kalimat tersebut menambahkan jumlah orang, riwayat, dan waktu peminjaman yang tidak dicatat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 96,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nAgar laporan berikutnya dapat membahas peminjaman, tambahan pencatatan yang relevan ialah ....",
+    "answer": "waktu dan jumlah payung yang keluar serta kembali",
+    "wrong": [
+      "warna lantai ruang lain",
+      "nama semua orang yang tidak memakai payung",
+      "jumlah huruf merek payung"
+    ],
+    "explanation": "Data perpindahan diperlukan untuk membedakan isi rak pada satu saat dari arus peminjaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 97,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nJudul yang paling setia pada data ialah ....",
+    "answer": "Keadaan Rak Payung Sebelum dan Sesudah Hujan pada Jam Pulang",
+    "wrong": [
+      "Enam Peminjam Mengembalikan Payung Pagi",
+      "Semua Payung di Sekolah Dipinjam",
+      "Pengamat Mengetahui Pemilik Semua Payung"
+    ],
+    "explanation": "Judul tersebut sesuai waktu dan objek yang diamati tanpa mengarang identitas atau arus peminjaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 98,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengamat mencatat keadaan rak payung sebelum dan sesudah hujan saat jam pulang. Sebelum hujan, ada dua payung di rak. Sesudah hujan, terlihat enam payung dan air menetes di bawah rak. Pengamat tidak mencatat pemilik setiap payung atau berapa orang yang meminjam. Dalam simpulan, penulis menyatakan jumlah payung yang terlihat bertambah, tetapi arus peminjaman belum dapat dihitung.\n\nJika laporan dipersingkat menjadi satu kalimat, pilihan terbaik ialah ....",
+    "answer": "Jumlah payung terlihat naik dari dua menjadi enam setelah hujan, sedangkan peminjaman tidak dicatat.",
+    "wrong": [
+      "Enam orang meminjam dua payung sehingga semuanya hilang.",
+      "Setiap payung telah ditelusuri pemiliknya sepanjang hari.",
+      "Hujan menyebabkan semua pemilik meninggalkan sekolah."
+    ],
+    "explanation": "Ringkasan tersebut mempertahankan perubahan teramati dan batas data.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 99,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nBerapa putaran yang diamati?",
+    "answer": "dua",
+    "wrong": [
+      "empat",
+      "tiga",
+      "satu"
+    ],
+    "explanation": "Pembuka menyatakan pengamatan satu kelompok dalam dua putaran.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 101,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nApa perubahan pada putaran kedua?",
+    "answer": "ada jeda untuk bertanya setelah tiap bagian",
+    "wrong": [
+      "semua anggota berhenti membaca",
+      "kelompok pindah sekolah",
+      "seluruh buku diganti bahasa"
+    ],
+    "explanation": "Perubahan cara kegiatan dijelaskan pada kalimat tentang putaran kedua.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 102,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nApa yang tercatat pada putaran kedua?",
+    "answer": "tiga pertanyaan",
+    "wrong": [
+      "semua nilai pemahaman",
+      "empat pengunjung baru",
+      "dua buku hilang"
+    ],
+    "explanation": "Laporan menyebut jumlah pertanyaan yang tercatat, bukan hasil tugas pemahaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 103,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nApa yang belum dilakukan pengamat?",
+    "answer": "menilai pemahaman semua anggota dengan tugas terpisah",
+    "wrong": [
+      "mencatat dua putaran",
+      "memperhatikan jeda",
+      "mengikuti satu kelompok"
+    ],
+    "explanation": "Batas penilaian disebut pada kalimat terakhir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 104,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nMengapa jumlah pertanyaan tidak langsung sama dengan nilai pemahaman?",
+    "answer": "pertanyaan merupakan satu jenis data, bukan seluruh hasil pemahaman",
+    "wrong": [
+      "bertanya selalu berarti tidak membaca",
+      "semua pertanyaan pasti salah",
+      "pemahaman tidak pernah dapat dinilai"
+    ],
+    "explanation": "Teks membedakan catatan pertanyaan dari penilaian pemahaman melalui cara lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 105,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nKalimat yang tepat untuk bagian cara pengamatan ialah ....",
+    "answer": "Pengamat mengikuti satu kelompok selama dua putaran dan mencatat pertanyaan yang muncul.",
+    "wrong": [
+      "Semua anggota sudah terbukti memahami setiap bagian.",
+      "Membaca dengan jeda pasti selalu paling baik untuk semua orang.",
+      "Kelompok lain tidak pernah bertanya."
+    ],
+    "explanation": "Pilihan tersebut menerangkan kegiatan pengumpulan data, bukan simpulan melampaui cakupan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 106,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nSimpulan paling tepat adalah ....",
+    "answer": "Tiga pertanyaan tercatat ketika ada jeda, sedangkan perubahan pemahaman seluruh anggota belum dinilai.",
+    "wrong": [
+      "Jeda pasti membuat semua anggota memahami seluruh isi.",
+      "Putaran pertama membuktikan tidak ada anggota yang berpikir.",
+      "Semua kelompok sekolah harus mempunyai tiga pertanyaan."
+    ],
+    "explanation": "Pilihan tersebut memisahkan hasil yang tercatat dari hasil yang belum diukur.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 107,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nJika ingin membandingkan pemahaman dua putaran, apa yang perlu direncanakan?",
+    "answer": "cara penilaian yang sebanding dan sesuai isi kedua putaran",
+    "wrong": [
+      "menganggap diam berarti tidak paham",
+      "menganggap bertanya selalu berarti mendapat nilai sempurna",
+      "menghapus semua pertanyaan yang muncul"
+    ],
+    "explanation": "Perbandingan memerlukan data pemahaman yang dikumpulkan dengan cara yang dapat dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 108,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nKalimat “tidak ada pertanyaan pada putaran pertama berarti semua sudah paham” bermasalah karena ....",
+    "answer": "tidak bertanya dapat memiliki beberapa alasan dan belum diuji dengan penilaian pemahaman",
+    "wrong": [
+      "semua orang pasti harus bertanya",
+      "putaran pertama tidak pernah berlangsung",
+      "jumlah anggota tidak tercatat"
+    ],
+    "explanation": "Ketiadaan pertanyaan bukan bukti tunggal bahwa semua isi telah dipahami.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 109,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kegiatan membaca nyaring, pengamat mengikuti satu kelompok selama dua putaran. Pada putaran pertama, empat anggota membaca bergantian tanpa jeda untuk tanggapan. Pada putaran kedua, pendamping memberi jeda setelah tiap bagian agar anggota dapat bertanya. Catatan memuat tiga pertanyaan pada putaran kedua. Pengamat belum menilai pemahaman semua anggota dengan tugas terpisah.\n\nBagaimana sebaiknya hasil dan saran disajikan?",
+    "answer": "catat perbedaan pelaksanaan serta pertanyaan, lalu usulkan penilaian lanjutan sebagai saran",
+    "wrong": [
+      "tulis saran sebagai hasil yang sudah terjadi",
+      "ganti jumlah pertanyaan dengan angka yang diinginkan",
+      "hilangkan batas satu kelompok agar tampak luas"
+    ],
+    "explanation": "Pemisahan hasil dan saran menjaga kejujuran waktu serta cakupan laporan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-04.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 4,
+      "skill": "menulis laporan pengamatan",
+      "proof": null,
+      "line": 110,
+      "case": 10
+    }
+  }
+]

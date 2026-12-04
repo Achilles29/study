@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "85bbc50035f67a40a0817a32d3b95d56c6180ed0bd360ab40468ed95066ed563",
+  "alignment": "Berkas dan kolaborasi: struktur folder, versi, komentar, penyerahan hasil, penyelesaian perubahan bersamaan dan pemulihan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/02-manajemen-berkas-dan-kolaborasi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "b00ae957f066e6061fb434ce8ca3d5cb877f12e0b20bcc9313380827309de7cf",
+      "expected_answer": "memuat tabel Bima tetapi belum perbaikan judul Nara",
+      "reason": "Simpan B menggantikan seluruh N, bukan menggabungkan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "eeafe8ab86d1e9dc0552212d8d7252ca1dbc253631858f7429b435af2ec967ae",
+      "expected_answer": "Rilis/V1",
+      "reason": "Salinan yang disetujui ditetapkan eksplisit; DrafV2 belum diperiksa.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "7333026ddeee951a450f0366be946c6a9dbaa0fcde54cc2fb00222bbec020b5f",
+      "expected_answer": "D, dengan batas belum memuat perbaikan terakhir",
+      "reason": "P tak dapat diakses; D tersedia pada media lain.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "5ebbd88a16d9eb021cb8fc8d25a2d2237eaae58dc2aeec4a21accb311e47b4af",
+      "expected_answer": "perubahan angka pada tabel perlu dilakukan dan diverifikasi",
+      "reason": "Komentar bukan perubahan isi otomatis.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "914ccb1c72d6cee1e1119dc32a826148f30b2f2c59ab229c5576c17870e4be5e",
+      "expected_answer": "jalur rujukan masih menunjuk lokasi lama",
+      "reason": "Berkas utuh di Gambar tetapi poster masih mencari Foto.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "11307b23daa15477dd163b10d126f294b8ec8b296eded6b9bf2688038e299a6d",
+      "expected_answer": "nama Suka Jaya dan tanggal baru yang disetujui",
+      "reason": "Dua perubahan yang tidak bertentangan perlu masuk bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "19483e7abe4832a895bd0779b67cb6a549858d38847dc803ce23937f153659f4",
+      "expected_answer": "konfirmasi sumber tanggal kepada penanggung jawab sebelum menetapkan kalimat akhir",
+      "reason": "Fakta Senin/Selasa belum disetujui; waktu simpan bukan sumber fakta.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "7d7722c9d36a01268694733234a81c413755a079a3c64956acc4c3b8aa479ed7",
+      "expected_answer": "keadaan sumber saat 09.00",
+      "reason": "Ekspor beku pada09.00, edit09.10 tidak mengubahnya.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "2b50f92a1fb36a4c33f718a9d149693ac9f5ac640fb23ef9e96bb22eb8183de6",
+      "expected_answer": "bandingkan N dan B, masukkan perbaikan yang disetujui ke salinan gabungan, lalu periksa",
+      "reason": "Salinan lama tidak digabung otomatis oleh model.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "fae0808330471aa5929ca3c38693d302f8c771fd4873e2f5db1622b9214715f0",
+      "expected_answer": "jalur folder dan status pemeriksaannya",
+      "reason": "Jalur membedakan dua berkasV1 dan status tidak ditentukan nomor saja.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 4,
+      "question_sha256": "8be8f34f081a3d36e1378ca589e001306c652e44c9669712298b85053f51992c",
+      "expected_answer": "nama berkas, bukan keadaan isi ekspor",
+      "reason": "Ganti nama tidak menjalankan ekspor ulang.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai sistem, kolaborasi berkas, evaluasi sumber, representasi data, layanan/identitas, keamanan, desain serta dampak sosial sesuai materi.",
+    "Sebelas gambar berbeda dibuka; alur, cabang versi, asal informasi, piktogram, jaringan, jalur konfirmasi, urutan serta skor minat dicocokkan dengan konteks.",
+    "Aturan model dan legenda disebut; kebutuhan fungsi, penyerahan versi, cakupan bukti, satuan, hak/izin dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

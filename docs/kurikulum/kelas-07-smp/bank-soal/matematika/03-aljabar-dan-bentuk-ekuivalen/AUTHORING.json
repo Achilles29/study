@@ -1,0 +1,2355 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada bentuk 2x + 5, berapa koefisien x?",
+    "answer": "2",
+    "wrong": [
+      "5",
+      "7",
+      "1"
+    ],
+    "explanation": "Koefisien adalah faktor pengali variabel x, bukan konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "koefisien",
+      "design": "koefisien",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika x=3, berapa nilai 2x + 5?",
+    "answer": "11",
+    "wrong": [
+      "9",
+      "10",
+      "12"
+    ],
+    "explanation": "Ganti x dengan 3: 2×3+5=11.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi satu variabel",
+      "design": "substitusi satu variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suku mana yang sejenis dengan 2p?",
+    "answer": "5p",
+    "wrong": [
+      "5q",
+      "5p²",
+      "5"
+    ],
+    "explanation": "Suku sejenis memiliki variabel dan pangkat yang sama, yaitu p berpangkat satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "suku sejenis",
+      "design": "suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku berharga x rupiah. Bagaimana menyatakan harga 2 buku dan sebuah pena seharga 5000 rupiah?",
+    "answer": "2x + 5000",
+    "wrong": [
+      "2 + 5000x",
+      "(2+5000)x",
+      "2x − 5000"
+    ],
+    "explanation": "Harga buku dijumlahkan sebanyak banyak buku, lalu ditambah harga pena.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "model harga",
+      "design": "model harga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sederhanakan 2y + 5y.",
+    "answer": "7y",
+    "wrong": [
+      "10y",
+      "7y²",
+      "7"
+    ],
+    "explanation": "Jumlahkan koefisien: (2+5)y=7y.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menjumlahkan suku sejenis",
+      "design": "menjumlahkan suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tentukan suku konstanta pada 2m − 5.",
+    "answer": "-5",
+    "wrong": [
+      "5",
+      "2",
+      "-3"
+    ],
+    "explanation": "Suku tanpa variabel adalah konstanta; tanda negatif tetap melekat padanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "konstanta",
+      "design": "konstanta",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada bentuk 3x + 6, berapa koefisien x?",
+    "answer": "3",
+    "wrong": [
+      "6",
+      "9",
+      "1"
+    ],
+    "explanation": "Koefisien adalah faktor pengali variabel x, bukan konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "koefisien",
+      "design": "koefisien",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika x=4, berapa nilai 3x + 6?",
+    "answer": "18",
+    "wrong": [
+      "16",
+      "17",
+      "19"
+    ],
+    "explanation": "Ganti x dengan 4: 3×4+6=18.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi satu variabel",
+      "design": "substitusi satu variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suku mana yang sejenis dengan 3p?",
+    "answer": "6p",
+    "wrong": [
+      "6q",
+      "6p²",
+      "6"
+    ],
+    "explanation": "Suku sejenis memiliki variabel dan pangkat yang sama, yaitu p berpangkat satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "suku sejenis",
+      "design": "suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku berharga x rupiah. Bagaimana menyatakan harga 3 buku dan sebuah pena seharga 6000 rupiah?",
+    "answer": "3x + 6000",
+    "wrong": [
+      "3 + 6000x",
+      "(3+6000)x",
+      "3x − 6000"
+    ],
+    "explanation": "Harga buku dijumlahkan sebanyak banyak buku, lalu ditambah harga pena.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "model harga",
+      "design": "model harga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sederhanakan 3y + 6y.",
+    "answer": "9y",
+    "wrong": [
+      "18y",
+      "9y²",
+      "9"
+    ],
+    "explanation": "Jumlahkan koefisien: (3+6)y=9y.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menjumlahkan suku sejenis",
+      "design": "menjumlahkan suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tentukan suku konstanta pada 3m − 6.",
+    "answer": "-6",
+    "wrong": [
+      "6",
+      "3",
+      "-3"
+    ],
+    "explanation": "Suku tanpa variabel adalah konstanta; tanda negatif tetap melekat padanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "konstanta",
+      "design": "konstanta",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada bentuk 4x + 7, berapa koefisien x?",
+    "answer": "4",
+    "wrong": [
+      "7",
+      "11",
+      "1"
+    ],
+    "explanation": "Koefisien adalah faktor pengali variabel x, bukan konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "koefisien",
+      "design": "koefisien",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika x=5, berapa nilai 4x + 7?",
+    "answer": "27",
+    "wrong": [
+      "25",
+      "26",
+      "28"
+    ],
+    "explanation": "Ganti x dengan 5: 4×5+7=27.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi satu variabel",
+      "design": "substitusi satu variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suku mana yang sejenis dengan 4p?",
+    "answer": "7p",
+    "wrong": [
+      "7q",
+      "7p²",
+      "7"
+    ],
+    "explanation": "Suku sejenis memiliki variabel dan pangkat yang sama, yaitu p berpangkat satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "suku sejenis",
+      "design": "suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku berharga x rupiah. Bagaimana menyatakan harga 4 buku dan sebuah pena seharga 7000 rupiah?",
+    "answer": "4x + 7000",
+    "wrong": [
+      "4 + 7000x",
+      "(4+7000)x",
+      "4x − 7000"
+    ],
+    "explanation": "Harga buku dijumlahkan sebanyak banyak buku, lalu ditambah harga pena.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "model harga",
+      "design": "model harga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sederhanakan 4y + 7y.",
+    "answer": "11y",
+    "wrong": [
+      "28y",
+      "11y²",
+      "11"
+    ],
+    "explanation": "Jumlahkan koefisien: (4+7)y=11y.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menjumlahkan suku sejenis",
+      "design": "menjumlahkan suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tentukan suku konstanta pada 4m − 7.",
+    "answer": "-7",
+    "wrong": [
+      "7",
+      "4",
+      "-3"
+    ],
+    "explanation": "Suku tanpa variabel adalah konstanta; tanda negatif tetap melekat padanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "konstanta",
+      "design": "konstanta",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada bentuk 5x + 8, berapa koefisien x?",
+    "answer": "5",
+    "wrong": [
+      "8",
+      "13",
+      "1"
+    ],
+    "explanation": "Koefisien adalah faktor pengali variabel x, bukan konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "koefisien",
+      "design": "koefisien",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika x=6, berapa nilai 5x + 8?",
+    "answer": "38",
+    "wrong": [
+      "36",
+      "37",
+      "39"
+    ],
+    "explanation": "Ganti x dengan 6: 5×6+8=38.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi satu variabel",
+      "design": "substitusi satu variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suku mana yang sejenis dengan 5p?",
+    "answer": "8p",
+    "wrong": [
+      "8q",
+      "8p²",
+      "8"
+    ],
+    "explanation": "Suku sejenis memiliki variabel dan pangkat yang sama, yaitu p berpangkat satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "suku sejenis",
+      "design": "suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku berharga x rupiah. Bagaimana menyatakan harga 5 buku dan sebuah pena seharga 8000 rupiah?",
+    "answer": "5x + 8000",
+    "wrong": [
+      "5 + 8000x",
+      "(5+8000)x",
+      "5x − 8000"
+    ],
+    "explanation": "Harga buku dijumlahkan sebanyak banyak buku, lalu ditambah harga pena.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "model harga",
+      "design": "model harga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sederhanakan 5y + 8y.",
+    "answer": "13y",
+    "wrong": [
+      "40y",
+      "13y²",
+      "13"
+    ],
+    "explanation": "Jumlahkan koefisien: (5+8)y=13y.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menjumlahkan suku sejenis",
+      "design": "menjumlahkan suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tentukan suku konstanta pada 5m − 8.",
+    "answer": "-8",
+    "wrong": [
+      "8",
+      "5",
+      "-3"
+    ],
+    "explanation": "Suku tanpa variabel adalah konstanta; tanda negatif tetap melekat padanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "konstanta",
+      "design": "konstanta",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada bentuk 6x + 9, berapa koefisien x?",
+    "answer": "6",
+    "wrong": [
+      "9",
+      "15",
+      "1"
+    ],
+    "explanation": "Koefisien adalah faktor pengali variabel x, bukan konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "koefisien",
+      "design": "koefisien",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika x=7, berapa nilai 6x + 9?",
+    "answer": "51",
+    "wrong": [
+      "49",
+      "50",
+      "52"
+    ],
+    "explanation": "Ganti x dengan 7: 6×7+9=51.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi satu variabel",
+      "design": "substitusi satu variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suku mana yang sejenis dengan 6p?",
+    "answer": "9p",
+    "wrong": [
+      "9q",
+      "9p²",
+      "9"
+    ],
+    "explanation": "Suku sejenis memiliki variabel dan pangkat yang sama, yaitu p berpangkat satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "suku sejenis",
+      "design": "suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku berharga x rupiah. Bagaimana menyatakan harga 6 buku dan sebuah pena seharga 9000 rupiah?",
+    "answer": "6x + 9000",
+    "wrong": [
+      "6 + 9000x",
+      "(6+9000)x",
+      "6x − 9000"
+    ],
+    "explanation": "Harga buku dijumlahkan sebanyak banyak buku, lalu ditambah harga pena.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "model harga",
+      "design": "model harga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sederhanakan 6y + 9y.",
+    "answer": "15y",
+    "wrong": [
+      "54y",
+      "15y²",
+      "15"
+    ],
+    "explanation": "Jumlahkan koefisien: (6+9)y=15y.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menjumlahkan suku sejenis",
+      "design": "menjumlahkan suku sejenis",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tentukan suku konstanta pada 6m − 9.",
+    "answer": "-9",
+    "wrong": [
+      "9",
+      "6",
+      "-3"
+    ],
+    "explanation": "Suku tanpa variabel adalah konstanta; tanda negatif tetap melekat padanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "konstanta",
+      "design": "konstanta",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk mana yang setara dengan 2(x + 5)?",
+    "answer": "2x + 10",
+    "wrong": [
+      "2x + 5",
+      "x + 10",
+      "2x − 10"
+    ],
+    "explanation": "Faktor di luar kurung mengalikan kedua suku di dalam kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "distributif positif",
+      "design": "distributif positif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sederhanakan 6x − (2x + 5).",
+    "answer": "4x − 5",
+    "wrong": [
+      "4x + 5",
+      "8x − 5",
+      "4x − 10"
+    ],
+    "explanation": "Tanda minus di depan kurung mengubah tanda setiap suku di dalamnya; koefisien x lalu digabungkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "tanda negatif pada kurung",
+      "design": "tanda negatif pada kurung",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diketahui p=−2 dan q=5. Tentukan 2p − 3q.",
+    "answer": "-19",
+    "wrong": [
+      "-21",
+      "-20",
+      "-18"
+    ],
+    "explanation": "Ganti p dan q dengan nilainya: 2(−2)−3(5)=-4−15=-19.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi dua variabel",
+      "design": "substitusi dua variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki panjang x+2 cm dan lebar x cm. Bentuk kelilingnya adalah …",
+    "answer": "4x + 4 cm",
+    "wrong": [
+      "2x + 2 cm",
+      "4x + 2 cm",
+      "2x + 4 cm"
+    ],
+    "explanation": "Keliling 2×(panjang+lebar)=2×(2x+a), sehingga kedua suku dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "keliling dalam aljabar",
+      "design": "keliling dalam aljabar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk faktor dari 2x + 10 ialah …",
+    "answer": "2(x + 5)",
+    "wrong": [
+      "2(x + 10)",
+      "x(2 + 10)",
+      "2(x − 5)"
+    ],
+    "explanation": "Faktor bersama kedua suku adalah bilangan di depan x; membagi kedua suku dengannya memberi isi kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "faktorisasi sederhana",
+      "design": "faktorisasi sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nilai x bertambah 3. Berapa pertambahan nilai bentuk 2x − 5?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "5",
+      "7"
+    ],
+    "explanation": "Konstanta tetap. Pertambahan nilai ekspresi 2×3=6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "perubahan nilai ekspresi",
+      "design": "perubahan nilai ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk mana yang setara dengan 3(x + 6)?",
+    "answer": "3x + 18",
+    "wrong": [
+      "3x + 6",
+      "x + 18",
+      "3x − 18"
+    ],
+    "explanation": "Faktor di luar kurung mengalikan kedua suku di dalam kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "distributif positif",
+      "design": "distributif positif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sederhanakan 7x − (3x + 6).",
+    "answer": "4x − 6",
+    "wrong": [
+      "4x + 6",
+      "10x − 6",
+      "4x − 18"
+    ],
+    "explanation": "Tanda minus di depan kurung mengubah tanda setiap suku di dalamnya; koefisien x lalu digabungkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "tanda negatif pada kurung",
+      "design": "tanda negatif pada kurung",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diketahui p=−3 dan q=6. Tentukan 2p − 3q.",
+    "answer": "-24",
+    "wrong": [
+      "-26",
+      "-25",
+      "-23"
+    ],
+    "explanation": "Ganti p dan q dengan nilainya: 2(−3)−3(6)=-6−18=-24.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi dua variabel",
+      "design": "substitusi dua variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki panjang x+3 cm dan lebar x cm. Bentuk kelilingnya adalah …",
+    "answer": "4x + 6 cm",
+    "wrong": [
+      "2x + 3 cm",
+      "4x + 3 cm",
+      "2x + 6 cm"
+    ],
+    "explanation": "Keliling 2×(panjang+lebar)=2×(2x+a), sehingga kedua suku dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "keliling dalam aljabar",
+      "design": "keliling dalam aljabar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk faktor dari 3x + 18 ialah …",
+    "answer": "3(x + 6)",
+    "wrong": [
+      "3(x + 18)",
+      "x(3 + 18)",
+      "3(x − 6)"
+    ],
+    "explanation": "Faktor bersama kedua suku adalah bilangan di depan x; membagi kedua suku dengannya memberi isi kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "faktorisasi sederhana",
+      "design": "faktorisasi sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nilai x bertambah 3. Berapa pertambahan nilai bentuk 3x − 6?",
+    "answer": "9",
+    "wrong": [
+      "7",
+      "8",
+      "10"
+    ],
+    "explanation": "Konstanta tetap. Pertambahan nilai ekspresi 3×3=9.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "perubahan nilai ekspresi",
+      "design": "perubahan nilai ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk mana yang setara dengan 4(x + 7)?",
+    "answer": "4x + 28",
+    "wrong": [
+      "4x + 7",
+      "x + 28",
+      "4x − 28"
+    ],
+    "explanation": "Faktor di luar kurung mengalikan kedua suku di dalam kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "distributif positif",
+      "design": "distributif positif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sederhanakan 8x − (4x + 7).",
+    "answer": "4x − 7",
+    "wrong": [
+      "4x + 7",
+      "12x − 7",
+      "4x − 28"
+    ],
+    "explanation": "Tanda minus di depan kurung mengubah tanda setiap suku di dalamnya; koefisien x lalu digabungkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "tanda negatif pada kurung",
+      "design": "tanda negatif pada kurung",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diketahui p=−4 dan q=7. Tentukan 2p − 3q.",
+    "answer": "-29",
+    "wrong": [
+      "-31",
+      "-30",
+      "-28"
+    ],
+    "explanation": "Ganti p dan q dengan nilainya: 2(−4)−3(7)=-8−21=-29.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi dua variabel",
+      "design": "substitusi dua variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki panjang x+4 cm dan lebar x cm. Bentuk kelilingnya adalah …",
+    "answer": "4x + 8 cm",
+    "wrong": [
+      "2x + 4 cm",
+      "4x + 4 cm",
+      "2x + 8 cm"
+    ],
+    "explanation": "Keliling 2×(panjang+lebar)=2×(2x+a), sehingga kedua suku dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "keliling dalam aljabar",
+      "design": "keliling dalam aljabar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk faktor dari 4x + 28 ialah …",
+    "answer": "4(x + 7)",
+    "wrong": [
+      "4(x + 28)",
+      "x(4 + 28)",
+      "4(x − 7)"
+    ],
+    "explanation": "Faktor bersama kedua suku adalah bilangan di depan x; membagi kedua suku dengannya memberi isi kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "faktorisasi sederhana",
+      "design": "faktorisasi sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nilai x bertambah 3. Berapa pertambahan nilai bentuk 4x − 7?",
+    "answer": "12",
+    "wrong": [
+      "10",
+      "11",
+      "13"
+    ],
+    "explanation": "Konstanta tetap. Pertambahan nilai ekspresi 4×3=12.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "perubahan nilai ekspresi",
+      "design": "perubahan nilai ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk mana yang setara dengan 5(x + 8)?",
+    "answer": "5x + 40",
+    "wrong": [
+      "5x + 8",
+      "x + 40",
+      "5x − 40"
+    ],
+    "explanation": "Faktor di luar kurung mengalikan kedua suku di dalam kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "distributif positif",
+      "design": "distributif positif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sederhanakan 9x − (5x + 8).",
+    "answer": "4x − 8",
+    "wrong": [
+      "4x + 8",
+      "14x − 8",
+      "4x − 40"
+    ],
+    "explanation": "Tanda minus di depan kurung mengubah tanda setiap suku di dalamnya; koefisien x lalu digabungkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "tanda negatif pada kurung",
+      "design": "tanda negatif pada kurung",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diketahui p=−5 dan q=8. Tentukan 2p − 3q.",
+    "answer": "-34",
+    "wrong": [
+      "-36",
+      "-35",
+      "-33"
+    ],
+    "explanation": "Ganti p dan q dengan nilainya: 2(−5)−3(8)=-10−24=-34.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi dua variabel",
+      "design": "substitusi dua variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki panjang x+5 cm dan lebar x cm. Bentuk kelilingnya adalah …",
+    "answer": "4x + 10 cm",
+    "wrong": [
+      "2x + 5 cm",
+      "4x + 5 cm",
+      "2x + 10 cm"
+    ],
+    "explanation": "Keliling 2×(panjang+lebar)=2×(2x+a), sehingga kedua suku dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "keliling dalam aljabar",
+      "design": "keliling dalam aljabar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk faktor dari 5x + 40 ialah …",
+    "answer": "5(x + 8)",
+    "wrong": [
+      "5(x + 40)",
+      "x(5 + 40)",
+      "5(x − 8)"
+    ],
+    "explanation": "Faktor bersama kedua suku adalah bilangan di depan x; membagi kedua suku dengannya memberi isi kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "faktorisasi sederhana",
+      "design": "faktorisasi sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nilai x bertambah 3. Berapa pertambahan nilai bentuk 5x − 8?",
+    "answer": "15",
+    "wrong": [
+      "13",
+      "14",
+      "16"
+    ],
+    "explanation": "Konstanta tetap. Pertambahan nilai ekspresi 5×3=15.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "perubahan nilai ekspresi",
+      "design": "perubahan nilai ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk mana yang setara dengan 6(x + 9)?",
+    "answer": "6x + 54",
+    "wrong": [
+      "6x + 9",
+      "x + 54",
+      "6x − 54"
+    ],
+    "explanation": "Faktor di luar kurung mengalikan kedua suku di dalam kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "distributif positif",
+      "design": "distributif positif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sederhanakan 10x − (6x + 9).",
+    "answer": "4x − 9",
+    "wrong": [
+      "4x + 9",
+      "16x − 9",
+      "4x − 54"
+    ],
+    "explanation": "Tanda minus di depan kurung mengubah tanda setiap suku di dalamnya; koefisien x lalu digabungkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "tanda negatif pada kurung",
+      "design": "tanda negatif pada kurung",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diketahui p=−6 dan q=9. Tentukan 2p − 3q.",
+    "answer": "-39",
+    "wrong": [
+      "-41",
+      "-40",
+      "-38"
+    ],
+    "explanation": "Ganti p dan q dengan nilainya: 2(−6)−3(9)=-12−27=-39.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "substitusi dua variabel",
+      "design": "substitusi dua variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki panjang x+6 cm dan lebar x cm. Bentuk kelilingnya adalah …",
+    "answer": "4x + 12 cm",
+    "wrong": [
+      "2x + 6 cm",
+      "4x + 6 cm",
+      "2x + 12 cm"
+    ],
+    "explanation": "Keliling 2×(panjang+lebar)=2×(2x+a), sehingga kedua suku dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "keliling dalam aljabar",
+      "design": "keliling dalam aljabar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bentuk faktor dari 6x + 54 ialah …",
+    "answer": "6(x + 9)",
+    "wrong": [
+      "6(x + 54)",
+      "x(6 + 54)",
+      "6(x − 9)"
+    ],
+    "explanation": "Faktor bersama kedua suku adalah bilangan di depan x; membagi kedua suku dengannya memberi isi kurung.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "faktorisasi sederhana",
+      "design": "faktorisasi sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nilai x bertambah 3. Berapa pertambahan nilai bentuk 6x − 9?",
+    "answer": "18",
+    "wrong": [
+      "16",
+      "17",
+      "19"
+    ],
+    "explanation": "Konstanta tetap. Pertambahan nilai ekspresi 6×3=18.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "perubahan nilai ekspresi",
+      "design": "perubahan nilai ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Klaim mana yang benar untuk setiap x: bentuk 2(2x−3)−5(x−1) setara dengan …",
+    "answer": "-x − 1",
+    "wrong": [
+      "-x + 11",
+      "9x − 1",
+      "-x + 1"
+    ],
+    "explanation": "Perluas menjadi 4x−6−5x+5. Gabungkan menjadi (-1)x+(-1).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "ekuivalensi untuk semua nilai",
+      "design": "ekuivalensi untuk semua nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "polynomial",
+      "lhs": [
+        -1,
+        -1
+      ],
+      "rhs": [
+        -1,
+        -1
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tarif A adalah 2000x+5000 rupiah, sedangkan tarif B 2000x+9000 rupiah. Nilai x menyatakan jarak. Berapa selisih tarif B dikurangi A untuk jarak berapa pun?",
+    "answer": "4000 rupiah",
+    "wrong": [
+      "2000 rupiah",
+      "3000 rupiah",
+      "5000 rupiah"
+    ],
+    "explanation": "Suku yang memuat x sama dan saling menghilangkan. Selisih hanya konstanta: 4000 rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "selisih model tarif",
+      "design": "selisih model tarif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diketahui 2x + 5y = 10. Berapa nilai 6x + 15y − 7?",
+    "answer": "23",
+    "wrong": [
+      "21",
+      "22",
+      "24"
+    ],
+    "explanation": "Dua suku pertama adalah tiga kali bentuk yang nilainya diketahui. Hasilnya 3×10−7=23.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "nilai gabungan tanpa menentukan variabel",
+      "design": "nilai gabungan tanpa menentukan variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Deret persegi berdampingan dibuat dari batang. Persegi pertama memakai 4 batang; setiap persegi berikutnya berbagi satu sisi sehingga hanya menambah 3 batang. Setelah deret n persegi dibuat, 2 batang tambahan dipasang sebagai penyangga terpisah. Berapa total batang?\n[GAMBAR: matematika-03.png]",
+    "answer": "3n + 3",
+    "wrong": [
+      "4n + 2",
+      "3n + 2",
+      "4n + 3"
+    ],
+    "explanation": "Deret memakai 4+3(n−1)=3n+1 batang. Tambahkan banyak penyangga pada konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "generalisasi pola batang",
+      "design": "generalisasi pola batang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null,
+    "new_images": {
+      "matematika-03.png": "/www/wwwroot/study/scripts/smp7_stage1/images/matematika-03.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jika 2(x+2)+k setara dengan 2x+15 untuk semua x, berapa k?",
+    "answer": "11",
+    "wrong": [
+      "19",
+      "13",
+      "15"
+    ],
+    "explanation": "Kembangkan kurung. Konstanta 2a+k harus sama dengan konstanta ruas kanan; kurangi 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "parameter identitas",
+      "design": "parameter identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seseorang menulis 2(x+5)=2x+5. Nilai x manakah yang dapat membuat persamaan itu benar?",
+    "answer": "Tidak ada nilai x",
+    "wrong": [
+      "x = 5",
+      "Hanya x = 0",
+      "Semua nilai x"
+    ],
+    "explanation": "Kurangi kedua ruas dengan 2x. Tersisa 10=5, yang salah karena 2>1 dan 5≠0. Mengganti x tidak memperbaikinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menguji kesalahan identitas",
+      "design": "menguji kesalahan identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bentuk P=2x+5 dan Q=(4)x−1. Tentukan 2Q−2P.",
+    "answer": "4x − 12",
+    "wrong": [
+      "4x + 12",
+      "2x − 6",
+      "12x − 12"
+    ],
+    "explanation": "Kalikan masing-masing bentuk dengan dua, lalu kurangkan seluruh P, termasuk konstantanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "pengurangan dua bentuk majemuk",
+      "design": "pengurangan dua bentuk majemuk",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk bilangan x apa pun, hitung nilai 2(x+5) − (2−1)x − x.",
+    "answer": "10",
+    "wrong": [
+      "8",
+      "9",
+      "11"
+    ],
+    "explanation": "Koefisien x adalah 2−(2−1)−1=0. Yang tersisa konstanta 2×5=10.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "invariansi ekspresi",
+      "design": "invariansi ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Klaim mana yang benar untuk setiap x: bentuk 3(2x−3)−6(x−1) setara dengan …",
+    "answer": "-3",
+    "wrong": [
+      "15",
+      "12x − 3",
+      "3"
+    ],
+    "explanation": "Perluas menjadi 6x−9−6x+6. Gabungkan menjadi (0)x+(-3).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "ekuivalensi untuk semua nilai",
+      "design": "ekuivalensi untuk semua nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "polynomial",
+      "lhs": [
+        0,
+        -3
+      ],
+      "rhs": [
+        0,
+        -3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tarif A adalah 3000x+6000 rupiah, sedangkan tarif B 3000x+10000 rupiah. Nilai x menyatakan jarak. Berapa selisih tarif B dikurangi A untuk jarak berapa pun?",
+    "answer": "4000 rupiah",
+    "wrong": [
+      "2000 rupiah",
+      "3000 rupiah",
+      "5000 rupiah"
+    ],
+    "explanation": "Suku yang memuat x sama dan saling menghilangkan. Selisih hanya konstanta: 4000 rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "selisih model tarif",
+      "design": "selisih model tarif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diketahui 3x + 6y = 18. Berapa nilai 9x + 18y − 8?",
+    "answer": "46",
+    "wrong": [
+      "44",
+      "45",
+      "47"
+    ],
+    "explanation": "Dua suku pertama adalah tiga kali bentuk yang nilainya diketahui. Hasilnya 3×18−8=46.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "nilai gabungan tanpa menentukan variabel",
+      "design": "nilai gabungan tanpa menentukan variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Deret persegi berdampingan dibuat dari batang. Persegi pertama memakai 4 batang; setiap persegi berikutnya berbagi satu sisi sehingga hanya menambah 3 batang. Setelah deret n persegi dibuat, 3 batang tambahan dipasang sebagai penyangga terpisah. Berapa total batang?",
+    "answer": "3n + 4",
+    "wrong": [
+      "4n + 3",
+      "3n + 3",
+      "4n + 4"
+    ],
+    "explanation": "Deret memakai 4+3(n−1)=3n+1 batang. Tambahkan banyak penyangga pada konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "generalisasi pola batang",
+      "design": "generalisasi pola batang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jika 3(x+2)+k setara dengan 3x+18 untuk semua x, berapa k?",
+    "answer": "12",
+    "wrong": [
+      "24",
+      "15",
+      "18"
+    ],
+    "explanation": "Kembangkan kurung. Konstanta 2a+k harus sama dengan konstanta ruas kanan; kurangi 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "parameter identitas",
+      "design": "parameter identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seseorang menulis 3(x+6)=3x+6. Nilai x manakah yang dapat membuat persamaan itu benar?",
+    "answer": "Tidak ada nilai x",
+    "wrong": [
+      "x = 6",
+      "Hanya x = 0",
+      "Semua nilai x"
+    ],
+    "explanation": "Kurangi kedua ruas dengan 3x. Tersisa 18=6, yang salah karena 3>1 dan 6≠0. Mengganti x tidak memperbaikinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menguji kesalahan identitas",
+      "design": "menguji kesalahan identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bentuk P=3x+6 dan Q=(5)x−2. Tentukan 2Q−2P.",
+    "answer": "4x − 16",
+    "wrong": [
+      "4x + 16",
+      "2x − 8",
+      "16x − 16"
+    ],
+    "explanation": "Kalikan masing-masing bentuk dengan dua, lalu kurangkan seluruh P, termasuk konstantanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "pengurangan dua bentuk majemuk",
+      "design": "pengurangan dua bentuk majemuk",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk bilangan x apa pun, hitung nilai 3(x+6) − (3−1)x − x.",
+    "answer": "18",
+    "wrong": [
+      "16",
+      "17",
+      "19"
+    ],
+    "explanation": "Koefisien x adalah 3−(3−1)−1=0. Yang tersisa konstanta 3×6=18.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "invariansi ekspresi",
+      "design": "invariansi ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Klaim mana yang benar untuk setiap x: bentuk 4(2x−3)−7(x−1) setara dengan …",
+    "answer": "x − 5",
+    "wrong": [
+      "x + 19",
+      "15x − 5",
+      "x + 5"
+    ],
+    "explanation": "Perluas menjadi 8x−12−7x+7. Gabungkan menjadi (1)x+(-5).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "ekuivalensi untuk semua nilai",
+      "design": "ekuivalensi untuk semua nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "polynomial",
+      "lhs": [
+        1,
+        -5
+      ],
+      "rhs": [
+        1,
+        -5
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tarif A adalah 4000x+7000 rupiah, sedangkan tarif B 4000x+11000 rupiah. Nilai x menyatakan jarak. Berapa selisih tarif B dikurangi A untuk jarak berapa pun?",
+    "answer": "4000 rupiah",
+    "wrong": [
+      "2000 rupiah",
+      "3000 rupiah",
+      "5000 rupiah"
+    ],
+    "explanation": "Suku yang memuat x sama dan saling menghilangkan. Selisih hanya konstanta: 4000 rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "selisih model tarif",
+      "design": "selisih model tarif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diketahui 4x + 7y = 28. Berapa nilai 12x + 21y − 9?",
+    "answer": "75",
+    "wrong": [
+      "73",
+      "74",
+      "76"
+    ],
+    "explanation": "Dua suku pertama adalah tiga kali bentuk yang nilainya diketahui. Hasilnya 3×28−9=75.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "nilai gabungan tanpa menentukan variabel",
+      "design": "nilai gabungan tanpa menentukan variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Deret persegi berdampingan dibuat dari batang. Persegi pertama memakai 4 batang; setiap persegi berikutnya berbagi satu sisi sehingga hanya menambah 3 batang. Setelah deret n persegi dibuat, 4 batang tambahan dipasang sebagai penyangga terpisah. Berapa total batang?",
+    "answer": "3n + 5",
+    "wrong": [
+      "4n + 4",
+      "3n + 4",
+      "4n + 5"
+    ],
+    "explanation": "Deret memakai 4+3(n−1)=3n+1 batang. Tambahkan banyak penyangga pada konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "generalisasi pola batang",
+      "design": "generalisasi pola batang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jika 4(x+2)+k setara dengan 4x+21 untuk semua x, berapa k?",
+    "answer": "13",
+    "wrong": [
+      "29",
+      "17",
+      "21"
+    ],
+    "explanation": "Kembangkan kurung. Konstanta 2a+k harus sama dengan konstanta ruas kanan; kurangi 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "parameter identitas",
+      "design": "parameter identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seseorang menulis 4(x+7)=4x+7. Nilai x manakah yang dapat membuat persamaan itu benar?",
+    "answer": "Tidak ada nilai x",
+    "wrong": [
+      "x = 7",
+      "Hanya x = 0",
+      "Semua nilai x"
+    ],
+    "explanation": "Kurangi kedua ruas dengan 4x. Tersisa 28=7, yang salah karena 4>1 dan 7≠0. Mengganti x tidak memperbaikinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menguji kesalahan identitas",
+      "design": "menguji kesalahan identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bentuk P=4x+7 dan Q=(6)x−3. Tentukan 2Q−2P.",
+    "answer": "4x − 20",
+    "wrong": [
+      "4x + 20",
+      "2x − 10",
+      "20x − 20"
+    ],
+    "explanation": "Kalikan masing-masing bentuk dengan dua, lalu kurangkan seluruh P, termasuk konstantanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "pengurangan dua bentuk majemuk",
+      "design": "pengurangan dua bentuk majemuk",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk bilangan x apa pun, hitung nilai 4(x+7) − (4−1)x − x.",
+    "answer": "28",
+    "wrong": [
+      "26",
+      "27",
+      "29"
+    ],
+    "explanation": "Koefisien x adalah 4−(4−1)−1=0. Yang tersisa konstanta 4×7=28.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "invariansi ekspresi",
+      "design": "invariansi ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Klaim mana yang benar untuk setiap x: bentuk 5(2x−3)−8(x−1) setara dengan …",
+    "answer": "2x − 7",
+    "wrong": [
+      "2x + 23",
+      "18x − 7",
+      "2x + 7"
+    ],
+    "explanation": "Perluas menjadi 10x−15−8x+8. Gabungkan menjadi (2)x+(-7).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "ekuivalensi untuk semua nilai",
+      "design": "ekuivalensi untuk semua nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "polynomial",
+      "lhs": [
+        2,
+        -7
+      ],
+      "rhs": [
+        2,
+        -7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tarif A adalah 5000x+8000 rupiah, sedangkan tarif B 5000x+12000 rupiah. Nilai x menyatakan jarak. Berapa selisih tarif B dikurangi A untuk jarak berapa pun?",
+    "answer": "4000 rupiah",
+    "wrong": [
+      "2000 rupiah",
+      "3000 rupiah",
+      "5000 rupiah"
+    ],
+    "explanation": "Suku yang memuat x sama dan saling menghilangkan. Selisih hanya konstanta: 4000 rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "selisih model tarif",
+      "design": "selisih model tarif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diketahui 5x + 8y = 40. Berapa nilai 15x + 24y − 10?",
+    "answer": "110",
+    "wrong": [
+      "108",
+      "109",
+      "111"
+    ],
+    "explanation": "Dua suku pertama adalah tiga kali bentuk yang nilainya diketahui. Hasilnya 3×40−10=110.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "nilai gabungan tanpa menentukan variabel",
+      "design": "nilai gabungan tanpa menentukan variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Deret persegi berdampingan dibuat dari batang. Persegi pertama memakai 4 batang; setiap persegi berikutnya berbagi satu sisi sehingga hanya menambah 3 batang. Setelah deret n persegi dibuat, 5 batang tambahan dipasang sebagai penyangga terpisah. Berapa total batang?",
+    "answer": "3n + 6",
+    "wrong": [
+      "4n + 5",
+      "3n + 5",
+      "4n + 6"
+    ],
+    "explanation": "Deret memakai 4+3(n−1)=3n+1 batang. Tambahkan banyak penyangga pada konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "generalisasi pola batang",
+      "design": "generalisasi pola batang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jika 5(x+2)+k setara dengan 5x+24 untuk semua x, berapa k?",
+    "answer": "14",
+    "wrong": [
+      "34",
+      "19",
+      "24"
+    ],
+    "explanation": "Kembangkan kurung. Konstanta 2a+k harus sama dengan konstanta ruas kanan; kurangi 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "parameter identitas",
+      "design": "parameter identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seseorang menulis 5(x+8)=5x+8. Nilai x manakah yang dapat membuat persamaan itu benar?",
+    "answer": "Tidak ada nilai x",
+    "wrong": [
+      "x = 8",
+      "Hanya x = 0",
+      "Semua nilai x"
+    ],
+    "explanation": "Kurangi kedua ruas dengan 5x. Tersisa 40=8, yang salah karena 5>1 dan 8≠0. Mengganti x tidak memperbaikinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menguji kesalahan identitas",
+      "design": "menguji kesalahan identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bentuk P=5x+8 dan Q=(7)x−4. Tentukan 2Q−2P.",
+    "answer": "4x − 24",
+    "wrong": [
+      "4x + 24",
+      "2x − 12",
+      "24x − 24"
+    ],
+    "explanation": "Kalikan masing-masing bentuk dengan dua, lalu kurangkan seluruh P, termasuk konstantanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "pengurangan dua bentuk majemuk",
+      "design": "pengurangan dua bentuk majemuk",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk bilangan x apa pun, hitung nilai 5(x+8) − (5−1)x − x.",
+    "answer": "40",
+    "wrong": [
+      "38",
+      "39",
+      "41"
+    ],
+    "explanation": "Koefisien x adalah 5−(5−1)−1=0. Yang tersisa konstanta 5×8=40.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "invariansi ekspresi",
+      "design": "invariansi ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Klaim mana yang benar untuk setiap x: bentuk 6(2x−3)−9(x−1) setara dengan …",
+    "answer": "3x − 9",
+    "wrong": [
+      "3x + 27",
+      "21x − 9",
+      "3x + 9"
+    ],
+    "explanation": "Perluas menjadi 12x−18−9x+9. Gabungkan menjadi (3)x+(-9).",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "ekuivalensi untuk semua nilai",
+      "design": "ekuivalensi untuk semua nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "polynomial",
+      "lhs": [
+        3,
+        -9
+      ],
+      "rhs": [
+        3,
+        -9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tarif A adalah 6000x+9000 rupiah, sedangkan tarif B 6000x+13000 rupiah. Nilai x menyatakan jarak. Berapa selisih tarif B dikurangi A untuk jarak berapa pun?",
+    "answer": "4000 rupiah",
+    "wrong": [
+      "2000 rupiah",
+      "3000 rupiah",
+      "5000 rupiah"
+    ],
+    "explanation": "Suku yang memuat x sama dan saling menghilangkan. Selisih hanya konstanta: 4000 rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "selisih model tarif",
+      "design": "selisih model tarif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Diketahui 6x + 9y = 54. Berapa nilai 18x + 27y − 11?",
+    "answer": "151",
+    "wrong": [
+      "149",
+      "150",
+      "152"
+    ],
+    "explanation": "Dua suku pertama adalah tiga kali bentuk yang nilainya diketahui. Hasilnya 3×54−11=151.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "nilai gabungan tanpa menentukan variabel",
+      "design": "nilai gabungan tanpa menentukan variabel",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Deret persegi berdampingan dibuat dari batang. Persegi pertama memakai 4 batang; setiap persegi berikutnya berbagi satu sisi sehingga hanya menambah 3 batang. Setelah deret n persegi dibuat, 6 batang tambahan dipasang sebagai penyangga terpisah. Berapa total batang?",
+    "answer": "3n + 7",
+    "wrong": [
+      "4n + 6",
+      "3n + 6",
+      "4n + 7"
+    ],
+    "explanation": "Deret memakai 4+3(n−1)=3n+1 batang. Tambahkan banyak penyangga pada konstanta.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "generalisasi pola batang",
+      "design": "generalisasi pola batang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jika 6(x+2)+k setara dengan 6x+27 untuk semua x, berapa k?",
+    "answer": "15",
+    "wrong": [
+      "39",
+      "21",
+      "27"
+    ],
+    "explanation": "Kembangkan kurung. Konstanta 2a+k harus sama dengan konstanta ruas kanan; kurangi 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "parameter identitas",
+      "design": "parameter identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seseorang menulis 6(x+9)=6x+9. Nilai x manakah yang dapat membuat persamaan itu benar?",
+    "answer": "Tidak ada nilai x",
+    "wrong": [
+      "x = 9",
+      "Hanya x = 0",
+      "Semua nilai x"
+    ],
+    "explanation": "Kurangi kedua ruas dengan 6x. Tersisa 54=9, yang salah karena 6>1 dan 9≠0. Mengganti x tidak memperbaikinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "menguji kesalahan identitas",
+      "design": "menguji kesalahan identitas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bentuk P=6x+9 dan Q=(8)x−5. Tentukan 2Q−2P.",
+    "answer": "4x − 28",
+    "wrong": [
+      "4x + 28",
+      "2x − 14",
+      "28x − 28"
+    ],
+    "explanation": "Kalikan masing-masing bentuk dengan dua, lalu kurangkan seluruh P, termasuk konstantanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "pengurangan dua bentuk majemuk",
+      "design": "pengurangan dua bentuk majemuk",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk bilangan x apa pun, hitung nilai 6(x+9) − (6−1)x − x.",
+    "answer": "54",
+    "wrong": [
+      "52",
+      "53",
+      "55"
+    ],
+    "explanation": "Koefisien x adalah 6−(6−1)−1=0. Yang tersisa konstanta 6×9=54.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 3,
+      "skill": "invariansi ekspresi",
+      "design": "invariansi ekspresi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  }
+]

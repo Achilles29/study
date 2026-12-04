@@ -1,0 +1,27 @@
+# Riset kelas 6 SD — Koding dan Kecerdasan Artifisial
+
+1. Diperiksa 24 November 2026. Kurikulum aplikasi dibaca sebelum penulisan; riset mendahului penyusunan soal baru. Delapan materi dibagi empat per semester.
+2. Acuan utama CP Fase C mencakup kelas 5–6 dan empat elemen: berpikir komputasional, literasi digital, literasi/etika AI, serta penggunaan AI sederhana. Simulasi blok visual, kondisi dan data merupakan pengembangan aktivitas aplikasi; tidak mengklaim setiap elemen lintas fase menjadi elemen wajib tersendiri Fase C.
+3. Mapel bersifat pilihan. Urutan delapan materi dan semester merupakan rancangan tahunan Project Pintar, bukan bab nasional baku. Perintah program dan perilaku model dijelaskan dalam kasus, tanpa mengandaikan perilaku platform atau produk tertentu.
+4. Cakupan baru: dekomposisi dan ketergantungan tahap; urutan/pengulangan dan keadaan; kondisi, kejadian serta uji batas; data/label; pola semu, kesalahan dan cakupan model; evaluasi keluaran; privasi/izin/keterbukaan; integrasi dan pengujian proyek sekolah.
+5. **380 baru dan 420 dasar terkurasi.** Seluruh 320 sulit baru dalam 64 konteks, lima pertanyaan per konteks. Mengevaluasi keluaran AI memuat 100 soal baru; tujuh materi lain masing-masing 40 baru dan 60 dasar bersama.
+6. Dasar dipilih dari Koding/KA kelas 5, sesuai prasyarat: dekomposisi→materi 1; algoritma→2; percabangan dan program visual masing-masing 30→3; data→4; pengenalan AI→5; privasi→7; proyek interaktif→8. Materi 8 menambahkan kebutuhan pengguna, integrasi data, versi, aksesibilitas, uji penerimaan dan percobaan layanan sekolah. Dasar bukan pengganti seluruh kompetensi lanjutan.
+
+## Sumber primer yang dibaca
+
+1. [Panduan Mata Pelajaran Koding dan Kecerdasan Artifisial 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/33.%20Final%20Panduan%20Mata%20Pelajaran%20Panduan%20Mata%20Pelajaran%20Koding%20dan%20Kecerdasan%20Artifisial_12_Sep_2025_revisi%203.pdf). PDF berhasil diunduh; hash dan ukuran dicatat. Bagian yang dibaca pada hasil Python splitlines: 701–746 (CP Fase C), 1135–1265 (matriks kelas 5/6), 1419–1484 (aktivitas kontekstual). Tidak mengklaim seluruh PDF dibaca.
+2. [bgtkkaltim.kemendikdasmen.go.id](https://bgtkkaltim.kemendikdasmen.go.id/2026/02/13/pelajaran-koding-dan-kecerdasan-artifisial-ka-fase-c-kelas-v-dan-vi-sd-mi/). Badan artikel, baris134–175 hasil pembacaan web. Penggunaan: Status pilihan, empat elemen FaseC dan pengembangan kelas6. Tidak memakai generalisasi merek/perangkat sebagai kunci soal.
+3. [www.csunplugged.org](https://www.csunplugged.org/en/computational-thinking/). Pengantar5–17 dan dekomposisi/abstraksi/pengujian48–76 hasil pembacaan web. Penggunaan: Dekomposisi, algoritma berurutan/bersyarat/berulang, abstraksi sesuai tujuan dan pengujian pada masukan berbeda.
+4. [blog.google](https://blog.google/innovation-and-ai/products/teachable-machine/). Bagian233–256 tentang kumpulkan contoh, latih, uji, dan perbaiki. Penggunaan: Urutan kegiatan model klasifikasi. Tidak menggeneralisasi penyimpanan data atau perilaku produk ke semua AI.
+5. [creativecommons.org](https://creativecommons.org/licenses/by/4.0/). Deed bagian53–66 serta catatan atribusi81–83. Penggunaan: Atribusi, tautan lisensi, penandaan modifikasi; syarat kasus dinyatakan eksplisit. Tidak mengklaim menentukan kepemilikan hukum keluaran AI.
+6. [www.unicef.org](https://www.unicef.org/innocenti/reports/policy-guidance-ai-children). Highlights dan sepuluh persyaratan30–40, uraian46–49, tanggal dan informasi edisi60–66. PDF lengkap tidak diunduh. Penggunaan: Privasi, keselamatan, keadilan, keterbukaan, akuntabilitas dan akses belajar; aturan sekolah dalam kasus dijelaskan sendiri.
+
+## Kurasi dan batas
+
+1. Konteks, pertanyaan, kunci dan penjelasan baru diperiksa ulang; makna pilihan ditinjau setelah perbaikan dan pengacakan. Ada 64 pemeriksaan makna awal kasus dan 70 cek algoritma, logika, hitungan atau dasar terarah sebagai pelengkap, bukan pengganti pembacaan.
+2. Diperbaiki: spasi angka/koordinat, ungkapan cabang selain itu yang ambigu, dua uji logika yang perlu laporan keputusan eksplisit, opsi membantu C yang dapat menyiratkan dua petugas, serta sejumlah pengecoh yang kurang relevan. Dua pertanyaan algoritma dikembangkan agar tidak menyalin pertanyaan dasar.
+3. Sepuluh gambar berbeda dibuka bersama konteks: delapan baru dan dua dasar, pada sepuluh butir. Nomor kartu dipindah setelah bertumpuk dengan bentuk pada pratinjau. Diagram memuat data kasus; transkripsi teks tetap menyediakan aturan dan informasi yang diperlukan.
+4. Seluruh prompt dan kunci 420 dasar dibaca untuk pemetaan; identitas, versi, opsi, kunci, penjelasan dan gambar diikat ke sumber. Tidak mengklaim kurasi manual penuh baru atas seluruh opsi dasar. Penggunaan ulang dinyatakan terbuka, bukan 800 soal baru.
+5. Label sulit merupakan penilaian editorial penalaran kasus dengan prasyarat Fase C. Belum dikalibrasi pada peserta atau seleksi olimpiade tertentu. Soal tertulis tidak menggantikan praktik dan pendampingan.
+6. Aturan izin dan batas bantuan dinyatakan dalam setiap kasus yang membutuhkannya. Tidak memberikan penetapan hukum umum tentang kepemilikan hasil AI; kondisi lisensi harus dibaca pada sumber bahan yang tepat.
+7. [Catatan sumber/hash](RESEARCH-NOTES-TAHAP-4.json), [verifikasi isi](VERIFIKASI-ISI-TAHAP-4.json), [preflight](PREFLIGHT-TAHAP-4.json), [audit impor](AUDIT-TAHAP-4.json), [verifikasi berkas](VERIFIKASI-TAHAP-4.json).

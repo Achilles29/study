@@ -1,0 +1,9 @@
+# Riset: Alat musik ritmis — kelas 3, semester 2
+
+1. Materi kelima mengikuti [peta Seni Musik kelas 3](../../../seni-musik.md). Semester dan nomor materi merupakan rancangan Project Pintar; Fase B mencakup kelas 3–4.
+2. [Panduan Seni Musik resmi 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf), bagian Fase B pada halaman cetak 28–31, mendukung pengenalan karakter/sumber bunyi, teknik sederhana, perbandingan irama, dan perawatan alat sesuai bahan. Semua tugas menggunakan contoh konkret, kegiatan kelas, dan penalaran sederhana.
+3. Cara membunyikan alat dicocokkan dengan [buku guru Seni Musik kelas IV revisi](https://repositori.kemendikdasmen.go.id/35944/1/Seni_Musik_BG_KLS_IV_Rev.pdf) yang membahas alat pukul/goyang. Sumber membran serta teknik rebana dicek pada [Informasi Koleksi Musik Tradisional Indonesia](https://repositori.kemendikdasmen.go.id/27250/2/INFORMASI%20KOLEKSI%20MUSIK%20TRADISIONAL%20INDONESIA%202008.pdf).
+4. Paket membedakan fungsi ritmis dari pernyataan mutlak bahwa semua alat perkusi tidak memiliki tinggi nada. Alat dipakai sesuai tugas dalam kasus. Perubahan volume, tempo, warna, dan sumber bunyi juga tidak disamakan.
+5. Lama bunyi A/B/C pada beberapa soal merupakan data uji hipotetis yang diberikan, bukan sifat tetap semua triangel atau alat bernama sama. Pilihan menelaah hasil uji sesuai batas itu.
+6. Bahan bekas harus aman, bersih, tertutup bila berisi butiran, dan diperiksa guru. Tidak ada instruksi membuat alat dari benda tajam atau berkarat, memukul dekat telinga, membongkar bagian tanpa izin, atau memakai alat rusak. Perawatan mengikuti bahan/petunjuk alat.
+7. Tantangan sulit memadukan karakter bunyi, teknik, posisi ketukan, jeda, sumber daya bersama, kondisi alat, atau kesimpulan dari perbandingan. Model hitungan tertulis bukan tuntutan serah-terima fisik seketika; kondisi waktu khusus disebut sebagai asumsi soal.

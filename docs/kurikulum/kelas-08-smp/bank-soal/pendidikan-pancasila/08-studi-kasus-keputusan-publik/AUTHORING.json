@@ -1,0 +1,4542 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang sedang dilakukan forum?",
+    "answer": "memilih prioritas penggunaan sumber daya bersama",
+    "wrong": [
+      "menetapkan nilai manusia dari jumlah uang",
+      "menghapus semua kebutuhan pengguna",
+      "membagi keuntungan pribadi tanpa aturan"
+    ],
+    "explanation": "Kasus membahas pilihan prioritas bersama dengan dana terbatas dan kriteria yang disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-e-01",
+      "variant": 2,
+      "case_family": "perpustakaan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nLangkah agar pengguna yang belum hadir tetap didengar ialah …. ",
+    "answer": "meminta masukan melalui cara yang dapat mereka akses",
+    "wrong": [
+      "menganggap ketidakhadiran berarti setuju",
+      "menghapus namanya dari pengguna selamanya",
+      "mengumumkan pilihan mereka tanpa bertanya"
+    ],
+    "explanation": "Kesempatan memberi masukan perlu diupayakan; diam atau tidak hadir tidak otomatis sama dengan persetujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-e-02",
+      "variant": 3,
+      "case_family": "perpustakaan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nMengapa kriteria ditulis sebelum keputusan?",
+    "answer": "agar alasan pilihan dapat diperiksa bersama",
+    "wrong": [
+      "agar ketua bebas mengganti semua aturan diam-diam",
+      "agar semua bukti tidak diperlukan",
+      "agar jumlah peserta menjadi harga barang"
+    ],
+    "explanation": "Kriteria membantu keputusan konsisten dan transparan, bukan sekadar preferensi pihak paling kuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-e-03",
+      "variant": 4,
+      "case_family": "perpustakaan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDana terbatas berarti forum perlu …. ",
+    "answer": "menetapkan prioritas yang beralasan",
+    "wrong": [
+      "menganggap semua kebutuhan pasti dapat dibayar sekaligus",
+      "menghapus catatan biaya",
+      "menentukan pilihan dari nama paling pendek"
+    ],
+    "explanation": "Prioritas diperlukan ketika sumber daya tidak cukup memenuhi semuanya sekaligus.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-e-04",
+      "variant": 5,
+      "case_family": "perpustakaan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nCatatan rapat yang baik memuat …. ",
+    "answer": "pilihan, alasan, masukan, dan tindak lanjut",
+    "wrong": [
+      "hanya warna kursi",
+      "hanya nama ketua tanpa keputusan",
+      "semua data pribadi yang tidak diperlukan"
+    ],
+    "explanation": "Dokumentasi keputusan membantu akuntabilitas; informasi sensitif yang tak relevan tidak perlu disebarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-e-05",
+      "variant": 6,
+      "case_family": "perpustakaan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nPihak yang perlu dipertimbangkan ialah …. ",
+    "answer": "pengguna yang terdampak, termasuk yang belum hadir",
+    "wrong": [
+      "hanya orang yang paling keras bicara",
+      "hanya panitia yang dikenal ketua",
+      "tidak seorang pun selain sponsor"
+    ],
+    "explanation": "Keputusan bersama menyangkut kepentingan pihak terdampak, bukan hanya dominasi suara dalam ruangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-e-06",
+      "variant": 7,
+      "case_family": "perpustakaan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang sedang dilakukan forum?",
+    "answer": "memilih prioritas penggunaan sumber daya bersama",
+    "wrong": [
+      "menetapkan nilai manusia dari jumlah uang",
+      "menghapus semua kebutuhan pengguna",
+      "membagi keuntungan pribadi tanpa aturan"
+    ],
+    "explanation": "Kasus membahas pilihan prioritas bersama dengan dana terbatas dan kriteria yang disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-e-01",
+      "variant": 2,
+      "case_family": "halaman-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nLangkah agar pengguna yang belum hadir tetap didengar ialah …. ",
+    "answer": "meminta masukan melalui cara yang dapat mereka akses",
+    "wrong": [
+      "menganggap ketidakhadiran berarti setuju",
+      "menghapus namanya dari pengguna selamanya",
+      "mengumumkan pilihan mereka tanpa bertanya"
+    ],
+    "explanation": "Kesempatan memberi masukan perlu diupayakan; diam atau tidak hadir tidak otomatis sama dengan persetujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-e-02",
+      "variant": 3,
+      "case_family": "halaman-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nMengapa kriteria ditulis sebelum keputusan?",
+    "answer": "agar alasan pilihan dapat diperiksa bersama",
+    "wrong": [
+      "agar ketua bebas mengganti semua aturan diam-diam",
+      "agar semua bukti tidak diperlukan",
+      "agar jumlah peserta menjadi harga barang"
+    ],
+    "explanation": "Kriteria membantu keputusan konsisten dan transparan, bukan sekadar preferensi pihak paling kuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-e-03",
+      "variant": 4,
+      "case_family": "halaman-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDana terbatas berarti forum perlu …. ",
+    "answer": "menetapkan prioritas yang beralasan",
+    "wrong": [
+      "menganggap semua kebutuhan pasti dapat dibayar sekaligus",
+      "menghapus catatan biaya",
+      "menentukan pilihan dari nama paling pendek"
+    ],
+    "explanation": "Prioritas diperlukan ketika sumber daya tidak cukup memenuhi semuanya sekaligus.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-e-04",
+      "variant": 5,
+      "case_family": "halaman-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nCatatan rapat yang baik memuat …. ",
+    "answer": "pilihan, alasan, masukan, dan tindak lanjut",
+    "wrong": [
+      "hanya warna kursi",
+      "hanya nama ketua tanpa keputusan",
+      "semua data pribadi yang tidak diperlukan"
+    ],
+    "explanation": "Dokumentasi keputusan membantu akuntabilitas; informasi sensitif yang tak relevan tidak perlu disebarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-e-05",
+      "variant": 6,
+      "case_family": "halaman-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nPihak yang perlu dipertimbangkan ialah …. ",
+    "answer": "pengguna yang terdampak, termasuk yang belum hadir",
+    "wrong": [
+      "hanya orang yang paling keras bicara",
+      "hanya panitia yang dikenal ketua",
+      "tidak seorang pun selain sponsor"
+    ],
+    "explanation": "Keputusan bersama menyangkut kepentingan pihak terdampak, bukan hanya dominasi suara dalam ruangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-e-06",
+      "variant": 7,
+      "case_family": "halaman-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang sedang dilakukan forum?",
+    "answer": "memilih prioritas penggunaan sumber daya bersama",
+    "wrong": [
+      "menetapkan nilai manusia dari jumlah uang",
+      "menghapus semua kebutuhan pengguna",
+      "membagi keuntungan pribadi tanpa aturan"
+    ],
+    "explanation": "Kasus membahas pilihan prioritas bersama dengan dana terbatas dan kriteria yang disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-e-01",
+      "variant": 2,
+      "case_family": "kegiatan kelas-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nLangkah agar pengguna yang belum hadir tetap didengar ialah …. ",
+    "answer": "meminta masukan melalui cara yang dapat mereka akses",
+    "wrong": [
+      "menganggap ketidakhadiran berarti setuju",
+      "menghapus namanya dari pengguna selamanya",
+      "mengumumkan pilihan mereka tanpa bertanya"
+    ],
+    "explanation": "Kesempatan memberi masukan perlu diupayakan; diam atau tidak hadir tidak otomatis sama dengan persetujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-e-02",
+      "variant": 3,
+      "case_family": "kegiatan kelas-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nMengapa kriteria ditulis sebelum keputusan?",
+    "answer": "agar alasan pilihan dapat diperiksa bersama",
+    "wrong": [
+      "agar ketua bebas mengganti semua aturan diam-diam",
+      "agar semua bukti tidak diperlukan",
+      "agar jumlah peserta menjadi harga barang"
+    ],
+    "explanation": "Kriteria membantu keputusan konsisten dan transparan, bukan sekadar preferensi pihak paling kuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-e-03",
+      "variant": 4,
+      "case_family": "kegiatan kelas-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDana terbatas berarti forum perlu …. ",
+    "answer": "menetapkan prioritas yang beralasan",
+    "wrong": [
+      "menganggap semua kebutuhan pasti dapat dibayar sekaligus",
+      "menghapus catatan biaya",
+      "menentukan pilihan dari nama paling pendek"
+    ],
+    "explanation": "Prioritas diperlukan ketika sumber daya tidak cukup memenuhi semuanya sekaligus.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-e-04",
+      "variant": 5,
+      "case_family": "kegiatan kelas-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nCatatan rapat yang baik memuat …. ",
+    "answer": "pilihan, alasan, masukan, dan tindak lanjut",
+    "wrong": [
+      "hanya warna kursi",
+      "hanya nama ketua tanpa keputusan",
+      "semua data pribadi yang tidak diperlukan"
+    ],
+    "explanation": "Dokumentasi keputusan membantu akuntabilitas; informasi sensitif yang tak relevan tidak perlu disebarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-e-05",
+      "variant": 6,
+      "case_family": "kegiatan kelas-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nPihak yang perlu dipertimbangkan ialah …. ",
+    "answer": "pengguna yang terdampak, termasuk yang belum hadir",
+    "wrong": [
+      "hanya orang yang paling keras bicara",
+      "hanya panitia yang dikenal ketua",
+      "tidak seorang pun selain sponsor"
+    ],
+    "explanation": "Keputusan bersama menyangkut kepentingan pihak terdampak, bukan hanya dominasi suara dalam ruangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-e-06",
+      "variant": 7,
+      "case_family": "kegiatan kelas-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang sedang dilakukan forum?",
+    "answer": "memilih prioritas penggunaan sumber daya bersama",
+    "wrong": [
+      "menetapkan nilai manusia dari jumlah uang",
+      "menghapus semua kebutuhan pengguna",
+      "membagi keuntungan pribadi tanpa aturan"
+    ],
+    "explanation": "Kasus membahas pilihan prioritas bersama dengan dana terbatas dan kriteria yang disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-e-01",
+      "variant": 2,
+      "case_family": "akses aula-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nLangkah agar pengguna yang belum hadir tetap didengar ialah …. ",
+    "answer": "meminta masukan melalui cara yang dapat mereka akses",
+    "wrong": [
+      "menganggap ketidakhadiran berarti setuju",
+      "menghapus namanya dari pengguna selamanya",
+      "mengumumkan pilihan mereka tanpa bertanya"
+    ],
+    "explanation": "Kesempatan memberi masukan perlu diupayakan; diam atau tidak hadir tidak otomatis sama dengan persetujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-e-02",
+      "variant": 3,
+      "case_family": "akses aula-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nMengapa kriteria ditulis sebelum keputusan?",
+    "answer": "agar alasan pilihan dapat diperiksa bersama",
+    "wrong": [
+      "agar ketua bebas mengganti semua aturan diam-diam",
+      "agar semua bukti tidak diperlukan",
+      "agar jumlah peserta menjadi harga barang"
+    ],
+    "explanation": "Kriteria membantu keputusan konsisten dan transparan, bukan sekadar preferensi pihak paling kuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-e-03",
+      "variant": 4,
+      "case_family": "akses aula-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDana terbatas berarti forum perlu …. ",
+    "answer": "menetapkan prioritas yang beralasan",
+    "wrong": [
+      "menganggap semua kebutuhan pasti dapat dibayar sekaligus",
+      "menghapus catatan biaya",
+      "menentukan pilihan dari nama paling pendek"
+    ],
+    "explanation": "Prioritas diperlukan ketika sumber daya tidak cukup memenuhi semuanya sekaligus.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-e-04",
+      "variant": 5,
+      "case_family": "akses aula-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nCatatan rapat yang baik memuat …. ",
+    "answer": "pilihan, alasan, masukan, dan tindak lanjut",
+    "wrong": [
+      "hanya warna kursi",
+      "hanya nama ketua tanpa keputusan",
+      "semua data pribadi yang tidak diperlukan"
+    ],
+    "explanation": "Dokumentasi keputusan membantu akuntabilitas; informasi sensitif yang tak relevan tidak perlu disebarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-e-05",
+      "variant": 6,
+      "case_family": "akses aula-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nPihak yang perlu dipertimbangkan ialah …. ",
+    "answer": "pengguna yang terdampak, termasuk yang belum hadir",
+    "wrong": [
+      "hanya orang yang paling keras bicara",
+      "hanya panitia yang dikenal ketua",
+      "tidak seorang pun selain sponsor"
+    ],
+    "explanation": "Keputusan bersama menyangkut kepentingan pihak terdampak, bukan hanya dominasi suara dalam ruangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-e-06",
+      "variant": 7,
+      "case_family": "akses aula-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang sedang dilakukan forum?",
+    "answer": "memilih prioritas penggunaan sumber daya bersama",
+    "wrong": [
+      "menetapkan nilai manusia dari jumlah uang",
+      "menghapus semua kebutuhan pengguna",
+      "membagi keuntungan pribadi tanpa aturan"
+    ],
+    "explanation": "Kasus membahas pilihan prioritas bersama dengan dana terbatas dan kriteria yang disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-e-01",
+      "variant": 2,
+      "case_family": "kebersihan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nLangkah agar pengguna yang belum hadir tetap didengar ialah …. ",
+    "answer": "meminta masukan melalui cara yang dapat mereka akses",
+    "wrong": [
+      "menganggap ketidakhadiran berarti setuju",
+      "menghapus namanya dari pengguna selamanya",
+      "mengumumkan pilihan mereka tanpa bertanya"
+    ],
+    "explanation": "Kesempatan memberi masukan perlu diupayakan; diam atau tidak hadir tidak otomatis sama dengan persetujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-e-02",
+      "variant": 3,
+      "case_family": "kebersihan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nMengapa kriteria ditulis sebelum keputusan?",
+    "answer": "agar alasan pilihan dapat diperiksa bersama",
+    "wrong": [
+      "agar ketua bebas mengganti semua aturan diam-diam",
+      "agar semua bukti tidak diperlukan",
+      "agar jumlah peserta menjadi harga barang"
+    ],
+    "explanation": "Kriteria membantu keputusan konsisten dan transparan, bukan sekadar preferensi pihak paling kuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-e-03",
+      "variant": 4,
+      "case_family": "kebersihan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDana terbatas berarti forum perlu …. ",
+    "answer": "menetapkan prioritas yang beralasan",
+    "wrong": [
+      "menganggap semua kebutuhan pasti dapat dibayar sekaligus",
+      "menghapus catatan biaya",
+      "menentukan pilihan dari nama paling pendek"
+    ],
+    "explanation": "Prioritas diperlukan ketika sumber daya tidak cukup memenuhi semuanya sekaligus.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-e-04",
+      "variant": 5,
+      "case_family": "kebersihan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nCatatan rapat yang baik memuat …. ",
+    "answer": "pilihan, alasan, masukan, dan tindak lanjut",
+    "wrong": [
+      "hanya warna kursi",
+      "hanya nama ketua tanpa keputusan",
+      "semua data pribadi yang tidak diperlukan"
+    ],
+    "explanation": "Dokumentasi keputusan membantu akuntabilitas; informasi sensitif yang tak relevan tidak perlu disebarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-e-05",
+      "variant": 6,
+      "case_family": "kebersihan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nPihak yang perlu dipertimbangkan ialah …. ",
+    "answer": "pengguna yang terdampak, termasuk yang belum hadir",
+    "wrong": [
+      "hanya orang yang paling keras bicara",
+      "hanya panitia yang dikenal ketua",
+      "tidak seorang pun selain sponsor"
+    ],
+    "explanation": "Keputusan bersama menyangkut kepentingan pihak terdampak, bukan hanya dominasi suara dalam ruangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-e-06",
+      "variant": 7,
+      "case_family": "kebersihan-e",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDua usulan sama-sama populer. Apa dasar membandingkannya?",
+    "answer": "bukti kebutuhan dan kesesuaian dengan kriteria serta biaya",
+    "wrong": [
+      "kedekatan pengusul dengan ketua saja",
+      "jumlah pujian tanpa isi",
+      "urutan nama alfabet tanpa alasan"
+    ],
+    "explanation": "Popularitas dapat dicatat, tetapi keputusan perlu bukti dan kriteria yang terkait tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-m-01",
+      "variant": 2,
+      "case_family": "perpustakaan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nBagaimana memperlakukan keberatan kelompok kecil?",
+    "answer": "mencatat alasannya dan memeriksa dampak pada hak serta kebutuhan mereka",
+    "wrong": [
+      "menghapusnya hanya karena jumlah kecil",
+      "menganggap semua keberatan membatalkan proses otomatis",
+      "mengganti isi keberatan agar tampak setuju"
+    ],
+    "explanation": "Mayoritas tidak menghapus tanggung jawab menilai dampak dan kebutuhan pihak lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-m-02",
+      "variant": 3,
+      "case_family": "perpustakaan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa masalah memilih dahulu lalu mengubah kriteria agar cocok?",
+    "answer": "alasan menjadi pembenaran hasil, bukan dasar penilaian yang konsisten",
+    "wrong": [
+      "keputusan pasti lebih transparan",
+      "semua peserta otomatis memahami",
+      "anggaran tidak lagi diperlukan"
+    ],
+    "explanation": "Kriteria yang diubah untuk membenarkan pilihan mengurangi keterbukaan dan konsistensi proses.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-m-03",
+      "variant": 4,
+      "case_family": "perpustakaan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika bukti biaya satu usulan belum lengkap, forum sebaiknya …. ",
+    "answer": "meminta rincian yang dibutuhkan dan menyebut ketidakpastian sebelum menetapkan",
+    "wrong": [
+      "mengisi biaya dengan angka yang menguntungkan",
+      "menganggap biaya selalu nol",
+      "menghapus usulan tanpa menjelaskan kebutuhan data"
+    ],
+    "explanation": "Keputusan dengan dana terbatas perlu data biaya yang cukup; ketidakpastian harus terbuka, bukan direkayasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-m-04",
+      "variant": 5,
+      "case_family": "perpustakaan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang membuat keputusan dapat ditinjau kembali?",
+    "answer": "indikator hasil dan waktu evaluasi disepakati",
+    "wrong": [
+      "alasan disembunyikan setelah rapat",
+      "ketua menyatakan keputusan tak boleh dilihat",
+      "semua catatan dihapus"
+    ],
+    "explanation": "Evaluasi memungkinkan pemeriksaan apakah pilihan memenuhi tujuan; keputusan bukan sekadar pengumuman tanpa tindak lanjut.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-m-05",
+      "variant": 6,
+      "case_family": "perpustakaan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah buku atau memperbaiki meja baca. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pembaca, keadaan meja, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika pilihan akhir berbeda dari usulan seorang peserta, respons yang mendukung proses ialah …. ",
+    "answer": "memeriksa alasan, menyampaikan keberatan beralasan, dan mengikuti tindak lanjut yang sah",
+    "wrong": [
+      "menyerang identitas pengusul lain",
+      "memalsukan hasil rapat",
+      "menyebarkan data pribadi peserta"
+    ],
+    "explanation": "Perbedaan pilihan dapat dihadapi melalui kritik alasan dan mekanisme yang disepakati, sambil menghormati martabat peserta.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "perpustakaan-m-06",
+      "variant": 7,
+      "case_family": "perpustakaan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDua usulan sama-sama populer. Apa dasar membandingkannya?",
+    "answer": "bukti kebutuhan dan kesesuaian dengan kriteria serta biaya",
+    "wrong": [
+      "kedekatan pengusul dengan ketua saja",
+      "jumlah pujian tanpa isi",
+      "urutan nama alfabet tanpa alasan"
+    ],
+    "explanation": "Popularitas dapat dicatat, tetapi keputusan perlu bukti dan kriteria yang terkait tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-m-01",
+      "variant": 2,
+      "case_family": "halaman-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nBagaimana memperlakukan keberatan kelompok kecil?",
+    "answer": "mencatat alasannya dan memeriksa dampak pada hak serta kebutuhan mereka",
+    "wrong": [
+      "menghapusnya hanya karena jumlah kecil",
+      "menganggap semua keberatan membatalkan proses otomatis",
+      "mengganti isi keberatan agar tampak setuju"
+    ],
+    "explanation": "Mayoritas tidak menghapus tanggung jawab menilai dampak dan kebutuhan pihak lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-m-02",
+      "variant": 3,
+      "case_family": "halaman-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa masalah memilih dahulu lalu mengubah kriteria agar cocok?",
+    "answer": "alasan menjadi pembenaran hasil, bukan dasar penilaian yang konsisten",
+    "wrong": [
+      "keputusan pasti lebih transparan",
+      "semua peserta otomatis memahami",
+      "anggaran tidak lagi diperlukan"
+    ],
+    "explanation": "Kriteria yang diubah untuk membenarkan pilihan mengurangi keterbukaan dan konsistensi proses.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-m-03",
+      "variant": 4,
+      "case_family": "halaman-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika bukti biaya satu usulan belum lengkap, forum sebaiknya …. ",
+    "answer": "meminta rincian yang dibutuhkan dan menyebut ketidakpastian sebelum menetapkan",
+    "wrong": [
+      "mengisi biaya dengan angka yang menguntungkan",
+      "menganggap biaya selalu nol",
+      "menghapus usulan tanpa menjelaskan kebutuhan data"
+    ],
+    "explanation": "Keputusan dengan dana terbatas perlu data biaya yang cukup; ketidakpastian harus terbuka, bukan direkayasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-m-04",
+      "variant": 5,
+      "case_family": "halaman-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang membuat keputusan dapat ditinjau kembali?",
+    "answer": "indikator hasil dan waktu evaluasi disepakati",
+    "wrong": [
+      "alasan disembunyikan setelah rapat",
+      "ketua menyatakan keputusan tak boleh dilihat",
+      "semua catatan dihapus"
+    ],
+    "explanation": "Evaluasi memungkinkan pemeriksaan apakah pilihan memenuhi tujuan; keputusan bukan sekadar pengumuman tanpa tindak lanjut.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-m-05",
+      "variant": 6,
+      "case_family": "halaman-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat duduk atau memperbaiki drainase. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan kebutuhan pengguna, kondisi genangan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika pilihan akhir berbeda dari usulan seorang peserta, respons yang mendukung proses ialah …. ",
+    "answer": "memeriksa alasan, menyampaikan keberatan beralasan, dan mengikuti tindak lanjut yang sah",
+    "wrong": [
+      "menyerang identitas pengusul lain",
+      "memalsukan hasil rapat",
+      "menyebarkan data pribadi peserta"
+    ],
+    "explanation": "Perbedaan pilihan dapat dihadapi melalui kritik alasan dan mekanisme yang disepakati, sambil menghormati martabat peserta.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "halaman-m-06",
+      "variant": 7,
+      "case_family": "halaman-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDua usulan sama-sama populer. Apa dasar membandingkannya?",
+    "answer": "bukti kebutuhan dan kesesuaian dengan kriteria serta biaya",
+    "wrong": [
+      "kedekatan pengusul dengan ketua saja",
+      "jumlah pujian tanpa isi",
+      "urutan nama alfabet tanpa alasan"
+    ],
+    "explanation": "Popularitas dapat dicatat, tetapi keputusan perlu bukti dan kriteria yang terkait tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-m-01",
+      "variant": 2,
+      "case_family": "kegiatan kelas-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nBagaimana memperlakukan keberatan kelompok kecil?",
+    "answer": "mencatat alasannya dan memeriksa dampak pada hak serta kebutuhan mereka",
+    "wrong": [
+      "menghapusnya hanya karena jumlah kecil",
+      "menganggap semua keberatan membatalkan proses otomatis",
+      "mengganti isi keberatan agar tampak setuju"
+    ],
+    "explanation": "Mayoritas tidak menghapus tanggung jawab menilai dampak dan kebutuhan pihak lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-m-02",
+      "variant": 3,
+      "case_family": "kegiatan kelas-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa masalah memilih dahulu lalu mengubah kriteria agar cocok?",
+    "answer": "alasan menjadi pembenaran hasil, bukan dasar penilaian yang konsisten",
+    "wrong": [
+      "keputusan pasti lebih transparan",
+      "semua peserta otomatis memahami",
+      "anggaran tidak lagi diperlukan"
+    ],
+    "explanation": "Kriteria yang diubah untuk membenarkan pilihan mengurangi keterbukaan dan konsistensi proses.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-m-03",
+      "variant": 4,
+      "case_family": "kegiatan kelas-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika bukti biaya satu usulan belum lengkap, forum sebaiknya …. ",
+    "answer": "meminta rincian yang dibutuhkan dan menyebut ketidakpastian sebelum menetapkan",
+    "wrong": [
+      "mengisi biaya dengan angka yang menguntungkan",
+      "menganggap biaya selalu nol",
+      "menghapus usulan tanpa menjelaskan kebutuhan data"
+    ],
+    "explanation": "Keputusan dengan dana terbatas perlu data biaya yang cukup; ketidakpastian harus terbuka, bukan direkayasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-m-04",
+      "variant": 5,
+      "case_family": "kegiatan kelas-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang membuat keputusan dapat ditinjau kembali?",
+    "answer": "indikator hasil dan waktu evaluasi disepakati",
+    "wrong": [
+      "alasan disembunyikan setelah rapat",
+      "ketua menyatakan keputusan tak boleh dilihat",
+      "semua catatan dihapus"
+    ],
+    "explanation": "Evaluasi memungkinkan pemeriksaan apakah pilihan memenuhi tujuan; keputusan bukan sekadar pengumuman tanpa tindak lanjut.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-m-05",
+      "variant": 6,
+      "case_family": "kegiatan kelas-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas mengadakan pameran atau lokakarya. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan tujuan belajar, kesempatan berpartisipasi, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika pilihan akhir berbeda dari usulan seorang peserta, respons yang mendukung proses ialah …. ",
+    "answer": "memeriksa alasan, menyampaikan keberatan beralasan, dan mengikuti tindak lanjut yang sah",
+    "wrong": [
+      "menyerang identitas pengusul lain",
+      "memalsukan hasil rapat",
+      "menyebarkan data pribadi peserta"
+    ],
+    "explanation": "Perbedaan pilihan dapat dihadapi melalui kritik alasan dan mekanisme yang disepakati, sambil menghormati martabat peserta.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kegiatan kelas-m-06",
+      "variant": 7,
+      "case_family": "kegiatan kelas-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDua usulan sama-sama populer. Apa dasar membandingkannya?",
+    "answer": "bukti kebutuhan dan kesesuaian dengan kriteria serta biaya",
+    "wrong": [
+      "kedekatan pengusul dengan ketua saja",
+      "jumlah pujian tanpa isi",
+      "urutan nama alfabet tanpa alasan"
+    ],
+    "explanation": "Popularitas dapat dicatat, tetapi keputusan perlu bukti dan kriteria yang terkait tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-m-01",
+      "variant": 2,
+      "case_family": "akses aula-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nBagaimana memperlakukan keberatan kelompok kecil?",
+    "answer": "mencatat alasannya dan memeriksa dampak pada hak serta kebutuhan mereka",
+    "wrong": [
+      "menghapusnya hanya karena jumlah kecil",
+      "menganggap semua keberatan membatalkan proses otomatis",
+      "mengganti isi keberatan agar tampak setuju"
+    ],
+    "explanation": "Mayoritas tidak menghapus tanggung jawab menilai dampak dan kebutuhan pihak lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-m-02",
+      "variant": 3,
+      "case_family": "akses aula-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa masalah memilih dahulu lalu mengubah kriteria agar cocok?",
+    "answer": "alasan menjadi pembenaran hasil, bukan dasar penilaian yang konsisten",
+    "wrong": [
+      "keputusan pasti lebih transparan",
+      "semua peserta otomatis memahami",
+      "anggaran tidak lagi diperlukan"
+    ],
+    "explanation": "Kriteria yang diubah untuk membenarkan pilihan mengurangi keterbukaan dan konsistensi proses.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-m-03",
+      "variant": 4,
+      "case_family": "akses aula-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika bukti biaya satu usulan belum lengkap, forum sebaiknya …. ",
+    "answer": "meminta rincian yang dibutuhkan dan menyebut ketidakpastian sebelum menetapkan",
+    "wrong": [
+      "mengisi biaya dengan angka yang menguntungkan",
+      "menganggap biaya selalu nol",
+      "menghapus usulan tanpa menjelaskan kebutuhan data"
+    ],
+    "explanation": "Keputusan dengan dana terbatas perlu data biaya yang cukup; ketidakpastian harus terbuka, bukan direkayasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-m-04",
+      "variant": 5,
+      "case_family": "akses aula-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang membuat keputusan dapat ditinjau kembali?",
+    "answer": "indikator hasil dan waktu evaluasi disepakati",
+    "wrong": [
+      "alasan disembunyikan setelah rapat",
+      "ketua menyatakan keputusan tak boleh dilihat",
+      "semua catatan dihapus"
+    ],
+    "explanation": "Evaluasi memungkinkan pemeriksaan apakah pilihan memenuhi tujuan; keputusan bukan sekadar pengumuman tanpa tindak lanjut.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-m-05",
+      "variant": 6,
+      "case_family": "akses aula-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menata kursi atau menambah petunjuk arah. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan jalur aman, akses pengguna, dan biaya. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika pilihan akhir berbeda dari usulan seorang peserta, respons yang mendukung proses ialah …. ",
+    "answer": "memeriksa alasan, menyampaikan keberatan beralasan, dan mengikuti tindak lanjut yang sah",
+    "wrong": [
+      "menyerang identitas pengusul lain",
+      "memalsukan hasil rapat",
+      "menyebarkan data pribadi peserta"
+    ],
+    "explanation": "Perbedaan pilihan dapat dihadapi melalui kritik alasan dan mekanisme yang disepakati, sambil menghormati martabat peserta.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "akses aula-m-06",
+      "variant": 7,
+      "case_family": "akses aula-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nDua usulan sama-sama populer. Apa dasar membandingkannya?",
+    "answer": "bukti kebutuhan dan kesesuaian dengan kriteria serta biaya",
+    "wrong": [
+      "kedekatan pengusul dengan ketua saja",
+      "jumlah pujian tanpa isi",
+      "urutan nama alfabet tanpa alasan"
+    ],
+    "explanation": "Popularitas dapat dicatat, tetapi keputusan perlu bukti dan kriteria yang terkait tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-m-01",
+      "variant": 2,
+      "case_family": "kebersihan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nBagaimana memperlakukan keberatan kelompok kecil?",
+    "answer": "mencatat alasannya dan memeriksa dampak pada hak serta kebutuhan mereka",
+    "wrong": [
+      "menghapusnya hanya karena jumlah kecil",
+      "menganggap semua keberatan membatalkan proses otomatis",
+      "mengganti isi keberatan agar tampak setuju"
+    ],
+    "explanation": "Mayoritas tidak menghapus tanggung jawab menilai dampak dan kebutuhan pihak lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-m-02",
+      "variant": 3,
+      "case_family": "kebersihan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa masalah memilih dahulu lalu mengubah kriteria agar cocok?",
+    "answer": "alasan menjadi pembenaran hasil, bukan dasar penilaian yang konsisten",
+    "wrong": [
+      "keputusan pasti lebih transparan",
+      "semua peserta otomatis memahami",
+      "anggaran tidak lagi diperlukan"
+    ],
+    "explanation": "Kriteria yang diubah untuk membenarkan pilihan mengurangi keterbukaan dan konsistensi proses.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-m-03",
+      "variant": 4,
+      "case_family": "kebersihan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika bukti biaya satu usulan belum lengkap, forum sebaiknya …. ",
+    "answer": "meminta rincian yang dibutuhkan dan menyebut ketidakpastian sebelum menetapkan",
+    "wrong": [
+      "mengisi biaya dengan angka yang menguntungkan",
+      "menganggap biaya selalu nol",
+      "menghapus usulan tanpa menjelaskan kebutuhan data"
+    ],
+    "explanation": "Keputusan dengan dana terbatas perlu data biaya yang cukup; ketidakpastian harus terbuka, bukan direkayasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-m-04",
+      "variant": 5,
+      "case_family": "kebersihan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nApa yang membuat keputusan dapat ditinjau kembali?",
+    "answer": "indikator hasil dan waktu evaluasi disepakati",
+    "wrong": [
+      "alasan disembunyikan setelah rapat",
+      "ketua menyatakan keputusan tak boleh dilihat",
+      "semua catatan dihapus"
+    ],
+    "explanation": "Evaluasi memungkinkan pemeriksaan apakah pilihan memenuhi tujuan; keputusan bukan sekadar pengumuman tanpa tindak lanjut.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-m-05",
+      "variant": 6,
+      "case_family": "kebersihan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum sekolah membahas menambah tempat sampah atau memperbaiki jadwal pengangkutan. Dana hanya cukup untuk satu tahap awal. Peserta menyepakati bahwa keputusan harus mempertimbangkan lokasi timbulan, kapasitas pengangkutan, dan anggaran. Sejumlah pengguna belum hadir; panitia masih dapat meminta masukan mereka sebelum tenggat.\n\nJika pilihan akhir berbeda dari usulan seorang peserta, respons yang mendukung proses ialah …. ",
+    "answer": "memeriksa alasan, menyampaikan keberatan beralasan, dan mengikuti tindak lanjut yang sah",
+    "wrong": [
+      "menyerang identitas pengusul lain",
+      "memalsukan hasil rapat",
+      "menyebarkan data pribadi peserta"
+    ],
+    "explanation": "Perbedaan pilihan dapat dihadapi melalui kritik alasan dan mekanisme yang disepakati, sambil menghormati martabat peserta.",
+    "source": {
+      "kind": "baru",
+      "subject": "pendidikan-pancasila",
+      "grade": "smp_8",
+      "material": 8,
+      "design": "kebersihan-m-06",
+      "variant": 7,
+      "case_family": "kebersihan-m",
+      "authoring_file": "scripts/smp8_remaining/decisions.py",
+      "authoring_file_sha256": "28a1c665d172dda66a8bc0aed1f58eb1459b3f5b22fd86ac3e458fd1e763b724"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96500",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menemukan antrean isi ulang panjang pada jam yang sama. Mereka ingin menguji pembagian waktu, tetapi tetap menyediakan akses bagi murid yang membutuhkan minum di luar giliran. Uji satu pekan akan dicatat bersama guru. Belum ada janji bahwa semua antrean akan hilang.\n\nRancangan yang paling sesuai tujuan ialah ....\n[GAMBAR:1]",
+      "explanation": "Tindakan menyeimbangkan keteraturan layanan dengan kebutuhan akses yang tetap perlu dipenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "0dfc253fc3db368c6610977a078bf0feda847db99b6f47b7acf6a46bfac64054",
+      "image_json": "{\"storage_key\":\"1747455673ad8bdf6e3cdf338869dfccf7ed80d4d9e14f895e4d916a08163167.png\",\"mime_type\":\"image\\/png\",\"byte_size\":34970,\"width\":1120,\"height\":680,\"sha256\":\"8b115ec19679da8b3866ea1f971ffd8497f12963f03b94bbfeae9d4b4302442c\",\"original_name\":\"pendidikan-pancasila-08-diagram.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385228",
+          "question_id": "96500",
+          "option_text": "membagi waktu sambil menyiapkan pengecualian kebutuhan yang jelas",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "385230",
+          "question_id": "96500",
+          "option_text": "melarang minum agar antrean nol",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385232",
+          "question_id": "96500",
+          "option_text": "menutup keran di luar giliran tanpa mempertimbangkan kebutuhan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385234",
+          "question_id": "96500",
+          "option_text": "menyebut usul sudah terbukti berhasil",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96500",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96500,
+      "content_version": 1,
+      "fingerprint": "0dfc253fc3db368c6610977a078bf0feda847db99b6f47b7acf6a46bfac64054",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 61,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83072",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas ingin memperbaiki layanan pinjam alat. Keluhan awal menyebut “alat selalu hilang”, tetapi belum ada pencocokan catatan. Kelompok akan mengamati sebelum memilih solusi.\n\nLangkah awal yang tepat ialah ....",
+      "explanation": "Penentuan masalah memerlukan informasi, bukan hanya ungkapan keluhan yang luas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "f80e4b6981168ed632a3af8904d907a50a82ec536211eef73ca516eeed500d34",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332034",
+          "question_id": "83072",
+          "option_text": "memeriksa catatan peminjaman dan kondisi alat bersama pengelola",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "332036",
+          "question_id": "83072",
+          "option_text": "menulis keluhan sebagai fakta pasti",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332038",
+          "question_id": "83072",
+          "option_text": "membeli alat baru tanpa memeriksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332040",
+          "question_id": "83072",
+          "option_text": "menuduh seluruh peminjam",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83072",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83072,
+      "content_version": 1,
+      "fingerprint": "f80e4b6981168ed632a3af8904d907a50a82ec536211eef73ca516eeed500d34",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 61,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96502",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menemukan antrean isi ulang panjang pada jam yang sama. Mereka ingin menguji pembagian waktu, tetapi tetap menyediakan akses bagi murid yang membutuhkan minum di luar giliran. Uji satu pekan akan dicatat bersama guru. Belum ada janji bahwa semua antrean akan hilang.\n\nData yang paling membantu evaluasi ialah ....",
+      "explanation": "Ukuran evaluasi perlu terkait hasil layanan serta hambatan pengguna.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "5c632eef9ec3d326369be25fe7e13edf44cf93bc68dcb77c4d7203ef347ff97c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385236",
+          "question_id": "96502",
+          "option_text": "banyak anggota yang berfoto",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385238",
+          "question_id": "96502",
+          "option_text": "jumlah poster jadwal saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385240",
+          "question_id": "96502",
+          "option_text": "lama antrean dan pengalaman akses pada waktu sebanding",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "385242",
+          "question_id": "96502",
+          "option_text": "kepastian semua orang menyukai ketua",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96502",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96502,
+      "content_version": 1,
+      "fingerprint": "5c632eef9ec3d326369be25fe7e13edf44cf93bc68dcb77c4d7203ef347ff97c",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 62,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83074",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas ingin memperbaiki layanan pinjam alat. Keluhan awal menyebut “alat selalu hilang”, tetapi belum ada pencocokan catatan. Kelompok akan mengamati sebelum memilih solusi.\n\nMengapa kata selalu perlu diperiksa?",
+      "explanation": "Klaim mutlak perlu bukti yang mencakup keadaan yang dinyatakan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "e03ddc90f7e936099f0bec30b345c09eb7e3bb58edabb80b1efb165cb280b904",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332042",
+          "question_id": "83074",
+          "option_text": "keluhan otomatis membuktikan seluruh kejadian",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332044",
+          "question_id": "83074",
+          "option_text": "alat tidak pernah boleh dihitung",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332046",
+          "question_id": "83074",
+          "option_text": "selalu berarti satu kali saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332048",
+          "question_id": "83074",
+          "option_text": "cakupannya lebih luas daripada bukti yang tersedia",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83074",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83074,
+      "content_version": 1,
+      "fingerprint": "e03ddc90f7e936099f0bec30b345c09eb7e3bb58edabb80b1efb165cb280b904",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 62,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96504",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menemukan antrean isi ulang panjang pada jam yang sama. Mereka ingin menguji pembagian waktu, tetapi tetap menyediakan akses bagi murid yang membutuhkan minum di luar giliran. Uji satu pekan akan dicatat bersama guru. Belum ada janji bahwa semua antrean akan hilang.\n\nMengapa uji perlu dibedakan dari kebijakan permanen?",
+      "explanation": "Status percobaan memberi ruang memperbaiki rancangan berdasarkan bukti.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "65a5ee4187b80dcbc4ad3279e5e7301a337a61ba2e26b5a7fb70d8c6913a12f1",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385244",
+          "question_id": "96504",
+          "option_text": "setiap percobaan pasti gagal",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385246",
+          "question_id": "96504",
+          "option_text": "semua kesepakatan tidak boleh mempunyai tenggat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385248",
+          "question_id": "96504",
+          "option_text": "sekali diumumkan berarti selamanya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385250",
+          "question_id": "96504",
+          "option_text": "hasil percobaan menjadi bahan peninjauan sebelum kelanjutan diputuskan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96504",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96504,
+      "content_version": 1,
+      "fingerprint": "65a5ee4187b80dcbc4ad3279e5e7301a337a61ba2e26b5a7fb70d8c6913a12f1",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 63,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83076",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas ingin memperbaiki layanan pinjam alat. Keluhan awal menyebut “alat selalu hilang”, tetapi belum ada pencocokan catatan. Kelompok akan mengamati sebelum memilih solusi.\n\nJika alat ternyata terlambat kembali, bukan hilang, solusi perlu ....",
+      "explanation": "Solusi perlu mengikuti masalah yang ditemukan, bukan dugaan awal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "a0f402c98979ff6077cd3e5d3e8786f2d716c95b8aff14ff8fbc6f93f97e1569",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332050",
+          "question_id": "83076",
+          "option_text": "menyatakan keluhan terbukti persis",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332052",
+          "question_id": "83076",
+          "option_text": "langsung menganggap semua alat rusak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332054",
+          "question_id": "83076",
+          "option_text": "menghapus seluruh peminjaman",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332056",
+          "question_id": "83076",
+          "option_text": "menangani kejelasan waktu dan cara pengembalian",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83076",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83076,
+      "content_version": 1,
+      "fingerprint": "a0f402c98979ff6077cd3e5d3e8786f2d716c95b8aff14ff8fbc6f93f97e1569",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 63,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96506",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menemukan antrean isi ulang panjang pada jam yang sama. Mereka ingin menguji pembagian waktu, tetapi tetap menyediakan akses bagi murid yang membutuhkan minum di luar giliran. Uji satu pekan akan dicatat bersama guru. Belum ada janji bahwa semua antrean akan hilang.\n\nJika antrean turun tetapi akses mendesak terhambat, respons tepat ialah ....",
+      "explanation": "Keberhasilan satu ukuran belum memenuhi seluruh tujuan layanan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "18f447c4deff4d022fa306b03aa17aa6a4ba3fa5d06bc3a7c6c3e6c3f21085c2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385252",
+          "question_id": "96506",
+          "option_text": "menyalahkan semua peminta akses",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385254",
+          "question_id": "96506",
+          "option_text": "menganggap tujuan minum tidak penting",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385256",
+          "question_id": "96506",
+          "option_text": "hanya melaporkan hasil yang membaik",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385258",
+          "question_id": "96506",
+          "option_text": "mengakui kedua temuan dan memperbaiki mekanisme pengecualian",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96506",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96506,
+      "content_version": 1,
+      "fingerprint": "18f447c4deff4d022fa306b03aa17aa6a4ba3fa5d06bc3a7c6c3e6c3f21085c2",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 64,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83078",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas ingin memperbaiki layanan pinjam alat. Keluhan awal menyebut “alat selalu hilang”, tetapi belum ada pencocokan catatan. Kelompok akan mengamati sebelum memilih solusi.\n\nSiapa yang perlu didengar sebelum merancang perbaikan?",
+      "explanation": "Pihak terdampak memiliki informasi kebutuhan serta kendala pelaksanaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "8958f63ccc8a96010c8aef15155d0b622988a00cb74896502c25bf9fd37be99b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332058",
+          "question_id": "83078",
+          "option_text": "hanya pembuat poster",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332060",
+          "question_id": "83078",
+          "option_text": "pengguna dan pengelola yang terdampak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "332062",
+          "question_id": "83078",
+          "option_text": "orang yang tidak mengetahui kegiatan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332064",
+          "question_id": "83078",
+          "option_text": "hanya teman dekat ketua",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83078",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83078,
+      "content_version": 1,
+      "fingerprint": "8958f63ccc8a96010c8aef15155d0b622988a00cb74896502c25bf9fd37be99b",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 64,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96508",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menemukan antrean isi ulang panjang pada jam yang sama. Mereka ingin menguji pembagian waktu, tetapi tetap menyediakan akses bagi murid yang membutuhkan minum di luar giliran. Uji satu pekan akan dicatat bersama guru. Belum ada janji bahwa semua antrean akan hilang.\n\nRefleksi yang sesuai ialah ....",
+      "explanation": "Refleksi menghubungkan bukti dengan perbaikan, bukan jaminan tanpa dasar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "6845ad457b799cddc28f92050c3fb8461ec7e436260d3b4d9e121a94f5e22dfa",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385260",
+          "question_id": "96508",
+          "option_text": "jadwal sempurna karena pernah dicoba",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385262",
+          "question_id": "96508",
+          "option_text": "kami perlu menilai manfaat dan dampak pada kelompok yang berbeda",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "385264",
+          "question_id": "96508",
+          "option_text": "semua kebutuhan selalu identik",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385266",
+          "question_id": "96508",
+          "option_text": "keluhan harus hilang dari catatan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96508",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96508,
+      "content_version": 1,
+      "fingerprint": "6845ad457b799cddc28f92050c3fb8461ec7e436260d3b4d9e121a94f5e22dfa",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 65,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83080",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas ingin memperbaiki layanan pinjam alat. Keluhan awal menyebut “alat selalu hilang”, tetapi belum ada pencocokan catatan. Kelompok akan mengamati sebelum memilih solusi.\n\nBukti kemajuan proyek yang relevan ialah ....",
+      "explanation": "Kemajuan pemecahan masalah dinilai dari pemahaman dan pengujian solusi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "8d113038be9c792bcaf590a1b670b75380b7eddb04b097c934a1860c4599382b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332066",
+          "question_id": "83080",
+          "option_text": "ketua semakin sering dipuji",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332068",
+          "question_id": "83080",
+          "option_text": "slogan semakin panjang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332070",
+          "question_id": "83080",
+          "option_text": "masalah diperjelas dan solusi diuji terhadap hasil pengamatan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "332072",
+          "question_id": "83080",
+          "option_text": "foto alat semakin banyak tanpa catatan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83080",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83080,
+      "content_version": 1,
+      "fingerprint": "8d113038be9c792bcaf590a1b670b75380b7eddb04b097c934a1860c4599382b",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 65,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96510",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek pemilahan sampah mempunyai tiga tugas: mengenali kategori, membuat petunjuk, dan memeriksa hasil penggunaan. Tim sudah mencetak petunjuk, tetapi belum membacanya bersama pengguna. Ada satu gambar pada kategori yang salah. Pelaksanaan akan dimulai besok.\n\nPrioritas yang paling tepat ialah ....",
+      "explanation": "Kesalahan isi dapat memengaruhi tindakan pengguna; perbaikan perlu mendahului perluasan pemakaian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "11c10832205980366a149ddc9984b5dcce710e5d4363a0bc1a5f144353845e8c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385268",
+          "question_id": "96510",
+          "option_text": "membetulkan kategori dan menguji keterpahaman sebelum dipakai",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "385270",
+          "question_id": "96510",
+          "option_text": "langsung menyebarkan karena sudah dicetak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385272",
+          "question_id": "96510",
+          "option_text": "menghapus tugas pemeriksaan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385274",
+          "question_id": "96510",
+          "option_text": "menambah jumlah petunjuk yang salah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96510",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96510,
+      "content_version": 1,
+      "fingerprint": "11c10832205980366a149ddc9984b5dcce710e5d4363a0bc1a5f144353845e8c",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 66,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83082",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek ruang baca bertujuan memberi lebih banyak anak kesempatan membaca. Usul awal membeli hiasan mahal. Catatan kebutuhan justru menunjukkan kurangnya tempat duduk yang dapat dipakai.\n\nPrioritas yang paling sesuai tujuan ialah ....",
+      "explanation": "Prioritas ditentukan hubungan kebutuhan dengan tujuan layanan membaca.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "7419cdec795edbb4e8715671fa59c2c95b165f09a471c66fb9fdf7e4e9904f18",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332074",
+          "question_id": "83082",
+          "option_text": "membeli hiasan dahulu karena menarik difoto",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332076",
+          "question_id": "83082",
+          "option_text": "mengabaikan jumlah pemakai",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332078",
+          "question_id": "83082",
+          "option_text": "mengubah catatan agar mendukung hiasan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332080",
+          "question_id": "83082",
+          "option_text": "memeriksa cara menambah akses tempat membaca yang layak",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83082",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83082,
+      "content_version": 1,
+      "fingerprint": "7419cdec795edbb4e8715671fa59c2c95b165f09a471c66fb9fdf7e4e9904f18",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 66,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96512",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek pemilahan sampah mempunyai tiga tugas: mengenali kategori, membuat petunjuk, dan memeriksa hasil penggunaan. Tim sudah mencetak petunjuk, tetapi belum membacanya bersama pengguna. Ada satu gambar pada kategori yang salah. Pelaksanaan akan dimulai besok.\n\nMengapa jumlah cetakan bukan satu-satunya ukuran hasil?",
+      "explanation": "Aktivitas produksi berbeda dari manfaat yang ingin dicapai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "3a97b80c3174919d5efdd1c3d49532fbc6174d549a26a0fccbdbf1848c9a42a7",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385276",
+          "question_id": "96512",
+          "option_text": "pengguna tidak berperan dalam evaluasi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385278",
+          "question_id": "96512",
+          "option_text": "tujuan proyek hanya menghabiskan kertas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385280",
+          "question_id": "96512",
+          "option_text": "petunjuk harus benar dan dapat dipahami agar mendukung pemilahan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "385282",
+          "question_id": "96512",
+          "option_text": "semua cetakan pasti tidak berguna",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96512",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96512,
+      "content_version": 1,
+      "fingerprint": "3a97b80c3174919d5efdd1c3d49532fbc6174d549a26a0fccbdbf1848c9a42a7",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 67,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83084",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek ruang baca bertujuan memberi lebih banyak anak kesempatan membaca. Usul awal membeli hiasan mahal. Catatan kebutuhan justru menunjukkan kurangnya tempat duduk yang dapat dipakai.\n\nMengapa hiasan belum otomatis menjadi solusi utama?",
+      "explanation": "Kelebihan tampilan perlu dibedakan dari penyelesaian hambatan utama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "0a2168c6753aee2cc6272be2493bfaa3808a5aa739e3221a32afbbf0b583c053",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332082",
+          "question_id": "83084",
+          "option_text": "belum menjawab hambatan tempat duduk yang ditemukan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "332084",
+          "question_id": "83084",
+          "option_text": "hiasan selalu dilarang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332086",
+          "question_id": "83084",
+          "option_text": "anak tidak boleh memilih suasana",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332088",
+          "question_id": "83084",
+          "option_text": "semua ruang baca harus tanpa warna",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83084",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83084,
+      "content_version": 1,
+      "fingerprint": "0a2168c6753aee2cc6272be2493bfaa3808a5aa739e3221a32afbbf0b583c053",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 67,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96514",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek pemilahan sampah mempunyai tiga tugas: mengenali kategori, membuat petunjuk, dan memeriksa hasil penggunaan. Tim sudah mencetak petunjuk, tetapi belum membacanya bersama pengguna. Ada satu gambar pada kategori yang salah. Pelaksanaan akan dimulai besok.\n\nPembagian tanggung jawab yang sesuai ialah ....",
+      "explanation": "Proses memerlukan hubungan peran dari penulisan hingga pemeriksaan hasil.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "8ae7a079b683742dafc5ad9a8e620204edb8ec895113f1c6891aff5a108ea7a1",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385284",
+          "question_id": "96514",
+          "option_text": "ada penanggung jawab isi, uji pengguna, dan tindak lanjut temuan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "385286",
+          "question_id": "96514",
+          "option_text": "seluruh tugas diberikan pada orang yang tidak diberi informasi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385288",
+          "question_id": "96514",
+          "option_text": "tidak ada tugas setelah petunjuk dicetak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385290",
+          "question_id": "96514",
+          "option_text": "pengguna harus membetulkan tanpa dukungan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96514",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96514,
+      "content_version": 1,
+      "fingerprint": "8ae7a079b683742dafc5ad9a8e620204edb8ec895113f1c6891aff5a108ea7a1",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 68,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83086",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek ruang baca bertujuan memberi lebih banyak anak kesempatan membaca. Usul awal membeli hiasan mahal. Catatan kebutuhan justru menunjukkan kurangnya tempat duduk yang dapat dipakai.\n\nInformasi yang diperlukan sebelum belanja ialah ....",
+      "explanation": "Keputusan sumber daya memerlukan kebutuhan dan kelayakan yang dapat diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "f8345729e79ff566824b43b33fc60a94b2c5f4218fc38d3f5e27ff8db768f68a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332090",
+          "question_id": "83086",
+          "option_text": "warna tas anggota",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332092",
+          "question_id": "83086",
+          "option_text": "nama pembeli paling terkenal",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332094",
+          "question_id": "83086",
+          "option_text": "banyaknya pujian terhadap toko",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332096",
+          "question_id": "83086",
+          "option_text": "jumlah kebutuhan, pilihan sarana layak, dan biaya yang tersedia",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83086",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83086,
+      "content_version": 1,
+      "fingerprint": "f8345729e79ff566824b43b33fc60a94b2c5f4218fc38d3f5e27ff8db768f68a",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 68,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96516",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek pemilahan sampah mempunyai tiga tugas: mengenali kategori, membuat petunjuk, dan memeriksa hasil penggunaan. Tim sudah mencetak petunjuk, tetapi belum membacanya bersama pengguna. Ada satu gambar pada kategori yang salah. Pelaksanaan akan dimulai besok.\n\nJika versi salah sudah diterima satu kelas, tindakan tepat ialah ....",
+      "explanation": "Koreksi perlu menjangkau pemakai versi lama dan menjaga informasi yang benar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "3c7f92fd9cfe384b864edb649bf2db252e4d4116edf67af599781abe88da80db",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385292",
+          "question_id": "96516",
+          "option_text": "mengubah catatan sumber mengikuti gambar salah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385294",
+          "question_id": "96516",
+          "option_text": "menganggap semua pembaca otomatis tahu",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385296",
+          "question_id": "96516",
+          "option_text": "mengirim koreksi yang jelas dan mengganti petunjuk yang keliru",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "385298",
+          "question_id": "96516",
+          "option_text": "menyembunyikan temuan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96516",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96516,
+      "content_version": 1,
+      "fingerprint": "3c7f92fd9cfe384b864edb649bf2db252e4d4116edf67af599781abe88da80db",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 69,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83088",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek ruang baca bertujuan memberi lebih banyak anak kesempatan membaca. Usul awal membeli hiasan mahal. Catatan kebutuhan justru menunjukkan kurangnya tempat duduk yang dapat dipakai.\n\nJika anggaran terbatas, kelompok sebaiknya ....",
+      "explanation": "Keterbatasan perlu ditangani melalui alternatif serta pembagian tanggung jawab yang wajar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "800838352a100dec5d3ed0da26a8d21ba10ef39d93ef7e1368cbe8b4ca358482",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332098",
+          "question_id": "83088",
+          "option_text": "meminta satu anak menanggung tanpa kesediaan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332100",
+          "question_id": "83088",
+          "option_text": "membeli barang pertama tanpa pembahasan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332102",
+          "question_id": "83088",
+          "option_text": "menyembunyikan keterbatasan dana",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332104",
+          "question_id": "83088",
+          "option_text": "membandingkan alternatif yang tetap memenuhi kebutuhan utama",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83088",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83088,
+      "content_version": 1,
+      "fingerprint": "800838352a100dec5d3ed0da26a8d21ba10ef39d93ef7e1368cbe8b4ca358482",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 69,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96518",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek pemilahan sampah mempunyai tiga tugas: mengenali kategori, membuat petunjuk, dan memeriksa hasil penggunaan. Tim sudah mencetak petunjuk, tetapi belum membacanya bersama pengguna. Ada satu gambar pada kategori yang salah. Pelaksanaan akan dimulai besok.\n\nPelajaran proses yang paling relevan ialah ....",
+      "explanation": "Refleksi menyasar pencegahan kesalahan yang ditemukan, bukan cap pribadi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "d11a99494f5eb68c433da7f3bbe2e6d4ea198c48da6bae84c665a7ca450af9f1",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385300",
+          "question_id": "96518",
+          "option_text": "selama tampilan menarik isi tidak perlu diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385302",
+          "question_id": "96518",
+          "option_text": "semua revisi sebaiknya tanpa jejak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385304",
+          "question_id": "96518",
+          "option_text": "satu versi salah membuktikan semua anggota tidak peduli",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385306",
+          "question_id": "96518",
+          "option_text": "pemeriksaan isi dan fungsi harus dijadwalkan sebelum penyebaran",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96518",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96518,
+      "content_version": 1,
+      "fingerprint": "d11a99494f5eb68c433da7f3bbe2e6d4ea198c48da6bae84c665a7ca450af9f1",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 70,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83090",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek ruang baca bertujuan memberi lebih banyak anak kesempatan membaca. Usul awal membeli hiasan mahal. Catatan kebutuhan justru menunjukkan kurangnya tempat duduk yang dapat dipakai.\n\nLaporan yang paling bertanggung jawab ialah ....",
+      "explanation": "Pelaporan perlu menghubungkan keputusan, penggunaan sumber daya, dan kebutuhan yang dituju.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "354b93b1beaae227d104e05f0007a04d639a51dff7aafff49aff893c6964ea99",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332106",
+          "question_id": "83090",
+          "option_text": "klaim semua masalah selesai sebelum sarana dipakai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332108",
+          "question_id": "83090",
+          "option_text": "seluruh dugaan tentang pengunjung",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332110",
+          "question_id": "83090",
+          "option_text": "hanya foto kuitansi tanpa keterangan tujuan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332112",
+          "question_id": "83090",
+          "option_text": "alasan prioritas dan penggunaan dana sesuai hasil pemeriksaan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83090",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83090,
+      "content_version": 1,
+      "fingerprint": "354b93b1beaae227d104e05f0007a04d639a51dff7aafff49aff893c6964ea99",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 70,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96520",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas mengelola peminjaman alat gambar. Catatan awal memuat jumlah dipinjam dan dikembalikan, tetapi tidak mencatat kondisi. Saat diperiksa, sebagian alat kembali rusak. Pengelola semula ingin menyebut semua alat kembali berarti semua sudah siap dipakai.\n\nApa kekurangan ukuran semula?",
+      "explanation": "Status kembali dan kondisi siap merupakan dua tahap yang perlu dibedakan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "5a3f6ae6c301b30d4ed9d89f396676c3f2479abc8023ef018e1f51a02b682112",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385308",
+          "question_id": "96520",
+          "option_text": "semua alat rusak pasti hilang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385310",
+          "question_id": "96520",
+          "option_text": "peminjaman tidak memerlukan catatan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385312",
+          "question_id": "96520",
+          "option_text": "pengembalian benda belum membuktikan kelayakan penggunaannya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "385314",
+          "question_id": "96520",
+          "option_text": "jumlah benda tidak pernah berguna",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96520",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96520,
+      "content_version": 1,
+      "fingerprint": "5a3f6ae6c301b30d4ed9d89f396676c3f2479abc8023ef018e1f51a02b682112",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 71,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83092",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok merancang papan informasi. Satu anggota akan menulis, satu memeriksa isi, dan satu meminta izin pemasangan kepada pengelola. Tulisan sudah selesai, sedangkan pemeriksaan dan permintaan izin belum selesai. Papan belum boleh dipasang sebelum isi diperiksa dan izin diperoleh.\n\nKapan papan siap dipasang menurut rencana?\n[GAMBAR:1]",
+      "explanation": "Dua syarat harus dipenuhi bersama sebelum pemasangan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "063233c911d137b779a9d1b3fd624fc5f2b4e391256c3643ad05bbf27eb10c88",
+      "image_json": "{\"storage_key\":\"da076ca2c730eaac32d157a4b181c5adff69c9be2a310738f76692167f9eff99.png\",\"mime_type\":\"image\\/png\",\"byte_size\":20104,\"width\":1260,\"height\":370,\"sha256\":\"7f21e44773602037515fb3a2c0ae010db7cb90da2d117f5cc08fd2d64c2747da\",\"original_name\":\"status-papan.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332114",
+          "question_id": "83092",
+          "option_text": "setelah tulisan selesai saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332116",
+          "question_id": "83092",
+          "option_text": "sebelum pengelola mengetahui",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332118",
+          "question_id": "83092",
+          "option_text": "ketika ketua sudah berfoto",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332120",
+          "question_id": "83092",
+          "option_text": "setelah isi diperiksa dan izin diperoleh",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83092",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83092,
+      "content_version": 1,
+      "fingerprint": "063233c911d137b779a9d1b3fd624fc5f2b4e391256c3643ad05bbf27eb10c88",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 71,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96522",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas mengelola peminjaman alat gambar. Catatan awal memuat jumlah dipinjam dan dikembalikan, tetapi tidak mencatat kondisi. Saat diperiksa, sebagian alat kembali rusak. Pengelola semula ingin menyebut semua alat kembali berarti semua sudah siap dipakai.\n\nPerbaikan catatan paling relevan ialah ....",
+      "explanation": "Informasi kondisi membantu rencana layanan dan penanganan barang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "6e123744e3bd3f6297215981f918d22c8f7ebc127e474dfd959be18136f0ef44",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385316",
+          "question_id": "96522",
+          "option_text": "mencatat hanya alat yang paling baik",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385318",
+          "question_id": "96522",
+          "option_text": "memisahkan kembali layak, perlu perbaikan, dan belum kembali",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "385320",
+          "question_id": "96522",
+          "option_text": "menganggap semua kerusakan disengaja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385322",
+          "question_id": "96522",
+          "option_text": "menghapus kondisi agar jumlah sederhana",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96522",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96522,
+      "content_version": 1,
+      "fingerprint": "6e123744e3bd3f6297215981f918d22c8f7ebc127e474dfd959be18136f0ef44",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 72,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83094",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok merancang papan informasi. Satu anggota akan menulis, satu memeriksa isi, dan satu meminta izin pemasangan kepada pengelola. Tulisan sudah selesai, sedangkan pemeriksaan dan permintaan izin belum selesai. Papan belum boleh dipasang sebelum isi diperiksa dan izin diperoleh.\n\nApa yang bisa dilakukan sambil menunggu izin?",
+      "explanation": "Pekerjaan persiapan dapat berlanjut tanpa melanggar syarat penggunaan tempat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "ec839ea37058de83bb27e172d54afce6d24a4b479123bdc269b3f9fd9cdd938e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332122",
+          "question_id": "83094",
+          "option_text": "menyelesaikan pemeriksaan isi tanpa mengklaim izin sudah ada",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "332124",
+          "question_id": "83094",
+          "option_text": "menyalahkan pemilik ruang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332126",
+          "question_id": "83094",
+          "option_text": "menulis izin rekaan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332128",
+          "question_id": "83094",
+          "option_text": "memasang diam-diam",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83094",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83094,
+      "content_version": 1,
+      "fingerprint": "ec839ea37058de83bb27e172d54afce6d24a4b479123bdc269b3f9fd9cdd938e",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 72,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96524",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas mengelola peminjaman alat gambar. Catatan awal memuat jumlah dipinjam dan dikembalikan, tetapi tidak mencatat kondisi. Saat diperiksa, sebagian alat kembali rusak. Pengelola semula ingin menyebut semua alat kembali berarti semua sudah siap dipakai.\n\nTanggung jawab warga kelas yang sesuai ialah ....",
+      "explanation": "Perawatan serta pelaporan mendukung fasilitas bersama tanpa tuduhan yang belum diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "30008ba08bb81d2e2abe9137f5f4470804af82712ba07eeb33cdd6d278e786ea",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385324",
+          "question_id": "96524",
+          "option_text": "mengumumkan pelaku dari dugaan saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385326",
+          "question_id": "96524",
+          "option_text": "mengambil alat pengganti tanpa izin",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385328",
+          "question_id": "96524",
+          "option_text": "menyembunyikan kerusakan agar tak dipersalahkan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385330",
+          "question_id": "96524",
+          "option_text": "merawat, melaporkan kondisi jujur, dan mengikuti penyelesaian dengan pendamping",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96524",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96524,
+      "content_version": 1,
+      "fingerprint": "30008ba08bb81d2e2abe9137f5f4470804af82712ba07eeb33cdd6d278e786ea",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 73,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83096",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok merancang papan informasi. Satu anggota akan menulis, satu memeriksa isi, dan satu meminta izin pemasangan kepada pengelola. Tulisan sudah selesai, sedangkan pemeriksaan dan permintaan izin belum selesai. Papan belum boleh dipasang sebelum isi diperiksa dan izin diperoleh.\n\nJika izin ada tetapi isi belum diperiksa, statusnya ....",
+      "explanation": "Pemenuhan satu syarat tidak menggantikan syarat lainnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "67e10b3f1d950f2f1702471c2b41a2bdde22021e140e58a1bf2c30357ef1a358",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332130",
+          "question_id": "83096",
+          "option_text": "belum memenuhi seluruh syarat pemasangan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "332132",
+          "question_id": "83096",
+          "option_text": "izin otomatis menggantikan pemeriksaan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332134",
+          "question_id": "83096",
+          "option_text": "seluruh pekerjaan tidak pernah dimulai",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332136",
+          "question_id": "83096",
+          "option_text": "sudah pasti siap karena satu syarat cukup",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83096",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83096,
+      "content_version": 1,
+      "fingerprint": "67e10b3f1d950f2f1702471c2b41a2bdde22021e140e58a1bf2c30357ef1a358",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 73,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96526",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas mengelola peminjaman alat gambar. Catatan awal memuat jumlah dipinjam dan dikembalikan, tetapi tidak mencatat kondisi. Saat diperiksa, sebagian alat kembali rusak. Pengelola semula ingin menyebut semua alat kembali berarti semua sudah siap dipakai.\n\nJika alat dapat diperbaiki oleh petugas, apa yang perlu dinilai?",
+      "explanation": "Perbaikan perlu memastikan fungsi dan keamanan, bukan kesan visual semata.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "c85b0e33d25b43eef8182b1c368566c96e19569256915a0839f80a6724b246d3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385332",
+          "question_id": "96526",
+          "option_text": "keselamatan, biaya, dan hasil kelayakan sebelum digunakan lagi",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "385334",
+          "question_id": "96526",
+          "option_text": "jumlah ucapan terima kasih saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385336",
+          "question_id": "96526",
+          "option_text": "apakah semua murid setuju tanpa pemeriksaan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385338",
+          "question_id": "96526",
+          "option_text": "hanya apakah tampak mengilap",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96526",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96526,
+      "content_version": 1,
+      "fingerprint": "c85b0e33d25b43eef8182b1c368566c96e19569256915a0839f80a6724b246d3",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 74,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83098",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok merancang papan informasi. Satu anggota akan menulis, satu memeriksa isi, dan satu meminta izin pemasangan kepada pengelola. Tulisan sudah selesai, sedangkan pemeriksaan dan permintaan izin belum selesai. Papan belum boleh dipasang sebelum isi diperiksa dan izin diperoleh.\n\nMengapa pembagian peran perlu dicatat?",
+      "explanation": "Catatan peran membantu koordinasi dan memeriksa bagian yang belum selesai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "15cdd19be1616f01d297bc4a205d54c14b5880eaab9a4e90b9df5247c8104141",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332138",
+          "question_id": "83098",
+          "option_text": "agar semua tugas hanya milik ketua",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332140",
+          "question_id": "83098",
+          "option_text": "agar anggota tidak boleh bertanya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332142",
+          "question_id": "83098",
+          "option_text": "agar tanggung jawab dan ketergantungan pekerjaan jelas",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "332144",
+          "question_id": "83098",
+          "option_text": "agar isi tidak perlu ditinjau",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83098",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83098,
+      "content_version": 1,
+      "fingerprint": "15cdd19be1616f01d297bc4a205d54c14b5880eaab9a4e90b9df5247c8104141",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 74,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96528",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas mengelola peminjaman alat gambar. Catatan awal memuat jumlah dipinjam dan dikembalikan, tetapi tidak mencatat kondisi. Saat diperiksa, sebagian alat kembali rusak. Pengelola semula ingin menyebut semua alat kembali berarti semua sudah siap dipakai.\n\nLaporan hasil yang tepat ialah ....",
+      "explanation": "Laporan menjaga kategori yang benar-benar diketahui dan tugas yang belum selesai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "5263e954014eafc3bfaa2b877d4c74a236fe8fa2bf1efc94d98dcad5c70fdbc7",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385340",
+          "question_id": "96528",
+          "option_text": "tidak ada pekerjaan tersisa setelah menghitung",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385342",
+          "question_id": "96528",
+          "option_text": "sebagian alat sudah layak dan sebagian menunggu perbaikan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "385344",
+          "question_id": "96528",
+          "option_text": "semua hilang karena ada kerusakan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385346",
+          "question_id": "96528",
+          "option_text": "semua siap karena sudah kembali",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96528",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96528,
+      "content_version": 1,
+      "fingerprint": "5263e954014eafc3bfaa2b877d4c74a236fe8fa2bf1efc94d98dcad5c70fdbc7",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 75,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83100",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok merancang papan informasi. Satu anggota akan menulis, satu memeriksa isi, dan satu meminta izin pemasangan kepada pengelola. Tulisan sudah selesai, sedangkan pemeriksaan dan permintaan izin belum selesai. Papan belum boleh dipasang sebelum isi diperiksa dan izin diperoleh.\n\nPernyataan kemajuan yang jujur ialah ....",
+      "explanation": "Laporan perlu memisahkan pekerjaan selesai dari syarat yang belum dipenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "6a45ce31ba98d1f399f2cf0f126bc9c890769303664e4e5c34f83133dfe26f43",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332146",
+          "question_id": "83100",
+          "option_text": "semua persyaratan pasti terpenuhi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332148",
+          "question_id": "83100",
+          "option_text": "papan sudah terpasang meski belum",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332150",
+          "question_id": "83100",
+          "option_text": "tidak ada yang sudah dikerjakan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332152",
+          "question_id": "83100",
+          "option_text": "tulisan selesai, pemeriksaan dan izin masih ditunggu",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83100",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83100,
+      "content_version": 1,
+      "fingerprint": "6a45ce31ba98d1f399f2cf0f126bc9c890769303664e4e5c34f83133dfe26f43",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 75,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96530",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek kebun menanam tiga puluh bibit. Setelah beberapa pekan, sebagian bertahan dan sebagian perlu diperiksa. Jadwal penyiraman dijalankan dua kelompok. Catatan tidak menentukan sebab setiap bibit yang layu. Laporan awal menyebut semua kehilangan pasti akibat satu kelompok.\n\nKesalahan utama laporan ialah ....",
+      "explanation": "Dampak teramati tidak otomatis mengidentifikasi penyebab atau pelaku tertentu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "81cf67f57820a996b82eebf2a642ce96432407a3eeac1308e599b3b362849909",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385348",
+          "question_id": "96530",
+          "option_text": "mengakui sebagian bibit perlu diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385350",
+          "question_id": "96530",
+          "option_text": "menyatakan ada jadwal penyiraman",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385352",
+          "question_id": "96530",
+          "option_text": "menetapkan sebab dan kesalahan pihak tertentu tanpa bukti cukup",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "385354",
+          "question_id": "96530",
+          "option_text": "mencatat penanaman awal",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96530",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96530,
+      "content_version": 1,
+      "fingerprint": "81cf67f57820a996b82eebf2a642ce96432407a3eeac1308e599b3b362849909",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 76,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83102",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Uji coba kotak saran menerima sepuluh lembar. Dua lembar berisi usul sama dari orang berbeda. Panitia ingin menghitung lembar, tema usul, dan jumlah pengusul tanpa membuka identitas pada papan umum.\n\nApa yang tidak boleh disamakan begitu saja?",
+      "explanation": "Tiga ukuran tersebut memiliki satuan berbeda dan tidak otomatis bernilai sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "fcbef8f3faa513944db4777a10f26aec3dfe9976157e10c6e0bcc6ebe1fe19e3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332154",
+          "question_id": "83102",
+          "option_text": "usul dan kebutuhan untuk didengar",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332156",
+          "question_id": "83102",
+          "option_text": "papan dan tempat penempelannya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332158",
+          "question_id": "83102",
+          "option_text": "jumlah lembar, tema, dan orang yang mengusulkan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "332160",
+          "question_id": "83102",
+          "option_text": "tulisan dan warna tinta",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83102",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83102,
+      "content_version": 1,
+      "fingerprint": "fcbef8f3faa513944db4777a10f26aec3dfe9976157e10c6e0bcc6ebe1fe19e3",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 76,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96532",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek kebun menanam tiga puluh bibit. Setelah beberapa pekan, sebagian bertahan dan sebagian perlu diperiksa. Jadwal penyiraman dijalankan dua kelompok. Catatan tidak menentukan sebab setiap bibit yang layu. Laporan awal menyebut semua kehilangan pasti akibat satu kelompok.\n\nTindak lanjut yang paling bertanggung jawab ialah ....",
+      "explanation": "Pemeriksaan beberapa faktor membantu menentukan perbaikan sesuai bukti.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "f4051a95933b8750879361a782b6cff822f4b5f0424e58d59969f920fe530be0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385356",
+          "question_id": "96532",
+          "option_text": "menuduh kelompok sebelum membaca catatan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385358",
+          "question_id": "96532",
+          "option_text": "meninjau kondisi tanah, air dan pelaksanaan perawatan bersama pendamping",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "385360",
+          "question_id": "96532",
+          "option_text": "mengganti data agar semua tampak hidup",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385362",
+          "question_id": "96532",
+          "option_text": "menghapus bibit yang layu dari hitungan awal",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96532",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96532,
+      "content_version": 1,
+      "fingerprint": "f4051a95933b8750879361a782b6cff822f4b5f0424e58d59969f920fe530be0",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 77,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83104",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Uji coba kotak saran menerima sepuluh lembar. Dua lembar berisi usul sama dari orang berbeda. Panitia ingin menghitung lembar, tema usul, dan jumlah pengusul tanpa membuka identitas pada papan umum.\n\nMengapa tema berulang tetap perlu dicatat?",
+      "explanation": "Pengulangan dapat relevan bagi kebutuhan, tetapi tidak menentukan identitas atau mutu sendiri.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "8957dc929347d22d05f41dd25b46298d8b166338a642e16aabaada0642cb834c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332162",
+          "question_id": "83104",
+          "option_text": "semua usul berulang pasti salah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332164",
+          "question_id": "83104",
+          "option_text": "tema sama membuktikan orangnya sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332166",
+          "question_id": "83104",
+          "option_text": "dapat menunjukkan perhatian lebih dari satu pengusul terhadap kebutuhan yang sama",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "332168",
+          "question_id": "83104",
+          "option_text": "lembar kedua harus selalu dibuang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83104",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83104,
+      "content_version": 1,
+      "fingerprint": "8957dc929347d22d05f41dd25b46298d8b166338a642e16aabaada0642cb834c",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 77,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96534",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek kebun menanam tiga puluh bibit. Setelah beberapa pekan, sebagian bertahan dan sebagian perlu diperiksa. Jadwal penyiraman dijalankan dua kelompok. Catatan tidak menentukan sebab setiap bibit yang layu. Laporan awal menyebut semua kehilangan pasti akibat satu kelompok.\n\nMengapa mengakui kehilangan penting?",
+      "explanation": "Pelaporan jujur membuka pembelajaran tanpa membuang keberhasilan yang juga ada.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "50a14dc5d2cf35637df4e035e5e7957fc5bd1f70bcdedb5e9ad00cb615015447",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385364",
+          "question_id": "96534",
+          "option_text": "pengakuan menghapus kewajiban tindak lanjut",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385366",
+          "question_id": "96534",
+          "option_text": "setiap kehilangan membuktikan seluruh proyek gagal",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385368",
+          "question_id": "96534",
+          "option_text": "hasil yang belum sesuai menjadi bahan evaluasi perawatan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "385370",
+          "question_id": "96534",
+          "option_text": "data buruk harus selalu diumumkan bersama tuduhan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96534",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96534,
+      "content_version": 1,
+      "fingerprint": "50a14dc5d2cf35637df4e035e5e7957fc5bd1f70bcdedb5e9ad00cb615015447",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 78,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83106",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Uji coba kotak saran menerima sepuluh lembar. Dua lembar berisi usul sama dari orang berbeda. Panitia ingin menghitung lembar, tema usul, dan jumlah pengusul tanpa membuka identitas pada papan umum.\n\nApa batas kesimpulan dari sepuluh lembar?",
+      "explanation": "Sampel saran perlu dilaporkan sesuai cakupan partisipasinya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "a00f1fddac3b7522b4b3fccd650b07272c8486ad7f1ac75607b534ce2929e15e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332170",
+          "question_id": "83106",
+          "option_text": "tidak ada informasi yang dapat dipakai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332172",
+          "question_id": "83106",
+          "option_text": "setiap lembar pasti dari orang berbeda",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332174",
+          "question_id": "83106",
+          "option_text": "belum otomatis mewakili pendapat seluruh pengguna",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "332176",
+          "question_id": "83106",
+          "option_text": "seluruh warga pasti setuju",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83106",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83106,
+      "content_version": 1,
+      "fingerprint": "a00f1fddac3b7522b4b3fccd650b07272c8486ad7f1ac75607b534ce2929e15e",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 78,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96536",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek kebun menanam tiga puluh bibit. Setelah beberapa pekan, sebagian bertahan dan sebagian perlu diperiksa. Jadwal penyiraman dijalankan dua kelompok. Catatan tidak menentukan sebab setiap bibit yang layu. Laporan awal menyebut semua kehilangan pasti akibat satu kelompok.\n\nPembagian tugas perbaikan yang tepat ialah ....",
+      "explanation": "Tanggung jawab memerlukan kejelasan tindakan, dukungan dan ukuran pelaksanaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "8798a6a97417e2c8dce0876fa37b1fde2230252155a73f94e37868f13c07af4c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385372",
+          "question_id": "96536",
+          "option_text": "memberi semua tugas tanpa alat atau arahan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385374",
+          "question_id": "96536",
+          "option_text": "menghapus peran pencatat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "385376",
+          "question_id": "96536",
+          "option_text": "menilai tanggung jawab dari pertemanan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385378",
+          "question_id": "96536",
+          "option_text": "menetapkan pekerjaan yang dapat dijalankan dan diperiksa hasilnya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96536",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96536,
+      "content_version": 1,
+      "fingerprint": "8798a6a97417e2c8dce0876fa37b1fde2230252155a73f94e37868f13c07af4c",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 79,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83108",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Uji coba kotak saran menerima sepuluh lembar. Dua lembar berisi usul sama dari orang berbeda. Panitia ingin menghitung lembar, tema usul, dan jumlah pengusul tanpa membuka identitas pada papan umum.\n\nCara melaporkan tema dengan menjaga privasi ialah ....",
+      "explanation": "Ringkasan dapat mempertanggungjawabkan masukan tanpa membuka informasi yang tidak diperlukan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "aeb45cbb0a6ff4d4b70a7ca68aeddcefce8146a175a646df46d6c89ba2aa5dae",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332178",
+          "question_id": "83108",
+          "option_text": "mengganti isi agar semua tampak setuju",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "332180",
+          "question_id": "83108",
+          "option_text": "merangkum isi yang relevan tanpa mengumumkan rincian pribadi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "332182",
+          "question_id": "83108",
+          "option_text": "menyebarkan tulisan pribadi di grup luar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332184",
+          "question_id": "83108",
+          "option_text": "memasang semua identitas tanpa bertanya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83108",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83108,
+      "content_version": 1,
+      "fingerprint": "aeb45cbb0a6ff4d4b70a7ca68aeddcefce8146a175a646df46d6c89ba2aa5dae",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 79,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "96538",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Proyek kebun menanam tiga puluh bibit. Setelah beberapa pekan, sebagian bertahan dan sebagian perlu diperiksa. Jadwal penyiraman dijalankan dua kelompok. Catatan tidak menentukan sebab setiap bibit yang layu. Laporan awal menyebut semua kehilangan pasti akibat satu kelompok.\n\nRefleksi yang paling sesuai ialah ....",
+      "explanation": "Tujuan kebun mencakup kelangsungan perawatan, bukan hanya kegiatan awal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 03:24:56",
+      "updated_at": "2026-11-23 03:24:56",
+      "answer_key": null,
+      "fingerprint": "d8803b3eb6392e4dfc4864a2b32c7d4e95177ba74d72460490a9d583a9caa6fe",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "385380",
+          "question_id": "96538",
+          "option_text": "semua sebab pasti tunggal",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "385382",
+          "question_id": "96538",
+          "option_text": "penanaman perlu diikuti pemantauan dan perbaikan berbasis temuan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "385384",
+          "question_id": "96538",
+          "option_text": "foto awal menggantikan seluruh perawatan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "385386",
+          "question_id": "96538",
+          "option_text": "jumlah bibit dibeli cukup membuktikan keberhasilan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "96538",
+          "subject_id": "8",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 96538,
+      "content_version": 1,
+      "fingerprint": "d8803b3eb6392e4dfc4864a2b32c7d4e95177ba74d72460490a9d583a9caa6fe",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi",
+      "number": 80,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "83110",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Uji coba kotak saran menerima sepuluh lembar. Dua lembar berisi usul sama dari orang berbeda. Panitia ingin menghitung lembar, tema usul, dan jumlah pengusul tanpa membuka identitas pada papan umum.\n\nLangkah setelah tema dirangkum ialah ....",
+      "explanation": "Banyaknya usul perlu dilanjutkan dengan penilaian kebutuhan dan kelayakan solusi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:38",
+      "updated_at": "2026-11-21 00:37:38",
+      "answer_key": null,
+      "fingerprint": "0c391668e76c52c15740eff7ddef73d91d2564450e6defafa23b6b336e224396",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "332186",
+          "question_id": "83110",
+          "option_text": "memeriksa kebutuhan dan mendiskusikan solusi dengan pihak terkait",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "332188",
+          "question_id": "83110",
+          "option_text": "menganggap tema terbanyak selalu dapat langsung dilaksanakan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "332190",
+          "question_id": "83110",
+          "option_text": "menyatakan semua masalah selesai",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "332192",
+          "question_id": "83110",
+          "option_text": "menghapus tema yang tidak disukai ketua",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "83110",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 83110,
+      "content_version": 1,
+      "fingerprint": "0c391668e76c52c15740eff7ddef73d91d2564450e6defafa23b6b336e224396",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/08-proyek-pemecahan-masalah-bersama",
+      "number": 80,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "pendidikan-pancasila",
+      "target_material": 8,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  }
+]

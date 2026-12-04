@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Dekomposisi ditambah abstraksi dan model yang mempertahankan informasi penting.",
+  "new_author_files": [
+    "code-01.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "code-01.txt",
+      "line": 20,
+      "question_sha256": "90bb57439c7500fadb75c83f0ef4fd815a78790440e099fedd24b2c221131a59",
+      "result": "passed"
+    },
+    {
+      "file": "code-01.txt",
+      "line": 21,
+      "question_sha256": "95cbed75bb5a03734aabaa78da87c4fa1fa6ece3ce48f7a6751a05c4288b9d72",
+      "result": "passed"
+    },
+    {
+      "file": "code-01.txt",
+      "line": 23,
+      "question_sha256": "bf6f97b0a217e2f5cd80e21b077fac0707b2d94ca2524aae53e91e33469ad318",
+      "result": "passed"
+    },
+    {
+      "file": "code-01.txt",
+      "line": 25,
+      "question_sha256": "41ccc328f5aadb23ca42bbb13624701ebce2ba5dc1db3c6ec61acfd9c1bb6bce",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-dekomposisi-dan-pola-masalah",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

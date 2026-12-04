@@ -1,0 +1,283 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "subject": "pengayaan-sains-olimpiade-ipa",
+  "material": 6,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "18efea810c063bc94b49199285bb37c01fb6711e16cdab492b92dbaa9f3811e6",
+  "alignment": "Rotasi/revolusi, siang-malam, posisi dan fase Bulan, gerhana, musim, skala serta batas model tata surya.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/06-bumi-tata-surya-dan-pola-langit/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "menghadap menjauhi",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "kemiringan mengubah",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "R",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "B Matahari",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "1.500 cm",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "timur",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "P 3",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "A",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "6",
+      "independent_reason": "Quarter-turn at24h/turn.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 1,
+      "offset": 3,
+      "expected_meaning": "90",
+      "independent_reason": "450mod360=90, do not infer new position from extra full turn.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "4",
+      "independent_reason": "North daylight14→10reduces4; south changes oppositely.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "expected_meaning": "R",
+      "independent_reason": "Evaluate phase angle, not drawing order or visible top-view half alone.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "setengah",
+      "independent_reason": "Q/Sgeometry90°gives half visible illuminated disk; stage differs.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 3,
+      "offset": 3,
+      "expected_meaning": "14",
+      "independent_reason": "Two equal quarter-steps of hypothetical28daycycle; not real precision ephemeris.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "B Matahari, C Bulan",
+      "independent_reason": "Identify central occluder only when alignment meets stated shadow condition.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "keselarasan",
+      "independent_reason": "Off-line positionAand on-lineBdistinguish necessary spatial geometry.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "expected_meaning": "1.500 cm",
+      "independent_reason": "Independent unit conversion1500cm=15m.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "3,8 cm dan 0,12 cm",
+      "independent_reason": "Apply same distance scale separately to Moon distance and Earth diameter.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 5,
+      "offset": 3,
+      "expected_meaning": "100",
+      "independent_reason": "Chosen Earth ball12cmdivided scale diameter0.12cm.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 5,
+      "offset": 4,
+      "expected_meaning": "0,38 cm",
+      "independent_reason": "Tenfold smaller distance scale makes Moon separation3.8/10cm.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 6,
+      "offset": 2,
+      "expected_meaning": "12.00",
+      "independent_reason": "Shortest shadow with fixed height gives highest source in listed observations.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 6,
+      "offset": 4,
+      "expected_meaning": "4",
+      "independent_reason": "Parallel-ray similar triangles: doubled height doubles2mshadow to4m.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "expected_meaning": "P 3, Q 2",
+      "independent_reason": "Same24hdivided by distinct spin periods8 and 12.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 7,
+      "offset": 2,
+      "expected_meaning": "P 2, Q 1",
+      "independent_reason": "Same48daysdivided by orbit periods24 and 48, not spin periods.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 7,
+      "offset": 4,
+      "expected_meaning": "48",
+      "independent_reason": "Enumerate first positive common orbital return to each start marker.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "case": 8,
+      "offset": 2,
+      "expected_meaning": "bayangan Bumi",
+      "independent_reason": "Faulty modelBwrongly requires terrestrial shadow for ordinary half phase.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-7.json",
+  "editorial_findings_fixed": [
+    "30 dasar energi yang sudah masuk kelas6 dikeluarkan sebelum ekspor; diganti30dasar sumberdaya/efisiensi baru.",
+    "Kata antarpetak dan poros sebagai garis khayal diperbaiki.",
+    "Satu soal rotasi tidak lagi merujuk gambar yang tidak disertakan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan pada seluruh naskah baru.",
+    "Neraca energi panel membedakan surplus tak tertampung, isi awal dan kapasitas.",
+    "Pemisahan kode P/Q/Z dari kata kerja dirapikan setelah penyederhanaan opsi.",
+    "Gambar rangkaian diberi jarak antara kotak baterai dan sakelar B agar tidak terlihat bertumpuk.",
+    "Dua bahan sama-sama menghantar tidak disamakan nilai konduktivitasnya.",
+    "Ungkapan kemiringan belahan selatan diperjelas sebagai condong, bukan perubahan jarak.",
+    "Satuan per jam/per menit dan tanda baca perbandingan pasokan dirapikan.",
+    "210 pilihan benar yang bertele-tele diringkas secara eksplisit; syarat jawaban dipertahankan dan dibaca kembali bersama konteks."
+  ],
+  "source_review_limits": "270 dasar dipilih dari paket sains kelas5terkurasi. Pemetaan, ID/versi dan seluruh isi sumber diikat; pembacaan ulang sumber terarah terutama ukuran, fisiologi, jejaring, massa serta6butir bergambar. Tidak mengklaim audit manual baru seluruh opsi270dasar.",
+  "limits": [
+    "Pengayaan ProjectPintar melengkapi IPAS, bukan mapel wajib nasional terpisah.",
+    "Silabus OSNSD2026dibaca untuk cakupan;8unit bukan seluruh silabus dan label sulit belum dikalibrasi peserta/seleksi.",
+    "320soal sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data tubuh, cuaca, kadar, batas kebutuhan dan energi merupakan rekaan/aturan model yang dinyatakan, bukan diagnosis, target aktivitas atau ambang nyata universal.",
+    "Kegiatan memakai model, data atau demonstrasi pendamping; tidak mengarahkan peserta menatap Matahari, memakai stopkontak, mencicipi sampel, memanaskan sendiri atau membebani tubuh.",
+    "Pemeriksaan sumber, model, ekspor serta baca balik melengkapi kurasi; tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/06-bumi-tata-surya-dan-pola-langit/gambar/posisi-bulan-dan-arah-cahaya.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 6,
+      "name": "posisi-bulan-dan-arah-cahaya.png",
+      "sha256": "c2228e260f7a939c39a94d9723f779f4b25243b1aaa0129af79b73e85ddce3ff"
+    }
+  ]
+}

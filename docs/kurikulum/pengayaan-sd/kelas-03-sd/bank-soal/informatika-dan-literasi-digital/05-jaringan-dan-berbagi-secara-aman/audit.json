@@ -1,0 +1,267 @@
+{
+  "title": "Jaringan dan berbagi secara aman",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "B": 25,
+    "C": 25,
+    "A": 25,
+    "D": 25
+  },
+  "sha256_csv": "12904a92f8b9ad70d4ebfa62c11033241205786ef81081e8b9e8c92acd2b563a",
+  "author_review_rounds": 3,
+  "model_checks": 35,
+  "model_questions": [
+    61,
+    62,
+    63,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    77,
+    78,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "model_details": [
+    {
+      "question": 61,
+      "scope": "BFS pada diagram memberi tiga garis A–H–J–S.",
+      "passed": true
+    },
+    {
+      "question": 62,
+      "scope": "Kelengkapan mengeluarkan potongan rusak; hilang 3 dan 5.",
+      "passed": true
+    },
+    {
+      "question": 63,
+      "scope": "Irisan izin sesudah C dikeluarkan dari Q hanya B.",
+      "passed": true
+    },
+    {
+      "question": 65,
+      "scope": "Sampai J pada 2, garis terakhir baru boleh 4, selesai 5.",
+      "passed": true
+    },
+    {
+      "question": 66,
+      "scope": "Dua dunia: B gagal saat jembatan putus; B berhasil saat hanya izin A yang kurang; A gagal keduanya.",
+      "passed": true
+    },
+    {
+      "question": 67,
+      "scope": "Enumerasi pemotongan: hentikan dua jalur C sambil mempertahankan B dan kedua jalur keD; minimum dua cabang C.",
+      "passed": true
+    },
+    {
+      "question": 69,
+      "scope": "Jalur Q ada tetapi tak disetujui; tanpa Q jalur maju tidak lengkap; arah balik tidak ada.",
+      "passed": true
+    },
+    {
+      "question": 70,
+      "scope": "H–J putus: dua jalur lokal tetap ada, C ke G terhalang.",
+      "passed": true
+    },
+    {
+      "question": 71,
+      "scope": "Enumerasi penerima tiga dan pembuka dua; D bukan penerima, A penerima belum buka.",
+      "passed": true
+    },
+    {
+      "question": 72,
+      "scope": "Empat jadwal opsi: hanya jadwal pertama memenuhi batas P3 dan Q5.",
+      "passed": true
+    },
+    {
+      "question": 73,
+      "scope": "Daftar terbaru: gabungan lima orang dan irisan hanya C.",
+      "passed": true
+    },
+    {
+      "question": 74,
+      "scope": "Enumerasi hak yang memenuhi syarat perlu: Qmeneruskan→unduh→lihat; Runduh→lihat; Plarang teruskan tidak menentukan lihat.",
+      "passed": true
+    },
+    {
+      "question": 75,
+      "scope": "Tidak ada urutan sah pada lingkaran saling tunggu; melepas S→R memberi satu urutanR–M–C–T–S dengan empat perlindungan tetap.",
+      "passed": true
+    },
+    {
+      "question": 77,
+      "scope": "Teks/foto Q ditambah judul R bersih; seluruh R mengembalikan dua bagian beridentitas.",
+      "passed": true
+    },
+    {
+      "question": 78,
+      "scope": "Enumerasi enam pasangan asal: tidak ada yang terkandung di ketiga salinan; irisan hanyaC.",
+      "passed": true
+    },
+    {
+      "question": 80,
+      "scope": "Gabungan ruas dua jalur perlu4; mengirim terpisah menjumlah menjadi6.",
+      "passed": true
+    },
+    {
+      "question": 81,
+      "scope": "Perubahan hanya penerima: isi tetap P untuk A/B, Q belum disetujui.",
+      "passed": true
+    },
+    {
+      "question": 82,
+      "scope": "Enumerasi input A–H2, keluaran B2/C1, hanya kartu lama di H dapat diteruskan; minimum selesai3.",
+      "passed": true
+    },
+    {
+      "question": 83,
+      "scope": "Urutan P sah; Q belum buka tidak bertentangan; R buka sebelum diterima.",
+      "passed": true
+    },
+    {
+      "question": 84,
+      "scope": "Empat rencana diperiksa atas tanggal, kanal, dan syarat wajah; hanyaQKamis tanpa wajah sah.",
+      "passed": true
+    },
+    {
+      "question": 85,
+      "scope": "Empat perubahan grant dievaluasi: hapus hanya hak ubah tim pada F menjaga lihatA/B/C dan hak ubah drafD.",
+      "passed": true
+    },
+    {
+      "question": 86,
+      "scope": "Sesudah P–B putus jalur balik tetap tersedia; kode K berbeda dari kiriman L.",
+      "passed": true
+    },
+    {
+      "question": 87,
+      "scope": "Enumerasi paling banyak satu kesalahan: pada setiap pasangan keberhasilan selalu tersisa setidaknya satu yang benar.",
+      "passed": true
+    },
+    {
+      "question": 88,
+      "scope": "Jadwal empat opsi: urutan dua kiriman dan izin Q mulai3 harus dipenuhi bersama.",
+      "passed": true
+    },
+    {
+      "question": 89,
+      "scope": "Koneksi lokal dan tiga hak akses dibedakan; B memakai T tetapi bukan S.",
+      "passed": true
+    },
+    {
+      "question": 90,
+      "scope": "Keadaan terbaru: B saja memenuhi keanggotaan aktif dan pemeriksaan selesai.",
+      "passed": true
+    },
+    {
+      "question": 91,
+      "scope": "Enumerasi pemotongan pada diagram dua akses: minimum dua, hanyaH–GdanJ–G sambil menjaga semua perangkat keS.",
+      "passed": true
+    },
+    {
+      "question": 92,
+      "scope": "Q09.01 tidak dapat dibuat sesudah P diterima09.02; kandidat09.03/09.05 masih mungkin.",
+      "passed": true
+    },
+    {
+      "question": 93,
+      "scope": "Enumerasi satu garis putus: sukses A ke S tetapi gagal C ke S hanya C–J.",
+      "passed": true
+    },
+    {
+      "question": 94,
+      "scope": "Enumerasi dua partisi isi: gabungan tidak melayaniA/C secara sah; dua objek terpisah cukup.",
+      "passed": true
+    },
+    {
+      "question": 95,
+      "scope": "Saring sumber K dan versi2 sebelum mencari nomor; hilang nomor2.",
+      "passed": true
+    },
+    {
+      "question": 96,
+      "scope": "Enumerasi angka bulat0–9 memulihkan satu-satunya nilai dari tiga total pasangan.",
+      "passed": true
+    },
+    {
+      "question": 97,
+      "scope": "Empat penerima berbeda, dua pengantaran tiba di D untuk satu kode pesan.",
+      "passed": true
+    },
+    {
+      "question": 98,
+      "scope": "Enumerasi seluruh subset≤8slot denganP wajib; hanyaP/R/T/U mencakup seluruh empat topik tanpa menghitung C berulang.",
+      "passed": true
+    },
+    {
+      "question": 99,
+      "scope": "Enumerasi penempatan dua slot: Bbutuhdua, Cbarusiap2, Dsatu; optimum tiga orang lewatDkemudianC.",
+      "passed": true
+    }
+  ],
+  "model_limitations": "Memeriksa aspek terbatas yang disebutkan; bukan pembuktian seluruh bahasa, opsi, usia, atau sulit.",
+  "sha256_images": {
+    "05-jaringan-dua-akses.png": "ab321737b93563e6852f2687a3883836666e037d1ee3251f782b971aff5246e6",
+    "05-jaringan-setempat.png": "fa083d38ca23bc0dff1a2b7babe70e91222fd5fc094f35d178901f48ed166f25"
+  },
+  "image_review": "Dua PNG dibuka; periksa node/garis dua arah, tambahan J–G pada diagram kedua, teks terbaca, footer tidak terpotong.",
+  "cross_review_followup": {
+    "reviewer": "Science",
+    "changed_questions": [
+      54,
+      65,
+      66,
+      67,
+      75,
+      76,
+      85,
+      92,
+      94,
+      95,
+      98
+    ],
+    "changes": [
+      "54 diganti daftar izin lama/baru; berbeda dari16/42 tentang salinan.",
+      "65 rencana menunggu4lalu3ruas berakhir7; alternatif sah tetapi bukan tercepat.",
+      "67 dua jalur terlarangC diputus dengan kedua cadanganD tetap dipertahankan.",
+      "75 lingkaran saling tunggu lima langkah diperbaiki tanpa kehilangan empat perlindungan.",
+      "85 gabungan tiga sumber hak dan dua objek; hapus grant ubahF saja, seluruhA/B/Ctetap melihatF dan timtetap mengubahD.",
+      "98 optimasi empat topik dengan cakupan berulang serta delapan slot; empat subset bersaing.",
+      "66/76/94/95 menghapus komentar pengecoh yang menyatakan kesalahannya sendiri.",
+      "92 memperjelas kandidat waktu09.03dinilai sebagai alternatif terpisah."
+    ],
+    "reread": "Sebelas set dibaca lengkap dari CSV, lalu tiga set opsi65/76/94 dibaca ulang sesudah koreksi indeks sumber.35 model unik lulus; dua PNG tidak diubah."
+  }
+}

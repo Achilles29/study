@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-02T11:24:42.823Z",
+  "base": "https://www.projectpintar.com/studio/",
+  "checks": [
+    "All seven characters and nine shots load with WebGL.",
+    "Each 3D character can be selected and animated.",
+    "Eye-level camera respects the selected character: 22 mm, 1.6 m above the stage, HDR sky loaded.",
+    "320px and 390px layouts have no horizontal page overflow; portrait canvas visible.",
+    "Local dialogue decodes and playback advances; pause works.",
+    "Scene settings survive reload.",
+    "Real export starts, can be cancelled, and restores preview."
+  ],
+  "errors": []
+}

@@ -1,0 +1,4542 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "School library record: During one five-day week, the library lent 42 storybooks and 28 science books. A book borrowed twice was counted twice. The record counted loans, not individual readers. The librarian plans to collect another week of data before changing the collection.\n\nWhich category had more loans that week?",
+    "answer": "storybooks",
+    "wrong": [
+      "science books",
+      "both categories had exactly the same number",
+      "the report does not list any categories"
+    ],
+    "explanation": "The counts are 42 and 28 loans respectively, so storybooks had more.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "library-e-01",
+      "variant": 2,
+      "case_family": "library-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "School library record: During one five-day week, the library lent 42 storybooks and 28 science books. A book borrowed twice was counted twice. The record counted loans, not individual readers. The librarian plans to collect another week of data before changing the collection.\n\nWhat was counted?",
+    "answer": "loans",
+    "wrong": [
+      "unique readers only",
+      "all books printed in the town",
+      "the ages of librarians"
+    ],
+    "explanation": "The report explicitly distinguishes loans from individual readers.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "library-e-02",
+      "variant": 3,
+      "case_family": "library-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "School library record: During one five-day week, the library lent 42 storybooks and 28 science books. A book borrowed twice was counted twice. The record counted loans, not individual readers. The librarian plans to collect another week of data before changing the collection.\n\nHow long did the first record cover?",
+    "answer": "five days",
+    "wrong": [
+      "five months",
+      "one hour",
+      "two years"
+    ],
+    "explanation": "The opening describes one five-day week.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "library-e-03",
+      "variant": 4,
+      "case_family": "library-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Garden trial: Four pots of the same plant type were placed by a window and four on a shaded shelf. Each received the same amount of water. After ten days, the window group had more leaves on average. The shelf was also cooler, so the class did not claim that light alone explained the difference.\n\nHow many pots were by the window?",
+    "answer": "four",
+    "wrong": [
+      "two",
+      "six",
+      "ten"
+    ],
+    "explanation": "The report assigns four pots to each location.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "garden-e-01",
+      "variant": 2,
+      "case_family": "garden-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Garden trial: Four pots of the same plant type were placed by a window and four on a shaded shelf. Each received the same amount of water. After ten days, the window group had more leaves on average. The shelf was also cooler, so the class did not claim that light alone explained the difference.\n\nWhat was kept the same?",
+    "answer": "the amount of water given to each pot",
+    "wrong": [
+      "the temperature of both places",
+      "the number of leaves at the end by definition",
+      "the amount of shade in both places"
+    ],
+    "explanation": "Water amount is stated as equal; temperature differed.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "garden-e-02",
+      "variant": 3,
+      "case_family": "garden-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Garden trial: Four pots of the same plant type were placed by a window and four on a shaded shelf. Each received the same amount of water. After ten days, the window group had more leaves on average. The shelf was also cooler, so the class did not claim that light alone explained the difference.\n\nWhat was observed after ten days?",
+    "answer": "more leaves on average in the window group",
+    "wrong": [
+      "no plants anywhere",
+      "all shelf plants had more leaves by rule",
+      "the window had been removed"
+    ],
+    "explanation": "The outcome reported is the higher average leaf count in the window group.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "garden-e-03",
+      "variant": 4,
+      "case_family": "garden-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Collection report: On Friday, the student team collected clean paper in three classrooms. They weighed the paper after removing plastic covers. Class A contributed 3 kg, B 4 kg, and C 2 kg. The classes had different numbers of students. The report compares total mass only.\n\nWhich class contributed the greatest total mass?",
+    "answer": "Class B",
+    "wrong": [
+      "Class A",
+      "Class C",
+      "all three equally"
+    ],
+    "explanation": "Class B contributed 4 kg, greater than 3 kg and 2 kg.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "recycling-e-01",
+      "variant": 2,
+      "case_family": "recycling-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Collection report: On Friday, the student team collected clean paper in three classrooms. They weighed the paper after removing plastic covers. Class A contributed 3 kg, B 4 kg, and C 2 kg. The classes had different numbers of students. The report compares total mass only.\n\nWhat was removed before weighing?",
+    "answer": "plastic covers",
+    "wrong": [
+      "all paper",
+      "the classroom floor",
+      "the weighing scale"
+    ],
+    "explanation": "Plastic covers were removed so the recorded mass represented the collected paper.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "recycling-e-02",
+      "variant": 3,
+      "case_family": "recycling-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Collection report: On Friday, the student team collected clean paper in three classrooms. They weighed the paper after removing plastic covers. Class A contributed 3 kg, B 4 kg, and C 2 kg. The classes had different numbers of students. The report compares total mass only.\n\nOn which day was the collection?",
+    "answer": "Friday",
+    "wrong": [
+      "Monday",
+      "Wednesday",
+      "Sunday"
+    ],
+    "explanation": "Friday is the day specified in the report.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "recycling-e-03",
+      "variant": 4,
+      "case_family": "recycling-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rain notebook: A class used the same gauge in the same open location on three mornings. The readings were 5 mm, 0 mm, and 8 mm for the previous 24-hour periods. Zero meant no measurable rainfall in that gauge during the period. The class did not use this three-day record to predict a whole year.\n\nWhich reading was highest?",
+    "answer": "8 mm",
+    "wrong": [
+      "5 mm",
+      "0 mm",
+      "all were equal"
+    ],
+    "explanation": "The largest of the three supplied readings is 8 mm.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "rain-e-01",
+      "variant": 2,
+      "case_family": "rain-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rain notebook: A class used the same gauge in the same open location on three mornings. The readings were 5 mm, 0 mm, and 8 mm for the previous 24-hour periods. Zero meant no measurable rainfall in that gauge during the period. The class did not use this three-day record to predict a whole year.\n\nWhat stayed in the same location?",
+    "answer": "the rain gauge",
+    "wrong": [
+      "every cloud in the sky",
+      "all students in the town",
+      "the whole weather system"
+    ],
+    "explanation": "The record says the same gauge was kept at the same open location.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "rain-e-02",
+      "variant": 3,
+      "case_family": "rain-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rain notebook: A class used the same gauge in the same open location on three mornings. The readings were 5 mm, 0 mm, and 8 mm for the previous 24-hour periods. Zero meant no measurable rainfall in that gauge during the period. The class did not use this three-day record to predict a whole year.\n\nWhat period did each reading represent?",
+    "answer": "the previous 24 hours",
+    "wrong": [
+      "the previous century",
+      "one minute only",
+      "the entire school year"
+    ],
+    "explanation": "The notebook specifies a 24-hour accumulation period.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "rain-e-03",
+      "variant": 4,
+      "case_family": "rain-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Walking survey: Twelve volunteers timed two routes from the gate to the hall. Each person walked both routes at a comfortable pace. Route A was shorter, but it included stairs. Route B had a ramp. The report lists travel times and notes the different surfaces; it does not declare one route best for every user.\n\nHow many volunteers joined?",
+    "answer": "twelve",
+    "wrong": [
+      "two",
+      "twenty-four",
+      "one hundred"
+    ],
+    "explanation": "The first sentence states that twelve volunteers took part.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "route-e-01",
+      "variant": 2,
+      "case_family": "route-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Walking survey: Twelve volunteers timed two routes from the gate to the hall. Each person walked both routes at a comfortable pace. Route A was shorter, but it included stairs. Route B had a ramp. The report lists travel times and notes the different surfaces; it does not declare one route best for every user.\n\nWhich route included stairs?",
+    "answer": "Route A",
+    "wrong": [
+      "Route B",
+      "both routes by definition",
+      "neither route"
+    ],
+    "explanation": "The report specifically describes stairs on A and a ramp on B.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "route-e-02",
+      "variant": 3,
+      "case_family": "route-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Walking survey: Twelve volunteers timed two routes from the gate to the hall. Each person walked both routes at a comfortable pace. Route A was shorter, but it included stairs. Route B had a ramp. The report lists travel times and notes the different surfaces; it does not declare one route best for every user.\n\nWhat did each volunteer do?",
+    "answer": "walk both routes",
+    "wrong": [
+      "test only the route they preferred",
+      "run one race on the road",
+      "measure the hall’s roof"
+    ],
+    "explanation": "Each participant walked both routes at a comfortable pace.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "route-e-03",
+      "variant": 4,
+      "case_family": "route-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Exhibition notes: The school displayed six woven baskets borrowed from a community craft group. Labels named the makers and described the materials. The baskets differed in size and pattern. Students were asked to describe visible features first and to consult the makers before assigning meanings to the patterns.\n\nHow many baskets were displayed?",
+    "answer": "six",
+    "wrong": [
+      "four",
+      "eight",
+      "sixty"
+    ],
+    "explanation": "The notes give six as the number of baskets in the display.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "museum-e-01",
+      "variant": 2,
+      "case_family": "museum-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Exhibition notes: The school displayed six woven baskets borrowed from a community craft group. Labels named the makers and described the materials. The baskets differed in size and pattern. Students were asked to describe visible features first and to consult the makers before assigning meanings to the patterns.\n\nWho supplied the baskets?",
+    "answer": "a community craft group",
+    "wrong": [
+      "a space agency",
+      "the football referee",
+      "an unnamed clock repair shop"
+    ],
+    "explanation": "The baskets were borrowed from the community craft group.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "museum-e-02",
+      "variant": 3,
+      "case_family": "museum-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Exhibition notes: The school displayed six woven baskets borrowed from a community craft group. Labels named the makers and described the materials. The baskets differed in size and pattern. Students were asked to describe visible features first and to consult the makers before assigning meanings to the patterns.\n\nWhat did the labels identify?",
+    "answer": "makers and materials",
+    "wrong": [
+      "every visitor’s income",
+      "the next year’s weather",
+      "the price of every house"
+    ],
+    "explanation": "The labels named the makers and described the materials.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "museum-e-03",
+      "variant": 4,
+      "case_family": "museum-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tap record: A caretaker counted taps left running during the lunch break for five school days. She found two on Monday, one on Tuesday, and none on the other three days. She did not measure how long they had run. The report recommends checking the taps, but gives no estimate of total water lost.\n\nHow many running taps were found on Tuesday?",
+    "answer": "one",
+    "wrong": [
+      "two",
+      "three",
+      "five"
+    ],
+    "explanation": "The Tuesday count is one; the Monday count is two.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "water-e-01",
+      "variant": 2,
+      "case_family": "water-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tap record: A caretaker counted taps left running during the lunch break for five school days. She found two on Monday, one on Tuesday, and none on the other three days. She did not measure how long they had run. The report recommends checking the taps, but gives no estimate of total water lost.\n\nHow many days had no running taps found?",
+    "answer": "three",
+    "wrong": [
+      "one",
+      "two",
+      "five"
+    ],
+    "explanation": "The report says none were found on the other three days.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "water-e-02",
+      "variant": 3,
+      "case_family": "water-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tap record: A caretaker counted taps left running during the lunch break for five school days. She found two on Monday, one on Tuesday, and none on the other three days. She did not measure how long they had run. The report recommends checking the taps, but gives no estimate of total water lost.\n\nWhat was not measured?",
+    "answer": "how long the taps had been running",
+    "wrong": [
+      "the number of days observed",
+      "the Monday tap count",
+      "the Tuesday tap count"
+    ],
+    "explanation": "Duration was not measured, although counts and days were recorded.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "water-e-03",
+      "variant": 4,
+      "case_family": "water-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Reading survey: Twenty students answered an anonymous question about where they preferred to read. Eleven chose the library, six chose home, and three chose the garden. Each selected one place. Only members of the reading club were invited, so the organiser did not call it a survey of the entire school.\n\nWhich place received the most selections?",
+    "answer": "the library",
+    "wrong": [
+      "home",
+      "the garden",
+      "all received equal selections"
+    ],
+    "explanation": "The counts are eleven, six, and three, so the library received the most.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "reading-e-01",
+      "variant": 2,
+      "case_family": "reading-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Reading survey: Twenty students answered an anonymous question about where they preferred to read. Eleven chose the library, six chose home, and three chose the garden. Each selected one place. Only members of the reading club were invited, so the organiser did not call it a survey of the entire school.\n\nHow many places could each student select?",
+    "answer": "one",
+    "wrong": [
+      "two",
+      "three",
+      "unlimited"
+    ],
+    "explanation": "The report says each selected one place.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "reading-e-02",
+      "variant": 3,
+      "case_family": "reading-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Reading survey: Twenty students answered an anonymous question about where they preferred to read. Eleven chose the library, six chose home, and three chose the garden. Each selected one place. Only members of the reading club were invited, so the organiser did not call it a survey of the entire school.\n\nWho was invited?",
+    "answer": "members of the reading club",
+    "wrong": [
+      "every resident in the city",
+      "all school staff only",
+      "only garden workers"
+    ],
+    "explanation": "The sampling frame was limited to reading-club members.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "reading-e-03",
+      "variant": 4,
+      "case_family": "reading-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rehearsal log: A student recorded the same spoken sentence from two metres away, first with a fan on and then with it off. The microphone and speaking position stayed the same. The fan-off recording contained less background noise. The class noted that one speaker and one room were tested.\n\nHow far away was the recorder?",
+    "answer": "two metres",
+    "wrong": [
+      "twenty metres",
+      "half a kilometre",
+      "the text gives no distance"
+    ],
+    "explanation": "The log states that recording was done from two metres away.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "sound-e-01",
+      "variant": 2,
+      "case_family": "sound-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rehearsal log: A student recorded the same spoken sentence from two metres away, first with a fan on and then with it off. The microphone and speaking position stayed the same. The fan-off recording contained less background noise. The class noted that one speaker and one room were tested.\n\nWhat was changed between the recordings?",
+    "answer": "whether the fan was on",
+    "wrong": [
+      "the sentence in every trial",
+      "the whole school building",
+      "the microphone by design"
+    ],
+    "explanation": "The fan’s on/off state was the stated comparison.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "sound-e-02",
+      "variant": 3,
+      "case_family": "sound-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rehearsal log: A student recorded the same spoken sentence from two metres away, first with a fan on and then with it off. The microphone and speaking position stayed the same. The fan-off recording contained less background noise. The class noted that one speaker and one room were tested.\n\nWhich recording had less background noise?",
+    "answer": "the fan-off recording",
+    "wrong": [
+      "the fan-on recording",
+      "neither was recorded",
+      "the log does not compare noise"
+    ],
+    "explanation": "The observation explicitly reports less background noise when the fan was off.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "sound-e-03",
+      "variant": 4,
+      "case_family": "sound-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Canteen report: For four days, a seller recorded the number of fruit cups prepared and the number left at closing. On Thursday, 30 were prepared and 4 remained. Some cups were given to staff without charge, and those gifts were not counted separately. The record therefore shows cups no longer in stock, not the exact number sold.\n\nHow many fruit cups were prepared on Thursday?",
+    "answer": "30",
+    "wrong": [
+      "4",
+      "26",
+      "34"
+    ],
+    "explanation": "Thirty is the preparation count; four is the remaining stock.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "canteen-e-01",
+      "variant": 2,
+      "case_family": "canteen-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Canteen report: For four days, a seller recorded the number of fruit cups prepared and the number left at closing. On Thursday, 30 were prepared and 4 remained. Some cups were given to staff without charge, and those gifts were not counted separately. The record therefore shows cups no longer in stock, not the exact number sold.\n\nWhen was the remaining stock counted?",
+    "answer": "at closing",
+    "wrong": [
+      "before any cups were prepared",
+      "one year later",
+      "every minute by definition"
+    ],
+    "explanation": "The report gives closing time as the stock-counting point.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "canteen-e-02",
+      "variant": 3,
+      "case_family": "canteen-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Canteen report: For four days, a seller recorded the number of fruit cups prepared and the number left at closing. On Thursday, 30 were prepared and 4 remained. Some cups were given to staff without charge, and those gifts were not counted separately. The record therefore shows cups no longer in stock, not the exact number sold.\n\nWho received some cups without charge?",
+    "answer": "staff",
+    "wrong": [
+      "only the seller’s pets",
+      "all visitors by a stated rule",
+      "nobody"
+    ],
+    "explanation": "The passage states that some cups were given to staff without charge.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "canteen-e-03",
+      "variant": 4,
+      "case_family": "canteen-e",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "School library record: During one five-day week, the library lent 42 storybooks and 28 science books. A book borrowed twice was counted twice. The record counted loans, not individual readers. The librarian plans to collect another week of data before changing the collection.\n\nWhy can 42 storybook loans not be read as 42 different children?",
+    "answer": "the same book or reader may contribute more than one loan",
+    "wrong": [
+      "every book was borrowed only once by rule",
+      "the record contains no loans",
+      "science books have no readers"
+    ],
+    "explanation": "Repeated borrowing is counted; the unit is a loan, not a unique child.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "library-m-01",
+      "variant": 2,
+      "case_family": "library-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "School library record: During one five-day week, the library lent 42 storybooks and 28 science books. A book borrowed twice was counted twice. The record counted loans, not individual readers. The librarian plans to collect another week of data before changing the collection.\n\nWhich plan is described?",
+    "answer": "collecting another week of data before a collection change",
+    "wrong": [
+      "removing every science book immediately",
+      "closing the library for a year",
+      "counting only book covers"
+    ],
+    "explanation": "The librarian plans further data collection rather than an immediate sweeping change.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "library-m-02",
+      "variant": 3,
+      "case_family": "library-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "School library record: During one five-day week, the library lent 42 storybooks and 28 science books. A book borrowed twice was counted twice. The record counted loans, not individual readers. The librarian plans to collect another week of data before changing the collection.\n\nWhich conclusion stays within the evidence?",
+    "answer": "storybooks had more recorded loans in that week",
+    "wrong": [
+      "all children everywhere prefer fiction",
+      "science books are never useful",
+      "the collection must permanently contain exactly 42 books"
+    ],
+    "explanation": "The evidence covers one library and one week, not universal preferences or an exact future stock.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "library-m-03",
+      "variant": 4,
+      "case_family": "library-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Garden trial: Four pots of the same plant type were placed by a window and four on a shaded shelf. Each received the same amount of water. After ten days, the window group had more leaves on average. The shelf was also cooler, so the class did not claim that light alone explained the difference.\n\nWhy did the class avoid saying light alone caused the difference?",
+    "answer": "temperature also differed between the two locations",
+    "wrong": [
+      "the class had not used any pots",
+      "water was never mentioned",
+      "both groups were in the same location"
+    ],
+    "explanation": "The cooler shelf is an additional factor that prevents isolating light as the sole cause.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "garden-m-01",
+      "variant": 2,
+      "case_family": "garden-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Garden trial: Four pots of the same plant type were placed by a window and four on a shaded shelf. Each received the same amount of water. After ten days, the window group had more leaves on average. The shelf was also cooler, so the class did not claim that light alone explained the difference.\n\nWhich title matches the scope of the report?",
+    "answer": "Leaf Counts at Two Classroom Locations",
+    "wrong": [
+      "Proof That Shade Kills Every Plant",
+      "The History of Every Garden",
+      "Why Water Is Unnecessary"
+    ],
+    "explanation": "The report compares two locations for a short trial; it does not establish universal plant behaviour.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "garden-m-02",
+      "variant": 3,
+      "case_family": "garden-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Garden trial: Four pots of the same plant type were placed by a window and four on a shaded shelf. Each received the same amount of water. After ten days, the window group had more leaves on average. The shelf was also cooler, so the class did not claim that light alone explained the difference.\n\nWhat would make a follow-up test of light alone more useful?",
+    "answer": "keeping temperature comparable while varying light",
+    "wrong": [
+      "changing water and soil in every pot as well",
+      "removing the records of the shelf group",
+      "measuring only the pot labels"
+    ],
+    "explanation": "Controlling other factors reduces alternative explanations for an observed light-related difference.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "garden-m-03",
+      "variant": 4,
+      "case_family": "garden-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Collection report: On Friday, the student team collected clean paper in three classrooms. They weighed the paper after removing plastic covers. Class A contributed 3 kg, B 4 kg, and C 2 kg. The classes had different numbers of students. The report compares total mass only.\n\nWhy is the report insufficient to rank contribution per student?",
+    "answer": "the classes had different sizes and those sizes are not given",
+    "wrong": [
+      "the total masses are all equal",
+      "paper cannot be weighed",
+      "Friday has no students"
+    ],
+    "explanation": "Per-student comparison requires dividing by the student count of each class.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "recycling-m-01",
+      "variant": 2,
+      "case_family": "recycling-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Collection report: On Friday, the student team collected clean paper in three classrooms. They weighed the paper after removing plastic covers. Class A contributed 3 kg, B 4 kg, and C 2 kg. The classes had different numbers of students. The report compares total mass only.\n\nWhich statement is directly supported?",
+    "answer": "Class A’s collected paper weighed more than Class C’s.",
+    "wrong": [
+      "Every student in B gave exactly the same amount.",
+      "Class C had the most students.",
+      "Plastic was included in all recorded masses."
+    ],
+    "explanation": "A contributed 3 kg and C 2 kg. Individual contributions and class sizes are not supplied.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "recycling-m-02",
+      "variant": 3,
+      "case_family": "recycling-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Collection report: On Friday, the student team collected clean paper in three classrooms. They weighed the paper after removing plastic covers. Class A contributed 3 kg, B 4 kg, and C 2 kg. The classes had different numbers of students. The report compares total mass only.\n\nWhat does “total mass only” limit?",
+    "answer": "the comparison should not be presented as a per-student ranking",
+    "wrong": [
+      "the report cannot mention kilograms",
+      "the masses must all be zero",
+      "the report must include the mass of plastic"
+    ],
+    "explanation": "The stated scope is total collected mass; a different measure would need more data.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "recycling-m-03",
+      "variant": 4,
+      "case_family": "recycling-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rain notebook: A class used the same gauge in the same open location on three mornings. The readings were 5 mm, 0 mm, and 8 mm for the previous 24-hour periods. Zero meant no measurable rainfall in that gauge during the period. The class did not use this three-day record to predict a whole year.\n\nWhat did a zero reading mean in this report?",
+    "answer": "no measurable rainfall in that gauge for that period",
+    "wrong": [
+      "no water existed anywhere",
+      "the next day would certainly be dry",
+      "the gauge measured temperature"
+    ],
+    "explanation": "The meaning of zero is bounded to the instrument, site, and measurement period.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "rain-m-01",
+      "variant": 2,
+      "case_family": "rain-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rain notebook: A class used the same gauge in the same open location on three mornings. The readings were 5 mm, 0 mm, and 8 mm for the previous 24-hour periods. Zero meant no measurable rainfall in that gauge during the period. The class did not use this three-day record to predict a whole year.\n\nWhy did the class avoid predicting a whole year from this record?",
+    "answer": "three days provide very limited coverage",
+    "wrong": [
+      "the gauge had no readings",
+      "all years contain exactly three days",
+      "millimetres are a unit of time"
+    ],
+    "explanation": "The short record cannot represent all seasonal and day-to-day variation in a year.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "rain-m-02",
+      "variant": 3,
+      "case_family": "rain-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rain notebook: A class used the same gauge in the same open location on three mornings. The readings were 5 mm, 0 mm, and 8 mm for the previous 24-hour periods. Zero meant no measurable rainfall in that gauge during the period. The class did not use this three-day record to predict a whole year.\n\nWhich summary is accurate?",
+    "answer": "the readings varied over three measured periods",
+    "wrong": [
+      "rainfall was identical on every day",
+      "8 mm fell every hour for a year",
+      "the class measured three different planets"
+    ],
+    "explanation": "The three readings differ; the report describes limited local measurements.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "rain-m-03",
+      "variant": 4,
+      "case_family": "rain-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Walking survey: Twelve volunteers timed two routes from the gate to the hall. Each person walked both routes at a comfortable pace. Route A was shorter, but it included stairs. Route B had a ramp. The report lists travel times and notes the different surfaces; it does not declare one route best for every user.\n\nWhy is “best for every user” too broad?",
+    "answer": "users’ access needs and the surfaces differ",
+    "wrong": [
+      "the report measured no routes",
+      "all users must choose stairs",
+      "ramps cannot be part of a route"
+    ],
+    "explanation": "Travel time alone does not settle accessibility or all users’ needs; the route surfaces differ.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "route-m-01",
+      "variant": 2,
+      "case_family": "route-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Walking survey: Twelve volunteers timed two routes from the gate to the hall. Each person walked both routes at a comfortable pace. Route A was shorter, but it included stairs. Route B had a ramp. The report lists travel times and notes the different surfaces; it does not declare one route best for every user.\n\nWhich comparison did the design make possible?",
+    "answer": "comparing both route times for the same volunteers",
+    "wrong": [
+      "comparing every road in the country",
+      "proving all volunteers have equal fitness",
+      "showing the ramp is always fastest"
+    ],
+    "explanation": "Each person tried both routes, allowing a within-person comparison, with stated limits.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "route-m-02",
+      "variant": 3,
+      "case_family": "route-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Walking survey: Twelve volunteers timed two routes from the gate to the hall. Each person walked both routes at a comfortable pace. Route A was shorter, but it included stairs. Route B had a ramp. The report lists travel times and notes the different surfaces; it does not declare one route best for every user.\n\nWhich extra detail would help interpret accessibility?",
+    "answer": "the needs of users who cannot use stairs",
+    "wrong": [
+      "the colour of the report cover only",
+      "the volunteers’ favourite songs only",
+      "the date the gate was painted only"
+    ],
+    "explanation": "Access needs directly relate to the stairs-versus-ramp difference, unlike unrelated preferences.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "route-m-03",
+      "variant": 4,
+      "case_family": "route-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Exhibition notes: The school displayed six woven baskets borrowed from a community craft group. Labels named the makers and described the materials. The baskets differed in size and pattern. Students were asked to describe visible features first and to consult the makers before assigning meanings to the patterns.\n\nWhy were students asked to consult makers about meanings?",
+    "answer": "a visible pattern alone does not establish its intended meaning",
+    "wrong": [
+      "every pattern has exactly one universal meaning",
+      "the makers had no connection to the baskets",
+      "students were forbidden to look at the objects"
+    ],
+    "explanation": "Observation can describe form; interpretation of intended cultural meaning needs contextual information.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "museum-m-01",
+      "variant": 2,
+      "case_family": "museum-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Exhibition notes: The school displayed six woven baskets borrowed from a community craft group. Labels named the makers and described the materials. The baskets differed in size and pattern. Students were asked to describe visible features first and to consult the makers before assigning meanings to the patterns.\n\nWhich sentence is an observation rather than an unsupported meaning?",
+    "answer": "The baskets differ in size and pattern.",
+    "wrong": [
+      "Every pattern certainly means the same thing.",
+      "The smallest basket must be the oldest.",
+      "All visitors dislike woven objects."
+    ],
+    "explanation": "Size and pattern differences are reported visibly; the other options add unprovided claims.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "museum-m-02",
+      "variant": 3,
+      "case_family": "museum-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Exhibition notes: The school displayed six woven baskets borrowed from a community craft group. Labels named the makers and described the materials. The baskets differed in size and pattern. Students were asked to describe visible features first and to consult the makers before assigning meanings to the patterns.\n\nWhich approach follows the task?",
+    "answer": "describe features, then check interpretations with the makers",
+    "wrong": [
+      "invent meanings and remove the maker labels",
+      "judge only the label paper",
+      "assume every basket is identical"
+    ],
+    "explanation": "The requested sequence separates visible description from contextual interpretation.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "museum-m-03",
+      "variant": 4,
+      "case_family": "museum-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tap record: A caretaker counted taps left running during the lunch break for five school days. She found two on Monday, one on Tuesday, and none on the other three days. She did not measure how long they had run. The report recommends checking the taps, but gives no estimate of total water lost.\n\nWhy is the total water lost not estimated?",
+    "answer": "duration and flow information are insufficient",
+    "wrong": [
+      "tap counts are units of volume",
+      "none of the taps ever ran",
+      "five days always equal five litres"
+    ],
+    "explanation": "Counts alone cannot determine volume; duration and rate would be needed.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "water-m-01",
+      "variant": 2,
+      "case_family": "water-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tap record: A caretaker counted taps left running during the lunch break for five school days. She found two on Monday, one on Tuesday, and none on the other three days. She did not measure how long they had run. The report recommends checking the taps, but gives no estimate of total water lost.\n\nWhich recommendation appears in the report?",
+    "answer": "checking the taps",
+    "wrong": [
+      "removing every school sink immediately",
+      "closing the school permanently",
+      "changing the topic to weather"
+    ],
+    "explanation": "The report recommends checks without giving an unsupported numerical loss estimate.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "water-m-02",
+      "variant": 3,
+      "case_family": "water-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tap record: A caretaker counted taps left running during the lunch break for five school days. She found two on Monday, one on Tuesday, and none on the other three days. She did not measure how long they had run. The report recommends checking the taps, but gives no estimate of total water lost.\n\nWhich claim adds information not supplied?",
+    "answer": "each tap lost exactly ten litres",
+    "wrong": [
+      "two running taps were found on Monday",
+      "one running tap was found on Tuesday",
+      "the observation lasted five school days"
+    ],
+    "explanation": "No flow or duration data justify a ten-litre figure; the other statements appear directly in the report.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "water-m-03",
+      "variant": 4,
+      "case_family": "water-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Reading survey: Twenty students answered an anonymous question about where they preferred to read. Eleven chose the library, six chose home, and three chose the garden. Each selected one place. Only members of the reading club were invited, so the organiser did not call it a survey of the entire school.\n\nWhy should the results not be called the preference of the whole school?",
+    "answer": "only reading-club members were invited",
+    "wrong": [
+      "no one answered the question",
+      "all students selected three places",
+      "the survey measured rainfall"
+    ],
+    "explanation": "A restricted group may not represent students outside it; the organiser explicitly recognises this limit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "reading-m-01",
+      "variant": 2,
+      "case_family": "reading-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Reading survey: Twenty students answered an anonymous question about where they preferred to read. Eleven chose the library, six chose home, and three chose the garden. Each selected one place. Only members of the reading club were invited, so the organiser did not call it a survey of the entire school.\n\nWhat does the anonymous design mean here?",
+    "answer": "answers were not attached to student names",
+    "wrong": [
+      "no answer was counted",
+      "the organiser changed all answers",
+      "every answer was identical"
+    ],
+    "explanation": "Anonymous refers to how identities are recorded, not to whether responses can be counted.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "reading-m-02",
+      "variant": 3,
+      "case_family": "reading-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Reading survey: Twenty students answered an anonymous question about where they preferred to read. Eleven chose the library, six chose home, and three chose the garden. Each selected one place. Only members of the reading club were invited, so the organiser did not call it a survey of the entire school.\n\nWhich statement accurately describes the sample?",
+    "answer": "eleven of the twenty respondents chose the library",
+    "wrong": [
+      "eleven of every twenty people everywhere choose libraries",
+      "the garden received no choices",
+      "home received more choices than the library"
+    ],
+    "explanation": "The first statement stays within the supplied counts and respondents.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "reading-m-03",
+      "variant": 4,
+      "case_family": "reading-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rehearsal log: A student recorded the same spoken sentence from two metres away, first with a fan on and then with it off. The microphone and speaking position stayed the same. The fan-off recording contained less background noise. The class noted that one speaker and one room were tested.\n\nWhy keep microphone and speaking position the same?",
+    "answer": "to reduce other differences between the two recordings",
+    "wrong": [
+      "to guarantee every room has identical acoustics",
+      "to make the sentence longer",
+      "to prevent any sound from existing"
+    ],
+    "explanation": "Keeping conditions comparable reduces alternative explanations for a difference in recorded noise.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "sound-m-01",
+      "variant": 2,
+      "case_family": "sound-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rehearsal log: A student recorded the same spoken sentence from two metres away, first with a fan on and then with it off. The microphone and speaking position stayed the same. The fan-off recording contained less background noise. The class noted that one speaker and one room were tested.\n\nWhich limitation does the class identify?",
+    "answer": "only one speaker and one room were tested",
+    "wrong": [
+      "no microphone was used",
+      "the fan was never switched off",
+      "the distance changed every second"
+    ],
+    "explanation": "The report limits the tested setting; it does not claim all speakers and rooms will produce identical results.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "sound-m-02",
+      "variant": 3,
+      "case_family": "sound-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rehearsal log: A student recorded the same spoken sentence from two metres away, first with a fan on and then with it off. The microphone and speaking position stayed the same. The fan-off recording contained less background noise. The class noted that one speaker and one room were tested.\n\nWhich conclusion matches the observation?",
+    "answer": "the fan-off condition was quieter in this test",
+    "wrong": [
+      "fans can never make noise",
+      "every recording in every room will be identical",
+      "the speaker’s meaning changed automatically"
+    ],
+    "explanation": "The evidence supports a comparison in the tested setup, not universal claims.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "sound-m-03",
+      "variant": 4,
+      "case_family": "sound-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Canteen report: For four days, a seller recorded the number of fruit cups prepared and the number left at closing. On Thursday, 30 were prepared and 4 remained. Some cups were given to staff without charge, and those gifts were not counted separately. The record therefore shows cups no longer in stock, not the exact number sold.\n\nWhy is 26 not necessarily the number sold?",
+    "answer": "some of the cups no longer in stock were gifts",
+    "wrong": [
+      "all thirty cups remained",
+      "the four remaining cups were counted as sold",
+      "the seller prepared only four cups"
+    ],
+    "explanation": "The difference 30−4 includes both sales and free gifts; gifts were not separated.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "canteen-m-01",
+      "variant": 2,
+      "case_family": "canteen-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Canteen report: For four days, a seller recorded the number of fruit cups prepared and the number left at closing. On Thursday, 30 were prepared and 4 remained. Some cups were given to staff without charge, and those gifts were not counted separately. The record therefore shows cups no longer in stock, not the exact number sold.\n\nWhat extra record would allow a more accurate sales count?",
+    "answer": "the number of cups given away",
+    "wrong": [
+      "the colour of the stall only",
+      "the seller’s favourite fruit only",
+      "the height of the doorway only"
+    ],
+    "explanation": "Separating gifts from total stock reduction would distinguish free distribution from sales.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "canteen-m-02",
+      "variant": 3,
+      "case_family": "canteen-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Canteen report: For four days, a seller recorded the number of fruit cups prepared and the number left at closing. On Thursday, 30 were prepared and 4 remained. Some cups were given to staff without charge, and those gifts were not counted separately. The record therefore shows cups no longer in stock, not the exact number sold.\n\nWhich wording is most accurate for the existing record?",
+    "answer": "26 cups were no longer in stock at closing.",
+    "wrong": [
+      "Exactly 26 cups were sold for money.",
+      "Exactly four cups were sold for money.",
+      "Every cup was given away."
+    ],
+    "explanation": "The stock difference is known, but the sale-versus-gift breakdown is not.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "smp_8",
+      "material": 7,
+      "design": "canteen-m-03",
+      "variant": 4,
+      "case_family": "canteen-m",
+      "authoring_file": "scripts/smp8_remaining/languages.py",
+      "authoring_file_sha256": "f6f1b1c9a7246b6600669526dbe19c2ae861a0abaac8c5f3f13723e1772a00f5"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82032",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhich group meets all entry conditions?",
+      "explanation": "Hari, waktu, dan pendamping merupakan syarat bersama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "db90ade52baf4195400e660c6b31931b5f53382f792e5ab667de18583d02cff1",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327874",
+          "question_id": "82032",
+          "option_text": "Pupils with a teacher on Tuesday morning.",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "327876",
+          "question_id": "82032",
+          "option_text": "Pupils with a teacher on Sunday.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327878",
+          "question_id": "82032",
+          "option_text": "Pupils alone on Tuesday morning.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327880",
+          "question_id": "82032",
+          "option_text": "Pupils alone on Friday night.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82032",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82032,
+      "content_version": 1,
+      "fingerprint": "db90ade52baf4195400e660c6b31931b5f53382f792e5ab667de18583d02cff1",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 61,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82034",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nA pupil says “The garden is open, so I may enter the tool shed.” Why is this wrong?",
+      "explanation": "Akses taman tidak otomatis mencakup ruang yang dibatasi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "8a40ade99cdc2e5df3008121010347eab47074a42c9155e9cea8b4d8f0240c23",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327882",
+          "question_id": "82034",
+          "option_text": "The garden has no plants.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327884",
+          "question_id": "82034",
+          "option_text": "Teachers cannot enter gardens.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327886",
+          "question_id": "82034",
+          "option_text": "Friday never has a morning.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327888",
+          "question_id": "82034",
+          "option_text": "The shed has a separate staff-only rule.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82034",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82034,
+      "content_version": 1,
+      "fingerprint": "8a40ade99cdc2e5df3008121010347eab47074a42c9155e9cea8b4d8f0240c23",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 62,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82036",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhich summary includes permission and restriction?",
+      "explanation": "Ringkasan menjaga izin bersyarat dan larangan memetik.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "8c6160f26417c1d4a5c180590f31c04815f3b57f717d8a0806c5a57a72fd0913",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327890",
+          "question_id": "82036",
+          "option_text": "Classes may visit at the stated times with a teacher; leaves must stay on plants.",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "327892",
+          "question_id": "82036",
+          "option_text": "Everyone may visit anytime and take leaves.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327894",
+          "question_id": "82036",
+          "option_text": "Pupils may enter the shed whenever the garden opens.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327896",
+          "question_id": "82036",
+          "option_text": "Only staff may look at plants.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82036",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82036,
+      "content_version": 1,
+      "fingerprint": "8c6160f26417c1d4a5c180590f31c04815f3b57f717d8a0806c5a57a72fd0913",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 63,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82038",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhich question is unanswered?",
+      "explanation": "Jumlah jenis tanaman tidak dijelaskan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "341dd492204020609e2cb93fcefc1b63dd5e57866bb37ebd4a199649bfcaa659",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327898",
+          "question_id": "82038",
+          "option_text": "Which mornings classes may visit.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327900",
+          "question_id": "82038",
+          "option_text": "How many plant species are in the garden.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "327902",
+          "question_id": "82038",
+          "option_text": "Who accompanies pupils.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327904",
+          "question_id": "82038",
+          "option_text": "Who may enter the shed.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82038",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82038,
+      "content_version": 1,
+      "fingerprint": "341dd492204020609e2cb93fcefc1b63dd5e57866bb37ebd4a199649bfcaa659",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 64,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82040",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhich passenger follows both bicycle rules?\n[GAMBAR:1]",
+      "explanation": "Jenis dan posisi sepeda harus sama-sama sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "3131b71eacd3b6946878946f7b8da9c884f1d713aca0aaa596bd423c9d390622",
+      "image_json": "{\"storage_key\":\"721263877f2987a694c379dd81207fb1f78e48343aba56fe584482e78e340062.png\",\"mime_type\":\"image\\/png\",\"byte_size\":16183,\"width\":1120,\"height\":280,\"sha256\":\"12401023cef4e1d64d5e6a81fb00e90a5273e7dbb03e1bf90cc2e6a2d8a51b91\",\"original_name\":\"river-route.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327906",
+          "question_id": "82040",
+          "option_text": "One with a large unfolded bicycle at the door.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327908",
+          "question_id": "82040",
+          "option_text": "One with a folded bicycle beside their seat.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "327910",
+          "question_id": "82040",
+          "option_text": "One blocking the aisle with a folded bicycle.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327912",
+          "question_id": "82040",
+          "option_text": "One leaving a bicycle across three seats.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82040",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82040,
+      "content_version": 1,
+      "fingerprint": "3131b71eacd3b6946878946f7b8da9c884f1d713aca0aaa596bd423c9d390622",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 65,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82042",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nCan we calculate the time from East Pier to Market Pier?",
+      "explanation": "Durasi total tidak menentukan durasi tiap bagian tanpa data tambahan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "c7af743ead59947b31478df94664c8bf48813b70237e65c535af60d3a87e6f47",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327914",
+          "question_id": "82042",
+          "option_text": "Yes, exactly five minutes.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327916",
+          "question_id": "82042",
+          "option_text": "Yes, exactly thirty minutes.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327918",
+          "question_id": "82042",
+          "option_text": "Yes, exactly fifteen minutes.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327920",
+          "question_id": "82042",
+          "option_text": "No, only the full-trip time is given.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82042",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82042,
+      "content_version": 1,
+      "fingerprint": "c7af743ead59947b31478df94664c8bf48813b70237e65c535af60d3a87e6f47",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 66,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82044",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhich statement is too broad?",
+      "explanation": "Ada pengecualian sepeda lipat sehingga larangan semua sepeda keliru.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "54f86d0773c205ddca172f4b9ab086471bfa51f67f4dec4536d18cf0cd118c23",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327922",
+          "question_id": "82044",
+          "option_text": "A full trip takes thirty minutes.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327924",
+          "question_id": "82044",
+          "option_text": "Some folded bicycles may be carried.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327926",
+          "question_id": "82044",
+          "option_text": "No passenger may carry any bicycle.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "327928",
+          "question_id": "82044",
+          "option_text": "Large bicycles are not allowed.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82044",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82044,
+      "content_version": 1,
+      "fingerprint": "54f86d0773c205ddca172f4b9ab086471bfa51f67f4dec4536d18cf0cd118c23",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 67,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82046",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhat is the main purpose of this text?",
+      "explanation": "Isi menjelaskan rute, lama, dan ketentuan perjalanan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "fb15289555b85143a48b10d432577e33b3587735e8d8735b3dcb8d2e009bab7b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327930",
+          "question_id": "82046",
+          "option_text": "To announce a swimming contest.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327932",
+          "question_id": "82046",
+          "option_text": "To recount one child's holiday.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327934",
+          "question_id": "82046",
+          "option_text": "To describe a service and a travel rule.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "327936",
+          "question_id": "82046",
+          "option_text": "To teach bicycle repairs.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82046",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82046,
+      "content_version": 1,
+      "fingerprint": "fb15289555b85143a48b10d432577e33b3587735e8d8735b3dcb8d2e009bab7b",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 68,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82048",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhich description avoids treating the suggestion as a rule?",
+      "explanation": "Tingkat kewajiban dan syarat produksi harus tetap sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "7b02948bb8c5d92867ebb450317125c928c3c82bbee0e45c2f1d93f53c49c01b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327938",
+          "question_id": "82048",
+          "option_text": "No member may return seeds.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327940",
+          "question_id": "82048",
+          "option_text": "Members must return books instead.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327942",
+          "question_id": "82048",
+          "option_text": "Members are encouraged to return dry seeds if their plants produce them.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "327944",
+          "question_id": "82048",
+          "option_text": "Every member must return seeds or be punished.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82048",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82048,
+      "content_version": 1,
+      "fingerprint": "7b02948bb8c5d92867ebb450317125c928c3c82bbee0e45c2f1d93f53c49c01b",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 69,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82050",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhy is “A Place to Borrow Books” a misleading title?",
+      "explanation": "Kata library di sini digunakan untuk layanan peminjaman biji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "f2a8ab202ae610c331b0933691a64f269cc2f6ddbb184ec8c888b1274cc5718e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327946",
+          "question_id": "82050",
+          "option_text": "This library lends seeds rather than books.",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "327948",
+          "question_id": "82050",
+          "option_text": "Seeds are a kind of book.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327950",
+          "question_id": "82050",
+          "option_text": "The text says nobody may borrow anything.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327952",
+          "question_id": "82050",
+          "option_text": "All libraries lend only cameras.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82050",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82050,
+      "content_version": 1,
+      "fingerprint": "f2a8ab202ae610c331b0933691a64f269cc2f6ddbb184ec8c888b1274cc5718e",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 70,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82052",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhich event is possible but not guaranteed by the text?",
+      "explanation": "If menunjukkan kondisi yang belum pasti terjadi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "7f5c027655f407222241e1dc2c9f6a4ab2f618ce5ebb25c0c2e311899024afa6",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327954",
+          "question_id": "82052",
+          "option_text": "All borrowed seeds are already dry envelopes.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327956",
+          "question_id": "82052",
+          "option_text": "All members return seeds on Monday.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327958",
+          "question_id": "82052",
+          "option_text": "A member's plants produce seeds to return.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "327960",
+          "question_id": "82052",
+          "option_text": "Every plant produces exactly ten packets.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82052",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82052,
+      "content_version": 1,
+      "fingerprint": "7f5c027655f407222241e1dc2c9f6a4ab2f618ce5ebb25c0c2e311899024afa6",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 71,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82054",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhich detail is missing?",
+      "explanation": "Small packet tidak menyatakan jumlah biji tepat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "d1dd22dfaa58eedd0bad5a7d69c7b10eaf3f065ae6b23ce9a338b5bb1b98d051",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327962",
+          "question_id": "82054",
+          "option_text": "Whether returns are compulsory.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327964",
+          "question_id": "82054",
+          "option_text": "Where seeds are planted.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327966",
+          "question_id": "82054",
+          "option_text": "What is lent.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327968",
+          "question_id": "82054",
+          "option_text": "The number of seeds in each packet.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82054",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82054,
+      "content_version": 1,
+      "fingerprint": "d1dd22dfaa58eedd0bad5a7d69c7b10eaf3f065ae6b23ce9a338b5bb1b98d051",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 72,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82056",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nA pupil reads one comic twice and two different stories. How many titles count?",
+      "explanation": "Komik yang sama dihitung satu, ditambah dua cerita berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "f3127925cb5daf522470475de86cda5d14eab5343b02aaf0566524a316e92803",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327970",
+          "question_id": "82056",
+          "option_text": "One.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327972",
+          "question_id": "82056",
+          "option_text": "Two.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327974",
+          "question_id": "82056",
+          "option_text": "Four.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327976",
+          "question_id": "82056",
+          "option_text": "Three.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82056",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82056,
+      "content_version": 1,
+      "fingerprint": "f3127925cb5daf522470475de86cda5d14eab5343b02aaf0566524a316e92803",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 73,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82058",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nWhich pupil has completed the stated requirements?",
+      "explanation": "Jumlah judul, tanggapan, serta tenggat harus terpenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "e45f94c2e769de27cd34d16aa1ce50be66ba67b70a967e0133261b6c1cb2ed0f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327978",
+          "question_id": "82058",
+          "option_text": "One who reads one title three times and submits once.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327980",
+          "question_id": "82058",
+          "option_text": "One who reads three titles but submits no responses.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327982",
+          "question_id": "82058",
+          "option_text": "One who reads in July and misses the June deadline.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327984",
+          "question_id": "82058",
+          "option_text": "One who reads three different books and submits three responses by the deadline.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82058",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82058,
+      "content_version": 1,
+      "fingerprint": "e45f94c2e769de27cd34d16aa1ce50be66ba67b70a967e0133261b6c1cb2ed0f",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 74,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82060",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nCan the exact calendar date of the deadline be known from the notice alone?",
+      "explanation": "Hari sekolah terakhir bergantung kalender; bukan selalu akhir bulan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "2168528b87825cbe2635aac6ebfb2cb1f7d43fdddedecda915031c6eb73d6819",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327986",
+          "question_id": "82060",
+          "option_text": "Yes, always 30 June.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327988",
+          "question_id": "82060",
+          "option_text": "Yes, always 1 June.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "327990",
+          "question_id": "82060",
+          "option_text": "Yes, every Sunday.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "327992",
+          "question_id": "82060",
+          "option_text": "No, the school calendar is needed.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82060",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82060,
+      "content_version": 1,
+      "fingerprint": "2168528b87825cbe2635aac6ebfb2cb1f7d43fdddedecda915031c6eb73d6819",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 75,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82062",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nWhich summary keeps the rules correctly?",
+      "explanation": "Semua aturan perlu dirangkum tanpa menghapus pengecualian atau tenggat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "0bc1a592c53181ec693ce646a7e7762191489ff72725f7dae138d99882c0f693",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "327994",
+          "question_id": "82062",
+          "option_text": "Comics never count, and all responses are due in July.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "327996",
+          "question_id": "82062",
+          "option_text": "Read three different June titles, including comics if desired, and submit a response for each.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "327998",
+          "question_id": "82062",
+          "option_text": "Read any book three times and submit no writing.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328000",
+          "question_id": "82062",
+          "option_text": "Read only on the last school day and count every rereading separately.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82062",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82062,
+      "content_version": 1,
+      "fingerprint": "0bc1a592c53181ec693ce646a7e7762191489ff72725f7dae138d99882c0f693",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 76,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82064",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhich claim would confuse the model with the real object?",
+      "explanation": "Sumber air wadah hanya dinyatakan untuk model.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "16fb702682236b122bbf0c9dcd4d2854f20e90d7a0a41292329d9559fdfa405f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328002",
+          "question_id": "82064",
+          "option_text": "The centre has a small model.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328004",
+          "question_id": "82064",
+          "option_text": "Water pushes the wheel's paddles.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328006",
+          "question_id": "82064",
+          "option_text": "Pupils observe without entering the river.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328008",
+          "question_id": "82064",
+          "option_text": "The real village wheel gets all its water from the model's container.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82064",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82064,
+      "content_version": 1,
+      "fingerprint": "16fb702682236b122bbf0c9dcd4d2854f20e90d7a0a41292329d9559fdfa405f",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 77,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82066",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhich instruction is consistent with the observation described?",
+      "explanation": "Pengamatan model berbeda dari mendekati kincir sungai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "bde5aad2e9f8e9f5874de5bc9616601457bb765430e5dd662408326e39ab0a9a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328010",
+          "question_id": "82066",
+          "option_text": "Use a candle because water is not mentioned.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328012",
+          "question_id": "82066",
+          "option_text": "Remove all water and claim the wheel is turning.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328014",
+          "question_id": "82066",
+          "option_text": "Observe the centre's model rather than entering the river.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "328016",
+          "question_id": "82066",
+          "option_text": "Enter the river to touch the real paddles.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82066",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82066,
+      "content_version": 1,
+      "fingerprint": "bde5aad2e9f8e9f5874de5bc9616601457bb765430e5dd662408326e39ab0a9a",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 78,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82068",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhich question would require information beyond the passage?",
+      "explanation": "Produksi listrik tidak dibahas; kincir tidak otomatis dinyatakan generator.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "bc5b69f8c18d5c182a7881e5198b7e307e95e983583ef54da06a3ab211691dc5",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328018",
+          "question_id": "82068",
+          "option_text": "Whether pupils enter the river.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328020",
+          "question_id": "82068",
+          "option_text": "What pushes the paddles.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328022",
+          "question_id": "82068",
+          "option_text": "How much electricity the real wheel produces, if any.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "328024",
+          "question_id": "82068",
+          "option_text": "Where the model is.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82068",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82068,
+      "content_version": 1,
+      "fingerprint": "bc5b69f8c18d5c182a7881e5198b7e307e95e983583ef54da06a3ab211691dc5",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 79,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82070",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhy is “Every Water Wheel Makes Electricity” an unsuitable title?",
+      "explanation": "Judul menambahkan klaim umum yang tidak didukung.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "096c6b4cbfcd7ec167019cca7df967da5a5233637c8256678bcf7491fa02b85e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328026",
+          "question_id": "82070",
+          "option_text": "The passage says wheels have no paddles.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328028",
+          "question_id": "82070",
+          "option_text": "The passage never claims electricity generation.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328030",
+          "question_id": "82070",
+          "option_text": "The model is a type of train.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328032",
+          "question_id": "82070",
+          "option_text": "Flowing water means fire.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82070",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82070,
+      "content_version": 1,
+      "fingerprint": "096c6b4cbfcd7ec167019cca7df967da5a5233637c8256678bcf7491fa02b85e",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 80,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82072",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhich visit follows all the stated guidance?",
+      "explanation": "Gabungan aturan suara, makanan, dan alat perlu sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "0a1c2ca85ac3ad40ad01c16e6eb37f0d58709cdfadd68571d02767679c0d214a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328034",
+          "question_id": "82072",
+          "option_text": "Shout while feeding birds through openings.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328036",
+          "question_id": "82072",
+          "option_text": "Enter nests to borrow binoculars.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328038",
+          "question_id": "82072",
+          "option_text": "Open food for every bird and take a cage.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328040",
+          "question_id": "82072",
+          "option_text": "Watch quietly, keep food packed, and borrow binoculars if needed.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82072",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82072,
+      "content_version": 1,
+      "fingerprint": "0a1c2ca85ac3ad40ad01c16e6eb37f0d58709cdfadd68571d02767679c0d214a",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 81,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82074",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nA sign says “Feed birds here.” Why would it be wrong?",
+      "explanation": "Fungsi tempat dibatasi sebagai pengamatan, bukan pemberian makan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "9a2b8557632e8655b4bd9721ae4b6571dbabe31f7e1667553f6f96ffd9a21724",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328042",
+          "question_id": "82074",
+          "option_text": "Visitors must shout to feed.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328044",
+          "question_id": "82074",
+          "option_text": "Binoculars are food.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328046",
+          "question_id": "82074",
+          "option_text": "The passage says no birds exist.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328048",
+          "question_id": "82074",
+          "option_text": "The passage says the hide is not for feeding birds.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82074",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82074,
+      "content_version": 1,
+      "fingerprint": "9a2b8557632e8655b4bd9721ae4b6571dbabe31f7e1667553f6f96ffd9a21724",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 82,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82076",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhich statement is not established?",
+      "explanation": "May menunjukkan pilihan, bukan kewajiban semua pengunjung.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "d4acc25afe9f54f8e3b2df13af2d906254c9e9579259080ac72634b9412a1391",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328050",
+          "question_id": "82076",
+          "option_text": "Food should stay packed.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328052",
+          "question_id": "82076",
+          "option_text": "Birds are watched through openings.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328054",
+          "question_id": "82076",
+          "option_text": "Every visitor must borrow binoculars.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "328056",
+          "question_id": "82076",
+          "option_text": "Visitors should speak softly.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82076",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82076,
+      "content_version": 1,
+      "fingerprint": "d4acc25afe9f54f8e3b2df13af2d906254c9e9579259080ac72634b9412a1391",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 83,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82078",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhich title best covers purpose and conduct?",
+      "explanation": "Judul mencakup kegiatan dan perilaku yang diminta.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "8997db6010e6d8d7a2cc3c302eccbdb89bf292b47d88c0bd00a2d88b6e67c793",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328058",
+          "question_id": "82078",
+          "option_text": "Quiet Bird Watching at the Hide.",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "328060",
+          "question_id": "82078",
+          "option_text": "Buying a Bird Cage.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328062",
+          "question_id": "82078",
+          "option_text": "A Noisy Train Journey.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328064",
+          "question_id": "82078",
+          "option_text": "How to Feed Every Bird.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82078",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82078,
+      "content_version": 1,
+      "fingerprint": "8997db6010e6d8d7a2cc3c302eccbdb89bf292b47d88c0bd00a2d88b6e67c793",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 84,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82080",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhich advertisement would misrepresent the service?",
+      "explanation": "Jaminan semua barang tanpa pemeriksaan bertentangan dengan teks.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "a3b5e235596f954b8c9bbe08a01165de17dc70ec830f66a9eb9e3b8436d2d780",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328066",
+          "question_id": "82080",
+          "option_text": "“Bring your item and explain the problem.”",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328068",
+          "question_id": "82080",
+          "option_text": "“Help with simple repairs after an initial check.”",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328070",
+          "question_id": "82080",
+          "option_text": "“Every item repaired without checking.”",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "328072",
+          "question_id": "82080",
+          "option_text": "“Open on the first Saturday of each month.”",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82080",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82080,
+      "content_version": 1,
+      "fingerprint": "a3b5e235596f954b8c9bbe08a01165de17dc70ec830f66a9eb9e3b8436d2d780",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 85,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82082",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nA visitor comes on the second Saturday. Is opening guaranteed by this text?",
+      "explanation": "Informasi satu Sabtu tidak menjamin Sabtu lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "6e4fbb0a90629233d2a70768a463b6fce1e8f52476418f897ec951bface3acfb",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328074",
+          "question_id": "82082",
+          "option_text": "Yes, every day is open.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328076",
+          "question_id": "82082",
+          "option_text": "Yes, all Saturdays are listed.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328078",
+          "question_id": "82082",
+          "option_text": "No, the corner never opens.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328080",
+          "question_id": "82082",
+          "option_text": "No, only the first Saturday is listed.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82082",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82082,
+      "content_version": 1,
+      "fingerprint": "6e4fbb0a90629233d2a70768a463b6fce1e8f52476418f897ec951bface3acfb",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 86,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82084",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhich sequence matches the service?",
+      "explanation": "Langkah pertama dan batas kemungkinan harus dipertahankan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "7dbd2d1578e164900a2984869b6f01b0e815ebfcbd9bba7378187b217894976d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328082",
+          "question_id": "82084",
+          "option_text": "Bring food only and demand a guaranteed repair.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328084",
+          "question_id": "82084",
+          "option_text": "Bring and explain, have the item checked, receive help if possible.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328086",
+          "question_id": "82084",
+          "option_text": "Repair before inspection, then describe an unrelated object.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328088",
+          "question_id": "82084",
+          "option_text": "Assume success, leave no item, return a year later.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82084",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82084,
+      "content_version": 1,
+      "fingerprint": "7dbd2d1578e164900a2984869b6f01b0e815ebfcbd9bba7378187b217894976d",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 87,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82086",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhat information is absent?",
+      "explanation": "Biaya layanan tidak disebutkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "916239b540b514e8be8488b88293caa51793707d34bf3b737ab8786e023d4ecf",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328090",
+          "question_id": "82086",
+          "option_text": "Whether there is a fee.",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "328092",
+          "question_id": "82086",
+          "option_text": "What visitors should bring.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328094",
+          "question_id": "82086",
+          "option_text": "Why volunteers check items.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328096",
+          "question_id": "82086",
+          "option_text": "The opening pattern.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82086",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82086,
+      "content_version": 1,
+      "fingerprint": "916239b540b514e8be8488b88293caa51793707d34bf3b737ab8786e023d4ecf",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 88,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82088",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhich advice avoids an unsupported universal rule?",
+      "explanation": "Perbedaan petunjuk menuntut mengikuti label masing-masing.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "d1ea5fcf3cfb1eaa7918fb3c601b0f1ca4cec41541f64c0cf01237618c9d649f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328098",
+          "question_id": "82088",
+          "option_text": "Never dry any wrap.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328100",
+          "question_id": "82088",
+          "option_text": "Wash every wrap in boiling water.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328102",
+          "question_id": "82088",
+          "option_text": "Check the care label for that particular wrap.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "328104",
+          "question_id": "82088",
+          "option_text": "Use the same method regardless of material.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82088",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82088,
+      "content_version": 1,
+      "fingerprint": "d1ea5fcf3cfb1eaa7918fb3c601b0f1ca4cec41541f64c0cf01237618c9d649f",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 89,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82090",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhich condition is linked to repeated use?",
+      "explanation": "Many times if cared for properly memberi syarat perawatan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "53902aec09b03246fff8138fbb51ff9dca052fb3c7952977309a6836941db287",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328106",
+          "question_id": "82090",
+          "option_text": "Buying a new plate each time.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328108",
+          "question_id": "82090",
+          "option_text": "Proper care.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328110",
+          "question_id": "82090",
+          "option_text": "Taking a train.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328112",
+          "question_id": "82090",
+          "option_text": "Having a blue bag.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82090",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82090,
+      "content_version": 1,
+      "fingerprint": "53902aec09b03246fff8138fbb51ff9dca052fb3c7952977309a6836941db287",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 90,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82092",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhich claim goes beyond the text?",
+      "explanation": "Durasi pakai pasti tidak diberikan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "593a4ef8ca3902cf40e07698322c0d61ef49e6d9bb4c25aae7650e02e4138f33",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328114",
+          "question_id": "82092",
+          "option_text": "Care labels should be followed.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328116",
+          "question_id": "82092",
+          "option_text": "A wrap can be used again.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328118",
+          "question_id": "82092",
+          "option_text": "A wrap lasts exactly one hundred years.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "328120",
+          "question_id": "82092",
+          "option_text": "Cleaning instructions may differ.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82092",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82092,
+      "content_version": 1,
+      "fingerprint": "593a4ef8ca3902cf40e07698322c0d61ef49e6d9bb4c25aae7650e02e4138f33",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 91,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82094",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhich summary is faithful?",
+      "explanation": "Ringkasan menjaga fungsi, penggunaan ulang, dan petunjuk khusus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "4b635d9625c94f2f7a732163ba02987a5c4b530821a19e35eae1c213cf8e64f3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328122",
+          "question_id": "82094",
+          "option_text": "A wrap is a food container that never needs cleaning.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328124",
+          "question_id": "82094",
+          "option_text": "All wraps have the same lifetime regardless of care.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328126",
+          "question_id": "82094",
+          "option_text": "Every wrap must be cleaned identically and used only once.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328128",
+          "question_id": "82094",
+          "option_text": "A cloth wrap can cover containers repeatedly when cared for according to its own label.",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82094",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82094,
+      "content_version": 1,
+      "fingerprint": "4b635d9625c94f2f7a732163ba02987a5c4b530821a19e35eae1c213cf8e64f3",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 92,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82096",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nA family cannot wait for the mobile library's next stop. Which option is stated?",
+      "explanation": "Ada alternatif resmi tempat pengembalian dalam teks.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "c0824f97c7a52e19dbec61e74df8b18bfbd2721411901d03ae41796a26ad5071",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328130",
+          "question_id": "82096",
+          "option_text": "Keep them forever without discussion.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328132",
+          "question_id": "82096",
+          "option_text": "Return the books to the main library in town.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328134",
+          "question_id": "82096",
+          "option_text": "Post them to an unspecified country.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328136",
+          "question_id": "82096",
+          "option_text": "Return them to any shop.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82096",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82096,
+      "content_version": 1,
+      "fingerprint": "c0824f97c7a52e19dbec61e74df8b18bfbd2721411901d03ae41796a26ad5071",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 93,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82098",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nWhich claim changes “may borrow two” into an obligation?",
+      "explanation": "Izin dan batas tidak berarti setiap anak wajib meminjam.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "f2c073466db27a4ac1ccc59e4ef85ff72a3d480bfb325b244bd603b816b53069",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328138",
+          "question_id": "82098",
+          "option_text": "Borrowing is allowed for children.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328140",
+          "question_id": "82098",
+          "option_text": "Every child must borrow exactly two books.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328142",
+          "question_id": "82098",
+          "option_text": "A child may borrow up to two books.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328144",
+          "question_id": "82098",
+          "option_text": "Two books are the stated limit.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82098",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82098,
+      "content_version": 1,
+      "fingerprint": "f2c073466db27a4ac1ccc59e4ef85ff72a3d480bfb325b244bd603b816b53069",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 94,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82100",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nDoes the text state an automatic fine for every late return?",
+      "explanation": "Denda tidak ditentukan; jangan menambahkan aturan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "ef41386c2117e32a20fb9dea11765a1645e8d2ef051268543388850c62e785c6",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328146",
+          "question_id": "82100",
+          "option_text": "Yes, exactly ten thousand rupiah.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328148",
+          "question_id": "82100",
+          "option_text": "No, it says to discuss lateness with the librarian.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328150",
+          "question_id": "82100",
+          "option_text": "Yes, two new books.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328152",
+          "question_id": "82100",
+          "option_text": "No, lateness is impossible.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82100",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82100,
+      "content_version": 1,
+      "fingerprint": "ef41386c2117e32a20fb9dea11765a1645e8d2ef051268543388850c62e785c6",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 95,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82102",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nWhich detail is needed to identify the next visit date?",
+      "explanation": "Pola dua pekan memerlukan tanggal acuan untuk menentukan kunjungan berikut.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "54f3694421b955f4120e230756fad4441251bb6acb9264761538e7c869f3438f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328154",
+          "question_id": "82102",
+          "option_text": "The baker's name.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328156",
+          "question_id": "82102",
+          "option_text": "The colour of the books.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328158",
+          "question_id": "82102",
+          "option_text": "A known Wednesday on which the service stops.",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "328160",
+          "question_id": "82102",
+          "option_text": "The number of town shops.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82102",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82102,
+      "content_version": 1,
+      "fingerprint": "54f3694421b955f4120e230756fad4441251bb6acb9264761538e7c869f3438f",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 96,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82104",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhich visitor follows all relevant rules?",
+      "explanation": "Gratis tidak menghapus aturan foto atau persetujuan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "ca08557fb7fe17394e31b3880cf233ebcac99e5c3f447818f9332a688e077d28",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328162",
+          "question_id": "82104",
+          "option_text": "One who touches all models without asking.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328164",
+          "question_id": "82104",
+          "option_text": "One who asks before photographing a person and uses no flash.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328166",
+          "question_id": "82104",
+          "option_text": "One who takes portraits secretly because entry is free.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328168",
+          "question_id": "82104",
+          "option_text": "One who uses flash after paying no entry fee.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82104",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82104,
+      "content_version": 1,
+      "fingerprint": "ca08557fb7fe17394e31b3880cf233ebcac99e5c3f447818f9332a688e077d28",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 97,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82106",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhy is “All models can be touched” inaccurate?",
+      "explanation": "Some dan when membatasi benda serta kondisi izin.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "a4807a2065e496135007ba05e04730ac3fe7420da6f241285d54cce674097394",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328170",
+          "question_id": "82106",
+          "option_text": "No models exist.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328172",
+          "question_id": "82106",
+          "option_text": "Only some models may be touched with permission.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328174",
+          "question_id": "82106",
+          "option_text": "All guides made the models.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328176",
+          "question_id": "82106",
+          "option_text": "Every photograph requires flash.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82106",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82106,
+      "content_version": 1,
+      "fingerprint": "a4807a2065e496135007ba05e04730ac3fe7420da6f241285d54cce674097394",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 98,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82108",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhich statement correctly separates the two photo rules?",
+      "explanation": "Dua ketentuan berlaku bersama dan tidak saling menggantikan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "83780e0746dafc4d374a6415968ef945fe9995c1a9aab5974d5b0c5338be4b2c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328178",
+          "question_id": "82108",
+          "option_text": "Ask only before flash, then photograph anyone secretly.",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "328180",
+          "question_id": "82108",
+          "option_text": "Use no flash, and ask before photographing people.",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "328182",
+          "question_id": "82108",
+          "option_text": "Free entry removes every photo condition.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328184",
+          "question_id": "82108",
+          "option_text": "A person's permission allows flash automatically.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82108",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82108,
+      "content_version": 1,
+      "fingerprint": "83780e0746dafc4d374a6415968ef945fe9995c1a9aab5974d5b0c5338be4b2c",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 99,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82110",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhat does the notice not tell us?",
+      "explanation": "Jumlah model tidak diberikan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/bahasa-inggris/06-membaca-teks-informasi-pendek; CP 046/H/KR/2025; 2026-11-20.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-19 23:49:16",
+      "updated_at": "2026-11-19 23:49:16",
+      "answer_key": null,
+      "fingerprint": "443cf9fc4d8504098fdb70379fd736a51fd01d63c1022d31bbe3221320e91fbb",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "328186",
+          "question_id": "82110",
+          "option_text": "The number of models.",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "328188",
+          "question_id": "82110",
+          "option_text": "The opening period.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "328190",
+          "question_id": "82110",
+          "option_text": "Who made the models.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "328192",
+          "question_id": "82110",
+          "option_text": "Whether entry is free.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82110",
+          "subject_id": "4",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "bahasa-inggris",
+          "subject_name": "Bahasa Inggris",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82110,
+      "content_version": 1,
+      "fingerprint": "443cf9fc4d8504098fdb70379fd736a51fd01d63c1022d31bbe3221320e91fbb",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/06-membaca-teks-informasi-pendek",
+      "number": 100,
+      "source_subject": "bahasa-inggris",
+      "target_subject": "bahasa-inggris",
+      "target_material": 7,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  }
+]

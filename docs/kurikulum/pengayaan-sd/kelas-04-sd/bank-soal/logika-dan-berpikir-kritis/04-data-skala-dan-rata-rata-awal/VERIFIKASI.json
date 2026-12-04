@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Membaca data ditambah skala, rata-rata awal, ukuran kelompok dan nilai yang tidak mewakili semua anggota.",
+  "new_author_files": [
+    "logic-04.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "logic-04.txt",
+      "line": 19,
+      "question_sha256": "e655a66b017f59aa8c566f3508c05c71e4f4d585f85ece976a2d47919df5a5be",
+      "result": "passed"
+    },
+    {
+      "file": "logic-04.txt",
+      "line": 20,
+      "question_sha256": "2c8830794b4c00c4770f80aee71982d25eb92eb64ea9aa7d470915f02f03a319",
+      "result": "passed"
+    },
+    {
+      "file": "logic-04.txt",
+      "line": 21,
+      "question_sha256": "47fcff6e55216e45ed2d772af0c468762b382e86ac43c17fa743e93f7678b55d",
+      "result": "passed"
+    },
+    {
+      "file": "logic-04.txt",
+      "line": 22,
+      "question_sha256": "82e43f6013d6e21bf1b4f765513993b904ee1899ce509f128d8bb228fea10a93",
+      "result": "passed"
+    },
+    {
+      "file": "logic-04.txt",
+      "line": 23,
+      "question_sha256": "56cc76ab39a309c31e61a9a962ea547b2fc2afa195c4872ab2649ac2e40d28a9",
+      "result": "passed"
+    },
+    {
+      "file": "logic-04.txt",
+      "line": 24,
+      "question_sha256": "d97b70407047c7efe1e379aec4f425724a72b8134d6437a42a501beaafcfef9b",
+      "result": "passed"
+    },
+    {
+      "file": "logic-04.txt",
+      "line": 26,
+      "question_sha256": "2ba4dadd382e72a8390f92872982b840827494274fa512ab68d8e1c474a33f05",
+      "result": "passed"
+    },
+    {
+      "file": "logic-04.txt",
+      "line": 28,
+      "question_sha256": "89aed36396d5c3fb17f9b303052e7c1ba89c979be147d235f8dc4c49afe1c077",
+      "result": "passed"
+    },
+    {
+      "file": "logic-04.txt",
+      "line": 30,
+      "question_sha256": "f61c71c85b592a41d20af0d872bbd32c0cfe480aa83fb43c2d537f21e5342f83",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/logika-dan-berpikir-kritis/05-membaca-data-sederhana",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

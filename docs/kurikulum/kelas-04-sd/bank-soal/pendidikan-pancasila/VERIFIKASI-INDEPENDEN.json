@@ -1,0 +1,223 @@
+{
+  "date": "2026-11-17",
+  "status": "passed",
+  "checks": [
+    {
+      "case": "judul-tertukar",
+      "actual": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "case": "dua-kartu-dua-penulis-batas-rantai",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "case": "satu-penulis-enam-tahap",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "case": "kartu-antre-revisi",
+      "actual": {
+        "A": 1,
+        "B": 2
+      },
+      "expected": {
+        "A": 1,
+        "B": 2
+      },
+      "passed": true
+    },
+    {
+      "case": "empat-pemakai-tiga-pergantian",
+      "actual": 11,
+      "expected": 11,
+      "passed": true
+    },
+    {
+      "case": "jadwal-A-sebelumB-Cbukanpertama",
+      "actual": [
+        "ABC",
+        "ACB"
+      ],
+      "expected": [
+        "ABC",
+        "ACB"
+      ],
+      "passed": true
+    },
+    {
+      "case": "pasangan-peran",
+      "actual": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "expected": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "waktu-bersama",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "case": "biaya-minimum-penanda",
+      "actual": [
+        5,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        5,
+        1,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "anggota-berbeda",
+      "actual": 12,
+      "expected": 12,
+      "passed": true
+    },
+    {
+      "case": "anggota-belum-tercatat",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "case": "hanya-senin",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "case": "dua-papan-satu-pemeriksa",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "case": "satu-papan-sudah-siap",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "case": "stok-siap-sebelum-dua-belum-diperiksa",
+      "actual": 15,
+      "expected": 15,
+      "passed": true
+    },
+    {
+      "case": "stok-siap-sesudah-dua-layak",
+      "actual": 17,
+      "expected": 17,
+      "passed": true
+    },
+    {
+      "case": "wadah-minimum-awal",
+      "actual": [
+        4,
+        3,
+        1,
+        11
+      ],
+      "expected": [
+        4,
+        3,
+        1,
+        11
+      ],
+      "passed": true
+    },
+    {
+      "case": "wadah-satu-kartu3-hilang-minimum-kartu",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "case": "wadah-satu-kartu3-hilang-semua-minimum",
+      "actual": [
+        [
+          5,
+          1,
+          4,
+          11
+        ],
+        [
+          5,
+          2,
+          3,
+          12
+        ]
+      ],
+      "expected": [
+        [
+          5,
+          1,
+          4,
+          11
+        ],
+        [
+          5,
+          2,
+          3,
+          12
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "koreksi-rumah-dua-desa",
+      "actual": [
+        4,
+        4
+      ],
+      "expected": [
+        4,
+        4
+      ],
+      "passed": true
+    }
+  ],
+  "limit": "Pemeriksaan logika/hitungan terbatas; bukan bukti seluruh semantik atau kalibrasi empiris kesulitan."
+}

@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhich mornings is the garden open to classes?",
+    "answer": "Tuesday and Friday.",
+    "wrong": [
+      "Monday and Thursday.",
+      "Wednesday and Sunday.",
+      "Saturday only."
+    ],
+    "explanation": "Dua pagi yang disebut ialah Selasa dan Jumat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 2,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWho must accompany pupils?",
+    "answer": "A teacher.",
+    "wrong": [
+      "A pet.",
+      "A taxi driver.",
+      "Nobody."
+    ],
+    "explanation": "With a teacher menetapkan pendamping.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 3,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWho may enter the tool shed?",
+    "answer": "Staff.",
+    "wrong": [
+      "Every visitor.",
+      "Only pupils alone.",
+      "Any passer-by."
+    ],
+    "explanation": "Staff only membatasi akses gudang alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 4,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nMay visitors pick leaves?",
+    "answer": "No.",
+    "wrong": [
+      "Yes, all leaves.",
+      "Only without asking.",
+      "Only at midnight."
+    ],
+    "explanation": "Without picking leaves menyatakan batas kunjungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 5,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhat is the purpose of the notice?",
+    "answer": "To explain garden visiting rules.",
+    "wrong": [
+      "To sell garden tools.",
+      "To tell a holiday story.",
+      "To list every plant species."
+    ],
+    "explanation": "Teks memberikan jadwal dan aturan akses.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 6,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhich visit fits the stated time?",
+    "answer": "Friday morning.",
+    "wrong": [
+      "Friday night.",
+      "Tuesday evening.",
+      "Sunday noon."
+    ],
+    "explanation": "Jadwal pagi harus dipertahankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 7,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhich group meets all entry conditions?",
+    "answer": "Pupils with a teacher on Tuesday morning.",
+    "wrong": [
+      "Pupils alone on Tuesday morning.",
+      "Pupils with a teacher on Sunday.",
+      "Pupils alone on Friday night."
+    ],
+    "explanation": "Hari, waktu, dan pendamping merupakan syarat bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 8,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nA pupil says “The garden is open, so I may enter the tool shed.” Why is this wrong?",
+    "answer": "The shed has a separate staff-only rule.",
+    "wrong": [
+      "The garden has no plants.",
+      "Friday never has a morning.",
+      "Teachers cannot enter gardens."
+    ],
+    "explanation": "Akses taman tidak otomatis mencakup ruang yang dibatasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 9,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhich summary includes permission and restriction?",
+    "answer": "Classes may visit at the stated times with a teacher; leaves must stay on plants.",
+    "wrong": [
+      "Everyone may visit anytime and take leaves.",
+      "Only staff may look at plants.",
+      "Pupils may enter the shed whenever the garden opens."
+    ],
+    "explanation": "Ringkasan menjaga izin bersyarat dan larangan memetik.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 10,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "SCHOOL GARDEN NOTICE: The garden is open to classes on Tuesday and Friday mornings. Pupils must come with a teacher. The tool shed is for staff only. Visitors may look at the plants without picking leaves.\n\nWhich question is unanswered?",
+    "answer": "How many plant species are in the garden.",
+    "wrong": [
+      "Which mornings classes may visit.",
+      "Who accompanies pupils.",
+      "Who may enter the shed."
+    ],
+    "explanation": "Jumlah jenis tanaman tidak dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 11,
+      "case": 1,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhere does a full route end if it starts at East Pier?",
+    "answer": "Hill Pier.",
+    "wrong": [
+      "Market Street.",
+      "School Pier.",
+      "The airport."
+    ],
+    "explanation": "Rute penuh menghubungkan East dan Hill.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 13,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhich pier is an intermediate stop?",
+    "answer": "Market Pier.",
+    "wrong": [
+      "Hill Pier only.",
+      "East Pier only.",
+      "North Pier."
+    ],
+    "explanation": "Market adalah pemberhentian di sepanjang rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 14,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nHow long is a full trip?",
+    "answer": "Thirty minutes.",
+    "wrong": [
+      "Ten minutes.",
+      "Two hours.",
+      "Five minutes."
+    ],
+    "explanation": "Durasi perjalanan penuh disebut tiga puluh menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 15,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhich bicycles are allowed under a condition?",
+    "answer": "Folded bicycles.",
+    "wrong": [
+      "All large unfolded bicycles.",
+      "Every bicycle in any position.",
+      "No bicycles of any kind."
+    ],
+    "explanation": "Sepeda lipat diizinkan dengan ketentuan letak.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 16,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhere should an allowed bicycle be kept?",
+    "answer": "Beside its owner's seat.",
+    "wrong": [
+      "Across the aisle.",
+      "At the exit door.",
+      "In another passenger's lap."
+    ],
+    "explanation": "Tempat penyimpanan harus di samping kursi pemilik.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 17,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhat does “on the way” show?",
+    "answer": "A stop between the route's ends.",
+    "wrong": [
+      "A new final destination.",
+      "A place outside the route.",
+      "The owner's seat."
+    ],
+    "explanation": "Frasa menunjukkan pemberhentian di antara kedua ujung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 18,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhich passenger follows both bicycle rules?\n[GAMBAR: river-route.png]",
+    "answer": "One with a folded bicycle beside their seat.",
+    "wrong": [
+      "One with a large unfolded bicycle at the door.",
+      "One blocking the aisle with a folded bicycle.",
+      "One leaving a bicycle across three seats."
+    ],
+    "explanation": "Jenis dan posisi sepeda harus sama-sama sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 19,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    },
+    "new_images": {
+      "river-route.png": "/www/wwwroot/study/scripts/sd5_stage2/images/river-route.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nCan we calculate the time from East Pier to Market Pier?",
+    "answer": "No, only the full-trip time is given.",
+    "wrong": [
+      "Yes, exactly thirty minutes.",
+      "Yes, exactly fifteen minutes.",
+      "Yes, exactly five minutes."
+    ],
+    "explanation": "Durasi total tidak menentukan durasi tiap bagian tanpa data tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 20,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhich statement is too broad?",
+    "answer": "No passenger may carry any bicycle.",
+    "wrong": [
+      "Large bicycles are not allowed.",
+      "Some folded bicycles may be carried.",
+      "A full trip takes thirty minutes."
+    ],
+    "explanation": "Ada pengecualian sepeda lipat sehingga larangan semua sepeda keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 21,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The river bus runs between East Pier and Hill Pier. It stops at Market Pier on the way. A full trip takes thirty minutes. Large bicycles are not allowed, but folded bicycles may be carried if kept beside the owner's seat.\n\nWhat is the main purpose of this text?",
+    "answer": "To describe a service and a travel rule.",
+    "wrong": [
+      "To teach bicycle repairs.",
+      "To recount one child's holiday.",
+      "To announce a swimming contest."
+    ],
+    "explanation": "Isi menjelaskan rute, lama, dan ketentuan perjalanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 22,
+      "case": 2,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhat does this library lend?",
+    "answer": "Seeds.",
+    "wrong": [
+      "Storybooks.",
+      "Cameras.",
+      "Bicycles."
+    ],
+    "explanation": "Teks membedakan seeds dari books.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 24,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhere do members plant the seeds?",
+    "answer": "At home.",
+    "wrong": [
+      "Inside the library's books.",
+      "On the bus.",
+      "At the post office."
+    ],
+    "explanation": "Penanaman berlangsung di rumah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 25,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhat container is suggested for returning seeds?",
+    "answer": "A labelled envelope.",
+    "wrong": [
+      "An open drinking cup.",
+      "A school shoe.",
+      "A wet towel."
+    ],
+    "explanation": "Amplop berlabel disebutkan sebagai wadah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 26,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nIs returning seeds compulsory?",
+    "answer": "No, it is encouraged.",
+    "wrong": [
+      "Yes, always.",
+      "Only books must be returned.",
+      "Every member must return flowers."
+    ],
+    "explanation": "Encouraged, not required membedakan anjuran dari kewajiban.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 27,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhat condition comes before returning newly produced seeds?",
+    "answer": "The plants produce seeds.",
+    "wrong": [
+      "The member buys a bicycle.",
+      "The envelope becomes a book.",
+      "The library stops lending."
+    ],
+    "explanation": "Pengembalian hasil baru hanya mungkin setelah tanaman menghasilkan biji.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 28,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nHow should returned seeds be prepared?",
+    "answer": "Dry and labelled.",
+    "wrong": [
+      "Wet and unlabelled.",
+      "Inside living roots only.",
+      "Mixed with glue."
+    ],
+    "explanation": "Dry seeds dan labelled envelope merupakan dua keterangan penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 29,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhich description avoids treating the suggestion as a rule?",
+    "answer": "Members are encouraged to return dry seeds if their plants produce them.",
+    "wrong": [
+      "Every member must return seeds or be punished.",
+      "No member may return seeds.",
+      "Members must return books instead."
+    ],
+    "explanation": "Tingkat kewajiban dan syarat produksi harus tetap sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 30,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhy is “A Place to Borrow Books” a misleading title?",
+    "answer": "This library lends seeds rather than books.",
+    "wrong": [
+      "All libraries lend only cameras.",
+      "Seeds are a kind of book.",
+      "The text says nobody may borrow anything."
+    ],
+    "explanation": "Kata library di sini digunakan untuk layanan peminjaman biji.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 31,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhich event is possible but not guaranteed by the text?",
+    "answer": "A member's plants produce seeds to return.",
+    "wrong": [
+      "Every plant produces exactly ten packets.",
+      "All members return seeds on Monday.",
+      "All borrowed seeds are already dry envelopes."
+    ],
+    "explanation": "If menunjukkan kondisi yang belum pasti terjadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 32,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A seed library lends seeds, not books. Members take a small packet to plant at home. If the plants later produce seeds, members may return some dry seeds in a labelled envelope. Returning seeds is encouraged, not required.\n\nWhich detail is missing?",
+    "answer": "The number of seeds in each packet.",
+    "wrong": [
+      "What is lent.",
+      "Where seeds are planted.",
+      "Whether returns are compulsory."
+    ],
+    "explanation": "Small packet tidak menyatakan jumlah biji tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 33,
+      "case": 3,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nHow many different titles are needed?",
+    "answer": "Three.",
+    "wrong": [
+      "One.",
+      "Two.",
+      "Six."
+    ],
+    "explanation": "Three books disertai aturan pengulangan satu judul.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 35,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nWhich month is named?",
+    "answer": "June.",
+    "wrong": [
+      "July.",
+      "January.",
+      "March."
+    ],
+    "explanation": "Periode tantangan ialah Juni.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 36,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nDo comics count?",
+    "answer": "Yes.",
+    "wrong": [
+      "No.",
+      "Only without pictures.",
+      "Only in January."
+    ],
+    "explanation": "Comics count ialah izin eksplisit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 37,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nHow many responses are required for three different books?",
+    "answer": "Three.",
+    "wrong": [
+      "One.",
+      "Two.",
+      "Nine."
+    ],
+    "explanation": "Satu tanggapan untuk setiap buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 38,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nWhat happens if the same book is read twice?",
+    "answer": "It counts as one title.",
+    "wrong": [
+      "It counts as two titles.",
+      "It stops all reading.",
+      "It counts as no book."
+    ],
+    "explanation": "Pengulangan tidak menambah judul berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 39,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nWhen is submission due?",
+    "answer": "The last school day in June.",
+    "wrong": [
+      "The first Sunday in July.",
+      "Every Monday in January.",
+      "Before June begins."
+    ],
+    "explanation": "Tenggat mengikuti hari sekolah terakhir pada Juni.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 40,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nA pupil reads one comic twice and two different stories. How many titles count?",
+    "answer": "Three.",
+    "wrong": [
+      "Four.",
+      "Two.",
+      "One."
+    ],
+    "explanation": "Komik yang sama dihitung satu, ditambah dua cerita berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 41,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nWhich pupil has completed the stated requirements?",
+    "answer": "One who reads three different books and submits three responses by the deadline.",
+    "wrong": [
+      "One who reads one title three times and submits once.",
+      "One who reads three titles but submits no responses.",
+      "One who reads in July and misses the June deadline."
+    ],
+    "explanation": "Jumlah judul, tanggapan, serta tenggat harus terpenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 42,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nCan the exact calendar date of the deadline be known from the notice alone?",
+    "answer": "No, the school calendar is needed.",
+    "wrong": [
+      "Yes, always 30 June.",
+      "Yes, always 1 June.",
+      "Yes, every Sunday."
+    ],
+    "explanation": "Hari sekolah terakhir bergantung kalender; bukan selalu akhir bulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 43,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "READING CHALLENGE: Read any three books during June. Write one short response for each book. Comics count, but reading the same book twice still counts as one title. Submit the three responses by the last school day in June.\n\nWhich summary keeps the rules correctly?",
+    "answer": "Read three different June titles, including comics if desired, and submit a response for each.",
+    "wrong": [
+      "Read any book three times and submit no writing.",
+      "Comics never count, and all responses are due in July.",
+      "Read only on the last school day and count every rereading separately."
+    ],
+    "explanation": "Semua aturan perlu dirangkum tanpa menghapus pengecualian atau tenggat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 44,
+      "case": 4,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhat pushes the wheel's paddles?",
+    "answer": "Flowing water.",
+    "wrong": [
+      "Dry sand.",
+      "A book.",
+      "A candle."
+    ],
+    "explanation": "Informasi tersurat menyebut air mengalir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 46,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhere is the small model?",
+    "answer": "At the learning centre.",
+    "wrong": [
+      "Inside a train.",
+      "At the bakery.",
+      "In a bedroom."
+    ],
+    "explanation": "Lokasi model diberikan langsung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 47,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nDo pupils enter the river for this observation?",
+    "answer": "No.",
+    "wrong": [
+      "Yes, alone.",
+      "Yes, after dark.",
+      "Only without a teacher."
+    ],
+    "explanation": "Teks secara eksplisit menyatakan tidak masuk sungai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 48,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhere does the model's water come from?",
+    "answer": "A raised container.",
+    "wrong": [
+      "The school roof by itself.",
+      "A closed empty bottle.",
+      "A bookcase."
+    ],
+    "explanation": "Raised container berarti wadah yang ditinggikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 49,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhat does “its” refer to in “its paddles”?",
+    "answer": "The water wheel.",
+    "wrong": [
+      "The village.",
+      "The learning centre.",
+      "The pupil."
+    ],
+    "explanation": "Paddles merupakan bagian kincir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 50,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhat is the text mainly about?",
+    "answer": "A wheel, a model, and how pupils observe it.",
+    "wrong": [
+      "A plan to swim alone.",
+      "A story about buying candles.",
+      "A list of train stations."
+    ],
+    "explanation": "Teks menghubungkan benda nyata, model, dan cara pengamatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 51,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhich claim would confuse the model with the real object?",
+    "answer": "The real village wheel gets all its water from the model's container.",
+    "wrong": [
+      "The centre has a small model.",
+      "Pupils observe without entering the river.",
+      "Water pushes the wheel's paddles."
+    ],
+    "explanation": "Sumber air wadah hanya dinyatakan untuk model.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 52,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhich instruction is consistent with the observation described?",
+    "answer": "Observe the centre's model rather than entering the river.",
+    "wrong": [
+      "Enter the river to touch the real paddles.",
+      "Remove all water and claim the wheel is turning.",
+      "Use a candle because water is not mentioned."
+    ],
+    "explanation": "Pengamatan model berbeda dari mendekati kincir sungai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 53,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhich question would require information beyond the passage?",
+    "answer": "How much electricity the real wheel produces, if any.",
+    "wrong": [
+      "What pushes the paddles.",
+      "Where the model is.",
+      "Whether pupils enter the river."
+    ],
+    "explanation": "Produksi listrik tidak dibahas; kincir tidak otomatis dinyatakan generator.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 54,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The village water wheel turns when flowing water pushes its paddles. A small model at the learning centre uses water from a raised container. Pupils observe the model; they do not enter the river to inspect the real wheel.\n\nWhy is “Every Water Wheel Makes Electricity” an unsuitable title?",
+    "answer": "The passage never claims electricity generation.",
+    "wrong": [
+      "The passage says wheels have no paddles.",
+      "The model is a type of train.",
+      "Flowing water means fire."
+    ],
+    "explanation": "Judul menambahkan klaim umum yang tidak didukung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 55,
+      "case": 5,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhat do visitors watch?",
+    "answer": "Birds.",
+    "wrong": [
+      "Fish.",
+      "Trains.",
+      "Cars."
+    ],
+    "explanation": "Objek pengamatan ialah burung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 57,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nHow should visitors speak?",
+    "answer": "Softly.",
+    "wrong": [
+      "Loudly.",
+      "With constant whistles.",
+      "By shouting names."
+    ],
+    "explanation": "Speak softly meminta suara pelan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 58,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhat may be borrowed?",
+    "answer": "Binoculars.",
+    "wrong": [
+      "Cages.",
+      "Fishing rods.",
+      "Bicycles."
+    ],
+    "explanation": "Binoculars berarti teropong.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 59,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhere can visitors borrow binoculars?",
+    "answer": "From the desk.",
+    "wrong": [
+      "From the birds' nests.",
+      "From the lake.",
+      "From a food bag."
+    ],
+    "explanation": "Sumber peminjaman ialah meja layanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 60,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhat should happen to food?",
+    "answer": "Keep it packed away.",
+    "wrong": [
+      "Throw it through openings.",
+      "Feed every bird.",
+      "Put it on the desk for birds."
+    ],
+    "explanation": "Makanan harus tetap tersimpan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 61,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhat does “hide” mean in this context?",
+    "answer": "A sheltered bird-watching place.",
+    "wrong": [
+      "A command to lose your bag.",
+      "A type of bird food.",
+      "A railway ticket."
+    ],
+    "explanation": "Konteks menjelaskan fasilitas untuk mengamati burung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 62,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhich visit follows all the stated guidance?",
+    "answer": "Watch quietly, keep food packed, and borrow binoculars if needed.",
+    "wrong": [
+      "Shout while feeding birds through openings.",
+      "Open food for every bird and take a cage.",
+      "Enter nests to borrow binoculars."
+    ],
+    "explanation": "Gabungan aturan suara, makanan, dan alat perlu sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 63,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nA sign says “Feed birds here.” Why would it be wrong?",
+    "answer": "The passage says the hide is not for feeding birds.",
+    "wrong": [
+      "The passage says no birds exist.",
+      "Binoculars are food.",
+      "Visitors must shout to feed."
+    ],
+    "explanation": "Fungsi tempat dibatasi sebagai pengamatan, bukan pemberian makan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 64,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhich statement is not established?",
+    "answer": "Every visitor must borrow binoculars.",
+    "wrong": [
+      "Visitors should speak softly.",
+      "Food should stay packed.",
+      "Birds are watched through openings."
+    ],
+    "explanation": "May menunjukkan pilihan, bukan kewajiban semua pengunjung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 65,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the bird hide, visitors watch birds through narrow openings. Speak softly and keep food packed away. Binoculars may be borrowed from the desk. The hide protects a quiet watching space; it is not a place to feed birds.\n\nWhich title best covers purpose and conduct?",
+    "answer": "Quiet Bird Watching at the Hide.",
+    "wrong": [
+      "How to Feed Every Bird.",
+      "A Noisy Train Journey.",
+      "Buying a Bird Cage."
+    ],
+    "explanation": "Judul mencakup kegiatan dan perilaku yang diminta.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 66,
+      "case": 6,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhen does the corner open?",
+    "answer": "The first Saturday each month.",
+    "wrong": [
+      "Every school morning.",
+      "Every Sunday night.",
+      "Only on New Year's Day."
+    ],
+    "explanation": "Jadwal menyebut Sabtu pertama tiap bulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 68,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWho helps visitors?",
+    "answer": "Volunteers.",
+    "wrong": [
+      "Only pilots.",
+      "Nobody.",
+      "Only pets."
+    ],
+    "explanation": "Volunteers berarti sukarelawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 69,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhat should a visitor bring?",
+    "answer": "The item needing repair.",
+    "wrong": [
+      "Only a photograph of a train.",
+      "Every item from home.",
+      "Food for all volunteers."
+    ],
+    "explanation": "Bawa barang dan jelaskan masalahnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 70,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhat should visitors explain?",
+    "answer": "What is wrong with the item.",
+    "wrong": [
+      "Their favourite colour only.",
+      "Every neighbour's age.",
+      "Why Saturdays have names."
+    ],
+    "explanation": "Penjelasan kerusakan membantu pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 71,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhat happens before repair is attempted?",
+    "answer": "Volunteers check whether they can help.",
+    "wrong": [
+      "Every item is guaranteed fixed.",
+      "All items are thrown away.",
+      "Visitors must buy a new house."
+    ],
+    "explanation": "First memberi urutan pemeriksaan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 72,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nDoes the text promise all items will be repaired?",
+    "answer": "No.",
+    "wrong": [
+      "Yes, without limits.",
+      "Only all metal items.",
+      "Only every large machine."
+    ],
+    "explanation": "Not every item menyatakan keterbatasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 73,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhich advertisement would misrepresent the service?",
+    "answer": "“Every item repaired without checking.”",
+    "wrong": [
+      "“Help with simple repairs after an initial check.”",
+      "“Bring your item and explain the problem.”",
+      "“Open on the first Saturday of each month.”"
+    ],
+    "explanation": "Jaminan semua barang tanpa pemeriksaan bertentangan dengan teks.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 74,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nA visitor comes on the second Saturday. Is opening guaranteed by this text?",
+    "answer": "No, only the first Saturday is listed.",
+    "wrong": [
+      "Yes, all Saturdays are listed.",
+      "Yes, every day is open.",
+      "No, the corner never opens."
+    ],
+    "explanation": "Informasi satu Sabtu tidak menjamin Sabtu lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 75,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhich sequence matches the service?",
+    "answer": "Bring and explain, have the item checked, receive help if possible.",
+    "wrong": [
+      "Assume success, leave no item, return a year later.",
+      "Repair before inspection, then describe an unrelated object.",
+      "Bring food only and demand a guaranteed repair."
+    ],
+    "explanation": "Langkah pertama dan batas kemungkinan harus dipertahankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 76,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The repair corner opens on the first Saturday of each month. Volunteers help visitors mend simple items. Bring the item and explain what is wrong. Volunteers will first check whether they can help; not every item can be repaired there.\n\nWhat information is absent?",
+    "answer": "Whether there is a fee.",
+    "wrong": [
+      "The opening pattern.",
+      "What visitors should bring.",
+      "Why volunteers check items."
+    ],
+    "explanation": "Biaya layanan tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 77,
+      "case": 7,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhat kind of object is described?",
+    "answer": "A reusable lunch wrap.",
+    "wrong": [
+      "A bicycle chain.",
+      "A railway map.",
+      "A storybook."
+    ],
+    "explanation": "Teks menjelaskan kain pembungkus wadah makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 79,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhat does it cover?",
+    "answer": "Food containers.",
+    "wrong": [
+      "School roofs.",
+      "Car engines.",
+      "Plant roots only."
+    ],
+    "explanation": "Fungsinya menutup wadah makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 80,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhere are cleaning instructions found?",
+    "answer": "On the care label.",
+    "wrong": [
+      "On a train ticket.",
+      "In every comic.",
+      "On a door number."
+    ],
+    "explanation": "Care label memberikan petunjuk perawatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 81,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhat should follow cleaning?",
+    "answer": "Drying as instructed.",
+    "wrong": [
+      "Leaving it dirty.",
+      "Throwing it at a wall.",
+      "Wrapping food in wet paint."
+    ],
+    "explanation": "Clean and dry menyebut kedua tindakan perawatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 82,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhat does “reusable” mean?",
+    "answer": "Able to be used again.",
+    "wrong": [
+      "Used only once by definition.",
+      "Always impossible to clean.",
+      "Made only for trains."
+    ],
+    "explanation": "Re berarti kembali; reusable dapat digunakan ulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 83,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nAre all wraps cleaned in exactly the same way?",
+    "answer": "Not necessarily.",
+    "wrong": [
+      "Yes, always.",
+      "Only red wraps differ.",
+      "No wrap has instructions."
+    ],
+    "explanation": "Petunjuk dapat berbeda antarproduk.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 84,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhich advice avoids an unsupported universal rule?",
+    "answer": "Check the care label for that particular wrap.",
+    "wrong": [
+      "Wash every wrap in boiling water.",
+      "Never dry any wrap.",
+      "Use the same method regardless of material."
+    ],
+    "explanation": "Perbedaan petunjuk menuntut mengikuti label masing-masing.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 85,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhich condition is linked to repeated use?",
+    "answer": "Proper care.",
+    "wrong": [
+      "Having a blue bag.",
+      "Taking a train.",
+      "Buying a new plate each time."
+    ],
+    "explanation": "Many times if cared for properly memberi syarat perawatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 86,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhich claim goes beyond the text?",
+    "answer": "A wrap lasts exactly one hundred years.",
+    "wrong": [
+      "A wrap can be used again.",
+      "Care labels should be followed.",
+      "Cleaning instructions may differ."
+    ],
+    "explanation": "Durasi pakai pasti tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 87,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A reusable lunch wrap is a cloth used to cover food containers. After use, follow its care label to clean and dry it. One wrap may be used many times if cared for properly. Different wraps can have different cleaning instructions.\n\nWhich summary is faithful?",
+    "answer": "A cloth wrap can cover containers repeatedly when cared for according to its own label.",
+    "wrong": [
+      "Every wrap must be cleaned identically and used only once.",
+      "A wrap is a food container that never needs cleaning.",
+      "All wraps have the same lifetime regardless of care."
+    ],
+    "explanation": "Ringkasan menjaga fungsi, penggunaan ulang, dan petunjuk khusus.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 88,
+      "case": 8,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nHow many books may a child borrow?",
+    "answer": "Two.",
+    "wrong": [
+      "One.",
+      "Five.",
+      "Ten."
+    ],
+    "explanation": "Children may borrow two books memberikan batas dua buku bagi peminjam anak.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 90,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nHow long is the loan period?",
+    "answer": "Two weeks.",
+    "wrong": [
+      "Two hours.",
+      "Two months.",
+      "One year."
+    ],
+    "explanation": "For two weeks menunjukkan buku dapat dipinjam selama dua minggu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 91,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nWho should discuss a late return with the borrower?",
+    "answer": "The librarian.",
+    "wrong": [
+      "A pilot.",
+      "The baker.",
+      "A bus mechanic."
+    ],
+    "explanation": "Keterlambatan dibicarakan dengan pustakawan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 92,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nWhere else can books be returned besides the mobile library?",
+    "answer": "The main library in town.",
+    "wrong": [
+      "Any market stall.",
+      "The river bank.",
+      "A classroom bin."
+    ],
+    "explanation": "Pilihan tempat kembali kedua ialah perpustakaan utama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 93,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nWhat does “every second Wednesday” mean here?",
+    "answer": "Every other Wednesday.",
+    "wrong": [
+      "Every Wednesday twice.",
+      "Every day at two.",
+      "Only the second day of a week."
+    ],
+    "explanation": "Pola layanan tiap dua pekan pada hari Rabu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 94,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nWhich statement describes a permission?",
+    "answer": "Books can be returned to either listed library.",
+    "wrong": [
+      "Books must be thrown away.",
+      "All children must borrow two books.",
+      "Late returns never need discussion."
+    ],
+    "explanation": "Can memberi pilihan tempat pengembalian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 95,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nA family cannot wait for the mobile library's next stop. Which option is stated?",
+    "answer": "Return the books to the main library in town.",
+    "wrong": [
+      "Keep them forever without discussion.",
+      "Return them to any shop.",
+      "Post them to an unspecified country."
+    ],
+    "explanation": "Ada alternatif resmi tempat pengembalian dalam teks.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 96,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nWhich claim changes “may borrow two” into an obligation?",
+    "answer": "Every child must borrow exactly two books.",
+    "wrong": [
+      "A child may borrow up to two books.",
+      "Two books are the stated limit.",
+      "Borrowing is allowed for children."
+    ],
+    "explanation": "Izin dan batas tidak berarti setiap anak wajib meminjam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 97,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nDoes the text state an automatic fine for every late return?",
+    "answer": "No, it says to discuss lateness with the librarian.",
+    "wrong": [
+      "Yes, exactly ten thousand rupiah.",
+      "Yes, two new books.",
+      "No, lateness is impossible."
+    ],
+    "explanation": "Denda tidak ditentukan; jangan menambahkan aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 98,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The mobile library stops in the village every other Wednesday: it visits one Wednesday, skips the next, and returns the Wednesday after that. Children may borrow two books for two weeks. Books can be returned to the mobile library or to the main library in town. A late return should be discussed with the librarian.\n\nWhich detail is needed to identify the next visit date?",
+    "answer": "A known Wednesday on which the service stops.",
+    "wrong": [
+      "The colour of the books.",
+      "The number of town shops.",
+      "The baker's name."
+    ],
+    "explanation": "Pola dua pekan memerlukan tanggal acuan untuk menentukan kunjungan berikut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 99,
+      "case": 9,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWho made the models?",
+    "answer": "Pupils.",
+    "wrong": [
+      "Only professional pilots.",
+      "Only shopkeepers.",
+      "Unknown tourists only."
+    ],
+    "explanation": "Models made by pupils menyatakan pembuatnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 101,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nIs there an entry charge?",
+    "answer": "No.",
+    "wrong": [
+      "Yes, a stated large fee.",
+      "Only for pupils, according to the notice.",
+      "Only for guides, according to the notice."
+    ],
+    "explanation": "Entry is free berarti masuk gratis.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 102,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhen does the exhibition finish?",
+    "answer": "At noon.",
+    "wrong": [
+      "At nine.",
+      "At midnight.",
+      "At three in the morning."
+    ],
+    "explanation": "Pukul dua belas pada rentang pagi merupakan tengah hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 103,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhen may some models be touched?",
+    "answer": "When a guide gives permission.",
+    "wrong": [
+      "Whenever a visitor wants.",
+      "Only when nobody watches.",
+      "Never under any circumstances."
+    ],
+    "explanation": "Izin pemandu berlaku untuk sebagian model.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 104,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhat type of photography is allowed?",
+    "answer": "Without flash.",
+    "wrong": [
+      "Only with bright flash.",
+      "Only at midnight.",
+      "Only inside closed boxes."
+    ],
+    "explanation": "Without flash membatasi penggunaan lampu kilat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 105,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhat should happen before photographing a person?",
+    "answer": "Ask them.",
+    "wrong": [
+      "Touch every model.",
+      "Pay an unstated fee.",
+      "Leave the exhibition."
+    ],
+    "explanation": "Please ask meminta persetujuan sebelum memotret orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 106,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhich visitor follows all relevant rules?",
+    "answer": "One who asks before photographing a person and uses no flash.",
+    "wrong": [
+      "One who uses flash after paying no entry fee.",
+      "One who touches all models without asking.",
+      "One who takes portraits secretly because entry is free."
+    ],
+    "explanation": "Gratis tidak menghapus aturan foto atau persetujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 107,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhy is “All models can be touched” inaccurate?",
+    "answer": "Only some models may be touched with permission.",
+    "wrong": [
+      "No models exist.",
+      "All guides made the models.",
+      "Every photograph requires flash."
+    ],
+    "explanation": "Some dan when membatasi benda serta kondisi izin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 108,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhich statement correctly separates the two photo rules?",
+    "answer": "Use no flash, and ask before photographing people.",
+    "wrong": [
+      "Ask only before flash, then photograph anyone secretly.",
+      "A person's permission allows flash automatically.",
+      "Free entry removes every photo condition."
+    ],
+    "explanation": "Dua ketentuan berlaku bersama dan tidak saling menggantikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 109,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "COMMUNITY EXHIBITION: See models made by pupils on Saturday, 9.00–12.00. Entry is free. Some models may be touched when a guide gives permission. Photographs are allowed without flash. Please ask before taking a person's photograph.\n\nWhat does the notice not tell us?",
+    "answer": "The number of models.",
+    "wrong": [
+      "The opening period.",
+      "Who made the models.",
+      "Whether entry is free."
+    ],
+    "explanation": "Jumlah model tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 6,
+      "authoring_file": "scripts/sd5_stage2/english-06.txt",
+      "line": 110,
+      "case": 10,
+      "authoring_file_sha256": "50ce4da955c8d2f924195583f46e40fa2a2034a3b75628ec01e6e4fa7448e6d7"
+    }
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "03236b2f73423d29780f104913fbe4af92884c8c671022006668e1a16b624cec",
+  "alignment": "Strategi beregu: ruang dukungan, jalur umpan, transisi, penjagaan, modifikasi dan evaluasi taktik. Seluruh 100 butir baru; tidak memakai materi kategori gerak sebagai pengganti strategi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pjok/01-strategi-permainan-beregu-sederhana/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "85d612775cdb4b27a8eeea99a6ca2aeebfe0f61cedbd0b2bf648ee2b25e25ff4",
+      "expected_answer": "mengumpan ke B dengan arah dan laju yang sesuai",
+      "reason": "B memenuhi kesiapan, jangkauan dan jalur; konteks melarang lari membawa bola.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "bf2c18092a26b0f81f24363b3e52cb319189465236aa9307c827b36f0b173012",
+      "expected_answer": "mencari umpan yang dapat dikuasai C sebelum menuju zona akhir",
+      "reason": "A–B–A baru dua penerima berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "fef21a408a1c1ea85cbd27b075afd22106c3c400ae16d82c50528d7ca543b93f",
+      "expected_answer": "menguasai bola di zona akhir menurut aturan",
+      "reason": "C dinyatakan masih di luar zona akhir; penerima berbeda bukan satu-satunya syarat.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "f071daee559fe83241787ddc362daf07e44ae95a2235b72ceb79b7aab08fe61c",
+      "expected_answer": "tugas penjagaan ruang tidak terkoordinasi sehingga ada area kosong",
+      "reason": "Kasus menetapkan penjagaan ruang; pengamatan mengikuti tugas tersebut.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai teknik/keputusan gerak, bukan matematika yang hanya dilabeli olahraga.",
+    "Sembilan gambar berbeda dibuka; bentuk, data, label, dan panah dicocokkan dengan konteks.",
+    "Aturan modifikasi disebut dalam soal; satuan data, keadaan pengukuran dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dasar atletik ditulis baru untuk menghindari naskah satuan menempel serta dominasi hitungan pada sumber lama.",
+    "Satu dasar bola besar diganti agar bahasa pilihan jawaban natural.",
+    "Kalimat tentang laju bola kecil diperjelas.",
+    "Larangan lari membawa bola dan posisi C di luar zona akhir ditegaskan agar kunci strategi tidak menambahkan asumsi.",
+    "Penjelasan waktu peralihan ritmik diperjelas.",
+    "Kepala panah diagram dukungan ditempatkan di luar lingkaran pemain agar terlihat."
+  ],
+  "limits": [
+    "Dasar bersama mempertahankan ID dan isi, bukan salinan; paket bukan 800 butir baru.",
+    "Pemeriksaan otomatis dan model terpilih tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau dijamin sebagai kisi-kisi lomba tertentu.",
+    "Soal pengetahuan tidak menggantikan praktik gerak dengan guru; data latihan bukan diagnosis atau resep latihan universal."
+  ]
+}

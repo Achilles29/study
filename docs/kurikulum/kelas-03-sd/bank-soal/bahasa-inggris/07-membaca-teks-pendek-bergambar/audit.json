@@ -1,0 +1,82 @@
+{
+  "title": "Membaca teks pendek bergambar",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "D": 25,
+    "C": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.6,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "3bf4980dd918e0fe9a4a342c05440d9fd225165d7545cfe51cb9747fa34140d3",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca 100 stimulus, kunci, bahasan, dan seluruh 40 set opsi sulit dari CSV awal. Memeriksa kesesuaian Fase B semester 2, ragam teks, peran penulis–penerima, rujukan, waktu, jumlah, dan kecocokan dua gambar. Memperbaiki rujukan tanaman 35 dan prasyarat menerima buku 64; mengganti pengecoh tidak relevan pada beberapa mudah/sedang."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: meninjau ulang tugas penalaran dan membandingkan dengan materi terdahulu agar bukan pengulangan angka/nama. Mengubah 67 menjadi batas bukti kamera, 68 peminjaman bertingkat, 80 rencana versus pengembalian nyata, 82 gabungan aturan waktu/tempat, 83 batas izin, 86 tiga peran, 87 pembaruan dua status, 88 persiapan ringkasan, 90 dua pemindahan, 92 perubahan posisi dan jumlah, 95 pemilahan bahan, serta 98 tiga status bukti gambar."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: membaca kembali semua100 stimulus–kunci sesudah pengacakan serta seluruh40 opsi dan pembahasan sulit; menyinkronkan bahasan96 dengan pengecoh terbaru dan memperjelas98 fakta bertentangan versus belum diketahui. Source–CSV100/100 cocok. Enumerasi urutan76, prasyarat99, hitungan66/81/92, jadwal79, syarat cups71 dan12marker media diperiksa; PNG final keduanya dilihat visual."
+    }
+  ],
+  "media": {
+    "question_numbers": [
+      6,
+      13,
+      23,
+      34,
+      39,
+      46,
+      62,
+      69,
+      79,
+      85,
+      97,
+      98
+    ],
+    "png_sha256": {
+      "07-umbrella-story.png": "7d573e99b603d3e1105cdafdc2ff7017290e29d870699e94bff24dc4abe698c4",
+      "07-reading-morning.png": "7fbd33ab2408964f4da08e8a3ec9b440aa60e3ecc806364b748a8bb0382c9a8f"
+    },
+    "dimensions": {
+      "07-umbrella-story.png": [
+        1000,
+        1120
+      ],
+      "07-reading-morning.png": [
+        900,
+        1000
+      ]
+    },
+    "svg_sha256": {
+      "07-umbrella-story.svg": "8feb2b677f948e952908ba5b41ea0e3bd037175038969d6c2d51dc6130d2d189",
+      "07-reading-morning.svg": "c072e9953559334b21cfa24e70d764645c9eab1d70519711370f0f91fb168839"
+    },
+    "visually_reviewed": true
+  },
+  "cross_review_revisions": {
+    "items": [
+      46,
+      71,
+      73,
+      84,
+      85,
+      91,
+      93
+    ],
+    "notes": "71 kelayakan mencuci dengan tenggat;73 pertukaran label lalu letak pot;84 kecukupan jawaban pasangan pertanyaan;85 ujaran pemberian versus pinjaman;91 tiga hambatan berbeda;93 dua penyebab/bantuan/hasil berbeda;46 aturan tanpa makanan."
+  }
+}

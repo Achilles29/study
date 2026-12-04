@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "seni-rupa",
+  "material": 5,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "280001bb7b37bee29771945204c60f4de8a232c67f3083d565b75a7f26f730d5",
+  "alignment": "Eksperimen media: sifat bahan, teknik, uji terarah, transparansi, tekstur, daya rekat dan pilihan sesuai tujuan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/05-eksperimen-media/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "P untuk kabut",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "garis krayon",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "posisi kertas",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "tipis Q",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "waktu dan penanganan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tembus",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "dukungan bentuk",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "susunan nyata",
+      "status": "passed"
+    }
+  ],
+  "art_structure_checks": [
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 1,
+      "offset": 3,
+      "expected": "kertas, campuran",
+      "reason": "Hold paper, paint mix and stroke stable to compare wetness.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-3.json",
+  "editorial_findings_fixed": [
+    "Pilihan benar diringkas setelah ditemukan dominasi jawaban terpanjang; makna dan pembahasan dibaca ulang.",
+    "40 pertanyaan penutup diganti dengan tugas yang menyebut konteksnya, mengurangi pembuka refleksi yang seragam.",
+    "Pada kanon musik dinyatakan eksplisit bahwa B juga mengulang pola dua kali.",
+    "Tiang sama tinggi diberi acuan permukaan datar dan jalan perspektif dijelaskan berlebar tetap.",
+    "Kalimat umpan balik letak dinamika diperjelas; istilah serta angka diberi spasi terbatas tanpa memecah kata Indonesia.",
+    "Ilustrasi hitungan tari dibuat1–8 tanpa nomor lokal ganda; tumpuan akhir dipersempit secara konsisten serta label panggung dijauhkan dari titik."
+  ],
+  "source_review_limits": "1.290 dasar dipilih dari paket terkurasi menurut prasyarat; mapel, ID, versi, opsi, kunci, pembahasan serta ekspor diperiksa. Seluruh8gambar dasar dibuka bersama14butir yang memakainya. Tidak mengklaim pembacaan manual baru seluruh1.290dasar.",
+  "limits": [
+    "Label sulit editorial menuntut analisis kasus dengan prasyarat FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit memakai192konteks, lima pertanyaan per konteks; bukan960cerita terpisah.",
+    "Urutan kelas/semester aplikasi mengembangkan FaseC kelas5–6, bukan bab nasional baku.",
+    "Pilihan ganda tidak menggantikan mendengar musik nyata, praktik vokal/instrumen, penciptaan rupa atau peragaan tari.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/05-eksperimen-media/gambar/seni-rupa-05-diagram.png",
+      "subject": "seni-rupa",
+      "material": 5,
+      "name": "seni-rupa-05-diagram.png",
+      "sha256": "8d81eb999b38671b57dc0857edaaa05c57a33c830e1c97dc45b9e585a1bf46cd"
+    }
+  ]
+}

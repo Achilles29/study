@@ -47,20 +47,25 @@ class Traffic extends MY_Controller
 		{
 			$policy = $this->Traffic_model->settings(); $pages = $this->Operational_traffic_model->pages(); $today = new DateTimeImmutable('today', new DateTimeZone('Asia/Jakarta'));
 			$filters = array();
-			foreach (array('from' => $today->modify('-6 days')->format('Y-m-d'), 'to' => $today->format('Y-m-d'), 'audience' => '', 'page_key' => '', 'user_id' => '', 'ip_address'=>'', 'device' => '', 'bots' => 'all', 'halaman' => '1') as $key => $default)
+			foreach (array('from' => $today->modify('-6 days')->format('Y-m-d'), 'to' => $today->format('Y-m-d'), 'audience' => '', 'page_key' => '', 'user_id' => '', 'ip_address'=>'', 'device' => '', 'bots' => 'all', 'referrer_kind' => '', 'referrer_host' => '', 'q' => '', 'baris' => '20', 'halaman' => '1') as $key => $default)
 			{
-				$value = $this->input->get($key, FALSE) ?? $default; if (in_array($key,array('from','to'),TRUE) && $value==='') { $value=$default; } if ( ! is_string($value) || strlen($value) > 100) { show_error('Filter tidak valid.', 400); return; } $filters[$key] = $value;
+				$value = $this->input->get($key, FALSE) ?? $default; if (in_array($key,array('from','to'),TRUE) && $value==='') { $value=$default; } if ( ! is_string($value) || strlen($value) > ($key === 'referrer_host' ? 253 : 100)) { show_error('Filter tidak valid.', 400); return; } $filters[$key] = $value;
 			}
+			$filters['q'] = trim($filters['q']);
+			if ( ! mb_check_encoding($filters['q'], 'UTF-8') || preg_match('/[\x00-\x1F\x7F]/', $filters['q'])) { show_error('Teks pencarian tidak valid.', 400); return; }
+			$filters['referrer_host'] = strtolower(trim($filters['referrer_host']));
+			if ($filters['referrer_host'] !== '' && ! preg_match('/\A[a-z0-9]+(?:[.-][a-z0-9]+)*\z/', $filters['referrer_host'])) { show_error('Domain rujukan tidak valid.', 400); return; }
 			$from = DateTimeImmutable::createFromFormat('!Y-m-d', $filters['from'], new DateTimeZone('Asia/Jakarta')); $to = DateTimeImmutable::createFromFormat('!Y-m-d', $filters['to'], new DateTimeZone('Asia/Jakarta'));
 			if($filters['ip_address']!==''&&$filters['ip_address']!=='unknown'){
 				if(!filter_var($filters['ip_address'],FILTER_VALIDATE_IP)){show_error('Alamat IP filter tidak valid.',400);return;}
 				$filters['ip_address']=inet_ntop(inet_pton($filters['ip_address']));
 			}
-			if ( ! $from || ! $to || $from->format('Y-m-d') !== $filters['from'] || $to->format('Y-m-d') !== $filters['to'] || $from > $to || $to > $today || $from < $today->modify('-7 days') || ! in_array($filters['audience'], array('','guest','adult','parent'), TRUE) || ! in_array($filters['device'], array('','Desktop','Ponsel','Tablet','Bot/alat','Tidak diketahui'), TRUE) || ! in_array($filters['bots'], array('all','exclude','only'), TRUE) || ($filters['page_key'] !== '' && ! isset($pages[$filters['page_key']])) || ($filters['user_id'] !== '' && ! preg_match('/\A[1-9][0-9]{0,8}\z/', $filters['user_id'])) || ! preg_match('/\A[1-9][0-9]{0,3}\z/', $filters['halaman'])) { show_error('Periksa filter dan tanggal dalam 7 hari terakhir.', 400); return; }
+			if ( ! $from || ! $to || $from->format('Y-m-d') !== $filters['from'] || $to->format('Y-m-d') !== $filters['to'] || $from > $to || $to > $today || $from < $today->modify('-7 days') || ! in_array($filters['audience'], array('','guest','adult','parent'), TRUE) || ! in_array($filters['device'], array('','Desktop','Ponsel','Tablet','Bot/alat','Tidak diketahui'), TRUE) || ! in_array($filters['bots'], array('all','exclude','only'), TRUE) || ! in_array($filters['referrer_kind'], array('','internal','search','external','direct_unknown','unknown','legacy'), TRUE) || ! in_array($filters['baris'], array('20','50','100'), TRUE) || ($filters['page_key'] !== '' && ! isset($pages[$filters['page_key']])) || ($filters['user_id'] !== '' && ! preg_match('/\A[1-9][0-9]{0,8}\z/', $filters['user_id'])) || ! preg_match('/\A[1-9][0-9]{0,3}\z/', $filters['halaman'])) { show_error('Periksa filter dan tanggal dalam 7 hari terakhir.', 400); return; }
 			$page = (int) $filters['halaman']; $query = $filters; unset($query['halaman']);
 			$filters['start_utc'] = $from->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s'); $filters['end_utc'] = $to->modify('+1 day')->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s');
-			$report = $this->Operational_traffic_model->report($filters, $tab, $page, $this->current_user['id']);
-			$this->render_page('admin/traffic_operational', compact('policy','pages','filters','query','tab','page','report') + array('page_title' => 'Monitoring trafik', 'admin_section' => 'traffic'));
+			$report = $this->Operational_traffic_model->report($filters, $tab, $page, $this->current_user['id'], (int) $filters['baris']);
+			$page = $report['page']; $per_page = $report['per_page'];
+			$this->render_page('admin/traffic_operational', compact('policy','pages','filters','query','tab','page','per_page','report') + array('page_title' => 'Monitoring trafik', 'admin_section' => 'traffic'));
 		}
 		catch (Throwable $error) { show_error('Monitoring operasional belum dapat dibaca. Ini bukan berarti tidak ada kunjungan.', 503); }
 	}

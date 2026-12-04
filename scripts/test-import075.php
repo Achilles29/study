@@ -64,7 +64,8 @@ try {
  check075(report075($variations)['ready'],'Pustaka punctuation/case variants');
  $section = str_replace('1. Kata',"BAGIAN A - MUDAH (Soal 1-1)\n1. Kata",$valid);
  check075(report075($section)['questions'][0]['difficulty']==='basic','Easy section');
- check075(report075(str_replace('MUDAH','SEDANG',$section))['questions'][0]['difficulty']==='advanced','Medium maps to advanced explicitly');
+ $medium=report075(str_replace('MUDAH','SEDANG',$section))['questions'][0];
+ check075($medium['difficulty']==='basic' && $medium['question_difficulty']==='medium','Medium tag is preserved independently of the selected basic level');
  $image = str_replace('1. Kata','1. Lihat PDF asli. Kata',$valid);
  check075(!report075($image)['ready'],'Explicit PDF reference cannot silently publish');
  $image = str_replace("KUNCI JAWABAN\n1.b","GAMBAR: asli.png\nPEMBAHASAN: Uraian asli.\nKUNCI JAWABAN\n1.b",$image);

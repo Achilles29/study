@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Keragaman budaya, pertemuan, konteks sumber dan interaksi tanpa stereotip.",
+  "new_author_files": [],
+  "new_model_checks": [],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/pengayaan-sosial-olimpiade-ips/07-keberagaman-budaya-di-sekitar",
+      "status": "passed",
+      "script_sha256": "38433e90594f53bf175c9c61b6670734ef3aeafaddcf43283a8ee0e984d52b2e",
+      "output": "61 OK ({0, 2}, {1, 3})\n62 OK (2, 4)\n63 OK [((0, 0), (0, 1), (1, 1), (1, 0))]\n64 OK (24, 24)\n65 OK {4}\n66 OK 2\n67 OK {'AMC', 'CAM'}\n68 OK (7, 'PQR')\n69 OK []\n70 OK [((4,), 'blue', 'triangle')]\n71 OK (3, 0)\n72 OK 3\n73 OK {'Q', 'S', 'P'}\n74 OK (2, 4, Counter({3: 16, 2: 12, 4: 2}))\n75 OK 24\n76 OK (1, 5)\n77 OK ['ABACBC', 'ABCABC', 'ABCBAC', 'ACBABC']\n78 OK (1, [1, 2, 3, 1, 2], 2)\n79 OK 6\n80 OK [(False, True), (True, True)]\n91 OK 3\n92 OK []\n95 OK ['ABE', 'ACE', 'ADE', 'BCE', 'CDE']\n97 OK ['AC']\n98 OK (10, 4)\n99 OK 4\n100 OK [3, 4]\n81 OK {'S', 'Q'}\n83 OK [('P', False, 'test'), ('P', True, 'start')]\n85 OK ['AE', 'CD']\n86 OK ([(2, 3), (3, 4)], [(6, 6), (9, 8)])\n90 OK (3, ['BCE'])\nFINAL 32 bounded aspects passed. Manual hard cases82/84/87/88/89/93/94/96 and all semantic aspects need actual reading."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

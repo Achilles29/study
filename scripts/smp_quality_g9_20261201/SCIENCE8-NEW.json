@@ -1,0 +1,4154 @@
+{
+  "8": {
+    "matematika": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": []
+    },
+    "ipa": {
+      "1": [
+        {
+          "difficulty": "sulit",
+          "prompt": "Batang skala 10 μm pada foto sel tercetak 4 mm. Panjang sel pada cetakan sama 12 mm. Berapa panjang asli sel dalam μm?",
+          "answer": "30",
+          "wrong": [
+            "31",
+            "29",
+            "32"
+          ],
+          "explanation": "Perbandingan ukuran pada foto tetap. Panjang asli = panjang cetak sel dibagi panjang cetak skala, lalu dikali 10 μm.",
+          "certificate": {
+            "kind": "scale",
+            "picture": 12,
+            "bar": 4,
+            "actual": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "skala-mikro-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Bidang A seluas 2 mm² memuat 36 sel; bidang B seluas 3 mm² memuat 45 sel. Berapa sel/mm² selisih kepadatan A dikurangi B?",
+          "answer": "3",
+          "wrong": [
+            "4",
+            "2",
+            "5"
+          ],
+          "explanation": "Kepadatan A=6a dan B=5a sel/mm². Perbandingan jumlah mentah mengabaikan luas bidang.",
+          "certificate": {
+            "kind": "density_difference",
+            "count1": 36,
+            "area1": 2,
+            "count2": 45,
+            "area2": 3
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "kepadatan-bidang-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Irisan tanaman dalam larutan lebih pekat selama 15 menit menunjukkan isi sebagian sel menjauh dari dinding, tetapi dinding tetap tampak. Membran selektif masih utuh pada model. Penjelasan yang sesuai ialah ….",
+          "answer": "air keluar sehingga volume isi sel berkurang, tanpa dinding harus ikut menyusut",
+          "wrong": [
+            "dinding dan membran adalah struktur yang sama",
+            "sel pasti berubah menjadi sel hewan",
+            "inti menghasilkan seluruh air yang hilang"
+          ],
+          "explanation": "Plasmolisis membedakan membran/protoplas dari dinding. Arah perpindahan air mengikuti perbedaan potensial air; gejala itu bukan perubahan jenis organisme.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "membran-dinding-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dalam uji model pada 30 sel, pewarna menandai sel dengan membran bocor. Sel tanpa tanda belum diuji fungsi ribosomnya. Mengapa “tidak bertanda” belum membuktikan semua fungsi sel normal?",
+          "answer": "uji itu menilai indikator membran, bukan seluruh organel dan proses",
+          "wrong": [
+            "tidak bertanda memastikan semua organel bekerja sempurna",
+            "pewarna pasti mengukur jumlah DNA lengkap",
+            "semua uji indikator tidak mempunyai kegunaan"
+          ],
+          "explanation": "Bukti dari satu indikator dibatasi variabel yang diukur. Membran dapat dinilai tanpa mengetahui produksi protein atau proses lain.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "pewarna-terbatas-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model dua sel berbentuk kubus memiliki rusuk 3 dan 9 μm. Berapa rasio luas permukaan per volume kubus kecil dibanding kubus besar?",
+          "answer": "3",
+          "wrong": [
+            "4",
+            "2",
+            "5"
+          ],
+          "explanation": "Luas/volume kubus =6/s. Selisih faktor panjang tiga membuat rasio kubus kecil tiga kali lebih besar, bukan sembilan kali.",
+          "certificate": {
+            "kind": "sa_volume_ratio",
+            "small": 3,
+            "large": 9
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "luas-volume-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Batang skala 10 μm pada foto sel tercetak 4 mm. Panjang sel pada cetakan sama 16 mm. Berapa panjang asli sel dalam μm?",
+          "answer": "40",
+          "wrong": [
+            "41",
+            "39",
+            "42"
+          ],
+          "explanation": "Perbandingan ukuran pada foto tetap. Panjang asli = panjang cetak sel dibagi panjang cetak skala, lalu dikali 10 μm.",
+          "certificate": {
+            "kind": "scale",
+            "picture": 16,
+            "bar": 4,
+            "actual": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "skala-mikro-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Bidang A seluas 2 mm² memuat 48 sel; bidang B seluas 3 mm² memuat 60 sel. Berapa sel/mm² selisih kepadatan A dikurangi B?",
+          "answer": "4",
+          "wrong": [
+            "5",
+            "3",
+            "6"
+          ],
+          "explanation": "Kepadatan A=6a dan B=5a sel/mm². Perbandingan jumlah mentah mengabaikan luas bidang.",
+          "certificate": {
+            "kind": "density_difference",
+            "count1": 48,
+            "area1": 2,
+            "count2": 60,
+            "area2": 3
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "kepadatan-bidang-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Irisan tanaman dalam larutan lebih pekat selama 20 menit menunjukkan isi sebagian sel menjauh dari dinding, tetapi dinding tetap tampak. Membran selektif masih utuh pada model. Penjelasan yang sesuai ialah ….",
+          "answer": "air keluar sehingga volume isi sel berkurang, tanpa dinding harus ikut menyusut",
+          "wrong": [
+            "dinding dan membran adalah struktur yang sama",
+            "sel pasti berubah menjadi sel hewan",
+            "inti menghasilkan seluruh air yang hilang"
+          ],
+          "explanation": "Plasmolisis membedakan membran/protoplas dari dinding. Arah perpindahan air mengikuti perbedaan potensial air; gejala itu bukan perubahan jenis organisme.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "membran-dinding-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dalam uji model pada 40 sel, pewarna menandai sel dengan membran bocor. Sel tanpa tanda belum diuji fungsi ribosomnya. Mengapa “tidak bertanda” belum membuktikan semua fungsi sel normal?",
+          "answer": "uji itu menilai indikator membran, bukan seluruh organel dan proses",
+          "wrong": [
+            "tidak bertanda memastikan semua organel bekerja sempurna",
+            "pewarna pasti mengukur jumlah DNA lengkap",
+            "semua uji indikator tidak mempunyai kegunaan"
+          ],
+          "explanation": "Bukti dari satu indikator dibatasi variabel yang diukur. Membran dapat dinilai tanpa mengetahui produksi protein atau proses lain.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "pewarna-terbatas-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model dua sel berbentuk kubus memiliki rusuk 4 dan 12 μm. Berapa rasio luas permukaan per volume kubus kecil dibanding kubus besar?",
+          "answer": "3",
+          "wrong": [
+            "4",
+            "2",
+            "5"
+          ],
+          "explanation": "Luas/volume kubus =6/s. Selisih faktor panjang tiga membuat rasio kubus kecil tiga kali lebih besar, bukan sembilan kali.",
+          "certificate": {
+            "kind": "sa_volume_ratio",
+            "small": 4,
+            "large": 12
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "luas-volume-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Batang skala 10 μm pada foto sel tercetak 4 mm. Panjang sel pada cetakan sama 20 mm. Berapa panjang asli sel dalam μm?",
+          "answer": "50",
+          "wrong": [
+            "51",
+            "49",
+            "52"
+          ],
+          "explanation": "Perbandingan ukuran pada foto tetap. Panjang asli = panjang cetak sel dibagi panjang cetak skala, lalu dikali 10 μm.",
+          "certificate": {
+            "kind": "scale",
+            "picture": 20,
+            "bar": 4,
+            "actual": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "skala-mikro-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Bidang A seluas 2 mm² memuat 60 sel; bidang B seluas 3 mm² memuat 75 sel. Berapa sel/mm² selisih kepadatan A dikurangi B?",
+          "answer": "5",
+          "wrong": [
+            "6",
+            "4",
+            "7"
+          ],
+          "explanation": "Kepadatan A=6a dan B=5a sel/mm². Perbandingan jumlah mentah mengabaikan luas bidang.",
+          "certificate": {
+            "kind": "density_difference",
+            "count1": 60,
+            "area1": 2,
+            "count2": 75,
+            "area2": 3
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "kepadatan-bidang-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Irisan tanaman dalam larutan lebih pekat selama 25 menit menunjukkan isi sebagian sel menjauh dari dinding, tetapi dinding tetap tampak. Membran selektif masih utuh pada model. Penjelasan yang sesuai ialah ….",
+          "answer": "air keluar sehingga volume isi sel berkurang, tanpa dinding harus ikut menyusut",
+          "wrong": [
+            "dinding dan membran adalah struktur yang sama",
+            "sel pasti berubah menjadi sel hewan",
+            "inti menghasilkan seluruh air yang hilang"
+          ],
+          "explanation": "Plasmolisis membedakan membran/protoplas dari dinding. Arah perpindahan air mengikuti perbedaan potensial air; gejala itu bukan perubahan jenis organisme.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "membran-dinding-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dalam uji model pada 50 sel, pewarna menandai sel dengan membran bocor. Sel tanpa tanda belum diuji fungsi ribosomnya. Mengapa “tidak bertanda” belum membuktikan semua fungsi sel normal?",
+          "answer": "uji itu menilai indikator membran, bukan seluruh organel dan proses",
+          "wrong": [
+            "tidak bertanda memastikan semua organel bekerja sempurna",
+            "pewarna pasti mengukur jumlah DNA lengkap",
+            "semua uji indikator tidak mempunyai kegunaan"
+          ],
+          "explanation": "Bukti dari satu indikator dibatasi variabel yang diukur. Membran dapat dinilai tanpa mengetahui produksi protein atau proses lain.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "pewarna-terbatas-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model dua sel berbentuk kubus memiliki rusuk 5 dan 15 μm. Berapa rasio luas permukaan per volume kubus kecil dibanding kubus besar?",
+          "answer": "3",
+          "wrong": [
+            "4",
+            "2",
+            "5"
+          ],
+          "explanation": "Luas/volume kubus =6/s. Selisih faktor panjang tiga membuat rasio kubus kecil tiga kali lebih besar, bukan sembilan kali.",
+          "certificate": {
+            "kind": "sa_volume_ratio",
+            "small": 5,
+            "large": 15
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "luas-volume-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Batang skala 10 μm pada foto sel tercetak 4 mm. Panjang sel pada cetakan sama 24 mm. Berapa panjang asli sel dalam μm?",
+          "answer": "60",
+          "wrong": [
+            "61",
+            "59",
+            "62"
+          ],
+          "explanation": "Perbandingan ukuran pada foto tetap. Panjang asli = panjang cetak sel dibagi panjang cetak skala, lalu dikali 10 μm.",
+          "certificate": {
+            "kind": "scale",
+            "picture": 24,
+            "bar": 4,
+            "actual": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "skala-mikro-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Bidang A seluas 2 mm² memuat 72 sel; bidang B seluas 3 mm² memuat 90 sel. Berapa sel/mm² selisih kepadatan A dikurangi B?",
+          "answer": "6",
+          "wrong": [
+            "7",
+            "5",
+            "8"
+          ],
+          "explanation": "Kepadatan A=6a dan B=5a sel/mm². Perbandingan jumlah mentah mengabaikan luas bidang.",
+          "certificate": {
+            "kind": "density_difference",
+            "count1": 72,
+            "area1": 2,
+            "count2": 90,
+            "area2": 3
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "kepadatan-bidang-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Irisan tanaman dalam larutan lebih pekat selama 30 menit menunjukkan isi sebagian sel menjauh dari dinding, tetapi dinding tetap tampak. Membran selektif masih utuh pada model. Penjelasan yang sesuai ialah ….",
+          "answer": "air keluar sehingga volume isi sel berkurang, tanpa dinding harus ikut menyusut",
+          "wrong": [
+            "dinding dan membran adalah struktur yang sama",
+            "sel pasti berubah menjadi sel hewan",
+            "inti menghasilkan seluruh air yang hilang"
+          ],
+          "explanation": "Plasmolisis membedakan membran/protoplas dari dinding. Arah perpindahan air mengikuti perbedaan potensial air; gejala itu bukan perubahan jenis organisme.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "membran-dinding-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dalam uji model pada 60 sel, pewarna menandai sel dengan membran bocor. Sel tanpa tanda belum diuji fungsi ribosomnya. Mengapa “tidak bertanda” belum membuktikan semua fungsi sel normal?",
+          "answer": "uji itu menilai indikator membran, bukan seluruh organel dan proses",
+          "wrong": [
+            "tidak bertanda memastikan semua organel bekerja sempurna",
+            "pewarna pasti mengukur jumlah DNA lengkap",
+            "semua uji indikator tidak mempunyai kegunaan"
+          ],
+          "explanation": "Bukti dari satu indikator dibatasi variabel yang diukur. Membran dapat dinilai tanpa mengetahui produksi protein atau proses lain.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "pewarna-terbatas-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model dua sel berbentuk kubus memiliki rusuk 6 dan 18 μm. Berapa rasio luas permukaan per volume kubus kecil dibanding kubus besar?",
+          "answer": "3",
+          "wrong": [
+            "4",
+            "2",
+            "5"
+          ],
+          "explanation": "Luas/volume kubus =6/s. Selisih faktor panjang tiga membuat rasio kubus kecil tiga kali lebih besar, bukan sembilan kali.",
+          "certificate": {
+            "kind": "sa_volume_ratio",
+            "small": 6,
+            "large": 18
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 1,
+            "design": "luas-volume-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        }
+      ],
+      "2": [
+        {
+          "difficulty": "sulit",
+          "prompt": "Tabung A berisi pati dan enzim pada 25°C; B pati dan air pada 25°C; C pati dan enzim pada 38°C. Semua dimulai bersamaan. Pasangan yang paling langsung menguji peran adanya enzim pada suhu tetap ialah ….",
+          "answer": "A dan B",
+          "wrong": [
+            "A dan C",
+            "B dan C",
+            "ketiganya dapat dipertukarkan tanpa batas"
+          ],
+          "explanation": "A dan B sama suhu serta substrat, berbeda keberadaan enzim. A–C justru menguji suhu, sedangkan B–C mengubah dua faktor.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "enzim-duafaktor-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Enzim X pada uji ke-3 mengubah pati dalam kondisi terkontrol, tetapi tidak menunjukkan perubahan protein pada kondisi yang sama. Simpulan yang paling tepat ialah ….",
+          "answer": "hasil mendukung kekhususan kerja pada substrat yang diuji, dengan batas kondisi percobaan",
+          "wrong": [
+            "X memecah semua jenis makanan pada semua kondisi",
+            "protein pasti tidak dapat dicerna oleh enzim apa pun",
+            "pati dan protein adalah zat yang sama"
+          ],
+          "explanation": "Kekhususan substrat berarti hasil satu enzim tidak digeneralisasi ke semua zat atau kondisi. Uji tidak menilai seluruh enzim tubuh.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "hasil-uji-substrat-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model pencernaan menghasilkan 60 unit zat terlarut. Tahap penyerapan menerima 3/4 jumlah itu, lalu 4/5 yang terserap diteruskan ke jaringan. Berapa unit sampai jaringan?",
+          "answer": "36",
+          "wrong": [
+            "37",
+            "35",
+            "38"
+          ],
+          "explanation": "Kalikan proporsi yang berurutan: 20a×3/4×4/5=12a. Penyebut tahap kedua adalah hasil tahap pertama.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 60,
+            "fractions": [
+              "3/4",
+              "4/5"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "serap-bertahap-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua membran model usus dibuat dengan luas 3 dan 6 satuan. Ketebalan dan beda konsentrasi sama. Mengapa jumlah terserap lebih besar pada yang luasnya lebih besar belum menentukan seluruh penyerapan tubuh?",
+          "answer": "model hanya memisahkan faktor luas, sedangkan tubuh mempunyai proses dan kondisi lain",
+          "wrong": [
+            "luas membran tidak dapat berhubungan dengan penyerapan",
+            "semua zat pasti terserap dua kali pada setiap manusia",
+            "model membuktikan diagnosis gangguan usus"
+          ],
+          "explanation": "Model dapat memberi hubungan terbatas. Hasil tidak otomatis menjadi angka universal untuk tubuh atau diagnosis individu.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "luas-penyerapan-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Percobaan model membandingkan lemak dalam tetes besar dan tetes kecil. Total lemak sama 3 unit. Enzim dan kondisi lain sama; tetes kecil mempunyai permukaan lebih luas. Hubungan dengan peran empedu yang sesuai ialah ….",
+          "answer": "emulsifikasi membantu memperluas permukaan lemak yang dapat diakses enzim",
+          "wrong": [
+            "empedu adalah enzim yang langsung menghasilkan semua asam amino",
+            "tetes kecil berarti massa lemak diciptakan",
+            "lemak tidak perlu diproses sebelum diserap"
+          ],
+          "explanation": "Empedu membantu emulsifikasi. Pemecahan kimia oleh enzim berbeda dari pembentukan tetes kecil yang memperluas bidang kontak.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "empedu-vs-enzim-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tabung A berisi pati dan enzim pada 25°C; B pati dan air pada 25°C; C pati dan enzim pada 39°C. Semua dimulai bersamaan. Pasangan yang paling langsung menguji peran adanya enzim pada suhu tetap ialah ….",
+          "answer": "A dan B",
+          "wrong": [
+            "A dan C",
+            "B dan C",
+            "ketiganya dapat dipertukarkan tanpa batas"
+          ],
+          "explanation": "A dan B sama suhu serta substrat, berbeda keberadaan enzim. A–C justru menguji suhu, sedangkan B–C mengubah dua faktor.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "enzim-duafaktor-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Enzim X pada uji ke-4 mengubah pati dalam kondisi terkontrol, tetapi tidak menunjukkan perubahan protein pada kondisi yang sama. Simpulan yang paling tepat ialah ….",
+          "answer": "hasil mendukung kekhususan kerja pada substrat yang diuji, dengan batas kondisi percobaan",
+          "wrong": [
+            "X memecah semua jenis makanan pada semua kondisi",
+            "protein pasti tidak dapat dicerna oleh enzim apa pun",
+            "pati dan protein adalah zat yang sama"
+          ],
+          "explanation": "Kekhususan substrat berarti hasil satu enzim tidak digeneralisasi ke semua zat atau kondisi. Uji tidak menilai seluruh enzim tubuh.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "hasil-uji-substrat-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model pencernaan menghasilkan 80 unit zat terlarut. Tahap penyerapan menerima 3/4 jumlah itu, lalu 4/5 yang terserap diteruskan ke jaringan. Berapa unit sampai jaringan?",
+          "answer": "48",
+          "wrong": [
+            "49",
+            "47",
+            "50"
+          ],
+          "explanation": "Kalikan proporsi yang berurutan: 20a×3/4×4/5=12a. Penyebut tahap kedua adalah hasil tahap pertama.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 80,
+            "fractions": [
+              "3/4",
+              "4/5"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "serap-bertahap-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua membran model usus dibuat dengan luas 4 dan 8 satuan. Ketebalan dan beda konsentrasi sama. Mengapa jumlah terserap lebih besar pada yang luasnya lebih besar belum menentukan seluruh penyerapan tubuh?",
+          "answer": "model hanya memisahkan faktor luas, sedangkan tubuh mempunyai proses dan kondisi lain",
+          "wrong": [
+            "luas membran tidak dapat berhubungan dengan penyerapan",
+            "semua zat pasti terserap dua kali pada setiap manusia",
+            "model membuktikan diagnosis gangguan usus"
+          ],
+          "explanation": "Model dapat memberi hubungan terbatas. Hasil tidak otomatis menjadi angka universal untuk tubuh atau diagnosis individu.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "luas-penyerapan-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Percobaan model membandingkan lemak dalam tetes besar dan tetes kecil. Total lemak sama 4 unit. Enzim dan kondisi lain sama; tetes kecil mempunyai permukaan lebih luas. Hubungan dengan peran empedu yang sesuai ialah ….",
+          "answer": "emulsifikasi membantu memperluas permukaan lemak yang dapat diakses enzim",
+          "wrong": [
+            "empedu adalah enzim yang langsung menghasilkan semua asam amino",
+            "tetes kecil berarti massa lemak diciptakan",
+            "lemak tidak perlu diproses sebelum diserap"
+          ],
+          "explanation": "Empedu membantu emulsifikasi. Pemecahan kimia oleh enzim berbeda dari pembentukan tetes kecil yang memperluas bidang kontak.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "empedu-vs-enzim-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tabung A berisi pati dan enzim pada 25°C; B pati dan air pada 25°C; C pati dan enzim pada 40°C. Semua dimulai bersamaan. Pasangan yang paling langsung menguji peran adanya enzim pada suhu tetap ialah ….",
+          "answer": "A dan B",
+          "wrong": [
+            "A dan C",
+            "B dan C",
+            "ketiganya dapat dipertukarkan tanpa batas"
+          ],
+          "explanation": "A dan B sama suhu serta substrat, berbeda keberadaan enzim. A–C justru menguji suhu, sedangkan B–C mengubah dua faktor.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "enzim-duafaktor-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Enzim X pada uji ke-5 mengubah pati dalam kondisi terkontrol, tetapi tidak menunjukkan perubahan protein pada kondisi yang sama. Simpulan yang paling tepat ialah ….",
+          "answer": "hasil mendukung kekhususan kerja pada substrat yang diuji, dengan batas kondisi percobaan",
+          "wrong": [
+            "X memecah semua jenis makanan pada semua kondisi",
+            "protein pasti tidak dapat dicerna oleh enzim apa pun",
+            "pati dan protein adalah zat yang sama"
+          ],
+          "explanation": "Kekhususan substrat berarti hasil satu enzim tidak digeneralisasi ke semua zat atau kondisi. Uji tidak menilai seluruh enzim tubuh.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "hasil-uji-substrat-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model pencernaan menghasilkan 100 unit zat terlarut. Tahap penyerapan menerima 3/4 jumlah itu, lalu 4/5 yang terserap diteruskan ke jaringan. Berapa unit sampai jaringan?",
+          "answer": "60",
+          "wrong": [
+            "61",
+            "59",
+            "62"
+          ],
+          "explanation": "Kalikan proporsi yang berurutan: 20a×3/4×4/5=12a. Penyebut tahap kedua adalah hasil tahap pertama.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 100,
+            "fractions": [
+              "3/4",
+              "4/5"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "serap-bertahap-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua membran model usus dibuat dengan luas 5 dan 10 satuan. Ketebalan dan beda konsentrasi sama. Mengapa jumlah terserap lebih besar pada yang luasnya lebih besar belum menentukan seluruh penyerapan tubuh?",
+          "answer": "model hanya memisahkan faktor luas, sedangkan tubuh mempunyai proses dan kondisi lain",
+          "wrong": [
+            "luas membran tidak dapat berhubungan dengan penyerapan",
+            "semua zat pasti terserap dua kali pada setiap manusia",
+            "model membuktikan diagnosis gangguan usus"
+          ],
+          "explanation": "Model dapat memberi hubungan terbatas. Hasil tidak otomatis menjadi angka universal untuk tubuh atau diagnosis individu.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "luas-penyerapan-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Percobaan model membandingkan lemak dalam tetes besar dan tetes kecil. Total lemak sama 5 unit. Enzim dan kondisi lain sama; tetes kecil mempunyai permukaan lebih luas. Hubungan dengan peran empedu yang sesuai ialah ….",
+          "answer": "emulsifikasi membantu memperluas permukaan lemak yang dapat diakses enzim",
+          "wrong": [
+            "empedu adalah enzim yang langsung menghasilkan semua asam amino",
+            "tetes kecil berarti massa lemak diciptakan",
+            "lemak tidak perlu diproses sebelum diserap"
+          ],
+          "explanation": "Empedu membantu emulsifikasi. Pemecahan kimia oleh enzim berbeda dari pembentukan tetes kecil yang memperluas bidang kontak.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "empedu-vs-enzim-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tabung A berisi pati dan enzim pada 25°C; B pati dan air pada 25°C; C pati dan enzim pada 41°C. Semua dimulai bersamaan. Pasangan yang paling langsung menguji peran adanya enzim pada suhu tetap ialah ….",
+          "answer": "A dan B",
+          "wrong": [
+            "A dan C",
+            "B dan C",
+            "ketiganya dapat dipertukarkan tanpa batas"
+          ],
+          "explanation": "A dan B sama suhu serta substrat, berbeda keberadaan enzim. A–C justru menguji suhu, sedangkan B–C mengubah dua faktor.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "enzim-duafaktor-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Enzim X pada uji ke-6 mengubah pati dalam kondisi terkontrol, tetapi tidak menunjukkan perubahan protein pada kondisi yang sama. Simpulan yang paling tepat ialah ….",
+          "answer": "hasil mendukung kekhususan kerja pada substrat yang diuji, dengan batas kondisi percobaan",
+          "wrong": [
+            "X memecah semua jenis makanan pada semua kondisi",
+            "protein pasti tidak dapat dicerna oleh enzim apa pun",
+            "pati dan protein adalah zat yang sama"
+          ],
+          "explanation": "Kekhususan substrat berarti hasil satu enzim tidak digeneralisasi ke semua zat atau kondisi. Uji tidak menilai seluruh enzim tubuh.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "hasil-uji-substrat-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model pencernaan menghasilkan 120 unit zat terlarut. Tahap penyerapan menerima 3/4 jumlah itu, lalu 4/5 yang terserap diteruskan ke jaringan. Berapa unit sampai jaringan?",
+          "answer": "72",
+          "wrong": [
+            "73",
+            "71",
+            "74"
+          ],
+          "explanation": "Kalikan proporsi yang berurutan: 20a×3/4×4/5=12a. Penyebut tahap kedua adalah hasil tahap pertama.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 120,
+            "fractions": [
+              "3/4",
+              "4/5"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "serap-bertahap-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua membran model usus dibuat dengan luas 6 dan 12 satuan. Ketebalan dan beda konsentrasi sama. Mengapa jumlah terserap lebih besar pada yang luasnya lebih besar belum menentukan seluruh penyerapan tubuh?",
+          "answer": "model hanya memisahkan faktor luas, sedangkan tubuh mempunyai proses dan kondisi lain",
+          "wrong": [
+            "luas membran tidak dapat berhubungan dengan penyerapan",
+            "semua zat pasti terserap dua kali pada setiap manusia",
+            "model membuktikan diagnosis gangguan usus"
+          ],
+          "explanation": "Model dapat memberi hubungan terbatas. Hasil tidak otomatis menjadi angka universal untuk tubuh atau diagnosis individu.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "luas-penyerapan-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Percobaan model membandingkan lemak dalam tetes besar dan tetes kecil. Total lemak sama 6 unit. Enzim dan kondisi lain sama; tetes kecil mempunyai permukaan lebih luas. Hubungan dengan peran empedu yang sesuai ialah ….",
+          "answer": "emulsifikasi membantu memperluas permukaan lemak yang dapat diakses enzim",
+          "wrong": [
+            "empedu adalah enzim yang langsung menghasilkan semua asam amino",
+            "tetes kecil berarti massa lemak diciptakan",
+            "lemak tidak perlu diproses sebelum diserap"
+          ],
+          "explanation": "Empedu membantu emulsifikasi. Pemecahan kimia oleh enzim berbeda dari pembentukan tetes kecil yang memperluas bidang kontak.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 2,
+            "design": "empedu-vs-enzim-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        }
+      ],
+      "3": [
+        {
+          "difficulty": "sulit",
+          "prompt": "Model napas A memiliki volume per napas 5 unit dan frekuensi 10/menit. Volume yang tidak mencapai area pertukaran 2 unit per napas. Berapa unit per menit mencapai area itu?",
+          "answer": "30",
+          "wrong": [
+            "31",
+            "29",
+            "32"
+          ],
+          "explanation": "Kurangi ruang tidak efektif pada setiap napas sebelum dikalikan frekuensi: ((a+2)−2)×10.",
+          "certificate": {
+            "kind": "effective_ventilation",
+            "volume": 5,
+            "dead": 2,
+            "frequency": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "ventilasi-efektif-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Pompa model sirkulasi mengalirkan 3 mL/s selama 6 s, kemudian 6 mL/s selama 3 s. Berapa volume total lewat dalam mL?",
+          "answer": "36",
+          "wrong": [
+            "37",
+            "35",
+            "38"
+          ],
+          "explanation": "Jumlahkan dua volume per selang: a×6+(2a)×3=12a. Merata-ratakan laju tanpa durasi tidak tepat.",
+          "certificate": {
+            "kind": "flow_segments",
+            "rates": [
+              3,
+              6
+            ],
+            "times": [
+              6,
+              3
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "aliran-kontinyu-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Pada model kapiler-paru ke-3, tekanan parsial oksigen alveolus lebih tinggi daripada darah datang, tetapi tekanan parsial karbon dioksida darah lebih tinggi. Membran dapat dilalui kedua gas. Arah difusi bersih awal yang sesuai ialah ….",
+          "answer": "oksigen ke darah, karbon dioksida ke alveolus",
+          "wrong": [
+            "kedua gas selalu ke darah hanya karena darah mengalir",
+            "kedua gas selalu ke alveolus karena namanya paru",
+            "warna pada gambar menentukan kedua arah"
+          ],
+          "explanation": "Tiap gas mengikuti perbedaan tekanan parsialnya sendiri; arah satu gas tidak ditetapkan dari arah gas lain atau warna ilustrasi.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "arah-oksigen-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Diagram pembentukan urine memuat filtrasi, reabsorpsi, dan sekresi. Kelompok 3 hanya memakai jumlah cairan terfiltrasi untuk menyatakan volume urine akhir. Kekurangannya ialah ….",
+          "answer": "cairan dan zat dapat dipindahkan lagi pada proses berikutnya",
+          "wrong": [
+            "filtrasi langsung sama dengan semua urine akhir tanpa perubahan",
+            "ginjal hanya bekerja sebagai kantong penyimpan",
+            "reabsorpsi berarti semua zat ditambahkan ke urine"
+          ],
+          "explanation": "Komposisi serta volume berubah sesudah filtrasi. Model perlu memasukkan arah perpindahan pada tahap berikutnya sesuai pertanyaan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "ginjal-selektif-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel cairan model P volumenya 3 mL dan Q 6 mL. Kadar zat pada keduanya sama. Kesimpulan yang tepat ialah ….",
+          "answer": "jumlah zat dalam Q dua kali P walau kadarnya sama",
+          "wrong": [
+            "jumlah zat pasti sama karena kadar sama",
+            "kadar Q pasti dua kali P",
+            "volume tidak berhubungan dengan jumlah zat pada kadar tetap"
+          ],
+          "explanation": "Jumlah zat = kadar×volume dalam model. Kadar sama tidak berarti jumlah total sama jika volume berbeda.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "kadar-vs-jumlah-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model napas A memiliki volume per napas 6 unit dan frekuensi 10/menit. Volume yang tidak mencapai area pertukaran 2 unit per napas. Berapa unit per menit mencapai area itu?",
+          "answer": "40",
+          "wrong": [
+            "41",
+            "39",
+            "42"
+          ],
+          "explanation": "Kurangi ruang tidak efektif pada setiap napas sebelum dikalikan frekuensi: ((a+2)−2)×10.",
+          "certificate": {
+            "kind": "effective_ventilation",
+            "volume": 6,
+            "dead": 2,
+            "frequency": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "ventilasi-efektif-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Pompa model sirkulasi mengalirkan 4 mL/s selama 6 s, kemudian 8 mL/s selama 3 s. Berapa volume total lewat dalam mL?",
+          "answer": "48",
+          "wrong": [
+            "49",
+            "47",
+            "50"
+          ],
+          "explanation": "Jumlahkan dua volume per selang: a×6+(2a)×3=12a. Merata-ratakan laju tanpa durasi tidak tepat.",
+          "certificate": {
+            "kind": "flow_segments",
+            "rates": [
+              4,
+              8
+            ],
+            "times": [
+              6,
+              3
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "aliran-kontinyu-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Pada model kapiler-paru ke-4, tekanan parsial oksigen alveolus lebih tinggi daripada darah datang, tetapi tekanan parsial karbon dioksida darah lebih tinggi. Membran dapat dilalui kedua gas. Arah difusi bersih awal yang sesuai ialah ….",
+          "answer": "oksigen ke darah, karbon dioksida ke alveolus",
+          "wrong": [
+            "kedua gas selalu ke darah hanya karena darah mengalir",
+            "kedua gas selalu ke alveolus karena namanya paru",
+            "warna pada gambar menentukan kedua arah"
+          ],
+          "explanation": "Tiap gas mengikuti perbedaan tekanan parsialnya sendiri; arah satu gas tidak ditetapkan dari arah gas lain atau warna ilustrasi.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "arah-oksigen-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Diagram pembentukan urine memuat filtrasi, reabsorpsi, dan sekresi. Kelompok 4 hanya memakai jumlah cairan terfiltrasi untuk menyatakan volume urine akhir. Kekurangannya ialah ….",
+          "answer": "cairan dan zat dapat dipindahkan lagi pada proses berikutnya",
+          "wrong": [
+            "filtrasi langsung sama dengan semua urine akhir tanpa perubahan",
+            "ginjal hanya bekerja sebagai kantong penyimpan",
+            "reabsorpsi berarti semua zat ditambahkan ke urine"
+          ],
+          "explanation": "Komposisi serta volume berubah sesudah filtrasi. Model perlu memasukkan arah perpindahan pada tahap berikutnya sesuai pertanyaan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "ginjal-selektif-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel cairan model P volumenya 4 mL dan Q 8 mL. Kadar zat pada keduanya sama. Kesimpulan yang tepat ialah ….",
+          "answer": "jumlah zat dalam Q dua kali P walau kadarnya sama",
+          "wrong": [
+            "jumlah zat pasti sama karena kadar sama",
+            "kadar Q pasti dua kali P",
+            "volume tidak berhubungan dengan jumlah zat pada kadar tetap"
+          ],
+          "explanation": "Jumlah zat = kadar×volume dalam model. Kadar sama tidak berarti jumlah total sama jika volume berbeda.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "kadar-vs-jumlah-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model napas A memiliki volume per napas 7 unit dan frekuensi 10/menit. Volume yang tidak mencapai area pertukaran 2 unit per napas. Berapa unit per menit mencapai area itu?",
+          "answer": "50",
+          "wrong": [
+            "51",
+            "49",
+            "52"
+          ],
+          "explanation": "Kurangi ruang tidak efektif pada setiap napas sebelum dikalikan frekuensi: ((a+2)−2)×10.",
+          "certificate": {
+            "kind": "effective_ventilation",
+            "volume": 7,
+            "dead": 2,
+            "frequency": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "ventilasi-efektif-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Pompa model sirkulasi mengalirkan 5 mL/s selama 6 s, kemudian 10 mL/s selama 3 s. Berapa volume total lewat dalam mL?",
+          "answer": "60",
+          "wrong": [
+            "61",
+            "59",
+            "62"
+          ],
+          "explanation": "Jumlahkan dua volume per selang: a×6+(2a)×3=12a. Merata-ratakan laju tanpa durasi tidak tepat.",
+          "certificate": {
+            "kind": "flow_segments",
+            "rates": [
+              5,
+              10
+            ],
+            "times": [
+              6,
+              3
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "aliran-kontinyu-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Pada model kapiler-paru ke-5, tekanan parsial oksigen alveolus lebih tinggi daripada darah datang, tetapi tekanan parsial karbon dioksida darah lebih tinggi. Membran dapat dilalui kedua gas. Arah difusi bersih awal yang sesuai ialah ….",
+          "answer": "oksigen ke darah, karbon dioksida ke alveolus",
+          "wrong": [
+            "kedua gas selalu ke darah hanya karena darah mengalir",
+            "kedua gas selalu ke alveolus karena namanya paru",
+            "warna pada gambar menentukan kedua arah"
+          ],
+          "explanation": "Tiap gas mengikuti perbedaan tekanan parsialnya sendiri; arah satu gas tidak ditetapkan dari arah gas lain atau warna ilustrasi.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "arah-oksigen-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Diagram pembentukan urine memuat filtrasi, reabsorpsi, dan sekresi. Kelompok 5 hanya memakai jumlah cairan terfiltrasi untuk menyatakan volume urine akhir. Kekurangannya ialah ….",
+          "answer": "cairan dan zat dapat dipindahkan lagi pada proses berikutnya",
+          "wrong": [
+            "filtrasi langsung sama dengan semua urine akhir tanpa perubahan",
+            "ginjal hanya bekerja sebagai kantong penyimpan",
+            "reabsorpsi berarti semua zat ditambahkan ke urine"
+          ],
+          "explanation": "Komposisi serta volume berubah sesudah filtrasi. Model perlu memasukkan arah perpindahan pada tahap berikutnya sesuai pertanyaan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "ginjal-selektif-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel cairan model P volumenya 5 mL dan Q 10 mL. Kadar zat pada keduanya sama. Kesimpulan yang tepat ialah ….",
+          "answer": "jumlah zat dalam Q dua kali P walau kadarnya sama",
+          "wrong": [
+            "jumlah zat pasti sama karena kadar sama",
+            "kadar Q pasti dua kali P",
+            "volume tidak berhubungan dengan jumlah zat pada kadar tetap"
+          ],
+          "explanation": "Jumlah zat = kadar×volume dalam model. Kadar sama tidak berarti jumlah total sama jika volume berbeda.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "kadar-vs-jumlah-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Model napas A memiliki volume per napas 8 unit dan frekuensi 10/menit. Volume yang tidak mencapai area pertukaran 2 unit per napas. Berapa unit per menit mencapai area itu?",
+          "answer": "60",
+          "wrong": [
+            "61",
+            "59",
+            "62"
+          ],
+          "explanation": "Kurangi ruang tidak efektif pada setiap napas sebelum dikalikan frekuensi: ((a+2)−2)×10.",
+          "certificate": {
+            "kind": "effective_ventilation",
+            "volume": 8,
+            "dead": 2,
+            "frequency": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "ventilasi-efektif-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Pompa model sirkulasi mengalirkan 6 mL/s selama 6 s, kemudian 12 mL/s selama 3 s. Berapa volume total lewat dalam mL?",
+          "answer": "72",
+          "wrong": [
+            "73",
+            "71",
+            "74"
+          ],
+          "explanation": "Jumlahkan dua volume per selang: a×6+(2a)×3=12a. Merata-ratakan laju tanpa durasi tidak tepat.",
+          "certificate": {
+            "kind": "flow_segments",
+            "rates": [
+              6,
+              12
+            ],
+            "times": [
+              6,
+              3
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "aliran-kontinyu-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Pada model kapiler-paru ke-6, tekanan parsial oksigen alveolus lebih tinggi daripada darah datang, tetapi tekanan parsial karbon dioksida darah lebih tinggi. Membran dapat dilalui kedua gas. Arah difusi bersih awal yang sesuai ialah ….",
+          "answer": "oksigen ke darah, karbon dioksida ke alveolus",
+          "wrong": [
+            "kedua gas selalu ke darah hanya karena darah mengalir",
+            "kedua gas selalu ke alveolus karena namanya paru",
+            "warna pada gambar menentukan kedua arah"
+          ],
+          "explanation": "Tiap gas mengikuti perbedaan tekanan parsialnya sendiri; arah satu gas tidak ditetapkan dari arah gas lain atau warna ilustrasi.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "arah-oksigen-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Diagram pembentukan urine memuat filtrasi, reabsorpsi, dan sekresi. Kelompok 6 hanya memakai jumlah cairan terfiltrasi untuk menyatakan volume urine akhir. Kekurangannya ialah ….",
+          "answer": "cairan dan zat dapat dipindahkan lagi pada proses berikutnya",
+          "wrong": [
+            "filtrasi langsung sama dengan semua urine akhir tanpa perubahan",
+            "ginjal hanya bekerja sebagai kantong penyimpan",
+            "reabsorpsi berarti semua zat ditambahkan ke urine"
+          ],
+          "explanation": "Komposisi serta volume berubah sesudah filtrasi. Model perlu memasukkan arah perpindahan pada tahap berikutnya sesuai pertanyaan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "ginjal-selektif-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel cairan model P volumenya 6 mL dan Q 12 mL. Kadar zat pada keduanya sama. Kesimpulan yang tepat ialah ….",
+          "answer": "jumlah zat dalam Q dua kali P walau kadarnya sama",
+          "wrong": [
+            "jumlah zat pasti sama karena kadar sama",
+            "kadar Q pasti dua kali P",
+            "volume tidak berhubungan dengan jumlah zat pada kadar tetap"
+          ],
+          "explanation": "Jumlah zat = kadar×volume dalam model. Kadar sama tidak berarti jumlah total sama jika volume berbeda.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 3,
+            "design": "kadar-vs-jumlah-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        }
+      ],
+      "4": [
+        {
+          "difficulty": "sulit",
+          "prompt": "Mesin model menerima 150 J. Sebanyak 1/5 berubah menjadi energi termal; sisanya diteruskan ke alat yang mengubah 3/4 energinya menjadi kerja berguna. Berapa J kerja berguna akhir?",
+          "answer": "90",
+          "wrong": [
+            "91",
+            "89",
+            "92"
+          ],
+          "explanation": "Sisa tahap pertama 4/5. Energi akhir 50a×4/5×3/4=30a J; energi termal tetap bagian neraca.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 150,
+            "fractions": [
+              "4/5",
+              "3/4"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "energi-terbagi-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Beban berat 60 N dinaikkan 2 m melalui bidang miring sepanjang 5 m. Gaya tarik tetap 30 N searah lintasan; laju awal dan akhir sama. Berapa energi menjadi termal akibat gesekan pada model?",
+          "answer": "30",
+          "wrong": [
+            "31",
+            "29",
+            "32"
+          ],
+          "explanation": "Usaha masuk 50a J, kenaikan energi potensial 40a J, perubahan kinetik nol. Selisih 10a J menjadi termal.",
+          "certificate": {
+            "kind": "work_energy_loss",
+            "force": 30,
+            "path": 5,
+            "weight": 60,
+            "height": 2
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "friksi-bidang-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Alat A menaikkan beban 3 kg setinggi 4 m dalam 2 s. B menaikkan beban sama setinggi 6 m dalam 6 s. Dengan g=10 m/s², berapa selisih daya rata-rata A dikurangi B?",
+          "answer": "30",
+          "wrong": [
+            "31",
+            "29",
+            "32"
+          ],
+          "explanation": "Daya A=20a W dan B=10a W. Hasil kerja total yang lebih besar tidak selalu berarti daya lebih besar.",
+          "certificate": {
+            "kind": "power_difference",
+            "mass": 3,
+            "g": 10,
+            "heights": [
+              4,
+              6
+            ],
+            "times": [
+              2,
+              6
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "dua-daya-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tuas model memiliki lengan kiri 2 m dan kanan 1 m. Beban 30 N di ujung kiri dan berat batang 6 N bekerja 0,5 m di kiri tumpu. Berapa gaya ke bawah di ujung kanan agar setimbang?",
+          "answer": "63",
+          "wrong": [
+            "64",
+            "62",
+            "65"
+          ],
+          "explanation": "Jumlah momen kiri 20a+3 N·m. Lengan kanan 1 m, sehingga gaya sama besar dengan jumlah momen itu.",
+          "certificate": {
+            "kind": "lever_with_weight",
+            "load": 30,
+            "loadarm": 2,
+            "barweight": 6,
+            "bararm": "1/2",
+            "effortarm": 1
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "tuas-berat-sendiri-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Seorang tokoh pada ilustrasi menahan benda 3 kg tetap diam. Mengapa usaha mekanik pada benda dapat nol meski tokoh menggunakan energi tubuh?",
+          "answer": "perpindahan benda nol, sedangkan penggunaan energi metabolik merupakan proses berbeda",
+          "wrong": [
+            "gaya pada benda pasti nol",
+            "massa benda pasti hilang",
+            "semua penggunaan energi selalu sama dengan F kali tinggi badan"
+          ],
+          "explanation": "Definisi usaha mekanik pada benda memerlukan perpindahan. Itu tidak mengukur seluruh konsumsi energi fisiologis pemberi gaya.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "mekanis-vs-metabolik-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Mesin model menerima 200 J. Sebanyak 1/5 berubah menjadi energi termal; sisanya diteruskan ke alat yang mengubah 3/4 energinya menjadi kerja berguna. Berapa J kerja berguna akhir?",
+          "answer": "120",
+          "wrong": [
+            "121",
+            "119",
+            "122"
+          ],
+          "explanation": "Sisa tahap pertama 4/5. Energi akhir 50a×4/5×3/4=30a J; energi termal tetap bagian neraca.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 200,
+            "fractions": [
+              "4/5",
+              "3/4"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "energi-terbagi-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Beban berat 80 N dinaikkan 2 m melalui bidang miring sepanjang 5 m. Gaya tarik tetap 40 N searah lintasan; laju awal dan akhir sama. Berapa energi menjadi termal akibat gesekan pada model?",
+          "answer": "40",
+          "wrong": [
+            "41",
+            "39",
+            "42"
+          ],
+          "explanation": "Usaha masuk 50a J, kenaikan energi potensial 40a J, perubahan kinetik nol. Selisih 10a J menjadi termal.",
+          "certificate": {
+            "kind": "work_energy_loss",
+            "force": 40,
+            "path": 5,
+            "weight": 80,
+            "height": 2
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "friksi-bidang-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Alat A menaikkan beban 4 kg setinggi 4 m dalam 2 s. B menaikkan beban sama setinggi 6 m dalam 6 s. Dengan g=10 m/s², berapa selisih daya rata-rata A dikurangi B?",
+          "answer": "40",
+          "wrong": [
+            "41",
+            "39",
+            "42"
+          ],
+          "explanation": "Daya A=20a W dan B=10a W. Hasil kerja total yang lebih besar tidak selalu berarti daya lebih besar.",
+          "certificate": {
+            "kind": "power_difference",
+            "mass": 4,
+            "g": 10,
+            "heights": [
+              4,
+              6
+            ],
+            "times": [
+              2,
+              6
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "dua-daya-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tuas model memiliki lengan kiri 2 m dan kanan 1 m. Beban 40 N di ujung kiri dan berat batang 6 N bekerja 0,5 m di kiri tumpu. Berapa gaya ke bawah di ujung kanan agar setimbang?",
+          "answer": "83",
+          "wrong": [
+            "84",
+            "82",
+            "85"
+          ],
+          "explanation": "Jumlah momen kiri 20a+3 N·m. Lengan kanan 1 m, sehingga gaya sama besar dengan jumlah momen itu.",
+          "certificate": {
+            "kind": "lever_with_weight",
+            "load": 40,
+            "loadarm": 2,
+            "barweight": 6,
+            "bararm": "1/2",
+            "effortarm": 1
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "tuas-berat-sendiri-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Seorang tokoh pada ilustrasi menahan benda 4 kg tetap diam. Mengapa usaha mekanik pada benda dapat nol meski tokoh menggunakan energi tubuh?",
+          "answer": "perpindahan benda nol, sedangkan penggunaan energi metabolik merupakan proses berbeda",
+          "wrong": [
+            "gaya pada benda pasti nol",
+            "massa benda pasti hilang",
+            "semua penggunaan energi selalu sama dengan F kali tinggi badan"
+          ],
+          "explanation": "Definisi usaha mekanik pada benda memerlukan perpindahan. Itu tidak mengukur seluruh konsumsi energi fisiologis pemberi gaya.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "mekanis-vs-metabolik-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Mesin model menerima 250 J. Sebanyak 1/5 berubah menjadi energi termal; sisanya diteruskan ke alat yang mengubah 3/4 energinya menjadi kerja berguna. Berapa J kerja berguna akhir?",
+          "answer": "150",
+          "wrong": [
+            "151",
+            "149",
+            "152"
+          ],
+          "explanation": "Sisa tahap pertama 4/5. Energi akhir 50a×4/5×3/4=30a J; energi termal tetap bagian neraca.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 250,
+            "fractions": [
+              "4/5",
+              "3/4"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "energi-terbagi-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Beban berat 100 N dinaikkan 2 m melalui bidang miring sepanjang 5 m. Gaya tarik tetap 50 N searah lintasan; laju awal dan akhir sama. Berapa energi menjadi termal akibat gesekan pada model?",
+          "answer": "50",
+          "wrong": [
+            "51",
+            "49",
+            "52"
+          ],
+          "explanation": "Usaha masuk 50a J, kenaikan energi potensial 40a J, perubahan kinetik nol. Selisih 10a J menjadi termal.",
+          "certificate": {
+            "kind": "work_energy_loss",
+            "force": 50,
+            "path": 5,
+            "weight": 100,
+            "height": 2
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "friksi-bidang-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Alat A menaikkan beban 5 kg setinggi 4 m dalam 2 s. B menaikkan beban sama setinggi 6 m dalam 6 s. Dengan g=10 m/s², berapa selisih daya rata-rata A dikurangi B?",
+          "answer": "50",
+          "wrong": [
+            "51",
+            "49",
+            "52"
+          ],
+          "explanation": "Daya A=20a W dan B=10a W. Hasil kerja total yang lebih besar tidak selalu berarti daya lebih besar.",
+          "certificate": {
+            "kind": "power_difference",
+            "mass": 5,
+            "g": 10,
+            "heights": [
+              4,
+              6
+            ],
+            "times": [
+              2,
+              6
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "dua-daya-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tuas model memiliki lengan kiri 2 m dan kanan 1 m. Beban 50 N di ujung kiri dan berat batang 6 N bekerja 0,5 m di kiri tumpu. Berapa gaya ke bawah di ujung kanan agar setimbang?",
+          "answer": "103",
+          "wrong": [
+            "104",
+            "102",
+            "105"
+          ],
+          "explanation": "Jumlah momen kiri 20a+3 N·m. Lengan kanan 1 m, sehingga gaya sama besar dengan jumlah momen itu.",
+          "certificate": {
+            "kind": "lever_with_weight",
+            "load": 50,
+            "loadarm": 2,
+            "barweight": 6,
+            "bararm": "1/2",
+            "effortarm": 1
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "tuas-berat-sendiri-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Seorang tokoh pada ilustrasi menahan benda 5 kg tetap diam. Mengapa usaha mekanik pada benda dapat nol meski tokoh menggunakan energi tubuh?",
+          "answer": "perpindahan benda nol, sedangkan penggunaan energi metabolik merupakan proses berbeda",
+          "wrong": [
+            "gaya pada benda pasti nol",
+            "massa benda pasti hilang",
+            "semua penggunaan energi selalu sama dengan F kali tinggi badan"
+          ],
+          "explanation": "Definisi usaha mekanik pada benda memerlukan perpindahan. Itu tidak mengukur seluruh konsumsi energi fisiologis pemberi gaya.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "mekanis-vs-metabolik-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Mesin model menerima 300 J. Sebanyak 1/5 berubah menjadi energi termal; sisanya diteruskan ke alat yang mengubah 3/4 energinya menjadi kerja berguna. Berapa J kerja berguna akhir?",
+          "answer": "180",
+          "wrong": [
+            "181",
+            "179",
+            "182"
+          ],
+          "explanation": "Sisa tahap pertama 4/5. Energi akhir 50a×4/5×3/4=30a J; energi termal tetap bagian neraca.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 300,
+            "fractions": [
+              "4/5",
+              "3/4"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "energi-terbagi-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Beban berat 120 N dinaikkan 2 m melalui bidang miring sepanjang 5 m. Gaya tarik tetap 60 N searah lintasan; laju awal dan akhir sama. Berapa energi menjadi termal akibat gesekan pada model?",
+          "answer": "60",
+          "wrong": [
+            "61",
+            "59",
+            "62"
+          ],
+          "explanation": "Usaha masuk 50a J, kenaikan energi potensial 40a J, perubahan kinetik nol. Selisih 10a J menjadi termal.",
+          "certificate": {
+            "kind": "work_energy_loss",
+            "force": 60,
+            "path": 5,
+            "weight": 120,
+            "height": 2
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "friksi-bidang-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Alat A menaikkan beban 6 kg setinggi 4 m dalam 2 s. B menaikkan beban sama setinggi 6 m dalam 6 s. Dengan g=10 m/s², berapa selisih daya rata-rata A dikurangi B?",
+          "answer": "60",
+          "wrong": [
+            "61",
+            "59",
+            "62"
+          ],
+          "explanation": "Daya A=20a W dan B=10a W. Hasil kerja total yang lebih besar tidak selalu berarti daya lebih besar.",
+          "certificate": {
+            "kind": "power_difference",
+            "mass": 6,
+            "g": 10,
+            "heights": [
+              4,
+              6
+            ],
+            "times": [
+              2,
+              6
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "dua-daya-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tuas model memiliki lengan kiri 2 m dan kanan 1 m. Beban 60 N di ujung kiri dan berat batang 6 N bekerja 0,5 m di kiri tumpu. Berapa gaya ke bawah di ujung kanan agar setimbang?",
+          "answer": "123",
+          "wrong": [
+            "124",
+            "122",
+            "125"
+          ],
+          "explanation": "Jumlah momen kiri 20a+3 N·m. Lengan kanan 1 m, sehingga gaya sama besar dengan jumlah momen itu.",
+          "certificate": {
+            "kind": "lever_with_weight",
+            "load": 60,
+            "loadarm": 2,
+            "barweight": 6,
+            "bararm": "1/2",
+            "effortarm": 1
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "tuas-berat-sendiri-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Seorang tokoh pada ilustrasi menahan benda 6 kg tetap diam. Mengapa usaha mekanik pada benda dapat nol meski tokoh menggunakan energi tubuh?",
+          "answer": "perpindahan benda nol, sedangkan penggunaan energi metabolik merupakan proses berbeda",
+          "wrong": [
+            "gaya pada benda pasti nol",
+            "massa benda pasti hilang",
+            "semua penggunaan energi selalu sama dengan F kali tinggi badan"
+          ],
+          "explanation": "Definisi usaha mekanik pada benda memerlukan perpindahan. Itu tidak mengukur seluruh konsumsi energi fisiologis pemberi gaya.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 4,
+            "design": "mekanis-vs-metabolik-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        }
+      ],
+      "5": [
+        {
+          "difficulty": "sulit",
+          "prompt": "Bejana terbuka berisi minyak 800 kg/m³ setebal 3/10 m di atas air 1000 kg/m³ setebal 0,4 m. Jika g=10 m/s², berapa tekanan ukur di dasar dalam Pa?",
+          "answer": "6400",
+          "wrong": [
+            "6401",
+            "6399",
+            "6402"
+          ],
+          "explanation": "Jumlahkan tekanan kedua lapisan. Tekanan ukur tidak memasukkan tekanan atmosfer di permukaan.",
+          "certificate": {
+            "kind": "layer_pressure",
+            "layers": [
+              [
+                800,
+                "3/10"
+              ],
+              [
+                1000,
+                "2/5"
+              ]
+            ],
+            "g": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "cairan-berlapis-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Benda beratnya 60 N di udara dan 45 N ketika tercelup penuh dalam air. Massa jenis air 1000 kg/m³; abaikan gaya apung udara. Berapa massa jenis benda dalam kg/m³?",
+          "answer": "4000",
+          "wrong": [
+            "4001",
+            "3999",
+            "4002"
+          ],
+          "explanation": "Gaya apung 5a N. Rasio massa jenis benda/cairan = berat udara/gaya apung =4.",
+          "certificate": {
+            "kind": "density_from_weights",
+            "airweight": 60,
+            "subweight": 45,
+            "fluidrho": 1000
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "gaya-apung-neraca-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Piston kecil ideal luas 3 cm² turun 8 cm, piston besar luas 12 cm². Tidak ada kebocoran, fluida tak termampatkan. Berapa perpindahan piston besar dalam cm?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "Volume yang dipindahkan sama: a×8=4a×s. Gaya bertambah tetapi perpindahan berkurang sesuai rasio luas.",
+          "certificate": {
+            "kind": "hydraulic_distance",
+            "small": 3,
+            "large": 12,
+            "distance": 8
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "volume-piston-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tekanan absolut sensor bawah 123000 Pa dan sensor atas 100000 Pa, dalam air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa beda kedalaman dalam m?",
+          "answer": "23/10",
+          "wrong": [
+            "33/10",
+            "13/10",
+            "43/10"
+          ],
+          "explanation": "Selisih tekanan membuang tekanan permukaan yang sama. Beda kedalaman ΔP/(ρg).",
+          "certificate": {
+            "kind": "depth_difference",
+            "p1": 123000,
+            "p2": 100000,
+            "rho": 1000,
+            "g": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "dua-tekanan-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua piston pada fluida yang sama berbeda tinggi 3 cm. Mengapa F1/A1=F2/A2 tidak langsung dipakai tanpa koreksi tinggi untuk tekanan total pada kedua piston?",
+          "answer": "tekanan fluida diam bertambah dengan kedalaman, sehingga ada selisih hidrostatik",
+          "wrong": [
+            "fluida sama selalu bertekanan sama di semua kedalaman",
+            "luas piston menghapus gravitasi",
+            "hukum tekanan melarang piston berbeda ukuran"
+          ],
+          "explanation": "Tambahan tekanan ditransmisikan, tetapi tekanan setempat juga dipengaruhi elevasi dalam fluida. Hubungan sederhana perlu asumsi tinggi sama atau koreksi ρgΔh.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "piston-beda-tinggi-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Bejana terbuka berisi minyak 800 kg/m³ setebal 2/5 m di atas air 1000 kg/m³ setebal 0,4 m. Jika g=10 m/s², berapa tekanan ukur di dasar dalam Pa?",
+          "answer": "7200",
+          "wrong": [
+            "7201",
+            "7199",
+            "7202"
+          ],
+          "explanation": "Jumlahkan tekanan kedua lapisan. Tekanan ukur tidak memasukkan tekanan atmosfer di permukaan.",
+          "certificate": {
+            "kind": "layer_pressure",
+            "layers": [
+              [
+                800,
+                "2/5"
+              ],
+              [
+                1000,
+                "2/5"
+              ]
+            ],
+            "g": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "cairan-berlapis-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Benda beratnya 80 N di udara dan 60 N ketika tercelup penuh dalam air. Massa jenis air 1000 kg/m³; abaikan gaya apung udara. Berapa massa jenis benda dalam kg/m³?",
+          "answer": "4000",
+          "wrong": [
+            "4001",
+            "3999",
+            "4002"
+          ],
+          "explanation": "Gaya apung 5a N. Rasio massa jenis benda/cairan = berat udara/gaya apung =4.",
+          "certificate": {
+            "kind": "density_from_weights",
+            "airweight": 80,
+            "subweight": 60,
+            "fluidrho": 1000
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "gaya-apung-neraca-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Piston kecil ideal luas 4 cm² turun 8 cm, piston besar luas 16 cm². Tidak ada kebocoran, fluida tak termampatkan. Berapa perpindahan piston besar dalam cm?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "Volume yang dipindahkan sama: a×8=4a×s. Gaya bertambah tetapi perpindahan berkurang sesuai rasio luas.",
+          "certificate": {
+            "kind": "hydraulic_distance",
+            "small": 4,
+            "large": 16,
+            "distance": 8
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "volume-piston-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tekanan absolut sensor bawah 124000 Pa dan sensor atas 100000 Pa, dalam air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa beda kedalaman dalam m?",
+          "answer": "12/5",
+          "wrong": [
+            "17/5",
+            "7/5",
+            "22/5"
+          ],
+          "explanation": "Selisih tekanan membuang tekanan permukaan yang sama. Beda kedalaman ΔP/(ρg).",
+          "certificate": {
+            "kind": "depth_difference",
+            "p1": 124000,
+            "p2": 100000,
+            "rho": 1000,
+            "g": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "dua-tekanan-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua piston pada fluida yang sama berbeda tinggi 4 cm. Mengapa F1/A1=F2/A2 tidak langsung dipakai tanpa koreksi tinggi untuk tekanan total pada kedua piston?",
+          "answer": "tekanan fluida diam bertambah dengan kedalaman, sehingga ada selisih hidrostatik",
+          "wrong": [
+            "fluida sama selalu bertekanan sama di semua kedalaman",
+            "luas piston menghapus gravitasi",
+            "hukum tekanan melarang piston berbeda ukuran"
+          ],
+          "explanation": "Tambahan tekanan ditransmisikan, tetapi tekanan setempat juga dipengaruhi elevasi dalam fluida. Hubungan sederhana perlu asumsi tinggi sama atau koreksi ρgΔh.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "piston-beda-tinggi-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Bejana terbuka berisi minyak 800 kg/m³ setebal 1/2 m di atas air 1000 kg/m³ setebal 0,4 m. Jika g=10 m/s², berapa tekanan ukur di dasar dalam Pa?",
+          "answer": "8000",
+          "wrong": [
+            "8001",
+            "7999",
+            "8002"
+          ],
+          "explanation": "Jumlahkan tekanan kedua lapisan. Tekanan ukur tidak memasukkan tekanan atmosfer di permukaan.",
+          "certificate": {
+            "kind": "layer_pressure",
+            "layers": [
+              [
+                800,
+                "1/2"
+              ],
+              [
+                1000,
+                "2/5"
+              ]
+            ],
+            "g": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "cairan-berlapis-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Benda beratnya 100 N di udara dan 75 N ketika tercelup penuh dalam air. Massa jenis air 1000 kg/m³; abaikan gaya apung udara. Berapa massa jenis benda dalam kg/m³?",
+          "answer": "4000",
+          "wrong": [
+            "4001",
+            "3999",
+            "4002"
+          ],
+          "explanation": "Gaya apung 5a N. Rasio massa jenis benda/cairan = berat udara/gaya apung =4.",
+          "certificate": {
+            "kind": "density_from_weights",
+            "airweight": 100,
+            "subweight": 75,
+            "fluidrho": 1000
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "gaya-apung-neraca-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Piston kecil ideal luas 5 cm² turun 8 cm, piston besar luas 20 cm². Tidak ada kebocoran, fluida tak termampatkan. Berapa perpindahan piston besar dalam cm?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "Volume yang dipindahkan sama: a×8=4a×s. Gaya bertambah tetapi perpindahan berkurang sesuai rasio luas.",
+          "certificate": {
+            "kind": "hydraulic_distance",
+            "small": 5,
+            "large": 20,
+            "distance": 8
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "volume-piston-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tekanan absolut sensor bawah 125000 Pa dan sensor atas 100000 Pa, dalam air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa beda kedalaman dalam m?",
+          "answer": "5/2",
+          "wrong": [
+            "7/2",
+            "3/2",
+            "9/2"
+          ],
+          "explanation": "Selisih tekanan membuang tekanan permukaan yang sama. Beda kedalaman ΔP/(ρg).",
+          "certificate": {
+            "kind": "depth_difference",
+            "p1": 125000,
+            "p2": 100000,
+            "rho": 1000,
+            "g": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "dua-tekanan-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua piston pada fluida yang sama berbeda tinggi 5 cm. Mengapa F1/A1=F2/A2 tidak langsung dipakai tanpa koreksi tinggi untuk tekanan total pada kedua piston?",
+          "answer": "tekanan fluida diam bertambah dengan kedalaman, sehingga ada selisih hidrostatik",
+          "wrong": [
+            "fluida sama selalu bertekanan sama di semua kedalaman",
+            "luas piston menghapus gravitasi",
+            "hukum tekanan melarang piston berbeda ukuran"
+          ],
+          "explanation": "Tambahan tekanan ditransmisikan, tetapi tekanan setempat juga dipengaruhi elevasi dalam fluida. Hubungan sederhana perlu asumsi tinggi sama atau koreksi ρgΔh.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "piston-beda-tinggi-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Bejana terbuka berisi minyak 800 kg/m³ setebal 3/5 m di atas air 1000 kg/m³ setebal 0,4 m. Jika g=10 m/s², berapa tekanan ukur di dasar dalam Pa?",
+          "answer": "8800",
+          "wrong": [
+            "8801",
+            "8799",
+            "8802"
+          ],
+          "explanation": "Jumlahkan tekanan kedua lapisan. Tekanan ukur tidak memasukkan tekanan atmosfer di permukaan.",
+          "certificate": {
+            "kind": "layer_pressure",
+            "layers": [
+              [
+                800,
+                "3/5"
+              ],
+              [
+                1000,
+                "2/5"
+              ]
+            ],
+            "g": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "cairan-berlapis-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Benda beratnya 120 N di udara dan 90 N ketika tercelup penuh dalam air. Massa jenis air 1000 kg/m³; abaikan gaya apung udara. Berapa massa jenis benda dalam kg/m³?",
+          "answer": "4000",
+          "wrong": [
+            "4001",
+            "3999",
+            "4002"
+          ],
+          "explanation": "Gaya apung 5a N. Rasio massa jenis benda/cairan = berat udara/gaya apung =4.",
+          "certificate": {
+            "kind": "density_from_weights",
+            "airweight": 120,
+            "subweight": 90,
+            "fluidrho": 1000
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "gaya-apung-neraca-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Piston kecil ideal luas 6 cm² turun 8 cm, piston besar luas 24 cm². Tidak ada kebocoran, fluida tak termampatkan. Berapa perpindahan piston besar dalam cm?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "Volume yang dipindahkan sama: a×8=4a×s. Gaya bertambah tetapi perpindahan berkurang sesuai rasio luas.",
+          "certificate": {
+            "kind": "hydraulic_distance",
+            "small": 6,
+            "large": 24,
+            "distance": 8
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "volume-piston-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Tekanan absolut sensor bawah 126000 Pa dan sensor atas 100000 Pa, dalam air diam. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa beda kedalaman dalam m?",
+          "answer": "13/5",
+          "wrong": [
+            "18/5",
+            "8/5",
+            "23/5"
+          ],
+          "explanation": "Selisih tekanan membuang tekanan permukaan yang sama. Beda kedalaman ΔP/(ρg).",
+          "certificate": {
+            "kind": "depth_difference",
+            "p1": 126000,
+            "p2": 100000,
+            "rho": 1000,
+            "g": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "dua-tekanan-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua piston pada fluida yang sama berbeda tinggi 6 cm. Mengapa F1/A1=F2/A2 tidak langsung dipakai tanpa koreksi tinggi untuk tekanan total pada kedua piston?",
+          "answer": "tekanan fluida diam bertambah dengan kedalaman, sehingga ada selisih hidrostatik",
+          "wrong": [
+            "fluida sama selalu bertekanan sama di semua kedalaman",
+            "luas piston menghapus gravitasi",
+            "hukum tekanan melarang piston berbeda ukuran"
+          ],
+          "explanation": "Tambahan tekanan ditransmisikan, tetapi tekanan setempat juga dipengaruhi elevasi dalam fluida. Hubungan sederhana perlu asumsi tinggi sama atau koreksi ρgΔh.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 5,
+            "design": "piston-beda-tinggi-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        }
+      ],
+      "6": [
+        {
+          "difficulty": "sulit",
+          "prompt": "Perangkat model mencatat gema setelah 7/10 s, termasuk jeda alat 0,1 s yang bukan waktu rambat. Cepat bunyi 340 m/s. Berapa jarak ke dinding dalam meter?",
+          "answer": "102",
+          "wrong": [
+            "103",
+            "101",
+            "104"
+          ],
+          "explanation": "Kurangi jeda alat sebelum menghitung jarak. Waktu rambat pergi-pulang (a+3)/10 s, sehingga d=340t/2.",
+          "certificate": {
+            "kind": "echo_with_delay",
+            "total": "7/10",
+            "delay": "1/10",
+            "speed": 340
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "gema-jeda-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sumber cahaya titik, benda tinggi 3 cm berjarak 20 cm dari sumber, dan layar berjarak 60 cm dari sumber. Layar kemudian digeser 20 cm menjauh, benda tetap. Berapa pertambahan tinggi bayangan dalam cm?",
+          "answer": "3",
+          "wrong": [
+            "4",
+            "2",
+            "5"
+          ],
+          "explanation": "Tinggi awal 3a, akhir 4a berdasarkan kesebangunan. Selisih a, bukan faktor empat sebagai pertambahan.",
+          "certificate": {
+            "kind": "shadow_change",
+            "height": 3,
+            "objectdistance": 20,
+            "screendistances": [
+              60,
+              80
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "bayang-proyeksi-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Gelombang berfrekuensi 6 Hz berpindah medium; frekuensinya tetap, laju berubah dari 18 menjadi 12 m/s. Berapa panjang gelombang di medium kedua dalam meter?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "λ=v/f pada medium kedua. Frekuensi tidak ikut berubah hanya karena laju medium berbeda.",
+          "certificate": {
+            "kind": "division",
+            "a": 12,
+            "b": 6
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "medium-berubah-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Rekaman waktu memuat 4 puncak, dengan puncak pertama pada 0 s dan terakhir pada 6 s. Jika puncak berurutan teratur, berapa periode dalam sekon?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "Ada a selang antara a+1 puncak. Bagi 2a sekon dengan a selang, bukan a+1 puncak.",
+          "certificate": {
+            "kind": "division",
+            "a": 6,
+            "b": 3
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "rekaman-periode-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Gelombang A dan B sama-sama membuat 3 getaran per detik. Amplitudo B dua kali A. Dalam model ini, klaim “frekuensi B dua kali A” ….",
+          "answer": "tidak sesuai karena jumlah getaran per detik sudah dinyatakan sama",
+          "wrong": [
+            "benar karena setiap amplitudo mengubah periode otomatis",
+            "benar karena semua gelombang mempunyai panjang sama",
+            "membuktikan sumber tidak bergetar"
+          ],
+          "explanation": "Amplitudo berbeda dari frekuensi. Data jumlah getaran menentukan frekuensi, bukan besar simpangan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "amplitudo-tempo-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Perangkat model mencatat gema setelah 4/5 s, termasuk jeda alat 0,1 s yang bukan waktu rambat. Cepat bunyi 340 m/s. Berapa jarak ke dinding dalam meter?",
+          "answer": "119",
+          "wrong": [
+            "120",
+            "118",
+            "121"
+          ],
+          "explanation": "Kurangi jeda alat sebelum menghitung jarak. Waktu rambat pergi-pulang (a+3)/10 s, sehingga d=340t/2.",
+          "certificate": {
+            "kind": "echo_with_delay",
+            "total": "4/5",
+            "delay": "1/10",
+            "speed": 340
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "gema-jeda-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sumber cahaya titik, benda tinggi 4 cm berjarak 20 cm dari sumber, dan layar berjarak 60 cm dari sumber. Layar kemudian digeser 20 cm menjauh, benda tetap. Berapa pertambahan tinggi bayangan dalam cm?",
+          "answer": "4",
+          "wrong": [
+            "5",
+            "3",
+            "6"
+          ],
+          "explanation": "Tinggi awal 3a, akhir 4a berdasarkan kesebangunan. Selisih a, bukan faktor empat sebagai pertambahan.",
+          "certificate": {
+            "kind": "shadow_change",
+            "height": 4,
+            "objectdistance": 20,
+            "screendistances": [
+              60,
+              80
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "bayang-proyeksi-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Gelombang berfrekuensi 8 Hz berpindah medium; frekuensinya tetap, laju berubah dari 24 menjadi 16 m/s. Berapa panjang gelombang di medium kedua dalam meter?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "λ=v/f pada medium kedua. Frekuensi tidak ikut berubah hanya karena laju medium berbeda.",
+          "certificate": {
+            "kind": "division",
+            "a": 16,
+            "b": 8
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "medium-berubah-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Rekaman waktu memuat 5 puncak, dengan puncak pertama pada 0 s dan terakhir pada 8 s. Jika puncak berurutan teratur, berapa periode dalam sekon?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "Ada a selang antara a+1 puncak. Bagi 2a sekon dengan a selang, bukan a+1 puncak.",
+          "certificate": {
+            "kind": "division",
+            "a": 8,
+            "b": 4
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "rekaman-periode-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Gelombang A dan B sama-sama membuat 4 getaran per detik. Amplitudo B dua kali A. Dalam model ini, klaim “frekuensi B dua kali A” ….",
+          "answer": "tidak sesuai karena jumlah getaran per detik sudah dinyatakan sama",
+          "wrong": [
+            "benar karena setiap amplitudo mengubah periode otomatis",
+            "benar karena semua gelombang mempunyai panjang sama",
+            "membuktikan sumber tidak bergetar"
+          ],
+          "explanation": "Amplitudo berbeda dari frekuensi. Data jumlah getaran menentukan frekuensi, bukan besar simpangan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "amplitudo-tempo-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Perangkat model mencatat gema setelah 9/10 s, termasuk jeda alat 0,1 s yang bukan waktu rambat. Cepat bunyi 340 m/s. Berapa jarak ke dinding dalam meter?",
+          "answer": "136",
+          "wrong": [
+            "137",
+            "135",
+            "138"
+          ],
+          "explanation": "Kurangi jeda alat sebelum menghitung jarak. Waktu rambat pergi-pulang (a+3)/10 s, sehingga d=340t/2.",
+          "certificate": {
+            "kind": "echo_with_delay",
+            "total": "9/10",
+            "delay": "1/10",
+            "speed": 340
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "gema-jeda-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sumber cahaya titik, benda tinggi 5 cm berjarak 20 cm dari sumber, dan layar berjarak 60 cm dari sumber. Layar kemudian digeser 20 cm menjauh, benda tetap. Berapa pertambahan tinggi bayangan dalam cm?",
+          "answer": "5",
+          "wrong": [
+            "6",
+            "4",
+            "7"
+          ],
+          "explanation": "Tinggi awal 3a, akhir 4a berdasarkan kesebangunan. Selisih a, bukan faktor empat sebagai pertambahan.",
+          "certificate": {
+            "kind": "shadow_change",
+            "height": 5,
+            "objectdistance": 20,
+            "screendistances": [
+              60,
+              80
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "bayang-proyeksi-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Gelombang berfrekuensi 10 Hz berpindah medium; frekuensinya tetap, laju berubah dari 30 menjadi 20 m/s. Berapa panjang gelombang di medium kedua dalam meter?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "λ=v/f pada medium kedua. Frekuensi tidak ikut berubah hanya karena laju medium berbeda.",
+          "certificate": {
+            "kind": "division",
+            "a": 20,
+            "b": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "medium-berubah-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Rekaman waktu memuat 6 puncak, dengan puncak pertama pada 0 s dan terakhir pada 10 s. Jika puncak berurutan teratur, berapa periode dalam sekon?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "Ada a selang antara a+1 puncak. Bagi 2a sekon dengan a selang, bukan a+1 puncak.",
+          "certificate": {
+            "kind": "division",
+            "a": 10,
+            "b": 5
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "rekaman-periode-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Gelombang A dan B sama-sama membuat 5 getaran per detik. Amplitudo B dua kali A. Dalam model ini, klaim “frekuensi B dua kali A” ….",
+          "answer": "tidak sesuai karena jumlah getaran per detik sudah dinyatakan sama",
+          "wrong": [
+            "benar karena setiap amplitudo mengubah periode otomatis",
+            "benar karena semua gelombang mempunyai panjang sama",
+            "membuktikan sumber tidak bergetar"
+          ],
+          "explanation": "Amplitudo berbeda dari frekuensi. Data jumlah getaran menentukan frekuensi, bukan besar simpangan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "amplitudo-tempo-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Perangkat model mencatat gema setelah 1 s, termasuk jeda alat 0,1 s yang bukan waktu rambat. Cepat bunyi 340 m/s. Berapa jarak ke dinding dalam meter?",
+          "answer": "153",
+          "wrong": [
+            "154",
+            "152",
+            "155"
+          ],
+          "explanation": "Kurangi jeda alat sebelum menghitung jarak. Waktu rambat pergi-pulang (a+3)/10 s, sehingga d=340t/2.",
+          "certificate": {
+            "kind": "echo_with_delay",
+            "total": "1",
+            "delay": "1/10",
+            "speed": 340
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "gema-jeda-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sumber cahaya titik, benda tinggi 6 cm berjarak 20 cm dari sumber, dan layar berjarak 60 cm dari sumber. Layar kemudian digeser 20 cm menjauh, benda tetap. Berapa pertambahan tinggi bayangan dalam cm?",
+          "answer": "6",
+          "wrong": [
+            "7",
+            "5",
+            "8"
+          ],
+          "explanation": "Tinggi awal 3a, akhir 4a berdasarkan kesebangunan. Selisih a, bukan faktor empat sebagai pertambahan.",
+          "certificate": {
+            "kind": "shadow_change",
+            "height": 6,
+            "objectdistance": 20,
+            "screendistances": [
+              60,
+              80
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "bayang-proyeksi-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Gelombang berfrekuensi 12 Hz berpindah medium; frekuensinya tetap, laju berubah dari 36 menjadi 24 m/s. Berapa panjang gelombang di medium kedua dalam meter?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "λ=v/f pada medium kedua. Frekuensi tidak ikut berubah hanya karena laju medium berbeda.",
+          "certificate": {
+            "kind": "division",
+            "a": 24,
+            "b": 12
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "medium-berubah-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Rekaman waktu memuat 7 puncak, dengan puncak pertama pada 0 s dan terakhir pada 12 s. Jika puncak berurutan teratur, berapa periode dalam sekon?",
+          "answer": "2",
+          "wrong": [
+            "3",
+            "1",
+            "4"
+          ],
+          "explanation": "Ada a selang antara a+1 puncak. Bagi 2a sekon dengan a selang, bukan a+1 puncak.",
+          "certificate": {
+            "kind": "division",
+            "a": 12,
+            "b": 6
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "rekaman-periode-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Gelombang A dan B sama-sama membuat 6 getaran per detik. Amplitudo B dua kali A. Dalam model ini, klaim “frekuensi B dua kali A” ….",
+          "answer": "tidak sesuai karena jumlah getaran per detik sudah dinyatakan sama",
+          "wrong": [
+            "benar karena setiap amplitudo mengubah periode otomatis",
+            "benar karena semua gelombang mempunyai panjang sama",
+            "membuktikan sumber tidak bergetar"
+          ],
+          "explanation": "Amplitudo berbeda dari frekuensi. Data jumlah getaran menentukan frekuensi, bukan besar simpangan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 6,
+            "design": "amplitudo-tempo-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        }
+      ],
+      "7": [
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel campuran 60 g mengandung 3/5 zat sasaran. Proses pemisahan memperoleh 5/6 zat sasaran itu, tanpa mengubah jenis zatnya. Berapa gram zat sasaran berhasil diperoleh?",
+          "answer": "30",
+          "wrong": [
+            "31",
+            "29",
+            "32"
+          ],
+          "explanation": "Jumlah zat sasaran awal 12a g. Perolehan 5/6 memberi 10a g, bukan 5/6 seluruh campuran.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 60,
+            "fractions": [
+              "3/5",
+              "5/6"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "kemurnian-bertahap-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Campuran memuat 3 g garam terlarut dan butiran pasir dalam air. Penyaringan menahan pasir, tetapi filtrat tetap terasa asin pada informasi model; murid tidak diminta mencicipi. Penjelasan yang tepat ialah ….",
+          "answer": "garam terlarut melewati penyaring bersama air, berbeda dari butiran pasir",
+          "wrong": [
+            "penyaring selalu mengubah garam menjadi unsur baru",
+            "air filtrat pasti murni karena tampak bening",
+            "semua zat terlarut pasti tertahan seperti pasir"
+          ],
+          "explanation": "Penyaringan biasa memisahkan partikel tak terlarut sesuai ukuran, bukan semua zat terlarut. Kejernihan tidak membuktikan kemurnian atau keamanan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "saring-larutan-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Guru memodelkan pemisahan campuran pasir dan garam pada uji ke-3. Air dapat melarutkan garam, pasir tetap tak larut; pemanasan hanya dilakukan guru. Urutan yang mendukung pengambilan garam ialah ….",
+          "answer": "pelarutan, penyaringan pasir, lalu penguapan filtrat sesuai prosedur",
+          "wrong": [
+            "penyaringan campuran kering saja pasti memisahkan semua garam",
+            "penguapan dahulu agar pasir berubah menjadi air",
+            "pemotretan campuran lalu menyebut garam murni"
+          ],
+          "explanation": "Sifat kelarutan dipakai lebih dulu agar pasir dipisahkan, lalu pelarut dihilangkan dari larutan; bukan perubahan unsur.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "dua-metode-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dari larutan model diperoleh 8 g kristal kering dan 6 g garam masih terlarut pada sisa cairan. Tidak ada kehilangan garam lain. Berapa massa garam awal dalam gram?",
+          "answer": "14",
+          "wrong": [
+            "15",
+            "13",
+            "16"
+          ],
+          "explanation": "Jumlahkan garam yang terkumpul dan yang masih dalam larutan. Massa cairan pelarut tidak ditambahkan sebagai garam.",
+          "certificate": {
+            "kind": "add",
+            "a": 8,
+            "b": 6
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "neraca-kristal-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Saat campuran pada catatan 3 dipisahkan, zat sasaran mempunyai sifat kimia yang sama sebelum dan sesudahnya. Mengapa hasil itu sesuai pemisahan fisika?",
+          "answer": "komponen dipisahkan berdasarkan sifat fisik tanpa harus membentuk zat baru",
+          "wrong": [
+            "semua pemisahan wajib menciptakan unsur baru",
+            "wujud berbeda selalu berarti unsur berbeda",
+            "jumlah wadah menentukan jenis reaksi"
+          ],
+          "explanation": "Pemisahan fisika mengatur atau memisahkan komponen. Klaim pembentukan zat baru memerlukan bukti sifat serta komposisi, bukan hanya pindah wadah.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "kimia-vs-fisika-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel campuran 80 g mengandung 3/5 zat sasaran. Proses pemisahan memperoleh 5/6 zat sasaran itu, tanpa mengubah jenis zatnya. Berapa gram zat sasaran berhasil diperoleh?",
+          "answer": "40",
+          "wrong": [
+            "41",
+            "39",
+            "42"
+          ],
+          "explanation": "Jumlah zat sasaran awal 12a g. Perolehan 5/6 memberi 10a g, bukan 5/6 seluruh campuran.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 80,
+            "fractions": [
+              "3/5",
+              "5/6"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "kemurnian-bertahap-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Campuran memuat 4 g garam terlarut dan butiran pasir dalam air. Penyaringan menahan pasir, tetapi filtrat tetap terasa asin pada informasi model; murid tidak diminta mencicipi. Penjelasan yang tepat ialah ….",
+          "answer": "garam terlarut melewati penyaring bersama air, berbeda dari butiran pasir",
+          "wrong": [
+            "penyaring selalu mengubah garam menjadi unsur baru",
+            "air filtrat pasti murni karena tampak bening",
+            "semua zat terlarut pasti tertahan seperti pasir"
+          ],
+          "explanation": "Penyaringan biasa memisahkan partikel tak terlarut sesuai ukuran, bukan semua zat terlarut. Kejernihan tidak membuktikan kemurnian atau keamanan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "saring-larutan-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Guru memodelkan pemisahan campuran pasir dan garam pada uji ke-4. Air dapat melarutkan garam, pasir tetap tak larut; pemanasan hanya dilakukan guru. Urutan yang mendukung pengambilan garam ialah ….",
+          "answer": "pelarutan, penyaringan pasir, lalu penguapan filtrat sesuai prosedur",
+          "wrong": [
+            "penyaringan campuran kering saja pasti memisahkan semua garam",
+            "penguapan dahulu agar pasir berubah menjadi air",
+            "pemotretan campuran lalu menyebut garam murni"
+          ],
+          "explanation": "Sifat kelarutan dipakai lebih dulu agar pasir dipisahkan, lalu pelarut dihilangkan dari larutan; bukan perubahan unsur.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "dua-metode-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dari larutan model diperoleh 9 g kristal kering dan 8 g garam masih terlarut pada sisa cairan. Tidak ada kehilangan garam lain. Berapa massa garam awal dalam gram?",
+          "answer": "17",
+          "wrong": [
+            "18",
+            "16",
+            "19"
+          ],
+          "explanation": "Jumlahkan garam yang terkumpul dan yang masih dalam larutan. Massa cairan pelarut tidak ditambahkan sebagai garam.",
+          "certificate": {
+            "kind": "add",
+            "a": 9,
+            "b": 8
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "neraca-kristal-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Saat campuran pada catatan 4 dipisahkan, zat sasaran mempunyai sifat kimia yang sama sebelum dan sesudahnya. Mengapa hasil itu sesuai pemisahan fisika?",
+          "answer": "komponen dipisahkan berdasarkan sifat fisik tanpa harus membentuk zat baru",
+          "wrong": [
+            "semua pemisahan wajib menciptakan unsur baru",
+            "wujud berbeda selalu berarti unsur berbeda",
+            "jumlah wadah menentukan jenis reaksi"
+          ],
+          "explanation": "Pemisahan fisika mengatur atau memisahkan komponen. Klaim pembentukan zat baru memerlukan bukti sifat serta komposisi, bukan hanya pindah wadah.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "kimia-vs-fisika-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel campuran 100 g mengandung 3/5 zat sasaran. Proses pemisahan memperoleh 5/6 zat sasaran itu, tanpa mengubah jenis zatnya. Berapa gram zat sasaran berhasil diperoleh?",
+          "answer": "50",
+          "wrong": [
+            "51",
+            "49",
+            "52"
+          ],
+          "explanation": "Jumlah zat sasaran awal 12a g. Perolehan 5/6 memberi 10a g, bukan 5/6 seluruh campuran.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 100,
+            "fractions": [
+              "3/5",
+              "5/6"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "kemurnian-bertahap-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Campuran memuat 5 g garam terlarut dan butiran pasir dalam air. Penyaringan menahan pasir, tetapi filtrat tetap terasa asin pada informasi model; murid tidak diminta mencicipi. Penjelasan yang tepat ialah ….",
+          "answer": "garam terlarut melewati penyaring bersama air, berbeda dari butiran pasir",
+          "wrong": [
+            "penyaring selalu mengubah garam menjadi unsur baru",
+            "air filtrat pasti murni karena tampak bening",
+            "semua zat terlarut pasti tertahan seperti pasir"
+          ],
+          "explanation": "Penyaringan biasa memisahkan partikel tak terlarut sesuai ukuran, bukan semua zat terlarut. Kejernihan tidak membuktikan kemurnian atau keamanan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "saring-larutan-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Guru memodelkan pemisahan campuran pasir dan garam pada uji ke-5. Air dapat melarutkan garam, pasir tetap tak larut; pemanasan hanya dilakukan guru. Urutan yang mendukung pengambilan garam ialah ….",
+          "answer": "pelarutan, penyaringan pasir, lalu penguapan filtrat sesuai prosedur",
+          "wrong": [
+            "penyaringan campuran kering saja pasti memisahkan semua garam",
+            "penguapan dahulu agar pasir berubah menjadi air",
+            "pemotretan campuran lalu menyebut garam murni"
+          ],
+          "explanation": "Sifat kelarutan dipakai lebih dulu agar pasir dipisahkan, lalu pelarut dihilangkan dari larutan; bukan perubahan unsur.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "dua-metode-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dari larutan model diperoleh 10 g kristal kering dan 10 g garam masih terlarut pada sisa cairan. Tidak ada kehilangan garam lain. Berapa massa garam awal dalam gram?",
+          "answer": "20",
+          "wrong": [
+            "21",
+            "19",
+            "22"
+          ],
+          "explanation": "Jumlahkan garam yang terkumpul dan yang masih dalam larutan. Massa cairan pelarut tidak ditambahkan sebagai garam.",
+          "certificate": {
+            "kind": "add",
+            "a": 10,
+            "b": 10
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "neraca-kristal-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Saat campuran pada catatan 5 dipisahkan, zat sasaran mempunyai sifat kimia yang sama sebelum dan sesudahnya. Mengapa hasil itu sesuai pemisahan fisika?",
+          "answer": "komponen dipisahkan berdasarkan sifat fisik tanpa harus membentuk zat baru",
+          "wrong": [
+            "semua pemisahan wajib menciptakan unsur baru",
+            "wujud berbeda selalu berarti unsur berbeda",
+            "jumlah wadah menentukan jenis reaksi"
+          ],
+          "explanation": "Pemisahan fisika mengatur atau memisahkan komponen. Klaim pembentukan zat baru memerlukan bukti sifat serta komposisi, bukan hanya pindah wadah.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "kimia-vs-fisika-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel campuran 120 g mengandung 3/5 zat sasaran. Proses pemisahan memperoleh 5/6 zat sasaran itu, tanpa mengubah jenis zatnya. Berapa gram zat sasaran berhasil diperoleh?",
+          "answer": "60",
+          "wrong": [
+            "61",
+            "59",
+            "62"
+          ],
+          "explanation": "Jumlah zat sasaran awal 12a g. Perolehan 5/6 memberi 10a g, bukan 5/6 seluruh campuran.",
+          "certificate": {
+            "kind": "fraction_chain",
+            "initial": 120,
+            "fractions": [
+              "3/5",
+              "5/6"
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "kemurnian-bertahap-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Campuran memuat 6 g garam terlarut dan butiran pasir dalam air. Penyaringan menahan pasir, tetapi filtrat tetap terasa asin pada informasi model; murid tidak diminta mencicipi. Penjelasan yang tepat ialah ….",
+          "answer": "garam terlarut melewati penyaring bersama air, berbeda dari butiran pasir",
+          "wrong": [
+            "penyaring selalu mengubah garam menjadi unsur baru",
+            "air filtrat pasti murni karena tampak bening",
+            "semua zat terlarut pasti tertahan seperti pasir"
+          ],
+          "explanation": "Penyaringan biasa memisahkan partikel tak terlarut sesuai ukuran, bukan semua zat terlarut. Kejernihan tidak membuktikan kemurnian atau keamanan.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "saring-larutan-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Guru memodelkan pemisahan campuran pasir dan garam pada uji ke-6. Air dapat melarutkan garam, pasir tetap tak larut; pemanasan hanya dilakukan guru. Urutan yang mendukung pengambilan garam ialah ….",
+          "answer": "pelarutan, penyaringan pasir, lalu penguapan filtrat sesuai prosedur",
+          "wrong": [
+            "penyaringan campuran kering saja pasti memisahkan semua garam",
+            "penguapan dahulu agar pasir berubah menjadi air",
+            "pemotretan campuran lalu menyebut garam murni"
+          ],
+          "explanation": "Sifat kelarutan dipakai lebih dulu agar pasir dipisahkan, lalu pelarut dihilangkan dari larutan; bukan perubahan unsur.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "dua-metode-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dari larutan model diperoleh 11 g kristal kering dan 12 g garam masih terlarut pada sisa cairan. Tidak ada kehilangan garam lain. Berapa massa garam awal dalam gram?",
+          "answer": "23",
+          "wrong": [
+            "24",
+            "22",
+            "25"
+          ],
+          "explanation": "Jumlahkan garam yang terkumpul dan yang masih dalam larutan. Massa cairan pelarut tidak ditambahkan sebagai garam.",
+          "certificate": {
+            "kind": "add",
+            "a": 11,
+            "b": 12
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "neraca-kristal-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Saat campuran pada catatan 6 dipisahkan, zat sasaran mempunyai sifat kimia yang sama sebelum dan sesudahnya. Mengapa hasil itu sesuai pemisahan fisika?",
+          "answer": "komponen dipisahkan berdasarkan sifat fisik tanpa harus membentuk zat baru",
+          "wrong": [
+            "semua pemisahan wajib menciptakan unsur baru",
+            "wujud berbeda selalu berarti unsur berbeda",
+            "jumlah wadah menentukan jenis reaksi"
+          ],
+          "explanation": "Pemisahan fisika mengatur atau memisahkan komponen. Klaim pembentukan zat baru memerlukan bukti sifat serta komposisi, bukan hanya pindah wadah.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 7,
+            "design": "kimia-vs-fisika-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        }
+      ],
+      "8": [
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua lokasi model sungai diperiksa selama 5 hari. Lokasi hilir lebih keruh, tetapi hari hujan juga lebih sering tercakup di sana. Tindak lanjut paling kuat untuk membandingkan pengaruh lokasi ialah ….",
+          "answer": "menyamakan waktu dan kondisi hujan atau menganalisis perbedaannya dengan jelas",
+          "wrong": [
+            "menganggap semua selisih pasti karena lokasi",
+            "menghapus hari hujan hanya dari lokasi yang tidak disukai",
+            "menganggap semua sungai mempunyai kekeruhan sama"
+          ],
+          "explanation": "Waktu dan hujan dapat memengaruhi hasil. Perbandingan lokasi perlu membedakan faktor tersebut, bukan menutup data yang tak sesuai.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "kontrol-berlapis-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel lokasi A berjumlah 3 dengan rerata 4 unit; lokasi B berjumlah 6 dengan rerata 7 unit. Jika tiap sampel berbobot sama, berapa rerata gabungan?",
+          "answer": "6",
+          "wrong": [
+            "7",
+            "5",
+            "8"
+          ],
+          "explanation": "Total A=4a, B=14a, jumlah data 3a. Rerata 18a/3a=6, bukan 5,5 dari rata-rata dua rerata.",
+          "certificate": {
+            "kind": "weighted_mean",
+            "counts": [
+              3,
+              6
+            ],
+            "means": [
+              4,
+              7
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "sampel-gabungan-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Uji ke-3 tidak menemukan organisme sasaran dalam sampel kecil dari satu titik. Kesimpulan yang paling layak ialah ….",
+          "answer": "organisme tidak terdeteksi pada sampel dan metode itu, bukan terbukti tidak ada di seluruh wilayah",
+          "wrong": [
+            "seluruh wilayah pasti steril",
+            "alat selalu salah karena tidak menemukan",
+            "semua organisme hilang selamanya"
+          ],
+          "explanation": "Hasil negatif dibatasi cakupan pengambilan dan kepekaan metode; perlu membedakan tidak terdeteksi dari tidak ada.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "ketiadaan-bukti-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dari satu botol air, kelompok mengambil 5 pembacaan alat. Mengapa ini belum sama dengan menguji 5 titik sungai independen?",
+          "answer": "pengulangan berasal dari sampel tempat yang sama sehingga belum mewakili variasi ruang",
+          "wrong": [
+            "setiap pembacaan menciptakan sungai baru",
+            "banyaknya angka selalu sama dengan luas cakupan",
+            "satu botol pasti mewakili semua musim"
+          ],
+          "explanation": "Pengulangan teknis menilai kestabilan pengukuran pada sampel; variasi ruang memerlukan pengambilan sampel independen yang sesuai.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "pseudoreplikasi-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Kelompok 3 memasang penyaring partikel lalu kekeruhan turun. Bahan kimia terlarut dan mikroorganisme tidak diuji. Pernyataan laporan yang tepat ialah ….",
+          "answer": "kekeruhan turun dalam uji ini; keamanan air belum dapat dipastikan",
+          "wrong": [
+            "air pasti aman diminum karena lebih bening",
+            "semua bahan kimia telah hilang",
+            "seluruh penyakit dapat dicegah dengan alat itu"
+          ],
+          "explanation": "Satu indikator perbaikan tidak membuktikan semua aspek kualitas. Jangan menyamakan tampilan dengan keamanan konsumsi.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "lapor-batas-0",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua lokasi model sungai diperiksa selama 6 hari. Lokasi hilir lebih keruh, tetapi hari hujan juga lebih sering tercakup di sana. Tindak lanjut paling kuat untuk membandingkan pengaruh lokasi ialah ….",
+          "answer": "menyamakan waktu dan kondisi hujan atau menganalisis perbedaannya dengan jelas",
+          "wrong": [
+            "menganggap semua selisih pasti karena lokasi",
+            "menghapus hari hujan hanya dari lokasi yang tidak disukai",
+            "menganggap semua sungai mempunyai kekeruhan sama"
+          ],
+          "explanation": "Waktu dan hujan dapat memengaruhi hasil. Perbandingan lokasi perlu membedakan faktor tersebut, bukan menutup data yang tak sesuai.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "kontrol-berlapis-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel lokasi A berjumlah 4 dengan rerata 4 unit; lokasi B berjumlah 8 dengan rerata 7 unit. Jika tiap sampel berbobot sama, berapa rerata gabungan?",
+          "answer": "6",
+          "wrong": [
+            "7",
+            "5",
+            "8"
+          ],
+          "explanation": "Total A=4a, B=14a, jumlah data 3a. Rerata 18a/3a=6, bukan 5,5 dari rata-rata dua rerata.",
+          "certificate": {
+            "kind": "weighted_mean",
+            "counts": [
+              4,
+              8
+            ],
+            "means": [
+              4,
+              7
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "sampel-gabungan-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Uji ke-4 tidak menemukan organisme sasaran dalam sampel kecil dari satu titik. Kesimpulan yang paling layak ialah ….",
+          "answer": "organisme tidak terdeteksi pada sampel dan metode itu, bukan terbukti tidak ada di seluruh wilayah",
+          "wrong": [
+            "seluruh wilayah pasti steril",
+            "alat selalu salah karena tidak menemukan",
+            "semua organisme hilang selamanya"
+          ],
+          "explanation": "Hasil negatif dibatasi cakupan pengambilan dan kepekaan metode; perlu membedakan tidak terdeteksi dari tidak ada.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "ketiadaan-bukti-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dari satu botol air, kelompok mengambil 6 pembacaan alat. Mengapa ini belum sama dengan menguji 6 titik sungai independen?",
+          "answer": "pengulangan berasal dari sampel tempat yang sama sehingga belum mewakili variasi ruang",
+          "wrong": [
+            "setiap pembacaan menciptakan sungai baru",
+            "banyaknya angka selalu sama dengan luas cakupan",
+            "satu botol pasti mewakili semua musim"
+          ],
+          "explanation": "Pengulangan teknis menilai kestabilan pengukuran pada sampel; variasi ruang memerlukan pengambilan sampel independen yang sesuai.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "pseudoreplikasi-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Kelompok 4 memasang penyaring partikel lalu kekeruhan turun. Bahan kimia terlarut dan mikroorganisme tidak diuji. Pernyataan laporan yang tepat ialah ….",
+          "answer": "kekeruhan turun dalam uji ini; keamanan air belum dapat dipastikan",
+          "wrong": [
+            "air pasti aman diminum karena lebih bening",
+            "semua bahan kimia telah hilang",
+            "seluruh penyakit dapat dicegah dengan alat itu"
+          ],
+          "explanation": "Satu indikator perbaikan tidak membuktikan semua aspek kualitas. Jangan menyamakan tampilan dengan keamanan konsumsi.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "lapor-batas-1",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua lokasi model sungai diperiksa selama 7 hari. Lokasi hilir lebih keruh, tetapi hari hujan juga lebih sering tercakup di sana. Tindak lanjut paling kuat untuk membandingkan pengaruh lokasi ialah ….",
+          "answer": "menyamakan waktu dan kondisi hujan atau menganalisis perbedaannya dengan jelas",
+          "wrong": [
+            "menganggap semua selisih pasti karena lokasi",
+            "menghapus hari hujan hanya dari lokasi yang tidak disukai",
+            "menganggap semua sungai mempunyai kekeruhan sama"
+          ],
+          "explanation": "Waktu dan hujan dapat memengaruhi hasil. Perbandingan lokasi perlu membedakan faktor tersebut, bukan menutup data yang tak sesuai.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "kontrol-berlapis-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel lokasi A berjumlah 5 dengan rerata 4 unit; lokasi B berjumlah 10 dengan rerata 7 unit. Jika tiap sampel berbobot sama, berapa rerata gabungan?",
+          "answer": "6",
+          "wrong": [
+            "7",
+            "5",
+            "8"
+          ],
+          "explanation": "Total A=4a, B=14a, jumlah data 3a. Rerata 18a/3a=6, bukan 5,5 dari rata-rata dua rerata.",
+          "certificate": {
+            "kind": "weighted_mean",
+            "counts": [
+              5,
+              10
+            ],
+            "means": [
+              4,
+              7
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "sampel-gabungan-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Uji ke-5 tidak menemukan organisme sasaran dalam sampel kecil dari satu titik. Kesimpulan yang paling layak ialah ….",
+          "answer": "organisme tidak terdeteksi pada sampel dan metode itu, bukan terbukti tidak ada di seluruh wilayah",
+          "wrong": [
+            "seluruh wilayah pasti steril",
+            "alat selalu salah karena tidak menemukan",
+            "semua organisme hilang selamanya"
+          ],
+          "explanation": "Hasil negatif dibatasi cakupan pengambilan dan kepekaan metode; perlu membedakan tidak terdeteksi dari tidak ada.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "ketiadaan-bukti-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dari satu botol air, kelompok mengambil 7 pembacaan alat. Mengapa ini belum sama dengan menguji 7 titik sungai independen?",
+          "answer": "pengulangan berasal dari sampel tempat yang sama sehingga belum mewakili variasi ruang",
+          "wrong": [
+            "setiap pembacaan menciptakan sungai baru",
+            "banyaknya angka selalu sama dengan luas cakupan",
+            "satu botol pasti mewakili semua musim"
+          ],
+          "explanation": "Pengulangan teknis menilai kestabilan pengukuran pada sampel; variasi ruang memerlukan pengambilan sampel independen yang sesuai.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "pseudoreplikasi-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Kelompok 5 memasang penyaring partikel lalu kekeruhan turun. Bahan kimia terlarut dan mikroorganisme tidak diuji. Pernyataan laporan yang tepat ialah ….",
+          "answer": "kekeruhan turun dalam uji ini; keamanan air belum dapat dipastikan",
+          "wrong": [
+            "air pasti aman diminum karena lebih bening",
+            "semua bahan kimia telah hilang",
+            "seluruh penyakit dapat dicegah dengan alat itu"
+          ],
+          "explanation": "Satu indikator perbaikan tidak membuktikan semua aspek kualitas. Jangan menyamakan tampilan dengan keamanan konsumsi.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "lapor-batas-2",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dua lokasi model sungai diperiksa selama 8 hari. Lokasi hilir lebih keruh, tetapi hari hujan juga lebih sering tercakup di sana. Tindak lanjut paling kuat untuk membandingkan pengaruh lokasi ialah ….",
+          "answer": "menyamakan waktu dan kondisi hujan atau menganalisis perbedaannya dengan jelas",
+          "wrong": [
+            "menganggap semua selisih pasti karena lokasi",
+            "menghapus hari hujan hanya dari lokasi yang tidak disukai",
+            "menganggap semua sungai mempunyai kekeruhan sama"
+          ],
+          "explanation": "Waktu dan hujan dapat memengaruhi hasil. Perbandingan lokasi perlu membedakan faktor tersebut, bukan menutup data yang tak sesuai.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "kontrol-berlapis-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Sampel lokasi A berjumlah 6 dengan rerata 4 unit; lokasi B berjumlah 12 dengan rerata 7 unit. Jika tiap sampel berbobot sama, berapa rerata gabungan?",
+          "answer": "6",
+          "wrong": [
+            "7",
+            "5",
+            "8"
+          ],
+          "explanation": "Total A=4a, B=14a, jumlah data 3a. Rerata 18a/3a=6, bukan 5,5 dari rata-rata dua rerata.",
+          "certificate": {
+            "kind": "weighted_mean",
+            "counts": [
+              6,
+              12
+            ],
+            "means": [
+              4,
+              7
+            ]
+          },
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "sampel-gabungan-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Uji ke-6 tidak menemukan organisme sasaran dalam sampel kecil dari satu titik. Kesimpulan yang paling layak ialah ….",
+          "answer": "organisme tidak terdeteksi pada sampel dan metode itu, bukan terbukti tidak ada di seluruh wilayah",
+          "wrong": [
+            "seluruh wilayah pasti steril",
+            "alat selalu salah karena tidak menemukan",
+            "semua organisme hilang selamanya"
+          ],
+          "explanation": "Hasil negatif dibatasi cakupan pengambilan dan kepekaan metode; perlu membedakan tidak terdeteksi dari tidak ada.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "ketiadaan-bukti-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Dari satu botol air, kelompok mengambil 8 pembacaan alat. Mengapa ini belum sama dengan menguji 8 titik sungai independen?",
+          "answer": "pengulangan berasal dari sampel tempat yang sama sehingga belum mewakili variasi ruang",
+          "wrong": [
+            "setiap pembacaan menciptakan sungai baru",
+            "banyaknya angka selalu sama dengan luas cakupan",
+            "satu botol pasti mewakili semua musim"
+          ],
+          "explanation": "Pengulangan teknis menilai kestabilan pengukuran pada sampel; variasi ruang memerlukan pengambilan sampel independen yang sesuai.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "pseudoreplikasi-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        },
+        {
+          "difficulty": "sulit",
+          "prompt": "Kelompok 6 memasang penyaring partikel lalu kekeruhan turun. Bahan kimia terlarut dan mikroorganisme tidak diuji. Pernyataan laporan yang tepat ialah ….",
+          "answer": "kekeruhan turun dalam uji ini; keamanan air belum dapat dipastikan",
+          "wrong": [
+            "air pasti aman diminum karena lebih bening",
+            "semua bahan kimia telah hilang",
+            "seluruh penyakit dapat dicegah dengan alat itu"
+          ],
+          "explanation": "Satu indikator perbaikan tidak membuktikan semua aspek kualitas. Jangan menyamakan tampilan dengan keamanan konsumsi.",
+          "certificate": null,
+          "source": {
+            "kind": "new_reviewed",
+            "grade": "smp_8",
+            "subject": "ipa",
+            "material": 8,
+            "design": "lapor-batas-3",
+            "variant": 1,
+            "authoring_file": "scripts/smp_quality_g9_20261201/science8.py",
+            "authoring_file_sha256": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81"
+          }
+        }
+      ]
+    },
+    "bahasa-indonesia": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": []
+    }
+  },
+  "9": {
+    "matematika": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": []
+    },
+    "ipa": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": []
+    },
+    "bahasa-indonesia": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": []
+    }
+  }
+}

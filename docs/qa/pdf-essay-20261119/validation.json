@@ -1,0 +1,40 @@
+{
+  "source": "docs/source/MTK.pdf",
+  "source_bytes": 129441,
+  "questions": 32,
+  "single_choice": 30,
+  "essay": 2,
+  "figures": 5,
+  "parser_tests": 5,
+  "legacy_import_checks": 44,
+  "read_access_checks": 83,
+  "browser_routes": 27,
+  "browser_widths": [
+    1440,
+    390,
+    320
+  ],
+  "extra_checks": [
+    "course essay authoring and selection",
+    "bank type filter",
+    "independent availability by type and difficulty",
+    "learner denied admin grading",
+    "answer keys hidden before grading",
+    "autosave reload and no-JS submit",
+    "pending and repeated submission immutable",
+    "manual grade revision conflicts",
+    "invalid review atomic rollback",
+    "partial credit 98.44",
+    "empty essay zero and partial result 37.50",
+    "PG automatic scoring unchanged"
+  ],
+  "production_runtime": {
+    "executed_as": "www",
+    "database": "db_study",
+    "migration": 68,
+    "parse": true,
+    "media_convert_read_delete": true,
+    "origin_status": 200
+  },
+  "known_preexisting_test_failure": "test-practice-transactions.php isolated save mock fails on both original model backup and updated model. Real database and HTTP flows passed."
+}

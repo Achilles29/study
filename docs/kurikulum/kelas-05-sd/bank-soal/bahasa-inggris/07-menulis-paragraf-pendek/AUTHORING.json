@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich opening matches the topic?",
+    "answer": "My rabbit's name is Momo.",
+    "wrong": [
+      "Here is how to buy a bicycle.",
+      "Our class will visit a museum.",
+      "Yesterday we missed a train."
+    ],
+    "explanation": "Pembuka harus memperkenalkan kelinci dalam catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 2,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich detail describes appearance?",
+    "answer": "White fur.",
+    "wrong": [
+      "A school timetable.",
+      "A train ticket.",
+      "A homework deadline."
+    ],
+    "explanation": "Warna bulu ialah ciri penampilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 3,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich word completes “Momo ___ long ears”?",
+    "answer": "has",
+    "wrong": [
+      "have",
+      "are",
+      "were"
+    ],
+    "explanation": "Momo subjek tunggal sehingga has tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 4,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich sentence belongs in this description?",
+    "answer": "Momo sleeps in a wooden shelter.",
+    "wrong": [
+      "Our bus leaves at seven.",
+      "The river bus stops at the pier.",
+      "Please return every library book."
+    ],
+    "explanation": "Kalimat harus tetap membahas kelinci yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 5,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhat does “It” refer to after “Momo is my rabbit”?",
+    "answer": "Momo.",
+    "wrong": [
+      "The pupil's school.",
+      "A ticket.",
+      "A bicycle."
+    ],
+    "explanation": "It menggantikan kelinci yang baru diperkenalkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 6,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich sentence uses a note accurately?",
+    "answer": "Momo eats grass.",
+    "wrong": [
+      "Momo eats wooden shelters.",
+      "Momo has blue feathers.",
+      "Momo has no ears."
+    ],
+    "explanation": "Jenis makanan sesuai catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 7,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich pair combines appearance details without adding facts?",
+    "answer": "Momo has white fur and long ears.",
+    "wrong": [
+      "Momo has white fur and can fly.",
+      "Momo has long ears and won a prize.",
+      "Momo is brown and lives in the sea."
+    ],
+    "explanation": "Gabungkan dua ciri yang ada, tanpa kemampuan atau hasil rekaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 8,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich sentence should be removed from a focused Momo paragraph?",
+    "answer": "The town bus stops outside the library.",
+    "wrong": [
+      "Momo has long ears.",
+      "Momo eats grass.",
+      "Momo sleeps in a wooden shelter."
+    ],
+    "explanation": "Kalimat bus tidak berkaitan dengan topik kelinci.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 9,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich closing stays within the notes?",
+    "answer": "At rest, Momo sleeps in a wooden shelter.",
+    "wrong": [
+      "Momo is the fastest rabbit in the world.",
+      "Everyone must buy a rabbit today.",
+      "Momo won every race last year."
+    ],
+    "explanation": "Hanya tempat istirahat yang didukung, bukan klaim peringkat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 10,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A pupil is drafting a paragraph about a pet rabbit. Notes: name Momo; white fur; long ears; eats grass; sleeps in a wooden shelter. The paragraph should describe this rabbit, not give instructions for buying a pet.\n\nWhich outline is most coherent?",
+    "answer": "Introduce Momo, describe its appearance, describe food and shelter.",
+    "wrong": [
+      "Describe a bus, change to rain, name a rabbit only at the end.",
+      "Give buying instructions and omit all Momo details.",
+      "List train prices between each pet detail."
+    ],
+    "explanation": "Paragraf deskripsi perlu fokus dan mengelompokkan rincian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 11,
+      "case": 1,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhat is the paragraph's topic?",
+    "answer": "The school garden.",
+    "wrong": [
+      "The town station.",
+      "A football match.",
+      "A family kitchen."
+    ],
+    "explanation": "Seluruh kalimat berfokus pada taman sekolah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 13,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhere is the garden?",
+    "answer": "Beside the library.",
+    "wrong": [
+      "Inside the library.",
+      "Across the sea.",
+      "Above the classroom roof."
+    ],
+    "explanation": "Posisi diberikan pada pembuka.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 14,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhich sentence names things grown there?",
+    "answer": "We grow beans and flowers.",
+    "wrong": [
+      "Our garden is beside the library.",
+      "A narrow path runs between the beds.",
+      "We water the plants with our teacher."
+    ],
+    "explanation": "Kalimat tersebut menyebut tanaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 15,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhich word describes the path?",
+    "answer": "Narrow.",
+    "wrong": [
+      "Hungry.",
+      "Loud.",
+      "Curly."
+    ],
+    "explanation": "Narrow menerangkan ukuran lebar jalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 16,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhich addition is relevant and consistent?",
+    "answer": "The path helps us walk between the beds.",
+    "wrong": [
+      "My cousin collects bus tickets.",
+      "The garden is inside a train.",
+      "There are no plants anywhere."
+    ],
+    "explanation": "Tambahan menjelaskan fungsi jalan yang sudah diperkenalkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 17,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhich verb completes “Our garden ___ beside the library”?",
+    "answer": "is",
+    "wrong": [
+      "are",
+      "have",
+      "were being tomorrow"
+    ],
+    "explanation": "Garden subjek tunggal, sehingga is tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 18,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhich sentence combines both plant names without changing the meaning?",
+    "answer": "We grow beans and flowers.",
+    "wrong": [
+      "We grow beans, and no plants grow.",
+      "We grow beans and the library grows trains.",
+      "We grow because we grow because we grow."
+    ],
+    "explanation": "Gabungan langsung mempertahankan dua objek tanaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 19,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhich replacement changes the location incorrectly?",
+    "answer": "Our garden is inside the library.",
+    "wrong": [
+      "Our garden is next to the library.",
+      "The garden stands beside the library.",
+      "Beside the library is our garden."
+    ],
+    "explanation": "Inside berarti di dalam, bukan di samping.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 20,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhich order moves from general location to details?",
+    "answer": "Location, plants, path, caring activity.",
+    "wrong": [
+      "Watering, an unrelated bus story, a missing location.",
+      "Path, train tickets, sea journey, garden name.",
+      "Only flower colours not mentioned in the draft."
+    ],
+    "explanation": "Urutan memulai dengan tempat lalu mengembangkan rincian yang ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 21,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draft about a school garden: “Our garden is beside the library. We grow beans and flowers. A narrow path runs between the beds. We water the plants with our teacher.” The writer wants a clear place description.\n\nWhich title fits without exaggeration?",
+    "answer": "Our School Garden.",
+    "wrong": [
+      "The World's Largest Garden.",
+      "How We Built a Railway.",
+      "Every Flower in Indonesia."
+    ],
+    "explanation": "Judul harus sesuai cakupan kecil yang dideskripsikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 22,
+      "case": 2,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich time phrase fits the recount?",
+    "answer": "Last Sunday.",
+    "wrong": [
+      "Next Sunday.",
+      "Every future Sunday.",
+      "Tomorrow morning."
+    ],
+    "explanation": "Kunjungan sudah selesai, sehingga penanda lampau tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 24,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich past verb completes “I ___ Grandpa”?",
+    "answer": "visited",
+    "wrong": [
+      "visit",
+      "visits",
+      "to visit"
+    ],
+    "explanation": "Visited sesuai peristiwa lampau.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 25,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhat did the writer help sort?",
+    "answer": "Old photographs.",
+    "wrong": [
+      "Library fines.",
+      "Train seats.",
+      "Cooking tools."
+    ],
+    "explanation": "Catatan menyebut foto-foto lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 26,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich sentence expresses the noted feeling?",
+    "answer": "I was surprised.",
+    "wrong": [
+      "I will be a photograph.",
+      "I am always angry with everyone.",
+      "The train was blue."
+    ],
+    "explanation": "Surprised sesuai perasaan pada catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 27,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich event belongs after starting to sort photographs?",
+    "answer": "Finding a picture of Mum as a child.",
+    "wrong": [
+      "Planning a future sea journey.",
+      "Buying a new school.",
+      "Returning a camera not mentioned."
+    ],
+    "explanation": "Penemuan foto merupakan bagian kegiatan memilah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 28,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich pronoun can replace “Grandpa” after naming him?",
+    "answer": "He.",
+    "wrong": [
+      "They all.",
+      "It for the visit.",
+      "We both alone."
+    ],
+    "explanation": "He dapat merujuk Kakek sebagai orang tunggal laki-laki.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 29,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich sentence combines discovery and feeling accurately?",
+    "answer": "I was surprised to find a picture of Mum as a child.",
+    "wrong": [
+      "I was surprised because Mum bought a train.",
+      "I will find a picture next week, so I visited tomorrow.",
+      "Every picture showed Grandpa driving a bus."
+    ],
+    "explanation": "Hubungan penemuan dan rasa terkejut sesuai catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 30,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich outline preserves a recount's flow?",
+    "answer": "Time and visit, sorting photographs, discovery, feeling.",
+    "wrong": [
+      "Feeling, unrelated recipe, unknown prize, future timetable.",
+      "Instructions for printing tickets only.",
+      "A description of all countries without a visit."
+    ],
+    "explanation": "Orientasi, kejadian, dan tanggapan akhir mengikuti catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 31,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich ending invents an event?",
+    "answer": "Then I won a photography competition.",
+    "wrong": [
+      "I felt surprised by the picture.",
+      "The visit gave me a surprising discovery.",
+      "I found a picture of Mum as a child."
+    ],
+    "explanation": "Tidak ada lomba pada bahan tulisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 32,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notes for a recount: Sunday; visit Grandpa; help sort old photographs; find a picture of Mum as a child; feel surprised. The writer must describe this completed visit in a short paragraph.\n\nWhich sentence correctly keeps the whole visit in the past?",
+    "answer": "I visited Grandpa and helped sort photographs.",
+    "wrong": [
+      "I visit Grandpa yesterday and helps him.",
+      "I will visited Grandpa last Sunday.",
+      "I visiting Grandpa and help yesterday."
+    ],
+    "explanation": "Dua kata kerja lampau visited dan helped konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 33,
+      "case": 3,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhich opening fits a routine?",
+    "answer": "Every morning, we follow the same steps.",
+    "wrong": [
+      "Last night, a train broke down.",
+      "Tomorrow, we will fly abroad.",
+      "Once, a dragon ate a book."
+    ],
+    "explanation": "Every morning cocok dengan kebiasaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 35,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhere do bags go?",
+    "answer": "On hooks.",
+    "wrong": [
+      "In the homework tray.",
+      "Under the road.",
+      "Inside the books."
+    ],
+    "explanation": "Put bags on hooks menyatakan tas ditempatkan pada kait, bukan dalam baki tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 36,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhat is placed in the tray?",
+    "answer": "Homework.",
+    "wrong": [
+      "Every school bag.",
+      "A train.",
+      "A pet."
+    ],
+    "explanation": "Tray digunakan untuk tugas rumah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 37,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhich sentence uses the correct routine form?",
+    "answer": "We put our bags on hooks.",
+    "wrong": [
+      "We puts our bags on hooks.",
+      "We putting our bags on hooks.",
+      "We has put every morning tomorrow."
+    ],
+    "explanation": "Subjek we memakai kata kerja dasar put untuk kebiasaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 38,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhich linking word can introduce the second step?",
+    "answer": "Next.",
+    "wrong": [
+      "Yesterday, instead of any sequence.",
+      "Never, to mean second.",
+      "Finally, before the first step only."
+    ],
+    "explanation": "Next memberi hubungan urutan setelah langkah awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 39,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhat do pupils do after placing homework?",
+    "answer": "Sit down to read.",
+    "wrong": [
+      "Leave school permanently.",
+      "Buy every hook.",
+      "Pack a tray for the train."
+    ],
+    "explanation": "Urutan terakhir ialah duduk membaca.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 40,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhich paragraph follows the notes?",
+    "answer": "Every morning, we hang up our bags. Next, we put homework in the tray. Then we sit down to read.",
+    "wrong": [
+      "We put bags in the tray, hide homework on hooks, and leave.",
+      "Yesterday we drove a train and forgot the class.",
+      "Every evening we sleep in the homework tray."
+    ],
+    "explanation": "Rincian benda, tempat, urutan, dan frekuensi harus sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 41,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhich addition would distract from the routine?",
+    "answer": "My uncle's boat is very large.",
+    "wrong": [
+      "The hooks hold our bags.",
+      "The tray holds homework.",
+      "We read after sitting down."
+    ],
+    "explanation": "Cerita perahu tidak mengembangkan rutinitas kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 42,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhy is “Yesterday we did this once” a poor replacement opening?",
+    "answer": "It changes a regular routine into a single event.",
+    "wrong": [
+      "It gives the same frequency.",
+      "It correctly names every morning.",
+      "It keeps all repeated actions unchanged."
+    ],
+    "explanation": "Every morning dan sekali kemarin berbeda cakupan waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 43,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A paragraph will explain a simple class routine. Notes: every morning; put bags on hooks; place homework in the tray; sit down to read. These notes describe what pupils regularly do, not what happened once yesterday.\n\nWhich title best fits the intended paragraph?",
+    "answer": "Our Morning Classroom Routine.",
+    "wrong": [
+      "An Unfinished Holiday Plan.",
+      "A Guide to Buying Hooks.",
+      "The History of Trains."
+    ],
+    "explanation": "Judul harus mencerminkan kebiasaan, bukan objek sampingannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 44,
+      "case": 4,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhat is the main place?",
+    "answer": "A bench under a mango tree.",
+    "wrong": [
+      "A train carriage.",
+      "A noisy market hall.",
+      "A swimming pool."
+    ],
+    "explanation": "Tempat utama ialah bangku di bawah pohon mangga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 46,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhen is it quiet?",
+    "answer": "In the afternoon.",
+    "wrong": [
+      "Every night worldwide.",
+      "Only at midnight.",
+      "During every storm."
+    ],
+    "explanation": "Waktu tenang dinyatakan sore.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 47,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhat gives the bench shade?",
+    "answer": "The tree.",
+    "wrong": [
+      "A train.",
+      "A lamp.",
+      "The birds alone."
+    ],
+    "explanation": "Pohon di atas bangku memberi naungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 48,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhich sentence belongs in the paragraph?",
+    "answer": "Birds are near the bench.",
+    "wrong": [
+      "Every town is silent forever.",
+      "The bench is inside a bus.",
+      "The mango tree is a ticket."
+    ],
+    "explanation": "Kalimat burung tetap terkait tempat yang dideskripsikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 49,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhich adjective fits the stated atmosphere?",
+    "answer": "Quiet.",
+    "wrong": [
+      "Crowded with trains.",
+      "Angry.",
+      "Salty."
+    ],
+    "explanation": "Quiet ialah sifat suasana dalam catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 50,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhich pronoun clearly replaces “the bench” in a following sentence?",
+    "answer": "It.",
+    "wrong": [
+      "They, referring to many benches.",
+      "He, referring to a man.",
+      "We, referring to the class."
+    ],
+    "explanation": "The bench adalah satu benda; it dapat menggantikannya dalam kalimat berikut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 51,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhich sentence avoids generalising beyond the notes?",
+    "answer": "The bench is a quiet reading place in the afternoon.",
+    "wrong": [
+      "The whole town is always silent.",
+      "Every bench in the world is shaded.",
+      "No bird ever makes a sound."
+    ],
+    "explanation": "Batas tempat dan waktu harus tetap dipertahankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 52,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhich combination connects shade to location without inventing details?",
+    "answer": "The bench is under a mango tree, which shades it.",
+    "wrong": [
+      "The bench is under the sea, so it is dry.",
+      "The bench is shaded by every bird.",
+      "The bench is inside a train because mangoes are tickets."
+    ],
+    "explanation": "Hubungan posisi dan naungan sesuai catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 53,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhich paragraph plan is best focused?",
+    "answer": "Introduce the bench, describe tree shade, then the quiet afternoon and birds.",
+    "wrong": [
+      "Describe all towns, list train prices, omit the bench.",
+      "Write a recipe and end with an unrelated tree.",
+      "Claim a world record for every bench."
+    ],
+    "explanation": "Rencana harus mengembangkan satu tempat dengan rincian terkait.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 54,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A pupil wants to describe a favourite reading place. Notes: a bench under a mango tree; quiet in the afternoon; nearby birds; shade over the bench. No information about the whole town is available.\n\nWhich detail would need checking before adding it as fact?",
+    "answer": "The bench was built in 1950.",
+    "wrong": [
+      "There is a mango tree.",
+      "The bench is shaded.",
+      "Birds are nearby."
+    ],
+    "explanation": "Tahun pembuatan tidak ada dalam catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 55,
+      "case": 5,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhich bag is blue?",
+    "answer": "A.",
+    "wrong": [
+      "B.",
+      "Both.",
+      "Neither."
+    ],
+    "explanation": "Bag A is blue menyatakan tas A berwarna biru; tas B berwarna hijau.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 57,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nHow many pockets does B have?",
+    "answer": "Three.",
+    "wrong": [
+      "One.",
+      "Two.",
+      "Four."
+    ],
+    "explanation": "Bag B has three pockets menunjukkan jumlah kantong tas B ialah tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 58,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhat feature do both bags share?",
+    "answer": "Strong straps.",
+    "wrong": [
+      "Three pockets.",
+      "Blue colour.",
+      "Green colour."
+    ],
+    "explanation": "Tali kuat merupakan ciri bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 59,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhich sentence describes the difference correctly?",
+    "answer": "B has one more pocket than A.",
+    "wrong": [
+      "A has more pockets than B.",
+      "Both have the same number of pockets.",
+      "B has no pockets."
+    ],
+    "explanation": "Tiga dibanding dua berarti selisih satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 60,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhich connector fits “A is blue, ___ B is green”?",
+    "answer": "while",
+    "wrong": [
+      "because both are blue",
+      "before yesterday",
+      "so A is green"
+    ],
+    "explanation": "While dapat menghubungkan perbandingan dua ciri.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 61,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhich sentence gives a shared feature?",
+    "answer": "Both bags have strong straps.",
+    "wrong": [
+      "Both bags are green.",
+      "Only A has strong straps.",
+      "Neither bag has pockets."
+    ],
+    "explanation": "Kata both harus dipakai untuk ciri yang benar-benar sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 62,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhich conclusion needs a reason not supplied by these notes?\n[GAMBAR: bag-comparison.png]",
+    "answer": "B is the best bag for every pupil.",
+    "wrong": [
+      "A is blue.",
+      "B has three pockets.",
+      "Both have strong straps."
+    ],
+    "explanation": "Keunggulan bagi semua pengguna tidak dibuktikan warna dan jumlah kantong saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 63,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    },
+    "new_images": {
+      "bag-comparison.png": "/www/wwwroot/study/scripts/sd5_stage2/images/bag-comparison.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhich paragraph fairly combines similarities and differences?",
+    "answer": "Both bags have strong straps. A is blue with two pockets; B is green with three.",
+    "wrong": [
+      "B has no straps, and A has three green pockets.",
+      "All blue bags are better because green bags never work.",
+      "Both bags are identical in colour and pockets."
+    ],
+    "explanation": "Perbandingan seimbang mempertahankan kesamaan serta dua perbedaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 64,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhich sentence would correct “The bags are exactly the same”?",
+    "answer": "They share strong straps, but differ in colour and pocket count.",
+    "wrong": [
+      "They have no features in common.",
+      "Both are always the same colour.",
+      "Neither bag can hold anything."
+    ],
+    "explanation": "Ada kesamaan, tetapi tidak identik seluruhnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 65,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The writer is comparing two school bags. Notes: Bag A is blue and has two pockets. Bag B is green and has three pockets. Both have strong straps. The aim is to describe differences, not declare one best without a reason.\n\nWhich title best states the comparison without unsupported ranking?",
+    "answer": "Two School Bags Compared.",
+    "wrong": [
+      "The Best Bag in the World.",
+      "Why Every Green Bag Fails.",
+      "A Guide to Making Mango Juice."
+    ],
+    "explanation": "Judul perbandingan tidak harus menetapkan pemenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 66,
+      "case": 6,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhen did the writer join the club?",
+    "answer": "Monday.",
+    "wrong": [
+      "Friday.",
+      "Sunday.",
+      "Thursday."
+    ],
+    "explanation": "Waktu diberikan pada pembuka.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 68,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhat did the group make?",
+    "answer": "Soup.",
+    "wrong": [
+      "Bread.",
+      "Kites.",
+      "Posters."
+    ],
+    "explanation": "Soup merupakan hasil kegiatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 69,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWho worked with them?",
+    "answer": "Their teacher.",
+    "wrong": [
+      "A train driver.",
+      "A distant cousin only.",
+      "Nobody."
+    ],
+    "explanation": "With our teacher menyatakan pendamping kegiatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 70,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhich action came before making soup?",
+    "answer": "Washing vegetables.",
+    "wrong": [
+      "Sharing the finished soup.",
+      "Writing a book about trains.",
+      "Going to the beach."
+    ],
+    "explanation": "Sayuran dicuci sebelum dimasak dalam urutan bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 71,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhich sentence shows the writer's response?",
+    "answer": "I enjoyed sharing the soup.",
+    "wrong": [
+      "We washed vegetables.",
+      "I joined on Monday.",
+      "We made soup with our teacher."
+    ],
+    "explanation": "Enjoyed mengungkapkan perasaan terhadap pengalaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 72,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhich verb form matches “joined” in the same recount?",
+    "answer": "Washed.",
+    "wrong": [
+      "Washes.",
+      "Wash every tomorrow.",
+      "To washing."
+    ],
+    "explanation": "Washed sama-sama bentuk lampau.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 73,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhich revision combines the middle events faithfully?",
+    "answer": "We washed vegetables, then made soup with our teacher.",
+    "wrong": [
+      "We made soup before washing any vegetables and worked alone.",
+      "We washed the teacher and made vegetable posters.",
+      "We skipped cooking and took a train."
+    ],
+    "explanation": "Hubungan urutan serta pendamping tidak boleh berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 74,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhich added sentence would introduce an unsupported result?",
+    "answer": "Our soup won a national prize.",
+    "wrong": [
+      "I enjoyed sharing our soup.",
+      "Our teacher helped with the cooking.",
+      "We washed vegetables before making soup."
+    ],
+    "explanation": "Tidak ada bukti perlombaan atau penghargaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 75,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhich order should be kept when revising?",
+    "answer": "Joining, preparation, cooking, response.",
+    "wrong": [
+      "Response, unrelated travel, missing cooking, new award.",
+      "Cooking before every preparation, then joining last.",
+      "Only a list of future plans."
+    ],
+    "explanation": "Paragraf recount memerlukan alur kejadian yang koheren.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 76,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A draft says: “I joined the cooking club on Monday. We washed vegetables. Then we made soup with our teacher. I enjoyed sharing the soup.” The writer wants a short recount with no extra event added.\n\nWhich title matches the completed experience?",
+    "answer": "My Cooking Club Visit.",
+    "wrong": [
+      "Our Soup Plan for Next Year.",
+      "How to Buy a Train.",
+      "Every Club in the Country."
+    ],
+    "explanation": "Fokus judul ialah pengalaman mengikuti klub yang diceritakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 77,
+      "case": 7,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWhen will they make the poster?",
+    "answer": "Saturday afternoon.",
+    "wrong": [
+      "Monday morning only.",
+      "Last Friday.",
+      "Sunday midnight."
+    ],
+    "explanation": "Waktu pembuatan direncanakan Sabtu sore.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 79,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWho will write the captions?",
+    "answer": "Lila.",
+    "wrong": [
+      "The teacher.",
+      "The writer alone.",
+      "A visitor."
+    ],
+    "explanation": "Lila bertugas menulis keterangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 80,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWho will draw the pictures?",
+    "answer": "The writer.",
+    "wrong": [
+      "Lila only.",
+      "The librarian.",
+      "A driver."
+    ],
+    "explanation": "Pembagian tugas menyebut penulis menggambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 81,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWhich opening expresses the plan correctly?",
+    "answer": "On Saturday, Lila and I will make a poster.",
+    "wrong": [
+      "Yesterday, Lila and I made every poster.",
+      "We have already shown our poster.",
+      "We never plan any poster."
+    ],
+    "explanation": "Will sesuai kegiatan yang belum berlangsung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 82,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWhen will they check it?",
+    "answer": "Before showing it to the class.",
+    "wrong": [
+      "After throwing it away.",
+      "Before they have any plan at all.",
+      "Only after next year."
+    ],
+    "explanation": "Pemeriksaan dilakukan sebelum penayangan Senin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 83,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWhich pronoun refers to the two pupils together?",
+    "answer": "We.",
+    "wrong": [
+      "He.",
+      "It.",
+      "She alone."
+    ],
+    "explanation": "We mengacu pada penulis dan Lila.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 84,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWhich sentence preserves the separate roles?",
+    "answer": "I will draw, and Lila will write the captions.",
+    "wrong": [
+      "Lila will draw while I write all captions.",
+      "The teacher will do all the work alone.",
+      "Neither of us will contribute."
+    ],
+    "explanation": "Pembagian peran tidak boleh tertukar saat paragraf diperbaiki.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 85,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWhich ending keeps the time and checking condition?",
+    "answer": "We will check it together before showing it on Monday.",
+    "wrong": [
+      "We showed it last week without checking.",
+      "We will check it only after every class leaves next year.",
+      "We have already won first prize."
+    ],
+    "explanation": "Syarat pemeriksaan dan hari tampil tetap sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 86,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWhich change would make the paragraph falsely report completion?",
+    "answer": "Replace the plan with “We finished and showed the poster yesterday.”",
+    "wrong": [
+      "Use “We will check it together.”",
+      "Name Lila as the caption writer.",
+      "Keep Saturday afternoon for making it."
+    ],
+    "explanation": "Rencana belum menjadi kejadian selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 87,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notes for a plan paragraph: Saturday afternoon; make a poster with Lila; writer draws pictures; Lila writes captions; check together before showing the class on Monday. None of these planned activities has happened yet.\n\nWhich outline includes every key point?",
+    "answer": "Time, partners, separate jobs, joint check, Monday showing.",
+    "wrong": [
+      "Only Monday's weather and a train route.",
+      "A shopping list with no partners or jobs.",
+      "A finished competition result with no plan."
+    ],
+    "explanation": "Kerangka harus mencakup semua unsur utama catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 88,
+      "case": 8,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWho feeds the cat?",
+    "answer": "Rina.",
+    "wrong": [
+      "The cat itself.",
+      "A teacher.",
+      "A visitor."
+    ],
+    "explanation": "Pelaku memberi makan ialah Rina.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 90,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhat colour is the cat?",
+    "answer": "Black.",
+    "wrong": [
+      "White.",
+      "Blue.",
+      "Green."
+    ],
+    "explanation": "Warna kucing dinyatakan hitam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 91,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhere does the cat sleep?",
+    "answer": "Beside the door.",
+    "wrong": [
+      "Inside a train.",
+      "On the roof.",
+      "Under a boat."
+    ],
+    "explanation": "Tempat tidur di samping pintu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 92,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhich rewrite reduces repetition clearly?",
+    "answer": "Rina has a black cat. She feeds it every morning.",
+    "wrong": [
+      "Rina has a cat. It feeds Rina every morning.",
+      "Rina has a black door. She feeds the door.",
+      "Rina is a cat that feeds every door."
+    ],
+    "explanation": "She merujuk Rina, it merujuk kucing; pelaku tetap jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 93,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhat does “She” refer to after “Rina has a cat”?",
+    "answer": "Rina.",
+    "wrong": [
+      "The door.",
+      "Every cat.",
+      "The morning."
+    ],
+    "explanation": "Rujukan she ialah orang yang disebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 94,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhich sentence keeps the cat as the sleeper?",
+    "answer": "The cat sleeps beside the door.",
+    "wrong": [
+      "Rina's door sleeps beside the cat.",
+      "The morning sleeps in Rina.",
+      "Rina feeds the sleeping door."
+    ],
+    "explanation": "Pelaku tidur tetap kucing.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 95,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhich two-sentence version keeps all four original details?",
+    "answer": "Rina has a black cat and feeds it every morning. The cat sleeps beside the door.",
+    "wrong": [
+      "Rina has a white cat and feeds it every night. It sleeps on the roof.",
+      "The door feeds Rina, and the cat has no colour.",
+      "Rina feeds a black dog that sleeps beside a train."
+    ],
+    "explanation": "Warna, hewan, frekuensi, pelaku, dan letak harus terpelihara.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 96,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhy is “It feeds her every morning” an inaccurate replacement?",
+    "answer": "It reverses who feeds whom.",
+    "wrong": [
+      "It changes no meaning.",
+      "It merely removes the door.",
+      "It adds the same black colour."
+    ],
+    "explanation": "Pronomina it untuk kucing menjadikannya pelaku memberi makan Rina.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 97,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhich detail is lost if the revised version only says “Rina has a cat. She feeds it every morning”?",
+    "answer": "The cat's colour and sleeping place.",
+    "wrong": [
+      "Who owns the cat.",
+      "Who feeds it.",
+      "The feeding frequency."
+    ],
+    "explanation": "Dua rincian terakhir tidak tercakup dalam versi pendek itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 98,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "An editing task uses this draft: “Rina has a cat. Rina feeds the cat every morning. The cat is black. Rina's cat sleeps beside the door.” The aim is to reduce repetition while keeping who does each action clear.\n\nWhich editing goal is appropriate?",
+    "answer": "Use fewer repeated names without changing actions or details.",
+    "wrong": [
+      "Replace all nouns with “it” even when unclear.",
+      "Add a prize to make the paragraph longer.",
+      "Change the cat into a dog for variety."
+    ],
+    "explanation": "Penghematan pengulangan harus menjaga kejelasan dan isi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 99,
+      "case": 9,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nHow many models were made?",
+    "answer": "Three.",
+    "wrong": [
+      "One.",
+      "Five.",
+      "Ten."
+    ],
+    "explanation": "Pupils made three models menyatakan jumlah karya model yang dibuat ialah tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 101,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhat did visitors do?",
+    "answer": "Asked questions.",
+    "wrong": [
+      "Took every model home.",
+      "Cooked soup.",
+      "Drove trains."
+    ],
+    "explanation": "Pengunjung mengajukan pertanyaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 102,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhat did pupils explain?",
+    "answer": "Their models.",
+    "wrong": [
+      "Their lunch prices.",
+      "Every country.",
+      "The train timetable."
+    ],
+    "explanation": "Objek penjelasan ialah model buatan mereka.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 103,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhich sentence belongs in the paragraph?",
+    "answer": "We answered questions about our models.",
+    "wrong": [
+      "Every visitor bought a bicycle.",
+      "Our class won an unstated world prize.",
+      "Nobody asked anything."
+    ],
+    "explanation": "Kalimat tentang menjawab pertanyaan didukung oleh kegiatan pengunjung dan penjelasan murid.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 104,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhich information was not recorded?",
+    "answer": "The visitor count.",
+    "wrong": [
+      "The number of models.",
+      "Whether visitors asked questions.",
+      "Whether pupils explained models."
+    ],
+    "explanation": "Jumlah pengunjung belum dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 105,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhich form is correct for the completed event?",
+    "answer": "Visitors asked questions.",
+    "wrong": [
+      "Visitors asks yesterday.",
+      "Visitors asking last week only.",
+      "Visitors will asked yesterday."
+    ],
+    "explanation": "Asked merupakan bentuk lampau yang tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 106,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhich ending stays within the evidence?",
+    "answer": "Explaining our models gave us practice in answering visitors' questions.",
+    "wrong": [
+      "All visitors understood every detail perfectly.",
+      "Exactly one thousand visitors praised every model.",
+      "We won every prize in the country."
+    ],
+    "explanation": "Latihan menjelaskan terjadi; hasil pemahaman semua orang tidak dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 107,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhy should “Everyone loved every model” be avoided as a factual ending?",
+    "answer": "No record supports every visitor's opinion.",
+    "wrong": [
+      "Three models cannot exist.",
+      "Questions always mean dislike.",
+      "Pupils never explained anything."
+    ],
+    "explanation": "Kegiatan bertanya tidak membuktikan penilaian semua pengunjung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 108,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhich paragraph summary is complete and restrained?",
+    "answer": "We made three models, answered visitors' questions, and explained our work.",
+    "wrong": [
+      "We built ten trains and won a national prize.",
+      "We recorded no models and all visitors stayed silent.",
+      "Every visitor paid to take every model."
+    ],
+    "explanation": "Ringkasan memakai tiga fakta yang tersedia tanpa tambahan angka atau penghargaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 109,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A paragraph draft about a class exhibition needs an ending. Facts: pupils made three models; visitors asked questions; pupils explained their models; no visitor count or prize result was recorded. The ending should report learning without inventing data.\n\nWhat would be needed before adding “All visitors said they enjoyed it”?",
+    "answer": "A record covering every visitor's stated response.",
+    "wrong": [
+      "Only the number of models.",
+      "A new title with colourful letters.",
+      "The writer's guess about smiles."
+    ],
+    "explanation": "Klaim all visitors memerlukan bukti seluruh kelompok tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 7,
+      "authoring_file": "scripts/sd5_stage2/english-07.txt",
+      "line": 110,
+      "case": 10,
+      "authoring_file_sha256": "a2669d54ba897fd30b277b22cbd04640618d5736456b91e01a672d96a6e5a5a6"
+    }
+  }
+]

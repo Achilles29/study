@@ -1,0 +1,409 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "12904a92f8b9ad70d4ebfa62c11033241205786ef81081e8b9e8c92acd2b563a",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "curriculum": "Fase B; kelas 3 semester 2 pada peta lokal",
+    "semantic_author_review": [
+      "Pembacaan naskah100 stimulus/opsi/kunci/bahasan terhadap kurikulum pengayaan semester2 unit5 dan sumber primer.67/75/81/90/94/96/99 diganti substantif untuk variasi; konsep koneksi, izin, salinan, status dan konteks sumber dibedakan.",
+      "Pembacaan CSV100 stimulus-kunci-bahasan dan seluruh40set opsi sulit.36/39/43/46/51/60 dibuat menjadi hubungan beberapa rincian;71/77/84/86 diperkuat; pengecoh61/67/98/99 tidak lagi menjelaskan kegagalannya sendiri. Diagram pertama dilihat.",
+      "Pembacaan semua100set lengkap dari CSV dalam tiga bagian1–35/36–70/71–100.74 menjadi implikasi hak,78 ketidakcocokan tiga daftar,87 bukti tahan satu kesalahan,91 minimum dua pemutusan dengan PNGbaru. Seluruh set revisi dibaca ulang, koneksi B–H pada66 ditegaskan, pembahasan2/68 diselaraskan,34 model terbatas dijalankan."
+    ],
+    "structural": "100 soal; 30/30/40; opsi unik; kunci dan pembahasan terisi; tidak ada prompt duplikat",
+    "independent_review": "Science membaca seluruh100set/400opsi,40sulit,2PNGdan34model versi awal;sesudah revisi membaca11set/44opsi dan menjalankan35model versi akhir,tanpa temuan lanjutan."
+  },
+  "model_checks": 35,
+  "model_questions": [
+    61,
+    62,
+    63,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    77,
+    78,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "model_details": [
+    {
+      "question": 61,
+      "scope": "BFS pada diagram memberi tiga garis A–H–J–S.",
+      "passed": true
+    },
+    {
+      "question": 62,
+      "scope": "Kelengkapan mengeluarkan potongan rusak; hilang 3 dan 5.",
+      "passed": true
+    },
+    {
+      "question": 63,
+      "scope": "Irisan izin sesudah C dikeluarkan dari Q hanya B.",
+      "passed": true
+    },
+    {
+      "question": 65,
+      "scope": "Sampai J pada 2, garis terakhir baru boleh 4, selesai 5.",
+      "passed": true
+    },
+    {
+      "question": 66,
+      "scope": "Dua dunia: B gagal saat jembatan putus; B berhasil saat hanya izin A yang kurang; A gagal keduanya.",
+      "passed": true
+    },
+    {
+      "question": 67,
+      "scope": "Enumerasi pemotongan: hentikan dua jalur C sambil mempertahankan B dan kedua jalur keD; minimum dua cabang C.",
+      "passed": true
+    },
+    {
+      "question": 69,
+      "scope": "Jalur Q ada tetapi tak disetujui; tanpa Q jalur maju tidak lengkap; arah balik tidak ada.",
+      "passed": true
+    },
+    {
+      "question": 70,
+      "scope": "H–J putus: dua jalur lokal tetap ada, C ke G terhalang.",
+      "passed": true
+    },
+    {
+      "question": 71,
+      "scope": "Enumerasi penerima tiga dan pembuka dua; D bukan penerima, A penerima belum buka.",
+      "passed": true
+    },
+    {
+      "question": 72,
+      "scope": "Empat jadwal opsi: hanya jadwal pertama memenuhi batas P3 dan Q5.",
+      "passed": true
+    },
+    {
+      "question": 73,
+      "scope": "Daftar terbaru: gabungan lima orang dan irisan hanya C.",
+      "passed": true
+    },
+    {
+      "question": 74,
+      "scope": "Enumerasi hak yang memenuhi syarat perlu: Qmeneruskan→unduh→lihat; Runduh→lihat; Plarang teruskan tidak menentukan lihat.",
+      "passed": true
+    },
+    {
+      "question": 75,
+      "scope": "Tidak ada urutan sah pada lingkaran saling tunggu; melepas S→R memberi satu urutanR–M–C–T–S dengan empat perlindungan tetap.",
+      "passed": true
+    },
+    {
+      "question": 77,
+      "scope": "Teks/foto Q ditambah judul R bersih; seluruh R mengembalikan dua bagian beridentitas.",
+      "passed": true
+    },
+    {
+      "question": 78,
+      "scope": "Enumerasi enam pasangan asal: tidak ada yang terkandung di ketiga salinan; irisan hanyaC.",
+      "passed": true
+    },
+    {
+      "question": 80,
+      "scope": "Gabungan ruas dua jalur perlu4; mengirim terpisah menjumlah menjadi6.",
+      "passed": true
+    },
+    {
+      "question": 81,
+      "scope": "Perubahan hanya penerima: isi tetap P untuk A/B, Q belum disetujui.",
+      "passed": true
+    },
+    {
+      "question": 82,
+      "scope": "Enumerasi input A–H2, keluaran B2/C1, hanya kartu lama di H dapat diteruskan; minimum selesai3.",
+      "passed": true
+    },
+    {
+      "question": 83,
+      "scope": "Urutan P sah; Q belum buka tidak bertentangan; R buka sebelum diterima.",
+      "passed": true
+    },
+    {
+      "question": 84,
+      "scope": "Empat rencana diperiksa atas tanggal, kanal, dan syarat wajah; hanyaQKamis tanpa wajah sah.",
+      "passed": true
+    },
+    {
+      "question": 85,
+      "scope": "Empat perubahan grant dievaluasi: hapus hanya hak ubah tim pada F menjaga lihatA/B/C dan hak ubah drafD.",
+      "passed": true
+    },
+    {
+      "question": 86,
+      "scope": "Sesudah P–B putus jalur balik tetap tersedia; kode K berbeda dari kiriman L.",
+      "passed": true
+    },
+    {
+      "question": 87,
+      "scope": "Enumerasi paling banyak satu kesalahan: pada setiap pasangan keberhasilan selalu tersisa setidaknya satu yang benar.",
+      "passed": true
+    },
+    {
+      "question": 88,
+      "scope": "Jadwal empat opsi: urutan dua kiriman dan izin Q mulai3 harus dipenuhi bersama.",
+      "passed": true
+    },
+    {
+      "question": 89,
+      "scope": "Koneksi lokal dan tiga hak akses dibedakan; B memakai T tetapi bukan S.",
+      "passed": true
+    },
+    {
+      "question": 90,
+      "scope": "Keadaan terbaru: B saja memenuhi keanggotaan aktif dan pemeriksaan selesai.",
+      "passed": true
+    },
+    {
+      "question": 91,
+      "scope": "Enumerasi pemotongan pada diagram dua akses: minimum dua, hanyaH–GdanJ–G sambil menjaga semua perangkat keS.",
+      "passed": true
+    },
+    {
+      "question": 92,
+      "scope": "Q09.01 tidak dapat dibuat sesudah P diterima09.02; kandidat09.03/09.05 masih mungkin.",
+      "passed": true
+    },
+    {
+      "question": 93,
+      "scope": "Enumerasi satu garis putus: sukses A ke S tetapi gagal C ke S hanya C–J.",
+      "passed": true
+    },
+    {
+      "question": 94,
+      "scope": "Enumerasi dua partisi isi: gabungan tidak melayaniA/C secara sah; dua objek terpisah cukup.",
+      "passed": true
+    },
+    {
+      "question": 95,
+      "scope": "Saring sumber K dan versi2 sebelum mencari nomor; hilang nomor2.",
+      "passed": true
+    },
+    {
+      "question": 96,
+      "scope": "Enumerasi angka bulat0–9 memulihkan satu-satunya nilai dari tiga total pasangan.",
+      "passed": true
+    },
+    {
+      "question": 97,
+      "scope": "Empat penerima berbeda, dua pengantaran tiba di D untuk satu kode pesan.",
+      "passed": true
+    },
+    {
+      "question": 98,
+      "scope": "Enumerasi seluruh subset≤8slot denganP wajib; hanyaP/R/T/U mencakup seluruh empat topik tanpa menghitung C berulang.",
+      "passed": true
+    },
+    {
+      "question": 99,
+      "scope": "Enumerasi penempatan dua slot: Bbutuhdua, Cbarusiap2, Dsatu; optimum tiga orang lewatDkemudianC.",
+      "passed": true
+    }
+  ],
+  "model_limitations": "Memeriksa aspek terbatas yang disebutkan; bukan pembuktian seluruh bahasa, opsi, usia, atau sulit.",
+  "sha256_images": {
+    "05-jaringan-dua-akses.png": "ab321737b93563e6852f2687a3883836666e037d1ee3251f782b971aff5246e6",
+    "05-jaringan-setempat.png": "fa083d38ca23bc0dff1a2b7babe70e91222fd5fc094f35d178901f48ed166f25"
+  },
+  "image_review": "Dua PNG dibuka; periksa node/garis dua arah, tambahan J–G pada diagram kedua, teks terbaca, footer tidak terpotong.",
+  "cross_review_followup": {
+    "reviewer": "Science",
+    "changed_questions": [
+      54,
+      65,
+      66,
+      67,
+      75,
+      76,
+      85,
+      92,
+      94,
+      95,
+      98
+    ],
+    "changes": [
+      "54 diganti daftar izin lama/baru; berbeda dari16/42 tentang salinan.",
+      "65 rencana menunggu4lalu3ruas berakhir7; alternatif sah tetapi bukan tercepat.",
+      "67 dua jalur terlarangC diputus dengan kedua cadanganD tetap dipertahankan.",
+      "75 lingkaran saling tunggu lima langkah diperbaiki tanpa kehilangan empat perlindungan.",
+      "85 gabungan tiga sumber hak dan dua objek; hapus grant ubahF saja, seluruhA/B/Ctetap melihatF dan timtetap mengubahD.",
+      "98 optimasi empat topik dengan cakupan berulang serta delapan slot; empat subset bersaing.",
+      "66/76/94/95 menghapus komentar pengecoh yang menyatakan kesalahannya sendiri.",
+      "92 memperjelas kandidat waktu09.03dinilai sebagai alternatif terpisah."
+    ],
+    "reread": "Sebelas set dibaca lengkap dari CSV, lalu tiga set opsi65/76/94 dibaca ulang sesudah koreksi indeks sumber.35 model unik lulus; dua PNG tidak diubah."
+  },
+  "root_review": {
+    "full_sets": [
+      4,
+      16,
+      34,
+      42,
+      54,
+      61,
+      62,
+      65,
+      66,
+      67,
+      68,
+      70,
+      74,
+      75,
+      76,
+      78,
+      80,
+      85,
+      87,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      98,
+      99,
+      100
+    ],
+    "images_opened": 2,
+    "models_read_and_run": 35,
+    "primary_sources": "CloudflareLAN dan GoogleDrive akses/warisan folder dibuka ulang.",
+    "result": "Tidak ditemukan kunci salah/ganda pada cakupan ini; revisi silang diterima."
+  },
+  "database": "db_study; published 100; baca balik cocok 100/100",
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "question_ids": [
+      42042,
+      42044,
+      42046,
+      42048,
+      42050,
+      42052,
+      42054,
+      42056,
+      42058,
+      42060,
+      42062,
+      42064,
+      42066,
+      42068,
+      42070,
+      42072,
+      42074,
+      42076,
+      42078,
+      42080,
+      42082,
+      42084,
+      42086,
+      42088,
+      42090,
+      42092,
+      42094,
+      42096,
+      42098,
+      42100,
+      42102,
+      42104,
+      42106,
+      42108,
+      42110,
+      42112,
+      42114,
+      42116,
+      42118,
+      42120,
+      42122,
+      42124,
+      42126,
+      42128,
+      42130,
+      42132,
+      42134,
+      42136,
+      42138,
+      42140,
+      42142,
+      42144,
+      42146,
+      42148,
+      42150,
+      42152,
+      42154,
+      42156,
+      42158,
+      42160,
+      42162,
+      42164,
+      42166,
+      42168,
+      42170,
+      42172,
+      42174,
+      42176,
+      42178,
+      42180,
+      42182,
+      42184,
+      42186,
+      42188,
+      42190,
+      42192,
+      42194,
+      42196,
+      42198,
+      42200,
+      42202,
+      42204,
+      42206,
+      42208,
+      42210,
+      42212,
+      42214,
+      42216,
+      42218,
+      42220,
+      42222,
+      42224,
+      42226,
+      42228,
+      42230,
+      42232,
+      42234,
+      42236,
+      42238,
+      42240
+    ],
+    "readback_exact_matches": 100
+  }
+}

@@ -1,0 +1,820 @@
+{
+  "status": "passed",
+  "checks": 90,
+  "records": [
+    {
+      "subject": "pjok",
+      "material": 5,
+      "number": 34,
+      "answer": "Durasi unsur yang diwajibkan",
+      "source_sha256": "5981f69c5d6aae6eec4d0e78108e60af90408aea9e3d818f14f993ad7f63fe42",
+      "source_line": 35,
+      "method": "Compare performed hold against required count"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "number": 35,
+      "answer": "10 hitungan",
+      "source_sha256": "5981f69c5d6aae6eec4d0e78108e60af90408aea9e3d818f14f993ad7f63fe42",
+      "source_line": 36,
+      "method": "Include connecting movement in total count"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "number": 52,
+      "answer": "24",
+      "source_sha256": "5981f69c5d6aae6eec4d0e78108e60af90408aea9e3d818f14f993ad7f63fe42",
+      "source_line": 53,
+      "method": "Two repetitions with explicitly no added transition"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "number": 65,
+      "answer": "O dan P",
+      "source_sha256": "5981f69c5d6aae6eec4d0e78108e60af90408aea9e3d818f14f993ad7f63fe42",
+      "source_line": 68,
+      "method": "Evaluate all mandatory component bounds"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "number": 66,
+      "answer": "Syarat minimum per komponen diabaikan",
+      "source_sha256": "5981f69c5d6aae6eec4d0e78108e60af90408aea9e3d818f14f993ad7f63fe42",
+      "source_line": 69,
+      "method": "Equal total with different eligibility"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "number": 67,
+      "answer": "Keduanya memenuhi dan total sama lima",
+      "source_sha256": "5981f69c5d6aae6eec4d0e78108e60af90408aea9e3d818f14f993ad7f63fe42",
+      "source_line": 70,
+      "method": "Reevaluate updated component and compare entire profile total"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "number": 73,
+      "answer": "Catatan belum mencakup seluruh bagian; lama sesuai rancangan 12 hitungan",
+      "source_sha256": "5981f69c5d6aae6eec4d0e78108e60af90408aea9e3d818f14f993ad7f63fe42",
+      "source_line": 78,
+      "method": "Compute full and omitted-part timing"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "number": 89,
+      "answer": "Durasi tahan B tidak sesuai rancangan",
+      "source_sha256": "5981f69c5d6aae6eec4d0e78108e60af90408aea9e3d818f14f993ad7f63fe42",
+      "source_line": 98,
+      "method": "Shared tempo, different prescribed hold durations"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 14,
+      "answer": "7 unit",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 16,
+      "method": "Sum system and process allocations"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 15,
+      "answer": "1 unit",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 17,
+      "method": "Remaining capacity"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 16,
+      "answer": "Tidak, kebutuhan 2 melampaui sisa 1",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 18,
+      "method": "Check capacity inequality without implicit paging"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 17,
+      "answer": "Terpakai 7 unit, tersisa 1",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 19,
+      "method": "Release B then allocate C, same size"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 24,
+      "answer": "A,A,B,B",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 27,
+      "method": "Execute first two scheduler time slices"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 25,
+      "answer": "7 milidetik",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 28,
+      "method": "Complete all jobs with zero switching cost"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 26,
+      "answer": "6",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 29,
+      "method": "Capture A completion before all jobs finish"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 28,
+      "answer": "10 milidetik",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 31,
+      "method": "Add only actual intertask transitions"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 29,
+      "answer": "A selesai lebih awal, waktu total tetap 7 milidetik",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 32,
+      "method": "Compare serial completion against total fixed work"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 34,
+      "answer": "Mengakses layanan S melalui jalur lokal yang tetap berfungsi",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 38,
+      "method": "Local path does not use absent external link"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 35,
+      "answer": "W",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 39,
+      "method": "Switch is required on modeled local path"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 38,
+      "answer": "K1 dan K2 kehilangan jalur ke S melalui kabel itu",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 42,
+      "method": "Remove only server edge, retain other local path"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 64,
+      "answer": "10.1.2.12",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 71,
+      "method": "Check entire list against prefix rule and address uniqueness"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 65,
+      "answer": "Duplikasi alamat",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 72,
+      "method": "Detect explicitly duplicated assigned address"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 66,
+      "answer": "Di jaringan lokal yang berbeda dari K1",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 73,
+      "method": "Apply stated classroom prefix rule, not assumed universal IPv4 rule"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 74,
+      "answer": "96 Mb",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 82,
+      "method": "Convert declared decimal megabytes to megabits"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 75,
+      "answer": "12 detik",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 83,
+      "method": "Data bits divided by fixed bit rate"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 76,
+      "answer": "6 detik",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 84,
+      "method": "Recompute after rate doubling"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 77,
+      "answer": "24 detik",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 85,
+      "method": "Equal sharing halves rate per sender"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 78,
+      "answer": "4 Mb per detik",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 86,
+      "method": "Model bottleneck, not sum of serial capacities"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 80,
+      "answer": "Belum menyamakan byte dan bit",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 88,
+      "method": "Reproduce wrong raw-number division and compare units-aware calculation"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 84,
+      "answer": "100 ms",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 93,
+      "method": "Sum explicitly sequential nonoverlapping components"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 85,
+      "answer": "95 ms",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 94,
+      "method": "Speed only changes one component"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 86,
+      "answer": "80 ms",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 95,
+      "method": "Remove valid cached naming lookup cost"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 88,
+      "answer": "Komponen dua arah sudah tercakup dalam 40 ms",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 97,
+      "method": "Show double-counted round-trip component"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "number": 89,
+      "answer": "Waktu perjalanan 40 ms",
+      "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+      "source_line": 98,
+      "method": "Select largest explicitly removable model component"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 4,
+      "answer": "74",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 5,
+      "method": "Negative-reference partition consistency"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 5,
+      "answer": "92 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 6,
+      "method": "All correct labels divided by all examples"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 6,
+      "answer": "90 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 7,
+      "method": "Correct denominator for positive-reference detection"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 7,
+      "answer": "75 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 8,
+      "method": "Positive-prediction denominator"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 8,
+      "answer": "9/11, sekitar 81,8 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 9,
+      "method": "F1 exact rational value, not arithmetic mean"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 9,
+      "answer": "Memakai banyak prediksi positif sebagai penyebut, sehingga yang dihitung presisi",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 10,
+      "method": "Distinguish metric denominators"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 10,
+      "answer": "Akurasi tetap 92 persen; recall positif baru 74/80=92,5 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 11,
+      "method": "Swap both prediction and reference label meanings"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 13,
+      "answer": "0",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 15,
+      "method": "No positive predictions implies no positive detections"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 14,
+      "answer": "98 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 16,
+      "method": "Majority baseline overall accuracy"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 15,
+      "answer": "75 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 17,
+      "method": "Minority recall B"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 16,
+      "answer": "96,5 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 18,
+      "method": "All correct decisions B"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 17,
+      "answer": "B, biaya 55 dibanding A 100",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 19,
+      "method": "Decision cost distinguishes lower-accuracy option"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 19,
+      "answer": "Tidak terdefinisi karena penyebut nol",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 21,
+      "method": "Explicitly guard denominator zero without assigning perfect score"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 21,
+      "answer": "3",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 24,
+      "method": "Reference positives independently counted"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 24,
+      "answer": "A,B,C,D",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 27,
+      "method": "Threshold candidate set"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 25,
+      "answer": "2 dan 2",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 28,
+      "method": "Compute confusion categories from individual cases"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 26,
+      "answer": "1/3",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 29,
+      "method": "Recall after raising threshold"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 27,
+      "answer": "Turun dari 1/2 ke 0",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 30,
+      "method": "Concrete counterexample to guaranteed precision improvement"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 29,
+      "answer": "t=60, biaya 6",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 32,
+      "method": "Enumerate every candidate under asymmetric error costs"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 30,
+      "answer": "Kedua calon memiliki jenis dan jumlah kesalahan positif yang berbeda",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 33,
+      "method": "Equal accuracy with differing confusion profiles"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 31,
+      "answer": "20",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 35,
+      "method": "Disjoint paired outcome groups cover all examples"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 34,
+      "answer": "16",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 38,
+      "method": "Model A marginal from joint outcomes"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 35,
+      "answer": "85 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 39,
+      "method": "Model B accuracy from paired outcomes"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 36,
+      "answer": "5 poin persentase",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 40,
+      "method": "Percentage-point rather than relative change"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 37,
+      "answer": "19 dari 20",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 41,
+      "method": "Union of correctness sets gives hypothetical oracle maximum"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 39,
+      "answer": "Tidak, ada 2 contoh hanya A benar",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 43,
+      "method": "Higher aggregate model need not contain all lower model successes"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 41,
+      "answer": "2",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 46,
+      "method": "Defined signed prediction error"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 42,
+      "answer": "6",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 47,
+      "method": "Last-example signed error"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 44,
+      "answer": "[2,−2,1,−1]",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 49,
+      "method": "Trace every paired residual"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 45,
+      "answer": "1,5",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 50,
+      "method": "Absolute errors cannot cancel"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 46,
+      "answer": "1,5",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 51,
+      "method": "Same absolute mean with different tail errors"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 47,
+      "answer": "Galat positif dan negatif saling meniadakan dalam jumlah",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 52,
+      "method": "Signed cancellation is not exact prediction"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 48,
+      "answer": "2,5 dan 9",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 53,
+      "method": "Squared errors distinguish concentration in large residual"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 49,
+      "answer": "P saja",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 54,
+      "method": "Check maximum-case constraint separately from average"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 54,
+      "answer": "90 persen dan 40 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 60,
+      "method": "Within-group rates A"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 55,
+      "answer": "80 persen dan 80 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 61,
+      "method": "Within-group rates B"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 56,
+      "answer": "Keduanya 80 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 62,
+      "method": "Equal pooled accuracy masks group differences"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 57,
+      "answer": "B saja",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 63,
+      "method": "Evaluate every mandatory group bound"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 59,
+      "answer": "6",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 65,
+      "method": "Search smallest number of corrected existing cases, fixed denominator"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 60,
+      "answer": "65 persen dan 80 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 66,
+      "method": "Equal-group weighting differs from pooled examples"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 64,
+      "answer": "8",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 71,
+      "method": "Construct ten predictions and compare to individual reference labels"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 65,
+      "answer": "80 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 72,
+      "method": "Overall correctness, separate from probability magnitudes"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 66,
+      "answer": "4/5=0,8",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 73,
+      "method": "Observed event frequency within high-probability bin"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 67,
+      "answer": "Tetap sama walaupun angka perkiraan peluang berubah",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 74,
+      "method": "All class decisions unchanged after probability changes on same threshold side"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 74,
+      "answer": "90 persen dan 95 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 82,
+      "method": "Development-set results with same denominator"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 75,
+      "answer": "1 contoh",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 83,
+      "method": "Net correct-count difference"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 77,
+      "answer": "Tidak, dua bisa membaik dan satu memburuk sehingga bersihnya satu",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 85,
+      "method": "Construct paired regressions consistent with rising aggregate accuracy"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 78,
+      "answer": "3",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 86,
+      "method": "Exhaust all bounded correctness-set changes"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 84,
+      "answer": "84 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 93,
+      "method": "Initial result against provisional labels"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 85,
+      "answer": "46",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 94,
+      "method": "Apply both directions of reference correction"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 86,
+      "answer": "92 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 95,
+      "method": "Final result against corrected reference"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 88,
+      "answer": "4",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 97,
+      "method": "Final mismatch conservation"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 94,
+      "answer": "80 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 104,
+      "method": "Automatic coverage uses all input examples"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 95,
+      "answer": "87,5 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 105,
+      "method": "Automatic accuracy uses automatic subset only"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 96,
+      "answer": "90 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 106,
+      "method": "Final full-flow accuracy after both reviews complete"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "number": 97,
+      "answer": "80 persen",
+      "source_sha256": "182f9f4c47d2ec731632adbb31a76d21ae288b41470daccdf629a6eec331324b",
+      "source_line": 107,
+      "method": "One review error lowers final rather than automatic accuracy"
+    }
+  ],
+  "limits": [
+    "Selected computations, graph paths, scheduler traces and finite enumeration; not an automatic semantic proof of all questions.",
+    "Toy-model assumptions and metric definitions are explicit; empirical model calibration or competition calibration was not performed."
+  ]
+}

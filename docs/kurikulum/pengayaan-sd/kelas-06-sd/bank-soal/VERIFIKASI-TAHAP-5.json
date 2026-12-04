@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "date": "2026-11-24",
+  "materials": 8,
+  "questions": 800,
+  "new": 380,
+  "shared": 420,
+  "csv_review_curation_receipt_hashes_match": 8,
+  "readable_blocks_match": 800,
+  "local_markdown_links_valid": 1447,
+  "only_authorized_progress_rows_changed": 8,
+  "prior_progress_document_preserved": true,
+  "php_importer_and_snapshot_syntax_valid": true,
+  "prior_stage_reports_preserved": true,
+  "native_preflight_checks": 8,
+  "native_readback_exact_matches": 800,
+  "importer_grade6_enrichment_regression_valid": true,
+  "python_syntax_files": 12,
+  "errors": [],
+  "materials_verified": [
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "number": 1,
+      "csv_sha256": "ef3c9c4b58fd7dfc304c13a006971d2d33e1e2760bb22ebc7c9ea22b59449b34",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "number": 2,
+      "csv_sha256": "cad8a887d073c6d0624717147d7dbe54d73ca130e793b0bc5b2d526a52f8fba7",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "number": 3,
+      "csv_sha256": "a45a8f894030ec34f9822e60c29c5babb731aca4c71571c5b83361df5f13f941",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "number": 4,
+      "csv_sha256": "ef3a3086c477168037b00c8411b250bbf26e95061a97968e1a1e12abf139bab0",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "number": 5,
+      "csv_sha256": "81fd721c4aa419dbc38b6a1c1396efd20dfdb61be1eba7011424afbc47c45f4c",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "number": 6,
+      "csv_sha256": "e746a9177e8bcc131f0da45295f98aff607c02434b6f087d445dec7bd2202522",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "number": 7,
+      "csv_sha256": "b8cf4a802329fa86949019bb20e388cdcbeaeb6c532c2fa4cd91d0692a62f781",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "number": 8,
+      "csv_sha256": "a5b6613283ea585b853b62ad2e4137194f2a9e6e2f1b52d4551afab03f8533e7",
+      "status": "passed"
+    }
+  ],
+  "limits": [
+    "File integrity and readback support curation; they are not an exhaustive interface or real-user calibration test."
+  ]
+}

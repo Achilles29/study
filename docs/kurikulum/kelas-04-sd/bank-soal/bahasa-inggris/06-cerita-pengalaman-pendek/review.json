@@ -1,0 +1,34 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "c2a1723b9bbc55f63737f139272ec1077b40c3676246fbe4b59d9a8205af9ace",
+  "sha256_images": {
+    "002-1.png": "c33ce3dfeddb84bc3fa1aa3de04271688739753372e04d215f4725099858d8cc",
+    "011-1.png": "c33ce3dfeddb84bc3fa1aa3de04271688739753372e04d215f4725099858d8cc",
+    "034-1.png": "c33ce3dfeddb84bc3fa1aa3de04271688739753372e04d215f4725099858d8cc",
+    "062-1.png": "c33ce3dfeddb84bc3fa1aa3de04271688739753372e04d215f4725099858d8cc",
+    "074-1.png": "c33ce3dfeddb84bc3fa1aa3de04271688739753372e04d215f4725099858d8cc",
+    "080-1.png": "c33ce3dfeddb84bc3fa1aa3de04271688739753372e04d215f4725099858d8cc"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "50 narasi pendek bergambar/peristiwa dari bank terkurasi dan 50 butir baru dalam 10 cerita orisinal.",
+    "Cerita pengalaman dipahami melalui tokoh, urutan, peran, masalah/penyelesaian, rujukan, perubahan rencana serta batas bukti.",
+    "Kosakata bantuan diberikan pada cerita awal; tidak menjadikan hafalan tata bahasa tingkat lanjut sebagai syarat jawaban. Model langkah menyebut panjang langkah sama."
+  ],
+  "new_items": 50,
+  "shared_phase_b_items": 50,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Teks dan empat opsi dibaca bersama kunci/bahasan; status rencana/kejadian, kuantor some/every/only serta lingkup bukti diperiksa.",
+    "Kasus persiapan buah diperjelas bahwa A dan B keduanya wajib selesai sebelum C; dua urutan sah diuji terpisah.",
+    "Jam gambar diperiksa; perhitungan waktu lintas jam/tengah malam, jeda, batas tepat dan jadwal bersamaan diperiksa pada VERIFIKASI-INDEPENDEN.json."
+  ],
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "bahasa-inggris",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "d5eea0945603327e19f19b9ce175c607022aaf833a4322c8c66b45d28018879e",
+  "alignment": "Cerita lampau sederhana: pelaku, urutan, perubahan rencana, rujukan dan penyuntingan recount.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/bahasa-inggris/04-cerita-lampau-sederhana/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "began drawing",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "completed ownership",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "rehearsal place",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "changed location",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "first believed",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "Dita cut",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "afternoon work",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "after Monday",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 7,
+      "offset": 2,
+      "expected": "Photograph, return equipment, select",
+      "reason": "Morning photography < noon return < afternoon selection.",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "case": 8,
+      "offset": 4,
+      "expected": "Two days later",
+      "reason": "Wednesday is two days after Monday.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/bahasa-inggris/04-cerita-lampau-sederhana/gambar/bahasa-inggris-04-diagram.png",
+      "subject": "bahasa-inggris",
+      "material": 4,
+      "name": "bahasa-inggris-04-diagram.png",
+      "sha256": "b883591e0cc169a0968f86a85fb027085ea4528b19d94ee3e46a039af762c06e"
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "status": "passed",
+  "date": "2026-12-01",
+  "packages": 48,
+  "questions": 4800,
+  "new_questions": 2822,
+  "reused_questions": 1978,
+  "replacement_slots": 770,
+  "images_references": 26,
+  "source_author_files": {
+    "scripts/smp_quality_g9_20261201/math8.py": "d5979454e97f8bddc690d44cedcf521f7fa86bb2e033d6c7eeb7d9193b3f30fc",
+    "scripts/smp_quality_g9_20261201/science8.py": "2b2ce0131696e513ecd1d018de1679ad2c270a568067622b2418cc724e972a81",
+    "scripts/smp_quality_g9_20261201/language8.py": "ad8890e22368dde6808e93131e3cbe370b66be95cbe50e2f751fb61adf8b957a",
+    "scripts/smp_quality_g9_20261201/math9.py": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a",
+    "scripts/smp_quality_g9_20261201/science9.py": "370a5b7a2175e262a95d9aef1f66def4df092fdfb259643945f542b3fde23f05",
+    "scripts/smp_quality_g9_20261201/language9.py": "5e40bc0374e3199afa7b78e995c734abb872e72daf79ad2f76d64d0acbe24657"
+  },
+  "progress_folder_changes": 24,
+  "progress_status_changes": 24,
+  "unrelated_progress_rows_preserved": true,
+  "original_published_csv_preserved": 24,
+  "links_checked": 472,
+  "python_ast_files": 20,
+  "php_lint_files": 5,
+  "freeze_guards": [
+    {
+      "guard": "Published material is frozen",
+      "status": "passed"
+    },
+    {
+      "guard": "Completed revision is frozen",
+      "status": "passed"
+    }
+  ],
+  "materials": [
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/matematika/01-bilangan-berpangkat-dan-bentuk-akar-awal/revisi-20261201",
+      "csv_sha256": "045822ad9c0f9d130866a56ccb5ef87bd229c2400666beadb7d18d8d0860e685",
+      "question_markdown_sha256": "59d9e32661ef81988dff3a660641a990973c9423136fc1062b917d7ffdf4421f",
+      "receipt_sha256": "28074969752ce4d6ff73425051cc683aabee11ab7ac2d07a8da51588273a48a4"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/matematika/02-relasi-fungsi-dan-grafik/revisi-20261201",
+      "csv_sha256": "eddc053243ac5f759584c2cd4227fcc110d051ebcbacbc531d1a6a91e5dfb444",
+      "question_markdown_sha256": "4613347043157cc123c1743a2ed0db85e5482f7e8a3b9dd8316ccb97f571cb81",
+      "receipt_sha256": "42353abe32d4fc60835718ee1fd3df60f469da0ad06366099692774c244eabf0"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/matematika/03-persamaan-garis-lurus/revisi-20261201",
+      "csv_sha256": "3f122e9f01aafd065ac2817860c8d420942bea1552fa2fbd329f8b7b31a2a92c",
+      "question_markdown_sha256": "b27b371e667fcd4b5a20de14663fcaff26a286205348196b4ad842f8b8d0f832",
+      "receipt_sha256": "fa6aa5ac2f28bb98a05522c792eb66f3978df9856062b899d0fcb6ee6b172081"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/matematika/04-sistem-persamaan-linear-dua-variabel/revisi-20261201",
+      "csv_sha256": "2e050df6bd42c570adffa4e1f88b45ba2d1d0ebb50235983d06432961631a35a",
+      "question_markdown_sha256": "79aceda1865f120daf345ac9c539ab731c4ed5dc3ebc2ac05b36d6ec3227807d",
+      "receipt_sha256": "c531f33b83294939cbec88fecb2158bf0064a048218da029dc2c8978a41346cf"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/matematika/05-teorema-pythagoras/revisi-20261201",
+      "csv_sha256": "261b2dd330d2b90ebebe9bdb1ea5172c359bba1ea63a0ae01fd29efdc9b9dde4",
+      "question_markdown_sha256": "7c59c18df7b4a7bd5039b264adac6ed6419db6ca12bf7f8916980641029f2e9f",
+      "receipt_sha256": "4ebd2fe50b17f5b6e69b8e5d5b90395e642f16b784b83106e216b756fb5fe9a7"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/matematika/06-transformasi-geometri/revisi-20261201",
+      "csv_sha256": "2eff1fac9f6a004496d3442b7f52006afc20e42b7d1064d43fd04861550f99a2",
+      "question_markdown_sha256": "60a6c81075417a610f94ba9616e360c68bb4ed28a40bc7a1c3c5799234191341",
+      "receipt_sha256": "4bd48afd7e486a324fe577b35f91dc98df772e4f30cf4a6ff96db31cab8e25bb"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/matematika/07-bangun-ruang-sisi-datar/revisi-20261201",
+      "csv_sha256": "bdf39d420c10850363da4d8ae51529281b6dc6d6faf8b6ef6904c10ce61d9c4a",
+      "question_markdown_sha256": "bbfd87efe170a72e681a5b87cf82e78b7c1f8ee23a02dce9909227250745d25f",
+      "receipt_sha256": "3b87c724329f8960f0c5cf9f8a44fa4ece2e25428b879c16950cc1d6bdcfde76"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/matematika/08-statistika-dan-peluang/revisi-20261201",
+      "csv_sha256": "112e8ba0d6e3eb67cbcf0dc2b9f206cbe6da7893904f3f3760a119b411a243f9",
+      "question_markdown_sha256": "22dd69f05d84fb88df0d0906d131da6f345eee590ffb7dfd1c7f7dc21065113f",
+      "receipt_sha256": "9e4f87317ae27463ef10f56829607f4d960f019de4b1e44f4b5a9c54a2b3e2ec"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/ipa/01-sel-dan-organisasi-kehidupan/revisi-20261201",
+      "csv_sha256": "cd4e4898847167e41183273d1f80ed5de05c473b3275561141215dadc9c2d2a2",
+      "question_markdown_sha256": "5d91581a40d59859e37e4a21d894a81eb3d69b4c9608509ae52ad4f8464c6d73",
+      "receipt_sha256": "1c626c9c156763c428ed82ed48ec4110f96571b4b758c4c27e7b48c3609813af"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/ipa/02-sistem-pencernaan-dan-nutrisi/revisi-20261201",
+      "csv_sha256": "aba667de45ee1528c4e7465f369c6a40378a8fc5ce03176d71bde7b79424c358",
+      "question_markdown_sha256": "9725c51a3aabe7988762948acaf82ac07e8bf5c82b6926608ac6ff71377e4a62",
+      "receipt_sha256": "42af952a2dafb97d500ee83d3704e14240c964799c6aca8208fd02e49c3d0893"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/ipa/03-pernapasan-peredaran-darah-dan-ekskresi/revisi-20261201",
+      "csv_sha256": "8215b1a473d588f58479f25a59ec3bda90a32ebe407578c4700e227a080c1261",
+      "question_markdown_sha256": "8d20eade31d7b0d91066da04d55a8b877f36515b94335bdcede88361220dce61",
+      "receipt_sha256": "e3abe70ff5fe3b6b86277370ab48cc0737a37f17537dd37b6a7dfa1e4a70542b"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/ipa/04-usaha-energi-serta-pesawat-sederhana/revisi-20261201",
+      "csv_sha256": "c5c43583b2d12d9fea9f2d76ada38ccde796d1179695bac0416a3f9c66a7f02c",
+      "question_markdown_sha256": "ad1262853ce5fc9f568fb7cc1098ecf74c37f0aa3b73c0ed89e91d5220831298",
+      "receipt_sha256": "5f6865a6dfd293f32b1f8f5dc28f83c39dc770c66e328c033a9dba85f65d7775"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/ipa/05-tekanan-pada-zat/revisi-20261201",
+      "csv_sha256": "f53fefbbdd779a6587b8c1939c42b7f4de1ae07c1b60f8db7a8d7471709400c1",
+      "question_markdown_sha256": "4c452b3d75f746a223193511361c0c9a5d1b669d7def927eca80da2d980e0305",
+      "receipt_sha256": "4898496aab10df955860016f505b5d8f89260cf88827ff86f1ee7b0917c470cd"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/ipa/06-getaran-gelombang-cahaya-dan-bunyi/revisi-20261201",
+      "csv_sha256": "ecdedc972d23263031315ad0e0afb1af7794d4de8958661305fd0c9ed04e34d5",
+      "question_markdown_sha256": "4badd53d41fe0260489ec820af01ae496fe63ac969a016547f0578d5a3c2edeb",
+      "receipt_sha256": "dc8bea63ba0875d2ef53be1460a2ee82fa4ce52d7d39f6bd2bed9341aa562c77"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/ipa/07-unsur-senyawa-campuran-dan-pemisahan/revisi-20261201",
+      "csv_sha256": "0a189b10abd65394766ca69e56768bee030653207778d0ecbd13cd2fbde0a250",
+      "question_markdown_sha256": "f0862c4700be7090c035c5f5730368e49a9cd0a21c1f5e63ca17b19cf8008869",
+      "receipt_sha256": "4d5ca23efd07928455aa0838bf56750df511b3767f4db8541a208ba18aae62fd"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/ipa/08-penyelidikan-lingkungan-berbasis-data/revisi-20261201",
+      "csv_sha256": "194e951ace915515fec143f118a555d31accee8c4ca9c119aacf2c184b2894c9",
+      "question_markdown_sha256": "fc9cd24bbb453eddd930f2431b432d7bdef363ff5c26f4c7e78ba0e03d74dab8",
+      "receipt_sha256": "9aa22558a85f04d03cfbe8e0efdb9f49d97240c5d4e2eb5df2d70f1f6c744063"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/bahasa-indonesia/01-teks-laporan-hasil-observasi/revisi-20261201",
+      "csv_sha256": "e79ebd8c22df5177d939aadd9eb62119a874c3b6f897c1878e68dbb5d6ed66f3",
+      "question_markdown_sha256": "d08c678d0fda6c1bdfc798233cc653fc6459ad73635e1eb5ae87fb2df2f10a0e",
+      "receipt_sha256": "f41fbe2119b33b6b2aa529c49fbc4458a66136a966bf7d520a37d8892cb16ced"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/bahasa-indonesia/02-iklan-slogan-dan-pesan-persuasif/revisi-20261201",
+      "csv_sha256": "41c34a10f40ab9e1c6718502dce60f2c4da89476093f166ab84b804668c540ea",
+      "question_markdown_sha256": "45819201d2d3ddc84d0a826d6dc5dd2fab8ea117482a120e7dc4c1d70c6c0f33",
+      "receipt_sha256": "7ee03271e3504bdad75b473dc60ad98382922afc6c93b8f827304595152ab998"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/bahasa-indonesia/03-artikel-populer-berbasis-sumber/revisi-20261201",
+      "csv_sha256": "0e52d0c3a1c4a38a0ccd7a2d747d6bed45f3a8a33fd751ff06a119f7ff99761a",
+      "question_markdown_sha256": "18a4ee4d6f4d4c1b22829c22f5d89da2836bacfe3701e5baeefa5f873dfb842c",
+      "receipt_sha256": "5516d27e6e13f083dec03283f6e0881d201e14e65df1d78f93c23d3e1d489601"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/bahasa-indonesia/04-teks-eksplanasi-dan-hubungan-sebab-akibat/revisi-20261201",
+      "csv_sha256": "4a092c69ba02cfd4b0c988570e5a18e378458dc13ac0e6449fa8e2707cb824db",
+      "question_markdown_sha256": "c8eb4ea7862136f1f210a5ce47d627c0db90bd0c7de94c90b03f88738a4da066",
+      "receipt_sha256": "1a47a3ca52c724324f8e5de9c582468e0f17c9e166782c874a309e830e2b73c3"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/bahasa-indonesia/05-puisi-modern-dan-interpretasi/revisi-20261201",
+      "csv_sha256": "c4977460ff1f29564cdcadf0d2b0baeacc585cd97a38dfacffdf97b5333f645c",
+      "question_markdown_sha256": "823727102ebf478aef2988275a376ce24edec07b09717d1ac0b3db3255e26f0a",
+      "receipt_sha256": "9b4c4a1af02d7fc18e50c9ac974c524271547b9c510efbb7426fca6da713183f"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/bahasa-indonesia/06-drama-serta-dialog/revisi-20261201",
+      "csv_sha256": "cc120c4671acead366898c119f694addead84c8bf31e5056d3bfa235c6b359af",
+      "question_markdown_sha256": "24eb742fb6f0f6432afbb74d542c05d480e4f35055c00bd001ab632dfc68a03f",
+      "receipt_sha256": "257b63a56f9e12fa81c819a1d428d7c39c686903f76e25b28bf542c4ab7d5e97"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/bahasa-indonesia/07-teks-ulasan-karya/revisi-20261201",
+      "csv_sha256": "695e1b793659d49ad9623b3eb6ef1adf4cd2157486d9f5c24c2e61600cd0c633",
+      "question_markdown_sha256": "d0e10a90a4c6302911cd138090bc915fb2fdde32d261970062a95ac90ae09a7a",
+      "receipt_sha256": "564d4cf0655408f6bbe6dc3c15e63f1c5e66ec59f76b6cc15dd6c909562c55e9"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/bahasa-indonesia/08-diskusi-dan-penyuntingan-naskah/revisi-20261201",
+      "csv_sha256": "7ac3ebb023bb02137db64ce7a3525169634aca8710ff8f520db8068d1b082d01",
+      "question_markdown_sha256": "21c06acf7aab922a5b5468aea417a83c1a95f1145ff9fe71dd1228aeddcd3da7",
+      "receipt_sha256": "58af41b877ef6ce0032faf2f44a7a055429c5bab8544d35bce4bc51bc1926e6f"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/matematika/01-eksponen-dan-bentuk-akar",
+      "csv_sha256": "72b84dc0ec7e46f54fac8029802f7906d2deb9e3e992d719d50055e2105932e9",
+      "question_markdown_sha256": "872a245c890100b1f7faec630e770ae0c108af3238ab9d8538e3459becd99823",
+      "receipt_sha256": "383ec7127d24caf7f4b69e469f6bd8bdfc6a0d27ef7870d30f9ebfba7f8a91fa"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/matematika/02-persamaan-kuadrat",
+      "csv_sha256": "63b9ffc1e93cc010e15798b1097bce5e39b9b59f8c3214279f98ec5dc99b8a48",
+      "question_markdown_sha256": "9989ab04063329ee597c728cb691d1a401d2b12a57c5dfab1c81f02095c8e694",
+      "receipt_sha256": "02645ee72018162ef2c54df4bba00d004af63eeb4dbb874fdf22a4a2e72ab51f"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/matematika/03-fungsi-kuadrat",
+      "csv_sha256": "90acd8031affe093b369e4d799698ac6033e4a04c0dacd110439d3c107a518ef",
+      "question_markdown_sha256": "ec02f018ff1e51865557969acd1b06277a0b94be3c71553bb2cab51b53f2cc07",
+      "receipt_sha256": "c88e407cf76b35ff10f461d848e82cc3e55563f8a4c30f8b16b6749965e36296"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/matematika/04-kesebangunan-dan-kekongruenan",
+      "csv_sha256": "233f89e0183492deade157b1800fd69fcd5716ac3eef31f277a21e65122d174c",
+      "question_markdown_sha256": "70e0b037fe4f71040790e700756dd3dd8b8951e5dd94cd6bd1f78df475fbe501",
+      "receipt_sha256": "5a4d1193e89ed19b5c05f2e1337bd4c292f24e922c668e2c361e3354f9f8d0e7"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/matematika/05-lingkaran-dan-bangun-ruang-sisi-lengkung",
+      "csv_sha256": "90ae69e4faacc8605077062e43bccadbc5a4c851675a66831a5067109d57003e",
+      "question_markdown_sha256": "a24dbff9845479f57b2072d5911985b9563eb87f85eca77880517d2f8558e664",
+      "receipt_sha256": "61408b12a125fb26dde0659436d31db2fc366ed91f42708a686d93706279a68d"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/matematika/06-transformasi-serta-koordinat",
+      "csv_sha256": "924fd2fb886fe831fd734ea7ceb3459c6576394ee63210124de782723fbfb159",
+      "question_markdown_sha256": "fcc803ccf4c6cb34c5298669cd7f09a2cb578e437d32d8b14cee4d2ab41165a2",
+      "receipt_sha256": "0397db1425e390a35e02372d0d841f9781aa0a62e8e18609047aa7e6b10d32e5"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/matematika/07-analisis-data",
+      "csv_sha256": "ad61d43917ea85bdb83ccb3c170316a66b3f08c3a93e228851a6fbc75d44a193",
+      "question_markdown_sha256": "47a68fa141522b6147b7dc279dd84a6e26f044de633d7f8e0b42d6b56e8731c7",
+      "receipt_sha256": "3cb0306c573176af24944848d4e3bd5518390b42286852d14f6c4cbbd443cf84"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/matematika/08-peluang-gabungan-sederhana",
+      "csv_sha256": "59b758c54d4b7ab438c8b7e5b782699e6ae2ac978c60c945c708305d0890a293",
+      "question_markdown_sha256": "63426b0059c9bec6cce1229765f923b7dd622979e743e5bb3b6c158e54c5ce81",
+      "receipt_sha256": "e90637ba7baf192949f111ef03b9cc8f4ce6f859da710b7cbabf386927d98899"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/ipa/01-pertumbuhan-perkembangan-dan-reproduksi",
+      "csv_sha256": "20b039c0d7f9f377aabab72307970f9fb67f156a050d21b86695119b37a1d2b6",
+      "question_markdown_sha256": "20ce1d47474e62f0f81f5216979279f338a04a585c0b3ee01b1b0e963fc48b11",
+      "receipt_sha256": "ab171342309d9a599661f81c687ddb5a908e09d62bb2890eb5eba52d12478ab0"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/ipa/02-pewarisan-sifat-dan-bioteknologi",
+      "csv_sha256": "16c5d48dbb8f1762d6b3990017fcea03b3a297b177600323456212a17cb92beb",
+      "question_markdown_sha256": "f840475e9963ad303cb030ea6c279111ae204f1ce8bad86aa3f4bb3a438d9492",
+      "receipt_sha256": "452e15c6c56a53c809558bb6f8cd3340992abd6043380d42dab8564a4ed8e587"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/ipa/03-listrik-statis-serta-dinamis",
+      "csv_sha256": "f4a76bd92b473492f4c69243998e367b41d995bd022ba5c7666e2b7d042c7b4f",
+      "question_markdown_sha256": "d21f7c641b0beef3b9dc2dd9a09d1c72b15adbe557c9a02b3d6919f5c6c61baa",
+      "receipt_sha256": "32fa6a2b9524e7a8bdd5ec18041fbe47b61ab7e1dd2966e43b56c2b06c79560e"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/ipa/04-magnet-dan-penerapannya",
+      "csv_sha256": "bc13cc95a8851ce42443810d3d0ea11dc2f5c6ab27aaf32b7d5a29b65b1e5024",
+      "question_markdown_sha256": "18e57064c23f3135b504df2cc57b41e16a71c5c0d902597a0483f62c3c700558",
+      "receipt_sha256": "b8edc9ddd8bd201576d785aefb000635811c0537f981ff0884e800ab72d5fa55"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/ipa/05-reaksi-kimia-serta-perubahan-lingkungan",
+      "csv_sha256": "0fcf3af10c1ac48e24ec5460f9bb70dbf2ca0d8fe297f76668da9e0f55482643",
+      "question_markdown_sha256": "9054a5d3590e8a03b2da1a4ace3cc89c191b7f83d9d7c0f80300ff9204db8e48",
+      "receipt_sha256": "c6e61f84fd27cac9b8d9ef1006fd28313353f7a78e9870e499cb6b6c4af3bf4a"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/ipa/06-tanah-iklim-dan-keberlanjutan",
+      "csv_sha256": "eb20a82e9f10dcb07c8e6f8404a14ce59cb4695175e7386ac4c7ffdd8935e588",
+      "question_markdown_sha256": "fe6f25c81d629d1331828e5bc20cb92258a69dd63083c944f47f5d0ad1f8bf08",
+      "receipt_sha256": "2acdeaf5cf0f0d22c1146c4b5d93f6273ba85c0fb518fa18810aefde8945f7b3"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/ipa/07-teknologi-dan-dampaknya-bagi-kesehatan",
+      "csv_sha256": "1bc4ed4c5cc9eac34788450e8e01e92e691400adf5b638636e6ba9902a65e922",
+      "question_markdown_sha256": "ce64b8b0c35f28d4d0f31c95b1226d00a0f0d9406c41c008dc24481d3742e45a",
+      "receipt_sha256": "cb249d51ec3ba31ec2343e7c35595d5def5fc6680c19a498f1c85dc324721945"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/ipa/08-proyek-inkuiri-lintas-konsep",
+      "csv_sha256": "ea2468a0991d3454c82d563de9be778e538a8532b752ee416f3f424a273b0f9d",
+      "question_markdown_sha256": "e5c6a2f66f6d8ac098bc2443582ee6cead0d3a9c7ead3f0980a3d0f915b3ab01",
+      "receipt_sha256": "b24d5e173c8f63a710a1e03efcc27dd7ad999080e817d2fa24a84107475aeeff"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/bahasa-indonesia/01-teks-laporan-percobaan",
+      "csv_sha256": "5819e1a441c9f54a6ed6b957f28336832b32adaf71310979539426eada553817",
+      "question_markdown_sha256": "75226d03e00b963ce1acd3ca0b926b8d882d5e4b2484f0c6f4b20e54ab27b89f",
+      "receipt_sha256": "1062393f1a35a2daff50ae09231e4b66a00ce51d99dceae9ee2327f36ce7a278"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/bahasa-indonesia/02-pidato-persuasif-dan-bukti",
+      "csv_sha256": "a7ed0e784768ea36d5e029e4a3192e9dc76e6f59ec94262ab970b2211d387883",
+      "question_markdown_sha256": "462587c67cd1ffeef1db7391bef9e75be77da26782428339b8edd05bc630eef2",
+      "receipt_sha256": "afa04a5e4d73ab64507a01f26a72fdd4a89eb58c0891884a418b1206e271375b"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/bahasa-indonesia/03-cerpen-serta-sudut-pandang",
+      "csv_sha256": "6033e80ec7d639b0ce0152bb6b473c7dc8fb891f47490c4fb8ee15a1ca8c8778",
+      "question_markdown_sha256": "35b1e4dc611dd8c8588cfab78d391ab566e9355a6401091514c1cbd72c0e0411",
+      "receipt_sha256": "dad1040fac94001c9101633769b5f5c52b397202ca8dba63b20d0c473e9632bd"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/bahasa-indonesia/04-teks-tanggapan-kritis",
+      "csv_sha256": "6617a98be939648c41c1f3bfa9464f0397ed98575dbd0e88b1b53bee4264928a",
+      "question_markdown_sha256": "6accac10d300e357e224dece08c8e7a29a53212818aca206f4a5fc13ce7c8fd2",
+      "receipt_sha256": "83c19e429608fd5270f76931ed438b301b07f4f2029aacb68e3569b1cb85aa02"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/bahasa-indonesia/05-diskusi-isu-publik-dengan-sumber",
+      "csv_sha256": "bab4b97ff6f523569961f6a4c5534a824986e73f41483457a8a78513081ae0d2",
+      "question_markdown_sha256": "7ee608e7f15a64287c64e399a76f38e63e3881a7384801f75f12a88c7703b966",
+      "receipt_sha256": "182719dcd01de258383e2a84903c2ca519d4a084778d8fca2758bf65d8538f7a"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/bahasa-indonesia/06-teks-inspiratif-dan-biografi",
+      "csv_sha256": "d02c5161440caa8179aeba915ea2a8df904fda149c0e3e8c1020c36fc23815c4",
+      "question_markdown_sha256": "e33e9ee58f3954281c26c41c833e380d63597465e7a15cfe95d030fac6a36467",
+      "receipt_sha256": "14c479084e31b4c512eb9fdbb32e2680625b984c8f5d614869375e8451f4a82b"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/bahasa-indonesia/07-sintesis-beberapa-bacaan",
+      "csv_sha256": "b5b423db11bb7ccf733e446a4a7567bd5a9652d32f44e88405c7d502bb19ac4c",
+      "question_markdown_sha256": "9c31fd43e40063c10e9f3722c620d2b59bf3f27f2786c001b8aa0685063c13c2",
+      "receipt_sha256": "480be8e1539291f74e29429fe63081af99f895c11d9d82b88bcf2b1e82c6ccce"
+    },
+    {
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/bahasa-indonesia/08-portofolio-menulis-dan-berbicara",
+      "csv_sha256": "6d652eec387c645bd1f375cf585bcfd091b95c378f268d2f403494763b69baf5",
+      "question_markdown_sha256": "0eeb16d453c97d6e8b325ddf11860c799f5ab68c2b61172f8217b10d842b9ed7",
+      "receipt_sha256": "01dc0050ffef76005546637e1a660aad3c51c55c5c28c856a3670cf265329d21"
+    }
+  ]
+}

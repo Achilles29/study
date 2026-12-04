@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "seni-tari",
+  "material": 3,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "fec771d841eff08515a495625e65f75e10d8903fa66eefb506b5efb90e4ed0e0",
+  "alignment": "Eksplorasi iringan: bunyi internal/eksternal, ketukan, aksen, frasa, diam serta hubungan gerak-bunyi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/03-eksplorasi-musik-pengiring/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "dua frasa",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "aksen pertama",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "kesiapan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "saat bunyi diam",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "lebih singkat",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "versi baru",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "waktu tanda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "kontras terencana",
+      "status": "passed"
+    }
+  ],
+  "art_structure_checks": [
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "expected": "dua frasa",
+      "reason": "Two four-beat phrases accommodate eight counts.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "expected": "lebih singkat",
+      "reason": "Same8 counts with double beat rate require half the time.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "expected": "kontras terencana",
+      "reason": "Intentional contrast retains phrase endpoints; not every sound requires same-speed movement.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "number": 33,
+      "expected": "3–4",
+      "reason": "Overlap of movements1–4 and3–6.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-3.json",
+  "editorial_findings_fixed": [
+    "Pilihan benar diringkas setelah ditemukan dominasi jawaban terpanjang; makna dan pembahasan dibaca ulang.",
+    "40 pertanyaan penutup diganti dengan tugas yang menyebut konteksnya, mengurangi pembuka refleksi yang seragam.",
+    "Pada kanon musik dinyatakan eksplisit bahwa B juga mengulang pola dua kali.",
+    "Tiang sama tinggi diberi acuan permukaan datar dan jalan perspektif dijelaskan berlebar tetap.",
+    "Kalimat umpan balik letak dinamika diperjelas; istilah serta angka diberi spasi terbatas tanpa memecah kata Indonesia.",
+    "Ilustrasi hitungan tari dibuat1–8 tanpa nomor lokal ganda; tumpuan akhir dipersempit secara konsisten serta label panggung dijauhkan dari titik."
+  ],
+  "source_review_limits": "1.290 dasar dipilih dari paket terkurasi menurut prasyarat; mapel, ID, versi, opsi, kunci, pembahasan serta ekspor diperiksa. Seluruh8gambar dasar dibuka bersama14butir yang memakainya. Tidak mengklaim pembacaan manual baru seluruh1.290dasar.",
+  "limits": [
+    "Label sulit editorial menuntut analisis kasus dengan prasyarat FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit memakai192konteks, lima pertanyaan per konteks; bukan960cerita terpisah.",
+    "Urutan kelas/semester aplikasi mengembangkan FaseC kelas5–6, bukan bab nasional baku.",
+    "Pilihan ganda tidak menggantikan mendengar musik nyata, praktik vokal/instrumen, penciptaan rupa atau peragaan tari.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/03-eksplorasi-musik-pengiring/gambar/033-1.png",
+      "subject": "seni-tari",
+      "material": 3,
+      "name": "033-1.png",
+      "sha256": "2577a8e0cc83d97220d503949d0e6c06f9e0ddf6c1f88e6c17fe8b01815e37c3"
+    },
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/03-eksplorasi-musik-pengiring/gambar/seni-tari-03-diagram.png",
+      "subject": "seni-tari",
+      "material": 3,
+      "name": "seni-tari-03-diagram.png",
+      "sha256": "89e1bc3f7b9b6dd120efefe910f21d1fb699b5d971154c6f67bf3626e098fbc7"
+    }
+  ]
+}

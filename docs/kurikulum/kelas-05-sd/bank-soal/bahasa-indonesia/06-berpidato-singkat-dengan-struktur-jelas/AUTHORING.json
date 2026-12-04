@@ -1,0 +1,2202 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nSiapa sasaran utama pidato?",
+    "answer": "teman sekelas",
+    "wrong": [
+      "penjual buku di luar kota",
+      "seluruh pembuat kertas",
+      "peserta rapat orang tua saja"
+    ],
+    "explanation": "Sapaan teman-teman dan isi tentang buku kelas menunjukkan sasaran teman sekelas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 2,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nApa ajakan utama pidato?",
+    "answer": "memeriksa tanggal dan mengembalikan buku tepat waktu",
+    "wrong": [
+      "membeli semua buku baru",
+      "menutup peminjaman selamanya",
+      "menghapus petugas"
+    ],
+    "explanation": "Ajakan dinyatakan langsung dengan kata mari.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 3,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nApa fakta yang dipakai sebagai pengantar masalah?",
+    "answer": "lima buku terlambat dikembalikan minggu ini",
+    "wrong": [
+      "semua buku telah hilang",
+      "setiap murid terlambat sepanjang tahun",
+      "tidak seorang pun ingin membaca"
+    ],
+    "explanation": "Data lima buku pada minggu ini memberi latar kebutuhan ajakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 4,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nApa fungsi pertanyaan pembuka?",
+    "answer": "menghubungkan masalah dengan pengalaman pendengar",
+    "wrong": [
+      "menguji nilai rapor",
+      "menuntut jawaban serentak sebelum pidato boleh berjalan",
+      "mengganti isi dengan teka-teki"
+    ],
+    "explanation": "Pertanyaan mengajak pendengar mengingat pengalaman yang relevan dengan akses buku.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 5,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nKalimat tentang kesulitan peminjam membuat ajakan ....",
+    "answer": "memberi jalan penyelesaian, bukan hanya tuntutan",
+    "wrong": [
+      "berarti semua keterlambatan boleh dibiarkan",
+      "membatalkan tanggal pinjam",
+      "menuduh semua peminjam"
+    ],
+    "explanation": "Pencerita memberi langkah bagi pendengar yang mengalami kendala.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 6,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nHubungan ajakan dan manfaat dijelaskan oleh ....",
+    "answer": "buku dapat bergantian dibaca",
+    "wrong": [
+      "semua orang harus membeli kartu",
+      "petugas tidak pernah salah",
+      "buku hanya untuk ketua kelas"
+    ],
+    "explanation": "Manfaat yang disebut berkaitan langsung dengan pengembalian tepat waktu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 7,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nPenutup yang mempertahankan nada santun ialah ....",
+    "answer": "Mari mulai dari buku yang sedang kita pinjam agar teman lain juga mendapat kesempatan membaca.",
+    "wrong": [
+      "Siapa yang terlambat pasti tidak layak berada di kelas ini.",
+      "Semua masalah selesai hanya karena pidato ini dibaca.",
+      "Mulai besok tidak seorang pun boleh meminjam buku lagi."
+    ],
+    "explanation": "Pilihan tersebut menguatkan tindakan dan tujuan bersama tanpa memberi label kepada orang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 8,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nJika dibatasi menjadi tiga kalimat isi, unsur apa paling perlu dipertahankan?",
+    "answer": "masalah keterlambatan, langkah pengembalian, dan manfaat bergantian",
+    "wrong": [
+      "daftar lengkap alamat peminjam",
+      "pujian panjang untuk pembicara",
+      "semua pertanyaan tanpa satu ajakan"
+    ],
+    "explanation": "Tiga unsur itu menjaga hubungan masalah, tindakan, dan alasan pendengar perlu bertindak.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 9,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nApa kelemahan tambahan “semua peminjam selalu tidak disiplin”?",
+    "answer": "menghakimi seluruh peminjam melebihi data lima buku minggu ini",
+    "wrong": [
+      "terlalu jelas menyebut waktu",
+      "mempertahankan manfaat membaca",
+      "memberi solusi bagi yang kesulitan"
+    ],
+    "explanation": "Jumlah kasus tidak mendukung pelabelan seluruh orang pada semua waktu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 10,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato ketua kelas: “Teman-teman, pernahkah kalian ingin membaca tetapi buku yang dicari belum kembali? Minggu ini lima buku kelas terlambat dikembalikan. Mari kita periksa tanggal pada kartu pinjam dan mengembalikan buku tepat waktu. Jika ada kesulitan, bicarakan dengan petugas agar dapat dicari jalan keluarnya. Dengan begitu, buku dapat bergantian dibaca. Terima kasih atas kerja sama kalian.”\n\nCara penyampaian yang paling mendukung tujuan ialah ....",
+    "answer": "menatap pendengar bergantian, memberi jeda setelah masalah, dan menegaskan ajakan dengan suara jelas",
+    "wrong": [
+      "berteriak pada satu murid sepanjang pidato",
+      "membaca secepat mungkin tanpa jeda",
+      "membelakangi pendengar agar tidak terlihat"
+    ],
+    "explanation": "Penyampaian pertama membantu pemahaman dan menjaga ajakan tetap santun.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 11,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nDalam acara apa sambutan disampaikan?",
+    "answer": "pameran karya kelas lima",
+    "wrong": [
+      "pembagian alat olahraga",
+      "ujian akhir sekolah",
+      "penutupan seluruh perpustakaan"
+    ],
+    "explanation": "Nama acara dan kelas disebut dalam kalimat sambutan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 13,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nApa yang ditampilkan selain karya akhir?",
+    "answer": "catatan proses",
+    "wrong": [
+      "seluruh nilai ujian",
+      "daftar harga semua karya",
+      "alamat rumah pembuat"
+    ],
+    "explanation": "Pidato secara jelas menyebut catatan proses pembuatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 14,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nApa yang diharapkan dari pengunjung?",
+    "answer": "pertanyaan atau masukan",
+    "wrong": [
+      "pembelian semua karya",
+      "penggantian nama kelas",
+      "kepastian memberi nilai sempurna"
+    ],
+    "explanation": "Kalimat sebelum penutup menyampaikan bentuk tanggapan yang diharapkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 15,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nMengapa sapaan menyebut Bapak, Ibu, dan teman-teman?",
+    "answer": "pendengarnya mencakup orang dewasa dan teman sebaya",
+    "wrong": [
+      "pidato hanya boleh ditujukan kepada guru",
+      "semua pengunjung mempunyai nama sama",
+      "sapaan harus menghapus anak-anak"
+    ],
+    "explanation": "Sapaan disesuaikan dengan keberagaman pendengar pada acara.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 16,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nFungsi kalimat tentang perbaikan karya ialah ....",
+    "answer": "menjelaskan alasan pengunjung diajak melihat proses",
+    "wrong": [
+      "menyatakan semua karya gagal",
+      "menghitung jumlah orang tua",
+      "membatalkan pameran"
+    ],
+    "explanation": "Keterangan revisi menjadi dasar ajakan melihat perjalanan pembuatan, bukan hanya hasil.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 17,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nBagian penutup pidato berupa ....",
+    "answer": "ucapan terima kasih atas waktu pengunjung",
+    "wrong": [
+      "daftar semua tahap anyaman",
+      "pengumuman larangan bertanya",
+      "kalimat tentang ujian"
+    ],
+    "explanation": "Kalimat terakhir menutup sambutan dengan penghargaan kepada pendengar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 18,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nKalimat yang paling sesuai ditambahkan sebelum ajakan melihat karya ialah ....",
+    "answer": "Catatan di samping karya menunjukkan bagian yang kami ubah serta alasannya.",
+    "wrong": [
+      "Semua karya lain di luar kelas kami pasti kurang baik.",
+      "Pengunjung wajib menyukai setiap karya.",
+      "Kami tidak pernah membutuhkan saran siapa pun."
+    ],
+    "explanation": "Tambahan pertama memperjelas cara pengunjung menelusuri proses sesuai tujuan pidato.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 19,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nJika sambutan harus dipersingkat, bagian mana sebaiknya tidak dihilangkan?",
+    "answer": "tujuan pameran dan ajakan memperhatikan proses",
+    "wrong": [
+      "sapaan yang diulang lima kali",
+      "cerita panjang tentang sarapan pembicara",
+      "daftar benda yang tidak dipamerkan"
+    ],
+    "explanation": "Tujuan serta ajakan utama menjaga isi sambutan tetap berguna bagi pengunjung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 20,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nApa masalah penutup “Kalian harus memberi pujian, bukan pertanyaan”?",
+    "answer": "bertentangan dengan undangan memberi pertanyaan atau masukan",
+    "wrong": [
+      "terlalu mempertahankan keragaman pendengar",
+      "menjelaskan proses dengan rinci",
+      "memuat ucapan terima kasih"
+    ],
+    "explanation": "Penutup itu mengubah sikap terbuka pada tanggapan menjadi tuntutan pujian.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 21,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Naskah sambutan pameran: “Bapak, Ibu, dan teman-teman, selamat datang di pameran karya kelas lima. Di sini kami menampilkan gambar, anyaman, dan catatan prosesnya. Sebagian karya kami perbaiki setelah menerima saran. Karena itu, mohon melihat bukan hanya hasil akhir, tetapi juga perjalanan pembuatannya. Kami senang jika pengunjung memberi pertanyaan atau masukan. Terima kasih telah meluangkan waktu.”\n\nNada penyampaian yang paling tepat ialah ....",
+    "answer": "ramah dan jelas, dengan jeda agar pengunjung memahami apa yang akan dilihat",
+    "wrong": [
+      "mengejek pengunjung yang belum paham",
+      "tergesa-gesa sambil meninggalkan tempat",
+      "berbisik sehingga hanya satu teman mendengar"
+    ],
+    "explanation": "Sambutan bertujuan menerima tamu dan memberi arah, sehingga keramahan dan kejelasan mendukungnya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 22,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nApa masalah yang menjadi dasar ajakan?",
+    "answer": "saluran air dipenuhi daun",
+    "wrong": [
+      "balai tidak mempunyai pintu",
+      "seluruh warga tidak hadir",
+      "semua perlengkapan hilang"
+    ],
+    "explanation": "Masalah disebut pada kalimat awal setelah sapaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 24,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nKapan kegiatan direncanakan?",
+    "answer": "Sabtu",
+    "wrong": [
+      "kemarin",
+      "sebulan sebelumnya",
+      "setiap malam"
+    ],
+    "explanation": "Kata Sabtu ini menunjukkan waktu rencana kegiatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 25,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nDi mana pembagian tugas diumumkan?",
+    "answer": "balai",
+    "wrong": [
+      "semua rumah secara terpisah menurut teks",
+      "dalam buku ujian",
+      "toko alat tulis"
+    ],
+    "explanation": "Keterangan tempat pengumuman tugas tercantum jelas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 26,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nMengapa naskah menyebut tugas pencatatan dan perlengkapan?",
+    "answer": "memberi pilihan peran bagi kemampuan berbeda",
+    "wrong": [
+      "menghapus seluruh kegiatan membersihkan",
+      "menyatakan pekerjaan fisik tidak diperlukan",
+      "membatasi warga pada satu usia"
+    ],
+    "explanation": "Pilihan tugas membuat ajakan dapat diikuti dengan peran yang sesuai keadaan masing-masing.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 27,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nApa fungsi kalimat terakhir?",
+    "answer": "merangkum ajakan memilih peran dan tujuan ketertiban",
+    "wrong": [
+      "menambahkan daftar keluhan tanpa arah",
+      "memperkenalkan masalah yang tidak terkait",
+      "mengumumkan kegiatan sudah selesai"
+    ],
+    "explanation": "Penutup menguatkan tindakan serta manfaat bersama yang telah dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 28,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nPilihan sapaan sesuai pendengar ialah ....",
+    "answer": "Warga yang kami hormati",
+    "wrong": [
+      "Hei, semua yang pasti tidak peduli",
+      "Hanya teman sebangku saya",
+      "Para pemain pertandingan antarnegara"
+    ],
+    "explanation": "Sasaran kegiatan adalah warga; sapaan pertama menghargai pendengar dan cocok dengan konteks.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 29,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nUrutan isi yang paling jelas jika disusun ulang adalah ....",
+    "answer": "masalah saluran, rencana dan pembagian tugas, pilihan peran, ajakan penutup",
+    "wrong": [
+      "ajakan penutup, daftar tokoh, hasil ujian, masalah saluran",
+      "jumlah perlengkapan yang belum diketahui, ejekan, sapaan",
+      "kesimpulan bahwa kegiatan selesai sebelum rencana"
+    ],
+    "explanation": "Urutan pertama menjelaskan alasan, cara ikut, lalu menguatkan tindakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 30,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nKalimat mana menjaga ajakan tanpa menyalahkan kelompok tertentu?",
+    "answer": "Mari menjaga saluran bersama melalui tugas yang dapat kita jalankan.",
+    "wrong": [
+      "Daun di saluran membuktikan semua warga malas.",
+      "Hanya orang paling kuat yang boleh dianggap membantu.",
+      "Siapa pun yang tidak mengangkat sampah pasti tidak peduli."
+    ],
+    "explanation": "Pilihan tersebut berfokus pada tindakan dan membuka peran, tanpa memberi label kepada orang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 31,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nJika dipakai untuk pendengar murid saja, penyesuaian yang paling penting ialah ....",
+    "answer": "mengganti sapaan serta menjelaskan peran murid sesuai pendampingan kegiatan",
+    "wrong": [
+      "menghapus seluruh keterangan tugas",
+      "menjanjikan semua murid mendapat pekerjaan sama berat",
+      "mengubah Sabtu menjadi masa lampau"
+    ],
+    "explanation": "Penyesuaian pendengar menyangkut cara menyapa dan kejelasan peran yang relevan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 32,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf ajakan kerja bakti: “Warga yang kami hormati, saluran air di samping balai dipenuhi daun pada pemeriksaan kemarin. Sabtu ini kita akan membersihkan daun dan sampah yang dapat dijangkau bersama pendamping kegiatan. Pembagian tugas diumumkan di balai sebelum kegiatan dimulai. Bagi yang tidak dapat melakukan pekerjaan fisik, ada tugas pencatatan dan penyiapan perlengkapan. Mari memilih peran yang sesuai agar kegiatan berjalan tertib.”\n\nSimpulan “semua warga wajib melakukan pekerjaan fisik yang sama” tidak sesuai karena ....",
+    "answer": "naskah menyediakan pilihan tugas bagi keadaan berbeda",
+    "wrong": [
+      "naskah tidak pernah menyebut kegiatan",
+      "saluran hanya berada di sekolah",
+      "semua tugas sudah selesai kemarin"
+    ],
+    "explanation": "Pilihan pencatatan dan perlengkapan menunjukkan peran tidak harus seragam.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 33,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nProyek apa yang dibicarakan?",
+    "answer": "majalah kelas",
+    "wrong": [
+      "pembangunan balai",
+      "lomba lari",
+      "pembuatan kebun kota"
+    ],
+    "explanation": "Majalah kelas disebut sebagai pekerjaan bersama dalam pidato.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 35,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nApa yang membantu pembagian tugas?",
+    "answer": "daftar kerja",
+    "wrong": [
+      "hadiah yang sudah dibagikan",
+      "penghapusan semua kelompok",
+      "pemindahan seluruh ruang"
+    ],
+    "explanation": "Daftar kerja membantu tiap kelompok melihat tugas yang perlu disiapkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 36,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nApa yang diminta untuk disimpan?",
+    "answer": "catatan proses",
+    "wrong": [
+      "semua halaman yang salah saja",
+      "daftar alamat peserta",
+      "seluruh alat milik pendamping"
+    ],
+    "explanation": "Ajakan penutup menyebut catatan proses untuk dipelajari tim berikutnya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 37,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nApa fungsi pengakuan beberapa halaman terlambat?",
+    "answer": "menunjukkan evaluasi yang tidak hanya berisi pujian",
+    "wrong": [
+      "membatalkan seluruh hasil proyek",
+      "menyalahkan semua kelompok tanpa kecuali",
+      "mengganti proyek menjadi lomba"
+    ],
+    "explanation": "Pengakuan itu memberi ruang perbaikan sambil tetap menghargai pekerjaan bersama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 38,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nMengapa beberapa jenis peran disebut dalam ucapan terima kasih?",
+    "answer": "mengakui kontribusi yang berbeda dalam proyek",
+    "wrong": [
+      "memberi nilai hanya kepada pembicara",
+      "menyatakan penata halaman tidak bekerja",
+      "menghapus tugas pemeriksa ejaan"
+    ],
+    "explanation": "Daftar peran menunjukkan hasil lahir dari kerja berbagai anggota.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 39,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nManfaat menyimpan catatan proses ialah ....",
+    "answer": "membantu tim berikutnya belajar",
+    "wrong": [
+      "menjamin tidak ada keterlambatan lagi selamanya",
+      "menggantikan seluruh isi majalah",
+      "membuktikan semua halaman sudah sempurna"
+    ],
+    "explanation": "Tujuan pembelajaran tim berikutnya tertulis pada penutup, bukan jaminan hasil mutlak.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 40,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nPenutup yang sesuai dengan nada evaluasi dan penghargaan ialah ....",
+    "answer": "Semoga pengalaman yang kita simpan membantu kerja berikutnya menjadi lebih terarah.",
+    "wrong": [
+      "Tidak ada yang perlu diperbaiki karena semua hasil pasti sempurna.",
+      "Hanya orang yang tampil di depan yang berjasa.",
+      "Tim berikutnya dilarang memakai cara berbeda."
+    ],
+    "explanation": "Pilihan tersebut meneruskan harapan belajar dari pengalaman dan tidak meniadakan evaluasi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 41,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nBagian mana paling penting jika pidato dipersingkat untuk satu menit?",
+    "answer": "pelajaran dari pembagian tugas, penghargaan peran, dan ajakan menyimpan proses",
+    "wrong": [
+      "riwayat sarapan setiap anggota",
+      "ulang sapaan pada setiap kalimat",
+      "pujian bagi pembicara saja"
+    ],
+    "explanation": "Ketiga unsur itu mempertahankan tujuan refleksi, penghargaan, dan tindak lanjut.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 42,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nApa kelemahan kalimat “daftar kerja menjamin tak ada halaman terlambat”?",
+    "answer": "bertentangan dengan pengakuan bahwa beberapa halaman tetap terlambat",
+    "wrong": [
+      "terlalu jelas menyebut bantuan daftar",
+      "tidak memakai nama pembicara",
+      "mempertahankan waktu tiga minggu"
+    ],
+    "explanation": "Pidato justru menyatakan manfaat daftar tidak menghapus seluruh hambatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 43,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pidato perwakilan murid di akhir proyek: “Teman-teman dan pendamping, tiga minggu lalu kita masih kebingungan membagi tugas majalah kelas. Setelah mencoba daftar kerja, setiap kelompok lebih mudah melihat bagian yang harus disiapkan. Beberapa halaman tetap terlambat, dan itu menjadi bahan perbaikan kita. Terima kasih kepada yang menulis, menggambar, memeriksa ejaan, dan menata halaman. Mari menyimpan catatan proses agar tim berikutnya dapat belajar dari pengalaman ini.”\n\nCara penyampaian ucapan terima kasih yang paling sesuai ialah ....",
+    "answer": "menghadap seluruh kelompok dan menyebut peran dengan nada setara",
+    "wrong": [
+      "menyebut satu peran sambil mengejek yang lain",
+      "meninggalkan ruangan sebelum kalimat selesai",
+      "membaca semua nama tanpa jeda hingga tidak terdengar"
+    ],
+    "explanation": "Penghargaan kepada beragam kontribusi didukung penyampaian yang setara serta jelas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 44,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nKepada siapa pidato ditujukan?",
+    "answer": "pengelola",
+    "wrong": [
+      "penjual di pasar",
+      "semua atlet",
+      "pembaca koran di luar negeri"
+    ],
+    "explanation": "Sapaan Bapak dan Ibu pengelola menunjukkan sasaran langsung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 46,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nApa usulan yang disampaikan?",
+    "answer": "satu rak bacaan lebih rendah",
+    "wrong": [
+      "menghapus semua rak",
+      "melarang murid mengambil buku",
+      "menutup pertemuan"
+    ],
+    "explanation": "Usulan utama disebut pada kalimat kedua setelah sapaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 47,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nBukti apa yang digunakan?",
+    "answer": "tiga dari empat murid kesulitan pada uji kecil",
+    "wrong": [
+      "seluruh murid tidak dapat membaca",
+      "semua rak rusak",
+      "empat murid sudah mendapat rak baru"
+    ],
+    "explanation": "Uji kecil dijadikan dasar untuk menyampaikan kebutuhan akses.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 48,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nMengapa disebut “salah satu cara”?",
+    "answer": "usulan tidak dinyatakan sebagai satu-satunya penyelesaian",
+    "wrong": [
+      "rak rendah sudah pasti tidak berguna",
+      "semua cara lain dilarang",
+      "pengelola tidak boleh memberi tanggapan"
+    ],
+    "explanation": "Frasa tersebut membuka ruang mempertimbangkan pilihan lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 49,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nApa fungsi kalimat tentang penataan dan keamanan?",
+    "answer": "mengakui pertimbangan pelaksanaan",
+    "wrong": [
+      "menyatakan usulan sudah ditolak",
+      "menghapus bukti kesulitan murid",
+      "menambah jumlah peserta uji"
+    ],
+    "explanation": "Kalimat itu menunjukkan pengusul memahami perlunya menilai keadaan ruang dan keamanan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 50,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nBentuk penutup berupa ....",
+    "answer": "pertanyaan yang mengundang pembahasan bersama",
+    "wrong": [
+      "perintah mengejek pengelola",
+      "pengumuman rak sudah dipasang",
+      "larangan memberi masukan"
+    ],
+    "explanation": "Penutup meminta kesempatan membahas, bukan mengklaim keputusan sudah diambil.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 51,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nRevisi klaim yang tetap sesuai bukti ialah ....",
+    "answer": "Uji kecil menunjukkan kebutuhan yang patut diperiksa lebih lanjut bersama pengelola.",
+    "wrong": [
+      "Semua murid di semua tempat pasti kesulitan dengan semua rak.",
+      "Empat murid membuktikan seluruh ruang harus diubah hari ini.",
+      "Rak rendah menjamin semua persoalan membaca selesai."
+    ],
+    "explanation": "Pilihan tersebut mempertahankan batas uji dan arah pembahasan yang terbuka.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 52,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nJika usulan disampaikan kepada teman sekelas, perubahan yang paling tepat ialah ....",
+    "answer": "gunakan sapaan teman-teman dan ajak mengumpulkan masukan sebelum menemui pengelola",
+    "wrong": [
+      "tetap berpura-pura bahwa semua teman pengelola gedung",
+      "hapus seluruh alasan akses",
+      "minta teman memasang rak tanpa pembahasan"
+    ],
+    "explanation": "Penyesuaian sasaran memengaruhi sapaan dan tindakan yang realistis diminta dari pendengar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 53,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nTanggapan terhadap pertanyaan biaya yang paling santun ialah ....",
+    "answer": "Kami belum menghitungnya; apakah kita dapat membahas pilihan bahan dan penataannya bersama?",
+    "wrong": [
+      "Biaya tidak penting dan tidak boleh ditanya.",
+      "Pengelola pasti menolak karena tidak peduli.",
+      "Semua bahan pasti gratis tanpa perlu diperiksa."
+    ],
+    "explanation": "Jawaban tersebut mengakui keterbatasan informasi dan mengundang pencarian solusi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 54,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato usulan rak rendah: “Bapak dan Ibu pengelola, kami mengusulkan satu rak bacaan yang lebih rendah. Pada uji kecil, tiga dari empat murid kesulitan mengambil buku dari rak tertinggi tanpa bantuan. Rak rendah dapat menjadi salah satu cara memperluas akses. Kami memahami penataan ruang dan keamanan rak perlu diperiksa lebih dulu. Apakah usulan ini dapat dibahas bersama pada pertemuan berikutnya?”\n\nBagian apa yang paling perlu ditekankan saat berbicara?",
+    "answer": "usulan, bukti uji terbatas, dan ajakan membahas pelaksanaan",
+    "wrong": [
+      "pujian panjang tentang tinggi badan pembicara",
+      "klaim bahwa tidak ada pertimbangan lain",
+      "jumlah kata pada naskah"
+    ],
+    "explanation": "Ketiganya membentuk hubungan gagasan, dasar, serta langkah yang diharapkan dari pendengar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 55,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nAcara apa yang menjadi konteks sambutan?",
+    "answer": "penerimaan anggota baru klub baca",
+    "wrong": [
+      "pengumuman hasil pertandingan",
+      "penutupan toko buku",
+      "rapat pembangunan gedung"
+    ],
+    "explanation": "Sapaan selamat bergabung dan isi tentang klub menunjukkan konteks anggota baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 57,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nApa yang harus dilakukan sebelum menanggapi?",
+    "answer": "mendengarkan sampai teman selesai",
+    "wrong": [
+      "langsung memotong",
+      "memilih tokoh yang sama",
+      "mengganti seluruh cerita"
+    ],
+    "explanation": "Langkah mendengarkan disebut sebelum anjuran menunjukkan bukti bacaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 58,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nApa yang akan dibagikan setiap anggota hari itu?",
+    "answer": "satu pendapat beserta alasan",
+    "wrong": [
+      "semua nilai rapor",
+      "satu alamat rumah",
+      "daftar harga buku"
+    ],
+    "explanation": "Rencana kegiatan pada penutup menyebut pendapat dan alasannya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 59,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nApa hubungan bagian tengah dan akhir pidato?",
+    "answer": "aturan diskusi diperkenalkan lalu diterapkan dalam kegiatan awal",
+    "wrong": [
+      "penutup membatalkan aturan mendengarkan",
+      "bagian tengah memuat hasil lomba",
+      "akhir tidak berkaitan dengan membaca"
+    ],
+    "explanation": "Kegiatan berbagi pendapat menjadi penerapan cara berdiskusi yang telah dijelaskan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 60,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nMengapa pembicara menyebut boleh menyukai tokoh berbeda?",
+    "answer": "menegaskan perbedaan pendapat dapat diterima",
+    "wrong": [
+      "mewajibkan semua orang menyukai tokoh yang sama",
+      "melarang membahas alasan",
+      "menyatakan tidak perlu membaca teks"
+    ],
+    "explanation": "Kalimat itu membuka perbedaan penilaian sambil tetap menuntut penghargaan dan alasan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 61,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nSapaan “teman-teman” membantu membangun ....",
+    "answer": "kedekatan dengan anggota baru",
+    "wrong": [
+      "jarak resmi kepada pejabat saja",
+      "ancaman bagi peserta",
+      "kesan bahwa tidak ada pendengar"
+    ],
+    "explanation": "Sapaan tersebut sesuai suasana klub sebaya yang menyambut anggota baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 62,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nAjakan tambahan yang paling sesuai ialah ....",
+    "answer": "Jika pendapat kita berbeda, mari kembali ke bagian cerita yang sedang dibahas.",
+    "wrong": [
+      "Setiap perbedaan harus diakhiri dengan mengejek.",
+      "Pendapat anggota lama selalu benar tanpa alasan.",
+      "Anggota baru tidak boleh berbicara bulan ini."
+    ],
+    "explanation": "Pilihan tersebut menjaga penghargaan dan penggunaan bukti bacaan yang menjadi tujuan sambutan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 63,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nApa masalah jika penutup diganti “Kita harus menyukai tokoh yang sama”?",
+    "answer": "bertentangan dengan penerimaan terhadap perbedaan pendapat",
+    "wrong": [
+      "memperjelas rencana cerita pendek",
+      "menjaga aturan mendengar",
+      "memberi alasan dari bacaan"
+    ],
+    "explanation": "Draf justru menjelaskan bahwa kesukaan tidak harus sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 64,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nBagaimana menyampaikan bagian aturan agar mudah diikuti?",
+    "answer": "beri jeda di antara mendengarkan, menyebut bukti, dan menyampaikan alasan",
+    "wrong": [
+      "ucapkan seluruhnya dalam satu napas secepat mungkin",
+      "menunduk sambil membelakangi anggota",
+      "hanya membisikkan aturan kepada satu orang"
+    ],
+    "explanation": "Jeda membantu pendengar membedakan langkah yang perlu dilakukan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 65,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sambutan anggota lama kepada klub baca baru: “Selamat bergabung, teman-teman. Di klub ini, kita boleh berbeda pendapat tentang sebuah cerita. Sebelum menanggapi, dengarkan sampai teman selesai dan tunjukkan bagian bacaan yang menjadi alasanmu. Kita tidak harus menyukai tokoh yang sama, tetapi perlu saling menghargai. Hari ini kita mulai dengan cerita pendek, lalu berbagi satu pendapat beserta alasannya.”\n\nInti pidato jika diringkas menjadi satu kalimat ialah ....",
+    "answer": "Anggota baru diajak berdiskusi dengan menghargai perbedaan dan mendukung pendapat dengan bacaan.",
+    "wrong": [
+      "Klub bertujuan menentukan satu tokoh yang wajib disukai semua orang.",
+      "Hanya anggota lama yang boleh memberi alasan.",
+      "Cerita pendek tidak perlu dibaca sebelum ditanggapi."
+    ],
+    "explanation": "Ringkasan tersebut mempertahankan sasaran, sikap, dan cara berdiskusi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 66,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nSiapa yang mendapat ucapan perpisahan utama?",
+    "answer": "Ibu Ratna",
+    "wrong": [
+      "seluruh penjual koran",
+      "ketua lomba",
+      "pengelola toko"
+    ],
+    "explanation": "Sapaan langsung dan doa tugas baru ditujukan kepada Ibu Ratna.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 68,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nPengalaman apa yang dikenang?",
+    "answer": "memeriksa ulang kabar sebelum ditempel",
+    "wrong": [
+      "memenangkan seluruh perlombaan",
+      "membangun gedung sekolah",
+      "menjual majalah ke semua kota"
+    ],
+    "explanation": "Kenangan itu disebut sebagai kebiasaan yang diajarkan pendamping.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 69,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nApa harapan bagi Ibu Ratna?",
+    "answer": "lancar bertugas di tempat baru",
+    "wrong": [
+      "kembali setiap hari tanpa tugas lain",
+      "membatalkan semua tugas",
+      "menjadi peserta klub baru"
+    ],
+    "explanation": "Doa dalam pidato menyebut kelancaran tugas di tempat baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 70,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nMengapa satu kenangan konkret dicantumkan?",
+    "answer": "membuat ucapan terima kasih mempunyai dasar pengalaman",
+    "wrong": [
+      "menggantikan semua sapaan",
+      "membuktikan seluruh pendamping lain kurang baik",
+      "mengubah perpisahan menjadi berita pasar"
+    ],
+    "explanation": "Kenangan pemeriksaan kabar menunjukkan manfaat pendampingan secara nyata.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 71,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nKalimat tentang pendamping berikutnya menyatakan ....",
+    "answer": "rencana meneruskan kebiasaan yang dipelajari",
+    "wrong": [
+      "pengalaman yang sudah terjadi bertahun-tahun",
+      "penolakan semua pendamping baru",
+      "janji Ibu Ratna tidak pernah pergi"
+    ],
+    "explanation": "Kelas mengutarakan tekad melanjutkan kebiasaan bersama pendamping berikutnya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 72,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nNada yang paling sesuai adalah ....",
+    "answer": "hangat dan menghargai",
+    "wrong": [
+      "mengejek dan menuduh",
+      "memerintah pengunjung membeli barang",
+      "mengumumkan hasil ujian"
+    ],
+    "explanation": "Pidato bertujuan menghargai pengalaman dan menyampaikan doa perpisahan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 73,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nTambahan yang paling selaras dengan tujuan pidato ialah ....",
+    "answer": "Semoga kebiasaan memeriksa kabar ini menjadi bekal kami saat menulis berita berikutnya.",
+    "wrong": [
+      "Tidak seorang pun selain Ibu Ratna dapat mengajari kami apa pun.",
+      "Semua kabar yang pernah kami tempel pasti benar tanpa pengecualian.",
+      "Pendamping baru tidak perlu kami dengarkan."
+    ],
+    "explanation": "Pilihan tersebut mengaitkan penghargaan dengan manfaat berkelanjutan tanpa merendahkan pihak lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 74,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nJika harus dipersingkat, bagian inti yang sebaiknya dipertahankan adalah ....",
+    "answer": "ucapan terima kasih, satu kenangan bermakna, dan doa tugas baru",
+    "wrong": [
+      "daftar semua isi majalah sepanjang tahun",
+      "nama setiap hiasan dinding",
+      "penjelasan panjang tentang jadwal pulang"
+    ],
+    "explanation": "Tiga unsur itu menjaga tujuan dan kehangatan pidato perpisahan singkat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 75,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nApa masalah kalimat “kami pasti tidak pernah membuat kekeliruan lagi”?",
+    "answer": "menjanjikan hasil mutlak yang tidak dapat dijamin dari kebiasaan belajar",
+    "wrong": [
+      "terlalu jelas menyebut niat meneruskan kebiasaan",
+      "mendoakan tugas baru",
+      "menghargai pendamping"
+    ],
+    "explanation": "Belajar memeriksa membantu mengurangi kekeliruan, bukan menjamin tidak pernah keliru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 76,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf pidato perpisahan pendamping: “Ibu Ratna, terima kasih telah mendampingi kelas kami merawat majalah dinding. Kami masih ingat ketika Ibu mengajak kami memeriksa ulang kabar sebelum menempelkannya. Kebiasaan itu akan kami lanjutkan bersama pendamping berikutnya. Kami mendoakan Ibu lancar bertugas di tempat baru. Terima kasih juga kepada teman-teman yang telah menyiapkan kenang-kenangan hari ini.”\n\nCara menyampaikan doa dan terima kasih yang mendukung isi ialah ....",
+    "answer": "berbicara jelas dengan tempo tenang dan menghadap orang yang disapa serta pendengar",
+    "wrong": [
+      "membaca sangat cepat sambil bercakap dengan teman lain",
+      "menertawakan kenangan saat orang lain berbicara",
+      "menutup naskah sebelum ucapan selesai"
+    ],
+    "explanation": "Penyampaian yang tenang dan terarah membantu penghargaan terasa jelas serta santun.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 77,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nApa yang dikumpulkan minggu ini?",
+    "answer": "24 lembar yang satu sisinya kosong",
+    "wrong": [
+      "semua buku di perpustakaan",
+      "24 lembar yang seluruhnya harus dibuang",
+      "semua data pribadi murid"
+    ],
+    "explanation": "Jumlah dan keadaan kertas disebut pada kalimat awal.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 79,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nUntuk apa kertas itu dapat digunakan?",
+    "answer": "coretan hitung atau rancangan gambar",
+    "wrong": [
+      "membungkus semua makanan basah",
+      "mengganti seluruh buku pelajaran",
+      "menampilkan data pribadi di depan kelas"
+    ],
+    "explanation": "Kegunaan yang dicontohkan ialah kegiatan tulis sementara pada sisi kosong.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 80,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nApa ajakan penutup?",
+    "answer": "memeriksa kertas sendiri",
+    "wrong": [
+      "membuang semua tugas",
+      "membuka semua lembar pribadi",
+      "menghapus seluruh gambar"
+    ],
+    "explanation": "Kalimat terakhir mengajak tindakan awal yang dapat dilakukan pendengar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 81,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nMengapa perlu wadah yang jelas?",
+    "answer": "agar kertas layak pakai tidak tercampur sisa makanan",
+    "wrong": [
+      "agar seluruh lembar dianggap sama",
+      "agar semua tugas dipindahkan ke sampah",
+      "agar jumlah kertas pasti menjadi nol"
+    ],
+    "explanation": "Wadah dijelaskan sebagai cara menjaga pemilahan kertas yang masih bisa dipakai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 82,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nApa fungsi kalimat tentang tugas dan data pribadi?",
+    "answer": "memberi batas agar pemanfaatan ulang tidak mengabaikan kegunaan dan privasi lembar",
+    "wrong": [
+      "menghapus semua ajakan sebelumnya",
+      "menyatakan seluruh kertas pasti bersifat rahasia",
+      "melarang menggambar"
+    ],
+    "explanation": "Pembicara membedakan lembar layak pakai dari lembar yang masih perlu disimpan semestinya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 83,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nMengapa data 24 lembar ditempatkan di awal?",
+    "answer": "memberi contoh nyata untuk mengantar ajakan",
+    "wrong": [
+      "menentukan nilai setiap murid",
+      "menjamin seluruh sekolah bebas sampah",
+      "mengganti tujuan pidato menjadi berhitung saja"
+    ],
+    "explanation": "Contoh jumlah membantu pendengar memahami alasan ada kertas yang dapat dimanfaatkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 84,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nKalimat tambahan yang tetap sesuai batas ajakan adalah ....",
+    "answer": "Sebelum memasukkan kertas, pastikan lembar itu tidak lagi dibutuhkan dan tidak memuat informasi yang perlu dijaga.",
+    "wrong": [
+      "Semua kertas tanpa melihat isinya harus dimasukkan ke wadah umum.",
+      "Siapa pun boleh memajang tugas teman tanpa bertanya.",
+      "Sisi kosong membuktikan isi sisi lain tidak penting."
+    ],
+    "explanation": "Pilihan tersebut mendukung pemanfaatan ulang sambil mempertahankan kehati-hatian terhadap isi lembar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 85,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nJika disampaikan kepada pengelola sekolah, penyesuaian utama ialah ....",
+    "answer": "menggunakan sapaan yang sesuai dan mengusulkan dukungan tempat pemilahan",
+    "wrong": [
+      "tetap menuntut semua pendengar membawa tugas pribadi",
+      "menghapus alasan dan langsung menuduh",
+      "mengganti jumlah 24 menjadi angka yang lebih besar tanpa data"
+    ],
+    "explanation": "Sasaran yang berbeda memerlukan sapaan dan bentuk permintaan yang relevan dengan kewenangan pendengar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 86,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nApa kelemahan penutup “kegiatan ini pasti menyelesaikan semua masalah sampah”?",
+    "answer": "memperluas manfaat satu tindakan menjadi jaminan seluruh masalah",
+    "wrong": [
+      "mengingatkan pemeriksaan kertas",
+      "menghargai privasi lembar",
+      "menyebut langkah yang dapat dilakukan sendiri"
+    ],
+    "explanation": "Draf membahas pemanfaatan sebagian kertas, bukan penyelesaian semua jenis sampah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 87,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Usulan pidato penghematan kertas: “Teman-teman, minggu ini kita mengumpulkan 24 lembar kertas yang masih kosong pada satu sisi. Kertas itu dapat dipakai untuk coretan hitung atau rancangan gambar. Mari sediakan wadah yang jelas agar kertas layak pakai tidak tercampur sisa makanan. Kita tetap perlu menyimpan lembar yang memuat tugas atau data pribadi di tempat semestinya. Mulailah dengan memeriksa kertas kita sendiri.”\n\nRangkaian gagasan yang paling tepat ialah ....",
+    "answer": "temuan kertas, contoh pemanfaatan, cara pemilahan, batas, tindakan awal",
+    "wrong": [
+      "pujian pembicara, ancaman, harga wadah, perpisahan",
+      "daftar semua guru, nilai rapor, ajakan membeli",
+      "pengumuman hasil tanpa tindakan"
+    ],
+    "explanation": "Urutan pertama menghubungkan data, manfaat, pelaksanaan, dan ajakan secara jelas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 88,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nTopik presentasi kelompok adalah ....",
+    "answer": "perubahan taman kecil selama dua pekan",
+    "wrong": [
+      "seluruh taman di negara lain",
+      "hasil ujian semua kelas",
+      "pembukaan toko bunga"
+    ],
+    "explanation": "Topik dan rentang pengamatan disebut pada awal presentasi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 90,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nApa yang disampaikan terlebih dahulu?",
+    "answer": "cara mencatat",
+    "wrong": [
+      "ucapan perpisahan",
+      "seluruh pertanyaan penonton",
+      "hasil yang belum diamati"
+    ],
+    "explanation": "Penanda pertama mengantar penjelasan metode pencatatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 91,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nKapan pertanyaan tentang isi diharapkan?",
+    "answer": "setelah penjelasan selesai",
+    "wrong": [
+      "sebelum salam",
+      "hanya pekan berikutnya",
+      "tidak pernah"
+    ],
+    "explanation": "Pembicara mengatur sesi pertanyaan setelah penjelasan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 92,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nMengapa pendengar boleh langsung memberi tahu jika tulisan tidak terbaca?",
+    "answer": "agar penyajian dapat disesuaikan saat itu",
+    "wrong": [
+      "agar semua pertanyaan isi dibatalkan",
+      "agar hasil pengamatan diganti",
+      "agar pendengar meninggalkan ruangan"
+    ],
+    "explanation": "Pembicara memberi pengecualian yang membantu akses terhadap tampilan saat presentasi berlangsung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 93,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nFungsi penanda pertama dan setelah itu ialah ....",
+    "answer": "memberi gambaran urutan presentasi",
+    "wrong": [
+      "membuktikan semua hasil pasti benar",
+      "menentukan nama pembicara",
+      "menghitung umur taman"
+    ],
+    "explanation": "Penanda membantu pendengar mengikuti rencana alur penyajian.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 94,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nApa arti menyebut bagian yang belum dapat dijelaskan?",
+    "answer": "kelompok akan menyampaikan batas pengetahuannya",
+    "wrong": [
+      "kelompok tidak melakukan pengamatan apa pun",
+      "semua hasil harus dihapus",
+      "pendengar dilarang meminta penjelasan"
+    ],
+    "explanation": "Pembicara mengakui ada keterbatasan, bukan meniadakan seluruh data.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 95,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nRevisi yang membuat aturan tanggapan lebih jelas ialah ....",
+    "answer": "Pertanyaan tentang isi disampaikan di akhir; masalah keterbacaan gambar dapat diberi tahu segera.",
+    "wrong": [
+      "Semua tanggapan harus disimpan selamanya.",
+      "Setiap pertanyaan wajib memotong setiap kalimat.",
+      "Jika gambar tidak terbaca, anggap hasilnya telah dipahami."
+    ],
+    "explanation": "Pilihan tersebut memisahkan dua jenis tanggapan dan waktunya tanpa menghilangkan akses.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 96,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nJika tulisan gambar sulit terlihat, respons pembicara yang paling sesuai naskah ialah ....",
+    "answer": "memperbesar tampilan atau menjelaskan isi gambar dengan lebih jelas",
+    "wrong": [
+      "menyalahkan pendengar karena bertanya",
+      "mengganti seluruh data agar tidak perlu terlihat",
+      "mengakhiri presentasi tanpa penjelasan"
+    ],
+    "explanation": "Pembicara telah menjanjikan penyesuaian agar tampilan dapat dipahami.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 97,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nApa yang perlu dihindari dalam kalimat lanjutan?",
+    "answer": "mengubah hasil dua pekan menjadi klaim tentang seluruh musim tanpa data",
+    "wrong": [
+      "menjelaskan cara mencatat",
+      "memperlihatkan hasil pengamatan",
+      "menyebut pertanyaan yang belum terjawab"
+    ],
+    "explanation": "Cakupan waktu presentasi dibatasi dua pekan, sehingga kesimpulan lebih luas memerlukan dasar tambahan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 98,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Naskah pembuka presentasi kelompok: “Selamat pagi. Kami akan menjelaskan perubahan taman kecil yang kami amati selama dua pekan. Pertama, kami memperlihatkan cara mencatat. Setelah itu, kami menyampaikan hasil dan bagian yang belum dapat dijelaskan. Kami mengharapkan pertanyaan setelah penjelasan selesai, tetapi jika tulisan pada gambar tidak terbaca, silakan memberi tahu agar kami dapat menyesuaikannya.”\n\nManfaat pembuka ini bagi pendengar adalah ....",
+    "answer": "menjelaskan topik, urutan, serta cara memberi tanggapan",
+    "wrong": [
+      "menjamin semua pendengar setuju",
+      "menggantikan seluruh isi presentasi",
+      "menghapus kebutuhan hasil"
+    ],
+    "explanation": "Pembuka memberi peta penyajian dan aturan interaksi, bukan jaminan persetujuan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 99,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nApa tujuan utama kunjungan menurut draf?",
+    "answer": "mencari sumber untuk proyek dan menjelaskan pilihannya",
+    "wrong": [
+      "hanya memotret gedung baru",
+      "membeli semua buku",
+      "mengganti proyek dengan jalan-jalan"
+    ],
+    "explanation": "Isi pidato menekankan pencarian sumber dan alasan pemilihan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 101,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nApa yang perlu disiapkan sebelum berangkat?",
+    "answer": "pertanyaan yang ingin dijawab",
+    "wrong": [
+      "jawaban palsu seluruh proyek",
+      "daftar harga semua gedung",
+      "hasil kunjungan yang belum terjadi"
+    ],
+    "explanation": "Ajakan persiapan secara langsung menyebut pertanyaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 102,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nApa kegiatan setelah kembali?",
+    "answer": "berbagi temuan",
+    "wrong": [
+      "menghapus semua catatan",
+      "menutup perpustakaan",
+      "membatalkan proyek"
+    ],
+    "explanation": "Penutup menyatakan berbagi temuan agar kunjungan berguna bagi proyek.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 103,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nHubungan tahap sebelum, saat, dan setelah adalah ....",
+    "answer": "persiapan, pelaksanaan, dan pemanfaatan hasil",
+    "wrong": [
+      "tiga pilihan yang tidak berkaitan",
+      "tiga nama tempat berbeda",
+      "urutan peringkat peserta"
+    ],
+    "explanation": "Penanda waktu menata kegiatan menjadi rangkaian yang saling mendukung.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 104,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nMengapa alasan memilih sumber perlu dicatat?",
+    "answer": "agar pilihan dapat dijelaskan hubungannya dengan pertanyaan proyek",
+    "wrong": [
+      "agar semua murid wajib memilih judul sama",
+      "agar jumlah halaman proyek pasti sama",
+      "agar petugas menulis seluruh tugas"
+    ],
+    "explanation": "Alasan pemilihan membantu menilai relevansi sumber terhadap kebutuhan masing-masing.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 105,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nKalimat awal membedakan ....",
+    "answer": "tujuan belajar dari sekadar melihat gedung",
+    "wrong": [
+      "gedung lama dari semua kota",
+      "petugas dari semua pembaca",
+      "Jumat dari seluruh hari libur"
+    ],
+    "explanation": "Pembuka mengarahkan harapan pendengar bahwa kunjungan mempunyai tujuan belajar tertentu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 106,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nAjakan tambahan yang paling relevan ialah ....",
+    "answer": "Jika belum menemukan sumber yang sesuai, catat kekurangannya dan tanyakan kepada petugas atau pendamping.",
+    "wrong": [
+      "Pilih buku pertama tanpa melihat isinya agar cepat selesai.",
+      "Semua sumber pasti menjawab semua pertanyaan.",
+      "Salin judul tanpa mengetahui kaitannya dengan proyek."
+    ],
+    "explanation": "Pilihan tersebut memberi langkah saat tujuan pencarian belum terpenuhi tanpa mengarang kecocokan sumber.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 107,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nJika naskah diringkas, urutan inti terbaik ialah ....",
+    "answer": "siapkan pertanyaan, cari sumber relevan, jelaskan dan bagikan temuan",
+    "wrong": [
+      "potret gedung, pilih sembarang buku, hapus catatan",
+      "berbagi hasil sebelum menentukan pertanyaan",
+      "meminta petugas mengganti semua proyek"
+    ],
+    "explanation": "Urutan pertama menjaga hubungan persiapan, pencarian, dan penggunaan hasil.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 108,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nApa kelemahan kalimat “kunjungan menjamin semua proyek selesai sempurna”?",
+    "answer": "tujuan mencari sumber bukan jaminan seluruh proses proyek selesai",
+    "wrong": [
+      "terlalu jelas mengajak mencatat sumber",
+      "mempertahankan arahan petugas",
+      "menyebut waktu Jumat"
+    ],
+    "explanation": "Kunjungan dapat memberi bahan, tetapi penyelesaian proyek memerlukan tahap lain yang tidak dijamin oleh pidato.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 109,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Draf ajakan kunjungan perpustakaan daerah: “Teman-teman, kunjungan Jumat bukan hanya kesempatan melihat gedung baru. Kita akan mencari satu sumber bacaan untuk proyek masing-masing dan mencatat mengapa sumber itu dipilih. Sebelum berangkat, tentukan pertanyaan yang ingin kamu jawab. Saat di sana, ikuti arahan pendamping dan petugas. Setelah kembali, kita berbagi temuan agar kunjungan memberi bahan nyata bagi proyek.”\n\nPenutup yang paling sesuai ialah ....",
+    "answer": "Mari membawa pulang pertanyaan yang lebih jelas dan sumber yang dapat kita jelaskan manfaatnya.",
+    "wrong": [
+      "Mari menyatakan semua tugas selesai sebelum berangkat.",
+      "Tidak ada yang perlu dibagikan setelah kunjungan.",
+      "Perpustakaan hanya berguna jika gedungnya baru."
+    ],
+    "explanation": "Pilihan tersebut menegaskan hasil belajar yang sesuai tujuan dan tidak menambahkan jaminan berlebihan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-06.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "struktur dan penyampaian pidato",
+      "proof": null,
+      "line": 110,
+      "case": 10
+    }
+  }
+]

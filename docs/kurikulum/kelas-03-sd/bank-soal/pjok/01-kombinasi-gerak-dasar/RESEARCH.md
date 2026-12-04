@@ -1,0 +1,10 @@
+# Riset PJOK materi 01 — Kombinasi gerak dasar
+
+1. [Panduan PJOK resmi 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf) menjadi acuan Fase B. Keterampilan fundamental dikembangkan melalui kombinasi, konsep tubuh-ruang-usaha-keterhubungan, strategi sederhana, pengamatan, dan penyesuaian pembelajaran.
+2. [Repositori Kemendikdasmen — Panduan PJOK Fase A–F](https://repositori.kemendikdasmen.go.id/33612/) memastikan identitas sumber dan cakupan fase. Paket kelas III semester 1 mengikuti `docs/kurikulum/kelas-03-sd/pjok.md`, bukan pembakuan bab per semester oleh CP.
+3. [Direktorat Sekolah Dasar — Modul dan panduan](https://ditsd.kemendikdasmen.go.id/direktori/modul-dan-panduan) mencantumkan modul PJOK Fase B kelas III tentang pola lokomotor, nonlokomotor, dan manipulatif. Sumber ini dipakai untuk kesesuaian kelompok gerak pada jenjang.
+4. Lokomotor dibaca sebagai perpindahan tubuh; nonlokomotor menggerakkan bagian tubuh dengan tempat tumpuan tetap; manipulatif menguasai atau menggerakkan benda. Satu tahap dapat memuat perpindahan sekaligus penguasaan bola, dan satu rangkaian dapat memuat beberapa kategori.
+5. Istilah lompatan tidak dijadikan soal hafalan yang bergantung pada variasi pemakaian istilah lompat-loncat. Jika tumpuan ditanyakan, tolakan dan pendaratan dijelaskan secara konkret.
+6. Pengayaan sulit berisi analisis peralihan, catatan dua unsur keterampilan, arah gerak versus arah hadap, jumlah langkah versus posisi akhir, perbandingan percobaan, penguasaan benda pada kondisi berbeda, dan perubahan rangkaian dengan beberapa ketentuan.
+7. Label sulit berarti pengayaan penalaran sesuai usia. Paket tidak mengklaim adanya cabang olimpiade resmi PJOK atau menggantikan penilaian praktik. Nilai skenario, durasi, dan jumlah percobaan merupakan data model, bukan standar fisik yang wajib dicapai setiap anak.
+8. Semua aktivitas berada pada gerak sederhana sesuai kemampuan dengan bimbingan guru, bola lunak, ruang cukup, dan lantai yang sesuai. Tidak diberikan latihan beban berat, gerak akrobatik, pendaratan tinggi, target ketahanan maksimum, atau anjuran meneruskan gerak saat sakit.

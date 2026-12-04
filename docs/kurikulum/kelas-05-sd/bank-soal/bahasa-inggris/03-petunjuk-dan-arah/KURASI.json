@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "csv_sha256": "d6bb2d9b58530f523709420c694d0093418e78178990154d1723fa17b1d41b58",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/03-petunjuk-dan-arah/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "question_sha256": "3848d195c7017d7ebfd951500833c30bb09db58c4df4e1b53cc89e47a45f9e3b",
+      "expected_answer": "No, north is not marked.",
+      "reason": "Acuan atas pada gambar tidak otomatis arah utara.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "question_sha256": "df0668f386351b2f5498175b7ddf009e86d620fa956ea38b5f8faac7b16a6021",
+      "expected_answer": "As directed by the teacher.",
+      "reason": "Petunjuk takaran merujuk guru; tidak dikarang sebagai jumlah pasti.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan soal ditulis dalam sepuluh konteks beragam per materi.",
+    "Pembacaan ulang mencakup rujukan pronomina, urutan, pengecualian, rencana/hasil, satu kunci dan pembahasan.",
+    "Pilihan diacak lalu kunci serta pembahasan dicocokkan ke sumber. Delapan gambar dibuka untuk pemeriksaan visual."
+  ],
+  "limits": [
+    "Pemeriksaan struktur dan jangkar terpilih tidak menjamin semua penafsiran semantik.",
+    "Label kesulitan editorial belum diuji empiris atau disamakan dengan kisi-kisi lomba tertentu.",
+    "Pilihan ganda menguji keputusan membaca/menulis serta respons dialog; praktik lisan, menyimak, dan tulisan bebas tetap diperlukan."
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "pjok": {
+    "1": {
+      "source_sha256": "6dda3dc4024512bffa0ed05ef6f322fe10f8b6ec1c7d746b457b2703e30445d0",
+      "notes": [
+        "Telaah kesesuaian: seluruh soal tetap tentang taktik permainan beregu, transisi, ruang, komunikasi, aturan modifikasi, dan evaluasi latihan.",
+        "Kurasi awal mengganti seluruh 40 draf sulit yang terlalu condong ke kombinatorika/probabilitas dengan analisis situasi olahraga; draf itu belum pernah diimpor.",
+        "Kurasi kunci: memilih keputusan berdasarkan informasi eksplisit; jalur lanjutan yang belum diketahui tidak dianggap pasti terbuka; pengamatan pendek tidak dijadikan jaminan universal.",
+        "Aturan tiga detik, tiga sentuhan, nonkontak, dan kewajiban setiap pemain menerima dinyatakan sebagai aturan latihan. Tidak menyamakan semuanya dengan regulasi pertandingan resmi."
+      ],
+      "review": "Editorial reading of authored stems, four options and explanations; separate automated verification follows.",
+      "items": 100
+    },
+    "2": {
+      "source_sha256": "bb1a6e25ba995b7f9cdf09ad6cfa2c38883b9e1804db8e48689c09a515b3228d",
+      "notes": [
+        "Telaah 100 butir: sasaran dan kontrol bulu tangkis, tenis meja, koordinasi ganda, permainan pukul-lari, adaptasi alat, dan refleksi keputusan.",
+        "Aturan pukul-lari dan pantulan dinyatakan sebagai modifikasi sekolah; tidak mengarang regulasi pertandingan resmi. Arah pukulan selalu dibatasi area sah dan kesiapan pelaksanaan.",
+        "Kurasi pilihan dan pembahasan: membedakan hasil kebetulan dari keputusan, jumlah keberhasilan dari proporsi, serta keterampilan saat ini dari batas kemampuan permanen.",
+        "Gambar situasi bulu tangkis diperiksa langsung; hanya sketsa posisi, tidak mengklaim dimensi resmi atau lintasan bola."
+      ],
+      "items": 100,
+      "review": "Editorial reading of stems, options, answer and explanation; selected executable checks recorded separately."
+    },
+    "3": {
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "notes": [
+        "Materi tetap atletik dan performa diri: awalan, akselerasi, pace, estafet, tolakan, pendaratan, lempar, ritme rintangan, serta evaluasi proses dan hasil. Aturan sekolah dinyatakan lokal, bukan regulasi kejuaraan.",
+        "Baca ulang kunci dan pengecoh: catatan stopwatch manual tidak menjadi ukuran pasti waktu reaksi; lintasan dan metode berbeda membatasi perbandingan; percobaan dihentikan tidak disamakan dengan hasil nol.",
+        "Memperkuat 37 pengecoh butir sulit sebelum impor agar siswa harus memakai informasi kasus, bukan menyingkirkan pilihan yang tidak berkaitan. Butir angka dan proporsi diperiksa terpisah.",
+        "Gambar pembagian 200 meter dilihat langsung, angka 20 dan 28 detik sesuai dua bagian 100 meter. Tidak ada klaim diagnosis atau instruksi memaksakan latihan melalui keluhan."
+      ],
+      "items": 100,
+      "review": "Editorial author reading and second review of stems/options/key/explanation; separate selected numeric and trace checks."
+    },
+    "4": {
+      "source_sha256": "2a8394ca03699adb955a6919d8edf719cbdf65755e07492422e03e01ca3b61aa",
+      "notes": [
+        "Cakupan: rangkaian langkah bela diri nonkontak dan aktivitas alternatif untuk respons isyarat, orientasi, tumpuan, keseimbangan, kendali ruang, serta pembagian tahap. Tidak memakai soal serangan berbahaya atau mengarang regulasi pertandingan.",
+        "Pembacaan ulang membedakan arah menurut tubuh dan arah peta: tugas cermin dan ikuti didefinisikan eksplisit sehingga respons tidak bergantung tebakan sudut pandang. Salah ketik antarpeta diperbaiki menjadi antarpetak sebelum impor.",
+        "Kurasi rubrik: setiap komponen minimal satu merupakan syarat sebelum membandingkan total. Total sama tidak disamakan dengan status atau kebutuhan perbaikan yang sama.",
+        "Soal sulit menilai informasi yang tersedia, pergantian aturan, transfer tanpa bantuan, beberapa komponen sekaligus, dan interpretasi perubahan tugas. Gambar A–B–C–D–A dilihat langsung dan sesuai nama serta arah peta."
+      ],
+      "items": 100,
+      "date": "2026-12-04",
+      "review": "Author reading followed by editorial rereading of stem, four choices, key and explanation; separate selected reference checks."
+    }
+  },
+  "informatika": {
+    "1": {
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "notes": [
+        "Telaah kesesuaian: pemodelan, batas, ukuran biaya, data unik, pencarian, rute kecil, penjadwalan, cakupan, dan contoh tandingan strategi lokal.",
+        "Kurasi kunci mencakup perbedaan kurang dari versus minimal, seri, masukan kosong, biaya persiapan, batas akses, serta biaya waktu dan memori yang berbeda.",
+        "Memperbaiki butir 67 agar aturan pemuatan terdapat dalam stimulus lengkap; tidak bergantung pada soal sebelumnya.",
+        "Optimasi diperiksa dengan enumerasi semua pilihan pada masalah kecil. Tidak memakai label algoritma maju tanpa definisi yang diperlukan siswa."
+      ],
+      "review": "Editorial reading of authored stems, four options and explanations; separate automated verification follows.",
+      "items": 100
+    },
+    "2": {
+      "source_sha256": "6d8dee83cb3b6ee63efcd704b3bc3b4bb29ba054dd763d058a47c4b8a746de7b",
+      "notes": [
+        "Telaah 100 butir: data hilang dan nol, rata-rata berbobot, skala grafik, pencilan, sampling, kunci penggabungan, satuan dan laju, hitungan unik lintas waktu, serta publikasi agregat.",
+        "Setelah membaca panduan ONS, memperjelas perbaikan grafik: batang mulai nol, sedangkan detail rentang sempit dapat memakai titik atau garis dengan skala jelas. Tidak menyatakan batang terpotong sebagai rancangan yang disarankan.",
+        "Kurasi kunci: grafik berhasil dibuat bukan bukti data benar; penggandaan join dan total kategori tidak cocok harus diperiksa dari sumber; angka tidak dikoreksi lewat tebakan.",
+        "Kasus privasi merupakan penalaran desain data sintetis, bukan nasihat atau klaim hukum Indonesia; tidak menjanjikan anonimitas hanya karena nama dihapus."
+      ],
+      "items": 100,
+      "review": "Editorial reading of stems, options, answer and explanation; selected executable checks recorded separately."
+    },
+    "3": {
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "notes": [
+        "Materi algoritma/modularitas memakai pseudocode yang didefinisikan, jenis masukan, urutan tugas, keadaan sementara, batas, antrean, kelompok berurutan, penggabungan terurut, interval, serta kontrak pemanggil.",
+        "Kurasi menemukan potensi ketidakjelasan pilihan pada soal kelompok akhir: butir 79 diperjelas agar meminta masukan tidak kosong yang kehilangan seluruh kelompok. Pengecoh lain yang hanya kehilangan kelompok terakhir tidak lagi dapat dianggap jawaban setara.",
+        "Urutan antrean dan tanda terlihat, pasangan posisi versus pasangan nilai, penggandaan pasangan berarah, penugasan berurutan, serta interval setengah terbuka diperiksa dengan penelusuran dan enumerasi kecil.",
+        "Simbol himpunan pada stimulus diganti kata-kata supaya tidak menyerupai placeholder. Grafik panah dilihat langsung dan cocok dengan semua jalur satu arah; tidak ditafsirkan sebagai urutan keluaran."
+      ],
+      "items": 100,
+      "review": "Editorial author reading and second review of stems/options/key/explanation; separate selected numeric and trace checks."
+    },
+    "4": {
+      "source_sha256": "373686ea83bfb40193d567ec4decbb9b318d5319a9bba84f6f6ef96770fee978",
+      "notes": [
+        "Cakupan: debugging pseudocode dengan kontrak jelas, sentinel nol, batas indeks satu-based, operator logis, referensi daftar datar, keadaan antar-panggilan, penghentian, konversi gagal, variabel yang salah diperiksa, lintasan robot, dan maksimum negatif.",
+        "Pembacaan ulang memastikan nol penanda netral untuk jumlah tetapi bukan hitungan; hasil yang sama tidak otomatis membuktikan alur setara. Perubahan kontrak di setiap soal dinyatakan dan tidak bergantung soal lain.",
+        "Penelusuran memeriksa kondisi campuran and/or, batas tepat seratus, urutan tambah/periksa genap, riwayat panggilan, serta dua lintasan dengan keadaan akhir sama. Semua cuplikan pseudocode memakai konvensi yang dinyatakan, bukan ketergantungan versi Python.",
+        "Diagram versi salah diperiksa langsung: dua cabang kembali ke kondisi k<4, penambahan hanya pada cabang ganjil. Panah dan label dilihat pada ukuran penuh; petunjuk gambar cocok dengan teks."
+      ],
+      "items": 100,
+      "date": "2026-12-04",
+      "review": "Author reading followed by editorial rereading of stem, four choices, key and explanation; separate selected reference checks."
+    }
+  },
+  "koding-dan-kecerdasan-artifisial": {
+    "1": {
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "notes": [
+        "Telaah kesesuaian: parameter, nilai kembalian, tanggung jawab modul, kontrak, jenis dan satuan, efek samping, integrasi, komposisi, serta uji batas.",
+        "Kurasi kunci membedakan mencetak dari mengembalikan nilai, pengulangan dari nilai unik, posisi pertama dari terakhir, serta status gagal dari angka nol.",
+        "Memperbaiki butir 34 dengan definisi fungsi lengkap agar berdiri sendiri dalam aplikasi.",
+        "Trace terpilih dijalankan independen; uji terbatas untuk identitas umum didampingi alasan aljabar/logika, tidak disebut pembuktian universal lewat tes."
+      ],
+      "review": "Editorial reading of authored stems, four options and explanations; separate automated verification follows.",
+      "items": 100
+    },
+    "2": {
+      "source_sha256": "b742731283b475c61be76a8276a33ab32597984a50a8b4fa6c22163af4a44de6",
+      "notes": [
+        "Telaah 100 butir: pemrograman pengolahan daftar, penanda, deduplikasi, jendela, kumulatif, tabel referensi, pencarian, frekuensi, urutan bertingkat, serta penanganan gagal.",
+        "Kurasi semua kunci dan penelusuran: nol sah tidak disamakan dengan hilang; ID duplikat berbeda dari pasangan identik; urutan penambahan dan pengecekan penanda harus sesuai kontrak.",
+        "Perbedaan fungsi yang kelihatan sama diuji dengan contoh pembeda; hasil total yang sama belum membuktikan daftar, hitungan, efek samping, dan status gagal benar.",
+        "Gambar jendela menampilkan posisi mulai satu dan empat jendela tanpa kembali ke awal; angka selaras dengan stimulus dan diuji terpisah."
+      ],
+      "items": 100,
+      "review": "Editorial reading of stems, options, answer and explanation; selected executable checks recorded separately."
+    },
+    "3": {
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "notes": [
+        "Materi kualitas dataset dan visualisasi sebagai persiapan proyek KA: label/ciri, kombinasi kondisi, unit, hilang versus nol, sumber independen, pemisahan contoh, komposisi, waktu ketersediaan, proporsi berbobot, hubungan titik, serta versi.",
+        "Baca ulang koreksi data dan kunci: nilai terukur tidak diubah agar cocok label; empat koreksi kategori tidak mengubah total, sedangkan tiga salinan tambahan dihapus tepat satu per sumber yang tergandakan.",
+        "Memperkuat 36 pengecoh sulit sebelum impor. Menyeimbangkan jumlah bukan jaminan representatif; potongan satu foto bukan objek baru; kolom masa depan tidak dianggap tersedia saat keputusan pagi.",
+        "Gambar cakupan dataset menunjukkan 60 sehat/20 rusak luar ruang dan 0 sehat/20 rusak dalam ruang; label serta angka diperiksa langsung. Grafik jumlah contoh tidak disamakan dengan akurasi sistem."
+      ],
+      "items": 100,
+      "review": "Editorial author reading and second review of stems/options/key/explanation; separate selected numeric and trace checks."
+    },
+    "4": {
+      "source_sha256": "00b42b2f922ea9b450609e0db69bdba9d4b5b82fdd982972f3561f999a75f585",
+      "notes": [
+        "Cakupan konseptual: ciri dan label, belajar versus inferensi, jenis sasaran, pemilihan ambang, calon garis sederhana, tetangga terdekat, pengelompokan kecil, hafalan/generalisisasi, kebijakan tinjauan, petunjuk semu, serta pembaruan model. Seluruh rumus simulasi diberikan.",
+        "Kurasi angka: tiga ambang sama baik pada empat contoh tetapi berbeda untuk masukan baru; tambahan dua contoh tertentu membuat tidak ada calon sempurna. Kesalahan mutlak dijumlah tanpa tanda yang saling membatalkan.",
+        "Kurasi tetangga: jarak mutlak dan pemecah seri alfabetis dinyatakan. Pada q sebelas, satu tetangga memberi K sedangkan tiga memberi P; tidak disebut bukti otomatis salah satu lebih benar. Pengelompokan tidak diberi makna baik/buruk dari nomornya.",
+        "Skor tidak dianggap peluang terkalibrasi; perubahan kebijakan tidak dianggap pelatihan ulang; satu koreksi tidak disebut jaminan generalisasi. Gambar contoh belajar dan tiga ambang dilihat langsung, label P pada t tujuh diperjelas agar garis tidak menutupi huruf."
+      ],
+      "items": 100,
+      "date": "2026-12-04",
+      "review": "Author reading followed by editorial rereading of stem, four choices, key and explanation; separate selected reference checks."
+    }
+  }
+}

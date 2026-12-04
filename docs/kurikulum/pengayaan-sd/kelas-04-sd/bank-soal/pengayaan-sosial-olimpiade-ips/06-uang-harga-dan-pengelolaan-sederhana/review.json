@@ -1,0 +1,38 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "7f7b3a949cd5ede5debadce7e65061b2709c58a4725031b13938142afe64f1a2",
+  "sha256_images": {
+    "061-1.png": "b613d8e9a40d478946b74ef3118d0d24fa3553423edf8b1e611139339e030d30",
+    "074-1.png": "167697a878d8165ef393c13f98376b90d8257b684e1afaf6fc878bc82ecec114",
+    "093-1.png": "eb91f022f4761923517143fcfd5f1d107139b8eed241f0eddb58e57126fed33b",
+    "096-1.png": "a3dad2b1677dfa7af37cf136fd0cc279a43ce484219ab331467fff16f35fff75"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Uang, harga, prioritas, anggaran dan pengelolaan berdasarkan data rekaan.",
+    "Butir bersama mempertahankan ID/versi Fase B; butir baru dicatat terpisah. Kesulitan editorial belum diuji empiris."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "semantic_review": "VERIFIKASI.json",
+  "structural_audit": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-uang-harga-dan-pengelolaan-sederhana/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "visual_review_completed": true,
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "subject": "pjok",
+  "material": 2,
+  "questions": 100,
+  "source_sha256": "bb1a6e25ba995b7f9cdf09ad6cfa2c38883b9e1804db8e48689c09a515b3228d",
+  "sha256_csv": "d9ff9a5e7264de41e1a2a430210e98aa7e9b708382043c193cc343937f43aeac",
+  "editorial": [
+    "Telaah 100 butir: sasaran dan kontrol bulu tangkis, tenis meja, koordinasi ganda, permainan pukul-lari, adaptasi alat, dan refleksi keputusan.",
+    "Aturan pukul-lari dan pantulan dinyatakan sebagai modifikasi sekolah; tidak mengarang regulasi pertandingan resmi. Arah pukulan selalu dibatasi area sah dan kesiapan pelaksanaan.",
+    "Kurasi pilihan dan pembahasan: membedakan hasil kebetulan dari keputusan, jumlah keberhasilan dari proporsi, serta keterampilan saat ini dari batas kemampuan permanen.",
+    "Gambar situasi bulu tangkis diperiksa langsung; hanya sketsa posisi, tidak mengklaim dimensi resmi atau lintasan bola."
+  ],
+  "selected_numeric_checks": 4,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ]
+}

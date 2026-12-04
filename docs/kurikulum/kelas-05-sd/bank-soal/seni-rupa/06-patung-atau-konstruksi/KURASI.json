@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "07b1a96a0cc1c3b7ab97664031d22b614dfccbef52684523058585775ef7aa8f",
+  "alignment": "Patung atau konstruksi: volume, sambungan, penopang, pandangan, bahan dan hubungan rancangan dengan hasil uji.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-rupa/06-patung-atau-konstruksi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "d717e0c51a535baee9e7351826147e31ab52a879ab76f871db3f9d8ccf98cf05",
+      "expected_answer": "bandingkan dua lebar alas dengan kepala dan leher sama",
+      "reason": "Kondisi lain tetap agar pengaruh alas lebih terarah.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "c893c9268d287588892c2b545f05d690f503cbe76e5ed104b04d0767493a62ba",
+      "expected_answer": "6",
+      "reason": "Kolom1+2+3, satu kubus ke belakang, penuh dari alas.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "79cf11a7e9c6ab0a246d8a85156311ec170a677b29a9ac1f9f17263a8fe93e73",
+      "expected_answer": "2, 2, 2",
+      "reason": "Memindahkan satu kubus dari kanan3 ke kiri1 mempertahankan jumlah6.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "bb3254f26aebf992ff71defadf551f49010d9aa87b6394daa84ddb3c6c81ea3c",
+      "expected_answer": "fungsinya tempat sambungan pada rancangan",
+      "reason": "Lidah penting untuk sambung, bukan bidang utama kotak ketujuh.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "d5d4361ff968deaa8dae9124bea4528290c2ab449695fee25e04373fa40525e6",
+      "expected_answer": "keadaan dukungannya berbeda",
+      "reason": "Uji ditopang bukan bukti siap pada kondisi tanpa penopang.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "8bcb37acc49c43acf9d8e0661dd25e5252d6951cdfdb856c8058de9604d0b5cc",
+      "expected_answer": "klaim bahwa bahan saja menjelaskan perbedaan",
+      "reason": "Beban dan bahan berubah bersama sehingga sebab khusus belum terpisah.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai pengamatan, ruang, warna, tradisi, desain, konstruksi, pameran serta kritik rupa sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, batas, arah, ukuran tampak, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan bentuk, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Perspektif serta warna/kontras ditulis baru seluruhnya agar tidak dipenuhi materi lain.",
+    "Syarat benda sebanding dan objek buram/bening ditegaskan; aturan dekat besar tidak digeneralisasi ke semua ukuran asli.",
+    "Satu kalimat titik hilang pada horizon diperjelas dan istilah yang tidak sesuai kegiatan rupa disesuaikan.",
+    "Butir bayangan dasar diperjelas untuk menghindari pertanyaan negatif dengan cakupan terlalu luas.",
+    "Diagram tiga tiang dipisah menjadi panel pembanding agar tidak disalahbaca sebagai satu konstruksi lanskap.",
+    "Panah pada ilustrasi draf dibuat tunggal dan jelas bertentangan dengan teks sesuai kasus kesalahan yang diminta."
+  ],
+  "limits": [
+    "Paket bukan 800 soal baru: 360 dasar memakai ID bersama tanpa perubahan isi.",
+    "Pilihan ganda adalah latihan pemahaman pendamping; panduan resmi mengutamakan unjuk kerja dan portofolio untuk asesmen keterampilan seni rupa.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar olimpiade tertentu.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka aplikasi."
+  ]
+}

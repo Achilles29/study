@@ -1,0 +1,2505 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kebun berbentuk persegi panjang berukuran 12 m × 7 m. Berapa luas kebun itu?",
+    "answer": "84 m²",
+    "wrong": [
+      "96 m²",
+      "72 m²",
+      "91 m²"
+    ],
+    "explanation": "Luas = panjang × lebar = 12 × 7 = 84 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "proof": {
+        "expression": "12*7",
+        "expected": "84",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah bingkai persegi memiliki sisi 9 cm. Berapa panjang seluruh tepinya?",
+    "answer": "36 cm",
+    "wrong": [
+      "45 cm",
+      "27 cm",
+      "54 cm"
+    ],
+    "explanation": "Persegi memiliki empat sisi sama panjang, jadi kelilingnya 4 × 9 = 36 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling persegi",
+      "proof": {
+        "expression": "4*9",
+        "expected": "36",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 14 cm dan tinggi tegak lurus alas 8 cm. Berapa luasnya?",
+    "answer": "56 cm²",
+    "wrong": [
+      "70 cm²",
+      "42 cm²",
+      "64 cm²"
+    ],
+    "explanation": "Luas segitiga setengah hasil kali alas dan tinggi: 1/2 × 14 × 8 = 56 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga",
+      "proof": {
+        "expression": "F(14*8,2)",
+        "expected": "56",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua sudut sebuah segitiga besarnya 35° dan 65°. Berapa besar sudut ketiganya?",
+    "answer": "80°",
+    "wrong": [
+      "90°",
+      "70°",
+      "85°"
+    ],
+    "explanation": "Jumlah sudut segitiga 180°. Sudut yang belum diketahui 180° − 35° − 65° = 80°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jumlah sudut segitiga",
+      "proof": {
+        "expression": "180-35-65",
+        "expected": "80",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kertas persegi panjang luasnya 90 cm² dan lebarnya 6 cm. Berapa panjangnya?",
+    "answer": "15 cm",
+    "wrong": [
+      "16 cm",
+      "17 cm",
+      "14 cm"
+    ],
+    "explanation": "Panjang = luas ÷ lebar = 90 ÷ 6 = 15 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sisi dari luas",
+      "proof": {
+        "expression": "90//6",
+        "expected": "15",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu sudut siku-siku dibagi menjadi dua sudut. Sudut pertama 25°. Berapa besar sudut lainnya?",
+    "answer": "65°",
+    "wrong": [
+      "75°",
+      "55°",
+      "70°"
+    ],
+    "explanation": "Sudut siku-siku besarnya 90°. Sisanya 90° − 25° = 65°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sudut siku-siku",
+      "proof": {
+        "expression": "90-25",
+        "expected": "65",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kebun berbentuk persegi panjang berukuran 14 m × 8 m. Berapa luas kebun itu?",
+    "answer": "112 m²",
+    "wrong": [
+      "126 m²",
+      "98 m²",
+      "120 m²"
+    ],
+    "explanation": "Luas = panjang × lebar = 14 × 8 = 112 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "proof": {
+        "expression": "14*8",
+        "expected": "112",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah bingkai persegi memiliki sisi 11 cm. Berapa panjang seluruh tepinya?",
+    "answer": "44 cm",
+    "wrong": [
+      "55 cm",
+      "33 cm",
+      "66 cm"
+    ],
+    "explanation": "Persegi memiliki empat sisi sama panjang, jadi kelilingnya 4 × 11 = 44 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling persegi",
+      "proof": {
+        "expression": "4*11",
+        "expected": "44",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 16 cm dan tinggi tegak lurus alas 9 cm. Berapa luasnya?",
+    "answer": "72 cm²",
+    "wrong": [
+      "88 cm²",
+      "56 cm²",
+      "81 cm²"
+    ],
+    "explanation": "Luas segitiga setengah hasil kali alas dan tinggi: 1/2 × 16 × 9 = 72 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga",
+      "proof": {
+        "expression": "F(16*9,2)",
+        "expected": "72",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua sudut sebuah segitiga besarnya 40° dan 68°. Berapa besar sudut ketiganya?",
+    "answer": "72°",
+    "wrong": [
+      "82°",
+      "62°",
+      "77°"
+    ],
+    "explanation": "Jumlah sudut segitiga 180°. Sudut yang belum diketahui 180° − 40° − 68° = 72°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jumlah sudut segitiga",
+      "proof": {
+        "expression": "180-40-68",
+        "expected": "72",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kertas persegi panjang luasnya 119 cm² dan lebarnya 7 cm. Berapa panjangnya?",
+    "answer": "17 cm",
+    "wrong": [
+      "18 cm",
+      "19 cm",
+      "16 cm"
+    ],
+    "explanation": "Panjang = luas ÷ lebar = 119 ÷ 7 = 17 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sisi dari luas",
+      "proof": {
+        "expression": "119//7",
+        "expected": "17",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu sudut siku-siku dibagi menjadi dua sudut. Sudut pertama 32°. Berapa besar sudut lainnya?",
+    "answer": "58°",
+    "wrong": [
+      "68°",
+      "48°",
+      "63°"
+    ],
+    "explanation": "Sudut siku-siku besarnya 90°. Sisanya 90° − 32° = 58°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sudut siku-siku",
+      "proof": {
+        "expression": "90-32",
+        "expected": "58",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kebun berbentuk persegi panjang berukuran 16 m × 9 m. Berapa luas kebun itu?",
+    "answer": "144 m²",
+    "wrong": [
+      "160 m²",
+      "128 m²",
+      "153 m²"
+    ],
+    "explanation": "Luas = panjang × lebar = 16 × 9 = 144 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "proof": {
+        "expression": "16*9",
+        "expected": "144",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah bingkai persegi memiliki sisi 13 cm. Berapa panjang seluruh tepinya?",
+    "answer": "52 cm",
+    "wrong": [
+      "65 cm",
+      "39 cm",
+      "78 cm"
+    ],
+    "explanation": "Persegi memiliki empat sisi sama panjang, jadi kelilingnya 4 × 13 = 52 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling persegi",
+      "proof": {
+        "expression": "4*13",
+        "expected": "52",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 18 cm dan tinggi tegak lurus alas 10 cm. Berapa luasnya?",
+    "answer": "90 cm²",
+    "wrong": [
+      "108 cm²",
+      "72 cm²",
+      "100 cm²"
+    ],
+    "explanation": "Luas segitiga setengah hasil kali alas dan tinggi: 1/2 × 18 × 10 = 90 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga",
+      "proof": {
+        "expression": "F(18*10,2)",
+        "expected": "90",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua sudut sebuah segitiga besarnya 45° dan 71°. Berapa besar sudut ketiganya?",
+    "answer": "64°",
+    "wrong": [
+      "74°",
+      "54°",
+      "69°"
+    ],
+    "explanation": "Jumlah sudut segitiga 180°. Sudut yang belum diketahui 180° − 45° − 71° = 64°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jumlah sudut segitiga",
+      "proof": {
+        "expression": "180-45-71",
+        "expected": "64",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kertas persegi panjang luasnya 152 cm² dan lebarnya 8 cm. Berapa panjangnya?",
+    "answer": "19 cm",
+    "wrong": [
+      "20 cm",
+      "21 cm",
+      "18 cm"
+    ],
+    "explanation": "Panjang = luas ÷ lebar = 152 ÷ 8 = 19 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sisi dari luas",
+      "proof": {
+        "expression": "152//8",
+        "expected": "19",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu sudut siku-siku dibagi menjadi dua sudut. Sudut pertama 39°. Berapa besar sudut lainnya?",
+    "answer": "51°",
+    "wrong": [
+      "61°",
+      "41°",
+      "56°"
+    ],
+    "explanation": "Sudut siku-siku besarnya 90°. Sisanya 90° − 39° = 51°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sudut siku-siku",
+      "proof": {
+        "expression": "90-39",
+        "expected": "51",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kebun berbentuk persegi panjang berukuran 18 m × 10 m. Berapa luas kebun itu?",
+    "answer": "180 m²",
+    "wrong": [
+      "198 m²",
+      "162 m²",
+      "190 m²"
+    ],
+    "explanation": "Luas = panjang × lebar = 18 × 10 = 180 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "proof": {
+        "expression": "18*10",
+        "expected": "180",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah bingkai persegi memiliki sisi 15 cm. Berapa panjang seluruh tepinya?",
+    "answer": "60 cm",
+    "wrong": [
+      "75 cm",
+      "45 cm",
+      "90 cm"
+    ],
+    "explanation": "Persegi memiliki empat sisi sama panjang, jadi kelilingnya 4 × 15 = 60 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling persegi",
+      "proof": {
+        "expression": "4*15",
+        "expected": "60",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 20 cm dan tinggi tegak lurus alas 11 cm. Berapa luasnya?",
+    "answer": "110 cm²",
+    "wrong": [
+      "130 cm²",
+      "90 cm²",
+      "121 cm²"
+    ],
+    "explanation": "Luas segitiga setengah hasil kali alas dan tinggi: 1/2 × 20 × 11 = 110 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga",
+      "proof": {
+        "expression": "F(20*11,2)",
+        "expected": "110",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua sudut sebuah segitiga besarnya 50° dan 74°. Berapa besar sudut ketiganya?",
+    "answer": "56°",
+    "wrong": [
+      "66°",
+      "46°",
+      "61°"
+    ],
+    "explanation": "Jumlah sudut segitiga 180°. Sudut yang belum diketahui 180° − 50° − 74° = 56°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jumlah sudut segitiga",
+      "proof": {
+        "expression": "180-50-74",
+        "expected": "56",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kertas persegi panjang luasnya 189 cm² dan lebarnya 9 cm. Berapa panjangnya?",
+    "answer": "21 cm",
+    "wrong": [
+      "22 cm",
+      "23 cm",
+      "20 cm"
+    ],
+    "explanation": "Panjang = luas ÷ lebar = 189 ÷ 9 = 21 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sisi dari luas",
+      "proof": {
+        "expression": "189//9",
+        "expected": "21",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu sudut siku-siku dibagi menjadi dua sudut. Sudut pertama 46°. Berapa besar sudut lainnya?",
+    "answer": "44°",
+    "wrong": [
+      "54°",
+      "34°",
+      "49°"
+    ],
+    "explanation": "Sudut siku-siku besarnya 90°. Sisanya 90° − 46° = 44°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sudut siku-siku",
+      "proof": {
+        "expression": "90-46",
+        "expected": "44",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kebun berbentuk persegi panjang berukuran 20 m × 11 m. Berapa luas kebun itu?",
+    "answer": "220 m²",
+    "wrong": [
+      "240 m²",
+      "200 m²",
+      "231 m²"
+    ],
+    "explanation": "Luas = panjang × lebar = 20 × 11 = 220 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "proof": {
+        "expression": "20*11",
+        "expected": "220",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah bingkai persegi memiliki sisi 17 cm. Berapa panjang seluruh tepinya?",
+    "answer": "68 cm",
+    "wrong": [
+      "85 cm",
+      "51 cm",
+      "102 cm"
+    ],
+    "explanation": "Persegi memiliki empat sisi sama panjang, jadi kelilingnya 4 × 17 = 68 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling persegi",
+      "proof": {
+        "expression": "4*17",
+        "expected": "68",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 22 cm dan tinggi tegak lurus alas 12 cm. Berapa luasnya?",
+    "answer": "132 cm²",
+    "wrong": [
+      "154 cm²",
+      "110 cm²",
+      "144 cm²"
+    ],
+    "explanation": "Luas segitiga setengah hasil kali alas dan tinggi: 1/2 × 22 × 12 = 132 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga",
+      "proof": {
+        "expression": "F(22*12,2)",
+        "expected": "132",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua sudut sebuah segitiga besarnya 55° dan 77°. Berapa besar sudut ketiganya?",
+    "answer": "48°",
+    "wrong": [
+      "58°",
+      "38°",
+      "53°"
+    ],
+    "explanation": "Jumlah sudut segitiga 180°. Sudut yang belum diketahui 180° − 55° − 77° = 48°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jumlah sudut segitiga",
+      "proof": {
+        "expression": "180-55-77",
+        "expected": "48",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kertas persegi panjang luasnya 230 cm² dan lebarnya 10 cm. Berapa panjangnya?",
+    "answer": "23 cm",
+    "wrong": [
+      "24 cm",
+      "25 cm",
+      "22 cm"
+    ],
+    "explanation": "Panjang = luas ÷ lebar = 230 ÷ 10 = 23 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sisi dari luas",
+      "proof": {
+        "expression": "230//10",
+        "expected": "23",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu sudut siku-siku dibagi menjadi dua sudut. Sudut pertama 53°. Berapa besar sudut lainnya?",
+    "answer": "37°",
+    "wrong": [
+      "47°",
+      "27°",
+      "42°"
+    ],
+    "explanation": "Sudut siku-siku besarnya 90°. Sisanya 90° − 53° = 37°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "sudut siku-siku",
+      "proof": {
+        "expression": "90-53",
+        "expected": "37",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah halaman berukuran 18 m × 12 m memiliki jalur selebar 2 m di sepanjang tepi bagian dalam. Bagian tengah ditanami rumput. Berapa luas jalurnya?",
+    "answer": "104 m²",
+    "wrong": [
+      "108 m²",
+      "100 m²",
+      "112 m²"
+    ],
+    "explanation": "Luas seluruh halaman 216 m². Ukuran bagian tengah 14 m × 8 m, luas 112 m². Selisihnya 104 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bingkai di dalam",
+      "proof": {
+        "expression": "18*12-(18-4)*(12-4)",
+        "expected": "104",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut kertas persegi panjang 14 cm × 10 cm dipotong berbentuk persegi panjang 4 cm × 3 cm. Berapa luas kertas yang tersisa?",
+    "answer": "128 cm²",
+    "wrong": [
+      "140 cm²",
+      "116 cm²",
+      "129 cm²"
+    ],
+    "explanation": "Kurangkan luas potongan dari luas awal: 14 × 10 − 4 × 3 = 128 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bangun berbentuk L",
+      "proof": {
+        "expression": "14*10-4*3",
+        "expected": "128",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Taman berukuran 16 m × 10 m akan dipagari, kecuali pintu masuk sepanjang 3 m. Berapa meter pagar yang dibutuhkan?",
+    "answer": "49 m",
+    "wrong": [
+      "52 m",
+      "46 m",
+      "55 m"
+    ],
+    "explanation": "Keliling taman 2 × (16 + 10) = 52 m. Kurangi lebar pintu 3 m, sehingga diperlukan 49 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling dengan celah",
+      "proof": {
+        "expression": "2*(16+10)-3",
+        "expected": "49",
+        "unit": " m",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut puncak segitiga sama kaki 42°. Berapa besar setiap sudut alasnya?",
+    "answer": "69°",
+    "wrong": [
+      "74°",
+      "64°",
+      "79°"
+    ],
+    "explanation": "Dua sudut alas sama besar. Jumlahnya 180° − 42° = 138°, jadi masing-masing 69°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "segitiga sama kaki",
+      "proof": {
+        "expression": "F(180-42,2)",
+        "expected": "69",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi dengan sisi 24 cm ditutup ubin persegi bersisi 4 cm tanpa celah atau potongan. Berapa ubin diperlukan?",
+    "answer": "36 ubin",
+    "wrong": [
+      "42 ubin",
+      "30 ubin",
+      "37 ubin"
+    ],
+    "explanation": "Sepanjang satu sisi muat 24 ÷ 4 = 6 ubin. Ada 6 baris dan 6 kolom, sehingga total 36.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "ubin",
+      "proof": {
+        "expression": "(24//4)**2",
+        "expected": "36",
+        "unit": " ubin",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Luas papan 12 m². Berapa luas itu dalam sentimeter persegi?",
+    "answer": "120.000 cm²",
+    "wrong": [
+      "1.200 cm²",
+      "130.000 cm²",
+      "110.000 cm²"
+    ],
+    "explanation": "1 m² = 100 cm × 100 cm = 10.000 cm². Jadi 12 × 10.000 = 120.000 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "konversi luas",
+      "proof": {
+        "expression": "12*10000",
+        "expected": "120000",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah halaman berukuran 20 m × 13 m memiliki jalur selebar 2 m di sepanjang tepi bagian dalam. Bagian tengah ditanami rumput. Berapa luas jalurnya?",
+    "answer": "116 m²",
+    "wrong": [
+      "120 m²",
+      "112 m²",
+      "124 m²"
+    ],
+    "explanation": "Luas seluruh halaman 260 m². Ukuran bagian tengah 16 m × 9 m, luas 144 m². Selisihnya 116 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bingkai di dalam",
+      "proof": {
+        "expression": "20*13-(20-4)*(13-4)",
+        "expected": "116",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut kertas persegi panjang 16 cm × 11 cm dipotong berbentuk persegi panjang 5 cm × 3 cm. Berapa luas kertas yang tersisa?",
+    "answer": "161 cm²",
+    "wrong": [
+      "176 cm²",
+      "146 cm²",
+      "162 cm²"
+    ],
+    "explanation": "Kurangkan luas potongan dari luas awal: 16 × 11 − 5 × 3 = 161 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bangun berbentuk L",
+      "proof": {
+        "expression": "16*11-5*3",
+        "expected": "161",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Taman berukuran 18 m × 11 m akan dipagari, kecuali pintu masuk sepanjang 3 m. Berapa meter pagar yang dibutuhkan?",
+    "answer": "55 m",
+    "wrong": [
+      "58 m",
+      "52 m",
+      "61 m"
+    ],
+    "explanation": "Keliling taman 2 × (18 + 11) = 58 m. Kurangi lebar pintu 3 m, sehingga diperlukan 55 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling dengan celah",
+      "proof": {
+        "expression": "2*(18+11)-3",
+        "expected": "55",
+        "unit": " m",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut puncak segitiga sama kaki 48°. Berapa besar setiap sudut alasnya?",
+    "answer": "66°",
+    "wrong": [
+      "71°",
+      "61°",
+      "76°"
+    ],
+    "explanation": "Dua sudut alas sama besar. Jumlahnya 180° − 48° = 132°, jadi masing-masing 66°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "segitiga sama kaki",
+      "proof": {
+        "expression": "F(180-48,2)",
+        "expected": "66",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi dengan sisi 28 cm ditutup ubin persegi bersisi 4 cm tanpa celah atau potongan. Berapa ubin diperlukan?",
+    "answer": "49 ubin",
+    "wrong": [
+      "56 ubin",
+      "42 ubin",
+      "50 ubin"
+    ],
+    "explanation": "Sepanjang satu sisi muat 28 ÷ 4 = 7 ubin. Ada 7 baris dan 7 kolom, sehingga total 49.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "ubin",
+      "proof": {
+        "expression": "(28//4)**2",
+        "expected": "49",
+        "unit": " ubin",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Luas papan 15 m². Berapa luas itu dalam sentimeter persegi?",
+    "answer": "150.000 cm²",
+    "wrong": [
+      "1.500 cm²",
+      "160.000 cm²",
+      "140.000 cm²"
+    ],
+    "explanation": "1 m² = 100 cm × 100 cm = 10.000 cm². Jadi 15 × 10.000 = 150.000 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "konversi luas",
+      "proof": {
+        "expression": "15*10000",
+        "expected": "150000",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah halaman berukuran 22 m × 14 m memiliki jalur selebar 2 m di sepanjang tepi bagian dalam. Bagian tengah ditanami rumput. Berapa luas jalurnya?",
+    "answer": "128 m²",
+    "wrong": [
+      "132 m²",
+      "124 m²",
+      "136 m²"
+    ],
+    "explanation": "Luas seluruh halaman 308 m². Ukuran bagian tengah 18 m × 10 m, luas 180 m². Selisihnya 128 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bingkai di dalam",
+      "proof": {
+        "expression": "22*14-(22-4)*(14-4)",
+        "expected": "128",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut kertas persegi panjang 18 cm × 12 cm dipotong berbentuk persegi panjang 6 cm × 3 cm. Berapa luas kertas yang tersisa?",
+    "answer": "198 cm²",
+    "wrong": [
+      "216 cm²",
+      "180 cm²",
+      "199 cm²"
+    ],
+    "explanation": "Kurangkan luas potongan dari luas awal: 18 × 12 − 6 × 3 = 198 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bangun berbentuk L",
+      "proof": {
+        "expression": "18*12-6*3",
+        "expected": "198",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Taman berukuran 20 m × 12 m akan dipagari, kecuali pintu masuk sepanjang 3 m. Berapa meter pagar yang dibutuhkan?",
+    "answer": "61 m",
+    "wrong": [
+      "64 m",
+      "58 m",
+      "67 m"
+    ],
+    "explanation": "Keliling taman 2 × (20 + 12) = 64 m. Kurangi lebar pintu 3 m, sehingga diperlukan 61 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling dengan celah",
+      "proof": {
+        "expression": "2*(20+12)-3",
+        "expected": "61",
+        "unit": " m",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut puncak segitiga sama kaki 54°. Berapa besar setiap sudut alasnya?",
+    "answer": "63°",
+    "wrong": [
+      "68°",
+      "58°",
+      "73°"
+    ],
+    "explanation": "Dua sudut alas sama besar. Jumlahnya 180° − 54° = 126°, jadi masing-masing 63°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "segitiga sama kaki",
+      "proof": {
+        "expression": "F(180-54,2)",
+        "expected": "63",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi dengan sisi 32 cm ditutup ubin persegi bersisi 4 cm tanpa celah atau potongan. Berapa ubin diperlukan?",
+    "answer": "64 ubin",
+    "wrong": [
+      "72 ubin",
+      "56 ubin",
+      "65 ubin"
+    ],
+    "explanation": "Sepanjang satu sisi muat 32 ÷ 4 = 8 ubin. Ada 8 baris dan 8 kolom, sehingga total 64.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "ubin",
+      "proof": {
+        "expression": "(32//4)**2",
+        "expected": "64",
+        "unit": " ubin",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Luas papan 18 m². Berapa luas itu dalam sentimeter persegi?",
+    "answer": "180.000 cm²",
+    "wrong": [
+      "1.800 cm²",
+      "190.000 cm²",
+      "170.000 cm²"
+    ],
+    "explanation": "1 m² = 100 cm × 100 cm = 10.000 cm². Jadi 18 × 10.000 = 180.000 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "konversi luas",
+      "proof": {
+        "expression": "18*10000",
+        "expected": "180000",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah halaman berukuran 24 m × 15 m memiliki jalur selebar 2 m di sepanjang tepi bagian dalam. Bagian tengah ditanami rumput. Berapa luas jalurnya?",
+    "answer": "140 m²",
+    "wrong": [
+      "144 m²",
+      "136 m²",
+      "148 m²"
+    ],
+    "explanation": "Luas seluruh halaman 360 m². Ukuran bagian tengah 20 m × 11 m, luas 220 m². Selisihnya 140 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bingkai di dalam",
+      "proof": {
+        "expression": "24*15-(24-4)*(15-4)",
+        "expected": "140",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut kertas persegi panjang 20 cm × 13 cm dipotong berbentuk persegi panjang 7 cm × 3 cm. Berapa luas kertas yang tersisa?",
+    "answer": "239 cm²",
+    "wrong": [
+      "260 cm²",
+      "218 cm²",
+      "240 cm²"
+    ],
+    "explanation": "Kurangkan luas potongan dari luas awal: 20 × 13 − 7 × 3 = 239 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bangun berbentuk L",
+      "proof": {
+        "expression": "20*13-7*3",
+        "expected": "239",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Taman berukuran 22 m × 13 m akan dipagari, kecuali pintu masuk sepanjang 3 m. Berapa meter pagar yang dibutuhkan?",
+    "answer": "67 m",
+    "wrong": [
+      "70 m",
+      "64 m",
+      "73 m"
+    ],
+    "explanation": "Keliling taman 2 × (22 + 13) = 70 m. Kurangi lebar pintu 3 m, sehingga diperlukan 67 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling dengan celah",
+      "proof": {
+        "expression": "2*(22+13)-3",
+        "expected": "67",
+        "unit": " m",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut puncak segitiga sama kaki 60°. Berapa besar setiap sudut alasnya?",
+    "answer": "60°",
+    "wrong": [
+      "65°",
+      "55°",
+      "70°"
+    ],
+    "explanation": "Dua sudut alas sama besar. Jumlahnya 180° − 60° = 120°, jadi masing-masing 60°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "segitiga sama kaki",
+      "proof": {
+        "expression": "F(180-60,2)",
+        "expected": "60",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi dengan sisi 36 cm ditutup ubin persegi bersisi 4 cm tanpa celah atau potongan. Berapa ubin diperlukan?",
+    "answer": "81 ubin",
+    "wrong": [
+      "90 ubin",
+      "72 ubin",
+      "82 ubin"
+    ],
+    "explanation": "Sepanjang satu sisi muat 36 ÷ 4 = 9 ubin. Ada 9 baris dan 9 kolom, sehingga total 81.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "ubin",
+      "proof": {
+        "expression": "(36//4)**2",
+        "expected": "81",
+        "unit": " ubin",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Luas papan 21 m². Berapa luas itu dalam sentimeter persegi?",
+    "answer": "210.000 cm²",
+    "wrong": [
+      "2.100 cm²",
+      "220.000 cm²",
+      "200.000 cm²"
+    ],
+    "explanation": "1 m² = 100 cm × 100 cm = 10.000 cm². Jadi 21 × 10.000 = 210.000 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "konversi luas",
+      "proof": {
+        "expression": "21*10000",
+        "expected": "210000",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah halaman berukuran 26 m × 16 m memiliki jalur selebar 2 m di sepanjang tepi bagian dalam. Bagian tengah ditanami rumput. Berapa luas jalurnya?",
+    "answer": "152 m²",
+    "wrong": [
+      "156 m²",
+      "148 m²",
+      "160 m²"
+    ],
+    "explanation": "Luas seluruh halaman 416 m². Ukuran bagian tengah 22 m × 12 m, luas 264 m². Selisihnya 152 m².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bingkai di dalam",
+      "proof": {
+        "expression": "26*16-(26-4)*(16-4)",
+        "expected": "152",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut kertas persegi panjang 22 cm × 14 cm dipotong berbentuk persegi panjang 8 cm × 3 cm. Berapa luas kertas yang tersisa?",
+    "answer": "284 cm²",
+    "wrong": [
+      "308 cm²",
+      "260 cm²",
+      "285 cm²"
+    ],
+    "explanation": "Kurangkan luas potongan dari luas awal: 22 × 14 − 8 × 3 = 284 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "bangun berbentuk L",
+      "proof": {
+        "expression": "22*14-8*3",
+        "expected": "284",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Taman berukuran 24 m × 14 m akan dipagari, kecuali pintu masuk sepanjang 3 m. Berapa meter pagar yang dibutuhkan?",
+    "answer": "73 m",
+    "wrong": [
+      "76 m",
+      "70 m",
+      "79 m"
+    ],
+    "explanation": "Keliling taman 2 × (24 + 14) = 76 m. Kurangi lebar pintu 3 m, sehingga diperlukan 73 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling dengan celah",
+      "proof": {
+        "expression": "2*(24+14)-3",
+        "expected": "73",
+        "unit": " m",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sudut puncak segitiga sama kaki 66°. Berapa besar setiap sudut alasnya?",
+    "answer": "57°",
+    "wrong": [
+      "62°",
+      "52°",
+      "67°"
+    ],
+    "explanation": "Dua sudut alas sama besar. Jumlahnya 180° − 66° = 114°, jadi masing-masing 57°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "segitiga sama kaki",
+      "proof": {
+        "expression": "F(180-66,2)",
+        "expected": "57",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi dengan sisi 40 cm ditutup ubin persegi bersisi 4 cm tanpa celah atau potongan. Berapa ubin diperlukan?",
+    "answer": "100 ubin",
+    "wrong": [
+      "110 ubin",
+      "90 ubin",
+      "101 ubin"
+    ],
+    "explanation": "Sepanjang satu sisi muat 40 ÷ 4 = 10 ubin. Ada 10 baris dan 10 kolom, sehingga total 100.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "ubin",
+      "proof": {
+        "expression": "(40//4)**2",
+        "expected": "100",
+        "unit": " ubin",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Luas papan 24 m². Berapa luas itu dalam sentimeter persegi?",
+    "answer": "240.000 cm²",
+    "wrong": [
+      "2.400 cm²",
+      "250.000 cm²",
+      "230.000 cm²"
+    ],
+    "explanation": "1 m² = 100 cm × 100 cm = 10.000 cm². Jadi 24 × 10.000 = 240.000 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "konversi luas",
+      "proof": {
+        "expression": "24*10000",
+        "expected": "240000",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang mempunyai keliling 40 cm dan sisi-sisi berupa bilangan bulat sentimeter. Berapa pasangan ukuran berbeda yang membuat luasnya lebih dari 60 cm²? Ukuran yang hanya tertukar dianggap sama.",
+    "answer": "7 pasangan",
+    "wrong": [
+      "8 pasangan",
+      "9 pasangan",
+      "6 pasangan"
+    ],
+    "explanation": "Panjang + lebar = 20. Cukup periksa lebar 1 sampai 10 agar ukuran tidak terhitung dua kali, lalu pilih hasil kali yang lebih dari 60. Ada 7 pasangan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas dengan keliling tetap",
+      "proof": {
+        "expression": "sum(a*(20-a)>60 for a in range(1,11))",
+        "expected": "7",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kisi terdiri atas 3 baris dan 4 kolom persegi satuan. Berapa persegi panjang yang sisinya mengikuti garis kisi? Persegi juga dihitung sebagai persegi panjang.",
+    "answer": "60 persegi panjang",
+    "wrong": [
+      "61 persegi panjang",
+      "59 persegi panjang",
+      "72 persegi panjang"
+    ],
+    "explanation": "Pilih dua garis mendatar dari 4 garis dan dua garis tegak dari 5 garis. Semua pilihan menentukan tepat satu persegi panjang, sehingga jumlahnya 60.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "menghitung persegi panjang",
+      "proof": {
+        "expression": "sum(1 for a,b in combinations(range(4),2)for c,d in combinations(range(5),2))",
+        "expected": "60",
+        "unit": " persegi panjang",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kisi persegi mempunyai 4 baris dan 4 kolom. Berapa persegi dari semua ukuran yang sisinya mengikuti garis kisi?",
+    "answer": "30 persegi",
+    "wrong": [
+      "31 persegi",
+      "29 persegi",
+      "46 persegi"
+    ],
+    "explanation": "Persegi sisi 1 ada 16; sisi 2 ada 9; teruskan sampai sisi 4 yang hanya satu. Jumlah seluruhnya 30.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "persegi berbagai ukuran",
+      "proof": {
+        "expression": "sum((n-k+1)**2 for n in [4]for k in range(1,n+1))",
+        "expected": "30",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "5 persegi bersisi 3 cm digabung menjadi satu bangun yang tersambung melalui sisi penuh. Berapa keliling terbesar yang mungkin?",
+    "answer": "36 cm",
+    "wrong": [
+      "39 cm",
+      "33 cm",
+      "42 cm"
+    ],
+    "explanation": "Empat sisi tiap persegi berjumlah 60 cm. Agar tersambung, diperlukan sedikitnya 4 sambungan. Setiap sambungan menghilangkan dua sisi dari keliling. Batas terbesar 36 cm tercapai jika persegi dijajarkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling gabungan",
+      "proof": {
+        "expression": "4*5*3-2*(5-1)*3",
+        "expected": "36",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik A, B, C, D adalah empat sudut persegi panjang secara berurutan. AB = 18 cm dan BC = 12 cm. P adalah titik tengah AB; Q di BC dengan BQ = 1/3 BC. Berapa luas segitiga DPQ?\n[GAMBAR: segitiga-dpq.png]",
+    "answer": "72 cm²",
+    "wrong": [
+      "90 cm²",
+      "54 cm²",
+      "84 cm²"
+    ],
+    "explanation": "Kurangi luas persegi panjang dengan tiga segitiga di luarnya: APD seluas 1/4, PBQ seluas 1/12, dan DCQ seluas 1/3 dari luas persegi panjang. Sisa 1/3 × 18 × 12 = 72 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga pada persegi panjang",
+      "proof": {
+        "expression": "F(18*12,1)-F(18*12,4)-F(18*12,12)-F(18*12,3)",
+        "expected": "72",
+        "unit": " cm²",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "segitiga-dpq.png": "/www/wwwroot/study/scripts/sd5_stage1/images/segitiga-dpq.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari setiap sudut kertas persegi bersisi 10 cm dipotong segitiga siku-siku sama kaki dengan kedua kaki 4 cm. Potongan tidak saling bertumpuk. Berapa luas kertas yang tersisa?",
+    "answer": "68 cm²",
+    "wrong": [
+      "84 cm²",
+      "52 cm²",
+      "69 cm²"
+    ],
+    "explanation": "Luas awal 100 cm². Setiap potongan luasnya 16/2 cm². Empat potongan berjumlah 32 cm², sehingga sisa 68 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "empat sudut dipotong",
+      "proof": {
+        "expression": "10**2-4*F(4**2,2)",
+        "expected": "68",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada segitiga ABC, besar sudut B dua kali sudut A. Sudut C dibagi dua sama besar, masing-masing 15°. Berapa besar sudut B?",
+    "answer": "100°",
+    "wrong": [
+      "110°",
+      "90°",
+      "120°"
+    ],
+    "explanation": "Sudut C = 2 × 15° = 30°. Maka A + B = 150°. Karena B = 2A, bagian B adalah 2/3 dari jumlah itu, yaitu 100°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "hubungan tiga sudut",
+      "proof": {
+        "expression": "F(2*(180-2*15),3)",
+        "expected": "100",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di luar kebun persegi panjang 16 m × 10 m dibuat jalur selebar 1 m di seluruh sisinya, termasuk sudut. Berapa luas jalur itu?",
+    "answer": "56 m²",
+    "wrong": [
+      "52 m²",
+      "60 m²",
+      "64 m²"
+    ],
+    "explanation": "Ukuran luar menjadi 18 m × 12 m. Luas jalur = luas luar − luas kebun = 56 m². Empat sudut juga termasuk.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jalur di luar kebun",
+      "proof": {
+        "expression": "(16+2)*(10+2)-16*10",
+        "expected": "56",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang mempunyai keliling 44 cm dan sisi-sisi berupa bilangan bulat sentimeter. Berapa pasangan ukuran berbeda yang membuat luasnya lebih dari 75 cm²? Ukuran yang hanya tertukar dianggap sama.",
+    "answer": "7 pasangan",
+    "wrong": [
+      "8 pasangan",
+      "9 pasangan",
+      "6 pasangan"
+    ],
+    "explanation": "Panjang + lebar = 22. Cukup periksa lebar 1 sampai 11 agar ukuran tidak terhitung dua kali, lalu pilih hasil kali yang lebih dari 75. Ada 7 pasangan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas dengan keliling tetap",
+      "proof": {
+        "expression": "sum(a*(22-a)>75 for a in range(1,12))",
+        "expected": "7",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kisi terdiri atas 4 baris dan 5 kolom persegi satuan. Berapa persegi panjang yang sisinya mengikuti garis kisi? Persegi juga dihitung sebagai persegi panjang.",
+    "answer": "150 persegi panjang",
+    "wrong": [
+      "151 persegi panjang",
+      "149 persegi panjang",
+      "170 persegi panjang"
+    ],
+    "explanation": "Pilih dua garis mendatar dari 5 garis dan dua garis tegak dari 6 garis. Semua pilihan menentukan tepat satu persegi panjang, sehingga jumlahnya 150.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "menghitung persegi panjang",
+      "proof": {
+        "expression": "sum(1 for a,b in combinations(range(5),2)for c,d in combinations(range(6),2))",
+        "expected": "150",
+        "unit": " persegi panjang",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kisi persegi mempunyai 5 baris dan 5 kolom. Berapa persegi dari semua ukuran yang sisinya mengikuti garis kisi?",
+    "answer": "55 persegi",
+    "wrong": [
+      "56 persegi",
+      "54 persegi",
+      "80 persegi"
+    ],
+    "explanation": "Persegi sisi 1 ada 25; sisi 2 ada 16; teruskan sampai sisi 5 yang hanya satu. Jumlah seluruhnya 55.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "persegi berbagai ukuran",
+      "proof": {
+        "expression": "sum((n-k+1)**2 for n in [5]for k in range(1,n+1))",
+        "expected": "55",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "6 persegi bersisi 3 cm digabung menjadi satu bangun yang tersambung melalui sisi penuh. Berapa keliling terbesar yang mungkin?",
+    "answer": "42 cm",
+    "wrong": [
+      "45 cm",
+      "39 cm",
+      "48 cm"
+    ],
+    "explanation": "Empat sisi tiap persegi berjumlah 72 cm. Agar tersambung, diperlukan sedikitnya 5 sambungan. Setiap sambungan menghilangkan dua sisi dari keliling. Batas terbesar 42 cm tercapai jika persegi dijajarkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling gabungan",
+      "proof": {
+        "expression": "4*6*3-2*(6-1)*3",
+        "expected": "42",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik A, B, C, D adalah empat sudut persegi panjang secara berurutan. AB = 24 cm dan BC = 13 cm. P adalah titik tengah AB; Q di BC dengan BQ = 1/3 BC. Berapa luas segitiga DPQ?",
+    "answer": "104 cm²",
+    "wrong": [
+      "128 cm²",
+      "80 cm²",
+      "117 cm²"
+    ],
+    "explanation": "Kurangi luas persegi panjang dengan tiga segitiga di luarnya: APD seluas 1/4, PBQ seluas 1/12, dan DCQ seluas 1/3 dari luas persegi panjang. Sisa 1/3 × 24 × 13 = 104 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga pada persegi panjang",
+      "proof": {
+        "expression": "F(24*13,1)-F(24*13,4)-F(24*13,12)-F(24*13,3)",
+        "expected": "104",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari setiap sudut kertas persegi bersisi 12 cm dipotong segitiga siku-siku sama kaki dengan kedua kaki 5 cm. Potongan tidak saling bertumpuk. Berapa luas kertas yang tersisa?",
+    "answer": "94 cm²",
+    "wrong": [
+      "119 cm²",
+      "69 cm²",
+      "95 cm²"
+    ],
+    "explanation": "Luas awal 144 cm². Setiap potongan luasnya 25/2 cm². Empat potongan berjumlah 50 cm², sehingga sisa 94 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "empat sudut dipotong",
+      "proof": {
+        "expression": "12**2-4*F(5**2,2)",
+        "expected": "94",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada segitiga ABC, besar sudut B dua kali sudut A. Sudut C dibagi dua sama besar, masing-masing 18°. Berapa besar sudut B?",
+    "answer": "96°",
+    "wrong": [
+      "106°",
+      "86°",
+      "116°"
+    ],
+    "explanation": "Sudut C = 2 × 18° = 36°. Maka A + B = 144°. Karena B = 2A, bagian B adalah 2/3 dari jumlah itu, yaitu 96°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "hubungan tiga sudut",
+      "proof": {
+        "expression": "F(2*(180-2*18),3)",
+        "expected": "96",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di luar kebun persegi panjang 18 m × 11 m dibuat jalur selebar 1 m di seluruh sisinya, termasuk sudut. Berapa luas jalur itu?",
+    "answer": "62 m²",
+    "wrong": [
+      "58 m²",
+      "66 m²",
+      "70 m²"
+    ],
+    "explanation": "Ukuran luar menjadi 20 m × 13 m. Luas jalur = luas luar − luas kebun = 62 m². Empat sudut juga termasuk.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jalur di luar kebun",
+      "proof": {
+        "expression": "(18+2)*(11+2)-18*11",
+        "expected": "62",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang mempunyai keliling 48 cm dan sisi-sisi berupa bilangan bulat sentimeter. Berapa pasangan ukuran berbeda yang membuat luasnya lebih dari 90 cm²? Ukuran yang hanya tertukar dianggap sama.",
+    "answer": "8 pasangan",
+    "wrong": [
+      "9 pasangan",
+      "10 pasangan",
+      "7 pasangan"
+    ],
+    "explanation": "Panjang + lebar = 24. Cukup periksa lebar 1 sampai 12 agar ukuran tidak terhitung dua kali, lalu pilih hasil kali yang lebih dari 90. Ada 8 pasangan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas dengan keliling tetap",
+      "proof": {
+        "expression": "sum(a*(24-a)>90 for a in range(1,13))",
+        "expected": "8",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kisi terdiri atas 5 baris dan 6 kolom persegi satuan. Berapa persegi panjang yang sisinya mengikuti garis kisi? Persegi juga dihitung sebagai persegi panjang.",
+    "answer": "315 persegi panjang",
+    "wrong": [
+      "316 persegi panjang",
+      "314 persegi panjang",
+      "345 persegi panjang"
+    ],
+    "explanation": "Pilih dua garis mendatar dari 6 garis dan dua garis tegak dari 7 garis. Semua pilihan menentukan tepat satu persegi panjang, sehingga jumlahnya 315.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "menghitung persegi panjang",
+      "proof": {
+        "expression": "sum(1 for a,b in combinations(range(6),2)for c,d in combinations(range(7),2))",
+        "expected": "315",
+        "unit": " persegi panjang",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kisi persegi mempunyai 6 baris dan 6 kolom. Berapa persegi dari semua ukuran yang sisinya mengikuti garis kisi?",
+    "answer": "91 persegi",
+    "wrong": [
+      "92 persegi",
+      "90 persegi",
+      "127 persegi"
+    ],
+    "explanation": "Persegi sisi 1 ada 36; sisi 2 ada 25; teruskan sampai sisi 6 yang hanya satu. Jumlah seluruhnya 91.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "persegi berbagai ukuran",
+      "proof": {
+        "expression": "sum((n-k+1)**2 for n in [6]for k in range(1,n+1))",
+        "expected": "91",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "7 persegi bersisi 3 cm digabung menjadi satu bangun yang tersambung melalui sisi penuh. Berapa keliling terbesar yang mungkin?",
+    "answer": "48 cm",
+    "wrong": [
+      "51 cm",
+      "45 cm",
+      "54 cm"
+    ],
+    "explanation": "Empat sisi tiap persegi berjumlah 84 cm. Agar tersambung, diperlukan sedikitnya 6 sambungan. Setiap sambungan menghilangkan dua sisi dari keliling. Batas terbesar 48 cm tercapai jika persegi dijajarkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling gabungan",
+      "proof": {
+        "expression": "4*7*3-2*(7-1)*3",
+        "expected": "48",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik A, B, C, D adalah empat sudut persegi panjang secara berurutan. AB = 30 cm dan BC = 14 cm. P adalah titik tengah AB; Q di BC dengan BQ = 1/3 BC. Berapa luas segitiga DPQ?",
+    "answer": "140 cm²",
+    "wrong": [
+      "170 cm²",
+      "110 cm²",
+      "154 cm²"
+    ],
+    "explanation": "Kurangi luas persegi panjang dengan tiga segitiga di luarnya: APD seluas 1/4, PBQ seluas 1/12, dan DCQ seluas 1/3 dari luas persegi panjang. Sisa 1/3 × 30 × 14 = 140 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga pada persegi panjang",
+      "proof": {
+        "expression": "F(30*14,1)-F(30*14,4)-F(30*14,12)-F(30*14,3)",
+        "expected": "140",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari setiap sudut kertas persegi bersisi 14 cm dipotong segitiga siku-siku sama kaki dengan kedua kaki 6 cm. Potongan tidak saling bertumpuk. Berapa luas kertas yang tersisa?",
+    "answer": "124 cm²",
+    "wrong": [
+      "160 cm²",
+      "88 cm²",
+      "125 cm²"
+    ],
+    "explanation": "Luas awal 196 cm². Setiap potongan luasnya 36/2 cm². Empat potongan berjumlah 72 cm², sehingga sisa 124 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "empat sudut dipotong",
+      "proof": {
+        "expression": "14**2-4*F(6**2,2)",
+        "expected": "124",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada segitiga ABC, besar sudut B dua kali sudut A. Sudut C dibagi dua sama besar, masing-masing 21°. Berapa besar sudut B?",
+    "answer": "92°",
+    "wrong": [
+      "102°",
+      "82°",
+      "112°"
+    ],
+    "explanation": "Sudut C = 2 × 21° = 42°. Maka A + B = 138°. Karena B = 2A, bagian B adalah 2/3 dari jumlah itu, yaitu 92°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "hubungan tiga sudut",
+      "proof": {
+        "expression": "F(2*(180-2*21),3)",
+        "expected": "92",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di luar kebun persegi panjang 20 m × 12 m dibuat jalur selebar 1 m di seluruh sisinya, termasuk sudut. Berapa luas jalur itu?",
+    "answer": "68 m²",
+    "wrong": [
+      "64 m²",
+      "72 m²",
+      "76 m²"
+    ],
+    "explanation": "Ukuran luar menjadi 22 m × 14 m. Luas jalur = luas luar − luas kebun = 68 m². Empat sudut juga termasuk.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jalur di luar kebun",
+      "proof": {
+        "expression": "(20+2)*(12+2)-20*12",
+        "expected": "68",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang mempunyai keliling 52 cm dan sisi-sisi berupa bilangan bulat sentimeter. Berapa pasangan ukuran berbeda yang membuat luasnya lebih dari 105 cm²? Ukuran yang hanya tertukar dianggap sama.",
+    "answer": "8 pasangan",
+    "wrong": [
+      "9 pasangan",
+      "10 pasangan",
+      "7 pasangan"
+    ],
+    "explanation": "Panjang + lebar = 26. Cukup periksa lebar 1 sampai 13 agar ukuran tidak terhitung dua kali, lalu pilih hasil kali yang lebih dari 105. Ada 8 pasangan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas dengan keliling tetap",
+      "proof": {
+        "expression": "sum(a*(26-a)>105 for a in range(1,14))",
+        "expected": "8",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kisi terdiri atas 6 baris dan 7 kolom persegi satuan. Berapa persegi panjang yang sisinya mengikuti garis kisi? Persegi juga dihitung sebagai persegi panjang.",
+    "answer": "588 persegi panjang",
+    "wrong": [
+      "589 persegi panjang",
+      "587 persegi panjang",
+      "630 persegi panjang"
+    ],
+    "explanation": "Pilih dua garis mendatar dari 7 garis dan dua garis tegak dari 8 garis. Semua pilihan menentukan tepat satu persegi panjang, sehingga jumlahnya 588.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "menghitung persegi panjang",
+      "proof": {
+        "expression": "sum(1 for a,b in combinations(range(7),2)for c,d in combinations(range(8),2))",
+        "expected": "588",
+        "unit": " persegi panjang",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kisi persegi mempunyai 7 baris dan 7 kolom. Berapa persegi dari semua ukuran yang sisinya mengikuti garis kisi?",
+    "answer": "140 persegi",
+    "wrong": [
+      "141 persegi",
+      "139 persegi",
+      "189 persegi"
+    ],
+    "explanation": "Persegi sisi 1 ada 49; sisi 2 ada 36; teruskan sampai sisi 7 yang hanya satu. Jumlah seluruhnya 140.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "persegi berbagai ukuran",
+      "proof": {
+        "expression": "sum((n-k+1)**2 for n in [7]for k in range(1,n+1))",
+        "expected": "140",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "8 persegi bersisi 3 cm digabung menjadi satu bangun yang tersambung melalui sisi penuh. Berapa keliling terbesar yang mungkin?",
+    "answer": "54 cm",
+    "wrong": [
+      "57 cm",
+      "51 cm",
+      "60 cm"
+    ],
+    "explanation": "Empat sisi tiap persegi berjumlah 96 cm. Agar tersambung, diperlukan sedikitnya 7 sambungan. Setiap sambungan menghilangkan dua sisi dari keliling. Batas terbesar 54 cm tercapai jika persegi dijajarkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling gabungan",
+      "proof": {
+        "expression": "4*8*3-2*(8-1)*3",
+        "expected": "54",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik A, B, C, D adalah empat sudut persegi panjang secara berurutan. AB = 36 cm dan BC = 15 cm. P adalah titik tengah AB; Q di BC dengan BQ = 1/3 BC. Berapa luas segitiga DPQ?",
+    "answer": "180 cm²",
+    "wrong": [
+      "216 cm²",
+      "144 cm²",
+      "195 cm²"
+    ],
+    "explanation": "Kurangi luas persegi panjang dengan tiga segitiga di luarnya: APD seluas 1/4, PBQ seluas 1/12, dan DCQ seluas 1/3 dari luas persegi panjang. Sisa 1/3 × 36 × 15 = 180 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga pada persegi panjang",
+      "proof": {
+        "expression": "F(36*15,1)-F(36*15,4)-F(36*15,12)-F(36*15,3)",
+        "expected": "180",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari setiap sudut kertas persegi bersisi 16 cm dipotong segitiga siku-siku sama kaki dengan kedua kaki 7 cm. Potongan tidak saling bertumpuk. Berapa luas kertas yang tersisa?",
+    "answer": "158 cm²",
+    "wrong": [
+      "207 cm²",
+      "109 cm²",
+      "159 cm²"
+    ],
+    "explanation": "Luas awal 256 cm². Setiap potongan luasnya 49/2 cm². Empat potongan berjumlah 98 cm², sehingga sisa 158 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "empat sudut dipotong",
+      "proof": {
+        "expression": "16**2-4*F(7**2,2)",
+        "expected": "158",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada segitiga ABC, besar sudut B dua kali sudut A. Sudut C dibagi dua sama besar, masing-masing 24°. Berapa besar sudut B?",
+    "answer": "88°",
+    "wrong": [
+      "98°",
+      "78°",
+      "108°"
+    ],
+    "explanation": "Sudut C = 2 × 24° = 48°. Maka A + B = 132°. Karena B = 2A, bagian B adalah 2/3 dari jumlah itu, yaitu 88°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "hubungan tiga sudut",
+      "proof": {
+        "expression": "F(2*(180-2*24),3)",
+        "expected": "88",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di luar kebun persegi panjang 22 m × 13 m dibuat jalur selebar 1 m di seluruh sisinya, termasuk sudut. Berapa luas jalur itu?",
+    "answer": "74 m²",
+    "wrong": [
+      "70 m²",
+      "78 m²",
+      "82 m²"
+    ],
+    "explanation": "Ukuran luar menjadi 24 m × 15 m. Luas jalur = luas luar − luas kebun = 74 m². Empat sudut juga termasuk.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jalur di luar kebun",
+      "proof": {
+        "expression": "(22+2)*(13+2)-22*13",
+        "expected": "74",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang mempunyai keliling 56 cm dan sisi-sisi berupa bilangan bulat sentimeter. Berapa pasangan ukuran berbeda yang membuat luasnya lebih dari 120 cm²? Ukuran yang hanya tertukar dianggap sama.",
+    "answer": "9 pasangan",
+    "wrong": [
+      "10 pasangan",
+      "11 pasangan",
+      "8 pasangan"
+    ],
+    "explanation": "Panjang + lebar = 28. Cukup periksa lebar 1 sampai 14 agar ukuran tidak terhitung dua kali, lalu pilih hasil kali yang lebih dari 120. Ada 9 pasangan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas dengan keliling tetap",
+      "proof": {
+        "expression": "sum(a*(28-a)>120 for a in range(1,15))",
+        "expected": "9",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah kisi terdiri atas 7 baris dan 8 kolom persegi satuan. Berapa persegi panjang yang sisinya mengikuti garis kisi? Persegi juga dihitung sebagai persegi panjang.",
+    "answer": "1.008 persegi panjang",
+    "wrong": [
+      "1.009 persegi panjang",
+      "1.007 persegi panjang",
+      "1.064 persegi panjang"
+    ],
+    "explanation": "Pilih dua garis mendatar dari 8 garis dan dua garis tegak dari 9 garis. Semua pilihan menentukan tepat satu persegi panjang, sehingga jumlahnya 1008.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "menghitung persegi panjang",
+      "proof": {
+        "expression": "sum(1 for a,b in combinations(range(8),2)for c,d in combinations(range(9),2))",
+        "expected": "1008",
+        "unit": " persegi panjang",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kisi persegi mempunyai 8 baris dan 8 kolom. Berapa persegi dari semua ukuran yang sisinya mengikuti garis kisi?",
+    "answer": "204 persegi",
+    "wrong": [
+      "205 persegi",
+      "203 persegi",
+      "268 persegi"
+    ],
+    "explanation": "Persegi sisi 1 ada 64; sisi 2 ada 49; teruskan sampai sisi 8 yang hanya satu. Jumlah seluruhnya 204.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "persegi berbagai ukuran",
+      "proof": {
+        "expression": "sum((n-k+1)**2 for n in [8]for k in range(1,n+1))",
+        "expected": "204",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "9 persegi bersisi 3 cm digabung menjadi satu bangun yang tersambung melalui sisi penuh. Berapa keliling terbesar yang mungkin?",
+    "answer": "60 cm",
+    "wrong": [
+      "63 cm",
+      "57 cm",
+      "66 cm"
+    ],
+    "explanation": "Empat sisi tiap persegi berjumlah 108 cm. Agar tersambung, diperlukan sedikitnya 8 sambungan. Setiap sambungan menghilangkan dua sisi dari keliling. Batas terbesar 60 cm tercapai jika persegi dijajarkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "keliling gabungan",
+      "proof": {
+        "expression": "4*9*3-2*(9-1)*3",
+        "expected": "60",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Titik A, B, C, D adalah empat sudut persegi panjang secara berurutan. AB = 42 cm dan BC = 16 cm. P adalah titik tengah AB; Q di BC dengan BQ = 1/3 BC. Berapa luas segitiga DPQ?",
+    "answer": "224 cm²",
+    "wrong": [
+      "266 cm²",
+      "182 cm²",
+      "240 cm²"
+    ],
+    "explanation": "Kurangi luas persegi panjang dengan tiga segitiga di luarnya: APD seluas 1/4, PBQ seluas 1/12, dan DCQ seluas 1/3 dari luas persegi panjang. Sisa 1/3 × 42 × 16 = 224 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "luas segitiga pada persegi panjang",
+      "proof": {
+        "expression": "F(42*16,1)-F(42*16,4)-F(42*16,12)-F(42*16,3)",
+        "expected": "224",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari setiap sudut kertas persegi bersisi 18 cm dipotong segitiga siku-siku sama kaki dengan kedua kaki 8 cm. Potongan tidak saling bertumpuk. Berapa luas kertas yang tersisa?",
+    "answer": "196 cm²",
+    "wrong": [
+      "260 cm²",
+      "132 cm²",
+      "197 cm²"
+    ],
+    "explanation": "Luas awal 324 cm². Setiap potongan luasnya 64/2 cm². Empat potongan berjumlah 128 cm², sehingga sisa 196 cm².",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "empat sudut dipotong",
+      "proof": {
+        "expression": "18**2-4*F(8**2,2)",
+        "expected": "196",
+        "unit": " cm²",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada segitiga ABC, besar sudut B dua kali sudut A. Sudut C dibagi dua sama besar, masing-masing 27°. Berapa besar sudut B?",
+    "answer": "84°",
+    "wrong": [
+      "94°",
+      "74°",
+      "104°"
+    ],
+    "explanation": "Sudut C = 2 × 27° = 54°. Maka A + B = 126°. Karena B = 2A, bagian B adalah 2/3 dari jumlah itu, yaitu 84°.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "hubungan tiga sudut",
+      "proof": {
+        "expression": "F(2*(180-2*27),3)",
+        "expected": "84",
+        "unit": "°",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di luar kebun persegi panjang 24 m × 14 m dibuat jalur selebar 1 m di seluruh sisinya, termasuk sudut. Berapa luas jalur itu?",
+    "answer": "80 m²",
+    "wrong": [
+      "76 m²",
+      "84 m²",
+      "88 m²"
+    ],
+    "explanation": "Ukuran luar menjadi 26 m × 16 m. Luas jalur = luas luar − luas kebun = 80 m². Empat sudut juga termasuk.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math06.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 6,
+      "skill": "jalur di luar kebun",
+      "proof": {
+        "expression": "(24+2)*(14+2)-24*14",
+        "expected": "80",
+        "unit": " m²",
+        "format": "default"
+      }
+    }
+  }
+]

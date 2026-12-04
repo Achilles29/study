@@ -1,0 +1,2832 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x²+3. Berapa f(2)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Ganti x dengan 2 dan kuadratkan sebelum menambahkan konstanta.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        0,
+        3
+      ],
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "nilai-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−3)²+3 untuk x real. Berapa nilai minimumnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Kuadrat selalu tidak negatif; nilai 0 tercapai pada x=a, sehingga minimum 3.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        1,
+        -6,
+        12
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "minimum-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Grafik y=(x−3)² mempunyai sumbu simetri x=k. Berapa k?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bentuk kuadrat berpusat pada x=a; dua titik dengan jarak sama darinya memiliki nilai y sama.",
+    "certificate": {
+      "kind": "vertex_x",
+      "coeff": [
+        1,
+        -6,
+        9
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "sumbu-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x²−3x+5. Berapa ordinat perpotongan dengan sumbu y?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Pada sumbu y, x=0. Dua suku yang mengandung x menjadi nol.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -3,
+        5
+      ],
+      "x": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "potong-y-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=−x²+3 memiliki nilai terbesar berapa?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Karena −x²≤0, nilai terbesar dicapai pada x=0 dan bernilai a.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        -1,
+        0,
+        3
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "terbuka-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−3)². Jika x=5, berapa f(x)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jarak masukan ke pusat simetri 2; kuadratnya 4.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -6,
+        9
+      ],
+      "x": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "simetris-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x²+4. Berapa f(2)?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Ganti x dengan 2 dan kuadratkan sebelum menambahkan konstanta.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        0,
+        4
+      ],
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "nilai-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−4)²+3 untuk x real. Berapa nilai minimumnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Kuadrat selalu tidak negatif; nilai 0 tercapai pada x=a, sehingga minimum 3.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        1,
+        -8,
+        19
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "minimum-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Grafik y=(x−4)² mempunyai sumbu simetri x=k. Berapa k?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Bentuk kuadrat berpusat pada x=a; dua titik dengan jarak sama darinya memiliki nilai y sama.",
+    "certificate": {
+      "kind": "vertex_x",
+      "coeff": [
+        1,
+        -8,
+        16
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "sumbu-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x²−4x+6. Berapa ordinat perpotongan dengan sumbu y?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Pada sumbu y, x=0. Dua suku yang mengandung x menjadi nol.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -4,
+        6
+      ],
+      "x": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "potong-y-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=−x²+4 memiliki nilai terbesar berapa?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Karena −x²≤0, nilai terbesar dicapai pada x=0 dan bernilai a.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        -1,
+        0,
+        4
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "terbuka-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−4)². Jika x=6, berapa f(x)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jarak masukan ke pusat simetri 2; kuadratnya 4.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -8,
+        16
+      ],
+      "x": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "simetris-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x²+5. Berapa f(2)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Ganti x dengan 2 dan kuadratkan sebelum menambahkan konstanta.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        0,
+        5
+      ],
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "nilai-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−5)²+3 untuk x real. Berapa nilai minimumnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Kuadrat selalu tidak negatif; nilai 0 tercapai pada x=a, sehingga minimum 3.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        1,
+        -10,
+        28
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "minimum-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Grafik y=(x−5)² mempunyai sumbu simetri x=k. Berapa k?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Bentuk kuadrat berpusat pada x=a; dua titik dengan jarak sama darinya memiliki nilai y sama.",
+    "certificate": {
+      "kind": "vertex_x",
+      "coeff": [
+        1,
+        -10,
+        25
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "sumbu-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x²−5x+7. Berapa ordinat perpotongan dengan sumbu y?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Pada sumbu y, x=0. Dua suku yang mengandung x menjadi nol.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -5,
+        7
+      ],
+      "x": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "potong-y-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=−x²+5 memiliki nilai terbesar berapa?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Karena −x²≤0, nilai terbesar dicapai pada x=0 dan bernilai a.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        -1,
+        0,
+        5
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "terbuka-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−5)². Jika x=7, berapa f(x)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jarak masukan ke pusat simetri 2; kuadratnya 4.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -10,
+        25
+      ],
+      "x": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "simetris-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x²+6. Berapa f(2)?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Ganti x dengan 2 dan kuadratkan sebelum menambahkan konstanta.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        0,
+        6
+      ],
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "nilai-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−6)²+3 untuk x real. Berapa nilai minimumnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Kuadrat selalu tidak negatif; nilai 0 tercapai pada x=a, sehingga minimum 3.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        1,
+        -12,
+        39
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "minimum-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Grafik y=(x−6)² mempunyai sumbu simetri x=k. Berapa k?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Bentuk kuadrat berpusat pada x=a; dua titik dengan jarak sama darinya memiliki nilai y sama.",
+    "certificate": {
+      "kind": "vertex_x",
+      "coeff": [
+        1,
+        -12,
+        36
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "sumbu-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x²−6x+8. Berapa ordinat perpotongan dengan sumbu y?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Pada sumbu y, x=0. Dua suku yang mengandung x menjadi nol.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -6,
+        8
+      ],
+      "x": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "potong-y-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=−x²+6 memiliki nilai terbesar berapa?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Karena −x²≤0, nilai terbesar dicapai pada x=0 dan bernilai a.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        -1,
+        0,
+        6
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "terbuka-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−6)². Jika x=8, berapa f(x)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jarak masukan ke pusat simetri 2; kuadratnya 4.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -12,
+        36
+      ],
+      "x": 8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "simetris-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=x²+7. Berapa f(2)?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Ganti x dengan 2 dan kuadratkan sebelum menambahkan konstanta.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        0,
+        7
+      ],
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "nilai-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−7)²+3 untuk x real. Berapa nilai minimumnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Kuadrat selalu tidak negatif; nilai 0 tercapai pada x=a, sehingga minimum 3.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        1,
+        -14,
+        52
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "minimum-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Grafik y=(x−7)² mempunyai sumbu simetri x=k. Berapa k?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Bentuk kuadrat berpusat pada x=a; dua titik dengan jarak sama darinya memiliki nilai y sama.",
+    "certificate": {
+      "kind": "vertex_x",
+      "coeff": [
+        1,
+        -14,
+        49
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "sumbu-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x²−7x+9. Berapa ordinat perpotongan dengan sumbu y?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Pada sumbu y, x=0. Dua suku yang mengandung x menjadi nol.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -7,
+        9
+      ],
+      "x": 0
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "potong-y-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=−x²+7 memiliki nilai terbesar berapa?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Karena −x²≤0, nilai terbesar dicapai pada x=0 dan bernilai a.",
+    "certificate": {
+      "kind": "vertex_value",
+      "coeff": [
+        -1,
+        0,
+        7
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "terbuka-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "f(x)=(x−7)². Jika x=9, berapa f(x)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jarak masukan ke pusat simetri 2; kuadratnya 4.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        1,
+        -14,
+        49
+      ],
+      "x": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "simetris-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−6x+14. Berapa jumlah koordinat titik puncaknya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+5. Titik puncak (a,5), sehingga jumlah koordinat a+5.",
+    "certificate": {
+      "kind": "vertex_sum",
+      "coeff": [
+        1,
+        -6,
+        14
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "puncak-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−3)² pada domain 1≤x≤6. Berapa nilai maksimum?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Bandingkan jarak kedua batas ke pusat a. Jarak terbesar 3, sehingga maksimum 9.",
+    "certificate": {
+      "kind": "quadratic_interval_max",
+      "coeff": [
+        1,
+        -6,
+        9
+      ],
+      "lo": 1,
+      "hi": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "range-terbatas-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Grafik y=(x−3)(x−7) memotong sumbu x pada dua titik. Berapa jarak kedua titik?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Kedua titik mempunyai ordinat nol dan absis a serta a+4. Jaraknya selisih absis 4.",
+    "certificate": {
+      "kind": "root_gap",
+      "coeff": [
+        1,
+        -10,
+        21
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-nol-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−3)²+1. Diketahui f(p)=f(6) dan p≠6. Berapa p?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "-1",
+      "2"
+    ],
+    "explanation": "Masukan berjarak sama pada dua sisi sumbu simetri a: a+3 dan a−3.",
+    "certificate": {
+      "kind": "reflected_input",
+      "center": 3,
+      "input": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "cermin-parabola-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−6x+9 digeser turun 4 satuan. Berapa nilai minimum grafik baru?",
+    "answer": "-4",
+    "wrong": [
+      "-3",
+      "-5",
+      "-2"
+    ],
+    "explanation": "Grafik semula (x−a)² berminimum 0; pergeseran turun 4 mengubah minimum menjadi −4.",
+    "certificate": {
+      "kind": "identity",
+      "a": -4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "translasi-vertikal-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang berpagar dengan keliling 12 m mempunyai lebar x. Luas L=x(6−x). Berapa L saat x=2?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Substitusi memberi (a−1)(a+1)=a²−1. Domain ukuran positif tetap terpenuhi.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        -1,
+        6,
+        0
+      ],
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "luas-model-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−8x+21. Berapa jumlah koordinat titik puncaknya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+5. Titik puncak (a,5), sehingga jumlah koordinat a+5.",
+    "certificate": {
+      "kind": "vertex_sum",
+      "coeff": [
+        1,
+        -8,
+        21
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "puncak-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−4)² pada domain 2≤x≤7. Berapa nilai maksimum?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Bandingkan jarak kedua batas ke pusat a. Jarak terbesar 3, sehingga maksimum 9.",
+    "certificate": {
+      "kind": "quadratic_interval_max",
+      "coeff": [
+        1,
+        -8,
+        16
+      ],
+      "lo": 2,
+      "hi": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "range-terbatas-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Grafik y=(x−4)(x−8) memotong sumbu x pada dua titik. Berapa jarak kedua titik?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Kedua titik mempunyai ordinat nol dan absis a serta a+4. Jaraknya selisih absis 4.",
+    "certificate": {
+      "kind": "root_gap",
+      "coeff": [
+        1,
+        -12,
+        32
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-nol-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−4)²+1. Diketahui f(p)=f(7) dan p≠7. Berapa p?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Masukan berjarak sama pada dua sisi sumbu simetri a: a+3 dan a−3.",
+    "certificate": {
+      "kind": "reflected_input",
+      "center": 4,
+      "input": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "cermin-parabola-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−8x+16 digeser turun 4 satuan. Berapa nilai minimum grafik baru?",
+    "answer": "-4",
+    "wrong": [
+      "-3",
+      "-5",
+      "-2"
+    ],
+    "explanation": "Grafik semula (x−a)² berminimum 0; pergeseran turun 4 mengubah minimum menjadi −4.",
+    "certificate": {
+      "kind": "identity",
+      "a": -4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "translasi-vertikal-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang berpagar dengan keliling 16 m mempunyai lebar x. Luas L=x(8−x). Berapa L saat x=3?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Substitusi memberi (a−1)(a+1)=a²−1. Domain ukuran positif tetap terpenuhi.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        -1,
+        8,
+        0
+      ],
+      "x": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "luas-model-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−10x+30. Berapa jumlah koordinat titik puncaknya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+5. Titik puncak (a,5), sehingga jumlah koordinat a+5.",
+    "certificate": {
+      "kind": "vertex_sum",
+      "coeff": [
+        1,
+        -10,
+        30
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "puncak-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−5)² pada domain 3≤x≤8. Berapa nilai maksimum?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Bandingkan jarak kedua batas ke pusat a. Jarak terbesar 3, sehingga maksimum 9.",
+    "certificate": {
+      "kind": "quadratic_interval_max",
+      "coeff": [
+        1,
+        -10,
+        25
+      ],
+      "lo": 3,
+      "hi": 8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "range-terbatas-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Grafik y=(x−5)(x−9) memotong sumbu x pada dua titik. Berapa jarak kedua titik?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Kedua titik mempunyai ordinat nol dan absis a serta a+4. Jaraknya selisih absis 4.",
+    "certificate": {
+      "kind": "root_gap",
+      "coeff": [
+        1,
+        -14,
+        45
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-nol-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−5)²+1. Diketahui f(p)=f(8) dan p≠8. Berapa p?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Masukan berjarak sama pada dua sisi sumbu simetri a: a+3 dan a−3.",
+    "certificate": {
+      "kind": "reflected_input",
+      "center": 5,
+      "input": 8
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "cermin-parabola-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−10x+25 digeser turun 4 satuan. Berapa nilai minimum grafik baru?",
+    "answer": "-4",
+    "wrong": [
+      "-3",
+      "-5",
+      "-2"
+    ],
+    "explanation": "Grafik semula (x−a)² berminimum 0; pergeseran turun 4 mengubah minimum menjadi −4.",
+    "certificate": {
+      "kind": "identity",
+      "a": -4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "translasi-vertikal-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang berpagar dengan keliling 20 m mempunyai lebar x. Luas L=x(10−x). Berapa L saat x=4?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Substitusi memberi (a−1)(a+1)=a²−1. Domain ukuran positif tetap terpenuhi.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        -1,
+        10,
+        0
+      ],
+      "x": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "luas-model-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−12x+41. Berapa jumlah koordinat titik puncaknya?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+5. Titik puncak (a,5), sehingga jumlah koordinat a+5.",
+    "certificate": {
+      "kind": "vertex_sum",
+      "coeff": [
+        1,
+        -12,
+        41
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "puncak-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−6)² pada domain 4≤x≤9. Berapa nilai maksimum?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Bandingkan jarak kedua batas ke pusat a. Jarak terbesar 3, sehingga maksimum 9.",
+    "certificate": {
+      "kind": "quadratic_interval_max",
+      "coeff": [
+        1,
+        -12,
+        36
+      ],
+      "lo": 4,
+      "hi": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "range-terbatas-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Grafik y=(x−6)(x−10) memotong sumbu x pada dua titik. Berapa jarak kedua titik?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Kedua titik mempunyai ordinat nol dan absis a serta a+4. Jaraknya selisih absis 4.",
+    "certificate": {
+      "kind": "root_gap",
+      "coeff": [
+        1,
+        -16,
+        60
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-nol-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−6)²+1. Diketahui f(p)=f(9) dan p≠9. Berapa p?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Masukan berjarak sama pada dua sisi sumbu simetri a: a+3 dan a−3.",
+    "certificate": {
+      "kind": "reflected_input",
+      "center": 6,
+      "input": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "cermin-parabola-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−12x+36 digeser turun 4 satuan. Berapa nilai minimum grafik baru?",
+    "answer": "-4",
+    "wrong": [
+      "-3",
+      "-5",
+      "-2"
+    ],
+    "explanation": "Grafik semula (x−a)² berminimum 0; pergeseran turun 4 mengubah minimum menjadi −4.",
+    "certificate": {
+      "kind": "identity",
+      "a": -4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "translasi-vertikal-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang berpagar dengan keliling 24 m mempunyai lebar x. Luas L=x(12−x). Berapa L saat x=5?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "34",
+      "37"
+    ],
+    "explanation": "Substitusi memberi (a−1)(a+1)=a²−1. Domain ukuran positif tetap terpenuhi.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        -1,
+        12,
+        0
+      ],
+      "x": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "luas-model-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−14x+54. Berapa jumlah koordinat titik puncaknya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Lengkapi kuadrat menjadi (x−a)²+5. Titik puncak (a,5), sehingga jumlah koordinat a+5.",
+    "certificate": {
+      "kind": "vertex_sum",
+      "coeff": [
+        1,
+        -14,
+        54
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "puncak-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−7)² pada domain 5≤x≤10. Berapa nilai maksimum?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Bandingkan jarak kedua batas ke pusat a. Jarak terbesar 3, sehingga maksimum 9.",
+    "certificate": {
+      "kind": "quadratic_interval_max",
+      "coeff": [
+        1,
+        -14,
+        49
+      ],
+      "lo": 5,
+      "hi": 10
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "range-terbatas-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Grafik y=(x−7)(x−11) memotong sumbu x pada dua titik. Berapa jarak kedua titik?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Kedua titik mempunyai ordinat nol dan absis a serta a+4. Jaraknya selisih absis 4.",
+    "certificate": {
+      "kind": "root_gap",
+      "coeff": [
+        1,
+        -18,
+        77
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-nol-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=(x−7)²+1. Diketahui f(p)=f(10) dan p≠10. Berapa p?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Masukan berjarak sama pada dua sisi sumbu simetri a: a+3 dan a−3.",
+    "certificate": {
+      "kind": "reflected_input",
+      "center": 7,
+      "input": 10
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "cermin-parabola-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "y=x²−14x+49 digeser turun 4 satuan. Berapa nilai minimum grafik baru?",
+    "answer": "-4",
+    "wrong": [
+      "-3",
+      "-5",
+      "-2"
+    ],
+    "explanation": "Grafik semula (x−a)² berminimum 0; pergeseran turun 4 mengubah minimum menjadi −4.",
+    "certificate": {
+      "kind": "identity",
+      "a": -4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "translasi-vertikal-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang berpagar dengan keliling 28 m mempunyai lebar x. Luas L=x(14−x). Berapa L saat x=6?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Substitusi memberi (a−1)(a+1)=a²−1. Domain ukuran positif tetap terpenuhi.",
+    "certificate": {
+      "kind": "quadratic_eval",
+      "coeff": [
+        -1,
+        14,
+        0
+      ],
+      "x": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "luas-model-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif x,y berjumlah 7. Berapa hasil kali terbesar?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Model x(2a+1−x) berpuncak pada setengah ganjil. Dua pilihan bulat terdekat a dan a+1 memberi maksimum a(a+1).",
+    "certificate": {
+      "kind": "max_product",
+      "sum": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "maksimum-bulat-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−6x+k mempunyai nilai minimum 7. Berapa k?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Lengkapi kuadrat: f=(x−a)²+k−a². Syarat minimum 7 memberi k=a²+7.",
+    "certificate": {
+      "kind": "add",
+      "a": 9,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "parameter-puncak-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa masukan bulat x yang membuat (x−3)²<16?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jarak bulat dari pusat kurang dari 4, yaitu −3 sampai 3. Ada tujuh masukan.",
+    "certificate": {
+      "kind": "quadratic_integer_below",
+      "center": 3,
+      "limit": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "integer-below-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²+bx+c, f(0)=3, dan f(1)=6. Berapa nilai f(2)?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "c=a dan 1+b+a=a+3 memberi b=2. Maka f(2)=4+4+a.",
+    "certificate": {
+      "kind": "quadratic_from_values",
+      "f0": 3,
+      "f1": 6,
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-kondisi-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sisi kebun persegi panjang dipagari; sisi keempat menempel dinding. Pagar tersedia 12 m. Jika lebar tegak lurus dinding x, luas x(12−2x). Berapa luas maksimum dalam m²?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Model luas =−2(x−a)²+2a². Lebar a dan panjang 2a layak, sehingga maksimum 2a².",
+    "certificate": {
+      "kind": "three_side_garden",
+      "fence": 12
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dinding-pagar-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=(x−7)²+2 pada domain 0≤x≤3. Berapa nilai minimum?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Puncak berada di luar domain di kanan. Masukan terdekat yang diizinkan x=a, jaraknya 4, sehingga nilai 18.",
+    "certificate": {
+      "kind": "quadratic_interval_min",
+      "coeff": [
+        1,
+        -14,
+        51
+      ],
+      "lo": 0,
+      "hi": 3
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "interval-min-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model ketinggian h(t)=−t²+6t+1, untuk 0≤t≤6. Berapa selisih tinggi maksimum dengan h(0)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Puncak pada t=a dengan h=a²+1; kurangi tinggi awal 1. Ini model matematika, bukan spesifikasi gerak nyata.",
+    "certificate": {
+      "kind": "vertex_minus_initial",
+      "coeff": [
+        -1,
+        6,
+        1
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "tinggi-model-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "y=x² dan y=3x memotong pada dua titik. Berapa jumlah semua absis perpotongannya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "x²=ax memberi x(x−a)=0. Absis 0 dan a berjumlah a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -3,
+        0
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "garis-parabola-0",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif x,y berjumlah 9. Berapa hasil kali terbesar?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Model x(2a+1−x) berpuncak pada setengah ganjil. Dua pilihan bulat terdekat a dan a+1 memberi maksimum a(a+1).",
+    "certificate": {
+      "kind": "max_product",
+      "sum": 9
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "maksimum-bulat-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−8x+k mempunyai nilai minimum 7. Berapa k?",
+    "answer": "23",
+    "wrong": [
+      "24",
+      "22",
+      "25"
+    ],
+    "explanation": "Lengkapi kuadrat: f=(x−a)²+k−a². Syarat minimum 7 memberi k=a²+7.",
+    "certificate": {
+      "kind": "add",
+      "a": 16,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "parameter-puncak-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa masukan bulat x yang membuat (x−4)²<16?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jarak bulat dari pusat kurang dari 4, yaitu −3 sampai 3. Ada tujuh masukan.",
+    "certificate": {
+      "kind": "quadratic_integer_below",
+      "center": 4,
+      "limit": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "integer-below-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²+bx+c, f(0)=4, dan f(1)=7. Berapa nilai f(2)?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "c=a dan 1+b+a=a+3 memberi b=2. Maka f(2)=4+4+a.",
+    "certificate": {
+      "kind": "quadratic_from_values",
+      "f0": 4,
+      "f1": 7,
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-kondisi-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sisi kebun persegi panjang dipagari; sisi keempat menempel dinding. Pagar tersedia 16 m. Jika lebar tegak lurus dinding x, luas x(16−2x). Berapa luas maksimum dalam m²?",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Model luas =−2(x−a)²+2a². Lebar a dan panjang 2a layak, sehingga maksimum 2a².",
+    "certificate": {
+      "kind": "three_side_garden",
+      "fence": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dinding-pagar-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=(x−8)²+2 pada domain 0≤x≤4. Berapa nilai minimum?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Puncak berada di luar domain di kanan. Masukan terdekat yang diizinkan x=a, jaraknya 4, sehingga nilai 18.",
+    "certificate": {
+      "kind": "quadratic_interval_min",
+      "coeff": [
+        1,
+        -16,
+        66
+      ],
+      "lo": 0,
+      "hi": 4
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "interval-min-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model ketinggian h(t)=−t²+8t+1, untuk 0≤t≤8. Berapa selisih tinggi maksimum dengan h(0)?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Puncak pada t=a dengan h=a²+1; kurangi tinggi awal 1. Ini model matematika, bukan spesifikasi gerak nyata.",
+    "certificate": {
+      "kind": "vertex_minus_initial",
+      "coeff": [
+        -1,
+        8,
+        1
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "tinggi-model-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "y=x² dan y=4x memotong pada dua titik. Berapa jumlah semua absis perpotongannya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "x²=ax memberi x(x−a)=0. Absis 0 dan a berjumlah a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -4,
+        0
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "garis-parabola-1",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif x,y berjumlah 11. Berapa hasil kali terbesar?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Model x(2a+1−x) berpuncak pada setengah ganjil. Dua pilihan bulat terdekat a dan a+1 memberi maksimum a(a+1).",
+    "certificate": {
+      "kind": "max_product",
+      "sum": 11
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "maksimum-bulat-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−10x+k mempunyai nilai minimum 7. Berapa k?",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Lengkapi kuadrat: f=(x−a)²+k−a². Syarat minimum 7 memberi k=a²+7.",
+    "certificate": {
+      "kind": "add",
+      "a": 25,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "parameter-puncak-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa masukan bulat x yang membuat (x−5)²<16?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jarak bulat dari pusat kurang dari 4, yaitu −3 sampai 3. Ada tujuh masukan.",
+    "certificate": {
+      "kind": "quadratic_integer_below",
+      "center": 5,
+      "limit": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "integer-below-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²+bx+c, f(0)=5, dan f(1)=8. Berapa nilai f(2)?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "c=a dan 1+b+a=a+3 memberi b=2. Maka f(2)=4+4+a.",
+    "certificate": {
+      "kind": "quadratic_from_values",
+      "f0": 5,
+      "f1": 8,
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-kondisi-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sisi kebun persegi panjang dipagari; sisi keempat menempel dinding. Pagar tersedia 20 m. Jika lebar tegak lurus dinding x, luas x(20−2x). Berapa luas maksimum dalam m²?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Model luas =−2(x−a)²+2a². Lebar a dan panjang 2a layak, sehingga maksimum 2a².",
+    "certificate": {
+      "kind": "three_side_garden",
+      "fence": 20
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dinding-pagar-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=(x−9)²+2 pada domain 0≤x≤5. Berapa nilai minimum?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Puncak berada di luar domain di kanan. Masukan terdekat yang diizinkan x=a, jaraknya 4, sehingga nilai 18.",
+    "certificate": {
+      "kind": "quadratic_interval_min",
+      "coeff": [
+        1,
+        -18,
+        83
+      ],
+      "lo": 0,
+      "hi": 5
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "interval-min-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model ketinggian h(t)=−t²+10t+1, untuk 0≤t≤10. Berapa selisih tinggi maksimum dengan h(0)?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Puncak pada t=a dengan h=a²+1; kurangi tinggi awal 1. Ini model matematika, bukan spesifikasi gerak nyata.",
+    "certificate": {
+      "kind": "vertex_minus_initial",
+      "coeff": [
+        -1,
+        10,
+        1
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "tinggi-model-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "y=x² dan y=5x memotong pada dua titik. Berapa jumlah semua absis perpotongannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "x²=ax memberi x(x−a)=0. Absis 0 dan a berjumlah a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -5,
+        0
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "garis-parabola-2",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif x,y berjumlah 13. Berapa hasil kali terbesar?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Model x(2a+1−x) berpuncak pada setengah ganjil. Dua pilihan bulat terdekat a dan a+1 memberi maksimum a(a+1).",
+    "certificate": {
+      "kind": "max_product",
+      "sum": 13
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "maksimum-bulat-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−12x+k mempunyai nilai minimum 7. Berapa k?",
+    "answer": "43",
+    "wrong": [
+      "44",
+      "42",
+      "45"
+    ],
+    "explanation": "Lengkapi kuadrat: f=(x−a)²+k−a². Syarat minimum 7 memberi k=a²+7.",
+    "certificate": {
+      "kind": "add",
+      "a": 36,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "parameter-puncak-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa masukan bulat x yang membuat (x−6)²<16?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jarak bulat dari pusat kurang dari 4, yaitu −3 sampai 3. Ada tujuh masukan.",
+    "certificate": {
+      "kind": "quadratic_integer_below",
+      "center": 6,
+      "limit": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "integer-below-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²+bx+c, f(0)=6, dan f(1)=9. Berapa nilai f(2)?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "c=a dan 1+b+a=a+3 memberi b=2. Maka f(2)=4+4+a.",
+    "certificate": {
+      "kind": "quadratic_from_values",
+      "f0": 6,
+      "f1": 9,
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-kondisi-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sisi kebun persegi panjang dipagari; sisi keempat menempel dinding. Pagar tersedia 24 m. Jika lebar tegak lurus dinding x, luas x(24−2x). Berapa luas maksimum dalam m²?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Model luas =−2(x−a)²+2a². Lebar a dan panjang 2a layak, sehingga maksimum 2a².",
+    "certificate": {
+      "kind": "three_side_garden",
+      "fence": 24
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dinding-pagar-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=(x−10)²+2 pada domain 0≤x≤6. Berapa nilai minimum?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Puncak berada di luar domain di kanan. Masukan terdekat yang diizinkan x=a, jaraknya 4, sehingga nilai 18.",
+    "certificate": {
+      "kind": "quadratic_interval_min",
+      "coeff": [
+        1,
+        -20,
+        102
+      ],
+      "lo": 0,
+      "hi": 6
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "interval-min-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model ketinggian h(t)=−t²+12t+1, untuk 0≤t≤12. Berapa selisih tinggi maksimum dengan h(0)?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Puncak pada t=a dengan h=a²+1; kurangi tinggi awal 1. Ini model matematika, bukan spesifikasi gerak nyata.",
+    "certificate": {
+      "kind": "vertex_minus_initial",
+      "coeff": [
+        -1,
+        12,
+        1
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "tinggi-model-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "y=x² dan y=6x memotong pada dua titik. Berapa jumlah semua absis perpotongannya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "x²=ax memberi x(x−a)=0. Absis 0 dan a berjumlah a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -6,
+        0
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "garis-parabola-3",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif x,y berjumlah 15. Berapa hasil kali terbesar?",
+    "answer": "56",
+    "wrong": [
+      "57",
+      "55",
+      "58"
+    ],
+    "explanation": "Model x(2a+1−x) berpuncak pada setengah ganjil. Dua pilihan bulat terdekat a dan a+1 memberi maksimum a(a+1).",
+    "certificate": {
+      "kind": "max_product",
+      "sum": 15
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "maksimum-bulat-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²−14x+k mempunyai nilai minimum 7. Berapa k?",
+    "answer": "56",
+    "wrong": [
+      "57",
+      "55",
+      "58"
+    ],
+    "explanation": "Lengkapi kuadrat: f=(x−a)²+k−a². Syarat minimum 7 memberi k=a²+7.",
+    "certificate": {
+      "kind": "add",
+      "a": 49,
+      "b": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "parameter-puncak-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada berapa masukan bulat x yang membuat (x−7)²<16?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jarak bulat dari pusat kurang dari 4, yaitu −3 sampai 3. Ada tujuh masukan.",
+    "certificate": {
+      "kind": "quadratic_integer_below",
+      "center": 7,
+      "limit": 16
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "integer-below-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x²+bx+c, f(0)=7, dan f(1)=10. Berapa nilai f(2)?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "c=a dan 1+b+a=a+3 memberi b=2. Maka f(2)=4+4+a.",
+    "certificate": {
+      "kind": "quadratic_from_values",
+      "f0": 7,
+      "f1": 10,
+      "x": 2
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dua-kondisi-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga sisi kebun persegi panjang dipagari; sisi keempat menempel dinding. Pagar tersedia 28 m. Jika lebar tegak lurus dinding x, luas x(28−2x). Berapa luas maksimum dalam m²?",
+    "answer": "98",
+    "wrong": [
+      "99",
+      "97",
+      "100"
+    ],
+    "explanation": "Model luas =−2(x−a)²+2a². Lebar a dan panjang 2a layak, sehingga maksimum 2a².",
+    "certificate": {
+      "kind": "three_side_garden",
+      "fence": 28
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "dinding-pagar-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=(x−11)²+2 pada domain 0≤x≤7. Berapa nilai minimum?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Puncak berada di luar domain di kanan. Masukan terdekat yang diizinkan x=a, jaraknya 4, sehingga nilai 18.",
+    "certificate": {
+      "kind": "quadratic_interval_min",
+      "coeff": [
+        1,
+        -22,
+        123
+      ],
+      "lo": 0,
+      "hi": 7
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "interval-min-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model ketinggian h(t)=−t²+14t+1, untuk 0≤t≤14. Berapa selisih tinggi maksimum dengan h(0)?",
+    "answer": "49",
+    "wrong": [
+      "50",
+      "48",
+      "51"
+    ],
+    "explanation": "Puncak pada t=a dengan h=a²+1; kurangi tinggi awal 1. Ini model matematika, bukan spesifikasi gerak nyata.",
+    "certificate": {
+      "kind": "vertex_minus_initial",
+      "coeff": [
+        -1,
+        14,
+        1
+      ]
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "tinggi-model-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "y=x² dan y=7x memotong pada dua titik. Berapa jumlah semua absis perpotongannya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "x²=ax memberi x(x−a)=0. Absis 0 dan a berjumlah a.",
+    "certificate": {
+      "kind": "quadratic_stat",
+      "coeff": [
+        1,
+        -7,
+        0
+      ],
+      "stat": "sum"
+    },
+    "source": {
+      "kind": "new_reviewed",
+      "grade": "smp_9",
+      "subject": "matematika",
+      "material": 3,
+      "design": "garis-parabola-4",
+      "variant": 1,
+      "authoring_file": "scripts/smp_quality_g9_20261201/math9.py",
+      "authoring_file_sha256": "de657c45da9a1784f2fbce8d122dd4c94fa8951aefc3a52f2def60c9f0d4c72a"
+    }
+  }
+]

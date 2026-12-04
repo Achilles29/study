@@ -1,0 +1,28 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "be7062d7d34aa8df49f08d2b501c31f743832cc0e8f519a730f4accfab98836f",
+  "sha256_images": {
+    "049-1.png": "96204b53935d9601a9fbf68b83c24bbc7b283ca2c3f57e8169a214d6596718ac",
+    "098-1.png": "fc46e448187fb5ea9e9667bd99ff2d8f7a5d2941b1e8c03c0efc1acb76470db1"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "50 butir siklus hidup dan variasi serta 50 butir pelestarian makhluk hidup dan habitat.",
+    "Pemetaan meliputi urutan siklus, kesesuaian bukti pengamatan, kebutuhan makhluk hidup dan perencanaan pelestarian."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Butir bersama Fase B diambil dari naskah yang sudah dikurasi, memakai isi terbaru bank terbit; asal dan nomor soal tercatat satu per satu.",
+    "Butir baru dibaca bersama empat opsi, kunci dan pembahasan; konteks, batas klaim dan data yang diperlukan diperiksa.",
+    "Distribusi 30/30/40, keunikan prompt dan empat opsi, hash berkas gambar serta kecocokan data sumber diperiksa sebelum impor.",
+    "Hitungan peta dan soal baru yang dapat dienumerasi diperiksa terpisah pada VERIFIKASI-INDEPENDEN.json."
+  ]
+}

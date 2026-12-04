@@ -1,0 +1,263 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "subject": "pengayaan-sains-olimpiade-ipa",
+  "material": 2,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "371435675f7d38f1b7e7d263a035ba4874d35aab2a23d63632b43ff9c772e9e8",
+  "alignment": "Hubungan pernapasan, peredaran, pencernaan, saraf, gerak, pengaturan air dan pelepasan panas pada model aman; bukan diagnosis.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/02-sistem-tubuh-dan-keseimbangan-internal/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "pertukaran gas",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "air berkurang",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "jantung → membuat",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "bertambah 1",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tali hanya",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "menukar jalur",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "perubahan terdeteksi",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "keduanya 30",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "12",
+      "independent_reason": "Respiratory frequency increase12 and pulse36, not final values.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 1,
+      "offset": 3,
+      "expected_meaning": "2 dan 6",
+      "independent_reason": "Post-rest values remain above respective baselines.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 1,
+      "offset": 4,
+      "expected_meaning": "jumlah oksigen",
+      "independent_reason": "Frequency alone omits volume and gas-exchange detail; oxygen amount not measured.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "menguap",
+      "independent_reason": "Sweating cools through actual evaporation; droplets alone are not amount evaporated.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "pasokannya berbeda",
+      "independent_reason": "Nutrients/oxygen have different origins; a common transport system does not equate them.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 3,
+      "offset": 3,
+      "expected_meaning": "hasil pencernaan",
+      "independent_reason": "Nutrient absorption precedes circulation; intact bread is not in vessels.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "101",
+      "independent_reason": "Full modeled balance includes all three outputs, not urine alone.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "10",
+      "independent_reason": "Uncounted8+2output accounts for mistaken +11versus+1.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 4,
+      "offset": 3,
+      "expected_meaning": "berkurang 2",
+      "independent_reason": "Increase evaporative output by3from17to20;18−20=−2.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 5,
+      "offset": 4,
+      "expected_meaning": "gaya ada",
+      "independent_reason": "Locked joint permits force without angular displacement in this model.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "darah tetap beredar",
+      "independent_reason": "Gas transfer does not transform or expel all circulating blood.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 7,
+      "offset": 3,
+      "expected_meaning": "belum",
+      "independent_reason": "Wet skin alone neither measures whole control system nor establishes diagnosis.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "expected_meaning": "30,31,30",
+      "independent_reason": "Apply additive calibration consistently to all time points.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "1°C",
+      "independent_reason": "Corrected readings at each location rise30→31, not a location effect.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "prompt_anchor": "12 selama 30 detik",
+      "expected_meaning": "24",
+      "independent_reason": "Convert both respiratory counts to same60sinterval.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "prompt_anchor": "sebelum kegiatan 76",
+      "expected_meaning": "24",
+      "independent_reason": "Pulse100−76=24, fictional not clinical target.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-7.json",
+  "editorial_findings_fixed": [
+    "30 dasar energi yang sudah masuk kelas6 dikeluarkan sebelum ekspor; diganti30dasar sumberdaya/efisiensi baru.",
+    "Kata antarpetak dan poros sebagai garis khayal diperbaiki.",
+    "Satu soal rotasi tidak lagi merujuk gambar yang tidak disertakan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan pada seluruh naskah baru.",
+    "Neraca energi panel membedakan surplus tak tertampung, isi awal dan kapasitas.",
+    "Pemisahan kode P/Q/Z dari kata kerja dirapikan setelah penyederhanaan opsi.",
+    "Gambar rangkaian diberi jarak antara kotak baterai dan sakelar B agar tidak terlihat bertumpuk.",
+    "Dua bahan sama-sama menghantar tidak disamakan nilai konduktivitasnya.",
+    "Ungkapan kemiringan belahan selatan diperjelas sebagai condong, bukan perubahan jarak.",
+    "Satuan per jam/per menit dan tanda baca perbandingan pasokan dirapikan.",
+    "210 pilihan benar yang bertele-tele diringkas secara eksplisit; syarat jawaban dipertahankan dan dibaca kembali bersama konteks."
+  ],
+  "source_review_limits": "270 dasar dipilih dari paket sains kelas5terkurasi. Pemetaan, ID/versi dan seluruh isi sumber diikat; pembacaan ulang sumber terarah terutama ukuran, fisiologi, jejaring, massa serta6butir bergambar. Tidak mengklaim audit manual baru seluruh opsi270dasar.",
+  "limits": [
+    "Pengayaan ProjectPintar melengkapi IPAS, bukan mapel wajib nasional terpisah.",
+    "Silabus OSNSD2026dibaca untuk cakupan;8unit bukan seluruh silabus dan label sulit belum dikalibrasi peserta/seleksi.",
+    "320soal sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data tubuh, cuaca, kadar, batas kebutuhan dan energi merupakan rekaan/aturan model yang dinyatakan, bukan diagnosis, target aktivitas atau ambang nyata universal.",
+    "Kegiatan memakai model, data atau demonstrasi pendamping; tidak mengarahkan peserta menatap Matahari, memakai stopkontak, mencicipi sampel, memanaskan sendiri atau membebani tubuh.",
+    "Pemeriksaan sumber, model, ekspor serta baca balik melengkapi kurasi; tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/02-sistem-tubuh-dan-keseimbangan-internal/gambar/neraca-air-model.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 2,
+      "name": "neraca-air-model.png",
+      "sha256": "f4312d52ffd6b5dbd1b60d606cd04024ba94190ece776b0c087a6357866068e1"
+    }
+  ]
+}

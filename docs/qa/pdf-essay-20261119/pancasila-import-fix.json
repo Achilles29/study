@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-19",
+  "source": "Pendidikan Pancasila Kelas 2 - Bab 2 - Soal dan Pembahasan - Project Pintar.pdf",
+  "ready_questions": 40,
+  "single_choice_3_options": 20,
+  "manual_written_responses": 20,
+  "explanations": 40,
+  "original_illustrations": 17,
+  "rendered_statement_tables": 2,
+  "checks": {
+    "parser_tests": 11,
+    "legacy_import_checks": 44,
+    "practice_read_checks": 83,
+    "php_lint_files": 9,
+    "socket_and_bank_validation": [
+      "MTK.pdf",
+      "Inggris.pdf",
+      "Sains.pdf",
+      "Pendidikan Pancasila PDF"
+    ],
+    "isolated_qa": [
+      "import preview and commit",
+      "all 40 answers saved",
+      "manual review and final score 100",
+      "all 40 explanations available",
+      "three-option edit preserves option IDs",
+      "independent practice with shuffled options score 100",
+      "guest practice score 100",
+      "nonexistent fourth choice rejected",
+      "fixtures and extracted media cleaned"
+    ],
+    "service": "active",
+    "origin_http": 200
+  },
+  "production_import_performed": false,
+  "limitations": [
+    "Complex multiple-choice, per-statement true/false, and short answers use manual written-response grading.",
+    "TXT narrative templates retain four-option structure.",
+    "Stored questions preserve option count on edit; use a new question to change count."
+  ]
+}

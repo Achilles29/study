@@ -1,0 +1,66 @@
+{
+  "status": "lulus",
+  "date": "2026-11-11",
+  "sha256_csv": "dc971f39f51fe67985af8d173b61e94a3dd6e17e8f62c885412c39b68de2e425",
+  "sha256_images": {
+    "bagan-keluarga.png": "a08f1fb0792a3b55eb0c702c5a92b881e2d6e3786b4057e0e7677cee2628b9f6"
+  },
+  "checks": {
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "keys": {
+      "C": 25,
+      "D": 25,
+      "B": 25,
+      "A": 25
+    },
+    "source_key_explanation_match": 100,
+    "distinct_options": 100,
+    "exact_prompt_duplicates": 0,
+    "semantic_full_reads": 1,
+    "targeted_model_aspects": 15,
+    "model_scope": [
+      61,
+      63,
+      66,
+      69,
+      71,
+      74,
+      77,
+      79,
+      81,
+      85,
+      86,
+      90,
+      95,
+      98,
+      100
+    ],
+    "image_refs": [
+      3,
+      7,
+      10,
+      15,
+      19,
+      23,
+      31,
+      35,
+      41,
+      46,
+      59,
+      61,
+      72,
+      73,
+      75,
+      77,
+      79,
+      96
+    ],
+    "image_review": "PNG asli1120×900 dibuka. Tujuh orang pada enam kotak; Bima/Nani orangtuaRaka/Sari, Raka ayahDanu/Lila, Sari ibuTari. Panah orangtua→anak, bukan alamat/usia/wewenang. Semua rujukan dicocokkan, tambahan Eko/Vina hanya pada masing-masing soal."
+  },
+  "semantic": "Satu actualfullread100set/400opsi,29setreread116opsi+3presisi12opsi; preflightstruktur terpisah."
+}

@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nWhen does Maya get up?",
+    "answer": "At six.",
+    "wrong": [
+      "At seven.",
+      "At half past seven.",
+      "At half past six."
+    ],
+    "explanation": "Kalimat pertama menyebut pukul enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 2,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nHow does Maya go to school?",
+    "answer": "On foot.",
+    "wrong": [
+      "By bus.",
+      "By boat.",
+      "By train."
+    ],
+    "explanation": "Walk berarti berjalan kaki.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 3,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nWho walks with Maya?",
+    "answer": "Her brother.",
+    "wrong": [
+      "Her teacher.",
+      "Her aunt.",
+      "Her cousin."
+    ],
+    "explanation": "Teks menyebut saudara laki-lakinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 4,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nWhat does Maya do between getting up and leaving home?",
+    "answer": "She has breakfast.",
+    "wrong": [
+      "She starts lessons.",
+      "She walks home.",
+      "She visits her aunt."
+    ],
+    "explanation": "Sarapan terletak di antara kedua kegiatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 5,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nWhich sentence matches her routine?",
+    "answer": "She leaves home before lessons begin.",
+    "wrong": [
+      "She eats at school at six.",
+      "She leaves after lessons begin.",
+      "She gets up at seven."
+    ],
+    "explanation": "Berangkat pukul tujuh mendahului pelajaran pukul tujuh tiga puluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 6,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nComplete: Maya ___ to school with her brother.",
+    "answer": "walks",
+    "wrong": [
+      "walk",
+      "walking",
+      "to walk"
+    ],
+    "explanation": "Subjek tunggal Maya memerlukan walks dalam kebiasaan ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 7,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nWhich note keeps the order correct?\n[GAMBAR: morning-sequence.png]",
+    "answer": "Get up, eat breakfast, leave home, begin lessons.",
+    "wrong": [
+      "Eat breakfast, begin lessons, get up, leave home.",
+      "Leave home, get up, begin lessons, eat breakfast.",
+      "Begin lessons, eat breakfast, leave home, get up."
+    ],
+    "explanation": "Urutannya mengikuti empat waktu dalam bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 8,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    },
+    "new_images": {
+      "morning-sequence.png": "/www/wwwroot/study/scripts/sd5_stage2/images/morning-sequence.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nA friend says Maya has breakfast after leaving home. Which detail corrects this?",
+    "answer": "Breakfast is at 6.30; she leaves at 7.00.",
+    "wrong": [
+      "She walks with her brother.",
+      "School has lessons.",
+      "Her brother walks."
+    ],
+    "explanation": "Dua waktu tersebut membuktikan sarapan lebih dahulu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 9,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nWhich question cannot be answered from this text?",
+    "answer": "What time does Maya arrive at school?",
+    "wrong": [
+      "When does Maya get up?",
+      "Who walks with Maya?",
+      "When do lessons begin?"
+    ],
+    "explanation": "Waktu tiba tidak sama dengan waktu berangkat atau mulai pelajaran; tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 10,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Maya gets up at six. She has breakfast at half past six and leaves home at seven. She walks to school with her brother. Lessons begin at half past seven.\n\nWhich summary adds no new information?",
+    "answer": "Maya eats at home, then walks to school with her brother.",
+    "wrong": [
+      "Maya rides a bus after breakfast.",
+      "Maya's brother teaches her at school.",
+      "Maya reaches school at exactly seven."
+    ],
+    "explanation": "Ringkasan mempertahankan kegiatan tanpa mengarang waktu tiba.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 11,
+      "case": 1,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nOn which day does Arif attend the club?",
+    "answer": "Monday.",
+    "wrong": [
+      "Thursday.",
+      "Wednesday.",
+      "Sunday."
+    ],
+    "explanation": "Arif mengikuti pertemuan Senin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 13,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nWhat does he do on Thursday?",
+    "answer": "He helps his grandmother.",
+    "wrong": [
+      "He joins the reading club.",
+      "He plays at school.",
+      "He visits a museum."
+    ],
+    "explanation": "Kegiatan Kamis dinyatakan langsung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 14,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nWhen does he read his club book?",
+    "answer": "Wednesday evening.",
+    "wrong": [
+      "Monday morning.",
+      "Thursday morning.",
+      "Sunday evening."
+    ],
+    "explanation": "Bacaan menyebut Rabu malam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 15,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nHow often does the club meet each week?",
+    "answer": "Twice.",
+    "wrong": [
+      "Once.",
+      "Three times.",
+      "Every day."
+    ],
+    "explanation": "Senin dan Kamis berarti dua pertemuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 16,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nWhich sentence describes Arif, not every club member?",
+    "answer": "He attends on Monday.",
+    "wrong": [
+      "The club meets on Thursday.",
+      "The club meets after school.",
+      "The club meets twice a week."
+    ],
+    "explanation": "Hanya kehadiran Senin dinyatakan khusus untuk Arif.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 17,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nComplete: Arif ___ his grandmother on Thursdays.",
+    "answer": "helps",
+    "wrong": [
+      "help",
+      "helping",
+      "to help"
+    ],
+    "explanation": "Kebiasaan dengan subjek tunggal memakai helps.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 18,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nWhich statement is supported?",
+    "answer": "The club meets twice, but Arif attends once.",
+    "wrong": [
+      "Arif attends both meetings.",
+      "The club meets only on Monday.",
+      "Arif reads only at club meetings."
+    ],
+    "explanation": "Jadwal klub berbeda dari kehadiran Arif.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 19,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nA notice says “Arif attends every meeting.” Why should it change?",
+    "answer": "He helps his grandmother during the Thursday meeting.",
+    "wrong": [
+      "He reads on Wednesday.",
+      "The book belongs to a club.",
+      "Monday comes before Wednesday."
+    ],
+    "explanation": "Pertemuan Kamis bertepatan dengan kegiatan lain yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 20,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nWhich plan follows his routine?",
+    "answer": "Club on Monday, reading on Wednesday, helping on Thursday.",
+    "wrong": [
+      "Helping on Monday, club on Wednesday, reading on Thursday.",
+      "Reading on Monday, helping on Wednesday, club on Thursday.",
+      "Club every afternoon, helping every morning."
+    ],
+    "explanation": "Tiga kegiatan dipasangkan dengan hari yang tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 21,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The reading club meets on Monday and Thursday after school. Arif attends on Monday. He cannot attend on Thursday because he helps his grandmother at home. He reads his club book on Wednesday evening.\n\nWhat remains unknown?",
+    "answer": "What time the club finishes.",
+    "wrong": [
+      "Which day Arif attends.",
+      "Who Arif helps.",
+      "When Arif reads his club book."
+    ],
+    "explanation": "Jam selesai tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 22,
+      "case": 2,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nWhat does Sita check first?",
+    "answer": "The soil.",
+    "wrong": [
+      "The window.",
+      "The clock.",
+      "The gate."
+    ],
+    "explanation": "Tanah diperiksa sebelum menyiram.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 24,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nWho waters the plants on Sunday?",
+    "answer": "Her father.",
+    "wrong": [
+      "Sita's teacher.",
+      "Her friend.",
+      "Her brother."
+    ],
+    "explanation": "Saturday dan Sunday merupakan akhir pekan; pada kedua hari itu ayah yang menyiram.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 25,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nWhen does Sita tend the plants on school days?",
+    "answer": "Before breakfast.",
+    "wrong": [
+      "After dinner.",
+      "At midnight.",
+      "During lessons."
+    ],
+    "explanation": "Keterangan before breakfast menjelaskan waktunya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 26,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nWhat does “still wet” describe?",
+    "answer": "The soil has not become dry.",
+    "wrong": [
+      "The plants are missing.",
+      "Breakfast is ready.",
+      "Sunday has ended."
+    ],
+    "explanation": "Still menyatakan keadaan basah yang berlanjut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 27,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nComplete: She ___ add water when the soil is wet.",
+    "answer": "does not",
+    "wrong": [
+      "do not",
+      "is not",
+      "are not"
+    ],
+    "explanation": "Negasi kebiasaan subjek she memakai does not dan kata kerja dasar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 28,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nWhich action comes before watering?",
+    "answer": "Checking the soil.",
+    "wrong": [
+      "Eating dinner.",
+      "Closing the club.",
+      "Opening a book."
+    ],
+    "explanation": "Pemeriksaan tanah mendahului keputusan menyiram.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 29,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nWhich sentence avoids an incorrect “always”?",
+    "answer": "Sita checks the soil and waters only when needed.",
+    "wrong": [
+      "Sita adds water every time she checks.",
+      "Sita's father never waters plants.",
+      "Sita always waters after breakfast."
+    ],
+    "explanation": "Penyiraman bergantung pada kondisi tanah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 30,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nOn a school day the soil is wet. What fits her routine?",
+    "answer": "She checks it but does not add water.",
+    "wrong": [
+      "She adds water without checking.",
+      "Her father must replace her that day.",
+      "She stops checking plants forever."
+    ],
+    "explanation": "Kondisi basah mengubah tindakan menyiram, bukan pemeriksaannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 31,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nWhich summary includes both people correctly?",
+    "answer": "Sita tends plants on school days; her father waters at weekends.",
+    "wrong": [
+      "Sita and her father only water on Sundays.",
+      "Her father waters before every school lesson.",
+      "Sita always waters on Saturday and Sunday."
+    ],
+    "explanation": "Pembagian hari mengikuti bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 32,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sita waters the plants before breakfast on school days. Her father waters them on Saturday and Sunday. Sita usually checks the soil first. If it is still wet, she does not add water.\n\nWhich detail cannot be known?",
+    "answer": "How many plants the family has.",
+    "wrong": [
+      "Who waters on Saturday.",
+      "What Sita checks.",
+      "Whether Sita waters wet soil."
+    ],
+    "explanation": "Jumlah tanaman tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 33,
+      "case": 3,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nWhen does Tuesday art end?",
+    "answer": "At 3.00 p.m.",
+    "wrong": [
+      "At 2.00 p.m.",
+      "At 3.15 p.m.",
+      "At 2.45 p.m."
+    ],
+    "explanation": "Akhir kegiatan Selasa ialah pukul tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 35,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nWhat does Ben pack?",
+    "answer": "His brushes.",
+    "wrong": [
+      "His shoes.",
+      "His lunch boxes.",
+      "His plants."
+    ],
+    "explanation": "Brushes berarti kuas-kuasnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 36,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nDoes the bus time change on Friday?",
+    "answer": "No, it stays at 3.15.",
+    "wrong": [
+      "Yes, to 2.00.",
+      "Yes, to 2.45.",
+      "Yes, to 3.00."
+    ],
+    "explanation": "Still menunjukkan jam bus tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 37,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nWhich activity comes first on Tuesday?",
+    "answer": "Art.",
+    "wrong": [
+      "Packing after art.",
+      "The bus departure.",
+      "The Friday lesson."
+    ],
+    "explanation": "Sesi seni berlangsung sebelum berkemas dan bus berangkat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 38,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nHow long is the Tuesday art lesson?",
+    "answer": "One hour.",
+    "wrong": [
+      "Fifteen minutes.",
+      "Thirty minutes.",
+      "Two hours."
+    ],
+    "explanation": "Pukul dua hingga tiga berjarak satu jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 39,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nWhat does “still leaves” mean here?",
+    "answer": "The departure time remains the same.",
+    "wrong": [
+      "The bus never moves.",
+      "The lesson continues forever.",
+      "Ben misses every bus."
+    ],
+    "explanation": "Still menegaskan jadwal keberangkatan yang tidak berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 40,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nWhich day gives more time between art ending and the bus leaving?",
+    "answer": "Friday.",
+    "wrong": [
+      "Tuesday.",
+      "Both give fifteen minutes.",
+      "The text gives no ending times."
+    ],
+    "explanation": "Jumat memberi tiga puluh menit, Selasa lima belas menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 41,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nWhich statement correctly compares the two days?",
+    "answer": "Friday art ends earlier; the bus time is unchanged.",
+    "wrong": [
+      "Friday art ends later; the bus leaves earlier.",
+      "Tuesday art ends earlier; the bus leaves later.",
+      "Both lessons end at 3.15."
+    ],
+    "explanation": "Perubahan terjadi pada akhir pelajaran, bukan jadwal bus.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 42,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nBen says, “The bus leaves as soon as art ends.” What corrects him?",
+    "answer": "There is a gap after art on both days.",
+    "wrong": [
+      "The art room has brushes.",
+      "Ben has art on Tuesday.",
+      "The bus is a vehicle."
+    ],
+    "explanation": "Ada selang lima belas atau tiga puluh menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 43,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Every Tuesday, Ben has art from 2.00 to 3.00 p.m. His bus leaves at 3.15. He packs his brushes after art. On Fridays, art ends at 2.45, but the bus still leaves at 3.15.\n\nWhat cannot be worked out from this schedule?",
+    "answer": "How long Ben takes to pack.",
+    "wrong": [
+      "The Tuesday lesson length.",
+      "The Friday gap before the bus.",
+      "The bus departure time."
+    ],
+    "explanation": "Durasi berkemas tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 44,
+      "case": 4,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nWhen does the lesson begin?",
+    "answer": "At nine in the morning.",
+    "wrong": [
+      "At nine at night.",
+      "At noon.",
+      "At six in the evening."
+    ],
+    "explanation": "In the morning membedakan pagi dari malam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 46,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nWhat does Lina pack?",
+    "answer": "A towel.",
+    "wrong": [
+      "A map.",
+      "A drum.",
+      "A plant."
+    ],
+    "explanation": "Towel ialah handuk, yaitu barang yang Lina siapkan pada malam sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 47,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nDoes Lina swim this Saturday?",
+    "answer": "Yes, she does.",
+    "wrong": [
+      "No, she never swims.",
+      "Only on Sunday.",
+      "Only next Saturday."
+    ],
+    "explanation": "Bacaan menyatakan giliran renang pada Sabtu ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 48,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nWhen is “the night before” this Saturday?",
+    "answer": "Friday night.",
+    "wrong": [
+      "Saturday night.",
+      "Sunday night.",
+      "Thursday morning."
+    ],
+    "explanation": "Malam sebelum Sabtu ialah Jumat malam.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 49,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nWhat does “alternate Saturdays” mean here?",
+    "answer": "Every other Saturday.",
+    "wrong": [
+      "Every Saturday.",
+      "Only the last Saturday ever.",
+      "Every Saturday and Sunday."
+    ],
+    "explanation": "Polanya satu Sabtu renang, satu Sabtu istirahat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 50,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nChoose the correct routine sentence.",
+    "answer": "Lina packs her towel before her lesson day.",
+    "wrong": [
+      "Lina packs her towel after every lesson.",
+      "Lina swims every morning.",
+      "Lina rests every Saturday."
+    ],
+    "explanation": "Berkemas malam sebelumnya mendahului hari latihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 51,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nWhich three-Saturday pattern fits the text?",
+    "answer": "Swim, rest, swim.",
+    "wrong": [
+      "Rest, swim, swim.",
+      "Swim, swim, rest.",
+      "Rest, rest, swim."
+    ],
+    "explanation": "Pola disebutkan langsung dan harus dipertahankan urutannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 52,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nA friend invites her to swim next Saturday. What matches the stated plan?",
+    "answer": "“That is my rest Saturday.”",
+    "wrong": [
+      "“I swim every Saturday.”",
+      "“My lesson is at nine at night.”",
+      "“I never have a rest Saturday.”"
+    ],
+    "explanation": "Sabtu berikutnya merupakan giliran istirahat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 53,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nWhich summary is accurate?",
+    "answer": "She swims every other Saturday morning and packs the night before.",
+    "wrong": [
+      "She swims every Saturday night and packs afterwards.",
+      "She rests this Saturday and swims every Sunday.",
+      "She swims on Friday after packing on Thursday."
+    ],
+    "explanation": "Hari, pola, dan urutan harus semuanya sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 54,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lina swims on alternate Saturdays: she swims this Saturday, rests next Saturday, and swims the Saturday after that. Her swimming lesson begins at nine in the morning. She packs her towel the night before.\n\nWhich information is missing?",
+    "answer": "The lesson's finishing time.",
+    "wrong": [
+      "The starting time.",
+      "The item she packs.",
+      "Whether she swims this Saturday."
+    ],
+    "explanation": "Waktu selesai latihan tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 55,
+      "case": 5,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWhat does Damar usually do before homework?",
+    "answer": "He feeds his cat.",
+    "wrong": [
+      "He eats dinner.",
+      "He attends every music lesson.",
+      "He feeds his sister."
+    ],
+    "explanation": "Before menempatkan memberi makan kucing lebih awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 57,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWho feeds the cat on Wednesday?",
+    "answer": "His sister.",
+    "wrong": [
+      "His teacher.",
+      "His uncle.",
+      "His neighbour."
+    ],
+    "explanation": "Pengecualian Rabu menyebut saudara perempuannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 58,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWhat lesson does Damar have on Wednesday?",
+    "answer": "Music.",
+    "wrong": [
+      "Swimming.",
+      "Art.",
+      "Cooking."
+    ],
+    "explanation": "Jenis pelajaran ialah musik.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 59,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWhat stays the same on Wednesday?",
+    "answer": "Homework is before dinner.",
+    "wrong": [
+      "Damar feeds the cat.",
+      "Dinner is before homework.",
+      "His sister attends music."
+    ],
+    "explanation": "Urutan tugas sekolah terhadap makan malam tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 60,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nComplete: His sister ___ the cat on Wednesday.",
+    "answer": "feeds",
+    "wrong": [
+      "feed",
+      "feeding",
+      "to feed"
+    ],
+    "explanation": "Subjek tunggal sister memakai feeds.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 61,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWhy does his sister help?",
+    "answer": "Damar has a music lesson.",
+    "wrong": [
+      "The cat does homework.",
+      "Dinner is cancelled.",
+      "His sister has no cat."
+    ],
+    "explanation": "Because menjelaskan alasan penggantian tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 62,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWhich statement is too broad?",
+    "answer": "Damar feeds the cat every day without exception.",
+    "wrong": [
+      "Damar does homework before dinner.",
+      "His sister feeds the cat on Wednesday.",
+      "Damar has music on Wednesday."
+    ],
+    "explanation": "Pengecualian Rabu membatalkan klaim tanpa pengecualian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 63,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWhich Wednesday note is correct?",
+    "answer": "Music for Damar; cat feeding by his sister; homework before dinner.",
+    "wrong": [
+      "Cat feeding by Damar; no homework; dinner cancelled.",
+      "Music for his sister; cat feeding after dinner.",
+      "No music; no cat feeding; homework after dinner."
+    ],
+    "explanation": "Catatan harus memisahkan perubahan tugas dan rutinitas yang tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 64,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWhich usual order is supported?",
+    "answer": "Feed the cat, do homework, have dinner.",
+    "wrong": [
+      "Do homework, feed the cat, have dinner.",
+      "Have dinner, feed the cat, do homework.",
+      "Feed the cat, have dinner, do homework."
+    ],
+    "explanation": "Dua hubungan before menghasilkan urutan lengkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 65,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Damar feeds his cat before he does his homework. He finishes homework before dinner. On Wednesday, his sister feeds the cat because Damar has a music lesson. Damar still does his homework before dinner that day.\n\nWhat does the text not say?",
+    "answer": "When the music lesson starts.",
+    "wrong": [
+      "Who helps on Wednesday.",
+      "What happens before dinner.",
+      "Why the sister feeds the cat."
+    ],
+    "explanation": "Jam mulai musik tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 66,
+      "case": 6,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nWhen does the shop open?",
+    "answer": "At 10.00.",
+    "wrong": [
+      "At 10.20.",
+      "At noon.",
+      "At 9.00."
+    ],
+    "explanation": "Buka pukul sepuluh dan tutup sepuluh dua puluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 68,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nWhat does Nuri buy?",
+    "answer": "A notebook.",
+    "wrong": [
+      "A snack.",
+      "A towel.",
+      "A ball."
+    ],
+    "explanation": "Barang yang dibeli ialah buku catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 69,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nWhere does her snack come from?",
+    "answer": "Home.",
+    "wrong": [
+      "The school shop.",
+      "The library.",
+      "The bus."
+    ],
+    "explanation": "She brings a snack from home menyatakan makanan ringan Nuri dibawa dari rumah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 70,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nHow long is the shop open at break?",
+    "answer": "Twenty minutes.",
+    "wrong": [
+      "Ten minutes.",
+      "An hour.",
+      "Forty minutes."
+    ],
+    "explanation": "Selisih sepuluh hingga sepuluh dua puluh ialah dua puluh menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 71,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nWhy does Nuri not buy food?",
+    "answer": "She already has a snack.",
+    "wrong": [
+      "The shop sells no food.",
+      "She has no break.",
+      "The notebook is food."
+    ],
+    "explanation": "So menghubungkan bekal dari rumah dengan tidak membeli makanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 72,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nWhere does she go after break?",
+    "answer": "Back to class.",
+    "wrong": [
+      "To her swimming lesson.",
+      "Home for lunch.",
+      "To a museum."
+    ],
+    "explanation": "Returns to class berarti kembali ke kelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 73,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nWhich claim goes beyond the text?",
+    "answer": "Nuri buys a notebook every Monday.",
+    "wrong": [
+      "Nuri buys one on the Monday described.",
+      "Nuri brings a snack from home.",
+      "The shop opens during break."
+    ],
+    "explanation": "Satu kejadian Senin tidak membuktikan kebiasaan setiap Senin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 74,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nCan Nuri buy something at 10.25 during this opening period?",
+    "answer": "No, that is after the shop closes.",
+    "wrong": [
+      "Yes, it opens at 10.25.",
+      "Yes, break never ends.",
+      "No, the shop never opens."
+    ],
+    "explanation": "Jam sepuluh dua puluh lima melewati waktu tutup.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 75,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nWhich summary preserves the reason and sequence?",
+    "answer": "Nuri brings food, buys a notebook at break, then returns to class.",
+    "wrong": [
+      "Nuri buys food because she forgot her snack, then goes home.",
+      "Nuri returns to class before buying a snack at home.",
+      "Nuri buys a notebook after the shop closes."
+    ],
+    "explanation": "Ringkasan harus mempertahankan bekal, pembelian, dan urutan kembali.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 76,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The school shop opens at break, from 10.00 to 10.20. Nuri buys a notebook there on Monday. She brings a snack from home, so she does not buy food. After break, she returns to class.\n\nWhich detail is not provided?",
+    "answer": "The notebook's price.",
+    "wrong": [
+      "The shop's opening time.",
+      "The item Nuri buys.",
+      "Where Nuri goes after break."
+    ],
+    "explanation": "Harga buku tidak disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 77,
+      "case": 7,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nWhen does Riko check his bag?",
+    "answer": "After breakfast.",
+    "wrong": [
+      "Before waking up.",
+      "During dinner.",
+      "At midnight."
+    ],
+    "explanation": "After breakfast menyatakan setelah sarapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 79,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nWhich books does he need on Wednesday?",
+    "answer": "English and art.",
+    "wrong": [
+      "Maths and music.",
+      "Science and sports.",
+      "Art and music."
+    ],
+    "explanation": "Dua buku disebutkan secara khusus.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 80,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nWhere is his sports kit on Wednesday?",
+    "answer": "At home.",
+    "wrong": [
+      "In the swimming pool.",
+      "At the shop.",
+      "In his classroom."
+    ],
+    "explanation": "Kit olahraga tidak dibawa hari itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 81,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nWhat guides his choice of books?",
+    "answer": "His timetable.",
+    "wrong": [
+      "The colour of his bag.",
+      "His dinner menu.",
+      "His brother's shoes."
+    ],
+    "explanation": "Jadwal diperiksa sebelum memilih buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 82,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nWhich sentence is correct?",
+    "answer": "He checks the timetable before choosing books.",
+    "wrong": [
+      "He chooses books before checking the timetable.",
+      "He always takes every book.",
+      "He always takes his sports kit."
+    ],
+    "explanation": "Before menunjukkan jadwal mendahului pemilihan buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 83,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nComplete: Riko ___ his bag on school mornings.",
+    "answer": "checks",
+    "wrong": [
+      "check",
+      "checking",
+      "to check"
+    ],
+    "explanation": "Subjek Riko memerlukan checks untuk kebiasaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 84,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nA note says “Riko takes his sports kit on Wednesday.” What is the best correction?",
+    "answer": "He leaves it at home that day.",
+    "wrong": [
+      "He takes it every Wednesday.",
+      "He has no timetable.",
+      "He leaves all books at home."
+    ],
+    "explanation": "Pernyataan itu bertentangan dengan keterangan khusus hari Rabu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 85,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nWhich packing plan follows all the Wednesday details?",
+    "answer": "Check the timetable, choose English and art books, leave the sports kit.",
+    "wrong": [
+      "Choose sports books only, ignore the timetable, take the kit.",
+      "Take every book and the sports kit without checking.",
+      "Leave English and art books, then pack the kit."
+    ],
+    "explanation": "Semua langkah dan barang harus sesuai, bukan hanya satu detail.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 86,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nWhat is the earliest of these actions in the stated routine?",
+    "answer": "Having breakfast.",
+    "wrong": [
+      "Checking the bag.",
+      "Choosing books after checking the timetable.",
+      "Leaving the sports kit when packing."
+    ],
+    "explanation": "Pemeriksaan tas berlangsung sesudah sarapan; pemilihan buku bagian dari persiapan tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 87,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "On school mornings, Riko checks and packs his bag after breakfast. During this check, he reads his timetable before choosing books. On Wednesday he needs his English and art books. His sports kit stays at home that day.\n\nWhich question remains unanswered?",
+    "answer": "Which books he needs on Friday.",
+    "wrong": [
+      "What he checks before choosing books.",
+      "Which books he needs on Wednesday.",
+      "Where his sports kit stays that day."
+    ],
+    "explanation": "Jadwal Jumat tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 88,
+      "case": 8,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nWhich instrument does Mila practise?",
+    "answer": "The piano.",
+    "wrong": [
+      "The violin.",
+      "The drum.",
+      "The flute."
+    ],
+    "explanation": "Piano dinyatakan dalam bacaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 90,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nHow long is each school-day practice session?",
+    "answer": "Ten minutes.",
+    "wrong": [
+      "Twenty minutes.",
+      "An hour.",
+      "Five minutes."
+    ],
+    "explanation": "Setiap sesi berlangsung sepuluh menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 91,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nDoes the note say she practises on Sunday?",
+    "answer": "No, it says she does not.",
+    "wrong": [
+      "Yes, twice.",
+      "Yes, all morning.",
+      "Yes, after school."
+    ],
+    "explanation": "Negasi Minggu disebut secara eksplisit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 92,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nHow many sessions does she have on each school day?",
+    "answer": "Two.",
+    "wrong": [
+      "One.",
+      "Three.",
+      "Four."
+    ],
+    "explanation": "Satu sebelum dan satu sesudah sekolah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 93,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nWhich sentence combines the two sessions?",
+    "answer": "She practises before and after school.",
+    "wrong": [
+      "She practises only before school.",
+      "She practises only after school.",
+      "She never practises on school days."
+    ],
+    "explanation": "And menggabungkan dua waktu latihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 94,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nHow much practice is stated for one school day?",
+    "answer": "Twenty minutes.",
+    "wrong": [
+      "Ten minutes.",
+      "Thirty minutes.",
+      "Forty minutes."
+    ],
+    "explanation": "Dua sesi masing-masing sepuluh menit menjadi dua puluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 95,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nWhich statement carefully describes Saturday?",
+    "answer": "The note gives no Saturday practice information.",
+    "wrong": [
+      "Mila definitely rests all Saturday.",
+      "Mila definitely practises twice on Saturday.",
+      "Saturday practice lasts an hour."
+    ],
+    "explanation": "Tidak disebutkan berbeda dari dinyatakan tidak melakukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 96,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nWhich total is supported for Monday to Friday only?",
+    "answer": "One hundred minutes.",
+    "wrong": [
+      "Fifty minutes.",
+      "One hundred and twenty minutes.",
+      "Two hundred minutes."
+    ],
+    "explanation": "Lima hari dikali dua puluh menit memberi seratus menit; Sabtu tidak dimasukkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 97,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nA friend says “Mila never practises at weekends.” Why is that not fully supported?",
+    "answer": "Only Sunday's absence is stated; Saturday is unknown.",
+    "wrong": [
+      "She practises every Sunday.",
+      "Monday is at the weekend.",
+      "Each session lasts an hour."
+    ],
+    "explanation": "Ketiadaan informasi Sabtu tidak boleh disamakan dengan tidak latihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 98,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mila practises the piano for ten minutes before school and ten minutes after school, Monday to Friday. She does not practise on Sunday. Saturday practice is not mentioned in her note.\n\nWhich summary is most accurate?",
+    "answer": "Two short sessions on each school day, none on Sunday, Saturday not stated.",
+    "wrong": [
+      "One session every day, including Sunday.",
+      "Two sessions daily with no exceptions.",
+      "No practice on school days, only at weekends."
+    ],
+    "explanation": "Ringkasan harus membedakan jadwal, pengecualian, dan informasi yang belum ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 99,
+      "case": 9,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWho is today's helper?",
+    "answer": "Deni.",
+    "wrong": [
+      "Ana.",
+      "Cici.",
+      "Ema."
+    ],
+    "explanation": "Hari ini Kamis, giliran Deni.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 101,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWhen does the helper return books?",
+    "answer": "After lunch.",
+    "wrong": [
+      "Before sunrise.",
+      "At midnight.",
+      "Before every lesson."
+    ],
+    "explanation": "After lunch menjelaskan waktu tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 102,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWhere do the books go?",
+    "answer": "To the shelf.",
+    "wrong": [
+      "To the pool.",
+      "To the garden.",
+      "To the bus."
+    ],
+    "explanation": "Shelf berarti rak; buku-buku dikembalikan ke rak sesudah makan siang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 103,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWho was the helper yesterday?",
+    "answer": "Cici.",
+    "wrong": [
+      "Bima.",
+      "Ema.",
+      "Ana."
+    ],
+    "explanation": "Kemarin dari Kamis ialah Rabu, giliran Cici.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 104,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWho is the helper tomorrow?",
+    "answer": "Ema.",
+    "wrong": [
+      "Ana.",
+      "Deni.",
+      "Bima."
+    ],
+    "explanation": "Besok dari Kamis ialah Jumat, giliran Ema.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 105,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWhich sentence fits Deni's task today?",
+    "answer": "He returns books after lunch.",
+    "wrong": [
+      "He returns books before lunch.",
+      "He changes Thursday to Monday.",
+      "He keeps every book at home."
+    ],
+    "explanation": "Tugas dan waktunya sama dengan aturan semua petugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 106,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWhich pair is in the correct order for yesterday and tomorrow?",
+    "answer": "Cici, then Ema.",
+    "wrong": [
+      "Ema, then Cici.",
+      "Bima, then Deni.",
+      "Ana, then Bima."
+    ],
+    "explanation": "Acuan hari Kamis memberi pasangan Rabu dan Jumat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 107,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nA visitor asks whether Ana helps every day. Which reply matches the rota?",
+    "answer": "No. Ana is Monday's helper; the helper changes each school day.",
+    "wrong": [
+      "Yes. Ana helps every school day.",
+      "No. Ana never helps.",
+      "Yes. All five pupils help at midnight."
+    ],
+    "explanation": "Satu nama diberi satu hari dalam jadwal ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 108,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWhich detail is needed to know the exact time Deni returns books?",
+    "answer": "The time lunch finishes.",
+    "wrong": [
+      "The colour of the books.",
+      "Ana's favourite story.",
+      "The number of Fridays this year."
+    ],
+    "explanation": "After lunch memberi hubungan waktu, tetapi bukan jam pasti.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 109,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Today is Thursday. The class library helper changes every school day: Ana on Monday, Bima on Tuesday, Cici on Wednesday, Deni on Thursday, and Ema on Friday. Each helper returns books to the shelf after lunch.\n\nWhich summary keeps both the rota and the task?",
+    "answer": "A different pupil returns books after lunch on each school day.",
+    "wrong": [
+      "Deni returns books every day before lunch.",
+      "All helpers return books only on Friday.",
+      "Ema changes every book's title on Thursday."
+    ],
+    "explanation": "Ringkasan mempertahankan pergiliran dan waktu tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage2/english-01.txt",
+      "line": 110,
+      "case": 10,
+      "authoring_file_sha256": "d9ecc2354511c510b077f14dfb65298088fcf51801e426947c30646c26565708"
+    }
+  }
+]

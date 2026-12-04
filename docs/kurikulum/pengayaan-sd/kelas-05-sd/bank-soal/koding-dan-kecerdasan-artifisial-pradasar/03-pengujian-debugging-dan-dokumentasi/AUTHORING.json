@@ -1,0 +1,3281 @@
+[
+  {
+    "existing": {
+      "id": "35442",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Bidak diminta tiba di bintang, tetapi setelah seluruh petunjuk dijalankan ia berhenti satu petak sebelumnya. Sebelum mengubah petunjuk, yang perlu dibandingkan ialah ...",
+      "explanation": "Pengujian membandingkan tujuan dengan hasil nyata. Selisih satu petak memberi petunjuk tentang langkah yang perlu ditelusuri, bukan langsung membuktikan semua bagian salah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "cb3681257c8ce9d12f71a8d9d6320b9f8312cb158f8e5ef8deb9eb49cff5529f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141762",
+          "question_id": "35442",
+          "option_text": "hanya banyak kata pada judul petunjuk",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141764",
+          "question_id": "35442",
+          "option_text": "hasil yang diinginkan dengan hasil yang benar-benar terjadi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141766",
+          "question_id": "35442",
+          "option_text": "hanya warna bidak tanpa melihat letaknya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141768",
+          "question_id": "35442",
+          "option_text": "hanya waktu anak lain selesai tanpa membaca rutenya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 19,
+      "question_id": 35442,
+      "fingerprint": "cb3681257c8ce9d12f71a8d9d6320b9f8312cb158f8e5ef8deb9eb49cff5529f",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35444",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam pembelajaran koding, mencari dan memperbaiki kesalahan pada petunjuk disebut ...",
+      "explanation": "Debugging memuat pencarian sebab serta perbaikan. Mengulang atau menyalin tanpa memahami perbedaan hasil belum merupakan pemeriksaan kesalahan yang terarah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "b61a80e0dd1b592be3279745eea7b83f9a0a07db228bf95c8bc735e3e4f6c068",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141770",
+          "question_id": "35444",
+          "option_text": "debugging",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141772",
+          "question_id": "35444",
+          "option_text": "menjalankan ulang tanpa memeriksa hasil",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141774",
+          "question_id": "35444",
+          "option_text": "mengganti tujuan agar semua hasil dianggap tepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141776",
+          "question_id": "35444",
+          "option_text": "menyalin hasil teman tanpa membaca petunjuk",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 20,
+      "question_id": 35444,
+      "fingerprint": "b61a80e0dd1b592be3279745eea7b83f9a0a07db228bf95c8bc735e3e4f6c068",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35446",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk menguji rute yang sudah diperbaiki dari awal, bidak perlu ...",
+      "explanation": "Keadaan awal yang sama membantu membandingkan petunjuk lama dan baru. Memulai dari target atau tempat berbeda tanpa ketentuan akan mengubah tugas pengujiannya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "2bf3b0c1b91173b068e1175ad88f6e697d40cab8e78fee60ec9623dd0091344c",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141778",
+          "question_id": "35446",
+          "option_text": "dikembalikan ke posisi dan hadap awal yang ditentukan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141780",
+          "question_id": "35446",
+          "option_text": "diletakkan di target sebelum petunjuk dijalankan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141782",
+          "question_id": "35446",
+          "option_text": "tetap di tempat salah terakhir tanpa mencatat perubahan awal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141784",
+          "question_id": "35446",
+          "option_text": "diubah arah hadapnya secara acak agar uji lebih cepat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 21,
+      "question_id": 35446,
+      "fingerprint": "2bf3b0c1b91173b068e1175ad88f6e697d40cab8e78fee60ec9623dd0091344c",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35448",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan program ialah menambah 1 pada nilai awal. Awal 4, hasil yang diharapkan ialah ...",
+      "explanation": "Hasil yang diharapkan dihitung dari aturan tujuan: empat ditambah satu. Tanpa sasaran yang jelas, hasil nyata belum dapat dinilai sesuai atau tidak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "6d3106d7a57fb131a80a809e14a8dbf63095e487200ab1397111d0b40442298b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141786",
+          "question_id": "35448",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141788",
+          "question_id": "35448",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141790",
+          "question_id": "35448",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141792",
+          "question_id": "35448",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 22,
+      "question_id": 35448,
+      "fingerprint": "6d3106d7a57fb131a80a809e14a8dbf63095e487200ab1397111d0b40442298b",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35450",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program cap harus membuat tiga bintang, tetapi membuat empat. Keterangan masalah yang paling tepat ialah ...",
+      "explanation": "Catatan masalah perlu sesuai bukti. Jumlah yang diketahui berlebih satu; bentuk cap atau keadaan tidak dijalankan tidak ditunjukkan oleh data.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "796d3c1d9dbe4f4180d2f71cc49ebf6092fe1ec4eeea975761e6e4c2583e032d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141794",
+          "question_id": "35450",
+          "option_text": "semua cap pasti salah bentuk meski belum diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141796",
+          "question_id": "35450",
+          "option_text": "jumlah cap lebih satu dari target",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141798",
+          "question_id": "35450",
+          "option_text": "hasil sudah tepat karena empat lebih banyak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141800",
+          "question_id": "35450",
+          "option_text": "perintah tidak pernah dijalankan walau empat cap terlihat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 23,
+      "question_id": 35450,
+      "fingerprint": "796d3c1d9dbe4f4180d2f71cc49ebf6092fe1ec4eeea975761e6e4c2583e032d",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35452",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nala sudah mengganti satu langkah yang diduga salah. Langkah berikutnya yang membantu ialah ...",
+      "explanation": "Perbaikan adalah dugaan yang perlu diperiksa. Uji ulang menunjukkan apakah perubahan memperbaiki masalah dan tetap menjaga bagian lain sesuai tujuan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "92dc3fcb39a222215fa706b1368faf6f3cfee8dbe5cc403e1794a44b15501325",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141802",
+          "question_id": "35452",
+          "option_text": "mengganti tiga bagian lain sebelum melihat hasil revisi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141804",
+          "question_id": "35452",
+          "option_text": "jalankan kembali dan bandingkan hasil dengan tujuan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141806",
+          "question_id": "35452",
+          "option_text": "langsung menyatakan seluruh program benar tanpa uji",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141808",
+          "question_id": "35452",
+          "option_text": "menghapus catatan hasil lama agar tidak dapat dibandingkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 24,
+      "question_id": 35452,
+      "fingerprint": "92dc3fcb39a222215fa706b1368faf6f3cfee8dbe5cc403e1794a44b15501325",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35454",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program harus menerima bilangan 0 sampai 5 dan menolak yang di luar rentang itu. Saat diuji dengan 6, mesin justru menerima. Catatan yang tepat ialah ...",
+      "explanation": "Enam berada di atas batas lima, sehingga tujuan meminta penolakan. Diterima adalah hasil nyata yang berbeda dari harapan. Kejadian pada enam tidak sekaligus membuktikan perilaku angka lain yang belum diuji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "21e866227cfa3d3cd686fdef024b703e5e592eedd8494c1a38e3250f69de2f33",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141810",
+          "question_id": "35454",
+          "option_text": "semua angka 0 sampai 5 pasti juga ditolak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141812",
+          "question_id": "35454",
+          "option_text": "uji gagal karena 6 seharusnya ditolak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141814",
+          "question_id": "35454",
+          "option_text": "angka harapan diganti menjadi diterima agar cocok",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141816",
+          "question_id": "35454",
+          "option_text": "uji lulus karena 6 dekat dengan 5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 25,
+      "question_id": 35454,
+      "fingerprint": "21e866227cfa3d3cd686fdef024b703e5e592eedd8494c1a38e3250f69de2f33",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35456",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penguji berkata “jelek”, tanpa menyebut bagian yang gagal. Umpan balik yang lebih berguna ialah ...",
+      "explanation": "Letak kejadian serta perbedaan arah memberi informasi yang dapat ditelusuri dan diperbaiki. Penilaian umum saja belum menunjukkan tindakan mana terkait masalah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "145f46c52e66aee0afb384bf2487243f87dcac32192a762cf74538c38709b5bf",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141818",
+          "question_id": "35456",
+          "option_text": "program pasti jelek karena tulisannya pendek",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141820",
+          "question_id": "35456",
+          "option_text": "setelah langkah kedua bidak ke kiri, padahal sasaran membutuhkan kanan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141822",
+          "question_id": "35456",
+          "option_text": "hasilnya tidak bagus menurutku, tetapi aku tidak mencatat apa pun",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141824",
+          "question_id": "35456",
+          "option_text": "semua petunjuk harus diganti tanpa dibaca",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 26,
+      "question_id": 35456,
+      "fingerprint": "145f46c52e66aee0afb384bf2487243f87dcac32192a762cf74538c38709b5bf",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35458",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rangkaian panjang sulit diikuti. Agar lokasi kesalahan lebih mudah dicari, penguji dapat ...",
+      "explanation": "Bagian kecil membuat perubahan keadaan lebih mudah diamati. Penelusuran tetap memakai arti simbol dan urutan yang disepakati agar catatan dapat dibandingkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "f1230c0905866afb485cb1d56c5eda9ddf33a133565fc71b168ef4fee15a6dbd",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141826",
+          "question_id": "35458",
+          "option_text": "menandai semua langkah salah sebelum dijalankan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141828",
+          "question_id": "35458",
+          "option_text": "melompati semua bagian tengah dan hanya menebak akhir",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141830",
+          "question_id": "35458",
+          "option_text": "menelusuri bagian kecil secara berurutan sambil mencatat hasilnya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "141832",
+          "question_id": "35458",
+          "option_text": "mengubah arti setiap simbol selama uji berlangsung",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 27,
+      "question_id": 35458,
+      "fingerprint": "f1230c0905866afb485cb1d56c5eda9ddf33a133565fc71b168ef4fee15a6dbd",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35460",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu contoh uji sudah menghasilkan jawaban sesuai. Kesimpulan yang didukung ialah ...",
+      "explanation": "Keberhasilan satu contoh merupakan bukti terbatas. Masukan lain, terutama keadaan berbeda atau batas, masih dapat mengungkap masalah yang belum terlihat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "90d27812da79afce5b6248199dea1910e21b501084b1a736d352c7894dc7d330",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141834",
+          "question_id": "35460",
+          "option_text": "tidak ada program lain yang dapat menghasilkan jawaban sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141836",
+          "question_id": "35460",
+          "option_text": "program pasti sesuai pada semua masukan yang belum dicoba",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141838",
+          "question_id": "35460",
+          "option_text": "semua perbaikan berikutnya pasti tidak perlu diperiksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141840",
+          "question_id": "35460",
+          "option_text": "program sesuai pada contoh yang sudah dicoba itu",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 28,
+      "question_id": 35460,
+      "fingerprint": "90d27812da79afce5b6248199dea1910e21b501084b1a736d352c7894dc7d330",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35462",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada denah, M berarti maju satu petak dan K berputar kanan di tempat. Penguji memperlakukan K sebagai melangkah kanan. Yang perlu diperjelas dahulu ialah ...",
+      "explanation": "Masalah dapat muncul dari pelaksanaan legenda yang keliru, bukan hanya susunan kartu. K harus dijalankan sebagai putaran di tempat sebelum hasil rute dinilai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "f78cf6aab634a732a8ab10d52c0e11c8e464853e2b7ba828af6b934781efab94",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141842",
+          "question_id": "35462",
+          "option_text": "target dipindah ke tempat penguji berhenti",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141844",
+          "question_id": "35462",
+          "option_text": "arti K dan cara menjalankan perintah itu",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141846",
+          "question_id": "35462",
+          "option_text": "semua putaran diganti langkah agar lebih cepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141848",
+          "question_id": "35462",
+          "option_text": "jumlah M dihapus tanpa melihat tujuan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 29,
+      "question_id": 35462,
+      "fingerprint": "f78cf6aab634a732a8ab10d52c0e11c8e464853e2b7ba828af6b934781efab94",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35464",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Hasil uji dicatat hanya “berhasil”, tanpa masukan yang dipakai. Informasi yang perlu ditambahkan agar uji dapat diulang ialah ...",
+      "explanation": "Uji ulang memerlukan bahan dan aturan yang sama. Mengetahui nama atau nomor tanpa masukan serta versi petunjuk belum cukup mereproduksi kejadian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "de6a397d7b0edb79f6626d3a7ed7267db372cc471382ee7d5ce4fbdde086dbe7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141850",
+          "question_id": "35464",
+          "option_text": "nomor uji baru tanpa rincian apa pun",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141852",
+          "question_id": "35464",
+          "option_text": "hanya nama anak yang menulis paling rapi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141854",
+          "question_id": "35464",
+          "option_text": "masukan, keadaan awal, dan petunjuk versi yang digunakan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "141856",
+          "question_id": "35464",
+          "option_text": "hanya banyak huruf pada kata berhasil",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 30,
+      "question_id": 35464,
+      "fingerprint": "de6a397d7b0edb79f6626d3a7ed7267db372cc471382ee7d5ce4fbdde086dbe7",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan uji menyebut “masukan 2, harapan 4, aktual 5”. Bagian mana menunjukkan hasil yang benar-benar muncul?",
+    "answer": "aktual 5",
+    "wrong": [
+      "harapan 4",
+      "masukan 2",
+      "nama penguji"
+    ],
+    "explanation": "Aktual adalah hasil pelaksanaan, bukan hasil tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Agar teman dapat mengulangi temuan bug, apa yang perlu disertakan?",
+    "answer": "langkah untuk memunculkan masalah",
+    "wrong": [
+      "hasil akhir tanpa masukan",
+      "masukan tanpa keadaan awal yang memicu",
+      "versi program tanpa langkah pemicu"
+    ],
+    "explanation": "Langkah reproduksi membantu orang lain memunculkan masalah yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sesudah mengganti satu blok, Bima menyimpan versi baru. Mengapa versi lama tetap berguna?",
+    "answer": "sebagai pembanding perubahan",
+    "wrong": [
+      "untuk menyembunyikan kesalahan",
+      "untuk mengganti tujuan diam-diam",
+      "sebagai bukti semua uji lolos"
+    ],
+    "explanation": "Versi lama membantu menelusuri bagian yang berubah dan dampaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tujuan menerima angka 1 sampai 9. Angka 1 merupakan jenis masukan apa?",
+    "answer": "nilai batas bawah",
+    "wrong": [
+      "nilai di luar rentang",
+      "nilai batas atas",
+      "data yang tidak dapat diuji"
+    ],
+    "explanation": "Satu adalah nilai terkecil yang masih diterima.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Penguji menulis “tombol simpan tidak merespons setelah diklik”. Informasi tambahan yang paling membantu?",
+    "answer": "versi program dan urutan tindakan sebelumnya",
+    "wrong": [
+      "hanya komentar bahwa tombol buruk",
+      "hanya hasil uji versi lain",
+      "hanya jumlah tombol tanpa tindakan pemicu"
+    ],
+    "explanation": "Perilaku dapat bergantung pada versi serta keadaan yang terbentuk sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Menguji ulang fungsi yang dulu berhasil setelah perbaikan disebut apa dalam latihan ini?",
+    "answer": "uji regresi",
+    "wrong": [
+      "penggantian pengguna",
+      "penambahan hiasan",
+      "penghapusan tujuan"
+    ],
+    "explanation": "Uji regresi memeriksa apakah perubahan merusak perilaku yang sebelumnya sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program menerima 8 padahal harus menolak. Status kasus uji ini?",
+    "answer": "gagal",
+    "wrong": [
+      "lolos",
+      "belum dijalankan",
+      "tidak memiliki hasil"
+    ],
+    "explanation": "Hasil nyata tidak sesuai harapan penolakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum mencari kesalahan pada hitungan, Nita membaca jejak nilai per langkah. Yang sedang dilakukan ialah apa?",
+    "answer": "penelusuran",
+    "wrong": [
+      "penerbitan",
+      "pengumpulan izin",
+      "penggantian perangkat"
+    ],
+    "explanation": "Jejak memperlihatkan bagaimana nilai berubah selama pelaksanaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dokumentasi menyatakan tombol merah menghapus, tetapi program kini menjadikannya batal. Bagian mana perlu diperbarui?",
+    "answer": "keterangan fungsi tombol",
+    "wrong": [
+      "hanya foto penulis",
+      "hanya judul bab",
+      "hanya tanggal lahir pengguna"
+    ],
+    "explanation": "Dokumentasi harus sesuai perilaku versi saat ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu perbaikan belum diuji. Status yang jujur?",
+    "answer": "sudah diubah, hasil belum diperiksa",
+    "wrong": [
+      "semua masalah pasti selesai",
+      "seluruh program bebas bug",
+      "tidak perlu catatan perubahan"
+    ],
+    "explanation": "Perubahan belum membuktikan keberhasilan tanpa pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus kosong pada program penghitung daftar berarti apa?",
+    "answer": "daftar tanpa anggota",
+    "wrong": [
+      "daftar dengan satu angka nol",
+      "daftar dengan satu spasi sebagai anggota",
+      "daftar yang judulnya pendek"
+    ],
+    "explanation": "Kosong berkaitan dengan tidak adanya anggota, bukan nilai anggota tertentu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan bug perlu membedakan harapan dan aktual agar apa?",
+    "answer": "selisih perilaku terlihat",
+    "wrong": [
+      "program otomatis diperbaiki",
+      "pengujian tidak perlu diulang",
+      "semua pengguna dianggap sama"
+    ],
+    "explanation": "Perbedaan itu memberi dasar diagnosis yang dapat diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua orang memakai versi berbeda saat membandingkan hasil. Apa yang perlu dicatat?",
+    "answer": "versi masing-masing",
+    "wrong": [
+      "jumlah uji tanpa versi",
+      "hasil akhir tanpa identitas versi",
+      "anggapan semua versi pasti sama"
+    ],
+    "explanation": "Versi dapat menjelaskan perbedaan perilaku walau masukan sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk memeriksa cabang “tidak ada hasil”, data uji perlu memiliki keadaan apa?",
+    "answer": "pencarian tidak menemukan kecocokan",
+    "wrong": [
+      "pencarian menemukan satu kecocokan",
+      "pencarian menemukan banyak kecocokan",
+      "pencarian berhenti sebelum dijalankan"
+    ],
+    "explanation": "Kasus uji harus membuat cabang sasaran dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan “hasil 12” belum menyebut hasil seharusnya. Apa yang belum dapat diputuskan?",
+    "answer": "apakah uji sesuai tujuan",
+    "wrong": [
+      "bahwa hasil berupa angka",
+      "bahwa angka yang tercatat 12",
+      "bahwa ada hasil yang dilaporkan"
+    ],
+    "explanation": "Lolos/gagal membutuhkan pembandingan dengan harapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat menelusuri program, mengubah beberapa blok sekaligus dapat menyulitkan apa?",
+    "answer": "menentukan perubahan yang menyebabkan hasil baru",
+    "wrong": [
+      "mengetahui bahwa beberapa blok telah berubah",
+      "mengetahui bahwa versi baru disimpan",
+      "mengetahui bahwa ada hasil sesudah perubahan"
+    ],
+    "explanation": "Banyak perubahan bersamaan membuat pengaruh masing-masing lebih sulit dipisahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Komentar kode menjelaskan alasan pembatasan skor. Komentar itu terutama membantu siapa?",
+    "answer": "pembaca yang meninjau aturan",
+    "wrong": [
+      "sensor mengukur air",
+      "printer memilih kertas",
+      "jaringan mengirim paket"
+    ],
+    "explanation": "Komentar menjelaskan maksud kepada pembaca; tidak otomatis menjalankan pembatasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Uji dihentikan sebelum program selesai. Catatan yang tepat?",
+    "answer": "pelaksanaan belum selesai",
+    "wrong": [
+      "hasil akhir pasti sesuai",
+      "hasil akhir pasti nol",
+      "semua cabang sudah diuji"
+    ],
+    "explanation": "Status pelaksanaan perlu jujur; hasil akhir belum diperoleh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "existing": {
+      "id": "35502",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penghitung harus memberi banyak benda. Tiga benda diuji, tetapi hasil 4. Jejaknya menunjukkan nilai awal 1, kemudian tambah satu untuk setiap benda dengan benar. Jika hanya nilai awal boleh diperbaiki, pilih ...",
+      "explanation": "Satu awal ditambah tiga menjadi empat, sesuai hasil salah yang diamati. Untuk menghitung dari belum ada benda, awal nol; tiga penambahan lalu menghasilkan tiga. Bagian penambahan tidak perlu diganti karena sudah tepat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "17653431356e13d6dae775d66286681a47d6c5b7fc24008209ae5e1f93c92cb2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142002",
+          "question_id": "35502",
+          "option_text": "mulai dari 2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142004",
+          "question_id": "35502",
+          "option_text": "mulai dari 0",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "142006",
+          "question_id": "35502",
+          "option_text": "mulai dari 3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142008",
+          "question_id": "35502",
+          "option_text": "tetap 1, sebab tiga penambahan selalu menghasilkan 3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 49,
+      "question_id": 35502,
+      "fingerprint": "17653431356e13d6dae775d66286681a47d6c5b7fc24008209ae5e1f93c92cb2",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35504",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan mesin ialah menambah 1 pada masukan. Pada uji angka 4, hasil nyata 6. Petunjuk ternyata berbunyi “tambah 2”. Perbaikan yang sesuai untuk semua masukan yang diizinkan ialah ...",
+      "explanation": "Mengubah besar tambahan memperbaiki aturan umumnya. Mengisi lima saja hanya mengatasi contoh empat dan gagal untuk masukan lain, sedangkan mengganti masukan atau tujuan mengubah tugas semula.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "47bbb37149ce21f2a39bdec9c17a97bf8a5a68ceacd198c486398006b9fce3a2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142010",
+          "question_id": "35504",
+          "option_text": "ganti tambah 2 menjadi tambah 1",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "142012",
+          "question_id": "35504",
+          "option_text": "ganti masukan setiap anak menjadi 3 agar hasilnya 5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142014",
+          "question_id": "35504",
+          "option_text": "biarkan tambah 2 lalu ubah tujuan diam-diam",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142016",
+          "question_id": "35504",
+          "option_text": "selalu isi hasil menjadi 5 tanpa melihat masukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 50,
+      "question_id": 35504,
+      "fingerprint": "47bbb37149ce21f2a39bdec9c17a97bf8a5a68ceacd198c486398006b9fce3a2",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35506",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu harus diterima tepat ketika nomornya paling sedikit 5; selain itu ditolak. Program keliru memakai lebih dari 5. Angka mana membongkar kesalahan yang belum terlihat pada uji 4 dan 6?",
+      "explanation": "Empat ditolak kedua aturan, enam diterima keduanya. Lima harus diterima oleh paling sedikit lima, tetapi ditolak lebih dari lima. Masukan tepat pada batas membedakan dua aturan itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "d1d166d8acca5c24466375560041dc79ba988d0f3c393fe2c994e9b62d781f28",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142018",
+          "question_id": "35506",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142020",
+          "question_id": "35506",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "142022",
+          "question_id": "35506",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142024",
+          "question_id": "35506",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 51,
+      "question_id": 35506,
+      "fingerprint": "d1d166d8acca5c24466375560041dc79ba988d0f3c393fe2c994e9b62d781f28",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35508",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Target menerima bilangan bulat 3 sampai 5, termasuk kedua batas, dan menolak lainnya. Program P salah menolak 3 saja, Q salah menolak 5 saja; selain itu masing-masing sesuai target. Untuk menjamin menemukan kesalahan pada P maupun Q, dua masukan yang perlu dipakai ialah ...",
+      "explanation": "Tiga mengungkap P tetapi belum Q; lima mengungkap Q tetapi belum P. Menguji kedua ujung diperlukan untuk meninjau dua kekeliruan yang mungkin itu. Angka dua serta enam sudah ditolak benar oleh keduanya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "c874b9631c1dfb0bbd4b89a442a6bffad52c0577b206802b556f8156dbe292aa",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142026",
+          "question_id": "35508",
+          "option_text": "3 dan 4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142028",
+          "question_id": "35508",
+          "option_text": "4 dan 5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142030",
+          "question_id": "35508",
+          "option_text": "3 dan 5",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "142032",
+          "question_id": "35508",
+          "option_text": "2 dan 6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 52,
+      "question_id": 35508,
+      "fingerprint": "c874b9631c1dfb0bbd4b89a442a6bffad52c0577b206802b556f8156dbe292aa",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35510",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Bidak harus berjalan menuju petak target dan berhenti tanpa langkah jika sejak awal sudah berada di target. Program salah selalu melangkah dahulu baru memeriksa target. Uji yang langsung membongkar kesalahan itu ialah ...",
+      "explanation": "Keadaan mulai sama dengan target seharusnya tidak memerlukan perpindahan. Program yang memaksa satu langkah dahulu sudah gagal pada langkah awal. Dua keadaan sebelum target belum tentu mengungkap masalah pemeriksaan yang terlambat itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "3c0e039b08cd60329b9059cf1ac9642415e19df3435f5979b26fb339f7595d6c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142034",
+          "question_id": "35510",
+          "option_text": "mulai tepat di petak target dengan harapan nol langkah",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "142036",
+          "question_id": "35510",
+          "option_text": "memindah target setelah bidak mulai tanpa mencatatnya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142038",
+          "question_id": "35510",
+          "option_text": "mulai dua petak sebelum target dengan harapan dua langkah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142040",
+          "question_id": "35510",
+          "option_text": "mulai satu petak sebelum target dengan harapan satu langkah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 53,
+      "question_id": 35510,
+      "fingerprint": "3c0e039b08cd60329b9059cf1ac9642415e19df3435f5979b26fb339f7595d6c",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35512",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam tujuan, maju berarti satu petak mengikuti arah hadap. Program salah selalu menggeser ke atas kertas. Uji dari hadap utara sudah berhasil karena utara sama dengan atas kertas. Keadaan uji tambahan yang membedakan dua perilaku ialah ...",
+      "explanation": "Maju dari timur seharusnya menuju kanan kertas, sedangkan program salah tetap ke atas. Mengulang hadap utara tidak membedakan dua makna yang kebetulan sama pada keadaan awal itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "59ee353057d6ee990800d8279b695a2726a1c0c51630d3bb0970109325be5285",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142042",
+          "question_id": "35512",
+          "option_text": "menghadap utara lagi, hasil harapan satu petak atas",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142044",
+          "question_id": "35512",
+          "option_text": "menghadap utara tanpa menjalankan maju",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142046",
+          "question_id": "35512",
+          "option_text": "menghadap utara tetapi mengganti nama bidak saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142048",
+          "question_id": "35512",
+          "option_text": "menghadap timur, hasil yang diharapkan satu petak kanan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 54,
+      "question_id": 35512,
+      "fingerprint": "59ee353057d6ee990800d8279b695a2726a1c0c51630d3bb0970109325be5285",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35514",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor boleh paling tinggi 10. Satu kejadian harus menambah 2 lalu membatasi hasil menjadi 10 jika berlebih. Program keliru membatasi dahulu lalu menambah 2. Uji awal 4 berhasil, tetapi awal 9 memberi 11. Perbaikan paling langsung ialah ...",
+      "explanation": "Dari sembilan, batas sebelum penambahan belum terlampaui, lalu tambah dua membuat sebelas lolos tanpa pemeriksaan akhir. Memindah pemeriksaan sesudah penambahan menjaga batas sekaligus tetap memberi hasil enam untuk awal empat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "363d55ee434b669e8849566c9019eb87861576a55a61f8eba86543dd4a0e8bd8",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142050",
+          "question_id": "35514",
+          "option_text": "tempatkan pemeriksaan batas setelah penambahan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "142052",
+          "question_id": "35514",
+          "option_text": "ganti semua skor awal menjadi 4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142054",
+          "question_id": "35514",
+          "option_text": "hapus pemeriksaan batas karena satu uji berhasil",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142056",
+          "question_id": "35514",
+          "option_text": "tetapkan hasil selalu 10 walau masih di bawah batas",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 55,
+      "question_id": 35514,
+      "fingerprint": "363d55ee434b669e8849566c9019eb87861576a55a61f8eba86543dd4a0e8bd8",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35516",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A harus berisi banyak kartu merah, B banyak kartu biru. Awalnya nol. Pada kartu merah program malah menambah B satu; pada biru menambah B satu dengan benar. Hasil uji satu merah dan dua biru menjadi A0,B3. Baris yang perlu ditinjau ialah ...",
+      "explanation": "Kesalahan berada pada tujuan penambahan untuk merah. Dengan memperbarui A pada merah dan B pada biru, uji memberi A satu dan B dua. Mengisi awal satu tidak menjadi aturan benar untuk jumlah kartu merah lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "65f2a0add213a368d9850734e242417ce15ad78a9b5a951bad03fc1dd15ef633",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142058",
+          "question_id": "35516",
+          "option_text": "nilai awal A diganti 1 untuk menutupi semua kejadian",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142060",
+          "question_id": "35516",
+          "option_text": "hapus penghitungan kartu biru agar kedua catatan sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142062",
+          "question_id": "35516",
+          "option_text": "pembaruan B pada cabang merah, ganti sasaran menjadi A",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "142064",
+          "question_id": "35516",
+          "option_text": "pembaruan B pada cabang biru, ganti menjadi A",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 56,
+      "question_id": 35516,
+      "fingerprint": "65f2a0add213a368d9850734e242417ce15ad78a9b5a951bad03fc1dd15ef633",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35518",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan menempel satu cap pada setiap tiga kotak. Program membuat total tiga cap, tetapi semuanya ditempel pada kotak pertama. Uji hanya menjumlah cap lalu menyatakan benar. Pemeriksaan tambahan yang diperlukan ialah ...",
+      "explanation": "Tujuan memuat pembagian satu per tempat, bukan total saja. Memeriksa tiap kotak akan menemukan hasil 3,0,0 yang berbeda dari 1,1,1. Mengulang hitungan total tidak menguji syarat yang hilang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "45db54136b5bbf738c33548a369c339f033f965516cb1bd750bf2f6d2f06a82a",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142066",
+          "question_id": "35518",
+          "option_text": "banyak cap pada masing-masing kotak",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "142068",
+          "question_id": "35518",
+          "option_text": "apakah seluruh cap memakai jenis tinta yang sama meski tidak disyaratkan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142070",
+          "question_id": "35518",
+          "option_text": "apakah kotak pertama memiliki tiga cap sebagai sasaran baru",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142072",
+          "question_id": "35518",
+          "option_text": "jumlah tiga cap yang sama dihitung lagi tanpa melihat letaknya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 57,
+      "question_id": 35518,
+      "fingerprint": "45db54136b5bbf738c33548a369c339f033f965516cb1bd750bf2f6d2f06a82a",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35520",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Guru meminta uji tiga jenis masukan penghitung: kosong, satu benda, dan lebih dari satu benda. Pilihan data yang mencakup ketiga jenis tanpa perlu uji tambahan ialah ...",
+      "explanation": "Nol mewakili kosong, satu mewakili tepat satu, dan tiga mewakili beberapa. Tiga angka berbeda saja belum menjamin semua jenis tercakup; misalnya satu-dua-tiga tidak pernah mencoba kosong.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "e51c8ebfdb7027deef86519388dc05f2533146d8d7b04a715a50e0b7df21b18b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142074",
+          "question_id": "35520",
+          "option_text": "1,2,3 benda",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142076",
+          "question_id": "35520",
+          "option_text": "0,0,3 benda",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142078",
+          "question_id": "35520",
+          "option_text": "0,2,4 benda",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142080",
+          "question_id": "35520",
+          "option_text": "0,1,3 benda",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 58,
+      "question_id": 35520,
+      "fingerprint": "e51c8ebfdb7027deef86519388dc05f2533146d8d7b04a715a50e0b7df21b18b",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35522",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan membuat urutan A–B–C. Hasil uji A–B–B–C berasal dari dua salinan B berurutan. Hanya penghapusan kartu boleh dilakukan. Perbaikan paling sedikit ialah ...",
+      "explanation": "Satu B berlebih, dan menghapus salah satunya menghasilkan A–B–C tanpa mengubah bagian lain. Tidak perlu menentukan B pertama atau kedua sebagai satu-satunya yang boleh dihapus karena keduanya identik; opsi kunci memuat tindakan yang setara itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "888feccaa5884d9a138d2fab628b576f781b33163180d93ff70c7ec10f13b001",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142082",
+          "question_id": "35522",
+          "option_text": "hapus A lalu tulis ulang tujuan menjadi B–B–C",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142084",
+          "question_id": "35522",
+          "option_text": "hapus satu dari dua B yang berdampingan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "142086",
+          "question_id": "35522",
+          "option_text": "hapus kedua B agar tidak ada pengulangan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142088",
+          "question_id": "35522",
+          "option_text": "hapus C yang terakhir karena jumlah empat harus menjadi tiga",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 59,
+      "question_id": 35522,
+      "fingerprint": "888feccaa5884d9a138d2fab628b576f781b33163180d93ff70c7ec10f13b001",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "existing": {
+      "id": "35524",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program menghitung tiga benda. Uji pertama dari nol memberi 3. Tanpa pengisian ulang, uji kedua tiga benda memberi 6, padahal tiap uji harus berdiri sendiri. Bagian yang hilang ialah ...",
+      "explanation": "Program masih menyimpan hasil sebelumnya. Pengisian nol setiap awal uji memisahkan dua kegiatan yang harus dihitung sendiri-sendiri. Mengubah masukan kedua akan menghindari masalah, bukan memperbaiki aturan penghitungannya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "087a69a0eb24e32f2c71b2e1788bc43ba75caeee864c3658815ae93acbf4cc89",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142090",
+          "question_id": "35524",
+          "option_text": "tambah tiga lagi pada akhir setiap uji",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142092",
+          "question_id": "35524",
+          "option_text": "isi penghitung menjadi 0 pada awal setiap uji baru",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "142094",
+          "question_id": "35524",
+          "option_text": "kurangi tiga hanya pada uji pertama tanpa aturan awal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142096",
+          "question_id": "35524",
+          "option_text": "ganti jumlah benda uji kedua menjadi nol",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-data-dan-pengujian",
+      "number": 60,
+      "question_id": 35524,
+      "fingerprint": "087a69a0eb24e32f2c71b2e1788bc43ba75caeee864c3658815ae93acbf4cc89",
+      "content_version": 1,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_grade": "sd_5",
+      "target_material": 3,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan menerima 2–6, termasuk batas. Data uji 1,2,6,7 dipilih untuk memeriksa apa?",
+    "answer": "kedua batas dan tetangganya di luar",
+    "wrong": [
+      "hanya nilai tengah",
+      "semua bilangan bulat",
+      "hanya keadaan kosong"
+    ],
+    "explanation": "Empat nilai memeriksa masuk/keluar di kedua ujung, bukan seluruh kemungkinan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tujuan menampilkan A,B,C. Aktual A,C. Perbaikan perlu memeriksa bagian apa dahulu?",
+    "answer": "langkah yang menghasilkan B",
+    "wrong": [
+      "langkah yang sudah menghasilkan A sesuai tujuan",
+      "langkah yang sudah menghasilkan C sesuai tujuan",
+      "nama urutan sasaran tanpa memeriksa pembentuk B"
+    ],
+    "explanation": "B adalah keluaran yang hilang; diagnosis dimulai pada pembentuknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi P lolos uji 0 dan 3. Versi Q sesudah perbaikan lolos 3 saja; 0 belum dicoba. Kesimpulan?",
+    "answer": "perilaku Q pada 0 belum diverifikasi",
+    "wrong": [
+      "Q pasti lolos 0 karena P lolos",
+      "Q pasti gagal 0",
+      "P dan Q pasti sama"
+    ],
+    "explanation": "Hasil versi lama tidak otomatis berlaku pada perubahan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua uji memakai masukan sama, tetapi satu mulai dengan skor 0 dan satu skor 5. Perbedaan hasil belum membuktikan bug karena apa?",
+    "answer": "keadaan awal berbeda",
+    "wrong": [
+      "masukan sama pasti berarti seluruh keadaan sama",
+      "setiap hasil berbeda pasti bug",
+      "nilai awal tak perlu masuk catatan uji"
+    ],
+    "explanation": "Perbandingan perlu mempertimbangkan seluruh keadaan yang memengaruhi keluaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kesalahan hanya muncul setelah tombol diklik dua kali. Uji satu klik berhasil. Tambahan uji yang relevan?",
+    "answer": "dua klik berurutan dari keadaan awal yang sama",
+    "wrong": [
+      "dua uji satu klik dengan reset di antaranya",
+      "membuka layar tanpa klik",
+      "memeriksa tampilan sebelum kejadian saja"
+    ],
+    "explanation": "Urutan peristiwa yang memicu masalah harus dicoba.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program harus membatasi skor maksimal 8. Uji awal 7, tambahan 3 menghasilkan 10. Harapan yang tepat?",
+    "answer": "8",
+    "wrong": [
+      "7",
+      "10",
+      "3"
+    ],
+    "explanation": "Tujuan pembatasan menentukan harapan delapan, meski penjumlahan biasa menghasilkan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga kasus uji memberi 2 lolos dan 1 gagal. Ringkasan mana jujur?",
+    "answer": "satu kasus masih tidak sesuai",
+    "wrong": [
+      "semua lolos karena mayoritas",
+      "seluruh program pasti salah",
+      "uji gagal boleh dihapus dari catatan"
+    ],
+    "explanation": "Satu kegagalan tetap perlu dicatat dan ditangani.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perubahan memperbaiki nilai batas 5, tetapi merusak hasil untuk 4. Apa yang diperlukan?",
+    "answer": "perbaiki sambil mempertahankan kedua tuntutan uji",
+    "wrong": [
+      "hapus uji 4",
+      "nyatakan nilai 4 tak penting tanpa mengubah spesifikasi",
+      "hanya tampilkan hasil 5"
+    ],
+    "explanation": "Perbaikan harus memenuhi spesifikasi lengkap, termasuk perilaku yang semula benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Draf dokumentasi menyebut daftar disortir menaik. Program menghasilkan 9,6,2. Ketidaksesuaian apa yang tampak?",
+    "answer": "hasil menurun, bukan menaik",
+    "wrong": [
+      "daftar tidak berisi angka",
+      "angka pasti hilang",
+      "jumlah anggota bertambah"
+    ],
+    "explanation": "Urutan besar ke kecil berlawanan dengan keterangan menaik.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penguji menemukan hasil yang salah, tetapi tak menyimpan data uji. Mengapa catatan belum cukup untuk reproduksi?",
+    "answer": "masukan pemicu belum diketahui pembaca",
+    "wrong": [
+      "hasil salah tak boleh dicatat",
+      "semua bug pasti acak",
+      "data uji tidak pernah memengaruhi hasil"
+    ],
+    "explanation": "Masukan menjadi salah satu syarat untuk menjalankan ulang kejadian.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uji P menguji pemuatan berkas; Q menguji hitungan isi; R menguji tombol kembali. Jika P gagal sehingga berkas tak terbuka, status Q yang belum dijalankan?",
+    "answer": "belum diuji",
+    "wrong": [
+      "lolos",
+      "gagal dengan angka nol",
+      "pasti sama dengan R"
+    ],
+    "explanation": "Kegagalan prasyarat tidak sama dengan pelaksanaan uji berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi baru mengubah tulisan tombol, tanpa mengubah algoritma hitung. Uji yang paling langsung menilai perubahan itu?",
+    "answer": "pengguna mengenali fungsi tombol dengan benar",
+    "wrong": [
+      "jumlah anggota yang bisa menghitung di luar aplikasi",
+      "hasil hitungan lama tanpa membaca tombol",
+      "banyak blok hitung tanpa tugas pengguna"
+    ],
+    "explanation": "Pengujian sebaiknya menyasar akibat perubahan, sambil menjaga cek fungsi terkait.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tujuan menolak data hilang. Program salah mengubah kolom kosong menjadi angka nol. Masukan yang membedakan perilaku?",
+    "answer": "kolom kosong",
+    "wrong": [
+      "angka 1",
+      "angka 2",
+      "angka 3"
+    ],
+    "explanation": "Kolom kosong harus ditolak, bukan diubah menjadi nilai terukur.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catatan revisi menyebut “ubah syarat x>3 menjadi x>=3”. Kasus mana wajib dimasukkan ke uji regresi?",
+    "answer": "x=3",
+    "wrong": [
+      "x=4 saja",
+      "x=5 saja",
+      "x=6 saja"
+    ],
+    "explanation": "Perbedaan kedua syarat berada tepat pada tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uji otomatis menyatakan lulus karena jumlah cap tiga. Tugas juga meminta bentuk lingkaran, tetapi hasil tiga kotak. Kekurangan uji?",
+    "answer": "belum memeriksa bentuk cap",
+    "wrong": [
+      "jumlah cap tidak terhitung",
+      "semua cap hilang",
+      "program tidak pernah berjalan"
+    ],
+    "explanation": "Lolos pada satu kriteria belum memenuhi kriteria bentuk.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pembuat memperbaiki program, tetapi panduan masih menampilkan langkah lama. Apa tindakan sebelum dibagikan?",
+    "answer": "selaraskan panduan dan uji langkah pengguna",
+    "wrong": [
+      "hapus semua hasil uji",
+      "ubah tanggal tanpa isi",
+      "anggap panduan tak berpengaruh"
+    ],
+    "explanation": "Pengguna dapat mengikuti langkah salah jika dokumentasi tidak sesuai versi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program membaca daftar satu per satu. Uji daftar satu anggota dan lima anggota berhasil. Mengapa daftar kosong tetap berguna?",
+    "answer": "memeriksa keadaan tanpa putaran",
+    "wrong": [
+      "membuktikan semua ukuran selalu benar",
+      "menggantikan uji lima anggota",
+      "memastikan semua nilai sama"
+    ],
+    "explanation": "Keadaan nol putaran dapat membuka bug yang tak muncul saat anggota tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua perubahan P dan Q dibuat bersamaan, lalu bug hilang. Klaim yang didukung?",
+    "answer": "gabungan perubahan menghilangkan gejala pada uji itu",
+    "wrong": [
+      "P sendiri pasti penyebab perbaikan",
+      "Q sendiri pasti tidak berpengaruh",
+      "semua masukan sudah benar"
+    ],
+    "explanation": "Uji gabungan belum memisahkan kontribusi setiap perubahan atau seluruh cakupan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03-dasar.txt",
+      "authoring_file_sha256": "518cbf0e97eb0d425b9bf6bdefbb5282dfdb3d043c4d089ec2d5f8c3e5c0d7d0",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Spesifikasi menerima bilangan bulat 4 sampai 8, termasuk kedua ujung, dan menolak lainnya. Program A salah hanya pada 4: ia menolak 4. Program B salah hanya pada 8: ia menolak 8. Program C salah hanya pada 3: ia menerima 3. Untuk nilai lain masing-masing sesuai spesifikasi. Set uji harus dapat menemukan ketiga kesalahan itu.\n\nSet terkecil yang menjamin ketiga bug terungkap?\n[GAMBAR: uji-batas.png]",
+    "answer": "3,4,8",
+    "wrong": [
+      "4,6,8",
+      "3,5,9",
+      "2,6,10"
+    ],
+    "explanation": "Setiap bug hanya muncul pada satu nilai berbeda, sehingga ketiga nilai pemicu diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "uji-batas.png": "/www/wwwroot/study/scripts/sd5_stage13/images/uji-batas.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Spesifikasi menerima bilangan bulat 4 sampai 8, termasuk kedua ujung, dan menolak lainnya. Program A salah hanya pada 4: ia menolak 4. Program B salah hanya pada 8: ia menolak 8. Program C salah hanya pada 3: ia menerima 3. Untuk nilai lain masing-masing sesuai spesifikasi. Set uji harus dapat menemukan ketiga kesalahan itu.\n\nUji 4 saja dapat membongkar program mana?",
+    "answer": "A saja",
+    "wrong": [
+      "B saja",
+      "C saja",
+      "A dan B"
+    ],
+    "explanation": "Hanya A berbeda dari tujuan pada empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Spesifikasi menerima bilangan bulat 4 sampai 8, termasuk kedua ujung, dan menolak lainnya. Program A salah hanya pada 4: ia menolak 4. Program B salah hanya pada 8: ia menolak 8. Program C salah hanya pada 3: ia menerima 3. Untuk nilai lain masing-masing sesuai spesifikasi. Set uji harus dapat menemukan ketiga kesalahan itu.\n\nMengapa set 5,6,7 belum cukup walau ada tiga nilai?",
+    "answer": "tidak mencakup satu pun nilai pemicu bug",
+    "wrong": [
+      "jumlah uji harus selalu genap",
+      "semua angka itu di luar rentang",
+      "nilai tengah tidak pernah boleh diuji"
+    ],
+    "explanation": "Keragaman jumlah angka tidak otomatis mencakup batas atau kasus yang bermasalah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Spesifikasi menerima bilangan bulat 4 sampai 8, termasuk kedua ujung, dan menolak lainnya. Program A salah hanya pada 4: ia menolak 4. Program B salah hanya pada 8: ia menolak 8. Program C salah hanya pada 3: ia menerima 3. Untuk nilai lain masing-masing sesuai spesifikasi. Set uji harus dapat menemukan ketiga kesalahan itu.\n\nHarapan untuk masukan 3 apa?",
+    "answer": "tolak",
+    "wrong": [
+      "terima",
+      "ragu karena tak ada spesifikasi",
+      "terima hanya pada C"
+    ],
+    "explanation": "Tujuan menolak semua bilangan di luar empat sampai delapan; perilaku salah C bukan acuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Spesifikasi menerima bilangan bulat 4 sampai 8, termasuk kedua ujung, dan menolak lainnya. Program A salah hanya pada 4: ia menolak 4. Program B salah hanya pada 8: ia menolak 8. Program C salah hanya pada 3: ia menerima 3. Untuk nilai lain masing-masing sesuai spesifikasi. Set uji harus dapat menemukan ketiga kesalahan itu.\n\nSesudah A diperbaiki, uji regresi minimum untuk bug asal tetap memuat apa?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "7"
+    ],
+    "explanation": "Kasus yang semula gagal perlu dijaga agar tidak muncul lagi pada revisi berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung banyak kartu. Spesifikasi: setiap pemanggilan harus mulai dari hitung=0 lalu menambah satu per kartu. Versi salah hanya menetapkan nol saat aplikasi pertama dibuka, bukan pada awal tiap pemanggilan. Jalankan berturut-turut daftar berisi 2 kartu, daftar kosong, lalu daftar berisi 1 kartu tanpa menutup aplikasi.\n\nUrutan hasil nyata versi salah?",
+    "answer": "2,2,3",
+    "wrong": [
+      "2,0,1",
+      "0,0,0",
+      "2,1,1"
+    ],
+    "explanation": "Nilai tersimpan dua tetap pada daftar kosong, lalu bertambah satu menjadi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung banyak kartu. Spesifikasi: setiap pemanggilan harus mulai dari hitung=0 lalu menambah satu per kartu. Versi salah hanya menetapkan nol saat aplikasi pertama dibuka, bukan pada awal tiap pemanggilan. Jalankan berturut-turut daftar berisi 2 kartu, daftar kosong, lalu daftar berisi 1 kartu tanpa menutup aplikasi.\n\nUrutan harapan yang benar?",
+    "answer": "2,0,1",
+    "wrong": [
+      "2,2,3",
+      "1,0,2",
+      "0,2,1"
+    ],
+    "explanation": "Setiap daftar dihitung sendiri mulai nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung banyak kartu. Spesifikasi: setiap pemanggilan harus mulai dari hitung=0 lalu menambah satu per kartu. Versi salah hanya menetapkan nol saat aplikasi pertama dibuka, bukan pada awal tiap pemanggilan. Jalankan berturut-turut daftar berisi 2 kartu, daftar kosong, lalu daftar berisi 1 kartu tanpa menutup aplikasi.\n\nMengapa uji satu daftar setelah membuka aplikasi belum menunjukkan bug ini?",
+    "answer": "pengisian awal kebetulan memenuhi kebutuhan panggilan pertama",
+    "wrong": [
+      "setiap pembukaan aplikasi menghapus tujuan",
+      "daftar pertama belum mempunyai kartu",
+      "dua kartu selalu menutupi semua jenis bug"
+    ],
+    "explanation": "Masalah timbul ketika pemanggilan berikutnya mewarisi nilai lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung banyak kartu. Spesifikasi: setiap pemanggilan harus mulai dari hitung=0 lalu menambah satu per kartu. Versi salah hanya menetapkan nol saat aplikasi pertama dibuka, bukan pada awal tiap pemanggilan. Jalankan berturut-turut daftar berisi 2 kartu, daftar kosong, lalu daftar berisi 1 kartu tanpa menutup aplikasi.\n\nPerbaikan paling langsung ditempatkan di mana?",
+    "answer": "awal setiap pemanggilan penghitung",
+    "wrong": [
+      "akhir aplikasi sesudah ditutup",
+      "hanya pada daftar dua kartu",
+      "hanya pada layar judul"
+    ],
+    "explanation": "Pengisian ulang perlu berlaku pada setiap pekerjaan yang harus mandiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program menghitung banyak kartu. Spesifikasi: setiap pemanggilan harus mulai dari hitung=0 lalu menambah satu per kartu. Versi salah hanya menetapkan nol saat aplikasi pertama dibuka, bukan pada awal tiap pemanggilan. Jalankan berturut-turut daftar berisi 2 kartu, daftar kosong, lalu daftar berisi 1 kartu tanpa menutup aplikasi.\n\nUji regresi yang mempertahankan pemicu masalah perlu apa?",
+    "answer": "dua atau lebih pemanggilan berurutan tanpa menutup aplikasi",
+    "wrong": [
+      "satu daftar selalu dari aplikasi baru",
+      "hanya pemanggilan kosong pertama",
+      "reset manual sebelum setiap panggilan versi salah"
+    ],
+    "explanation": "Urutan panggilan menguji kebocoran keadaan antarpemanggilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi seharusnya memberi dua poin untuk setiap kartu merah dan satu poin untuk setiap kartu biru. Skor awal 0. Jejak pada masukan merah,biru: setelah merah skor 1, setelah biru skor 2. Kode memperlihatkan cabang merah “tambah 1” dan biru “tambah 1”. Hanya satu konstanta pada salah satu cabang boleh diubah.\n\nPerubahan yang memenuhi tujuan untuk semua urutan dua warna?",
+    "answer": "tambahan merah menjadi 2",
+    "wrong": [
+      "tambahan biru menjadi 2",
+      "skor awal menjadi 1",
+      "hasil akhir selalu menjadi 3"
+    ],
+    "explanation": "Cabang merah salah besar tambahan; cabang biru sudah sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi seharusnya memberi dua poin untuk setiap kartu merah dan satu poin untuk setiap kartu biru. Skor awal 0. Jejak pada masukan merah,biru: setelah merah skor 1, setelah biru skor 2. Kode memperlihatkan cabang merah “tambah 1” dan biru “tambah 1”. Hanya satu konstanta pada salah satu cabang boleh diubah.\n\nHarapan untuk merah,merah,biru setelah perbaikan?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "Dua merah memberi empat dan satu biru memberi satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi seharusnya memberi dua poin untuk setiap kartu merah dan satu poin untuk setiap kartu biru. Skor awal 0. Jejak pada masukan merah,biru: setelah merah skor 1, setelah biru skor 2. Kode memperlihatkan cabang merah “tambah 1” dan biru “tambah 1”. Hanya satu konstanta pada salah satu cabang boleh diubah.\n\nMengapa mengisi skor awal 1 hanya menutupi contoh merah,biru?",
+    "answer": "tambahan tetap tidak mengikuti banyak merah",
+    "wrong": [
+      "semua data pasti berisi satu merah",
+      "awal satu selalu dilarang pada semua tugas",
+      "biru tidak lagi diproses"
+    ],
+    "explanation": "Nilai awal tetap tidak memperbaiki kontribusi tiap merah pada jumlah berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi seharusnya memberi dua poin untuk setiap kartu merah dan satu poin untuk setiap kartu biru. Skor awal 0. Jejak pada masukan merah,biru: setelah merah skor 1, setelah biru skor 2. Kode memperlihatkan cabang merah “tambah 1” dan biru “tambah 1”. Hanya satu konstanta pada salah satu cabang boleh diubah.\n\nUji mana memeriksa cabang yang semula sudah benar?",
+    "answer": "daftar satu kartu biru",
+    "wrong": [
+      "daftar tanpa kartu saja",
+      "daftar merah saja",
+      "mengganti latar layar"
+    ],
+    "explanation": "Uji biru menjaga perilaku cabang biru setelah perbaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi seharusnya memberi dua poin untuk setiap kartu merah dan satu poin untuk setiap kartu biru. Skor awal 0. Jejak pada masukan merah,biru: setelah merah skor 1, setelah biru skor 2. Kode memperlihatkan cabang merah “tambah 1” dan biru “tambah 1”. Hanya satu konstanta pada salah satu cabang boleh diubah.\n\nCatatan perubahan yang paling berguna?",
+    "answer": "ubah tambahan cabang merah 1→2, uji merah dan biru",
+    "wrong": [
+      "ubah nilai hasil untuk satu contoh menjadi tiga",
+      "ubah skor awal agar contoh tertentu cocok",
+      "ubah harapan uji mengikuti hasil versi lama"
+    ],
+    "explanation": "Catatan menjelaskan sebab perubahan serta cakupan pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan menggambar satu titik pada tiap petak 1,2,3. Versi P menghasilkan tiga titik semuanya di petak 1. Pemeriksaan otomatis hanya menghitung total titik. Versi Q hasil perbaikannya menaruh titik pada petak 1,2,3, tetapi juga satu titik tambahan di petak 4.\n\nMengapa P dapat dinyatakan lolos oleh pemeriksaan yang lemah?",
+    "answer": "total benar, sebaran tidak diperiksa",
+    "wrong": [
+      "pemeriksaan juga menilai lokasi dengan benar",
+      "tujuan tak pernah meminta lokasi",
+      "tiga titik pasti berarti tiga petak berbeda"
+    ],
+    "explanation": "Kriteria otomatis hanya menilai satu aspek tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan menggambar satu titik pada tiap petak 1,2,3. Versi P menghasilkan tiga titik semuanya di petak 1. Pemeriksaan otomatis hanya menghitung total titik. Versi Q hasil perbaikannya menaruh titik pada petak 1,2,3, tetapi juga satu titik tambahan di petak 4.\n\nUji tambahan yang membongkar P?",
+    "answer": "jumlah titik pada setiap petak sasaran",
+    "wrong": [
+      "total titik saja sekali lagi",
+      "hanya ada tidaknya satu titik pertama",
+      "hanya urutan nama tiga petak"
+    ],
+    "explanation": "Sebaran tiga,nol,nol berbeda dari satu,satu,satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan menggambar satu titik pada tiap petak 1,2,3. Versi P menghasilkan tiga titik semuanya di petak 1. Pemeriksaan otomatis hanya menghitung total titik. Versi Q hasil perbaikannya menaruh titik pada petak 1,2,3, tetapi juga satu titik tambahan di petak 4.\n\nMengapa Q tetap gagal spesifikasi?",
+    "answer": "ada keluaran tambahan di petak 4",
+    "wrong": [
+      "petak 1 kosong",
+      "petak 2 mempunyai dua titik",
+      "totalnya kurang dari tiga"
+    ],
+    "explanation": "Perbaikan sebaran belum memenuhi syarat hanya tiga titik pada lokasi sasaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan menggambar satu titik pada tiap petak 1,2,3. Versi P menghasilkan tiga titik semuanya di petak 1. Pemeriksaan otomatis hanya menghitung total titik. Versi Q hasil perbaikannya menaruh titik pada petak 1,2,3, tetapi juga satu titik tambahan di petak 4.\n\nKriteria lengkap yang tepat?",
+    "answer": "masing-masing petak 1–3 satu titik, tempat lain nol",
+    "wrong": [
+      "total titik sedikitnya tiga",
+      "petak 1 punya titik apa pun lainnya",
+      "tiap petak sasaran berisi sedikitnya satu tanpa batas tambahan"
+    ],
+    "explanation": "Spesifikasi mencakup jumlah per lokasi dan ketiadaan keluaran tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tujuan menggambar satu titik pada tiap petak 1,2,3. Versi P menghasilkan tiga titik semuanya di petak 1. Pemeriksaan otomatis hanya menghitung total titik. Versi Q hasil perbaikannya menaruh titik pada petak 1,2,3, tetapi juga satu titik tambahan di petak 4.\n\nJika Q diterima dengan mengubah tujuan menjadi empat titik setelah melihat hasil, apa masalahnya?",
+    "answer": "tujuan digeser agar bug tampak lolos",
+    "wrong": [
+      "perbaikan kode sudah terbukti",
+      "semua titik lama hilang",
+      "uji regresi tak boleh dipakai"
+    ],
+    "explanation": "Kriteria perlu berasal dari kebutuhan, bukan diubah diam-diam mengikuti kegagalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi 1 program menerima 0–5, tetapi salah pada 5. Versi 2 memperbaiki 5, namun kini salah pada 0. Versi 3 dirancang memenuhi seluruh rentang. Catatan setiap kasus memuat versi, masukan, harapan, aktual, dan status. Uji versi 1 tidak otomatis dihitung sebagai uji versi 3.\n\nSet uji yang paling langsung menjaga dua bug yang pernah terjadi?",
+    "answer": "0 dan 5",
+    "wrong": [
+      "1 dan 2",
+      "2 dan 3",
+      "3 dan 4"
+    ],
+    "explanation": "Kedua nilai pernah menjadi pemicu bug pada versi berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi 1 program menerima 0–5, tetapi salah pada 5. Versi 2 memperbaiki 5, namun kini salah pada 0. Versi 3 dirancang memenuhi seluruh rentang. Catatan setiap kasus memuat versi, masukan, harapan, aktual, dan status. Uji versi 1 tidak otomatis dihitung sebagai uji versi 3.\n\nStatus versi 2 jika 5 lolos tetapi 0 gagal?",
+    "answer": "belum memenuhi seluruh tujuan",
+    "wrong": [
+      "sepenuhnya benar karena bug pertama hilang",
+      "pasti lebih baik pada semua nilai",
+      "tidak boleh dicatat sebagai versi"
+    ],
+    "explanation": "Perbaikan satu kasus tidak menutupi regresi pada kasus lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi 1 program menerima 0–5, tetapi salah pada 5. Versi 2 memperbaiki 5, namun kini salah pada 0. Versi 3 dirancang memenuhi seluruh rentang. Catatan setiap kasus memuat versi, masukan, harapan, aktual, dan status. Uji versi 1 tidak otomatis dihitung sebagai uji versi 3.\n\nMengapa hasil versi 1 pada 0 belum cukup membuktikan versi 3 pada 0?",
+    "answer": "kode yang diuji sudah berbeda",
+    "wrong": [
+      "angka nol selalu berubah makna",
+      "semua catatan lama palsu",
+      "versi baru tidak boleh diuji"
+    ],
+    "explanation": "Hasil pengujian terikat implementasi yang benar-benar dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi 1 program menerima 0–5, tetapi salah pada 5. Versi 2 memperbaiki 5, namun kini salah pada 0. Versi 3 dirancang memenuhi seluruh rentang. Catatan setiap kasus memuat versi, masukan, harapan, aktual, dan status. Uji versi 1 tidak otomatis dihitung sebagai uji versi 3.\n\nDokumentasi menyebut “versi 3 sudah diuji” padahal baru direncanakan. Revisi yang jujur?",
+    "answer": "versi 3 dirancang, pengujian belum dijalankan",
+    "wrong": [
+      "semua versi pasti lolos",
+      "uji versi lama dianggap otomatis baru",
+      "hapus nomor versi"
+    ],
+    "explanation": "Rencana pengujian berbeda dari bukti pelaksanaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Versi 1 program menerima 0–5, tetapi salah pada 5. Versi 2 memperbaiki 5, namun kini salah pada 0. Versi 3 dirancang memenuhi seluruh rentang. Catatan setiap kasus memuat versi, masukan, harapan, aktual, dan status. Uji versi 1 tidak otomatis dihitung sebagai uji versi 3.\n\nCatatan uji tak menyebut versi berisiko apa?",
+    "answer": "hasil dikaitkan ke kode yang tidak pernah diuji",
+    "wrong": [
+      "semua masukan menjadi nol",
+      "program tak punya keluaran",
+      "semua tanggal harus sama"
+    ],
+    "explanation": "Tanpa versi, hubungan bukti dan perubahan tidak jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua blok berbagi penghitung. Blok A menetapkan x menjadi 0 lalu menambah 1. Blok B menambah 2. Keduanya dijalankan sekali saat mulai, tetapi urutannya belum ditentukan. Sebelum mulai x=5. Untuk tugas akhir x harus 3 secara konsisten, bukan kadang 1.\n\nHasil jika A lalu B?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "7",
+      "8"
+    ],
+    "explanation": "A mengganti lima menjadi nol lalu satu; B menambah dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua blok berbagi penghitung. Blok A menetapkan x menjadi 0 lalu menambah 1. Blok B menambah 2. Keduanya dijalankan sekali saat mulai, tetapi urutannya belum ditentukan. Sebelum mulai x=5. Untuk tugas akhir x harus 3 secara konsisten, bukan kadang 1.\n\nHasil jika B lalu A?",
+    "answer": "1",
+    "wrong": [
+      "3",
+      "7",
+      "8"
+    ],
+    "explanation": "B membuat tujuh, lalu A menghapusnya dengan penetapan nol dan penambahan satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua blok berbagi penghitung. Blok A menetapkan x menjadi 0 lalu menambah 1. Blok B menambah 2. Keduanya dijalankan sekali saat mulai, tetapi urutannya belum ditentukan. Sebelum mulai x=5. Untuk tugas akhir x harus 3 secara konsisten, bukan kadang 1.\n\nMengapa laporan hanya “kadang hasil salah” belum cukup?",
+    "answer": "urutan dan jejak pembaruan perlu ditelusuri",
+    "wrong": [
+      "nilai awal tak pernah berpengaruh",
+      "semua program harus acak",
+      "tidak ada hasil yang dapat dicatat"
+    ],
+    "explanation": "Urutan menentukan apakah tambahan B terhapus oleh A.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua blok berbagi penghitung. Blok A menetapkan x menjadi 0 lalu menambah 1. Blok B menambah 2. Keduanya dijalankan sekali saat mulai, tetapi urutannya belum ditentukan. Sebelum mulai x=5. Untuk tugas akhir x harus 3 secara konsisten, bukan kadang 1.\n\nPerbaikan untuk tujuan x=3 yang konsisten?",
+    "answer": "jalankan A selesai sebelum B",
+    "wrong": [
+      "jalankan B selesai sebelum A",
+      "anggap kedua urutan menghasilkan tiga",
+      "tetapkan x awal tiga tanpa mengubah kedua blok"
+    ],
+    "explanation": "Ketergantungan urutan eksplisit menghasilkan tiga setiap pelaksanaan model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua blok berbagi penghitung. Blok A menetapkan x menjadi 0 lalu menambah 1. Blok B menambah 2. Keduanya dijalankan sekali saat mulai, tetapi urutannya belum ditentukan. Sebelum mulai x=5. Untuk tugas akhir x harus 3 secara konsisten, bukan kadang 1.\n\nUji yang hanya mencoba A lalu B melewatkan apa?",
+    "answer": "urutan B lalu A yang mungkin terjadi pada versi awal",
+    "wrong": [
+      "semua angka negatif",
+      "perubahan bentuk tombol",
+      "jumlah kata pada komentar"
+    ],
+    "explanation": "Cakupan penjadwalan perlu memuat urutan yang diizinkan sistem.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah prosedur menerima daftar angka lalu mengembalikan angka terbesar. Jika daftar kosong, ia harus memberi “tidak ada data”. Versi salah langsung membaca anggota pertama tanpa memeriksa kekosongan. Uji [2], [2,5] berhasil. Tidak ada nilai acuan maksimum yang ditetapkan untuk daftar kosong.\n\nKasus tambahan yang langsung menyasar bug?",
+    "answer": "daftar kosong",
+    "wrong": [
+      "daftar [3]",
+      "daftar [3,6]",
+      "daftar [4,6,8]"
+    ],
+    "explanation": "Program mencoba membaca anggota yang tidak tersedia pada daftar kosong.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah prosedur menerima daftar angka lalu mengembalikan angka terbesar. Jika daftar kosong, ia harus memberi “tidak ada data”. Versi salah langsung membaca anggota pertama tanpa memeriksa kekosongan. Uji [2], [2,5] berhasil. Tidak ada nilai acuan maksimum yang ditetapkan untuk daftar kosong.\n\nMengapa mengembalikan 0 untuk daftar kosong belum sesuai?",
+    "answer": "tujuan meminta status tidak ada data",
+    "wrong": [
+      "nol selalu lebih besar dari semua angka",
+      "nol tidak dapat ditampilkan",
+      "semua daftar harus bernilai positif"
+    ],
+    "explanation": "Status kekosongan bukan nilai terukur nol, kecuali spesifikasi menyatakan demikian.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah prosedur menerima daftar angka lalu mengembalikan angka terbesar. Jika daftar kosong, ia harus memberi “tidak ada data”. Versi salah langsung membaca anggota pertama tanpa memeriksa kekosongan. Uji [2], [2,5] berhasil. Tidak ada nilai acuan maksimum yang ditetapkan untuk daftar kosong.\n\nPerbaikan awal yang tepat?",
+    "answer": "periksa kosong sebelum membaca anggota pertama",
+    "wrong": [
+      "baca anggota kedua lebih dahulu",
+      "anggap anggota pertama kosong bernilai nol",
+      "hitung maksimum dahulu baru periksa kosong"
+    ],
+    "explanation": "Prasyarat keberadaan anggota harus diperiksa sebelum akses.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah prosedur menerima daftar angka lalu mengembalikan angka terbesar. Jika daftar kosong, ia harus memberi “tidak ada data”. Versi salah langsung membaca anggota pertama tanpa memeriksa kekosongan. Uji [2], [2,5] berhasil. Tidak ada nilai acuan maksimum yang ditetapkan untuk daftar kosong.\n\nUji [7,7] berguna memeriksa apa?",
+    "answer": "penanganan nilai terbesar yang seri",
+    "wrong": [
+      "daftar kosong",
+      "semua urutan yang mungkin",
+      "izin data pribadi"
+    ],
+    "explanation": "Nilai sama perlu tetap menghasilkan maksimum tujuh, bukan kesalahan karena seri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah prosedur menerima daftar angka lalu mengembalikan angka terbesar. Jika daftar kosong, ia harus memberi “tidak ada data”. Versi salah langsung membaca anggota pertama tanpa memeriksa kekosongan. Uji [2], [2,5] berhasil. Tidak ada nilai acuan maksimum yang ditetapkan untuk daftar kosong.\n\nBila sesudah perbaikan [2,5] menghasilkan 2, apa yang harus dilakukan?",
+    "answer": "catat regresi dan periksa pembandingan berikutnya",
+    "wrong": [
+      "anggap lolos karena kosong sudah tertangani",
+      "hapus 5 dari data uji",
+      "ganti harapan menjadi 2"
+    ],
+    "explanation": "Kebutuhan maksimum pada daftar tak kosong tetap berlaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penguji ingin tahu pengaruh label tombol terhadap keberhasilan pengguna. Prototipe P bertuliskan “Buka daftar”, huruf besar, latar polos. Q bertuliskan “Lanjut”, huruf kecil, latar ramai. Tugas dan perangkat uji sama. P lebih sering berhasil, tetapi tiga unsur tampilan berbeda sekaligus.\n\nKesimpulan sebab yang didukung?",
+    "answer": "belum dapat memisahkan pengaruh label saja",
+    "wrong": [
+      "label pasti satu-satunya sebab",
+      "ukuran pasti tidak berpengaruh",
+      "latar pasti tidak berpengaruh"
+    ],
+    "explanation": "Perubahan gabungan tidak mengisolasi satu faktor.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penguji ingin tahu pengaruh label tombol terhadap keberhasilan pengguna. Prototipe P bertuliskan “Buka daftar”, huruf besar, latar polos. Q bertuliskan “Lanjut”, huruf kecil, latar ramai. Tugas dan perangkat uji sama. P lebih sering berhasil, tetapi tiga unsur tampilan berbeda sekaligus.\n\nPembanding untuk menguji label saja terhadap P?",
+    "answer": "“Lanjut”, huruf besar, latar polos",
+    "wrong": [
+      "“Lanjut”, huruf kecil, latar ramai",
+      "“Buka daftar”, huruf kecil, latar ramai",
+      "hapus tombol seluruhnya"
+    ],
+    "explanation": "Hanya teks label berubah; ukuran dan latar dipertahankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penguji ingin tahu pengaruh label tombol terhadap keberhasilan pengguna. Prototipe P bertuliskan “Buka daftar”, huruf besar, latar polos. Q bertuliskan “Lanjut”, huruf kecil, latar ramai. Tugas dan perangkat uji sama. P lebih sering berhasil, tetapi tiga unsur tampilan berbeda sekaligus.\n\nApa yang perlu dicatat selain berhasil/gagal?",
+    "answer": "tugas, versi, kondisi, dan bantuan yang diberikan",
+    "wrong": [
+      "hanya jumlah peserta tanpa kondisi",
+      "hanya hasil akhir tanpa versi",
+      "hanya versi tanpa tugas dan bantuan"
+    ],
+    "explanation": "Keadaan uji memengaruhi penafsiran hasil dan reproduksi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penguji ingin tahu pengaruh label tombol terhadap keberhasilan pengguna. Prototipe P bertuliskan “Buka daftar”, huruf besar, latar polos. Q bertuliskan “Lanjut”, huruf kecil, latar ramai. Tugas dan perangkat uji sama. P lebih sering berhasil, tetapi tiga unsur tampilan berbeda sekaligus.\n\nJika pembuat memberi petunjuk pada Q tetapi tidak P, apa masalah tambahannya?",
+    "answer": "bantuan tidak setara menjadi faktor lain",
+    "wrong": [
+      "semua pengujian otomatis lebih baik",
+      "label tidak lagi ada",
+      "hasil Q pasti selalu salah"
+    ],
+    "explanation": "Perbandingan perlu memperhatikan perbedaan perlakuan, bukan hanya desain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penguji ingin tahu pengaruh label tombol terhadap keberhasilan pengguna. Prototipe P bertuliskan “Buka daftar”, huruf besar, latar polos. Q bertuliskan “Lanjut”, huruf kecil, latar ramai. Tugas dan perangkat uji sama. P lebih sering berhasil, tetapi tiga unsur tampilan berbeda sekaligus.\n\nSesudah label baru dipilih, apa perlu dilakukan terhadap petunjuk tertulis?",
+    "answer": "selaraskan nama tombol dengan versi baru",
+    "wrong": [
+      "biarkan semua nama lama tanpa cek",
+      "hapus seluruh dokumentasi",
+      "ganti tujuan aplikasi"
+    ],
+    "explanation": "Dokumentasi yang tak sesuai dapat kembali menyesatkan pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage13/pradasar-03.txt",
+      "authoring_file_sha256": "d7d967f7caa03faa135b4e691f4c9c1f34bdd23dc3c0783a7e0b623aaed90408",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

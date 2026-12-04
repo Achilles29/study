@@ -1,0 +1,25 @@
+{
+  "topic": "Meniru gerak alam",
+  "semester": "Semester 1",
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "susah": 40
+  },
+  "unique_prompts": 100,
+  "images_referenced": [
+    "04-inspirasi-alam.png",
+    "04-urutan-alam.png"
+  ],
+  "csv_sha256": "e3258035e0038264e06f7c6b13570fda9596fa14c9d75096fc685c25e401013f",
+  "checks": {
+    "required_fields_complete": true,
+    "four_distinct_options": true,
+    "answer_key_matches_item_specific_correct_option": true,
+    "hard_answers_unique": true,
+    "hard_explanations_unique": true,
+    "hard_question_endings_unique": true,
+    "curriculum_slug_grade_tier": true
+  }
+}

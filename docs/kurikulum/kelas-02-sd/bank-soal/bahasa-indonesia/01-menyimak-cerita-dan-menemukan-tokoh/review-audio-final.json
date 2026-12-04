@@ -1,0 +1,45 @@
+{
+  "status": "lulus_pemeriksaan_teknik_dan_transkripsi",
+  "semantic_transcript_review_completed": true,
+  "sha256_audio_manifest": "9a364aedf37aa2421d60602ddb2d70b9698fe3e53bf933e8f310e094a78cbadc",
+  "sha256_transcripts_small": "25ab0a9fb8c0e55394cd437abc7733e8ef9ceebcd60e9e526b5b46eb29e6674e",
+  "sha256_transcripts_medium": "2eb821ec999655cab8483b978f57af272aec1d9e6e6c45272d0e8032cf70deaa",
+  "source_json_sha256": "648a171f0695b0e8de25fccfc06d014fb693f260cb787828b45109b7b0fbbb44",
+  "full_transcript_comparison": {
+    "items": 100,
+    "source_stories": 100,
+    "questions": 100,
+    "options": 400,
+    "keys": 100,
+    "explanations": 100,
+    "method": "Teks sumber dan transkripsi small benar-benar dibaca bersama pertanyaan, empat opsi, kunci dan pembahasan. Nama, peran, urutan, negasi, kepemilikan, syarat dan batas pengetahuan diperiksa."
+  },
+  "second_recognizer_cases": 28,
+  "changed_text_sets_reread": [
+    6,
+    9,
+    32,
+    36,
+    46,
+    47,
+    93,
+    96
+  ],
+  "additional_precision_set_reread": [
+    46
+  ],
+  "changes": [
+    "Nama yang dikenali rancu diganti pada delapan set dan seluruh rujukan pilihan/pembahasan diperbarui.",
+    "9 menyusun piring menggantikan menata piring;46 memberikan kartu menggantikan menyerahkan pada narasi.",
+    "MP3 yang berubah dibuat ulang lalu ditranskripsi ulang kedua model;92 rekaman lain tetap.",
+    "46 terakhir memberi transkripsi medium identik dengan sumber;small hanya Maya/Saya, sedangkan penyerahan dan urutan sudah utuh."
+  ],
+  "remaining_variations": "Perbedaan ejaan nama yang berdekatan bunyinya, pemisahan kata, tanda baca dan pengenalan beberapa suku kata tetap dicatat. Informasi penentu jawaban ditinjau melalui sumber, konteks dan pemeriksaan medium pada kasus terpilih. Nilai kemiripan saja tidak dipakai meluluskan semantik.",
+  "unresolved_critical_transcript_findings": [],
+  "auditory_review": false,
+  "limitations": [
+    "Input audio tidak didukung sesi; tidak ada klaim mendengarkan rekaman dengan telinga.",
+    "Transkripsi otomatis dan validasi sinyal bukan jaminan penuh kenyamanan pelafalan; pemutar peninjauan tersedia.",
+    "Tingkat sulit belum dikalibrasi pada peserta."
+  ]
+}

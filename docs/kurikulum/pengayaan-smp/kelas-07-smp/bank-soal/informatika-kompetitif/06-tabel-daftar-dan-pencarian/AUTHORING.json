@@ -1,0 +1,5320 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [3,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        3,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 3 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 3 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [4,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        4,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 4 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 4 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [5,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        5,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 5 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 5 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [6,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        6,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 6 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 6 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [7,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        7,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 7 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 7 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [8,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        8,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 8 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 8 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [9,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        9,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 9 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 9 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [10,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        10,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 10 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 10 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [11,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        11,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 11 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 11 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar bernomor mulai 1 berisi [12,7,9,12]. Nilai pada indeks 3 berapa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Dengan indeks mulai satu, unsur ketiga ialah 9.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-satu",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_index",
+      "data": [
+        12,
+        7,
+        9,
+        12
+      ],
+      "index": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar 12 unsur dicari dari depan. Target ada tepat di posisi 2 dan pemeriksaan berhenti saat ditemukan. Berapa perbandingan?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Unsur pertama diperiksa, kemudian unsur kedua; setelah cocok pencarian berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pencarian-depan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_found",
+      "position": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pencarian linear memeriksa semua 12 unsur dan target tidak ada. Berapa perbandingan terhadap unsur?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Tanpa kecocokan, semua unsur diperiksa sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "tidak-ditemukan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "linear_absent",
+      "N": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102580",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar P, Q, R, S diperiksa dari kiri hingga R ditemukan. Berapa anggota dilihat?",
+      "explanation": "P dan Q belum cocok; R anggota ketiga cocok dan pencarian berhenti.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "74c43e6e8b1381638cff7f92f5b901eec064829e90d5e404f03378b80fb80d6f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408906",
+          "question_id": "102580",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408907",
+          "question_id": "102580",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408908",
+          "question_id": "102580",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408909",
+          "question_id": "102580",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102580",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102580,
+      "content_version": 1,
+      "fingerprint": "74c43e6e8b1381638cff7f92f5b901eec064829e90d5e404f03378b80fb80d6f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 31,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102581",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pencarian berurutan pada lima kode tidak menemukan target. Jika setiap kode harus diperiksa, banyak pemeriksaan ialah ....",
+      "explanation": "Tidak ada kecocokan yang mengizinkan berhenti lebih awal. Seluruh lima kode harus dilihat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "900ed3856a9cccf624a2c731db39a3d3ff743a293eb03466ee1cf0e343587cbe",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408910",
+          "question_id": "102581",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408911",
+          "question_id": "102581",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408912",
+          "question_id": "102581",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408913",
+          "question_id": "102581",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102581",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102581,
+      "content_version": 1,
+      "fingerprint": "900ed3856a9cccf624a2c731db39a3d3ff743a293eb03466ee1cf0e343587cbe",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 32,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102582",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar kosong tidak boleh langsung dibaca anggota pertamanya karena ....",
+      "explanation": "Pemeriksaan keberadaan anggota mendahului akses pada posisi tersebut.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "0f288005e711d26020481b4e73e74da4c88b81c97b6ef4606729aef45b6b58d2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408914",
+          "question_id": "102582",
+          "option_text": "anggota pertama pasti target",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408915",
+          "question_id": "102582",
+          "option_text": "semua daftar harus lima anggota",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408916",
+          "question_id": "102582",
+          "option_text": "posisi pertama tidak tersedia",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408917",
+          "question_id": "102582",
+          "option_text": "posisinya selalu berisi nol",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102582",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102582,
+      "content_version": 1,
+      "fingerprint": "0f288005e711d26020481b4e73e74da4c88b81c97b6ef4606729aef45b6b58d2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 33,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102583",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kode yang sama muncul pada posisi 2 dan 5. Tujuan mencari kemunculan terakhir. Jawaban yang diminta ialah ....",
+      "explanation": "Spesifikasi memilih posisi paling akhir, bukan posisi pertama ditemukan atau jumlah kemunculan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "ad0b0f9da782c703bfc91ca9cf74f64127142364680c56d2b5408d8e4609b4ba",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408918",
+          "question_id": "102583",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408919",
+          "question_id": "102583",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408920",
+          "question_id": "102583",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408921",
+          "question_id": "102583",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102583",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102583,
+      "content_version": 1,
+      "fingerprint": "ad0b0f9da782c703bfc91ca9cf74f64127142364680c56d2b5408d8e4609b4ba",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 34,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102584",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Loop mengunjungi anggota pertama sampai terakhir sekali. Daftar bertambah dari 3 menjadi 6 anggota. Banyak kunjungan ....",
+      "explanation": "Satu kunjungan per anggota memberi 3 lalu 6. Ini hitungan kerja pada aturan yang sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "119a6e50db1ce3715eede81d0c8841f8c8d94bbfc66e34134fd1789f057623a7",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408922",
+          "question_id": "102584",
+          "option_text": "menjadi tiga kali",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408923",
+          "question_id": "102584",
+          "option_text": "menjadi dua kali",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408924",
+          "question_id": "102584",
+          "option_text": "menjadi nol",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408925",
+          "question_id": "102584",
+          "option_text": "tetap tiga",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102584",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102584,
+      "content_version": 1,
+      "fingerprint": "119a6e50db1ce3715eede81d0c8841f8c8d94bbfc66e34134fd1789f057623a7",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 35,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102585",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rencana A memakai 4 langkah persiapan dan 3 langkah kerja. Rencana B tanpa persiapan memakai 8 langkah kerja. Untuk sekali tugas, yang lebih sedikit ialah ....",
+      "explanation": "Jumlahkan persiapan dan kerja sebelum membandingkan biaya total.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "a4f7ff2606336f067dfc552fcdce8e27a9a2db2809c85b4e989eede31847723c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408926",
+          "question_id": "102585",
+          "option_text": "A: 7 dibanding B 8",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408927",
+          "question_id": "102585",
+          "option_text": "sama-sama 8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408928",
+          "question_id": "102585",
+          "option_text": "A: 4 dibanding B 3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408929",
+          "question_id": "102585",
+          "option_text": "B: 3 dibanding A 4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102585",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102585,
+      "content_version": 1,
+      "fingerprint": "a4f7ff2606336f067dfc552fcdce8e27a9a2db2809c85b4e989eede31847723c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 36,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102586",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Algoritma baru hanya diuji pada daftar yang sudah urut, padahal masukan boleh acak. Kekurangannya ialah ....",
+      "explanation": "Cakupan masukan harus sesuai penggunaan. Uji urut berguna tetapi tidak menggantikan variasi acak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "0e69382a7a6631f69d0cda8a47f48de5ba5406c8361c2a2aad4ba8a648e0ab10",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408930",
+          "question_id": "102586",
+          "option_text": "algoritma pasti salah pada semua masukan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408931",
+          "question_id": "102586",
+          "option_text": "masukan acak belum teruji",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408932",
+          "question_id": "102586",
+          "option_text": "daftar urut tidak boleh diuji",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408933",
+          "question_id": "102586",
+          "option_text": "jumlah nama penguji kurang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102586",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102586,
+      "content_version": 1,
+      "fingerprint": "0e69382a7a6631f69d0cda8a47f48de5ba5406c8361c2a2aad4ba8a648e0ab10",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 37,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102587",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program harus menerima umur 10 sampai 12, termasuk kedua batas. Uji yang tepat memeriksa penolakan tepat di luar batas ialah ....",
+      "explanation": "Sembilan serta tiga belas berada satu unit di luar rentang yang diterima.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "e13026bcbf641f138363e0d104d509d6dbcc6b87d631740c9bad760da2d18eac",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408934",
+          "question_id": "102587",
+          "option_text": "10 dan 12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408935",
+          "question_id": "102587",
+          "option_text": "11 dua kali",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408936",
+          "question_id": "102587",
+          "option_text": "9 dan 13",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408937",
+          "question_id": "102587",
+          "option_text": "10 dan 11",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102587",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102587,
+      "content_version": 1,
+      "fingerprint": "e13026bcbf641f138363e0d104d509d6dbcc6b87d631740c9bad760da2d18eac",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 38,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102588",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program salah hanya ketika jumlah nol. Menambah contoh jumlah 8 dan 9 ....",
+      "explanation": "Masukan perlu benar-benar mencapai pemicu, bukan sekadar memperbanyak uji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "01952cc318e6c265ec7c4edc28029cd0157fd55ca10fc202c08766a9d1fab95c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408938",
+          "question_id": "102588",
+          "option_text": "pasti menguji kondisi nol",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408939",
+          "question_id": "102588",
+          "option_text": "pemicu nol belum dicoba",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408940",
+          "question_id": "102588",
+          "option_text": "menjamin semua bug hilang",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408941",
+          "question_id": "102588",
+          "option_text": "mengubah nol menjadi sembilan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102588",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102588,
+      "content_version": 1,
+      "fingerprint": "01952cc318e6c265ec7c4edc28029cd0157fd55ca10fc202c08766a9d1fab95c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 39,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102589",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu perbaikan diuji dengan masukan lama yang pernah lolos. Tujuannya ialah ....",
+      "explanation": "Uji regresi membantu menemukan perilaku yang rusak akibat revisi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "c27b2665cec12fd42ca72744b13489a2f81a5b48de8af3da8fabc31c0c6a9de2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408942",
+          "question_id": "102589",
+          "option_text": "memeriksa efek samping perubahan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408943",
+          "question_id": "102589",
+          "option_text": "mengganti keluaran harapan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408944",
+          "question_id": "102589",
+          "option_text": "membuat semua hasil sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408945",
+          "question_id": "102589",
+          "option_text": "menghapus kebutuhan uji bug lama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102589",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102589,
+      "content_version": 1,
+      "fingerprint": "c27b2665cec12fd42ca72744b13489a2f81a5b48de8af3da8fabc31c0c6a9de2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 40,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102590",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua versi menghasilkan angka sama, tetapi satu mengurutkan nama keliru. Jika spesifikasi memerlukan angka dan urutan, hasilnya ....",
+      "explanation": "Kebenaran perlu mencakup semua komponen yang diminta.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "f7a428d422c6e5d01dde4cb216a5e81fa4b8153189853e033206d794c3355577",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408946",
+          "question_id": "102590",
+          "option_text": "versi keduanya harus dibuang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408947",
+          "question_id": "102590",
+          "option_text": "hasil belum setara pada semua syarat",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408948",
+          "question_id": "102590",
+          "option_text": "pasti setara karena angka sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408949",
+          "question_id": "102590",
+          "option_text": "urutan bukan keluaran",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102590",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102590,
+      "content_version": 1,
+      "fingerprint": "f7a428d422c6e5d01dde4cb216a5e81fa4b8153189853e033206d794c3355577",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 41,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102591",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Saat satu uji gagal, langkah awal yang membantu ialah ....",
+      "explanation": "Perbandingan terarah membantu menemukan titik penyimpangan sebelum memperbaiki.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "ab05571e81f8466f80db6538d0672953979d7d444e3e30b4b3abff6cdc42d414",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408950",
+          "question_id": "102591",
+          "option_text": "ubah kunci agar mengikuti hasil",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408951",
+          "question_id": "102591",
+          "option_text": "hapus masukan gagal",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408952",
+          "question_id": "102591",
+          "option_text": "ganti semua blok sekaligus",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408953",
+          "question_id": "102591",
+          "option_text": "bandingkan jejak dan harapan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102591",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102591,
+      "content_version": 1,
+      "fingerprint": "ab05571e81f8466f80db6538d0672953979d7d444e3e30b4b3abff6cdc42d414",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 42,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102592",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan “cepat” belum cukup membandingkan algoritma bila ....",
+      "explanation": "Ukuran kerja dan kondisi masukan harus sebanding agar klaim bermakna.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "254ca6fae6e3972b87647c801d505800a964c920b971b1f224f289e8f59793b5",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408954",
+          "question_id": "102592",
+          "option_text": "ukuran kerja tidak sebanding",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408955",
+          "question_id": "102592",
+          "option_text": "keduanya punya judul",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408956",
+          "question_id": "102592",
+          "option_text": "warna tombol sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408957",
+          "question_id": "102592",
+          "option_text": "nama program berbeda",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102592",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102592,
+      "content_version": 1,
+      "fingerprint": "254ca6fae6e3972b87647c801d505800a964c920b971b1f224f289e8f59793b5",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 43,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102593",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Algoritma boleh berhenti setelah target pertama ditemukan. Target berada pada anggota pertama dari 20. Pemeriksaan cukup ....",
+      "explanation": "Tujuan hanya satu kecocokan sehingga tidak perlu meneruskan sesudah anggota pertama cocok.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "46e4a488bc8a49992e78876df5052645499cd8ed016908f979bbc2a251c1e91c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408958",
+          "question_id": "102593",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408959",
+          "question_id": "102593",
+          "option_text": "1",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408960",
+          "question_id": "102593",
+          "option_text": "19",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408961",
+          "question_id": "102593",
+          "option_text": "20",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102593",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102593,
+      "content_version": 1,
+      "fingerprint": "46e4a488bc8a49992e78876df5052645499cd8ed016908f979bbc2a251c1e91c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 44,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102594",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan berubah menjadi menghitung semua kemunculan target. Berhenti pada kecocokan pertama kini ....",
+      "explanation": "Perubahan tujuan dapat mengubah syarat berhenti, meskipun daftar sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "0f8688e41c82cdd7ed9213c5813b2debc5d6cfdd2523975c88dab0aef840391b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408962",
+          "question_id": "102594",
+          "option_text": "kemunculan lain dapat terlewat",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408963",
+          "question_id": "102594",
+          "option_text": "membuat semua target hilang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408964",
+          "question_id": "102594",
+          "option_text": "menghapus daftar otomatis",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408965",
+          "question_id": "102594",
+          "option_text": "selalu tetap benar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102594",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102594,
+      "content_version": 1,
+      "fingerprint": "0f8688e41c82cdd7ed9213c5813b2debc5d6cfdd2523975c88dab0aef840391b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 45,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102595",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Versi baru gagal pada masukan berkode kosong. Bukti paling berguna untuk memperbaikinya ialah ....",
+      "explanation": "Data yang dapat direproduksi menarget kondisi gagal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "3881294573e6fa514558d97b2a9a1141853ba046c3db207214c01765d64d58bd",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408966",
+          "question_id": "102595",
+          "option_text": "nilai tertinggi pada uji lain",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408967",
+          "question_id": "102595",
+          "option_text": "foto pembuat program",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408968",
+          "question_id": "102595",
+          "option_text": "jumlah baris kode tanpa isi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408969",
+          "question_id": "102595",
+          "option_text": "masukan serta jejak gagal",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102595",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102595,
+      "content_version": 1,
+      "fingerprint": "3881294573e6fa514558d97b2a9a1141853ba046c3db207214c01765d64d58bd",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 46,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102596",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar terurut naik dipakai untuk membuang semua nilai di bawah 8. Jika target 12, tindakan itu ....",
+      "explanation": "Dua belas lebih besar dari delapan. Mempertahankan sisi yang mungkin memuat target tidak sama dengan memastikan target ada.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "614d6743d6f1d7738974e32fd6004450016f72fda27102b996c419613ef120ea",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408970",
+          "question_id": "102596",
+          "option_text": "pasti menghapus 12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408971",
+          "question_id": "102596",
+          "option_text": "membuktikan target ada",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408972",
+          "question_id": "102596",
+          "option_text": "memerlukan semua nilai ganjil",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408973",
+          "question_id": "102596",
+          "option_text": "target 12 tetap dipertahankan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102596",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102596,
+      "content_version": 1,
+      "fingerprint": "614d6743d6f1d7738974e32fd6004450016f72fda27102b996c419613ef120ea",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 47,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102597",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sesudah perbaikan, satu masukan yang pernah gagal kini lolos. Klaim yang tepat ialah ....",
+      "explanation": "Satu bukti lokal belum menjadi jaminan universal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "f5bae9b1f3d8e09f2a5767d46f55296f0132c055845499f63ba91044a7ef3699",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408974",
+          "question_id": "102597",
+          "option_text": "semua masukan pasti benar",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408975",
+          "question_id": "102597",
+          "option_text": "kasus itu kini lolos",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408976",
+          "question_id": "102597",
+          "option_text": "tak perlu menyimpan versi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408977",
+          "question_id": "102597",
+          "option_text": "seluruh pengguna pasti terwakili",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102597",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102597,
+      "content_version": 1,
+      "fingerprint": "f5bae9b1f3d8e09f2a5767d46f55296f0132c055845499f63ba91044a7ef3699",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 48,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102598",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Loop seharusnya berjalan 4 kali, tetapi syaratnya memakai penghitung 1 sampai kurang dari 4. Banyak putaran terjadi ....",
+      "explanation": "Nilai yang lolos adalah 1,2,3. Batas 4 tidak ikut.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "b856be7e914f9a9d5b5107c2c007c57b99d6eafbc8841758d7693c8af4a16682",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408978",
+          "question_id": "102598",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408979",
+          "question_id": "102598",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408980",
+          "question_id": "102598",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408981",
+          "question_id": "102598",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102598",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102598,
+      "content_version": 1,
+      "fingerprint": "b856be7e914f9a9d5b5107c2c007c57b99d6eafbc8841758d7693c8af4a16682",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 49,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102599",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebelum membandingkan hasil dua uji berkeadaan, perlu ....",
+      "explanation": "Keadaan awal berbeda dapat menyebabkan hasil berbeda meski program sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "5e03ac5438ddf18c01be770724caf89008497333c0313bf75175f9ba07599ba6",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408982",
+          "question_id": "102599",
+          "option_text": "memakai hasil sebelumnya diam-diam",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408983",
+          "question_id": "102599",
+          "option_text": "jaga kondisi awal sebanding",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "408984",
+          "question_id": "102599",
+          "option_text": "menyamakan nama penguji",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408985",
+          "question_id": "102599",
+          "option_text": "menghapus seluruh masukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102599",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102599,
+      "content_version": 1,
+      "fingerprint": "5e03ac5438ddf18c01be770724caf89008497333c0313bf75175f9ba07599ba6",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 50,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102600",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Masukan besar membuat program lambat, sedangkan hasil tetap benar. Masalah yang diuji terutama ....",
+      "explanation": "Kebenaran hasil dan banyak kerja merupakan dimensi berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "2d73aad2171834eacf5155675f309edf6dd77a016eb3430562384d1a4eb201cb",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408986",
+          "question_id": "102600",
+          "option_text": "kehilangan semua data pasti",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408987",
+          "question_id": "102600",
+          "option_text": "salah label jawaban",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408988",
+          "question_id": "102600",
+          "option_text": "efisiensi pada masukan itu",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408989",
+          "question_id": "102600",
+          "option_text": "nama variabel",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102600",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102600,
+      "content_version": 1,
+      "fingerprint": "2d73aad2171834eacf5155675f309edf6dd77a016eb3430562384d1a4eb201cb",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 51,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102601",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program menjumlah 3 dan 5, tetapi hasil harapan ditulis 9. Sebelum menyalahkan program perlu ....",
+      "explanation": "Perhitungan harapan juga dapat salah. Verifikasi terpisah menjaga pengujian tidak mengikuti kunci keliru.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "a0e8509dc9ac07024157ca13d0ca710b93235dc6fbc7b2c3d7dc11d663cc10f4",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408990",
+          "question_id": "102601",
+          "option_text": "koreksi harapan menjadi 8",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "408991",
+          "question_id": "102601",
+          "option_text": "menghapus angka 3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408992",
+          "question_id": "102601",
+          "option_text": "memaksa keluaran menjadi 9",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "408993",
+          "question_id": "102601",
+          "option_text": "menambah masukan menjadi 4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102601",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102601,
+      "content_version": 1,
+      "fingerprint": "a0e8509dc9ac07024157ca13d0ca710b93235dc6fbc7b2c3d7dc11d663cc10f4",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 52,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102602",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua bug memiliki pemicu yang berbeda. Satu masukan tidak memenuhi pemicu keduanya. Uji itu ....",
+      "explanation": "Kegunaan uji dinilai menurut cakupan tertentu; pemicu yang tidak hadir tetap belum diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "087b05a0b003c43e5a99e7a81b13ab755804237c9d9d86c06091044a96ce3468",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408994",
+          "question_id": "102602",
+          "option_text": "membuat kedua pemicu sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408995",
+          "question_id": "102602",
+          "option_text": "selalu tidak berguna untuk hal lain",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "408996",
+          "question_id": "102602",
+          "option_text": "belum memeriksa kedua bug",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "408997",
+          "question_id": "102602",
+          "option_text": "menjamin keduanya hilang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102602",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102602,
+      "content_version": 1,
+      "fingerprint": "087b05a0b003c43e5a99e7a81b13ab755804237c9d9d86c06091044a96ce3468",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 53,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102603",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Algoritma mengurangi calon dari 8 menjadi 4 lalu 2 lalu 1. Jika terus berkurang sampai habis, ini membantu menilai ....",
+      "explanation": "Ukuran calon yang menurun dan dibatasi mendukung alasan penghentian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "2d9d78021bdc861a615cc6cf0ad209f81ef6e02856c20dfaff329cf0d989faf3",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "408998",
+          "question_id": "102603",
+          "option_text": "warna hasil",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "408999",
+          "question_id": "102603",
+          "option_text": "identitas pembuat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409000",
+          "question_id": "102603",
+          "option_text": "kemajuan menuju akhir",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "409001",
+          "question_id": "102603",
+          "option_text": "jumlah akun pengguna",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102603",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102603,
+      "content_version": 1,
+      "fingerprint": "2d9d78021bdc861a615cc6cf0ad209f81ef6e02856c20dfaff329cf0d989faf3",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 54,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102604",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar tetap akan dicari berkali-kali. Biaya menyiapkan indeks dapat ....",
+      "explanation": "Persiapan awal mungkin layak bila menghemat pekerjaan berulang; hitung seluruh biaya sesuai kasus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "051838d5bb2cf496442033ac286386f64d24545cca18c3997e80f134b30a1d3d",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "409002",
+          "question_id": "102604",
+          "option_text": "dianggap selalu nol",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409003",
+          "question_id": "102604",
+          "option_text": "menjamin indeks tak perlu diuji",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409004",
+          "question_id": "102604",
+          "option_text": "menghilangkan kebutuhan data",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409005",
+          "question_id": "102604",
+          "option_text": "sepadan dengan penghematan berikutnya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102604",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102604,
+      "content_version": 1,
+      "fingerprint": "051838d5bb2cf496442033ac286386f64d24545cca18c3997e80f134b30a1d3d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 55,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102605",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Menjalankan program dengan keluaran harapan yang belum ditetapkan menyulitkan ....",
+      "explanation": "Kriteria benar perlu jelas agar pengujian tidak hanya mengamati sesuatu terjadi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "2505f65050314fc20322a67ac123f284b143301ba8bffdcb425780205a786126",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "409006",
+          "question_id": "102605",
+          "option_text": "menekan tombol mulai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409007",
+          "question_id": "102605",
+          "option_text": "menyimpan warna tampilan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409008",
+          "question_id": "102605",
+          "option_text": "membaca nama program",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409009",
+          "question_id": "102605",
+          "option_text": "menilai kecocokan hasil",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102605",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102605,
+      "content_version": 1,
+      "fingerprint": "2505f65050314fc20322a67ac123f284b143301ba8bffdcb425780205a786126",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 56,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102606",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Masukan mengandung dua nama sama tetapi orangnya berbeda. Menghapus satu hanya karena nama sama dapat ....",
+      "explanation": "Aturan identitas perlu membedakan orang, bukan menyamakan nama secara otomatis.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "41ab3052e5a8f8979a048f4dd99e54be7bdbe36d32b4e2ad2d33c355ddb79d5c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "409010",
+          "question_id": "102606",
+          "option_text": "memperbaiki semua identitas",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409011",
+          "question_id": "102606",
+          "option_text": "pasti menghapus duplikasi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409012",
+          "question_id": "102606",
+          "option_text": "mengubah nama menjadi angka",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409013",
+          "question_id": "102606",
+          "option_text": "orang sah ikut terhapus",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102606",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102606,
+      "content_version": 1,
+      "fingerprint": "41ab3052e5a8f8979a048f4dd99e54be7bdbe36d32b4e2ad2d33c355ddb79d5c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 57,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102607",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim hanya menguji kondisi berhasil. Uji tambahan yang relevan ialah ....",
+      "explanation": "Kondisi gagal yang wajar perlu keluaran aman dan dapat dipahami.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "5ad6c6f25c3f26ed16d254de6af9887975951a74beb8c1a7cc91b7d30f10cd5b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "409014",
+          "question_id": "102607",
+          "option_text": "mengganti warna judul saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409015",
+          "question_id": "102607",
+          "option_text": "mengulang kasus sama tanpa tujuan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409016",
+          "question_id": "102607",
+          "option_text": "menghapus semua hasil gagal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409017",
+          "question_id": "102607",
+          "option_text": "masukan kurang dan target tak ada",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102607",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102607,
+      "content_version": 1,
+      "fingerprint": "5ad6c6f25c3f26ed16d254de6af9887975951a74beb8c1a7cc91b7d30f10cd5b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 58,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102608",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program cepat tetapi kehilangan satu data wajib. Penilaian yang tepat ialah ....",
+      "explanation": "Penghematan kerja tidak menggantikan syarat hasil lengkap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "a5e8721fb779d536ffaf1fd08d27809f22c6e5e4268fc40c7dd02cd8ada15686",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "409018",
+          "question_id": "102608",
+          "option_text": "data wajib boleh diabaikan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409019",
+          "question_id": "102608",
+          "option_text": "belum memenuhi kebenaran hasil",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "409020",
+          "question_id": "102608",
+          "option_text": "sudah terbaik karena tercepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409021",
+          "question_id": "102608",
+          "option_text": "semua ukuran tidak dapat dinilai",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102608",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102608,
+      "content_version": 1,
+      "fingerprint": "a5e8721fb779d536ffaf1fd08d27809f22c6e5e4268fc40c7dd02cd8ada15686",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 59,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "102609",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Laporan membandingkan jumlah langkah perlu menyebut ....",
+      "explanation": "Pembaca perlu dapat mengulang ukuran yang dipakai dan memahami batas perbandingan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "459e394420d7afbba390f9a532abdaf01ffc4614075a0ddd3f714f319258de39",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "409022",
+          "question_id": "102609",
+          "option_text": "hanya pemenang tanpa angka",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409023",
+          "question_id": "102609",
+          "option_text": "nama terpanjang dalam daftar",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409024",
+          "question_id": "102609",
+          "option_text": "ukuran kerja dan masukan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "409025",
+          "question_id": "102609",
+          "option_text": "warna meja penguji",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102609",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102609,
+      "content_version": 1,
+      "fingerprint": "459e394420d7afbba390f9a532abdaf01ffc4614075a0ddd3f714f319258de39",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 60,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102610",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nUntuk target 14, jumlah pemeriksaan L dan B ialah ....\n[GAMBAR:1]",
+      "explanation": "L mencapai anggota ketujuh. B memeriksa 8, lalu 12, lalu 14, sehingga tiga pemeriksaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "3e85313cd53260ae69f52bbefccab53b987792ef6bae64cc52d227aab4dac4b8",
+      "image_json": "{\"storage_key\":\"365c81e480086c809eff55ba87c824677c57a867a01d818852d8c56e19af2007.png\",\"mime_type\":\"image\\/png\",\"byte_size\":30756,\"width\":1120,\"height\":680,\"sha256\":\"24cd6b6e21eb7042fc1a8f0b8a6ae1b11ff32bd270987bef4e2f0d3593f28be5\",\"original_name\":\"daftar-terurut.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409026",
+          "question_id": "102610",
+          "option_text": "6 dan 3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409027",
+          "question_id": "102610",
+          "option_text": "8 dan 4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409028",
+          "question_id": "102610",
+          "option_text": "7 dan 2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409029",
+          "question_id": "102610",
+          "option_text": "7 dan 3",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102610",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102610,
+      "content_version": 1,
+      "fingerprint": "3e85313cd53260ae69f52bbefccab53b987792ef6bae64cc52d227aab4dac4b8",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 61,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102611",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nUntuk target 2, jumlah pemeriksaan L dan B ialah ....",
+      "explanation": "L langsung menemukannya. B memeriksa 8,4,2. Cara yang lebih hemat pada satu target belum tentu lebih hemat pada semua target.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "d42fdbbcd4237808c295e2355027cca08ed5e7e5b2cb1e580f6941205fb6a08e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409030",
+          "question_id": "102611",
+          "option_text": "1 dan 3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "409031",
+          "question_id": "102611",
+          "option_text": "3 dan 1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409032",
+          "question_id": "102611",
+          "option_text": "1 dan 1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409033",
+          "question_id": "102611",
+          "option_text": "2 dan 4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102611",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102611,
+      "content_version": 1,
+      "fingerprint": "d42fdbbcd4237808c295e2355027cca08ed5e7e5b2cb1e580f6941205fb6a08e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 62,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102612",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nJika urutan daftar diacak, B tidak boleh langsung dipakai dengan aturan sama karena ....",
+      "explanation": "Keputusan membuang sisi kiri/kanan didasarkan pada keterurutan. Tanpa itu, target dapat berada pada sisi yang dibuang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "3ea2b33f5624ee376d53570f29546567d99e8cb7700987e77a666b536333c32e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409034",
+          "question_id": "102612",
+          "option_text": "setiap nilai harus genap",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409035",
+          "question_id": "102612",
+          "option_text": "target selalu harus di tengah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409036",
+          "question_id": "102612",
+          "option_text": "urutan menjadi dasar membuang sisi",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "409037",
+          "question_id": "102612",
+          "option_text": "L tidak dapat mencari daftar acak",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102612",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102612,
+      "content_version": 1,
+      "fingerprint": "3ea2b33f5624ee376d53570f29546567d99e8cb7700987e77a666b536333c32e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 63,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102613",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nUntuk target 15 yang tidak ada, B memeriksa ....",
+      "explanation": "Dari 8 ke bagian lebih besar, tengah kiri berikut 12, lalu 14, lalu 16. Sesudah 16, bagian calon habis tanpa menemukan 15.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "5c742c4ed479f86a3ca065211ebe14012e9dd6019bdc0a25ef96233d0a2d3c7c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409038",
+          "question_id": "102613",
+          "option_text": "8, 12, 14, 16",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "409039",
+          "question_id": "102613",
+          "option_text": "2 sampai 16 semuanya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409040",
+          "question_id": "102613",
+          "option_text": "8, 12, 16 saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409041",
+          "question_id": "102613",
+          "option_text": "14 lalu 15",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102613",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102613,
+      "content_version": 1,
+      "fingerprint": "5c742c4ed479f86a3ca065211ebe14012e9dd6019bdc0a25ef96233d0a2d3c7c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 64,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102614",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada daftar terurut 2, 4, 6, 8, 10, 12, 14, 16, pencarian L memeriksa dari kiri satu per satu. Pencarian B memeriksa anggota tengah bagian tersisa, memakai tengah kiri jika jumlahnya genap; sesudah membandingkan, hanya sisi yang mungkin memuat target diteruskan. Hitung satu pemeriksaan untuk satu anggota yang dilihat. Berhenti saat ditemukan atau bagian habis.\n\nPernyataan efisiensi yang sesuai contoh ialah ....",
+      "explanation": "Target 2 menguntungkan L, sedangkan target 14 lebih hemat B. Perbandingan harus menyebut masukan dan cara menghitung kerja.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "9691fe8c1efaaf45aa6f168596d54b71203c613296086c1612b8f7372ee72137",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409042",
+          "question_id": "102614",
+          "option_text": "bergantung target dan syarat data",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "409043",
+          "question_id": "102614",
+          "option_text": "B selalu satu pemeriksaan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409044",
+          "question_id": "102614",
+          "option_text": "L selalu kalah pada setiap target",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409045",
+          "question_id": "102614",
+          "option_text": "daftar terurut tidak berpengaruh",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102614",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102614,
+      "content_version": 1,
+      "fingerprint": "9691fe8c1efaaf45aa6f168596d54b71203c613296086c1612b8f7372ee72137",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 65,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102615",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nPaket uji yang mencakup ketiga pemicu ialah ....",
+      "explanation": "P memicu A, Q memicu B, R memicu C. S tidak mempunyai salah satu pemicu yang ditentukan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "92d5d95f97f184cf2fe97cdc907a1fc4a0341c392b7af2fbf7c7f3d034c4ad55",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409046",
+          "question_id": "102615",
+          "option_text": "Q, R dan S",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409047",
+          "question_id": "102615",
+          "option_text": "P, Q dan R",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "409048",
+          "question_id": "102615",
+          "option_text": "P dan S",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409049",
+          "question_id": "102615",
+          "option_text": "P, Q dan S",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102615",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102615,
+      "content_version": 1,
+      "fingerprint": "92d5d95f97f184cf2fe97cdc907a1fc4a0341c392b7af2fbf7c7f3d034c4ad55",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 66,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102616",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nMengapa menjalankan S sepuluh kali tidak menggantikan Q?",
+      "explanation": "Pengulangan masukan yang sama tidak menambah cakupan nilai batas yang berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "7bbd31a7bcb6b6a72ad5859845c68881801a2eaa7874ed465ff0425f5652286a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409050",
+          "question_id": "102616",
+          "option_text": "pemicu jumlah tepat 4 tidak muncul",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "409051",
+          "question_id": "102616",
+          "option_text": "bug B hanya muncul pada uji pertama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409052",
+          "question_id": "102616",
+          "option_text": "banyak uji selalu mengubah jumlah kode",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409053",
+          "question_id": "102616",
+          "option_text": "S pasti kosong setelah diulang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102616",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102616,
+      "content_version": 1,
+      "fingerprint": "7bbd31a7bcb6b6a72ad5859845c68881801a2eaa7874ed465ff0425f5652286a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 67,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102617",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nUji baru T berisi empat kode dengan pengulangan. Jika hanya menilai pemicu, minimum paket kini ialah ....",
+      "explanation": "T sekaligus memuat pemicu B/C, tetapi tidak kosong. P menutup pemicu A sehingga dua uji cukup.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "de054a368451928444c037066d8483df1eb2993fdc5e1b32ea4035014eb49430",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409054",
+          "question_id": "102617",
+          "option_text": "Q saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409055",
+          "question_id": "102617",
+          "option_text": "P dan S",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409056",
+          "question_id": "102617",
+          "option_text": "T saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409057",
+          "question_id": "102617",
+          "option_text": "P dan T",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102617",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102617,
+      "content_version": 1,
+      "fingerprint": "de054a368451928444c037066d8483df1eb2993fdc5e1b32ea4035014eb49430",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 68,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102618",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nMengapa setelah T gagal mungkin masih diperlukan Q dan R?",
+      "explanation": "T membantu menemukan kegagalan, tetapi dua pemicu bersama belum mengisolasi sumber. Q/R menguji masing-masing secara terarah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "49055802e3ae831e66e4385c617b3ee9c50747b8fec48ac3e0b58fa40ddd92d2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409058",
+          "question_id": "102618",
+          "option_text": "bug tidak boleh muncul bersamaan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409059",
+          "question_id": "102618",
+          "option_text": "Q dan R menambah durasi saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409060",
+          "question_id": "102618",
+          "option_text": "mengisolasi pemicu masing-masing",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "409061",
+          "question_id": "102618",
+          "option_text": "T membuktikan semua kode salah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102618",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102618,
+      "content_version": 1,
+      "fingerprint": "49055802e3ae831e66e4385c617b3ee9c50747b8fec48ac3e0b58fa40ddd92d2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 69,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102619",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah tugas memiliki tiga bug berbeda. Bug A muncul hanya pada masukan kosong, B hanya ketika jumlah tepat 4, C hanya ketika ada kode berulang. Uji P kosong; Q empat kode berbeda; R tiga kode termasuk pengulangan; S dua kode berbeda. Tujuan memicu ketiga bug sekurangnya sekali.\n\nCatatan hasil yang tepat perlu mencantumkan ....",
+      "explanation": "Kecocokan hasil harus dapat diperiksa ulang. Banyak uji tanpa masukan dan harapan tidak menunjukkan kompetensi yang telah diuji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "777f888199fc00479cc9fd122d82ab9a9b9f15fb61c22c7e690bde4078f3047b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409062",
+          "question_id": "102619",
+          "option_text": "kata berhasil pada semua baris",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409063",
+          "question_id": "102619",
+          "option_text": "nama penguji tanpa jejak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409064",
+          "question_id": "102619",
+          "option_text": "hanya jumlah uji terbanyak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409065",
+          "question_id": "102619",
+          "option_text": "masukan, harapan dan hasil",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102619",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102619,
+      "content_version": 1,
+      "fingerprint": "777f888199fc00479cc9fd122d82ab9a9b9f15fb61c22c7e690bde4078f3047b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 70,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102620",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nUntuk satu pencarian, biaya L dan S ialah ....",
+      "explanation": "S harus membayar persiapan 12 ditambah pencarian 3. Mengabaikan persiapan membuat perbandingan tidak lengkap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "b56dc4631f9b77a5894fa4ae084f1768826acc76df863fe8c418401cf3937caa",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409066",
+          "question_id": "102620",
+          "option_text": "19 dan 3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409067",
+          "question_id": "102620",
+          "option_text": "7 dan 15",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "409068",
+          "question_id": "102620",
+          "option_text": "12 dan 15",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409069",
+          "question_id": "102620",
+          "option_text": "7 dan 3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102620",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102620,
+      "content_version": 1,
+      "fingerprint": "b56dc4631f9b77a5894fa4ae084f1768826acc76df863fe8c418401cf3937caa",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 71,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102621",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nUntuk empat pencarian pada daftar sama, biaya L dan S ialah ....",
+      "explanation": "L 4×7=28. S menyiapkan sekali lalu 4×3, total 12+12=24.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "0726f096a259a40d9488d553d49411035688090abf2d3b52ef6bb43dbc29082f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409070",
+          "question_id": "102621",
+          "option_text": "28 dan 60",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409071",
+          "question_id": "102621",
+          "option_text": "28 dan 24",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "409072",
+          "question_id": "102621",
+          "option_text": "16 dan 24",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409073",
+          "question_id": "102621",
+          "option_text": "7 dan 15",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102621",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102621,
+      "content_version": 1,
+      "fingerprint": "0726f096a259a40d9488d553d49411035688090abf2d3b52ef6bb43dbc29082f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 72,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102622",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nBanyak pencarian paling sedikit agar S lebih hemat ialah ....",
+      "explanation": "Pada tiga pencarian keduanya 21. Baru empat memberi L 28 dan S 24, sehingga syarat lebih hemat terpenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "88216146d982d3f99e8809ca89f8b9060d35a067858290089c37c0f3ade59c15",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409074",
+          "question_id": "102622",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409075",
+          "question_id": "102622",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409076",
+          "question_id": "102622",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "409077",
+          "question_id": "102622",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102622",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102622,
+      "content_version": 1,
+      "fingerprint": "88216146d982d3f99e8809ca89f8b9060d35a067858290089c37c0f3ade59c15",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 73,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102623",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nJika daftar selalu berubah sehingga persiapan S harus diulang tiap pencarian, S menurut biaya kasus ....",
+      "explanation": "Setiap pencarian S kini 12+3=15, lebih banyak dari L 7. Manfaat persiapan bersama bergantung daftar tetap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "d89e0bfebbb9a96796263b24d86c95d03e2689833602e4e5219ea88dfee61773",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409078",
+          "question_id": "102623",
+          "option_text": "tetap lebih mahal dari L",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "409079",
+          "question_id": "102623",
+          "option_text": "tetap hanya 3 langkah total",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409080",
+          "question_id": "102623",
+          "option_text": "mengurutkan tanpa biaya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409081",
+          "question_id": "102623",
+          "option_text": "selalu seri dengan L",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102623",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102623,
+      "content_version": 1,
+      "fingerprint": "d89e0bfebbb9a96796263b24d86c95d03e2689833602e4e5219ea88dfee61773",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 74,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102624",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim hendak mencari satu kode pada daftar yang belum terurut. Cara L menelan biaya 1 langkah per pemeriksaan. Cara S mengurutkan dahulu dengan biaya tetap 12 langkah, lalu setiap pencarian pada contoh ini membutuhkan 3 langkah. Untuk perbandingan, setiap pencarian L membutuhkan 7 langkah. Daftar tidak berubah antara pencarian.\n\nApakah angka ini membuktikan waktu setiap komputer nyata sama?",
+      "explanation": "Ukuran model membantu penalaran. Durasi nyata bergantung operasi, alat dan data, yang belum diberikan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "ab3865027af312866af211692cf96d20101e0621ff7775beae69efa3f6bed408",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409082",
+          "question_id": "102624",
+          "option_text": "tidak; ini biaya langkah model",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "409083",
+          "question_id": "102624",
+          "option_text": "ya; semua pengurutan berbiaya 12",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409084",
+          "question_id": "102624",
+          "option_text": "tidak; hitungan tak pernah berguna",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409085",
+          "question_id": "102624",
+          "option_text": "ya; satu langkah selalu satu detik",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102624",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102624,
+      "content_version": 1,
+      "fingerprint": "ab3865027af312866af211692cf96d20101e0621ff7775beae69efa3f6bed408",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 75,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102625",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nJawaban yang dibutuhkan uji P ialah ....",
+      "explanation": "B muncul pada posisi 2,3,4. Menemukan B saja belum memenuhi syarat memilih yang pertama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "086ded0ca449c493ed27b340e6e62e5d9fa7074bb1fccf0c663541293c9960c5",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409086",
+          "question_id": "102625",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "409087",
+          "question_id": "102625",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409088",
+          "question_id": "102625",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409089",
+          "question_id": "102625",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102625",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102625,
+      "content_version": 1,
+      "fingerprint": "086ded0ca449c493ed27b340e6e62e5d9fa7074bb1fccf0c663541293c9960c5",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 76,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102626",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nVersi lama mengembalikan posisi 3 untuk P. Penilaiannya ialah ....",
+      "explanation": "Kesalahan terletak pada spesifikasi keluaran, bukan keberadaan target. Aturan indeks yang diberikan tetap berlaku.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "b16fec05f35abcddc6349f267820914b029abb537dd63ce743404d0181a1f23f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409090",
+          "question_id": "102626",
+          "option_text": "daftar tidak berisi B",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409091",
+          "question_id": "102626",
+          "option_text": "posisi harus dimulai dari nol tanpa aturan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409092",
+          "question_id": "102626",
+          "option_text": "gagal syarat kemunculan pertama",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "409093",
+          "question_id": "102626",
+          "option_text": "seluruh hasil sudah benar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102626",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102626,
+      "content_version": 1,
+      "fingerprint": "b16fec05f35abcddc6349f267820914b029abb537dd63ce743404d0181a1f23f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 77,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102627",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nPerbaikan yang sesuai ketika B ditemukan ialah ....",
+      "explanation": "Untuk mencari kemunculan pertama, pencarian harus memastikan tidak ada kemunculan lebih awal. Menghapus bagian kanan saja tidak menyelesaikan syarat itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "ef31d1275e35d4ef3ed48269fb4ca3f476816b836a790a1efa5ddb16fcb63188",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409094",
+          "question_id": "102627",
+          "option_text": "langsung berhenti pada setiap B",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409095",
+          "question_id": "102627",
+          "option_text": "telusuri kemungkinan B di kiri",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "409096",
+          "question_id": "102627",
+          "option_text": "hapus semua B setelahnya saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409097",
+          "question_id": "102627",
+          "option_text": "ganti target menjadi C",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102627",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102627,
+      "content_version": 1,
+      "fingerprint": "ef31d1275e35d4ef3ed48269fb4ca3f476816b836a790a1efa5ddb16fcb63188",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 78,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102628",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nMengapa Q perlu diuji kembali setelah perbaikan?",
+      "explanation": "Perbaikan satu cabang dapat memengaruhi pencarian lain. Uji yang sebelumnya lolos membantu memeriksa efek samping.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "2785d57be5e12af20fdb13b4026067e9c694abbcde346c1069772ba33a4e171c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409098",
+          "question_id": "102628",
+          "option_text": "mencari nilai lain dapat terganggu",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "409099",
+          "question_id": "102628",
+          "option_text": "Q menggantikan seluruh uji P",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409100",
+          "question_id": "102628",
+          "option_text": "C harus selalu memberi posisi 2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "409101",
+          "question_id": "102628",
+          "option_text": "regresi hanya berarti nama versi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102628",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102628,
+      "content_version": 1,
+      "fingerprint": "2785d57be5e12af20fdb13b4026067e9c694abbcde346c1069772ba33a4e171c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 79,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102629",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar terurut A, B, B, B, C harus dicari posisi B pertama. Versi lama berhenti pada B mana pun yang ditemukan. Uji P meminta B pertama; Q meminta C; R memakai daftar kosong. Posisi mulai dari 1. Tujuan hasil benar, termasuk aturan kemunculan pertama.\n\nHasil untuk R menurut tujuan pencarian ialah ....",
+      "explanation": "Daftar kosong tidak memiliki posisi sah untuk dibaca. Pemeriksaan kosong perlu dilakukan sebelum mengakses anggota.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 13:23:33",
+      "updated_at": "2026-11-27 13:23:33",
+      "answer_key": null,
+      "fingerprint": "1946effce79ee9ebf7764bccac1ef22571fec67c16d2787556dd08cca7f67ee9",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "409102",
+          "question_id": "102629",
+          "option_text": "nilai B dibuat otomatis",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "409103",
+          "question_id": "102629",
+          "option_text": "anggota terakhir daftar lama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "409104",
+          "question_id": "102629",
+          "option_text": "tidak ditemukan; tanpa akses anggota",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "409105",
+          "question_id": "102629",
+          "option_text": "posisi 1 pasti",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102629",
+          "subject_id": "46",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102629,
+      "content_version": 1,
+      "fingerprint": "1946effce79ee9ebf7764bccac1ef22571fec67c16d2787556dd08cca7f67ee9",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian",
+      "number": 80,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 6,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut mempunyai 7 unsur berbeda. Pencarian biner selalu memeriksa unsur tengah dengan pembagian seimbang. Berapa perbandingan maksimum untuk target yang ada? Daftar percobaan 100.",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Untuk panjang 2^k−1, pohon pencarian seimbang mempunyai k tingkat pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "biner-batas",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary_worst_present",
+      "N": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Membuat indeks memerlukan 13 langkah; sesudahnya setiap pencarian 2 langkah. Tanpa indeks, tiap pencarian 5 langkah. Berapa jumlah pencarian bulat terkecil agar cara berindeks lebih murah?\n\n[GAMBAR: smp7-tahap5-informatika-kompetitif-06.png]",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Bandingkan a+10+2q<5q sehingga 3q>a+10. Ambil q bulat terkecil yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-biaya",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "index_threshold",
+      "setup": 13,
+      "indexed": 2,
+      "linear": 5
+    },
+    "new_images": {
+      "smp7-tahap5-informatika-kompetitif-06.png": "/www/wwwroot/study/scripts/smp7_stage5/images/informatika-kompetitif-06.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar [3,5,4,6,0] mempunyai indeks mulai 1. Unsur indeks 2 dihapus lalu nilai 7 ditambahkan di akhir. Berapa jumlah unsur seluruh daftar sesudah perubahan?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Kurangi nilai yang dihapus dan tambahkan nilai baru. Penghapusan menggeser indeks, tetapi jumlah mengikuti nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nilai-diubah",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_replace_sum",
+      "data": [
+        3,
+        5,
+        4,
+        6,
+        0
+      ],
+      "index": 2,
+      "new": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 3 nilai berbeda akan diperiksa semua pasangan tanpa urutan dan tanpa memasangkan nilai dengan dirinya. Berapa pasangan?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Setiap pasangan terurut terhitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pasang-cari",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 3,
+      "r": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut mempunyai 15 unsur berbeda. Pencarian biner selalu memeriksa unsur tengah dengan pembagian seimbang. Berapa perbandingan maksimum untuk target yang ada? Daftar percobaan 101.",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Untuk panjang 2^k−1, pohon pencarian seimbang mempunyai k tingkat pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "biner-batas",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary_worst_present",
+      "N": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Membuat indeks memerlukan 14 langkah; sesudahnya setiap pencarian 2 langkah. Tanpa indeks, tiap pencarian 5 langkah. Berapa jumlah pencarian bulat terkecil agar cara berindeks lebih murah?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Bandingkan a+10+2q<5q sehingga 3q>a+10. Ambil q bulat terkecil yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-biaya",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "index_threshold",
+      "setup": 14,
+      "indexed": 2,
+      "linear": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar [4,6,5,8,0] mempunyai indeks mulai 1. Unsur indeks 2 dihapus lalu nilai 8 ditambahkan di akhir. Berapa jumlah unsur seluruh daftar sesudah perubahan?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Kurangi nilai yang dihapus dan tambahkan nilai baru. Penghapusan menggeser indeks, tetapi jumlah mengikuti nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nilai-diubah",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_replace_sum",
+      "data": [
+        4,
+        6,
+        5,
+        8,
+        0
+      ],
+      "index": 2,
+      "new": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 4 nilai berbeda akan diperiksa semua pasangan tanpa urutan dan tanpa memasangkan nilai dengan dirinya. Berapa pasangan?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Setiap pasangan terurut terhitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pasang-cari",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 4,
+      "r": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut mempunyai 31 unsur berbeda. Pencarian biner selalu memeriksa unsur tengah dengan pembagian seimbang. Berapa perbandingan maksimum untuk target yang ada? Daftar percobaan 102.",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Untuk panjang 2^k−1, pohon pencarian seimbang mempunyai k tingkat pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "biner-batas",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary_worst_present",
+      "N": 31
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Membuat indeks memerlukan 15 langkah; sesudahnya setiap pencarian 2 langkah. Tanpa indeks, tiap pencarian 5 langkah. Berapa jumlah pencarian bulat terkecil agar cara berindeks lebih murah?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Bandingkan a+10+2q<5q sehingga 3q>a+10. Ambil q bulat terkecil yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-biaya",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "index_threshold",
+      "setup": 15,
+      "indexed": 2,
+      "linear": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar [5,7,6,10,0] mempunyai indeks mulai 1. Unsur indeks 2 dihapus lalu nilai 9 ditambahkan di akhir. Berapa jumlah unsur seluruh daftar sesudah perubahan?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Kurangi nilai yang dihapus dan tambahkan nilai baru. Penghapusan menggeser indeks, tetapi jumlah mengikuti nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nilai-diubah",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_replace_sum",
+      "data": [
+        5,
+        7,
+        6,
+        10,
+        0
+      ],
+      "index": 2,
+      "new": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 5 nilai berbeda akan diperiksa semua pasangan tanpa urutan dan tanpa memasangkan nilai dengan dirinya. Berapa pasangan?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Setiap pasangan terurut terhitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pasang-cari",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 5,
+      "r": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut mempunyai 63 unsur berbeda. Pencarian biner selalu memeriksa unsur tengah dengan pembagian seimbang. Berapa perbandingan maksimum untuk target yang ada? Daftar percobaan 103.",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Untuk panjang 2^k−1, pohon pencarian seimbang mempunyai k tingkat pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "biner-batas",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary_worst_present",
+      "N": 63
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Membuat indeks memerlukan 16 langkah; sesudahnya setiap pencarian 2 langkah. Tanpa indeks, tiap pencarian 5 langkah. Berapa jumlah pencarian bulat terkecil agar cara berindeks lebih murah?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Bandingkan a+10+2q<5q sehingga 3q>a+10. Ambil q bulat terkecil yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-biaya",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "index_threshold",
+      "setup": 16,
+      "indexed": 2,
+      "linear": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar [6,8,7,12,0] mempunyai indeks mulai 1. Unsur indeks 2 dihapus lalu nilai 10 ditambahkan di akhir. Berapa jumlah unsur seluruh daftar sesudah perubahan?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "34",
+      "37"
+    ],
+    "explanation": "Kurangi nilai yang dihapus dan tambahkan nilai baru. Penghapusan menggeser indeks, tetapi jumlah mengikuti nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nilai-diubah",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_replace_sum",
+      "data": [
+        6,
+        8,
+        7,
+        12,
+        0
+      ],
+      "index": 2,
+      "new": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 6 nilai berbeda akan diperiksa semua pasangan tanpa urutan dan tanpa memasangkan nilai dengan dirinya. Berapa pasangan?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Setiap pasangan terurut terhitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pasang-cari",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 6,
+      "r": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar terurut mempunyai 127 unsur berbeda. Pencarian biner selalu memeriksa unsur tengah dengan pembagian seimbang. Berapa perbandingan maksimum untuk target yang ada? Daftar percobaan 104.",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Untuk panjang 2^k−1, pohon pencarian seimbang mempunyai k tingkat pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "biner-batas",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "binary_worst_present",
+      "N": 127
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Membuat indeks memerlukan 17 langkah; sesudahnya setiap pencarian 2 langkah. Tanpa indeks, tiap pencarian 5 langkah. Berapa jumlah pencarian bulat terkecil agar cara berindeks lebih murah?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Bandingkan a+10+2q<5q sehingga 3q>a+10. Ambil q bulat terkecil yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "indeks-biaya",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "index_threshold",
+      "setup": 17,
+      "indexed": 2,
+      "linear": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar [7,9,8,14,0] mempunyai indeks mulai 1. Unsur indeks 2 dihapus lalu nilai 11 ditambahkan di akhir. Berapa jumlah unsur seluruh daftar sesudah perubahan?",
+    "answer": "40",
+    "wrong": [
+      "41",
+      "39",
+      "42"
+    ],
+    "explanation": "Kurangi nilai yang dihapus dan tambahkan nilai baru. Penghapusan menggeser indeks, tetapi jumlah mengikuti nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "nilai-diubah",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "list_replace_sum",
+      "data": [
+        7,
+        9,
+        8,
+        14,
+        0
+      ],
+      "index": 2,
+      "new": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 7 nilai berbeda akan diperiksa semua pasangan tanpa urutan dan tanpa memasangkan nilai dengan dirinya. Berapa pasangan?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Setiap pasangan terurut terhitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "pasang-cari",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 7,
+      "r": 2
+    }
+  }
+]

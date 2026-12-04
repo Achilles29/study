@@ -21,3 +21,13 @@ Semester 1. Berkas `impor.csv` memuat 100 soal pilihan ganda: mudah 30, sedang 3
 2. [Panduan Mata Pelajaran Bahasa Indonesia 2025, bagian Fase A](https://repositori.kemendikdasmen.go.id/33598/1/4.%20Panduan%20Mata%20Pelajaran%20Bahasa%20Indonesia_16_09_2025_Revisi%203.pdf).
 3. [Buku Bahasa Indonesia kelas I edisi revisi, sebagai inspirasi tingkat bahasa](https://repositori.kemendikdasmen.go.id/35871/).
 4. [Panduan Pembelajaran dan Asesmen 2025](https://kurikulum.kemendikdasmen.go.id/file/1755668120_manage_file.pdf).
+
+
+<!-- language-review-20261204-05 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 7 rujukan gambar yang tidak membantu dilepas; berkas gambar asli tetap disimpan.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-05.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

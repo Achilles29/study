@@ -1,0 +1,4640 @@
+[
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88486",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Bagaimana mencatat semua pasangan warna dan bentuk tanpa terlewat?",
+      "explanation": "Pengelompokan menurut satu pilihan tetap membuat cakupan dapat diperiksa sistematis.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "dc4563099e2a4135c61972121cd80b00e0688bfd4087f31d3a4108fc81a44aa8",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353690",
+          "question_id": "88486",
+          "option_text": "ganti warna setiap kali lupa pasangan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353692",
+          "question_id": "88486",
+          "option_text": "tetapkan satu warna lalu daftarkan semua bentuk, kemudian warna berikut",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "353694",
+          "question_id": "88486",
+          "option_text": "ambil satu contoh lalu anggap sisanya sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353696",
+          "question_id": "88486",
+          "option_text": "urutkan nama pembuat saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88486",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88486",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88486,
+      "content_version": 1,
+      "fingerprint": "dc4563099e2a4135c61972121cd80b00e0688bfd4087f31d3a4108fc81a44aa8",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 2,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88488",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tokoh A dan B harus tampil masing-masing sekali sebagai pembaca pertama dan kedua. Apa saja urutan tampil yang mungkin?",
+      "explanation": "Urutan peran berbeda, sehingga A dahulu dan B dahulu merupakan dua susunan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "e4ee96368dbe21b3ac6e57d7758660d525206d2941cacfa9b3ceccc4044754c0",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353698",
+          "question_id": "88488",
+          "option_text": "A–B saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353700",
+          "question_id": "88488",
+          "option_text": "A–B dan B–A",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "353702",
+          "question_id": "88488",
+          "option_text": "A–A dan B–B",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353704",
+          "question_id": "88488",
+          "option_text": "empat susunan yang semuanya sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88488",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88488",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88488,
+      "content_version": 1,
+      "fingerprint": "e4ee96368dbe21b3ac6e57d7758660d525206d2941cacfa9b3ceccc4044754c0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 3,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88490",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dari A, B, C dipilih satu penjaga meja. Berapa pilihan yang mungkin?",
+      "explanation": "Satu peran dapat diisi salah satu dari tiga anak, tanpa memilih dua sekaligus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "570b542417ee4f3859186698af09a3fafbf91e6867249c17d8cd4238c4ff33fe",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353706",
+          "question_id": "88490",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353708",
+          "question_id": "88490",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "353710",
+          "question_id": "88490",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353712",
+          "question_id": "88490",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88490",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88490",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88490,
+      "content_version": 1,
+      "fingerprint": "570b542417ee4f3859186698af09a3fafbf91e6867249c17d8cd4238c4ff33fe",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 4,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88494",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua anak dipilih sebagai pasangan tanpa peran berbeda. Apakah A–B dan B–A dihitung berbeda?",
+      "explanation": "Jika urutan tidak mempunyai arti, pertukaran nama tidak membuat kelompok baru.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "6b399e379e5e35401ce34c101912b2d6de4c25257da1340eb9b78e992f37951f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353722",
+          "question_id": "88494",
+          "option_text": "dihitung satu pasangan yang sama",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "353724",
+          "question_id": "88494",
+          "option_text": "menjadi pasangan tiga anak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353726",
+          "question_id": "88494",
+          "option_text": "selalu dihitung dua karena tulisannya berbeda",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353728",
+          "question_id": "88494",
+          "option_text": "tidak boleh dipilih sama sekali",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88494",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88494",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88494,
+      "content_version": 1,
+      "fingerprint": "6b399e379e5e35401ce34c101912b2d6de4c25257da1340eb9b78e992f37951f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 6,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88498",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada empat kartu berbeda dan tidak ada larangan. Berapa pilihan jika hanya satu kartu dipilih?",
+      "explanation": "Setiap kartu merupakan satu kemungkinan pemilihan tunggal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "ed95d5e1754714ce38064fb3f9b94184d7d48b2f5618163fdbd72c0aa2faf873",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353738",
+          "question_id": "88498",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "353740",
+          "question_id": "88498",
+          "option_text": "16",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353742",
+          "question_id": "88498",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353744",
+          "question_id": "88498",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88498",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88498",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88498,
+      "content_version": 1,
+      "fingerprint": "ed95d5e1754714ce38064fb3f9b94184d7d48b2f5618163fdbd72c0aa2faf873",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 8,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88502",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A–C tertulis dua kali dalam daftar pasangan yang tidak memperhitungkan urutan. Bagaimana memperbaiki hitungannya?",
+      "explanation": "Tulisan berulang tidak menambah kemungkinan yang berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "340c093cbe511809e09c7a5c0a1dfae8fb4d6e5610f74ed5c101fc5e7f7b27c7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353754",
+          "question_id": "88502",
+          "option_text": "hitung pasangan A dan C sekali sambil menjaga pasangan lain",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "353756",
+          "question_id": "88502",
+          "option_text": "anggap C berubah menjadi anak lain",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353758",
+          "question_id": "88502",
+          "option_text": "hapus semua pasangan yang memuat A",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353760",
+          "question_id": "88502",
+          "option_text": "hitung sebagai dua pasangan baru",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88502",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88502",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88502,
+      "content_version": 1,
+      "fingerprint": "340c093cbe511809e09c7a5c0a1dfae8fb4d6e5610f74ed5c101fc5e7f7b27c7",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 10,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88504",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga buku berbeda disusun satu baris, tetapi A wajib paling kiri. Berapa pilihan untuk buku paling kiri?",
+      "explanation": "Syarat menetapkan A, sehingga tempat pertama tidak lagi bebas dipilih.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "867630b3e55fb0ef024e019b445e66c8221a33e1da605e360fd92646f145bef2",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353762",
+          "question_id": "88504",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353764",
+          "question_id": "88504",
+          "option_text": "1",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "353766",
+          "question_id": "88504",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353768",
+          "question_id": "88504",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88504",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88504",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88504,
+      "content_version": 1,
+      "fingerprint": "867630b3e55fb0ef024e019b445e66c8221a33e1da605e360fd92646f145bef2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 11,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88508",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebuah kotak dapat diberi tepat satu stiker, dipilih dari tiga stiker berbeda. Memilih tanpa stiker tidak diizinkan. Berapa pilihan stiker yang diizinkan?",
+      "explanation": "Pilihan kosong tidak termasuk karena harus tepat satu stiker.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "df1a4ed80af859feb2841866fc7fcef94bef5df789cb9fd42dbaf710929db1f7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353778",
+          "question_id": "88508",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353780",
+          "question_id": "88508",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "353782",
+          "question_id": "88508",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353784",
+          "question_id": "88508",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88508",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88508",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88508,
+      "content_version": 1,
+      "fingerprint": "df1a4ed80af859feb2841866fc7fcef94bef5df789cb9fd42dbaf710929db1f7",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 13,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88510",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebelum menghitung pilihan ketua dan wakil dari tiga anak, syarat apa yang perlu dijelaskan?",
+      "explanation": "Izin merangkap mengubah kemungkinan. Syarat berbeda orang perlu diketahui agar hitungan jelas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "1043bcb9e458205742591bafbbaf9740f01e16c689e914e4fce0bba203495261",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353786",
+          "question_id": "88510",
+          "option_text": "jumlah huruf pada kata ketua",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353788",
+          "question_id": "88510",
+          "option_text": "warna tulisan nama saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353790",
+          "question_id": "88510",
+          "option_text": "nama folder daftar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353792",
+          "question_id": "88510",
+          "option_text": "apakah satu anak boleh merangkap dua peran",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88510",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88510",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88510,
+      "content_version": 1,
+      "fingerprint": "1043bcb9e458205742591bafbbaf9740f01e16c689e914e4fce0bba203495261",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 14,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "existing": {
+      "id": "88512",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu pakaian boneka memerlukan satu kaus dari dua pilihan dan satu celana dari tiga pilihan. Semua cocok. Berapa pasangan pakaian boneka yang mungkin?",
+      "explanation": "Untuk tiap kaus ada tiga celana, sehingga dua kelompok masing-masing tiga pasangan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "768963fc9cf689d43fe871afd7fdc9fa673737b0ae3a853d8ad61c3c024212ff",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "options": [
+        {
+          "id": "353794",
+          "question_id": "88512",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353796",
+          "question_id": "88512",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353798",
+          "question_id": "88512",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353800",
+          "question_id": "88512",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88512",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88512",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88512,
+      "content_version": 1,
+      "fingerprint": "768963fc9cf689d43fe871afd7fdc9fa673737b0ae3a853d8ad61c3c024212ff",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 15,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 3 pilihan sampul dan 3 pilihan pengikat. Tepat satu sampul dan satu pengikat dipilih; semua pasangan diizinkan. Berapa pilihan?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Setiap sampul mempunyai tiga pasangan pengikat, sehingga kalikan jumlah pilihannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "aturan-kali",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        3
+      ],
+      "value": "9"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "3 orang dapat menjadi ketua; setelah ketua dipilih, 2 orang lain dapat menjadi pencatat. Satu orang tidak boleh memegang dua peran. Ada berapa susunan pengurus?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Peran dibedakan, sehingga ada a pilihan ketua dan a−1 pencatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "peran",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 3,
+      "value": "6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 3 buku berbeda dipilih dua tanpa memperhatikan urutan. Ada berapa pilihan pasangan?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Pasangan terurut dihitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "pasangan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 3,
+      "r": 2,
+      "value": "3"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 4 pilihan sampul dan 3 pilihan pengikat. Tepat satu sampul dan satu pengikat dipilih; semua pasangan diizinkan. Berapa pilihan?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Setiap sampul mempunyai tiga pasangan pengikat, sehingga kalikan jumlah pilihannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "aturan-kali",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        3
+      ],
+      "value": "12"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "4 orang dapat menjadi ketua; setelah ketua dipilih, 3 orang lain dapat menjadi pencatat. Satu orang tidak boleh memegang dua peran. Ada berapa susunan pengurus?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Peran dibedakan, sehingga ada a pilihan ketua dan a−1 pencatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "peran",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 4,
+      "value": "12"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 4 buku berbeda dipilih dua tanpa memperhatikan urutan. Ada berapa pilihan pasangan?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Pasangan terurut dihitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "pasangan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 4,
+      "r": 2,
+      "value": "6"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 5 pilihan sampul dan 3 pilihan pengikat. Tepat satu sampul dan satu pengikat dipilih; semua pasangan diizinkan. Berapa pilihan?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Setiap sampul mempunyai tiga pasangan pengikat, sehingga kalikan jumlah pilihannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "aturan-kali",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        5,
+        3
+      ],
+      "value": "15"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "5 orang dapat menjadi ketua; setelah ketua dipilih, 4 orang lain dapat menjadi pencatat. Satu orang tidak boleh memegang dua peran. Ada berapa susunan pengurus?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Peran dibedakan, sehingga ada a pilihan ketua dan a−1 pencatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "peran",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 5,
+      "value": "20"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 5 buku berbeda dipilih dua tanpa memperhatikan urutan. Ada berapa pilihan pasangan?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Pasangan terurut dihitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "pasangan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 5,
+      "r": 2,
+      "value": "10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 6 pilihan sampul dan 3 pilihan pengikat. Tepat satu sampul dan satu pengikat dipilih; semua pasangan diizinkan. Berapa pilihan?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Setiap sampul mempunyai tiga pasangan pengikat, sehingga kalikan jumlah pilihannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "aturan-kali",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        6,
+        3
+      ],
+      "value": "18"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "6 orang dapat menjadi ketua; setelah ketua dipilih, 5 orang lain dapat menjadi pencatat. Satu orang tidak boleh memegang dua peran. Ada berapa susunan pengurus?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Peran dibedakan, sehingga ada a pilihan ketua dan a−1 pencatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "peran",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 6,
+      "value": "30"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 6 buku berbeda dipilih dua tanpa memperhatikan urutan. Ada berapa pilihan pasangan?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Pasangan terurut dihitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "pasangan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 6,
+      "r": 2,
+      "value": "15"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 7 pilihan sampul dan 3 pilihan pengikat. Tepat satu sampul dan satu pengikat dipilih; semua pasangan diizinkan. Berapa pilihan?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Setiap sampul mempunyai tiga pasangan pengikat, sehingga kalikan jumlah pilihannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "aturan-kali",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        7,
+        3
+      ],
+      "value": "21"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "7 orang dapat menjadi ketua; setelah ketua dipilih, 6 orang lain dapat menjadi pencatat. Satu orang tidak boleh memegang dua peran. Ada berapa susunan pengurus?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Peran dibedakan, sehingga ada a pilihan ketua dan a−1 pencatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "peran",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 7,
+      "value": "42"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 7 buku berbeda dipilih dua tanpa memperhatikan urutan. Ada berapa pilihan pasangan?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Pasangan terurut dihitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "pasangan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 7,
+      "r": 2,
+      "value": "21"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 8 pilihan sampul dan 3 pilihan pengikat. Tepat satu sampul dan satu pengikat dipilih; semua pasangan diizinkan. Berapa pilihan?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Setiap sampul mempunyai tiga pasangan pengikat, sehingga kalikan jumlah pilihannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "aturan-kali",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        8,
+        3
+      ],
+      "value": "24"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "8 orang dapat menjadi ketua; setelah ketua dipilih, 7 orang lain dapat menjadi pencatat. Satu orang tidak boleh memegang dua peran. Ada berapa susunan pengurus?",
+    "answer": "56",
+    "wrong": [
+      "57",
+      "55",
+      "58"
+    ],
+    "explanation": "Peran dibedakan, sehingga ada a pilihan ketua dan a−1 pencatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "peran",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 8,
+      "value": "56"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 8 buku berbeda dipilih dua tanpa memperhatikan urutan. Ada berapa pilihan pasangan?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Pasangan terurut dihitung dua kali; bagi a(a−1) dengan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "pasangan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "choose",
+      "n": 8,
+      "r": 2,
+      "value": "28"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 9 pilihan sampul dan 3 pilihan pengikat. Tepat satu sampul dan satu pengikat dipilih; semua pasangan diizinkan. Berapa pilihan?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Setiap sampul mempunyai tiga pasangan pengikat, sehingga kalikan jumlah pilihannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "aturan-kali",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        9,
+        3
+      ],
+      "value": "27"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "9 orang dapat menjadi ketua; setelah ketua dipilih, 8 orang lain dapat menjadi pencatat. Satu orang tidak boleh memegang dua peran. Ada berapa susunan pengurus?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Peran dibedakan, sehingga ada a pilihan ketua dan a−1 pencatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "peran",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 9,
+      "value": "72"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "88544",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dari A, B, C, D dipilih dua anak tanpa peran berbeda. Berapa pasangan yang mungkin?",
+      "explanation": "Pasangan dapat didaftar AB, AC, AD, BC, BD, CD; setiap pasangan hanya sekali.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "6bd2f67b4f4d539687c806f8a96c9e3dd3a8aee4a177e81882fbdb07c5bdf2b6",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "353922",
+          "question_id": "88544",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353924",
+          "question_id": "88544",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353926",
+          "question_id": "88544",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353928",
+          "question_id": "88544",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88544",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88544",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88544,
+      "content_version": 1,
+      "fingerprint": "6bd2f67b4f4d539687c806f8a96c9e3dd3a8aee4a177e81882fbdb07c5bdf2b6",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 31,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "88548",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu kode memakai dua huruf dari A, B, C tanpa pengulangan; urutan penting. Berapa kode tanpa pengulangan yang mungkin?",
+      "explanation": "Posisi pertama dapat diisi tiga huruf. Setelah satu dipakai, posisi kedua mempunyai dua pilihan, sehingga ada enam kode.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "7da3271dc549307dda948e9bbe6629cd6baa0ea6ce2272533cfbf463c7d9e0aa",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "353938",
+          "question_id": "88548",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353940",
+          "question_id": "88548",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353942",
+          "question_id": "88548",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353944",
+          "question_id": "88548",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88548",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88548",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88548,
+      "content_version": 1,
+      "fingerprint": "7da3271dc549307dda948e9bbe6629cd6baa0ea6ce2272533cfbf463c7d9e0aa",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 33,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "88552",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Empat kartu A, B, C, D disusun pada empat tempat. A harus pertama dan B harus terakhir. Berapa susunan dengan A pertama dan B terakhir?",
+      "explanation": "Dua tempat tengah diisi C dan D dalam urutan CD atau DC.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "d4b12ef83a8391354c5d2176ca7984b5d1340d3b71dcb6d584c511cae053acf3",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "353954",
+          "question_id": "88552",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353956",
+          "question_id": "88552",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353958",
+          "question_id": "88552",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353960",
+          "question_id": "88552",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88552",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88552",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88552,
+      "content_version": 1,
+      "fingerprint": "d4b12ef83a8391354c5d2176ca7984b5d1340d3b71dcb6d584c511cae053acf3",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 35,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "88554",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga jenis roti masing-masing dapat dipasangkan dengan dua minuman. Tepat satu pasangan dilarang. Berapa menu yang sah?",
+      "explanation": "Ada enam gabungan awal dan satu dikeluarkan, sehingga lima.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "ab204126bd4221759b2de4ae8c33b6db685958fddff5506fd4086ccbee0ce875",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "353962",
+          "question_id": "88554",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353964",
+          "question_id": "88554",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "353966",
+          "question_id": "88554",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353968",
+          "question_id": "88554",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88554",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88554",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88554,
+      "content_version": 1,
+      "fingerprint": "ab204126bd4221759b2de4ae8c33b6db685958fddff5506fd4086ccbee0ce875",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 36,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "88556",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dari A, B, C dipilih dua buku berbeda tanpa menghiraukan urutan. Bagaimana daftar AB, AC, BA, BC, CA, CB menghitung pasangan yang sama?",
+      "explanation": "AB sama dengan BA, AC sama CA, BC sama CB ketika urutan tidak penting.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "1835e03494c8f1bc95af4bc353c3f40dbdeffd315d5ab1ba79c74a19d51b4cc9",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "353970",
+          "question_id": "88556",
+          "option_text": "satu buku tiga kali sebagai pasangan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353972",
+          "question_id": "88556",
+          "option_text": "hanya satu pasangan berulang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "353974",
+          "question_id": "88556",
+          "option_text": "semua enam sebagai pasangan berbeda",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353976",
+          "question_id": "88556",
+          "option_text": "setiap pasangan dua kali",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88556",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88556",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88556,
+      "content_version": 1,
+      "fingerprint": "1835e03494c8f1bc95af4bc353c3f40dbdeffd315d5ab1ba79c74a19d51b4cc9",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 37,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "88558",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Empat anak berbaris; dua tempat awal sudah terisi A lalu B. Berapa cara mengisi dua tempat sisanya dengan C dan D?",
+      "explanation": "Sisa dua anak dapat diurut CD atau DC pada dua tempat yang kosong.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "9ca63dc55f554835843b00cf9fbfe88b939df8cc1ab8b5e338e87ee62d1389e2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "353978",
+          "question_id": "88558",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "353980",
+          "question_id": "88558",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "353982",
+          "question_id": "88558",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "353984",
+          "question_id": "88558",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88558",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88558",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88558,
+      "content_version": 1,
+      "fingerprint": "9ca63dc55f554835843b00cf9fbfe88b939df8cc1ab8b5e338e87ee62d1389e2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 38,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "88566",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga buku berbeda disusun satu baris dan masing-masing dipakai sekali. Berapa susunan seluruhnya?",
+      "explanation": "Tempat pertama mempunyai tiga pilihan buku, tempat kedua dua, dan tempat terakhir satu. Jadi ada enam susunan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-pencacahan-sistematis; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 02:08:55",
+      "updated_at": "2026-11-22 02:08:55",
+      "answer_key": null,
+      "fingerprint": "fa08955502b141b1742f37338283ea22c8917fcc7e14d191bfc3d4e785e5fb8e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "354010",
+          "question_id": "88566",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "354012",
+          "question_id": "88566",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "354014",
+          "question_id": "88566",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "354016",
+          "question_id": "88566",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "88566",
+          "subject_id": "48",
+          "grade_id": "7",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "88566",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 88566,
+      "content_version": 1,
+      "fingerprint": "fa08955502b141b1742f37338283ea22c8917fcc7e14d191bfc3d4e785e5fb8e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 42,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "100921",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua sisi koin K/E dilempar dua kali secara adil dan bebas. Daftar lengkap hasilnya ialah ....",
+      "explanation": "Urutan dua lemparan dibedakan, sehingga KE dan EK merupakan dua hasil yang berbeda dan sama mungkin.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "8e6cd82cfac470c528ad73eeded8217d4eaccac29d33026519af455ef402e268",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "402915",
+          "question_id": "100921",
+          "option_text": "KK, KE, EK, EE",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "402916",
+          "question_id": "100921",
+          "option_text": "K, E saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "402917",
+          "question_id": "100921",
+          "option_text": "KK, KE, EE",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "402918",
+          "question_id": "100921",
+          "option_text": "KK, EE saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100921",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "basic",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100921,
+      "content_version": 1,
+      "fingerprint": "8e6cd82cfac470c528ad73eeded8217d4eaccac29d33026519af455ef402e268",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 53,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode mempunyai dua posisi yang diisi simbol bernomor 1 sampai 3. Kedua posisi harus memakai simbol berbeda. Berapa kode yang memenuhi syarat?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Posisi pertama punya a pilihan, posisi kedua harus berbeda sehingga punya a−1 pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 3,
+      "value": "6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3 orang berbeda berbaris. Dua orang tertentu wajib berdampingan. Ada berapa susunan?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Satukan dua orang tertentu sebagai satu blok: (a−1)! susunan blok dan orang lain; isi blok dua urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "blok-berdampingan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent",
+      "n": 3,
+      "value": "4"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari (0,0) ke (2,2), setiap langkah hanya satu satuan ke kanan atau ke atas. Ada berapa lintasan?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Tentukan dua posisi langkah atas dari seluruh langkah; sisanya langkah kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "grid-rute",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_paths",
+      "x": 2,
+      "y": 2,
+      "value": "6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode mempunyai dua posisi yang diisi simbol bernomor 1 sampai 4. Kedua posisi harus memakai simbol berbeda. Berapa kode yang memenuhi syarat?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Posisi pertama punya a pilihan, posisi kedua harus berbeda sehingga punya a−1 pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 4,
+      "value": "12"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "4 orang berbeda berbaris. Dua orang tertentu wajib berdampingan. Ada berapa susunan?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Satukan dua orang tertentu sebagai satu blok: (a−1)! susunan blok dan orang lain; isi blok dua urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "blok-berdampingan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent",
+      "n": 4,
+      "value": "12"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari (0,0) ke (3,2), setiap langkah hanya satu satuan ke kanan atau ke atas. Ada berapa lintasan?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Tentukan dua posisi langkah atas dari seluruh langkah; sisanya langkah kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "grid-rute",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_paths",
+      "x": 3,
+      "y": 2,
+      "value": "10"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode mempunyai dua posisi yang diisi simbol bernomor 1 sampai 5. Kedua posisi harus memakai simbol berbeda. Berapa kode yang memenuhi syarat?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Posisi pertama punya a pilihan, posisi kedua harus berbeda sehingga punya a−1 pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 5,
+      "value": "20"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "5 orang berbeda berbaris. Dua orang tertentu wajib berdampingan. Ada berapa susunan?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Satukan dua orang tertentu sebagai satu blok: (a−1)! susunan blok dan orang lain; isi blok dua urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "blok-berdampingan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent",
+      "n": 5,
+      "value": "48"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari (0,0) ke (4,2), setiap langkah hanya satu satuan ke kanan atau ke atas. Ada berapa lintasan?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Tentukan dua posisi langkah atas dari seluruh langkah; sisanya langkah kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "grid-rute",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_paths",
+      "x": 4,
+      "y": 2,
+      "value": "15"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode mempunyai dua posisi yang diisi simbol bernomor 1 sampai 6. Kedua posisi harus memakai simbol berbeda. Berapa kode yang memenuhi syarat?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Posisi pertama punya a pilihan, posisi kedua harus berbeda sehingga punya a−1 pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 6,
+      "value": "30"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "6 orang berbeda berbaris. Dua orang tertentu wajib berdampingan. Ada berapa susunan?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Satukan dua orang tertentu sebagai satu blok: (a−1)! susunan blok dan orang lain; isi blok dua urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "blok-berdampingan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent",
+      "n": 6,
+      "value": "240"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari (0,0) ke (5,2), setiap langkah hanya satu satuan ke kanan atau ke atas. Ada berapa lintasan?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Tentukan dua posisi langkah atas dari seluruh langkah; sisanya langkah kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "grid-rute",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_paths",
+      "x": 5,
+      "y": 2,
+      "value": "21"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode mempunyai dua posisi yang diisi simbol bernomor 1 sampai 7. Kedua posisi harus memakai simbol berbeda. Berapa kode yang memenuhi syarat?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Posisi pertama punya a pilihan, posisi kedua harus berbeda sehingga punya a−1 pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 7,
+      "value": "42"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "7 orang berbeda berbaris. Dua orang tertentu wajib berdampingan. Ada berapa susunan?",
+    "answer": "1440",
+    "wrong": [
+      "1441",
+      "1439",
+      "1442"
+    ],
+    "explanation": "Satukan dua orang tertentu sebagai satu blok: (a−1)! susunan blok dan orang lain; isi blok dua urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "blok-berdampingan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent",
+      "n": 7,
+      "value": "1440"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari (0,0) ke (6,2), setiap langkah hanya satu satuan ke kanan atau ke atas. Ada berapa lintasan?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Tentukan dua posisi langkah atas dari seluruh langkah; sisanya langkah kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "grid-rute",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_paths",
+      "x": 6,
+      "y": 2,
+      "value": "28"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode mempunyai dua posisi yang diisi simbol bernomor 1 sampai 8. Kedua posisi harus memakai simbol berbeda. Berapa kode yang memenuhi syarat?",
+    "answer": "56",
+    "wrong": [
+      "57",
+      "55",
+      "58"
+    ],
+    "explanation": "Posisi pertama punya a pilihan, posisi kedua harus berbeda sehingga punya a−1 pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 8,
+      "value": "56"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "8 orang berbeda berbaris. Dua orang tertentu wajib berdampingan. Ada berapa susunan?",
+    "answer": "10080",
+    "wrong": [
+      "10081",
+      "10079",
+      "10082"
+    ],
+    "explanation": "Satukan dua orang tertentu sebagai satu blok: (a−1)! susunan blok dan orang lain; isi blok dua urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "blok-berdampingan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent",
+      "n": 8,
+      "value": "10080"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari (0,0) ke (7,2), setiap langkah hanya satu satuan ke kanan atau ke atas. Ada berapa lintasan?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Tentukan dua posisi langkah atas dari seluruh langkah; sisanya langkah kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "grid-rute",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_paths",
+      "x": 7,
+      "y": 2,
+      "value": "36"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode mempunyai dua posisi yang diisi simbol bernomor 1 sampai 9. Kedua posisi harus memakai simbol berbeda. Berapa kode yang memenuhi syarat?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Posisi pertama punya a pilihan, posisi kedua harus berbeda sehingga punya a−1 pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 9,
+      "value": "72"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "9 orang berbeda berbaris. Dua orang tertentu wajib berdampingan. Ada berapa susunan?",
+    "answer": "80640",
+    "wrong": [
+      "80641",
+      "80639",
+      "80642"
+    ],
+    "explanation": "Satukan dua orang tertentu sebagai satu blok: (a−1)! susunan blok dan orang lain; isi blok dua urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "blok-berdampingan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent",
+      "n": 9,
+      "value": "80640"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari (0,0) ke (8,2), setiap langkah hanya satu satuan ke kanan atau ke atas. Ada berapa lintasan?",
+    "answer": "45",
+    "wrong": [
+      "46",
+      "44",
+      "47"
+    ],
+    "explanation": "Tentukan dua posisi langkah atas dari seluruh langkah; sisanya langkah kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "grid-rute",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_paths",
+      "x": 8,
+      "y": 2,
+      "value": "45"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode mempunyai dua posisi yang diisi simbol bernomor 1 sampai 10. Kedua posisi harus memakai simbol berbeda. Berapa kode yang memenuhi syarat?",
+    "answer": "90",
+    "wrong": [
+      "91",
+      "89",
+      "92"
+    ],
+    "explanation": "Posisi pertama punya a pilihan, posisi kedua harus berbeda sehingga punya a−1 pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "ordered_two",
+      "n": 10,
+      "value": "90"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100929",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi lima kartu sama bentuk: M1, M2, M3 berwarna merah; B1, B2 biru. Dua kartu diambil berurutan tanpa dikembalikan. Setiap kartu yang masih di kantong mempunyai kesempatan sama untuk terambil. Urutan kartu dibedakan, sehingga M1 lalu B1 berbeda dari B1 lalu M1.\n\nBanyak hasil berurutan yang setara kesempatannya ialah ....\n[GAMBAR:1]",
+      "explanation": "Kartu pertama mempunyai lima pilihan, lalu tersisa empat pilihan untuk kartu kedua. Jumlah hasilnya 5 × 4 = 20.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "fcf6bb5f29a9f92c344c344c3470b3e841a92e49359e69dbb38f4f50775459d3",
+      "image_json": "{\"storage_key\":\"093a121352297343c369760359eca5d49721ffd72e2ba2884a091f1367737c66.png\",\"mime_type\":\"image\\/png\",\"byte_size\":31560,\"width\":1120,\"height\":680,\"sha256\":\"ce127838923f47c454312eb35f2b42993f538b868ab648a1122498118bd4c349\",\"original_name\":\"kartu-tanpa-pengembalian.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "402947",
+          "question_id": "100929",
+          "option_text": "20",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "402948",
+          "question_id": "100929",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "402949",
+          "question_id": "100929",
+          "option_text": "25",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "402950",
+          "question_id": "100929",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100929",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100929,
+      "content_version": 1,
+      "fingerprint": "fcf6bb5f29a9f92c344c344c3470b3e841a92e49359e69dbb38f4f50775459d3",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 61,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100930",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi lima kartu sama bentuk: M1, M2, M3 berwarna merah; B1, B2 biru. Dua kartu diambil berurutan tanpa dikembalikan. Setiap kartu yang masih di kantong mempunyai kesempatan sama untuk terambil. Urutan kartu dibedakan, sehingga M1 lalu B1 berbeda dari B1 lalu M1.\n\nBerapa hasil yang kedua kartunya merah?",
+      "explanation": "Ada tiga pilihan merah pertama dan dua merah tersisa sebagai kartu kedua, sehingga 3 × 2 = 6 hasil.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "8c4fa9f04dbe08413e4bf6af532275d2df666051d562b6172e6246b99a17bca0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "402951",
+          "question_id": "100930",
+          "option_text": "3 dari 20",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "402952",
+          "question_id": "100930",
+          "option_text": "9 dari 25",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "402953",
+          "question_id": "100930",
+          "option_text": "2 dari 4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "402954",
+          "question_id": "100930",
+          "option_text": "6 dari 20",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100930",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100930,
+      "content_version": 1,
+      "fingerprint": "8c4fa9f04dbe08413e4bf6af532275d2df666051d562b6172e6246b99a17bca0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 62,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100933",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kantong berisi lima kartu sama bentuk: M1, M2, M3 berwarna merah; B1, B2 biru. Dua kartu diambil berurutan tanpa dikembalikan. Setiap kartu yang masih di kantong mempunyai kesempatan sama untuk terambil. Urutan kartu dibedakan, sehingga M1 lalu B1 berbeda dari B1 lalu M1.\n\nMengapa empat urutan warna MM, MB, BM, BB tidak boleh langsung dianggap sama mungkin?",
+      "explanation": "Urutan warna merangkum hasil setara yang jumlahnya tidak sama: MM, MB, BM masing-masing enam pasangan, BB hanya dua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "43c5198a5ccb61f5bd73d0bfd9ce58f58fc8f050aa7c30f107540de7b9368677",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "402963",
+          "question_id": "100933",
+          "option_text": "banyak pasangan kartu pembentuknya berbeda",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "402964",
+          "question_id": "100933",
+          "option_text": "pengambilan kedua selalu sama dengan pertama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "402965",
+          "question_id": "100933",
+          "option_text": "jumlah warna lebih banyak dari jumlah kartu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "402966",
+          "question_id": "100933",
+          "option_text": "semua urutan warna sebenarnya dilarang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100933",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100933,
+      "content_version": 1,
+      "fingerprint": "43c5198a5ccb61f5bd73d0bfd9ce58f58fc8f050aa7c30f107540de7b9368677",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 65,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100934",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pemutar masing-masing mempunyai tiga bidang sama luas bernomor 1, 2, 3. Hasil tiap bidang sama mungkin dan kedua pemutaran tidak saling memengaruhi. Hasil ditulis sebagai pasangan berurutan, lalu kedua angkanya dijumlahkan. Adil berarti dua pemain mempunyai peluang menang sama.\n\nBanyak pasangan hasil yang setara ialah ....",
+      "explanation": "Setiap angka pemutar pertama berpasangan dengan tiga angka kedua: 3 × 3 = 9 hasil.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "72344569342fc47cefbf0f98b1e7daad9a6c50d09f67bb4a90a7a783bdea4c6c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "402967",
+          "question_id": "100934",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "402968",
+          "question_id": "100934",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "402969",
+          "question_id": "100934",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "402970",
+          "question_id": "100934",
+          "option_text": "9",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100934",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100934,
+      "content_version": 1,
+      "fingerprint": "72344569342fc47cefbf0f98b1e7daad9a6c50d09f67bb4a90a7a783bdea4c6c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 66,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100935",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pemutar masing-masing mempunyai tiga bidang sama luas bernomor 1, 2, 3. Hasil tiap bidang sama mungkin dan kedua pemutaran tidak saling memengaruhi. Hasil ditulis sebagai pasangan berurutan, lalu kedua angkanya dijumlahkan. Adil berarti dua pemain mempunyai peluang menang sama.\n\nJumlah 4 dapat terjadi melalui berapa pasangan?",
+      "explanation": "Pasangan yang menghasilkan empat adalah (1,3), (2,2), dan (3,1).",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "0b10682528aca5591b0fc02803b19d82d8943629d832dfef51e7c3d9705b9e1f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "402971",
+          "question_id": "100935",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "402972",
+          "question_id": "100935",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "402973",
+          "question_id": "100935",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "402974",
+          "question_id": "100935",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100935",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100935,
+      "content_version": 1,
+      "fingerprint": "0b10682528aca5591b0fc02803b19d82d8943629d832dfef51e7c3d9705b9e1f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 67,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100936",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pemutar masing-masing mempunyai tiga bidang sama luas bernomor 1, 2, 3. Hasil tiap bidang sama mungkin dan kedua pemutaran tidak saling memengaruhi. Hasil ditulis sebagai pasangan berurutan, lalu kedua angkanya dijumlahkan. Adil berarti dua pemain mempunyai peluang menang sama.\n\nPemain A menang pada jumlah 4, B pada jumlah 2 atau 6. Penilaiannya ialah ....",
+      "explanation": "B memperoleh (1,1) dan (3,3), sedangkan A tiga pasangan. Banyak nama jumlah tidak sama dengan banyak hasil yang membentuknya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "2ea0c7e7e606d7ace5eebfa1aa0441488de9b8b21afcfb7f8b4933217740900c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "402975",
+          "question_id": "100936",
+          "option_text": "A pasti menang pada setiap putaran",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "402976",
+          "question_id": "100936",
+          "option_text": "A lebih diuntungkan: 3 hasil melawan 2",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "402977",
+          "question_id": "100936",
+          "option_text": "adil karena sama-sama memakai dua pemutar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "402978",
+          "question_id": "100936",
+          "option_text": "B lebih diuntungkan: dua nama jumlah melawan satu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100936",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100936,
+      "content_version": 1,
+      "fingerprint": "2ea0c7e7e606d7ace5eebfa1aa0441488de9b8b21afcfb7f8b4933217740900c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 68,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100938",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pemutar masing-masing mempunyai tiga bidang sama luas bernomor 1, 2, 3. Hasil tiap bidang sama mungkin dan kedua pemutaran tidak saling memengaruhi. Hasil ditulis sebagai pasangan berurutan, lalu kedua angkanya dijumlahkan. Adil berarti dua pemain mempunyai peluang menang sama.\n\nJika pemutar pertama diketahui 1, apakah jumlah 6 masih mungkin?",
+      "explanation": "Dengan angka pertama satu, jumlah yang mungkin hanya 2, 3, atau 4. Informasi tambahan mengubah ruang hasil yang masih mungkin.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "9d48c643a8632700e446faf1ac3abc72e86f98e74693ea92b48ae3efecff7590",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "402983",
+          "question_id": "100938",
+          "option_text": "tidak; angka kedua paling besar 3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "402984",
+          "question_id": "100938",
+          "option_text": "tidak; jumlah pasti hanya 2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "402985",
+          "question_id": "100938",
+          "option_text": "ya; semua jumlah selalu tetap mungkin",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "402986",
+          "question_id": "100938",
+          "option_text": "ya; angka kedua pasti berubah menjadi 5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100938",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100938,
+      "content_version": 1,
+      "fingerprint": "9d48c643a8632700e446faf1ac3abc72e86f98e74693ea92b48ae3efecff7590",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 70,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100944",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Empat anak A, B, C, D akan dipilih menjadi tim dua orang tanpa jabatan berbeda. Pasangan C dan D tidak boleh berada dalam tim yang sama; setiap tim sah mempunyai kesempatan sama. Untuk soal lanjutan, jika jabatan ketua dan pencatat dibedakan, satu anak tidak boleh memegang keduanya dan larangan pasangan C–D tetap berlaku.\n\nBanyak tim tanpa jabatan yang memenuhi larangan ialah ....",
+      "explanation": "Enam pasangan awal adalah AB, AC, AD, BC, BD, CD. Mengeluarkan CD menyisakan lima tim; urutan nama tidak membuat tim baru.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "c1a6a4df0085d4d94d1007431021f99ac144b79bdc1d1892e8358fd70eb7e94a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403007",
+          "question_id": "100944",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "403008",
+          "question_id": "100944",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "403009",
+          "question_id": "100944",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "403010",
+          "question_id": "100944",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100944",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100944,
+      "content_version": 1,
+      "fingerprint": "c1a6a4df0085d4d94d1007431021f99ac144b79bdc1d1892e8358fd70eb7e94a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 76,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100945",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Empat anak A, B, C, D akan dipilih menjadi tim dua orang tanpa jabatan berbeda. Pasangan C dan D tidak boleh berada dalam tim yang sama; setiap tim sah mempunyai kesempatan sama. Untuk soal lanjutan, jika jabatan ketua dan pencatat dibedakan, satu anak tidak boleh memegang keduanya dan larangan pasangan C–D tetap berlaku.\n\nBerapa bagian tim sah yang memuat A?",
+      "explanation": "A dapat berpasangan dengan B, C, atau D; ketiganya tetap sah. Ada tiga dari lima tim yang diizinkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "5ee619d2f4bcaa6656bf3ac3e22d1dff78edb74f7b68f64b30169a710418d59f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403011",
+          "question_id": "100945",
+          "option_text": "2 dari 5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "403012",
+          "question_id": "100945",
+          "option_text": "3 dari 10",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "403013",
+          "question_id": "100945",
+          "option_text": "3 dari 5",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "403014",
+          "question_id": "100945",
+          "option_text": "4 dari 5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100945",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100945,
+      "content_version": 1,
+      "fingerprint": "5ee619d2f4bcaa6656bf3ac3e22d1dff78edb74f7b68f64b30169a710418d59f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 77,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100946",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Empat anak A, B, C, D akan dipilih menjadi tim dua orang tanpa jabatan berbeda. Pasangan C dan D tidak boleh berada dalam tim yang sama; setiap tim sah mempunyai kesempatan sama. Untuk soal lanjutan, jika jabatan ketua dan pencatat dibedakan, satu anak tidak boleh memegang keduanya dan larangan pasangan C–D tetap berlaku.\n\nJika pasangan B–C juga dilarang, banyak tim sah tersisa ....",
+      "explanation": "Setelah CD sudah dikeluarkan, larangan BC menyingkirkan satu tim lagi dari lima. Tinggal AB, AC, AD, dan BD.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "6120cdbe7feef85bed5473649f3567ed047383c41a412e912c37e323ac2d6a93",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403015",
+          "question_id": "100946",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "403016",
+          "question_id": "100946",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "403017",
+          "question_id": "100946",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "403018",
+          "question_id": "100946",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100946",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100946,
+      "content_version": 1,
+      "fingerprint": "6120cdbe7feef85bed5473649f3567ed047383c41a412e912c37e323ac2d6a93",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 78,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100947",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Empat anak A, B, C, D akan dipilih menjadi tim dua orang tanpa jabatan berbeda. Pasangan C dan D tidak boleh berada dalam tim yang sama; setiap tim sah mempunyai kesempatan sama. Untuk soal lanjutan, jika jabatan ketua dan pencatat dibedakan, satu anak tidak boleh memegang keduanya dan larangan pasangan C–D tetap berlaku.\n\nJika ketua dan pencatat dibedakan dengan larangan C–D semula, banyak susunan jabatan ialah ....",
+      "explanation": "Ada dua belas pembagian peran sebelum larangan. C ketua–D pencatat dan D ketua–C pencatat dikeluarkan, sehingga tersisa sepuluh.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "faab6c16b39cb58f2c165fa7dcc4f018ec92a52d43806021f0c89aab6bcd17bc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403019",
+          "question_id": "100947",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "403020",
+          "question_id": "100947",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "403021",
+          "question_id": "100947",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "403022",
+          "question_id": "100947",
+          "option_text": "10",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100947",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100947,
+      "content_version": 1,
+      "fingerprint": "faab6c16b39cb58f2c165fa7dcc4f018ec92a52d43806021f0c89aab6bcd17bc",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 79,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100948",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Empat anak A, B, C, D akan dipilih menjadi tim dua orang tanpa jabatan berbeda. Pasangan C dan D tidak boleh berada dalam tim yang sama; setiap tim sah mempunyai kesempatan sama. Untuk soal lanjutan, jika jabatan ketua dan pencatat dibedakan, satu anak tidak boleh memegang keduanya dan larangan pasangan C–D tetap berlaku.\n\nMengapa AB dan BA dihitung sama pada tim biasa tetapi berbeda pada jabatan?",
+      "explanation": "Pada tim biasa keduanya beranggotakan A dan B. Pada jabatan, A ketua–B pencatat berbeda tugas dari B ketua–A pencatat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "a538949001cec250cd845cf46d3ae0d3df4a0ff777833b6c493ad14ac059261f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403023",
+          "question_id": "100948",
+          "option_text": "jabatan menambah arti urutan anggota",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "403024",
+          "question_id": "100948",
+          "option_text": "urutan huruf tidak pernah memengaruhi tugas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "403025",
+          "question_id": "100948",
+          "option_text": "tim biasa hanya boleh memilih satu anak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "403026",
+          "question_id": "100948",
+          "option_text": "anak yang dipilih selalu menjadi orang berbeda",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100948",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100948,
+      "content_version": 1,
+      "fingerprint": "a538949001cec250cd845cf46d3ae0d3df4a0ff777833b6c493ad14ac059261f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 80,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100949",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pakaian panggung terdiri atas satu baju merah atau biru, satu syal kuning/hijau/putih, dan satu topi hitam/putih. Baju biru tidak boleh memakai syal kuning. Topi putih hanya boleh dipakai bersama baju merah. Semua kombinasi lain diizinkan.\n\nBanyak kombinasi sah ialah ....",
+      "explanation": "Baju merah memberi 3 × 2 = 6 kombinasi. Baju biru hanya dua syal dan topi hitam, memberi dua lagi. Total delapan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "02219a002ebaa8fc57fcb69cb362b5381daa341f840bafbdff41c5c1ef6e7ba9",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403027",
+          "question_id": "100949",
+          "option_text": "8",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "403028",
+          "question_id": "100949",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "403029",
+          "question_id": "100949",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "403030",
+          "question_id": "100949",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100949",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100949,
+      "content_version": 1,
+      "fingerprint": "02219a002ebaa8fc57fcb69cb362b5381daa341f840bafbdff41c5c1ef6e7ba9",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 81,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100950",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pakaian panggung terdiri atas satu baju merah atau biru, satu syal kuning/hijau/putih, dan satu topi hitam/putih. Baju biru tidak boleh memakai syal kuning. Topi putih hanya boleh dipakai bersama baju merah. Semua kombinasi lain diizinkan.\n\nMengapa menghitung 2 × 3 × 2 saja berlebihan?",
+      "explanation": "Dua belas adalah jumlah tanpa pembatasan. Kombinasi biru–kuning dan biru–topi putih perlu dikeluarkan atau tidak dibuat sejak awal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "29b028b4e095d8c5cc1e21a96c8e2a179adf10c9177db31d7a30e29ee63823cd",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403031",
+          "question_id": "100950",
+          "option_text": "semua topi putih dilarang tanpa pengecualian",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "403032",
+          "question_id": "100950",
+          "option_text": "perkalian tidak boleh dipakai untuk pakaian",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "403033",
+          "question_id": "100950",
+          "option_text": "baju merah dan biru harus dipakai bersamaan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "403034",
+          "question_id": "100950",
+          "option_text": "hasil itu masih mencakup kombinasi yang dilarang",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100950",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100950,
+      "content_version": 1,
+      "fingerprint": "29b028b4e095d8c5cc1e21a96c8e2a179adf10c9177db31d7a30e29ee63823cd",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 82,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100952",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pakaian panggung terdiri atas satu baju merah atau biru, satu syal kuning/hijau/putih, dan satu topi hitam/putih. Baju biru tidak boleh memakai syal kuning. Topi putih hanya boleh dipakai bersama baju merah. Semua kombinasi lain diizinkan.\n\nJika hanya aturan larangan biru–syal kuning dihapus, jumlah sah menjadi ....",
+      "explanation": "Biru kini mempunyai tiga syal tetapi tetap hanya topi hitam, sehingga tiga. Merah tetap enam; total sembilan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "4b9c60b0a605ed7d7119d169e72e3feb0837e80316a0b0be58e38e7c48211b06",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403039",
+          "question_id": "100952",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "403040",
+          "question_id": "100952",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "403041",
+          "question_id": "100952",
+          "option_text": "11",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "403042",
+          "question_id": "100952",
+          "option_text": "9",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100952",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100952,
+      "content_version": 1,
+      "fingerprint": "4b9c60b0a605ed7d7119d169e72e3feb0837e80316a0b0be58e38e7c48211b06",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 84,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "100953",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pakaian panggung terdiri atas satu baju merah atau biru, satu syal kuning/hijau/putih, dan satu topi hitam/putih. Baju biru tidak boleh memakai syal kuning. Topi putih hanya boleh dipakai bersama baju merah. Semua kombinasi lain diizinkan.\n\nPasangan kategori yang paling sederhana untuk pencacahan lengkap ialah ....",
+      "explanation": "Dua warna baju saling terpisah dan mencakup semua hasil. Setiap kasus kemudian dihitung dengan aturan topi dan syal yang sesuai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-25.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-25 04:58:56",
+      "updated_at": "2026-11-25 04:58:56",
+      "answer_key": null,
+      "fingerprint": "2982f06ca850bc60b1da8863cdc2a12b4acf7dbe8696650be145dd27dfff3038",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "403043",
+          "question_id": "100953",
+          "option_text": "kasus syal kuning dan semua baju merah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "403044",
+          "question_id": "100953",
+          "option_text": "kasus topi hitam dan semua baju tanpa pembatas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "403045",
+          "question_id": "100953",
+          "option_text": "kasus yang disukai penata saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "403046",
+          "question_id": "100953",
+          "option_text": "kasus baju merah dan kasus baju biru",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "100953",
+          "subject_id": "48",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "logika-dan-berpikir-kritis",
+          "subject_name": "Logika dan Berpikir Kritis",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 100953,
+      "content_version": 1,
+      "fingerprint": "2982f06ca850bc60b1da8863cdc2a12b4acf7dbe8696650be145dd27dfff3038",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/03-kombinatorika-dan-peluang-intuitif",
+      "number": 85,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "matematika-olimpiade",
+      "target_material": 5,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "4 kartu berbeda disusun berjajar. Kartu A harus berada di kiri B, tetapi tidak harus berdampingan. Ada berapa susunan?\n\n[GAMBAR: smp7-tahap5-matematika-olimpiade-05.png]",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Menukar posisi A dan B memasangkan setiap susunan sah dengan satu susunan tidak sah. Tepat separuh dari n! susunan memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "urutan-relatif",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_order",
+      "n": 4,
+      "value": "12"
+    },
+    "new_images": {
+      "smp7-tahap5-matematika-olimpiade-05.png": "/www/wwwroot/study/scripts/smp7_stage5/images/matematika-olimpiade-05.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 5 orang dipilih tim tiga tanpa jabatan. Dua orang tertentu tidak boleh berada bersama. Berapa tim sah?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kurangi semua tim yang memuat kedua orang terlarang dari seluruh kombinasi tiga orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "tim-larangan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "forbidden_team",
+      "n": 5,
+      "r": 3,
+      "value": "7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga posisi kode memakai 3 simbol. Simbol boleh muncul kembali, tetapi dua posisi yang bertetangga tidak boleh sama. Berapa kode sah?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Posisi pertama n pilihan, kedua n−1, ketiga n−1. Posisi ketiga boleh sama dengan posisi pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode-bertetangga",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent_code",
+      "symbols": 3,
+      "length": 3,
+      "value": "12"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada petak dari (0,0) ke (3,3), langkah hanya kanan atau atas. Titik (1,1) tidak boleh dilalui. Ada berapa lintasan?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Kurangi lintasan yang melalui titik terlarang: cara menuju (1,1) dikali cara dari titik itu ke tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "rute-menghindar",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_avoid",
+      "x": 3,
+      "y": 3,
+      "blocked": [
+        1,
+        1
+      ],
+      "value": "8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "5 kartu berbeda disusun berjajar. Kartu A harus berada di kiri B, tetapi tidak harus berdampingan. Ada berapa susunan?",
+    "answer": "60",
+    "wrong": [
+      "61",
+      "59",
+      "62"
+    ],
+    "explanation": "Menukar posisi A dan B memasangkan setiap susunan sah dengan satu susunan tidak sah. Tepat separuh dari n! susunan memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "urutan-relatif",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_order",
+      "n": 5,
+      "value": "60"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 6 orang dipilih tim tiga tanpa jabatan. Dua orang tertentu tidak boleh berada bersama. Berapa tim sah?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Kurangi semua tim yang memuat kedua orang terlarang dari seluruh kombinasi tiga orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "tim-larangan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "forbidden_team",
+      "n": 6,
+      "r": 3,
+      "value": "16"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga posisi kode memakai 4 simbol. Simbol boleh muncul kembali, tetapi dua posisi yang bertetangga tidak boleh sama. Berapa kode sah?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Posisi pertama n pilihan, kedua n−1, ketiga n−1. Posisi ketiga boleh sama dengan posisi pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode-bertetangga",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent_code",
+      "symbols": 4,
+      "length": 3,
+      "value": "36"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada petak dari (0,0) ke (4,3), langkah hanya kanan atau atas. Titik (1,1) tidak boleh dilalui. Ada berapa lintasan?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Kurangi lintasan yang melalui titik terlarang: cara menuju (1,1) dikali cara dari titik itu ke tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "rute-menghindar",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_avoid",
+      "x": 4,
+      "y": 3,
+      "blocked": [
+        1,
+        1
+      ],
+      "value": "15"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "6 kartu berbeda disusun berjajar. Kartu A harus berada di kiri B, tetapi tidak harus berdampingan. Ada berapa susunan?",
+    "answer": "360",
+    "wrong": [
+      "361",
+      "359",
+      "362"
+    ],
+    "explanation": "Menukar posisi A dan B memasangkan setiap susunan sah dengan satu susunan tidak sah. Tepat separuh dari n! susunan memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "urutan-relatif",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_order",
+      "n": 6,
+      "value": "360"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 7 orang dipilih tim tiga tanpa jabatan. Dua orang tertentu tidak boleh berada bersama. Berapa tim sah?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Kurangi semua tim yang memuat kedua orang terlarang dari seluruh kombinasi tiga orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "tim-larangan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "forbidden_team",
+      "n": 7,
+      "r": 3,
+      "value": "30"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga posisi kode memakai 5 simbol. Simbol boleh muncul kembali, tetapi dua posisi yang bertetangga tidak boleh sama. Berapa kode sah?",
+    "answer": "80",
+    "wrong": [
+      "81",
+      "79",
+      "82"
+    ],
+    "explanation": "Posisi pertama n pilihan, kedua n−1, ketiga n−1. Posisi ketiga boleh sama dengan posisi pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode-bertetangga",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent_code",
+      "symbols": 5,
+      "length": 3,
+      "value": "80"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada petak dari (0,0) ke (5,3), langkah hanya kanan atau atas. Titik (1,1) tidak boleh dilalui. Ada berapa lintasan?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Kurangi lintasan yang melalui titik terlarang: cara menuju (1,1) dikali cara dari titik itu ke tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "rute-menghindar",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "grid_avoid",
+      "x": 5,
+      "y": 3,
+      "blocked": [
+        1,
+        1
+      ],
+      "value": "26"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "7 kartu berbeda disusun berjajar. Kartu A harus berada di kiri B, tetapi tidak harus berdampingan. Ada berapa susunan?",
+    "answer": "2520",
+    "wrong": [
+      "2521",
+      "2519",
+      "2522"
+    ],
+    "explanation": "Menukar posisi A dan B memasangkan setiap susunan sah dengan satu susunan tidak sah. Tepat separuh dari n! susunan memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "urutan-relatif",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_order",
+      "n": 7,
+      "value": "2520"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 8 orang dipilih tim tiga tanpa jabatan. Dua orang tertentu tidak boleh berada bersama. Berapa tim sah?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Kurangi semua tim yang memuat kedua orang terlarang dari seluruh kombinasi tiga orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "tim-larangan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "forbidden_team",
+      "n": 8,
+      "r": 3,
+      "value": "50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga posisi kode memakai 6 simbol. Simbol boleh muncul kembali, tetapi dua posisi yang bertetangga tidak boleh sama. Berapa kode sah?",
+    "answer": "150",
+    "wrong": [
+      "151",
+      "149",
+      "152"
+    ],
+    "explanation": "Posisi pertama n pilihan, kedua n−1, ketiga n−1. Posisi ketiga boleh sama dengan posisi pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode-bertetangga",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent_code",
+      "symbols": 6,
+      "length": 3,
+      "value": "150"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "8 kartu berbeda disusun berjajar. Kartu A harus berada di kiri B, tetapi tidak harus berdampingan. Ada berapa susunan?",
+    "answer": "20160",
+    "wrong": [
+      "20161",
+      "20159",
+      "20162"
+    ],
+    "explanation": "Menukar posisi A dan B memasangkan setiap susunan sah dengan satu susunan tidak sah. Tepat separuh dari n! susunan memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "urutan-relatif",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_order",
+      "n": 8,
+      "value": "20160"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 9 orang dipilih tim tiga tanpa jabatan. Dua orang tertentu tidak boleh berada bersama. Berapa tim sah?",
+    "answer": "77",
+    "wrong": [
+      "78",
+      "76",
+      "79"
+    ],
+    "explanation": "Kurangi semua tim yang memuat kedua orang terlarang dari seluruh kombinasi tiga orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "tim-larangan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "forbidden_team",
+      "n": 9,
+      "r": 3,
+      "value": "77"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga posisi kode memakai 7 simbol. Simbol boleh muncul kembali, tetapi dua posisi yang bertetangga tidak boleh sama. Berapa kode sah?",
+    "answer": "252",
+    "wrong": [
+      "253",
+      "251",
+      "254"
+    ],
+    "explanation": "Posisi pertama n pilihan, kedua n−1, ketiga n−1. Posisi ketiga boleh sama dengan posisi pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode-bertetangga",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent_code",
+      "symbols": 7,
+      "length": 3,
+      "value": "252"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "9 kartu berbeda disusun berjajar. Kartu A harus berada di kiri B, tetapi tidak harus berdampingan. Ada berapa susunan?",
+    "answer": "181440",
+    "wrong": [
+      "181441",
+      "181439",
+      "181442"
+    ],
+    "explanation": "Menukar posisi A dan B memasangkan setiap susunan sah dengan satu susunan tidak sah. Tepat separuh dari n! susunan memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "urutan-relatif",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_order",
+      "n": 9,
+      "value": "181440"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 10 orang dipilih tim tiga tanpa jabatan. Dua orang tertentu tidak boleh berada bersama. Berapa tim sah?",
+    "answer": "112",
+    "wrong": [
+      "113",
+      "111",
+      "114"
+    ],
+    "explanation": "Kurangi semua tim yang memuat kedua orang terlarang dari seluruh kombinasi tiga orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "tim-larangan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "forbidden_team",
+      "n": 10,
+      "r": 3,
+      "value": "112"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga posisi kode memakai 8 simbol. Simbol boleh muncul kembali, tetapi dua posisi yang bertetangga tidak boleh sama. Berapa kode sah?",
+    "answer": "392",
+    "wrong": [
+      "393",
+      "391",
+      "394"
+    ],
+    "explanation": "Posisi pertama n pilihan, kedua n−1, ketiga n−1. Posisi ketiga boleh sama dengan posisi pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode-bertetangga",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent_code",
+      "symbols": 8,
+      "length": 3,
+      "value": "392"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "10 kartu berbeda disusun berjajar. Kartu A harus berada di kiri B, tetapi tidak harus berdampingan. Ada berapa susunan?",
+    "answer": "1814400",
+    "wrong": [
+      "1814401",
+      "1814399",
+      "1814402"
+    ],
+    "explanation": "Menukar posisi A dan B memasangkan setiap susunan sah dengan satu susunan tidak sah. Tepat separuh dari n! susunan memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "urutan-relatif",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "relative_order",
+      "n": 10,
+      "value": "1814400"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 11 orang dipilih tim tiga tanpa jabatan. Dua orang tertentu tidak boleh berada bersama. Berapa tim sah?",
+    "answer": "156",
+    "wrong": [
+      "157",
+      "155",
+      "158"
+    ],
+    "explanation": "Kurangi semua tim yang memuat kedua orang terlarang dari seluruh kombinasi tiga orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "tim-larangan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "forbidden_team",
+      "n": 11,
+      "r": 3,
+      "value": "156"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga posisi kode memakai 9 simbol. Simbol boleh muncul kembali, tetapi dua posisi yang bertetangga tidak boleh sama. Berapa kode sah?",
+    "answer": "576",
+    "wrong": [
+      "577",
+      "575",
+      "578"
+    ],
+    "explanation": "Posisi pertama n pilihan, kedua n−1, ketiga n−1. Posisi ketiga boleh sama dengan posisi pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika-olimpiade",
+      "grade": "smp_7",
+      "material": 5,
+      "design": "kode-bertetangga",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/math_new.py",
+      "authoring_file_sha256": "a78afba0e3857f34356d4c0f47d670af28a1b800ed26ddef6d9455ced3237e56"
+    },
+    "certificate": {
+      "kind": "adjacent_code",
+      "symbols": 9,
+      "length": 3,
+      "value": "576"
+    }
+  }
+]

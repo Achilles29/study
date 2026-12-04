@@ -1,0 +1,351 @@
+{
+  "date": "2026-11-25",
+  "status": "passed",
+  "subject": "logika-dan-berpikir-kritis",
+  "material": 2,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "3a7de96ea2c761082a5937197199e2e4bb1c80b6e91dee2529ddbdff637b02fe",
+  "alignment": "Representasi, kerja mundur, pemisahan kasus, kendala, strategi sistematis dan pembuktian pilihan optimum pada model kecil.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/02-strategi-pemecahan-masalah-bertahap/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "B–A–C dan B–C–A",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "satu koin 4",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "kurangi 3",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "A–B–C–D",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "Q–P–R",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "dua X dan satu Y",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "ambil 1",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "P kelereng",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "expected": "B–A–C dan B–C–A",
+      "reason": "Enumerate all6 permutations and filter both constraints.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "expected": "kursi 1",
+      "reason": "B fixed at1 across both solutions.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 1,
+      "offset": 3,
+      "expected": "B–A–C",
+      "reason": "Additional adjacent A-before-C condition leaves one.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "expected": "satu koin 4 dan dua koin 7",
+      "reason": "Exhaustively enumerate nonnegative integer counts under target18.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 2,
+      "offset": 2,
+      "expected": "0, 1, dan 2",
+      "reason": "Three7-coins exceed target; enumeration bound finite.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 2,
+      "offset": 3,
+      "expected": "11",
+      "reason": "Single7 leaves11, not divisible by4.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 2,
+      "offset": 4,
+      "expected": "ya;",
+      "reason": "Exactly one integer solution under all bounded cases.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 2,
+      "offset": 5,
+      "expected": "0 sampai 3",
+      "reason": "Update bound when target becomes22.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "expected": "kurangi 3",
+      "reason": "Inverse order reverses add3 before multiply2.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 3,
+      "offset": 2,
+      "expected": "11",
+      "reason": "Forward check2×11+3=25.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 3,
+      "offset": 5,
+      "expected": "9,5",
+      "reason": "Changed forward order:2×(9.5+3)=25.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "expected": "A–B–C–D, 5",
+      "reason": "Enumerate all simple paths; all edge times positive, so cycles cannot improve.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 4,
+      "offset": 3,
+      "expected": "A–C–D, 6",
+      "reason": "Remove all paths using blocked undirected B-C edge.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 5,
+      "offset": 2,
+      "expected": "9 menit",
+      "reason": "Single exclusive tool requires sum3+4+2, no overlap.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 5,
+      "offset": 3,
+      "expected": "3",
+      "reason": "Three permutations satisfy P before R.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 5,
+      "offset": 5,
+      "expected": "Q–P–R",
+      "reason": "Additional Q<P<R chain fixes schedule.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "expected": "dua X dan satu Y, 21",
+      "reason": "Enumerate package counts; minimum cost for at least15 is21.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "expected": "14",
+      "reason": "Cheaper2Y misses threshold15.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 6,
+      "offset": 3,
+      "expected": "4",
+      "reason": "Ceiling15/4=4 X packages.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 6,
+      "offset": 5,
+      "expected": "dua Y, 18",
+      "reason": "Changed threshold14 yields unique minimum2Y, cost18.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "expected": "ambil 1",
+      "reason": "Dynamic game recursion finds sole winning opening from10, leaving9.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 7,
+      "offset": 2,
+      "expected": "ambil 1",
+      "reason": "From9, opponent2 then own1 leaves6.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 7,
+      "offset": 3,
+      "expected": "ambil 2",
+      "reason": "From6, opponent1 then own2 leaves3.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 7,
+      "offset": 5,
+      "expected": "tidak punya",
+      "reason": "9 is losing against optimal second player.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "expected": "P kelereng",
+      "reason": "Enumerate6 assignments and filter all three constraints; exactly2 survive.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "case": 8,
+      "offset": 3,
+      "expected": "P kelereng, R pita",
+      "reason": "Opening Q=kunci selects first assignment.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-6.json",
+  "editorial_findings_fixed": [
+    "Batas kedatangan hari paket diperjelas agar belum tiba sebelum tenggat tidak disamakan dengan terlambat.",
+    "Dua opsi pecahan setara dihindari pada hitungan responden: 8/14 menjadi satu-satunya pilihan nilai yang cocok.",
+    "Aturan ambilan merata pada dua soal dasar peluang dipertegas.",
+    "Dua pengecoh pecahan 1/2 dan2/4 yang senilai pada satu soal diganti agar tidak menjadi pilihan berulang.",
+    "Kasus tim dua orang diberi larangan pasangan C–D sehingga mengembangkan dasar pencacahan kelas5, bukan mengulang pertanyaan dasar enam pasangan.",
+    "Ringkasan pilihan klaim semua lengkap gugur diperjelas agar tidak terbaca seluruh bukti gugur.",
+    "117 pilihan benar baru diringkas; pilihan yang terlalu padat kemudian diperhalus kembali pada 38 butir. Dua salinan tambahan pada kasus jawaban unik diperjelas."
+  ],
+  "source_review_limits": "390 dasar dipilih dari paket logika kelas5 yang telah terkurasi. Pemilihan topik, prompt, opsi, kunci, penjelasan, ID dan versi diikat ke sumber; pembacaan ulang dilakukan terarah terutama pada pencacahan, statistik dan6butir bergambar. Tidak mengklaim kurasi manual penuh baru seluruh opsi390dasar.",
+  "limits": [
+    "Jalur pengayaan lintas mata pelajaran Project Pintar, bukan mapel Logika wajib nasional atau daftar bab pemerintah.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau seleksi olimpiade tertentu;320butir sulit baru berbagi64konteks.",
+    "Pencacahan, pecahan peluang, nilai tengah dan rentang memakai model kecil serta definisi yang dinyatakan, tanpa klaim semua merupakan bab wajib kelas6.",
+    "Hubungan, sebab, aturan dan algoritma rekomendasi dibatasi oleh kasus rekaan yang diberikan; bukan klaim faktual tentang semua layanan atau dampak kesehatan.",
+    "Sanggahan menilai alasan, versi dan bukti; penilaian moral atau pribadi tidak dijadikan pengganti kriteria soal.",
+    "Pilihan ganda melengkapi diskusi, eksperimen aman, benda konkret dan proyek; pemeriksaan tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/02-strategi-pemecahan-masalah-bertahap/gambar/peta-waktu.png",
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 2,
+      "name": "peta-waktu.png",
+      "sha256": "1c2aec92e036cf91c1cb4919e174da2922b4940c6bebbd33fd3aed9901d2313f"
+    }
+  ]
+}

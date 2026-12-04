@@ -1,0 +1,54 @@
+{
+  "questions": 100,
+  "difficulty_counts": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "four_unique_options_each": true,
+  "single_key_each": true,
+  "duplicate_prompts": 0,
+  "sha256_csv": "8467457c851e4fe8c7d9ba8133fa538b592b7f90019b5e0dfe34d456ae2419c1",
+  "image_question_numbers": [
+    2,
+    8,
+    14,
+    26,
+    32,
+    39,
+    45,
+    53,
+    58,
+    61,
+    62,
+    74,
+    85,
+    98
+  ],
+  "sha256_images": {
+    "08-denah-ruang.png": "cfb3ad7571418d3651ab4b10d8d68ff96b68b92e77266a0b258711433547faaf",
+    "08-merah-putih.png": "ea3783f10be08eb18bfd6ab198bcaef5c86a4d3138eb3c23be2ced216612fc27"
+  },
+  "actual_full_reading": {
+    "question_sets": 100,
+    "options": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "revised_sets_reread": [
+    34,
+    41,
+    46,
+    50,
+    63,
+    67,
+    69,
+    70,
+    75,
+    90,
+    93,
+    96
+  ],
+  "bounded_aspects_passed": 23,
+  "structure_audit_errors": []
+}

@@ -1,0 +1,43 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "d7cc296949209a42d41deabfa53609bcb7f8d43994c271a4591034069ceaea86",
+  "sha256_images": {
+    "001-1.png": "b1f65726b7995bccd03f14869bbb4782ecd8fbc7ccec5ce64b2c648f16164a45",
+    "004-1.png": "b1f65726b7995bccd03f14869bbb4782ecd8fbc7ccec5ce64b2c648f16164a45",
+    "008-1.png": "b1f65726b7995bccd03f14869bbb4782ecd8fbc7ccec5ce64b2c648f16164a45",
+    "017-1.png": "b1f65726b7995bccd03f14869bbb4782ecd8fbc7ccec5ce64b2c648f16164a45",
+    "032-1.png": "b1f65726b7995bccd03f14869bbb4782ecd8fbc7ccec5ce64b2c648f16164a45",
+    "061-1.png": "e14c55c86b670b803761a094a01a3a7bf78b4164bc152931ed2701a598796c87",
+    "073-1.png": "5e7b7d399a6af13904a1ac97cf931a4958b18998fd79ab2c13bda9875a50a936",
+    "084-1.png": "1899dfb742022b052b97541705fac93bc690e92ddad2ee583f48e6b4cb02886a",
+    "peta-grid.png": "102db8b52bd870027d042b08c533f12cd4e95cfbdbb77b8790721d613617e70c"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Peta/grid/arah dengan 30 pelengkap skala, perkiraan jarak dan batas model peta.",
+    "Butir bersama mempertahankan ID/versi Fase B; butir baru dicatat terpisah. Kesulitan editorial belum diuji empiris."
+  ],
+  "new_items": 30,
+  "shared_phase_b_items": 70,
+  "semantic_review_completed": true,
+  "semantic_review": "VERIFIKASI.json",
+  "structural_audit": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-skala-dan-membaca-peta-daerah/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "visual_review_completed": true,
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

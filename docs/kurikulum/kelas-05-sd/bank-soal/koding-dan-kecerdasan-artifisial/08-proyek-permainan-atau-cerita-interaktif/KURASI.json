@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "c8fe28cec19669015e0d4f2ae5876495ceca6e1363aeb4de820a1ca17dad5856",
+  "alignment": "Proyek permainan/cerita interaktif: tujuan, rancangan, keadaan, peristiwa, komunikasi antartokoh, aksesibilitas, pengujian dan revisi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial/08-proyek-permainan-atau-cerita-interaktif/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "6e92e1d16231ca2b5af290c90fecd838231175d10407497e624747a96f76e4eb",
+      "expected_answer": "Bermain, skor 1",
+      "reason": "Mulai kedua mengatur skor nol; Ambil terakhir menambah satu.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "0ff47750e00b413b26707eeb4aceb84390b5ee2d76808e4701b6247e0734b191",
+      "expected_answer": "Bukit dengan bekal 3",
+      "reason": "Tambahan Taman dua pada bekal satu memenuhi batas tiga.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "d232d8ad8e1bea2ae591fddbe3e03e9efc61d78c15928229798b59e38997be7e",
+      "expected_answer": "5 detik sejak awal Silakan",
+      "reason": "Ucapan dua, tunggu satu, ucapan dua sebelum ganti latar.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "dd561615f0dac656e25a648a5113eb2f39c261c80e5874425e8b8404bf43b21c",
+      "expected_answer": "peti tertutup dan kunci tidak",
+      "reason": "Ulang memulihkan kunci sebelum Buka terakhir.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "139e09d714ce8813c917d6bdddd2ac255171704852db4bb44d11bbe33e123c97",
+      "expected_answer": "mengurangi hambatan waktu dan akses suara yang bukan sasaran utama",
+      "reason": "Kuis menilai gambar; hambatan waktu serta akses bunyi ditinjau tanpa mengganti kunci.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "6375554454033914d96b208100e837510a44bc64bbe3ff03490a107bdc51fdc1",
+      "expected_answer": "1",
+      "reason": "Penanda sudah dijawab mencegah perolehan poin ulang.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "7566cef30cbee37a0060ceeb3eee51eda7b04b06dd27ee8f52f29099604c7e87",
+      "expected_answer": "2",
+      "reason": "Lanjut kedua diabaikan, Lanjut pertama dan terakhir dijalankan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "ddf3fb84ab06254044a1dd460a13f3349fe77b9d1a2ce11368b7bff5225493c4",
+      "expected_answer": "skor 3 tetapi belum menang menurut kondisi keliru",
+      "reason": "Batas lebih dari tiga tidak menerima skor tepat tiga.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "07711309807bb2979c258173cf9e011d1fcb39f5bd5b4094c0a338eeaadea1a4",
+      "expected_answer": "2",
+      "reason": "Tanpa reset, dua pengambilan sah menyisakan skor2.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "b0f8de18c99492a05f411759f30842e2b2a4e32185eecb3edc74656ed6ef544b",
+      "expected_answer": "Pondok dengan bekal 2",
+      "reason": "CabangPasar1+1=2 gagal pada batas3.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "7a85d11d8d02d20858a905e697bf7afc0cd34cdf30e6c8aa7c02386f35a7d965",
+      "expected_answer": "pilihan Taman tidak lagi mencapai Bukit",
+      "reason": "Taman menghasilkan tepat3, tidak lebih3.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "dd561615f0dac656e25a648a5113eb2f39c261c80e5874425e8b8404bf43b21c",
+      "expected_answer": "peti tertutup dan kunci tidak",
+      "reason": "ModelK-U-B memulihkan awal sebelum buka.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "bebf46abb6b80e37ee85d97362fd0f23740d45a552c5df77cff1ded5abebbe8f",
+      "expected_answer": "0",
+      "reason": "Jawaban salah tetap mengunci kiriman berikutnya untuk soal sama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "3b8de875ee519c9d929053ff0f87cfe94606ac4a0a3005cf91b58e785e11e1da",
+      "expected_answer": "sudah selesai",
+      "reason": "Lanjut terakhir mengakhiri kembali cerita.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "a0cfbab5ed431119749ef40247a052373b05d92729fb4baca43c301bae13c4df",
+      "expected_answer": "mengambil ketiga bintang berbeda hingga skor tepat 3",
+      "reason": "Nilai target tepat membedakan >3 dari >=3.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai dekomposisi, algoritma, kondisi, program visual, data, KA, privasi serta pengembangan proyek sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; diagram hubungan, denah, blok, tabel uji, contoh klasifikasi, izin dan keadaan permainan dicocokkan dengan konteks.",
+    "Aturan, legenda serta keadaan awal disebut; urutan peristiwa, perubahan nilai, batas kondisi, kecukupan data dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dua dasar dengan salah ketik P ada diganti baru tanpa mengubah sumber.",
+    "Keadaan awal skor pada kasus Ulang dinyatakan eksplisit untuk soal perbandingan tanpa reset.",
+    "Kasus percabangan awal diganti stok dan antrean agar tidak mengulang soal dasar merah-bulat.",
+    "Karakter tak terlihat pada satu pengecoh dihapus.",
+    "Pengecoh gerak/putar yang dapat dibaca sebagai efek sah diganti agar satu jawaban tetap jelas.",
+    "Sebanyak 61 set pengecoh baru ditinjau agar tetap berkaitan dengan konsep yang diuji."
+  ],
+  "limits": [
+    "358 butir dasar digunakan bersama dari pengayaan pradasar kelas 4 yang relevan, isi tetap; bukan 800 butir baru.",
+    "Label sulit editorial belum kalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Pemrograman visual dan proyek mengikuti delapan topik aplikasi; bukan klaim pembagian bab nasional atau seluruh CP dua tahun Fase C tercakup.",
+    "Aturan blok/simulasi disebut di soal; model sederhana bukan cara semua KA bekerja.",
+    "Praktik membuat program, proyek nyata dan penilaian proses tetap diperlukan.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka."
+  ]
+}

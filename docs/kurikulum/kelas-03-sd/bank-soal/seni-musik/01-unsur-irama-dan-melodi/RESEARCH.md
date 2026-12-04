@@ -1,0 +1,8 @@
+# Riset: Unsur irama dan melodi — kelas 3, semester 1
+
+1. Materi mengikuti topik pertama pada [peta Seni Musik kelas 3](../../../seni-musik.md). Pembagian semester adalah rancangan Project Pintar. Fase B mencakup kelas 3–4; dokumen nasional tidak mewajibkan urutan delapan bab yang sama bagi setiap sekolah.
+2. [Panduan resmi Seni Musik 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf), bagian CP, peta materi, dan ATP Fase B, menempatkan pengenalan nada serta pola irama melalui tubuh/alat musik, peniruan tempo, karakter bunyi, dan umpan balik memakai istilah musik sebagai fondasi fase ini.
+3. [CP 046/H/KR/2025](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf) menjadi acuan fase. Soal tidak mengambil lirik atau menyalin pertanyaan buku; seluruh situasi dan pilihan ditulis untuk paket ini.
+4. Batas materi: ketukan, panjang bunyi dan diam, pola irama, tinggi nada/arah melodi, tempo, kuat-lemah bunyi, serta koordinasi sederhana. Notasi formal, teknik instrumen terperinci, dan pengetahuan sejarah lagu dialokasikan pada materi berikutnya.
+5. Tantangan sulit menggunakan penalaran pola, pertemuan jadwal bunyi, susunan dengan beberapa syarat, kesalahan penghitungan diam, dan pemisahan beberapa unsur musik. Angka kecil dipakai agar beban utamanya hubungan dan alasan, bukan hitungan panjang. Istilah olimpiade berarti gaya tantangan bernalar; paket ini tidak mengklaim merupakan cabang atau kisi-kisi resmi OSN Seni Musik.
+6. Semua informasi yang dibutuhkan ada dalam teks. Tidak ada soal yang menuntut audio atau gambar yang tidak dilampirkan. Pengamatan bunyi yang disebut adalah situasi tertulis, bukan instruksi membuka rekaman lain.

@@ -1,0 +1,2970 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nBahan yang benar-benar digunakan dalam proyek olahan kukus ubi ialah …",
+    "answer": "ubi segar yang telah diperiksa guru.",
+    "wrong": [
+      "bahan yang namanya belum dicatat.",
+      "semua bahan yang bentuknya mirip.",
+      "bahan apa pun yang paling mahal."
+    ],
+    "explanation": "Identitas bahan terdapat pada catatan proyek; kemiripan rupa atau harga tidak menggantikan identifikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks1",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nPengamatan awal yang mendukung pemakaian bahan pada contoh ini ialah …",
+    "answer": "bahan berasal dari pemasok yang tercatat.",
+    "wrong": [
+      "semua keterbatasan sudah hilang.",
+      "hasil akhir pasti memenuhi semua fungsi.",
+      "bahan tidak perlu diperiksa lagi."
+    ],
+    "explanation": "Catatan awal hanya mendukung kekuatan yang diamati, belum membuktikan seluruh mutu produk.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks2",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nKeterbatasan yang harus ikut dicatat ketika mengenali bahan ialah …",
+    "answer": "ukuran potongan awal tidak seragam.",
+    "wrong": [
+      "nama kelompok pembuat saja.",
+      "warna sampul laporan saja.",
+      "jumlah halaman presentasi saja."
+    ],
+    "explanation": "Keterbatasan yang tercatat memengaruhi keputusan pemilihan dan penggunaan bahan dalam proyek.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks3",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nSumber informasi yang paling dekat dengan keadaan bahan contoh ialah …",
+    "answer": "catatan pemeriksaan bahan yang dipakai.",
+    "wrong": [
+      "iklan bahan lain tanpa spesifikasi.",
+      "foto produk tanpa identitas bahan.",
+      "komentar yang tidak melihat contoh."
+    ],
+    "explanation": "Pemeriksaan contoh yang benar-benar dipakai lebih relevan daripada kesan dari produk lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks4",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nBila identitas satu sampel belum diketahui, sampel itu sebaiknya …",
+    "answer": "diberi kode sementara untuk diperiksa.",
+    "wrong": [
+      "disamakan dengan bahan di sebelahnya.",
+      "langsung diberi nama bahan termahal.",
+      "dibuang dari catatan pengamatan."
+    ],
+    "explanation": "Kode sementara menjaga keterlacakan sambil menunggu identifikasi, tanpa mengarang nama bahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks5",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nMengapa pengamatan kekuatan dan keterbatasan sama-sama diperlukan?",
+    "answer": "Pemakaian bahan bergantung pada keduanya.",
+    "wrong": [
+      "Kekuatan selalu menghapus keterbatasan.",
+      "Keterbatasan selalu membuat bahan tak berguna.",
+      "Bahan lokal pasti cocok untuk semua produk."
+    ],
+    "explanation": "Bahan dapat berguna pada kondisi tertentu tetapi mempunyai batas yang perlu dipertimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks6",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 6
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nBahan yang benar-benar digunakan dalam proyek olahan jagung sekolah ialah …",
+    "answer": "jagung dari pemasok yang disetujui sekolah.",
+    "wrong": [
+      "bahan yang namanya belum dicatat.",
+      "semua bahan yang bentuknya mirip.",
+      "bahan apa pun yang paling mahal."
+    ],
+    "explanation": "Identitas bahan terdapat pada catatan proyek; kemiripan rupa atau harga tidak menggantikan identifikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks1",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nPengamatan awal yang mendukung pemakaian bahan pada contoh ini ialah …",
+    "answer": "tanggal penerimaan bahan tercatat.",
+    "wrong": [
+      "semua keterbatasan sudah hilang.",
+      "hasil akhir pasti memenuhi semua fungsi.",
+      "bahan tidak perlu diperiksa lagi."
+    ],
+    "explanation": "Catatan awal hanya mendukung kekuatan yang diamati, belum membuktikan seluruh mutu produk.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks2",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nKeterbatasan yang harus ikut dicatat ketika mengenali bahan ialah …",
+    "answer": "sebagian wadah belum diberi label.",
+    "wrong": [
+      "nama kelompok pembuat saja.",
+      "warna sampul laporan saja.",
+      "jumlah halaman presentasi saja."
+    ],
+    "explanation": "Keterbatasan yang tercatat memengaruhi keputusan pemilihan dan penggunaan bahan dalam proyek.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks3",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nSumber informasi yang paling dekat dengan keadaan bahan contoh ialah …",
+    "answer": "catatan pemeriksaan bahan yang dipakai.",
+    "wrong": [
+      "iklan bahan lain tanpa spesifikasi.",
+      "foto produk tanpa identitas bahan.",
+      "komentar yang tidak melihat contoh."
+    ],
+    "explanation": "Pemeriksaan contoh yang benar-benar dipakai lebih relevan daripada kesan dari produk lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks4",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nBila identitas satu sampel belum diketahui, sampel itu sebaiknya …",
+    "answer": "diberi kode sementara untuk diperiksa.",
+    "wrong": [
+      "disamakan dengan bahan di sebelahnya.",
+      "langsung diberi nama bahan termahal.",
+      "dibuang dari catatan pengamatan."
+    ],
+    "explanation": "Kode sementara menjaga keterlacakan sambil menunggu identifikasi, tanpa mengarang nama bahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks5",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nMengapa pengamatan kekuatan dan keterbatasan sama-sama diperlukan?",
+    "answer": "Pemakaian bahan bergantung pada keduanya.",
+    "wrong": [
+      "Kekuatan selalu menghapus keterbatasan.",
+      "Keterbatasan selalu membuat bahan tak berguna.",
+      "Bahan lokal pasti cocok untuk semua produk."
+    ],
+    "explanation": "Bahan dapat berguna pada kondisi tertentu tetapi mempunyai batas yang perlu dipertimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks6",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 6
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nBahan yang benar-benar digunakan dalam proyek minuman buah untuk demonstrasi ialah …",
+    "answer": "buah utuh dan air aman yang disediakan guru.",
+    "wrong": [
+      "bahan yang namanya belum dicatat.",
+      "semua bahan yang bentuknya mirip.",
+      "bahan apa pun yang paling mahal."
+    ],
+    "explanation": "Identitas bahan terdapat pada catatan proyek; kemiripan rupa atau harga tidak menggantikan identifikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks1",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nPengamatan awal yang mendukung pemakaian bahan pada contoh ini ialah …",
+    "answer": "bahan diberi identitas sejak diterima.",
+    "wrong": [
+      "semua keterbatasan sudah hilang.",
+      "hasil akhir pasti memenuhi semua fungsi.",
+      "bahan tidak perlu diperiksa lagi."
+    ],
+    "explanation": "Catatan awal hanya mendukung kekuatan yang diamati, belum membuktikan seluruh mutu produk.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks2",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nKeterbatasan yang harus ikut dicatat ketika mengenali bahan ialah …",
+    "answer": "sebagian alat bekas persiapan belum dibersihkan.",
+    "wrong": [
+      "nama kelompok pembuat saja.",
+      "warna sampul laporan saja.",
+      "jumlah halaman presentasi saja."
+    ],
+    "explanation": "Keterbatasan yang tercatat memengaruhi keputusan pemilihan dan penggunaan bahan dalam proyek.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks3",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nSumber informasi yang paling dekat dengan keadaan bahan contoh ialah …",
+    "answer": "catatan pemeriksaan bahan yang dipakai.",
+    "wrong": [
+      "iklan bahan lain tanpa spesifikasi.",
+      "foto produk tanpa identitas bahan.",
+      "komentar yang tidak melihat contoh."
+    ],
+    "explanation": "Pemeriksaan contoh yang benar-benar dipakai lebih relevan daripada kesan dari produk lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks4",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nBila identitas satu sampel belum diketahui, sampel itu sebaiknya …",
+    "answer": "diberi kode sementara untuk diperiksa.",
+    "wrong": [
+      "disamakan dengan bahan di sebelahnya.",
+      "langsung diberi nama bahan termahal.",
+      "dibuang dari catatan pengamatan."
+    ],
+    "explanation": "Kode sementara menjaga keterlacakan sambil menunggu identifikasi, tanpa mengarang nama bahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks5",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nMengapa pengamatan kekuatan dan keterbatasan sama-sama diperlukan?",
+    "answer": "Pemakaian bahan bergantung pada keduanya.",
+    "wrong": [
+      "Kekuatan selalu menghapus keterbatasan.",
+      "Keterbatasan selalu membuat bahan tak berguna.",
+      "Bahan lokal pasti cocok untuk semua produk."
+    ],
+    "explanation": "Bahan dapat berguna pada kondisi tertentu tetapi mempunyai batas yang perlu dipertimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks6",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 6
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nBahan yang benar-benar digunakan dalam proyek olahan kacang untuk pameran ialah …",
+    "answer": "kacang dari sumber yang dapat ditelusuri.",
+    "wrong": [
+      "bahan yang namanya belum dicatat.",
+      "semua bahan yang bentuknya mirip.",
+      "bahan apa pun yang paling mahal."
+    ],
+    "explanation": "Identitas bahan terdapat pada catatan proyek; kemiripan rupa atau harga tidak menggantikan identifikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks1",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nPengamatan awal yang mendukung pemakaian bahan pada contoh ini ialah …",
+    "answer": "kemasan bahan mempunyai informasi pemasok.",
+    "wrong": [
+      "semua keterbatasan sudah hilang.",
+      "hasil akhir pasti memenuhi semua fungsi.",
+      "bahan tidak perlu diperiksa lagi."
+    ],
+    "explanation": "Catatan awal hanya mendukung kekuatan yang diamati, belum membuktikan seluruh mutu produk.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks2",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nKeterbatasan yang harus ikut dicatat ketika mengenali bahan ialah …",
+    "answer": "ada calon pengguna yang melaporkan alergi kacang.",
+    "wrong": [
+      "nama kelompok pembuat saja.",
+      "warna sampul laporan saja.",
+      "jumlah halaman presentasi saja."
+    ],
+    "explanation": "Keterbatasan yang tercatat memengaruhi keputusan pemilihan dan penggunaan bahan dalam proyek.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks3",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nSumber informasi yang paling dekat dengan keadaan bahan contoh ialah …",
+    "answer": "catatan pemeriksaan bahan yang dipakai.",
+    "wrong": [
+      "iklan bahan lain tanpa spesifikasi.",
+      "foto produk tanpa identitas bahan.",
+      "komentar yang tidak melihat contoh."
+    ],
+    "explanation": "Pemeriksaan contoh yang benar-benar dipakai lebih relevan daripada kesan dari produk lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks4",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nBila identitas satu sampel belum diketahui, sampel itu sebaiknya …",
+    "answer": "diberi kode sementara untuk diperiksa.",
+    "wrong": [
+      "disamakan dengan bahan di sebelahnya.",
+      "langsung diberi nama bahan termahal.",
+      "dibuang dari catatan pengamatan."
+    ],
+    "explanation": "Kode sementara menjaga keterlacakan sambil menunggu identifikasi, tanpa mengarang nama bahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks5",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nMengapa pengamatan kekuatan dan keterbatasan sama-sama diperlukan?",
+    "answer": "Pemakaian bahan bergantung pada keduanya.",
+    "wrong": [
+      "Kekuatan selalu menghapus keterbatasan.",
+      "Keterbatasan selalu membuat bahan tak berguna.",
+      "Bahan lokal pasti cocok untuk semua produk."
+    ],
+    "explanation": "Bahan dapat berguna pada kondisi tertentu tetapi mempunyai batas yang perlu dipertimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks6",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 6
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nBahan yang benar-benar digunakan dalam proyek olahan pisang kelas ialah …",
+    "answer": "pisang yang telah diperiksa kelayakannya oleh guru.",
+    "wrong": [
+      "bahan yang namanya belum dicatat.",
+      "semua bahan yang bentuknya mirip.",
+      "bahan apa pun yang paling mahal."
+    ],
+    "explanation": "Identitas bahan terdapat pada catatan proyek; kemiripan rupa atau harga tidak menggantikan identifikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks1",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nPengamatan awal yang mendukung pemakaian bahan pada contoh ini ialah …",
+    "answer": "bahan diterima pada waktu yang dicatat.",
+    "wrong": [
+      "semua keterbatasan sudah hilang.",
+      "hasil akhir pasti memenuhi semua fungsi.",
+      "bahan tidak perlu diperiksa lagi."
+    ],
+    "explanation": "Catatan awal hanya mendukung kekuatan yang diamati, belum membuktikan seluruh mutu produk.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks2",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nKeterbatasan yang harus ikut dicatat ketika mengenali bahan ialah …",
+    "answer": "lama penyimpanan hasil belum terdokumentasi.",
+    "wrong": [
+      "nama kelompok pembuat saja.",
+      "warna sampul laporan saja.",
+      "jumlah halaman presentasi saja."
+    ],
+    "explanation": "Keterbatasan yang tercatat memengaruhi keputusan pemilihan dan penggunaan bahan dalam proyek.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks3",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nSumber informasi yang paling dekat dengan keadaan bahan contoh ialah …",
+    "answer": "catatan pemeriksaan bahan yang dipakai.",
+    "wrong": [
+      "iklan bahan lain tanpa spesifikasi.",
+      "foto produk tanpa identitas bahan.",
+      "komentar yang tidak melihat contoh."
+    ],
+    "explanation": "Pemeriksaan contoh yang benar-benar dipakai lebih relevan daripada kesan dari produk lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks4",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nBila identitas satu sampel belum diketahui, sampel itu sebaiknya …",
+    "answer": "diberi kode sementara untuk diperiksa.",
+    "wrong": [
+      "disamakan dengan bahan di sebelahnya.",
+      "langsung diberi nama bahan termahal.",
+      "dibuang dari catatan pengamatan."
+    ],
+    "explanation": "Kode sementara menjaga keterlacakan sambil menunggu identifikasi, tanpa mengarang nama bahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks5",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nMengapa pengamatan kekuatan dan keterbatasan sama-sama diperlukan?",
+    "answer": "Pemakaian bahan bergantung pada keduanya.",
+    "wrong": [
+      "Kekuatan selalu menghapus keterbatasan.",
+      "Keterbatasan selalu membuat bahan tak berguna.",
+      "Bahan lokal pasti cocok untuk semua produk."
+    ],
+    "explanation": "Bahan dapat berguna pada kondisi tertentu tetapi mempunyai batas yang perlu dipertimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks6",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 6
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nSeorang teman mengubah catatan “bahan berasal dari pemasok yang tercatat” menjadi “semua bahan sejenis selalu terbaik”. Masalah utama pernyataan barunya ialah …",
+    "answer": "cakupannya melampaui sampel yang diamati.",
+    "wrong": [
+      "nama proyek tidak disebut dua kali.",
+      "kalimatnya tidak memakai istilah asing.",
+      "jumlah kata dalam laporan berkurang."
+    ],
+    "explanation": "Pengamatan pada contoh tertentu belum membuktikan keunggulan universal seluruh bahan sejenis.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks7",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 7
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nDua sampel serupa bentuknya tetapi asalnya belum tercatat. Langkah paling berguna sebelum menyamakan keduanya ialah …",
+    "answer": "memeriksa asal dan ciri yang relevan.",
+    "wrong": [
+      "memberi keduanya kode yang sama.",
+      "menilai dari harga kemasan saja.",
+      "menganggap bentuk sama berarti sifat sama."
+    ],
+    "explanation": "Kemiripan bentuk bukan bukti bahwa asal, komposisi, dan sifat yang relevan juga sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks8",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 8
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nInformasi tambahan yang paling langsung membantu menilai keterbatasan olahan kukus ubi ialah …",
+    "answer": "pemeriksaan terarah atas ukuran potongan awal tidak seragam.",
+    "wrong": [
+      "pendapat tentang warna sampul laporan.",
+      "banyaknya pengikut akun pembuat.",
+      "jumlah judul yang dipakai dalam presentasi."
+    ],
+    "explanation": "Pemeriksaan perlu diarahkan pada masalah bahan yang telah ditemukan, bukan popularitas atau tampilan laporan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks9",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 9
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nSampel baru gagal pada satu kondisi yang tidak dialami sampel awal. Kesimpulan yang tepat ialah …",
+    "answer": "kondisi pemeriksaan perlu dibandingkan dahulu.",
+    "wrong": [
+      "sampel awal pasti dicatat secara palsu.",
+      "seluruh bahan sejenis pasti tidak berguna.",
+      "hasil baru boleh dihapus agar sama."
+    ],
+    "explanation": "Perbedaan kondisi dapat memengaruhi hasil; data yang berbeda tetap disimpan dan ditelaah.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks10",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 10
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nManfaat memilih sumber bahan yang dapat ditelusuri ialah …",
+    "answer": "asal dan perubahan bahan dapat diperiksa.",
+    "wrong": [
+      "bahan otomatis bebas semua cacat.",
+      "pengujian fungsi tidak perlu dilakukan.",
+      "harga tidak mungkin berubah lagi."
+    ],
+    "explanation": "Ketertelusuran membantu pemeriksaan, tetapi tidak otomatis menjamin mutu atau menghapus kebutuhan uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks11",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 11
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nUntuk melengkapi pengenalan bahan, catatan berikut paling dapat diperiksa ulang …",
+    "answer": "kode sampel, ciri, kondisi, dan waktu pengamatan.",
+    "wrong": [
+      "nama bahan dan pujian tanpa bukti.",
+      "foto paling menarik tanpa keterangan.",
+      "satu peringkat mutu tanpa kriteria."
+    ],
+    "explanation": "Rincian sampel dan kondisi memungkinkan orang lain memahami serta memeriksa dasar kesimpulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks12",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 12
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nSeorang teman mengubah catatan “tanggal penerimaan bahan tercatat” menjadi “semua bahan sejenis selalu terbaik”. Masalah utama pernyataan barunya ialah …",
+    "answer": "cakupannya melampaui sampel yang diamati.",
+    "wrong": [
+      "nama proyek tidak disebut dua kali.",
+      "kalimatnya tidak memakai istilah asing.",
+      "jumlah kata dalam laporan berkurang."
+    ],
+    "explanation": "Pengamatan pada contoh tertentu belum membuktikan keunggulan universal seluruh bahan sejenis.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks7",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 7
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nDua sampel serupa bentuknya tetapi asalnya belum tercatat. Langkah paling berguna sebelum menyamakan keduanya ialah …",
+    "answer": "memeriksa asal dan ciri yang relevan.",
+    "wrong": [
+      "memberi keduanya kode yang sama.",
+      "menilai dari harga kemasan saja.",
+      "menganggap bentuk sama berarti sifat sama."
+    ],
+    "explanation": "Kemiripan bentuk bukan bukti bahwa asal, komposisi, dan sifat yang relevan juga sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks8",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 8
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nInformasi tambahan yang paling langsung membantu menilai keterbatasan olahan jagung sekolah ialah …",
+    "answer": "pemeriksaan terarah atas sebagian wadah belum diberi label.",
+    "wrong": [
+      "pendapat tentang warna sampul laporan.",
+      "banyaknya pengikut akun pembuat.",
+      "jumlah judul yang dipakai dalam presentasi."
+    ],
+    "explanation": "Pemeriksaan perlu diarahkan pada masalah bahan yang telah ditemukan, bukan popularitas atau tampilan laporan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks9",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 9
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nSampel baru gagal pada satu kondisi yang tidak dialami sampel awal. Kesimpulan yang tepat ialah …",
+    "answer": "kondisi pemeriksaan perlu dibandingkan dahulu.",
+    "wrong": [
+      "sampel awal pasti dicatat secara palsu.",
+      "seluruh bahan sejenis pasti tidak berguna.",
+      "hasil baru boleh dihapus agar sama."
+    ],
+    "explanation": "Perbedaan kondisi dapat memengaruhi hasil; data yang berbeda tetap disimpan dan ditelaah.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks10",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 10
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nManfaat memilih sumber bahan yang dapat ditelusuri ialah …",
+    "answer": "asal dan perubahan bahan dapat diperiksa.",
+    "wrong": [
+      "bahan otomatis bebas semua cacat.",
+      "pengujian fungsi tidak perlu dilakukan.",
+      "harga tidak mungkin berubah lagi."
+    ],
+    "explanation": "Ketertelusuran membantu pemeriksaan, tetapi tidak otomatis menjamin mutu atau menghapus kebutuhan uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks11",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 11
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nUntuk melengkapi pengenalan bahan, catatan berikut paling dapat diperiksa ulang …",
+    "answer": "kode sampel, ciri, kondisi, dan waktu pengamatan.",
+    "wrong": [
+      "nama bahan dan pujian tanpa bukti.",
+      "foto paling menarik tanpa keterangan.",
+      "satu peringkat mutu tanpa kriteria."
+    ],
+    "explanation": "Rincian sampel dan kondisi memungkinkan orang lain memahami serta memeriksa dasar kesimpulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks12",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 12
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nSeorang teman mengubah catatan “bahan diberi identitas sejak diterima” menjadi “semua bahan sejenis selalu terbaik”. Masalah utama pernyataan barunya ialah …",
+    "answer": "cakupannya melampaui sampel yang diamati.",
+    "wrong": [
+      "nama proyek tidak disebut dua kali.",
+      "kalimatnya tidak memakai istilah asing.",
+      "jumlah kata dalam laporan berkurang."
+    ],
+    "explanation": "Pengamatan pada contoh tertentu belum membuktikan keunggulan universal seluruh bahan sejenis.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks7",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 7
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nDua sampel serupa bentuknya tetapi asalnya belum tercatat. Langkah paling berguna sebelum menyamakan keduanya ialah …",
+    "answer": "memeriksa asal dan ciri yang relevan.",
+    "wrong": [
+      "memberi keduanya kode yang sama.",
+      "menilai dari harga kemasan saja.",
+      "menganggap bentuk sama berarti sifat sama."
+    ],
+    "explanation": "Kemiripan bentuk bukan bukti bahwa asal, komposisi, dan sifat yang relevan juga sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks8",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 8
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nInformasi tambahan yang paling langsung membantu menilai keterbatasan minuman buah untuk demonstrasi ialah …",
+    "answer": "pemeriksaan terarah atas sebagian alat bekas persiapan belum dibersihkan.",
+    "wrong": [
+      "pendapat tentang warna sampul laporan.",
+      "banyaknya pengikut akun pembuat.",
+      "jumlah judul yang dipakai dalam presentasi."
+    ],
+    "explanation": "Pemeriksaan perlu diarahkan pada masalah bahan yang telah ditemukan, bukan popularitas atau tampilan laporan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks9",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 9
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nSampel baru gagal pada satu kondisi yang tidak dialami sampel awal. Kesimpulan yang tepat ialah …",
+    "answer": "kondisi pemeriksaan perlu dibandingkan dahulu.",
+    "wrong": [
+      "sampel awal pasti dicatat secara palsu.",
+      "seluruh bahan sejenis pasti tidak berguna.",
+      "hasil baru boleh dihapus agar sama."
+    ],
+    "explanation": "Perbedaan kondisi dapat memengaruhi hasil; data yang berbeda tetap disimpan dan ditelaah.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks10",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 10
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nManfaat memilih sumber bahan yang dapat ditelusuri ialah …",
+    "answer": "asal dan perubahan bahan dapat diperiksa.",
+    "wrong": [
+      "bahan otomatis bebas semua cacat.",
+      "pengujian fungsi tidak perlu dilakukan.",
+      "harga tidak mungkin berubah lagi."
+    ],
+    "explanation": "Ketertelusuran membantu pemeriksaan, tetapi tidak otomatis menjamin mutu atau menghapus kebutuhan uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks11",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 11
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nUntuk melengkapi pengenalan bahan, catatan berikut paling dapat diperiksa ulang …",
+    "answer": "kode sampel, ciri, kondisi, dan waktu pengamatan.",
+    "wrong": [
+      "nama bahan dan pujian tanpa bukti.",
+      "foto paling menarik tanpa keterangan.",
+      "satu peringkat mutu tanpa kriteria."
+    ],
+    "explanation": "Rincian sampel dan kondisi memungkinkan orang lain memahami serta memeriksa dasar kesimpulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks12",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 12
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nSeorang teman mengubah catatan “kemasan bahan mempunyai informasi pemasok” menjadi “semua bahan sejenis selalu terbaik”. Masalah utama pernyataan barunya ialah …",
+    "answer": "cakupannya melampaui sampel yang diamati.",
+    "wrong": [
+      "nama proyek tidak disebut dua kali.",
+      "kalimatnya tidak memakai istilah asing.",
+      "jumlah kata dalam laporan berkurang."
+    ],
+    "explanation": "Pengamatan pada contoh tertentu belum membuktikan keunggulan universal seluruh bahan sejenis.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks7",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 7
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nDua sampel serupa bentuknya tetapi asalnya belum tercatat. Langkah paling berguna sebelum menyamakan keduanya ialah …",
+    "answer": "memeriksa asal dan ciri yang relevan.",
+    "wrong": [
+      "memberi keduanya kode yang sama.",
+      "menilai dari harga kemasan saja.",
+      "menganggap bentuk sama berarti sifat sama."
+    ],
+    "explanation": "Kemiripan bentuk bukan bukti bahwa asal, komposisi, dan sifat yang relevan juga sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks8",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 8
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nInformasi tambahan yang paling langsung membantu menilai keterbatasan olahan kacang untuk pameran ialah …",
+    "answer": "pemeriksaan terarah atas ada calon pengguna yang melaporkan alergi kacang.",
+    "wrong": [
+      "pendapat tentang warna sampul laporan.",
+      "banyaknya pengikut akun pembuat.",
+      "jumlah judul yang dipakai dalam presentasi."
+    ],
+    "explanation": "Pemeriksaan perlu diarahkan pada masalah bahan yang telah ditemukan, bukan popularitas atau tampilan laporan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks9",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 9
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nSampel baru gagal pada satu kondisi yang tidak dialami sampel awal. Kesimpulan yang tepat ialah …",
+    "answer": "kondisi pemeriksaan perlu dibandingkan dahulu.",
+    "wrong": [
+      "sampel awal pasti dicatat secara palsu.",
+      "seluruh bahan sejenis pasti tidak berguna.",
+      "hasil baru boleh dihapus agar sama."
+    ],
+    "explanation": "Perbedaan kondisi dapat memengaruhi hasil; data yang berbeda tetap disimpan dan ditelaah.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks10",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 10
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nManfaat memilih sumber bahan yang dapat ditelusuri ialah …",
+    "answer": "asal dan perubahan bahan dapat diperiksa.",
+    "wrong": [
+      "bahan otomatis bebas semua cacat.",
+      "pengujian fungsi tidak perlu dilakukan.",
+      "harga tidak mungkin berubah lagi."
+    ],
+    "explanation": "Ketertelusuran membantu pemeriksaan, tetapi tidak otomatis menjamin mutu atau menghapus kebutuhan uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks11",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 11
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nUntuk melengkapi pengenalan bahan, catatan berikut paling dapat diperiksa ulang …",
+    "answer": "kode sampel, ciri, kondisi, dan waktu pengamatan.",
+    "wrong": [
+      "nama bahan dan pujian tanpa bukti.",
+      "foto paling menarik tanpa keterangan.",
+      "satu peringkat mutu tanpa kriteria."
+    ],
+    "explanation": "Rincian sampel dan kondisi memungkinkan orang lain memahami serta memeriksa dasar kesimpulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks12",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 12
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nSeorang teman mengubah catatan “bahan diterima pada waktu yang dicatat” menjadi “semua bahan sejenis selalu terbaik”. Masalah utama pernyataan barunya ialah …",
+    "answer": "cakupannya melampaui sampel yang diamati.",
+    "wrong": [
+      "nama proyek tidak disebut dua kali.",
+      "kalimatnya tidak memakai istilah asing.",
+      "jumlah kata dalam laporan berkurang."
+    ],
+    "explanation": "Pengamatan pada contoh tertentu belum membuktikan keunggulan universal seluruh bahan sejenis.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks7",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 7
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nDua sampel serupa bentuknya tetapi asalnya belum tercatat. Langkah paling berguna sebelum menyamakan keduanya ialah …",
+    "answer": "memeriksa asal dan ciri yang relevan.",
+    "wrong": [
+      "memberi keduanya kode yang sama.",
+      "menilai dari harga kemasan saja.",
+      "menganggap bentuk sama berarti sifat sama."
+    ],
+    "explanation": "Kemiripan bentuk bukan bukti bahwa asal, komposisi, dan sifat yang relevan juga sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks8",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 8
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nInformasi tambahan yang paling langsung membantu menilai keterbatasan olahan pisang kelas ialah …",
+    "answer": "pemeriksaan terarah atas lama penyimpanan hasil belum terdokumentasi.",
+    "wrong": [
+      "pendapat tentang warna sampul laporan.",
+      "banyaknya pengikut akun pembuat.",
+      "jumlah judul yang dipakai dalam presentasi."
+    ],
+    "explanation": "Pemeriksaan perlu diarahkan pada masalah bahan yang telah ditemukan, bukan popularitas atau tampilan laporan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks9",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 9
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nSampel baru gagal pada satu kondisi yang tidak dialami sampel awal. Kesimpulan yang tepat ialah …",
+    "answer": "kondisi pemeriksaan perlu dibandingkan dahulu.",
+    "wrong": [
+      "sampel awal pasti dicatat secara palsu.",
+      "seluruh bahan sejenis pasti tidak berguna.",
+      "hasil baru boleh dihapus agar sama."
+    ],
+    "explanation": "Perbedaan kondisi dapat memengaruhi hasil; data yang berbeda tetap disimpan dan ditelaah.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks10",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 10
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nManfaat memilih sumber bahan yang dapat ditelusuri ialah …",
+    "answer": "asal dan perubahan bahan dapat diperiksa.",
+    "wrong": [
+      "bahan otomatis bebas semua cacat.",
+      "pengujian fungsi tidak perlu dilakukan.",
+      "harga tidak mungkin berubah lagi."
+    ],
+    "explanation": "Ketertelusuran membantu pemeriksaan, tetapi tidak otomatis menjamin mutu atau menghapus kebutuhan uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks11",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 11
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nUntuk melengkapi pengenalan bahan, catatan berikut paling dapat diperiksa ulang …",
+    "answer": "kode sampel, ciri, kondisi, dan waktu pengamatan.",
+    "wrong": [
+      "nama bahan dan pujian tanpa bukti.",
+      "foto paling menarik tanpa keterangan.",
+      "satu peringkat mutu tanpa kriteria."
+    ],
+    "explanation": "Rincian sampel dan kondisi memungkinkan orang lain memahami serta memeriksa dasar kesimpulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-teks12",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-01.txt",
+      "task_file_sha256": "8dc089c7f0ab1daa242888d38690c496e0fa82d135ef52e8e40b7283e4a819e6",
+      "task_line": 12
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nDua sampel mempunyai ciri permukaan sama. Sampel P telah menjalani mencatat keseragaman hasil tanpa menganggap rupa sebagai bukti keamanan, sedangkan Q belum. Pernyataan yang paling kuat ialah …",
+    "answer": "kesamaan permukaan belum menyamakan bukti kelayakannya.",
+    "wrong": [
+      "Q pasti gagal karena belum diuji.",
+      "P pasti cocok pada semua penggunaan lain.",
+      "kedua sampel pasti mempunyai seluruh sifat sama."
+    ],
+    "explanation": "Ciri yang sama tidak menggantikan pemeriksaan fungsi; belum diuji juga tidak sama dengan terbukti gagal.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik1",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nCatatan menyebut bahan berasal dari pemasok yang tercatat, tetapi belum memeriksa ukuran potongan awal tidak seragam. Keputusan yang paling dapat dipertanggungjawabkan ialah …",
+    "answer": "menggunakan temuan awal dengan batas dan memeriksa kekurangannya.",
+    "wrong": [
+      "mengumumkan bahan unggul pada semua aspek.",
+      "menghapus kekuatan awal karena ada keterbatasan.",
+      "menganggap keterbatasan pasti tidak berpengaruh."
+    ],
+    "explanation": "Bukti kekuatan dapat tetap berguna sementara batas yang belum terjawab diperiksa; keduanya tidak saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik2",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nAturan pemilahan menyatakan “setiap sampel dalam kelompok L memenuhi ciri X”. Satu sampel memiliki X, tetapi asal kelompoknya belum diketahui. Apa yang sah disimpulkan?",
+    "answer": "X saja belum membuktikan sampel anggota L.",
+    "wrong": [
+      "sampel pasti anggota L karena mempunyai X.",
+      "tidak ada anggota L yang mempunyai X.",
+      "aturan awal otomatis telah terbantahkan."
+    ],
+    "explanation": "Pernyataan L mengakibatkan X tidak menyatakan hanya L yang mempunyai X; arah implikasi tidak dapat dibalik begitu saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik3",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nSatu pemasok menyatakan bahan cocok untuk olahan kukus ubi; tiga situs mengulang pernyataan pemasok itu tanpa uji tambahan. Nilai ketiga situs sebagai bukti ialah …",
+    "answer": "belum menjadi tiga pengujian independen.",
+    "wrong": [
+      "pasti tiga pengujian dengan hasil sama.",
+      "menghapus kebutuhan mengenali bahan.",
+      "menjamin bahan cocok untuk semua pengguna."
+    ],
+    "explanation": "Pengulangan satu asal informasi tidak menambah pengujian independen; ketertelusuran sumber dan hasil uji tetap penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik4",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nDari 20 sampel, 12 memiliki ciri X dan 13 memiliki ciri Y. Tidak ada informasi irisan lain. Berapa sampel paling sedikit yang pasti memiliki kedua ciri?\n\n[GAMBAR: smp7-tahap5-prakarya-pengolahan-01.png]",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Gabungan tidak melebihi 20. Irisan sekurang-kurangnya 12+13−20=5; batas itu mungkin dicapai.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "sifat-irisan-batas",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 20,
+      "A": 12,
+      "B": 13,
+      "value": 5
+    },
+    "new_images": {
+      "smp7-tahap5-prakarya-pengolahan-01.png": "/www/wwwroot/study/scripts/smp7_stage5/images/prakarya-pengolahan-01.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nSampel bernomor 1–24 disaring menurut kartu identifikasi latihan: nomor kelipatan 2 mempunyai ciri X; kelipatan 3 mempunyai ciri Y. Kelompok sasaran memerlukan X tetapi bukan Y. Ada berapa sampel sasaran? Aturan nomor hanya kode latihan.",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Nomor yang memenuhi kedua syarat adalah 2, 4, 8, 10, 14, 16, 20, 22. Kelipatan bersama dikeluarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "pemilahan-dua-kriteria",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "filter",
+      "limit": 24,
+      "a": 2,
+      "b": 3,
+      "value": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nEmpat pemeriksaan bahan mencakup ciri: P=X,Y; Q=Y,Z; R=Z,W; S=X,W. Biayanya berturut-turut 3,4,3,4 token. Semua X,Y,Z,W harus diperiksa dengan biaya paling banyak 6 token. Berapa paling sedikit pemeriksaan yang perlu dipilih?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan R mencakup empat ciri dengan biaya 6; satu pemeriksaan hanya mencakup dua ciri. Jadi minimum dua pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "cakupan-pemeriksaan",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "cover",
+      "sets": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Z",
+          "Y"
+        ],
+        [
+          "W",
+          "Z"
+        ],
+        [
+          "X",
+          "W"
+        ]
+      ],
+      "costs": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "budget": 6,
+      "value": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kukus ubi, kelas mengamati ubi segar yang telah diperiksa guru. Catatan awal: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\nCatatan pengenalan: bahan berasal dari pemasok yang tercatat; ukuran potongan awal tidak seragam.\n\nKartu identifikasi menyebut tepat 5 dari 13 sampel mempunyai X. Dua kartu tertukar: satu sampel X diberi tanda bukan-X dan satu bukan-X diberi tanda X. Jumlah tanda X tampak tetap benar. Berapa kartu yang identitas X-nya benar?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Pertukaran dua kartu menjaga total tanda X, tetapi dua identitas tetap salah. Kartu benar 13−2=11.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "identifikasi-kesalahan-kartu",
+      "variant": 1,
+      "case": 1,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "swap",
+      "total": 13,
+      "errors": 2,
+      "value": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nDua sampel mempunyai ciri permukaan sama. Sampel P telah menjalani memeriksa ketertelusuran bahan dan proses sebelum penyajian, sedangkan Q belum. Pernyataan yang paling kuat ialah …",
+    "answer": "kesamaan permukaan belum menyamakan bukti kelayakannya.",
+    "wrong": [
+      "Q pasti gagal karena belum diuji.",
+      "P pasti cocok pada semua penggunaan lain.",
+      "kedua sampel pasti mempunyai seluruh sifat sama."
+    ],
+    "explanation": "Ciri yang sama tidak menggantikan pemeriksaan fungsi; belum diuji juga tidak sama dengan terbukti gagal.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik1",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nCatatan menyebut tanggal penerimaan bahan tercatat, tetapi belum memeriksa sebagian wadah belum diberi label. Keputusan yang paling dapat dipertanggungjawabkan ialah …",
+    "answer": "menggunakan temuan awal dengan batas dan memeriksa kekurangannya.",
+    "wrong": [
+      "mengumumkan bahan unggul pada semua aspek.",
+      "menghapus kekuatan awal karena ada keterbatasan.",
+      "menganggap keterbatasan pasti tidak berpengaruh."
+    ],
+    "explanation": "Bukti kekuatan dapat tetap berguna sementara batas yang belum terjawab diperiksa; keduanya tidak saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik2",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nAturan pemilahan menyatakan “setiap sampel dalam kelompok L memenuhi ciri X”. Satu sampel memiliki X, tetapi asal kelompoknya belum diketahui. Apa yang sah disimpulkan?",
+    "answer": "X saja belum membuktikan sampel anggota L.",
+    "wrong": [
+      "sampel pasti anggota L karena mempunyai X.",
+      "tidak ada anggota L yang mempunyai X.",
+      "aturan awal otomatis telah terbantahkan."
+    ],
+    "explanation": "Pernyataan L mengakibatkan X tidak menyatakan hanya L yang mempunyai X; arah implikasi tidak dapat dibalik begitu saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik3",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nSatu pemasok menyatakan bahan cocok untuk olahan jagung sekolah; tiga situs mengulang pernyataan pemasok itu tanpa uji tambahan. Nilai ketiga situs sebagai bukti ialah …",
+    "answer": "belum menjadi tiga pengujian independen.",
+    "wrong": [
+      "pasti tiga pengujian dengan hasil sama.",
+      "menghapus kebutuhan mengenali bahan.",
+      "menjamin bahan cocok untuk semua pengguna."
+    ],
+    "explanation": "Pengulangan satu asal informasi tidak menambah pengujian independen; ketertelusuran sumber dan hasil uji tetap penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik4",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nDari 22 sampel, 13 memiliki ciri X dan 14 memiliki ciri Y. Tidak ada informasi irisan lain. Berapa sampel paling sedikit yang pasti memiliki kedua ciri?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Gabungan tidak melebihi 22. Irisan sekurang-kurangnya 13+14−22=5; batas itu mungkin dicapai.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "sifat-irisan-batas",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 22,
+      "A": 13,
+      "B": 14,
+      "value": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nSampel bernomor 1–25 disaring menurut kartu identifikasi latihan: nomor kelipatan 3 mempunyai ciri X; kelipatan 3 mempunyai ciri Y. Kelompok sasaran memerlukan X tetapi bukan Y. Ada berapa sampel sasaran? Aturan nomor hanya kode latihan.",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Nomor yang memenuhi kedua syarat adalah tidak ada. Kelipatan bersama dikeluarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "pemilahan-dua-kriteria",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "filter",
+      "limit": 25,
+      "a": 3,
+      "b": 3,
+      "value": 0
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nEmpat pemeriksaan bahan mencakup ciri: P=X,Y; Q=Y,Z; R=Z,W; S=X,W. Biayanya berturut-turut 3,4,3,5 token. Semua X,Y,Z,W harus diperiksa dengan biaya paling banyak 6 token. Berapa paling sedikit pemeriksaan yang perlu dipilih?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan R mencakup empat ciri dengan biaya 6; satu pemeriksaan hanya mencakup dua ciri. Jadi minimum dua pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "cakupan-pemeriksaan",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "cover",
+      "sets": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Z",
+          "Y"
+        ],
+        [
+          "W",
+          "Z"
+        ],
+        [
+          "X",
+          "W"
+        ]
+      ],
+      "costs": [
+        3,
+        4,
+        3,
+        5
+      ],
+      "budget": 6,
+      "value": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan jagung sekolah, kelas mengamati jagung dari pemasok yang disetujui sekolah. Catatan awal: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\nCatatan pengenalan: tanggal penerimaan bahan tercatat; sebagian wadah belum diberi label.\n\nKartu identifikasi menyebut tepat 6 dari 15 sampel mempunyai X. Dua kartu tertukar: satu sampel X diberi tanda bukan-X dan satu bukan-X diberi tanda X. Jumlah tanda X tampak tetap benar. Berapa kartu yang identitas X-nya benar?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Pertukaran dua kartu menjaga total tanda X, tetapi dua identitas tetap salah. Kartu benar 15−2=13.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "identifikasi-kesalahan-kartu",
+      "variant": 2,
+      "case": 2,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "swap",
+      "total": 15,
+      "errors": 2,
+      "value": 13
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nDua sampel mempunyai ciri permukaan sama. Sampel P telah menjalani memeriksa catatan bahan dan kebersihan tanpa mencicipi bahan meragukan, sedangkan Q belum. Pernyataan yang paling kuat ialah …",
+    "answer": "kesamaan permukaan belum menyamakan bukti kelayakannya.",
+    "wrong": [
+      "Q pasti gagal karena belum diuji.",
+      "P pasti cocok pada semua penggunaan lain.",
+      "kedua sampel pasti mempunyai seluruh sifat sama."
+    ],
+    "explanation": "Ciri yang sama tidak menggantikan pemeriksaan fungsi; belum diuji juga tidak sama dengan terbukti gagal.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik1",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nCatatan menyebut bahan diberi identitas sejak diterima, tetapi belum memeriksa sebagian alat bekas persiapan belum dibersihkan. Keputusan yang paling dapat dipertanggungjawabkan ialah …",
+    "answer": "menggunakan temuan awal dengan batas dan memeriksa kekurangannya.",
+    "wrong": [
+      "mengumumkan bahan unggul pada semua aspek.",
+      "menghapus kekuatan awal karena ada keterbatasan.",
+      "menganggap keterbatasan pasti tidak berpengaruh."
+    ],
+    "explanation": "Bukti kekuatan dapat tetap berguna sementara batas yang belum terjawab diperiksa; keduanya tidak saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik2",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nAturan pemilahan menyatakan “setiap sampel dalam kelompok L memenuhi ciri X”. Satu sampel memiliki X, tetapi asal kelompoknya belum diketahui. Apa yang sah disimpulkan?",
+    "answer": "X saja belum membuktikan sampel anggota L.",
+    "wrong": [
+      "sampel pasti anggota L karena mempunyai X.",
+      "tidak ada anggota L yang mempunyai X.",
+      "aturan awal otomatis telah terbantahkan."
+    ],
+    "explanation": "Pernyataan L mengakibatkan X tidak menyatakan hanya L yang mempunyai X; arah implikasi tidak dapat dibalik begitu saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik3",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nSatu pemasok menyatakan bahan cocok untuk minuman buah untuk demonstrasi; tiga situs mengulang pernyataan pemasok itu tanpa uji tambahan. Nilai ketiga situs sebagai bukti ialah …",
+    "answer": "belum menjadi tiga pengujian independen.",
+    "wrong": [
+      "pasti tiga pengujian dengan hasil sama.",
+      "menghapus kebutuhan mengenali bahan.",
+      "menjamin bahan cocok untuk semua pengguna."
+    ],
+    "explanation": "Pengulangan satu asal informasi tidak menambah pengujian independen; ketertelusuran sumber dan hasil uji tetap penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik4",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nDari 24 sampel, 14 memiliki ciri X dan 15 memiliki ciri Y. Tidak ada informasi irisan lain. Berapa sampel paling sedikit yang pasti memiliki kedua ciri?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Gabungan tidak melebihi 24. Irisan sekurang-kurangnya 14+15−24=5; batas itu mungkin dicapai.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "sifat-irisan-batas",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 24,
+      "A": 14,
+      "B": 15,
+      "value": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nSampel bernomor 1–26 disaring menurut kartu identifikasi latihan: nomor kelipatan 4 mempunyai ciri X; kelipatan 3 mempunyai ciri Y. Kelompok sasaran memerlukan X tetapi bukan Y. Ada berapa sampel sasaran? Aturan nomor hanya kode latihan.",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Nomor yang memenuhi kedua syarat adalah 4, 8, 16, 20. Kelipatan bersama dikeluarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "pemilahan-dua-kriteria",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "filter",
+      "limit": 26,
+      "a": 4,
+      "b": 3,
+      "value": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nEmpat pemeriksaan bahan mencakup ciri: P=X,Y; Q=Y,Z; R=Z,W; S=X,W. Biayanya berturut-turut 3,4,3,6 token. Semua X,Y,Z,W harus diperiksa dengan biaya paling banyak 6 token. Berapa paling sedikit pemeriksaan yang perlu dipilih?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan R mencakup empat ciri dengan biaya 6; satu pemeriksaan hanya mencakup dua ciri. Jadi minimum dua pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "cakupan-pemeriksaan",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "cover",
+      "sets": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Z",
+          "Y"
+        ],
+        [
+          "W",
+          "Z"
+        ],
+        [
+          "X",
+          "W"
+        ]
+      ],
+      "costs": [
+        3,
+        4,
+        3,
+        6
+      ],
+      "budget": 6,
+      "value": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk minuman buah untuk demonstrasi, kelas mengamati buah utuh dan air aman yang disediakan guru. Catatan awal: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\nCatatan pengenalan: bahan diberi identitas sejak diterima; sebagian alat bekas persiapan belum dibersihkan.\n\nKartu identifikasi menyebut tepat 7 dari 17 sampel mempunyai X. Dua kartu tertukar: satu sampel X diberi tanda bukan-X dan satu bukan-X diberi tanda X. Jumlah tanda X tampak tetap benar. Berapa kartu yang identitas X-nya benar?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Pertukaran dua kartu menjaga total tanda X, tetapi dua identitas tetap salah. Kartu benar 17−2=15.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "identifikasi-kesalahan-kartu",
+      "variant": 3,
+      "case": 3,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "swap",
+      "total": 17,
+      "errors": 2,
+      "value": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nDua sampel mempunyai ciri permukaan sama. Sampel P telah menjalani memeriksa label bahan dan kebutuhan pengguna sebelum penyajian, sedangkan Q belum. Pernyataan yang paling kuat ialah …",
+    "answer": "kesamaan permukaan belum menyamakan bukti kelayakannya.",
+    "wrong": [
+      "Q pasti gagal karena belum diuji.",
+      "P pasti cocok pada semua penggunaan lain.",
+      "kedua sampel pasti mempunyai seluruh sifat sama."
+    ],
+    "explanation": "Ciri yang sama tidak menggantikan pemeriksaan fungsi; belum diuji juga tidak sama dengan terbukti gagal.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik1",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nCatatan menyebut kemasan bahan mempunyai informasi pemasok, tetapi belum memeriksa ada calon pengguna yang melaporkan alergi kacang. Keputusan yang paling dapat dipertanggungjawabkan ialah …",
+    "answer": "menggunakan temuan awal dengan batas dan memeriksa kekurangannya.",
+    "wrong": [
+      "mengumumkan bahan unggul pada semua aspek.",
+      "menghapus kekuatan awal karena ada keterbatasan.",
+      "menganggap keterbatasan pasti tidak berpengaruh."
+    ],
+    "explanation": "Bukti kekuatan dapat tetap berguna sementara batas yang belum terjawab diperiksa; keduanya tidak saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik2",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nAturan pemilahan menyatakan “setiap sampel dalam kelompok L memenuhi ciri X”. Satu sampel memiliki X, tetapi asal kelompoknya belum diketahui. Apa yang sah disimpulkan?",
+    "answer": "X saja belum membuktikan sampel anggota L.",
+    "wrong": [
+      "sampel pasti anggota L karena mempunyai X.",
+      "tidak ada anggota L yang mempunyai X.",
+      "aturan awal otomatis telah terbantahkan."
+    ],
+    "explanation": "Pernyataan L mengakibatkan X tidak menyatakan hanya L yang mempunyai X; arah implikasi tidak dapat dibalik begitu saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik3",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nSatu pemasok menyatakan bahan cocok untuk olahan kacang untuk pameran; tiga situs mengulang pernyataan pemasok itu tanpa uji tambahan. Nilai ketiga situs sebagai bukti ialah …",
+    "answer": "belum menjadi tiga pengujian independen.",
+    "wrong": [
+      "pasti tiga pengujian dengan hasil sama.",
+      "menghapus kebutuhan mengenali bahan.",
+      "menjamin bahan cocok untuk semua pengguna."
+    ],
+    "explanation": "Pengulangan satu asal informasi tidak menambah pengujian independen; ketertelusuran sumber dan hasil uji tetap penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik4",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nDari 26 sampel, 15 memiliki ciri X dan 16 memiliki ciri Y. Tidak ada informasi irisan lain. Berapa sampel paling sedikit yang pasti memiliki kedua ciri?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Gabungan tidak melebihi 26. Irisan sekurang-kurangnya 15+16−26=5; batas itu mungkin dicapai.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "sifat-irisan-batas",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 26,
+      "A": 15,
+      "B": 16,
+      "value": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nSampel bernomor 1–27 disaring menurut kartu identifikasi latihan: nomor kelipatan 5 mempunyai ciri X; kelipatan 3 mempunyai ciri Y. Kelompok sasaran memerlukan X tetapi bukan Y. Ada berapa sampel sasaran? Aturan nomor hanya kode latihan.",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Nomor yang memenuhi kedua syarat adalah 5, 10, 20, 25. Kelipatan bersama dikeluarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "pemilahan-dua-kriteria",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "filter",
+      "limit": 27,
+      "a": 5,
+      "b": 3,
+      "value": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nEmpat pemeriksaan bahan mencakup ciri: P=X,Y; Q=Y,Z; R=Z,W; S=X,W. Biayanya berturut-turut 3,4,3,7 token. Semua X,Y,Z,W harus diperiksa dengan biaya paling banyak 6 token. Berapa paling sedikit pemeriksaan yang perlu dipilih?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan R mencakup empat ciri dengan biaya 6; satu pemeriksaan hanya mencakup dua ciri. Jadi minimum dua pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "cakupan-pemeriksaan",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "cover",
+      "sets": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Z",
+          "Y"
+        ],
+        [
+          "W",
+          "Z"
+        ],
+        [
+          "X",
+          "W"
+        ]
+      ],
+      "costs": [
+        3,
+        4,
+        3,
+        7
+      ],
+      "budget": 6,
+      "value": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan kacang untuk pameran, kelas mengamati kacang dari sumber yang dapat ditelusuri. Catatan awal: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\nCatatan pengenalan: kemasan bahan mempunyai informasi pemasok; ada calon pengguna yang melaporkan alergi kacang.\n\nKartu identifikasi menyebut tepat 8 dari 19 sampel mempunyai X. Dua kartu tertukar: satu sampel X diberi tanda bukan-X dan satu bukan-X diberi tanda X. Jumlah tanda X tampak tetap benar. Berapa kartu yang identitas X-nya benar?",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "16",
+      "19"
+    ],
+    "explanation": "Pertukaran dua kartu menjaga total tanda X, tetapi dua identitas tetap salah. Kartu benar 19−2=17.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "identifikasi-kesalahan-kartu",
+      "variant": 4,
+      "case": 4,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "swap",
+      "total": 19,
+      "errors": 2,
+      "value": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nDua sampel mempunyai ciri permukaan sama. Sampel P telah menjalani menelaah catatan waktu serta penyimpanan sebelum keputusan penyajian, sedangkan Q belum. Pernyataan yang paling kuat ialah …",
+    "answer": "kesamaan permukaan belum menyamakan bukti kelayakannya.",
+    "wrong": [
+      "Q pasti gagal karena belum diuji.",
+      "P pasti cocok pada semua penggunaan lain.",
+      "kedua sampel pasti mempunyai seluruh sifat sama."
+    ],
+    "explanation": "Ciri yang sama tidak menggantikan pemeriksaan fungsi; belum diuji juga tidak sama dengan terbukti gagal.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik1",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nCatatan menyebut bahan diterima pada waktu yang dicatat, tetapi belum memeriksa lama penyimpanan hasil belum terdokumentasi. Keputusan yang paling dapat dipertanggungjawabkan ialah …",
+    "answer": "menggunakan temuan awal dengan batas dan memeriksa kekurangannya.",
+    "wrong": [
+      "mengumumkan bahan unggul pada semua aspek.",
+      "menghapus kekuatan awal karena ada keterbatasan.",
+      "menganggap keterbatasan pasti tidak berpengaruh."
+    ],
+    "explanation": "Bukti kekuatan dapat tetap berguna sementara batas yang belum terjawab diperiksa; keduanya tidak saling menghapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik2",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nAturan pemilahan menyatakan “setiap sampel dalam kelompok L memenuhi ciri X”. Satu sampel memiliki X, tetapi asal kelompoknya belum diketahui. Apa yang sah disimpulkan?",
+    "answer": "X saja belum membuktikan sampel anggota L.",
+    "wrong": [
+      "sampel pasti anggota L karena mempunyai X.",
+      "tidak ada anggota L yang mempunyai X.",
+      "aturan awal otomatis telah terbantahkan."
+    ],
+    "explanation": "Pernyataan L mengakibatkan X tidak menyatakan hanya L yang mempunyai X; arah implikasi tidak dapat dibalik begitu saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik3",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nSatu pemasok menyatakan bahan cocok untuk olahan pisang kelas; tiga situs mengulang pernyataan pemasok itu tanpa uji tambahan. Nilai ketiga situs sebagai bukti ialah …",
+    "answer": "belum menjadi tiga pengujian independen.",
+    "wrong": [
+      "pasti tiga pengujian dengan hasil sama.",
+      "menghapus kebutuhan mengenali bahan.",
+      "menjamin bahan cocok untuk semua pengguna."
+    ],
+    "explanation": "Pengulangan satu asal informasi tidak menambah pengujian independen; ketertelusuran sumber dan hasil uji tetap penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "fase1-kritik4",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02",
+      "task_file": "scripts/smp7_stage5/prakarya-hard.txt",
+      "task_file_sha256": "625bff2017651e0d574d4e887752d4f215d2630a06c768e7794dea3c5bf7466d",
+      "task_line": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nDari 28 sampel, 16 memiliki ciri X dan 17 memiliki ciri Y. Tidak ada informasi irisan lain. Berapa sampel paling sedikit yang pasti memiliki kedua ciri?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Gabungan tidak melebihi 28. Irisan sekurang-kurangnya 16+17−28=5; batas itu mungkin dicapai.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "sifat-irisan-batas",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 28,
+      "A": 16,
+      "B": 17,
+      "value": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nSampel bernomor 1–28 disaring menurut kartu identifikasi latihan: nomor kelipatan 6 mempunyai ciri X; kelipatan 3 mempunyai ciri Y. Kelompok sasaran memerlukan X tetapi bukan Y. Ada berapa sampel sasaran? Aturan nomor hanya kode latihan.",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Nomor yang memenuhi kedua syarat adalah tidak ada. Kelipatan bersama dikeluarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "pemilahan-dua-kriteria",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "filter",
+      "limit": 28,
+      "a": 6,
+      "b": 3,
+      "value": 0
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nEmpat pemeriksaan bahan mencakup ciri: P=X,Y; Q=Y,Z; R=Z,W; S=X,W. Biayanya berturut-turut 3,4,3,8 token. Semua X,Y,Z,W harus diperiksa dengan biaya paling banyak 6 token. Berapa paling sedikit pemeriksaan yang perlu dipilih?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan R mencakup empat ciri dengan biaya 6; satu pemeriksaan hanya mencakup dua ciri. Jadi minimum dua pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "cakupan-pemeriksaan",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "cover",
+      "sets": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Z",
+          "Y"
+        ],
+        [
+          "W",
+          "Z"
+        ],
+        [
+          "X",
+          "W"
+        ]
+      ],
+      "costs": [
+        3,
+        4,
+        3,
+        8
+      ],
+      "budget": 6,
+      "value": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam pengenalan bahan untuk olahan pisang kelas, kelas mengamati pisang yang telah diperiksa kelayakannya oleh guru. Catatan awal: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\nCatatan pengenalan: bahan diterima pada waktu yang dicatat; lama penyimpanan hasil belum terdokumentasi.\n\nKartu identifikasi menyebut tepat 9 dari 21 sampel mempunyai X. Dua kartu tertukar: satu sampel X diberi tanda bukan-X dan satu bukan-X diberi tanda X. Jumlah tanda X tampak tetap benar. Berapa kartu yang identitas X-nya benar?",
+    "answer": "19",
+    "wrong": [
+      "20",
+      "18",
+      "21"
+    ],
+    "explanation": "Pertukaran dua kartu menjaga total tanda X, tetapi dua identitas tetap salah. Kartu benar 21−2=19.",
+    "source": {
+      "kind": "baru",
+      "subject": "prakarya-pengolahan",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "identifikasi-kesalahan-kartu",
+      "variant": 5,
+      "case": 5,
+      "authoring_file": "scripts/smp7_stage5/prakarya.py",
+      "authoring_file_sha256": "bc0f25f8bcf9e4a6f1efc020f295b88dacc88ca2d5ac64efa901af131a11d030",
+      "profile_file": "scripts/smp7_stage5/profiles.py",
+      "profile_file_sha256": "1d7c3fa66fd26cda32f7762bd7ee617320abdfa4cffddd09f9cfd127a15d7d02"
+    },
+    "certificate": {
+      "kind": "swap",
+      "total": 21,
+      "errors": 2,
+      "value": 19
+    }
+  }
+]

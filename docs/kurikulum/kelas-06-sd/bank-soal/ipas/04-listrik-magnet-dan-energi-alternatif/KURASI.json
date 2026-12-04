@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "ipas",
+  "material": 4,
+  "questions": 100,
+  "new": 70,
+  "shared": 30,
+  "csv_sha256": "832f38082bc2f8d0e4256a13ed7a60aa9eed0039a7b22a358137938c4da971f4",
+  "alignment": "Rangkaian model sumber kecil, magnet, perubahan energi, sumber alternatif dan penghematan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/ipas/04-listrik-magnet-dan-energi-alternatif/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "A padam, B menyala",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "X kutub utara",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "jumlah lilitan",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "G gerak→listrik",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "kurang 6",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "belum cukup bukti",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "melalui penghalang",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "pasokan berubah",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "computed": "kurang 6"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 1,
+      "switches": [
+        1,
+        0,
+        1
+      ],
+      "lamp_states": [
+        false,
+        true
+      ]
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 1,
+      "switches": [
+        0,
+        1,
+        1
+      ],
+      "lamp_states": [
+        false,
+        false
+      ]
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "case": 1,
+      "switches": [
+        1,
+        1,
+        1
+      ],
+      "lamp_states": [
+        true,
+        true
+      ]
+    }
+  ],
+  "math_verification": "../../VERIFIKASI-ISI-TAHAP-1.json",
+  "editorial_findings_fixed": [
+    "Batas ruas jalan diperjelas: hanya D terlarang; A dan B tetap dapat diinjak.",
+    "84 pembahasan numerik diperjelas;108 set opsi numerik dan58 set opsi kontekstual diperbaiki.",
+    "Kata yang menyatu dan pemisahan kata tak tepat diperbaiki pada naskah baru saja.",
+    "Rasio setara 4:6 bukan pengecoh sah sebelum tugas menyebut bentuk paling sederhana; syarat itu kini eksplisit.",
+    "Gambar rangkaian diberi titik kontak sakelar utama; seluruh gambar dibuka bersama konteks."
+  ],
+  "source_review_limits": "1.120 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Label sulit adalah editorial dan belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru memakai192konteks, lima pertanyaan menilai aspek berbeda setiap konteks.",
+    "Sebagian pendalaman seperti peluang berurutan, rata-rata dan volume mengikuti rancangan aplikasi, bukan daftar bab nasional baku kelas6.",
+    "Pilihan ganda tidak menggantikan praktik, menyimak, karya tulis, presentasi atau pemeriksaan kesehatan.",
+    "Pemeriksaan otomatis mendukung pembacaan, tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/ipas/04-listrik-magnet-dan-energi-alternatif/gambar/rangkaian-dua-cabang.png",
+      "subject": "ipas",
+      "material": 4,
+      "name": "rangkaian-dua-cabang.png",
+      "sha256": "ef3e005a7604e6b18deb62834ebe9fef99a94214918e26e5f5c42d343999c4ca"
+    }
+  ]
+}

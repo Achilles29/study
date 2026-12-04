@@ -32,7 +32,7 @@ class Questions extends MY_Controller
 				show_error('Soal hanya dapat diubah saat kursus berupa draf.', 403, 'Akses dibatasi');
 				return;
 			}
-			foreach (array('action', 'question_id', 'prompt', 'explanation', 'source_note', 'rights_status', 'correct', 'option_0', 'option_1', 'option_2', 'option_3', 'confirm_delete') as $field)
+			foreach (array('action', 'question_id', 'prompt', 'explanation', 'source_note', 'rights_status', 'question_type','answer_key','correct', 'option_0', 'option_1', 'option_2', 'option_3', 'confirm_delete') as $field)
 			{
 				$value = $this->input->post($field, FALSE);
 				if ($value !== NULL && ! is_string($value))
@@ -60,14 +60,17 @@ class Questions extends MY_Controller
 				$this->form_validation->set_rules('explanation', 'Pembahasan', 'required|trim|max_length[3000]');
 				$this->form_validation->set_rules('source_note', 'Sumber', 'required|trim|max_length[1000]');
 				$this->form_validation->set_rules('rights_status', 'Hak penggunaan', 'required|in_list[owned,licensed,public_domain]');
-				$this->form_validation->set_rules('correct', 'Jawaban benar', 'required|in_list[0,1,2,3]');
+				$this->form_validation->set_rules('question_type','Jenis soal','in_list[single_choice,essay]');
+				$essay=$this->input->post('question_type',FALSE)==='essay';
+				if($essay)$this->form_validation->set_rules('answer_key','Pedoman jawaban','required|trim|max_length[5000]');
+				else $this->form_validation->set_rules('correct', 'Jawaban benar', 'required|in_list[0,1,2,3]');
 				foreach (range(0, 3) as $index)
 				{
-					$this->form_validation->set_rules('option_'.$index, 'Pilihan '.chr(65 + $index), 'required|trim|max_length[1000]');
+					$this->form_validation->set_rules('option_'.$index, 'Pilihan '.chr(65 + $index), ($essay?'':'required|').'trim|max_length[1000]');
 				}
 				if ($this->form_validation->run())
 				{
-					$data = array('prompt' => $this->input->post('prompt'), 'explanation' => $this->input->post('explanation'), 'source_note' => $this->input->post('source_note'), 'rights_status' => $this->input->post('rights_status'), 'correct' => (int) $this->input->post('correct'), 'options' => array());
+					$data = array('question_type'=>$essay?'essay':'single_choice','answer_key'=>$this->input->post('answer_key',FALSE),'prompt' => $this->input->post('prompt'), 'explanation' => $this->input->post('explanation'), 'source_note' => $this->input->post('source_note'), 'rights_status' => $this->input->post('rights_status'), 'correct' => (int) $this->input->post('correct'), 'options' => array());
 					foreach (range(0, 3) as $index)
 					{
 						$data['options'][] = $this->input->post('option_'.$index);

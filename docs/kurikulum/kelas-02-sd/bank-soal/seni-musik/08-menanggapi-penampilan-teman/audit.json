@@ -1,0 +1,78 @@
+{
+  "status": "lulus_pemeriksaan_penulis",
+  "sha256_csv": "fd7ff8db8b7958d33d2bad52a5c1dab86a7b7860769689965ec4af3a22e606be",
+  "sha256_images": {
+    "08-catatan-latihan.png": "a797b30d4df98e768a8785bd1973f5142a2e472c20b5619acc8a988702137bd0"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "C": 25,
+    "B": 25,
+    "D": 25,
+    "A": 25
+  },
+  "structure_errors": [],
+  "finite_models": {
+    "passed": 14,
+    "total": 14
+  },
+  "actual_full_read": {
+    "actual_completed": true,
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100,
+    "basis": "CSV setelah pengacakan pilihan",
+    "batches": [
+      "1–35",
+      "36–70",
+      "71–100"
+    ]
+  },
+  "changed_sets_reread": [
+    4,
+    8,
+    19,
+    24,
+    27,
+    40,
+    43,
+    50,
+    51,
+    53,
+    54,
+    60,
+    63,
+    65,
+    69,
+    77,
+    79,
+    81,
+    88,
+    92,
+    93,
+    94,
+    95,
+    98
+  ],
+  "extra_precision_reread": [
+    60,
+    65,
+    81,
+    94,
+    95,
+    63
+  ],
+  "image_references": {
+    "9": "08-catatan-latihan.png",
+    "22": "08-catatan-latihan.png",
+    "38": "08-catatan-latihan.png",
+    "56": "08-catatan-latihan.png"
+  },
+  "manual_note": "Satu pembacaan aktual seluruh set; hasil struktur/model tidak diklaim sebagai kesempurnaan isi."
+}

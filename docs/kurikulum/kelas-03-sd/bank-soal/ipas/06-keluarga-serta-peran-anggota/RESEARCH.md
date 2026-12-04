@@ -1,0 +1,9 @@
+# Riset materi 06 — Keluarga serta peran anggota
+
+1. Acuan [Panduan IPAS resmi, revisi 4 tahun 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_03_10_2025_Revisi%204.pdf), bagian peran, tugas, tanggung jawab, dan interaksi sosial. Cakupannya mengenali peran seseorang di keluarga serta lingkungan, kontribusi yang sesuai, komunikasi, kerja sama, dan penyelesaian perbedaan secara damai.
+2. Penempatan kelas III semester 2 mengikuti `docs/kurikulum/kelas-03-sd/ipas.md`. CP Fase B mencakup kelas III–IV, bukan daftar bab nasional yang wajib berada pada semester tertentu.
+3. [Direktorat SD — Penguatan peran keluarga dalam pendidikan anak](https://ditsd.kemendikdasmen.go.id/artikel/detail/penguatan-peran-keluarga-dalam-pendidikan-anak) digunakan untuk menempatkan pendampingan, pembiasaan, dan pendidikan sebagai bagian kegiatan keluarga.
+4. [UNICEF Indonesia — Setiap Anak Berhak](https://www.unicef.org/indonesia/id/setiap-anak-berhak) diperiksa untuk memastikan penggambaran pengasuhan tidak mengabaikan perlindungan anak. Susunan keluarga dan pengasuh dapat beragam; tugas anak dipilih ringan, aman, dan tidak menghapus belajar atau istirahat.
+5. Soal tidak menetapkan memasak hanya pekerjaan perempuan, mencari nafkah hanya pekerjaan laki-laki, atau susunan keluarga satu bentuk tertentu. Ketika hubungan memerlukan jenis kelamin, informasi dinyatakan dalam teks dan tidak ditebak dari nama.
+6. Pengayaan penalaran dilakukan melalui silsilah tekstual, kecocokan beberapa catatan sejarah, batas informasi wawancara, durasi versus jumlah tugas, giliran, pembagian menurut kemampuan, serta urutan tugas yang saling bergantung. Semua data untuk menjawab disediakan.
+7. Tidak ada permintaan membuka alamat rumah, data penghasilan, atau pengalaman pribadi sensitif. Tokoh dan jadwal merupakan situasi rekaan untuk belajar, bukan ketentuan lama tugas rumah untuk semua anak.

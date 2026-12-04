@@ -1,0 +1,769 @@
+{
+  "concurrent_external_additions": {
+    "questions": 0,
+    "included_in_stage5_counts": false
+  },
+  "status": "complete",
+  "date": "2026-11-30",
+  "grade": "smp_7",
+  "active_materials": 72,
+  "exact_database_content_matches": 7200,
+  "cumulative_grade7_active_questions": 16800,
+  "cumulative_grade7_completed_subjects": 21,
+  "new_questions": 5294,
+  "shared_foundation_questions": 1906,
+  "difficulty": {
+    "mudah": 2160,
+    "sedang": 2160,
+    "sulit": 2880
+  },
+  "source_questions_preserved_exactly": 57643,
+  "prior_grade_unique_counts_preserved": {
+    "sd_2": 12388,
+    "sd_5": 12322,
+    "sd_1": 10948,
+    "sd_3": 11200,
+    "sd_4": 10768,
+    "sd_6": 12000,
+    "smp_7": 9600
+  },
+  "images": {
+    "distinct": 104,
+    "references": 111,
+    "pixels_match": true
+  },
+  "reasoning_checks": 2098,
+  "authored_task_design_instances": 926,
+  "materials": [
+    {
+      "subject": "prakarya-budi-daya",
+      "number": 1,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-budi-daya/01-mengenal-tanaman-atau-hewan-lokal",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "e0dadd58f0e0752851778f07df7f8287f97b5d8a296c2f0fb3ed25947152aaf2"
+    },
+    {
+      "subject": "prakarya-budi-daya",
+      "number": 2,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-budi-daya/02-kebutuhan-dan-peluang-di-lingkungan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "5991b90cd84634dbe0414bd48369910674d4f5734da96297b4042665df73e8f9"
+    },
+    {
+      "subject": "prakarya-budi-daya",
+      "number": 3,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-budi-daya/03-eksplorasi-media-bibit-dan-perawatan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "532fa381bc5d9157e66c3afa2c8744725f6d3eb2db152cfdfbafa2b3c0386ba2"
+    },
+    {
+      "subject": "prakarya-budi-daya",
+      "number": 4,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-budi-daya/04-rancangan-produk-dasar",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "e08605a2649839b7c14e2cd0386b89a845893927d346de0298e8b1ef14f37347"
+    },
+    {
+      "subject": "prakarya-budi-daya",
+      "number": 5,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-budi-daya/05-persiapan-bahan-serta-keselamatan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "0fa08154a578f6ec81fcf26b3232a46a584a59800a88b0d9251a5a69e0ddb50c"
+    },
+    {
+      "subject": "prakarya-budi-daya",
+      "number": 6,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-budi-daya/06-pembuatan-dan-pencatatan-proses",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "99b48107ab102d84cebb14534478f6ccd5a05e054d52b712c8e10e2c16e973e8"
+    },
+    {
+      "subject": "prakarya-budi-daya",
+      "number": 7,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-budi-daya/07-pengujian-pertumbuhan-serta-panen",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "5aa728ab48cd614f1fdc575b9245717e3e70e66cdf2d6950147008556ea975a4"
+    },
+    {
+      "subject": "prakarya-budi-daya",
+      "number": 8,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-budi-daya/08-perbaikan-presentasi-dan-refleksi",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "0bc9d718ce6d953acaded2db810dc2be54b4bdc1adff8b3f1bb78d3282e41fd9"
+    },
+    {
+      "subject": "prakarya-kerajinan",
+      "number": 1,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-kerajinan/01-mengenal-bahan-lokal",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "a1e38ac38a2b743b732174a28bcfe79986b28f49e9fe6afce7ee4bdab90a4572"
+    },
+    {
+      "subject": "prakarya-kerajinan",
+      "number": 2,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-kerajinan/02-kebutuhan-dan-peluang-di-lingkungan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "9dfbfe8b88e43ae7430cdec5c68ce1ac16f88e0535f250a586d8646e1ae74b09"
+    },
+    {
+      "subject": "prakarya-kerajinan",
+      "number": 3,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-kerajinan/03-eksplorasi-alat-teknik-dan-keselamatan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "15cb551929242776f3c3f9ded6ded50423f14f55621e47698ed42a96fcc8faf7"
+    },
+    {
+      "subject": "prakarya-kerajinan",
+      "number": 4,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-kerajinan/04-rancangan-produk-dasar",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "631bad6cb934d0b9398c74a83fce80e44feed787f2161fbe13b83c7c146a930d"
+    },
+    {
+      "subject": "prakarya-kerajinan",
+      "number": 5,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-kerajinan/05-persiapan-bahan-serta-keselamatan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "76dee50ffddf72023710ce45d49156a46949541bc593e0e0bc1c954621a264ff"
+    },
+    {
+      "subject": "prakarya-kerajinan",
+      "number": 6,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-kerajinan/06-pembuatan-dan-pencatatan-proses",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "9b8f6a5342e49dde76af44e99e3dd005d8c495d32bb9579df0c3c01f64953ff6"
+    },
+    {
+      "subject": "prakarya-kerajinan",
+      "number": 7,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-kerajinan/07-pengujian-fungsi-serta-estetika-produk",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "475bd6f955a2a25839d18ae7a7cec8a69d336126d170bbba655ea757c8d10adb"
+    },
+    {
+      "subject": "prakarya-kerajinan",
+      "number": 8,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-kerajinan/08-perbaikan-presentasi-dan-refleksi",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "7bc00baef79e71312944d61578ebb058cc372f1643fe84c165b556971470a8e4"
+    },
+    {
+      "subject": "prakarya-pengolahan",
+      "number": 1,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-pengolahan/01-mengenal-bahan-pangan-lokal",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "f7dbf2957962854330eeb8aecf436edb3217b76e3a2a10ebf61c32caef401f32"
+    },
+    {
+      "subject": "prakarya-pengolahan",
+      "number": 2,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-pengolahan/02-kebutuhan-dan-peluang-di-lingkungan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "e6f5039982e5fdc3fbd5b53ca2a1a8bb66ed5b247781d2dbea7bd982236b6999"
+    },
+    {
+      "subject": "prakarya-pengolahan",
+      "number": 3,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-pengolahan/03-eksplorasi-kebersihan-teknik-dan-penyimpanan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "efa6dc7df7289b20e0a517c5ba1c6b044f3b1ae45b1ce516b93f20943f98a425"
+    },
+    {
+      "subject": "prakarya-pengolahan",
+      "number": 4,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-pengolahan/04-rancangan-produk-dasar",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "bd7c5ceb8b0cd71e71d78f95e89e1a7e0b5754093227c8e814121173db68db55"
+    },
+    {
+      "subject": "prakarya-pengolahan",
+      "number": 5,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-pengolahan/05-persiapan-bahan-serta-keselamatan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "95d96a174167c8cc083c47382801c513c20a3490937fcd1d38b47ba7471da0d4"
+    },
+    {
+      "subject": "prakarya-pengolahan",
+      "number": 6,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-pengolahan/06-pembuatan-dan-pencatatan-proses",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "331178ee7d07035115648b4de0233e3aa4f12c8f7fa1bdefc4cb224e22356643"
+    },
+    {
+      "subject": "prakarya-pengolahan",
+      "number": 7,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-pengolahan/07-pengujian-mutu-serta-keamanan-hasil",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "ac0907477be07f2d96848e3ceb67afa4ef8610e7055e1bb9dbe8be1f435a7fcf"
+    },
+    {
+      "subject": "prakarya-pengolahan",
+      "number": 8,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-pengolahan/08-perbaikan-presentasi-dan-refleksi",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "07b9f84ec6f771fa97a6e287188ab3dcf76e4690b00abb737b2f500571ff711e"
+    },
+    {
+      "subject": "prakarya-rekayasa",
+      "number": 1,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-rekayasa/01-mengenal-masalah-teknis-sederhana",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "639afc2499e770bb3d1612f3b06261762a44d3e270a73c631be5c5e8291834fa"
+    },
+    {
+      "subject": "prakarya-rekayasa",
+      "number": 2,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-rekayasa/02-kebutuhan-dan-peluang-di-lingkungan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "4d4a86525f39000c793408de3e0a3af6167cdf09c3ffb33f7c1ed76b78e9df81"
+    },
+    {
+      "subject": "prakarya-rekayasa",
+      "number": 3,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-rekayasa/03-eksplorasi-alat-rancangan-dan-perakitan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "688132fdca18ff5fef632d602c0930716440a1ff3fdc73b917952c908fa4aa41"
+    },
+    {
+      "subject": "prakarya-rekayasa",
+      "number": 4,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-rekayasa/04-rancangan-produk-dasar",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "77fa1dce66a040c961f396925c0663659cdb3736047b8fdfd07f226fc184cce3"
+    },
+    {
+      "subject": "prakarya-rekayasa",
+      "number": 5,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-rekayasa/05-persiapan-bahan-serta-keselamatan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "8da96982bf0a32c6e83e559b8ab7a69b335c903adaacc57006125993b27e13a6"
+    },
+    {
+      "subject": "prakarya-rekayasa",
+      "number": 6,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-rekayasa/06-pembuatan-dan-pencatatan-proses",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "d4465d06addcac12a52bb93c335b13d18e29bd3905f2009952c5baade6597e8f"
+    },
+    {
+      "subject": "prakarya-rekayasa",
+      "number": 7,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-rekayasa/07-pengujian-fungsi-serta-uji-produk",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "9aef27dee24564631cfd0f52dc001408f4747da714d87827eb86950c8fe5fbe6"
+    },
+    {
+      "subject": "prakarya-rekayasa",
+      "number": 8,
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/prakarya-rekayasa/08-perbaikan-presentasi-dan-refleksi",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "374db440e0652e93e7e6fee59f33b310808532c7834966e00229d83a95260722"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "number": 1,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/matematika-olimpiade/01-pola-bilangan-dan-alasan-aturan",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "7db818047887f4ed7d6751ba8ecf580797c3d74c601c6016b696abbe3dab2a54"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "number": 2,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/matematika-olimpiade/02-faktor-kelipatan-dan-pengelompokan",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "e3f259a8d00f33446a72d6c09724543c2903596e953d3503c79db7eadacd3797"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "number": 3,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/matematika-olimpiade/03-pecahan-dan-perbandingan-tak-langsung",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "229023dc319934c931a03ba251b093fc3644e9c6b21b20b1b216d7be6289e9ab"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "number": 4,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/matematika-olimpiade/04-sudut-garis-dan-susunan-bentuk",
+      "questions": 100,
+      "new": 30,
+      "shared": 70,
+      "exact_matches": 100,
+      "sha256_csv": "85c0b00445f7b03822dca7121bf9ff70cb85034859ff147effb63d3e81e56b71"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "number": 5,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/matematika-olimpiade/05-pencacahan-teratur",
+      "questions": 100,
+      "new": 66,
+      "shared": 34,
+      "exact_matches": 100,
+      "sha256_csv": "7458e6badde6c555d2370f67f9e673fb6d9f96738a0da490e73c44b1ffc195a7"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "number": 6,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/matematika-olimpiade/06-peluang-dari-percobaan-sederhana",
+      "questions": 100,
+      "new": 75,
+      "shared": 25,
+      "exact_matches": 100,
+      "sha256_csv": "450535f6e4c41046dbc6c65d4f2902e4ff74726e40acaa67955140020bf83065"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "number": 7,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/matematika-olimpiade/07-contoh-lawan-dan-pembuktian-awal",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "ef34c63aaa0735b2801df7d6f77d670e23ef90c9d90010ae6472f955e7bdfb87"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "number": 8,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/matematika-olimpiade/08-masalah-campuran-dan-refleksi-strategi",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "e015d3ef75abc62f9d598e96754d82e75dd979cd73e78bfcea7415bd44104ef3"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "number": 1,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/01-data-sebagai-simbol-dan-urutan",
+      "questions": 100,
+      "new": 95,
+      "shared": 5,
+      "exact_matches": 100,
+      "sha256_csv": "dccd82578fe97530d3b0f8810f839d9bdf8b4fa7f6e1474bede0a732a3720960"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "number": 2,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/02-memecah-masalah-menjadi-langkah",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "074f374f6abaff8ac89b759e52e44b52976140542c922f72b7889ece5853cbb1"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "number": 3,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/03-percabangan-dan-kasus-batas",
+      "questions": 100,
+      "new": 63,
+      "shared": 37,
+      "exact_matches": 100,
+      "sha256_csv": "e92b40852f192ecefa7cce2e0624265517dfb9bccce3a5e146aac07c0ad869ba"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "number": 4,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/04-pengulangan-dan-jejak-eksekusi",
+      "questions": 100,
+      "new": 65,
+      "shared": 35,
+      "exact_matches": 100,
+      "sha256_csv": "88f34d7fa3e60ad4ecfceec9ff3a781fb174816ae82dbaac9cbee381064a5fcd"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "number": 5,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/05-kesalahan-program-dan-pengujian",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "4896937e1cecfbbd874352708398dd0830d31a743cfac9e2053b1fc0f41418a1"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "number": 6,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/06-tabel-daftar-dan-pencarian",
+      "questions": 100,
+      "new": 50,
+      "shared": 50,
+      "exact_matches": 100,
+      "sha256_csv": "d059b32dbf5365e63bb7b2f4987e7061933916d645fbed4962e9aed4c091b6fe"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "number": 7,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/07-keamanan-serta-etika-data",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "c71598258cf11e93c24410a828f405e0bde4f06f633ffa35e603839ff3579745"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "number": 8,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "ef073819a92b77ea77f196bb2eeb85b24d01e8710d9fd8b5cc26402c148faae2"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "number": 1,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sains-olimpiade-ipa/01-pengukuran-dan-ketelitian-data",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "8eea7cd5d47e66e5d3be7a40ed940654a7772fe5f7944523ba599d1ea84e2fb0"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "number": 2,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sains-olimpiade-ipa/02-keanekaragaman-dan-pengelompokan-makhluk-hidup",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "04a397e35d42db93bb40d2276d17970441e396dedd2105e723a923a1708388c4"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "number": 3,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sains-olimpiade-ipa/03-jaring-hubungan-dalam-ekosistem",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "e337b69159142f5aa8ba1f1a972f10250c4e38d03dcb8c1997b10ecaecc95d2b"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "number": 4,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sains-olimpiade-ipa/04-zat-campuran-dan-pemisahan",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "4d9002b169094fdd70e03d9f65d11c962836d6f7333866d3f38f54e146fd4b3a"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "number": 5,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sains-olimpiade-ipa/05-suhu-dan-perpindahan-kalor",
+      "questions": 100,
+      "new": 90,
+      "shared": 10,
+      "exact_matches": 100,
+      "sha256_csv": "9cc0608dea266452617f0353a66623ef9344500291637d5669b331d1eceea9d0"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "number": 6,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sains-olimpiade-ipa/06-gaya-gerak-dan-data-lintasan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "6905f7a08f9ffc1964381d0361a29554de2aed5b073e70ed558ab4fdecc2340e"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "number": 7,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sains-olimpiade-ipa/07-cuaca-air-dan-lingkungan-sekitar",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "502dbf1e21df66dd6f622c39ea9d01f58bab3ac96d49b629031fe0c841a33b2b"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "number": 8,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sains-olimpiade-ipa/08-merancang-percobaan-yang-adil",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "9208d222048ec3c85c0595d21d228ec9f0f5c154c027a9a5626cb89d4b15e684"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "number": 1,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sosial-olimpiade-ips/01-peta-skala-dan-arah",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "2e20d9f19b920ac9fe61e4dbc953ffc93f89f05ba5b300f11337f68a5b4cbb11"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "number": 2,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sosial-olimpiade-ips/02-interaksi-antarruang",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "5c32b80d22d1fa6858213427d648fa0ec0ca0812372c7029b7250f36a910cb77"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "number": 3,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sosial-olimpiade-ips/03-jejak-waktu-dan-sumber-sejarah",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "a9428d4d6e6563c7cb9b717976a35d929122969cccbc3b54535b2733e812d292"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "number": 4,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sosial-olimpiade-ips/04-penduduk-dan-persebarannya",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "c996f7abc37a1d6b5a6e71f4e75958b6fa5708f458e1a7b3c872a80fc2824609"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "number": 5,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sosial-olimpiade-ips/05-kebutuhan-pilihan-dan-pasar-lokal",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "81f9d99a40f0c8a7d71fa32db49f674b76107df54667f3998588a9849807fd57"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "number": 6,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sosial-olimpiade-ips/06-keragaman-budaya-dalam-bukti",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "cf0fd6dae3ecc6f66746b94bb633d7a196b01c7db200a44a92ec6ace8c43e485"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "number": 7,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sosial-olimpiade-ips/07-risiko-bencana-dan-keputusan-ruang",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "exact_matches": 100,
+      "sha256_csv": "edb10bae5185087fb0f1bfb63e5f713b90b9c684e34d28f3dfed6cc52e86889c"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "number": 8,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/sosial-olimpiade-ips/08-investigasi-sosial-setempat",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "5cee4aba0a3323ba3303f9f5a8725450801ab3729854b94ee54a1ca6453384b0"
+    },
+    {
+      "subject": "logika-dan-riset",
+      "number": 1,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/01-pengamatan-dugaan-dan-fakta",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "3aa7e930173ea6f7ebeac6fc65755268cd44d758b9b24af0e69b36a5aad9d402"
+    },
+    {
+      "subject": "logika-dan-riset",
+      "number": 2,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/02-aturan-dan-pengecualian",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "7f1d44602c9d56dd3797929bc313d7d609b23f7f596d00c8842d4208ef95babd"
+    },
+    {
+      "subject": "logika-dan-riset",
+      "number": 3,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/03-pertanyaan-yang-dapat-diteliti",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "068a70d57083b73eb1335af75e266b0cf52c109cd20f6aa2540b05a23b46b299"
+    },
+    {
+      "subject": "logika-dan-riset",
+      "number": 4,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/04-sumber-dan-keandalan-bukti",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "8a896699698bfb3d08015baaae3bc8bd9610e8be3ce99d1462ce474b4030bb44"
+    },
+    {
+      "subject": "logika-dan-riset",
+      "number": 5,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/05-tabel-hasil-dan-pola",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "df6ca3f50dc172b545a0f1fe2a73720b408bc45a29aa8ba1a59e8e47c529108d"
+    },
+    {
+      "subject": "logika-dan-riset",
+      "number": 6,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/06-klaim-dan-alasan",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "03152f8528e6cad6322a98039f8aa7e42fd78775b4f887e78034f87318afb223"
+    },
+    {
+      "subject": "logika-dan-riset",
+      "number": 7,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/07-perbedaan-pendapat-yang-sehat",
+      "questions": 100,
+      "new": 80,
+      "shared": 20,
+      "exact_matches": 100,
+      "sha256_csv": "0013f7ac1296fba00170cb9eb98a233e33bc2948b7a69e0347a70da8e2c4a2c8"
+    },
+    {
+      "subject": "logika-dan-riset",
+      "number": 8,
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/08-presentasi-investigasi-mini",
+      "questions": 100,
+      "new": 20,
+      "shared": 80,
+      "exact_matches": 100,
+      "sha256_csv": "087d4df0253438bdccf85d968129ed4bd835d368487297e0d81961301e66a194"
+    }
+  ],
+  "limitations": [
+    "Kesulitan editorial belum dikalibrasi peserta atau olimpiade tertentu.",
+    "5.294 butir baru memakai desain dan kasus dengan varian yang dicatat. Ada926instansdesain permapel/materi, bukan7.200ideindependen; sejumlah desain dibagi lintas cabang Prakarya.",
+    "1.906 dasar memakai ID bersama dari sumber SD terkurasi dan diposisikan sebagai prasyarat.",
+    "Pilihan ganda tidak menggantikan praktik, diskusi, karya, atau asesmen proses; seluruh antarmuka tidak diuji pada pekerjaan konten ini."
+  ],
+  "existing_subject_masters_preserved": 46,
+  "new_active_subject_masters": 4,
+  "computed_numeric_checks": 2078,
+  "qualitative_fixed_pair_bindings": 20
+}

@@ -1,0 +1,453 @@
+{
+  "title": "Musyawarah dalam kelompok",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "D": 25,
+    "C": 25,
+    "A": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.6916,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "8fadcd0754b6ab17f8753b8ac16a321972d6d7e7be7c8b19dc9ce10c848ae931",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1: membaca seluruh100 stimulus, kunci, bahasan, dan opsi pada naskah. Memeriksa cakupan Fase B, membedakan mufakat/voting lokal, pilihan/keputusan/pelaksanaan, serta diam/belum tahu/penolakan. Menandai pengecoh tidak relevan, soal sulit langsung, dan pola berulang."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2: menulis ulang substantif69/71/76/77/83/85/87/88/90/91/93/94/96/97/98 serta membaca seluruh40 set sulit hasil ekspor. Menjelaskan patokan waktu, batas mandat, syarat awal, dan pilihan A/B yang wajib diberikan. Memperbaiki pembahasan6/45/84 agar mengikuti opsi terbaru."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3: memeriksa ulang100 pasangan kunci–bahasan dan sumber naskah terhadap CSV hasil pengacakan, membaca lagi opsi seluruh revisi, menguji model terbatas terpisah, serta memeriksa prompt/opsi duplikat dan distribusi30/30/40. Bagian kualitatif ditelaah semantik; model bukan pengganti pembacaan atau uji kesulitan pada anak nyata."
+    }
+  ],
+  "source_csv_exact_matches": 100,
+  "independent_models": {
+    "61": {
+      "result": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "method": "Tiga syarat kesediaan pada empat rencana; menit sejak tengah malam."
+    },
+    "62": {
+      "result": [
+        12,
+        15
+      ],
+      "expected": [
+        12,
+        15
+      ],
+      "method": "Akumulasi dua penjelasan, tiga tanggapan, pencatatan, lalu tambahan rangkuman."
+    },
+    "63": {
+      "result": [
+        3,
+        1,
+        1
+      ],
+      "expected": [
+        3,
+        1,
+        1
+      ],
+      "method": "Satu pilihan terbaru per identitas; belum memilih dihitung terpisah."
+    },
+    "65": {
+      "result": {
+        "PQ": "P",
+        "PR": "R",
+        "QR": "Q"
+      },
+      "expected": {
+        "PQ": "P",
+        "PR": "R",
+        "QR": "Q"
+      },
+      "method": "Hitung tiga perbandingan berpasangan langsung dari urutan setiap anak."
+    },
+    "67": {
+      "result": [
+        610,
+        625,
+        15
+      ],
+      "expected": [
+        610,
+        625,
+        15
+      ],
+      "method": "Irisan tiga rentang ketersediaan, uji durasi15 menit dan batas ruang630 (10.30)."
+    },
+    "68": {
+      "result": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ],
+      "method": "Terapkan satu perpindahan pendukung A dan pilihan baru pendukung C; dua pendukung B tetap."
+    },
+    "70": {
+      "result": {
+        "eligible": [
+          "R"
+        ],
+        "unknown": [
+          "P"
+        ],
+        "fails": [
+          "Q"
+        ]
+      },
+      "expected": {
+        "eligible": [
+          "R"
+        ],
+        "unknown": [
+          "P"
+        ],
+        "fails": [
+          "Q"
+        ]
+      },
+      "method": "Pisahkan terpenuhi, belum pasti, dan sudah gagal; bukan mengubah belum dijawab menjadi izin."
+    },
+    "72": {
+      "result": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "expected": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "Enumerasi tiga suara sisa A/B; tidak ada seri, masing-masing pemenang masih mungkin."
+    },
+    "74": {
+      "result": "BADC",
+      "expected": "BADC",
+      "method": "Dua penundaan satu posisi diterapkan pada urutan terkini."
+    },
+    "75": {
+      "result": [
+        [
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "expected": [
+        [
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "method": "Perbarui batas biaya saja, pertahankan kapasitas."
+    },
+    "76": {
+      "result": [
+        3,
+        [
+          [
+            "small",
+            "audio"
+          ]
+        ]
+      ],
+      "expected": [
+        3,
+        [
+          [
+            "small",
+            "audio"
+          ]
+        ]
+      ],
+      "method": "Enumerasi subset bahan, gabungan penerima akses dan total biaya."
+    },
+    "77": {
+      "result": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "expected": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "Enumerasi banyak kartu A dari dua tamu, sisanya kartu B."
+    },
+    "79": {
+      "result": [
+        [
+          2,
+          6,
+          4
+        ]
+      ],
+      "expected": [
+        [
+          2,
+          6,
+          4
+        ]
+      ],
+      "method": "Enumerasi pembagian12 menit sesudah minimum Beni berubah2→5; sisa di atas minimum terbaru dibagi sama rata."
+    },
+    "80": {
+      "result": [
+        "P"
+      ],
+      "expected": [
+        "P"
+      ],
+      "method": "Izin AND (diperiksa OR pendamping), bukan semua kondisi cukup sendiri."
+    },
+    "81": {
+      "result": [
+        [
+          "P",
+          "R"
+        ]
+      ],
+      "expected": [
+        [
+          "P",
+          "R"
+        ]
+      ],
+      "method": "Bandingkan himpunan cara menjawab yang diizinkan oleh tiga rumusan."
+    },
+    "82": {
+      "result": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "method": "Uji urutan masing-masing tanggapan sesudah penjelasannya dan perbandingan paling akhir."
+    },
+    "87": {
+      "result": [
+        "R"
+      ],
+      "expected": [
+        "R"
+      ],
+      "method": "Akses P diperbaiki setelah30 menit; Q tidak dapat siap sebelum kunci tiba; R siap615."
+    },
+    "88": {
+      "result": [
+        "Cici"
+      ],
+      "expected": [
+        "Cici"
+      ],
+      "method": "Kebutuhan Beni menjadi syarat kesediaan Ana; pendamping harus mengenal alat sekaligus hadir pada10 menit pertama."
+    },
+    "89": {
+      "result": [
+        [
+          [
+            "Ana",
+            "Beni"
+          ]
+        ],
+        [
+          [
+            "Ana",
+            "Beni"
+          ],
+          [
+            "Cici",
+            "Ana"
+          ],
+          [
+            "Cici",
+            "Beni"
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          [
+            "Ana",
+            "Beni"
+          ]
+        ],
+        [
+          [
+            "Ana",
+            "Beni"
+          ],
+          [
+            "Cici",
+            "Ana"
+          ],
+          [
+            "Cici",
+            "Beni"
+          ]
+        ]
+      ],
+      "method": "Enumerasi dua peran berbeda sebelum/sesudah kehadiran Cici."
+    },
+    "92": {
+      "result": "tunda",
+      "expected": "tunda",
+      "method": "Cabang hujan, lalu syarat izin yang sudah berlaku pada pagi hari."
+    },
+    "94": {
+      "result": [
+        "R"
+      ],
+      "expected": [
+        "R"
+      ],
+      "method": "Gabungkan alasan cukup dana dan semua dapat ikut, bukan salah satu saja."
+    },
+    "97": {
+      "result": [
+        2,
+        [
+          [
+            "Beni",
+            "Ema"
+          ],
+          [
+            "Ema",
+            "Rani"
+          ]
+        ]
+      ],
+      "expected": [
+        2,
+        [
+          [
+            "Beni",
+            "Ema"
+          ],
+          [
+            "Ema",
+            "Rani"
+          ]
+        ]
+      ],
+      "method": "Enumerasi subset kontak dan cakupan persetujuan menurut pasangan anggota/unsur yang benar-benar termasuk mandat."
+    },
+    "98": {
+      "result": [
+        "kelas",
+        "teras"
+      ],
+      "expected": [
+        "kelas",
+        "teras"
+      ],
+      "method": "Penyaringan izin sesuai pemenang kegiatan tidak mengubah kegiatan atau menetapkan pilihan tempat baru."
+    },
+    "99": {
+      "result": [
+        [
+          "P",
+          "Q"
+        ],
+        [
+          "P",
+          "S"
+        ]
+      ],
+      "expected": [
+        [
+          "P",
+          "Q"
+        ],
+        [
+          "P",
+          "S"
+        ]
+      ],
+      "method": "Enumerasi enam pasangan berbeda, wajib P, sedikitnya satu gambar, biaya paling banyak7."
+    }
+  },
+  "model_checked_questions": 24,
+  "cross_review_followup": [
+    {
+      "questions": [
+        78,
+        79,
+        97
+      ],
+      "note": "Revisi substantif menurut Arts: data biaya belum menyelesaikan akses; sisa waktu dan minimum berubah; mandat terbatas per anggota/unsur. Set ekspor lengkap dibaca ulang."
+    }
+  ]
+}

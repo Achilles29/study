@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 50,
+  "shared": 50,
+  "csv_sha256": "ef74a53faf105561043de6b9bf893712ce003c19a58ac05325c2a15679c17e60",
+  "alignment": "Musik daerah dan konteks: identitas karya, fungsi, bahasa, sumber belajar, variasi penyajian dan batas klaim budaya.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/03-musik-daerah-dan-konteks/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "5a60673eb60f3e55a44f566c133b98d2eb9db3197a16f0d617a9ebd35be80679",
+      "expected_answer": "keterangan dan contoh dari pemain atau sumber rekaman itu",
+      "reason": "Tidak menganggap semua angklung satu sistem nada.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "f955fd82d16dafa5b3afa0b35da96ef1ba67ff9b92ca6b4c161a8bfa6e7a1e61",
+      "expected_answer": "belum; izin yang disebut berlaku untuk versi singkat yang dibahas",
+      "reason": "Izin kasus dibatasi versi, bukan klaim hukum umum.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "ed976aee5d46e4bf9c016b7e643bd08cce8dbb529e8148a32ce0d8441a2992ce",
+      "expected_answer": "cucu berpamitan kepada kakek-nenek",
+      "reason": "Fakta ringkasan diverifikasi pada modul guru resmi.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "cc6704e48fefb1c0514ef0c8598f40d940127546dc0f778a8cbe7756dae9f9e7",
+      "expected_answer": "tanggapan pendengar",
+      "reason": "Perasaan tidak dicampur sebagai fakta asal budaya.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "30a8127c95fa7e3e9ad1409a791ed6a2f7c46db2425ed1e0a41a7c9a6384ee38",
+      "expected_answer": "B menumpuk A dan meninggalkan 2 serta 4 kosong",
+      "reason": "A dan B menjadi sama-sama ganjil; contoh bukan pola universal gamelan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai unsur, notasi, komposisi, penyajian serta evaluasi musik sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, pola, waktu dan cakupan bukti dicocokkan dengan konteks.",
+    "Legenda notasi dan aturan khusus kasus disebut; waktu, batas frasa dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Empat puluh dasar lama dikeluarkan untuk memberi ruang cakupan ekspresi, frasa, konteks alat daerah dan dokumentasi.",
+    "Butir dasar dengan pembahasan rujukan urutan opsi dikeluarkan dari paket baru; isi kelas sumber tidak diubah.",
+    "Sejumlah pengecoh baru yang terlalu jauh dari konteks diganti alternatif musikal.",
+    "Sumber nada tahan diperjelas menjadi pianika agar contoh tidak menggantung pada kemampuan alat kayu yang tidak ditentukan.",
+    "Legenda titik, diam, batas frasa dan birama serta aturan kasus penggunaan rekaman dijelaskan dalam konteks."
+  ],
+  "limits": [
+    "Bukan 800 butir baru: 440 dasar memakai ID bersama tanpa mengubah isi sumber.",
+    "Model terpilih serta pemeriksaan integritas tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau diklaim sebagai standar olimpiade tertentu.",
+    "Soal tertulis tidak menggantikan praktik mendengar, bernyanyi, memainkan, mencipta dan menilai musik."
+  ]
+}

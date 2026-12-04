@@ -1,0 +1,782 @@
+[
+  {
+    "number": 1,
+    "id": 25042,
+    "prompt": "Legenda 1=do,2=re,3=mi. Kartu 1 2 1 dinyanyikan dari kiri ke kanan. Nama nada terakhir ialah ...",
+    "answer": "do",
+    "options": [
+      "re",
+      "fa",
+      "do",
+      "mi"
+    ],
+    "why": "Lambang terakhir adalah 1; menurut legenda,1 dibaca do."
+  },
+  {
+    "number": 2,
+    "id": 25044,
+    "prompt": "Pasangan 2–re menunjukkan hubungan antara ...",
+    "answer": "lambang nada dan nama nadanya",
+    "options": [
+      "tempo dan penonton",
+      "lambang nada dan nama nadanya",
+      "jumlah pemain dan kelompoknya",
+      "durasi dan volume"
+    ],
+    "why": "Angka 2 melambangkan nada re; lambang itu bukan petunjuk jumlah pemain atau keras suara."
+  },
+  {
+    "number": 3,
+    "id": 25046,
+    "prompt": "Angka 3 dibaca mi. Bagaimana membaca 3 3?",
+    "answer": "mi–mi",
+    "options": [
+      "fa–fa",
+      "do–do",
+      "mi–mi",
+      "re–re"
+    ],
+    "why": "Kedua lambang sama-sama 3, sehingga keduanya dibaca mi."
+  },
+  {
+    "number": 4,
+    "id": 25048,
+    "prompt": "Pada not angka, 4 melambangkan fa. Manakah lambang untuk fa?",
+    "answer": "4",
+    "options": [
+      "4",
+      "1",
+      "7",
+      "5"
+    ],
+    "why": "Fa dituliskan dengan angka 4 pada sistem not angka do–si."
+  },
+  {
+    "number": 5,
+    "id": 25050,
+    "prompt": "Urutan 1=do, 2=re, 3=mi, 4=fa, 5=sol dipakai di kelas. Angka 5 dibaca ...",
+    "answer": "sol",
+    "options": [
+      "sol",
+      "mi",
+      "re",
+      "la"
+    ],
+    "why": "Sesuai urutan yang diberikan, angka 5 merupakan lambang nada sol."
+  },
+  {
+    "number": 6,
+    "id": 25052,
+    "prompt": "Kartu legenda menuliskan 6=la dan 7=si. Lambang 7 berarti ...",
+    "answer": "si",
+    "options": [
+      "sol",
+      "la",
+      "fa",
+      "si"
+    ],
+    "why": "Pada legenda, si diberi lambang 7, sedangkan la lambang 6."
+  },
+  {
+    "number": 7,
+    "id": 25054,
+    "prompt": "Tanda 0 pada not angka sederhana berarti diam. Apa yang dilakukan ketika sampai tanda itu?",
+    "answer": "diam selama nilai waktunya",
+    "options": [
+      "menyanyi nada do",
+      "mengulang seluruh lagu",
+      "selalu menyanyi paling keras",
+      "diam selama nilai waktunya"
+    ],
+    "why": "Tanda 0 adalah tanda istirahat, sehingga waktunya dihitung tanpa membunyikan nada."
+  },
+  {
+    "number": 8,
+    "id": 25056,
+    "prompt": "Jika 1=do dan 2=re, tulisan 1 2 dibaca ...",
+    "answer": "do–re",
+    "options": [
+      "do–do",
+      "re–re",
+      "do–re",
+      "re–do"
+    ],
+    "why": "Lambang dibaca dari kiri ke kanan:1 adalah do, kemudian 2 adalah re."
+  },
+  {
+    "number": 9,
+    "id": 25058,
+    "prompt": "Tiap angka pada kartu bernilai satu ketukan. Berapa ketukan untuk 1 2 3?",
+    "answer": "3",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "why": "Ada tiga angka, masing-masing satu ketukan. Totalnya tiga ketukan."
+  },
+  {
+    "number": 10,
+    "id": 25060,
+    "prompt": "Tiap posisi satu ketukan. Pada 1 0 1, posisi yang diam adalah ...",
+    "answer": "kedua",
+    "options": [
+      "ketiga",
+      "semua posisi",
+      "kedua",
+      "pertama"
+    ],
+    "why": "Tanda 0 berada di posisi kedua dan berarti diam satu ketukan."
+  },
+  {
+    "number": 11,
+    "id": 25062,
+    "prompt": "Tulisan 5 5 5 memakai berapa lambang nada yang berbeda?",
+    "answer": "1",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "why": "Ketiga posisi memakai lambang 5 yang sama, jadi hanya ada satu lambang berbeda."
+  },
+  {
+    "number": 12,
+    "id": 25064,
+    "prompt": "Legenda 1=do,2=re,3=mi. Mana tulisan untuk do–mi?",
+    "answer": "1 3",
+    "options": [
+      "2 3",
+      "3 1",
+      "1 2",
+      "1 3"
+    ],
+    "why": "Do memakai 1 dan mi memakai 3, sehingga urutannya 1 3."
+  },
+  {
+    "number": 13,
+    "id": 25066,
+    "prompt": "Pada kartu 2 3 4, lambang paling kiri adalah ...",
+    "answer": "2",
+    "options": [
+      "2",
+      "0",
+      "3",
+      "4"
+    ],
+    "why": "Membaca urutan dimulai dari kiri, yaitu angka 2."
+  },
+  {
+    "number": 14,
+    "id": 25068,
+    "prompt": "Jika semua angka satu ketukan, tulisan 4 4 memuat ...",
+    "answer": "dua nada, masing-masing satu ketukan",
+    "options": [
+      "dua ketukan diam",
+      "satu nada dua ketukan tanpa pengulangan",
+      "empat nada satu ketukan",
+      "dua nada, masing-masing satu ketukan"
+    ],
+    "why": "Dua angka 4 menunjukkan nada fa dimulai dua kali, satu ketukan untuk setiap angka."
+  },
+  {
+    "number": 15,
+    "id": 25070,
+    "prompt": "Kelompok not terdiri dari empat lambang satu ketukan. Pada 1 2 3 4 5 4 3 2, di mana garis pemisah dua kelompok ditempatkan?",
+    "answer": "sesudah empat lambang pertama",
+    "options": [
+      "sesudah empat lambang pertama",
+      "sebelum lambang pertama",
+      "sesudah lambang pertama",
+      "sesudah tiga lambang pertama"
+    ],
+    "why": "Satu kelompok berisi empat ketukan, jadi garis pemisah berada sesudah 1 2 3 4 dan sebelum 5 4 3 2."
+  },
+  {
+    "number": 16,
+    "id": 25072,
+    "prompt": "Pada legenda 1=do hingga 7=si, nada sebelum mi dalam urutan naik adalah ...",
+    "answer": "re",
+    "options": [
+      "si",
+      "fa",
+      "re",
+      "sol"
+    ],
+    "why": "Urutan awal tangga nada do–re–mi, sehingga nada sebelum mi adalah re."
+  },
+  {
+    "number": 17,
+    "id": 25074,
+    "prompt": "Huruf nama nada do–re–mi ditulis 1 2 3. Nama nada yang terakhir ialah ...",
+    "answer": "mi",
+    "options": [
+      "mi",
+      "do",
+      "re",
+      "fa"
+    ],
+    "why": "Lambang terakhir 3 sesuai legenda berarti mi."
+  },
+  {
+    "number": 18,
+    "id": 25076,
+    "prompt": "Setiap angka dan 0 memakan satu ketukan. Apakah 1 0 mempunyai waktu?",
+    "answer": "ya, dua ketukan",
+    "options": [
+      "ya, satu ketukan saja",
+      "ya, dua ketukan",
+      "tidak, karena ada 0",
+      "ya, sepuluh ketukan"
+    ],
+    "why": "Nada 1 memakan satu ketukan dan tanda 0 juga memakan satu ketukan diam, jadi total dua."
+  },
+  {
+    "number": 19,
+    "id": 25078,
+    "prompt": "Dua angka 3 berurutan perlu dinyanyikan sebagai ...",
+    "answer": "dua kali mi",
+    "options": [
+      "dua kali mi",
+      "tiga kali do",
+      "satu kali mi tanpa awal kedua",
+      "dua ketukan diam"
+    ],
+    "why": "Angka yang ditulis dua kali meminta nada dimulai dua kali; ini berbeda dengan menahan satu nada."
+  },
+  {
+    "number": 20,
+    "id": 25080,
+    "prompt": "Pada tulisan 1 2 0 3, tanda istirahat muncul sebelum ...",
+    "answer": "3",
+    "options": [
+      "1",
+      "semua angka",
+      "3",
+      "2"
+    ],
+    "why": "Tanda 0 terletak di antara 2 dan 3, jadi istirahat muncul tepat sebelum 3."
+  },
+  {
+    "number": 21,
+    "id": 25082,
+    "prompt": "Tulisan 3 2 1 dibaca mi–re–do. Arah nadanya ...",
+    "answer": "menurun",
+    "options": [
+      "selalu sama",
+      "pasti makin keras",
+      "menaik",
+      "menurun"
+    ],
+    "why": "Dalam urutan do–re–mi, mi lebih tinggi dari re dan re lebih tinggi dari do, sehingga arahnya menurun."
+  },
+  {
+    "number": 22,
+    "id": 25084,
+    "prompt": "Di kelas digunakan urutan 1 hingga 7 dari rendah ke tinggi dalam satu oktaf. Mana nada paling tinggi di antara 1,3,5?",
+    "answer": "5",
+    "options": [
+      "1",
+      "ketiganya sama",
+      "5",
+      "3"
+    ],
+    "why": "Dalam urutan yang ditetapkan,5 terletak lebih tinggi daripada 3 dan 1."
+  },
+  {
+    "number": 23,
+    "id": 25086,
+    "prompt": "Ada not 1 lalu not 4; setiap not satu ketukan. Apakah jumlah ketukan sama dengan 1+4=5?",
+    "answer": "tidak, jumlahnya dua ketukan",
+    "options": [
+      "tidak, hanya satu ketukan",
+      "tidak, jumlahnya dua ketukan",
+      "ya, karena 4 lebih tinggi",
+      "ya, selalu lima ketukan"
+    ],
+    "why": "Angka pada not menunjukkan tinggi nada, bukan durasi sejumlah nilai angka. Dua not satu ketukan memberi dua ketukan."
+  },
+  {
+    "number": 24,
+    "id": 25088,
+    "prompt": "Seorang anak menulis 0 untuk mengganti nada do. Mengapa kurang tepat?",
+    "answer": "do memakai 1, sedangkan 0 berarti diam",
+    "options": [
+      "do memakai 1, sedangkan 0 berarti diam",
+      "do memakai 7, sedangkan 0 berarti kuat",
+      "semua nada boleh memakai 0",
+      "angka 0 berarti tempo cepat"
+    ],
+    "why": "Dalam legenda not angka,1 menunjukkan do dan 0 menunjukkan istirahat."
+  },
+  {
+    "number": 25,
+    "id": 25090,
+    "prompt": "Legenda menyatakan tanda “.” setelah angka memperpanjang nada satu ketukan. Berapa lama [1 .]?",
+    "answer": "2 ketukan",
+    "options": [
+      "3 ketukan",
+      "0 ketukan",
+      "2 ketukan",
+      "1 ketukan"
+    ],
+    "why": "Angka 1 bernilai satu ketukan dan titik menambahkan satu ketukan tahan, jadi bunyinya dua ketukan."
+  },
+  {
+    "number": 26,
+    "id": 25092,
+    "prompt": "Tanda “.” berarti menahan nada sebelumnya satu ketukan. Dalam [2 .], apakah pada titik dimulai nada baru?",
+    "answer": "tidak, re sebelumnya tetap ditahan",
+    "options": [
+      "ya, do baru",
+      "tidak, re sebelumnya tetap ditahan",
+      "tidak, semua hitungan berhenti",
+      "ya, re baru selalu ditekan ulang"
+    ],
+    "why": "Titik memperpanjang nada 2 tanpa awal bunyi baru. Hitungan waktu tetap berjalan."
+  },
+  {
+    "number": 27,
+    "id": 25094,
+    "prompt": "Jika 1=do dan 5=sol, tulisan 5 1 dibaca ...",
+    "answer": "sol–do",
+    "options": [
+      "sol–do",
+      "sol–sol",
+      "do–sol",
+      "do–do"
+    ],
+    "why": "Lambang 5 dibaca sol, lalu 1 dibaca do sesuai urutan tulisan."
+  },
+  {
+    "number": 28,
+    "id": 25096,
+    "prompt": "Kartu berbunyi re–mi. Penulis memakai 2 untuk re dan 3 untuk mi. Tulisan yang tepat adalah ...",
+    "answer": "2 3",
+    "options": [
+      "3 2",
+      "2 3",
+      "3 3",
+      "2 2"
+    ],
+    "why": "Urutan lambang mengikuti urutan nama nada, yakni 2 kemudian 3."
+  },
+  {
+    "number": 29,
+    "id": 25098,
+    "prompt": "Tiap lambang satu ketukan. Pada 0 1 2, pemain mulai bersuara pada ketukan ...",
+    "answer": "2",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "why": "Ketukan pertama diisi istirahat 0; nada 1 baru muncul pada ketukan kedua."
+  },
+  {
+    "number": 30,
+    "id": 25100,
+    "prompt": "Legenda not angka menyatakan 1=do; nilai waktunya diatur terpisah. Apa informasi yang belum ditentukan oleh tulisan 1 saja?",
+    "answer": "keras-lembut bunyinya",
+    "options": [
+      "nama nada dalam legenda",
+      "bahwa lambangnya bukan 0",
+      "keras-lembut bunyinya",
+      "lambang yang tertulis"
+    ],
+    "why": "Lambang 1 menunjukkan do menurut legenda. Volume tidak otomatis ditentukan oleh angka itu."
+  },
+  {
+    "number": 31,
+    "id": 25102,
+    "prompt": "Legenda 1=do,2=re,3=mi,4=fa. Bagaimana menulis re–fa–mi tanpa mengubah urutan?",
+    "answer": "2 4 3",
+    "options": [
+      "3 4 2",
+      "2 3 4",
+      "4 2 3",
+      "2 4 3"
+    ],
+    "why": "Re dilambangkan 2, fa 4, mi 3; baca dan tulis sesuai urutan bunyi."
+  },
+  {
+    "number": 32,
+    "id": 25104,
+    "prompt": "Tiap posisi satu ketukan; titik menahan nada sebelumnya. Tulisan [1 . 2 0] berlangsung berapa ketukan?",
+    "answer": "4",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "why": "Angka 1 satu ketukan, titik satu, angka 2 satu, dan 0 satu. Totalnya empat ketukan."
+  },
+  {
+    "number": 33,
+    "id": 25106,
+    "prompt": "Pada [1 . 2 0], berapa kali bunyi baru dimulai jika titik hanya menahan?",
+    "answer": "2",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "why": "Awal bunyi hanya pada angka 1 dan 2. Titik melanjutkan 1 dan 0 adalah diam."
+  },
+  {
+    "number": 34,
+    "id": 25108,
+    "prompt": "Setiap angka satu ketukan. Tulisan mana sama dengan mi–re–mi–do?",
+    "answer": "3 2 3 1",
+    "options": [
+      "3 1 3 2",
+      "2 3 2 1",
+      "1 3 2 3",
+      "3 2 3 1"
+    ],
+    "why": "Mi=3, re=2, mi=3, do=1; urutannya 3 2 3 1."
+  },
+  {
+    "number": 35,
+    "id": 25110,
+    "prompt": "Guru menulis 3 3, tetapi pemain menahan satu mi selama dua ketukan. Apa yang perlu diperbaiki?",
+    "answer": "mulai mi dua kali sesuai dua lambang",
+    "options": [
+      "mulai mi dua kali sesuai dua lambang",
+      "memainkan seluruhnya lebih keras",
+      "mengubah mi menjadi do",
+      "menambah diam dua ketukan"
+    ],
+    "why": "Dua angka 3 menandai dua awal bunyi. Menahan satu mi dua ketukan seharusnya ditulis [3 .] menurut legenda durasi."
+  },
+  {
+    "number": 36,
+    "id": 25112,
+    "prompt": "Dalam 1 0 2 3, seorang anak melewati 0 sehingga lagu lebih singkat. Bagaimana memperbaikinya?",
+    "answer": "tetap menghitung satu ketukan diam pada posisi kedua",
+    "options": [
+      "mengganti 0 dengan nada paling keras",
+      "menambah 0 di akhir saja",
+      "tetap menghitung satu ketukan diam pada posisi kedua",
+      "menghapus nada 1"
+    ],
+    "why": "Letak istirahat penting. Diam harus berada pada posisi kedua agar waktu dan susunan nada kembali benar."
+  },
+  {
+    "number": 37,
+    "id": 25114,
+    "prompt": "Tulisan 2 3 4 dibalik urutannya. Apa hasilnya?",
+    "answer": "4 3 2",
+    "options": [
+      "2 4 3",
+      "4 3 2",
+      "4 2 3",
+      "3 2 4"
+    ],
+    "why": "Membalik urutan berarti membaca lambang paling kanan ke kiri, yaitu 4 lalu 3 lalu 2."
+  },
+  {
+    "number": 38,
+    "id": 25116,
+    "prompt": "Pada satu oktaf, angka 1–7 naik bertahap. Mana tulisan yang naik lalu turun?",
+    "answer": "1 4 2",
+    "options": [
+      "1 4 2",
+      "4 2 1",
+      "2 2 4",
+      "1 2 4"
+    ],
+    "why": "Dari 1 ke 4 naik, lalu dari 4 ke 2 turun. Pilihan lain tidak memiliki dua arah itu."
+  },
+  {
+    "number": 39,
+    "id": 25118,
+    "prompt": "Tiap angka dan titik satu ketukan; titik menahan. Berapa ketukan nada 3 dalam tulisan [3 . . 2]?",
+    "answer": "3",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "why": "Nada 3 memakai ketukan angka 3 ditambah dua titik tahan, jadi tiga ketukan. Nada 2 memakai ketukan keempat."
+  },
+  {
+    "number": 40,
+    "id": 25120,
+    "prompt": "Tulisan 1 2 3 dan 1 2 5 berbeda pada ...",
+    "answer": "nada ketiga",
+    "options": [
+      "nada pertama",
+      "nada kedua",
+      "semua nada",
+      "nada ketiga"
+    ],
+    "why": "Dua angka pertama sama, sedangkan angka ketiga 3 pada versi pertama dan 5 pada versi kedua."
+  },
+  {
+    "number": 41,
+    "id": 25122,
+    "prompt": "Tiap posisi satu ketukan. Tulisan [0 1 . 2] memerlukan berapa ketukan sebelum nada 2 dimulai?",
+    "answer": "3",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "why": "Sebelum 2 ada istirahat 0 satu ketukan serta 1 yang ditahan dua ketukan. Jadi tiga ketukan telah berlangsung."
+  },
+  {
+    "number": 42,
+    "id": 25124,
+    "prompt": "Satu nada sol harus ditahan dua ketukan, lalu diam satu ketukan. Dengan 5=sol dan titik sebagai tahan satu ketukan, tulisannya ...",
+    "answer": "[5 . 0]",
+    "options": [
+      "[0 5 .]",
+      "[5 . 0]",
+      "[5 0 .]",
+      "5 5 0"
+    ],
+    "why": "[5 .] menahan satu sol dua ketukan;0 sesudahnya memberi satu ketukan diam. Dua angka 5 akan memulai sol dua kali."
+  },
+  {
+    "number": 43,
+    "id": 25126,
+    "prompt": "Kartu 1 3 5 dimainkan lebih lembut tanpa mengganti melodi. Apa yang tetap ditulis?",
+    "answer": "1 3 5",
+    "options": [
+      "5 3 1",
+      "1 1 1",
+      "0 0 0",
+      "1 3 5"
+    ],
+    "why": "Volume dapat diubah tanpa mengganti lambang tinggi nada. Rangkaian 1 3 5 tetap dipertahankan."
+  },
+  {
+    "number": 44,
+    "id": 25128,
+    "prompt": "Ada dua kelompok empat ketukan:1 2 0 3 dan [1 . . 2]. Titik berarti menahan. Pada kelompok mana awal bunyinya lebih sedikit?",
+    "answer": "kelompok kedua",
+    "options": [
+      "kelompok kedua",
+      "tidak dapat diketahui",
+      "keduanya empat",
+      "kelompok pertama"
+    ],
+    "why": "Kelompok pertama memulai nada 1,2,3, yaitu tiga awal bunyi. Kelompok kedua hanya memulai 1 dan 2, yaitu dua awal bunyi; dua titik menahan 1."
+  },
+  {
+    "number": 45,
+    "id": 25130,
+    "prompt": "Dua tulisan sama lama:1 1 1 1 dan[1 . . .]. Perbedaan utamanya adalah ...",
+    "answer": "empat awal bunyi dibanding satu awal bunyi",
+    "options": [
+      "volume kuat dibanding lembut",
+      "empat awal bunyi dibanding satu awal bunyi",
+      "empat nada tinggi dibanding satu nada rendah",
+      "empat ketukan dibanding tiga ketukan"
+    ],
+    "why": "Empat angka 1 memulai do empat kali; satu angka 1 dengan tiga titik menahannya selama empat ketukan tanpa awal baru."
+  },
+  {
+    "number": 46,
+    "id": 25132,
+    "prompt": "Not 4 diberi satu ketukan, lalu not 2 dua ketukan, kemudian istirahat satu. Titik berarti tahan. Tulisan mana benar?",
+    "answer": "[4 2 . 0]",
+    "options": [
+      "[4 2 0 .]",
+      "4 2 2 0",
+      "[4 . 2 0]",
+      "[4 2 . 0]"
+    ],
+    "why": "Not 4 berbunyi satu ketukan,[2 .] menahan satu re selama dua ketukan, dan 0 menutup dengan diam."
+  },
+  {
+    "number": 47,
+    "id": 25134,
+    "prompt": "Tulisan 1 2 3 4 dipakai, tetapi nada ketiga harus sama dengan nada pertama. Apa koreksi paling sedikit?",
+    "answer": "ganti 3 dengan 1",
+    "options": [
+      "hapus 2",
+      "ganti 1 dengan 3",
+      "ganti 3 dengan 1",
+      "ganti 4 dengan 0"
+    ],
+    "why": "Nada pertama 1. Agar nada ketiga sama, lambang 3 di posisi ketiga harus menjadi 1; posisi lain tetap."
+  },
+  {
+    "number": 48,
+    "id": 25136,
+    "prompt": "Dalam satu oktaf dengan 1 paling rendah dan 7 paling tinggi, mana pasangan yang tidak berubah arah saat dibaca terbalik?",
+    "answer": "3 3",
+    "options": [
+      "1 5",
+      "2 4",
+      "6 2",
+      "3 3"
+    ],
+    "why": "Dua nada 3 sama tinggi, sehingga urutannya tetap sama ketika dibaca terbalik. Pasangan berbeda akan membalik arah naik/turun."
+  },
+  {
+    "number": 49,
+    "id": 25138,
+    "prompt": "Tiap lambang satu ketukan. Motif 2 0 2 dimainkan dua kali berturut-turut. Berapa ketukan diam?",
+    "answer": "2",
+    "options": [
+      "2",
+      "1",
+      "6",
+      "3"
+    ],
+    "why": "Setiap motif memiliki satu 0. Dua pengulangan menghasilkan dua ketukan diam."
+  },
+  {
+    "number": 50,
+    "id": 25140,
+    "prompt": "Rangkaian do–mi–diam–sol memakai 1=do,3=mi,5=sol. Apa tulisannya?",
+    "answer": "1 3 0 5",
+    "options": [
+      "1 3 0 5",
+      "1 3 5 0",
+      "3 1 5 0",
+      "1 0 3 5"
+    ],
+    "why": "Urutan nada dan istirahat diterjemahkan satu per satu menjadi 1,3,0,5."
+  },
+  {
+    "number": 51,
+    "id": 25142,
+    "prompt": "Not 2 harus lebih lama daripada not 4, tetapi keseluruhan hanya tiga ketukan. Setiap not sekurangnya satu ketukan. Mana tulisan yang sesuai jika titik menahan satu ketukan?",
+    "answer": "[2 . 4]",
+    "options": [
+      "[2 4 .]",
+      "[2 . 4]",
+      "[2 . 4 .]",
+      "2 2 4"
+    ],
+    "why": "[2 .] berlangsung dua ketukan, disusul 4 satu ketukan. Total tiga, dan 2 memang lebih lama."
+  },
+  {
+    "number": 52,
+    "id": 25144,
+    "prompt": "Tulisan 0 3 0 3 mempunyai empat ketukan. Manakah keterangan yang tepat?",
+    "answer": "mi mulai dua kali dengan satu diam sebelum tiap mi",
+    "options": [
+      "mi ditahan empat ketukan",
+      "diam hanya sesudah mi terakhir",
+      "ada tiga nada mi",
+      "mi mulai dua kali dengan satu diam sebelum tiap mi"
+    ],
+    "why": "Posisi 1 dan 3 diam, sedangkan posisi 2 dan 4 berisi 3. Jadi masing-masing mi didahului satu diam."
+  },
+  {
+    "number": 53,
+    "id": 25146,
+    "prompt": "Seorang pemain membaca 2 4 3 sebagai re–mi–fa. Apa letak kekeliruannya?",
+    "answer": "dua nada terakhir tertukar",
+    "options": [
+      "dua nada terakhir tertukar",
+      "hanya volumenya salah",
+      "nada pertama salah",
+      "semua lambang harus diam"
+    ],
+    "why": "2 berarti re sudah benar.4 berarti fa dan 3 berarti mi; pemain menukarkan kedua nama terakhir."
+  },
+  {
+    "number": 54,
+    "id": 25148,
+    "prompt": "Pada kartu [1 . 0 2], bagian mana yang membuat bunyi do bertahan?",
+    "answer": "titik setelah 1",
+    "options": [
+      "ruang sesudah kartu",
+      "titik setelah 1",
+      "angka 0",
+      "angka 2"
+    ],
+    "why": "Titik setelah 1 memperpanjang do satu ketukan.0 tidak menahan do karena berarti diam."
+  },
+  {
+    "number": 55,
+    "id": 25150,
+    "prompt": "Tulisan naik bertahap 1 2 3 4 akan ditutup dengan satu nada lebih rendah daripada 4. Pilihan yang sesuai ialah ...",
+    "answer": "2",
+    "options": [
+      "2",
+      "7",
+      "6",
+      "5"
+    ],
+    "why": "Dalam satu oktaf,2 lebih rendah daripada 4. Pilihan 5,6,7 semuanya lebih tinggi."
+  },
+  {
+    "number": 56,
+    "id": 25152,
+    "prompt": "Dua kelompok sama-sama empat ketukan. Yang pertama 1 2 3 4; yang kedua [1 . 3 4]. Apa yang berbeda?",
+    "answer": "nada 2 tidak dimulai karena 1 diperpanjang",
+    "options": [
+      "kelompok pertama hanya tiga nada",
+      "nada 3 pasti lebih keras",
+      "nada 2 tidak dimulai karena 1 diperpanjang",
+      "kelompok kedua lima ketukan"
+    ],
+    "why": "Pada kelompok kedua, posisi ketukan kedua merupakan tahan nada 1, bukan awal nada 2. Lama kelompok tetap empat ketukan."
+  },
+  {
+    "number": 57,
+    "id": 25154,
+    "prompt": "Tiap posisi satu ketukan. Mana tulisan yang dimulai diam dan berakhir nada yang sama dengan nada pertama berbunyi?",
+    "answer": "0 2 4 2",
+    "options": [
+      "0 2 4 1",
+      "0 4 2 1",
+      "0 2 4 2",
+      "2 0 4 2"
+    ],
+    "why": "Tulisan 0 2 4 2 dimulai dengan istirahat; nada pertama berbunyi adalah 2 dan nada terakhir juga 2."
+  },
+  {
+    "number": 58,
+    "id": 25156,
+    "prompt": "Tulisan [3 . 2 0] akan dibaca tanpa mengubah durasi. Mana uraian yang tepat?",
+    "answer": "mi dua ketukan, re satu ketukan, diam satu ketukan",
+    "options": [
+      "mi dua, re dua, tanpa diam",
+      "mi satu, re satu, diam dua",
+      "mi dua ketukan, re satu ketukan, diam satu ketukan",
+      "mi satu, re dua, diam satu"
+    ],
+    "why": "Titik menahan mi satu ketukan tambahan, kemudian 2 dan 0 masing-masing satu ketukan."
+  },
+  {
+    "number": 59,
+    "id": 25158,
+    "prompt": "Pemain menulis 5 untuk nada sol dan menganggapnya lima ketukan. Apa yang perlu dijelaskan?",
+    "answer": "angka menunjukkan nama nada, durasi mengikuti aturan notasi",
+    "options": [
+      "semua angka menunjukkan volume",
+      "angka menunjukkan nama nada, durasi mengikuti aturan notasi",
+      "angka 5 selalu lima ketukan",
+      "sol tidak boleh ditulis angka"
+    ],
+    "why": "Nilai angka dalam not angka menyatakan tinggi nada. Lama bunyi ditentukan oleh tanda atau aturan nilai not yang digunakan."
+  },
+  {
+    "number": 60,
+    "id": 25160,
+    "prompt": "Rangkaian 1 3 2 1 memiliki berapa jenis nada jika 0 tidak dipakai?",
+    "answer": "3",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "why": "Lambang yang berbeda hanya 1,2,3. Angka 1 muncul lagi, tetapi tidak menambah jenis nada."
+  }
+]

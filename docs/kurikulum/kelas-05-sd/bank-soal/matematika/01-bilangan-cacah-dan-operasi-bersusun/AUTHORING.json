@@ -1,0 +1,2505 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada bilangan 34.625, berapakah nilai angka 4?\n[GAMBAR: nilai-tempat.png]",
+    "answer": "4.000",
+    "wrong": [
+      "4.400",
+      "400",
+      "44.000"
+    ],
+    "explanation": "Angka 4 berada pada tempat ribuan, sehingga nilainya 4 × 1.000 = 4.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "nilai tempat",
+      "proof": {
+        "expression": "4*1000",
+        "expected": "4000",
+        "unit": "",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "nilai-tempat.png": "/www/wwwroot/study/scripts/sd5_stage1/images/nilai-tempat.png"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah bilangan terdiri atas 52 ribuan, 3 ratusan, dan 7 satuan. Bilangan apakah itu?",
+    "answer": "52.307",
+    "wrong": [
+      "52.370",
+      "52.037",
+      "55.307"
+    ],
+    "explanation": "Gabungkan 52 × 1.000, 3 × 100, dan 7 × 1. Tidak ada puluhan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bentuk panjang",
+      "proof": {
+        "expression": "(52)*1000+3*100+7",
+        "expected": "52307",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jumlah pengunjung pameran tercatat 37.460 orang. Jika dibulatkan ke ribuan terdekat, catatan itu menjadi berapa orang?",
+    "answer": "37.000 orang",
+    "wrong": [
+      "38.000 orang",
+      "36.000 orang",
+      "37.500 orang"
+    ],
+    "explanation": "Bandingkan 37.460 dengan dua kelipatan 1.000 yang mengapitnya. Kelipatan terdekat ialah 37.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembulatan",
+      "proof": {
+        "expression": "min(range(0,100001,1000),key=lambda x:abs(x-37460))",
+        "expected": "37000",
+        "unit": " orang",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gudang menerima 24.675 lembar kertas pada Senin dan 18.248 lembar pada Selasa. Berapa lembar yang diterima selama dua hari itu?",
+    "answer": "42.923 lembar",
+    "wrong": [
+      "43.023 lembar",
+      "42.823 lembar",
+      "43.923 lembar"
+    ],
+    "explanation": "Jumlahkan kedua kiriman: 24.675 + 18.248 = 42.923.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "penjumlahan",
+      "proof": {
+        "expression": "24675+18248",
+        "expected": "42923",
+        "unit": " lembar",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 70.000 bibit yang disiapkan, 28.640 bibit telah dibagikan. Berapa bibit yang belum dibagikan?",
+    "answer": "41.360 bibit",
+    "wrong": [
+      "41.460 bibit",
+      "41.260 bibit",
+      "42.360 bibit"
+    ],
+    "explanation": "Sisa bibit adalah 70.000 − 28.640 = 41.360.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pengurangan",
+      "proof": {
+        "expression": "70000-28640",
+        "expected": "41360",
+        "unit": " bibit",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap kotak memuat 125 kartu. Berapa kartu dalam 24 kotak yang terisi penuh?",
+    "answer": "3.000 kartu",
+    "wrong": [
+      "3.125 kartu",
+      "2.875 kartu",
+      "3.100 kartu"
+    ],
+    "explanation": "Banyak kartu sama dengan 125 × 24 = 3.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "perkalian",
+      "proof": {
+        "expression": "125*24",
+        "expected": "3000",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 3.648 ubin dibagi rata ke 12 peti. Berapa ubin dalam setiap peti?",
+    "answer": "304 ubin",
+    "wrong": [
+      "314 ubin",
+      "294 ubin",
+      "305 ubin"
+    ],
+    "explanation": "12 × 304 = 3.648, sehingga setiap peti berisi 304 ubin.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembagian",
+      "proof": {
+        "expression": "3648//12",
+        "expected": "304",
+        "unit": " ubin",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "1001 kelereng dimasukkan ke kantong, masing-masing berisi 6 kelereng. Setelah semua kantong penuh dibuat, berapa kelereng yang tersisa?",
+    "answer": "5 kelereng",
+    "wrong": [
+      "6 kelereng",
+      "7 kelereng",
+      "8 kelereng"
+    ],
+    "explanation": "1001 = 6 × 166 + 5; sisanya 5, lebih kecil daripada 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "sisa pembagian",
+      "proof": {
+        "expression": "1001%6",
+        "expected": "5",
+        "unit": " kelereng",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil dari 10.000 − 120 × 25 adalah ....",
+    "answer": "7.000",
+    "wrong": [
+      "7.120",
+      "6.880",
+      "10.000"
+    ],
+    "explanation": "Kerjakan perkalian lebih dahulu: 120 × 25 = 3.000. Kurangkan hasil itu dari bilangan awal.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "urutan operasi",
+      "proof": {
+        "expression": "10000-120*25",
+        "expected": "7000",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu angka 2, 0, 5, 8 masing-masing dipakai sekali. Berapakah bilangan empat angka terbesar yang dapat disusun?",
+    "answer": "8.520",
+    "wrong": [
+      "8.430",
+      "7.620",
+      "8.511"
+    ],
+    "explanation": "Tempat bernilai terbesar diisi angka terbesar. Urutkan angka dari yang terbesar ke yang terkecil.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menyusun bilangan",
+      "proof": {
+        "expression": "max(int(''.join(map(str,p)))for p in permutations([2, 0, 5, 8])if p[0])",
+        "expected": "8520",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada bilangan 34.875, berapakah nilai angka 4?",
+    "answer": "4.000",
+    "wrong": [
+      "4.400",
+      "400",
+      "44.000"
+    ],
+    "explanation": "Angka 4 berada pada tempat ribuan, sehingga nilainya 4 × 1.000 = 4.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "nilai tempat",
+      "proof": {
+        "expression": "4*1000",
+        "expected": "4000",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah bilangan terdiri atas 53 ribuan, 3 ratusan, dan 7 satuan. Bilangan apakah itu?",
+    "answer": "53.307",
+    "wrong": [
+      "53.370",
+      "53.037",
+      "56.307"
+    ],
+    "explanation": "Gabungkan 53 × 1.000, 3 × 100, dan 7 × 1. Tidak ada puluhan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bentuk panjang",
+      "proof": {
+        "expression": "(53)*1000+3*100+7",
+        "expected": "53307",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jumlah pengunjung pameran tercatat 38.470 orang. Jika dibulatkan ke ribuan terdekat, catatan itu menjadi berapa orang?",
+    "answer": "38.000 orang",
+    "wrong": [
+      "39.000 orang",
+      "37.000 orang",
+      "38.500 orang"
+    ],
+    "explanation": "Bandingkan 38.470 dengan dua kelipatan 1.000 yang mengapitnya. Kelipatan terdekat ialah 38.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembulatan",
+      "proof": {
+        "expression": "min(range(0,100001,1000),key=lambda x:abs(x-38470))",
+        "expected": "38000",
+        "unit": " orang",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gudang menerima 24.882 lembar kertas pada Senin dan 18.361 lembar pada Selasa. Berapa lembar yang diterima selama dua hari itu?",
+    "answer": "43.243 lembar",
+    "wrong": [
+      "43.343 lembar",
+      "43.143 lembar",
+      "44.243 lembar"
+    ],
+    "explanation": "Jumlahkan kedua kiriman: 24.882 + 18.361 = 43.243.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "penjumlahan",
+      "proof": {
+        "expression": "24882+18361",
+        "expected": "43243",
+        "unit": " lembar",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 71.000 bibit yang disiapkan, 28.760 bibit telah dibagikan. Berapa bibit yang belum dibagikan?",
+    "answer": "42.240 bibit",
+    "wrong": [
+      "42.340 bibit",
+      "42.140 bibit",
+      "43.240 bibit"
+    ],
+    "explanation": "Sisa bibit adalah 71.000 − 28.760 = 42.240.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pengurangan",
+      "proof": {
+        "expression": "71000-28760",
+        "expected": "42240",
+        "unit": " bibit",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap kotak memuat 150 kartu. Berapa kartu dalam 28 kotak yang terisi penuh?",
+    "answer": "4.200 kartu",
+    "wrong": [
+      "4.350 kartu",
+      "4.050 kartu",
+      "4.300 kartu"
+    ],
+    "explanation": "Banyak kartu sama dengan 150 × 28 = 4.200.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "perkalian",
+      "proof": {
+        "expression": "150*28",
+        "expected": "4200",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 4.815 ubin dibagi rata ke 15 peti. Berapa ubin dalam setiap peti?",
+    "answer": "321 ubin",
+    "wrong": [
+      "331 ubin",
+      "311 ubin",
+      "322 ubin"
+    ],
+    "explanation": "15 × 321 = 4.815, sehingga setiap peti berisi 321 ubin.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembagian",
+      "proof": {
+        "expression": "4815//15",
+        "expected": "321",
+        "unit": " ubin",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "1102 kelereng dimasukkan ke kantong, masing-masing berisi 7 kelereng. Setelah semua kantong penuh dibuat, berapa kelereng yang tersisa?",
+    "answer": "3 kelereng",
+    "wrong": [
+      "4 kelereng",
+      "5 kelereng",
+      "6 kelereng"
+    ],
+    "explanation": "1102 = 7 × 157 + 3; sisanya 3, lebih kecil daripada 7.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "sisa pembagian",
+      "proof": {
+        "expression": "1102%7",
+        "expected": "3",
+        "unit": " kelereng",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil dari 11.000 − 120 × 25 adalah ....",
+    "answer": "8.000",
+    "wrong": [
+      "8.120",
+      "7.880",
+      "11.000"
+    ],
+    "explanation": "Kerjakan perkalian lebih dahulu: 120 × 25 = 3.000. Kurangkan hasil itu dari bilangan awal.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "urutan operasi",
+      "proof": {
+        "expression": "11000-120*25",
+        "expected": "8000",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu angka 3, 0, 5, 8 masing-masing dipakai sekali. Berapakah bilangan empat angka terbesar yang dapat disusun?",
+    "answer": "8.530",
+    "wrong": [
+      "8.440",
+      "7.630",
+      "8.521"
+    ],
+    "explanation": "Tempat bernilai terbesar diisi angka terbesar. Urutkan angka dari yang terbesar ke yang terkecil.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menyusun bilangan",
+      "proof": {
+        "expression": "max(int(''.join(map(str,p)))for p in permutations([3, 0, 5, 8])if p[0])",
+        "expected": "8530",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada bilangan 34.985, berapakah nilai angka 4?",
+    "answer": "4.000",
+    "wrong": [
+      "4.400",
+      "400",
+      "44.000"
+    ],
+    "explanation": "Angka 4 berada pada tempat ribuan, sehingga nilainya 4 × 1.000 = 4.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "nilai tempat",
+      "proof": {
+        "expression": "4*1000",
+        "expected": "4000",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah bilangan terdiri atas 54 ribuan, 3 ratusan, dan 7 satuan. Bilangan apakah itu?",
+    "answer": "54.307",
+    "wrong": [
+      "54.370",
+      "54.037",
+      "57.307"
+    ],
+    "explanation": "Gabungkan 54 × 1.000, 3 × 100, dan 7 × 1. Tidak ada puluhan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bentuk panjang",
+      "proof": {
+        "expression": "(54)*1000+3*100+7",
+        "expected": "54307",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jumlah pengunjung pameran tercatat 39.480 orang. Jika dibulatkan ke ribuan terdekat, catatan itu menjadi berapa orang?",
+    "answer": "39.000 orang",
+    "wrong": [
+      "40.000 orang",
+      "38.000 orang",
+      "39.500 orang"
+    ],
+    "explanation": "Bandingkan 39.480 dengan dua kelipatan 1.000 yang mengapitnya. Kelipatan terdekat ialah 39.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembulatan",
+      "proof": {
+        "expression": "min(range(0,100001,1000),key=lambda x:abs(x-39480))",
+        "expected": "39000",
+        "unit": " orang",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gudang menerima 25.089 lembar kertas pada Senin dan 18.474 lembar pada Selasa. Berapa lembar yang diterima selama dua hari itu?",
+    "answer": "43.563 lembar",
+    "wrong": [
+      "43.663 lembar",
+      "43.463 lembar",
+      "44.563 lembar"
+    ],
+    "explanation": "Jumlahkan kedua kiriman: 25.089 + 18.474 = 43.563.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "penjumlahan",
+      "proof": {
+        "expression": "25089+18474",
+        "expected": "43563",
+        "unit": " lembar",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 72.000 bibit yang disiapkan, 28.880 bibit telah dibagikan. Berapa bibit yang belum dibagikan?",
+    "answer": "43.120 bibit",
+    "wrong": [
+      "43.220 bibit",
+      "43.020 bibit",
+      "44.120 bibit"
+    ],
+    "explanation": "Sisa bibit adalah 72.000 − 28.880 = 43.120.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pengurangan",
+      "proof": {
+        "expression": "72000-28880",
+        "expected": "43120",
+        "unit": " bibit",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap kotak memuat 175 kartu. Berapa kartu dalam 32 kotak yang terisi penuh?",
+    "answer": "5.600 kartu",
+    "wrong": [
+      "5.775 kartu",
+      "5.425 kartu",
+      "5.700 kartu"
+    ],
+    "explanation": "Banyak kartu sama dengan 175 × 32 = 5.600.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "perkalian",
+      "proof": {
+        "expression": "175*32",
+        "expected": "5600",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 6.084 ubin dibagi rata ke 18 peti. Berapa ubin dalam setiap peti?",
+    "answer": "338 ubin",
+    "wrong": [
+      "348 ubin",
+      "328 ubin",
+      "339 ubin"
+    ],
+    "explanation": "18 × 338 = 6.084, sehingga setiap peti berisi 338 ubin.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembagian",
+      "proof": {
+        "expression": "6084//18",
+        "expected": "338",
+        "unit": " ubin",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "1203 kelereng dimasukkan ke kantong, masing-masing berisi 8 kelereng. Setelah semua kantong penuh dibuat, berapa kelereng yang tersisa?",
+    "answer": "3 kelereng",
+    "wrong": [
+      "4 kelereng",
+      "5 kelereng",
+      "6 kelereng"
+    ],
+    "explanation": "1203 = 8 × 150 + 3; sisanya 3, lebih kecil daripada 8.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "sisa pembagian",
+      "proof": {
+        "expression": "1203%8",
+        "expected": "3",
+        "unit": " kelereng",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil dari 12.000 − 120 × 25 adalah ....",
+    "answer": "9.000",
+    "wrong": [
+      "9.120",
+      "8.880",
+      "12.000"
+    ],
+    "explanation": "Kerjakan perkalian lebih dahulu: 120 × 25 = 3.000. Kurangkan hasil itu dari bilangan awal.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "urutan operasi",
+      "proof": {
+        "expression": "12000-120*25",
+        "expected": "9000",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu angka 4, 0, 5, 8 masing-masing dipakai sekali. Berapakah bilangan empat angka terbesar yang dapat disusun?",
+    "answer": "8.540",
+    "wrong": [
+      "8.450",
+      "7.640",
+      "8.531"
+    ],
+    "explanation": "Tempat bernilai terbesar diisi angka terbesar. Urutkan angka dari yang terbesar ke yang terkecil.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menyusun bilangan",
+      "proof": {
+        "expression": "max(int(''.join(map(str,p)))for p in permutations([4, 0, 5, 8])if p[0])",
+        "expected": "8540",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perpustakaan memiliki 17.450 buku, menerima 3.250 buku baru, lalu menyalurkan 8.900 buku ke taman baca. Berapa buku yang masih ada?",
+    "answer": "11.800 buku",
+    "wrong": [
+      "15.050 buku",
+      "8.550 buku",
+      "20.700 buku"
+    ],
+    "explanation": "Tambahkan buku masuk dahulu, lalu kurangi yang disalurkan: 17.450 + 3.250 − 8.900 = 11.800.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "operasi berurutan",
+      "proof": {
+        "expression": "17450+3250-8900",
+        "expected": "11800",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Raka membeli 7 buku tulis seharga Rp7.500 per buku. Ia membayar Rp100.000. Berapa kembaliannya?",
+    "answer": "47.500 rupiah",
+    "wrong": [
+      "55.000 rupiah",
+      "40.000 rupiah",
+      "48.500 rupiah"
+    ],
+    "explanation": "Harga seluruh buku 7 × Rp7.500 = Rp52.500. Kembalian Rp100.000 − Rp52.500 = Rp47.500.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "uang",
+      "proof": {
+        "expression": "100000-7500*7",
+        "expected": "47500",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Suatu bilangan dikalikan 7, kemudian hasilnya dikurangi 125 sehingga menjadi 386. Berapakah bilangan semula?",
+    "answer": "73",
+    "wrong": [
+      "80",
+      "66",
+      "74"
+    ],
+    "explanation": "Balik urutan operasi: (386 + 125) ÷ 7 = 73.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "mencari bilangan",
+      "proof": {
+        "expression": "(386+125)//7",
+        "expected": "73",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tanpa menghitung dua perkalian secara terpisah, tentukan 32 × 25 + 57 × 25.",
+    "answer": "2.225",
+    "wrong": [
+      "2.250",
+      "2.200",
+      "2.475"
+    ],
+    "explanation": "Keluarkan faktor 25: (32 + 57) × 25 = 89 × 25 = 2.225.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "distributif",
+      "proof": {
+        "expression": "(32+57)*25",
+        "expected": "2225",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berapa bilangan bulat yang lebih besar daripada 4.200 dan lebih kecil daripada 4.229?",
+    "answer": "28 bilangan",
+    "wrong": [
+      "29 bilangan",
+      "30 bilangan",
+      "27 bilangan"
+    ],
+    "explanation": "Bilangan pertama 4201, terakhir 4228. Banyaknya 4228 − 4201 + 1 = 28.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bilangan di antara",
+      "proof": {
+        "expression": "len(range(4201,4229))",
+        "expected": "28",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga bilangan bulat berurutan dimulai dari 56. Berapakah jumlah ketiganya?",
+    "answer": "171",
+    "wrong": [
+      "174",
+      "168",
+      "172"
+    ],
+    "explanation": "Ketiga bilangan adalah 56, 57, 58. Jumlahnya 171.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bilangan berurutan",
+      "proof": {
+        "expression": "sum(range(56,59))",
+        "expected": "171",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "287 peserta akan menaiki kendaraan yang masing-masing memuat paling banyak 24 orang. Berapa kendaraan paling sedikit yang harus disediakan?",
+    "answer": "12 kendaraan",
+    "wrong": [
+      "11 kendaraan",
+      "13 kendaraan",
+      "14 kendaraan"
+    ],
+    "explanation": "11 kendaraan hanya memuat 264 orang. Masih ada peserta, jadi perlu 12 kendaraan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembulatan sesuai konteks",
+      "proof": {
+        "expression": "min(k for k in range(100)if k*24>=287)",
+        "expected": "12",
+        "unit": " kendaraan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Suatu pembagian dengan pembagi 15 menghasilkan 148 dan sisa 13. Berapakah bilangan yang dibagi?",
+    "answer": "2.233",
+    "wrong": [
+      "2.220",
+      "2.246",
+      "2.248"
+    ],
+    "explanation": "Bilangan semula = pembagi × hasil bagi + sisa = 15 × 148 + 13 = 2.233.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "hasil bagi dan sisa",
+      "proof": {
+        "expression": "15*148+13",
+        "expected": "2233",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bulatkan 43.800 dan 47.200 masing-masing ke ribuan terdekat, lalu jumlahkan hasil pembulatannya. Berapakah hasilnya?",
+    "answer": "91.000",
+    "wrong": [
+      "92.000",
+      "90.000",
+      "91.500"
+    ],
+    "explanation": "Bilangan pertama dibulatkan menjadi 44.000 dan yang kedua 47.000. Jumlah hasil pembulatannya 91.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "perkiraan jumlah",
+      "proof": {
+        "expression": "sum(min(range(0,100001,1000),key=lambda x:abs(x-y))for y in [43800,47200])",
+        "expected": "91000",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Angka 1, 3, 7, 9 dipakai masing-masing sekali untuk membentuk bilangan empat angka. Berapa selisih bilangan terbesar dan terkecil?",
+    "answer": "8.352",
+    "wrong": [
+      "8.361",
+      "8.343",
+      "8.442"
+    ],
+    "explanation": "Bilangan terbesar 9731, terkecil 1379; selisihnya 8352.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "selisih susunan",
+      "proof": {
+        "expression": "max(int(''.join(map(str,p)))for p in permutations([1, 3, 7, 9]))-min(int(''.join(map(str,p)))for p in permutations([1, 3, 7, 9]))",
+        "expected": "8352",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perpustakaan memiliki 17.825 buku, menerima 3.375 buku baru, lalu menyalurkan 9.110 buku ke taman baca. Berapa buku yang masih ada?",
+    "answer": "12.090 buku",
+    "wrong": [
+      "15.465 buku",
+      "8.715 buku",
+      "21.200 buku"
+    ],
+    "explanation": "Tambahkan buku masuk dahulu, lalu kurangi yang disalurkan: 17.825 + 3.375 − 9.110 = 12.090.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "operasi berurutan",
+      "proof": {
+        "expression": "17825+3375-9110",
+        "expected": "12090",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Raka membeli 8 buku tulis seharga Rp8.000 per buku. Ia membayar Rp100.000. Berapa kembaliannya?",
+    "answer": "36.000 rupiah",
+    "wrong": [
+      "44.000 rupiah",
+      "28.000 rupiah",
+      "37.000 rupiah"
+    ],
+    "explanation": "Harga seluruh buku 8 × Rp8.000 = Rp64.000. Kembalian Rp100.000 − Rp64.000 = Rp36.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "uang",
+      "proof": {
+        "expression": "100000-8000*8",
+        "expected": "36000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Suatu bilangan dikalikan 8, kemudian hasilnya dikurangi 125 sehingga menjadi 499. Berapakah bilangan semula?",
+    "answer": "78",
+    "wrong": [
+      "86",
+      "70",
+      "79"
+    ],
+    "explanation": "Balik urutan operasi: (499 + 125) ÷ 8 = 78.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "mencari bilangan",
+      "proof": {
+        "expression": "(499+125)//8",
+        "expected": "78",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tanpa menghitung dua perkalian secara terpisah, tentukan 35 × 25 + 61 × 25.",
+    "answer": "2.400",
+    "wrong": [
+      "2.425",
+      "2.375",
+      "2.650"
+    ],
+    "explanation": "Keluarkan faktor 25: (35 + 61) × 25 = 96 × 25 = 2.400.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "distributif",
+      "proof": {
+        "expression": "(35+61)*25",
+        "expected": "2400",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berapa bilangan bulat yang lebih besar daripada 4.300 dan lebih kecil daripada 4.329?",
+    "answer": "28 bilangan",
+    "wrong": [
+      "29 bilangan",
+      "30 bilangan",
+      "27 bilangan"
+    ],
+    "explanation": "Bilangan pertama 4301, terakhir 4328. Banyaknya 4328 − 4301 + 1 = 28.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bilangan di antara",
+      "proof": {
+        "expression": "len(range(4301,4329))",
+        "expected": "28",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga bilangan bulat berurutan dimulai dari 63. Berapakah jumlah ketiganya?",
+    "answer": "192",
+    "wrong": [
+      "195",
+      "189",
+      "193"
+    ],
+    "explanation": "Ketiga bilangan adalah 63, 64, 65. Jumlahnya 192.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bilangan berurutan",
+      "proof": {
+        "expression": "sum(range(63,66))",
+        "expected": "192",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "308 peserta akan menaiki kendaraan yang masing-masing memuat paling banyak 25 orang. Berapa kendaraan paling sedikit yang harus disediakan?",
+    "answer": "13 kendaraan",
+    "wrong": [
+      "12 kendaraan",
+      "14 kendaraan",
+      "15 kendaraan"
+    ],
+    "explanation": "12 kendaraan hanya memuat 300 orang. Masih ada peserta, jadi perlu 13 kendaraan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembulatan sesuai konteks",
+      "proof": {
+        "expression": "min(k for k in range(100)if k*25>=308)",
+        "expected": "13",
+        "unit": " kendaraan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Suatu pembagian dengan pembagi 16 menghasilkan 165 dan sisa 14. Berapakah bilangan yang dibagi?",
+    "answer": "2.654",
+    "wrong": [
+      "2.640",
+      "2.668",
+      "2.670"
+    ],
+    "explanation": "Bilangan semula = pembagi × hasil bagi + sisa = 16 × 165 + 14 = 2.654.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "hasil bagi dan sisa",
+      "proof": {
+        "expression": "16*165+14",
+        "expected": "2654",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bulatkan 43.900 dan 47.300 masing-masing ke ribuan terdekat, lalu jumlahkan hasil pembulatannya. Berapakah hasilnya?",
+    "answer": "91.000",
+    "wrong": [
+      "92.000",
+      "90.000",
+      "91.500"
+    ],
+    "explanation": "Bilangan pertama dibulatkan menjadi 44.000 dan yang kedua 47.000. Jumlah hasil pembulatannya 91.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "perkiraan jumlah",
+      "proof": {
+        "expression": "sum(min(range(0,100001,1000),key=lambda x:abs(x-y))for y in [43900,47300])",
+        "expected": "91000",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Angka 2, 4, 7, 9 dipakai masing-masing sekali untuk membentuk bilangan empat angka. Berapa selisih bilangan terbesar dan terkecil?",
+    "answer": "7.263",
+    "wrong": [
+      "7.272",
+      "7.254",
+      "7.353"
+    ],
+    "explanation": "Bilangan terbesar 9742, terkecil 2479; selisihnya 7263.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "selisih susunan",
+      "proof": {
+        "expression": "max(int(''.join(map(str,p)))for p in permutations([2, 4, 7, 9]))-min(int(''.join(map(str,p)))for p in permutations([2, 4, 7, 9]))",
+        "expected": "7263",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perpustakaan memiliki 18.200 buku, menerima 3.500 buku baru, lalu menyalurkan 9.320 buku ke taman baca. Berapa buku yang masih ada?",
+    "answer": "12.380 buku",
+    "wrong": [
+      "15.880 buku",
+      "8.880 buku",
+      "21.700 buku"
+    ],
+    "explanation": "Tambahkan buku masuk dahulu, lalu kurangi yang disalurkan: 18.200 + 3.500 − 9.320 = 12.380.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "operasi berurutan",
+      "proof": {
+        "expression": "18200+3500-9320",
+        "expected": "12380",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Raka membeli 9 buku tulis seharga Rp8.500 per buku. Ia membayar Rp100.000. Berapa kembaliannya?",
+    "answer": "23.500 rupiah",
+    "wrong": [
+      "32.000 rupiah",
+      "15.000 rupiah",
+      "24.500 rupiah"
+    ],
+    "explanation": "Harga seluruh buku 9 × Rp8.500 = Rp76.500. Kembalian Rp100.000 − Rp76.500 = Rp23.500.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "uang",
+      "proof": {
+        "expression": "100000-8500*9",
+        "expected": "23500",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Suatu bilangan dikalikan 9, kemudian hasilnya dikurangi 125 sehingga menjadi 622. Berapakah bilangan semula?",
+    "answer": "83",
+    "wrong": [
+      "92",
+      "74",
+      "84"
+    ],
+    "explanation": "Balik urutan operasi: (622 + 125) ÷ 9 = 83.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "mencari bilangan",
+      "proof": {
+        "expression": "(622+125)//9",
+        "expected": "83",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tanpa menghitung dua perkalian secara terpisah, tentukan 38 × 25 + 65 × 25.",
+    "answer": "2.575",
+    "wrong": [
+      "2.600",
+      "2.550",
+      "2.825"
+    ],
+    "explanation": "Keluarkan faktor 25: (38 + 65) × 25 = 103 × 25 = 2.575.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "distributif",
+      "proof": {
+        "expression": "(38+65)*25",
+        "expected": "2575",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berapa bilangan bulat yang lebih besar daripada 4.400 dan lebih kecil daripada 4.429?",
+    "answer": "28 bilangan",
+    "wrong": [
+      "29 bilangan",
+      "30 bilangan",
+      "27 bilangan"
+    ],
+    "explanation": "Bilangan pertama 4401, terakhir 4428. Banyaknya 4428 − 4401 + 1 = 28.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bilangan di antara",
+      "proof": {
+        "expression": "len(range(4401,4429))",
+        "expected": "28",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga bilangan bulat berurutan dimulai dari 70. Berapakah jumlah ketiganya?",
+    "answer": "213",
+    "wrong": [
+      "216",
+      "210",
+      "214"
+    ],
+    "explanation": "Ketiga bilangan adalah 70, 71, 72. Jumlahnya 213.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "bilangan berurutan",
+      "proof": {
+        "expression": "sum(range(70,73))",
+        "expected": "213",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "329 peserta akan menaiki kendaraan yang masing-masing memuat paling banyak 26 orang. Berapa kendaraan paling sedikit yang harus disediakan?",
+    "answer": "13 kendaraan",
+    "wrong": [
+      "12 kendaraan",
+      "14 kendaraan",
+      "15 kendaraan"
+    ],
+    "explanation": "12 kendaraan hanya memuat 312 orang. Masih ada peserta, jadi perlu 13 kendaraan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pembulatan sesuai konteks",
+      "proof": {
+        "expression": "min(k for k in range(100)if k*26>=329)",
+        "expected": "13",
+        "unit": " kendaraan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Suatu pembagian dengan pembagi 17 menghasilkan 182 dan sisa 15. Berapakah bilangan yang dibagi?",
+    "answer": "3.109",
+    "wrong": [
+      "3.094",
+      "3.124",
+      "3.126"
+    ],
+    "explanation": "Bilangan semula = pembagi × hasil bagi + sisa = 17 × 182 + 15 = 3.109.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "hasil bagi dan sisa",
+      "proof": {
+        "expression": "17*182+15",
+        "expected": "3109",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bulatkan 44.000 dan 47.400 masing-masing ke ribuan terdekat, lalu jumlahkan hasil pembulatannya. Berapakah hasilnya?",
+    "answer": "91.000",
+    "wrong": [
+      "92.000",
+      "90.000",
+      "91.500"
+    ],
+    "explanation": "Bilangan pertama dibulatkan menjadi 44.000 dan yang kedua 47.000. Jumlah hasil pembulatannya 91.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "perkiraan jumlah",
+      "proof": {
+        "expression": "sum(min(range(0,100001,1000),key=lambda x:abs(x-y))for y in [44000,47400])",
+        "expected": "91000",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Angka 3, 5, 7, 9 dipakai masing-masing sekali untuk membentuk bilangan empat angka. Berapa selisih bilangan terbesar dan terkecil?",
+    "answer": "6.174",
+    "wrong": [
+      "6.183",
+      "6.165",
+      "6.264"
+    ],
+    "explanation": "Bilangan terbesar 9753, terkecil 3579; selisihnya 6174.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "selisih susunan",
+      "proof": {
+        "expression": "max(int(''.join(map(str,p)))for p in permutations([3, 5, 7, 9]))-min(int(''.join(map(str,p)))for p in permutations([3, 5, 7, 9]))",
+        "expected": "6174",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari kartu 0, 1, 5, 9, berapa bilangan genap empat angka yang dapat dibuat jika setiap kartu harus dipakai tepat sekali?",
+    "answer": "6 bilangan",
+    "wrong": [
+      "8 bilangan",
+      "4 bilangan",
+      "12 bilangan"
+    ],
+    "explanation": "Pisahkan pilihan angka satuan yang genap. Untuk tiap pilihan, susun tiga kartu lain dengan syarat angka pertama bukan nol; jumlahkan semua susunan yang sah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pencacahan bilangan",
+      "proof": {
+        "expression": "len([p for p in permutations([0, 1, 5, 9])if p[0] and p[-1]%2==0])",
+        "expected": "6",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Halaman sebuah buku diberi nomor 1 sampai 105. Berapa kali angka 1 tercetak pada seluruh nomor halaman? Pada 11, angka 1 dihitung dua kali.",
+    "answer": "27 kali",
+    "wrong": [
+      "28 kali",
+      "26 kali",
+      "37 kali"
+    ],
+    "explanation": "Hitung kemunculan angka 1 pada setiap tempat, termasuk nomor yang memuatnya lebih dari sekali. Untuk halaman 1–105, totalnya 27.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menghitung digit",
+      "proof": {
+        "expression": "sum(str(k).count('1')for k in range(1,106))",
+        "expected": "27",
+        "unit": " kali",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada tepat 14 kotak, setiap kotak berisi 3 atau 7 bola. Jika jumlah bola sedikitnya 60, berapa jumlah bola paling sedikit yang mungkin?",
+    "answer": "62 bola",
+    "wrong": [
+      "61 bola",
+      "63 bola",
+      "66 bola"
+    ],
+    "explanation": "Bila semua kotak berisi 3, ada 42 bola. Mengganti satu kotak menjadi isi 7 menambah 4 bola. Pilih penambahan terkecil yang mencapai 60: 62.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "optimasi bilangan",
+      "proof": {
+        "expression": "min(3*a+7*b for a in range(30)for b in range(30)if a+b==14 and 3*a+7*b>=60)",
+        "expected": "62",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan dua angka lebih besar 18 daripada bilangan yang diperoleh dengan membalik kedua angkanya. Jumlah kedua bilangan itu 66. Berapakah bilangan semula?",
+    "answer": "42",
+    "wrong": [
+      "51",
+      "33",
+      "53"
+    ],
+    "explanation": "Dua kali bilangan semula = jumlah + selisih = 66 + 18. Jadi bilangannya 42; pembalikan angkanya memenuhi kedua syarat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "angka dibalik",
+      "proof": {
+        "expression": "next(x for x in range(10,100)if x+int(str(x)[::-1])==66 and x-int(str(x)[::-1])==18)",
+        "expected": "42",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa bilangan tiga angka yang jumlah angkanya 12 dan angka ratusannya lebih kecil daripada angka satuannya?",
+    "answer": "27 bilangan",
+    "wrong": [
+      "28 bilangan",
+      "26 bilangan",
+      "36 bilangan"
+    ],
+    "explanation": "Pilih angka ratusan 1–9, kemudian angka satuan yang lebih besar. Angka puluhan ditentukan oleh jumlah angka; hitung hanya jika nilainya 0–9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "syarat digit gabungan",
+      "proof": {
+        "expression": "sum(1 for a in range(1,10)for b in range(10)for c in range(10)if a+b+c==12 and a<c)",
+        "expected": "27",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan, keping bernilai 1, 5, dan 12 tersedia tanpa batas. Untuk membentuk nilai tepat 43, berapa keping paling sedikit yang diperlukan?",
+    "answer": "6 keping",
+    "wrong": [
+      "7 keping",
+      "8 keping",
+      "5 keping"
+    ],
+    "explanation": "Periksa banyak keping 12 yang mungkin, lalu bentuk sisanya dengan 5 dan 1. Cara yang memakai keping bernilai terbesar sebanyak mungkin belum tentu paling hemat. Minimum seluruh kemungkinan adalah 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "optimasi penjumlahan",
+      "proof": {
+        "expression": "min(a+b+c for a in range(44)for b in range(9)for c in range(4)if a+5*b+12*c==43)",
+        "expected": "6",
+        "unit": " keping",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah mesin menambah 6 setelah mengalikan masukan dengan 5. Masukan harus bilangan bulat positif ganjil, dan keluaran harus kurang dari 91. Berapa masukan yang memenuhi?",
+    "answer": "8 masukan",
+    "wrong": [
+      "9 masukan",
+      "10 masukan",
+      "7 masukan"
+    ],
+    "explanation": "Syaratnya 5 × masukan + 6 < 91, sehingga masukan kurang dari 17. Ada delapan bilangan ganjil positif dari 1 sampai 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "batas dan paritas",
+      "proof": {
+        "expression": "len([n for n in range(1,100)if 5*n+6<91 and n%2==1])",
+        "expected": "8",
+        "unit": " masukan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif berjumlah 31 dan berselisih 7. Berapakah hasil kalinya?",
+    "answer": "228",
+    "wrong": [
+      "235",
+      "221",
+      "242"
+    ],
+    "explanation": "Bilangan kecil (31 − 7) ÷ 2 = 12, dan yang besar 19. Hasil kali keduanya 228.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "jumlah dan selisih",
+      "proof": {
+        "expression": "sum(a*b for a in range(1,31)for b in range(a+1,31)if a+b==31 and b-a==7)",
+        "expected": "228",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nomor 1 sampai 25 akan ditempel pada loker. Nomor yang habis dibagi 3 atau 4 tidak dipakai. Berapa nomor yang tetap digunakan?",
+    "answer": "13 nomor",
+    "wrong": [
+      "14 nomor",
+      "12 nomor",
+      "15 nomor"
+    ],
+    "explanation": "Hitung nomor yang tidak habis dibagi 3 maupun 4. Jika memakai cara pengurangan, nomor kelipatan 12 termasuk kedua kelompok sehingga tidak boleh dikurangkan dua kali.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menghitung tanpa ganda",
+      "proof": {
+        "expression": "sum(1 for k in range(1,26)if k%3!=0 and k%4!=0)",
+        "expected": "13",
+        "unit": " nomor",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tentukan nilai 1 − 2 + 3 − 4 + 5 − 6 + … + 21. Tanda operasi terus bergantian.",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Pasangkan (1 − 2), (3 − 4), dan seterusnya. Ada 10 pasangan bernilai −1 dan suku terakhir 21; hasilnya 21 − 10 = 11.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pola operasi",
+      "proof": {
+        "expression": "sum(k if k%2 else -k for k in range(1,22))",
+        "expected": "11",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari kartu 0, 2, 6, 9, berapa bilangan genap empat angka yang dapat dibuat jika setiap kartu harus dipakai tepat sekali?",
+    "answer": "14 bilangan",
+    "wrong": [
+      "16 bilangan",
+      "12 bilangan",
+      "20 bilangan"
+    ],
+    "explanation": "Pisahkan pilihan angka satuan yang genap. Untuk tiap pilihan, susun tiga kartu lain dengan syarat angka pertama bukan nol; jumlahkan semua susunan yang sah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pencacahan bilangan",
+      "proof": {
+        "expression": "len([p for p in permutations([0, 2, 6, 9])if p[0] and p[-1]%2==0])",
+        "expected": "14",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Halaman sebuah buku diberi nomor 1 sampai 116. Berapa kali angka 1 tercetak pada seluruh nomor halaman? Pada 11, angka 1 dihitung dua kali.",
+    "answer": "46 kali",
+    "wrong": [
+      "47 kali",
+      "45 kali",
+      "56 kali"
+    ],
+    "explanation": "Hitung kemunculan angka 1 pada setiap tempat, termasuk nomor yang memuatnya lebih dari sekali. Untuk halaman 1–116, totalnya 46.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menghitung digit",
+      "proof": {
+        "expression": "sum(str(k).count('1')for k in range(1,117))",
+        "expected": "46",
+        "unit": " kali",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada tepat 15 kotak, setiap kotak berisi 3 atau 7 bola. Jika jumlah bola sedikitnya 60, berapa jumlah bola paling sedikit yang mungkin?",
+    "answer": "61 bola",
+    "wrong": [
+      "60 bola",
+      "62 bola",
+      "65 bola"
+    ],
+    "explanation": "Bila semua kotak berisi 3, ada 45 bola. Mengganti satu kotak menjadi isi 7 menambah 4 bola. Pilih penambahan terkecil yang mencapai 60: 61.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "optimasi bilangan",
+      "proof": {
+        "expression": "min(3*a+7*b for a in range(30)for b in range(30)if a+b==15 and 3*a+7*b>=60)",
+        "expected": "61",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan dua angka lebih besar 18 daripada bilangan yang diperoleh dengan membalik kedua angkanya. Jumlah kedua bilangan itu 88. Berapakah bilangan semula?",
+    "answer": "53",
+    "wrong": [
+      "62",
+      "44",
+      "64"
+    ],
+    "explanation": "Dua kali bilangan semula = jumlah + selisih = 88 + 18. Jadi bilangannya 53; pembalikan angkanya memenuhi kedua syarat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "angka dibalik",
+      "proof": {
+        "expression": "next(x for x in range(10,100)if x+int(str(x)[::-1])==88 and x-int(str(x)[::-1])==18)",
+        "expected": "53",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa bilangan tiga angka yang jumlah angkanya 15 dan angka ratusannya lebih kecil daripada angka satuannya?",
+    "answer": "30 bilangan",
+    "wrong": [
+      "31 bilangan",
+      "29 bilangan",
+      "39 bilangan"
+    ],
+    "explanation": "Pilih angka ratusan 1–9, kemudian angka satuan yang lebih besar. Angka puluhan ditentukan oleh jumlah angka; hitung hanya jika nilainya 0–9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "syarat digit gabungan",
+      "proof": {
+        "expression": "sum(1 for a in range(1,10)for b in range(10)for c in range(10)if a+b+c==15 and a<c)",
+        "expected": "30",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan, keping bernilai 1, 5, dan 12 tersedia tanpa batas. Untuk membentuk nilai tepat 49, berapa keping paling sedikit yang diperlukan?",
+    "answer": "5 keping",
+    "wrong": [
+      "6 keping",
+      "7 keping",
+      "4 keping"
+    ],
+    "explanation": "Periksa banyak keping 12 yang mungkin, lalu bentuk sisanya dengan 5 dan 1. Cara yang memakai keping bernilai terbesar sebanyak mungkin belum tentu paling hemat. Minimum seluruh kemungkinan adalah 5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "optimasi penjumlahan",
+      "proof": {
+        "expression": "min(a+b+c for a in range(50)for b in range(10)for c in range(5)if a+5*b+12*c==49)",
+        "expected": "5",
+        "unit": " keping",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah mesin menambah 6 setelah mengalikan masukan dengan 6. Masukan harus bilangan bulat positif ganjil, dan keluaran harus kurang dari 108. Berapa masukan yang memenuhi?",
+    "answer": "8 masukan",
+    "wrong": [
+      "9 masukan",
+      "10 masukan",
+      "7 masukan"
+    ],
+    "explanation": "Syaratnya 6 × masukan + 6 < 108, sehingga masukan kurang dari 17. Ada delapan bilangan ganjil positif dari 1 sampai 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "batas dan paritas",
+      "proof": {
+        "expression": "len([n for n in range(1,100)if 6*n+6<108 and n%2==1])",
+        "expected": "8",
+        "unit": " masukan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif berjumlah 33 dan berselisih 7. Berapakah hasil kalinya?",
+    "answer": "260",
+    "wrong": [
+      "267",
+      "253",
+      "274"
+    ],
+    "explanation": "Bilangan kecil (33 − 7) ÷ 2 = 13, dan yang besar 20. Hasil kali keduanya 260.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "jumlah dan selisih",
+      "proof": {
+        "expression": "sum(a*b for a in range(1,33)for b in range(a+1,33)if a+b==33 and b-a==7)",
+        "expected": "260",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nomor 1 sampai 28 akan ditempel pada loker. Nomor yang habis dibagi 3 atau 4 tidak dipakai. Berapa nomor yang tetap digunakan?",
+    "answer": "14 nomor",
+    "wrong": [
+      "15 nomor",
+      "13 nomor",
+      "16 nomor"
+    ],
+    "explanation": "Hitung nomor yang tidak habis dibagi 3 maupun 4. Jika memakai cara pengurangan, nomor kelipatan 12 termasuk kedua kelompok sehingga tidak boleh dikurangkan dua kali.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menghitung tanpa ganda",
+      "proof": {
+        "expression": "sum(1 for k in range(1,29)if k%3!=0 and k%4!=0)",
+        "expected": "14",
+        "unit": " nomor",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tentukan nilai 1 − 2 + 3 − 4 + 5 − 6 + … + 23. Tanda operasi terus bergantian.",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Pasangkan (1 − 2), (3 − 4), dan seterusnya. Ada 11 pasangan bernilai −1 dan suku terakhir 23; hasilnya 23 − 11 = 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pola operasi",
+      "proof": {
+        "expression": "sum(k if k%2 else -k for k in range(1,24))",
+        "expected": "12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari kartu 0, 3, 7, 9, berapa bilangan genap empat angka yang dapat dibuat jika setiap kartu harus dipakai tepat sekali?",
+    "answer": "6 bilangan",
+    "wrong": [
+      "8 bilangan",
+      "4 bilangan",
+      "12 bilangan"
+    ],
+    "explanation": "Pisahkan pilihan angka satuan yang genap. Untuk tiap pilihan, susun tiga kartu lain dengan syarat angka pertama bukan nol; jumlahkan semua susunan yang sah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pencacahan bilangan",
+      "proof": {
+        "expression": "len([p for p in permutations([0, 3, 7, 9])if p[0] and p[-1]%2==0])",
+        "expected": "6",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Halaman sebuah buku diberi nomor 1 sampai 127. Berapa kali angka 1 tercetak pada seluruh nomor halaman? Pada 11, angka 1 dihitung dua kali.",
+    "answer": "61 kali",
+    "wrong": [
+      "62 kali",
+      "60 kali",
+      "71 kali"
+    ],
+    "explanation": "Hitung kemunculan angka 1 pada setiap tempat, termasuk nomor yang memuatnya lebih dari sekali. Untuk halaman 1–127, totalnya 61.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menghitung digit",
+      "proof": {
+        "expression": "sum(str(k).count('1')for k in range(1,128))",
+        "expected": "61",
+        "unit": " kali",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada tepat 16 kotak, setiap kotak berisi 3 atau 7 bola. Jika jumlah bola sedikitnya 60, berapa jumlah bola paling sedikit yang mungkin?",
+    "answer": "60 bola",
+    "wrong": [
+      "59 bola",
+      "61 bola",
+      "64 bola"
+    ],
+    "explanation": "Bila semua kotak berisi 3, ada 48 bola. Mengganti satu kotak menjadi isi 7 menambah 4 bola. Pilih penambahan terkecil yang mencapai 60: 60.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "optimasi bilangan",
+      "proof": {
+        "expression": "min(3*a+7*b for a in range(30)for b in range(30)if a+b==16 and 3*a+7*b>=60)",
+        "expected": "60",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan dua angka lebih besar 18 daripada bilangan yang diperoleh dengan membalik kedua angkanya. Jumlah kedua bilangan itu 110. Berapakah bilangan semula?",
+    "answer": "64",
+    "wrong": [
+      "73",
+      "55",
+      "75"
+    ],
+    "explanation": "Dua kali bilangan semula = jumlah + selisih = 110 + 18. Jadi bilangannya 64; pembalikan angkanya memenuhi kedua syarat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "angka dibalik",
+      "proof": {
+        "expression": "next(x for x in range(10,100)if x+int(str(x)[::-1])==110 and x-int(str(x)[::-1])==18)",
+        "expected": "64",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa bilangan tiga angka yang jumlah angkanya 18 dan angka ratusannya lebih kecil daripada angka satuannya?",
+    "answer": "24 bilangan",
+    "wrong": [
+      "25 bilangan",
+      "23 bilangan",
+      "33 bilangan"
+    ],
+    "explanation": "Pilih angka ratusan 1–9, kemudian angka satuan yang lebih besar. Angka puluhan ditentukan oleh jumlah angka; hitung hanya jika nilainya 0–9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "syarat digit gabungan",
+      "proof": {
+        "expression": "sum(1 for a in range(1,10)for b in range(10)for c in range(10)if a+b+c==18 and a<c)",
+        "expected": "24",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan, keping bernilai 1, 5, dan 12 tersedia tanpa batas. Untuk membentuk nilai tepat 55, berapa keping paling sedikit yang diperlukan?",
+    "answer": "7 keping",
+    "wrong": [
+      "8 keping",
+      "9 keping",
+      "6 keping"
+    ],
+    "explanation": "Periksa banyak keping 12 yang mungkin, lalu bentuk sisanya dengan 5 dan 1. Cara yang memakai keping bernilai terbesar sebanyak mungkin belum tentu paling hemat. Minimum seluruh kemungkinan adalah 7.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "optimasi penjumlahan",
+      "proof": {
+        "expression": "min(a+b+c for a in range(56)for b in range(12)for c in range(5)if a+5*b+12*c==55)",
+        "expected": "7",
+        "unit": " keping",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah mesin menambah 6 setelah mengalikan masukan dengan 7. Masukan harus bilangan bulat positif ganjil, dan keluaran harus kurang dari 125. Berapa masukan yang memenuhi?",
+    "answer": "8 masukan",
+    "wrong": [
+      "9 masukan",
+      "10 masukan",
+      "7 masukan"
+    ],
+    "explanation": "Syaratnya 7 × masukan + 6 < 125, sehingga masukan kurang dari 17. Ada delapan bilangan ganjil positif dari 1 sampai 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "batas dan paritas",
+      "proof": {
+        "expression": "len([n for n in range(1,100)if 7*n+6<125 and n%2==1])",
+        "expected": "8",
+        "unit": " masukan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif berjumlah 35 dan berselisih 7. Berapakah hasil kalinya?",
+    "answer": "294",
+    "wrong": [
+      "301",
+      "287",
+      "308"
+    ],
+    "explanation": "Bilangan kecil (35 − 7) ÷ 2 = 14, dan yang besar 21. Hasil kali keduanya 294.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "jumlah dan selisih",
+      "proof": {
+        "expression": "sum(a*b for a in range(1,35)for b in range(a+1,35)if a+b==35 and b-a==7)",
+        "expected": "294",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nomor 1 sampai 31 akan ditempel pada loker. Nomor yang habis dibagi 3 atau 4 tidak dipakai. Berapa nomor yang tetap digunakan?",
+    "answer": "16 nomor",
+    "wrong": [
+      "17 nomor",
+      "15 nomor",
+      "18 nomor"
+    ],
+    "explanation": "Hitung nomor yang tidak habis dibagi 3 maupun 4. Jika memakai cara pengurangan, nomor kelipatan 12 termasuk kedua kelompok sehingga tidak boleh dikurangkan dua kali.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menghitung tanpa ganda",
+      "proof": {
+        "expression": "sum(1 for k in range(1,32)if k%3!=0 and k%4!=0)",
+        "expected": "16",
+        "unit": " nomor",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tentukan nilai 1 − 2 + 3 − 4 + 5 − 6 + … + 25. Tanda operasi terus bergantian.",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Pasangkan (1 − 2), (3 − 4), dan seterusnya. Ada 12 pasangan bernilai −1 dan suku terakhir 25; hasilnya 25 − 12 = 13.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pola operasi",
+      "proof": {
+        "expression": "sum(k if k%2 else -k for k in range(1,26))",
+        "expected": "13",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari kartu 0, 4, 8, 9, berapa bilangan genap empat angka yang dapat dibuat jika setiap kartu harus dipakai tepat sekali?",
+    "answer": "14 bilangan",
+    "wrong": [
+      "16 bilangan",
+      "12 bilangan",
+      "20 bilangan"
+    ],
+    "explanation": "Pisahkan pilihan angka satuan yang genap. Untuk tiap pilihan, susun tiga kartu lain dengan syarat angka pertama bukan nol; jumlahkan semua susunan yang sah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pencacahan bilangan",
+      "proof": {
+        "expression": "len([p for p in permutations([0, 4, 8, 9])if p[0] and p[-1]%2==0])",
+        "expected": "14",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Halaman sebuah buku diberi nomor 1 sampai 138. Berapa kali angka 1 tercetak pada seluruh nomor halaman? Pada 11, angka 1 dihitung dua kali.",
+    "answer": "73 kali",
+    "wrong": [
+      "74 kali",
+      "72 kali",
+      "83 kali"
+    ],
+    "explanation": "Hitung kemunculan angka 1 pada setiap tempat, termasuk nomor yang memuatnya lebih dari sekali. Untuk halaman 1–138, totalnya 73.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menghitung digit",
+      "proof": {
+        "expression": "sum(str(k).count('1')for k in range(1,139))",
+        "expected": "73",
+        "unit": " kali",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada tepat 17 kotak, setiap kotak berisi 3 atau 7 bola. Jika jumlah bola sedikitnya 60, berapa jumlah bola paling sedikit yang mungkin?",
+    "answer": "63 bola",
+    "wrong": [
+      "62 bola",
+      "64 bola",
+      "67 bola"
+    ],
+    "explanation": "Bila semua kotak berisi 3, ada 51 bola. Mengganti satu kotak menjadi isi 7 menambah 4 bola. Pilih penambahan terkecil yang mencapai 60: 63.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "optimasi bilangan",
+      "proof": {
+        "expression": "min(3*a+7*b for a in range(30)for b in range(30)if a+b==17 and 3*a+7*b>=60)",
+        "expected": "63",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan dua angka lebih besar 18 daripada bilangan yang diperoleh dengan membalik kedua angkanya. Jumlah kedua bilangan itu 132. Berapakah bilangan semula?",
+    "answer": "75",
+    "wrong": [
+      "84",
+      "66",
+      "86"
+    ],
+    "explanation": "Dua kali bilangan semula = jumlah + selisih = 132 + 18. Jadi bilangannya 75; pembalikan angkanya memenuhi kedua syarat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "angka dibalik",
+      "proof": {
+        "expression": "next(x for x in range(10,100)if x+int(str(x)[::-1])==132 and x-int(str(x)[::-1])==18)",
+        "expected": "75",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa bilangan tiga angka yang jumlah angkanya 21 dan angka ratusannya lebih kecil daripada angka satuannya?",
+    "answer": "12 bilangan",
+    "wrong": [
+      "13 bilangan",
+      "11 bilangan",
+      "21 bilangan"
+    ],
+    "explanation": "Pilih angka ratusan 1–9, kemudian angka satuan yang lebih besar. Angka puluhan ditentukan oleh jumlah angka; hitung hanya jika nilainya 0–9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "syarat digit gabungan",
+      "proof": {
+        "expression": "sum(1 for a in range(1,10)for b in range(10)for c in range(10)if a+b+c==21 and a<c)",
+        "expected": "12",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam permainan, keping bernilai 1, 5, dan 12 tersedia tanpa batas. Untuk membentuk nilai tepat 61, berapa keping paling sedikit yang diperlukan?",
+    "answer": "6 keping",
+    "wrong": [
+      "7 keping",
+      "8 keping",
+      "5 keping"
+    ],
+    "explanation": "Periksa banyak keping 12 yang mungkin, lalu bentuk sisanya dengan 5 dan 1. Cara yang memakai keping bernilai terbesar sebanyak mungkin belum tentu paling hemat. Minimum seluruh kemungkinan adalah 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "optimasi penjumlahan",
+      "proof": {
+        "expression": "min(a+b+c for a in range(62)for b in range(13)for c in range(6)if a+5*b+12*c==61)",
+        "expected": "6",
+        "unit": " keping",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah mesin menambah 6 setelah mengalikan masukan dengan 8. Masukan harus bilangan bulat positif ganjil, dan keluaran harus kurang dari 142. Berapa masukan yang memenuhi?",
+    "answer": "8 masukan",
+    "wrong": [
+      "9 masukan",
+      "10 masukan",
+      "7 masukan"
+    ],
+    "explanation": "Syaratnya 8 × masukan + 6 < 142, sehingga masukan kurang dari 17. Ada delapan bilangan ganjil positif dari 1 sampai 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "batas dan paritas",
+      "proof": {
+        "expression": "len([n for n in range(1,100)if 8*n+6<142 and n%2==1])",
+        "expected": "8",
+        "unit": " masukan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan bulat positif berjumlah 37 dan berselisih 7. Berapakah hasil kalinya?",
+    "answer": "330",
+    "wrong": [
+      "337",
+      "323",
+      "344"
+    ],
+    "explanation": "Bilangan kecil (37 − 7) ÷ 2 = 15, dan yang besar 22. Hasil kali keduanya 330.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "jumlah dan selisih",
+      "proof": {
+        "expression": "sum(a*b for a in range(1,37)for b in range(a+1,37)if a+b==37 and b-a==7)",
+        "expected": "330",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Nomor 1 sampai 34 akan ditempel pada loker. Nomor yang habis dibagi 3 atau 4 tidak dipakai. Berapa nomor yang tetap digunakan?",
+    "answer": "17 nomor",
+    "wrong": [
+      "18 nomor",
+      "16 nomor",
+      "19 nomor"
+    ],
+    "explanation": "Hitung nomor yang tidak habis dibagi 3 maupun 4. Jika memakai cara pengurangan, nomor kelipatan 12 termasuk kedua kelompok sehingga tidak boleh dikurangkan dua kali.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "menghitung tanpa ganda",
+      "proof": {
+        "expression": "sum(1 for k in range(1,35)if k%3!=0 and k%4!=0)",
+        "expected": "17",
+        "unit": " nomor",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tentukan nilai 1 − 2 + 3 − 4 + 5 − 6 + … + 27. Tanda operasi terus bergantian.",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Pasangkan (1 − 2), (3 − 4), dan seterusnya. Ada 13 pasangan bernilai −1 dan suku terakhir 27; hasilnya 27 − 13 = 14.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math01.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 1,
+      "skill": "pola operasi",
+      "proof": {
+        "expression": "sum(k if k%2 else -k for k in range(1,28))",
+        "expected": "14",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  }
+]

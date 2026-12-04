@@ -1,0 +1,48 @@
+@ Pada peta petak, timur menambah x dan utara menambah y. Titik A=(2,1). B berada 5 petak timur A; C 3 petak utara B; D 3 petak utara A. Keempat titik dihubungkan A–B–C–D–A mengikuti sisi petak. Satu petak panjangnya 1 satuan.
+h|Koordinat C?|(7,4)|(5,3)|(7,3)|(4,7)|Dari A, koordinat pertama bertambah lima dan kedua bertambah tiga: (2+5,1+3)=(7,4).
+h|Koordinat D?|(2,4)|(5,1)|(2,3)|(4,2)|D hanya 3 petak utara A sehingga x 2 tetap dan y menjadi 4.
+h|Keliling bangun ABCD?|16 satuan|8 satuan|15 satuan|30 satuan|Lebar 5 dan tinggi 3 memberi keliling 2(5+3)=16.
+h|Luasnya?|15 satuan persegi|16 satuan persegi|8 satuan persegi|30 satuan persegi|Persegi panjang berukuran 5×3, luas 15.
+h|Berapa rute terpendek A ke Cyang hanya memakai timur atau utara?|56 rute|8 rute|35 rute|28 rute|Setiap rute 8 langkah berisi 3 utara. Pilih 3 posisi utara di antara 8, ada 56 urutan.
+@ Aturan pemindahan titik: pindahkan ke sisi berlawanan garis x=4 dengan jarak ke garis sama; y tetap. P=(1,2), Q=(3,5), R=(4,4). Sesudah pemindahan itu, pertanyaan tertentu menambah geseran 2 petak kanan dan 1 petak bawah. Batas grid 0≤x, y≤8.
+h|Posisi P sesudah aturan pertama?|(7,2)|(3,2)|(1,6)|(2,7)|P berjarak 3 di kiri garis 4; pasangan di kanan 4+3=7, y tetap 2.
+h|Posisi Q sesudah aturan pertama?|(5,5)|(3,5)|(7,5)|(5,3)|Q berjarak 1 di kiri garis 4; posisi kanan 5 dengan y 5.
+h|Titik yang tetap pada tempat semula oleh aturan pertama?|R|P|Q|P dan Q|R berada tepat pada garis, sehingga jaraknya nol dan tidak berpindah.
+h|Posisi akhir P setelah aturan pertama lalu geseran tambahan?|(9,1)|(5,3)|(7,2)|(9,3)|Dari(7,2), kanan 2 menjadi 9 dan bawah 1 menjadi 1.
+h|Sesudah kedua tahap, titik mana keluar batas grid?|P saja|Q saja|R saja|P dan Q|P menjadi(9,1)di luar x≤8; Q(7,4), R(6,3)masih di dalam.
+@ Jaring-jaring kubus terdiri atas enam persegi pada koordinat petak: A=(0,1), B=(1,1), C=(2,1), D=(3,1), E=(1,0), F=(1,2). Petak berbagi sisi bila jarak mendatar atau tegaknya satu. Kertas dilipat mengikuti sisi sehingga menjadi kubus tertutup tanpa tumpang tindih.
+h|Bidang yang berhadapan dengan B?|D|A|C|E|Empat bidang A–B–C–D mengelilingi sabuk kubus; B berhadapan D.
+h|Bidang yang berhadapan dengan A?|C|B|D|F|Pada sabuk empat bidang, A berselang satu bidang dari C.
+h|Bidang yang berhadapan dengan E?|F|A|B|D|Dua bidang di atas dan bawah B menjadi penutup pada sisi berlawanan.
+h|Dapatkah A dan C berbagi satu rusuk pada kubus terlipat?|tidak, keduanya berhadapan|ya, karena semula berjarak dua petak|ya, semua bidang kubus saling berbagi rusuk|tidak, karena A tidak dipakai|Bidang berhadapan tidak bersinggungan pada rusuk.
+h|Label angka pada A, B, C, D, E adalah 1,2,6,5,3. Jika bidang berhadapan harus berjumlah 7, angka Fberapa?|4|1|5|6|Eberhadapan F;7−3=4. Pasangan A/C dan B/D juga berjumlah 7.
+@ Enam kolom kubus satuan berdiri penuh dari alas, tanpa rongga atau kubus tersembunyi selain yang dijelaskan. Baris y=1 memiliki tinggi pada x 1,2,3 berturut 2,1,3; baris y=2 tingginya 1,4,2. Tampak depan dilihat dari arah y negatif, tampak kanan dari x positif. Luas seluruh permukaan mencakup alas yang menyentuh lantai.
+h|Banyak kubus seluruh susunan?|13 kubus|6 kubus|12 kubus|15 kubus|Jumlah tinggi 2+1+3+1+4+2=13.
+h|Banyak persegi yang terlihat pada tampak atas?|6 persegi|13 persegi|9 persegi|7 persegi|Keenam posisi mempunyai kolom setidaknya satu kubus, sehingga tampak atas 6 petak.
+h|Tinggi tampak depan dari x 1 ke x 3?|2,4,3|2,1,3|1,4,2|3,4,2|Ambil maksimum tiap kolom x di antara kedua baris:2,4,3.
+h|Tinggi tampak kanan berurutan untuk y 1 dan y 2?|3 dan 4|2 dan 1|2 dan 4|3 dan 2|Pada y 1 maksimum 3, pada y 2 maksimum 4.
+h|Luas seluruh permukaan luar termasuk alas?|46 satuan persegi|40 satuan persegi|52 satuan persegi|78 satuan persegi|Ada 13 kubus, total bidang 78. Enam belas pasangan bidang saling menempel di dalam;78−2×16=46.
+@ Jalan petak pada grid 0 sampai 4 boleh ditempuh ke timur, barat, utara, selatan satu petak per langkah. Titik awal A=(1,1) dan tujuan B=(3,1). Hanya titik D=(2,1) ditutup sehingga tidak boleh diinjak. Jalur lain tidak ditutup. Rute terpendek tidak menambah putaran yang tak diperlukan.
+h|Panjang rute terpendek A ke B?|4 langkah|2 langkah|3 langkah|6 langkah|Jalur langsung terhalang D. Perlu satu langkah ke baris atas atau bawah, dua timur, lalu kembali.
+h|Berapa rute dengan panjang terpendek itu?|2 rute|1 rute|4 rute|6 rute|Satu melalui baris y 2 dan satu melalui y 0. Kembali terlalu cepat akan menginjak D.
+h|Jika daerah yang boleh dilalui dibatasi y≥1, berapa rute terpendek yang tersisa?|1 rute|0 rute|2 rute|3 rute|Jalur bawah y 0 dilarang; hanya jalur atas tersisa.
+h|Dengan grid awal, jika wajib melalui C=(2,3), panjang rute terpendek A ke C ke B?|6 langkah|4 langkah|5 langkah|8 langkah|A ke C memerlukan 1 timur 2 utara=3; C ke B 1 timur 2 selatan=3. Jalur menghindari D tersedia.
+h|Letak C terhadap D?|2 petak utara|2 petak timur|1 petak utara|2 petak selatan|Keduanya x 2; koordinat y pada C adalah 3 dan pada D adalah 1 berbeda 2 ke utara.
+@ Empat kolom kubus mengisi grid 2×2; semuanya setidaknya satu kubus dan tidak berlubang. Tinggi a=(x 1, y 1), b=(x 2, y 1), c=(x 1, y 2), d=(x 2, y 2). Tampak depan memberi maksimum tiap x 3 dan 2; tampak samping memberi maksimum tiap y 2 dan 3. Tinggi semua kolom bilangan bulat.
+h|Jumlah kubus paling sedikit yang cocok?|7 kubus|6 kubus|8 kubus|9 kubus|a=1, b=2, c=3, d=1 memenuhi semua maksimum, total 7; c 3 dan satu tinggi 2 diperlukan.
+h|Jumlah paling banyak?|9 kubus|10 kubus|12 kubus|8 kubus|Batas tiap sel a≤2, b≤2, c≤3, d≤2. Semuanya pada batas memberi 9 dan memenuhi tampak.
+h|Tinggi c yang pasti?|3 kubus|1 kubus|2 kubus|4 kubus|Kolom x 1 harus mencapai 3, tetapi a≤2 dari baris y 1; maka c=3.
+h|Jika b=1, berapa jumlah seluruh kubus?|8 kubus|7 kubus|9 kubus|6 kubus|Baris y 1 memerlukan a 2; kolom x 2 memerlukan d 2; c 3. Total 2+1+3+2=8.
+h|Ada berapa susunan tinggi yang memenuhi seluruh tampak?|5 susunan|4 susunan|6 susunan|8 susunan|Jika b 2, a dan d masing-masing 1 atau 2 memberi 4 susunan. Jika b 1, a 2 dan d 2 memberi 1. Total 5.
+@ Tiga ukuran bidang yang bertemu pada satu sudut balok adalah 24 cm²,18 cm² dan 12 cm². Semua rusuk panjangnya bilangan bulat positif. Model kubus yang mengisi balok harus sejajar rusuk dan tanpa pemotongan.
+h|Ukuran rusuk balok?|6 cm, 4 cm, 3 cm|8 cm, 3 cm, 2 cm|6 cm, 3 cm, 2 cm|12 cm, 2 cm, 1 cm|6×4=24,6×3=18,4×3=12. Ketiga pasangan luas harus dipenuhi sekaligus.
+h|Volume balok?|72 cm³|54 cm³|108 cm³|144 cm³|Ketiga rusuknya 6,4,3 cm. Perkaliannya memberi volume 6×4×3=72 cm³.
+h|Panjang seluruh kerangka 12 rusuk?|52 cm|26 cm|13 cm|72 cm|Masing-masing ukuran muncul pada empat rusuk. Jumlah kerangka 4×(6+4+3)=52 cm.
+h|Luas keenam bidang balok?|108 cm²|54 cm²|72 cm²|216 cm²|Dua kali jumlah tiga bidang 24+18+12=108 cm².
+h|Bisakah semua ruangnya diisi kubus sisi 2 cm sesuai aturan?|tidak, rusuk 3 cm tidak habis dibagi 2|ya, karena volume 72 habis dibagi 8|ya, karena keenam bidang berpasangan|tidak, karena semua balok tak bisa diisi kubus|Kecocokan ukuran tiap arah perlu diperiksa, bukan hanya pembagian volume.
+@ Balok penuh tersusun 3×2×2 kubus satuan. Koordinat x=1..3, y=1..2, z=1..2. Kubus sudut(3,2,2)diambil. Tampak depan dilihat sepanjang y, kanan sepanjang x, atas sepanjang z. Semua kubus lain tetap, dan luas permukaan luar mencakup alas.
+h|Kubus yang tersisa?|11 kubus|10 kubus|12 kubus|8 kubus|Awal 3×2×2=12, diambil satu menjadi 11.
+h|Banyak petak pada tampak atas?|6 petak|5 petak|11 petak|4 petak|Setiap dari 3×2 posisi masih mempunyai kubus lapis bawah.
+h|Banyak petak pada tampak depan?|6 petak|5 petak|4 petak|11 petak|Pada tiap x dan zmasih ada sedikitnya satu kubus di arah y; tampak 3×2=6.
+h|Banyak petak pada tampak kanan?|4 petak|3 petak|5 petak|6 petak|Setiap posisi y, zmasih diwakili kubus lain pada arah x; tampak 2×2=4.
+h|Luas seluruh permukaan setelah satu sudut diambil?|32 satuan persegi|29 satuan persegi|35 satuan persegi|31 satuan persegi|Luas awal 2(6+6+4)=32. Tiga bidang luar hilang, tiga bidang baru terbuka; total tetap 32.

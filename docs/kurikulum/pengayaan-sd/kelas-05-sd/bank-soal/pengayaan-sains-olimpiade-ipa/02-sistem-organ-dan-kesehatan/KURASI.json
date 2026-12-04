@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 77,
+  "shared": 23,
+  "csv_sha256": "efa4b7ee1443fbb7f5129daa641129da68a3d2ecd21dc77a4877c1fdcc43e551",
+  "alignment": "Hubungan pernapasan, peredaran, pencernaan, gerak dan koordinasi; interpretasi data tanpa diagnosis atau uji berisiko.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/02-sistem-organ-dan-kesehatan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "d230a9b5fb77ea52f56046fcf3d0d8d3f0669b58fddfe81c859a809c6c3e2144",
+      "expected_answer": "darah yang diedarkan",
+      "reason": "Oksigen dipindahkan dari paru-paru menuju jaringan oleh peredaran.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "b0c31b76ff6706b3762506db0ac0b21b17c8c6d90d31ea2aeb1b13cb66a73c52",
+      "expected_answer": "naik sesudah kegiatan lalu turun saat istirahat, belum kembali ke nilai awal",
+      "reason": "80<92<116; urutan waktu80,116,92.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "b55b8405d4afb9f2a946e7e0f89b69f8a70884050bdaab76f403c8dda1f76801",
+      "expected_answer": "18 dan 24 napas per menit",
+      "reason": "Ubah9 dan12 per30detik menjadi18 dan24 permenit.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "36c8c69dcd6d4def82157d9bcd0e249871c5e92be60f0185510b610445bfbae5",
+      "expected_answer": "penarik bekerja dengan menarik, bukan mendorong batang dari posisi semula",
+      "reason": "Dua tarikan berlawanan mewakili dua arah gerak.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "7df436a2ab5655603cc58a62d9c1f7aa65dea4628f55eb9eaaff01a404580870",
+      "expected_answer": "penguraian lebih lanjut dan penyerapan masih berlangsung sesudah mulut",
+      "reason": "Pengunyahan tidak sama dengan selesainya penguraian serta penyerapan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "50ece9846ed62d76689f2e346ab438220c792ef5f42adfd99bdf4a6d1911659d",
+      "expected_answer": "perubahan ruang membantu udara masuk melalui jalur terbuka",
+      "reason": "Model hanya menyoroti mekanisme ventilasi, bukan semua pertukaran gas.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "fe518d1645e399dfe0a93c8e84dd132790fa75f17086b095c3cd63385a89d78e",
+      "expected_answer": "tempatkan jantung sebagai pemompa dan tampilkan jalur pertukaran gas",
+      "reason": "Jantung bukan pembuat oksigen; jalur keluarCO2 perlu diwakili.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "0719f39a416d64ec84c48fac5b4377585a93ec067d0e24024e9152e61bc629de",
+      "expected_answer": "belum, waktu, gangguan dan peserta juga berbeda",
+      "reason": "Perbandingan tidak memisahkan tidur dari variabel lain.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "0c7836e26e87bce6ef5bf371eaa22e35e1ab22c862589dfe3e0799a1024e89b7",
+      "expected_answer": "36 per menit",
+      "reason": "Perubahan116−80.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "6e878c1f7eb2ba4a5cb039ed5b31a6492c8111e7ae450492392995a5023f931e",
+      "expected_answer": "lebih rendah 4 napas per menit",
+      "reason": "24−20 setelah normalisasi durasi.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 21,
+      "question_sha256": "51987d3cb84bc5cd6d10d312d810ae221db42feeaf2bd56fb87088c36812ee9f",
+      "expected_answer": "sama-sama 24 napas per menit",
+      "reason": "12/30setara24/60.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 22,
+      "question_sha256": "fd005d3cf405d21341a3665bf571d65dbd94741d53d4cf95fa93e43ed94f27f2",
+      "expected_answer": "naik 24 per menit pada pengamatan itu",
+      "reason": "100−76=24.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Kandidat dasar dipilih dari IPAS dan pengayaan sains kelas4 menurut kesesuaian materi;307 butir bersama dipertahankan tanpa perubahan.",
+    "493 butir baru ditinjau saat penulisan dan kurasi; syarat model, fungsi organ, bahan versus energi, lintasan, sifat bahan dan batas simpulan diperiksa.",
+    "Dua belas gambar berbeda dibuka dan dicocokkan dengan angka, label, arah serta kunci.",
+    "Seluruh800 butir ekspor diikat ke sumber;105 pemeriksaan terarah dan31 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Enam belas kandidat lama dengan salah ketik P ada pada soal atau pembahasan dikeluarkan dan diganti baru, tanpa mengubah butir bersama.",
+    "Unit fotosintesis serta cahaya/bunyi seluruhnya baru; dasar sistem organ dibatasi23 butir agar tidak didominasi pengenalan indra.",
+    "Satu dasar awan yang promptnya sudah ada pada bank kelas5 dikeluarkan dan diganti butir tentang alat ukur cuaca.",
+    "Spasi kata, angka dan satuan diperbaiki; pengecoh yang hanya menyinggung nama atau warna tak relevan diganti kekeliruan konsep yang berkaitan.",
+    "Satuan bunyi linear simulasi dibedakan dari desibel; lintasan gema pergi-pulang dibedakan dari jarak dinding.",
+    "Batas sistem massa/energi, kapasitas larut rekaan, syarat batu terendam dan model bayangan diberikan eksplisit."
+  ],
+  "limits": [
+    "307 dasar memakai ID bersama, bukan800 butir baru.",
+    "Pengayaan aplikasi melengkapi IPAS; sumber internasional tidak dianggap penetapan jenjang kurikulum Indonesia.",
+    "Kesulitan editorial belum dikalibrasi pada peserta atau kisi-kisi olimpiade tertentu.",
+    "Data rekaan, model sederhana dan gambar memiliki batas yang disebut; angka bukan diagnosis atau petunjuk menguji diri hingga tidak nyaman.",
+    "Praktik aman, investigasi dan penilaian proses tetap diperlukan.",
+    "Integritas ekspor serta model terpilih tidak membuktikan ketiadaan mutlak semua kesalahan semantik atau bahwa semua antarmuka telah diuji."
+  ]
+}

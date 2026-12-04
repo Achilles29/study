@@ -22,7 +22,7 @@ class Practice_model extends CI_Model
 		{
 			return FALSE;
 		}
-		if ($attempt['status'] === 'graded')
+		if (in_array($attempt['status'],array('graded','submitted'),TRUE))
 		{
 			return TRUE;
 		}
@@ -63,17 +63,18 @@ class Practice_model extends CI_Model
 		$this->checked($this->db->insert('st_audit_events', array('actor_user_id' => (int) $user_id, 'event_type' => $event, 'entity_type' => 'practice_attempt', 'entity_id' => (int) $attempt_id, 'details_json' => '{}', 'created_at' => gmdate('Y-m-d H:i:s'))));
 	}
 
-	public function start($course_id, $user_id, $idempotency_key, $sheet = array())
+	public function start($course_id, $user_id, $idempotency_key, $sheet = array(), $kind='mixed')
 	{
 		$sheet = Practice_sheet::validate($sheet);
 		if (!$sheet) { return $this->fail(400); }
 		$this->load->library('Study_transaction');
-		return $this->study_transaction->run($this->db, function () use ($course_id, $user_id, $idempotency_key, $sheet) {
-			return $this->start_locked($course_id, $user_id, $idempotency_key, $sheet);
+		if(!in_array($kind,array('mixed','single_choice','essay'),TRUE))return $this->fail(400);
+		return $this->study_transaction->run($this->db, function () use ($course_id, $user_id, $idempotency_key, $sheet,$kind) {
+			return $this->start_locked($course_id, $user_id, $idempotency_key, $sheet,$kind);
 		});
 	}
 
-	private function start_locked($course_id, $user_id, $idempotency_key, $sheet)
+	private function start_locked($course_id, $user_id, $idempotency_key, $sheet,$kind)
 	{
 		// Serialize starts for a course, including retries from separate browser tabs.
 		$course = $this->checked($this->db->query('SELECT * FROM st_courses WHERE id = ? FOR UPDATE', array((int) $course_id)))->row_array();
@@ -106,6 +107,7 @@ class Practice_model extends CI_Model
 		{
 			return $this->fail(409);
 		}
+		if($kind!=='mixed')$questions=array_values(array_filter($questions,static function($q)use($kind){return $q['question_type']===$kind;}));if(!$questions)return $this->fail(409);
 		foreach ($questions as $question)
 		{
 			if ($question['status'] !== 'published')
@@ -120,7 +122,7 @@ class Practice_model extends CI_Model
 		$this->checked($this->db->where('id',$session_id)->update('st_practice_sessions', array('sheet_rules_json'=>json_encode($sheet, JSON_THROW_ON_ERROR))));
 		foreach ($questions as $index => $question)
 		{
-			$snapshot = array('prompt' => $question['prompt'], 'explanation' => $question['explanation'], 'content_version' => (int) $question['content_version'], 'options' => $question['options']);
+			$snapshot = array('prompt' => $question['prompt'], 'explanation' => $question['explanation'], 'content_version' => (int) $question['content_version'], 'options' => $question['options'], 'question_type'=>$question['question_type']??'single_choice', 'answer_key'=>$question['answer_key']??NULL);
 			$this->checked($this->db->insert('st_session_questions', array('session_id' => $session_id, 'question_id' => (int) $question['id'], 'sort_order' => $index, 'snapshot_json' => json_encode($snapshot, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR))));
 		}
 		$this->checked($this->db->insert('st_practice_attempts', array('session_id' => $session_id, 'learner_user_id' => (int) $user_id, 'status' => 'in_progress', 'question_count' => count($questions), 'started_at' => $now)));
@@ -137,7 +139,7 @@ class Practice_model extends CI_Model
 		foreach ($rows as $row)
 		{
 			$snapshot = json_decode($row['snapshot_json'], TRUE);
-			if ( ! is_array($snapshot) || ! isset($snapshot['prompt'], $snapshot['explanation'], $snapshot['options']) || ! is_array($snapshot['options']) || count($snapshot['options']) !== 4)
+			if ( ! is_array($snapshot) || ! isset($snapshot['prompt'], $snapshot['explanation'], $snapshot['options']) || ! is_array($snapshot['options']) || (($snapshot['question_type']??'single_choice')!=='essay' && ! in_array(count($snapshot['options']), array(3,4), TRUE)))
 			{
 				return array();
 			}
@@ -159,7 +161,7 @@ class Practice_model extends CI_Model
 		foreach ($questions as $question_id => $question)
 		{
 			$answer = isset($answer_map[$question_id]) ? $answer_map[$question_id] : NULL;
-			$item = array('id' => $question_id, 'prompt' => $question['prompt'], 'has_image' => !empty($question['image']), 'selected_option_id' => $answer ? $answer['selected_option_id'] : NULL, 'options' => array());
+			$item = array('question_type'=>$question['question_type']??'single_choice','answer_text'=>$answer['answer_text']??'', 'manual_score'=>$answer['manual_score']??NULL,'review_feedback'=>$answer['review_feedback']??'', 'id' => $question_id, 'prompt' => $question['prompt'], 'has_image' => !empty($question['image']), 'selected_option_id' => $answer ? $answer['selected_option_id'] : NULL, 'options' => array());
 			$item['image_count'] = !empty($question['image']) ? 1 + count($question['image']['additional_images'] ?? array()) : 0;
 			$item['media_layout'] = Question_media::layout($question['image'] ?? NULL, $question['prompt'], array_column($question['options'], 'option_text'));
 			foreach ($question['options'] as $option)
@@ -173,7 +175,7 @@ class Practice_model extends CI_Model
 			}
 			if ($attempt['status'] === 'graded')
 			{
-				$item['explanation'] = $question['explanation'];
+				$item['explanation'] = $question['explanation'];$item['answer_key']=$question['answer_key']??'';
 				$item['is_correct'] = $answer ? (int) $answer['is_correct'] : 0;
 			}
 			$result[] = $item;
@@ -201,9 +203,9 @@ class Practice_model extends CI_Model
 		{
 			return array('ok' => FALSE, 'code' => 404);
 		}
-		if ($attempt['status'] === 'graded')
+		if (in_array($attempt['status'],array('graded','submitted'),TRUE))
 		{
-			return array('ok' => TRUE, 'id' => (int) $attempt_id, 'status' => 'graded');
+			return array('ok' => TRUE, 'id' => (int) $attempt_id, 'status' => $attempt['status']);
 		}
 		// Match lock order used by start/content publishing before locking this attempt.
 		$drill = NULL;
@@ -231,9 +233,9 @@ class Practice_model extends CI_Model
 		{
 			return $this->fail(404);
 		}
-		if ($locked['status'] === 'graded')
+		if (in_array($locked['status'],array('graded','submitted'),TRUE))
 		{
-			return array('ok' => TRUE, 'id' => (int) $attempt_id, 'status' => 'graded');
+			return array('ok' => TRUE, 'id' => (int) $attempt_id, 'status' => $locked['status']);
 		}
 		if ( ! $can_save)
 		{
@@ -254,11 +256,12 @@ class Practice_model extends CI_Model
 		if ($expired || $stale) {
 			// After the deadline, reject late input and grade only the last saved answers.
 			$answers=array();
-			foreach($this->checked($this->db->where('attempt_id',$attempt_id)->get('st_practice_answers'))->result_array() as $saved){$answers[$saved['question_id']]=$saved['selected_option_id']===NULL?'':(string)$saved['selected_option_id'];}
+			foreach($this->checked($this->db->where('attempt_id',$attempt_id)->get('st_practice_answers'))->result_array() as $saved){$answers[$saved['question_id']]=($questions[$saved['question_id']]['question_type']??'single_choice')==='essay'?($saved['answer_text']??''):($saved['selected_option_id']===NULL?'':(string)$saved['selected_option_id']);}
 			$finish=(bool)$expired;
 		}
 		foreach ($answers as $question_id => $option_id)
 		{
+			if(ctype_digit((string)$question_id)&&isset($questions[(int)$question_id])&&($questions[(int)$question_id]['question_type']??'single_choice')==='essay'){if(!is_string($option_id)||!mb_check_encoding($option_id,'UTF-8')||mb_strlen($option_id)>5000||preg_match('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/',$option_id))return $this->fail(400);continue;}
 			if ( ! ctype_digit((string) $question_id) || ! isset($questions[(int) $question_id]) || ! is_string($option_id) || ($option_id !== '' && ! preg_match('/\A[1-9][0-9]{0,18}\z/', $option_id)))
 			{
 				return $this->fail(400);
@@ -284,9 +287,10 @@ class Practice_model extends CI_Model
 		foreach ($questions as $question_id => $_question) $complete_answers[$question_id] = isset($answers[$question_id]) ? $answers[$question_id] : '';
 		$this->load->model('Practice_live_model');
 		$this->Practice_live_model->record_changes($attempt, $complete_answers, $now);
-		$correct = 0;
+		$correct = 0;$has_essay=FALSE;
 		foreach ($questions as $question_id => $question)
 		{
+			if(($question['question_type']??'single_choice')==='essay'){$has_essay=TRUE;$text=trim($answers[$question_id]??'');$this->checked($this->db->query('INSERT INTO st_practice_answers(attempt_id,question_id,answer_text,selected_option_id,is_correct,answered_at) VALUES(?,?,?,NULL,NULL,?) ON DUPLICATE KEY UPDATE answer_text=VALUES(answer_text),selected_option_id=NULL,is_correct=NULL,answered_at=VALUES(answered_at)',array($attempt_id,$question_id,$text,$now)));continue;}
 			$option_id = isset($answers[$question_id]) && $answers[$question_id] !== '' ? (int) $answers[$question_id] : NULL;
 			$is_correct = 0;
 			foreach ($question['options'] as $option)
@@ -303,12 +307,12 @@ class Practice_model extends CI_Model
 		if ($finish)
 		{
 			$this->load->library('Practice_scoring');
-			$changes += array('status' => 'graded', 'score' => $this->practice_scoring->percentage($correct, count($questions)), 'correct_count' => $correct, 'submitted_at' => $now);
+			$changes += array('status' => $has_essay?'submitted':'graded', 'score' => $has_essay?NULL:$this->practice_scoring->percentage($correct, count($questions)), 'correct_count' => $correct, 'submitted_at' => $now);
 			$this->checked($this->db->where('id', $attempt['session_id'])->update('st_practice_sessions', array('status' => 'completed', 'updated_at' => $now)));
-			$this->audit($user_id, $attempt_id, 'practice.graded');
+			$this->audit($user_id, $attempt_id, $has_essay?'practice.submitted':'practice.graded');
 		}
 		$this->checked($this->db->where('id', (int) $attempt_id)->update('st_practice_attempts', $changes));
-		return array('ok' => TRUE, 'id' => (int) $attempt_id, 'status' => $finish ? 'graded' : 'in_progress', 'conflict'=>$stale);
+		return array('ok' => TRUE, 'id' => (int) $attempt_id, 'status' => $finish ? ($has_essay?'submitted':'graded') : 'in_progress', 'conflict'=>$stale);
 	}
 
 	public function count_history($user_id)

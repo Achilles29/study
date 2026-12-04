@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "f4ff34fa7f00f29aee8342e067f68a940503f8212e9d98c7f477b10ec632e373",
+  "alignment": "Representasi/kualitas data: data mentah, definisi kategori, unit hitung, penyajian, sampel, kelengkapan dan batas kesimpulan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "b49d758350dd31633e4403734123423e47ad8f42cc1fdf74df7639510823820a",
+      "expected_answer": "teras 3, taman 2, belum memilih 1",
+      "reason": "T dan dua ejaan teras disatukan sesuai petunjuk.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "cdd6e1827322f0aca995e7609bced0cc2b2d8ac27547c632c1459d3fd9892cf5",
+      "expected_answer": "dua peserta berada pada masing-masing rentang",
+      "reason": "Frekuensi diketahui, nilai individu tidak dipulihkan dari ringkasan saja.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "de69ac401de4b996ececf0270ae0412a69bd80649c5dab6b68d406b9edae68e3",
+      "expected_answer": "10 dan 6",
+      "reason": "A2,5ikon×4=10; B1,5ikon×4=6.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "8745549fdb33c817bcf4d78fe21a6609d9ba843d965f2a96576839425228479d",
+      "expected_answer": "tidak sesuai perbandingan jumlah sumber 8 terhadap 6",
+      "reason": "Panjang tampak dari sumbu5 berbeda dari perbandingan nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "d5fb1d063f189b89e236747d9f302ccddcb09bffa21eaa8eb9299de41221dc01",
+      "expected_answer": "10",
+      "reason": "5+4+1=10pilihan jelas, dua belum terkonfirmasi.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "56519fbea3ca916eb4d6e1185ef94f33ac19d55b86557e74b0797b868002dd08",
+      "expected_answer": "sama besar",
+      "reason": "6/10=12/20.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "2a6a12ce2be212d92e11e1b8d4634f370134456078044cefab9197eb557887bf",
+      "expected_answer": "Q",
+      "reason": "6 transaksi atas K,L,M yang hanya tiga buku berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "dbdf7834c24913575eea482d5f798967640e4b227b25687d93bd5f0a843c5f9a",
+      "expected_answer": "tidak, nilainya setara setelah satuan disamakan",
+      "reason": "Nilai mm dibagi10 setara daftar cm.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "8ce1f040ce56d9379b9ccfe070933521b0f495575d9495e13cb0ef0b1b645600",
+      "expected_answer": "1, 1, 3, 3",
+      "reason": "Dua nilai per rentang, meski jumlah tepat berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "8508658534d67822a636ee23443163cd0f7f4d36c0a1f5e2523f53a0e7ce1350",
+      "expected_answer": "4",
+      "reason": "10−6=4, bukan selisih banyak gambar tanpa legenda.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "27553e125aac9bf5be8fcf8d9277cc90c2e80c26d3ab0d48e2bd9ded0f966649",
+      "expected_answer": "B menjadi dua kotak penuh",
+      "reason": "NilaiB8setara2ikonpenuh×4.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "03643621fbfbb661288f16a9a9708c6d3e151d99bc029347b292e992593e6739",
+      "expected_answer": "B dua lebih banyak daripada A",
+      "reason": "Angka8dan6berselisih2, bukanrasio3dari batang terpotong.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "a8b9435df0aefbdfd126eea23a00b1c5fee39ee50fd17540ac53159c7bcc93ca",
+      "expected_answer": "belum, dua jawaban kain dapat membuat kain menjadi 6",
+      "reason": "Dua status belum jelas dapat mengubah peringkat akhir.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "363b8e4e7b0804926cdd46234ab55e8cc1d9d06238189a328cdf22fc26dc27b8",
+      "expected_answer": "3",
+      "reason": "KodeunikKLM, kejadian berulang tidak menambahidentitas.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "4fe49e8adee66019fdd415313dce8cbcdf9a8065620c7f7540c59fa029aa51d0",
+      "expected_answer": "transaksi sah menjadi 5, buku berbeda tetap 3",
+      "reason": "Kmasihmemiliki2transaksisah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "ab96919f961fef9ce13cc3c530b461d3ef42e8d9e6c11db404d16159caa0675f",
+      "expected_answer": "5, 8, 10",
+      "reason": "mmke cm dibagi10sesuaisatuanmodel.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai sistem, kolaborasi berkas, evaluasi sumber, representasi data, layanan/identitas, keamanan, desain serta dampak sosial sesuai materi.",
+    "Sebelas gambar berbeda dibuka; alur, cabang versi, asal informasi, piktogram, jaringan, jalur konfirmasi, urutan serta skor minat dicocokkan dengan konteks.",
+    "Aturan model dan legenda disebut; kebutuhan fungsi, penyerahan versi, cakupan bukti, satuan, hak/izin dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

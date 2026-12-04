@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-17",
+  "status": "passed",
+  "question_count": 100,
+  "recording_count": 20,
+  "human_auditory_review": false,
+  "review_method": "Pembacaan naskah, soal, kunci dan pembahasan; pembandingan semantik transkripsi ASR terhadap paparan asli; pemeriksaan hash, encoding dan decode MP3.",
+  "asr": {
+    "small": {
+      "current_recordings": 20,
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "medium": {
+      "current_recordings": 10,
+      "cases": [
+        2,
+        4,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "critical_facts_reviewed": [
+    "Hari, tempat, peran dan aturan lima paparan mudah.",
+    "Urutan daftar/bahan, pilihan tempat bersyarat, pengurangan massa wadah, letak buku terbaru dan perbedaan sumber/penyalin.",
+    "Perbaikan buku: delapan awal, lima sampul selesai, tiga siap pinjam; dua dari lima masih diperiksa.",
+    "Genangan: lokasi berbeda, kedalaman awal belum diketahui; tidak ada klaim selalu lebih cepat.",
+    "Jadwal ruang dan urutan kartu, perubahan pilihan bacaan, variabel percobaan bayangan.",
+    "Persediaan kartu: 12−4+2+2=12; kembali berbeda dari kartu baru.",
+    "Bunyi berhenti/berkumpul/bersiap dibedakan dari aba-aba mulai gerak latihan utama.",
+    "Sumber embun dari uap udara; penilaian nyaman dibedakan dari pemeriksaan jalur pada pagi tertentu."
+  ],
+  "asr_findings": [
+    "Ejaan awla/aula, saptu/Sabtu, masa/massa dan digit/kata bilangan tidak mengubah informasi penentu jawaban.",
+    "ASR small menghilangkan kalimat penutup paparan 11 dan membaca tampak sebagai tanpa pada paparan 19. Transkripsi medium memuat kedua bagian tersebut secara utuh; angka, negasi dan hubungan yang menjadi kunci telah dibandingkan.",
+    "Ada variasi pengenalan mendampini/mendampingi, perkobaan/percobaan, merengkas/meringkas dan tandas/tanda. Variasi dicatat; skor ASR tidak diperlakukan sebagai jaminan pelafalan sempurna."
+  ],
+  "limitation": "Rekaman belum didengarkan oleh peninjau manusia; pemeriksaan akustik dan ASR tidak menggantikan penilaian pendengaran manusia."
+}

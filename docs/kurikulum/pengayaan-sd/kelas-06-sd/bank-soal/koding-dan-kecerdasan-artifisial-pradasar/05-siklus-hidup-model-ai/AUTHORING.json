@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum mengumpulkan gambar untuk model, tim perlu menetapkan ....",
+    "answer": "hal yang ingin dikenali",
+    "wrong": [
+      "warna judul laporan saja",
+      "jumlah hadiah kelompok",
+      "nama folder paling panjang"
+    ],
+    "explanation": "Tujuan menentukan contoh, ciri serta label yang relevan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model belajar membedakan daun dan batu. Tulisan “daun” pada contoh yang sudah diperiksa berfungsi sebagai ....",
+    "answer": "label",
+    "wrong": [
+      "kata sandi",
+      "nama jaringan",
+      "nomor versi"
+    ],
+    "explanation": "Label menyatakan kategori sasaran pada contoh, bukan akses akun atau versi alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Warna dan bentuk yang dicatat dari benda merupakan ....",
+    "answer": "ciri masukan",
+    "wrong": [
+      "hasil izin",
+      "akun pengguna",
+      "jadwal pulang"
+    ],
+    "explanation": "Ciri menyediakan informasi yang dapat dipakai model untuk mengenali pola.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Melatih model berarti ....",
+    "answer": "membentuk pola dari contoh latihan",
+    "wrong": [
+      "mengganti semua contoh dengan tebakan",
+      "mencetak laporan akhir saja",
+      "memastikan semua prediksi benar"
+    ],
+    "explanation": "Pelatihan menggunakan data untuk membentuk model; hasilnya tetap perlu diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Contoh yang dipisahkan untuk memeriksa prediksi sesudah pilihan model disebut ....",
+    "answer": "data uji akhir",
+    "wrong": [
+      "salinan jawaban latihan",
+      "daftar akun",
+      "gambar sampul"
+    ],
+    "explanation": "Data uji akhir membantu pemeriksaan terpisah pada contoh yang tidak memandu pilihan model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika sistem menebak “daun” pada gambar baru, tebakan itu merupakan ....",
+    "answer": "prediksi",
+    "wrong": [
+      "label rujukan yang pasti",
+      "izin publikasi",
+      "nomor sumber"
+    ],
+    "explanation": "Prediksi adalah keluaran model. Kebenarannya perlu dibandingkan dengan label yang dapat diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Label rujukan sebaiknya berasal dari ....",
+    "answer": "pemeriksaan yang sesuai aturan tugas",
+    "wrong": [
+      "jawaban model itu sendiri saja",
+      "nama berkas paling populer",
+      "hasil yang paling menyenangkan"
+    ],
+    "explanation": "Rujukan perlu berdiri terpisah dari tebakan yang sedang dinilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua salinan foto yang identik ....",
+    "answer": "tidak menambah benda yang diamati",
+    "wrong": [
+      "selalu dua benda baru",
+      "menjamin model lebih adil",
+      "menghapus kebutuhan label"
+    ],
+    "explanation": "Berkas bertambah, tetapi kejadian atau objek pengamatan tetap sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim hendak menguji model pada benda yang belum pernah dilihat. Contoh uji sebaiknya ....",
+    "answer": "benda lain yang relevan",
+    "wrong": [
+      "salinan foto latihan",
+      "jawaban yang dibuat model",
+      "hanya judul tanpa benda"
+    ],
+    "explanation": "Pemisahan objek sesuai tujuan membantu memeriksa penerapan pada contoh baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu foto buram membuat label belum jelas. Catatan yang tepat ialah ....",
+    "answer": "belum dapat dipastikan",
+    "wrong": [
+      "pasti kategori terbanyak",
+      "pasti kategori paling sedikit",
+      "pasti sama dengan tetangga"
+    ],
+    "explanation": "Ketidakjelasan sumber tidak boleh diubah menjadi label pasti tanpa bukti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum memakai foto milik orang lain pada proyek kelas, perlu ....",
+    "answer": "memeriksa izin dan batas pemakaian",
+    "wrong": [
+      "menganggap semua foto bebas",
+      "menghapus nama sebagai satu-satunya syarat",
+      "mengirim foto ke semua layanan"
+    ],
+    "explanation": "Data perlu dikelola sesuai sumber dan tujuan; kepemilikan berkas tidak otomatis memberi semua izin.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sekumpulan contoh seluruhnya direkam di tempat tenang. Kondisi yang belum tercakup ialah ....",
+    "answer": "rekaman bising",
+    "wrong": [
+      "suara tenang yang sudah direkam",
+      "jumlah berkas pada folder",
+      "waktu rekaman yang dicatat"
+    ],
+    "explanation": "Keragaman penggunaan perlu dibandingkan dengan keragaman contoh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model memberi hasil sangat baik pada foto latihan. Pemeriksaan berikut yang relevan ialah ....",
+    "answer": "uji pada foto baru terpisah",
+    "wrong": [
+      "menyalin foto latihan lagi",
+      "mengubah semua label agar cocok",
+      "menghapus hasil salah"
+    ],
+    "explanation": "Hasil pada contoh yang sudah dipakai belajar belum menggantikan hasil pada contoh baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagian data untuk membandingkan versi selama pengembangan perlu dibedakan dari ....",
+    "answer": "uji akhir terpisah",
+    "wrong": [
+      "catatan proses pengembangan",
+      "daftar versi model",
+      "kriteria pemilihan versi"
+    ],
+    "explanation": "Data yang memandu pilihan tidak berfungsi sama dengan pemeriksaan akhir yang belum memengaruhi pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Siklus model dapat kembali ke pengumpulan data bila ....",
+    "answer": "contoh belum mencakup kebutuhan",
+    "wrong": [
+      "semua proses wajib lurus sekali",
+      "nama model sudah dipilih",
+      "judul laporan selesai"
+    ],
+    "explanation": "Evaluasi dapat menemukan kekurangan sumber yang perlu diperbaiki.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika satu benda difoto dari lima sudut, banyak bendanya ialah ....",
+    "answer": "1",
+    "wrong": [
+      "5",
+      "6",
+      "0"
+    ],
+    "explanation": "Sudut pengambilan berbeda tidak mengubah identitas objek yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Batas model perlu dijelaskan agar pengguna ....",
+    "answer": "tahu kapan meminta bantuan",
+    "wrong": [
+      "menganggap semua hasil pasti",
+      "selalu menolak semua teknologi",
+      "menghapus catatan kesalahan"
+    ],
+    "explanation": "Keterbukaan batas membantu penggunaan dan tindak lanjut yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pemeriksaan label sebelum pelatihan membantu ....",
+    "answer": "mengurangi kekeliruan label",
+    "wrong": [
+      "menjamin semua hasil sempurna",
+      "membuat sumber tak perlu dicatat",
+      "mengubah semua benda menjadi sama"
+    ],
+    "explanation": "Label salah dapat mengarahkan model pada sasaran yang tidak dimaksudkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Banyak data belum tentu cukup jika ....",
+    "answer": "kondisi penting tidak terwakili",
+    "wrong": [
+      "semua berkas punya ukuran",
+      "setiap contoh punya tanggal",
+      "ada catatan sumber"
+    ],
+    "explanation": "Jumlah tidak menggantikan ragam serta relevansi data.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada simulasi model, manusia berperan menentukan ....",
+    "answer": "tujuan dan cara memeriksa hasil",
+    "wrong": [
+      "semua keluaran tanpa uji",
+      "nama setiap benda nyata selamanya",
+      "bahwa kesalahan tak mungkin terjadi"
+    ],
+    "explanation": "Pemilihan tujuan, data dan evaluasi tetap memerlukan pertimbangan manusia.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu contoh dipakai melatih dan juga dilaporkan sebagai uji baru. Masalahnya ialah ....",
+    "answer": "pemisahan evaluasi bocor",
+    "wrong": [
+      "contoh menjadi dua benda",
+      "semua pelatihan tidak sah",
+      "label pasti hilang"
+    ],
+    "explanation": "Evaluasi tidak lagi sepenuhnya pada contoh yang belum dipakai belajar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data nama teman tidak diperlukan untuk mengenali bentuk kartu. Pengumpulan sebaiknya ....",
+    "answer": "cukup ciri dan label yang relevan",
+    "wrong": [
+      "ditambah alamat semua teman",
+      "meminta kata sandi agar lengkap",
+      "memuat semua data keluarga"
+    ],
+    "explanation": "Fokus data mengikuti kebutuhan tugas, bukan keinginan mengumpulkan sebanyak mungkin informasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil “ragu” berbeda dari “sudah benar” karena ....",
+    "answer": "kategori belum diputus pasti",
+    "wrong": [
+      "semua ragu berarti benar",
+      "ragu bukan keluaran",
+      "label rujukan harus dihapus"
+    ],
+    "explanation": "Ketidakpastian perlu tindak lanjut dan pelaporan tersendiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabel hasil uji perlu memuat prediksi dan label rujukan supaya ....",
+    "answer": "kecocokan dapat diperiksa",
+    "wrong": [
+      "semua baris pasti cocok",
+      "ukuran huruf menentukan hasil",
+      "model tak perlu dipakai"
+    ],
+    "explanation": "Perbandingan kedua informasi memungkinkan penghitungan benar dan jenis kesalahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bila model dipakai pada kondisi baru, hasil lama ....",
+    "answer": "belum menjamin hasil kondisi baru",
+    "wrong": [
+      "menjamin semua prediksi sama tepat",
+      "harus dihapus seluruhnya",
+      "selalu menjadi nol"
+    ],
+    "explanation": "Bukti lama tetap berguna dalam cakupannya, tetapi perpindahan kondisi memerlukan pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setelah model diperbaiki, nomor versi membantu ....",
+    "answer": "menghubungkan hasil uji dengan model tertentu",
+    "wrong": [
+      "mengubah semua salah menjadi benar",
+      "mengganti data tanpa catatan",
+      "menjamin hasil selalu naik"
+    ],
+    "explanation": "Jejak versi mencegah hasil satu model disangka milik versi lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model klasifikasi pada latihan diminta memilih ....",
+    "answer": "kategori sesuai tujuan",
+    "wrong": [
+      "kata sandi baru",
+      "jadwal semua murid",
+      "izin tanpa sumber"
+    ],
+    "explanation": "Klasifikasi mengelompokkan masukan ke kategori yang ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Membuat banyak salinan rekaman yang sama terutama menambah ....",
+    "answer": "berkas, bukan kejadian rekaman baru",
+    "wrong": [
+      "semua penutur baru",
+      "variasi kebisingan nyata",
+      "kondisi kelas berbeda"
+    ],
+    "explanation": "Duplikasi perlu dibedakan dari keragaman contoh pengamatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengujian sebelum pemakaian bertujuan ....",
+    "answer": "menilai hasil dan batas model",
+    "wrong": [
+      "membuktikan kesempurnaan selamanya",
+      "menggantikan semua pendamping",
+      "menghapus kebutuhan tujuan"
+    ],
+    "explanation": "Uji memberi bukti terbatas yang membantu keputusan penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Anak mempelajari AI melalui kartu simulasi bersama guru. Kegiatan itu ....",
+    "answer": "dapat melatih penalaran tanpa akun AI pribadi",
+    "wrong": [
+      "wajib memakai data keluarga",
+      "tidak mungkin menjelaskan pola",
+      "harus mengunggah wajah teman"
+    ],
+    "explanation": "Pemahaman proses dapat dibangun lewat simulasi aman dan pendampingan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 10 kartu uji,8 diprediksi sesuai label. Bagian benar ialah ....",
+    "answer": "80%",
+    "wrong": [
+      "8%",
+      "20%",
+      "10%"
+    ],
+    "explanation": "8/10=80%; dua kartu lainnya belum benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua belas benda berbeda masing-masing difoto dua kali. Banyak benda dan foto ialah ....",
+    "answer": "12 benda dan 24 foto",
+    "wrong": [
+      "24 benda dan 24 foto",
+      "12 benda dan 12 foto",
+      "6 benda dan 24 foto"
+    ],
+    "explanation": "Foto merupakan pengamatan per sudut, bukan identitas benda tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Latihan memuat 9 contoh A dan 3 B. Untuk menyamakan jumlah dengan menambah B saja, perlu ....",
+    "answer": "6 contoh B",
+    "wrong": [
+      "3 contoh B",
+      "9 contoh B",
+      "12 contoh B"
+    ],
+    "explanation": "Sembilan dikurangi tiga memberi enam. Keseimbangan hitungan belum menjamin seluruh ragam tercakup.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model panjang memakai cm, sedangkan masukan 80 mm. Nilai setara yang dikirim ialah ....",
+    "answer": "8 cm",
+    "wrong": [
+      "80 cm",
+      "800 cm",
+      "0,8 cm"
+    ],
+    "explanation": "Sepuluh milimeter sama dengan satu sentimeter, sehingga 80 mm=8 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu rekaman yang sama ada pada latihan dan uji dengan nama berkas berbeda. Masalah itu ....",
+    "answer": "tetap contoh yang sama",
+    "wrong": [
+      "hilang karena nama berbeda",
+      "menambah penutur baru",
+      "memperbaiki keterwakilan"
+    ],
+    "explanation": "Isi dan asal contoh, bukan nama berkas saja, menentukan duplikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Latihan hanya memuat kartu bundar merah dan kotak biru. Uji untuk memisahkan bentuk dari warna ialah ....",
+    "answer": "bundar biru dan kotak merah",
+    "wrong": [
+      "salinan bundar merah",
+      "salinan kotak biru",
+      "nama warna pada folder"
+    ],
+    "explanation": "Contoh silang menguji apakah prediksi mengikuti bentuk atau warna pengiring.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari lima label yang diperiksa, satu tidak cocok aturan. Langkah terarah ialah ....",
+    "answer": "perbaiki label itu dengan bukti dan catat",
+    "wrong": [
+      "ganti semua label acak",
+      "ubah aturan diam-diam agar semua cocok",
+      "hapus catatan pemeriksaan"
+    ],
+    "explanation": "Koreksi perlu dapat ditelusuri dan tidak menyamarkan perubahan sasaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bagian pengembangan sudah dipakai memilih enam versi. Ia tidak boleh dilaporkan sebagai ....",
+    "answer": "uji akhir yang belum tersentuh",
+    "wrong": [
+      "bukti proses pemilihan",
+      "bagian pengembangan",
+      "hasil pada data tersebut"
+    ],
+    "explanation": "Pemakaian berulang memengaruhi keputusan sehingga status independensinya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model benar 6 dari 8 di tempat tenang dan 2 dari 4 di tempat bising. Benar total ialah ....",
+    "answer": "8 dari 12",
+    "wrong": [
+      "8 dari 8",
+      "6 dari 12",
+      "3 dari 12"
+    ],
+    "explanation": "Jumlahkan benar 6+2 dan seluruh uji 8+4, bukan menjumlah persentase.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Murid menyebut model benar 100% karena dua dari dua uji cocok. Batas laporannya ialah ....",
+    "answer": "100% pada dua uji itu",
+    "wrong": [
+      "100% pada semua benda dunia",
+      "pasti bebas kesalahan",
+      "dua uji sama dengan seluruh kondisi"
+    ],
+    "explanation": "Penyebut serta cakupan perlu disertakan agar persentase kecil tidak disangka jaminan luas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Gambar uji baru hanya benda yang mudah dikenali, padahal penggunaan mencakup gambar sulit. Risiko evaluasinya ....",
+    "answer": "hanya mewakili contoh mudah",
+    "wrong": [
+      "semua gambar mudah harus dibuang",
+      "model pasti tak berguna",
+      "kategori tidak dapat dihitung"
+    ],
+    "explanation": "Pemilihan contoh perlu mencakup kesulitan yang relevan dengan penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "P memiliki 20 foto dari satu benda, Q memiliki 20 foto dari 20 benda. Untuk variasi benda baru, Q ....",
+    "answer": "lebih banyak benda berbeda",
+    "wrong": [
+      "pasti selalu memberi model sempurna",
+      "sama persis ragam bendanya",
+      "tidak memiliki contoh baru"
+    ],
+    "explanation": "Jumlah foto sama tetapi sumber objek berbeda, sesuai tujuan generalisasi ke benda lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Label kering/basah harus dinilai dari kondisi benda, tetapi pencatat memakai warna meja. Kekeliruannya ....",
+    "answer": "label tidak mengikuti sasaran",
+    "wrong": [
+      "meja otomatis mengeringkan benda",
+      "semua warna tidak boleh dicatat",
+      "nama label harus angka"
+    ],
+    "explanation": "Label rujukan harus konsisten dengan definisi tugas, bukan ciri pengiring yang kebetulan muncul.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setelah penambahan contoh, model baru belum dilatih ulang. Berkas data baru ....",
+    "answer": "belum otomatis mengubah model lama",
+    "wrong": [
+      "pasti sudah mengubah semua prediksi",
+      "membuat semua label uji benar",
+      "menghapus seluruh versi"
+    ],
+    "explanation": "Perubahan sumber dan pembentukan model adalah tahap berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu uji tidak dapat diberi label rujukan yang pasti. Dalam tabel evaluasi perlu ....",
+    "answer": "catat rujukan belum jelas",
+    "wrong": [
+      "memaksa cocok dengan prediksi",
+      "menganggap pasti salah",
+      "menghilangkan tanpa penjelasan"
+    ],
+    "explanation": "Ketidakjelasan rujukan memengaruhi apa yang dapat dinilai; pelaporan harus transparan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model A benar 7 dari 10, B 8 dari 10 pada contoh sama. Klaim langsung ialah ....",
+    "answer": "B lebih banyak benar pada uji itu",
+    "wrong": [
+      "B pasti lebih tepat di semua tempat",
+      "A selalu salah",
+      "satu kesalahan B tidak ada"
+    ],
+    "explanation": "Data mendukung perbandingan terbatas, bukan kesimpulan universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabel menunjukkan 4 salah dari 20 uji. Banyak benar ialah ....",
+    "answer": "16",
+    "wrong": [
+      "4",
+      "24",
+      "20"
+    ],
+    "explanation": "Benar adalah seluruh uji dikurangi salah, dengan asumsi semua sudah dinilai dan tidak ada ragu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk membandingkan dua model pada suara bising, rancangan yang membantu ialah ....",
+    "answer": "gunakan rekaman baru yang sama",
+    "wrong": [
+      "beri A suara tenang dan B bising saja",
+      "pilih hanya hasil paling tinggi",
+      "ganti label mengikuti model"
+    ],
+    "explanation": "Pembanding sama mengurangi perbedaan kumpulan contoh sebagai penjelasan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan model menerima panjang sedikitnya 5 cm. Masukan 5 cm seharusnya ....",
+    "answer": "diterima",
+    "wrong": [
+      "ditolak",
+      "dianggap data hilang",
+      "diubah menjadi 50 cm"
+    ],
+    "explanation": "Sedikitnya bersifat inklusif dan mencakup batas tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data berisi suara dari satu penutur. Penggunaan untuk banyak penutur perlu ....",
+    "answer": "contoh dan uji dari penutur relevan lain",
+    "wrong": [
+      "salinan suara pertama saja",
+      "nama berkas lebih beragam",
+      "menghapus semua suara"
+    ],
+    "explanation": "Keragaman nama berkas tidak menggantikan keragaman asal suara.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sumber gambar boleh untuk kelas, tetapi proyek hendak memublikasikan dataset. Tim perlu ....",
+    "answer": "meninjau izin tujuan baru bersama pendamping",
+    "wrong": [
+      "menganggap izin kelas mencakup semua",
+      "cukup mengubah ukuran foto",
+      "menghapus tanggal sumber"
+    ],
+    "explanation": "Tujuan penggunaan berubah dan belum tentu tercakup batas semula.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga versi diuji pada bagian pengembangan; versi terpilih lalu diuji pada data akhir terpisah. Urutan ini membantu ....",
+    "answer": "pisahkan pemilihan dan uji akhir",
+    "wrong": [
+      "menjamin seluruh kesalahan hilang",
+      "membuat semua data menjadi latihan",
+      "menghapus kebutuhan dokumentasi"
+    ],
+    "explanation": "Pemisahan peran memberi evaluasi yang lebih dapat ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kamera baru memberi gambar lebih gelap daripada data latihan. Tindak lanjut relevan ialah ....",
+    "answer": "uji kamera serta kondisi baru",
+    "wrong": [
+      "anggap hasil lama selalu sama",
+      "ubah semua label menjadi gelap",
+      "hapus kategori yang gagal"
+    ],
+    "explanation": "Perubahan masukan dapat memengaruhi pola yang diterima model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model salah pada dua kategori dengan sebab yang belum diketahui. Langkah awal ialah ....",
+    "answer": "telaah contoh dan pola salah",
+    "wrong": [
+      "tuduh semua pengguna salah",
+      "hapus semua hasil gagal",
+      "hanya laporkan total benar"
+    ],
+    "explanation": "Rincian kesalahan membantu menemukan kondisi yang perlu diperbaiki.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 15 uji,9 benar,3 salah,3 ragu. Banyak seluruh uji yang perlu dicantumkan ialah ....",
+    "answer": "15",
+    "wrong": [
+      "9",
+      "12",
+      "3"
+    ],
+    "explanation": "Ragu tetap bagian kejadian uji dan tidak boleh disembunyikan dari penyebut keseluruhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika kondisi nyata mencakup siang dan malam, data siang saja ....",
+    "answer": "belum mencakup kondisi malam",
+    "wrong": [
+      "pasti salah semuanya",
+      "selalu mewakili malam",
+      "tidak perlu label"
+    ],
+    "explanation": "Cakupan data perlu sesuai rencana pemakaian tanpa menolak seluruh kegunaan data siang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catatan satu model tidak memuat versi data. Dampaknya ialah ....",
+    "answer": "asal hasil sulit ditelusuri",
+    "wrong": [
+      "semua prediksi otomatis berubah",
+      "data selalu hilang",
+      "model pasti sama dengan versi lain"
+    ],
+    "explanation": "Reproduksi memerlukan identitas proses serta sumber, bukan hanya nama model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Membagi foto dari objek sama ke latihan dan uji dapat menyesatkan bila tujuan ....",
+    "answer": "generalisasi pada benda baru",
+    "wrong": [
+      "mencatat jumlah foto yang ada",
+      "membuat daftar nama berkas",
+      "mengetahui waktu pengambilan"
+    ],
+    "explanation": "Tingkat pemisahan harus mengikuti sasaran yang hendak dibuktikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim memperoleh label baru dari pemeriksaan manusia yang sah. Kapan model terbit boleh diperbarui?",
+    "answer": "setelah ditinjau dan diuji",
+    "wrong": [
+      "cukup mengganti nama model",
+      "tanpa memeriksa pengaruhnya",
+      "otomatis setiap ada satu berkas"
+    ],
+    "explanation": "Pembaharuan perlu menjaga jejak dan menilai hasil, bukan sekadar menambah sumber.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan model yang membantu pembaca mencakup ....",
+    "answer": "tujuan, proses, hasil dan batas",
+    "wrong": [
+      "hanya persentase tertinggi",
+      "nama aplikasi tanpa uji",
+      "klaim pasti benar selamanya"
+    ],
+    "explanation": "Rangkaian bukti membuat penggunaan model dapat dinilai sesuai cakupannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05-dasar.txt",
+      "authoring_file_sha256": "bb4957584df1580c76934d42fb3b6a572536747a7ad7bb12370b0a61a1c50ede",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat sesi rekaman rekaan P/Q dilakukan di ruang tenang, R/S di ruang bising. Setiap sesi merekam satu perintah maju dan satu berhenti; tiap rekaman kemudian disalin dua kali untuk penyimpanan. Untuk latihan ini, dua sesi utuh dipakai melatih dan dua sesi lain menguji. Kedua bagian harus memuat kondisi tenang serta bising; salinan satu rekaman tidak boleh menyeberang bagian.\n\nPembagian yang memenuhi semua aturan ialah ....",
+    "answer": "latih P/R, uji Q/S",
+    "wrong": [
+      "latih P/Q, uji R/S",
+      "latih semua salinan pertama, uji semua salinan kedua",
+      "latih P/S, uji P/Q"
+    ],
+    "explanation": "P/R dan Q/S masing-masing memuat tenang/bising serta tidak berbagi sesi. Pilihan lain gagal cakupan atau pemisahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 1,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat sesi rekaman rekaan P/Q dilakukan di ruang tenang, R/S di ruang bising. Setiap sesi merekam satu perintah maju dan satu berhenti; tiap rekaman kemudian disalin dua kali untuk penyimpanan. Untuk latihan ini, dua sesi utuh dipakai melatih dan dua sesi lain menguji. Kedua bagian harus memuat kondisi tenang serta bising; salinan satu rekaman tidak boleh menyeberang bagian.\n\nMengapa salinan rekaman tidak menjadi contoh uji baru yang mandiri?",
+    "answer": "salinan memakai suara asal sama",
+    "wrong": [
+      "salinan selalu tidak bisa diputar",
+      "nama berkas menentukan label benar",
+      "setiap pengujian harus tanpa suara"
+    ],
+    "explanation": "Duplikasi dapat membuat evaluasi mengenali contoh yang sudah dilihat, bukan kemampuan pada rekaman baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat sesi rekaman rekaan P/Q dilakukan di ruang tenang, R/S di ruang bising. Setiap sesi merekam satu perintah maju dan satu berhenti; tiap rekaman kemudian disalin dua kali untuk penyimpanan. Untuk latihan ini, dua sesi utuh dipakai melatih dan dua sesi lain menguji. Kedua bagian harus memuat kondisi tenang serta bising; salinan satu rekaman tidak boleh menyeberang bagian.\n\nDari empat sesi, banyak rekaman asli sebelum penyalinan ialah ....",
+    "answer": "8",
+    "wrong": [
+      "4",
+      "16",
+      "24"
+    ],
+    "explanation": "Setiap sesi dua perintah, total 4×2=8 rekaman asli. Banyak berkas sesudah disalin tidak menambah peristiwa perekaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat sesi rekaman rekaan P/Q dilakukan di ruang tenang, R/S di ruang bising. Setiap sesi merekam satu perintah maju dan satu berhenti; tiap rekaman kemudian disalin dua kali untuk penyimpanan. Untuk latihan ini, dua sesi utuh dipakai melatih dan dua sesi lain menguji. Kedua bagian harus memuat kondisi tenang serta bising; salinan satu rekaman tidak boleh menyeberang bagian.\n\nApakah pembagian sah ini menjamin model cocok pada semua ruangan?",
+    "answer": "belum; kondisi lain belum diuji",
+    "wrong": [
+      "ya; empat sesi mewakili semua dunia",
+      "tidak; semua rekaman tenang tidak berguna",
+      "ya; penyalinan menjamin ketepatan"
+    ],
+    "explanation": "Pemisahan dan variasi kondisi memperbaiki rancangan, tetapi ukuran serta ragam contoh tetap terbatas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat sesi rekaman rekaan P/Q dilakukan di ruang tenang, R/S di ruang bising. Setiap sesi merekam satu perintah maju dan satu berhenti; tiap rekaman kemudian disalin dua kali untuk penyimpanan. Untuk latihan ini, dua sesi utuh dipakai melatih dan dua sesi lain menguji. Kedua bagian harus memuat kondisi tenang serta bising; salinan satu rekaman tidak boleh menyeberang bagian.\n\nKeterangan data yang perlu disimpan ialah ....",
+    "answer": "asal sesi, kondisi dan label",
+    "wrong": [
+      "hanya nama model",
+      "jumlah warna ikon",
+      "pilihan jawaban yang diinginkan"
+    ],
+    "explanation": "Jejak itu membantu memeriksa duplikasi, cakupan serta kemungkinan kebocoran antara latihan dan uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelas melatih model membedakan satu ketukan dan dua ketukan. Label harus ditetapkan dari banyak ketukan, bukan keras suara. Rekaman A memuat satu ketukan keras, B dua pelan, C dua keras. Rekaman D tertutup bunyi lain sehingga jumlah ketukan tidak dapat ditentukan. Pendamping memeriksa rekaman sebelum pelatihan.\n\nLabel A/B/C yang sesuai ialah ....",
+    "answer": "satu, dua, dua",
+    "wrong": [
+      "keras, pelan, keras",
+      "satu, satu, dua",
+      "dua, satu, dua"
+    ],
+    "explanation": "Sasaran klasifikasi adalah banyak ketukan. Keras suara dapat menjadi ciri tambahan, tetapi bukan pengganti label yang telah didefinisikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelas melatih model membedakan satu ketukan dan dua ketukan. Label harus ditetapkan dari banyak ketukan, bukan keras suara. Rekaman A memuat satu ketukan keras, B dua pelan, C dua keras. Rekaman D tertutup bunyi lain sehingga jumlah ketukan tidak dapat ditentukan. Pendamping memeriksa rekaman sebelum pelatihan.\n\nD sebaiknya ditangani dengan ....",
+    "answer": "tandai tak jelas, periksa ulang",
+    "wrong": [
+      "paksa satu karena nama D",
+      "paksa dua agar data seimbang",
+      "masukkan label acak tanpa catatan"
+    ],
+    "explanation": "Label yang tidak diketahui tidak boleh dibuat dari keinginan jumlah kelas. Pemeriksaan atau perekaman ulang dapat memperbaiki sumber.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelas melatih model membedakan satu ketukan dan dua ketukan. Label harus ditetapkan dari banyak ketukan, bukan keras suara. Rekaman A memuat satu ketukan keras, B dua pelan, C dua keras. Rekaman D tertutup bunyi lain sehingga jumlah ketukan tidak dapat ditentukan. Pendamping memeriksa rekaman sebelum pelatihan.\n\nJika semua contoh satu keras dan semua dua pelan, risiko yang perlu diuji ialah ....",
+    "answer": "keras suara menjadi petunjuk pengganti",
+    "wrong": [
+      "jumlah ketukan pasti tidak berpengaruh",
+      "semua dua ketukan berubah jadi satu",
+      "label sudah otomatis sempurna"
+    ],
+    "explanation": "Korelasi ciri pengiring dapat menyesatkan. Contoh silang satu pelan dan dua keras membantu menguji dugaan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelas melatih model membedakan satu ketukan dan dua ketukan. Label harus ditetapkan dari banyak ketukan, bukan keras suara. Rekaman A memuat satu ketukan keras, B dua pelan, C dua keras. Rekaman D tertutup bunyi lain sehingga jumlah ketukan tidak dapat ditentukan. Pendamping memeriksa rekaman sebelum pelatihan.\n\nContoh baru yang paling langsung menguji risiko tersebut ialah ....",
+    "answer": "satu pelan serta dua keras",
+    "wrong": [
+      "dua pelan lagi saja",
+      "satu keras lagi saja",
+      "salinan rekaman A"
+    ],
+    "explanation": "Contoh silang memisahkan jumlah ketukan dari keras suara. Menambah pasangan lama saja belum menguji ketergantungan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelas melatih model membedakan satu ketukan dan dua ketukan. Label harus ditetapkan dari banyak ketukan, bukan keras suara. Rekaman A memuat satu ketukan keras, B dua pelan, C dua keras. Rekaman D tertutup bunyi lain sehingga jumlah ketukan tidak dapat ditentukan. Pendamping memeriksa rekaman sebelum pelatihan.\n\nMengapa aturan label perlu sama bagi semua pencatat?",
+    "answer": "makna label harus konsisten",
+    "wrong": [
+      "agar semua rekaman terdengar sama",
+      "agar tiap berkas punya nama sama",
+      "agar uji tidak diperlukan"
+    ],
+    "explanation": "Ketidakkonsistenan label membuat model mempelajari sasaran yang bercampur dan menyulitkan evaluasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 12 rekaman uji baru, ada 6 berlabel satu dan 6 berlabel dua. Untuk enam satu, model memprediksi satu pada 5 dan dua pada 1. Untuk enam dua, model memprediksi satu pada 2 dan dua pada 4. Semua label uji sudah diperiksa pendamping. Tidak ada keluaran ragu pada uji ini.\n\nJumlah prediksi benar ialah ....\n[GAMBAR: hasil-uji-dua-label.png]",
+    "answer": "9 dari 12",
+    "wrong": [
+      "7 dari 12",
+      "10 dari 12",
+      "12 dari 12"
+    ],
+    "explanation": "Benar berada pada satu→satu 5 dan dua→dua 4, total 9. Menghitung seluruh prediksi satu bukan menghitung benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 3,
+      "line": 14
+    },
+    "new_images": {
+      "hasil-uji-dua-label.png": "/www/wwwroot/study/scripts/sd6_stage9/images/hasil-uji-dua-label.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 12 rekaman uji baru, ada 6 berlabel satu dan 6 berlabel dua. Untuk enam satu, model memprediksi satu pada 5 dan dua pada 1. Untuk enam dua, model memprediksi satu pada 2 dan dua pada 4. Semua label uji sudah diperiksa pendamping. Tidak ada keluaran ragu pada uji ini.\n\nBagian prediksi benar dari seluruh uji ialah ....",
+    "answer": "75%",
+    "wrong": [
+      "50%",
+      "90%",
+      "25%"
+    ],
+    "explanation": "9/12=3/4=75%. Penyebut semua rekaman, bukan satu kategori saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 12 rekaman uji baru, ada 6 berlabel satu dan 6 berlabel dua. Untuk enam satu, model memprediksi satu pada 5 dan dua pada 1. Untuk enam dua, model memprediksi satu pada 2 dan dua pada 4. Semua label uji sudah diperiksa pendamping. Tidak ada keluaran ragu pada uji ini.\n\nKategori label mana memiliki lebih banyak kesalahan pada uji ini?",
+    "answer": "dua: 2 salah dibanding satu: 1",
+    "wrong": [
+      "satu: 5 salah dibanding dua: 4",
+      "keduanya 6 salah",
+      "tidak ada kesalahan"
+    ],
+    "explanation": "Pada enam dua, dua diprediksi satu; pada enam satu, satu diprediksi dua. Jumlah benar tidak boleh dibaca sebagai salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 12 rekaman uji baru, ada 6 berlabel satu dan 6 berlabel dua. Untuk enam satu, model memprediksi satu pada 5 dan dua pada 1. Untuk enam dua, model memprediksi satu pada 2 dan dua pada 4. Semua label uji sudah diperiksa pendamping. Tidak ada keluaran ragu pada uji ini.\n\nDari seluruh keluaran yang diprediksi satu, banyak yang benar ialah ....",
+    "answer": "5 dari 7",
+    "wrong": [
+      "5 dari 6",
+      "7 dari 12",
+      "6 dari 7"
+    ],
+    "explanation": "Keluaran satu terdiri lima benar dan dua salah, total tujuh. Pertanyaan ini memakai penyebut prediksi satu, bukan label satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada 12 rekaman uji baru, ada 6 berlabel satu dan 6 berlabel dua. Untuk enam satu, model memprediksi satu pada 5 dan dua pada 1. Untuk enam dua, model memprediksi satu pada 2 dan dua pada 4. Semua label uji sudah diperiksa pendamping. Tidak ada keluaran ragu pada uji ini.\n\nApa yang perlu diperiksa sebelum menyebut model dapat diandalkan di tempat lain?",
+    "answer": "cakupan kondisi dan dampak kesalahannya",
+    "wrong": [
+      "hanya angka 75 dicetak besar",
+      "nama model lebih menarik",
+      "jumlah salinan tabel"
+    ],
+    "explanation": "Hasil uji tertentu perlu dilihat bersama kondisi pemakaian, ukuran data serta konsekuensi salah, bukan satu angka terlepas konteks.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memiliki data latihan L, pembanding pengembangan V dan uji akhir T yang terpisah. Versi A benar 3 dari 4 pada V; versi B benar 4 dari 4. Tim memilih B berdasarkan V, lalu menguji B pada T dan memperoleh 2 dari 4. T belum pernah dipakai untuk memilih versi sebelumnya.\n\nVersi yang dipilih menurut hasil V ialah ....",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "keduanya sama hasil",
+      "tidak ada karena V kosong"
+    ],
+    "explanation": "B memberi empat benar dibanding A tiga pada empat contoh yang sama. Ini pilihan untuk hasil V, bukan bukti unggul universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memiliki data latihan L, pembanding pengembangan V dan uji akhir T yang terpisah. Versi A benar 3 dari 4 pada V; versi B benar 4 dari 4. Tim memilih B berdasarkan V, lalu menguji B pada T dan memperoleh 2 dari 4. T belum pernah dipakai untuk memilih versi sebelumnya.\n\nApa makna hasil T 2 dari 4?",
+    "answer": "hasil akhir pada T lebih rendah daripada hasil V",
+    "wrong": [
+      "T pasti diberi label palsu",
+      "B pasti selalu salah",
+      "V tidak pernah memberi informasi"
+    ],
+    "explanation": "Dua bagian terpisah dapat memberi hasil berbeda. Periksa contoh, cakupan dan ukuran sebelum menebak sebab.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memiliki data latihan L, pembanding pengembangan V dan uji akhir T yang terpisah. Versi A benar 3 dari 4 pada V; versi B benar 4 dari 4. Tim memilih B berdasarkan V, lalu menguji B pada T dan memperoleh 2 dari 4. T belum pernah dipakai untuk memilih versi sebelumnya.\n\nJika tim mengubah B berulang kali berdasarkan rincian T, T kemudian ....",
+    "answer": "T sudah memandu pengembangan",
+    "wrong": [
+      "tetap sepenuhnya mandiri dari pilihan",
+      "otomatis menjadi data baru",
+      "menjamin hasil dunia nyata"
+    ],
+    "explanation": "Umpan balik T kini memengaruhi keputusan model. Perlu data baru yang dijaga terpisah untuk evaluasi akhir berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memiliki data latihan L, pembanding pengembangan V dan uji akhir T yang terpisah. Versi A benar 3 dari 4 pada V; versi B benar 4 dari 4. Tim memilih B berdasarkan V, lalu menguji B pada T dan memperoleh 2 dari 4. T belum pernah dipakai untuk memilih versi sebelumnya.\n\nMengapa V tidak digabung begitu saja ke laporan seolah semua T?",
+    "answer": "perannya dalam pemilihan berbeda",
+    "wrong": [
+      "jumlah empat tidak boleh dihitung",
+      "semua data harus dilabel ulang",
+      "nama huruf menentukan benar"
+    ],
+    "explanation": "V telah membantu memilih versi; T semula disimpan untuk pemeriksaan terpisah. Penggabungan tanpa penjelasan menyamarkan proses.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memiliki data latihan L, pembanding pengembangan V dan uji akhir T yang terpisah. Versi A benar 3 dari 4 pada V; versi B benar 4 dari 4. Tim memilih B berdasarkan V, lalu menguji B pada T dan memperoleh 2 dari 4. T belum pernah dipakai untuk memilih versi sebelumnya.\n\nCatatan versi yang perlu dipertahankan ialah ....",
+    "answer": "versi, perubahan dan hasil terpisah",
+    "wrong": [
+      "hanya versi yang paling tinggi",
+      "hapus hasil T yang rendah",
+      "angka gabungan tanpa asal"
+    ],
+    "explanation": "Jejak proses membantu memahami perbedaan hasil dan mencegah pemilihan laporan yang hanya menguntungkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah model panjang benda memakai satuan sentimeter. Aturan hasil latih yang diberikan: panjang sedikitnya 6 cm diprediksi panjang, selain itu pendek. Data baru P=60 mm, Q=5 cm, R=70 mm. Semua pengukuran tepat untuk model; 10 mm=1 cm. Pengubah satuan diterapkan sebelum prediksi.\n\nPrediksi P/Q/R yang benar ialah ....",
+    "answer": "panjang, pendek, panjang",
+    "wrong": [
+      "pendek, pendek, pendek",
+      "panjang, panjang, panjang",
+      "pendek, panjang, pendek"
+    ],
+    "explanation": "P 60 mm=6 cm tepat batas; Q 5 cm di bawah batas; R 70 mm=7 cm di atas batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah model panjang benda memakai satuan sentimeter. Aturan hasil latih yang diberikan: panjang sedikitnya 6 cm diprediksi panjang, selain itu pendek. Data baru P=60 mm, Q=5 cm, R=70 mm. Semua pengukuran tepat untuk model; 10 mm=1 cm. Pengubah satuan diterapkan sebelum prediksi.\n\nJika Q keliru dikalikan sepuluh tanpa mengubah aturan, masalahnya ialah ....",
+    "answer": "arti satuan ciri berubah",
+    "wrong": [
+      "label panjang menjadi selalu benar",
+      "pengukuran pasti hilang",
+      "model otomatis menyesuaikan satuan"
+    ],
+    "explanation": "Angka 50 tanpa konversi aturan dibaca sebagai sentimeter. Transformasi harus mempertahankan besaran yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah model panjang benda memakai satuan sentimeter. Aturan hasil latih yang diberikan: panjang sedikitnya 6 cm diprediksi panjang, selain itu pendek. Data baru P=60 mm, Q=5 cm, R=70 mm. Semua pengukuran tepat untuk model; 10 mm=1 cm. Pengubah satuan diterapkan sebelum prediksi.\n\nMengapa pengubah satuan juga harus berlaku pada data uji?",
+    "answer": "arti ciri perlu sebanding",
+    "wrong": [
+      "agar semua angka uji lebih besar",
+      "agar label uji selalu panjang",
+      "agar data uji menjadi latihan"
+    ],
+    "explanation": "Kesetaraan satuan diperlukan untuk menerapkan aturan yang sama. Ini berbeda dari memakai jawaban uji untuk melatih.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah model panjang benda memakai satuan sentimeter. Aturan hasil latih yang diberikan: panjang sedikitnya 6 cm diprediksi panjang, selain itu pendek. Data baru P=60 mm, Q=5 cm, R=70 mm. Semua pengukuran tepat untuk model; 10 mm=1 cm. Pengubah satuan diterapkan sebelum prediksi.\n\nKasus paling langsung menguji batas inklusif ialah ....",
+    "answer": "6 cm",
+    "wrong": [
+      "5 cm",
+      "7 cm",
+      "8 cm"
+    ],
+    "explanation": "Sedikitnya mencakup nilai tepat batas. Nilai lain tidak membedakan ≥6 dari >6.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah model panjang benda memakai satuan sentimeter. Aturan hasil latih yang diberikan: panjang sedikitnya 6 cm diprediksi panjang, selain itu pendek. Data baru P=60 mm, Q=5 cm, R=70 mm. Semua pengukuran tepat untuk model; 10 mm=1 cm. Pengubah satuan diterapkan sebelum prediksi.\n\nApakah aturan ini membuktikan semua benda nyata 6 cm disebut panjang oleh semua orang?",
+    "answer": "tidak; itu kategori model",
+    "wrong": [
+      "ya; itu batas universal",
+      "ya; sentimeter menentukan selera",
+      "tidak; satuan tidak berguna"
+    ],
+    "explanation": "Label operasional dibuat untuk tugas latihan. Ukuran panjang yang sama dapat diberi kategori berbeda pada tujuan lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek mengenali gambar daun menetapkan urutan: kumpulkan gambar yang boleh dipakai, periksa label, pisahkan latihan/pengembangan/uji, latih, pilih versi dengan bagian pengembangan, uji akhir, lalu putuskan penggunaan dengan pendamping. Satu gambar pada latihan ditemukan salah label sebelum pelatihan; uji akhir belum dibuka.\n\nTindakan paling awal yang sesuai ialah ....",
+    "answer": "koreksi label bermasalah dan catat alasannya",
+    "wrong": [
+      "latih dahulu lalu sembunyikan koreksi",
+      "buka uji akhir untuk menebak label latihan",
+      "ganti seluruh label menjadi sama"
+    ],
+    "explanation": "Masalah sumber diketahui sebelum pelatihan. Koreksi berbukti menjaga sasaran tanpa memakai uji akhir sebagai alat memilih label.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek mengenali gambar daun menetapkan urutan: kumpulkan gambar yang boleh dipakai, periksa label, pisahkan latihan/pengembangan/uji, latih, pilih versi dengan bagian pengembangan, uji akhir, lalu putuskan penggunaan dengan pendamping. Satu gambar pada latihan ditemukan salah label sebelum pelatihan; uji akhir belum dibuka.\n\nMengapa bukti izin penggunaan gambar diperiksa saat pengumpulan?",
+    "answer": "menjaga batas penggunaan data",
+    "wrong": [
+      "semua gambar internet bebas semua tujuan",
+      "model menghapus asal gambar",
+      "izin hanya nama folder"
+    ],
+    "explanation": "Pengelolaan data dimulai dari sumbernya. Pemrosesan tidak otomatis menghilangkan batas penggunaan yang disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek mengenali gambar daun menetapkan urutan: kumpulkan gambar yang boleh dipakai, periksa label, pisahkan latihan/pengembangan/uji, latih, pilih versi dengan bagian pengembangan, uji akhir, lalu putuskan penggunaan dengan pendamping. Satu gambar pada latihan ditemukan salah label sebelum pelatihan; uji akhir belum dibuka.\n\nJika versi dipilih dari bagian pengembangan, uji akhir digunakan untuk ....",
+    "answer": "pemeriksaan setelah pemilihan",
+    "wrong": [
+      "memaksa versi terus berubah sampai sempurna",
+      "menyalin label ke semua gambar",
+      "menghapus dokumentasi"
+    ],
+    "explanation": "Pemisahan fungsi membantu menilai hasil pada contoh yang tidak memandu pilihan versi tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek mengenali gambar daun menetapkan urutan: kumpulkan gambar yang boleh dipakai, periksa label, pisahkan latihan/pengembangan/uji, latih, pilih versi dengan bagian pengembangan, uji akhir, lalu putuskan penggunaan dengan pendamping. Satu gambar pada latihan ditemukan salah label sebelum pelatihan; uji akhir belum dibuka.\n\nSetelah label latihan diperbaiki, versi lama yang dilatih sebelum koreksi ....",
+    "answer": "tinjau dan latih ulang bila perlu",
+    "wrong": [
+      "otomatis berubah tanpa proses",
+      "pasti sudah memakai label baru",
+      "tidak perlu diberi nomor versi"
+    ],
+    "explanation": "Mengubah berkas sumber tidak langsung mengubah model yang telah dibuat. Dampak pada proses dan hasil perlu dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek mengenali gambar daun menetapkan urutan: kumpulkan gambar yang boleh dipakai, periksa label, pisahkan latihan/pengembangan/uji, latih, pilih versi dengan bagian pengembangan, uji akhir, lalu putuskan penggunaan dengan pendamping. Satu gambar pada latihan ditemukan salah label sebelum pelatihan; uji akhir belum dibuka.\n\nApa yang melengkapi pelaporan hasil selain angka benar?",
+    "answer": "proses, kondisi dan batas",
+    "wrong": [
+      "hanya nama aplikasi",
+      "gambar sampul lebih besar",
+      "hapus kategori yang sulit"
+    ],
+    "explanation": "Keandalan dapat ditinjau melalui proses serta cakupan, bukan satu hasil tanpa asal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji dengan rekaman baru yang sama: 10 kondisi tenang dan 10 bising. Model A benar 8 pada tenang dan 5 pada bising. Model B benar 7 pada tenang dan 7 pada bising. Semua rekaman mendapat satu prediksi; label telah diperiksa. Tujuan proyek melayani kedua kondisi, dengan syarat sekurangnya 6 benar dari 10 pada masing-masing kondisi.\n\nModel yang memenuhi syarat ialah ....",
+    "answer": "B saja",
+    "wrong": [
+      "A saja",
+      "keduanya",
+      "tidak ada"
+    ],
+    "explanation": "A gagal batas kondisi bising karena hanya 5. B mencapai 7 pada kedua kondisi, melewati minimum 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji dengan rekaman baru yang sama: 10 kondisi tenang dan 10 bising. Model A benar 8 pada tenang dan 5 pada bising. Model B benar 7 pada tenang dan 7 pada bising. Semua rekaman mendapat satu prediksi; label telah diperiksa. Tujuan proyek melayani kedua kondisi, dengan syarat sekurangnya 6 benar dari 10 pada masing-masing kondisi.\n\nBagian benar total A ialah ....",
+    "answer": "65%",
+    "wrong": [
+      "80%",
+      "50%",
+      "75%"
+    ],
+    "explanation": "Total benar 8+5=13 dari 20, yaitu 65%. Kondisi tenang saja tidak mewakili seluruh uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji dengan rekaman baru yang sama: 10 kondisi tenang dan 10 bising. Model A benar 8 pada tenang dan 5 pada bising. Model B benar 7 pada tenang dan 7 pada bising. Semua rekaman mendapat satu prediksi; label telah diperiksa. Tujuan proyek melayani kedua kondisi, dengan syarat sekurangnya 6 benar dari 10 pada masing-masing kondisi.\n\nPerbedaan bagian benar A antara tenang dan bising ialah ....",
+    "answer": "30 poin persentase",
+    "wrong": [
+      "3 poin persentase",
+      "80 poin persentase",
+      "13 poin persentase"
+    ],
+    "explanation": "8/10=80%,5/10=50%, selisih 30 poin. Selisih tiga rekaman bukan tiga poin persentase pada penyebut sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji dengan rekaman baru yang sama: 10 kondisi tenang dan 10 bising. Model A benar 8 pada tenang dan 5 pada bising. Model B benar 7 pada tenang dan 7 pada bising. Semua rekaman mendapat satu prediksi; label telah diperiksa. Tujuan proyek melayani kedua kondisi, dengan syarat sekurangnya 6 benar dari 10 pada masing-masing kondisi.\n\nMengapa memakai rekaman uji sama membantu membandingkan A/B?",
+    "answer": "masukan uji sebanding",
+    "wrong": [
+      "menjamin semua penyebab diketahui",
+      "mengubah semua kesalahan menjadi benar",
+      "membuat label tidak perlu diperiksa"
+    ],
+    "explanation": "Perbandingan tidak tercampur oleh satu model mendapat contoh berbeda. Sebab pengembangan dan penerapan tetap perlu kajian lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji dengan rekaman baru yang sama: 10 kondisi tenang dan 10 bising. Model A benar 8 pada tenang dan 5 pada bising. Model B benar 7 pada tenang dan 7 pada bising. Semua rekaman mendapat satu prediksi; label telah diperiksa. Tujuan proyek melayani kedua kondisi, dengan syarat sekurangnya 6 benar dari 10 pada masing-masing kondisi.\n\nSesudah memilih B, laporan yang tepat ialah ....",
+    "answer": "B lolos dua kondisi yang diuji, kondisi lain belum pasti",
+    "wrong": [
+      "B pasti memahami semua suara manusia",
+      "A tidak punya satu pun hasil benar",
+      "semua tempat memiliki kebisingan sama"
+    ],
+    "explanation": "Pemilihan menurut kriteria kasus tidak menjadi jaminan untuk semua penutur atau lingkungan yang belum dicakup.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengantar mengenali bentuk kartu. Empat foto dari satu kartu diberi label bentuk yang sama. Ketika kartu miring, sebagian tepi tertutup. Tujuan menilai bentuk kartu baru, bukan mengenali latar meja. Model boleh memberi keluaran ragu jika ciri penentu tidak terlihat; pendamping menyediakan label rujukan hanya ketika dapat diperiksa.\n\nCara menambah variasi latihan yang paling sesuai tujuan ialah ....",
+    "answer": "beda kartu, sudut dan latar",
+    "wrong": [
+      "seratus salinan foto yang sama",
+      "hanya mengganti nama berkas",
+      "semua kartu pada satu latar dan satu sudut"
+    ],
+    "explanation": "Keragaman benda serta kondisi membantu memisahkan bentuk dari ciri pengiring. Salinan tidak menambah kondisi baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengantar mengenali bentuk kartu. Empat foto dari satu kartu diberi label bentuk yang sama. Ketika kartu miring, sebagian tepi tertutup. Tujuan menilai bentuk kartu baru, bukan mengenali latar meja. Model boleh memberi keluaran ragu jika ciri penentu tidak terlihat; pendamping menyediakan label rujukan hanya ketika dapat diperiksa.\n\nFoto uji dari kartu yang juga ada pada latihan perlu diperiksa karena ....",
+    "answer": "benda uji sudah pernah dilihat",
+    "wrong": [
+      "setiap sudut pasti salah",
+      "semua label pasti kosong",
+      "latar tidak pernah memengaruhi"
+    ],
+    "explanation": "Tingkat pemisahan data perlu mengikuti tujuan. Foto lain dari objek sama belum setara objek baru yang belum dilihat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengantar mengenali bentuk kartu. Empat foto dari satu kartu diberi label bentuk yang sama. Ketika kartu miring, sebagian tepi tertutup. Tujuan menilai bentuk kartu baru, bukan mengenali latar meja. Model boleh memberi keluaran ragu jika ciri penentu tidak terlihat; pendamping menyediakan label rujukan hanya ketika dapat diperiksa.\n\nJika tepi penentu tertutup dan label tak dapat diverifikasi, tindakan yang tepat ialah ....",
+    "answer": "tandai tak jelas, minta tampilan lain",
+    "wrong": [
+      "paksa bentuk paling sering",
+      "paksa label agar tabel penuh",
+      "hapus semua gambar lain"
+    ],
+    "explanation": "Ketidaklengkapan ciri tidak boleh disamarkan sebagai label pasti. Tampilan lain dapat memberi bukti yang diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengantar mengenali bentuk kartu. Empat foto dari satu kartu diberi label bentuk yang sama. Ketika kartu miring, sebagian tepi tertutup. Tujuan menilai bentuk kartu baru, bukan mengenali latar meja. Model boleh memberi keluaran ragu jika ciri penentu tidak terlihat; pendamping menyediakan label rujukan hanya ketika dapat diperiksa.\n\nUji silang yang paling membantu menilai pengaruh latar ialah ....",
+    "answer": "bentuk sama di latar berbeda dan bentuk berbeda di latar sama",
+    "wrong": [
+      "ulang satu foto empat kali",
+      "ganti judul laporan",
+      "pilih hanya foto paling mudah"
+    ],
+    "explanation": "Perubahan terarah memisahkan bentuk dari latar, bukan mengubah banyak aspek tanpa pembanding.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengantar mengenali bentuk kartu. Empat foto dari satu kartu diberi label bentuk yang sama. Ketika kartu miring, sebagian tepi tertutup. Tujuan menilai bentuk kartu baru, bukan mengenali latar meja. Model boleh memberi keluaran ragu jika ciri penentu tidak terlihat; pendamping menyediakan label rujukan hanya ketika dapat diperiksa.\n\nKeluaran ragu sebaiknya dihitung sebagai ....",
+    "answer": "kategori dengan tindak lanjut",
+    "wrong": [
+      "jawaban benar otomatis",
+      "jawaban salah yang dihapus dari total",
+      "izin mengabaikan pengguna"
+    ],
+    "explanation": "Ragu memberi informasi tentang batas sistem. Pelaporan harus menjaga penyebut serta alur peninjauannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 5,
+      "skill": "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-05.txt",
+      "authoring_file_sha256": "1a8a088f110d0dfe38991d30268c2b124d272cf4b199643379c5b1b26ee8a976",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

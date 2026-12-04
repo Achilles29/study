@@ -1,0 +1,8 @@
+# Riset sebelum penulisan
+
+1. Kurikulum internal Koding dan KA pradasar kelas 2, semester 1 unit 1 sudah dibaca: urutan instruksi jelas, dapat diikuti dan diulang; menyusun bentuk dari instruksi tanpa melihat contoh. Jalur ini pengayaan Fase A, bukan mata pelajaran pilihan nasional tersendiri kelas 2.
+2. [CS Unplugged: Kidbots](https://www.csunplugged.org/en/topics/kidbots/), halaman utama 0–39 dibaca sebelum penulisan. Acuan pembagian peran perancang/pelaksana/penguji serta kegiatan tanpa komputer usia 5–7.
+3. [CS Unplugged: Rescue Mission](https://www.csunplugged.org/en/topics/kidbots/rescue-mission/), bagian hasil belajar dan langkah utama 23–155 dibaca 11 November 2026. Instruksi harus tepat, arti gerak dan putar berbeda, posisi awal perlu diatur ulang saat menguji. Soal dibuat baru, bukan menyalin kisah atau lembar sumber.
+4. [Teach Computing: Robot algorithms](https://teachcomputing.org/curriculum/key-stage-1/programming-a-robot-algorithms), Year 2, bagian utama dan enam judul pelajaran 47–72 dibaca. Urutan perintah, prediksi hasil, merancang serta menguji. Tidak mengklaim telah membaca unduhan yang memerlukan login.
+5. Instruksi memakai benda aman di meja; anak tidak diminta memasak, menyentuh alat tajam, atau membuka akun. Arah pada kisi dinyatakan terhadap halaman atau disebut relatif pada hadap secara eksplisit. Tidak mencampur arah mutlak dengan putaran badan.
+6. Sulit memadukan kendala urutan, menelusuri perubahan keadaan, menghitung rancangan yang sah, dan membedakan hasil akhir dari proses. Posisi awal, persediaan, aturan berhenti, serta arti simbol disebut jika memengaruhi jawaban. Fokus unit ini algoritma dasar; rincian pengulangan, percabangan, dan perbaikan bug berjenjang di unit selanjutnya.

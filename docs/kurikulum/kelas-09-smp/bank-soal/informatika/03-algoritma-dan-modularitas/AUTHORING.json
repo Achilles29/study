@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Petunjuk menata buku dimulai dengan “pilih yang cocok”, tanpa menjelaskan cocok berdasarkan apa. Kekurangan utamanya ialah ...",
+    "answer": "Kriteria tindakan belum dapat diperiksa secara jelas",
+    "wrong": [
+      "Petunjuk terlalu banyak menggunakan bilangan",
+      "Semua buku harus memiliki warna sama",
+      "Urutan langkah tidak pernah diperlukan"
+    ],
+    "explanation": "Algoritma memerlukan aturan yang dapat dilaksanakan dan diperiksa, bukan pilihan yang maknanya belum disepakati.",
+    "source_line": 1,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa tugas aplikasi perlu dibagi menurut tanggung jawab yang jelas?",
+    "answer": "Agar hubungan masukan, proses, dan hasil tiap bagian dapat dipahami",
+    "wrong": [
+      "Agar setiap bagian harus dibuat orang berbeda",
+      "Agar semua bagian memiliki panjang kode sama",
+      "Agar pengujian tidak diperlukan"
+    ],
+    "explanation": "Pembagian bermakna membantu memahami dan menguji bagian tanpa sekadar memperbanyak potongan kode.",
+    "source_line": 2,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam algoritma, percabangan digunakan ketika ...",
+    "answer": "Tindakan bergantung pada suatu kondisi",
+    "wrong": [
+      "Setiap langkah harus selalu diulang dua kali",
+      "Semua nilai harus diurutkan",
+      "Program hanya boleh menerima satu masukan"
+    ],
+    "explanation": "Percabangan memilih tindakan berdasarkan hasil pemeriksaan kondisi yang dinyatakan.",
+    "source_line": 3,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perintah “ulangi untuk setiap kartu” terutama menyatakan ...",
+    "answer": "Pengulangan terhadap kumpulan masukan",
+    "wrong": [
+      "Pemilihan satu kartu acak saja",
+      "Penghapusan semua kartu sebelum dibaca",
+      "Pencetakan hasil tanpa proses"
+    ],
+    "explanation": "Setiap kartu menjadi bagian pemrosesan sesuai langkah yang diulang; syarat pengecualian perlu dituliskan bila ada.",
+    "source_line": 4,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah modul menerima kode ruang dan mengembalikan kapasitasnya. Kontrak yang perlu diketahui pemanggil meliputi ...",
+    "answer": "Kode yang didukung dan hasil ketika kode tidak ditemukan",
+    "wrong": [
+      "Warna tombol simpan saja",
+      "Nama pemilik meja",
+      "Jumlah komentar programmer"
+    ],
+    "explanation": "Antarmuka perlu menjelaskan ruang masukan dan perilaku gagal, selain hasil pada kasus biasa.",
+    "source_line": 5,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tanda panah pada diagram alir paling sering menunjukkan ...",
+    "answer": "Urutan perpindahan pelaksanaan",
+    "wrong": [
+      "Banyak siswa di kelas",
+      "Kapasitas memori pasti",
+      "Nilai skor yang selalu bertambah"
+    ],
+    "explanation": "Panah menghubungkan langkah sesuai arah alur; jumlah data tidak dapat disimpulkan hanya dari panah.",
+    "source_line": 6,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika langkah B memakai hasil A, apa ketergantungan dasarnya?",
+    "answer": "Hasil A harus tersedia sebelum B menggunakannya",
+    "wrong": [
+      "B wajib selesai sebelum A dimulai",
+      "Kedua langkah tidak mungkin berkaitan",
+      "A harus membaca hasil final B terlebih dahulu"
+    ],
+    "explanation": "Urutan perlu memenuhi kebutuhan data, bukan ditentukan hanya oleh posisi nama langkah dalam daftar.",
+    "source_line": 7,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa perintah awal variabel tidak boleh dibiarkan sebagai tebakan?",
+    "answer": "Hasil penelusuran dapat bergantung pada keadaan awal",
+    "wrong": [
+      "Semua variabel selalu otomatis nol pada semua notasi",
+      "Nilai awal tidak pernah memengaruhi hasil",
+      "Nama variabel menentukan nilainya"
+    ],
+    "explanation": "Pseudocode perlu menyatakan keadaan yang dibutuhkan agar pelaksana tidak menafsirkan nilai awal secara berbeda.",
+    "source_line": 8,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi hitung_denda dipakai dua halaman dengan aturan sama. Rancangan yang mengurangi duplikasi ialah ...",
+    "answer": "Satu implementasi yang dihubungkan melalui antarmuka yang disepakati",
+    "wrong": [
+      "Dua salinan yang tidak pernah diuji bersama",
+      "Mengubah rumus di setiap halaman secara diam-diam",
+      "Menghapus hasil perhitungan dari kedua halaman"
+    ],
+    "explanation": "Pemakaian bersama mengurangi penyimpangan aturan, tetapi hubungan pemanggil dan fungsi tetap perlu diuji.",
+    "source_line": 9,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa arti syarat “masukan berupa daftar terurut naik”?",
+    "answer": "Pemanggil harus memenuhi urutan itu sebelum memakai algoritma yang bergantung padanya",
+    "wrong": [
+      "Algoritma boleh menganggap semua daftar acak sudah terurut",
+      "Semua nilai harus sama",
+      "Daftar harus selalu berisi tepat sepuluh elemen"
+    ],
+    "explanation": "Prasyarat merupakan kondisi penggunaan yang perlu dipenuhi agar penalaran algoritma berlaku.",
+    "source_line": 10,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Instruksi “simpan hasil” harus memperjelas ...",
+    "answer": "Nilai yang disimpan dan tempat penyimpanannya",
+    "wrong": [
+      "Merek perangkat yang paling mahal",
+      "Nama seluruh pengguna internet",
+      "Jumlah lembar buku catatan"
+    ],
+    "explanation": "Tindakan menyimpan belum operasional jika nilai dan tujuan penyimpanannya tidak ditentukan.",
+    "source_line": 11,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa langkah validasi ditempatkan sebelum perhitungan yang mensyaratkan masukan sah?",
+    "answer": "Agar perhitungan tidak memakai data yang melanggar syaratnya",
+    "wrong": [
+      "Agar semua data harus dibuang",
+      "Agar hasil ditentukan sebelum masukan",
+      "Agar pengguna tidak boleh memperbaiki kesalahan"
+    ],
+    "explanation": "Validasi mendukung pemenuhan prasyarat. Jika gagal, alur perlu memakai penanganan yang sesuai, bukan langsung menghitung.",
+    "source_line": 12,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah algoritma memeriksa semua pasangan peserta untuk mencari jadwal bentrok. Tindakan yang tidak cukup menggantikannya ialah ...",
+    "answer": "Memeriksa pasangan pertama saja tanpa alasan bahwa lainnya terwakili",
+    "wrong": [
+      "Mencatat aturan bentrok yang jelas",
+      "Menguji jadwal yang sama waktunya",
+      "Menyimpan hasil pemeriksaan"
+    ],
+    "explanation": "Tujuan seluruh pasangan memerlukan cakupan yang sesuai; satu pasangan tidak mewakili semua kombinasi tanpa dasar khusus.",
+    "source_line": 13,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa kegunaan menelusuri algoritma dengan tabel nilai variabel?",
+    "answer": "Melihat perubahan keadaan pada setiap langkah",
+    "wrong": [
+      "Menjamin program tidak pernah salah pada masukan lain",
+      "Menggantikan definisi kebutuhan",
+      "Menentukan hasil tanpa menjalankan langkah"
+    ],
+    "explanation": "Penelusuran memperjelas alur pada masukan tertentu, tetapi cakupannya tetap berbeda dari pembuktian untuk seluruh masukan.",
+    "source_line": 14,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perulangan “selama ada tugas tersisa” membutuhkan ...",
+    "answer": "Cara menentukan dan memperbarui tugas yang belum selesai",
+    "wrong": [
+      "Nama tugas harus berurutan abjad",
+      "Jumlah tugas harus selalu genap",
+      "Setiap tugas wajib dikerjakan dua kali"
+    ],
+    "explanation": "Kondisi berhenti harus dapat diperiksa dan keadaan perlu berubah agar penyelesaian dapat dicapai.",
+    "source_line": 15,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua modul memiliki nama sama tetapi kontrak hasil berbeda. Sebelum menggantikan yang satu dengan lainnya, tim perlu ...",
+    "answer": "Memeriksa kesesuaian perilaku dengan kebutuhan pemanggil",
+    "wrong": [
+      "Menganggap nama sama menjamin dapat ditukar",
+      "Menghapus semua uji lama",
+      "Memilih yang namanya dicetak lebih besar"
+    ],
+    "explanation": "Kesamaan nama tidak menyatakan kesamaan hasil, jenis data, penanganan gagal, atau efek terhadap keadaan.",
+    "source_line": 16,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Alur yang benar ketika validasi gagal adalah ...",
+    "answer": "Menangani kegagalan sesuai kontrak sebelum melanjutkan proses yang membutuhkan data sah",
+    "wrong": [
+      "Tetap menghitung seolah validasi berhasil",
+      "Mengganti kegagalan dengan angka acak",
+      "Mengabaikan pengguna tanpa status"
+    ],
+    "explanation": "Percabangan kegagalan merupakan bagian algoritma yang perlu didefinisikan, bukan hasil yang boleh disamarkan.",
+    "source_line": 17,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa satu contoh berhasil belum membuktikan semua kasus benar?",
+    "answer": "Masukan lain dapat melewati cabang atau batas yang belum diuji",
+    "wrong": [
+      "Contoh berhasil selalu tidak berguna",
+      "Algoritma tidak dapat diuji",
+      "Semua masukan pasti identik"
+    ],
+    "explanation": "Pengujian perlu mencakup jenis dan batas masukan yang relevan. Satu contoh memberi bukti terbatas, bukan jaminan universal.",
+    "source_line": 18,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Modul yang hanya menyajikan laporan sebaiknya menerima ...",
+    "answer": "Hasil yang diperlukan dalam format yang jelas",
+    "wrong": [
+      "Seluruh data rahasia meskipun tidak diperlukan",
+      "Nilai yang maknanya berubah tanpa pemberitahuan",
+      "Urutan parameter yang selalu diacak"
+    ],
+    "explanation": "Antarmuka disesuaikan tanggung jawab sehingga penyajian dapat dipisahkan dari perhitungan dan penggunaan data yang tidak perlu.",
+    "source_line": 19,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma mencari nilai terkecil, tetapi langkah perbandingannya selalu mempertahankan yang lebih besar. Ketidaksesuaian terdapat antara ...",
+    "answer": "Tujuan dan aturan pemilihan nilai",
+    "wrong": [
+      "Nama berkas dan warna layar",
+      "Ukuran tombol dan jumlah penonton",
+      "Bahasa pengantar dan merek meja"
+    ],
+    "explanation": "Aturan perbandingan harus mempertahankan kandidat yang sesuai tujuan, bukan kebalikannya.",
+    "source_line": 20,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa manfaat uji integrasi setelah tiap bagian diuji sendiri?",
+    "answer": "Memeriksa apakah hasil satu bagian dapat dipakai bagian berikutnya sesuai kesepakatan",
+    "wrong": [
+      "Membuktikan semua pengguna pasti puas",
+      "Menghapus kebutuhan uji batas",
+      "Menjamin nama semua fungsi sama"
+    ],
+    "explanation": "Kesalahan format, satuan, atau urutan dapat muncul pada hubungan bagian walaupun masing-masing lolos uji terpisah.",
+    "source_line": 21,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa penanda “tidak ditemukan” sebaiknya tidak bertabrakan dengan hasil sah?",
+    "answer": "Agar pemanggil dapat membedakan kegagalan dari nilai yang benar",
+    "wrong": [
+      "Agar semua angka nol dilarang dalam program",
+      "Agar setiap pencarian pasti berhasil",
+      "Agar daftar wajib diurutkan menurun"
+    ],
+    "explanation": "Representasi status yang jelas mencegah satu nilai ditafsirkan sebagai dua keadaan berbeda tanpa pembeda.",
+    "source_line": 22,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan seri diperlukan pada pemilihan “dua nilai tertinggi” terutama ketika ...",
+    "answer": "Beberapa calon memiliki nilai utama yang sama pada batas pilihan",
+    "wrong": [
+      "Semua calon berbeda nilainya",
+      "Masukan hanya satu calon dan dua pilihan wajib",
+      "Tidak ada nilai yang dibaca"
+    ],
+    "explanation": "Pemecah seri membuat hasil dapat ditentukan konsisten ketika nilai utama belum membedakan calon yang bersaing pada batas.",
+    "source_line": 23,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu proses mengubah daftar yang juga dipakai modul lain. Informasi ini perlu ...",
+    "answer": "Dinyatakan dalam kontrak karena dapat memengaruhi pemanggil lain",
+    "wrong": [
+      "Disembunyikan agar antarmuka singkat",
+      "Dianggap tidak mungkin terjadi",
+      "Diganti dengan komentar tentang warna"
+    ],
+    "explanation": "Efek terhadap masukan atau keadaan bersama merupakan bagian perilaku yang perlu diketahui dan diuji.",
+    "source_line": 24,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Modul A menunggu hasil final B, sementara B menunggu hasil final A sebelum mulai. Masalahnya ialah ...",
+    "answer": "Ketergantungan melingkar yang menghalangi langkah awal",
+    "wrong": [
+      "Jumlah parameter selalu terlalu sedikit",
+      "Kedua hasil pasti nol",
+      "Semua tugas dapat langsung selesai"
+    ],
+    "explanation": "Tidak ada hasil awal yang tersedia untuk memulai sesuai syarat tersebut, sehingga hubungan perlu dirancang ulang.",
+    "source_line": 25,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika tujuan mencari semua buku terlambat, keluaran yang sesuai ialah ...",
+    "answer": "Daftar seluruh buku yang memenuhi definisi keterlambatan",
+    "wrong": [
+      "Hanya buku pertama yang kebetulan dibaca",
+      "Hanya jumlah rak perpustakaan",
+      "Satu nama acak tanpa pemeriksaan"
+    ],
+    "explanation": "Keluaran harus mengikuti kebutuhan semua kecocokan, berbeda dari tugas mencari satu contoh.",
+    "source_line": 26,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa algoritma perlu menjelaskan apakah batas akhir pengulangan ikut diproses?",
+    "answer": "Perbedaan itu dapat mengubah jumlah langkah dan hasil",
+    "wrong": [
+      "Setiap batas akhir pasti tidak pernah termasuk",
+      "Semua pengulangan selalu tepat sepuluh kali",
+      "Batas hanya berlaku pada nama variabel"
+    ],
+    "explanation": "Notasi yang berbeda dapat memakai konvensi berbeda; penjelasan eksplisit mencegah kesalahan pada titik batas.",
+    "source_line": 27,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah langkah disebut dapat dipakai ulang jika ...",
+    "answer": "Aturannya dapat diterapkan pada masukan lain yang memenuhi kontraknya",
+    "wrong": [
+      "Hasilnya wajib sama untuk semua masukan",
+      "Kode harus disalin ke setiap tempat",
+      "Modul tidak pernah memerlukan pemeliharaan"
+    ],
+    "explanation": "Pemakaian ulang mempertahankan aturan umum melalui antarmuka, bukan memaksa hasil identik untuk kebutuhan berbeda.",
+    "source_line": 28,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam peninjauan algoritma, contoh tandingan berguna untuk ...",
+    "answer": "Menunjukkan klaim umum yang gagal pada satu masukan sah",
+    "wrong": [
+      "Membuktikan setiap masukan selalu benar dari satu hasil",
+      "Mengganti tujuan dengan tebakan",
+      "Menentukan nama fungsi paling menarik"
+    ],
+    "explanation": "Satu kasus sah yang bertentangan cukup membantah klaim “selalu”, meskipun belum menentukan seluruh perbaikan.",
+    "source_line": 29,
+    "testlet": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Petunjuk untuk komputer dan untuk teman memiliki kebutuhan bersama, yaitu ...",
+    "answer": "Langkah dan kondisi cukup jelas bagi pelaksananya",
+    "wrong": [
+      "Selalu ditulis memakai satu bahasa pemrograman tertentu",
+      "Tidak boleh memiliki percabangan",
+      "Harus bergantung pada tebakan pembaca"
+    ],
+    "explanation": "Algoritma dapat direpresentasikan dengan beragam cara, tetapi ketepatan makna dan urutan tetap penting.",
+    "source_line": 30,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Atur s=2. Untuk setiap x pada [1,3,2], ganti s dengan s+x. Nilai akhir s ialah ...",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "12"
+    ],
+    "explanation": "Keadaan awal dua ditambah satu, tiga, dan dua menghasilkan delapan.",
+    "source_line": 31,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Atur n=0. Baca [4,7,8,3], tambah n satu jika x genap. Nilai akhirnya ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Empat dan delapan genap; tujuh serta tiga tidak menambah pencacah.",
+    "source_line": 32,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi potong(x,b) mengembalikan b jika x lebih besar dari b, selain itu x. Hasil potong(9,6) ialah ...",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "9",
+      "15"
+    ],
+    "explanation": "Sembilan melebihi batas enam sehingga nilai yang dikembalikan adalah batas enam.",
+    "source_line": 33,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Atur a=3 dan b=5. Jalankan a=b, lalu b=a. Hasilnya ...",
+    "answer": "a=5 dan b=5",
+    "wrong": [
+      "a=5 dan b=3",
+      "a=3 dan b=3",
+      "a=3 dan b=5"
+    ],
+    "explanation": "Penugasan pertama mengubah a menjadi lima. Penugasan kedua membaca a yang baru, sehingga kedua nilai lima; ini bukan pertukaran.",
+    "source_line": 34,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Cara menukar a dan b tanpa kehilangan nilai awal ialah ...",
+    "answer": "Simpan a ke variabel sementara, isi a dengan b, lalu b dengan nilai sementara",
+    "wrong": [
+      "Isi a dengan b lalu isi b dengan a",
+      "Isi a dengan a lalu b dengan b",
+      "Hapus a sebelum nilainya disimpan"
+    ],
+    "explanation": "Variabel sementara mempertahankan nilai lama a ketika a diisi nilai b.",
+    "source_line": 35,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar posisi mulai 1 ialah [6,2,9]. Perulangan mencetak posisi 1 sampai 3, termasuk kedua batas. Nilai yang dicetak berurutan ialah ...",
+    "answer": "6,2,9",
+    "wrong": [
+      "1,2,3",
+      "2,9",
+      "6,2"
+    ],
+    "explanation": "Batas inklusif memproses seluruh tiga posisi; yang dicetak adalah nilai pada posisi, bukan nomor posisinya.",
+    "source_line": 36,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi sah(x) mengembalikan benar jika 1≤x≤4. Pasangan uji batas luar dan dalam bagian atas ialah ...",
+    "answer": "4 dan 5",
+    "wrong": [
+      "1 dan 2",
+      "2 dan 3",
+      "0 dan 1"
+    ],
+    "explanation": "Empat tepat pada batas sah atas, sedangkan lima tepat di luarnya; pasangan ini menguji perubahan status di sisi atas.",
+    "source_line": 37,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam antrean [A,B,C], satu elemen depan dilayani lalu D ditambahkan ke belakang. Keadaan antrean baru ialah ...",
+    "answer": "[B,C,D]",
+    "wrong": [
+      "[D,B,C]",
+      "[A,B,D]",
+      "[C,B,D]"
+    ],
+    "explanation": "A keluar dari depan; B dan C tetap berurutan, lalu D masuk di belakang.",
+    "source_line": 38,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi kali_dua(x) mengembalikan 2x. Fungsi kurang_satu(x) mengembalikan x−1. Nilai kali_dua(kurang_satu(5)) ialah ...",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "6"
+    ],
+    "explanation": "Fungsi dalam menghasilkan empat, kemudian dikalikan dua menjadi delapan.",
+    "source_line": 39,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program memeriksa semua data meskipun hanya membutuhkan satu kecocokan. Jika tujuannya diubah menjadi seluruh kecocokan, apa yang harus disediakan?",
+    "answer": "Tempat menyimpan setiap hasil yang lolos dan pemrosesan sampai semua selesai",
+    "wrong": [
+      "Hanya satu nilai yang terus ditimpa tanpa daftar",
+      "Penghentian pada hasil pertama",
+      "Penghapusan semua hasil sebelum akhir"
+    ],
+    "explanation": "Tujuan semua hasil memerlukan pengumpulan, bukan hanya melanjutkan pemeriksaan sambil kehilangan kecocokan sebelumnya.",
+    "source_line": 40,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Atur total=0; baca [2,−1,5]. Jika x negatif, lewati; jika tidak, tambahkan x. Hasilnya ...",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "8",
+      "5"
+    ],
+    "explanation": "Minus satu dilewati sehingga hanya dua dan lima dijumlahkan menjadi tujuh.",
+    "source_line": 41,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu pengulangan menjalankan tiga langkah tetap, masing-masing sekali, untuk empat data. Banyak pelaksanaan langkah tetap itu seluruhnya ialah ...",
+    "answer": "12",
+    "wrong": [
+      "3",
+      "4",
+      "7"
+    ],
+    "explanation": "Tiga langkah per data dikalikan empat data menghasilkan dua belas pelaksanaan.",
+    "source_line": 42,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program memilih maksimum dengan nilai awal elemen pertama pada daftar tidak kosong. Mengapa ini dapat menangani daftar seluruhnya negatif?",
+    "answer": "Kandidat awal benar-benar anggota data, bukan angka nol yang mungkin lebih besar dari semuanya",
+    "wrong": [
+      "Semua nilai negatif otomatis diubah positif",
+      "Elemen pertama pasti maksimum",
+      "Daftar negatif tidak pernah memerlukan perbandingan"
+    ],
+    "explanation": "Awal yang berasal dari data memberi kandidat sah, lalu perbandingan dengan elemen lain menentukan maksimum sebenarnya.",
+    "source_line": 43,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Atur x=1. Ulangi tiga kali: x=2×x. Hasil akhirnya ...",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Nilai berubah satu menjadi dua, empat, lalu delapan; penggandaan berulang bukan penambahan dua tiga kali.",
+    "source_line": 44,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika dua modul memakai kilometer dan meter, penghubung perlu ...",
+    "answer": "Menyamakan satuan atau melakukan konversi yang jelas sebelum nilai digunakan",
+    "wrong": [
+      "Menganggap angka sama berarti jarak sama",
+      "Menghapus satuan dari kedua hasil",
+      "Mengganti nama fungsi saja"
+    ],
+    "explanation": "Kesamaan jenis bilangan tidak menjamin kesamaan makna besaran. Konversi harus sesuai antarmuka.",
+    "source_line": 45,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pencarian pertama pada [5,8,5] mengembalikan posisi 1. Pencarian terakhir mengembalikan posisi ...",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "5"
+    ],
+    "explanation": "Nilai lima muncul pada posisi pertama dan ketiga; tugas terakhir mempertahankan posisi tiga.",
+    "source_line": 46,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada perulangan, s=0 ditempatkan di dalam setiap langkah sebelum menambah x. Untuk [2,4,7], s terakhir ialah ...",
+    "answer": "7",
+    "wrong": [
+      "13",
+      "6",
+      "0"
+    ],
+    "explanation": "Setiap awal langkah menghapus hasil sebelumnya, sehingga akhir hanya menyimpan elemen terakhir tujuh.",
+    "source_line": 47,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi dapat mengembalikan angka atau status gagal. Pemanggil hendak mengalikan hasil dengan dua. Langkah yang diperlukan ialah ...",
+    "answer": "Periksa keberhasilan sebelum melakukan operasi numerik",
+    "wrong": [
+      "Anggap gagal selalu sama dengan nol tanpa aturan",
+      "Ubah status gagal menjadi dua secara diam-diam",
+      "Lakukan perkalian pada semua jenis hasil tanpa pemeriksaan"
+    ],
+    "explanation": "Operasi numerik memerlukan hasil angka. Cabang gagal harus ditangani sesuai kontrak yang telah disepakati.",
+    "source_line": 48,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data [3,3,5] disaring dengan syarat x minimal 3 dan urutan serta pengulangan dipertahankan. Hasilnya ...",
+    "answer": "[3,3,5]",
+    "wrong": [
+      "[3,5]",
+      "[5,3,3]",
+      "[5]"
+    ],
+    "explanation": "Ketiga elemen lolos, termasuk kedua kemunculan tiga; penyaringan tidak sama dengan penghapusan duplikat atau pengurutan.",
+    "source_line": 49,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika fungsi pencetak hanya menampilkan total tanpa mengembalikan nilai, bagian lain yang perlu memakai total sebaiknya ...",
+    "answer": "Memakai antarmuka yang mengembalikan nilai total dengan jelas",
+    "wrong": [
+      "Menganggap tulisan layar otomatis menjadi angka di variabel",
+      "Menghapus semua perhitungan",
+      "Mengganti warna angka agar dapat dikalikan"
+    ],
+    "explanation": "Tindakan menampilkan berbeda dari pemberian nilai kepada pemanggil. Antarmuka perlu sesuai kebutuhan pengolahan berikutnya.",
+    "source_line": 50,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Syarat lulus ialah skor minimal 70 dan tugas lengkap. Skor 90 tetapi tugas belum lengkap menghasilkan ...",
+    "answer": "Belum lulus menurut syarat itu",
+    "wrong": [
+      "Lulus karena skor menggantikan semua syarat",
+      "Lulus jika nama peserta lebih pendek",
+      "Tidak dapat ditentukan meskipun kedua keadaan diketahui"
+    ],
+    "explanation": "Kata dan mensyaratkan kedua kondisi. Skor tinggi tidak menghapus kewajiban tugas lengkap.",
+    "source_line": 51,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah alur menyimpan hasil lalu menghapus masukan asli. Kebutuhan menyatakan masukan harus tetap utuh. Apa masalahnya?",
+    "answer": "Efek tindakan melanggar kontrak meskipun hasil mungkin benar",
+    "wrong": [
+      "Hasil benar selalu mengizinkan seluruh perubahan",
+      "Masukan tidak pernah bisa dibaca lagi oleh program apa pun",
+      "Penghapusan membuat semua hasil otomatis lebih tepat"
+    ],
+    "explanation": "Kebenaran perilaku mencakup syarat keadaan data, bukan hanya nilai keluaran pada satu contoh.",
+    "source_line": 52,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk daftar panjang n, algoritma membaca setiap elemen tepat sekali dan tidak mengulang pemeriksaan. Banyak pembacaan ialah ...",
+    "answer": "n",
+    "wrong": [
+      "n+1 pada semua kasus",
+      "n×n pada semua kasus",
+      "Selalu 1"
+    ],
+    "explanation": "Definisi tepat sekali per elemen memberi satu pembacaan untuk masing-masing dari n elemen.",
+    "source_line": 53,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Atur k=0. Selama k<3, tambahkan k satu lalu catat k. Daftar catatannya ialah ...",
+    "answer": "[1,2,3]",
+    "wrong": [
+      "[0,1,2]",
+      "[0,1,2,3]",
+      "[3]"
+    ],
+    "explanation": "Penambahan mendahului pencatatan, dan kondisi diperiksa kembali sebelum langkah berikutnya; hasilnya satu, dua, tiga.",
+    "source_line": 54,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Algoritma mencari semua jadwal berbenturan. Contoh uji dua kegiatan yang mulai bersamaan berguna untuk ...",
+    "answer": "Memeriksa penanganan kasus waktu yang sama",
+    "wrong": [
+      "Menjamin seluruh kemungkinan jadwal sudah terbukti benar",
+      "Menggantikan definisi benturan",
+      "Menentukan warna kalender"
+    ],
+    "explanation": "Kasus waktu sama menguji batas yang relevan, tetapi tidak otomatis mencakup semua pola pertemuan jadwal.",
+    "source_line": 55,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nama parameter diubah konsisten tanpa mengubah makna, posisi, dan operasi. Untuk pemanggilan berdasarkan posisi, hasil seharusnya ...",
+    "answer": "Tetap sama",
+    "wrong": [
+      "Selalu bertambah satu",
+      "Selalu berbalik tanda",
+      "Selalu menjadi teks"
+    ],
+    "explanation": "Pergantian nama internal yang konsisten tidak mengubah operasi. Asumsi ini tidak membahas pemanggilan menggunakan nama parameter.",
+    "source_line": 56,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Modul baca menghasilkan teks angka “12”. Modul hitung mengharapkan bilangan 12. Bagian penghubung yang sesuai ialah ...",
+    "answer": "Konversi dan validasi teks ke bilangan sesuai aturan",
+    "wrong": [
+      "Menganggap semua teks otomatis sama dengan bilangan",
+      "Menambahkan angka satu ke panjang teks sebagai pengganti",
+      "Menghapus data sebelum mengonversi"
+    ],
+    "explanation": "Representasi teks dan bilangan perlu dihubungkan melalui proses yang jelas, termasuk penanganan teks yang tidak dapat diubah.",
+    "source_line": 57,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Atur daftar hasil kosong. Untuk tiap x pada [1,2,3], jika x ganjil tambahkan x×x. Hasilnya ...",
+    "answer": "[1,9]",
+    "wrong": [
+      "[1,4,9]",
+      "[1,3]",
+      "[4]"
+    ],
+    "explanation": "Elemen satu dan tiga memenuhi ganjil, lalu kuadratnya satu dan sembilan ditambahkan sesuai urutan.",
+    "source_line": 58,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengujian perubahan modul perlu memeriksa perilaku lama yang tetap dijanjikan karena ...",
+    "answer": "Perbaikan baru dapat tanpa sengaja merusak kasus yang sebelumnya benar",
+    "wrong": [
+      "Kasus lama tidak pernah dipakai lagi",
+      "Nama modul membuktikan kompatibilitas",
+      "Semua perubahan selalu memperbaiki seluruh hasil"
+    ],
+    "explanation": "Pemeriksaan regresi membantu menjaga bagian kontrak yang tidak dimaksudkan berubah.",
+    "source_line": 59,
+    "testlet": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proses mengurangi banyak tugas tersisa satu pada tiap langkah dan tidak menambah tugas. Jika awalnya lima tugas, proses memerlukan ...",
+    "answer": "5 langkah pengurangan hingga tidak ada tugas",
+    "wrong": [
+      "4 langkah karena tugas pertama tidak dihitung",
+      "6 langkah pengurangan wajib",
+      "Tidak mungkin berhenti"
+    ],
+    "explanation": "Banyak tugas bergerak lima, empat, tiga, dua, satu, nol; lima pengurangan mencapai keadaan selesai.",
+    "source_line": 60,
+    "testlet": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar bilangan D=[2,4,7,9] memiliki posisi mulai 1. Program memeriksa pasangan posisi (i,j) dengan i lebih kecil dari j, masing-masing sekali. Pasangan dicatat jika D[i]+D[j]=11. Urutan hasil tidak menjadi syarat. Tidak ada pemakaian posisi yang sama dua kali dalam satu pasangan.\n\nPasangan nilai yang dicatat ialah ...",
+    "answer": "2 dengan 9, serta 4 dengan 7",
+    "wrong": [
+      "2 dengan 7, serta 4 dengan 9",
+      "2 dengan 2, serta 7 dengan 4",
+      "Hanya 2 dengan 9"
+    ],
+    "explanation": "Enam pasangan posisi berbeda diperiksa; hanya dua tambah sembilan dan empat tambah tujuh menghasilkan sebelas.",
+    "source_line": 62,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar bilangan D=[2,4,7,9] memiliki posisi mulai 1. Program memeriksa pasangan posisi (i,j) dengan i lebih kecil dari j, masing-masing sekali. Pasangan dicatat jika D[i]+D[j]=11. Urutan hasil tidak menjadi syarat. Tidak ada pemakaian posisi yang sama dua kali dalam satu pasangan.\n\nJika kondisi i<j dihilangkan dan semua i serta j termasuk i=j diperiksa, banyak pasangan posisi yang lolos menjadi ...",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "6",
+      "16"
+    ],
+    "explanation": "Setiap pasangan sah muncul dalam dua arah: posisi 1–4 dan 4–1, serta 2–3 dan 3–2. Tidak ada nilai yang dengan dirinya sendiri berjumlah sebelas.",
+    "source_line": 63,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar bilangan D=[2,4,7,9] memiliki posisi mulai 1. Program memeriksa pasangan posisi (i,j) dengan i lebih kecil dari j, masing-masing sekali. Pasangan dicatat jika D[i]+D[j]=11. Urutan hasil tidak menjadi syarat. Tidak ada pemakaian posisi yang sama dua kali dalam satu pasangan.\n\nD diganti [2,2,9]. Dengan aturan awal, banyak pasangan posisi yang dicatat ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "0"
+    ],
+    "explanation": "Posisi satu dan dua sama-sama bernilai dua dan masing-masing dapat dipasangkan dengan posisi tiga. Tujuannya pasangan posisi, bukan pasangan nilai unik.",
+    "source_line": 64,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar bilangan D=[2,4,7,9] memiliki posisi mulai 1. Program memeriksa pasangan posisi (i,j) dengan i lebih kecil dari j, masing-masing sekali. Pasangan dicatat jika D[i]+D[j]=11. Urutan hasil tidak menjadi syarat. Tidak ada pemakaian posisi yang sama dua kali dalam satu pasangan.\n\nMengapa mengganti daftar dengan himpunan nilai unik dapat mengubah jawaban pada contoh terakhir?",
+    "answer": "Pengulangan pada posisi berbeda merupakan informasi yang diperlukan untuk menghitung pasangan posisi",
+    "wrong": [
+      "Himpunan selalu menambah nilai baru",
+      "Nilai dua tidak pernah boleh berulang",
+      "Pasangan posisi selalu sama dengan pasangan nilai unik"
+    ],
+    "explanation": "Menghapus pengulangan menghilangkan satu posisi bernilai dua, sehingga dua pasangan posisi dapat menyusut menjadi satu pasangan nilai.",
+    "source_line": 65,
+    "testlet": "pasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alur laporan memakai modul baca yang menghasilkan daftar teks, ubah yang menghasilkan daftar bilangan atau status gagal, ringkas yang menerima daftar bilangan dan menghasilkan pasangan (jumlah,banyak), serta rata yang menerima pasangan itu. rata hanya boleh membagi jika banyak lebih besar dari nol. Daftar kosong adalah masukan sah bagi ringkas.\n\nPada daftar teks [“2”,“4”], nilai yang diteruskan ringkas ke rata ialah ...",
+    "answer": "(6,2)",
+    "wrong": [
+      "(2,6)",
+      "(3,2)",
+      "(6,0)"
+    ],
+    "explanation": "Dua nilai sah dijumlahkan menjadi enam dan dihitung sebagai dua elemen. Urutan pasangan jumlah lalu banyak harus diikuti.",
+    "source_line": 67,
+    "testlet": "jalurmodul"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alur laporan memakai modul baca yang menghasilkan daftar teks, ubah yang menghasilkan daftar bilangan atau status gagal, ringkas yang menerima daftar bilangan dan menghasilkan pasangan (jumlah,banyak), serta rata yang menerima pasangan itu. rata hanya boleh membagi jika banyak lebih besar dari nol. Daftar kosong adalah masukan sah bagi ringkas.\n\nPada daftar kosong, penanganan yang sesuai sebelum hasil angka ditampilkan ialah ...",
+    "answer": "Tandai tidak ada data untuk rata-rata karena ringkas menghasilkan (0,0)",
+    "wrong": [
+      "Bagi nol dengan nol lalu sebut hasilnya nol",
+      "Anggap banyak satu tanpa catatan",
+      "Kembalikan angka terakhir dari uji terdahulu"
+    ],
+    "explanation": "Kosong sah untuk ringkas tetapi tidak memberi penyebut positif bagi rata. Syarat pada hubungan modul tetap perlu diperiksa.",
+    "source_line": 68,
+    "testlet": "jalurmodul"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alur laporan memakai modul baca yang menghasilkan daftar teks, ubah yang menghasilkan daftar bilangan atau status gagal, ringkas yang menerima daftar bilangan dan menghasilkan pasangan (jumlah,banyak), serta rata yang menerima pasangan itu. rata hanya boleh membagi jika banyak lebih besar dari nol. Daftar kosong adalah masukan sah bagi ringkas.\n\nJika ubah mengembalikan gagal untuk satu teks, apa yang salah bila status itu langsung dikirim ke ringkas?",
+    "answer": "Jenis hasil gagal tidak memenuhi masukan daftar bilangan yang dijanjikan ringkas",
+    "wrong": [
+      "Semua status gagal otomatis daftar kosong",
+      "ringkas pasti dapat mengubah teks apa pun",
+      "Pasangan hasil rata selalu tidak relevan"
+    ],
+    "explanation": "Alur normal hanya boleh dilanjutkan ketika hasil ubah memenuhi prasyarat modul berikutnya; kegagalan memerlukan cabang tersendiri.",
+    "source_line": 69,
+    "testlet": "jalurmodul"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alur laporan memakai modul baca yang menghasilkan daftar teks, ubah yang menghasilkan daftar bilangan atau status gagal, ringkas yang menerima daftar bilangan dan menghasilkan pasangan (jumlah,banyak), serta rata yang menerima pasangan itu. rata hanya boleh membagi jika banyak lebih besar dari nol. Daftar kosong adalah masukan sah bagi ringkas.\n\nTim mengganti ringkas agar hanya mengembalikan jumlah, tanpa memperbarui rata. Mengapa ini bukan perubahan internal yang bebas dampak?",
+    "answer": "Bentuk keluaran antarmuka berubah sehingga rata kehilangan informasi banyak data",
+    "wrong": [
+      "Jumlah sama selalu membuat semua pemanggil tetap benar",
+      "Nama ringkas menjamin hasil tetap pasangan",
+      "Semua data selalu panjang dua"
+    ],
+    "explanation": "Informasi pembagi merupakan bagian kontrak. Menghilangkannya memengaruhi pemanggil meskipun penjumlahan masih benar.",
+    "source_line": 70,
+    "testlet": "jalurmodul"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simpul A terhubung ke B dan C; B ke D; C ke D dan E; D ke F; E ke F. Jalur satu arah hanya seperti yang disebut. Program mulai antrean [A] dan himpunan terlihat yang semula hanya berisi A. Ambil simpul depan, catat namanya, lalu masukkan tetangga yang belum terlihat ke belakang menurut abjad dan langsung tandai terlihat. Ulangi sampai antrean kosong.\n[GAMBAR: antrean-simpul.png]\n\nUrutan simpul yang dicatat ialah ...",
+    "answer": "A,B,C,D,E,F",
+    "wrong": [
+      "A,B,D,F,C,E",
+      "A,C,E,F,B,D",
+      "A,B,C,D,D,E,F,F"
+    ],
+    "explanation": "Antrean menjaga urutan penemuan. D sudah ditandai saat dimasukkan dari B, sehingga tidak dimasukkan ulang ketika C diproses.",
+    "source_line": 72,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simpul A terhubung ke B dan C; B ke D; C ke D dan E; D ke F; E ke F. Jalur satu arah hanya seperti yang disebut. Program mulai antrean [A] dan himpunan terlihat yang semula hanya berisi A. Ambil simpul depan, catat namanya, lalu masukkan tetangga yang belum terlihat ke belakang menurut abjad dan langsung tandai terlihat. Ulangi sampai antrean kosong.\n[GAMBAR: antrean-simpul.png]\n\nSesudah C selesai diproses, isi antrean ialah ...",
+    "answer": "[D,E]",
+    "wrong": [
+      "[E,D]",
+      "[D,D,E]",
+      "[F]"
+    ],
+    "explanation": "Setelah A antrean B,C; setelah B menjadi C,D; saat C diproses D sudah terlihat dan hanya E ditambahkan, sehingga D,E.",
+    "source_line": 73,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simpul A terhubung ke B dan C; B ke D; C ke D dan E; D ke F; E ke F. Jalur satu arah hanya seperti yang disebut. Program mulai antrean [A] dan himpunan terlihat yang semula hanya berisi A. Ambil simpul depan, catat namanya, lalu masukkan tetangga yang belum terlihat ke belakang menurut abjad dan langsung tandai terlihat. Ulangi sampai antrean kosong.\n[GAMBAR: antrean-simpul.png]\n\nMengapa penandaan dilakukan saat memasukkan tetangga, bukan menunggu ia keluar antrean?",
+    "answer": "Mencegah simpul yang sama dimasukkan beberapa kali oleh pendahulu berbeda sebelum sempat diproses",
+    "wrong": [
+      "Agar semua simpul diproses dua kali",
+      "Agar jalur satu arah berubah dua arah",
+      "Agar antrean selalu berisi satu elemen"
+    ],
+    "explanation": "D dapat dijangkau dari B dan C. Penandaan ketika masuk memastikan penemuan berikutnya tidak membuat antrean duplikat.",
+    "source_line": 74,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simpul A terhubung ke B dan C; B ke D; C ke D dan E; D ke F; E ke F. Jalur satu arah hanya seperti yang disebut. Program mulai antrean [A] dan himpunan terlihat yang semula hanya berisi A. Ambil simpul depan, catat namanya, lalu masukkan tetangga yang belum terlihat ke belakang menurut abjad dan langsung tandai terlihat. Ulangi sampai antrean kosong.\n[GAMBAR: antrean-simpul.png]\n\nDengan semua jalur memerlukan satu langkah, banyak langkah minimum A ke F ialah ...",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "Rute A–B–D–F atau A–C–D–F atau A–C–E–F memakai tiga jalur. Tidak ada jalur dari B atau C langsung ke F.",
+    "source_line": 75,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua variabel mulai x=1 dan y=2. Satu putaran menjalankan berurutan: t=x; x=y; y=t+y. Program melakukan tiga putaran. Nilai t menyimpan x lama pada tiap putaran; tidak ada perubahan lain.\n\nPasangan x,y setelah tiga putaran ialah ...",
+    "answer": "(5,8)",
+    "wrong": [
+      "(3,5)",
+      "(8,13)",
+      "(2,8)"
+    ],
+    "explanation": "Pasangan berubah (1,2) menjadi (2,3), lalu (3,5), lalu (5,8). Nilai sementara menjaga x lama untuk penjumlahan.",
+    "source_line": 77,
+    "testlet": "gilir"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua variabel mulai x=1 dan y=2. Satu putaran menjalankan berurutan: t=x; x=y; y=t+y. Program melakukan tiga putaran. Nilai t menyimpan x lama pada tiap putaran; tidak ada perubahan lain.\n\nJika t dihapus dan baris terakhir menjadi y=x+y setelah x=y, pasangan sesudah satu putaran ialah ...",
+    "answer": "(2,4)",
+    "wrong": [
+      "(2,3)",
+      "(1,3)",
+      "(3,2)"
+    ],
+    "explanation": "Setelah x=y, x sudah bernilai dua. Penjumlahan x+y lalu menghasilkan empat, bukan memakai x lama satu.",
+    "source_line": 78,
+    "testlet": "gilir"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua variabel mulai x=1 dan y=2. Satu putaran menjalankan berurutan: t=x; x=y; y=t+y. Program melakukan tiga putaran. Nilai t menyimpan x lama pada tiap putaran; tidak ada perubahan lain.\n\nSifat hubungan yang benar sesudah setiap putaran versi asli ialah ...",
+    "answer": "x baru sama dengan y lama, dan y baru sama dengan jumlah kedua nilai lama",
+    "wrong": [
+      "Kedua nilai baru selalu sama",
+      "x baru selalu tetap satu",
+      "y baru selalu dua kali x lama"
+    ],
+    "explanation": "Urutan penugasan dengan variabel sementara mempertahankan dua nilai lama yang diperlukan untuk hubungan tersebut.",
+    "source_line": 79,
+    "testlet": "gilir"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua variabel mulai x=1 dan y=2. Satu putaran menjalankan berurutan: t=x; x=y; y=t+y. Program melakukan tiga putaran. Nilai t menyimpan x lama pada tiap putaran; tidak ada perubahan lain.\n\nMengapa menguji hanya keadaan awal x=0,y=0 tidak dapat membedakan versi asli dari versi tanpa t itu?",
+    "answer": "Kedua versi tetap menghasilkan nol sehingga kesalahan penggunaan nilai lama tidak terlihat pada kasus tersebut",
+    "wrong": [
+      "Nol bukan bilangan sah dalam algoritma apa pun",
+      "Semua uji yang berbeda pasti identik",
+      "Variabel sementara tidak pernah berpengaruh"
+    ],
+    "explanation": "Masukan yang tidak membedakan perilaku dapat kebetulan lolos. Pasangan awal tidak nol diperlukan untuk menyingkap perbedaan ini.",
+    "source_line": 80,
+    "testlet": "gilir"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma merangkum deretan huruf dengan pasangan (huruf,banyak kemunculan berurutan). Contoh masukan A,A,B,B,B,A dibaca dari kiri. Kelompok baru dimulai ketika huruf berubah; kelompok terakhir juga harus disimpan setelah pembacaan selesai. Urutan kelompok dipertahankan.\n\nHasil ringkasan yang benar ialah ...",
+    "answer": "[(A,2),(B,3),(A,1)]",
+    "wrong": [
+      "[(A,3),(B,3)]",
+      "[(A,2),(B,3)]",
+      "[(B,3),(A,3)]"
+    ],
+    "explanation": "Kemunculan A terakhir terpisah dari dua A awal karena diselingi B. Ringkasan ini kelompok berurutan, bukan frekuensi seluruh nilai.",
+    "source_line": 82,
+    "testlet": "padat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma merangkum deretan huruf dengan pasangan (huruf,banyak kemunculan berurutan). Contoh masukan A,A,B,B,B,A dibaca dari kiri. Kelompok baru dimulai ketika huruf berubah; kelompok terakhir juga harus disimpan setelah pembacaan selesai. Urutan kelompok dipertahankan.\n\nProgram hanya menyimpan kelompok ketika menemui huruf berbeda dan lupa langkah akhir. Hasilnya pada contoh ialah ...",
+    "answer": "[(A,2),(B,3)]",
+    "wrong": [
+      "[(A,2),(B,3),(A,1)]",
+      "[(A,3),(B,3)]",
+      "[]"
+    ],
+    "explanation": "Perubahan A ke B menyimpan kelompok A awal; B ke A menyimpan B. Kelompok A terakhir tidak diikuti perubahan sehingga hilang tanpa penyimpanan akhir.",
+    "source_line": 83,
+    "testlet": "padat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma merangkum deretan huruf dengan pasangan (huruf,banyak kemunculan berurutan). Contoh masukan A,A,B,B,B,A dibaca dari kiri. Kelompok baru dimulai ketika huruf berubah; kelompok terakhir juga harus disimpan setelah pembacaan selesai. Urutan kelompok dipertahankan.\n\nMasukan mana membuat versi salah tidak menyimpan satu kelompok pun meskipun masukannya tidak kosong?",
+    "answer": "C,C,C",
+    "wrong": [
+      "A,B,C,D",
+      "Daftar kosong",
+      "A,B,A,B"
+    ],
+    "explanation": "Pada C,C,C tidak ada perubahan huruf sepanjang pembacaan. Versi salah menyimpan kosong, padahal seharusnya satu kelompok C berjumlah tiga.",
+    "source_line": 84,
+    "testlet": "padat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma merangkum deretan huruf dengan pasangan (huruf,banyak kemunculan berurutan). Contoh masukan A,A,B,B,B,A dibaca dari kiri. Kelompok baru dimulai ketika huruf berubah; kelompok terakhir juga harus disimpan setelah pembacaan selesai. Urutan kelompok dipertahankan.\n\nTim mengganti ringkasan dengan tabel frekuensi lalu mencoba membangun ulang urutan awal. Mengapa itu belum cukup?",
+    "answer": "Frekuensi total tidak menyimpan urutan dan batas kelompok yang dipisahkan huruf lain",
+    "wrong": [
+      "Frekuensi selalu memiliki data lebih banyak daripada masukan",
+      "Semua urutan dengan huruf sama pasti identik",
+      "Tabel frekuensi tidak dapat memuat angka"
+    ],
+    "explanation": "Deret A,A,B,B,B,A dan A,A,A,B,B,B memiliki frekuensi sama tetapi urutan berbeda. Informasi yang hilang tidak bisa dipulihkan hanya dari total.",
+    "source_line": 85,
+    "testlet": "padat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua daftar telah terurut naik: L=[1,4,4] dan R=[2,4,5]. Program membandingkan nilai terdepan yang belum dipakai, memilih yang lebih kecil; jika sama pilih dari L dahulu. Nilai terpilih ditambahkan ke hasil dan posisi hanya daftar asalnya maju satu. Ketika satu daftar habis, salin sisa daftar lain. Semua pengulangan dipertahankan.\n\nDaftar hasil akhirnya ialah ...",
+    "answer": "[1,2,4,4,4,5]",
+    "wrong": [
+      "[1,2,4,5]",
+      "[1,4,4,2,4,5]",
+      "[1,2,4,4,5]"
+    ],
+    "explanation": "Penggabungan memilih minimum terdepan sambil mempertahankan seluruh enam elemen, termasuk tiga kemunculan nilai empat.",
+    "source_line": 87,
+    "testlet": "gabungurut"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua daftar telah terurut naik: L=[1,4,4] dan R=[2,4,5]. Program membandingkan nilai terdepan yang belum dipakai, memilih yang lebih kecil; jika sama pilih dari L dahulu. Nilai terpilih ditambahkan ke hasil dan posisi hanya daftar asalnya maju satu. Ketika satu daftar habis, salin sisa daftar lain. Semua pengulangan dipertahankan.\n\nSesudah dua nilai pertama dipilih, kedua nilai terdepan adalah 4 dan 4. Pada aturan ini, dua pemilihan berikut berasal dari ...",
+    "answer": "L lalu L",
+    "wrong": [
+      "L lalu R",
+      "R lalu L",
+      "R lalu R"
+    ],
+    "explanation": "Kedua nilai empat di L dipilih lebih dahulu pada seri; setelah satu dipakai, terdepan L masih empat dan tetap menang seri berikutnya.",
+    "source_line": 88,
+    "testlet": "gabungurut"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua daftar telah terurut naik: L=[1,4,4] dan R=[2,4,5]. Program membandingkan nilai terdepan yang belum dipakai, memilih yang lebih kecil; jika sama pilih dari L dahulu. Nilai terpilih ditambahkan ke hasil dan posisi hanya daftar asalnya maju satu. Ketika satu daftar habis, salin sisa daftar lain. Semua pengulangan dipertahankan.\n\nJika saat nilai sama kedua posisi sekaligus dimajukan tetapi hasil hanya ditambah satu nilai, apa akibatnya?",
+    "answer": "Sebagian pengulangan hilang meskipun hasil yang tersisa mungkin masih terurut",
+    "wrong": [
+      "Semua nilai pasti menjadi terbalik",
+      "Jumlah elemen pasti bertambah",
+      "Daftar R tidak pernah dibaca"
+    ],
+    "explanation": "Satu langkah itu mengonsumsi dua elemen tetapi hanya menyimpan satu. Keterurutan saja belum memastikan seluruh data dipertahankan.",
+    "source_line": 89,
+    "testlet": "gabungurut"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua daftar telah terurut naik: L=[1,4,4] dan R=[2,4,5]. Program membandingkan nilai terdepan yang belum dipakai, memilih yang lebih kecil; jika sama pilih dari L dahulu. Nilai terpilih ditambahkan ke hasil dan posisi hanya daftar asalnya maju satu. Ketika satu daftar habis, salin sisa daftar lain. Semua pengulangan dipertahankan.\n\nMengapa prasyarat kedua daftar terurut penting untuk cara memilih nilai terdepan?",
+    "answer": "Nilai yang belum terbaca di belakang tidak boleh lebih kecil daripada bagian depan yang sedang mewakilinya",
+    "wrong": [
+      "Semua daftar terurut wajib memiliki panjang sama",
+      "Nilai sama dilarang dalam daftar",
+      "Urutan hanya memengaruhi warna tampilan"
+    ],
+    "explanation": "Bagian depan merupakan kandidat minimum sisa daftar karena urut. Tanpa sifat ini, nilai kecil di belakang dapat muncul terlambat sehingga hasil tidak terurut.",
+    "source_line": 90,
+    "testlet": "gabungurut"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar tugas awal [A,B,C]. Pada setiap putaran, ambil elemen depan. Jika A, tandai selesai tanpa dikembalikan. Jika B, ubah namanya menjadi A lalu letakkan di belakang. Jika C, ubah menjadi B lalu letakkan di belakang. Tidak ada tugas baru dari luar dan setiap putaran memproses tepat satu elemen.\n\nIsi antrean setelah dua putaran ialah ...",
+    "answer": "[C,A]",
+    "wrong": [
+      "[A,C]",
+      "[C,B]",
+      "[A,B,C]"
+    ],
+    "explanation": "Putaran satu menyelesaikan A sehingga tersisa B,C. Putaran dua mengambil B, mengubahnya ke A, dan menaruh belakang, menghasilkan C,A.",
+    "source_line": 92,
+    "testlet": "putaran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar tugas awal [A,B,C]. Pada setiap putaran, ambil elemen depan. Jika A, tandai selesai tanpa dikembalikan. Jika B, ubah namanya menjadi A lalu letakkan di belakang. Jika C, ubah menjadi B lalu letakkan di belakang. Tidak ada tugas baru dari luar dan setiap putaran memproses tepat satu elemen.\n\nBanyak putaran sampai antrean kosong ialah ...",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "4",
+      "5"
+    ],
+    "explanation": "A membutuhkan satu pemrosesan, B dua, dan C tiga. Total enam; antrean mengatur giliran tanpa mengubah jumlah proses yang diperlukan tiap tugas.",
+    "source_line": 93,
+    "testlet": "putaran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar tugas awal [A,B,C]. Pada setiap putaran, ambil elemen depan. Jika A, tandai selesai tanpa dikembalikan. Jika B, ubah namanya menjadi A lalu letakkan di belakang. Jika C, ubah menjadi B lalu letakkan di belakang. Tidak ada tugas baru dari luar dan setiap putaran memproses tepat satu elemen.\n\nPenjelasan penghentian yang sesuai ialah ...",
+    "answer": "Jumlah bobot tugas dengan A=1,B=2,C=3 turun satu setiap putaran hingga nol",
+    "wrong": [
+      "Panjang antrean selalu turun satu setiap putaran",
+      "Setiap tugas langsung selesai sekali diproses",
+      "Antrean wajib berhenti karena namanya hanya satu huruf"
+    ],
+    "explanation": "Panjang antrean kadang tetap, tetapi ukuran bobot menurun pada perubahan C ke B, B ke A, maupun penghapusan A, sehingga ada dasar penghentian.",
+    "source_line": 94,
+    "testlet": "putaran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar tugas awal [A,B,C]. Pada setiap putaran, ambil elemen depan. Jika A, tandai selesai tanpa dikembalikan. Jika B, ubah namanya menjadi A lalu letakkan di belakang. Jika C, ubah menjadi B lalu letakkan di belakang. Tidak ada tugas baru dari luar dan setiap putaran memproses tepat satu elemen.\n\nAturan B keliru diubah menjadi “kembalikan B tanpa perubahan”. Jika masih ada B, apa risikonya?",
+    "answer": "Proses dapat tidak selesai karena B terus masuk kembali tanpa kemajuan",
+    "wrong": [
+      "B pasti hilang setelah dua putaran",
+      "Semua tugas otomatis menjadi C",
+      "Antrean langsung kosong"
+    ],
+    "explanation": "Tugas B tidak pernah mendekati keadaan selesai pada aturan keliru. Pengurangan ukuran kemajuan yang mendasari penghentian tidak lagi berlaku.",
+    "source_line": 95,
+    "testlet": "putaran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi batas(x) menerima bilangan bulat dan mengembalikan 0 jika x<0, mengembalikan 10 jika x>10, selain itu x. Fungsi bonus(x) mengembalikan x+3. Rencana awal ialah batas(bonus(x)); rencana baru bonus(batas(x)). Kedua fungsi hanya mengembalikan nilai, tanpa efek samping.\n\nUntuk x=9, hasil rencana awal dan baru berturut-turut ialah ...",
+    "answer": "10 dan 12",
+    "wrong": [
+      "12 dan 10",
+      "10 dan 10",
+      "12 dan 12"
+    ],
+    "explanation": "Awal menambah menjadi dua belas lalu membatasi menjadi sepuluh. Baru membatasi sembilan tetap sembilan, lalu menambah menjadi dua belas.",
+    "source_line": 97,
+    "testlet": "potong"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi batas(x) menerima bilangan bulat dan mengembalikan 0 jika x<0, mengembalikan 10 jika x>10, selain itu x. Fungsi bonus(x) mengembalikan x+3. Rencana awal ialah batas(bonus(x)); rencana baru bonus(batas(x)). Kedua fungsi hanya mengembalikan nilai, tanpa efek samping.\n\nMasukan mana membedakan kedua rencana di sisi batas bawah?",
+    "answer": "−5",
+    "wrong": [
+      "0",
+      "2",
+      "5"
+    ],
+    "explanation": "Awal mengubah minus lima menjadi minus dua lalu nol. Baru membatasi minus lima menjadi nol lalu menambah menjadi tiga.",
+    "source_line": 98,
+    "testlet": "potong"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi batas(x) menerima bilangan bulat dan mengembalikan 0 jika x<0, mengembalikan 10 jika x>10, selain itu x. Fungsi bonus(x) mengembalikan x+3. Rencana awal ialah batas(bonus(x)); rencana baru bonus(batas(x)). Kedua fungsi hanya mengembalikan nilai, tanpa efek samping.\n\nJika keluaran akhir wajib berada antara 0 dan 10, termasuk batas, rencana yang menjaminnya ialah ...",
+    "answer": "Rencana awal karena pembatasan dilakukan terakhir",
+    "wrong": [
+      "Rencana baru karena pembatasan pertama tidak dapat diubah",
+      "Keduanya karena memiliki fungsi yang sama",
+      "Tidak ada karena bonus selalu membuat negatif"
+    ],
+    "explanation": "Fungsi batas paling luar menentukan rentang hasil akhir. Bonus setelah pembatasan dapat menaikkan hasil melewati sepuluh.",
+    "source_line": 99,
+    "testlet": "potong"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi batas(x) menerima bilangan bulat dan mengembalikan 0 jika x<0, mengembalikan 10 jika x>10, selain itu x. Fungsi bonus(x) mengembalikan x+3. Rencana awal ialah batas(bonus(x)); rencana baru bonus(batas(x)). Kedua fungsi hanya mengembalikan nilai, tanpa efek samping.\n\nApa prinsip yang ditunjukkan perbedaan ini?",
+    "answer": "Memakai modul yang sama dalam urutan berbeda belum tentu menghasilkan perilaku yang sama",
+    "wrong": [
+      "Modul murni selalu dapat ditukar urutannya",
+      "Semua fungsi penambahan harus dihapus",
+      "Hasil hanya ditentukan nama parameter"
+    ],
+    "explanation": "Komposisi mengikuti aliran nilai. Ketiadaan efek samping tidak membuat dua operasi otomatis saling dapat ditukar.",
+    "source_line": 100,
+    "testlet": "potong"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu ruang memiliki jadwal A=[08.00,09.00), B=[09.00,10.00), C=[08.30,09.30). Tanda kurung menyatakan waktu mulai termasuk, waktu selesai tidak termasuk. Dua jadwal bentrok jika ada waktu yang tercakup keduanya. Fungsi bentrok memeriksa setiap pasangan sekali, bukan pasangan dengan dirinya sendiri.\n\nPasangan yang bentrok ialah ...",
+    "answer": "A–C dan B–C",
+    "wrong": [
+      "A–B saja",
+      "A–B dan A–C",
+      "Semua pasangan"
+    ],
+    "explanation": "A dan B bertemu tepat di batas tanpa waktu bersama. C mencakup sebagian waktu A serta sebagian waktu B.",
+    "source_line": 102,
+    "testlet": "benturan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu ruang memiliki jadwal A=[08.00,09.00), B=[09.00,10.00), C=[08.30,09.30). Tanda kurung menyatakan waktu mulai termasuk, waktu selesai tidak termasuk. Dua jadwal bentrok jika ada waktu yang tercakup keduanya. Fungsi bentrok memeriksa setiap pasangan sekali, bukan pasangan dengan dirinya sendiri.\n\nSyarat yang sesuai untuk dua interval [s1,e1) dan [s2,e2) yang masing-masing memiliki s<e ialah ...",
+    "answer": "s1<e2 dan s2<e1",
+    "wrong": [
+      "s1≤e2 dan s2≤e1",
+      "s1=e1 dan s2=e2",
+      "e1<s1 dan e2<s2"
+    ],
+    "explanation": "Pertindihan berdurasi positif memerlukan kedua perbandingan ketat. Tanda sama akan keliru memasukkan pertemuan tepat di batas.",
+    "source_line": 103,
+    "testlet": "benturan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu ruang memiliki jadwal A=[08.00,09.00), B=[09.00,10.00), C=[08.30,09.30). Tanda kurung menyatakan waktu mulai termasuk, waktu selesai tidak termasuk. Dua jadwal bentrok jika ada waktu yang tercakup keduanya. Fungsi bentrok memeriksa setiap pasangan sekali, bukan pasangan dengan dirinya sendiri.\n\nKasus uji paling langsung membedakan perbandingan ketat dari tidak ketat ialah ...",
+    "answer": "Dua jadwal dengan akhir pertama tepat sama dengan awal kedua",
+    "wrong": [
+      "Dua jadwal sama persis dengan durasi positif",
+      "Satu jadwal yang terletak penuh di dalam jadwal lain",
+      "Dua jadwal yang terpisah satu jam"
+    ],
+    "explanation": "Kasus pertemuan tepat batas tidak bentrok menurut definisi, tetapi dapat salah ditandai jika perbandingan menggunakan kurang dari atau sama dengan.",
+    "source_line": 104,
+    "testlet": "benturan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu ruang memiliki jadwal A=[08.00,09.00), B=[09.00,10.00), C=[08.30,09.30). Tanda kurung menyatakan waktu mulai termasuk, waktu selesai tidak termasuk. Dua jadwal bentrok jika ada waktu yang tercakup keduanya. Fungsi bentrok memeriksa setiap pasangan sekali, bukan pasangan dengan dirinya sendiri.\n\nModul antarmuka menerima pukul “9:00” sebagai teks. Sebelum memakai perbandingan numerik interval, penghubung perlu ...",
+    "answer": "Mengubah waktu ke representasi bilangan yang konsisten dan memvalidasi batasnya",
+    "wrong": [
+      "Membandingkan panjang teks sebagai pengganti waktu",
+      "Menghapus titik dua tanpa aturan lalu menebak satuan",
+      "Menganggap semua format teks otomatis sepadan"
+    ],
+    "explanation": "Representasi seperti menit sejak awal hari memudahkan perbandingan yang jelas. Format dan validitas waktu perlu ditetapkan, bukan diasumsikan dari tampilan.",
+    "source_line": 105,
+    "testlet": "benturan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Modul pilih(data,k) mengembalikan k kode dengan skor tertinggi, skor menurun dan kode alfabetis menaik jika seri. Data [(C,8),(A,9),(B,9),(D,7)], k=2. Masukan tidak boleh diubah. k sah antara 0 dan panjang data; di luar itu menghasilkan status gagal. Kode unik.\n\nHasil yang sesuai ialah ...",
+    "answer": "[A,B]",
+    "wrong": [
+      "[B,A]",
+      "[A,C]",
+      "[C,A]"
+    ],
+    "explanation": "Skor sembilan milik A dan B tertinggi; seri dipecahkan menurut kode, sehingga A kemudian B.",
+    "source_line": 107,
+    "testlet": "ujiubah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Modul pilih(data,k) mengembalikan k kode dengan skor tertinggi, skor menurun dan kode alfabetis menaik jika seri. Data [(C,8),(A,9),(B,9),(D,7)], k=2. Masukan tidak boleh diubah. k sah antara 0 dan panjang data; di luar itu menghasilkan status gagal. Kode unik.\n\nImplementasi mengurutkan daftar asli di tempat lalu mengambil dua kode. Mengapa hasil [A,B] belum membuktikan kontrak terpenuhi?",
+    "answer": "Masukan berubah padahal kontrak melarang perubahan terhadapnya",
+    "wrong": [
+      "Urutan A,B pasti salah pada skor sembilan",
+      "k=2 berada di luar batas",
+      "Kode tidak pernah boleh diurutkan"
+    ],
+    "explanation": "Nilai hasil dan efek terhadap masukan merupakan dua syarat berbeda. Keluaran benar dapat menyertai pelanggaran keadaan data.",
+    "source_line": 108,
+    "testlet": "ujiubah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Modul pilih(data,k) mengembalikan k kode dengan skor tertinggi, skor menurun dan kode alfabetis menaik jika seri. Data [(C,8),(A,9),(B,9),(D,7)], k=2. Masukan tidak boleh diubah. k sah antara 0 dan panjang data; di luar itu menghasilkan status gagal. Kode unik.\n\nUntuk k=0, perilaku yang tepat ialah ...",
+    "answer": "Mengembalikan daftar kosong tanpa mengubah masukan",
+    "wrong": [
+      "Menghasilkan status gagal karena nol selalu dilarang",
+      "Memilih kode pertama sebagai pengganti",
+      "Mengembalikan seluruh kode"
+    ],
+    "explanation": "Kontrak secara eksplisit mengizinkan nol, berarti tidak ada kode yang diminta. Ini berbeda dari k negatif atau melampaui panjang data.",
+    "source_line": 109,
+    "testlet": "ujiubah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Modul pilih(data,k) mengembalikan k kode dengan skor tertinggi, skor menurun dan kode alfabetis menaik jika seri. Data [(C,8),(A,9),(B,9),(D,7)], k=2. Masukan tidak boleh diubah. k sah antara 0 dan panjang data; di luar itu menghasilkan status gagal. Kode unik.\n\nUji perubahan yang paling lengkap memeriksa ...",
+    "answer": "Isi dan urutan hasil, seri, k nol, k di luar batas, dan keutuhan data sumber",
+    "wrong": [
+      "Hanya dua kode hasil pada contoh awal",
+      "Hanya waktu eksekusi satu kali",
+      "Hanya apakah judul fungsi tetap sama"
+    ],
+    "explanation": "Kontrak memiliki beberapa dimensi yang dapat gagal terpisah; satu contoh hasil tidak mencakup batas dan efek samping.",
+    "source_line": 110,
+    "testlet": "ujiubah"
+  }
+]

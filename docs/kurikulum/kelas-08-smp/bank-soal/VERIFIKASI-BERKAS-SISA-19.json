@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "question_blocks": 15200,
+  "new": 2717,
+  "shared": 12483,
+  "changed_progress_rows": 152,
+  "cumulative_grade8_active_materials": 168,
+  "cumulative_grade8_completed_subjects": 21,
+  "local_links": 1823,
+  "answer_positions": {
+    "A": 3809,
+    "B": 3794,
+    "C": 3849,
+    "D": 3748
+  },
+  "image_manifest_entries": 207,
+  "prior_importers_unchanged": true,
+  "prior_docs_preserved_as_prefix": true,
+  "csv_and_source_bindings_match": true,
+  "python_syntax_passed": true,
+  "php_lint_passed": [
+    "scripts/import_reviewed_smp8_remaining_material.php",
+    "application/controllers/cli/Import_reviewed_smp8_remaining_material.php",
+    "scripts/smp8_remaining/snapshot.php"
+  ]
+}

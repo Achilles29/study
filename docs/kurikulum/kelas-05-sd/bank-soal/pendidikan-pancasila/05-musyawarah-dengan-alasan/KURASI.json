@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "56b335db05543200835d3cfc527b860f9881506faf6c041d4353331f1d119d50",
+  "alignment": "Tujuan, giliran, alasan, dan keputusan sebagai dasar musyawarah beralasan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "5695e4c7ec73c67558f8215bb37d2cb8a215b17335b0d4b8acfdc0cda4ffafdb",
+      "expected_answer": "Ruang B karena cukup dan aman dipakai",
+      "reason": "B memenuhi dua syarat: cukup dan aman; luas terbesar bukan penentu tunggal.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "c55893266a929a00303cf8ecc9523645458d31c1d8a0e1d6eb5081b1ed2718e8",
+      "expected_answer": "memeriksa catatan batas waktu sebelum mempertahankan pilihan",
+      "reason": "Bukti ketidakcocokan syarat perlu diperiksa meski berasal dari sedikit pendukung.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "0bb22213ef6d886ecd457475122c97912c83022f2f3861b867567a47378b1103",
+      "expected_answer": "kegiatan direncanakan di luar jika tempat dinyatakan siap",
+      "reason": "Rencana bersyarat bukan kepastian kesiapan tempat.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Soal dasar, kunci dan kaitan dengan materi ditinjau dari isi bank terkini; gambar sumber dibuka.",
+    "Kasus sulit ditulis khusus kelas 5, ditinjau kembali untuk batas simpulan, hak, tanggung jawab, kesetaraan dan satu kunci.",
+    "Semua sebelas gambar berbeda paket diperiksa; tiga gambar dasar tetap memakai sumber yang sama.",
+    "Draf status papan informasi diperjelas agar jawaban kemajuan tidak menambahkan fakta yang belum disebut."
+  ],
+  "limits": [
+    "Dasar bersama dipakai untuk penguatan prasyarat; bukan 800 butir baru.",
+    "Pemeriksaan otomatis tidak menjamin semua penafsiran semantik; kurasi membaca tetap diperlukan.",
+    "Label sulit belum dikalibrasi empiris atau dipastikan sebagai kisi-kisi lomba tertentu.",
+    "Paket mengikuti delapan topik rancangan kelas 5; bukan klaim seluruh CP dua tahun Fase C telah tercakup."
+  ]
+}

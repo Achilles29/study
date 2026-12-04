@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "bahasa-indonesia",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "01c2f588cf62e31dc59a55fd9bf8b72d9db14e0f9ae2f20c9f93e4661e254ef7",
+  "alignment": "Diskusi dan presentasi berdasarkan data, tanggapan, pertanyaan, sumber serta akses informasi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/bahasa-indonesia/06-diskusi-serta-presentasi-berbasis-data/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "kebutuhan enam",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "Cakupan kelas berbeda",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "mengubah penyebut",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "kriteria tugas",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tabel terbaru",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "Data kami terbatas",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "proses belum final",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "ruang tanya",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [],
+  "math_verification": "../../VERIFIKASI-ISI-TAHAP-1.json",
+  "editorial_findings_fixed": [
+    "Batas ruas jalan diperjelas: hanya D terlarang; A dan B tetap dapat diinjak.",
+    "84 pembahasan numerik diperjelas;108 set opsi numerik dan58 set opsi kontekstual diperbaiki.",
+    "Kata yang menyatu dan pemisahan kata tak tepat diperbaiki pada naskah baru saja.",
+    "Rasio setara 4:6 bukan pengecoh sah sebelum tugas menyebut bentuk paling sederhana; syarat itu kini eksplisit.",
+    "Gambar rangkaian diberi titik kontak sakelar utama; seluruh gambar dibuka bersama konteks."
+  ],
+  "source_review_limits": "1.120 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Label sulit adalah editorial dan belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru memakai192konteks, lima pertanyaan menilai aspek berbeda setiap konteks.",
+    "Sebagian pendalaman seperti peluang berurutan, rata-rata dan volume mengikuti rancangan aplikasi, bukan daftar bab nasional baku kelas6.",
+    "Pilihan ganda tidak menggantikan praktik, menyimak, karya tulis, presentasi atau pemeriksaan kesehatan.",
+    "Pemeriksaan otomatis mendukung pembacaan, tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/bahasa-indonesia/06-diskusi-serta-presentasi-berbasis-data/gambar/dua-versi-data.png",
+      "subject": "bahasa-indonesia",
+      "material": 6,
+      "name": "dua-versi-data.png",
+      "sha256": "3b53018224d7d1d8836b168e191ad08fa087a29cc9289b72923c1076575d0bb4"
+    }
+  ]
+}

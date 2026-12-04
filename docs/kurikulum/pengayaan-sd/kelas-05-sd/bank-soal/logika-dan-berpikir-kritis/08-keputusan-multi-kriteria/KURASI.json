@@ -1,0 +1,231 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "12ef28c6b7f9ac9ee90a39d202fda7c292e933717b457efeb4fba6e4b02f9f8d",
+  "alignment": "Keputusan multi-kriteria: syarat wajib, manfaat/biaya/waktu/keadilan, bobot, penilaian, konsekuensi serta kepekaan pilihan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/08-keputusan-multi-kriteria/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "32d402f2e5f68c2ccc175d1c8bd87e356cb81f006b98669ff2e9948976e067b5",
+      "expected_answer": "A dan B",
+      "reason": "Batas biaya dan waktu termasuk nilai batas, keselamatan wajib.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "8d830593a3566fb795d1ffb50eec1a92ae6a00461cadf18df10cf2097e6f5607",
+      "expected_answer": "P dengan 11",
+      "reason": "Skor kualitas2 dan jangkauan1:11,10,9.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "9e262edd9fb4c3bd3ab4e56ab1a62c533871902496acb799b3101f426968ccf9",
+      "expected_answer": "B",
+      "reason": "A lebih baik pada ketiga ukuran terhadapB.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "4ea05d2687116f743750dab29b96f29525858cb346551c42821e39d3969daeb3",
+      "expected_answer": "B saja",
+      "reason": "Jaminan batas biaya menuntut kemungkinan tertinggi tidak melebihi10.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "6b44729ac5f5283a434036e4190cd49fd2a1c95a96a160c140326b824bca293f",
+      "expected_answer": "V",
+      "reason": "Alokasi8:4 mengikuti rasio peminat8:4.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "29745e9b78511e1ec87fa8bc3794108d6b98eea4647b13282d5aebdb29b73e18",
+      "expected_answer": "A+C dan B+C",
+      "reason": "Hanya dua pasangan ini tidak melebihi anggaran90.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "e58e91c543938691d3175eacf5a9f17c6387c89dd24251bd2134636f019545f7",
+      "expected_answer": "P dan Q seri 13",
+      "reason": "Skor13,13,12 dari bobot2,1,1.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "6c165204e0faa7645716d652156b4626ecb6297c0ec28ad72a829f21552ba4e6",
+      "expected_answer": "periksa keabsahan dan dampaknya pada batas serta perbandingan pilihan",
+      "reason": "Temuan biaya perlu diperiksa sebelum memperbarui keputusan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "a154daca57ae330340303bd8cf25c4839a6d0ea2350df260078e4d033b4e0496",
+      "expected_answer": "A 10 dan B 10",
+      "reason": "Perhitungan bobot tidak memecahkan seri.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 5,
+      "question_sha256": "795c5299004b80777b91910461d43bb865f6ef4648087cd0e6757db5a0572c81",
+      "expected_answer": "A",
+      "reason": "Biaya80 lebih rendah100 hanya setelah aturan pemecah seri disebut.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "8d830593a3566fb795d1ffb50eec1a92ae6a00461cadf18df10cf2097e6f5607",
+      "expected_answer": "P dengan 11",
+      "reason": "Bandingkan semua skor11,10,9.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "2a2449854864b89c38e60d7298102e80886afdb70a388d8a5e51d08adf6214be",
+      "expected_answer": "R dengan 12",
+      "reason": "Bandingkan semua skor7,11,12.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 4,
+      "question_sha256": "bee1e5002b37bd99af6cb8647e39667d77bc80ce4a6f9238734097fb226e6462",
+      "expected_answer": "2",
+      "reason": "Batas selisih dua kali bobot dikurangi3.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 5,
+      "question_sha256": "33550af608e893f19460ca45fdbdb68ea0b7d47373af8cd8150f4e19e3d137c8",
+      "expected_answer": "Q dan R seri 7",
+      "reason": "Dengan bobot1,1 nilai6,7,7.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "29745e9b78511e1ec87fa8bc3794108d6b98eea4647b13282d5aebdb29b73e18",
+      "expected_answer": "A+C dan B+C",
+      "reason": "PasanganAC berbiaya90,BC70,AB100 tidak layak.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "93734b22f6f42b2e8d24b3c0de84a73378ef5a26fe2e8990ac96ce017f4f802b",
+      "expected_answer": "A+C dengan manfaat 13",
+      "reason": "Biaya60+30 dan manfaat8+5.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "8c84d20c6e6bf41d1a076127f6cdc2675c215cc6f9904355a7684aa9baacf5e6",
+      "expected_answer": "A+B dengan manfaat 14",
+      "reason": "Dengan biaya100, pasanganAB layak dan unggul.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "8695e8848775c20012c171021367a4408e7ab13e24b29d5ef180ba6a85774acd",
+      "expected_answer": "B+C dengan manfaat 11",
+      "reason": "LaranganAC diterapkan sebelum penilaian.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "4ef37ceceb88c070bb48a72c67ab3b52358065da0445c21fda022d6ade956e8d",
+      "expected_answer": "Q dengan 14",
+      "reason": "Bobot akses2.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "4396d4243c269babcfd88cd0c45d599bc1fa506d74dcaabe78735ec8e22b2a05",
+      "expected_answer": "R dengan 15",
+      "reason": "Bobot perawatan2.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "85cd571947d048caa26206976d982d610e18df51cf4678f0dc1788afe2a168d2",
+      "expected_answer": "tidak, mutu proses awal perlu dinilai dari informasi yang wajar tersedia saat itu",
+      "reason": "Hasil kemudian berbeda dari penilaian kewajaran proses berdasarkan informasi waktu memilih.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan kunci kandidat dasar dipilih menurut kesesuaian isi;320 dasar bersama dipertahankan tanpa perubahan.",
+    "Penulisan serta revisi480 butir baru memeriksa syarat, cakupan, data, arti urutan, kunci, penjelasan dan kejelasan bahasa.",
+    "Sembilan gambar berbeda dibuka serta dicocokkan dengan teks.",
+    "Seluruh800 butir ekspor diikat ke sumber; model dan pemeriksaan terarah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Kasus transformasi data diganti agar tidak mengulang pasangan data bermedian sama pada dasar.",
+    "Naskah baru divariasikan dari bentuk isian yang terlalu berulang, lalu dibaca kembali; daftar menu yang sempat hilang saat revisi dipulihkan.",
+    "Spasi di sekitar angka pada unit data, kausalitas dan representasi diperbaiki.",
+    "Empat puluh tanggapan pada kasus kutipan ditegaskan berasal dari empat puluh peserta, masing-masing satu tanggapan.",
+    "Unit sumber digital hanya memakai20 dasar umum;60 calon lain pada pola diganti seluruhnya baru dan40 dasar tambahan sumber ditulis khusus konteks digital."
+  ],
+  "limits": [
+    "320 butir dasar memakai ID bersama tanpa perubahan, bukan800 butir baru.",
+    "Rancangan adalah pengayaan aplikasi untuk satu tahun kelas5, bukan mapel wajib nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau terhadap kisi-kisi olimpiade tertentu.",
+    "Pilihan ganda perlu dilengkapi diskusi, praktik investigasi, karya dan penilaian proses.",
+    "Pemeriksaan integritas dan model terpilih tidak membuktikan seluruh kemungkinan kekeliruan semantik atau seluruh antarmuka aplikasi telah diuji."
+  ]
+}

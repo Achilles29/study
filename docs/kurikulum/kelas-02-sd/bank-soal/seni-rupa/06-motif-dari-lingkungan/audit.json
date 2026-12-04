@@ -1,0 +1,91 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "eccd33403eba497a55b6b1a64f3e488a43011818d26066d4e7ff07b4b6780874",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "B": 25,
+    "A": 25,
+    "D": 25,
+    "C": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    6,
+    9,
+    16,
+    20,
+    28,
+    38,
+    50,
+    64,
+    72,
+    76,
+    78,
+    79,
+    83,
+    97,
+    99
+  ],
+  "image_references": {
+    "2": [
+      "06-gagasan-alam.png"
+    ],
+    "5": [
+      "06-rancangan-bunga.png"
+    ],
+    "10": [
+      "06-gagasan-alam.png"
+    ],
+    "16": [
+      "06-rancangan-bunga.png"
+    ],
+    "26": [
+      "06-gagasan-alam.png"
+    ],
+    "28": [
+      "06-rancangan-bunga.png"
+    ],
+    "32": [
+      "06-rancangan-bunga.png"
+    ],
+    "39": [
+      "06-rancangan-bunga.png"
+    ],
+    "47": [
+      "06-gagasan-alam.png"
+    ],
+    "55": [
+      "06-rancangan-bunga.png"
+    ],
+    "62": [
+      "06-rancangan-bunga.png"
+    ],
+    "74": [
+      "06-motif-petak.png"
+    ],
+    "87": [
+      "06-rancangan-bunga.png"
+    ]
+  },
+  "sha256_images": {
+    "06-gagasan-alam.png": "c22c3fb961fea16eacdfbcb7735a1c4213f2646efdbee44c02093f0d3fc216a2",
+    "06-motif-petak.png": "086df7250864f537c43da8181286fcbd325b8deca002d5485b3a33e7c1b9e5e0",
+    "06-rancangan-bunga.png": "196cc0444ddd09ae2563052132df6e71363b345016f960af9ecc3ce482919cdb"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 16
+  },
+  "meaning": "Struktur dan kasus terbatas tidak menjamin kalibrasi kesulitan atau mutu seluruh bahasa."
+}

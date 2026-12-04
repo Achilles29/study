@@ -1,0 +1,92 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "ab54057285d8b158ed55a226c4cc8bf85a591b97ea8d9a87c4f16088c39c3780",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "B": 25,
+    "C": 25,
+    "A": 25,
+    "D": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "sha256_csv": "3cf4baa3ca007488dbaead983771a2e324ba92352253bf399e04d393c6ae7837",
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    10,
+    20,
+    22,
+    30,
+    54,
+    66,
+    72,
+    80,
+    82,
+    84,
+    85,
+    87,
+    95,
+    100
+  ],
+  "image_references": {
+    "3": [
+      "02-kartu-delapan-hitungan.png"
+    ],
+    "7": [
+      "02-kartu-delapan-hitungan.png"
+    ],
+    "12": [
+      "02-awal-gerak.png"
+    ],
+    "18": [
+      "02-kartu-delapan-hitungan.png"
+    ],
+    "25": [
+      "02-awal-gerak.png"
+    ],
+    "31": [
+      "02-kartu-delapan-hitungan.png"
+    ],
+    "36": [
+      "02-awal-gerak.png"
+    ],
+    "40": [
+      "02-kartu-delapan-hitungan.png"
+    ],
+    "47": [
+      "02-awal-gerak.png"
+    ],
+    "58": [
+      "02-kartu-delapan-hitungan.png"
+    ],
+    "65": [
+      "02-awal-gerak.png"
+    ],
+    "79": [
+      "02-kartu-delapan-hitungan.png"
+    ]
+  },
+  "sha256_images": {
+    "02-awal-gerak.png": "791c61c72f8ecc399c3861107439e6acc97076fc3089f822f42ca90559ed0114",
+    "02-kartu-delapan-hitungan.png": "656ea2b585e3dc43b99b64db0be0776a4c357de9e958076b6de48cf108612b7d"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 17
+  },
+  "notes": [
+    "Kedua PNG final dibuka ukuran asli dan 12 rujukan diperiksa. Legenda tahan diperjelas menjadi mempertahankan posisi sebelumnya.",
+    "Perbedaan kotak hitungan dan selang waktu dibedakan secara eksplisit.",
+    "Soal72 dan80 diganti substantif untuk penalaran jadwal tumpang tindih serta tempo pengiring vs waktu awal gerak."
+  ],
+  "limitations": "Model memeriksa kasus terbatas; belum ada kalibrasi kesulitan empiris pada murid."
+}

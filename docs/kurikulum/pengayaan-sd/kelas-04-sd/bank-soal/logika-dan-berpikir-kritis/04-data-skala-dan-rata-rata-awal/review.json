@@ -1,0 +1,36 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "0d965ef1ab68acba96c1bffcdf730fc0b3d89d552d4a4870509c6a50ae2fcbe6",
+  "sha256_images": {
+    "061-1.png": "b5dfbe3ad1842fbe90d9756c27d48a6042972a1dfd37aac80483cdecffcbd698",
+    "069-1.png": "2311bf065f126406f52ea1926b3f6eb144be06b05beb91beb3d86b6a8a3c3f8d"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Membaca data ditambah skala, rata-rata awal, ukuran kelompok dan nilai yang tidak mewakili semua anggota.",
+    "Butir bersama mempertahankan ID/versi Fase B; butir baru dicatat terpisah. Kesulitan editorial belum diuji empiris."
+  ],
+  "new_items": 30,
+  "shared_phase_b_items": 70,
+  "semantic_review_completed": true,
+  "semantic_review": "VERIFIKASI.json",
+  "structural_audit": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "visual_review_completed": true,
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

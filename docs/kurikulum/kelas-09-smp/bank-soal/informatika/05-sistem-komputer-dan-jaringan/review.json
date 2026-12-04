@@ -1,0 +1,27 @@
+{
+  "status": "siap_impor",
+  "date": "2026-12-04",
+  "sha256_csv": "e13aa7ef7b66b861b851f5efd4f6e16576840bfb3c02d45f4ff21bd91484c570",
+  "sha256_images": {
+    "jaringan-lokal-berkas.png": "137f7d3257eadef46b3eaa69c3ea258471f8eadd4d1144408ebf351440264817"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "new_items": 100,
+  "shared_items": 0,
+  "semantic_review_completed": true,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ],
+  "editorial_record": "KURASI.json",
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

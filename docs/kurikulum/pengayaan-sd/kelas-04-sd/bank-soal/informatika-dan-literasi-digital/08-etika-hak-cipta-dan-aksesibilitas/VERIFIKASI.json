@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Etika/privasi dengan pelengkap aksesibilitas: teks alternatif, legenda, kontras, urutan dan saluran informasi.",
+  "new_author_files": [
+    "digital-08.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "digital-08.txt",
+      "line": 20,
+      "question_sha256": "0e46afcd029828f8945e5d4f41c6a21de6bfc41aae1eb04490a0ac8d20312a0d",
+      "result": "passed"
+    },
+    {
+      "file": "digital-08.txt",
+      "line": 21,
+      "question_sha256": "ff608b3d381bfd13a17a7a0fcfeb781d72f5cedb6c858553fbe0ac52d2fd9d08",
+      "result": "passed"
+    },
+    {
+      "file": "digital-08.txt",
+      "line": 22,
+      "question_sha256": "ceac61cc809467f3fdadcfc89e4f709429171967d1d6979d2b0bedbdfb52b25d",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/informatika-dan-literasi-digital/08-etika-privasi-dan-keseimbangan-layar",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

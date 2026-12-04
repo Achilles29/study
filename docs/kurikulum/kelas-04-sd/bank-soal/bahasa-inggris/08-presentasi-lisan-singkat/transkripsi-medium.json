@@ -1,0 +1,137 @@
+{
+  "recognizer": "whisper.cpp medium, English, 3 threads",
+  "human_auditory_review": false,
+  "records": [
+    {
+      "case": 2,
+      "audio_sha256": "0c14c1ec75e888c54880b42a90c886df7fd53705e7c999e997e9e52ac85755b7",
+      "story_sha256": "1145d3b1181417f5762ea5dba610256f345737294c0b1f432851c4712b3249a7",
+      "story": "This is my toy cat. It is gray and white. Its name is Snow. I keep it on a shelf in my bedroom. My sister made its small blue scarf. I like it very much.",
+      "transcript": "This is my toy cat. It is grey and white. Its name is Snow. I keep it on a shelf in my bedroom. My sister made its small blue scarf. I like it very much.",
+      "similarity": 0.9714,
+      "changes": [
+        {
+          "source": "gray",
+          "recognized": "grey"
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "audio_sha256": "61d2a51eb8c2f5b5ce5ad0b9b13e3a66b83bc9faef4f54c56e2f6db05cbc21db",
+      "story_sha256": "663b14a3abd7e3993add26239528ecad0a2a339cb8713474ef3189ecc0a4dfd8",
+      "story": "My hobby is drawing. After school, I often draw small houses. I use pencils, not paint. On Saturday I draw with my cousin. We show our pictures to each other.",
+      "transcript": "My hobby is drawing. After school, I often draw small houses. I use pencils, not paint. On Saturday, I draw with my cousin. We show our pictures to each other.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 7,
+      "audio_sha256": "0c3a72759a454865ece44ecb4012c2ede7b73be98b9053ca1596bcf658776ea9",
+      "story_sha256": "3244a3ca7090e72ad39035d1b11c212199aa17f2e34ba7bcc0101cc82e2dc320",
+      "story": "Welcome to our book club. We meet in the garden on Friday at ten. If it rains, we meet in the hall at the same time. Bring one storybook. I will explain the club game after everyone sits down.",
+      "transcript": "Welcome to our book club. We meet in the garden on Friday at 10. If it rains, we meet in the hall at the same time. Bring one storybook. I will explain the club game after everyone sits down.",
+      "similarity": 0.9744,
+      "changes": [
+        {
+          "source": "ten",
+          "recognized": "10"
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "audio_sha256": "22c3eae0e95d64cd5feaa3275026d26a5948d3db42a469a8a9a1e0d41163087d",
+      "story_sha256": "9995064186c2cf1c58e05a34a7ae4d3ed2104ac285bc96c867f2358d9c01be09",
+      "story": "This is our class poster. Ben made the picture. Anna checked the words with our teacher. I am reading the poster to you. We wrote all three names under it. Reading the words does not mean I made every part.",
+      "transcript": "This is our class poster. Ben made the picture. Anna checked the words with our teacher. I am reading the poster to you. We wrote all three names under it. Reading the words does not mean I made every part.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 10,
+      "audio_sha256": "c9b4f4103ccad8f293a691e0415b1f498f9d0459c5a497ad0b189d963e172bfd",
+      "story_sha256": "d73847ea901a94346cb215840bdd7d943948a6da0e84ff326480114d9fa98f63",
+      "story": "Our group watched one bean plant. On Monday it was six centimetres tall. On Friday it was nine centimetres tall. We measured from the same mark on the pot. This is one plant, so our poster does not say that every bean plant grows in the same way.",
+      "transcript": "Our group watched one bean plant. On Monday, it was six centimeters tall. On Friday, it was nine centimeters tall. We measured from the same mark on the pot. This is one plant, so our poster does not say that every bean plant grows in the same way.",
+      "similarity": 0.9583,
+      "changes": [
+        {
+          "source": "centimetres",
+          "recognized": "centimeters"
+        },
+        {
+          "source": "centimetres",
+          "recognized": "centimeters"
+        }
+      ]
+    },
+    {
+      "case": 12,
+      "audio_sha256": "2b044320379a5c539725e73d58c1ff116992a31bc52a6f7d3687ed669fe2b046",
+      "story_sha256": "d7faa3a54c57dd30b2b4a1d6f05d08c85b0f4d161615e24ea36c470598e65629",
+      "story": "Here is the first version of my reading poster. The picture is large, but the words are too small for the back row. I will make the words bigger. The date and place are already correct. I do not need to change those parts.",
+      "transcript": "Here is the first version of my reading poster. The picture is large, but the words are too small for the back row. I will make the words bigger. The date and place are already correct. I do not need to change those parts.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 14,
+      "audio_sha256": "d42ce00071affdc3071c48c6187b4447208dbcfa648a9103709ee37a80976637",
+      "story_sha256": "37b2603dbbbbc8ff69b2e3e704a5757408c85ebbe88b5b3ada55f529253d6722",
+      "story": "I took a photo of our reading group at ten in the morning. Four pupils are in the photo. Two more pupils joined at eleven, after I took it. The photo shows our group at ten. It does not show everyone who came during the whole morning.",
+      "transcript": "I took a photo of our reading group at 10 in the morning. Four pupils are in the photo. Two more pupils joined at 11 after I took it. The photo shows our group at 10. It does not show everyone who came during the whole morning.",
+      "similarity": 0.9362,
+      "changes": [
+        {
+          "source": "ten",
+          "recognized": "10"
+        },
+        {
+          "source": "eleven",
+          "recognized": "11"
+        },
+        {
+          "source": "ten",
+          "recognized": "10"
+        }
+      ]
+    },
+    {
+      "case": 16,
+      "audio_sha256": "3cebcd90c71d4c2ae745a1a47972b80258595f93b1eda87147095df35de59a70",
+      "story_sha256": "a9f20140f5506e140d51ae2f08354dd25fc67319704a6db74ad1139e80913cc2",
+      "story": "We need one picture reader and one poster holder at the same time. Alex can do both jobs. Rose can read the picture words. Tom can hold the poster. One person cannot do both jobs at once. We will ask who is ready before we begin.",
+      "transcript": "We need one picture reader and one poster holder at the same time. Alex can do both jobs. Rose can read the picture words. Tom can hold the poster. One person cannot do both jobs at once. We will ask who is ready before we begin.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 17,
+      "audio_sha256": "96378dd0c1b79da3de8377f35e5c03ab51906425cc9e2e5dee683d07f5baab97",
+      "story_sha256": "03b8bf8cf6a1be383373ce4f8c1a55f443f696b2285ab673bceb0064a3066b4a",
+      "story": "Our short talk starts at nine thirty. We need five minutes to put up the pictures before it starts. The room opens at nine twenty. Putting up the pictures is not part of the talk. The pictures must be ready by the start of the talk.",
+      "transcript": "Our short talk starts at 9.30. We need five minutes to put up the pictures before it starts. The room opens at 9.20. Putting up the pictures is not part of the talk. The pictures must be ready by the start of the talk.",
+      "similarity": 0.913,
+      "changes": [
+        {
+          "source": "nine thirty",
+          "recognized": "9 30"
+        },
+        {
+          "source": "nine twenty",
+          "recognized": "9 20"
+        }
+      ]
+    },
+    {
+      "case": 19,
+      "audio_sha256": "cff8fcb80630190b02f492d042f203f7efcf5a74a5ce92151280784d10b1c4cd",
+      "story_sha256": "7b7a0e68573b7d18748ec0f0d6a39219fe56b214555555c0dc259165380f7166",
+      "story": "I want to tell you about our class trip. We plan to go on Monday, but the bus time is not confirmed yet. The school gate is our meeting place. Our teacher will confirm the time. Then I will share it with you. Please wait for our teacher's message.",
+      "transcript": "I want to tell you about our class trip. We plan to go on Monday, but the bus time is not confirmed yet. The school gate is our meeting place. Our teacher will confirm the time. Then I will share it with you. Please wait for our teacher's message.",
+      "similarity": 1.0,
+      "changes": []
+    }
+  ]
+}

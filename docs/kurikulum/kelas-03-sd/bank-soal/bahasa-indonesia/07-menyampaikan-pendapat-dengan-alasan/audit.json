@@ -1,0 +1,39 @@
+{
+  "title": "Menyampaikan pendapat dengan alasan",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "D": 25,
+    "C": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.6422,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "556cdb04aa7841ffce46ca4d688a1f731e4f60594ef0338874de6c8613e0342c",
+  "author_review_rounds": 4,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1 penulisan100butir:30mudah mengenali sikap dan alasan,30sedang menilai relevansi/masukan,40sulit menimbang beberapa kriteria,bukti,pembatasan dan tanggapan. Sumber kompetensi FaseB dibedakan dari susunan semester lokal."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2 pembacaan ulang40hard dan perbaikan pengecoh61/67/70/74/79/86/91 agar menanggapi bagian masalah yang relevan.26kunci panjang dipadatkan dengan memeriksa makna dan bahasan sehingga kunci tidak selalu opsi terpanjang. Butir65 diperjelas membandingkan dua versi dan memberi hasil pembaca yang sama pada keduanya."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3 pembacaan pasangan stimulus–kunci100butir serta verifikasi semua opsi/bahasan terhadap naskah sesudah pengacakan. Pada61 kata tenang ditambahkan eksplisit agar ruang kosong tidak diasumsikan tenang;69 mempertahankan belum diketahui,bukan mengarang belum ditanya. Struktur30/30/40,kunci25tiaphuruf,opsiunik,rujukanopsiposisional0,dan duplikatprompt0 diperiksa.11dari40kunci hard terpanjang secara ketat; selebihnya panjang beragam."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 audit silang40hard:70 diganti menjadi dampak semua→sebagian dengan pembedaan syarat dan laporan kejadian;93 menjadi penilaian2klaim oleh2bukti;90 menjadi kelayakan tiga tas dengan tenggat bertingkat;95 membedakan fakta aman,riwayat pemeriksaan,dan alasan memilih yang belum disebut. Pengecoh80/87/98 diganti relevan pada musyawarah,pengujian,dan kebutuhan ruang,masing-masing gagal satu kebutuhan. Seluruh7butir dibaca ulang dengan opsi dan bahasan baru."
+    }
+  ]
+}

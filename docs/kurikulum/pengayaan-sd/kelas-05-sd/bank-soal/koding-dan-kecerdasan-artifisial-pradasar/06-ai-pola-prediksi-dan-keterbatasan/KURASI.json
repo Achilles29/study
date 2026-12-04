@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "e340f4680d8c3e1e9868c52cd5852839f67dadd6dd5a47868a1836aecf2e4d76",
+  "alignment": "Pola dan prediksi model, generalisasi, hafalan contoh, perubahan masukan, kesalahan per kategori dan batas keputusan otomatis.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/06-ai-pola-prediksi-dan-keterbatasan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "703cfc5ef172117aa79d700baa8def3ac593abe18c22ec77a330af338609dee3",
+      "expected_answer": "Q pada enam uji tersebut",
+      "reason": "5/6 lebih baik daripada2/6 pada set baru yang sama, tanpa klaim universal.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "85caee536347ea590fb69aa128a36fe1fb062aee7f4a7438c3323b70c0518309",
+      "expected_answer": "bundar, ragu, bersudut",
+      "reason": "Bandingkan8:3,4:4,2:7 dengan aturan seri.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "c8eb0520239794e4d939931b44d860271eb05e7666dbac8556536bbec8b72e55",
+      "expected_answer": "9 benar dari 12",
+      "reason": "Delapan terang dan satu redup benar dari dua belas.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "b12ba1ca7714556cd5330c798f82b7e8e1be34a099f39142630a1d9be3dae990",
+      "expected_answer": "pensil tanpa stiker dan cangkir dengan stiker",
+      "reason": "Dua uji silang mematahkan petunjuk stiker.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "91cb4a67680d6649eadf025199596e4030c88c4b2d0a2a2ffb3f747e38167e70",
+      "expected_answer": "masing-masing 6",
+      "reason": "Set benar masing-masing beranggota enam meski anggotanya berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "149a0eee3491f1a287d84f08f7a453f0d75502f90e1e393b7a8baf8cab137d90",
+      "expected_answer": "V",
+      "reason": "V baru terpisah; U sudah berkali-kali memandu perubahan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "8c12fbd78b4fb95ac5497875442606405a6bf25f0944523d3215eac658517cfe",
+      "expected_answer": "ada pola pilihan kelompok pada data yang dipakai",
+      "reason": "Agregat tidak menetapkan semua individu atau sebab.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "b6be3d281f6a64feaa0cca0aca5e391f82dbccc600e942493dd885ebec48aa9d",
+      "expected_answer": "mainan dan keamanan obat merupakan tugas berbeda",
+      "reason": "Data model mainan tidak memberi bukti keputusan kesehatan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 5,
+      "question_sha256": "c02959ddb28100736672e8cb7f88d0eece3e38f070154bcc09e6543854bf988b",
+      "expected_answer": "3",
+      "reason": "Lima benar dikurangi dua pada set sama.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "7775013b5bd9aca1644544ada87df87665e5a2a821c3b12e818ad0ed2cf43a57",
+      "expected_answer": "bundar",
+      "reason": "5lebihbesar4setelahperubahan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "fd9845910e11ea7ae3335cee7a0efbc48ce85da873dffd6b8714bfddcb4d8a56",
+      "expected_answer": "G dan H",
+      "reason": "Baru benar, lama salah.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "4437c17a89a05aa02a291d0344f05bfebb28f7db767fcea41fdc35d54d6a25a0",
+      "expected_answer": "E dan F",
+      "reason": "Lama benar, baru salah.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 0,
+      "basic_index": 44,
+      "question_sha256": "7f31adf188a23bbcd085206912119bcd74bcddbf01f543d21435ed43284691bf",
+      "expected_answer": "komposisi uji didominasi A",
+      "reason": "SelaluA benar18/20bukanbuktiB.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "99 dasar relevan dipilih dari paket Koding/KA dan aksesibilitas kelas4 yang sudah terbit; ID serta seluruh isi sumber tetap.",
+    "701 butir baru dibaca saat penulisan dan kurasi; fungsi, keadaan, batas, data uji, makna sumber serta proyek bertanggung jawab diperiksa.",
+    "121 set pengecoh diperbaiki dan satu syarat perencanaan waktu diperjelas sebelum penerbitan.",
+    "Sembilan gambar berbeda dibuka bersama konteksnya; satu gambar sumber sengaja memuat draf salah untuk diaudit.",
+    "Seluruh800 ekspor diikat ke sumber setelah pengacakan;105 pemeriksaan terarah dan38 model/perhitungan terpisah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ]
+}

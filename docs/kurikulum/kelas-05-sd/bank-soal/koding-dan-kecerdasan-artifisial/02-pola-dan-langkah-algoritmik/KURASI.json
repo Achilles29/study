@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "da56db293aa553605bc6c5ccd7e9504877f9aeea6f5ffc7e0a388a335073a4ae",
+  "alignment": "Pola dan langkah algoritmik: urutan, pengulangan, batas kelompok, penelusuran dan perbaikan petunjuk.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial/02-pola-dan-langkah-algoritmik/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "fa38c632cff7ab69b215a66c2424f29678c6eb4ab94d76d5a57ed87e2edc69d1",
+      "expected_answer": "lingkaran",
+      "reason": "Posisi 8 adalah anggota kedua unit ketiga.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "2a5d25016c24bf72914f92574756b94b7ff4784e23131d47c9b7af2642575f12",
+      "expected_answer": "B4",
+      "reason": "Lintasan B2-A2-A3-A4-B4, dua putaran kanan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "82bbca9830d26786a8a8aa7a0f84f91a5bd8b9b02c3a87bb62dd185aa9386f88",
+      "expected_answer": "3",
+      "reason": "Dua kanan dan kiri terakhir memakai pena turun.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "574e86eb7440ae41dd73cef109f8e19737b934a74a01b9141054af57e8e7be4c",
+      "expected_answer": "merah–biru–merah–biru–merah–biru",
+      "reason": "Tiga pemanggilan pasangan merah-biru.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "9efe1d910a1fee2a04dcb36ba1adc4be8008b823a5726712306a352a0cd5b77c",
+      "expected_answer": "urutan tindakan antarkotak",
+      "reason": "Jumlah tindakan sama, urutannya berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "f587853d1ebcca10cf97bf86bec7c6d1432573b5cc2cd6c32b050e9020f1dd0f",
+      "expected_answer": "7",
+      "reason": "Satu titik awal ditambah tiga kali dua titik.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "58c738bf520413a95e0f0c42402f0d61fb0b2fd6ab727f192b4b051a5d5ca122",
+      "expected_answer": "keduanya petak 6",
+      "reason": "P menempuh lima perpindahan, Q tiga, akhir sama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "3bb8ae2f5e0c4295b51c571d474a81eb0f511d3309f66322985b6b3fdacc9f6b",
+      "expected_answer": "mencetak sebelum nama yang diperlukan tersedia",
+      "reason": "Lembar cetak tidak berubah oleh penulisan setelahnya.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "171f9f81ec375936ad53c9b0de8bd876b0d9f448d057199440629a32b1ab391b",
+      "expected_answer": "10",
+      "reason": "Sembilan cap berulang dan satu cap di luar.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "779b0f24c80288d9cbf343319d60e9c54dade847b3dd305770643a0a668f6f69",
+      "expected_answer": "selatan",
+      "reason": "Indeks arah 2 pada model N/E/S/W adalah selatan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 4,
+      "question_sha256": "da9daf4f57d5e0745df2fa562be0428dfddd5ad295a90d363595c7d41d078dbd",
+      "expected_answer": "A4 menghadap selatan",
+      "reason": "Jejak sebelum M terakhir ada di baris A kolom4 dengan hadap selatan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "8c1aa79ff4686e76066574d95f6e5931b34b8cb751dd591db55ab3d468bf3e66",
+      "expected_answer": "dua petak kanan",
+      "reason": "Tiga kanan dikurangi satu kiri; keadaan pena tidak mengubah posisi.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "7e6d0e2cf97cf08fd748315f699eefdc3ff144ea9cad05987cc62f240ceafca5",
+      "expected_answer": "bergambar garis karena dilalui kembali saat pena turun",
+      "reason": "Ruas 2-3 digambar saat kembali dari3ke2.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "9ff0ae3b13a47ddc38477a8b38944e27bcce67170b9b94ffa9d4a339570dcbda",
+      "expected_answer": "2",
+      "reason": "Indeks pertama perbedaan urutan dihitung terpisah.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "163861e877d614d7e5656500e7edf4e0ac05fe45ec61cff8813f3e5a685ee5fe",
+      "expected_answer": "3",
+      "reason": "Satu garis per putaran, tiga putaran.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 5,
+      "question_sha256": "3efac9c9043a2b66aaf7d60fd8b538276b27bf6d83e5c95679b2342a66402990",
+      "expected_answer": "dua garis dan lima titik",
+      "reason": "Setelah2putaran ada2garis dan1+2*2titik.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "12d1fa28dd9f05cbf82745ebf297df23f4b4527a4b77d05f07e63ca639638606",
+      "expected_answer": "P mencatat dua kali dan Q sekali",
+      "reason": "Setiap masuk petak4 dihitung, bukan hanya posisi akhir.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "da07934cf456c3958d5d8bfe46f9af41bd7e5fb950a545fb9e24db4396737402",
+      "expected_answer": "Q, dengan tiga perpindahan",
+      "reason": "P mempunyai5 perpindahan, Q3.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai dekomposisi, algoritma, kondisi, program visual, data, KA, privasi serta pengembangan proyek sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; diagram hubungan, denah, blok, tabel uji, contoh klasifikasi, izin dan keadaan permainan dicocokkan dengan konteks.",
+    "Aturan, legenda serta keadaan awal disebut; urutan peristiwa, perubahan nilai, batas kondisi, kecukupan data dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dua dasar dengan salah ketik P ada diganti baru tanpa mengubah sumber.",
+    "Keadaan awal skor pada kasus Ulang dinyatakan eksplisit untuk soal perbandingan tanpa reset.",
+    "Kasus percabangan awal diganti stok dan antrean agar tidak mengulang soal dasar merah-bulat.",
+    "Karakter tak terlihat pada satu pengecoh dihapus.",
+    "Pengecoh gerak/putar yang dapat dibaca sebagai efek sah diganti agar satu jawaban tetap jelas.",
+    "Sebanyak 61 set pengecoh baru ditinjau agar tetap berkaitan dengan konsep yang diuji."
+  ],
+  "limits": [
+    "358 butir dasar digunakan bersama dari pengayaan pradasar kelas 4 yang relevan, isi tetap; bukan 800 butir baru.",
+    "Label sulit editorial belum kalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Pemrograman visual dan proyek mengikuti delapan topik aplikasi; bukan klaim pembagian bab nasional atau seluruh CP dua tahun Fase C tercakup.",
+    "Aturan blok/simulasi disebut di soal; model sederhana bukan cara semua KA bekerja.",
+    "Praktik membuat program, proyek nyata dan penilaian proses tetap diperlukan.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka."
+  ]
+}

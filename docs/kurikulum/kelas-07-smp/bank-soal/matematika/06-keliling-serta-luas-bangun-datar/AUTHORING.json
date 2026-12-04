@@ -1,0 +1,2325 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang berukuran 8 cm × 3 cm. Berapa kelilingnya?",
+    "answer": "22 cm",
+    "wrong": [
+      "20 cm",
+      "21 cm",
+      "23 cm"
+    ],
+    "explanation": "Keliling dua kali jumlah panjang dan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling persegi panjang",
+      "design": "keliling persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sampul buku berbentuk persegi panjang berukuran 10 cm × 4 cm. Berapa luasnya?",
+    "answer": "40 cm²",
+    "wrong": [
+      "38 cm²",
+      "39 cm²",
+      "41 cm²"
+    ],
+    "explanation": "Luas persegi panjang adalah panjang dikalikan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "design": "luas persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 6 cm dan tinggi tegak lurus alas 8 cm. Hitung luasnya.",
+    "answer": "24 cm²",
+    "wrong": [
+      "22 cm²",
+      "23 cm²",
+      "25 cm²"
+    ],
+    "explanation": "Luas segitiga adalah setengah hasil kali alas dan tinggi: ½×6×8=24 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas segitiga",
+      "design": "luas segitiga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Keliling persegi 24 m. Berapa panjang sisinya?",
+    "answer": "6 m",
+    "wrong": [
+      "4 m",
+      "5 m",
+      "7 m"
+    ],
+    "explanation": "Persegi mempunyai empat sisi sama panjang. Bagi keliling dengan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "sisi persegi dari keliling",
+      "design": "sisi persegi dari keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Luas kebun 2 m². Berapa luasnya dalam cm²?",
+    "answer": "20000 cm²",
+    "wrong": [
+      "0 cm²",
+      "10000 cm²",
+      "30000 cm²"
+    ],
+    "explanation": "Satu meter sama dengan 100 cm, sehingga satu meter persegi 100×100=10000 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "satuan luas",
+      "design": "satuan luas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jajargenjang memiliki alas 8 cm, tinggi 3 cm, dan sisi miring 5 cm. Berapa luasnya?",
+    "answer": "24 cm²",
+    "wrong": [
+      "22 cm²",
+      "23 cm²",
+      "25 cm²"
+    ],
+    "explanation": "Luas jajargenjang memakai alas dan tinggi tegak lurus, bukan sisi miring.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas jajargenjang",
+      "design": "luas jajargenjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang berukuran 9 cm × 4 cm. Berapa kelilingnya?",
+    "answer": "26 cm",
+    "wrong": [
+      "24 cm",
+      "25 cm",
+      "27 cm"
+    ],
+    "explanation": "Keliling dua kali jumlah panjang dan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling persegi panjang",
+      "design": "keliling persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sampul buku berbentuk persegi panjang berukuran 11 cm × 5 cm. Berapa luasnya?",
+    "answer": "55 cm²",
+    "wrong": [
+      "53 cm²",
+      "54 cm²",
+      "56 cm²"
+    ],
+    "explanation": "Luas persegi panjang adalah panjang dikalikan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "design": "luas persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 8 cm dan tinggi tegak lurus alas 9 cm. Hitung luasnya.",
+    "answer": "36 cm²",
+    "wrong": [
+      "34 cm²",
+      "35 cm²",
+      "37 cm²"
+    ],
+    "explanation": "Luas segitiga adalah setengah hasil kali alas dan tinggi: ½×8×9=36 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas segitiga",
+      "design": "luas segitiga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Keliling persegi 28 m. Berapa panjang sisinya?",
+    "answer": "7 m",
+    "wrong": [
+      "5 m",
+      "6 m",
+      "8 m"
+    ],
+    "explanation": "Persegi mempunyai empat sisi sama panjang. Bagi keliling dengan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "sisi persegi dari keliling",
+      "design": "sisi persegi dari keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Luas kebun 3 m². Berapa luasnya dalam cm²?",
+    "answer": "30000 cm²",
+    "wrong": [
+      "10000 cm²",
+      "20000 cm²",
+      "40000 cm²"
+    ],
+    "explanation": "Satu meter sama dengan 100 cm, sehingga satu meter persegi 100×100=10000 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "satuan luas",
+      "design": "satuan luas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jajargenjang memiliki alas 9 cm, tinggi 4 cm, dan sisi miring 6 cm. Berapa luasnya?",
+    "answer": "36 cm²",
+    "wrong": [
+      "34 cm²",
+      "35 cm²",
+      "37 cm²"
+    ],
+    "explanation": "Luas jajargenjang memakai alas dan tinggi tegak lurus, bukan sisi miring.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas jajargenjang",
+      "design": "luas jajargenjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang berukuran 10 cm × 5 cm. Berapa kelilingnya?",
+    "answer": "30 cm",
+    "wrong": [
+      "28 cm",
+      "29 cm",
+      "31 cm"
+    ],
+    "explanation": "Keliling dua kali jumlah panjang dan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling persegi panjang",
+      "design": "keliling persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sampul buku berbentuk persegi panjang berukuran 12 cm × 6 cm. Berapa luasnya?",
+    "answer": "72 cm²",
+    "wrong": [
+      "70 cm²",
+      "71 cm²",
+      "73 cm²"
+    ],
+    "explanation": "Luas persegi panjang adalah panjang dikalikan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "design": "luas persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 10 cm dan tinggi tegak lurus alas 10 cm. Hitung luasnya.",
+    "answer": "50 cm²",
+    "wrong": [
+      "48 cm²",
+      "49 cm²",
+      "51 cm²"
+    ],
+    "explanation": "Luas segitiga adalah setengah hasil kali alas dan tinggi: ½×10×10=50 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas segitiga",
+      "design": "luas segitiga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Keliling persegi 32 m. Berapa panjang sisinya?",
+    "answer": "8 m",
+    "wrong": [
+      "6 m",
+      "7 m",
+      "9 m"
+    ],
+    "explanation": "Persegi mempunyai empat sisi sama panjang. Bagi keliling dengan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "sisi persegi dari keliling",
+      "design": "sisi persegi dari keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Luas kebun 4 m². Berapa luasnya dalam cm²?",
+    "answer": "40000 cm²",
+    "wrong": [
+      "20000 cm²",
+      "30000 cm²",
+      "50000 cm²"
+    ],
+    "explanation": "Satu meter sama dengan 100 cm, sehingga satu meter persegi 100×100=10000 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "satuan luas",
+      "design": "satuan luas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jajargenjang memiliki alas 10 cm, tinggi 5 cm, dan sisi miring 7 cm. Berapa luasnya?",
+    "answer": "50 cm²",
+    "wrong": [
+      "48 cm²",
+      "49 cm²",
+      "51 cm²"
+    ],
+    "explanation": "Luas jajargenjang memakai alas dan tinggi tegak lurus, bukan sisi miring.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas jajargenjang",
+      "design": "luas jajargenjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang berukuran 11 cm × 6 cm. Berapa kelilingnya?",
+    "answer": "34 cm",
+    "wrong": [
+      "32 cm",
+      "33 cm",
+      "35 cm"
+    ],
+    "explanation": "Keliling dua kali jumlah panjang dan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling persegi panjang",
+      "design": "keliling persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sampul buku berbentuk persegi panjang berukuran 13 cm × 7 cm. Berapa luasnya?",
+    "answer": "91 cm²",
+    "wrong": [
+      "89 cm²",
+      "90 cm²",
+      "92 cm²"
+    ],
+    "explanation": "Luas persegi panjang adalah panjang dikalikan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "design": "luas persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 12 cm dan tinggi tegak lurus alas 11 cm. Hitung luasnya.",
+    "answer": "66 cm²",
+    "wrong": [
+      "64 cm²",
+      "65 cm²",
+      "67 cm²"
+    ],
+    "explanation": "Luas segitiga adalah setengah hasil kali alas dan tinggi: ½×12×11=66 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas segitiga",
+      "design": "luas segitiga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Keliling persegi 36 m. Berapa panjang sisinya?",
+    "answer": "9 m",
+    "wrong": [
+      "7 m",
+      "8 m",
+      "10 m"
+    ],
+    "explanation": "Persegi mempunyai empat sisi sama panjang. Bagi keliling dengan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "sisi persegi dari keliling",
+      "design": "sisi persegi dari keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Luas kebun 5 m². Berapa luasnya dalam cm²?",
+    "answer": "50000 cm²",
+    "wrong": [
+      "30000 cm²",
+      "40000 cm²",
+      "60000 cm²"
+    ],
+    "explanation": "Satu meter sama dengan 100 cm, sehingga satu meter persegi 100×100=10000 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "satuan luas",
+      "design": "satuan luas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jajargenjang memiliki alas 11 cm, tinggi 6 cm, dan sisi miring 8 cm. Berapa luasnya?",
+    "answer": "66 cm²",
+    "wrong": [
+      "64 cm²",
+      "65 cm²",
+      "67 cm²"
+    ],
+    "explanation": "Luas jajargenjang memakai alas dan tinggi tegak lurus, bukan sisi miring.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas jajargenjang",
+      "design": "luas jajargenjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang berukuran 12 cm × 7 cm. Berapa kelilingnya?",
+    "answer": "38 cm",
+    "wrong": [
+      "36 cm",
+      "37 cm",
+      "39 cm"
+    ],
+    "explanation": "Keliling dua kali jumlah panjang dan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling persegi panjang",
+      "design": "keliling persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sampul buku berbentuk persegi panjang berukuran 14 cm × 8 cm. Berapa luasnya?",
+    "answer": "112 cm²",
+    "wrong": [
+      "110 cm²",
+      "111 cm²",
+      "113 cm²"
+    ],
+    "explanation": "Luas persegi panjang adalah panjang dikalikan lebar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas persegi panjang",
+      "design": "luas persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki alas 14 cm dan tinggi tegak lurus alas 12 cm. Hitung luasnya.",
+    "answer": "84 cm²",
+    "wrong": [
+      "82 cm²",
+      "83 cm²",
+      "85 cm²"
+    ],
+    "explanation": "Luas segitiga adalah setengah hasil kali alas dan tinggi: ½×14×12=84 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas segitiga",
+      "design": "luas segitiga",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Keliling persegi 40 m. Berapa panjang sisinya?",
+    "answer": "10 m",
+    "wrong": [
+      "8 m",
+      "9 m",
+      "11 m"
+    ],
+    "explanation": "Persegi mempunyai empat sisi sama panjang. Bagi keliling dengan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "sisi persegi dari keliling",
+      "design": "sisi persegi dari keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Luas kebun 6 m². Berapa luasnya dalam cm²?",
+    "answer": "60000 cm²",
+    "wrong": [
+      "40000 cm²",
+      "50000 cm²",
+      "70000 cm²"
+    ],
+    "explanation": "Satu meter sama dengan 100 cm, sehingga satu meter persegi 100×100=10000 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "satuan luas",
+      "design": "satuan luas",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jajargenjang memiliki alas 12 cm, tinggi 7 cm, dan sisi miring 9 cm. Berapa luasnya?",
+    "answer": "84 cm²",
+    "wrong": [
+      "82 cm²",
+      "83 cm²",
+      "85 cm²"
+    ],
+    "explanation": "Luas jajargenjang memakai alas dan tinggi tegak lurus, bukan sisi miring.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas jajargenjang",
+      "design": "luas jajargenjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi sejajar trapesium 8 cm dan 12 cm; tingginya 6 cm. Berapa luasnya?",
+    "answer": "60 cm²",
+    "wrong": [
+      "58 cm²",
+      "59 cm²",
+      "61 cm²"
+    ],
+    "explanation": "Jumlah kedua sisi sejajar dikalikan tinggi, lalu dibagi dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas trapesium",
+      "design": "luas trapesium",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi panjang berukuran 8×3 cm dan 8×2 cm disambung tanpa tumpang tindih sepanjang sisi 8 cm. Berapa luas gabungannya?",
+    "answer": "40 cm²",
+    "wrong": [
+      "38 cm²",
+      "39 cm²",
+      "41 cm²"
+    ],
+    "explanation": "Luas gabungan sama dengan jumlah luas kedua bagian karena tidak ada tumpang tindih.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "gabungan tanpa tumpang tindih",
+      "design": "gabungan tanpa tumpang tindih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi bersisi 3 cm dan 5 cm ditempelkan sepanjang 3 cm pada batasnya. Keduanya tidak tumpang tindih. Berapa keliling gabungan?",
+    "answer": "26 cm",
+    "wrong": [
+      "24 cm",
+      "25 cm",
+      "27 cm"
+    ],
+    "explanation": "Jumlahkan kedua keliling, lalu kurangi dua kali panjang sisi yang menjadi batas dalam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling gabungan sisi bersama",
+      "design": "keliling gabungan sisi bersama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Karton persegi panjang 12 cm × 7 cm diberi bingkai selebar 2 cm ke arah dalam di keempat sisi. Berapa luas bagian tengah yang tidak tertutup?",
+    "answer": "24 cm²",
+    "wrong": [
+      "22 cm²",
+      "23 cm²",
+      "25 cm²"
+    ],
+    "explanation": "Ukuran tengah berkurang 4 cm pada panjang dan lebar, menjadi 8×3 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "bingkai ke dalam",
+      "design": "bingkai ke dalam",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki luas 24 m² dan panjang 8 m. Berapa kelilingnya?",
+    "answer": "22 m",
+    "wrong": [
+      "20 m",
+      "21 m",
+      "23 m"
+    ],
+    "explanation": "Lebar=24/8=3 m. Keliling=2×(8+3)=22 m.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling dari luas dan panjang",
+      "design": "keliling dari luas dan panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lantai 8 m × 3 m ditutup ubin persegi bersisi 50 cm. Tanpa celah, berapa ubin utuh yang diperlukan?",
+    "answer": "96 ubin",
+    "wrong": [
+      "94 ubin",
+      "95 ubin",
+      "97 ubin"
+    ],
+    "explanation": "Setiap satu meter panjang memuat dua ubin, sehingga banyak ubin (2p)×(2l)=4pl.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "ubin luas habis dibagi",
+      "design": "ubin luas habis dibagi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi sejajar trapesium 9 cm dan 13 cm; tingginya 8 cm. Berapa luasnya?",
+    "answer": "88 cm²",
+    "wrong": [
+      "86 cm²",
+      "87 cm²",
+      "89 cm²"
+    ],
+    "explanation": "Jumlah kedua sisi sejajar dikalikan tinggi, lalu dibagi dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas trapesium",
+      "design": "luas trapesium",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi panjang berukuran 9×4 cm dan 9×2 cm disambung tanpa tumpang tindih sepanjang sisi 9 cm. Berapa luas gabungannya?",
+    "answer": "54 cm²",
+    "wrong": [
+      "52 cm²",
+      "53 cm²",
+      "55 cm²"
+    ],
+    "explanation": "Luas gabungan sama dengan jumlah luas kedua bagian karena tidak ada tumpang tindih.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "gabungan tanpa tumpang tindih",
+      "design": "gabungan tanpa tumpang tindih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi bersisi 4 cm dan 6 cm ditempelkan sepanjang 4 cm pada batasnya. Keduanya tidak tumpang tindih. Berapa keliling gabungan?",
+    "answer": "32 cm",
+    "wrong": [
+      "30 cm",
+      "31 cm",
+      "33 cm"
+    ],
+    "explanation": "Jumlahkan kedua keliling, lalu kurangi dua kali panjang sisi yang menjadi batas dalam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling gabungan sisi bersama",
+      "design": "keliling gabungan sisi bersama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Karton persegi panjang 13 cm × 8 cm diberi bingkai selebar 2 cm ke arah dalam di keempat sisi. Berapa luas bagian tengah yang tidak tertutup?",
+    "answer": "36 cm²",
+    "wrong": [
+      "34 cm²",
+      "35 cm²",
+      "37 cm²"
+    ],
+    "explanation": "Ukuran tengah berkurang 4 cm pada panjang dan lebar, menjadi 9×4 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "bingkai ke dalam",
+      "design": "bingkai ke dalam",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki luas 36 m² dan panjang 9 m. Berapa kelilingnya?",
+    "answer": "26 m",
+    "wrong": [
+      "24 m",
+      "25 m",
+      "27 m"
+    ],
+    "explanation": "Lebar=36/9=4 m. Keliling=2×(9+4)=26 m.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling dari luas dan panjang",
+      "design": "keliling dari luas dan panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lantai 9 m × 4 m ditutup ubin persegi bersisi 50 cm. Tanpa celah, berapa ubin utuh yang diperlukan?",
+    "answer": "144 ubin",
+    "wrong": [
+      "142 ubin",
+      "143 ubin",
+      "145 ubin"
+    ],
+    "explanation": "Setiap satu meter panjang memuat dua ubin, sehingga banyak ubin (2p)×(2l)=4pl.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "ubin luas habis dibagi",
+      "design": "ubin luas habis dibagi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi sejajar trapesium 10 cm dan 14 cm; tingginya 10 cm. Berapa luasnya?",
+    "answer": "120 cm²",
+    "wrong": [
+      "118 cm²",
+      "119 cm²",
+      "121 cm²"
+    ],
+    "explanation": "Jumlah kedua sisi sejajar dikalikan tinggi, lalu dibagi dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas trapesium",
+      "design": "luas trapesium",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi panjang berukuran 10×5 cm dan 10×2 cm disambung tanpa tumpang tindih sepanjang sisi 10 cm. Berapa luas gabungannya?",
+    "answer": "70 cm²",
+    "wrong": [
+      "68 cm²",
+      "69 cm²",
+      "71 cm²"
+    ],
+    "explanation": "Luas gabungan sama dengan jumlah luas kedua bagian karena tidak ada tumpang tindih.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "gabungan tanpa tumpang tindih",
+      "design": "gabungan tanpa tumpang tindih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi bersisi 5 cm dan 7 cm ditempelkan sepanjang 5 cm pada batasnya. Keduanya tidak tumpang tindih. Berapa keliling gabungan?",
+    "answer": "38 cm",
+    "wrong": [
+      "36 cm",
+      "37 cm",
+      "39 cm"
+    ],
+    "explanation": "Jumlahkan kedua keliling, lalu kurangi dua kali panjang sisi yang menjadi batas dalam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling gabungan sisi bersama",
+      "design": "keliling gabungan sisi bersama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Karton persegi panjang 14 cm × 9 cm diberi bingkai selebar 2 cm ke arah dalam di keempat sisi. Berapa luas bagian tengah yang tidak tertutup?",
+    "answer": "50 cm²",
+    "wrong": [
+      "48 cm²",
+      "49 cm²",
+      "51 cm²"
+    ],
+    "explanation": "Ukuran tengah berkurang 4 cm pada panjang dan lebar, menjadi 10×5 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "bingkai ke dalam",
+      "design": "bingkai ke dalam",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki luas 50 m² dan panjang 10 m. Berapa kelilingnya?",
+    "answer": "30 m",
+    "wrong": [
+      "28 m",
+      "29 m",
+      "31 m"
+    ],
+    "explanation": "Lebar=50/10=5 m. Keliling=2×(10+5)=30 m.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling dari luas dan panjang",
+      "design": "keliling dari luas dan panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lantai 10 m × 5 m ditutup ubin persegi bersisi 50 cm. Tanpa celah, berapa ubin utuh yang diperlukan?",
+    "answer": "200 ubin",
+    "wrong": [
+      "198 ubin",
+      "199 ubin",
+      "201 ubin"
+    ],
+    "explanation": "Setiap satu meter panjang memuat dua ubin, sehingga banyak ubin (2p)×(2l)=4pl.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "ubin luas habis dibagi",
+      "design": "ubin luas habis dibagi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi sejajar trapesium 11 cm dan 15 cm; tingginya 12 cm. Berapa luasnya?",
+    "answer": "156 cm²",
+    "wrong": [
+      "154 cm²",
+      "155 cm²",
+      "157 cm²"
+    ],
+    "explanation": "Jumlah kedua sisi sejajar dikalikan tinggi, lalu dibagi dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas trapesium",
+      "design": "luas trapesium",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi panjang berukuran 11×6 cm dan 11×2 cm disambung tanpa tumpang tindih sepanjang sisi 11 cm. Berapa luas gabungannya?",
+    "answer": "88 cm²",
+    "wrong": [
+      "86 cm²",
+      "87 cm²",
+      "89 cm²"
+    ],
+    "explanation": "Luas gabungan sama dengan jumlah luas kedua bagian karena tidak ada tumpang tindih.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "gabungan tanpa tumpang tindih",
+      "design": "gabungan tanpa tumpang tindih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi bersisi 6 cm dan 8 cm ditempelkan sepanjang 6 cm pada batasnya. Keduanya tidak tumpang tindih. Berapa keliling gabungan?",
+    "answer": "44 cm",
+    "wrong": [
+      "42 cm",
+      "43 cm",
+      "45 cm"
+    ],
+    "explanation": "Jumlahkan kedua keliling, lalu kurangi dua kali panjang sisi yang menjadi batas dalam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling gabungan sisi bersama",
+      "design": "keliling gabungan sisi bersama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Karton persegi panjang 15 cm × 10 cm diberi bingkai selebar 2 cm ke arah dalam di keempat sisi. Berapa luas bagian tengah yang tidak tertutup?",
+    "answer": "66 cm²",
+    "wrong": [
+      "64 cm²",
+      "65 cm²",
+      "67 cm²"
+    ],
+    "explanation": "Ukuran tengah berkurang 4 cm pada panjang dan lebar, menjadi 11×6 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "bingkai ke dalam",
+      "design": "bingkai ke dalam",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki luas 66 m² dan panjang 11 m. Berapa kelilingnya?",
+    "answer": "34 m",
+    "wrong": [
+      "32 m",
+      "33 m",
+      "35 m"
+    ],
+    "explanation": "Lebar=66/11=6 m. Keliling=2×(11+6)=34 m.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling dari luas dan panjang",
+      "design": "keliling dari luas dan panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lantai 11 m × 6 m ditutup ubin persegi bersisi 50 cm. Tanpa celah, berapa ubin utuh yang diperlukan?",
+    "answer": "264 ubin",
+    "wrong": [
+      "262 ubin",
+      "263 ubin",
+      "265 ubin"
+    ],
+    "explanation": "Setiap satu meter panjang memuat dua ubin, sehingga banyak ubin (2p)×(2l)=4pl.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "ubin luas habis dibagi",
+      "design": "ubin luas habis dibagi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi sejajar trapesium 12 cm dan 16 cm; tingginya 14 cm. Berapa luasnya?",
+    "answer": "196 cm²",
+    "wrong": [
+      "194 cm²",
+      "195 cm²",
+      "197 cm²"
+    ],
+    "explanation": "Jumlah kedua sisi sejajar dikalikan tinggi, lalu dibagi dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas trapesium",
+      "design": "luas trapesium",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi panjang berukuran 12×7 cm dan 12×2 cm disambung tanpa tumpang tindih sepanjang sisi 12 cm. Berapa luas gabungannya?",
+    "answer": "108 cm²",
+    "wrong": [
+      "106 cm²",
+      "107 cm²",
+      "109 cm²"
+    ],
+    "explanation": "Luas gabungan sama dengan jumlah luas kedua bagian karena tidak ada tumpang tindih.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "gabungan tanpa tumpang tindih",
+      "design": "gabungan tanpa tumpang tindih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua persegi bersisi 7 cm dan 9 cm ditempelkan sepanjang 7 cm pada batasnya. Keduanya tidak tumpang tindih. Berapa keliling gabungan?",
+    "answer": "50 cm",
+    "wrong": [
+      "48 cm",
+      "49 cm",
+      "51 cm"
+    ],
+    "explanation": "Jumlahkan kedua keliling, lalu kurangi dua kali panjang sisi yang menjadi batas dalam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling gabungan sisi bersama",
+      "design": "keliling gabungan sisi bersama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Karton persegi panjang 16 cm × 11 cm diberi bingkai selebar 2 cm ke arah dalam di keempat sisi. Berapa luas bagian tengah yang tidak tertutup?",
+    "answer": "84 cm²",
+    "wrong": [
+      "82 cm²",
+      "83 cm²",
+      "85 cm²"
+    ],
+    "explanation": "Ukuran tengah berkurang 4 cm pada panjang dan lebar, menjadi 12×7 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "bingkai ke dalam",
+      "design": "bingkai ke dalam",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Persegi panjang memiliki luas 84 m² dan panjang 12 m. Berapa kelilingnya?",
+    "answer": "38 m",
+    "wrong": [
+      "36 m",
+      "37 m",
+      "39 m"
+    ],
+    "explanation": "Lebar=84/12=7 m. Keliling=2×(12+7)=38 m.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling dari luas dan panjang",
+      "design": "keliling dari luas dan panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lantai 12 m × 7 m ditutup ubin persegi bersisi 50 cm. Tanpa celah, berapa ubin utuh yang diperlukan?",
+    "answer": "336 ubin",
+    "wrong": [
+      "334 ubin",
+      "335 ubin",
+      "337 ubin"
+    ],
+    "explanation": "Setiap satu meter panjang memuat dua ubin, sehingga banyak ubin (2p)×(2l)=4pl.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "ubin luas habis dibagi",
+      "design": "ubin luas habis dibagi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Taman 12 m × 8 m dikelilingi jalan selebar 2 m di luar taman. Sudut jalan ikut diisi sehingga batas luar tetap persegi panjang. Berapa luas jalan?",
+    "answer": "96 m²",
+    "wrong": [
+      "94 m²",
+      "95 m²",
+      "97 m²"
+    ],
+    "explanation": "Ukuran luar 16×12. Kurangi luas taman dari luas luar: 192−96=96 m².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "jalan luar persegi panjang",
+      "design": "jalan luar persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang persegi panjang 12 cm dan lebar 8 cm. Panjang diperbesar dua kali, sedangkan lebar dikurangi setengahnya. Berapa selisih luas baru terhadap luas semula?",
+    "answer": "0 cm²",
+    "wrong": [
+      "-2 cm²",
+      "-1 cm²",
+      "1 cm²"
+    ],
+    "explanation": "Faktor perubahan luas 2×½=1. Luas tetap, sehingga selisih nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas berubah proporsional",
+      "design": "luas berubah proporsional",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari sudut lembar persegi panjang 12 cm × 8 cm dipotong persegi bersisi 2 cm. Semua potongan berada di satu sudut dan mengikuti arah sisi. Berapa keliling bangun tersisa?\n[GAMBAR: matematika-06.png]",
+    "answer": "40 cm",
+    "wrong": [
+      "38 cm",
+      "39 cm",
+      "41 cm"
+    ],
+    "explanation": "Dua sisi luar sepanjang 2 cm hilang, tetapi dua sisi potongan dengan jumlah panjang sama muncul. Keliling tetap 40 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "potongan sudut dan keliling",
+      "design": "potongan sudut dan keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null,
+    "new_images": {
+      "matematika-06.png": "/www/wwwroot/study/scripts/smp7_stage1/images/matematika-06.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah persegi panjang memiliki keliling 26 cm. Kedua sisinya panjang bulat positif. Berapa luas terbesarnya?",
+    "answer": "42 cm²",
+    "wrong": [
+      "40 cm²",
+      "41 cm²",
+      "43 cm²"
+    ],
+    "explanation": "Jumlah panjang dan lebar 13. Hasil kali terbesar terjadi pada dua bilangan yang paling dekat, yaitu 6 dan 7. Luas 42 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "optimasi persegi panjang bulat",
+      "design": "optimasi persegi panjang bulat",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "maximum_product",
+      "sum": 13,
+      "answer": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bidang berluas 24 cm² dan 20 cm² bertumpang tindih seluas 3 cm². Berapa luas wilayah yang tertutup tepat satu bidang?",
+    "answer": "38 cm²",
+    "wrong": [
+      "36 cm²",
+      "37 cm²",
+      "39 cm²"
+    ],
+    "explanation": "Luas yang tertutup tepat satu bidang mengecualikan bagian irisan dari masing-masing bidang: A+B−2×irisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "tumpang tindih dua bagian",
+      "design": "tumpang tindih dua bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga memiliki tinggi sama. Alas segitiga pertama 4 cm dan kedua 6 cm. Luas gabungan keduanya 40 cm² dan tidak bertumpang tindih. Berapa tinggi bersama itu?",
+    "answer": "8 cm",
+    "wrong": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "explanation": "Jumlah luas=½×(4+6)×h=40. Maka h=8 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "rasio luas dan tinggi",
+      "design": "rasio luas dan tinggi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pelat persegi bersisi 8 cm mempunyai lubang persegi bersisi 2 cm sepenuhnya di tengah. Berapa jumlah panjang seluruh tepi pelat, termasuk tepi lubang?",
+    "answer": "40 cm",
+    "wrong": [
+      "38 cm",
+      "39 cm",
+      "41 cm"
+    ],
+    "explanation": "Tepi yang dihitung mencakup keliling luar dan keliling dalam. Jumlahkan 4×sisi luar dengan 4×sisi lubang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling lubang",
+      "design": "keliling lubang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 8 cm × 4 cm. Sebuah segitiga beralas 16 cm mempunyai luas yang sama. Berapa tinggi tegak lurus segitiga itu?",
+    "answer": "4 cm",
+    "wrong": [
+      "2 cm",
+      "3 cm",
+      "5 cm"
+    ],
+    "explanation": "½×16×h=32, sehingga 8h=32 dan h=4 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas sama keliling berbeda",
+      "design": "luas sama keliling berbeda",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Taman 13 m × 9 m dikelilingi jalan selebar 3 m di luar taman. Sudut jalan ikut diisi sehingga batas luar tetap persegi panjang. Berapa luas jalan?",
+    "answer": "168 m²",
+    "wrong": [
+      "166 m²",
+      "167 m²",
+      "169 m²"
+    ],
+    "explanation": "Ukuran luar 19×15. Kurangi luas taman dari luas luar: 285−117=168 m².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "jalan luar persegi panjang",
+      "design": "jalan luar persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang persegi panjang 13 cm dan lebar 9 cm. Panjang diperbesar dua kali, sedangkan lebar dikurangi setengahnya. Berapa selisih luas baru terhadap luas semula?",
+    "answer": "0 cm²",
+    "wrong": [
+      "-2 cm²",
+      "-1 cm²",
+      "1 cm²"
+    ],
+    "explanation": "Faktor perubahan luas 2×½=1. Luas tetap, sehingga selisih nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas berubah proporsional",
+      "design": "luas berubah proporsional",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari sudut lembar persegi panjang 13 cm × 9 cm dipotong persegi bersisi 3 cm. Semua potongan berada di satu sudut dan mengikuti arah sisi. Berapa keliling bangun tersisa?",
+    "answer": "44 cm",
+    "wrong": [
+      "42 cm",
+      "43 cm",
+      "45 cm"
+    ],
+    "explanation": "Dua sisi luar sepanjang 3 cm hilang, tetapi dua sisi potongan dengan jumlah panjang sama muncul. Keliling tetap 44 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "potongan sudut dan keliling",
+      "design": "potongan sudut dan keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah persegi panjang memiliki keliling 30 cm. Kedua sisinya panjang bulat positif. Berapa luas terbesarnya?",
+    "answer": "56 cm²",
+    "wrong": [
+      "54 cm²",
+      "55 cm²",
+      "57 cm²"
+    ],
+    "explanation": "Jumlah panjang dan lebar 15. Hasil kali terbesar terjadi pada dua bilangan yang paling dekat, yaitu 7 dan 8. Luas 56 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "optimasi persegi panjang bulat",
+      "design": "optimasi persegi panjang bulat",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "maximum_product",
+      "sum": 15,
+      "answer": 56
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bidang berluas 30 cm² dan 24 cm² bertumpang tindih seluas 4 cm². Berapa luas wilayah yang tertutup tepat satu bidang?",
+    "answer": "46 cm²",
+    "wrong": [
+      "44 cm²",
+      "45 cm²",
+      "47 cm²"
+    ],
+    "explanation": "Luas yang tertutup tepat satu bidang mengecualikan bagian irisan dari masing-masing bidang: A+B−2×irisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "tumpang tindih dua bagian",
+      "design": "tumpang tindih dua bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga memiliki tinggi sama. Alas segitiga pertama 6 cm dan kedua 9 cm. Luas gabungan keduanya 60 cm² dan tidak bertumpang tindih. Berapa tinggi bersama itu?",
+    "answer": "8 cm",
+    "wrong": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "explanation": "Jumlah luas=½×(6+9)×h=60. Maka h=8 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "rasio luas dan tinggi",
+      "design": "rasio luas dan tinggi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pelat persegi bersisi 9 cm mempunyai lubang persegi bersisi 3 cm sepenuhnya di tengah. Berapa jumlah panjang seluruh tepi pelat, termasuk tepi lubang?",
+    "answer": "48 cm",
+    "wrong": [
+      "46 cm",
+      "47 cm",
+      "49 cm"
+    ],
+    "explanation": "Tepi yang dihitung mencakup keliling luar dan keliling dalam. Jumlahkan 4×sisi luar dengan 4×sisi lubang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling lubang",
+      "design": "keliling lubang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 9 cm × 5 cm. Sebuah segitiga beralas 18 cm mempunyai luas yang sama. Berapa tinggi tegak lurus segitiga itu?",
+    "answer": "5 cm",
+    "wrong": [
+      "3 cm",
+      "4 cm",
+      "6 cm"
+    ],
+    "explanation": "½×18×h=45, sehingga 9h=45 dan h=5 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas sama keliling berbeda",
+      "design": "luas sama keliling berbeda",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Taman 14 m × 10 m dikelilingi jalan selebar 4 m di luar taman. Sudut jalan ikut diisi sehingga batas luar tetap persegi panjang. Berapa luas jalan?",
+    "answer": "256 m²",
+    "wrong": [
+      "254 m²",
+      "255 m²",
+      "257 m²"
+    ],
+    "explanation": "Ukuran luar 22×18. Kurangi luas taman dari luas luar: 396−140=256 m².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "jalan luar persegi panjang",
+      "design": "jalan luar persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang persegi panjang 14 cm dan lebar 10 cm. Panjang diperbesar dua kali, sedangkan lebar dikurangi setengahnya. Berapa selisih luas baru terhadap luas semula?",
+    "answer": "0 cm²",
+    "wrong": [
+      "-2 cm²",
+      "-1 cm²",
+      "1 cm²"
+    ],
+    "explanation": "Faktor perubahan luas 2×½=1. Luas tetap, sehingga selisih nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas berubah proporsional",
+      "design": "luas berubah proporsional",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari sudut lembar persegi panjang 14 cm × 10 cm dipotong persegi bersisi 4 cm. Semua potongan berada di satu sudut dan mengikuti arah sisi. Berapa keliling bangun tersisa?",
+    "answer": "48 cm",
+    "wrong": [
+      "46 cm",
+      "47 cm",
+      "49 cm"
+    ],
+    "explanation": "Dua sisi luar sepanjang 4 cm hilang, tetapi dua sisi potongan dengan jumlah panjang sama muncul. Keliling tetap 48 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "potongan sudut dan keliling",
+      "design": "potongan sudut dan keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah persegi panjang memiliki keliling 34 cm. Kedua sisinya panjang bulat positif. Berapa luas terbesarnya?",
+    "answer": "72 cm²",
+    "wrong": [
+      "70 cm²",
+      "71 cm²",
+      "73 cm²"
+    ],
+    "explanation": "Jumlah panjang dan lebar 17. Hasil kali terbesar terjadi pada dua bilangan yang paling dekat, yaitu 8 dan 9. Luas 72 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "optimasi persegi panjang bulat",
+      "design": "optimasi persegi panjang bulat",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "maximum_product",
+      "sum": 17,
+      "answer": 72
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bidang berluas 36 cm² dan 28 cm² bertumpang tindih seluas 5 cm². Berapa luas wilayah yang tertutup tepat satu bidang?",
+    "answer": "54 cm²",
+    "wrong": [
+      "52 cm²",
+      "53 cm²",
+      "55 cm²"
+    ],
+    "explanation": "Luas yang tertutup tepat satu bidang mengecualikan bagian irisan dari masing-masing bidang: A+B−2×irisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "tumpang tindih dua bagian",
+      "design": "tumpang tindih dua bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga memiliki tinggi sama. Alas segitiga pertama 8 cm dan kedua 12 cm. Luas gabungan keduanya 80 cm² dan tidak bertumpang tindih. Berapa tinggi bersama itu?",
+    "answer": "8 cm",
+    "wrong": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "explanation": "Jumlah luas=½×(8+12)×h=80. Maka h=8 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "rasio luas dan tinggi",
+      "design": "rasio luas dan tinggi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pelat persegi bersisi 10 cm mempunyai lubang persegi bersisi 4 cm sepenuhnya di tengah. Berapa jumlah panjang seluruh tepi pelat, termasuk tepi lubang?",
+    "answer": "56 cm",
+    "wrong": [
+      "54 cm",
+      "55 cm",
+      "57 cm"
+    ],
+    "explanation": "Tepi yang dihitung mencakup keliling luar dan keliling dalam. Jumlahkan 4×sisi luar dengan 4×sisi lubang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling lubang",
+      "design": "keliling lubang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 10 cm × 6 cm. Sebuah segitiga beralas 20 cm mempunyai luas yang sama. Berapa tinggi tegak lurus segitiga itu?",
+    "answer": "6 cm",
+    "wrong": [
+      "4 cm",
+      "5 cm",
+      "7 cm"
+    ],
+    "explanation": "½×20×h=60, sehingga 10h=60 dan h=6 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas sama keliling berbeda",
+      "design": "luas sama keliling berbeda",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Taman 15 m × 11 m dikelilingi jalan selebar 5 m di luar taman. Sudut jalan ikut diisi sehingga batas luar tetap persegi panjang. Berapa luas jalan?",
+    "answer": "360 m²",
+    "wrong": [
+      "358 m²",
+      "359 m²",
+      "361 m²"
+    ],
+    "explanation": "Ukuran luar 25×21. Kurangi luas taman dari luas luar: 525−165=360 m².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "jalan luar persegi panjang",
+      "design": "jalan luar persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang persegi panjang 15 cm dan lebar 11 cm. Panjang diperbesar dua kali, sedangkan lebar dikurangi setengahnya. Berapa selisih luas baru terhadap luas semula?",
+    "answer": "0 cm²",
+    "wrong": [
+      "-2 cm²",
+      "-1 cm²",
+      "1 cm²"
+    ],
+    "explanation": "Faktor perubahan luas 2×½=1. Luas tetap, sehingga selisih nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas berubah proporsional",
+      "design": "luas berubah proporsional",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari sudut lembar persegi panjang 15 cm × 11 cm dipotong persegi bersisi 5 cm. Semua potongan berada di satu sudut dan mengikuti arah sisi. Berapa keliling bangun tersisa?",
+    "answer": "52 cm",
+    "wrong": [
+      "50 cm",
+      "51 cm",
+      "53 cm"
+    ],
+    "explanation": "Dua sisi luar sepanjang 5 cm hilang, tetapi dua sisi potongan dengan jumlah panjang sama muncul. Keliling tetap 52 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "potongan sudut dan keliling",
+      "design": "potongan sudut dan keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah persegi panjang memiliki keliling 38 cm. Kedua sisinya panjang bulat positif. Berapa luas terbesarnya?",
+    "answer": "90 cm²",
+    "wrong": [
+      "88 cm²",
+      "89 cm²",
+      "91 cm²"
+    ],
+    "explanation": "Jumlah panjang dan lebar 19. Hasil kali terbesar terjadi pada dua bilangan yang paling dekat, yaitu 9 dan 10. Luas 90 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "optimasi persegi panjang bulat",
+      "design": "optimasi persegi panjang bulat",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "maximum_product",
+      "sum": 19,
+      "answer": 90
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bidang berluas 42 cm² dan 32 cm² bertumpang tindih seluas 6 cm². Berapa luas wilayah yang tertutup tepat satu bidang?",
+    "answer": "62 cm²",
+    "wrong": [
+      "60 cm²",
+      "61 cm²",
+      "63 cm²"
+    ],
+    "explanation": "Luas yang tertutup tepat satu bidang mengecualikan bagian irisan dari masing-masing bidang: A+B−2×irisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "tumpang tindih dua bagian",
+      "design": "tumpang tindih dua bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga memiliki tinggi sama. Alas segitiga pertama 10 cm dan kedua 15 cm. Luas gabungan keduanya 100 cm² dan tidak bertumpang tindih. Berapa tinggi bersama itu?",
+    "answer": "8 cm",
+    "wrong": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "explanation": "Jumlah luas=½×(10+15)×h=100. Maka h=8 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "rasio luas dan tinggi",
+      "design": "rasio luas dan tinggi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pelat persegi bersisi 11 cm mempunyai lubang persegi bersisi 5 cm sepenuhnya di tengah. Berapa jumlah panjang seluruh tepi pelat, termasuk tepi lubang?",
+    "answer": "64 cm",
+    "wrong": [
+      "62 cm",
+      "63 cm",
+      "65 cm"
+    ],
+    "explanation": "Tepi yang dihitung mencakup keliling luar dan keliling dalam. Jumlahkan 4×sisi luar dengan 4×sisi lubang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling lubang",
+      "design": "keliling lubang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 11 cm × 7 cm. Sebuah segitiga beralas 22 cm mempunyai luas yang sama. Berapa tinggi tegak lurus segitiga itu?",
+    "answer": "7 cm",
+    "wrong": [
+      "5 cm",
+      "6 cm",
+      "8 cm"
+    ],
+    "explanation": "½×22×h=77, sehingga 11h=77 dan h=7 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas sama keliling berbeda",
+      "design": "luas sama keliling berbeda",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Taman 16 m × 12 m dikelilingi jalan selebar 6 m di luar taman. Sudut jalan ikut diisi sehingga batas luar tetap persegi panjang. Berapa luas jalan?",
+    "answer": "480 m²",
+    "wrong": [
+      "478 m²",
+      "479 m²",
+      "481 m²"
+    ],
+    "explanation": "Ukuran luar 28×24. Kurangi luas taman dari luas luar: 672−192=480 m².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "jalan luar persegi panjang",
+      "design": "jalan luar persegi panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang persegi panjang 16 cm dan lebar 12 cm. Panjang diperbesar dua kali, sedangkan lebar dikurangi setengahnya. Berapa selisih luas baru terhadap luas semula?",
+    "answer": "0 cm²",
+    "wrong": [
+      "-2 cm²",
+      "-1 cm²",
+      "1 cm²"
+    ],
+    "explanation": "Faktor perubahan luas 2×½=1. Luas tetap, sehingga selisih nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas berubah proporsional",
+      "design": "luas berubah proporsional",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari sudut lembar persegi panjang 16 cm × 12 cm dipotong persegi bersisi 6 cm. Semua potongan berada di satu sudut dan mengikuti arah sisi. Berapa keliling bangun tersisa?",
+    "answer": "56 cm",
+    "wrong": [
+      "54 cm",
+      "55 cm",
+      "57 cm"
+    ],
+    "explanation": "Dua sisi luar sepanjang 6 cm hilang, tetapi dua sisi potongan dengan jumlah panjang sama muncul. Keliling tetap 56 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "potongan sudut dan keliling",
+      "design": "potongan sudut dan keliling",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah persegi panjang memiliki keliling 42 cm. Kedua sisinya panjang bulat positif. Berapa luas terbesarnya?",
+    "answer": "110 cm²",
+    "wrong": [
+      "108 cm²",
+      "109 cm²",
+      "111 cm²"
+    ],
+    "explanation": "Jumlah panjang dan lebar 21. Hasil kali terbesar terjadi pada dua bilangan yang paling dekat, yaitu 10 dan 11. Luas 110 cm².",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "optimasi persegi panjang bulat",
+      "design": "optimasi persegi panjang bulat",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "maximum_product",
+      "sum": 21,
+      "answer": 110
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bidang berluas 48 cm² dan 36 cm² bertumpang tindih seluas 7 cm². Berapa luas wilayah yang tertutup tepat satu bidang?",
+    "answer": "70 cm²",
+    "wrong": [
+      "68 cm²",
+      "69 cm²",
+      "71 cm²"
+    ],
+    "explanation": "Luas yang tertutup tepat satu bidang mengecualikan bagian irisan dari masing-masing bidang: A+B−2×irisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "tumpang tindih dua bagian",
+      "design": "tumpang tindih dua bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua segitiga memiliki tinggi sama. Alas segitiga pertama 12 cm dan kedua 18 cm. Luas gabungan keduanya 120 cm² dan tidak bertumpang tindih. Berapa tinggi bersama itu?",
+    "answer": "8 cm",
+    "wrong": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "explanation": "Jumlah luas=½×(12+18)×h=120. Maka h=8 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "rasio luas dan tinggi",
+      "design": "rasio luas dan tinggi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pelat persegi bersisi 12 cm mempunyai lubang persegi bersisi 6 cm sepenuhnya di tengah. Berapa jumlah panjang seluruh tepi pelat, termasuk tepi lubang?",
+    "answer": "72 cm",
+    "wrong": [
+      "70 cm",
+      "71 cm",
+      "73 cm"
+    ],
+    "explanation": "Tepi yang dihitung mencakup keliling luar dan keliling dalam. Jumlahkan 4×sisi luar dengan 4×sisi lubang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "keliling lubang",
+      "design": "keliling lubang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 12 cm × 8 cm. Sebuah segitiga beralas 24 cm mempunyai luas yang sama. Berapa tinggi tegak lurus segitiga itu?",
+    "answer": "8 cm",
+    "wrong": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "explanation": "½×24×h=96, sehingga 12h=96 dan h=8 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 6,
+      "skill": "luas sama keliling berbeda",
+      "design": "luas sama keliling berbeda",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "2d32af705ee9f58754402a34fb281cc6f518dc114e39c726a85a2aaf7fdffeff",
+  "review_date": "2026-11-09",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan berbeda dan pembahasan terisi",
+    "answers": "100 kunci diperiksa dengan aritmetika, pencacahan, dan enumerasi; pembahasan dan redaksi dibaca ulang",
+    "similarity": "Tidak ada pasangan draf dengan kemiripan teks 80 persen atau lebih; tidak ada kemiripan 90 persen atau lebih dengan 1.110 soal Matematika kelas 2 dalam bank",
+    "curriculum": "Semester 1 peta lokal; operasi pembagian disajikan sebagai pengayaan Fase A"
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 24442,
+    "last_question_id": 24640
+  },
+  "revisions": [
+    {
+      "date": "2026-11-10",
+      "description": "Perbaikan pembahasan yang menyebut huruf pilihan sebelum pengacakan; kunci tetap. Database diperbarui dengan pemeriksaan nilai lama.",
+      "previous_sha256_csv": "10cea5dbbc08836f71d69c60c2c69119d61fae0eb3672ca46c0950d8588d2066",
+      "new_sha256_csv": "2d32af705ee9f58754402a34fb281cc6f518dc114e39c726a85a2aaf7fdffeff"
+    }
+  ]
+}

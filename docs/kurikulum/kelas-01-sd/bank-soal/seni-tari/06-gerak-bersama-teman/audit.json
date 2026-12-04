@@ -1,0 +1,25 @@
+{
+  "topic": "Gerak bersama teman",
+  "semester": "Semester 2",
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "susah": 40
+  },
+  "unique_prompts": 100,
+  "images_referenced": [
+    "06-aba-aba.png",
+    "06-formasi-kelompok.png"
+  ],
+  "csv_sha256": "e6e1fe8a470c06eee50abcecb0628bbac2d238aebf860e8a27c14fd929097b10",
+  "checks": {
+    "required_fields_complete": true,
+    "four_distinct_options": true,
+    "answer_key_matches_item_specific_correct_option": true,
+    "hard_answers_unique": true,
+    "hard_explanations_unique": true,
+    "hard_question_endings_unique": true,
+    "curriculum_slug_grade_tier": true
+  }
+}

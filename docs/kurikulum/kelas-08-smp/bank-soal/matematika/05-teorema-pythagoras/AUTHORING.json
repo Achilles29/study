@@ -1,0 +1,2785 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga siku-siku mempunyai kaki 6 dan 8 cm. Berapa hipotenusanya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Gunakan akar jumlah kuadrat kedua kaki; ini kelipatan tripel 3–4–5.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        6,
+        8
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hipotenusa",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hipotenusa segitiga siku-siku 10 cm dan satu kaki 6. Berapa kaki lainnya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Kuadrat kaki yang dicari adalah selisih kuadrat hipotenusa dan kaki diketahui.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 10,
+      "leg": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kaki-hilang",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang bersisi 10 dan 24 cm. Berapa panjang diagonalnya?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Diagonal membentuk segitiga siku-siku dengan sisi persegi panjang; gunakan tripel 5–12–13.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        10,
+        24
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-persegi-panjang",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kaki segitiga siku-siku 2 cm dan 3 cm. Berapa kuadrat panjang hipotenusa?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Teorema memberi c² sama dengan jumlah kuadrat kaki, sehingga tidak perlu mengakarkan hasilnya.",
+    "certificate": {
+      "kind": "hypotenuse_squared",
+      "legs": [
+        2,
+        3
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kuadrat-hipotenusa",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik A=(0,0) dan B=(6,8). Berapa jarak lurus A ke B?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Selisih koordinat menjadi dua kaki segitiga siku-siku; akar jumlah kuadratnya 5k.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        6,
+        8
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-koordinat",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki dua sisi 3 cm dan 5 cm, tetapi sudut di antaranya belum diketahui. Apakah sisi ketiga boleh langsung dihitung sebagai √(3²+5²)?",
+    "answer": "belum boleh; sudut di antara kedua sisi harus siku-siku.",
+    "wrong": [
+      "boleh untuk semua segitiga.",
+      "boleh jika gambar tampak miring.",
+      "boleh hanya karena dua sisi diketahui."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi sama dengan kuadrat sisi di depannya hanya ketika kedua sisi itu merupakan kaki sudut siku-siku.",
+    "certificate": {
+      "kind": "right_angle_condition",
+      "sides": [
+        3,
+        5
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "syarat-pakai",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga siku-siku mempunyai kaki 9 dan 12 cm. Berapa hipotenusanya?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Gunakan akar jumlah kuadrat kedua kaki; ini kelipatan tripel 3–4–5.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        9,
+        12
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hipotenusa",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hipotenusa segitiga siku-siku 15 cm dan satu kaki 9. Berapa kaki lainnya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Kuadrat kaki yang dicari adalah selisih kuadrat hipotenusa dan kaki diketahui.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 15,
+      "leg": 9
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kaki-hilang",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang bersisi 15 dan 36 cm. Berapa panjang diagonalnya?",
+    "answer": "39",
+    "wrong": [
+      "40",
+      "38",
+      "41"
+    ],
+    "explanation": "Diagonal membentuk segitiga siku-siku dengan sisi persegi panjang; gunakan tripel 5–12–13.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        15,
+        36
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-persegi-panjang",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kaki segitiga siku-siku 2 cm dan 4 cm. Berapa kuadrat panjang hipotenusa?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Teorema memberi c² sama dengan jumlah kuadrat kaki, sehingga tidak perlu mengakarkan hasilnya.",
+    "certificate": {
+      "kind": "hypotenuse_squared",
+      "legs": [
+        2,
+        4
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kuadrat-hipotenusa",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik A=(0,0) dan B=(9,12). Berapa jarak lurus A ke B?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Selisih koordinat menjadi dua kaki segitiga siku-siku; akar jumlah kuadratnya 5k.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        9,
+        12
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-koordinat",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki dua sisi 4 cm dan 6 cm, tetapi sudut di antaranya belum diketahui. Apakah sisi ketiga boleh langsung dihitung sebagai √(4²+6²)?",
+    "answer": "belum boleh; sudut di antara kedua sisi harus siku-siku.",
+    "wrong": [
+      "boleh untuk semua segitiga.",
+      "boleh jika gambar tampak miring.",
+      "boleh hanya karena dua sisi diketahui."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi sama dengan kuadrat sisi di depannya hanya ketika kedua sisi itu merupakan kaki sudut siku-siku.",
+    "certificate": {
+      "kind": "right_angle_condition",
+      "sides": [
+        4,
+        6
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "syarat-pakai",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga siku-siku mempunyai kaki 12 dan 16 cm. Berapa hipotenusanya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Gunakan akar jumlah kuadrat kedua kaki; ini kelipatan tripel 3–4–5.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        12,
+        16
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hipotenusa",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hipotenusa segitiga siku-siku 20 cm dan satu kaki 12. Berapa kaki lainnya?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Kuadrat kaki yang dicari adalah selisih kuadrat hipotenusa dan kaki diketahui.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 20,
+      "leg": 12
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kaki-hilang",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang bersisi 20 dan 48 cm. Berapa panjang diagonalnya?",
+    "answer": "52",
+    "wrong": [
+      "53",
+      "51",
+      "54"
+    ],
+    "explanation": "Diagonal membentuk segitiga siku-siku dengan sisi persegi panjang; gunakan tripel 5–12–13.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        20,
+        48
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-persegi-panjang",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kaki segitiga siku-siku 2 cm dan 5 cm. Berapa kuadrat panjang hipotenusa?",
+    "answer": "29",
+    "wrong": [
+      "30",
+      "28",
+      "31"
+    ],
+    "explanation": "Teorema memberi c² sama dengan jumlah kuadrat kaki, sehingga tidak perlu mengakarkan hasilnya.",
+    "certificate": {
+      "kind": "hypotenuse_squared",
+      "legs": [
+        2,
+        5
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kuadrat-hipotenusa",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik A=(0,0) dan B=(12,16). Berapa jarak lurus A ke B?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Selisih koordinat menjadi dua kaki segitiga siku-siku; akar jumlah kuadratnya 5k.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        12,
+        16
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-koordinat",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki dua sisi 5 cm dan 7 cm, tetapi sudut di antaranya belum diketahui. Apakah sisi ketiga boleh langsung dihitung sebagai √(5²+7²)?",
+    "answer": "belum boleh; sudut di antara kedua sisi harus siku-siku.",
+    "wrong": [
+      "boleh untuk semua segitiga.",
+      "boleh jika gambar tampak miring.",
+      "boleh hanya karena dua sisi diketahui."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi sama dengan kuadrat sisi di depannya hanya ketika kedua sisi itu merupakan kaki sudut siku-siku.",
+    "certificate": {
+      "kind": "right_angle_condition",
+      "sides": [
+        5,
+        7
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "syarat-pakai",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga siku-siku mempunyai kaki 15 dan 20 cm. Berapa hipotenusanya?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Gunakan akar jumlah kuadrat kedua kaki; ini kelipatan tripel 3–4–5.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        15,
+        20
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hipotenusa",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hipotenusa segitiga siku-siku 25 cm dan satu kaki 15. Berapa kaki lainnya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Kuadrat kaki yang dicari adalah selisih kuadrat hipotenusa dan kaki diketahui.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 25,
+      "leg": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kaki-hilang",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang bersisi 25 dan 60 cm. Berapa panjang diagonalnya?",
+    "answer": "65",
+    "wrong": [
+      "66",
+      "64",
+      "67"
+    ],
+    "explanation": "Diagonal membentuk segitiga siku-siku dengan sisi persegi panjang; gunakan tripel 5–12–13.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        25,
+        60
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-persegi-panjang",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kaki segitiga siku-siku 2 cm dan 6 cm. Berapa kuadrat panjang hipotenusa?",
+    "answer": "40",
+    "wrong": [
+      "41",
+      "39",
+      "42"
+    ],
+    "explanation": "Teorema memberi c² sama dengan jumlah kuadrat kaki, sehingga tidak perlu mengakarkan hasilnya.",
+    "certificate": {
+      "kind": "hypotenuse_squared",
+      "legs": [
+        2,
+        6
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kuadrat-hipotenusa",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik A=(0,0) dan B=(15,20). Berapa jarak lurus A ke B?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Selisih koordinat menjadi dua kaki segitiga siku-siku; akar jumlah kuadratnya 5k.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        15,
+        20
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-koordinat",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki dua sisi 6 cm dan 8 cm, tetapi sudut di antaranya belum diketahui. Apakah sisi ketiga boleh langsung dihitung sebagai √(6²+8²)?",
+    "answer": "belum boleh; sudut di antara kedua sisi harus siku-siku.",
+    "wrong": [
+      "boleh untuk semua segitiga.",
+      "boleh jika gambar tampak miring.",
+      "boleh hanya karena dua sisi diketahui."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi sama dengan kuadrat sisi di depannya hanya ketika kedua sisi itu merupakan kaki sudut siku-siku.",
+    "certificate": {
+      "kind": "right_angle_condition",
+      "sides": [
+        6,
+        8
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "syarat-pakai",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga siku-siku mempunyai kaki 18 dan 24 cm. Berapa hipotenusanya?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Gunakan akar jumlah kuadrat kedua kaki; ini kelipatan tripel 3–4–5.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        18,
+        24
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hipotenusa",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hipotenusa segitiga siku-siku 30 cm dan satu kaki 18. Berapa kaki lainnya?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Kuadrat kaki yang dicari adalah selisih kuadrat hipotenusa dan kaki diketahui.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 30,
+      "leg": 18
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kaki-hilang",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Persegi panjang bersisi 30 dan 72 cm. Berapa panjang diagonalnya?",
+    "answer": "78",
+    "wrong": [
+      "79",
+      "77",
+      "80"
+    ],
+    "explanation": "Diagonal membentuk segitiga siku-siku dengan sisi persegi panjang; gunakan tripel 5–12–13.",
+    "certificate": {
+      "kind": "hypotenuse",
+      "legs": [
+        30,
+        72
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-persegi-panjang",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kaki segitiga siku-siku 2 cm dan 7 cm. Berapa kuadrat panjang hipotenusa?",
+    "answer": "53",
+    "wrong": [
+      "54",
+      "52",
+      "55"
+    ],
+    "explanation": "Teorema memberi c² sama dengan jumlah kuadrat kaki, sehingga tidak perlu mengakarkan hasilnya.",
+    "certificate": {
+      "kind": "hypotenuse_squared",
+      "legs": [
+        2,
+        7
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kuadrat-hipotenusa",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Titik A=(0,0) dan B=(18,24). Berapa jarak lurus A ke B?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Selisih koordinat menjadi dua kaki segitiga siku-siku; akar jumlah kuadratnya 5k.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        18,
+        24
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-koordinat",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Segitiga memiliki dua sisi 7 cm dan 9 cm, tetapi sudut di antaranya belum diketahui. Apakah sisi ketiga boleh langsung dihitung sebagai √(7²+9²)?",
+    "answer": "belum boleh; sudut di antara kedua sisi harus siku-siku.",
+    "wrong": [
+      "boleh untuk semua segitiga.",
+      "boleh jika gambar tampak miring.",
+      "boleh hanya karena dua sisi diketahui."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi sama dengan kuadrat sisi di depannya hanya ketika kedua sisi itu merupakan kaki sudut siku-siku.",
+    "certificate": {
+      "kind": "right_angle_condition",
+      "sides": [
+        7,
+        9
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "syarat-pakai",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tangga model panjang 26 satuan bersandar pada dinding tegak. Kaki tangga berjarak 10 dari dinding dan lantai mendatar. Berapa tinggi ujungnya?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Dinding dan lantai membentuk sudut siku-siku. Tinggi diperoleh dari selisih kuadrat panjang tangga dan jarak kaki.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 26,
+      "leg": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tinggi-tangga",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai hipotenusa 10 dan kaki 6. Berapa luasnya?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Kaki lain 4k; luas setengah hasil kali kedua kaki, yakni 6k².",
+    "certificate": {
+      "kind": "right_triangle_area",
+      "hypotenuse": 10,
+      "leg": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-segitiga-siku",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai kaki 16 dan 30. Berapa kelilingnya?",
+    "answer": "80",
+    "wrong": [
+      "81",
+      "79",
+      "82"
+    ],
+    "explanation": "Hipotenusa 17k, sehingga keliling (8+15+17)k=40k.",
+    "certificate": {
+      "kind": "right_triangle_perimeter",
+      "legs": [
+        16,
+        30
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "keliling",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diagonal persegi panjangnya 6 cm. Berapa luas perseginya?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Untuk persegi, diagonal kuadrat sama dengan dua kali sisi kuadrat. Luas = d²/2.",
+    "certificate": {
+      "kind": "square_from_diagonal",
+      "diagonal": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "persegi-diagonal",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A=(3,2), B=(9,10). Berapa jarak AB?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Selisih koordinat enam dan delapan; panjang lurusnya sepuluh.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        3,
+        2
+      ],
+      "B": [
+        9,
+        10
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-selisih",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi segitiga 6,8,10. Jenis sudut di depan sisi terpanjang ialah …",
+    "answer": "siku-siku.",
+    "wrong": [
+      "lancip.",
+      "tumpul.",
+      "tidak dapat diperiksa dari panjang sisi."
+    ],
+    "explanation": "Kuadrat sisi terpanjang sama dengan jumlah dua kuadrat lainnya, sehingga kebalikan teorema membuktikan sudut siku-siku.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        6,
+        8,
+        10
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kebalikan-teorema",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tangga model panjang 39 satuan bersandar pada dinding tegak. Kaki tangga berjarak 15 dari dinding dan lantai mendatar. Berapa tinggi ujungnya?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Dinding dan lantai membentuk sudut siku-siku. Tinggi diperoleh dari selisih kuadrat panjang tangga dan jarak kaki.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 39,
+      "leg": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tinggi-tangga",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai hipotenusa 15 dan kaki 9. Berapa luasnya?",
+    "answer": "54",
+    "wrong": [
+      "55",
+      "53",
+      "56"
+    ],
+    "explanation": "Kaki lain 4k; luas setengah hasil kali kedua kaki, yakni 6k².",
+    "certificate": {
+      "kind": "right_triangle_area",
+      "hypotenuse": 15,
+      "leg": 9
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-segitiga-siku",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai kaki 24 dan 45. Berapa kelilingnya?",
+    "answer": "120",
+    "wrong": [
+      "121",
+      "119",
+      "122"
+    ],
+    "explanation": "Hipotenusa 17k, sehingga keliling (8+15+17)k=40k.",
+    "certificate": {
+      "kind": "right_triangle_perimeter",
+      "legs": [
+        24,
+        45
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "keliling",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diagonal persegi panjangnya 8 cm. Berapa luas perseginya?",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Untuk persegi, diagonal kuadrat sama dengan dua kali sisi kuadrat. Luas = d²/2.",
+    "certificate": {
+      "kind": "square_from_diagonal",
+      "diagonal": 8
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "persegi-diagonal",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A=(4,2), B=(10,10). Berapa jarak AB?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Selisih koordinat enam dan delapan; panjang lurusnya sepuluh.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        4,
+        2
+      ],
+      "B": [
+        10,
+        10
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-selisih",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi segitiga 9,12,15. Jenis sudut di depan sisi terpanjang ialah …",
+    "answer": "siku-siku.",
+    "wrong": [
+      "lancip.",
+      "tumpul.",
+      "tidak dapat diperiksa dari panjang sisi."
+    ],
+    "explanation": "Kuadrat sisi terpanjang sama dengan jumlah dua kuadrat lainnya, sehingga kebalikan teorema membuktikan sudut siku-siku.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        9,
+        12,
+        15
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kebalikan-teorema",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tangga model panjang 52 satuan bersandar pada dinding tegak. Kaki tangga berjarak 20 dari dinding dan lantai mendatar. Berapa tinggi ujungnya?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Dinding dan lantai membentuk sudut siku-siku. Tinggi diperoleh dari selisih kuadrat panjang tangga dan jarak kaki.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 52,
+      "leg": 20
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tinggi-tangga",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai hipotenusa 20 dan kaki 12. Berapa luasnya?",
+    "answer": "96",
+    "wrong": [
+      "97",
+      "95",
+      "98"
+    ],
+    "explanation": "Kaki lain 4k; luas setengah hasil kali kedua kaki, yakni 6k².",
+    "certificate": {
+      "kind": "right_triangle_area",
+      "hypotenuse": 20,
+      "leg": 12
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-segitiga-siku",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai kaki 32 dan 60. Berapa kelilingnya?",
+    "answer": "160",
+    "wrong": [
+      "161",
+      "159",
+      "162"
+    ],
+    "explanation": "Hipotenusa 17k, sehingga keliling (8+15+17)k=40k.",
+    "certificate": {
+      "kind": "right_triangle_perimeter",
+      "legs": [
+        32,
+        60
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "keliling",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diagonal persegi panjangnya 10 cm. Berapa luas perseginya?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Untuk persegi, diagonal kuadrat sama dengan dua kali sisi kuadrat. Luas = d²/2.",
+    "certificate": {
+      "kind": "square_from_diagonal",
+      "diagonal": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "persegi-diagonal",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A=(5,2), B=(11,10). Berapa jarak AB?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Selisih koordinat enam dan delapan; panjang lurusnya sepuluh.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        5,
+        2
+      ],
+      "B": [
+        11,
+        10
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-selisih",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi segitiga 12,16,20. Jenis sudut di depan sisi terpanjang ialah …",
+    "answer": "siku-siku.",
+    "wrong": [
+      "lancip.",
+      "tumpul.",
+      "tidak dapat diperiksa dari panjang sisi."
+    ],
+    "explanation": "Kuadrat sisi terpanjang sama dengan jumlah dua kuadrat lainnya, sehingga kebalikan teorema membuktikan sudut siku-siku.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        12,
+        16,
+        20
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kebalikan-teorema",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tangga model panjang 65 satuan bersandar pada dinding tegak. Kaki tangga berjarak 25 dari dinding dan lantai mendatar. Berapa tinggi ujungnya?",
+    "answer": "60",
+    "wrong": [
+      "61",
+      "59",
+      "62"
+    ],
+    "explanation": "Dinding dan lantai membentuk sudut siku-siku. Tinggi diperoleh dari selisih kuadrat panjang tangga dan jarak kaki.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 65,
+      "leg": 25
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tinggi-tangga",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai hipotenusa 25 dan kaki 15. Berapa luasnya?",
+    "answer": "150",
+    "wrong": [
+      "151",
+      "149",
+      "152"
+    ],
+    "explanation": "Kaki lain 4k; luas setengah hasil kali kedua kaki, yakni 6k².",
+    "certificate": {
+      "kind": "right_triangle_area",
+      "hypotenuse": 25,
+      "leg": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-segitiga-siku",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai kaki 40 dan 75. Berapa kelilingnya?",
+    "answer": "200",
+    "wrong": [
+      "201",
+      "199",
+      "202"
+    ],
+    "explanation": "Hipotenusa 17k, sehingga keliling (8+15+17)k=40k.",
+    "certificate": {
+      "kind": "right_triangle_perimeter",
+      "legs": [
+        40,
+        75
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "keliling",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diagonal persegi panjangnya 12 cm. Berapa luas perseginya?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Untuk persegi, diagonal kuadrat sama dengan dua kali sisi kuadrat. Luas = d²/2.",
+    "certificate": {
+      "kind": "square_from_diagonal",
+      "diagonal": 12
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "persegi-diagonal",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A=(6,2), B=(12,10). Berapa jarak AB?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Selisih koordinat enam dan delapan; panjang lurusnya sepuluh.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        6,
+        2
+      ],
+      "B": [
+        12,
+        10
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-selisih",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi segitiga 15,20,25. Jenis sudut di depan sisi terpanjang ialah …",
+    "answer": "siku-siku.",
+    "wrong": [
+      "lancip.",
+      "tumpul.",
+      "tidak dapat diperiksa dari panjang sisi."
+    ],
+    "explanation": "Kuadrat sisi terpanjang sama dengan jumlah dua kuadrat lainnya, sehingga kebalikan teorema membuktikan sudut siku-siku.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        15,
+        20,
+        25
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kebalikan-teorema",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tangga model panjang 78 satuan bersandar pada dinding tegak. Kaki tangga berjarak 30 dari dinding dan lantai mendatar. Berapa tinggi ujungnya?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Dinding dan lantai membentuk sudut siku-siku. Tinggi diperoleh dari selisih kuadrat panjang tangga dan jarak kaki.",
+    "certificate": {
+      "kind": "leg",
+      "hypotenuse": 78,
+      "leg": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tinggi-tangga",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai hipotenusa 30 dan kaki 18. Berapa luasnya?",
+    "answer": "216",
+    "wrong": [
+      "217",
+      "215",
+      "218"
+    ],
+    "explanation": "Kaki lain 4k; luas setengah hasil kali kedua kaki, yakni 6k².",
+    "certificate": {
+      "kind": "right_triangle_area",
+      "hypotenuse": 30,
+      "leg": 18
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-segitiga-siku",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Segitiga siku-siku mempunyai kaki 48 dan 90. Berapa kelilingnya?",
+    "answer": "240",
+    "wrong": [
+      "241",
+      "239",
+      "242"
+    ],
+    "explanation": "Hipotenusa 17k, sehingga keliling (8+15+17)k=40k.",
+    "certificate": {
+      "kind": "right_triangle_perimeter",
+      "legs": [
+        48,
+        90
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "keliling",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Diagonal persegi panjangnya 14 cm. Berapa luas perseginya?",
+    "answer": "98",
+    "wrong": [
+      "99",
+      "97",
+      "100"
+    ],
+    "explanation": "Untuk persegi, diagonal kuadrat sama dengan dua kali sisi kuadrat. Luas = d²/2.",
+    "certificate": {
+      "kind": "square_from_diagonal",
+      "diagonal": 14
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "persegi-diagonal",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A=(7,2), B=(13,10). Berapa jarak AB?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Selisih koordinat enam dan delapan; panjang lurusnya sepuluh.",
+    "certificate": {
+      "kind": "point_distance",
+      "A": [
+        7,
+        2
+      ],
+      "B": [
+        13,
+        10
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-selisih",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sisi segitiga 18,24,30. Jenis sudut di depan sisi terpanjang ialah …",
+    "answer": "siku-siku.",
+    "wrong": [
+      "lancip.",
+      "tumpul.",
+      "tidak dapat diperiksa dari panjang sisi."
+    ],
+    "explanation": "Kuadrat sisi terpanjang sama dengan jumlah dua kuadrat lainnya, sehingga kebalikan teorema membuktikan sudut siku-siku.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        18,
+        24,
+        30
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kebalikan-teorema",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok bersisi 4,6,12 satuan. Berapa panjang diagonal ruangnya?\n\n[GAMBAR: smp8-tahap1-matematika-05.png]",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Gunakan Pythagoras dua kali: kuadrat diagonal ruang adalah jumlah kuadrat tiga rusuk tegak lurus, 49k².",
+    "certificate": {
+      "kind": "space_diagonal",
+      "sides": [
+        4,
+        6,
+        12
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-ruang",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    },
+    "new_images": {
+      "smp8-tahap1-matematika-05.png": "/www/wwwroot/study/scripts/smp8_batch1/images/matematika-05.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga sama kaki bersisi sama 10 dan alas 12. Berapa luasnya?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Garis tinggi membagi alas menjadi 3k dan 3k. Tinggi 4k; luas 1/2×6k×4k.",
+    "certificate": {
+      "kind": "isosceles_area",
+      "equal": 10,
+      "base": 12
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-sama-kaki",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada permukaan balok bersisi 6,8,10, dua sudut berseberangan dihubungkan lintasan yang melewati tepat dua bidang dengan pasangan lebar 6+8 dan panjang 10. Berapa kuadrat panjang lintasan lurus setelah dua bidang itu dibentangkan?",
+    "answer": "296",
+    "wrong": [
+      "297",
+      "295",
+      "298"
+    ],
+    "explanation": "Bentangan yang disebut berbentuk persegi panjang 7k×5k. Kuadrat diagonalnya (7k)²+(5k)²=74k². Ini hanya bentangan yang ditetapkan.",
+    "certificate": {
+      "kind": "unfold_diagonal_squared",
+      "widths": [
+        6,
+        8
+      ],
+      "length": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pada-permukaan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kaki x,y segitiga siku-siku bilangan bulat positif, x≤y, dengan hipotenusa 10. Ada berapa pasangan kaki?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Enumerasi kaki positif dengan x≤y dan uji jumlah kuadrat. Pembatas urutan menghindari pasangan terhitung dua kali.",
+    "certificate": {
+      "kind": "integer_right_triangles",
+      "hypotenuse": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "segitiga-bulat",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga siku-siku mempunyai kaki y dan y+2, hipotenusa 10. Berapa kaki yang lebih pendek?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Persamaan y²+(y+k)²=25k² memberi y=3k sebagai solusi panjang positif.",
+    "certificate": {
+      "kind": "legs_difference",
+      "difference": 2,
+      "hypotenuse": 10
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "selisih-kaki",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 12×16. Berapa jarak pusatnya ke salah satu sudut?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Pusat membagi dua diagonal. Diagonal 10k, sehingga jarak pusat ke sudut 5k.",
+    "certificate": {
+      "kind": "center_to_corner",
+      "sides": [
+        12,
+        16
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pusat-persegi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Belah ketupat mempunyai diagonal 12 dan 16. Berapa kelilingnya?",
+    "answer": "40",
+    "wrong": [
+      "41",
+      "39",
+      "42"
+    ],
+    "explanation": "Diagonal saling membagi dua tegak lurus. Sisi √((3k)²+(4k)²)=5k, keliling 20k.",
+    "certificate": {
+      "kind": "rhombus_perimeter",
+      "diagonals": [
+        12,
+        16
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "belah-ketupat",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga bersisi 4,6,8. Sudut di depan sisi 8 adalah …",
+    "answer": "tumpul.",
+    "wrong": [
+      "siku-siku.",
+      "lancip.",
+      "pasti nol."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi kecil 13k² lebih kecil dari kuadrat sisi besar 16k², sehingga sudut di depan sisi terbesar tumpul.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        4,
+        6,
+        8
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-sudut",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok bersisi 6,9,18 satuan. Berapa panjang diagonal ruangnya?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Gunakan Pythagoras dua kali: kuadrat diagonal ruang adalah jumlah kuadrat tiga rusuk tegak lurus, 49k².",
+    "certificate": {
+      "kind": "space_diagonal",
+      "sides": [
+        6,
+        9,
+        18
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-ruang",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga sama kaki bersisi sama 15 dan alas 18. Berapa luasnya?",
+    "answer": "108",
+    "wrong": [
+      "109",
+      "107",
+      "110"
+    ],
+    "explanation": "Garis tinggi membagi alas menjadi 3k dan 3k. Tinggi 4k; luas 1/2×6k×4k.",
+    "certificate": {
+      "kind": "isosceles_area",
+      "equal": 15,
+      "base": 18
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-sama-kaki",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada permukaan balok bersisi 9,12,15, dua sudut berseberangan dihubungkan lintasan yang melewati tepat dua bidang dengan pasangan lebar 9+12 dan panjang 15. Berapa kuadrat panjang lintasan lurus setelah dua bidang itu dibentangkan?",
+    "answer": "666",
+    "wrong": [
+      "667",
+      "665",
+      "668"
+    ],
+    "explanation": "Bentangan yang disebut berbentuk persegi panjang 7k×5k. Kuadrat diagonalnya (7k)²+(5k)²=74k². Ini hanya bentangan yang ditetapkan.",
+    "certificate": {
+      "kind": "unfold_diagonal_squared",
+      "widths": [
+        9,
+        12
+      ],
+      "length": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pada-permukaan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kaki x,y segitiga siku-siku bilangan bulat positif, x≤y, dengan hipotenusa 15. Ada berapa pasangan kaki?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Enumerasi kaki positif dengan x≤y dan uji jumlah kuadrat. Pembatas urutan menghindari pasangan terhitung dua kali.",
+    "certificate": {
+      "kind": "integer_right_triangles",
+      "hypotenuse": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "segitiga-bulat",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga siku-siku mempunyai kaki y dan y+3, hipotenusa 15. Berapa kaki yang lebih pendek?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Persamaan y²+(y+k)²=25k² memberi y=3k sebagai solusi panjang positif.",
+    "certificate": {
+      "kind": "legs_difference",
+      "difference": 3,
+      "hypotenuse": 15
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "selisih-kaki",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 18×24. Berapa jarak pusatnya ke salah satu sudut?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Pusat membagi dua diagonal. Diagonal 10k, sehingga jarak pusat ke sudut 5k.",
+    "certificate": {
+      "kind": "center_to_corner",
+      "sides": [
+        18,
+        24
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pusat-persegi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Belah ketupat mempunyai diagonal 18 dan 24. Berapa kelilingnya?",
+    "answer": "60",
+    "wrong": [
+      "61",
+      "59",
+      "62"
+    ],
+    "explanation": "Diagonal saling membagi dua tegak lurus. Sisi √((3k)²+(4k)²)=5k, keliling 20k.",
+    "certificate": {
+      "kind": "rhombus_perimeter",
+      "diagonals": [
+        18,
+        24
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "belah-ketupat",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga bersisi 6,9,12. Sudut di depan sisi 12 adalah …",
+    "answer": "tumpul.",
+    "wrong": [
+      "siku-siku.",
+      "lancip.",
+      "pasti nol."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi kecil 13k² lebih kecil dari kuadrat sisi besar 16k², sehingga sudut di depan sisi terbesar tumpul.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        6,
+        9,
+        12
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-sudut",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok bersisi 8,12,24 satuan. Berapa panjang diagonal ruangnya?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "27",
+      "30"
+    ],
+    "explanation": "Gunakan Pythagoras dua kali: kuadrat diagonal ruang adalah jumlah kuadrat tiga rusuk tegak lurus, 49k².",
+    "certificate": {
+      "kind": "space_diagonal",
+      "sides": [
+        8,
+        12,
+        24
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-ruang",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga sama kaki bersisi sama 20 dan alas 24. Berapa luasnya?",
+    "answer": "192",
+    "wrong": [
+      "193",
+      "191",
+      "194"
+    ],
+    "explanation": "Garis tinggi membagi alas menjadi 3k dan 3k. Tinggi 4k; luas 1/2×6k×4k.",
+    "certificate": {
+      "kind": "isosceles_area",
+      "equal": 20,
+      "base": 24
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-sama-kaki",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada permukaan balok bersisi 12,16,20, dua sudut berseberangan dihubungkan lintasan yang melewati tepat dua bidang dengan pasangan lebar 12+16 dan panjang 20. Berapa kuadrat panjang lintasan lurus setelah dua bidang itu dibentangkan?",
+    "answer": "1184",
+    "wrong": [
+      "1185",
+      "1183",
+      "1186"
+    ],
+    "explanation": "Bentangan yang disebut berbentuk persegi panjang 7k×5k. Kuadrat diagonalnya (7k)²+(5k)²=74k². Ini hanya bentangan yang ditetapkan.",
+    "certificate": {
+      "kind": "unfold_diagonal_squared",
+      "widths": [
+        12,
+        16
+      ],
+      "length": 20
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pada-permukaan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kaki x,y segitiga siku-siku bilangan bulat positif, x≤y, dengan hipotenusa 20. Ada berapa pasangan kaki?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Enumerasi kaki positif dengan x≤y dan uji jumlah kuadrat. Pembatas urutan menghindari pasangan terhitung dua kali.",
+    "certificate": {
+      "kind": "integer_right_triangles",
+      "hypotenuse": 20
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "segitiga-bulat",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga siku-siku mempunyai kaki y dan y+4, hipotenusa 20. Berapa kaki yang lebih pendek?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Persamaan y²+(y+k)²=25k² memberi y=3k sebagai solusi panjang positif.",
+    "certificate": {
+      "kind": "legs_difference",
+      "difference": 4,
+      "hypotenuse": 20
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "selisih-kaki",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 24×32. Berapa jarak pusatnya ke salah satu sudut?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Pusat membagi dua diagonal. Diagonal 10k, sehingga jarak pusat ke sudut 5k.",
+    "certificate": {
+      "kind": "center_to_corner",
+      "sides": [
+        24,
+        32
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pusat-persegi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Belah ketupat mempunyai diagonal 24 dan 32. Berapa kelilingnya?",
+    "answer": "80",
+    "wrong": [
+      "81",
+      "79",
+      "82"
+    ],
+    "explanation": "Diagonal saling membagi dua tegak lurus. Sisi √((3k)²+(4k)²)=5k, keliling 20k.",
+    "certificate": {
+      "kind": "rhombus_perimeter",
+      "diagonals": [
+        24,
+        32
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "belah-ketupat",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga bersisi 8,12,16. Sudut di depan sisi 16 adalah …",
+    "answer": "tumpul.",
+    "wrong": [
+      "siku-siku.",
+      "lancip.",
+      "pasti nol."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi kecil 13k² lebih kecil dari kuadrat sisi besar 16k², sehingga sudut di depan sisi terbesar tumpul.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        8,
+        12,
+        16
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-sudut",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok bersisi 10,15,30 satuan. Berapa panjang diagonal ruangnya?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "34",
+      "37"
+    ],
+    "explanation": "Gunakan Pythagoras dua kali: kuadrat diagonal ruang adalah jumlah kuadrat tiga rusuk tegak lurus, 49k².",
+    "certificate": {
+      "kind": "space_diagonal",
+      "sides": [
+        10,
+        15,
+        30
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-ruang",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga sama kaki bersisi sama 25 dan alas 30. Berapa luasnya?",
+    "answer": "300",
+    "wrong": [
+      "301",
+      "299",
+      "302"
+    ],
+    "explanation": "Garis tinggi membagi alas menjadi 3k dan 3k. Tinggi 4k; luas 1/2×6k×4k.",
+    "certificate": {
+      "kind": "isosceles_area",
+      "equal": 25,
+      "base": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-sama-kaki",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada permukaan balok bersisi 15,20,25, dua sudut berseberangan dihubungkan lintasan yang melewati tepat dua bidang dengan pasangan lebar 15+20 dan panjang 25. Berapa kuadrat panjang lintasan lurus setelah dua bidang itu dibentangkan?",
+    "answer": "1850",
+    "wrong": [
+      "1851",
+      "1849",
+      "1852"
+    ],
+    "explanation": "Bentangan yang disebut berbentuk persegi panjang 7k×5k. Kuadrat diagonalnya (7k)²+(5k)²=74k². Ini hanya bentangan yang ditetapkan.",
+    "certificate": {
+      "kind": "unfold_diagonal_squared",
+      "widths": [
+        15,
+        20
+      ],
+      "length": 25
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pada-permukaan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kaki x,y segitiga siku-siku bilangan bulat positif, x≤y, dengan hipotenusa 25. Ada berapa pasangan kaki?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Enumerasi kaki positif dengan x≤y dan uji jumlah kuadrat. Pembatas urutan menghindari pasangan terhitung dua kali.",
+    "certificate": {
+      "kind": "integer_right_triangles",
+      "hypotenuse": 25
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "segitiga-bulat",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga siku-siku mempunyai kaki y dan y+5, hipotenusa 25. Berapa kaki yang lebih pendek?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Persamaan y²+(y+k)²=25k² memberi y=3k sebagai solusi panjang positif.",
+    "certificate": {
+      "kind": "legs_difference",
+      "difference": 5,
+      "hypotenuse": 25
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "selisih-kaki",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 30×40. Berapa jarak pusatnya ke salah satu sudut?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Pusat membagi dua diagonal. Diagonal 10k, sehingga jarak pusat ke sudut 5k.",
+    "certificate": {
+      "kind": "center_to_corner",
+      "sides": [
+        30,
+        40
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pusat-persegi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Belah ketupat mempunyai diagonal 30 dan 40. Berapa kelilingnya?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Diagonal saling membagi dua tegak lurus. Sisi √((3k)²+(4k)²)=5k, keliling 20k.",
+    "certificate": {
+      "kind": "rhombus_perimeter",
+      "diagonals": [
+        30,
+        40
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "belah-ketupat",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga bersisi 10,15,20. Sudut di depan sisi 20 adalah …",
+    "answer": "tumpul.",
+    "wrong": [
+      "siku-siku.",
+      "lancip.",
+      "pasti nol."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi kecil 13k² lebih kecil dari kuadrat sisi besar 16k², sehingga sudut di depan sisi terbesar tumpul.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        10,
+        15,
+        20
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-sudut",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok bersisi 12,18,36 satuan. Berapa panjang diagonal ruangnya?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Gunakan Pythagoras dua kali: kuadrat diagonal ruang adalah jumlah kuadrat tiga rusuk tegak lurus, 49k².",
+    "certificate": {
+      "kind": "space_diagonal",
+      "sides": [
+        12,
+        18,
+        36
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "diagonal-ruang",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga sama kaki bersisi sama 30 dan alas 36. Berapa luasnya?",
+    "answer": "432",
+    "wrong": [
+      "433",
+      "431",
+      "434"
+    ],
+    "explanation": "Garis tinggi membagi alas menjadi 3k dan 3k. Tinggi 4k; luas 1/2×6k×4k.",
+    "certificate": {
+      "kind": "isosceles_area",
+      "equal": 30,
+      "base": 36
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "luas-sama-kaki",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada permukaan balok bersisi 18,24,30, dua sudut berseberangan dihubungkan lintasan yang melewati tepat dua bidang dengan pasangan lebar 18+24 dan panjang 30. Berapa kuadrat panjang lintasan lurus setelah dua bidang itu dibentangkan?",
+    "answer": "2664",
+    "wrong": [
+      "2665",
+      "2663",
+      "2666"
+    ],
+    "explanation": "Bentangan yang disebut berbentuk persegi panjang 7k×5k. Kuadrat diagonalnya (7k)²+(5k)²=74k². Ini hanya bentangan yang ditetapkan.",
+    "certificate": {
+      "kind": "unfold_diagonal_squared",
+      "widths": [
+        18,
+        24
+      ],
+      "length": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pada-permukaan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kaki x,y segitiga siku-siku bilangan bulat positif, x≤y, dengan hipotenusa 30. Ada berapa pasangan kaki?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Enumerasi kaki positif dengan x≤y dan uji jumlah kuadrat. Pembatas urutan menghindari pasangan terhitung dua kali.",
+    "certificate": {
+      "kind": "integer_right_triangles",
+      "hypotenuse": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "segitiga-bulat",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga siku-siku mempunyai kaki y dan y+6, hipotenusa 30. Berapa kaki yang lebih pendek?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Persamaan y²+(y+k)²=25k² memberi y=3k sebagai solusi panjang positif.",
+    "certificate": {
+      "kind": "legs_difference",
+      "difference": 6,
+      "hypotenuse": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "selisih-kaki",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Persegi panjang berukuran 36×48. Berapa jarak pusatnya ke salah satu sudut?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Pusat membagi dua diagonal. Diagonal 10k, sehingga jarak pusat ke sudut 5k.",
+    "certificate": {
+      "kind": "center_to_corner",
+      "sides": [
+        36,
+        48
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jarak-pusat-persegi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Belah ketupat mempunyai diagonal 36 dan 48. Berapa kelilingnya?",
+    "answer": "120",
+    "wrong": [
+      "121",
+      "119",
+      "122"
+    ],
+    "explanation": "Diagonal saling membagi dua tegak lurus. Sisi √((3k)²+(4k)²)=5k, keliling 20k.",
+    "certificate": {
+      "kind": "rhombus_perimeter",
+      "diagonals": [
+        36,
+        48
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "belah-ketupat",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Segitiga bersisi 12,18,24. Sudut di depan sisi 24 adalah …",
+    "answer": "tumpul.",
+    "wrong": [
+      "siku-siku.",
+      "lancip.",
+      "pasti nol."
+    ],
+    "explanation": "Jumlah kuadrat dua sisi kecil 13k² lebih kecil dari kuadrat sisi besar 16k², sehingga sudut di depan sisi terbesar tumpul.",
+    "certificate": {
+      "kind": "triangle_angle_type",
+      "sides": [
+        12,
+        18,
+        24
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "banding-sudut",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  }
+]

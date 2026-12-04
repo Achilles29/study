@@ -1,0 +1,39 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "486b211750e7aef23484f261b0f43f25d802febfdd5b31cbd597337df9085949",
+  "sha256_images": {
+    "045-1.png": "563b1e2d407b4434e3824cb0fd8a821f0904034b17fb621f60bf27c764914e60",
+    "061-1.png": "563b1e2d407b4434e3824cb0fd8a821f0904034b17fb621f60bf27c764914e60",
+    "068-1.png": "97479b4dc23489e9693660640eb90d3117e456abe9bf03ca445b3d9aa67d25a1",
+    "091-1.png": "14b70b2806b8eea321ee625b129e0016be2cd5a8cac98533a75f448c027a8900",
+    "095-1.png": "32a71f10891fc38c0d46b7344a18282eb476f5cc54082da59f2e10737c9d5aee"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "70 belajar dari contoh dan 30 pemeriksaan keluaran model, diprioritaskan pada kategori/gambar/label; fitur, contoh uji dan batas prediksi.",
+    "Butir bersama mempertahankan ID/versi Fase B; butir baru dicatat terpisah. Kesulitan editorial belum diuji empiris."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "semantic_review": "VERIFIKASI.json",
+  "structural_audit": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/05-model-klasifikasi-dan-contoh-latih/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "visual_review_completed": true,
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

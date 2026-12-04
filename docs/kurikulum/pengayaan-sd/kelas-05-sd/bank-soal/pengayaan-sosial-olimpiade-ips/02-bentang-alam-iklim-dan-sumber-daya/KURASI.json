@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "52ee5a8a549a41e110a1c6803213dd175fb38545088131c8132c3a26993d0a82",
+  "alignment": "Bentang alam, iklim, sumber daya, mata pencaharian dan adaptasi; faktor lingkungan bersama akses/keterampilan/pasar.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sosial-olimpiade-ips/02-bentang-alam-iklim-dan-sumber-daya/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "03377eb2f518381ca54c48dbd5611f85fcf6c5a889bb601f815b43716dcee6a1",
+      "expected_answer": "letak pesisir sendirian selalu menentukan pekerjaan warga secara seragam",
+      "reason": "Dua tempat sama-sama pesisir punya sarana dan kegiatan berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "24989cba7f99a5d93d86c4db346a93292ca38d204710fc332325a2be658a7aa9",
+      "expected_answer": "syarat air cukup belum dipenuhi atau direncanakan",
+      "reason": "Sejuk saja tidak memenuhi semua kebutuhan tanamanA.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "ce160f2b53b12b7019487f0d6c31014377e1037016f548d07be0bd7ccf397e49",
+      "expected_answer": "waktu 4 jam melewati batas simpan 3 jam",
+      "reason": "Aman jalan dan mutu barang merupakan syarat berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "4712bbf22a400a2ea695645ab104bb64bf52a81dda91e8d79860195306dcca58",
+      "expected_answer": "P 12, Q 6 keranjang per petak",
+      "reason": "120/10dan120/20.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "f236189d8904b9db0d9de7570a31f322bb5030c3efef12906653647a9f6bb8ff",
+      "expected_answer": "aliran menghubungkan ketersediaan bagi beberapa pengguna",
+      "reason": "Sumber bersama menimbulkan hubungan kebutuhan hulu dan hilir.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "c2014e7375d50e563d3adfd8970a43cc3b31d917fc3282a4cae5a7a7c8c2aa0a",
+      "expected_answer": "satu hari belum mewakili pola jangka panjang",
+      "reason": "Cuaca harian tidak sama dengan iklim.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "087a98042e70c6e1139c6a94b1a38918681f5edccbac1d79e654f70dea709c8b",
+      "expected_answer": "dampak akses siswa dan keselamatan juga perlu diperiksa",
+      "reason": "Kriteria lokasi bukan kedekatan gudang saja.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "b9dde08302da9895d263aa190691df44bb8367fcb153cf04caf5d5806dff48f0",
+      "expected_answer": "P",
+      "reason": "P80<=100dan3<=4;Q120melampaui dana.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "d26eb1a2d0aefbc05b0510f1a761306a67f8ada1c85644d48b166460a815b487",
+      "expected_answer": "Q",
+      "reason": "Danabaru130membuatQlayakdanwaktu2tercepat.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "417 dasar yang relevan dipilih dari paket sosial terbit dan dipertahankan dengan ID serta isi sumber; asal lebih awal tetap tercatat.",
+    "383 butir baru ditelaah saat penulisan dan kurasi; bukti praaksara, fakta sejarah versus ilustrasi, migrasi, peran ekonomi dan batas simpulan diperiksa.",
+    "Sebelas gambar berbeda dibuka dan dicocokkan dengan teks, angka, label dan kunci.",
+    "Seluruh 800 butir ekspor diikat ke sumber; 96 pemeriksaan terarah dan 42 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat lama dengan P ada dikeluarkan dan diganti baru, tanpa mengubah sumber bersama.",
+    "Masyarakat praaksara seluruhnya baru; fakta sejarah Indonesia dibedakan dari kartu atau kasus rekaan.",
+    "Kasus migrasi diperbaiki: tiga perpindahan dari dua orang tidak disamakan dengan dua kedatangan yang memang dapat berasal dari dua orang berbeda.",
+    "Pertanyaan kotak sesudah perbaikan diperjelas agar menanyakan kekurangan kini, bukan seluruh tambahan dari keadaan awal.",
+    "Pengertian praaksara diperjelas menjadi sebelum penggunaan tulisan, bukan meninggalkan penggunaan tulisan.",
+    "Pengecoh tak relevan, spasi angka serta rujukan urutan kesukaan diperbaiki; rujukan itu tidak diarahkan ke posisi opsi.",
+    "Kotak peristiwa1945 yang mendekati tepi gambar digeser agar seluruh bingkai dan label terlihat."
+  ],
+  "limits": [
+    "417 dasar dipakai bersama tanpa perubahan, bukan800 butir baru.",
+    "Pengayaan melengkapi dimensi sosial IPAS, bukan penetapan mata pelajaran wajib baru.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau kisi-kisi seleksi olimpiade tertentu.",
+    "Kasus rekaan, skema letak serta urutan sumber tidak menjadi arsip sejarah nyata atau peta navigasi.",
+    "Kegiatan investigasi, wawancara dengan persetujuan, penalaran terbuka dan penilaian proses tetap diperlukan.",
+    "Integritas data dan model terpilih tidak menjamin ketiadaan mutlak kekeliruan semantik atau bahwa semua antarmuka sudah diuji."
+  ]
+}

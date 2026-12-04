@@ -107,7 +107,7 @@ class Practice extends MY_Controller
 			}
 			$sheet=array();
 			foreach(Practice_sheet::defaults() as $k=>$default){$sheet[$k]=$this->input->post($k,FALSE)??$default;}
-			$result = $this->Practice_model->start($course_id, $this->current_user['id'], hash('sha256', $token), $sheet);
+			$result = $this->Practice_model->start($course_id, $this->current_user['id'], hash('sha256', $token), $sheet,$this->input->post('question_kind',FALSE)??'mixed');
 			if ( ! $result['ok'])
 			{
 				if ($result['code'] === 503) { $this->recover_transaction($result, 'latihan/kursus/'.(int) $course_id); return; }
@@ -178,7 +178,7 @@ class Practice extends MY_Controller
 			}
 			if ($result['ok'])
 			{
-				$this->session->set_flashdata('success', $result['status'] === 'graded' ? 'Latihan selesai. Nilai dan rincian hasilmu sudah tersedia.' : 'Jawaban tersimpan. Kamu bisa melanjutkan latihan nanti.');
+				$this->session->set_flashdata('success', $result['status'] === 'submitted' ? 'Jawaban terkumpul. Uraian menunggu penilaian pengelola.' : ($result['status'] === 'graded' ? 'Latihan selesai. Nilai dan rincian hasilmu sudah tersedia.' : 'Jawaban tersimpan. Kamu bisa melanjutkan latihan nanti.'));
 				redirect('latihan/percobaan/'.$result['id'], 'location', 303);
 				return;
 			}
@@ -202,7 +202,7 @@ class Practice extends MY_Controller
 		$result_page = $attempt['status'] === 'graded' && $view !== 'review';
 		$this->load->model('Practice_live_model');
 		$this->render_page($result_page ? 'practice/result' : 'practice/attempt', array(
-			'page_title' => $attempt['status'] === 'graded' ? ($result_page ? 'Nilai latihan' : 'Pembahasan latihan') : 'Kerjakan latihan',
+			'page_title' => $attempt['status'] === 'submitted' ? 'Menunggu penilaian uraian' : ($attempt['status'] === 'graded' ? ($result_page ? 'Nilai latihan' : 'Pembahasan latihan') : 'Kerjakan latihan'),
 			'attempt' => $attempt,
 			'questions' => $questions,
 			'submit_error' => $error,

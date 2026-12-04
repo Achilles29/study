@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "subject": "ipas",
+  "grade": "sd_5",
+  "material": "Bumi, cuaca, serta perubahan lingkungan",
+  "semester": "2",
+  "questions": 100,
+  "csv_sha256": "83b50f91764ca9fedbf6532519c2d0bbcc8f2b33541cc05df054f107ac51eaf4",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/ipas/05-bumi-cuaca-serta-perubahan-lingkungan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "scope_bound_items": 100,
+  "numeric_certificates": 0,
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 5,
+      "question_sha256": "e34fd6283cd533fa71561ccc99f9626d16ff94149741d7fb6cda52fbec0745ed",
+      "expected_answer": "90 satuan volume",
+      "calculation": "100+30-20-15-5",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 5,
+      "question_sha256": "3cf041f0c13c1771bb26acdf6ae45ec7e8ec25073a31ae4567efad7a6206776e",
+      "expected_answer": "ada selisih 5 antara perhitungan dan ukur yang memerlukan pemeriksaan data atau jalur lain",
+      "calculation": "90-85",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 5,
+      "question_sha256": "44c7ea8dc92df81c27e5eb328d3acf79b47f7df86bbc9f4762f8b431daaa5162",
+      "expected_answer": "20 mm",
+      "calculation": "200//100*10",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 5,
+      "question_sha256": "7d10960c3ca019ffc0ab2afec50f3375705543233c6df34df38a18f61075af4e",
+      "expected_answer": "sama, yaitu 20 mm",
+      "calculation": "100//50*10",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 5,
+      "question_sha256": "d5c7e820e52a3fa20aa60337ea1f87ffd59721d60dcb917bf0bc86518686dc89",
+      "expected_answer": "P 5 dan Q 8, sehingga Q lebih besar pada ukuran itu",
+      "calculation": "(30//6,24//3)",
+      "factual_source": null,
+      "result": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Mapel dan materi dicocokkan dengan rancangan kelas 5/Fase C.",
+    "Naskah, pilihan, satu kunci dan pembahasan ditinjau saat penulisan dan kurasi ulang.",
+    "Keadaan angka/syarat dan keterbacaan gambar diperiksa; kesalahan draf dicatat pada acuan kurasi."
+  ],
+  "limits": [
+    "Checks document bounded calculations, explicit factual anchors, and editorial curation; not an absolute guarantee or empirical difficulty calibration."
+  ]
+}

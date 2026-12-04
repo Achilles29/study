@@ -1,0 +1,209 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "subject": "pengayaan-sosial-olimpiade-ips",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "61171dde1fc01216d2f528065d61751365cd4224ecad515a824e33cf15c6e4d9",
+  "alignment": "Kebutuhan, pilihan, uang, anggaran, tabungan tanpa produk keuangan, harga, biaya dan peran rumah tangga/produsen dalam pasar.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/05-ekonomi-rumah-tangga-hingga-antardaerah/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "salah satu",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "B 28",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "beberapa dugaan",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "nominal tetap",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "konsumen",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "30 kupon",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "P",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "saling melengkapi",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "saldo 22",
+      "independent_reason": "Reserve20remains within balance22; not an additional payment.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 1,
+      "offset": 4,
+      "expected_meaning": "ruang 10",
+      "independent_reason": "After mandatory increase, both optional prices12/18exceed available10.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "expected_meaning": "B 28 dibanding A 29",
+      "independent_reason": "Add shipping to price after actual discount.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "belum otomatis",
+      "independent_reason": "Two-item free-shipping offer costs54total, not24for one need.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "20",
+      "independent_reason": "Price increase2on initial10is20percent.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "5",
+      "independent_reason": "Same nominal balance buys half as many identical packs at doubled price.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "belum laba lengkap",
+      "independent_reason": "Residual30after two reported costs is not complete profit when other costs unknown.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 6,
+      "offset": 2,
+      "expected_meaning": "pekan ketiga",
+      "independent_reason": "Track balances18,20,30; target30first reached third week.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 6,
+      "offset": 4,
+      "expected_meaning": "saldo kini 20",
+      "independent_reason": "Unexecuted final planned deposit is not actual balance.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "case": 7,
+      "offset": 2,
+      "expected_meaning": "kegiatan Q",
+      "independent_reason": "Opportunity forgone is explicit alternative Q, not all conceivable projects.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-8.json",
+  "editorial_findings_fixed": [
+    "Dasar budaya kelas5yang sudah seluruhnya dipakai pada kelas6dikeluarkan; kependudukan/budaya/data sosial ditulis penuh baru.",
+    "Dua rute sama-sama minimum5km dinyatakan dalam satu opsi benar, bukan memaksa satu rute unik.",
+    "Tidak memilih kedua diubah menjadi tidak memilih air maupun transportasi untuk menghindari tafsir bukan keduanya sekaligus.",
+    "Koreksi salah salin suara dijelaskan sebagai kesalahan yang telah ada pada rekap, bukan transaksi baru.",
+    "Kasus lokasi perpustakaan dibedakan data serta prioritasnya dari kasus balai; kini dua calon lolos, biaya menentukan pilihan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan; riwayat dokumen, peristiwa serta unggahan dipisahkan.",
+    "Lima stem ditulis ulang untuk menutup jawaban ganda, membedakan sampel/populasi dan memperjelas pengurangan irisan.",
+    "Rencana X dipakai konsisten pada kasus perpustakaan; satuan harga pada gambar dikoreksi menjadi kupon, sama dengan soal.",
+    "Pilihan benar diringkas secara eksplisit dan label kelompok yang menempel diperbaiki sebelum ekspor."
+  ],
+  "source_review_limits": "300 dasar dari paket sosial kelas5terkurasi dipertahankan utuh. Semua ID/versi/isi diikat; pembacaan ulang terarah terutama unit hitung, peta, kronologi, ekonomi serta8butir bergambar. Tidak mengklaim audit manual baru seluruh opsi300dasar.",
+  "limits": [
+    "Pengayaan Project Pintar melengkapi IPAS, bukan mapel wajib nasional tersendiri.",
+    "Silabus OSN SD2026dibaca untuk cakupan;8unit bukan seluruh silabus, kesulitan belum dikalibrasi peserta/seleksi.",
+    "320sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data sosial, ambang, kriteria pembagian dan biaya adalah rekaan eksplisit; sejarah Indonesia yang nyata dibedakan dari kasus rekaan.",
+    "Aturan izin rekaman berlaku pada kesepakatan kasus, bukan ringkasan hukum universal. Anggaran tidak meminta pendapatan keluarga dan tidak memberi rekomendasi produk keuangan.",
+    "Pembacaan, perhitungan dan baca balik melengkapi kurasi; bukan jaminan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/05-ekonomi-rumah-tangga-hingga-antardaerah/gambar/komponen-harga.png",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 5,
+      "name": "komponen-harga.png",
+      "sha256": "78e3c6e75ef9ac5fed18e5faffc5178faeb8ccddcec578a135749fef209fae4b"
+    }
+  ]
+}

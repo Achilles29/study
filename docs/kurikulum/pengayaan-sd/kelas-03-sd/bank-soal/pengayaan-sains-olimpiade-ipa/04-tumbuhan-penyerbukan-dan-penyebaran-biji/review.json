@@ -1,0 +1,202 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "14884d10280c08c2a6b4cc42ebe4fb265166821f1bb9d3ee39b272694c717a22",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Pembacaan 100 stimulus-kunci-bahasan dan 100 setopsi; cakupan kelas 3 semester 1 unit 4 dan sumber primer.",
+      "changes": [
+        "Pengecoh 31–60 ditulis ulang agar bertumpu pada kekeliruan yang relevan.",
+        "Sulit 66/72/74/81/83 diganti atau diperkuat dengan beberapa bukti.",
+        "Penyerbukan tidak disamakan dengan kepastian buah, dan serbuk sari tidak disamakan dengan biji."
+      ]
+    },
+    {
+      "round": 2,
+      "scope": "Pembacaan lengkap 100 stimulus-kunci-bahasan sesudah serialisasi; hitungan model dan konsep diperiksa terpisah.",
+      "changes": [
+        "34 menyatakan perbedaan ukuran model secara eksplisit.",
+        "49 menghapus jumlah total yang sudah membocorkan jawaban.",
+        "74 menegaskan dua benih rusak dipastikan tidak mampu berkembang.",
+        "92 membedakan jumlah akhir sama dari kecepatan perkecambahan yang belum dicatat."
+      ]
+    },
+    {
+      "round": 3,
+      "scope": "Pembacaan ulang 70 setopsi 31–100, pengecekan kecocokan kunci pascaacak, satuPNG dibuka ulang dan 39 aspekmodel dijalankan.",
+      "changes": [
+        "53 dan 56 diganti substantif untuk mengurangi kemiripan antarkonteks.",
+        "65/66/68 menghapus komentar pengecoh yang menilai kesalahannya sendiri.",
+        "91 menyesuaikan rute pengecoh dengan jarak ruas yang nyata pada model.",
+        "94 mempertahankan empat susunan isi berbeda, satu memenuhi seluruh petunjuk.",
+        "74 menyamakan istilah pada bahasan dengan kemampuan berkembang;97 menegaskan kemampuan tumbuh pada petak sesuai hanya sebagai aturan model."
+      ]
+    }
+  ],
+  "checks": {
+    "jumlah": 100,
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40,
+    "basic": 60,
+    "advanced": 40,
+    "kunci": {
+      "D": 25,
+      "A": 25,
+      "B": 25,
+      "C": 25
+    },
+    "gambar_dipakai": [
+      18,
+      37,
+      80
+    ],
+    "model_aspek": 39,
+    "model_butir": 39,
+    "model_bukan_audit_semantik": true,
+    "kurasi_tanpa_klaim_kisi_osn2026": true
+  },
+  "media": [
+    {
+      "nama": "04-lokasi-biji.png",
+      "sha256": "d0ee92c7dee22566e5bbfe31133ff823a2de539df68e8c5179400ef3f38adefa",
+      "bytes": 56335,
+      "width": 1200,
+      "height": 720,
+      "soal": [
+        18,
+        37,
+        80
+      ]
+    }
+  ],
+  "cross_review": {
+    "pemeriksa": "Language, diteruskan pengelola utama",
+    "hash_dibaca": "bb2edc0b2e4ff6e903edd9c46ccd31b478a4967044aab651a4db177fc8a30d95",
+    "cakupan": "100 stimulus-kunci-bahasan, 40 set opsi sulit, PNG; sumber FAO/Illinois/UMN. Tidak menemukan kunci salah/ganda.",
+    "temuan": [
+      "96 terlalu langsung;99 pengecoh jauh dan tugas terlalu literal;100 komentar pengecoh menilai kesalahannya sendiri."
+    ],
+    "perbaikan": [
+      "96 diganti menjadi pelacakan benih yang dipilih ulang, penyebut tiap tahap, dan batas inferensi suhu.",
+      "99 diganti menjadi dua kontrol positif penyerbukan dan sel pengujian yang belum ada; masuknya serbuk lain dicegah dan kebutuhan serbuk diberikan eksplisit.",
+      "100 mempertahankan angka rencana dengan alasan faktual, menghapus komentar yang membocorkan kesalahan."
+    ],
+    "tindak_lanjut": "Penulis membaca ulang tiga set lengkap sesudah revisi, model 96/99 diperbarui;39 aspek model dijalankan ulang. Menunggu spot pengelola utama."
+  },
+  "database": "db_study; published 100; baca balik cocok 100/100",
+  "sha256_images": {
+    "04-lokasi-biji.png": "d0ee92c7dee22566e5bbfe31133ff823a2de539df68e8c5179400ef3f38adefa"
+  },
+  "root_review": "Membaca35set lengkap termasuk revisi96/99/100, membukaPNG dan mencocokkan3rujukan18/37/80. Membaca serta menjalankan verifikasi_model.py:39aspek pada39butir lulus. Sumber primer dan telaah silang Language mendukung konsep; model tidak diklaim membuktikan biologi. Tidak ditemukan kunci ganda pada lingkup pembacaan.",
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "question_ids": [
+      41242,
+      41244,
+      41246,
+      41248,
+      41250,
+      41252,
+      41254,
+      41256,
+      41258,
+      41260,
+      41262,
+      41264,
+      41266,
+      41268,
+      41270,
+      41272,
+      41274,
+      41276,
+      41278,
+      41280,
+      41282,
+      41284,
+      41286,
+      41288,
+      41290,
+      41292,
+      41294,
+      41296,
+      41298,
+      41300,
+      41302,
+      41304,
+      41306,
+      41308,
+      41310,
+      41312,
+      41314,
+      41316,
+      41318,
+      41320,
+      41322,
+      41324,
+      41326,
+      41328,
+      41330,
+      41332,
+      41334,
+      41336,
+      41338,
+      41340,
+      41342,
+      41344,
+      41346,
+      41348,
+      41350,
+      41352,
+      41354,
+      41356,
+      41358,
+      41360,
+      41362,
+      41364,
+      41366,
+      41368,
+      41370,
+      41372,
+      41374,
+      41376,
+      41378,
+      41380,
+      41382,
+      41384,
+      41386,
+      41388,
+      41390,
+      41392,
+      41394,
+      41396,
+      41398,
+      41400,
+      41402,
+      41404,
+      41406,
+      41408,
+      41410,
+      41412,
+      41414,
+      41416,
+      41418,
+      41420,
+      41422,
+      41424,
+      41426,
+      41428,
+      41430,
+      41432,
+      41434,
+      41436,
+      41438,
+      41440
+    ],
+    "readback_exact_matches": 100
+  }
+}

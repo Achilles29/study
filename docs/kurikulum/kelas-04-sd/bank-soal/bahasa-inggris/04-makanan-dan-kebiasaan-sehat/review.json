@@ -1,0 +1,29 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "457217c85d62222f4fa324921e9917060f00fbd2070620d2ad7a07714e3c70c5",
+  "sha256_images": {
+    "food-word-cards.png": "bf0463b05ba6688b13779e5a561423a47278d0dc83508a73c27e31024402afd9"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "100 butir baru dalam20konteks makanan/minuman, permintaan sopan, kesukaan, daftar bahan, urutan, pembaruan pesanan, satuan hitungan serta some/every/only.",
+    "Bahan atau harga rekaan hanya data untuk pemahaman bahasa; tidak memberi resep medis atau menjamin keamanan makanan individu.",
+    "Kegiatan nyata memakai arahan orang tua/guru; soal tidak menugaskan anak menangani alat panas/tajam atau menilai alergi dari gambar."
+  ],
+  "new_items": 100,
+  "shared_phase_b_items": 0,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Teks dan empat opsi dibaca bersama kunci/bahasan; status rencana/kejadian, kuantor some/every/only serta lingkup bukti diperiksa.",
+    "Kasus persiapan buah diperjelas bahwa A dan B keduanya wajib selesai sebelum C; dua urutan sah diuji terpisah.",
+    "Jam gambar diperiksa; perhitungan waktu lintas jam/tengah malam, jeda, batas tepat dan jadwal bersamaan diperiksa pada VERIFIKASI-INDEPENDEN.json."
+  ],
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

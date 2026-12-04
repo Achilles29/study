@@ -1,0 +1,311 @@
+﻿mapel,kelas,tingkat,soal,a,b,c,d,kunci,bahasan,gambar,kesulitan
+koding-ka,smp_9,basic,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Nilai yang dinyatakan sebagai catatan tidak sah ialah ...",3,−1,0,2,B,Aturan menyatakan nilai negatif tidak sah; dalam daftar ini hanya minus satu yang negatif.,,mudah
+koding-ka,smp_9,basic,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Fungsi variabel banyak pada alur itu ialah ...",Menyimpan nilai stok terbesar,Menghitung catatan stok yang sah,Menghitung semua angka negatif saja,Mengurutkan daftar stok,B,"banyak ditambah satu pada setiap nilai yang memenuhi syarat minimal nol, sehingga menghitung catatan sah.",,mudah
+koding-ka,smp_9,basic,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Bagaimana nol diperlakukan?",Dihitung sebagai catatan sah dengan kontribusi nol pada total,Diubah menjadi satu unit stok,Menghentikan seluruh pengolahan,Dibuang sebagai data hilang,A,Syarat minimal nol mencakup nol; total tidak bertambah nilainya tetapi banyak tetap bertambah satu.,,mudah
+koding-ka,smp_9,basic,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Nilai akhir total ialah ...",11,9,15,10,D,"Nilai sah tiga, nol, lima, dan dua dijumlahkan menjadi sepuluh; minus satu dilewati.",,sedang
+koding-ka,smp_9,basic,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Nilai akhir banyak ialah ...",4,10,3,5,A,Empat catatan sah meliputi nol. Penghitungan catatan berbeda dari jumlah unit stok.,,sedang
+koding-ka,smp_9,basic,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Rata-rata stok pada catatan sah, total/banyak, ialah ...",2,"2,5",5,3,B,Total sepuluh dibagi empat catatan sah menghasilkan dua koma lima.,,sedang
+koding-ka,smp_9,advanced,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Pengembang mengganti syarat menjadi x lebih dari 0. Bagaimana pasangan total dan banyak pada data itu berubah?","Total tetap 10, banyak menjadi 3","Total menjadi 9, banyak tetap 4","Total tetap 10, banyak tetap 4","Total menjadi 11, banyak menjadi 5",A,"Nol tidak menambah total sehingga jumlah tetap sepuluh, tetapi penghapusan nol mengurangi banyak catatan sah yang dihitung menjadi tiga.",,sulit
+koding-ka,smp_9,advanced,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Data diganti menjadi [−2,−1]. Langkah tambahan yang diperlukan sebelum menghitung rata-rata ialah ...",Periksa apakah banyak nol dan kembalikan status tidak ada data sah,Bagi total dengan nol lalu sebut hasilnya nol,Tetapkan banyak selalu sama dengan panjang daftar,Ubah setiap negatif menjadi stok positif tanpa aturan,A,Tidak ada catatan lolos sehingga total dan banyak nol. Kasus tidak ada penyebut harus ditangani secara eksplisit.,,sulit
+koding-ka,smp_9,advanced,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Tim membagi D menjadi dua bagian dan menyimpan pasangan total,banyak setiap bagian. Cara menggabungkan yang mempertahankan rata-rata ialah ...","Jumlahkan total kedua bagian dan banyak kedua bagian, lalu bagi jika banyak gabungan tidak nol",Jumlahkan total tetapi pertahankan banyak salah satu bagian,Rata-ratakan dua rata-rata bagian tanpa bobot pada semua pembagian,Pilih hanya bagian dengan total terbesar,A,Pasangan jumlah dan hitungan dapat digabung secara aditif. Rata-rata bagian tanpa bobot belum tentu sesuai ketika ukurannya berbeda.,,sulit
+koding-ka,smp_9,advanced,"Pseudocode mengolah daftar stok D=[3,0,−1,5,2]. Atur total=0 dan banyak=0. Baca tiap x dari kiri ke kanan. Jika x minimal 0, tambahkan x ke total dan tambahkan 1 ke banyak. Jika x negatif, lewati tanpa perubahan. Nilai negatif adalah penanda catatan tidak sah, sedangkan nol merupakan stok sah.
+
+Daftar stok boleh berubah selama proses dan elemen baru masuk ke bagian yang sedang dibaca. Mengapa rancangan awal perlu penjelasan tambahan?",Belum jelas apakah hasil harus mewakili potret awal atau juga memasukkan perubahan selama pengolahan,Nilai negatif otomatis menjadi sah,Semua daftar yang berubah pasti terurut,Rata-rata tidak memerlukan batas data,A,Cakupan pembacaan merupakan bagian definisi. Data yang bergerak dapat membuat hasil berbeda jika waktu dan aturan penyertaannya tidak ditetapkan.,,sulit
+koding-ka,smp_9,basic,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Atribut yang dipakai untuk menentukan transaksi yang sama ialah ...",Jumlah huruf pada judul,Nilai saja,ID,Posisi baris saja,C,"Kontrak menetapkan satu ID untuk satu transaksi, sehingga pemeriksaan pengulangan berdasarkan ID.",,mudah
+koding-ka,smp_9,basic,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+ID yang muncul lebih dari sekali ialah ...",A dan C,Hanya C,A dan B,B dan C,C,"A ada pada baris pertama dan ketiga, sedangkan B pada baris kedua dan kelima.",,mudah
+koding-ka,smp_9,basic,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Kemunculan A kedua memiliki nilai ...",3,5,4,2,C,"Pasangan ketiga adalah A dengan nilai empat, sama seperti kemunculan pertama A.",,mudah
+koding-ka,smp_9,basic,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Hasil aturan kemunculan pertama ialah ...","[(A,4),(B,3),(C,2)]","[(A,4),(B,3),(A,4),(C,2),(B,5)]","[(A,4),(B,5),(C,2)]","[(A,8),(B,8),(C,2)]",A,"Program mempertahankan pertama kali A, B, dan C muncul, lalu melewati kemunculan ID yang sudah dilihat.",,sedang
+koding-ka,smp_9,basic,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Total nilai pada hasil sementara itu ialah ...",14,9,18,11,B,"Hasil pertama memuat empat, tiga, dan dua sehingga total sembilan; konflik B tetap perlu ditangani terpisah.",,sedang
+koding-ka,smp_9,basic,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Konflik nilai terdapat pada ID ...",B,A,C,Tidak ada,A,"B memiliki nilai tiga dan lima, sementara pengulangan A tetap bernilai empat.",,sedang
+koding-ka,smp_9,advanced,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Mengapa hanya mencatat himpunan ID belum cukup untuk mendeteksi konflik nilai?",Himpunan ID otomatis memuat seluruh nilai,Konflik dapat diketahui hanya dari banyak huruf ID,Program juga perlu menyimpan atau membandingkan nilai sebelumnya untuk ID tersebut,Setiap ID berulang pasti memiliki nilai sama,C,"Informasi keanggotaan menunjukkan pengulangan, tetapi tidak membedakan pengulangan identik dari nilai yang bertentangan.",,sulit
+koding-ka,smp_9,advanced,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Aturan diganti menjadi “kemunculan terakhir menang” tanpa mengurutkan ulang ID pertama. Hasil nilai A,B,C menjadi ...","4, 5, 5","8, 8, 2","4, 3, 2","4, 5, 2",D,"A terakhir tetap empat, B terakhir lima, dan C dua. Mengganti nilai berbeda dari menjumlahkan seluruh pengulangan.",,sulit
+koding-ka,smp_9,advanced,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Menghapus duplikat berdasarkan pasangan lengkap, bukan ID, akan menyisakan ...",Empat pasangan dan konflik B masih ada,Lima pasangan tanpa perubahan,Tiga pasangan tanpa konflik,Dua pasangan saja,A,"Pasangan A,4 yang identik dihitung sekali, tetapi B,3 dan B,5 berbeda sebagai pasangan sehingga keduanya masih tersisa.",,sulit
+koding-ka,smp_9,advanced,"Transaksi disimpan sebagai pasangan (ID, nilai): (A,4), (B,3), (A,4), (C,2), (B,5). Satu ID seharusnya mewakili satu transaksi. Program sementara memakai aturan “kemunculan pertama menang”: mulai hasil kosong dan ID_terlihat kosong; baca dari kiri, tambahkan pasangan hanya jika ID belum terlihat, lalu tandai ID itu. Nilai berbeda untuk ID sama harus dilaporkan sebagai konflik, bukan diam-diam dianggap transaksi baru.
+
+Apa tindakan paling tepat sebelum hasil konflik digunakan untuk pembayaran?",Bayar kedua nilai sebagai dua transaksi baru,Ubah semua nilai konflik menjadi nol diam-diam,"Tandai konflik dan periksa sumber yang berwenang sesuai aturan penyelesaian, jangan menebak nilai final",Selalu pilih nilai terbesar tanpa kewenangan,C,Aturan sementara bukan pembuktian nilai yang benar. Konflik yang memengaruhi tindakan nyata perlu penyelesaian berdasar sumber dan kontrak.,,sulit
+koding-ka,smp_9,basic,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Banyak nilai data awal ialah ...",15,2,4,5,D,"Daftar awal memuat lima catatan jam, bukan empat hasil jendela yang akan dibentuk.",jendela-dua-data.png,mudah
+koding-ka,smp_9,basic,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Dua elemen yang dipakai pada i=1 ialah ...",5 dan 1,4 dan 3,2 dan 3,2 dan 5,D,"Penomoran mulai satu, sehingga D[1] bernilai dua dan D[2] lima.",jendela-dua-data.png,mudah
+koding-ka,smp_9,basic,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Apa makna satu hasil pada program itu?",Nilai terbesar seluruh daftar,Jumlah orang unik seluruh bulan,Selisih semua jam terhadap rata-rata,Jumlah pengunjung dalam sepasang jam berurutan,D,"Setiap langkah menjumlahkan dua catatan yang bersebelahan, bukan menentukan identitas pengunjung.",jendela-dua-data.png,mudah
+koding-ka,smp_9,basic,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Daftar hasil lengkap ialah ...","[7,5,7]","[7,6,5,7,5]","[2,7,8,12,15]","[7,6,5,7]",D,"Dua tambah lima tujuh, lima tambah satu enam, satu tambah empat lima, dan empat tambah tiga tujuh.",jendela-dua-data.png,sedang
+koding-ka,smp_9,basic,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Banyak jendela dua elemen pada lima data ialah ...",4,5,10,2,A,Jendela sah dimulai pada posisi satu hingga empat agar elemen berikutnya masih berada di dalam daftar.,jendela-dua-data.png,sedang
+koding-ka,smp_9,basic,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Jendela bernilai paling kecil memakai jam pada posisi ...",4 dan 5,1 dan 2,2 dan 3,3 dan 4,D,"Jumlah pada posisi tiga dan empat adalah satu tambah empat sama dengan lima, lebih kecil dari hasil lainnya.",jendela-dua-data.png,sedang
+koding-ka,smp_9,advanced,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Jika pengulangan keliru dilanjutkan sampai i=5, apa masalahnya?",Program mencoba membaca D[6] yang tidak ada,Hasil kelima pasti nol,Semua hasil sebelumnya menjadi negatif,Program otomatis mengulang jam pertama sesuai kontrak,A,Batas pengulangan harus mempertimbangkan indeks i+1. Tidak ada aturan kembali ke awal pada stimulus.,jendela-dua-data.png,sulit
+koding-ka,smp_9,advanced,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Mengapa jumlah semua hasil jendela, yaitu 25, lebih besar daripada jumlah data awal 15?",Program pasti menjumlahkan nilai tidak sah,Jumlah data awal sebenarnya 25,Setiap elemen selalu dihitung tepat sekali,Tiga elemen bagian tengah masuk ke dua jendela masing-masing,D,"Nilai lima, satu, dan empat masing-masing muncul dua kali, sedangkan dua nilai ujung hanya sekali; jendela saling tumpang tindih.",jendela-dua-data.png,sulit
+koding-ka,smp_9,advanced,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Jika data pertama berubah dari 2 menjadi 8 sementara lainnya tetap, hasil mana yang berubah?",Semua empat hasil bertambah enam,Hanya hasil terakhir menjadi 13,"Hanya hasil jendela pertama, dari 7 menjadi 13",Tidak ada karena program mengabaikan ujung,C,Elemen pertama hanya menjadi anggota jendela posisi satu–dua. Nilai ujung tidak muncul dalam jendela lainnya.,jendela-dua-data.png,sulit
+koding-ka,smp_9,advanced,"Data jumlah pengunjung per jam adalah D=[2,5,1,4,3]. Program membuat jumlah dua jam berurutan: untuk i dari 1 sampai 4, masukkan D[i]+D[i+1] ke hasil. Penomoran elemen mulai 1. Tidak ada penggabungan jam pertama dengan jam terakhir.
+[GAMBAR: jendela-dua-data.png]
+
+Untuk daftar sepanjang n minimal 2, cara memperbarui jumlah jendela saat bergeser satu posisi ialah ...",Selalu salin hasil pertama untuk semua posisi,Kurangi kedua elemen lama lalu pertahankan nol,Kurangi elemen yang keluar lalu tambahkan elemen baru yang masuk,Tambahkan seluruh data lagi tanpa mengurangi apa pun,C,Dua jendela bertetangga berbagi satu elemen. Pembaruan menjaga elemen bersama dan menukar elemen yang keluar dengan yang masuk.,jendela-dua-data.png,sulit
+koding-ka,smp_9,basic,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Nilai awal total ialah ...",0,4,3,1,A,Inisialisasi total nol dinyatakan sebelum elemen pertama dibaca.,,mudah
+koding-ka,smp_9,basic,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Nilai data pada jam kedua ialah ...",4,2,3,0,D,"Elemen kedua daftar per jam bernilai nol, berarti jam itu tidak menambah kunjungan pada model.",,mudah
+koding-ka,smp_9,basic,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Keluaran program berupa ...",Hanya kunjungan jam terakhir,Daftar jumlah kumulatif setelah tiap jam,Daftar nama semua pengunjung,Daftar data yang diurutkan,B,"Program menyimpan total yang terus diperbarui, sehingga setiap keluaran merangkum awalan data sampai jam tersebut.",,mudah
+koding-ka,smp_9,basic,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Daftar hasil yang benar ialah ...","[3,4,6,9]","[0,3,3,7]","[3,3,7,9]","[3,0,4,2]",C,Sesudah tiga kunjungan total tiga; nol mempertahankan tiga; tambah empat menjadi tujuh; tambah dua menjadi sembilan.,,sedang
+koding-ka,smp_9,basic,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Jumlah kunjungan pada dua jam terakhir ialah ...",6,2,4,9,A,"Data jam ketiga dan keempat adalah empat dan dua, sehingga enam. Ini dapat pula dihitung 9−3 dari kumulatif.",,sedang
+koding-ka,smp_9,basic,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Mengapa dua nilai kumulatif awal sama-sama 3?",Nilai kedua selalu harus dihapus,Program tidak membaca jam kedua,Kumulatif wajib selalu naik ketat,Jam kedua tidak menambah kunjungan,D,Tambahan nol membuat total tetap. Tidak berubah bukan berarti catatan jam tersebut hilang.,,sedang
+koding-ka,smp_9,advanced,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Jika program menyimpan total sebelum menambahkan x, bukan sesudahnya, hasil menjadi ...","[3,3,7,9]","[0,3,3,7]","[3,0,4,2]","[0,0,4,6]",B,"Urutan operasi berubah: simpan keadaan sebelum masing-masing data, yaitu nol, tiga, tiga, tujuh; total akhir sembilan belum masuk hasil.",,sulit
+koding-ka,smp_9,advanced,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Program ingin memperoleh kunjungan jam keempat hanya dari daftar kumulatif yang benar. Operasi yang tepat ialah ...",Nilai keempat dibagi empat,Nilai keempat ditambah nilai ketiga,Nilai ketiga dikurangi nilai pertama,"Nilai keempat dikurangi nilai ketiga, yaitu 9−7",D,"Selisih dua kumulatif berturut-turut menghilangkan kontribusi jam sebelumnya, menyisakan tambahan pada jam terakhir.",,sulit
+koding-ka,smp_9,advanced,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Kumulatif turun pada data kunjungan tak negatif setelah impor. Apa yang patut ditelusuri?",Anggapan penurunan selalu benar tanpa pemeriksaan,"Kesalahan urutan, reset penghitung, koreksi data, atau proses impor sesuai konteks",Kesimpulan bahwa semua kunjungan pasti negatif,Warna grafik sebagai satu-satunya penentu,B,"Pada definisi penjumlahan tak negatif tanpa reset, kumulatif tidak turun. Penurunan menandakan asumsi atau proses perlu diperiksa, bukan langsung ditebak penyebabnya.",,sulit
+koding-ka,smp_9,advanced,"Sebuah penghitung menampilkan jumlah kunjungan kumulatif setelah setiap jam. Data kunjungan per jam [3,0,4,2]. Program memulai total=0, lalu untuk tiap x menambah x ke total dan menambahkan total ke daftar hasil. Nilai per jam merupakan jumlah kunjungan, bukan individu unik lintas jam.
+
+Mengapa total akhir 9 tidak menjamin sembilan orang berbeda datang?",Orang yang sama dapat melakukan kunjungan pada beberapa jam,Satu jam hanya boleh memiliki satu orang,Penjumlahan selalu salah,Kumulatif tidak dapat dihitung,A,Program menghitung kunjungan. Identitas unik lintas jam merupakan kebutuhan data dan algoritma yang berbeda.,,sulit
+koding-ka,smp_9,basic,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Atribut yang menghubungkan pesanan ke tabel harga ialah ...",ID pesanan,Kode barang,Posisi dalam daftar,Jumlah barang,B,"Harga didefinisikan untuk kode B1 atau B2; ID pesanan mengidentifikasi transaksi, bukan jenis barang.",,mudah
+koding-ka,smp_9,basic,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Jumlah barang pada P1 ialah ...",4,2,3,1,B,Pesanan pertama berisi jumlah dua untuk barang B1.,,mudah
+koding-ka,smp_9,basic,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Harga satu unit B2 ialah ...",7,1,2,4,A,Tabel harga menetapkan B2 bernilai tujuh per unit pada model ini.,,mudah
+koding-ka,smp_9,basic,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Nilai pesanan P1 ialah ...",4,2,8,6,C,Dua unit B1 dengan harga empat menghasilkan delapan satuan biaya.,,sedang
+koding-ka,smp_9,basic,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Nilai total ketiga pesanan ialah ...",34,19,15,27,D,"P1 bernilai delapan, P2 tujuh, dan P3 dua belas; total dua puluh tujuh.",,sedang
+koding-ka,smp_9,basic,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Jumlah unit B1 dari semua pesanan ialah ...",6,5,2,3,B,"B1 dipesan dua unit pada P1 dan tiga unit pada P3, sehingga lima unit.",,sedang
+koding-ka,smp_9,advanced,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Harga B1 berubah menjadi 5 sebelum laporan dihitung ulang, B2 tetap 7. Dengan aturan memakai tabel harga saat penghitungan, total baru ialah ...",35,32,30,28,B,"B1 berjumlah lima unit sehingga naik lima satuan biaya. Total baru lima kali lima ditambah tujuh, yaitu tiga puluh dua.",,sulit
+koding-ka,smp_9,advanced,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Jika kebutuhan sebenarnya laporan harga saat transaksi terjadi, rancangan awal belum cukup karena ...",Tabel harga kini tidak menyimpan harga historis tiap transaksi,ID pesanan harus sama dengan kode barang,Jumlah barang tidak pernah boleh dicatat,Semua harga lama otomatis dapat ditebak,A,Menghitung ulang dengan harga terkini dapat mengubah makna laporan historis. Perlu menyimpan harga transaksi atau riwayat yang dapat ditelusuri.,,sulit
+koding-ka,smp_9,advanced,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Tabel harga ternyata memiliki dua baris B1 yang berbeda. Respons program yang lebih tepat ialah ...",Menganggap dua baris berarti dua pesanan baru,Menjumlahkan kedua harga untuk setiap unit tanpa aturan,Mendeteksi pelanggaran keunikan dan menangani konflik sebelum menghitung total final,Memilih harga acak tanpa catatan,C,Kontrak menjanjikan satu harga per kode. Konflik pada referensi tidak boleh diterjemahkan diam-diam menjadi perhitungan yang berbeda.,,sulit
+koding-ka,smp_9,advanced,"Tabel pesanan [(P1,B1,2),(P2,B2,1),(P3,B1,3)] berisi ID pesanan, kode barang, jumlah. Tabel harga B1=4 dan B2=7, dengan satu harga per kode. Program memulai total=0; untuk setiap pesanan, cari harga kodenya lalu tambahkan jumlah×harga ke total. Tidak ada pajak atau potongan.
+
+Pesanan baru memakai kode B3 yang tidak ada pada tabel. Mengapa harga nol tidak boleh dipakai diam-diam?",Nol tidak boleh menjadi harga pada program apa pun,Kode tak dikenal berbeda dari barang sah yang memang gratis,Tidak ada harga berarti tidak ada pesanan,Semua barang tidak dikenal pasti gratis,B,Status tidak ditemukan memerlukan penanganan tersendiri; substitusi nol dapat menghasilkan total seolah sah tetapi salah makna.,,sulit
+koding-ka,smp_9,basic,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Ambang yang dipakai ialah ...",10,3,6,8,D,Delapan adalah batas minimal yang disebut dalam syarat pencarian.,,mudah
+koding-ka,smp_9,basic,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Apa makna hasil nol?",Semua posisi mulai nol,Sensor pasti rusak,Pembacaan pertama pasti bernilai nol,Tidak ditemukan pembacaan yang memenuhi syarat,D,Nol merupakan penanda tidak ditemukan pada kontrak yang memakai posisi sah mulai satu.,,mudah
+koding-ka,smp_9,basic,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Arah pembacaan data ialah ...",Dari kanan ke kiri,Secara acak setiap kali,Dari kiri ke kanan,Dari nilai terbesar ke terkecil,C,"Program mencari kejadian pertama menurut urutan data yang diberikan, bukan berdasarkan pengurutan nilai.",,mudah
+koding-ka,smp_9,basic,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Nilai hasil pada data tersebut ialah ...",2,8,3,4,C,Posisi satu bernilai tiga dan dua tujuh belum lolos; posisi tiga bernilai delapan memenuhi minimal delapan.,,sedang
+koding-ka,smp_9,basic,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Banyak elemen yang diperiksa sampai berhenti ialah ...",4,2,3,5,C,Program berhenti pada elemen ketiga sehingga tiga pembacaan telah diperiksa.,,sedang
+koding-ka,smp_9,basic,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Jika syarat diubah menjadi lebih dari 8, hasil menjadi ...",0,3,4,5,C,"Delapan tidak memenuhi syarat ketat, sedangkan sepuluh pada posisi empat memenuhi.",,sedang
+koding-ka,smp_9,advanced,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Perintah berhenti dihapus dan hasil diganti pada setiap kecocokan. Pada syarat awal, hasil akhirnya ialah ...",0,4,5,3,B,"Kecocokan ada di posisi tiga dan empat. Tanpa berhenti, penyimpanan terakhir menimpa posisi tiga menjadi empat.",,sulit
+koding-ka,smp_9,advanced,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Apa perbedaan tujuan versi tanpa berhenti tersebut dengan kontrak awal?",Menghitung banyak kecocokan,Menentukan nilai maksimum seluruh data,"Menyimpan posisi kecocokan terakhir, bukan pertama",Mengurutkan semua pembacaan,C,Mengganti hasil di setiap kecocokan mempertahankan yang terakhir. Ini bukan hitungan jumlah maupun pencarian maksimum.,,sulit
+koding-ka,smp_9,advanced,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Masukan [9,1,10] membedakan versi pertama dan terakhir karena ...",Keduanya menghasilkan 3,Versi pertama menghasilkan 9 dan terakhir 10,Keduanya menghasilkan 1,Versi pertama menghasilkan 1 dan versi terakhir 3,D,"Posisi pertama dan ketiga memenuhi ambang. Program mengembalikan posisi, bukan nilai pembacaannya.",,sulit
+koding-ka,smp_9,advanced,"Program mencari pembacaan sensor pertama yang mencapai ambang 8. Data [3,7,8,10,6] dibaca dari kiri. Penomoran posisi mulai 1. Awalnya hasil=0. Saat menemukan x minimal 8, simpan nomor posisinya lalu berhenti. Hasil nol berarti tidak ditemukan.
+
+Jika laporan memerlukan seluruh waktu kejadian, perubahan yang sesuai ialah ...",Simpan setiap posisi yang lolos ke daftar dan lanjutkan hingga akhir,Ganti semua pembacaan menjadi ambang delapan,Kembalikan nilai nol untuk semua data,Simpan satu posisi lalu tetap berhenti pertama kali,A,"Kebutuhan semua kejadian memerlukan pengumpulan seluruh kecocokan, sehingga struktur hasil dan kondisi berhenti harus disesuaikan.",,sulit
+koding-ka,smp_9,basic,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Banyak catatan log ialah ...",6,3,4,5,A,"Daftar memiliki enam elemen kejadian, meskipun hanya tiga kode berbeda.",,mudah
+koding-ka,smp_9,basic,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Banyak kode berbeda ialah ...",3,2,6,4,A,"Kode yang muncul ialah A, B, dan C, sehingga terdapat tiga jenis kode.",,mudah
+koding-ka,smp_9,basic,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Nilai awal penghitung untuk kode yang baru pertama ditemukan ialah ...",3,0,1,6,B,"Program mengisi nol terlebih dahulu, lalu menambah satu untuk kejadian yang sedang dibaca.",,mudah
+koding-ka,smp_9,basic,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Hasil akhir untuk A, B, C berturut-turut ialah ...","6, 6, 6","3, 2, 1","2, 2, 2","1, 2, 3",B,"A muncul tiga kali, B dua kali, dan C sekali. Jumlah hitungan sama dengan enam kejadian.",,sedang
+koding-ka,smp_9,basic,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Jumlah seluruh nilai pada tabel hitung ialah ...",6,3,12,4,A,"Setiap kejadian menambah tepat satu nilai hitung, sehingga jumlah akhir sama dengan banyak catatan.",,sedang
+koding-ka,smp_9,basic,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Kode dengan frekuensi terbesar ialah ...",C,B,A,Semua sama,C,"Frekuensi A tiga, lebih besar daripada B dua dan C satu.",,sedang
+koding-ka,smp_9,advanced,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Pengembang keliru mengisi hitung[kode]=0 pada setiap kejadian, bukan hanya saat kode baru. Hasil akhirnya ialah ...","A=0, B=0, C=0","A=3, B=2, C=1","A=6, B=6, C=6","A=1, B=1, C=1",D,"Setiap kemunculan menghapus hitungan terdahulu lalu menambah satu, sehingga semua kode yang ada berakhir bernilai satu.",,sulit
+koding-ka,smp_9,advanced,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Log dibagi dua menjadi [A,B,A] dan [C,B,A]. Tabel bagian dihitung terpisah. Cara gabung yang tepat ialah ...","Jumlahkan hitungan untuk kode yang sama, anggap kode absen pada satu bagian berkontribusi nol",Ganti semua nilai dengan banyak kode unik,Pertahankan hanya tabel bagian kedua,Kalikan hitungan kedua bagian untuk setiap kode,A,"Frekuensi kejadian bersifat aditif antarbagian yang tidak tumpang tindih, termasuk kode yang hanya muncul pada satu bagian.",,sulit
+koding-ka,smp_9,advanced,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Mengapa memilih kode pertama dalam tabel belum menjamin frekuensi terbesar?",Seluruh frekuensi pasti sama,Urutan keluaran tidak dijanjikan berdasarkan frekuensi sehingga nilainya tetap perlu dibandingkan,Tabel hitung tidak boleh dibaca,Kode pertama selalu yang paling jarang,B,Struktur keluaran tidak memiliki kontrak pengurutan; program perlu secara eksplisit memilih nilai maksimum dan mengatur seri bila perlu.,,sulit
+koding-ka,smp_9,advanced,"Log kode ruang adalah [A,B,A,C,B,A]. Program membuat tabel hitung kosong. Untuk tiap kode: jika belum ada, isi hitung[kode]=0; kemudian tambahkan 1 ke hitung[kode]. Urutan keluaran tabel tidak menjadi bagian kontrak. Setiap catatan merupakan satu kejadian sah.
+
+Jika satu orang dapat menghasilkan beberapa catatan ruang A, apakah hitung[A]=3 berarti tiga orang berbeda?","Tidak, karena ruang A tidak boleh memiliki pengunjung","Ya, satu kode ruang selalu mewakili satu orang","Ya, karena jumlahnya bilangan bulat","Tidak, program menghitung kejadian tanpa pengenal individu",D,Makna hitungan mengikuti unit catatan. Individu unik membutuhkan data tambahan dan pengelompokan berdasarkan identitas yang sesuai.,,sulit
+koding-ka,smp_9,basic,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Kriteria utama urutan ialah ...",Urutan masukan tidak boleh berubah,Skor lebih tinggi lebih dahulu,Kode terpanjang lebih dahulu,Waktu lebih lama lebih dahulu,B,Aturan secara eksplisit menempatkan skor menurun sebagai kriteria pertama.,,mudah
+koding-ka,smp_9,basic,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Kriteria kedua dipakai ketika ...",Hanya satu peserta ada,Semua waktu hilang,Kode selalu sama,Skor dua peserta sama,D,"Waktu menjadi pemecah seri skor, bukan menggantikan prioritas utama untuk semua peserta.",,mudah
+koding-ka,smp_9,basic,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Peserta berskor 9 ialah ...",R dan S,T dan U,R dan U,S dan T,D,"Data mencatat S sembilan dan T sembilan, sedangkan R serta U delapan.",,mudah
+koding-ka,smp_9,basic,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Urutan keluaran yang benar ialah ...","T, S, U, R","U, T, R, S","S, T, R, U","R, S, T, U",A,"Kelompok skor sembilan lebih dahulu dan T lebih cepat dari S. Kelompok skor delapan kemudian, U lebih cepat dari R.",,sedang
+koding-ka,smp_9,basic,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Mengapa U tidak ditempatkan pertama meskipun waktunya paling singkat?",Kode U tidak termasuk peserta,Waktu tidak pernah boleh dicatat,Semua skor seharusnya sama,Skor merupakan kriteria utama dan U hanya mendapat 8,D,"Pemecah seri waktu hanya bekerja di dalam kelompok skor yang sama, bukan mengalahkan skor lebih tinggi.",,sedang
+koding-ka,smp_9,basic,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Jika T dan S sama-sama memiliki waktu 2, siapa lebih dahulu?",Keduanya wajib dihapus,R,S,T,C,"Skor dan waktu S serta T lalu sama, sehingga kriteria kode alfabetis memilih S sebelum T.",,sedang
+koding-ka,smp_9,advanced,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Pengembang mengurutkan hanya waktu menaik. Apa urutan yang dihasilkan pada data awal?","U, T, R, S","R, U, S, T","S, R, T, U","T, S, U, R",A,"Waktu satu milik U, dua T, tiga R, dan lima S. Hasil ini berbeda dari prioritas skor yang diminta.",,sulit
+koding-ka,smp_9,advanced,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Peserta V dengan skor 9 waktu 2 ditambahkan. Urutan kelompok skor 9 menjadi ...","S, T, V","T, V, S","T, S, V","V, T, S",B,T dan V sama skor serta waktu sehingga T mendahului V menurut kode. S tetap di belakang keduanya karena waktunya lima.,,sulit
+koding-ka,smp_9,advanced,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Mengapa memakai skor dan waktu saja belum memberi urutan tunggal untuk T dan V?",Waktu dua tidak sah,Keduanya sama pada dua kriteria itu sehingga memerlukan pemecah seri tambahan,Skor sembilan tidak dapat diurutkan,Kode unik tidak boleh digunakan dalam aturan,B,Dua nilai yang setara pada seluruh kriteria yang dipakai belum dapat dibedakan urutannya tanpa aturan tambahan yang relevan.,,sulit
+koding-ka,smp_9,advanced,"Data peserta ialah [(R,8,3),(S,9,5),(T,9,2),(U,8,1)], berisi kode, skor, dan waktu menit. Program harus mengurutkan skor dari besar ke kecil, lalu waktu dari kecil ke besar jika skor sama; jika keduanya sama, kode alfabetis dari kecil ke besar. Setiap kode unik.
+
+Jika tujuan sebenarnya memilih semua peserta dengan skor tertinggi, apakah mengambil satu elemen pertama sudah memenuhi?","Belum, karena urutan skor pasti salah","Sudah, karena waktu menentukan semua yang boleh dipilih","Belum, karena beberapa peserta dapat berbagi skor tertinggi","Sudah, karena keluaran terurut tidak boleh memiliki seri",C,Pemeringkatan tunggal dan pemilihan seluruh nilai maksimum merupakan kebutuhan berbeda; hasil terurut masih perlu ditelusuri selama skor tertinggi sama.,,sulit
+koding-ka,smp_9,basic,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Nilai yang menjadi penanda berhenti ialah ...",9,−2,−1,0,C,"Hanya minus satu didefinisikan sebagai penanda, bukan semua bilangan negatif.",,mudah
+koding-ka,smp_9,basic,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Apakah −2 pada daftar merupakan data sah?","Tidak, karena terletak pada posisi kedua","Tidak, karena semua negatif otomatis dilarang","Ya, karena hanya −1 menjadi penanda","Ya, tetapi harus diubah menjadi 2",C,"Kontrak secara eksplisit membolehkan negatif lain, sehingga minus dua ikut diproses sesuai nilainya.",,mudah
+koding-ka,smp_9,basic,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Apa yang dilakukan terhadap angka 9 pada contoh?",Diubah menjadi penanda baru,Dipakai mengganti minus dua,Tidak dibaca sebagai data karena terletak sesudah penanda,Selalu ditambahkan sebelum berhenti,C,"Proses berhenti ketika minus satu ditemukan, sehingga elemen sesudahnya tidak masuk pengolahan normal.",,mudah
+koding-ka,smp_9,basic,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Jumlah yang benar untuk contoh ialah ...",6,14,5,4,C,"Data sebelum penanda adalah empat, minus dua, dan tiga: total lima. Penanda dan sembilan tidak dihitung.",,sedang
+koding-ka,smp_9,basic,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Banyak data sah yang dijumlahkan ialah ...",2,5,4,3,D,"Tiga elemen mendahului penanda dan semuanya sah menurut definisi, termasuk minus dua.",,sedang
+koding-ka,smp_9,basic,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Jika masukan [−1,4,5], jumlah akhir ialah ...",9,8,−1,0,D,Penanda muncul pertama sehingga tidak ada angka yang dijumlahkan dan keadaan awal nol tetap.,,sedang
+koding-ka,smp_9,advanced,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Program salah memeriksa “jika x negatif, berhenti”. Hasilnya pada contoh awal ialah ...",0,14,5,4,D,"Program berhenti keliru pada minus dua, sehingga hanya empat yang sudah ditambahkan. Ini berbeda dari penanda khusus minus satu.",,sulit
+koding-ka,smp_9,advanced,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Program lain menambah x dahulu baru memeriksa apakah x penanda. Hasilnya pada contoh awal ialah ...",4,5,14,−1,A,"Jumlah sebelum penanda lima, lalu minus satu terlanjur ditambahkan menjadi empat sebelum proses berhenti.",,sulit
+koding-ka,smp_9,advanced,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Mengapa dua versi salah itu kebetulan sama-sama menghasilkan 4 belum membuktikan sumber kesalahannya sama?",Minus dua dan minus satu sama maknanya,Semua program berhenti harus salah,Hasil sama selalu berarti kode identik,"Yang satu berhenti terlalu awal pada −2, yang lain memasukkan −1; jejak prosesnya berbeda",D,Kesamaan satu keluaran tidak menjelaskan alur. Penelusuran dan kasus uji lain diperlukan untuk membedakan kesalahan yang berbeda.,,sulit
+koding-ka,smp_9,advanced,"Program membaca bilangan bulat dari kiri dan berhenti saat menemukan −1. Penanda −1 tidak dihitung. Angka lain, termasuk negatif selain −1, adalah data sah. Program memulai jumlah=0, lalu menjumlahkan setiap data sebelum penanda. Jika penanda tidak ada, seluruh daftar dibaca. Contoh masukan [4,−2,3,−1,9].
+
+Masukan [2,−1,7] paling langsung membedakan dua kesalahan itu karena ...","Versi pertama memberi 1, versi kedua 2",Kedua versi memberi 9,"Versi berhenti pada negatif memberi 2, versi menambah penanda dahulu memberi 1",Kedua versi memberi 2,C,"Tanpa negatif sah sebelum penanda, versi pertama kebetulan benar dan berhenti dengan dua. Versi kedua tetap memasukkan minus satu sehingga menjadi satu.",,sulit
+koding-ka,smp_9,basic,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+ID yang pembacaannya tidak tersedia ialah ...",D,B,C,A,B,"B memiliki penanda hilang, sedangkan ketiga ID lain memiliki bilangan sah.",,mudah
+koding-ka,smp_9,basic,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Nilai nol pada C ialah ...",Data sah,Kesalahan yang wajib dihapus,Penanda kegagalan,Nilai enam yang belum diubah,A,Kontrak membolehkan bilangan bulat tak negatif termasuk nol; nol berbeda makna dari pembacaan tidak tersedia.,,mudah
+koding-ka,smp_9,basic,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Mengapa data sumber tidak diubah?",Semua daftar tidak dapat diubah oleh program,Kontrak meminta hasil baru sambil mempertahankan catatan asli,Data asli tidak pernah berguna,Hasil harus selalu sama dengan sumber,B,Keutuhan sumber merupakan syarat eksplisit yang membantu penelusuran dan pengolahan ulang sesuai kebutuhan.,,mudah
+koding-ka,smp_9,basic,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Daftar nilai sah yang dihasilkan ialah ...","[3,0,0,6]","[3,0,6]","[0,3,6]","[3,6]",B,"Urutan A, C, D dipertahankan dan nol tetap sah; penanda hilang tidak diubah menjadi angka.",,sedang
+koding-ka,smp_9,basic,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Jumlah nilai sah ialah ...",10,9,3,6,B,Tiga ditambah nol ditambah enam menghasilkan sembilan; nilai yang hilang tidak dijumlahkan.,,sedang
+koding-ka,smp_9,basic,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Daftar ID gagal ialah ...",[C],[B],[],"[B,C]",B,"Hanya B tidak memiliki nilai sah pada contoh tersebut, sehingga satu ID masuk daftar gagal.",,sedang
+koding-ka,smp_9,advanced,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Pengembang membuang semua nilai yang “kosong atau nol”. Apa akibat pada hasil yang diminta?",Semua data tersisa pasti tidak sah,Jumlah pasti naik menjadi sepuluh,"C salah dikeluarkan meskipun datanya sah, sehingga daftar nilai tidak sesuai kontrak",B menjadi nilai sah otomatis,C,Pemeriksaan yang menyamakan nol dan ketiadaan menghilangkan data sah. Jumlah tetap sembilan dapat menyamarkan kesalahan daftar dan hitungan.,,sulit
+koding-ka,smp_9,advanced,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Jika program juga melaporkan banyak nilai sah, versi yang keliru membuang nol akan memberi ...","3, sama seperti benar","0, karena seluruh data kosong","4, padahal seharusnya 3","2, padahal seharusnya 3",D,"Nilai tiga dan enam tersisa dua catatan, sedangkan kontrak benar juga memasukkan nol sehingga tiga catatan.",,sulit
+koding-ka,smp_9,advanced,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Pengembang mengganti “hilang” dengan nol langsung dalam sumber, lalu menghasilkan jumlah benar 9. Mengapa tetap melanggar kebutuhan?",Sumber tidak disebut dalam kebutuhan,Jumlah sembilan membuktikan seluruh kontrak terpenuhi,Mengubah sumber dan menghilangkan perbedaan pembacaan gagal dengan nilai nol sah,Penanda hilang wajib selalu dianggap pengukuran nol,C,Kebenaran total bukan satu-satunya syarat. Makna kegagalan dan keutuhan sumber harus tetap terjaga untuk daftar gagal serta penelusuran.,,sulit
+koding-ka,smp_9,advanced,"Data pembacaan adalah [(A,3),(B,“hilang”),(C,0),(D,6)], berupa ID dan nilai. Nilai sah adalah bilangan bulat tak negatif; “hilang” menandakan pembacaan tidak tersedia. Program perlu menghasilkan daftar nilai sah berurutan, jumlahnya, serta daftar ID yang gagal. Data sumber tidak boleh diubah.
+
+Himpunan uji yang paling berguna untuk melengkapi contoh ini ialah ...",Hanya warna tampilan daftar hasil,"Daftar kosong, semua gagal, nol sah, dan campuran dengan pemeriksaan sumber tetap utuh",Hanya satu daftar yang sama diulang tanpa perubahan,Hanya banyak daftar positif tanpa penanda hilang,B,"Kasus batas dan makna data yang berbeda perlu diuji, termasuk efek terhadap sumber, agar kesalahan yang tertutup oleh total tidak terlewat.",,sulit

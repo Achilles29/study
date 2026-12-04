@@ -1,0 +1,31 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "da7d2574d4103c46416513979d40ec25796c7c0ccf9b51a889b3b3211bb0339b",
+  "sha256_images": {
+    "014-1.png": "55bc50040c3dd5746c28839601fbf2f77b751ae764d28e7455483ba4893efca1",
+    "041-1.png": "55bc50040c3dd5746c28839601fbf2f77b751ae764d28e7455483ba4893efca1",
+    "068-1.png": "55bc50040c3dd5746c28839601fbf2f77b751ae764d28e7455483ba4893efca1",
+    "095-1.png": "55bc50040c3dd5746c28839601fbf2f77b751ae764d28e7455483ba4893efca1"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "100 butir pesan fungsional yang dapat dibaca dan ditanggapi: penerima, maksud, izin, perubahan rencana, kebutuhan isi, batas informasi.",
+    "Pilihan ganda menilai pemahaman serta pemilihan pesan yang sesuai; produksi tulisan bebas membutuhkan penilaian tambahan."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Pemakaian bersama: cakupan materi dipetakan terhadap Fase B dan isi terbit terkini dengan riwayat kurasi sumber.",
+    "Butir baru Pendidikan Pancasila dibaca bersama opsi/kunci/bahasan; data kurang dibedakan dari data bertentangan, lingkup aturan dan perubahan dijaga.",
+    "Pemeriksaan struktur100/30/30/40, hash media, keunikan prompt serta konsistensi kunci; logika numerik yang dimodelkan diperiksa terpisah."
+  ],
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

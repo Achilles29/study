@@ -1,0 +1,45 @@
+{
+  "status": "lulus",
+  "sha256_csv": "bfa1fb05e02d53d7506899868f0d876063219147ab1b536326f7a2e44caf9038",
+  "sha256_images": {
+    "papan-jalur.png": "e7be05b916d20e46e72fbbd2dba1132757bf1cbf706ed49c2b3030338f2f3bb4"
+  },
+  "date": "2026-11-11",
+  "checks": {
+    "jumlah": 100,
+    "kesulitan": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "sebaran_kunci": {
+      "D": 25,
+      "C": 25,
+      "B": 25,
+      "A": 25
+    },
+    "source_key_explanation_match": 100,
+    "four_distinct_options": 100,
+    "exact_prompt_duplicates": 0,
+    "semantic_review_completed": true,
+    "full_read_count": 1,
+    "targeted_models": 13,
+    "model_scope": "63/68/71/77/83/84/85/86/87/93/94/95/96. Model71 memakai enam bit peserta setelah koreksi verifier empat bit; bukan kesalahan soal. Model tidak menggantikan pembacaan semantik.",
+    "gambar_refs": [
+      3,
+      18,
+      29,
+      31,
+      44,
+      58,
+      63,
+      73,
+      83,
+      84,
+      93,
+      94
+    ],
+    "image_inspection": "PNG1120×770 dibuka asli; seluruh judul/koordinat terlihat, A1 awal/C4 tujuan/B2 tertutup. Perubahan B2/B3 diberi dalam teks. Dua belas rujukan cocok."
+  },
+  "semantic": "Satu pembacaan aktual100set dan reread41set, terpisah dari audit struktur."
+}

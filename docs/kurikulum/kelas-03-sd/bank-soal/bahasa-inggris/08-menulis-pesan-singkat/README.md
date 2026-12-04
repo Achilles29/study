@@ -1,0 +1,9 @@
+# Bahasa Inggris kelas 3 — Menulis pesan singkat
+
+1. Semester 2; 100 soal dengan komposisi 30 mudah, 30 sedang, dan 40 sulit.
+2. [impor.csv](impor.csv) memuat soal, empat pilihan, kunci, pembahasan, dan metadata. [naskah.txt](naskah.txt) menyimpan naskah penulis sebelum posisi pilihan diacak.
+3. Memilih, melengkapi, mengurutkan, dan merevisi pesan pendek untuk tujuan keseharian: izin, ajakan, terima kasih, permintaan bantuan, perubahan rencana, serta respons. Sulit menggabungkan beberapa batas, menjaga peran/pemilik, mengatasi rujukan kabur, dan membedakan usulan dari kesepakatan. Pilihan ganda menilai keputusan menulis; tidak menggantikan latihan menulis bebas.
+4. Lihat [RESEARCH.md](RESEARCH.md) untuk sumber dan batas kompetensi, [audit.json](audit.json) untuk pemeriksaan, serta [review.json](review.json) untuk checksum yang dikunci.
+5. Status: kurasi dan impor selesai; 100 soal aktif, dengan baca balik cocok 100/100. Bukti: [rekam impor](import-receipt.json).
+
+6. Aset orisinal: [PNG tiga catatan](gambar/08-three-notes.png) dan [sumber SVG](gambar/08-three-notes.svg), dipakai pada soal 14/41/68/95. Manifest checksum ada pada review.json.

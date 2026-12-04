@@ -1,0 +1,28 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-24",
+  "sha256_csv": "b315a9a4d92978f410b7e92f6d20b5e1363cb7c7bda847a7fcb703d972cc92d4",
+  "sha256_images": {
+    "instruksi-pena.png": "ee0025f4303059115412e5a8587735a42b9acd1ce4efd43d10c7898bd0c4ba88"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Algoritma, urutan, pengulangan, keadaan, batas langkah, syarat berhenti serta penelusuran kesalahan.",
+    "40 baru dan 60 dasar terkurasi dengan ID bersama; isi dan versi sumber tetap.",
+    "40 sulit baru dalam delapan kasus; kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Urutan tahunan aplikasi Fase C, bukan bab nasional baku per kelas; pilihan ganda melengkapi praktik."
+  ],
+  "new_items": 40,
+  "shared_items": 60,
+  "semantic_review_completed": true,
+  "subject_alignment_verified": true,
+  "natural_language_review_completed": true,
+  "review_record": "KURASI.json",
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

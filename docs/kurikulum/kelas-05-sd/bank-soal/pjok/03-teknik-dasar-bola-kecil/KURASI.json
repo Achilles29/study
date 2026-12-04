@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "50507e9c989791501bbc9f19a569aa3defe82c59628c3f0e28d0beb25e642436",
+  "alignment": "Teknik bola kecil: lempar-tangkap, pukul, raket, guliran sasaran serta koordinasi pengiriman.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pjok/03-teknik-dasar-bola-kecil/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "a77f8828234a35464fd646ea607e8ee485f6b2ceda6e35954ef5dc9c053f879b",
+      "expected_answer": "menahan ayunan dan mengikuti penataan ulang guru",
+      "reason": "Area aman dan aba-aba merupakan syarat sebelum mengayun.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "e4864a3284e5b713b50a21cd7f0ed398f9fa8ce07ab116a6ce88c7fa4bfc1d9e",
+      "expected_answer": "menguasai bola lalu mengirim ke B melalui jalur yang memungkinkan",
+      "reason": "Aturan kasti modifikasi dalam kasus melarang sasaran tubuh pelari.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "0c61f9617c7d823bb66fa5301b3d20ceee8eb9956945afb51cc3dfe427c21c86",
+      "expected_answer": "menyelaraskan arah ayunan dan pelepasan dengan jalur target",
+      "reason": "Jarak sudah cukup; arah merupakan komponen yang belum sesuai.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai teknik/keputusan gerak, bukan matematika yang hanya dilabeli olahraga.",
+    "Sembilan gambar berbeda dibuka; bentuk, data, label, dan panah dicocokkan dengan konteks.",
+    "Aturan modifikasi disebut dalam soal; satuan data, keadaan pengukuran dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dasar atletik ditulis baru untuk menghindari naskah satuan menempel serta dominasi hitungan pada sumber lama.",
+    "Satu dasar bola besar diganti agar bahasa pilihan jawaban natural.",
+    "Kalimat tentang laju bola kecil diperjelas.",
+    "Larangan lari membawa bola dan posisi C di luar zona akhir ditegaskan agar kunci strategi tidak menambahkan asumsi.",
+    "Penjelasan waktu peralihan ritmik diperjelas.",
+    "Kepala panah diagram dukungan ditempatkan di luar lingkaran pemain agar terlihat."
+  ],
+  "limits": [
+    "Dasar bersama mempertahankan ID dan isi, bukan salinan; paket bukan 800 butir baru.",
+    "Pemeriksaan otomatis dan model terpilih tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau dijamin sebagai kisi-kisi lomba tertentu.",
+    "Soal pengetahuan tidak menggantikan praktik gerak dengan guru; data latihan bukan diagnosis atau resep latihan universal."
+  ]
+}

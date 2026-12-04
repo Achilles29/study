@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-17",
+  "status": "passed",
+  "maps": [
+    {
+      "map": "A",
+      "method": "Floyd–Warshall + independent path enumeration",
+      "minimum_edges": 6,
+      "shortest_paths_enumerated": 4,
+      "via_post_edges": 6,
+      "after_open_edges": 6,
+      "five_keys_and_route_distractors_verified": true
+    },
+    {
+      "map": "B",
+      "method": "Floyd–Warshall + independent path enumeration",
+      "minimum_edges": 7,
+      "shortest_paths_enumerated": 8,
+      "via_post_edges": 7,
+      "after_open_edges": 7,
+      "five_keys_and_route_distractors_verified": true
+    },
+    {
+      "map": "C",
+      "method": "Floyd–Warshall + independent path enumeration",
+      "minimum_edges": 8,
+      "shortest_paths_enumerated": 9,
+      "via_post_edges": 10,
+      "after_open_edges": 6,
+      "five_keys_and_route_distractors_verified": true
+    },
+    {
+      "map": "D",
+      "method": "Floyd–Warshall + independent path enumeration",
+      "minimum_edges": 12,
+      "shortest_paths_enumerated": 25,
+      "via_post_edges": 12,
+      "after_open_edges": 4,
+      "five_keys_and_route_distractors_verified": true
+    }
+  ],
+  "new_resource_and_sensory_puzzles": {
+    "seed_allocations": [
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        4,
+        6
+      ]
+    ],
+    "weekly_orders": [
+      [
+        7,
+        9,
+        9
+      ],
+      [
+        9,
+        7,
+        9
+      ],
+      [
+        9,
+        9,
+        7
+      ]
+    ],
+    "water_container_choices": [
+      [
+        2,
+        3
+      ]
+    ],
+    "sensory_forms_minimum": 3,
+    "sensory_minimum_combinations": [
+      [
+        "C",
+        "S",
+        "R"
+      ],
+      [
+        "C",
+        "S",
+        "G"
+      ],
+      [
+        "C",
+        "R",
+        "G"
+      ],
+      [
+        "S",
+        "R",
+        "G"
+      ]
+    ],
+    "overlap_both": 6,
+    "card_only": 8
+  },
+  "scope": "Verifikasi hitungan dan kelengkapan pilihan; bukan pengganti pembacaan semantik semua soal."
+}

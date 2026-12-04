@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Daur hidup/variasi dengan 30 pelengkap kecocokan ciri dan lingkungan; bukan perubahan sifat seketika karena keinginan.",
+  "new_author_files": [
+    "science-03.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "science-03.txt",
+      "line": 24,
+      "question_sha256": "c80cc839fa3ef3e6e45dab4e0665bd1f4a093766ad4fb7cdbf768a5ac2dde086",
+      "result": "passed"
+    },
+    {
+      "file": "science-03.txt",
+      "line": 29,
+      "question_sha256": "896fb8e61dfbf644cf0834a71cb4b2a50cc04a60aeff0910625828769e63fea3",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-siklus-hidup-dan-variasi",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

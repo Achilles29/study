@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "seni-musik",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "ab0999b13537cd8d353d7e3408a6924303f4fafafc740a4217d46af9a4a1f4c7",
+  "alignment": "Kolaborasi ansambel: masuk/akhir, keseimbangan bunyi, ketukan, respons dan koordinasi peran.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/06-kolaborasi-ansambel/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "empat ketukan awal",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "batas B",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "R menahan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "simbol",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "awal pola",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "posisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "jaga ketukan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "suara",
+      "status": "passed"
+    }
+  ],
+  "art_structure_checks": [
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "expected": "setelah persiapan",
+      "reason": "Four accompaniment-rest beats begin with melody, not preparatory count.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 5,
+      "offset": 4,
+      "expected": "selesaikan B",
+      "reason": "Both repeat4-beat motif twice; B begins and ends2 beats after A.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-3.json",
+  "editorial_findings_fixed": [
+    "Pilihan benar diringkas setelah ditemukan dominasi jawaban terpanjang; makna dan pembahasan dibaca ulang.",
+    "40 pertanyaan penutup diganti dengan tugas yang menyebut konteksnya, mengurangi pembuka refleksi yang seragam.",
+    "Pada kanon musik dinyatakan eksplisit bahwa B juga mengulang pola dua kali.",
+    "Tiang sama tinggi diberi acuan permukaan datar dan jalan perspektif dijelaskan berlebar tetap.",
+    "Kalimat umpan balik letak dinamika diperjelas; istilah serta angka diberi spasi terbatas tanpa memecah kata Indonesia.",
+    "Ilustrasi hitungan tari dibuat1–8 tanpa nomor lokal ganda; tumpuan akhir dipersempit secara konsisten serta label panggung dijauhkan dari titik."
+  ],
+  "source_review_limits": "1.290 dasar dipilih dari paket terkurasi menurut prasyarat; mapel, ID, versi, opsi, kunci, pembahasan serta ekspor diperiksa. Seluruh8gambar dasar dibuka bersama14butir yang memakainya. Tidak mengklaim pembacaan manual baru seluruh1.290dasar.",
+  "limits": [
+    "Label sulit editorial menuntut analisis kasus dengan prasyarat FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit memakai192konteks, lima pertanyaan per konteks; bukan960cerita terpisah.",
+    "Urutan kelas/semester aplikasi mengembangkan FaseC kelas5–6, bukan bab nasional baku.",
+    "Pilihan ganda tidak menggantikan mendengar musik nyata, praktik vokal/instrumen, penciptaan rupa atau peragaan tari.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/06-kolaborasi-ansambel/gambar/seni-musik-06-diagram.png",
+      "subject": "seni-musik",
+      "material": 6,
+      "name": "seni-musik-06-diagram.png",
+      "sha256": "4ad9b647d1dfc62cddd07362dc60645c753f7f377eaa35ffbe972dea1f6d7c26"
+    }
+  ]
+}

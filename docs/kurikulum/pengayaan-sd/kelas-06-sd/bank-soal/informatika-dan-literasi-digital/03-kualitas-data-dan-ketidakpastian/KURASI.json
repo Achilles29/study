@@ -1,0 +1,239 @@
+{
+  "date": "2026-11-24",
+  "status": "passed",
+  "subject": "informatika-dan-literasi-digital",
+  "material": 3,
+  "questions": 100,
+  "new": 67,
+  "shared": 33,
+  "csv_sha256": "a45a8f894030ec34f9822e60c29c5babb731aca4c71571c5b83361df5f13f941",
+  "alignment": "Kelengkapan, ketepatan, duplikasi, satuan, sampel, ketidakpastian dan batas generalisasi data kecil.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/03-kualitas-data-dan-ketidakpastian/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "taman 2, teras 1",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "13 diketahui",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "dua belas siswa lain",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "A 200 cm",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "7 beririsan",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "jumlah buku selesai",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "format asal berbeda",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "mencampur pengamatan",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "expected": "taman 2",
+      "reason": "Only confirmed repeat K2 is deduplicated; different coupon same choice remains.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "expected": "13 diketahui",
+      "reason": "Enumerate all allowable D values0..4; none is fabricated as observed.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 2,
+      "offset": 3,
+      "expected": "16",
+      "reason": "Confirmed D=3 replaces the previous unknown, total16.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 2,
+      "offset": 5,
+      "expected": "didukung",
+      "reason": "D is nonnegative, so observed subtotal13 is a valid lower bound.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 3,
+      "offset": 4,
+      "expected": "belum",
+      "reason": "Seven known votes do not prove majority of20; remaining12 can change result.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "expected": "200 cm",
+      "reason": "Convert2m to200cm before comparing with180cm.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 4,
+      "offset": 4,
+      "expected": "20 cm",
+      "reason": "Difference after common-unit conversion.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "expected": "7 beririsan",
+      "reason": "Old bins overlap at7;15 lies outside declared0..14 range.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 5,
+      "offset": 2,
+      "expected": "0–6",
+      "reason": "New bins partition every valid integer exactly once.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 5,
+      "offset": 4,
+      "expected": "singkat, lama, lama",
+      "reason": "Membership for6,7,8 under corrected partition.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 6,
+      "offset": 5,
+      "expected": "P 9 selesai, Q 8",
+      "reason": "Compare like-for-like completed books, not Q14 opened.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 7,
+      "offset": 3,
+      "expected": "4 Mei",
+      "reason": "Parse P with day/month/year.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "case": 7,
+      "offset": 4,
+      "expected": "5 April",
+      "reason": "Parse Q with month/day/year.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "prompt_anchor": "2 cm, 20 mm",
+      "expected": "sama panjang",
+      "reason": "2cm=20mm=.02m; preserve units.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-5.json",
+  "editorial_findings_fixed": [
+    "188 pilihan benar diringkas untuk mengurangi petunjuk jawaban terpanjang; maksud dibaca kembali bersama pengecoh dan penjelasan.",
+    "27 dasar grafik dipindahkan dari unit3 kualitas data ke unit6 visualisasi. Diganti27 dasar baru yang sesuai kualitas data; unit6 tidak menghitung ulang ID yang sama.",
+    "Alternatif akses video diperjelas: takarir ucapan/bel serta uraian teks/suara untuk gerak penting.",
+    "Angka rekaan, waktu data, data belum diperiksa, salinan konten dan izin penggunaan dibatasi secara eksplisit."
+  ],
+  "source_review_limits": "420 dasar dipilih dari paket pengayaan digital kelas5 yang telah terkurasi. Pemetaan, identitas, opsi, kunci, penjelasan dan versi diikat persis ke sumber; pembacaan sumber terarah terutama pada data/grafik, jaringan, keamanan, izin dan versi berkas. Tidak mengklaim pembacaan manual penuh baru semua opsi420dasar. Seluruh3gambar dasar dibuka dengan konteks butir yang menggunakannya.",
+  "limits": [
+    "Pengayaan Project Pintar sesuai tahap perkembangan kelas5–6; bukan mapel Informatika wajib nasional SD atau klaim CP Informatika FaseC tersendiri.",
+    "320 sulit memakai64konteks, lima pertanyaan berbeda per konteks; kesulitan editorial belum dikalibrasi peserta atau standar seleksi tertentu.",
+    "Jaringan, layanan dan kebijakan izin memakai aturan yang dinyatakan pada kasus, bukan jaminan perilaku semua produk.",
+    "Latihan keamanan tanpa akun, sandi atau tautan nyata; tindakan akun/perangkat dilakukan dengan pengelola dewasa.",
+    "Ketentuan penggunaan karya dinyatakan dalam soal; bukan penetapan hukum umum atas semua karya digital.",
+    "Pilihan ganda melengkapi praktik, diskusi dan proyek; pemeriksaan bukan jaminan bebas kesalahan mutlak atau uji seluruh antarmuka."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/03-kualitas-data-dan-ketidakpastian/gambar/status-empat-rak.png",
+      "subject": "informatika-dan-literasi-digital",
+      "material": 3,
+      "name": "status-empat-rak.png",
+      "sha256": "a8210a4462b725fdce32f3b4864c0f32731678b767f713867f7a62fd965a4ae5"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "subject": "informatika",
+  "material": 5,
+  "questions": 100,
+  "source_sha256": "6bd4065174a941f87928311d82f3f1f8600843155401cfdff65f1e87d909f09b",
+  "sha256_csv": "e13aa7ef7b66b861b851f5efd4f6e16576840bfb3c02d45f4ff21bd91484c570",
+  "editorial": [
+    "Cakupan sistem komputer dan jaringan: alur masukan/proses/simpan/tampilan, RAM versus penyimpanan, penjadwalan satu inti, LAN dan jalur luar, DNS, klien-server/cache, alamat privat, laju bit/byte, komponen waktu, dan penelusuran gangguan.",
+    "Kurasi menjaga asumsi: kapasitas RAM tanpa paging hanya model soal; penjadwalan menyatakan biaya perpindahan; prefix tiga bagian adalah model lokal yang tidak digeneralisasi; laju tetap tanpa overhead dibedakan dari jaringan nyata.",
+    "Kunci ditinjau agar Wi-Fi tersambung tidak berarti semua layanan sehat, DNS berhasil tidak berarti server merespons, halaman lama bisa berasal dari cache, dan satu klien berhasil tidak menjamin jalur klien lain sehat.",
+    "Konversi MB/Mb memakai definisi desimal eksplisit dan faktor delapan. Waktu perjalanan sudah dua arah sehingga tidak dihitung ganda. Gambar LAN dilihat langsung dan cocok dengan kabel W–S, W–R, serta sambungan luar yang putus."
+  ],
+  "selected_numeric_checks": 26,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ]
+}

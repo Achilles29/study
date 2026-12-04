@@ -1,0 +1,482 @@
+{
+  "sha256_csv": "85288371a020b3b1449ebfdadf5f5d02f2598158584ee685e0657f8c14a40c30",
+  "checks": 37,
+  "nomor": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "models": [
+    {
+      "nomor": 61,
+      "hasil": [
+        2,
+        18,
+        20
+      ],
+      "lingkup": "Keluaran batas gabungan, bukan mengulang aliran cahaya antaralat."
+    },
+    {
+      "nomor": 62,
+      "hasil": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "lingkup": "Selisih berpasangan pada tabel; bukan pola semua panel nyata."
+    },
+    {
+      "nomor": 63,
+      "hasil": [
+        [
+          9,
+          10,
+          9
+        ],
+        [
+          11,
+          10,
+          10
+        ]
+      ],
+      "lingkup": "Biaya awal tiap penyalaan versus lama jeda; aturan simulator, bukan klaim biaya lampu nyata."
+    },
+    {
+      "nomor": 64,
+      "hasil": [
+        6,
+        3
+      ],
+      "lingkup": "Urutan isi kapasitas dan pemakaian; kelebihan tidak disimpan, bukan musnah."
+    },
+    {
+      "nomor": 65,
+      "hasil": [
+        [
+          6,
+          4,
+          8
+        ]
+      ],
+      "lingkup": "Dua neraca dengan simpanan awal sama dan hubungan akhir dua kali; bukan satu neraca yang dibaca langsung."
+    },
+    {
+      "nomor": 66,
+      "hasil": [
+        3,
+        9,
+        12
+      ],
+      "lingkup": "Dua putaran listrik dipakai ulang; panas tiap tahap tidak dihitung dua kali."
+    },
+    {
+      "nomor": 67,
+      "hasil": [
+        16,
+        8
+      ],
+      "lingkup": "Kelompok 4→3→2 dengan satu panas pada tiap tahap."
+    },
+    {
+      "nomor": 69,
+      "hasil": 12,
+      "lingkup": "Kecukupan setiap tahap, bukan total akhir saja."
+    },
+    {
+      "nomor": 70,
+      "hasil": [
+        3,
+        12
+      ],
+      "lingkup": "Energi dua tugas wajib serta motor; tidak memodelkan batas daya nyata."
+    },
+    {
+      "nomor": 71,
+      "hasil": [
+        [
+          1
+        ],
+        3,
+        2,
+        1
+      ],
+      "lingkup": "Komposisi dari total dua bentuk; satu uji dapat menyisakan dua kandidat, dua uji selalu menentukan yang terakhir."
+    },
+    {
+      "nomor": 72,
+      "hasil": [
+        [
+          "S",
+          "T"
+        ],
+        {
+          "S": true,
+          "T": false
+        }
+      ],
+      "lingkup": "Dua hasil padam mengeliminasi lampu sebagai satu masalah; mengganti S setelah lampu baik memisahkan S/T pada model."
+    },
+    {
+      "nomor": 73,
+      "hasil": [
+        1,
+        3
+      ],
+      "lingkup": "Kebutuhan tiap tujuan ditambah panas hilang di masing-masing pipa; tidak memakai cahaya sebagai panas."
+    },
+    {
+      "nomor": 74,
+      "hasil": [
+        [
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            4
+          ]
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "lingkup": "Dua dugaan sama pada urutan lama, berbeda ketika waktu kedua disilangkan dengan sumber baru; bukan generalisasi dua hukum perangkat nyata."
+    },
+    {
+      "nomor": 75,
+      "hasil": [
+        5,
+        8,
+        19
+      ],
+      "lingkup": "Kapasitas sumber membatasi rentang, bukan penggunaan penuh otomatis."
+    },
+    {
+      "nomor": 76,
+      "hasil": 6,
+      "lingkup": "Dua siang/malam, kebutuhan memindahkan surplus melalui penyimpan."
+    },
+    {
+      "nomor": 77,
+      "hasil": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "lingkup": "Seluruh pembagian tiga paket dan dua batas keluaran."
+    },
+    {
+      "nomor": 78,
+      "hasil": [
+        14,
+        14
+      ],
+      "lingkup": "Simpanan awal menyumbang keluaran; tidak membuktikan alat nyata tanpa data."
+    },
+    {
+      "nomor": 79,
+      "hasil": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "lingkup": "Jumlah bagian tiap wadah dan kenaikan suhu masing-masing; aturan model eksplisit."
+    },
+    {
+      "nomor": 80,
+      "hasil": [
+        [
+          7,
+          12,
+          1
+        ],
+        [
+          8,
+          11,
+          1
+        ]
+      ],
+      "lingkup": "Pembagian keluaran dua tahap termasuk panas tahap awal; diagram semantik diperiksa terpisah."
+    },
+    {
+      "nomor": 81,
+      "hasil": [
+        13,
+        16
+      ],
+      "lingkup": "Pemakaian setelan dikali lama yang sesuai."
+    },
+    {
+      "nomor": 82,
+      "hasil": [
+        3,
+        3
+      ],
+      "lingkup": "Hasil panas, kapasitas tangkap, defisit dan panas tersebar."
+    },
+    {
+      "nomor": 83,
+      "hasil": [
+        2.0,
+        2.0,
+        2
+      ],
+      "lingkup": "Rata-rata kedua selang dan kelanjutan bersyarat; tidak membuktikan laju setiap saat."
+    },
+    {
+      "nomor": 85,
+      "hasil": [
+        5,
+        [
+          [
+            "N",
+            "O"
+          ]
+        ]
+      ],
+      "lingkup": "Seluruh subset video dan biaya, hanya hubungan yang dinyatakan tercakup."
+    },
+    {
+      "nomor": 86,
+      "hasil": [
+        7.5,
+        7.0
+      ],
+      "lingkup": "Jalur bersama dan dua cabang; pembagian ulang diasumsikan tersedia."
+    },
+    {
+      "nomor": 87,
+      "hasil": [
+        3,
+        2
+      ],
+      "lingkup": "Tiga catatan terverifikasi dan perbaikan catatan akhir."
+    },
+    {
+      "nomor": 88,
+      "hasil": [],
+      "lingkup": "Seluruh enam urutan tugas; tak ada urutan cukup karena penyangga kapasitas."
+    },
+    {
+      "nomor": 89,
+      "hasil": [
+        6,
+        9,
+        6
+      ],
+      "lingkup": "Kebutuhan malam dan batas simpanan; kemampuan panel tidak wajib dipakai semua."
+    },
+    {
+      "nomor": 90,
+      "hasil": [
+        [
+          10,
+          10
+        ],
+        [
+          14,
+          11
+        ]
+      ],
+      "lingkup": "Dua komposisi pekerjaan dan seri versus lebih hemat secara ketat."
+    },
+    {
+      "nomor": 91,
+      "hasil": [
+        9,
+        [
+          [
+            9,
+            2,
+            [
+              "P",
+              "Q"
+            ]
+          ]
+        ]
+      ],
+      "lingkup": "Semua subset dengan budget, tujuan penghematan kemudian jumlah barang."
+    },
+    {
+      "nomor": 92,
+      "hasil": [
+        3,
+        3,
+        11
+      ],
+      "lingkup": "Dua selisih dan prediksi bersyarat; tak membuktikan aturan universal."
+    },
+    {
+      "nomor": 93,
+      "hasil": [
+        [
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true
+        ],
+        true,
+        false
+      ],
+      "lingkup": "Tabel dua jalur model, bukan uji pemasangan listrik rumah."
+    },
+    {
+      "nomor": 95,
+      "hasil": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "lingkup": "Empat menit, konsumsi lampu identik, sedikitnya satu menyala setiap menit; identitas tak ditentukan."
+    },
+    {
+      "nomor": 96,
+      "hasil": [
+        [
+          "B",
+          "D"
+        ],
+        [
+          "E"
+        ]
+      ],
+      "lingkup": "Bagian masukan setara dan pembanding lebih besar, bukan banyak satuan keluaran."
+    },
+    {
+      "nomor": 97,
+      "hasil": [
+        true,
+        [
+          [
+            0,
+            3
+          ],
+          [
+            5,
+            8
+          ]
+        ]
+      ],
+      "lingkup": "Perubahan simpanan tidak menentukan nilai awal/akhir masing-masing."
+    },
+    {
+      "nomor": 98,
+      "hasil": [
+        2,
+        6,
+        true
+      ],
+      "lingkup": "Dua urutan siang, cadangan dan kapasitas minimum masing-masing serta pencapaian bersama."
+    },
+    {
+      "nomor": 99,
+      "hasil": [
+        false,
+        1,
+        [
+          0
+        ]
+      ],
+      "lingkup": "Seluruh pemasangan baterai-tugas dan tambahan tunggal minimum; total cukup belum menjamin pembagian satu-ke-satu."
+    },
+    {
+      "nomor": 100,
+      "hasil": [
+        [
+          [
+            "X",
+            "V",
+            7,
+            1
+          ],
+          [
+            "W",
+            "U",
+            8,
+            0
+          ],
+          [
+            "W",
+            "V",
+            6,
+            2
+          ]
+        ],
+        8,
+        [
+          [
+            "W",
+            "U",
+            8,
+            0
+          ]
+        ]
+      ],
+      "lingkup": "Seluruh empat pasangan: tiga layak, satu melampaui sumber, optimasi keluaran bukan minimum masukan."
+    }
+  ],
+  "manual_only_hard": [
+    68,
+    84,
+    94
+  ],
+  "limitations": "Pemeriksaan aspek angka/keadaan terbatas; tidak membuktikan teks, pengecoh, fakta semua alat nyata, usia atau sulit empiris."
+}

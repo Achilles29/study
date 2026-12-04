@@ -1,0 +1,19 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "0ca108eab50bc85934792356c79f2add1d074862d69fcfad100be04d53245067",
+  "review_date": "2026-11-09",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; masing-masing empat pilihan berbeda dan pembahasan terisi",
+    "answers": "100 kunci diperiksa ulang dengan aritmetika dan enumerasi; pembahasan dibaca dan redaksi ambigu diperbaiki",
+    "similarity": "Tidak ada pasangan draf dengan kemiripan teks 80 persen atau lebih; tidak ada kemiripan 90 persen atau lebih dengan 1.010 soal Matematika kelas 2 yang tersimpan",
+    "curriculum": "Semester 1 peta lokal; perkalian sebagai kelompok sama banyak diposisikan sebagai pengayaan Fase A"
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 23642,
+    "last_question_id": 23840
+  }
+}

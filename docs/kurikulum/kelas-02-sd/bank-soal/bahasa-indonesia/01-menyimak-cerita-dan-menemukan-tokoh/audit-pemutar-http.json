@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "transport": "HTTP langsung ke origin loopback dengan Host www.projectpintar.com; tidak menguji TLS atau DNS publik.",
+  "route": "/soal/suara/{sha256}",
+  "checks": [
+    {
+      "number": 1,
+      "GET": 200,
+      "sha256_matched": true
+    },
+    {
+      "number": 50,
+      "GET": 200,
+      "sha256_matched": true
+    },
+    {
+      "number": 100,
+      "GET": 200,
+      "sha256_matched": true
+    },
+    {
+      "HEAD": 200,
+      "length_matched": true
+    },
+    {
+      "range_GET": 206,
+      "bytes": 32
+    },
+    {
+      "unsatisfiable_range": 416
+    }
+  ]
+}

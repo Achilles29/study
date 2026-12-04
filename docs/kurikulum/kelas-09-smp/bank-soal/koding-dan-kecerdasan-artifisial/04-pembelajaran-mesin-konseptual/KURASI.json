@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "subject": "koding-dan-kecerdasan-artifisial",
+  "material": 4,
+  "questions": 100,
+  "source_sha256": "00b42b2f922ea9b450609e0db69bdba9d4b5b82fdd982972f3561f999a75f585",
+  "sha256_csv": "f482c86d0b2fdcdaaa77ed356fa248e2d0db0cf1f0ed48aedfcf0159f9b7f1be",
+  "editorial": [
+    "Cakupan konseptual: ciri dan label, belajar versus inferensi, jenis sasaran, pemilihan ambang, calon garis sederhana, tetangga terdekat, pengelompokan kecil, hafalan/generalisisasi, kebijakan tinjauan, petunjuk semu, serta pembaruan model. Seluruh rumus simulasi diberikan.",
+    "Kurasi angka: tiga ambang sama baik pada empat contoh tetapi berbeda untuk masukan baru; tambahan dua contoh tertentu membuat tidak ada calon sempurna. Kesalahan mutlak dijumlah tanpa tanda yang saling membatalkan.",
+    "Kurasi tetangga: jarak mutlak dan pemecah seri alfabetis dinyatakan. Pada q sebelas, satu tetangga memberi K sedangkan tiga memberi P; tidak disebut bukti otomatis salah satu lebih benar. Pengelompokan tidak diberi makna baik/buruk dari nomornya.",
+    "Skor tidak dianggap peluang terkalibrasi; perubahan kebijakan tidak dianggap pelatihan ulang; satu koreksi tidak disebut jaminan generalisasi. Gambar contoh belajar dan tiga ambang dilihat langsung, label P pada t tujuh diperjelas agar garis tidak menutupi huruf."
+  ],
+  "selected_numeric_checks": 39,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ]
+}

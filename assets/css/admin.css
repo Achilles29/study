@@ -101,6 +101,9 @@
 .admin-chart-row progress { width: 100%; accent-color: var(--primary-dark); }
 .admin-filter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 16px; }
 .admin-filter-grid > div, .admin-filter-grid input, .admin-filter-grid select { min-width: 0; max-width: 100%; }
+.traffic-search-row { display: grid; grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); gap: 16px; }
+.traffic-search-row > div, .traffic-search-row input { min-width: 0; width: 100%; }
+@media (max-width: 767.98px) { .traffic-search-row { grid-template-columns: 1fr; } }
 .admin-link-list { list-style: none; padding: 0; margin: 0; width: 100%; }
 .admin-link-list li + li { border-top: 1px solid #edf0f5; }
 .admin-link-list a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; text-decoration: none; }

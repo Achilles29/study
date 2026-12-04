@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "subject": "ipas",
+  "grade": "sd_5",
+  "material": "Cahaya, bunyi, dan energi",
+  "semester": "1",
+  "questions": 100,
+  "csv_sha256": "80e6a84f3f04ce9da3a4445d83aa3968b27d149ff7b357ad5eebbc2a724d05d6",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/ipas/04-cahaya-bunyi-dan-energi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "scope_bound_items": 100,
+  "numeric_certificates": 0,
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "4e9d41e7e9e3925e9bf6f1293272ef03fb7950a838675552fb1ad64ad08b3698",
+      "expected_answer": "60°",
+      "calculation": "90-30",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "817864f1e4bc92b53c564b7cb9e0043e02bd3c0ab8319ca7ba627a147efe7e47",
+      "expected_answer": "120°",
+      "calculation": "2*(90-30)",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "e382fa57fd20ccbc7ad9444054793bbdc10ee98da9259c0851fafd093deb740f",
+      "expected_answer": "12 cm",
+      "calculation": "4*60//20",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "496842d11ebbd19f42aab8a4bbf57437e43f827ffbde90aa1bd3fc44a08d3549",
+      "expected_answer": "16 cm",
+      "calculation": "4*80//20",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "63fee863e1b3576fa73e9f767613077ac9d32c9c0135ca0a468911f22c0adb49",
+      "expected_answer": "P 200 per detik, Q 150 per detik",
+      "calculation": "(400//2,450//3)",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "16892f909bbaa0ccb1e39e5ce8ce2f7517993f360b1ac4fe82ca2a12a5b90373",
+      "expected_answer": "2 detik",
+      "calculation": "680//340",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "cc787fc6c2c4cbc4a8f5ededa5afb2e725ec674a0d96d2bc3eb02e2228199fb7",
+      "expected_answer": "3 detik",
+      "calculation": "1020//340",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "cb54455264bf5f0e750205e45f9681856154495d307f7fac7d19ed0053109a1c",
+      "expected_answer": "68 m",
+      "calculation": "2*34",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "d27a289e5a1c064d9a00bd8a66b9afb0d68ed24c5f3341ee3d3e37ab6dcff948",
+      "expected_answer": "0,2 detik",
+      "calculation": "F(68,340)",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "9f956edede940ddbac5fa11863e923bfd3fb745fdc317605313dcd17dd3bb21c",
+      "expected_answer": "51 m",
+      "calculation": "340*F(3,10)/2",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "627f1ca347f2d7d6a659ab27a7f580be20b181078b2e3ea0b4fea7205885e6ed",
+      "expected_answer": "20 W",
+      "calculation": "4*5",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "fc34c6ef1bb669e626798f07835e474c80dafc4609071ff05a37c32aed75fe58",
+      "expected_answer": "60 Wh",
+      "calculation": "4*5*3",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 4,
+      "question_sha256": "9bcd8fee57ff5caef1b5873a9d34b59a7576262803825e9d78c2ac451b11de74",
+      "expected_answer": "20 Wh",
+      "calculation": "4*5*(3-2)",
+      "factual_source": null,
+      "result": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Mapel dan materi dicocokkan dengan rancangan kelas 5/Fase C.",
+    "Naskah, pilihan, satu kunci dan pembahasan ditinjau saat penulisan dan kurasi ulang.",
+    "Keadaan angka/syarat dan keterbacaan gambar diperiksa; kesalahan draf dicatat pada acuan kurasi."
+  ],
+  "limits": [
+    "Checks document bounded calculations, explicit factual anchors, and editorial curation; not an absolute guarantee or empirical difficulty calibration."
+  ]
+}

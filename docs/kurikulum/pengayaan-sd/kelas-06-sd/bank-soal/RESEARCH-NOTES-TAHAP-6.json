@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-25",
+  "official_documents": {
+    "struktur": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/1752637369_manage_file.pdf",
+      "sha256": "2fab2e91fc07efd3243b83c6bec383b6997083079fcada9b13359f4aff357325",
+      "bytes": 630960,
+      "read_scope": "Hasil ekstraksi teks, indeks baris Python 1134–1202: struktur SD kelas VI. Tidak ada mapel wajib tersendiri bernama Logika dan Berpikir Kritis."
+    },
+    "cp": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+      "sha256": "f8e5f478de4dc1790bfc800104135f992c8fe6cb2d8f770f46b616932a2aec34",
+      "bytes": 14936309,
+      "read_scope": "Hasil ekstraksi teks, indeks baris Python 3952–3967: tujuan penalaran/pembuktian/pemecahan masalah/komunikasi matematika; 4225–4267: CP Matematika Fase C, termasuk pola, data dan perbandingan peluang acak pada 4259–4267."
+    }
+  },
+  "primary_sources_read": [
+    {
+      "url": "https://nrich.maths.org/articles/using-nrich-tasks-develop-key-problem-solving-skills",
+      "read_scope": "Isi utama baris 78–148; Liz Woodham, 2014, usia 5–11: memulai, mengerjakan, memperdalam, merefleksi; pencacahan sistematis, mencoba dan memperbaiki, kerja mundur, representasi dan penalaran.",
+      "applied": "Tahapan strategi dan pembuktian; semua kasus serta angka baru disusun sendiri, tanpa menyalin soal NRICH."
+    },
+    {
+      "url": "https://nrich.maths.org/articles/progression-primary-probability",
+      "read_scope": "Isi utama baris 81–90; Lynne McClure, 2011, usia 5–11: peluang, keadilan dan daftar ruang hasil setara.",
+      "applied": "Peluang intuitif dengan benda, ruang hasil kecil, aturan ambil merata; konteks kurikulum Inggris historis, tidak dipakai sebagai ketentuan Indonesia saat ini."
+    },
+    {
+      "url": "https://sites.ulethbridge.ca/science-toolkit/home/the-science-toolkit/what-is-science/designing-studies/variables-and-data/",
+      "read_scope": "Science Toolkit University of Lethbridge, baris 53–60 variabel, pengganggu dan kontrol; 69–71 ketepatan serta pengulangan.",
+      "applied": "Perbandingan satu faktor, pengulangan nyata, perbedaan akurat dan sekadar berdekatan; simulasi kelas aman, tanpa inferensi statistik formal."
+    }
+  ],
+  "not_used_as_full_sources": [
+    {
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/maths-ks-2-3/",
+      "reason": "Hanya halaman pengantar/metadata terbuka; PDF panduan penuh tidak dibaca dan tidak dijadikan dasar klaim isi terperinci."
+    },
+    {
+      "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/",
+      "reason": "Akses halaman timeout; tidak diklaim dibaca."
+    }
+  ],
+  "mapping": {
+    "curriculum": "docs/kurikulum/pengayaan-sd/kelas-06-sd/logika-dan-berpikir-kritis.md",
+    "semesters": {
+      "1": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "2": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "source_grade5_units_to_grade6": {
+      "1": "kelas5 unit2: pola dan kontra contoh, 60 dasar",
+      "2": "kelas5 unit8: keputusan dengan beberapa kriteria, 60 dasar",
+      "3": "kelas5 unit3: pencacahan, 30 dasar; ditambah 30 dasar peluang baru",
+      "4": "kelas5 unit4: data 30, unit6: sampel/bias pemilihan 30",
+      "5": "kelas5 unit5: korelasi dan sebab, 60 dasar",
+      "6": "kelas5 unit7: klaim digital, 60 dasar",
+      "7": "kelas5 unit1: argumen dan bukti, 60 dasar",
+      "8": "100 baru, termasuk 60 dasar proyek dan 40 sulit"
+    },
+    "new": 410,
+    "shared": 390,
+    "new_hard": 320,
+    "shared_content_policy": "ID, isi, opsi, kunci, penjelasan dan versi dasar terbit tidak diubah. Dasar merupakan prasyarat eksplisit, bukan diklaim sebagai 390 soal baru."
+  },
+  "limits": [
+    "Delapan unit merupakan pengayaan editorial Project Pintar, bukan mapel wajib atau daftar bab pemerintah.",
+    "Rata-rata, median, rentang, pencacahan dan pecahan peluang diberi definisi/model kecil; tidak diklaim semuanya bab wajib nasional kelas6.",
+    "Tidak membaca pedoman OSN tahun berjalan untuk paket ini; sulit merupakan label editorial, belum kalibrasi peserta/lomba formal.",
+    "Sumber web dibaca sebelum penyusunan soal; hash PDF mencatat salinan yang ditelaah."
+  ]
+}

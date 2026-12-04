@@ -1,0 +1,21 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "6352864eb325fa8d2469c6fe34b56ada7bebfb467aab6ed692cc436adb33da96",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan dan pembahasan terisi.",
+    "answers": "Cerita, seluruh pilihan, kunci dan pembahasan dibaca ulang; 100 hasil ekspor dicocokkan dengan sumber dan sembilan soal urutan, tempat serta pelaku ditelusuri dengan model terpisah.",
+    "similarity": "Tidak ada kemiripan teks ≥75% di dalam materi atau ≥90% terhadap 539 soal Bahasa Indonesia kelas 2 yang ada saat pemeriksaan; ambang teks tidak membuktikan ketiadaan semua kemiripan makna.",
+    "curriculum": "Semester 2 peta lokal; pilihan ganda menilai pemahaman urutan dan ketepatan isi cerita kembali, bukan kemampuan lisan menceritakan secara bebas. Soal sulit berupa pengayaan, bukan soal resmi lomba dan belum diuji pada peserta lomba.",
+    "revisions": "Mengganti pengulangan lintas draf, memperkuat urutan dan rujukan pada butir sedang dan sulit, memperjelas waktu, memastikan kejadian benar-benar dinyatakan, serta memperbaiki redaksi yang tidak wajar."
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 47442,
+    "last_question_id": 47640,
+    "verification": "100 soal, pilihan, kunci, pembahasan, status, dan distribusi dicocokkan dengan database"
+  }
+}

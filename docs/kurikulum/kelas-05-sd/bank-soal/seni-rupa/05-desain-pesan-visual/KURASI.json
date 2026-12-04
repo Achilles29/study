@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "d24b8158031f405592ca8c333da24f18caaa33d79009705dfedb2fd0e9546003",
+  "alignment": "Desain pesan visual: hierarki, keselarasan gambar-teks, arah, konteks pembaca, tata letak dan uji penggunaan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-rupa/05-desain-pesan-visual/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "3fee7a5f35eb8f0ae0b04c68acd9d821a375ccbfd6464fe9a893200dc0784ff4",
+      "expected_answer": "buka judul dan kurangi penonjolan catatan kecil",
+      "reason": "Hierarki dan penutupan perlu ditangani, isi yang benar dipertahankan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "f8f37e86c943bb3a8dabb0b729b45eaee432aed0ae1de8f49aa2f37ef7d6b056",
+      "expected_answer": "arahkan panah ke kanan dan jaga teks terbaca",
+      "reason": "Ruang nyata kanan; panah kiri bertentangan dengan teks.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "a8d968192792089449d9856bfcf19fae56062c16fc4d8c70d4f7eaadf8873551",
+      "expected_answer": "“Kembalikan ke rak; laporkan halaman rusak.”",
+      "reason": "Ringkasan mempertahankan pengembalian dan pelaporan kondisi rusak.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "c035909e3a827b5bdc0f761aaf19b7f0c26542665c6f8daf62a5b6b81ecebcd5",
+      "expected_answer": "tepat muat",
+      "reason": "3+5+2+1+1=12; tanpa tepi wajib tambahan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "cf7db52939d95ce27c21d7aa53f09a946bb4c9354f5e8bd889432af10dc5be2f",
+      "expected_answer": "3 petak",
+      "reason": "12-2tepi-3judul-2informasi-2sela=3gambar.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "a0c75e6ea005b8595fe4daa69802a14225066d73b75edd212bd7db5de5435a10",
+      "expected_answer": "Q ditemukan satu teman lebih banyak pada uji ini",
+      "reason": "Lima dibanding empat pada enam teman sama; bukan semua pembaca atau sebab tunggal.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai pengamatan, ruang, warna, tradisi, desain, konstruksi, pameran serta kritik rupa sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, batas, arah, ukuran tampak, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan bentuk, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Perspektif serta warna/kontras ditulis baru seluruhnya agar tidak dipenuhi materi lain.",
+    "Syarat benda sebanding dan objek buram/bening ditegaskan; aturan dekat besar tidak digeneralisasi ke semua ukuran asli.",
+    "Satu kalimat titik hilang pada horizon diperjelas dan istilah yang tidak sesuai kegiatan rupa disesuaikan.",
+    "Butir bayangan dasar diperjelas untuk menghindari pertanyaan negatif dengan cakupan terlalu luas.",
+    "Diagram tiga tiang dipisah menjadi panel pembanding agar tidak disalahbaca sebagai satu konstruksi lanskap.",
+    "Panah pada ilustrasi draf dibuat tunggal dan jelas bertentangan dengan teks sesuai kasus kesalahan yang diminta."
+  ],
+  "limits": [
+    "Paket bukan 800 soal baru: 360 dasar memakai ID bersama tanpa perubahan isi.",
+    "Pilihan ganda adalah latihan pemahaman pendamping; panduan resmi mengutamakan unjuk kerja dan portofolio untuk asesmen keterampilan seni rupa.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar olimpiade tertentu.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka aplikasi."
+  ]
+}

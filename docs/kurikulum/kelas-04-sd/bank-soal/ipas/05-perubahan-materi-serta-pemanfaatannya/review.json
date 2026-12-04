@@ -1,0 +1,29 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "b313792525abb5228e402da97581bc465b60821b71306cf82bcaa4704c92c65b",
+  "sha256_images": {
+    "018-1.png": "f58eb87faca31b6d64532d4c9ab7fe3686bf19ba76eb82704c62c6e622a82485",
+    "037-1.png": "f58eb87faca31b6d64532d4c9ab7fe3686bf19ba76eb82704c62c6e622a82485",
+    "080-1.png": "f58eb87faca31b6d64532d4c9ab7fe3686bf19ba76eb82704c62c6e622a82485"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Sifat bahan, padat/cair/gas, perubahan wujud, kondisi pemanasan/pendinginan, pemilihan bahan dan batas kesimpulan percobaan.",
+    "100 butir Fase B terkurasi; petunjuk keselamatan dan kondisi percobaan dipertahankan."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Butir bersama Fase B diambil dari naskah yang sudah dikurasi, memakai isi terbaru bank terbit; asal dan nomor soal tercatat satu per satu.",
+    "Butir baru dibaca bersama empat opsi, kunci dan pembahasan; konteks, batas klaim dan data yang diperlukan diperiksa.",
+    "Distribusi 30/30/40, keunikan prompt dan empat opsi, hash berkas gambar serta kecocokan data sumber diperiksa sebelum impor.",
+    "Hitungan peta dan soal baru yang dapat dienumerasi diperiksa terpisah pada VERIFIKASI-INDEPENDEN.json."
+  ]
+}

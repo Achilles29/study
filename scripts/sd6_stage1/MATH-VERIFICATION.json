@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "independent_advanced_case_models": 64,
+  "advanced_questions": 320,
+  "advanced_numeric_matches": 285,
+  "advanced_text_model_matches": 25,
+  "advanced_concept_questions_read_again": [
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 5,
+      "answer": "tidak, karena jumlah paket juga harus membagi 96 dan 120",
+      "explanation": "FPB 96 dan 120 adalah 24. Menambah jenis lain saja tidak mengubah batas itu."
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 5,
+      "answer": "tidak, karena jumlah dua kelipatan 24 juga harus kelipatan 24",
+      "explanation": "132 bukan kelipatan 24, jadi kedua bilangan tidak mungkin sama-sama kelipatan 24."
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 5,
+      "answer": "pembulatan tiap bagian mengubah nilai sebelum penjumlahan",
+      "explanation": "Pengurangan kecil pada tiap pembulatan dapat terkumpul dalam jumlah akhir."
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 5,
+      "answer": "tidak, ada biaya tetap 10 yang tidak bergantung banyak lembar",
+      "explanation": "Untuk proporsi langsung sejak nol, biaya nol saat jumlah nol; A tetap 10."
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 5,
+      "answer": "tidak, sisi 5 cm tidak habis dibagi 2 cm",
+      "explanation": "Pembagian volume saja belum cukup; ukuran sisi harus cocok untuk susunan sejajar tanpa potong."
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 4,
+      "answer": "tidak, keduanya berhadapan",
+      "explanation": "Bidang berhadapan tidak bersinggungan pada rusuk."
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 5,
+      "answer": "tidak, rusuk 3 cm tidak habis dibagi 2",
+      "explanation": "Kecocokan ukuran tiap arah perlu diperiksa, bukan hanya pembagian volume."
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 4,
+      "answer": "jumlah anggota kedua kelompok tidak sama",
+      "explanation": "Rata-rata tiap kelompok harus diberi bobot sesuai banyak anggotanya."
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 5,
+      "answer": "rata-rata tidak menetapkan batas bawah semua anggota",
+      "explanation": "Empat nilai 4,5,5,6 berada di bawah 10 meskipun rata-rata 10."
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 4,
+      "answer": "tidak, rasio jumlah sebenarnya 50:40=5:4",
+      "explanation": "Sumbu terpotong dapat memperbesar kesan perbandingan tinggi."
+    }
+  ],
+  "basic_numeric_matches": 93,
+  "methods": [
+    "bounded integer enumeration",
+    "exact fractions",
+    "independent packet search",
+    "sequence tracing",
+    "unit conversion",
+    "cell-union area and boundary edge count",
+    "3-D voxel exposed faces",
+    "BFS shortest routes and route counts",
+    "net folding via 3-D face axes",
+    "all legal height layouts",
+    "finite equiprobable dice/ball outcomes",
+    "weighted statistics"
+  ],
+  "errors": []
+}

@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum menyusun petunjuk peminjaman alat, tim membaginya menjadi pendaftaran, pengambilan, dan pengembalian. Cara memecah pekerjaan ini disebut apa?",
+    "answer": "dekomposisi",
+    "wrong": [
+      "prediksi",
+      "pengacakan",
+      "duplikasi"
+    ],
+    "explanation": "Dekomposisi membagi persoalan menjadi bagian yang lebih mudah ditangani.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Petunjuk robot berbunyi “maju secukupnya”. Mengapa robot belum dapat menjalankannya dengan pasti?",
+    "answer": "banyak langkah belum ditentukan",
+    "wrong": [
+      "tujuan pasti terlalu jauh",
+      "robot harus selalu berbelok",
+      "arah maju tidak pernah dapat ditulis"
+    ],
+    "explanation": "Kata secukupnya belum menetapkan jumlah atau kondisi berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma pengisian botol memerlukan ukuran botol sebagai masukan. Mana yang merupakan keluaran yang dapat diamati?",
+    "answer": "botol terisi sampai tanda batas",
+    "wrong": [
+      "ukuran botol sebelum diisi",
+      "tinggi air sebelum langkah pertama",
+      "jumlah air yang diminta sebagai masukan"
+    ],
+    "explanation": "Keluaran menunjukkan hasil pelaksanaan, sedangkan ukuran awal adalah masukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Denah untuk mencari keran menampilkan lokasi keran dan jalan penghubung. Menghapus gambar hiasan awan tanpa menghapus informasi rute merupakan contoh apa?",
+    "answer": "abstraksi",
+    "wrong": [
+      "penyalinan",
+      "pengukuran suhu",
+      "penggantian tujuan"
+    ],
+    "explanation": "Abstraksi mempertahankan informasi yang diperlukan untuk tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pekerjaan mencatat tinggi air harus dilakukan sebelum membandingkannya dengan batas. Hubungan kedua langkah itu berupa apa?",
+    "answer": "ketergantungan urutan",
+    "wrong": [
+      "pilihan bebas sepenuhnya",
+      "pengulangan tanpa akhir",
+      "dua hasil yang selalu sama"
+    ],
+    "explanation": "Perbandingan memerlukan hasil pencatatan terlebih dahulu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Instruksi “ambil satu kartu paling atas” lebih jelas daripada “ambil kartu yang bagus” karena apa?",
+    "answer": "posisi dan jumlah kartu dinyatakan",
+    "wrong": [
+      "setiap kartu di tumpukan harus dibaca",
+      "pilihan ditentukan selera petugas",
+      "nomor kartu selalu menjadi satu"
+    ],
+    "explanation": "Paling atas dan satu memberi kriteria yang dapat dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim mencatat setiap keran dengan kode K1, K2, dan K3. Kode itu terutama membantu apa?",
+    "answer": "membedakan keran yang sedang dibahas",
+    "wrong": [
+      "menentukan semua keran bocor",
+      "mengganti pemeriksaan kebocoran",
+      "membuktikan ukuran keran sama"
+    ],
+    "explanation": "Penanda membedakan objek; sifat objek tetap perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada peta petak, utara ditunjukkan ke atas. Perintah “geser satu petak ke timur” berarti bergerak ke mana?",
+    "answer": "kanan peta",
+    "wrong": [
+      "kiri peta",
+      "atas peta",
+      "bawah peta"
+    ],
+    "explanation": "Timur berada di kanan ketika utara di atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Petunjuk menghentikan pengisian saat air mencapai garis. Garis tersebut berfungsi sebagai apa?",
+    "answer": "kondisi berhenti",
+    "wrong": [
+      "data awal volume",
+      "urutan pemilihan botol",
+      "jumlah pengulangan yang selalu tetap"
+    ],
+    "explanation": "Kondisi berhenti menentukan kapan tindakan tidak diteruskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum menjalankan algoritma, Arga mencatat wadah mula-mula kosong. Informasi itu menjelaskan apa?",
+    "answer": "keadaan awal",
+    "wrong": [
+      "hasil akhir",
+      "nama instruksi",
+      "penilaian pengguna"
+    ],
+    "explanation": "Keadaan awal adalah kondisi sebelum langkah dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tugasnya mencari jalan yang dapat dilalui kursi roda. Informasi mana paling langsung diperlukan?",
+    "answer": "jalan yang memiliki tangga atau landai",
+    "wrong": [
+      "panjang rute tanpa informasi akses",
+      "jumlah ruang yang tidak terhubung",
+      "urutan abjad nama ruang saja"
+    ],
+    "explanation": "Sifat akses jalan berhubungan langsung dengan syarat rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua kelas memiliki urutan kegiatan “ukur, catat, laporkan”. Bagian yang dapat dipakai sebagai pola bersama ialah apa?",
+    "answer": "urutan tiga kegiatan tersebut",
+    "wrong": [
+      "nama semua peserta",
+      "hasil ukur yang harus sama",
+      "jam mulai yang selalu identik"
+    ],
+    "explanation": "Pola dapat berupa susunan tindakan tanpa menyamakan semua data.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu langkah berbunyi “catat hasil pengukuran”. Agar catatan dapat ditafsirkan, apa yang sebaiknya ikut ditulis?",
+    "answer": "nilai beserta satuannya",
+    "wrong": [
+      "angka tanpa satuan",
+      "satuan tanpa hasil angkanya",
+      "nomor urut alat tanpa nilainya"
+    ],
+    "explanation": "Satuan menjelaskan arti angka yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membandingkan dua tinggi air, tetapi hanya satu tinggi diberikan. Apa masalah langsungnya?",
+    "answer": "masukan belum lengkap",
+    "wrong": [
+      "keluarannya pasti nol",
+      "pengukuran kedua tidak diperlukan",
+      "urutan nama wadah harus dibalik"
+    ],
+    "explanation": "Perbandingan dua nilai membutuhkan kedua nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada simulasi, simbol panah berarti satu perpindahan dan lingkaran berarti berhenti. Keterangan makna simbol ini disebut apa?",
+    "answer": "legenda",
+    "wrong": [
+      "hasil uji",
+      "salinan data",
+      "waktu tunggu"
+    ],
+    "explanation": "Legenda menghubungkan simbol dengan maknanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil algoritma harus berupa daftar keran yang perlu diperiksa, bukan nama murid. Keluaran mana sesuai?",
+    "answer": "K2 dan K4 perlu diperiksa",
+    "wrong": [
+      "K1 sampai K4 telah diberi kode",
+      "ada empat keran dalam daftar",
+      "semua keran dianggap normal tanpa pemeriksaan"
+    ],
+    "explanation": "Daftar kode keran sesuai tujuan tanpa data pribadi yang tidak diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Langkah yang terlalu besar berbunyi “selesaikan perpustakaan”. Perbaikan awal yang membantu ialah apa?",
+    "answer": "jelaskan pekerjaan kecil yang dimaksud",
+    "wrong": [
+      "tulis kalimat itu dua kali",
+      "hapus tujuan kegiatan",
+      "ganti nama perpustakaan"
+    ],
+    "explanation": "Langkah kecil yang jelas dapat dilaksanakan dan diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Petugas mengikuti instruksi yang sama dari keadaan awal sama dan memperoleh hasil berbeda. Sebelum menyimpulkan algoritmanya benar, apa yang perlu diperiksa?",
+    "answer": "pelaksanaan dan ketepatan masukan",
+    "wrong": [
+      "hanya kesamaan hasil akhir tanpa jejak",
+      "hanya jumlah baris tanpa isi",
+      "hanya nama prosedur tanpa langkah"
+    ],
+    "explanation": "Perbedaan dapat berasal dari masukan, pelaksanaan atau instruksi yang belum tegas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari daftar buku, tim hanya membutuhkan kode dan status tersedia. Menyimpan alamat rumah peminjam untuk tugas itu bagaimana?",
+    "answer": "tidak diperlukan bagi tujuan tersebut",
+    "wrong": [
+      "wajib untuk mengurutkan kode",
+      "menggantikan status tersedia",
+      "menentukan buku boleh dicari tanpa memeriksa status"
+    ],
+    "explanation": "Data dipilih menurut kebutuhan tugas, bukan dikumpulkan sebanyak mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Instruksi “periksa semua kotak satu per satu” membutuhkan petunjuk tambahan tentang apa?",
+    "answer": "cara mengetahui semua kotak telah diperiksa",
+    "wrong": [
+      "cara menambah kotak tanpa batas",
+      "cara mengulang kotak pertama terus",
+      "cara menganggap semua selesai setelah satu kotak"
+    ],
+    "explanation": "Penanda kemajuan atau batas daftar mencegah kotak terlewat atau diperiksa terus-menerus.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada algoritma antrean, setiap kartu dilayani menurut urutan kedatangan. Siapa dilayani lebih dahulu?",
+    "answer": "pemegang kartu yang datang paling awal",
+    "wrong": [
+      "pemegang kartu paling cerah",
+      "orang dengan nama terpanjang",
+      "orang yang paling dekat papan"
+    ],
+    "explanation": "Kriteria yang diberikan adalah waktu kedatangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim merancang pemeriksaan lampu tanpa membongkar perangkat. Tindakan mana merupakan pengamatan?",
+    "answer": "mencatat apakah lampu menyala",
+    "wrong": [
+      "menebak isi kabel tertutup",
+      "mengubah semua tombol sekaligus",
+      "menghapus hasil yang berbeda"
+    ],
+    "explanation": "Pengamatan mencatat keadaan yang dapat dilihat sesuai prosedur aman.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah petunjuk meminta “pilih buku tertipis”, tetapi dua buku sama tipis. Apa yang perlu ditambahkan?",
+    "answer": "aturan pemilih ketika hasil seri",
+    "wrong": [
+      "perintah memilih kedua buku walau diminta satu",
+      "anggapan bahwa seri tak mungkin terjadi",
+      "perintah memilih buku terbesar sebagai ganti tujuan"
+    ],
+    "explanation": "Aturan seri diperlukan jika tugas meminta tepat satu pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar tugas memakai tanda centang untuk pekerjaan selesai. Tanda itu membantu menghindari apa?",
+    "answer": "pekerjaan yang sama dianggap belum dikerjakan",
+    "wrong": [
+      "semua masukan menjadi sama",
+      "perubahan ukuran huruf",
+      "kebutuhan membaca instruksi"
+    ],
+    "explanation": "Catatan status membedakan bagian yang sudah dan belum dikerjakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Petunjuk diberikan dalam langkah bernomor agar pembaca mudah melihat apa?",
+    "answer": "urutan pelaksanaan",
+    "wrong": [
+      "kebenaran semua data otomatis",
+      "identitas semua pembaca",
+      "harga perangkat yang dipakai"
+    ],
+    "explanation": "Nomor menunjukkan urutan, tetapi isi langkah tetap perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tugasnya menyaring wadah berlubang dari wadah utuh. Ciri yang paling relevan ialah apa?",
+    "answer": "ada atau tidaknya lubang",
+    "wrong": [
+      "kapasitas wadah saja",
+      "urutan kedatangan saja",
+      "tinggi wadah tanpa melihat lubang"
+    ],
+    "explanation": "Ciri dipilih karena berkaitan dengan tujuan pemilahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada algoritma latihan, “jika wadah penuh, berhenti” termasuk jenis apa?",
+    "answer": "aturan bersyarat",
+    "wrong": [
+      "masukan berupa nama",
+      "hasil cetak tetap",
+      "pengulangan tiga kali"
+    ],
+    "explanation": "Tindakan bergantung pada terpenuhi atau tidaknya kondisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim menuliskan tujuan sebelum langkah kerja. Manfaat utamanya apa?",
+    "answer": "menentukan hasil yang hendak dicapai",
+    "wrong": [
+      "menjamin alat tidak pernah rusak",
+      "menghapus kebutuhan pengujian",
+      "membuat semua cara sama cepat"
+    ],
+    "explanation": "Tujuan menjadi acuan untuk menilai apakah langkah mencapai hasil yang diminta.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua instruksi memakai istilah “kotak awal” dengan makna berbeda. Apa yang perlu disepakati?",
+    "answer": "satu definisi kotak awal untuk kegiatan itu",
+    "wrong": [
+      "dua definisi dipakai bergantian tanpa penanda",
+      "arti kotak awal dihapus seluruhnya",
+      "setiap pelaksana memilih acuan sendiri tanpa catatan"
+    ],
+    "explanation": "Istilah yang konsisten mencegah pelaksana memakai acuan berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Agar algoritma dapat dicoba teman, catatan apa yang paling berguna?",
+    "answer": "masukan, langkah, dan kondisi awal",
+    "wrong": [
+      "nama panggilan penulis saja",
+      "jumlah hiasan halaman",
+      "kesimpulan tanpa langkah"
+    ],
+    "explanation": "Ketiga hal tersebut memungkinkan orang lain menjalankan prosedur yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Semua botol harus dicuci sebelum diisi. Memasang label boleh sebelum atau sesudah pencucian, tetapi wajib sebelum pengisian. Urutan mana sah?",
+    "answer": "label, cuci, isi",
+    "wrong": [
+      "isi, cuci, label",
+      "cuci, isi, label",
+      "isi, label, cuci"
+    ],
+    "explanation": "Pengisian harus sesudah pencucian dan pemasangan label; kedua syarat dipenuhi urutan kunci.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Petugas menutup keran jika tidak dipakai. Data hanya memuat lokasi dan warna keran. Informasi apa yang masih diperlukan untuk menjalankan aturan?",
+    "answer": "status sedang dipakai atau tidak",
+    "wrong": [
+      "urutan kode menurut abjad",
+      "jumlah kunjungan lama tanpa status kini",
+      "status warna cat saja"
+    ],
+    "explanation": "Keputusan bergantung pada pemakaian, bukan warna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Denah menunjukkan A–B–C dan B–D. Jalan lain tidak ada. Untuk dari A ke D tanpa mengulang jalan, urutannya apa?",
+    "answer": "A–B–D",
+    "wrong": [
+      "A–C–D",
+      "A–D",
+      "A–B–C–D"
+    ],
+    "explanation": "D hanya terhubung melalui B pada denah yang diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Algoritma memilih wadah terkecil yang cukup menampung 7 gelas. Kapasitas P 5, Q 8, R 10 gelas. Wadah terpilih?",
+    "answer": "Q",
+    "wrong": [
+      "P",
+      "R",
+      "P dan R sekaligus"
+    ],
+    "explanation": "P tidak cukup; di antara Q dan R yang cukup, Q terkecil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data menandai lima keran, tetapi petunjuk hanya memeriksa K1 sampai K4. Kegagalan apa yang terlihat?",
+    "answer": "cakupan pemeriksaan belum mencapai K5",
+    "wrong": [
+      "semua keran pasti bocor",
+      "K5 pasti telah ditutup",
+      "jumlah keran berubah menjadi empat"
+    ],
+    "explanation": "Ada satu objek yang termasuk tujuan tetapi tidak tercakup langkah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk mencari buku yang tersedia, tim menyimpan kode, judul, dan status. Menghapus judul masih memungkinkan pencarian menurut kode. Apa batas kesimpulannya?",
+    "answer": "abstraksi cocok untuk pencarian menurut kode",
+    "wrong": [
+      "judul tidak berguna pada semua kegiatan",
+      "semua pencarian buku harus tanpa judul",
+      "kode membuktikan isi buku benar"
+    ],
+    "explanation": "Kegunaan data bergantung pada tugas; pencarian judul akan memerlukan judul.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Instruksi P mengunjungi K1,K2,K1,K3. Semua tiga keran perlu dikunjungi tepat sekali. Perubahan paling kecil berupa apa?",
+    "answer": "hapus satu kunjungan K1",
+    "wrong": [
+      "hapus kunjungan K2",
+      "tambahkan satu kunjungan K3",
+      "ganti semua kode dengan K1"
+    ],
+    "explanation": "K2 dan K3 sudah sekali; hanya K1 berulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Urutan tindakan “buka buku, baca halaman, tutup buku” diulang untuk setiap buku. Bagian mana aman dijadikan satu prosedur bersama?",
+    "answer": "tiga tindakan untuk satu buku",
+    "wrong": [
+      "tutup semua buku sebelum dibuka",
+      "baca satu halaman untuk seluruh buku sekaligus",
+      "tetapkan isi semua buku sama"
+    ],
+    "explanation": "Prosedur mewakili satu unit kerja yang kemudian dapat dipanggil per buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Petunjuk menulis “periksa sisi kiri”. Satu pelaksana menghadap utara, yang lain selatan. Agar hasil tidak bergantung hadap, apa yang perlu dilakukan?",
+    "answer": "tetapkan acuan arah pada denah",
+    "wrong": [
+      "tetap memakai kiri masing-masing tanpa acuan",
+      "menganggap kiri selalu utara",
+      "menganggap semua hadap memberi kiri yang sama"
+    ],
+    "explanation": "Kiri relatif terhadap orang dapat berbeda; acuan tetap menghilangkan ambiguitas itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim ingin mengurangi air terbuang. Mereka hanya mencatat jumlah poster yang ditempel. Apa yang belum terukur?",
+    "answer": "perubahan penggunaan atau pemborosan air",
+    "wrong": [
+      "banyak poster yang dibuat",
+      "selesainya penempelan poster",
+      "jumlah lokasi poster"
+    ],
+    "explanation": "Keluaran kegiatan dan dampak tujuan berbeda; poster belum mengukur air.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pemeriksaan dilakukan berurutan dari wadah pertama sampai terakhir. Setelah wadah ketiga, catatan kemajuan hilang. Apa risiko langsungnya?",
+    "answer": "wadah dapat terlewat atau diperiksa ulang",
+    "wrong": [
+      "semua wadah berubah ukuran",
+      "isi wadah pasti tercampur",
+      "hasil awal otomatis menjadi benar"
+    ],
+    "explanation": "Tanpa posisi terakhir, pelaksana tidak tahu bagian yang sudah selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk melaporkan suhu tertinggi dari tiga lokasi, algoritma menerima 25, kosong, dan 28 derajat. Keputusan yang hati-hati?",
+    "answer": "laporkan maksimum data tersedia dan tandai satu data hilang",
+    "wrong": [
+      "ubah data kosong menjadi 0 tanpa keterangan",
+      "nyatakan ketiga lokasi sudah lengkap",
+      "anggap lokasi kosong pasti paling dingin"
+    ],
+    "explanation": "Nilai hilang tidak sama dengan nol; cakupan laporan harus disebutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "P meminta kartu bernomor genap, Q meminta kartu bernomor lebih dari 5. Kartu 8 termasuk mana?",
+    "answer": "P dan Q",
+    "wrong": [
+      "P saja",
+      "Q saja",
+      "tidak keduanya"
+    ],
+    "explanation": "Delapan genap sekaligus lebih dari lima.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Algoritma memilih rute terpendek dari yang aman. Rute A 4 langkah tetapi ditutup; B 6 langkah dan C 8 langkah terbuka. Hasilnya?",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "semua rute sama layak"
+    ],
+    "explanation": "Syarat aman membatasi kandidat sebelum panjang dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah daftar menuliskan kode L2 dua kali untuk satu lampu yang sama. Jika tujuannya menghitung lampu berbeda, apa yang perlu diperbaiki?",
+    "answer": "bedakan identitas objek dari banyak baris catatan",
+    "wrong": [
+      "jumlahkan semua baris tanpa pemeriksaan",
+      "anggap setiap baris lampu baru",
+      "hapus seluruh kode lampu"
+    ],
+    "explanation": "Duplikasi catatan tidak menciptakan objek baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tugas membutuhkan jumlah wadah layak pakai, tetapi langkah terakhir hanya mencetak semua kode wadah. Apa yang tidak selaras?",
+    "answer": "keluaran dengan tujuan",
+    "wrong": [
+      "masukan jumlah dengan jumlah kode yang dicetak",
+      "satuan panjang dengan satuan volume",
+      "urutan kode dengan kewajiban memilih kode terkecil"
+    ],
+    "explanation": "Daftar semua objek belum memberi jumlah objek yang memenuhi kriteria.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua pemeriksa setuju “bocor” berarti ada tetes saat keran tertutup. Mengapa kesepakatan ini penting?",
+    "answer": "hasil memakai kriteria yang sama",
+    "wrong": [
+      "semua keran pasti mendapat hasil sama",
+      "pengamatan tidak lagi diperlukan",
+      "setiap tetes pasti berasal dari hujan"
+    ],
+    "explanation": "Definisi operasional membuat perbedaan hasil dapat ditelusuri secara lebih jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Algoritma mengambil kartu sampai menemukan merah. Tumpukan ternyata tidak mengandung merah. Syarat tambahan apa yang mencegah terus mencari?",
+    "answer": "berhenti juga saat tumpukan habis",
+    "wrong": [
+      "anggap kartu terakhir selalu merah",
+      "mulai lagi tanpa batas dari awal",
+      "ubah semua warna kartu menjadi merah"
+    ],
+    "explanation": "Prosedur perlu menangani keadaan sasaran tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Petunjuk: catat tinggi awal, isi satu gelas, catat tinggi akhir. Jika pengisian dilakukan sebelum catatan awal, apa yang hilang?",
+    "answer": "acuan tinggi sebelum pengisian",
+    "wrong": [
+      "acuan tinggi sesudah pengisian",
+      "catatan banyak langkah yang tertulis",
+      "urutan kode yang dipakai menamai wadah"
+    ],
+    "explanation": "Pengukuran awal tidak dapat digantikan oleh pengukuran setelah tindakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode A berarti dua ketukan, B berarti satu ketukan. Rangkaian A–B–A menghasilkan berapa ketukan?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "Dua ditambah satu ditambah dua menghasilkan lima; kode dibaca sesuai definisinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Prosedur mengelompokkan buku menurut ukuran, kemudian mengurutkan judul dalam setiap kelompok. Apa yang harus tersedia sebelum tahap kedua?",
+    "answer": "anggota setiap kelompok ukuran",
+    "wrong": [
+      "daftar judul tanpa kelompok ukuran",
+      "anggapan semua buku satu ukuran",
+      "urutan peminjam tanpa ukuran buku"
+    ],
+    "explanation": "Pengurutan per kelompok memerlukan hasil pengelompokan terlebih dahulu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua cara memberi daftar keran yang sama. P memeriksa setiap keran sekali, Q dua kali tanpa memperoleh informasi tambahan. Menurut jumlah pemeriksaan, mana lebih hemat?",
+    "answer": "P",
+    "wrong": [
+      "Q",
+      "keduanya memakai pemeriksaan sama banyak",
+      "tidak bisa dibandingkan walau jumlah diketahui"
+    ],
+    "explanation": "Dengan keluaran dan tugas sama, pemeriksaan berulang tanpa kebutuhan menambah pekerjaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Algoritma mencari satu buku dengan kode tertentu lalu berhenti saat ditemukan. Apa yang belum dapat disimpulkan dari hasil itu?",
+    "answer": "bahwa tidak ada buku lain berkode sama",
+    "wrong": [
+      "bahwa satu buku cocok sudah ditemukan",
+      "bahwa kode yang dicari telah dijumpai",
+      "bahwa kondisi berhenti terpenuhi"
+    ],
+    "explanation": "Berhenti pada kecocokan pertama tidak memeriksa semua kemungkinan duplikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Syarat rute: melewati tempat cuci sebelum ruang makan. P melewati cuci–makan, Q makan–cuci. Mengapa Q tidak sah walau tempatnya lengkap?",
+    "answer": "urutan ketergantungan dilanggar",
+    "wrong": [
+      "tempat cuci pasti hilang dari rute",
+      "ruang makan harus dikunjungi dua kali",
+      "semua rute yang lengkap selalu salah"
+    ],
+    "explanation": "Keberadaan semua tempat belum memenuhi syarat urutannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Masukan waktu ditulis 2 menit pada satu kartu dan 120 detik pada kartu lain. Sebelum membandingkan, apa yang perlu dilakukan?",
+    "answer": "samakan satuan waktu",
+    "wrong": [
+      "anggap angka 120 selalu lebih lama",
+      "hapus kartu berangka kecil",
+      "tambahkan kedua angka tanpa satuan"
+    ],
+    "explanation": "Dua nilai berbeda tulisan dapat menyatakan durasi yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu tim mengganti tujuan dari mencari keran bocor menjadi mencari keran paling dekat. Apa yang perlu ditinjau kembali?",
+    "answer": "data dan kriteria pemilihan",
+    "wrong": [
+      "hanya mempertahankan daftar bocor tanpa jarak",
+      "hanya mengganti nama keluaran",
+      "hanya membalik urutan daftar lama"
+    ],
+    "explanation": "Tujuan baru memerlukan lokasi/jarak dan aturan yang mungkin berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Petunjuk untuk menaruh barang berbunyi “jika kotak kosong, masukkan; jika penuh, laporkan”. Belum ada aturan untuk kotak terisi sebagian. Apa masalahnya?",
+    "answer": "ada keadaan yang belum ditangani",
+    "wrong": [
+      "dua kondisi pasti selalu benar bersama",
+      "tidak ada masukan sama sekali",
+      "semua kotak dianggap kosong"
+    ],
+    "explanation": "Keadaan antara kosong dan penuh membutuhkan keputusan jika dapat terjadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada model, panah A→B berarti A harus selesai sebelum B. Jika A→C dan B→C tanpa hubungan A/B, mana pasti benar?",
+    "answer": "C menunggu A dan B",
+    "wrong": [
+      "A wajib selalu sebelum B",
+      "B wajib selalu sebelum A",
+      "C boleh sebelum keduanya"
+    ],
+    "explanation": "Kedua prasyarat C harus dipenuhi; urutan A/B belum ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim ingin petunjuk dapat diperiksa ulang setelah sebulan. Catatan mana paling membantu?",
+    "answer": "versi langkah, masukan, hasil, dan tanggal uji",
+    "wrong": [
+      "hanya hasil akhir tanpa masukan",
+      "hanya masukan tanpa langkah versi",
+      "hanya komentar selesai tanpa bukti uji"
+    ],
+    "explanation": "Jejak uji menghubungkan prosedur yang digunakan dengan masukan dan hasilnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saat keran tidak dikenal statusnya, algoritma langsung menandainya “tidak bocor”. Perbaikan apa menjaga ketidakpastian?",
+    "answer": "sediakan status belum diperiksa",
+    "wrong": [
+      "ubah semua keran menjadi bocor",
+      "hapus seluruh hasil pemeriksaan",
+      "anggap kosong selalu berarti aman"
+    ],
+    "explanation": "Tidak ada bukti kebocoran belum sama dengan bukti keran utuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01-dasar.txt",
+      "authoring_file_sha256": "6e505f7bfd2c80892b0e57940f4d97aa3806d5ad9ebd1d660152505858976830",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nUrutan mana memenuhi seluruh ketergantungan?",
+    "answer": "P–A–B–C–D",
+    "wrong": [
+      "A–C–B–P–D",
+      "B–A–P–C–D",
+      "A–B–D–C–P"
+    ],
+    "explanation": "A,B,C,D harus tetap berurutan; P tidak mengubah ketergantungan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 1,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nJika A dan B sudah selesai, pekerjaan pengukuran mana harus mendahului D?",
+    "answer": "C",
+    "wrong": [
+      "P saja",
+      "B harus diulang",
+      "A harus dihapus"
+    ],
+    "explanation": "D memerlukan catatan akhir C, bukan sekadar persiapan papan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nMengapa membagi “ukur pemakaian” menjadi A sampai D membantu pemeriksaan?",
+    "answer": "titik kehilangan data atau salah urut dapat dilacak",
+    "wrong": [
+      "semua pengukuran otomatis benar",
+      "volume air pasti turun",
+      "papan kode menggantikan pengukuran"
+    ],
+    "explanation": "Dekomposisi memperlihatkan peran dan ketergantungan setiap langkah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nTim mengganti urutan C dan D. Data apa belum tersedia saat D dijalankan?",
+    "answer": "volume akhir",
+    "wrong": [
+      "volume awal",
+      "kode pekerjaan A",
+      "catatan bahwa B selesai"
+    ],
+    "explanation": "Selisih akhir-awal memerlukan kedua hasil pengukuran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nPapan P selesai, tetapi B belum dilakukan. Apakah tujuan pengukuran sudah tercapai?",
+    "answer": "belum, persiapan berbeda dari hasil ukur",
+    "wrong": [
+      "sudah karena semua kode tertulis",
+      "sudah karena P boleh kapan saja",
+      "belum karena P wajib terakhir"
+    ],
+    "explanation": "P hanya mendukung penandaan; rangkaian pengukuran belum selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nPasangan hasil untuk K1,K2,K3 yang sesuai apa?",
+    "answer": "tunggu, periksa, data kurang",
+    "wrong": [
+      "data kurang, periksa, normal",
+      "tunggu, normal, periksa",
+      "periksa, periksa, normal"
+    ],
+    "explanation": "K1 selesai pada cabang aktif; K3 masih memerlukan informasi tetes.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nMengapa status tetes K1 tidak wajib dicari untuk keputusan saat itu?",
+    "answer": "cabang aktif telah menentukan tunggu",
+    "wrong": [
+      "semua keran aktif pasti tidak bocor",
+      "informasi hilang selalu boleh diabaikan",
+      "status tetes sama dengan status aktif"
+    ],
+    "explanation": "Kebutuhan data bergantung pada cabang, bukan asumsi tentang kondisi keran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nTim menyimpan kode dan warna saja. Mengapa algoritma tak dapat dijalankan lengkap?",
+    "answer": "status aktif dan tetes tidak tersedia",
+    "wrong": [
+      "jumlah kode dianggap cukup menggantikan status",
+      "warna keran dianggap sama dengan pemakaian",
+      "semua status hilang dianggap normal"
+    ],
+    "explanation": "Masukan perlu memuat informasi yang menjadi dasar keputusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nK3 kemudian diketahui tidak menetes. Hasil barunya?",
+    "answer": "normal",
+    "wrong": [
+      "tunggu",
+      "periksa",
+      "tetap data kurang untuk semua keadaan"
+    ],
+    "explanation": "K3 tidak aktif dan tidak menetes, sesuai cabang normal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nPenggantian “data kurang” menjadi “normal” tanpa pengamatan menyalahi apa?",
+    "answer": "pembedaan ketiadaan bukti dan bukti kondisi",
+    "wrong": [
+      "aturan bahwa semua keran harus diperiksa",
+      "syarat bahwa keran aktif selalu bocor",
+      "kewajiban menghapus kode"
+    ],
+    "explanation": "Tidak diketahui tidak sama dengan diketahui tidak menetes.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nRute sah terpendek dari A ke E apa?\n[GAMBAR: rute-audit.png]",
+    "answer": "A–D–C–E",
+    "wrong": [
+      "A–B–C–E",
+      "A–C–E",
+      "A–D–E"
+    ],
+    "explanation": "Rute melalui B dilarang dan jalur langsung A–C atau D–E tidak tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 3,
+      "line": 14
+    },
+    "new_images": {
+      "rute-audit.png": "/www/wwwroot/study/scripts/sd5_stage13/images/rute-audit.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nRepresentasi yang cukup untuk mencari rute ini memerlukan apa?",
+    "answer": "hubungan titik, penutupan B, awal dan tujuan",
+    "wrong": [
+      "hubungan titik tanpa mencatat penutupan",
+      "nama titik tanpa hubungan jalur",
+      "panjang rute tanpa memeriksa titik wajib"
+    ],
+    "explanation": "Abstraksi mempertahankan informasi yang memengaruhi kelayakan dan panjang rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nJika D juga ditutup, keadaan tugas bagaimana?",
+    "answer": "tak ada rute sah dari A ke E",
+    "wrong": [
+      "tetap A–C–E",
+      "langsung A–E otomatis tersedia",
+      "robot boleh melalui B karena terpaksa"
+    ],
+    "explanation": "Kedua jalan keluar A terhalang; jalur tidak boleh diciptakan dari gambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nAda usul rute A–D–C–D–C–E. Mengapa tidak menjadi jawaban terpendek?",
+    "answer": "mengulang D–C tanpa kebutuhan tambahan",
+    "wrong": [
+      "tidak pernah mencapai C",
+      "tidak pernah mencapai E",
+      "melewati B yang ditutup"
+    ],
+    "explanation": "Rute sah dapat tetap tidak efisien karena kunjungan ulang yang tidak dibutuhkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nApa yang harus berubah agar A–D–E dapat dianggap sah tanpa C?",
+    "answer": "baik hubungan D–E maupun syarat kunjungan C",
+    "wrong": [
+      "hanya menambah jalur D–E",
+      "hanya menghapus kewajiban C",
+      "hanya mengganti urutan nama D dan E"
+    ],
+    "explanation": "Rute itu kehilangan jalur D–E dan melanggar kewajiban mengunjungi C.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nKeluaran yang tepat?",
+    "answer": "R1, R3",
+    "wrong": [
+      "R1, R1, R3",
+      "R2 saja",
+      "R3, R1"
+    ],
+    "explanation": "R2 sudah diperiksa; R1 hanya dicatat sekali pada kemunculan pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nAgar R1 tidak masuk dua kali, catatan tambahan apa berguna?",
+    "answer": "kode yang sudah dimasukkan ke keluaran",
+    "wrong": [
+      "banyak seluruh baris saja",
+      "kode baris terakhir saja tanpa riwayat",
+      "jumlah R2 yang sudah diperiksa saja"
+    ],
+    "explanation": "Daftar kode keluaran mencegah penambahan identitas yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nMenghitung tiga baris “belum” sebagai tiga benda keliru karena apa?",
+    "answer": "unit baris berbeda dari unit benda",
+    "wrong": [
+      "semua baris harus dihapus",
+      "R3 sebenarnya sudah diperiksa",
+      "R2 tidak mempunyai kode"
+    ],
+    "explanation": "Duplikasi catatan R1 membuat jumlah baris lebih banyak daripada benda berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nJika urutan pertama R3 dipindah ke depan, tetapi status tetap, bagaimana keluaran?",
+    "answer": "R3, R1",
+    "wrong": [
+      "R1, R3 tetap wajib",
+      "R3, R2",
+      "R1, R1"
+    ],
+    "explanation": "Aturan urutan mengikuti kemunculan pertama dalam daftar masukan terbaru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nTim mengganti tujuan menjadi menghitung baris yang belum. Apa yang harus ditinjau?",
+    "answer": "aturan penghapusan duplikat dan bentuk keluaran",
+    "wrong": [
+      "hanya mempertahankan penghapusan duplikat",
+      "hanya memilih semua baris berstatus sudah",
+      "hanya mengganti urutan kode tanpa unit hitung"
+    ],
+    "explanation": "Tujuan baru memakai unit baris sehingga penghapusan duplikat tidak lagi otomatis tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Prosedur memilih wadah: pilih kapasitas terkecil yang cukup untuk isi yang diminta. Jika kapasitas seri, pilih kode yang lebih dahulu menurut urutan A,B,C,D. Wadah A 6 gelas, B 9, C 9, D 12. Satu permintaan memakai tepat satu wadah; isi tidak boleh dibagi.\n\nPermintaan 8 gelas memilih apa?",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "B dan C cukup serta paling kecil; aturan seri mendahulukan B.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Prosedur memilih wadah: pilih kapasitas terkecil yang cukup untuk isi yang diminta. Jika kapasitas seri, pilih kode yang lebih dahulu menurut urutan A,B,C,D. Wadah A 6 gelas, B 9, C 9, D 12. Satu permintaan memakai tepat satu wadah; isi tidak boleh dibagi.\n\nPermintaan 10 gelas memilih apa?",
+    "answer": "D",
+    "wrong": [
+      "B",
+      "C",
+      "A dan B"
+    ],
+    "explanation": "Hanya D cukup, dan pembagian ke dua wadah tidak diizinkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Prosedur memilih wadah: pilih kapasitas terkecil yang cukup untuk isi yang diminta. Jika kapasitas seri, pilih kode yang lebih dahulu menurut urutan A,B,C,D. Wadah A 6 gelas, B 9, C 9, D 12. Satu permintaan memakai tepat satu wadah; isi tidak boleh dibagi.\n\nUntuk 13 gelas, keluaran yang perlu disediakan algoritma?",
+    "answer": "tidak ada wadah cukup",
+    "wrong": [
+      "D karena paling besar pasti cukup",
+      "A dan C digabung",
+      "B karena kodenya awal"
+    ],
+    "explanation": "Kapasitas terbesar dua belas masih kurang; algoritma harus menangani kegagalan memilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Prosedur memilih wadah: pilih kapasitas terkecil yang cukup untuk isi yang diminta. Jika kapasitas seri, pilih kode yang lebih dahulu menurut urutan A,B,C,D. Wadah A 6 gelas, B 9, C 9, D 12. Satu permintaan memakai tepat satu wadah; isi tidak boleh dibagi.\n\nJika aturan seri dihapus, masalah apa muncul pada permintaan 8?",
+    "answer": "B dan C sama-sama memenuhi kriteria tersisa",
+    "wrong": [
+      "semua wadah menjadi terlalu kecil",
+      "D berubah kapasitas",
+      "A otomatis menang"
+    ],
+    "explanation": "Tanpa pemilih seri, syarat tepat satu pilihan belum menghasilkan satu jawaban.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Prosedur memilih wadah: pilih kapasitas terkecil yang cukup untuk isi yang diminta. Jika kapasitas seri, pilih kode yang lebih dahulu menurut urutan A,B,C,D. Wadah A 6 gelas, B 9, C 9, D 12. Satu permintaan memakai tepat satu wadah; isi tidak boleh dibagi.\n\nApakah nama pemilik wadah perlu dikirim untuk keputusan ini?",
+    "answer": "tidak, kode dan kapasitas cukup",
+    "wrong": [
+      "ya, menggantikan kapasitas",
+      "ya, menentukan jumlah isi",
+      "selalu wajib untuk setiap algoritma"
+    ],
+    "explanation": "Data dipilih menurut kriteria yang dinyatakan, bukan identitas pribadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma pencarian memeriksa kartu dari kiri ke kanan, berhenti saat kode cocok ditemukan atau semua kartu habis. Daftar berisi M,N,P,N. Sasaran pertama N. Yang diminta adalah posisi kecocokan pertama, dihitung mulai 1; jika tak ditemukan, hasilnya “tidak ada”.\n\nHasil pencarian N?",
+    "answer": "posisi 2",
+    "wrong": [
+      "posisi 4",
+      "dua posisi sekaligus",
+      "tidak ada"
+    ],
+    "explanation": "Pencarian berhenti pada N pertama, bukan mengumpulkan semua kecocokan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma pencarian memeriksa kartu dari kiri ke kanan, berhenti saat kode cocok ditemukan atau semua kartu habis. Daftar berisi M,N,P,N. Sasaran pertama N. Yang diminta adalah posisi kecocokan pertama, dihitung mulai 1; jika tak ditemukan, hasilnya “tidak ada”.\n\nBerapa kartu diperiksa untuk sasaran P?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "M,N,P dibaca sebelum berhenti pada posisi ketiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma pencarian memeriksa kartu dari kiri ke kanan, berhenti saat kode cocok ditemukan atau semua kartu habis. Daftar berisi M,N,P,N. Sasaran pertama N. Yang diminta adalah posisi kecocokan pertama, dihitung mulai 1; jika tak ditemukan, hasilnya “tidak ada”.\n\nUntuk sasaran Q, kapan berhenti?",
+    "answer": "setelah empat kartu diperiksa",
+    "wrong": [
+      "setelah satu kartu karena M berbeda",
+      "setelah dua N dijumpai",
+      "tidak pernah berhenti"
+    ],
+    "explanation": "Kondisi kehabisan daftar menangani sasaran yang tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma pencarian memeriksa kartu dari kiri ke kanan, berhenti saat kode cocok ditemukan atau semua kartu habis. Daftar berisi M,N,P,N. Sasaran pertama N. Yang diminta adalah posisi kecocokan pertama, dihitung mulai 1; jika tak ditemukan, hasilnya “tidak ada”.\n\nJika daftar kosong, hasil apa sesuai aturan?",
+    "answer": "tidak ada, tanpa pemeriksaan kartu",
+    "wrong": [
+      "posisi 1",
+      "posisi 0 sebagai kecocokan",
+      "harus memeriksa satu kartu tak tersedia"
+    ],
+    "explanation": "Tidak ada anggota yang dapat cocok; algoritma tidak memaksa membaca kartu yang tak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma pencarian memeriksa kartu dari kiri ke kanan, berhenti saat kode cocok ditemukan atau semua kartu habis. Daftar berisi M,N,P,N. Sasaran pertama N. Yang diminta adalah posisi kecocokan pertama, dihitung mulai 1; jika tak ditemukan, hasilnya “tidak ada”.\n\nHasil N pada posisi 2 tidak membuktikan apa?",
+    "answer": "bahwa hanya ada satu N",
+    "wrong": [
+      "bahwa N pernah ditemukan",
+      "bahwa sasaran cocok pada posisi 2",
+      "bahwa kondisi berhenti tercapai"
+    ],
+    "explanation": "Pencarian pertama tidak memeriksa bagian setelah kecocokan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan penghematan air. Cara P mencatat volume sebelum dan sesudah pada hari dengan jumlah pengguna diketahui. Cara Q hanya menghitung poster. Tujuannya melaporkan perubahan volume per pengguna, bukan hanya aktivitas kampanye. Semua angka latihan adalah rekaan.\n\nMasukan tambahan yang wajib bagi P untuk tujuan itu?",
+    "answer": "jumlah pengguna pada setiap pengamatan",
+    "wrong": [
+      "jumlah poster tiap hari saja",
+      "jumlah keran tanpa pengguna",
+      "volume satu hari saja tanpa jumlah pengguna"
+    ],
+    "explanation": "Volume per pengguna memerlukan pembagi jumlah pengguna, tanpa identitas pribadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan penghematan air. Cara P mencatat volume sebelum dan sesudah pada hari dengan jumlah pengguna diketahui. Cara Q hanya menghitung poster. Tujuannya melaporkan perubahan volume per pengguna, bukan hanya aktivitas kampanye. Semua angka latihan adalah rekaan.\n\nHari awal 60 gelas untuk 20 pengguna, hari berikutnya 48 gelas untuk 12 pengguna. Kesimpulan tepat?",
+    "answer": "total turun, volume per pengguna naik",
+    "wrong": [
+      "total dan per pengguna turun",
+      "total naik, per pengguna turun",
+      "keduanya tetap"
+    ],
+    "explanation": "Per pengguna berubah tiga menjadi empat, meski total enam puluh menjadi empat puluh delapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan penghematan air. Cara P mencatat volume sebelum dan sesudah pada hari dengan jumlah pengguna diketahui. Cara Q hanya menghitung poster. Tujuannya melaporkan perubahan volume per pengguna, bukan hanya aktivitas kampanye. Semua angka latihan adalah rekaan.\n\nMengapa Q belum cukup menilai keberhasilan tujuan?",
+    "answer": "poster adalah aktivitas, bukan ukuran volume per pengguna",
+    "wrong": [
+      "poster pasti selalu merusak keran",
+      "semua poster salah",
+      "jumlah poster tidak bisa dicatat"
+    ],
+    "explanation": "Indikator harus selaras dengan hasil yang ingin dinilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan penghematan air. Cara P mencatat volume sebelum dan sesudah pada hari dengan jumlah pengguna diketahui. Cara Q hanya menghitung poster. Tujuannya melaporkan perubahan volume per pengguna, bukan hanya aktivitas kampanye. Semua angka latihan adalah rekaan.\n\nData hanya dua hari dengan kegiatan berbeda. Klaim sebab yang hati-hati?",
+    "answer": "perubahan belum dapat dikaitkan pasti pada kampanye saja",
+    "wrong": [
+      "kampanye pasti satu-satunya sebab",
+      "poster pasti tidak berpengaruh apa pun",
+      "semua data harus dianggap palsu"
+    ],
+    "explanation": "Faktor lain belum dikendalikan; dua pengamatan belum menetapkan sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim membandingkan penghematan air. Cara P mencatat volume sebelum dan sesudah pada hari dengan jumlah pengguna diketahui. Cara Q hanya menghitung poster. Tujuannya melaporkan perubahan volume per pengguna, bukan hanya aktivitas kampanye. Semua angka latihan adalah rekaan.\n\nUntuk rekap anonim, data mana paling sesuai?",
+    "answer": "hari, volume, jumlah pengguna tanpa nama",
+    "wrong": [
+      "alamat keluarga semua pengguna",
+      "kata sandi akun pencatat",
+      "foto seluruh daftar nama"
+    ],
+    "explanation": "Data agregat memenuhi kebutuhan ukuran tanpa rincian pribadi yang tak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah petunjuk membagi kartu menjadi kelompok “angka kurang dari 4” dan “angka lebih dari 4”. Setiap kartu harus mendapat tepat satu kelompok. Masukan yang diizinkan bilangan bulat 1 sampai 7. Nama kelompok boleh diperbaiki, tetapi tujuan dua kelompok harus tetap mencakup semua masukan tanpa tumpang tindih.\n\nMasukan apa menunjukkan kekurangan petunjuk awal?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "7"
+    ],
+    "explanation": "Empat tidak kurang dan tidak lebih dari empat, sehingga belum mendapat kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah petunjuk membagi kartu menjadi kelompok “angka kurang dari 4” dan “angka lebih dari 4”. Setiap kartu harus mendapat tepat satu kelompok. Masukan yang diizinkan bilangan bulat 1 sampai 7. Nama kelompok boleh diperbaiki, tetapi tujuan dua kelompok harus tetap mencakup semua masukan tanpa tumpang tindih.\n\nPerbaikan mana mencakup semua masukan tepat sekali?",
+    "answer": "kurang dari 4; paling sedikit 4",
+    "wrong": [
+      "paling banyak 4; paling sedikit 4",
+      "kurang dari 4; lebih dari 5",
+      "paling banyak 3; kurang dari 7"
+    ],
+    "explanation": "Dua kelompok kunci saling lepas dan bersama mencakup satu sampai tujuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah petunjuk membagi kartu menjadi kelompok “angka kurang dari 4” dan “angka lebih dari 4”. Setiap kartu harus mendapat tepat satu kelompok. Masukan yang diizinkan bilangan bulat 1 sampai 7. Nama kelompok boleh diperbaiki, tetapi tujuan dua kelompok harus tetap mencakup semua masukan tanpa tumpang tindih.\n\nMengapa “paling banyak 4” dan “paling sedikit 4” tidak memenuhi tepat satu?",
+    "answer": "angka 4 masuk kedua kelompok",
+    "wrong": [
+      "angka 1 tak masuk mana pun",
+      "angka 7 masuk kedua kelompok",
+      "semua angka ditolak"
+    ],
+    "explanation": "Dua batas inklusif bertemu pada empat dan membuat tumpang tindih.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah petunjuk membagi kartu menjadi kelompok “angka kurang dari 4” dan “angka lebih dari 4”. Setiap kartu harus mendapat tepat satu kelompok. Masukan yang diizinkan bilangan bulat 1 sampai 7. Nama kelompok boleh diperbaiki, tetapi tujuan dua kelompok harus tetap mencakup semua masukan tanpa tumpang tindih.\n\nSesudah memakai perbaikan kunci, kartu 4,2,7 menghasilkan kelompok apa berurutan?",
+    "answer": "kedua, pertama, kedua",
+    "wrong": [
+      "pertama, pertama, kedua",
+      "kedua, kedua, pertama",
+      "pertama, kedua, pertama"
+    ],
+    "explanation": "Empat dan tujuh paling sedikit empat; dua kurang dari empat. Nama kelompok di sini bagian aturan, bukan posisi opsi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah petunjuk membagi kartu menjadi kelompok “angka kurang dari 4” dan “angka lebih dari 4”. Setiap kartu harus mendapat tepat satu kelompok. Masukan yang diizinkan bilangan bulat 1 sampai 7. Nama kelompok boleh diperbaiki, tetapi tujuan dua kelompok harus tetap mencakup semua masukan tanpa tumpang tindih.\n\nApa manfaat menuliskan rentang masukan 1 sampai 7?",
+    "answer": "menetapkan cakupan yang harus ditangani algoritma",
+    "wrong": [
+      "menjamin tidak perlu uji",
+      "melarang penjelasan aturan",
+      "membuat semua kelompok sama besar"
+    ],
+    "explanation": "Cakupan membantu menilai kelengkapan keputusan tanpa mengklaim semua bilangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 1,
+      "authoring_file": "scripts/sd5_stage13/pradasar-01.txt",
+      "authoring_file_sha256": "8e8591653724a3f5d0e78f1d5ec2253d6d48be037b7d0ebc683547f2c38f67ff",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "57281b5a24c668fe21c18b366974f42b7f744308c831e29d9274a834acbfa551",
+  "sha256_images": {
+    "012-1.png": "f5001283c13194198a7f4532f44a6ad4e6854f2a23e5e947fa64ad7ce9dc2169",
+    "037-1.png": "f5001283c13194198a7f4532f44a6ad4e6854f2a23e5e947fa64ad7ce9dc2169",
+    "045-1.png": "9dabbba7a33273adb7e2355827b38ceac1e1d016f5f185f577771c11847abd6e",
+    "050-1.png": "ebfe89a6b030e0c87dcccdf06a2516b2374228665083c0cbf9cb24a3f91dcc46",
+    "059-1.png": "ebfe89a6b030e0c87dcccdf06a2516b2374228665083c0cbf9cb24a3f91dcc46",
+    "072-1.png": "f5001283c13194198a7f4532f44a6ad4e6854f2a23e5e947fa64ad7ce9dc2169",
+    "083-1.png": "9dabbba7a33273adb7e2355827b38ceac1e1d016f5f185f577771c11847abd6e",
+    "085-1.png": "ebfe89a6b030e0c87dcccdf06a2516b2374228665083c0cbf9cb24a3f91dcc46",
+    "089-1.png": "ebfe89a6b030e0c87dcccdf06a2516b2374228665083c0cbf9cb24a3f91dcc46",
+    "094-1.png": "ebfe89a6b030e0c87dcccdf06a2516b2374228665083c0cbf9cb24a3f91dcc46",
+    "097-1.png": "ebfe89a6b030e0c87dcccdf06a2516b2374228665083c0cbf9cb24a3f91dcc46"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "60 butir benda/tempat sekolah dan 40 butir lokasi/arah dipetakan ke deskripsi tempat.",
+    "Fokus membaca posisi, hubungan tempat, rujukan, perubahan lokasi dan petunjuk berdasarkan konteks; tidak menggunakan lokasi dunia nyata sebagai rute perjalanan."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Pemakaian bersama: cakupan materi dipetakan terhadap Fase B dan isi terbit terkini dengan riwayat kurasi sumber.",
+    "Butir baru Pendidikan Pancasila dibaca bersama opsi/kunci/bahasan; data kurang dibedakan dari data bertentangan, lingkup aturan dan perubahan dijaga.",
+    "Pemeriksaan struktur100/30/30/40, hash media, keunikan prompt serta konsistensi kunci; logika numerik yang dimodelkan diperiksa terpisah."
+  ],
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

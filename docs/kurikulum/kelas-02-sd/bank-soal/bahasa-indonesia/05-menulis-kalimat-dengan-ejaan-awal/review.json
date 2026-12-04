@@ -1,0 +1,25 @@
+{
+  "status": "diimpor_aktif",
+  "sha256_csv": "94ba59712fb9c9c08e14d7651298589e30b642b0d05909c967182b13d7751152",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan dan pembahasan terisi. Audit pilihan membedakan kapital karena itulah objek penilaian.",
+    "answers": "Kunci dan pembahasan dibaca ulang terhadap EYD V; delapan butir jumlah perubahan diperiksa dengan model sunting karakter yang independen.",
+    "similarity": "Tidak ada kemiripan teks ≥75% pada pokok soal dalam materi dan tidak ada kemiripan ≥90% terhadap 139 soal Bahasa Indonesia kelas 2 yang sudah ada di bank. Pemeriksaan ini tidak membuktikan tidak adanya seluruh kemiripan makna.",
+    "curriculum": "Peta lokal kelas 2 semester 2; kapital, tanda baca, spasi, kata depan, dan pengayaan penyuntingan. Pilihan ganda menilai pengenalan/penyuntingan, bukan keterampilan menulis bebas secara menyeluruh.",
+    "revisions": "Memperbaiki pilihan yang sama, kalimat rumpang dengan kata yang berulang, pembahasan yang merujuk posisi pilihan sebelum acak, dan variasi soal yang terlalu mirip."
+  },
+  "import_verification": {
+    "database": "db_study",
+    "published": 100,
+    "easy": 30,
+    "medium": 30,
+    "hard": 40,
+    "empty_explanations": 0,
+    "invalid_options": 0,
+    "csv_database_mismatches": 0,
+    "question_id_min": 40642,
+    "question_id_max": 40840
+  }
+}

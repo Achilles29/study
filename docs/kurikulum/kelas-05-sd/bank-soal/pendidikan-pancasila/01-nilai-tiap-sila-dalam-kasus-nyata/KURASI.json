@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "e6e9626e5942c60e6742418bfb231e760f9beace36f61fa53327a64cca97724b",
+  "alignment": "Dasar penerapan nilai sila; kasus baru menghubungkan nilai sebagai satu kesatuan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/01-nilai-tiap-sila-dalam-kasus-nyata/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "5fd597737c51ac7ee1aab1d60d8d2cb5024e233d606e06a180872d4c260d527f",
+      "expected_answer": "kebebasan awal belum disertai perlakuan setara dalam kegiatan",
+      "reason": "Kebebasan berdoa tidak menggantikan akses berpartisipasi.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "4796f84372026a3522b22e4d40bec61c59cc04f9d781359cab24d3cfa5791c1c",
+      "expected_answer": "menjamin dua anak tanpa alat mendapat akses dan mengatur pemakaian sisanya bersama",
+      "reason": "Kondisi awal dan kebutuhan dinilai; dukungan tidak menghapus akses pihak lain.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "e0c1f0eb92ba93c209c544d196fbf37a256fbe5a15219dd614b7b5bc77d664eb",
+      "expected_answer": "dampak keputusan pada anggota yang belum terlayani masih perlu dipertimbangkan",
+      "reason": "Jumlah dukungan tidak membuktikan semua anggota mendapat akses.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Soal dasar, kunci dan kaitan dengan materi ditinjau dari isi bank terkini; gambar sumber dibuka.",
+    "Kasus sulit ditulis khusus kelas 5, ditinjau kembali untuk batas simpulan, hak, tanggung jawab, kesetaraan dan satu kunci.",
+    "Semua sebelas gambar berbeda paket diperiksa; tiga gambar dasar tetap memakai sumber yang sama.",
+    "Draf status papan informasi diperjelas agar jawaban kemajuan tidak menambahkan fakta yang belum disebut."
+  ],
+  "limits": [
+    "Dasar bersama dipakai untuk penguatan prasyarat; bukan 800 butir baru.",
+    "Pemeriksaan otomatis tidak menjamin semua penafsiran semantik; kurasi membaca tetap diperlukan.",
+    "Label sulit belum dikalibrasi empiris atau dipastikan sebagai kisi-kisi lomba tertentu.",
+    "Paket mengikuti delapan topik rancangan kelas 5; bukan klaim seluruh CP dua tahun Fase C telah tercakup."
+  ]
+}

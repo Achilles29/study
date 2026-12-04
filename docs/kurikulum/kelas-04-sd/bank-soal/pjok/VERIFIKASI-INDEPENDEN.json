@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-17",
+  "status": "passed",
+  "checks": [
+    {
+      "case": "empat-bagian-total28-semua-pola",
+      "result": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "case": "empat-bagian-total28-awal6",
+      "result": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "case": "estafet-urutan-AB-Csyarat",
+      "result": [
+        "CAB",
+        "CBA"
+      ],
+      "expected": [
+        "CAB",
+        "CBA"
+      ],
+      "passed": true
+    },
+    {
+      "case": "estafet-total-dengan-dua-pergantian",
+      "result": 26,
+      "expected": 26,
+      "passed": true
+    },
+    {
+      "case": "hasil-terbaik-sah",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "jumlah-sah-bukan-terbaik",
+      "result": "123/10",
+      "expected": "123/10",
+      "passed": true
+    },
+    {
+      "case": "rute-wajibBC",
+      "result": [
+        7,
+        [
+          "ABCD"
+        ]
+      ],
+      "expected": [
+        7,
+        [
+          "ABCD"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "rute-BCditutup",
+      "result": [
+        11,
+        [
+          "ABADCD"
+        ]
+      ],
+      "expected": [
+        11,
+        [
+          "ABADCD"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "rute-hanyaB-semua-minimum",
+      "result": [
+        7,
+        [
+          "ABAD",
+          "ABCD"
+        ]
+      ],
+      "expected": [
+        7,
+        [
+          "ABAD",
+          "ABCD"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "lempar-enam-percobaan",
+      "result": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "case": "jadwal-lempar-secara-lengkap",
+      "result": 280,
+      "expected": 280,
+      "passed": true
+    },
+    {
+      "case": "rencana-pelaksanaan-sah",
+      "result": [
+        9,
+        8,
+        5
+      ],
+      "expected": [
+        9,
+        8,
+        5
+      ],
+      "passed": true
+    },
+    {
+      "case": "rangkaian-dua-kriteria-batas",
+      "result": [
+        3,
+        4
+      ],
+      "expected": [
+        3,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "case": "rangkaian-keenamgagalkeduanya",
+      "result": [
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "passed": true
+    },
+    {
+      "case": "matras-tiga-giliran",
+      "result": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "case": "tiga-hitungan-sesudah-mantap",
+      "result": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "case": "jadwal-pemanasan",
+      "result": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "case": "ruang-tiga-kelompok",
+      "result": 11,
+      "expected": 11,
+      "passed": true
+    },
+    {
+      "case": "tiga-pasangan-satuayun",
+      "result": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "case": "waktu-ronde-AnaBeniCici",
+      "result": [
+        6,
+        6,
+        4
+      ],
+      "expected": [
+        6,
+        6,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "case": "alat-layak-setelah-perubahan",
+      "result": 3,
+      "expected": 3,
+      "passed": true
+    }
+  ],
+  "limits": "Uji terbatas logika/hitungan model. Tidak membuktikan keterampilan fisik, diagnosis kesehatan, atau kalibrasi statistik kesulitan."
+}

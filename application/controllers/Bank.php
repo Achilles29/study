@@ -6,8 +6,9 @@ class Bank extends MY_Controller
  public function index()
  {
   $this->require_http_methods(array('GET','HEAD'));$grade=study_grade_filter();$subject=$this->get_scalar_query_param('mapel',10);$status=$this->input->get('status',FALSE)??'all';$question_difficulty=$this->get_scalar_query_param('kesulitan',12);if(!in_array($status,array('all','draft','published','archived'),TRUE)||!in_array($question_difficulty,array('','easy','medium','hard','untagged'),TRUE)||($subject!==''&&!ctype_digit($subject))){show_error('Filter bank soal tidak valid.',400);return;}
+  $kind=$this->get_scalar_query_param('jenis',16)?:'mixed';if(!in_array($kind,array('mixed','single_choice','essay'),TRUE)){show_error('Jenis soal tidak valid.',400);return;}
   $search=$this->get_scalar_query_param('cari',200);$per_page=(int)$this->get_scalar_query_param('baris',3);if(!in_array($per_page,array(10,20,25,50,100),TRUE))$per_page=20;
-  $report=$this->Bank_model->listing($grade,(int)$subject,$status,$this->get_positive_query_int('halaman'),$question_difficulty,$search,$per_page);$subjects=$this->Bank_model->subjects();$this->render_page('admin/bank/index',compact('report','grade','subject','status','question_difficulty','subjects','search','per_page')+array('page_title'=>'Bank soal mandiri','admin_section'=>'bank'));
+  $report=$this->Bank_model->listing($grade,(int)$subject,$status,$this->get_positive_query_int('halaman'),$question_difficulty,$search,$per_page,$kind);$subjects=$this->Bank_model->subjects();$this->render_page('admin/bank/index',compact('report','grade','subject','status','question_difficulty','subjects','search','per_page','kind')+array('page_title'=>'Bank soal mandiri','admin_section'=>'bank'));
  }
  public function question_preview($id='0')
  {
@@ -21,8 +22,9 @@ class Bank extends MY_Controller
    if(!$record||$this->input->post('confirm')!=='1'){show_error('Konfirmasi pelepasan klasifikasi diperlukan.',400);return;}$r=$this->Bank_model->remove_scope($this->current_user,(int)$id,$this->input->post('revision',FALSE),$this->input->post('subject_id',FALSE),$this->input->post('grade_id',FALSE),$this->input->post('difficulty',FALSE));
    if(!$r['ok']){show_error('Klasifikasi belum dilepas. Sisakan minimal satu klasifikasi; kelas yang masih dirujuk simulasi tidak boleh dilepas. Muat ulang jika revisi berubah.', $r['code']??503);return;}$this->session->set_flashdata('success','Klasifikasi dilepas untuk pemilihan sesi baru. Soal dan hasil lama tetap tersimpan.');redirect('kelola/bank-soal/'.$id,'location',303);return;
   }
-  $values=array_fill_keys(Question_import::HEADERS,'');$values+=array('rights_status'=>'owned','source_note'=>'','status'=>'draft','revision'=>'0');$values['tingkat']='basic';$values['kunci']='A';
-  if($record){$scope=$record['scopes'][0];$values=array_replace($values,array('soal'=>$record['prompt'],'bahasan'=>$record['explanation'],'kesulitan'=>$record['question_difficulty']??'','rights_status'=>$record['rights_status'],'source_note'=>$record['source_note'],'status'=>$record['status'],'revision'=>(string)$record['content_version'],'mapel'=>array_column($subjects,'slug','id')[$scope['subject_id']]??'','kelas'=>study_grade_code($scope['grade_id']),'tingkat'=>$scope['difficulty']));foreach($record['options'] as $i=>$o){$values[strtolower(chr(65+$i))]=$o['option_text'];if($o['is_correct']){$values['kunci']=chr(65+$i);}}}
+  $values=array_fill_keys(Question_import::HEADERS,'');$values+=array('jenis'=>'pilihan_ganda','rights_status'=>'owned','source_note'=>'','status'=>'draft','revision'=>'0');$values['tingkat']='basic';$values['kunci']='A';
+  if($record){$scope=$record['scopes'][0];$values=array_replace($values,array('jenis'=>$record['question_type']==='essay'?'uraian':'pilihan_ganda','soal'=>$record['prompt'],'bahasan'=>$record['explanation'],'kesulitan'=>$record['question_difficulty']??'','rights_status'=>$record['rights_status'],'source_note'=>$record['source_note'],'status'=>$record['status'],'revision'=>(string)$record['content_version'],'mapel'=>array_column($subjects,'slug','id')[$scope['subject_id']]??'','kelas'=>study_grade_code($scope['grade_id']),'tingkat'=>$scope['difficulty']));foreach($record['options'] as $i=>$o){$values[strtolower(chr(65+$i))]=$o['option_text'];if($o['is_correct']){$values['kunci']=chr(65+$i);}}}
+  if($record&&$record['question_type']==='essay')$values['kunci']=$record['answer_key'];
   $existing_images=array();
   if(!empty($record['image'])){
    foreach(array_merge(array($record['image']),$record['image']['additional_images']??array()) as $i=>$im){
@@ -79,11 +81,12 @@ class Bank extends MY_Controller
     $ext=strtolower(pathinfo($f['name'],PATHINFO_EXTENSION));
     $analysis=$this->question_import->analyze($f['tmp_name'],$ext,$values);
     $images=$this->images();
+    if($ext==='pdf'){foreach($analysis['images'] as $name=>$_){if(isset($images[$name]))throw new RuntimeException('Nama lampiran berbenturan dengan gambar PDF.');}$images=array_merge($images,$this->question_pdf->store_images($analysis['images']));unset($analysis['images']);}
     $analysis=$this->Bank_model->inspect_import($analysis,$values['rights_status'],$values['source_note'],$images);
     if(!$analysis['ready']){$this->output->set_status_header(422);}
     else{
      $questions=$analysis['questions'];
-     if($exam_context){foreach($questions as $question){if((int)$question['grade_id']!==(int)$exam_context['grade_id'])throw new RuntimeException('Kelas soal harus sesuai kelas simulasi. Periksa kelas pada berkas dan pengaturan.');if($exam_context['question_difficulty']!==NULL&&($question['question_difficulty']??NULL)!==$exam_context['question_difficulty'])throw new RuntimeException('Tag kesulitan setiap soal impor harus sesuai simulasi khusus. Periksa berkas dan pilihan bawaan.');}}
+     if($exam_context){foreach($questions as $question){if(($exam_context['question_kind']??'mixed')!=='mixed'&&$question['question_type']!==$exam_context['question_kind'])throw new RuntimeException('Jenis soal impor harus sesuai simulasi; gunakan Campuran untuk PDF yang memuat PG dan uraian.');if((int)$question['grade_id']!==(int)$exam_context['grade_id'])throw new RuntimeException('Kelas soal harus sesuai kelas simulasi. Periksa kelas pada berkas dan pengaturan.');if($exam_context['question_difficulty']!==NULL&&($question['question_difficulty']??NULL)!==$exam_context['question_difficulty'])throw new RuntimeException('Tag kesulitan setiap soal impor harus sesuai simulasi khusus. Periksa berkas dan pilihan bawaan.');}}
      if($analysis['headings']){$questions[0]['import_headings']=$analysis['headings'];}
      // Retain media once a database write is attempted, even if acknowledgement
      // is uncertain. Never remove an image a committed preview might reference.
@@ -107,7 +110,7 @@ class Bank extends MY_Controller
  }
  public function template($ext='txt')
  {
-  $this->require_http_methods(array('GET','HEAD'));if(!in_array($ext,array('naskah','naskah-gambar','txt','csv','docx','xlsx'),TRUE)){show_404();return;}$bytes=$this->question_import->template($ext);$this->output->set_header('X-Content-Type-Options: nosniff')->set_header('Content-Disposition: attachment; filename="template-bank-soal'.(strpos($ext,'naskah')===0?'-'.$ext.'.txt':'.'.$ext).'"')->set_content_type(array('naskah'=>'text/plain','naskah-gambar'=>'text/plain','txt'=>'text/plain','csv'=>'text/csv','docx'=>'application/vnd.openxmlformats-officedocument.wordprocessingml.document','xlsx'=>'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')[$ext])->set_output($bytes);
+  $this->require_http_methods(array('GET','HEAD'));if(!in_array($ext,array('pdf','naskah','naskah-gambar','txt','csv','docx','xlsx'),TRUE)){show_404();return;}$bytes=$ext==='pdf'?file_get_contents(FCPATH.'docs/source/MTK.pdf'):$this->question_import->template($ext);$this->output->set_header('X-Content-Type-Options: nosniff')->set_header('Content-Disposition: attachment; filename="template-bank-soal'.(strpos($ext,'naskah')===0?'-'.$ext.'.txt':'.'.$ext).'"')->set_content_type(array('pdf'=>'application/pdf','naskah'=>'text/plain','naskah-gambar'=>'text/plain','txt'=>'text/plain','csv'=>'text/csv','docx'=>'application/vnd.openxmlformats-officedocument.wordprocessingml.document','xlsx'=>'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')[$ext])->set_output($bytes);
  }
  public function image($id='0',$image_index='0')
  {

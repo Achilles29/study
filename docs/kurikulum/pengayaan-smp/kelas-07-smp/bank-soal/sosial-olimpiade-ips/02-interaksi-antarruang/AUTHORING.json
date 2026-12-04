@@ -1,0 +1,3660 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 3 peti ke Q dan 5 ke R. Berapa peti yang keluar dari P?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 3 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 11 peti dan keluar 6. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 11,
+      "b": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 4 peti ke Q dan 6 ke R. Berapa peti yang keluar dari P?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        4,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 4 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 12 peti dan keluar 7. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 12,
+      "b": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 5 peti ke Q dan 7 ke R. Berapa peti yang keluar dari P?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 5 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 13 peti dan keluar 8. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 13,
+      "b": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 6 peti ke Q dan 8 ke R. Berapa peti yang keluar dari P?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        6,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 6 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 14 peti dan keluar 9. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 14,
+      "b": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 7 peti ke Q dan 9 ke R. Berapa peti yang keluar dari P?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 7 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 15 peti dan keluar 10. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 15,
+      "b": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 8 peti ke Q dan 10 ke R. Berapa peti yang keluar dari P?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 8 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 16 peti dan keluar 11. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 16,
+      "b": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 9 peti ke Q dan 11 ke R. Berapa peti yang keluar dari P?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        9,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 9 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 17 peti dan keluar 12. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 17,
+      "b": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 10 peti ke Q dan 12 ke R. Berapa peti yang keluar dari P?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        10,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 10 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 18 peti dan keluar 13. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 18,
+      "b": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 11 peti ke Q dan 13 ke R. Berapa peti yang keluar dari P?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        11,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 11 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 19 peti dan keluar 14. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 19,
+      "b": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah P mengirim 12 peti ke Q dan 14 ke R. Berapa peti yang keluar dari P?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "25",
+      "28"
+    ],
+    "explanation": "Jumlahkan arus keluar yang disebut; jangan menambahkan arus yang tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "arus-barang",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "sum",
+      "values": [
+        12,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam studi 12 desa, P menyediakan sayuran dan Q menyediakan alat yang dibutuhkan P. Hubungan pertukaran itu menunjukkan …",
+    "answer": "kebutuhan dan potensi wilayah dapat saling melengkapi.",
+    "wrong": [
+      "kedua wilayah harus mempunyai semua sumber sama.",
+      "tidak ada ketergantungan antarruang.",
+      "perdagangan selalu merugikan kedua pihak."
+    ],
+    "explanation": "Perbedaan potensi dan kebutuhan dapat mendorong arus barang antarruang, dengan biaya dan batas yang perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "saling-melengkapi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan suatu wilayah menunjukkan barang masuk 20 peti dan keluar 15. Berapa selisih masuk−keluar?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangi arus keluar dari masuk dalam satuan dan periode yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "selisih-arus",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 20,
+      "b": 15
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 13 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 13,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 3 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 17 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 17,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 4 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "4 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 21 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 21,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 5 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "5 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 25 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 25,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 6 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "16",
+      "19"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "6 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 29 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 29,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 7 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "19",
+    "wrong": [
+      "20",
+      "18",
+      "21"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "7 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 33 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 33,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 8 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "8 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 37 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 37,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 9 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "23",
+    "wrong": [
+      "24",
+      "22",
+      "25"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "9 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 41 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 41,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 10 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "10 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 45 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 45,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 11 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 11
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "11 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pesanan 49 peti dibawa kendaraan berkapasitas empat peti per perjalanan. Berapa perjalanan minimum?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Sisa satu peti tetap memerlukan perjalanan, sehingga pembagian dibulatkan ke atas.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kapasitas-angkut",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "ceil_groups",
+      "N": 49,
+      "capacity": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengiriman 12 peti dikenai biaya tetap 5 token dan 2 token per peti. Berapa biaya total?",
+    "answer": "29",
+    "wrong": [
+      "30",
+      "28",
+      "31"
+    ],
+    "explanation": "Biaya tetap ditambah biaya per peti dikali jumlah peti; biaya tetap dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "biaya-arus",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine",
+      "base": 5,
+      "per": 2,
+      "N": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "12 pengiriman tertunda setelah satu jalan ditutup. Dugaan dampak yang paling berhati-hati ialah …",
+    "answer": "biaya atau waktu dapat berubah bergantung rute alternatif.",
+    "wrong": [
+      "semua perdagangan pasti berhenti selamanya.",
+      "harga semua barang pasti sama.",
+      "jalur lain tidak perlu diperiksa."
+    ],
+    "explanation": "Dampak penutupan bergantung pilihan rute, kapasitas, persediaan, dan kondisi lain; tidak otomatis satu akibat universal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "rute-terputus",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102319",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kota rekaan membutuhkan 10 peti bahan per hari. Daerah P mampu memasok 6, Q 4. Pengangkutan keduanya melewati jembatan J yang sama. Ada pemasok R berkapasitas 3 melalui jalan lain, tetapi hanya boleh ditambahkan bila memang dipesan. Tidak ada stok awal.\n\nApa batas pernyataan “dua pemasok berarti jalur pasokan sudah aman dari penutupan J”?\n[GAMBAR:1]",
+      "explanation": "Keragaman sumber belum tentu keragaman jalur. Penutupan satu titik bersama dapat mengganggu keduanya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "682d6d863acc2dd1170e12f967548950a4504c17e7a562a36717813522676c1a",
+      "image_json": "{\"storage_key\":\"0d2e90f5e3c56dc890c842ca4429db55eb06e102854cdc698ef5fa8448b1d306.png\",\"mime_type\":\"image\\/png\",\"byte_size\":36004,\"width\":1120,\"height\":680,\"sha256\":\"0528867bbc0d0132c5d427d90ff626c902a44ee79504d97417782b3211ff93a4\",\"original_name\":\"pasokan-dan-jembatan.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407862",
+          "question_id": "102319",
+          "option_text": "R selalu memasok meski tak dipesan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407863",
+          "question_id": "102319",
+          "option_text": "keduanya masih memakai hambatan bersama",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "407864",
+          "question_id": "102319",
+          "option_text": "jumlah pemasok sama dengan jumlah jembatan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407865",
+          "question_id": "102319",
+          "option_text": "P dan Q pasti satu pengusaha",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102319",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102319,
+      "content_version": 1,
+      "fingerprint": "682d6d863acc2dd1170e12f967548950a4504c17e7a562a36717813522676c1a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 61,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102320",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kota rekaan membutuhkan 10 peti bahan per hari. Daerah P mampu memasok 6, Q 4. Pengangkutan keduanya melewati jembatan J yang sama. Ada pemasok R berkapasitas 3 melalui jalan lain, tetapi hanya boleh ditambahkan bila memang dipesan. Tidak ada stok awal.\n\nJika J ditutup dan R dipesan penuh, kekurangan harian ialah ....",
+      "explanation": "Hanya R 3 yang tersedia terhadap kebutuhan 10, kurang 7. Kapasitas alternatif bukan tambahan tak terbatas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "e9963e62788efc900d093e383676373c3063f76968b359a4220a0379479ec021",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407866",
+          "question_id": "102320",
+          "option_text": "3 peti",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407867",
+          "question_id": "102320",
+          "option_text": "10 peti",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407868",
+          "question_id": "102320",
+          "option_text": "7 peti",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "407869",
+          "question_id": "102320",
+          "option_text": "4 peti",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102320",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102320,
+      "content_version": 1,
+      "fingerprint": "e9963e62788efc900d093e383676373c3063f76968b359a4220a0379479ec021",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 62,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102321",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kota rekaan membutuhkan 10 peti bahan per hari. Daerah P mampu memasok 6, Q 4. Pengangkutan keduanya melewati jembatan J yang sama. Ada pemasok R berkapasitas 3 melalui jalan lain, tetapi hanya boleh ditambahkan bila memang dipesan. Tidak ada stok awal.\n\nJika hanya pasokan P terhenti tetapi jalur Q tetap tersedia dan R ditambah, jumlah tersedia ialah ....",
+      "explanation": "Q 4+R 3=7. Menilai gangguan sumber berbeda dari gangguan jembatan bersama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "337762d8b80b141b9435f1f7155d40c3ecd0b589b55c52c9ca7096e4f8e2cb9b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407870",
+          "question_id": "102321",
+          "option_text": "10 peti",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407871",
+          "question_id": "102321",
+          "option_text": "4 peti",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407872",
+          "question_id": "102321",
+          "option_text": "13 peti",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407873",
+          "question_id": "102321",
+          "option_text": "7 peti",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102321",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102321,
+      "content_version": 1,
+      "fingerprint": "337762d8b80b141b9435f1f7155d40c3ecd0b589b55c52c9ca7096e4f8e2cb9b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 63,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102322",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kota rekaan membutuhkan 10 peti bahan per hari. Daerah P mampu memasok 6, Q 4. Pengangkutan keduanya melewati jembatan J yang sama. Ada pemasok R berkapasitas 3 melalui jalan lain, tetapi hanya boleh ditambahkan bila memang dipesan. Tidak ada stok awal.\n\nPilihan mitigasi paling relevan untuk risiko J ialah ....",
+      "explanation": "Rencana perlu menutup jenis kerentanan yang diketahui, bukan sekadar menambah jumlah nama pemasok.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "147c15eb398ca0ad827ee170801078e03a151d4ff53e9e6290cf2c12a4ec326a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407874",
+          "question_id": "102322",
+          "option_text": "alternatif sumber dan jalur mandiri",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407875",
+          "question_id": "102322",
+          "option_text": "menjumlah kapasitas lama sebagai stok baru",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407876",
+          "question_id": "102322",
+          "option_text": "mengganti nama P dan Q",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407877",
+          "question_id": "102322",
+          "option_text": "menambah pemasok yang tetap memakai J saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102322",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102322,
+      "content_version": 1,
+      "fingerprint": "147c15eb398ca0ad827ee170801078e03a151d4ff53e9e6290cf2c12a4ec326a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 64,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102323",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kota rekaan membutuhkan 10 peti bahan per hari. Daerah P mampu memasok 6, Q 4. Pengangkutan keduanya melewati jembatan J yang sama. Ada pemasok R berkapasitas 3 melalui jalan lain, tetapi hanya boleh ditambahkan bila memang dipesan. Tidak ada stok awal.\n\nMengapa semua pelanggan belum tentu terdampak sama?",
+      "explanation": "Dampak menjalar ke pengguna, tetapi kondisi serta kemampuan mengganti pasokan berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "87ac59140902fde6ef6e0492eeacad3c7a070b4b26965668de53efc87120e00d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407878",
+          "question_id": "102323",
+          "option_text": "stok serta alternatif akses dapat berbeda",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407879",
+          "question_id": "102323",
+          "option_text": "semua warga selalu punya gudang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407880",
+          "question_id": "102323",
+          "option_text": "harga sama menjamin kebutuhan identik",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407881",
+          "question_id": "102323",
+          "option_text": "gangguan angkut hanya memengaruhi pengantar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102323",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102323,
+      "content_version": 1,
+      "fingerprint": "87ac59140902fde6ef6e0492eeacad3c7a070b4b26965668de53efc87120e00d",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 65,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102324",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rantai satu kelompok barang rekaan: petani menjual hasil 40 kupon; pengolah membelinya 40, mengeluarkan biaya lain 15 lalu menjual 75; pedagang membeli 75, mengeluarkan 10 lain dan menjual 100. Biaya petani belum diketahui. Seluruh angka untuk kelompok barang yang sama.\n\nSisa pengolah setelah biaya yang diberikan ialah ....",
+      "explanation": "75−40−15=20. Selisih harga 35 belum mengurangi biaya lain 15.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "44275322ac03f49aa45c01c5451af5be87be8324145c7a318da0c155752e648a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407882",
+          "question_id": "102324",
+          "option_text": "35 kupon",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407883",
+          "question_id": "102324",
+          "option_text": "60 kupon",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407884",
+          "question_id": "102324",
+          "option_text": "75 kupon",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407885",
+          "question_id": "102324",
+          "option_text": "20 kupon",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102324",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102324,
+      "content_version": 1,
+      "fingerprint": "44275322ac03f49aa45c01c5451af5be87be8324145c7a318da0c155752e648a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 66,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102325",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rantai satu kelompok barang rekaan: petani menjual hasil 40 kupon; pengolah membelinya 40, mengeluarkan biaya lain 15 lalu menjual 75; pedagang membeli 75, mengeluarkan 10 lain dan menjual 100. Biaya petani belum diketahui. Seluruh angka untuk kelompok barang yang sama.\n\nSisa pedagang setelah biaya yang diberikan ialah ....",
+      "explanation": "100−75−10=15. Penerimaan penjualan berbeda dari sisa setelah biaya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "b07882207c740fa5aa46c9416182e3dd3caa658df7130f27e5c79ed84ceaed44",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407886",
+          "question_id": "102325",
+          "option_text": "15 kupon",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407887",
+          "question_id": "102325",
+          "option_text": "100 kupon",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407888",
+          "question_id": "102325",
+          "option_text": "25 kupon",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407889",
+          "question_id": "102325",
+          "option_text": "90 kupon",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102325",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102325,
+      "content_version": 1,
+      "fingerprint": "b07882207c740fa5aa46c9416182e3dd3caa658df7130f27e5c79ed84ceaed44",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 67,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102326",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rantai satu kelompok barang rekaan: petani menjual hasil 40 kupon; pengolah membelinya 40, mengeluarkan biaya lain 15 lalu menjual 75; pedagang membeli 75, mengeluarkan 10 lain dan menjual 100. Biaya petani belum diketahui. Seluruh angka untuk kelompok barang yang sama.\n\nApakah petani pasti mendapat laba 40?",
+      "explanation": "Harga jual saja belum menentukan laba. Biaya serta periode harus diketahui.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "a448013358ae2e9ac5a137f167edc5dd98b090ecbefb56b70fd109d17e76346f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407890",
+          "question_id": "102326",
+          "option_text": "ya; peran pengolah menghapus biaya petani",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407891",
+          "question_id": "102326",
+          "option_text": "belum; biaya petani belum diberikan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "407892",
+          "question_id": "102326",
+          "option_text": "tidak; petani pasti rugi 40",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407893",
+          "question_id": "102326",
+          "option_text": "ya; seluruh penjualan selalu laba",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102326",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102326,
+      "content_version": 1,
+      "fingerprint": "a448013358ae2e9ac5a137f167edc5dd98b090ecbefb56b70fd109d17e76346f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 68,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102327",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rantai satu kelompok barang rekaan: petani menjual hasil 40 kupon; pengolah membelinya 40, mengeluarkan biaya lain 15 lalu menjual 75; pedagang membeli 75, mengeluarkan 10 lain dan menjual 100. Biaya petani belum diketahui. Seluruh angka untuk kelompok barang yang sama.\n\nMenjumlah 40+75+100 sebagai nilai barang akhir tanpa menjelaskan tahap berisiko ....",
+      "explanation": "Nilai transaksi tiap tahap berbeda dari nilai penjualan akhir satu kelompok barang. Tujuan ukuran harus jelas agar tidak hitung ganda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "95c25150dd216e89e2446981151c62e9d97c968e1f880881e0386d4f0350edb5",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407894",
+          "question_id": "102327",
+          "option_text": "barang sama dihitung lintas tahap",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407895",
+          "question_id": "102327",
+          "option_text": "menghapus peran distribusi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407896",
+          "question_id": "102327",
+          "option_text": "menentukan massa barang dalam kupon",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407897",
+          "question_id": "102327",
+          "option_text": "membuktikan semua pihak rugi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102327",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102327,
+      "content_version": 1,
+      "fingerprint": "95c25150dd216e89e2446981151c62e9d97c968e1f880881e0386d4f0350edb5",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 69,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102328",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rantai satu kelompok barang rekaan: petani menjual hasil 40 kupon; pengolah membelinya 40, mengeluarkan biaya lain 15 lalu menjual 75; pedagang membeli 75, mengeluarkan 10 lain dan menjual 100. Biaya petani belum diketahui. Seluruh angka untuk kelompok barang yang sama.\n\nMengapa fungsi pedagang tetap perlu dinilai meski tidak mengubah bahan?",
+      "explanation": "Nilai layanan ekonomi tidak hanya perubahan fisik bahan. Biaya serta manfaat perlu bukti, bukan menilai peran dari nama saja.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "f047b01f04446156a55a96ddcb8c87cc1b375dcb5489b9523068a87319da7ecd",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407898",
+          "question_id": "102328",
+          "option_text": "distribusi terjadi tanpa waktu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407899",
+          "question_id": "102328",
+          "option_text": "perantara tidak pernah memakai sumber daya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407900",
+          "question_id": "102328",
+          "option_text": "semua harga tambahan pasti tanpa jasa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407901",
+          "question_id": "102328",
+          "option_text": "penyimpanan dan penyaluran dapat memberi layanan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102328",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102328,
+      "content_version": 1,
+      "fingerprint": "f047b01f04446156a55a96ddcb8c87cc1b375dcb5489b9523068a87319da7ecd",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 70,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102329",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Barang rekaan harus tiba sebelum atau tepat 10.00. Opsi A: berangkat 08.00, jalan 2 jam, kapasitas 8 peti, biaya 6. B: berangkat 08.30, jalan 1 jam, kapasitas 6, biaya 5. C: berangkat 07.00, jalan 3,5 jam, kapasitas 10, biaya 4. Kebutuhan 7 peti sekali kirim, anggaran 6, seluruh jalur dinyatakan layak untuk model.\n\nOpsi yang memenuhi seluruh syarat ialah ....",
+      "explanation": "A tiba 10.00, kapasitas 8≥7, biaya 6. B kurang kapasitas, C tiba 10.30 melewati batas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "a2537ad3e05ff370759f71b2523d9a4ddf3bb7d39027e0ef2b2d571a5cb142fd",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407902",
+          "question_id": "102329",
+          "option_text": "A",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407903",
+          "question_id": "102329",
+          "option_text": "B",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407904",
+          "question_id": "102329",
+          "option_text": "ketiganya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407905",
+          "question_id": "102329",
+          "option_text": "C",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102329",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102329,
+      "content_version": 1,
+      "fingerprint": "a2537ad3e05ff370759f71b2523d9a4ddf3bb7d39027e0ef2b2d571a5cb142fd",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 71,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102330",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Barang rekaan harus tiba sebelum atau tepat 10.00. Opsi A: berangkat 08.00, jalan 2 jam, kapasitas 8 peti, biaya 6. B: berangkat 08.30, jalan 1 jam, kapasitas 6, biaya 5. C: berangkat 07.00, jalan 3,5 jam, kapasitas 10, biaya 4. Kebutuhan 7 peti sekali kirim, anggaran 6, seluruh jalur dinyatakan layak untuk model.\n\nMengapa B tidak dipilih walau paling cepat tiba?",
+      "explanation": "Kecepatan satu kriteria; syarat jumlah serta biaya tetap berlaku.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "3123f19dccc6a847ef7a1ada8c0a5f3ba79af17782464bcf8ab28488b9d321cc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407906",
+          "question_id": "102330",
+          "option_text": "kapasitas 6 kurang dari kebutuhan 7",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407907",
+          "question_id": "102330",
+          "option_text": "biaya 5 melebihi 6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407908",
+          "question_id": "102330",
+          "option_text": "seluruh perjalanan singkat pasti mahal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407909",
+          "question_id": "102330",
+          "option_text": "B baru tiba 11.00",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102330",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102330,
+      "content_version": 1,
+      "fingerprint": "3123f19dccc6a847ef7a1ada8c0a5f3ba79af17782464bcf8ab28488b9d321cc",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 72,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102331",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Barang rekaan harus tiba sebelum atau tepat 10.00. Opsi A: berangkat 08.00, jalan 2 jam, kapasitas 8 peti, biaya 6. B: berangkat 08.30, jalan 1 jam, kapasitas 6, biaya 5. C: berangkat 07.00, jalan 3,5 jam, kapasitas 10, biaya 4. Kebutuhan 7 peti sekali kirim, anggaran 6, seluruh jalur dinyatakan layak untuk model.\n\nJika kebutuhan turun menjadi 6 dan tujuan biaya paling kecil di antara yang tepat waktu, pilih ....",
+      "explanation": "B memenuhi 6 peti, tiba 09.30, biaya 5 lebih kecil dari A 6. C tetap terlambat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "bd5e0e01f10c809c31b1ca8804be395906718fc1efbff3cca5288734848244fd",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407910",
+          "question_id": "102331",
+          "option_text": "B",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407911",
+          "question_id": "102331",
+          "option_text": "A",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407912",
+          "question_id": "102331",
+          "option_text": "A dan C selalu sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407913",
+          "question_id": "102331",
+          "option_text": "C",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102331",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102331,
+      "content_version": 1,
+      "fingerprint": "bd5e0e01f10c809c31b1ca8804be395906718fc1efbff3cca5288734848244fd",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 73,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102332",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Barang rekaan harus tiba sebelum atau tepat 10.00. Opsi A: berangkat 08.00, jalan 2 jam, kapasitas 8 peti, biaya 6. B: berangkat 08.30, jalan 1 jam, kapasitas 6, biaya 5. C: berangkat 07.00, jalan 3,5 jam, kapasitas 10, biaya 4. Kebutuhan 7 peti sekali kirim, anggaran 6, seluruh jalur dinyatakan layak untuk model.\n\nJika keberangkatan A tertunda 30 menit, hasilnya ....",
+      "explanation": "Waktu tiba adalah keberangkatan ditambah perjalanan. Perubahan jadwal perlu dihitung, bukan hanya panjang perjalanan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "ef8a40aefc7f4267a2b62231f63d29667f72e1f06292262ad333df62b2f2f378",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407914",
+          "question_id": "102332",
+          "option_text": "tetap 10.00 karena jalan 2 jam",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407915",
+          "question_id": "102332",
+          "option_text": "tiba 10.30 dan gagal batas",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "407916",
+          "question_id": "102332",
+          "option_text": "tiba 09.30",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407917",
+          "question_id": "102332",
+          "option_text": "kapasitas menjadi 9 peti",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102332",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102332,
+      "content_version": 1,
+      "fingerprint": "ef8a40aefc7f4267a2b62231f63d29667f72e1f06292262ad333df62b2f2f378",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 74,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102333",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Barang rekaan harus tiba sebelum atau tepat 10.00. Opsi A: berangkat 08.00, jalan 2 jam, kapasitas 8 peti, biaya 6. B: berangkat 08.30, jalan 1 jam, kapasitas 6, biaya 5. C: berangkat 07.00, jalan 3,5 jam, kapasitas 10, biaya 4. Kebutuhan 7 peti sekali kirim, anggaran 6, seluruh jalur dinyatakan layak untuk model.\n\nInformasi risiko apa masih diperlukan untuk janji lapang?",
+      "explanation": "Model memakai durasi tetap; dunia nyata dapat mempunyai ketidakpastian. Peta latihan bukan petunjuk navigasi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "fd5ab9541c0b0aaab3dfa7a21f02e1091fd1798ef65bcd04cbed3aaac6f57a37",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407918",
+          "question_id": "102333",
+          "option_text": "variasi waktu dan kondisi rute",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407919",
+          "question_id": "102333",
+          "option_text": "angka biaya mengganti semua informasi keselamatan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407920",
+          "question_id": "102333",
+          "option_text": "warna kendaraan saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407921",
+          "question_id": "102333",
+          "option_text": "nama daerah paling singkat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102333",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102333,
+      "content_version": 1,
+      "fingerprint": "fd5ab9541c0b0aaab3dfa7a21f02e1091fd1798ef65bcd04cbed3aaac6f57a37",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 75,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102334",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Usaha rekaan menerima 12 bahan siap olah. Dalam satu hari alat hanya dapat menyelesaikan 8 barang; tersedia 10 kemasan, kendaraan 6 slot, stok barang jadi awal 2 yang sudah berkualitas sama. Satu barang memakai satu bahan dan satu kemasan; pengiriman memerlukan kemasan. Tidak ada keluaran lain.\n\nBarang jadi yang tersedia setelah pengolahan ialah ....",
+      "explanation": "Stok lama 2 ditambah produksi 8=10. Kapasitas alat membatasi 12 bahan yang bisa diolah pada hari itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "3430213d8a9c2cee2dd1b008fed11432495bbb32346fcc1f689757a63df30c56",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407922",
+          "question_id": "102334",
+          "option_text": "12 barang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407923",
+          "question_id": "102334",
+          "option_text": "8 barang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407924",
+          "question_id": "102334",
+          "option_text": "10 barang",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "407925",
+          "question_id": "102334",
+          "option_text": "14 barang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102334",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102334,
+      "content_version": 1,
+      "fingerprint": "3430213d8a9c2cee2dd1b008fed11432495bbb32346fcc1f689757a63df30c56",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 76,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102335",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Usaha rekaan menerima 12 bahan siap olah. Dalam satu hari alat hanya dapat menyelesaikan 8 barang; tersedia 10 kemasan, kendaraan 6 slot, stok barang jadi awal 2 yang sudah berkualitas sama. Satu barang memakai satu bahan dan satu kemasan; pengiriman memerlukan kemasan. Tidak ada keluaran lain.\n\nJumlah maksimum dapat dikirim hari itu ialah ....",
+      "explanation": "Tersedia 10 barang/kemasan tetapi angkutan hanya 6 slot, menjadi pembatas pengiriman.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "28c9215912df00f698d8c8d81f1a181e1ae4deac941057f949b47a142d302389",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407926",
+          "question_id": "102335",
+          "option_text": "12 barang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407927",
+          "question_id": "102335",
+          "option_text": "10 barang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407928",
+          "question_id": "102335",
+          "option_text": "6 barang",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "407929",
+          "question_id": "102335",
+          "option_text": "8 barang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102335",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102335,
+      "content_version": 1,
+      "fingerprint": "28c9215912df00f698d8c8d81f1a181e1ae4deac941057f949b47a142d302389",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 77,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102336",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Usaha rekaan menerima 12 bahan siap olah. Dalam satu hari alat hanya dapat menyelesaikan 8 barang; tersedia 10 kemasan, kendaraan 6 slot, stok barang jadi awal 2 yang sudah berkualitas sama. Satu barang memakai satu bahan dan satu kemasan; pengiriman memerlukan kemasan. Tidak ada keluaran lain.\n\nJika kendaraan ditambah hingga 12 slot tanpa perubahan lain, pengiriman maksimum menjadi ....",
+      "explanation": "Pembatas baru barang jadi serta kemasan 10. Menambah satu tahap tidak menghapus batas tahap lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "aedda098265ba9158707f628ceb073416cee189205fd76f2ad16e807a5ef34c2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407930",
+          "question_id": "102336",
+          "option_text": "12 barang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407931",
+          "question_id": "102336",
+          "option_text": "8 barang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407932",
+          "question_id": "102336",
+          "option_text": "14 barang",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407933",
+          "question_id": "102336",
+          "option_text": "10 barang",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102336",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102336,
+      "content_version": 1,
+      "fingerprint": "aedda098265ba9158707f628ceb073416cee189205fd76f2ad16e807a5ef34c2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 78,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102337",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Usaha rekaan menerima 12 bahan siap olah. Dalam satu hari alat hanya dapat menyelesaikan 8 barang; tersedia 10 kemasan, kendaraan 6 slot, stok barang jadi awal 2 yang sudah berkualitas sama. Satu barang memakai satu bahan dan satu kemasan; pengiriman memerlukan kemasan. Tidak ada keluaran lain.\n\nSisa bahan belum diolah ialah ....",
+      "explanation": "12 awal−8 diolah=4. Barang jadi lama bukan bahan baru yang dikurangkan lagi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "53815fb071b0d35888dd604f99dade1546eaf3cd0789521ac92ad6ffa421c0e0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407934",
+          "question_id": "102337",
+          "option_text": "4 bahan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "407935",
+          "question_id": "102337",
+          "option_text": "2 bahan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407936",
+          "question_id": "102337",
+          "option_text": "0 bahan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407937",
+          "question_id": "102337",
+          "option_text": "6 bahan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102337",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102337,
+      "content_version": 1,
+      "fingerprint": "53815fb071b0d35888dd604f99dade1546eaf3cd0789521ac92ad6ffa421c0e0",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 79,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "102338",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Usaha rekaan menerima 12 bahan siap olah. Dalam satu hari alat hanya dapat menyelesaikan 8 barang; tersedia 10 kemasan, kendaraan 6 slot, stok barang jadi awal 2 yang sudah berkualitas sama. Satu barang memakai satu bahan dan satu kemasan; pengiriman memerlukan kemasan. Tidak ada keluaran lain.\n\nMengapa menjumlah kapasitas 12+8+10+6 sebagai hasil kiriman keliru?",
+      "explanation": "Aliran melewati beberapa pembatas; hasil ditentukan ketersediaan pada tiap tahap, bukan jumlah kapasitas yang berbeda fungsi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-06-sd/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-27.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-27 03:14:39",
+      "updated_at": "2026-11-27 03:14:39",
+      "answer_key": null,
+      "fingerprint": "2496d58887c48ef90c50d2f9bf8c3cbfd49962551ce93aeb9fd8430347a0cc6b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "407938",
+          "question_id": "102338",
+          "option_text": "setiap slot selalu dua barang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "407939",
+          "question_id": "102338",
+          "option_text": "semua angka tidak punya arti",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "407940",
+          "question_id": "102338",
+          "option_text": "kemasan berubah otomatis menjadi produk",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "407941",
+          "question_id": "102338",
+          "option_text": "tahap berurutan, bukan sumber hasil terpisah",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "102338",
+          "subject_id": "42",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sosial-olimpiade-ips",
+          "subject_name": "Pengayaan Sosial Olimpiade IPS",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 102338,
+      "content_version": 1,
+      "fingerprint": "2496d58887c48ef90c50d2f9bf8c3cbfd49962551ce93aeb9fd8430347a0cc6b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan",
+      "number": 80,
+      "source_subject": "pengayaan-sosial-olimpiade-ips",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 2,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Arus P→Q dibatasi 7 peti per hari dan Q→R 4. Tidak ada penumpukan atau rute lain; satu peti harus melalui keduanya hari itu. Berapa peti maksimum sampai R?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Arus lintasan dibatasi ruas berkapasitas terkecil; kapasitas ruas tidak dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "transit-kapasitas",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        7,
+        4
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rute A biaya tetap 8 token ditambah 2 per peti; B biaya tetap 1 ditambah 3 per peti. Berapa banyak peti bulat terkecil agar A lebih murah?\n\n[GAMBAR: smp7-tahap5-sosial-olimpiade-ips-02.png]",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Bandingkan a+5+2n<1+3n sehingga n>a+4. Bulat terkecil ialah a+5.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "alternatif-biaya",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine_threshold",
+      "p": [
+        3,
+        1
+      ],
+      "q": [
+        2,
+        8
+      ]
+    },
+    "new_images": {
+      "smp7-tahap5-sosial-olimpiade-ips-02.png": "/www/wwwroot/study/scripts/smp7_stage5/images/sosial-olimpiade-ips-02.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam jaringan 3 pemasok, pembeli hanya menggunakan satu pemasok karena biaya rendah. Apa risiko yang belum dihilangkan oleh harga murah?",
+    "answer": "gangguan pada pemasok itu dapat mengurangi pasokan.",
+    "wrong": [
+      "harga murah menjamin pasokan selalu ada.",
+      "pemasok tunggal pasti tidak pernah terganggu.",
+      "semua pemasok lain pasti tidak layak."
+    ],
+    "explanation": "Efisiensi biaya berbeda dari ketahanan pasokan; sumber alternatif dan persediaan perlu dipertimbangkan sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "ketergantungan-tak-tunggal",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Gudang awal 15 peti. Hari pertama menerima 6, mengirim 9; hari kedua menerima 3, mengirim 6. Tidak ada arus lain. Berapa sisa?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Neraca dua hari: 5a+2a−3a+a−2a=3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "sisa-stok",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "stock_changes",
+      "initial": 15,
+      "changes": [
+        6,
+        -9,
+        3,
+        -6
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Arus P→Q dibatasi 8 peti per hari dan Q→R 5. Tidak ada penumpukan atau rute lain; satu peti harus melalui keduanya hari itu. Berapa peti maksimum sampai R?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Arus lintasan dibatasi ruas berkapasitas terkecil; kapasitas ruas tidak dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "transit-kapasitas",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        8,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rute A biaya tetap 9 token ditambah 2 per peti; B biaya tetap 1 ditambah 3 per peti. Berapa banyak peti bulat terkecil agar A lebih murah?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Bandingkan a+5+2n<1+3n sehingga n>a+4. Bulat terkecil ialah a+5.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "alternatif-biaya",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine_threshold",
+      "p": [
+        3,
+        1
+      ],
+      "q": [
+        2,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam jaringan 4 pemasok, pembeli hanya menggunakan satu pemasok karena biaya rendah. Apa risiko yang belum dihilangkan oleh harga murah?",
+    "answer": "gangguan pada pemasok itu dapat mengurangi pasokan.",
+    "wrong": [
+      "harga murah menjamin pasokan selalu ada.",
+      "pemasok tunggal pasti tidak pernah terganggu.",
+      "semua pemasok lain pasti tidak layak."
+    ],
+    "explanation": "Efisiensi biaya berbeda dari ketahanan pasokan; sumber alternatif dan persediaan perlu dipertimbangkan sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "ketergantungan-tak-tunggal",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Gudang awal 20 peti. Hari pertama menerima 8, mengirim 12; hari kedua menerima 4, mengirim 8. Tidak ada arus lain. Berapa sisa?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Neraca dua hari: 5a+2a−3a+a−2a=3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "sisa-stok",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "stock_changes",
+      "initial": 20,
+      "changes": [
+        8,
+        -12,
+        4,
+        -8
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Arus P→Q dibatasi 9 peti per hari dan Q→R 6. Tidak ada penumpukan atau rute lain; satu peti harus melalui keduanya hari itu. Berapa peti maksimum sampai R?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Arus lintasan dibatasi ruas berkapasitas terkecil; kapasitas ruas tidak dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "transit-kapasitas",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        9,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rute A biaya tetap 10 token ditambah 2 per peti; B biaya tetap 1 ditambah 3 per peti. Berapa banyak peti bulat terkecil agar A lebih murah?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Bandingkan a+5+2n<1+3n sehingga n>a+4. Bulat terkecil ialah a+5.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "alternatif-biaya",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine_threshold",
+      "p": [
+        3,
+        1
+      ],
+      "q": [
+        2,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam jaringan 5 pemasok, pembeli hanya menggunakan satu pemasok karena biaya rendah. Apa risiko yang belum dihilangkan oleh harga murah?",
+    "answer": "gangguan pada pemasok itu dapat mengurangi pasokan.",
+    "wrong": [
+      "harga murah menjamin pasokan selalu ada.",
+      "pemasok tunggal pasti tidak pernah terganggu.",
+      "semua pemasok lain pasti tidak layak."
+    ],
+    "explanation": "Efisiensi biaya berbeda dari ketahanan pasokan; sumber alternatif dan persediaan perlu dipertimbangkan sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "ketergantungan-tak-tunggal",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Gudang awal 25 peti. Hari pertama menerima 10, mengirim 15; hari kedua menerima 5, mengirim 10. Tidak ada arus lain. Berapa sisa?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Neraca dua hari: 5a+2a−3a+a−2a=3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "sisa-stok",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "stock_changes",
+      "initial": 25,
+      "changes": [
+        10,
+        -15,
+        5,
+        -10
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Arus P→Q dibatasi 10 peti per hari dan Q→R 7. Tidak ada penumpukan atau rute lain; satu peti harus melalui keduanya hari itu. Berapa peti maksimum sampai R?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Arus lintasan dibatasi ruas berkapasitas terkecil; kapasitas ruas tidak dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "transit-kapasitas",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        10,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rute A biaya tetap 11 token ditambah 2 per peti; B biaya tetap 1 ditambah 3 per peti. Berapa banyak peti bulat terkecil agar A lebih murah?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Bandingkan a+5+2n<1+3n sehingga n>a+4. Bulat terkecil ialah a+5.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "alternatif-biaya",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine_threshold",
+      "p": [
+        3,
+        1
+      ],
+      "q": [
+        2,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam jaringan 6 pemasok, pembeli hanya menggunakan satu pemasok karena biaya rendah. Apa risiko yang belum dihilangkan oleh harga murah?",
+    "answer": "gangguan pada pemasok itu dapat mengurangi pasokan.",
+    "wrong": [
+      "harga murah menjamin pasokan selalu ada.",
+      "pemasok tunggal pasti tidak pernah terganggu.",
+      "semua pemasok lain pasti tidak layak."
+    ],
+    "explanation": "Efisiensi biaya berbeda dari ketahanan pasokan; sumber alternatif dan persediaan perlu dipertimbangkan sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "ketergantungan-tak-tunggal",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Gudang awal 30 peti. Hari pertama menerima 12, mengirim 18; hari kedua menerima 6, mengirim 12. Tidak ada arus lain. Berapa sisa?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Neraca dua hari: 5a+2a−3a+a−2a=3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "sisa-stok",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "stock_changes",
+      "initial": 30,
+      "changes": [
+        12,
+        -18,
+        6,
+        -12
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Arus P→Q dibatasi 11 peti per hari dan Q→R 8. Tidak ada penumpukan atau rute lain; satu peti harus melalui keduanya hari itu. Berapa peti maksimum sampai R?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Arus lintasan dibatasi ruas berkapasitas terkecil; kapasitas ruas tidak dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "transit-kapasitas",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "path_capacity",
+      "capacities": [
+        11,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rute A biaya tetap 12 token ditambah 2 per peti; B biaya tetap 1 ditambah 3 per peti. Berapa banyak peti bulat terkecil agar A lebih murah?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Bandingkan a+5+2n<1+3n sehingga n>a+4. Bulat terkecil ialah a+5.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "alternatif-biaya",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "affine_threshold",
+      "p": [
+        3,
+        1
+      ],
+      "q": [
+        2,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam jaringan 7 pemasok, pembeli hanya menggunakan satu pemasok karena biaya rendah. Apa risiko yang belum dihilangkan oleh harga murah?",
+    "answer": "gangguan pada pemasok itu dapat mengurangi pasokan.",
+    "wrong": [
+      "harga murah menjamin pasokan selalu ada.",
+      "pemasok tunggal pasti tidak pernah terganggu.",
+      "semua pemasok lain pasti tidak layak."
+    ],
+    "explanation": "Efisiensi biaya berbeda dari ketahanan pasokan; sumber alternatif dan persediaan perlu dipertimbangkan sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "ketergantungan-tak-tunggal",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Gudang awal 35 peti. Hari pertama menerima 14, mengirim 21; hari kedua menerima 7, mengirim 14. Tidak ada arus lain. Berapa sisa?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Neraca dua hari: 5a+2a−3a+a−2a=3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "sisa-stok",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/social_new.py",
+      "authoring_file_sha256": "9e704db8a7d9a31febe4f0311cb91e72dfe5ac3c69397bf992d40e3bb29af53c"
+    },
+    "certificate": {
+      "kind": "stock_changes",
+      "initial": 35,
+      "changes": [
+        14,
+        -21,
+        7,
+        -14
+      ]
+    }
+  }
+]

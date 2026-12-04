@@ -1,0 +1,27 @@
+{
+  "topic": "Gerak tubuh dan ruang aman",
+  "semester": "Semester 1",
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "susah": 40
+  },
+  "unique_prompts": 100,
+  "images_referenced": [
+    "01-tari-gerak-di-tempat.png",
+    "01-tari-jalur.png",
+    "01-tari-jejak-langkah.png",
+    "01-tari-ruang-aman.png"
+  ],
+  "csv_sha256": "202bb41c9f531b5a19a2fcff0ec131b771fe941b5e188849b765778e17c1cdca",
+  "checks": {
+    "required_fields_complete": true,
+    "four_distinct_options": true,
+    "answer_key_matches_item_specific_correct_option": true,
+    "hard_answers_unique": true,
+    "hard_explanations_unique": true,
+    "hard_question_endings_unique": true,
+    "curriculum_slug_grade_tier": true
+  }
+}

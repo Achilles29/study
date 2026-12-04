@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5a7186"/></marker></defs>
+<rect width="1200" height="800" fill="#f7fafc"/>
+<text x="38" y="40" font-family="sans-serif" font-size="28" font-weight="bold" fill="#18344c">Peta ketergantungan pembaruan</text>
+<line x1="600" y1="140" x2="300" y2="230" stroke="#5a7186" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="600" y1="140" x2="900" y2="230" stroke="#5a7186" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="300" y1="320" x2="300" y2="410" stroke="#5a7186" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="900" y1="320" x2="900" y2="410" stroke="#5a7186" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="300" y1="500" x2="300" y2="590" stroke="#5a7186" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="900" y1="500" x2="900" y2="590" stroke="#5a7186" stroke-width="5" marker-end="url(#arrow)"/>
+<rect x="435" y="60" width="330" height="80" rx="15" fill="#31748c"/>
+<text x="600" y="108" text-anchor="middle" font-family="sans-serif" font-size="24" fill="white">Sumber S sudah baru</text>
+<rect x="135" y="240" width="330" height="80" rx="15" fill="#31748c"/>
+<text x="300" y="288" text-anchor="middle" font-family="sans-serif" font-size="24" fill="white">Tabel T1</text>
+<rect x="735" y="240" width="330" height="80" rx="15" fill="#31748c"/>
+<text x="900" y="288" text-anchor="middle" font-family="sans-serif" font-size="24" fill="white">Tabel T2</text>
+<rect x="135" y="420" width="330" height="80" rx="15" fill="#a75c23"/>
+<text x="300" y="468" text-anchor="middle" font-family="sans-serif" font-size="24" fill="white">Grafik G1</text>
+<rect x="735" y="420" width="330" height="80" rx="15" fill="#31748c"/>
+<text x="900" y="468" text-anchor="middle" font-family="sans-serif" font-size="24" fill="white">Grafik G2</text>
+<rect x="135" y="600" width="330" height="80" rx="15" fill="#31748c"/>
+<text x="300" y="648" text-anchor="middle" font-family="sans-serif" font-size="24" fill="white">Salinan E1</text>
+<rect x="735" y="600" width="330" height="80" rx="15" fill="#a75c23"/>
+<text x="900" y="648" text-anchor="middle" font-family="sans-serif" font-size="24" fill="white">Salinan E2</text>
+<text x="38" y="738" font-family="sans-serif" font-size="22" fill="#18344c">Target berwarna jingga: G1 dan E2. Objek selain S masih lama.</text>
+<text x="38" y="776" font-family="sans-serif" font-size="20" fill="#18344c">Satu tindakan memperbarui satu objek dari pendahulunya yang sudah benar.</text>
+</svg>

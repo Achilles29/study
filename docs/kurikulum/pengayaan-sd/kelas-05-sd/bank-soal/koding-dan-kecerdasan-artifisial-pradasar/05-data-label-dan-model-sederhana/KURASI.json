@@ -1,0 +1,170 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "7c2f60094aab769376fdf2c342e8b434775028e032a56f6d38072a3f842393aa",
+  "alignment": "Tujuan klasifikasi, ciri, label konsisten, data latihan dan uji terpisah, contoh berimbang, keraguan dan dokumentasi data.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/05-data-label-dan-model-sederhana/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "4efe92da690fea0f6787ffcf0f056b6b467864bf1da7c52b9926cee28b650e60",
+      "expected_answer": "A dan D",
+      "reason": "Satu bundar dan satu bersudut; foto per benda tetap bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "645b91294daa9765dfb3152cb05fcc50bd7c86b5a96a772a9f929db36ee0114c",
+      "expected_answer": "tunggal, campuran, tunggal",
+      "reason": "Warna bukan banyak bahan; Q memiliki dua bahan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "977aa6971d082911967252c087baf6a72c0411707efd15cb62e87647ffcaeb38",
+      "expected_answer": "X",
+      "reason": "Enam benda bersudut berbeda menyeimbangkan10 dan4.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "a0451d6f52b45e41ac3d4540b4409e83794eb6a02071b543a7892c8168d23484",
+      "expected_answer": "7 benar, 2 salah, 1 ragu",
+      "reason": "Semua lima A benar ditambah dua B benar.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "7fda83cc946c394d3c27baa7fef2a06de6e02e1f7cc167cbdb279981a4669886",
+      "expected_answer": "rata di alas hitam, bergerigi di alas putih",
+      "reason": "Uji silang mengubah hubungan latar-label.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "bf1e54961426fd293b2848183801a5ac49a1d400930fac5a0d35f690fa14a47e",
+      "expected_answer": "6,5,7 cm",
+      "reason": "Konversi60/70mm menjadi6/7cm.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "c6f61925acac5fad4cddb56b3fb30485bff38885cd2c0968da7440974cc77964",
+      "expected_answer": "nama berkas sudah memberi jawaban label",
+      "reason": "Bukan pengenalan piksel sesuai tugas, melainkan petunjuk bocor.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "2d1ca12eb288c358a7466d296b0d1596aed23217859782a32635dcd535156bf6",
+      "expected_answer": "ragu",
+      "reason": "Ciri penentu tertutup; aturan menyediakan status ragu.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "d36e99582801864a5921b1baf2f72e4751eda48e692ae0a8246114b82f6460c5",
+      "expected_answer": "4",
+      "reason": "Dua benda@dua foto.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "45c2f24690266ae9a710d990ba82091c370ce7697a3449fae65b3ed52a5d277f",
+      "expected_answer": "4",
+      "reason": "Enam asal dikurangi dua asal.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "a2f5706346e8bd366399db09b10f22eb4a8a7566234d683ca69fd6af1224bb11",
+      "expected_answer": "20",
+      "reason": "Setelah penambahan10+10benda.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "d5d5c70c227e301ee44b5f46f1198e53f072322e9a6486045ba7d558b5fc9b21",
+      "expected_answer": "panjang, pendek, panjang",
+      "reason": "6/5/7mengikuti batas6inklusif.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 0,
+      "basic_index": 31,
+      "question_sha256": "c3db82fda2e6db1db522ff4f41c31aa751f5b60f0ffe84c7923110162ae5def2",
+      "expected_answer": "6 persegi",
+      "reason": "8−2.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 0,
+      "basic_index": 52,
+      "question_sha256": "fd8c03e4fa7d1d7fd886d1986dcc36f22f8669d84959ecc47a6a621e27ccd143",
+      "expected_answer": "12 benda",
+      "reason": "Unit benda asal bukan24foto.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "99 dasar relevan dipilih dari paket Koding/KA dan aksesibilitas kelas4 yang sudah terbit; ID serta seluruh isi sumber tetap.",
+    "701 butir baru dibaca saat penulisan dan kurasi; fungsi, keadaan, batas, data uji, makna sumber serta proyek bertanggung jawab diperiksa.",
+    "121 set pengecoh diperbaiki dan satu syarat perencanaan waktu diperjelas sebelum penerbitan.",
+    "Sembilan gambar berbeda dibuka bersama konteksnya; satu gambar sumber sengaja memuat draf salah untuk diaudit.",
+    "Seluruh800 ekspor diikat ke sumber setelah pengacakan;105 pemeriksaan terarah dan38 model/perhitungan terpisah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ]
+}

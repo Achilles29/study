@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "1dbd784e4cc43340ab47d5789df5de898890603c40419c2f9ff9c5b5fbcdd3db",
+  "alignment": "Aktivitas ritmik: urutan, tempo, koordinasi tangan/kaki, peralihan, arah serta ruang kelompok.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pjok/06-aktivitas-ritmik/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "6e286c88f90a7e3a091726824522c2432438c3270e3de8b82a8f846c39c2c73b",
+      "expected_answer": "langkah kanan ke kanan",
+      "reason": "Pola empat hitungan diulang; hitungan 5 sama dengan langkah 1.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "00a251f492aaa8a167e8a7c8612a5e61212cc5f834fc197eb1b3fe3f3028b8cb",
+      "expected_answer": "kanan",
+      "reason": "Hitungan 8 sama dengan rapatkan kaki kanan pada tahap 4.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "b9f6106436207aead443cf7e4fcc001f6086bfda8b5b23dbe625471949abc418",
+      "expected_answer": "waktu tepukan terhadap hitungan dan langkah",
+      "reason": "Tepukan 2/4/6/8 bergeser menjadi 3/5/7/1 berikutnya; kaki sudah sesuai.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "b6dbb5c720ab839602829e061cf32fce0a752a8f0ead3cb1697b12432a16416d",
+      "expected_answer": "lebih singkat bila setiap gerak tetap mengikuti satu hitungan",
+      "reason": "Jumlah ketukan tetap; tempo lebih cepat memperpendek waktu pola.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "5375c6151b67a8de0d39e7404b85c33c80a36b66c80700cbb246b89a04a157db",
+      "expected_answer": "belum, serempak belum berarti tepat terhadap urutan yang ditetapkan",
+      "reason": "Keserempakan belum membuktikan kesesuaian batas pola.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "ea7cbd6edc2545edb9dc7ef0358c0e4c66ab1be26ce6d88ee0ba02c7d75067fe",
+      "expected_answer": "kanan tubuh masing-masing berbeda arah ketika saling berhadapan",
+      "reason": "Kanan tubuh orang yang berhadapan dapat berlawanan arah ruang.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "model": "ketukan tepat",
+      "calculation": "3×8−1−0−2",
+      "result": 21,
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai teknik/keputusan gerak, bukan matematika yang hanya dilabeli olahraga.",
+    "Sembilan gambar berbeda dibuka; bentuk, data, label, dan panah dicocokkan dengan konteks.",
+    "Aturan modifikasi disebut dalam soal; satuan data, keadaan pengukuran dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dasar atletik ditulis baru untuk menghindari naskah satuan menempel serta dominasi hitungan pada sumber lama.",
+    "Satu dasar bola besar diganti agar bahasa pilihan jawaban natural.",
+    "Kalimat tentang laju bola kecil diperjelas.",
+    "Larangan lari membawa bola dan posisi C di luar zona akhir ditegaskan agar kunci strategi tidak menambahkan asumsi.",
+    "Penjelasan waktu peralihan ritmik diperjelas.",
+    "Kepala panah diagram dukungan ditempatkan di luar lingkaran pemain agar terlihat."
+  ],
+  "limits": [
+    "Dasar bersama mempertahankan ID dan isi, bukan salinan; paket bukan 800 butir baru.",
+    "Pemeriksaan otomatis dan model terpilih tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau dijamin sebagai kisi-kisi lomba tertentu.",
+    "Soal pengetahuan tidak menggantikan praktik gerak dengan guru; data latihan bukan diagnosis atau resep latihan universal."
+  ]
+}

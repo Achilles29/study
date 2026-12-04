@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Pola dan strategi: susunan, rute, dekomposisi, bekerja mundur, batas bawah dan kelengkapan.",
+  "new_author_files": [
+    "logic-03.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "logic-03.txt",
+      "line": 19,
+      "question_sha256": "bbd2f48cdb98d697b318dda48fbff61ad185e2084eb338ef2377c32767f701af",
+      "result": "passed"
+    },
+    {
+      "file": "logic-03.txt",
+      "line": 20,
+      "question_sha256": "8ed446908eca1f593b98b7dfd3b44d1efd74c70d70e81025ee036fc1db9b81e9",
+      "result": "passed"
+    },
+    {
+      "file": "logic-03.txt",
+      "line": 21,
+      "question_sha256": "7b36d767ffe7d9e27b83bfd93d2271a9216fc7ef94a390bec05ded85f101d90b",
+      "result": "passed"
+    },
+    {
+      "file": "logic-03.txt",
+      "line": 22,
+      "question_sha256": "8faad6b75cc3f63be9c4e228af500ee4780967d7c1c3c441393495aba0a7b5f4",
+      "result": "passed"
+    },
+    {
+      "file": "logic-03.txt",
+      "line": 26,
+      "question_sha256": "4e7a9e15a1d3135fa72ee02b5215cc087f758a60e72f7de176a3f70e7f16cba8",
+      "result": "passed"
+    },
+    {
+      "file": "logic-03.txt",
+      "line": 27,
+      "question_sha256": "1fe10a68c43e0bd3e3efd7c76b942161428aff942b3c8b5f0aa2d1fb237754d6",
+      "result": "passed"
+    },
+    {
+      "file": "logic-03.txt",
+      "line": 28,
+      "question_sha256": "29b18e40d84d5547bc3a163ad4cce806ccc26fad4a939eeeff9ceb0459ec3479",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/logika-dan-berpikir-kritis/03-pola-aturan-dan-generalisasi",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

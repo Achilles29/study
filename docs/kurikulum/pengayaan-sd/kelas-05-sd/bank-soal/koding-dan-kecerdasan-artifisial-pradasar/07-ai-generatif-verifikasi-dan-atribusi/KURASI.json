@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 44,
+  "shared": 56,
+  "csv_sha256": "7c26299a3314f21e61973ada9bbc370e1e2850915faad6838e3be4bdccc1e33c",
+  "alignment": "Keluaran generatif, audit klaim-sumber, ketepatan ringkasan, bias, atribusi serta penggunaan dengan pendamping tanpa akun anak.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/07-ai-generatif-verifikasi-dan-atribusi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "7cbe2d83bb7b6ae7c385fcbf0047354c9d42701158845ff4f23c9bea823e786e",
+      "expected_answer": "18 dari 30 peserta memilih kebun secara sukarela",
+      "reason": "Jumlah, cakupan dan modalitas dipertahankan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "521d0a308b290a4f29eaaeef3e2453e1df523130145cfb915226e73cfa25a2c2",
+      "expected_answer": "tidak didukung oleh rujukan P yang diperiksa",
+      "reason": "P nyata tetapi memuat hari4, bukan2.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "210658efaf7b6337cbd2a613c2cbd944dc2d98f21f7cf91e36910b6c068cd87d",
+      "expected_answer": "Senin hanya jika hujan Jumat pagi; jika tidak tetap Jumat",
+      "reason": "Kondisi belum diketahui; tidak boleh dipastikan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "2733dd52ef305e0899d95b8fd377719d9f860cd09552e641b31d8b02b57e7035",
+      "expected_answer": "alat memberi calon judul; tim memilih dan menyusun laporan sendiri",
+      "reason": "Kontribusi bantuan dan manusia sesuai proses yang diberikan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "404135115c60d92b9894a03e1bd4370de85e5bfe1aeb8e5c5aa9f6b79e35bc64",
+      "expected_answer": "C",
+      "reason": "Irisan ketiga kriteria wajib hanya C.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "b20efb651bbe6416f52c5201ed0284143c1fae3864eab184885ec3bf20f1a17a",
+      "expected_answer": "sesuaikan menjadi empat, betulkan label, tandai ilustrasi",
+      "reason": "Ketiga tuntutan dipenuhi; rupa foto bukan asal pemotretan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "fda98d91364a1e5ec6c2a44a990e27fb95f770000001ea6fcebd39df1b71a4e2",
+      "expected_answer": "menyamaratakan kemampuan dari minat tanpa bukti",
+      "reason": "Minat tidak membuktikan semua kemampuan individu.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "ddacc5a94d4bb2e8f10e704e45416cc9fd21d1a9ffcd2f9c6cb5ea5e8e6ecaf4",
+      "expected_answer": "bibit lebih 2 dari target",
+      "reason": "6×4=24,24−22=2lebih.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "0cab8cf31710ba7280011ee7148159ae294ac0cfcbfe5173604200a65aaa5266",
+      "expected_answer": "12",
+      "reason": "Selisih jumlah, bukan alasan pilihan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "99 dasar relevan dipilih dari paket Koding/KA dan aksesibilitas kelas4 yang sudah terbit; ID serta seluruh isi sumber tetap.",
+    "701 butir baru dibaca saat penulisan dan kurasi; fungsi, keadaan, batas, data uji, makna sumber serta proyek bertanggung jawab diperiksa.",
+    "121 set pengecoh diperbaiki dan satu syarat perencanaan waktu diperjelas sebelum penerbitan.",
+    "Sembilan gambar berbeda dibuka bersama konteksnya; satu gambar sumber sengaja memuat draf salah untuk diaudit.",
+    "Seluruh800 ekspor diikat ke sumber setelah pengacakan;105 pemeriksaan terarah dan38 model/perhitungan terpisah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ]
+}

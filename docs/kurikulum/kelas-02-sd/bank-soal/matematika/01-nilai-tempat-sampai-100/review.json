@@ -1,0 +1,19 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "925fb19e9cb54fae9f9a60c98341e15da34ec79ad6179e9249e687cecf971a75",
+  "review_date": "2026-11-09",
+  "review_rounds": 3,
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 18442,
+    "last_question_id": 18640
+  },
+  "checks": {
+    "structure_and_distribution": "100 soal; 30 mudah, 30 sedang, 40 sulit; empat pilihan unik; semua pembahasan terisi",
+    "hard_answers": "40 kunci soal sulit dihitung ulang dengan enumerasi bilangan dan permutasi kartu",
+    "option_equivalence": "91 baris dengan pilihan angka atau nilai tempat dapat dibandingkan; tidak ada pilihan bernilai sama",
+    "existing_bank": "Dibandingkan dengan 810 soal Matematika kelas 2 yang sudah tersimpan; tidak ada teks identik atau kemiripan karakter >=90 persen"
+  }
+}

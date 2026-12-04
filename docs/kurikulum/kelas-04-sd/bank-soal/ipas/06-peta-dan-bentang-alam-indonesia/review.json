@@ -1,0 +1,35 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "10f2c37aac997f554f4d5902e4aebc813bb573d4fa5eb507e6ebc61bea65e6d8",
+  "sha256_images": {
+    "peta-pulau-indonesia.png": "2df0e7252db777ab6b54369cb6cd64ab3ad5a6881de515d6f92c8be84cf6b742",
+    "061-1.png": "fe3112f2af10356cafde003bf998b6ab6f1872774fca23bba814d2a0ec3e1f80",
+    "073-1.png": "1f8b0eae093f0a2fa3c37c0556ef833fc76626c17b1ed5ab6c4a447890cffe43",
+    "peta-jalan-a.png": "c1e534c7324acb804735988b4d6e31e0cf96880bf03294e189dd8eb1ee6554ec",
+    "peta-jalan-b.png": "aa7573b3942f9624ec26376c6da7678b0d85dea354856fa32d2d4cfae6849331",
+    "peta-jalan-c.png": "ed82fc967b0d4ade40e609afd1cf0ec4875cc5d2eaba9fda98feb270a813250a",
+    "peta-jalan-d.png": "48eaf3dd9c564d02ae84bb479eed334a9f59696fac5b289636afe96076b25721"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "50 butir bentang alam dan kaitan kehidupan masyarakat dipilih dari bank Fase B terkurasi.",
+    "50 butir baru melengkapi pulau utama, arah, legenda, cakupan peta, batas kabupaten/provinsi dalam contoh rekaan, serta perencanaan rute.",
+    "Peta ikhtisar pulau memakai data Natural Earth domain publik; peta jaringan jalan A–D secara tegas rekaan, bukan petunjuk perjalanan nyata.",
+    "20 sulit pada jaringan jalan diuji dengan pencarian lintasan minimum, penghitungan jalur, titik singgah wajib dan perubahan titik tertutup."
+  ],
+  "new_items": 50,
+  "shared_phase_b_items": 50,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Butir bersama Fase B diambil dari naskah yang sudah dikurasi, memakai isi terbaru bank terbit; asal dan nomor soal tercatat satu per satu.",
+    "Butir baru dibaca bersama empat opsi, kunci dan pembahasan; konteks, batas klaim dan data yang diperlukan diperiksa.",
+    "Distribusi 30/30/40, keunikan prompt dan empat opsi, hash berkas gambar serta kecocokan data sumber diperiksa sebelum impor.",
+    "Hitungan peta dan soal baru yang dapat dienumerasi diperiksa terpisah pada VERIFIKASI-INDEPENDEN.json."
+  ]
+}

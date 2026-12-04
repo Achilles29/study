@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "pendidikan-pancasila",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "13ce55efdad61e3b9790dd615955ec58bd67a0f37fd64aa8501cb0383b0d303d",
+  "alignment": "Persatuan dalam keberagaman, gotong royong, komunikasi dan kontribusi lintas perbedaan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/06-persatuan-dalam-keberagaman/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "kontribusi kedua sekolah",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "melintasi lokasi",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "balik panggung",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "tanpa merendahkan",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tanpa memaksa",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "peran nyata",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "mengucapkan terima kasih",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "gabungan yang layak",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/06-persatuan-dalam-keberagaman/gambar/004-1.png",
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "name": "004-1.png",
+      "sha256": "8d52018ee716845cf561ba414dde6dc5f1e403c4549df61107ee28e50621568f"
+    },
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/06-persatuan-dalam-keberagaman/gambar/pendidikan-pancasila-06-diagram.png",
+      "subject": "pendidikan-pancasila",
+      "material": 6,
+      "name": "pendidikan-pancasila-06-diagram.png",
+      "sha256": "7ce7d75b13a6d9275dded68fac6c3bb2d617d990afd1a94d2d2d9bddd8e93bc6"
+    }
+  ]
+}

@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kampung berpenduduk 800 orang di 4 km². Kepadatan menunjukkan ....",
+    "answer": "rata-rata orang tiap satuan luas",
+    "wrong": [
+      "jumlah rumah yang pasti sama",
+      "seluruh orang berada di titik tengah",
+      "jumlah orang yang bepergian setiap hari"
+    ],
+    "explanation": "Kepadatan membandingkan penduduk dengan luas, bukan letak setiap rumah atau perjalanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua desa sama luas, tetapi penduduk P lebih banyak. Menurut data itu P ....",
+    "answer": "lebih padat",
+    "wrong": [
+      "pasti lebih sejahtera",
+      "pasti lebih luas",
+      "tidak mempunyai kebutuhan layanan"
+    ],
+    "explanation": "Jika luas sama, jumlah penduduk lebih besar menghasilkan kepadatan lebih besar. Mutu hidup memerlukan informasi lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Orang berpindah tempat tinggal dari desa ke kota. Dalam contoh ini terjadi ....",
+    "answer": "migrasi menuju perkotaan",
+    "wrong": [
+      "perjalanan pulang-pergi harian saja",
+      "kelahiran penduduk baru",
+      "perubahan batas tanpa orang bergerak"
+    ],
+    "explanation": "Cerita menyatakan perpindahan tempat tinggal, berbeda dari berkunjung atau bekerja lalu pulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pekerja berangkat ke kota pagi lalu pulang ke rumah desanya sore. Tempat tinggalnya ....",
+    "answer": "belum tentu berubah",
+    "wrong": [
+      "pasti menjadi kota pada setiap pagi",
+      "selalu hilang dari semua daftar",
+      "pasti dihitung lahir dua kali"
+    ],
+    "explanation": "Perjalanan rutin dapat berlangsung tanpa pindah rumah. Aturan pencatatan tempat tinggal perlu dibedakan dari lokasi aktivitas.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bayi lahir pada keluarga yang termasuk daftar warga. Jika tidak ada perubahan lain, jumlah warga ....",
+    "answer": "bertambah satu",
+    "wrong": [
+      "tetap karena bayi bukan orang",
+      "berkurang satu",
+      "bertambah dua rumah"
+    ],
+    "explanation": "Pada model semua anggota keluarga dicatat, kelahiran menambah satu orang, bukan jumlah rumah tertentu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu warga pindah ke luar wilayah dan dihapus dari daftar menurut aturan kasus. Tanpa perubahan lain, daftar ....",
+    "answer": "berkurang satu orang",
+    "wrong": [
+      "bertambah satu",
+      "menjadi nol selalu",
+      "bertambah satu layanan"
+    ],
+    "explanation": "Perubahan daftar mengikuti perpindahan satu anggota. Tidak menetapkan seluruh kebutuhan wilayah berubah sama besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta penduduk yang menampilkan total jumlah berbeda dari peta kepadatan karena ....",
+    "answer": "luas ikut diperhitungkan pada kepadatan",
+    "wrong": [
+      "total selalu sama dengan luas",
+      "warna menentukan jumlah orang",
+      "kepadatan tidak memakai penduduk"
+    ],
+    "explanation": "Jumlah dibagi luas memberi ukuran berbeda dari jumlah mentah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rencana layanan sekolah perlu data anak usia sekolah, sebab ....",
+    "answer": "jumlah semua warga belum menunjukkan kelompok sasaran",
+    "wrong": [
+      "semua warga mempunyai umur sama",
+      "anak tidak termasuk penduduk",
+      "satu sekolah selalu cukup untuk semua wilayah"
+    ],
+    "explanation": "Komposisi umur membantu menilai kebutuhan yang spesifik, bukan hanya total.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jumlah rumah tidak sama dengan jumlah penduduk karena ....",
+    "answer": "satu rumah dapat dihuni beberapa orang",
+    "wrong": [
+      "setiap rumah selalu kosong",
+      "semua orang tinggal sendiri",
+      "penduduk diukur dalam meter"
+    ],
+    "explanation": "Unit yang dihitung berbeda. Hubungannya memerlukan keterangan penghuni tiap rumah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peta menunjukkan permukiman jauh dari balai. Untuk menilai akses warga perlu ....",
+    "answer": "rute serta kelayakan menurut pengguna",
+    "wrong": [
+      "warna rumah saja",
+      "nama desa paling panjang",
+      "jumlah huruf balai"
+    ],
+    "explanation": "Jarak gambar perlu dihubungkan dengan jaringan serta kebutuhan pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa warga yang tidak hadir rapat tetap perlu dijangkau saat mendata kebutuhan?",
+    "answer": "ketidakhadiran belum membuktikan tidak ada kebutuhan",
+    "wrong": [
+      "semua yang tidak hadir pasti menolak layanan",
+      "hanya peserta rapat yang termasuk warga",
+      "kebutuhan ditentukan jumlah kursi rapat"
+    ],
+    "explanation": "Ketidakhadiran dapat berkaitan jadwal, akses atau pilihan. Penyebabnya perlu ditelaah tanpa menganggap kebutuhan mereka nihil.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua wilayah mempunyai jumlah penduduk sama. Apakah kebutuhan layanannya pasti identik?",
+    "answer": "belum; umur, kondisi dan akses dapat berbeda",
+    "wrong": [
+      "ya; semua orang memakai kebutuhan sama",
+      "tidak; yang lebih jauh pasti tanpa kebutuhan",
+      "ya; nama wilayah tidak berpengaruh"
+    ],
+    "explanation": "Jumlah saja belum menentukan komposisi serta hambatan yang dialami warga.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan penduduk perlu tanggal karena ....",
+    "answer": "jumlah dan keadaan dapat berubah",
+    "wrong": [
+      "nama orang selalu berubah tiap hari",
+      "semua data lama pasti palsu",
+      "tanggal menentukan luas tanah"
+    ],
+    "explanation": "Tanggal mengikat hasil pada keadaan tertentu dan membantu perbandingan antarwaktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Orang mengunjungi pasar selama satu jam. Data itu langsung menunjukkan ....",
+    "answer": "kehadiran pada kunjungan itu",
+    "wrong": [
+      "pindah rumah secara permanen",
+      "bertambahnya satu kelahiran",
+      "perubahan batas desa"
+    ],
+    "explanation": "Lokasi pada satu waktu tidak sama dengan tempat tinggal yang menetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Istilah persebaran penduduk terutama berkaitan dengan ....",
+    "answer": "letak penduduk antarbagian wilayah",
+    "wrong": [
+      "harga semua barang",
+      "tahun berdirinya museum saja",
+      "jumlah uang satu orang"
+    ],
+    "explanation": "Persebaran menjawab di mana penduduk berada, bukan sekadar jumlah keseluruhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah padat belum tentu semua rumah berjarak sama karena ....",
+    "answer": "kepadatan merangkum rata-rata",
+    "wrong": [
+      "semua angka rata-rata salah",
+      "rumah tidak mempunyai lokasi",
+      "penduduk harus berkumpul di satu titik"
+    ],
+    "explanation": "Rata-rata tidak menggambarkan semua variasi antarpeta kecil atau rumah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan kasus mencatat warga di satu tempat tinggal saja. Tujuannya ....",
+    "answer": "menghindari satu orang dihitung dua kali",
+    "wrong": [
+      "menghilangkan semua pendatang",
+      "mengganti jumlah orang dengan perjalanan",
+      "membuat semua wilayah sama padat"
+    ],
+    "explanation": "Unit orang perlu identitas dan aturan konsisten, tanpa merendahkan asal warga.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Penduduk baru dapat membawa keterampilan berbeda. Sikap kajian yang tepat ialah ....",
+    "answer": "menilai kebutuhan serta kontribusi berdasarkan bukti",
+    "wrong": [
+      "menganggap semua pendatang sama pekerjaannya",
+      "menetapkan asal menentukan kemampuan",
+      "menolak wawancara tanpa mengetahui tujuan"
+    ],
+    "explanation": "Perbedaan tidak cukup dinilai dari label asal. Data dan pengalaman individu/kelompok perlu diperhatikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu terminal ramai pada siang hari. Hal itu belum membuktikan ....",
+    "answer": "semua pengunjung menetap di dekatnya",
+    "wrong": [
+      "ada aktivitas pada waktu itu",
+      "waktu pengamatan perlu dicatat",
+      "jumlah orang dapat dihitung dengan metode"
+    ],
+    "explanation": "Keramaian dapat melibatkan pengunjung atau pekerja dari tempat lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Penyediaan informasi layanan dalam bentuk yang dapat dipahami membantu ....",
+    "answer": "akses bagi kelompok pengguna yang berbeda",
+    "wrong": [
+      "mengubah jumlah warga otomatis",
+      "menghapus kebutuhan sarana",
+      "menjamin seluruh masalah selesai"
+    ],
+    "explanation": "Akses informasi bagian dari layanan, tetapi tidak menggantikan kapasitas dan sarana.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika satu sekolah penuh, data tambahan yang relevan ialah ....",
+    "answer": "kapasitas, peminat dan alternatif akses",
+    "wrong": [
+      "warna dinding saja",
+      "jumlah nama jalan",
+      "lama lagu pembukaan"
+    ],
+    "explanation": "Kebutuhan serta pilihan dapat ditelaah tanpa menebak penyebab dari keadaan penuh saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perubahan batas administrasi tanpa warga pindah berbeda dari ....",
+    "answer": "migrasi fisik tempat tinggal",
+    "wrong": [
+      "perubahan nama daerah",
+      "pengelompokan daftar wilayah",
+      "pemutakhiran keterangan peta"
+    ],
+    "explanation": "Batas dapat berubah sementara orang tetap di rumah yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Survei kebutuhan warga hendaknya menanyakan ....",
+    "answer": "pengalaman serta hambatan yang relevan",
+    "wrong": [
+      "rahasia akun keluarga",
+      "jawaban yang harus menyenangkan petugas",
+      "asal sebagai satu-satunya ukuran kemampuan"
+    ],
+    "explanation": "Pertanyaan perlu sesuai tujuan dan tidak mengumpulkan data pribadi yang tak diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kebutuhan air bersama dinilai menurut jumlah orang dan aturan yang disepakati. Jumlah keluarga saja ....",
+    "answer": "belum tentu cukup tanpa ukuran keluarga",
+    "wrong": [
+      "selalu sama dengan jumlah orang",
+      "membuktikan semua kebutuhan identik",
+      "membuat persediaan tak terbatas"
+    ],
+    "explanation": "Satu keluarga dapat berisi jumlah anggota berbeda. Unit pembagian perlu jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang warga memilih tidak menjawab wawancara. Pencatat sebaiknya ....",
+    "answer": "menandai belum menjawab tanpa mengarang isi",
+    "wrong": [
+      "mengisi jawaban menurut tebakan asalnya",
+      "menulis pasti setuju",
+      "menghitungnya sebagai dua orang"
+    ],
+    "explanation": "Penolakan atau belum terjawab bukan nilai dukungan, dan harus dihormati.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jarak pendek belum berarti akses mudah bila ....",
+    "answer": "ada hambatan rute bagi pengguna",
+    "wrong": [
+      "nama tempat sangat singkat",
+      "peta berwarna terang",
+      "dua rumah berada pada satu kota"
+    ],
+    "explanation": "Kelayakan jalur serta kebutuhan pengguna dapat lebih menentukan daripada jarak lurus.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah pekerja siang dan penduduk malam dapat berbeda karena ....",
+    "answer": "arus perjalanan berubah menurut waktu",
+    "wrong": [
+      "semua daftar pasti bohong",
+      "setiap orang berubah menjadi dua",
+      "waktu tidak memengaruhi kehadiran"
+    ],
+    "explanation": "Lokasi aktivitas dapat berbeda dari tempat tinggal. Kedua pencatatan perlu definisi yang tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Layanan tambahan tidak otomatis bermanfaat bagi semua warga bila ....",
+    "answer": "waktu dan syaratnya tak sesuai kebutuhan",
+    "wrong": [
+      "semua warga pasti menolak",
+      "nama layanan tidak menarik",
+      "jumlah poster kurang berwarna"
+    ],
+    "explanation": "Keberadaan fasilitas berbeda dari kemampuan nyata menggunakan layanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk membandingkan dua tahun, batas wilayah serta cara menghitung perlu ....",
+    "answer": "disamakan atau perubahan dijelaskan",
+    "wrong": [
+      "diabaikan agar angka terlihat sederhana",
+      "diganti setelah hasil keluar",
+      "selalu dianggap identik tanpa pemeriksaan"
+    ],
+    "explanation": "Perbandingan adil membutuhkan cakupan serta unit yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kesimpulan tentang suatu kelompok warga sebaiknya ....",
+    "answer": "sesuai bukti dan konteks",
+    "wrong": [
+      "ditentukan hanya oleh tempat asal",
+      "menganggap semua anggota sama",
+      "mengabaikan pengalaman berbeda"
+    ],
+    "explanation": "Generalisasi perlu bukti. Label sosial tidak menggantikan pengamatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah penduduk 900 di 3 km² memberi kepadatan ....",
+    "answer": "300 orang/km²",
+    "wrong": [
+      "2.700 orang/km²",
+      "30 orang/km²",
+      "900 km²/orang"
+    ],
+    "explanation": "Bagi 900 dengan 3 untuk rata-rata per kilometer persegi.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "P 600 orang di 2 km², Q 800 di 4 km². Yang lebih padat ialah ....",
+    "answer": "P: 300 dibanding Q 200 orang/km²",
+    "wrong": [
+      "Q karena total 800 lebih besar",
+      "sama karena dua wilayah",
+      "P: 200 dibanding Q 300"
+    ],
+    "explanation": "Hitung jumlah per luas, bukan total saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar awal 200 orang, lahir 5, meninggal 2, masuk 8, keluar 3. Akhirnya ....",
+    "answer": "208 orang",
+    "wrong": [
+      "210 orang",
+      "216 orang",
+      "200 orang"
+    ],
+    "explanation": "200+5−2+8−3=208 dengan kejadian saling terpisah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Desa P berpenduduk 100 dan Q 300. Keduanya mempunyai satu layanan masing-masing. Layanan per 100 orang ialah ....",
+    "answer": "P 1 dan Q sepertiga",
+    "wrong": [
+      "keduanya satu per 100",
+      "P sepertiga dan Q 1",
+      "P 100 dan Q 300"
+    ],
+    "explanation": "Satu layanan dibagi jumlah pengguna yang berbeda. Rasio bukan ukuran mutu seluruh layanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Wilayah awal 1.000 orang, bertambah 100 tanpa perubahan luas. Kepadatan ....",
+    "answer": "naik 10%",
+    "wrong": [
+      "turun 10%",
+      "tetap karena luas sama",
+      "naik 100%"
+    ],
+    "explanation": "Jumlah naik 100 dari 1.000 yakni sepersepuluh. Dengan luas tetap, kepadatan naik bagian yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat keluarga beranggota 2,3,4,5 orang. Total sasaran layanan per orang ialah ....",
+    "answer": "14 orang",
+    "wrong": [
+      "4 orang",
+      "5 orang",
+      "20 orang"
+    ],
+    "explanation": "Jumlah anggota 2+3+4+5=14. Empat adalah banyak keluarga, bukan orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bus model memuat 20 orang tiap perjalanan. Untuk 45 orang minimal diperlukan ....",
+    "answer": "3 perjalanan",
+    "wrong": [
+      "2 perjalanan",
+      "4 perjalanan",
+      "45 perjalanan"
+    ],
+    "explanation": "Dua perjalanan hanya 40. Perjalanan ketiga membawa 5 sisanya pada model tanpa hambatan lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok anak 40, dewasa 80, lanjut usia 20, tidak tumpang tindih. Bagian anak dari seluruh warga ialah ....",
+    "answer": "40 dari 140",
+    "wrong": [
+      "40 dari 100",
+      "40 dari 80",
+      "80 dari 140"
+    ],
+    "explanation": "Jumlah keseluruhan 140. Penyebut harus mencakup semua kelompok yang ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Permukiman A ke balai 10 menit lewat jalan datar, B 8 menit lewat tangga. Untuk pengguna yang tidak dapat memakai tangga, pilihan B ....",
+    "answer": "belum; jalur tangga tidak sesuai kebutuhannya",
+    "wrong": [
+      "pasti terbaik karena 8 lebih kecil",
+      "tidak perlu dinilai jalurnya",
+      "membuat A tertutup otomatis"
+    ],
+    "explanation": "Kebutuhan pengguna merupakan syarat akses, bukan waktu saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar mencatat 25 orang datang, tetapi 5 adalah orang sama yang masuk dua kali. Entri tambahan sudah dikonfirmasi. Jumlah orang unik ....",
+    "answer": "20 orang",
+    "wrong": [
+      "25 orang",
+      "30 orang",
+      "5 orang"
+    ],
+    "explanation": "Kurangi lima entri duplikat tambahan dari 25. Peristiwa masuk berbeda dari orang unik.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga titik layanan dapat melayani 30,20,10 orang pada selang sama. Total kapasitas ....",
+    "answer": "60 orang",
+    "wrong": [
+      "30 orang",
+      "20 orang",
+      "600 orang"
+    ],
+    "explanation": "Jumlahkan kapasitas ketika ketiganya dapat digunakan pada batas waktu yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kebutuhan 70 orang, kapasitas 60 pada selang yang sama. Kekurangan ....",
+    "answer": "10 orang",
+    "wrong": [
+      "60 orang",
+      "70 orang",
+      "130 orang"
+    ],
+    "explanation": "Kapasitas kurang 70−60=10. Tambahan perlu dinilai pada waktu yang relevan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah warga tetap 500 tetapi luas daftar berubah dari 5 ke 10 km² karena penyesuaian batas. Kepadatan tercatat ....",
+    "answer": "100 ke 50 orang/km²",
+    "wrong": [
+      "50 ke 100 orang/km²",
+      "tetap 100",
+      "500 ke 1.000 orang/km²"
+    ],
+    "explanation": "Jumlah sama pada luas dua kali memberi rasio setengah. Ini belum membuktikan warga berpindah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kota P punya 60 dari 100 orang di pusat, Q 90 dari 300. Bagian pusat lebih besar ....",
+    "answer": "P: 60% dibanding Q 30%",
+    "wrong": [
+      "Q karena 90 lebih besar",
+      "sama karena sama-sama pusat",
+      "P: 30% dibanding Q 60%"
+    ],
+    "explanation": "Bagi tiap jumlah dengan keseluruhan wilayahnya. Angka total tidak cukup untuk bagian relatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 50 warga sasaran,30 menjawab kebutuhan layanan. Pernyataan yang jujur ....",
+    "answer": "20 belum menjawab, bukan tanpa kebutuhan",
+    "wrong": [
+      "seluruh 50 sudah terwakili persis",
+      "20 pasti setuju jawaban terbanyak",
+      "hanya 30 yang boleh disebut warga"
+    ],
+    "explanation": "Nonrespons membatasi pengetahuan, bukan menghapus keberadaan warga sasaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Warga P pindah ke Q lalu ke R pada tahun sama. Banyak perpindahan dan orang yang disebut ialah ....",
+    "answer": "2 perpindahan,1 orang",
+    "wrong": [
+      "2 perpindahan,2 orang",
+      "1 perpindahan,2 orang",
+      "3 perpindahan,3 orang"
+    ],
+    "explanation": "Tahap perjalanan tidak menambah jumlah individu yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Layanan pusat berjarak 2 km, tetapi jalan memutar 5 km. Perencanaan perjalanan memakai ....",
+    "answer": "rute tersedia 5 km",
+    "wrong": [
+      "jarak 2 km sebagai waktu pasti",
+      "jumlah nama jalan",
+      "rata-rata 3,5 km tanpa tujuan"
+    ],
+    "explanation": "Jarak lurus dan jalur yang dapat ditempuh berbeda. Waktu serta akses perlu data tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar sekolah mencatat 90 anak,15 belajar di luar wilayah dan 10 anak dari luar datang ke sekolah sini. Jika semua lainnya sekolah setempat, jumlah pengguna sekolah sini ....",
+    "answer": "85 anak",
+    "wrong": [
+      "115 anak",
+      "95 anak",
+      "65 anak"
+    ],
+    "explanation": "90−15+10=85. Penduduk anak berbeda dari pengguna fasilitas setempat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua tempat sama-sama menambah satu kelas. Apakah tambahan itu menutup kebutuhan sama besar?",
+    "answer": "belum; cek kapasitas dan kebutuhan",
+    "wrong": [
+      "ya; setiap kelas selalu identik",
+      "tidak; kelas tidak punya fungsi layanan",
+      "ya; jumlah warga tidak relevan"
+    ],
+    "explanation": "Satu unit fasilitas tidak selalu kapasitas sama, dan kebutuhan awal dapat berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah rumah 200, rata-rata penghuni 4 orang pada data yang sudah dihitung. Perkiraan penduduk menurut angka itu ....",
+    "answer": "800 orang",
+    "wrong": [
+      "204 orang",
+      "50 orang",
+      "200 orang"
+    ],
+    "explanation": "200×4=800 pada definisi serta cakupan data tersebut, bukan aturan semua rumah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rute layanan diperpendek dari 30 ke 20 menit. Pengurangannya ....",
+    "answer": "10 menit, sepertiga waktu awal",
+    "wrong": [
+      "10 menit, setengah waktu awal",
+      "20 menit, duapertiga waktu awal",
+      "50 menit"
+    ],
+    "explanation": "Selisih 10, dibanding awal 30 adalah 1/3. Bagian perubahan memakai penyebut awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 80 warga,20 memerlukan jadwal sore. Jika layanan hanya pagi, data itu menandai ....",
+    "answer": "kelompok dengan hambatan waktu",
+    "wrong": [
+      "20 orang pasti tidak tinggal di sini",
+      "layanan pasti tidak diperlukan siapa pun",
+      "semua 80 punya kebutuhan sama"
+    ],
+    "explanation": "Kebutuhan jadwal memberi arah evaluasi, tanpa menganggap seluruh pengguna identik.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar P/Q masing-masing 100, tetapi orang yang tercatat pada keduanya 20. Jika ingin orang unik gabungan ....",
+    "answer": "180 orang",
+    "wrong": [
+      "200 orang",
+      "220 orang",
+      "20 orang"
+    ],
+    "explanation": "100+100−20 menghindari hitung ganda pada irisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah daftar hanya memeriksa satu rumah dan mencatatnya kosong. Mengapa kesimpulan “seluruh wilayah tidak berpenduduk” belum didukung?",
+    "answer": "cakupan satu rumah tidak mewakili seluruh wilayah",
+    "wrong": [
+      "rumah kosong pasti berisi empat orang",
+      "setiap daftar selalu palsu",
+      "nama rumah menentukan jumlah warga"
+    ],
+    "explanation": "Catatan satu rumah tidak menjelaskan keadaan semua rumah lain. Periksa cakupan sebelum membuat klaim menyeluruh.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Layanan baru bersamaan dengan penambahan jalan. Pengguna bertambah. Penyebab tunggal ....",
+    "answer": "belum terpisah antara layanan dan akses jalan",
+    "wrong": [
+      "pasti hanya warna bangunan",
+      "pasti jalan tidak berpengaruh",
+      "sudah terbukti dari urutan waktu saja"
+    ],
+    "explanation": "Dua perubahan bersama membuka penjelasan alternatif bagi kenaikan penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah warga bertambah, tetapi pengguna layanan tetap. Yang dapat dinilai langsung ....",
+    "answer": "rasio turun jika definisi tetap",
+    "wrong": [
+      "seluruh warga baru menolak layanan",
+      "mutu layanan pasti naik",
+      "jumlah layanan pasti bertambah"
+    ],
+    "explanation": "Dengan pembilang tetap dan penyebut naik, bagian relatif turun; alasan memerlukan data lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mendata hanya warga yang dapat datang ke balai berisiko ....",
+    "answer": "melewatkan kebutuhan warga yang sulit bepergian",
+    "wrong": [
+      "mewakili semua hambatan secara pasti",
+      "menghapus seluruh bias otomatis",
+      "membuktikan warga lain tidak membutuhkan"
+    ],
+    "explanation": "Cara menjangkau responden dapat membatasi keterwakilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kapasitas layanan 40 orang per hari selama 3 hari tersedia penuh. Batas total model ....",
+    "answer": "120 orang jika tiap slot dipakai orang berbeda",
+    "wrong": [
+      "40 orang pasti sepanjang tiga hari",
+      "3 orang",
+      "120 orang unik tanpa syarat apa pun"
+    ],
+    "explanation": "Kapasitas slot 120 belum menjadi 120 pengguna unik bila orang yang sama berkunjung berulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penambahan penduduk kota dapat berasal dari migrasi dan pertambahan alami. Untuk memisahkannya perlu ....",
+    "answer": "catatan tiap komponen perubahan",
+    "wrong": [
+      "jumlah poster kota",
+      "warna peta saja",
+      "nama pemimpin kota"
+    ],
+    "explanation": "Total perubahan tidak menentukan besarnya tiap komponen tanpa data.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Warga baru dan lama sama-sama memakai jalan. Kajian dampak sebaiknya ....",
+    "answer": "nilai kedua kebutuhan dan kapasitas",
+    "wrong": [
+      "menganggap satu kelompok selalu penyebab masalah",
+      "memutuskan asal menentukan perilaku semua orang",
+      "hanya mendengar kelompok paling keras"
+    ],
+    "explanation": "Penilaian berbukti menghindari stereotip dan mempertimbangkan pengguna yang terdampak.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02-dasar.txt",
+      "authoring_file_sha256": "b6f9ff8a578e68865d97d6cf5037764676dea6ed55d813dcf1a9ef6e97aabb10",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar warga rekaan awal 1.000 orang. Selama setahun tercatat 30 kelahiran,10 kematian,80 orang masuk dan 50 keluar; kejadian saling terpisah dan lengkap. Luas wilayah tetap 5 km². Semua orang dicatat menurut aturan tempat tinggal yang sama.\n\nJumlah dan kepadatan akhir ialah ....\n[GAMBAR: arus-penduduk.png]",
+    "answer": "1.050 orang;210 orang/km²",
+    "wrong": [
+      "1.100 orang;220 orang/km²",
+      "1.050 orang;200 orang/km²",
+      "1.170 orang;234 orang/km²"
+    ],
+    "explanation": "Perubahan alami 20 dan migrasi bersih 30, total+50.1.050÷5=210.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "arus-penduduk.png": "/www/wwwroot/study/scripts/sd6_stage8/images/arus-penduduk.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar warga rekaan awal 1.000 orang. Selama setahun tercatat 30 kelahiran,10 kematian,80 orang masuk dan 50 keluar; kejadian saling terpisah dan lengkap. Luas wilayah tetap 5 km². Semua orang dicatat menurut aturan tempat tinggal yang sama.\n\nKontribusi migrasi bersih terhadap pertambahan 50 orang ialah ....",
+    "answer": "30 orang atau 60%",
+    "wrong": [
+      "80 orang atau 160%",
+      "50 orang atau 100%",
+      "20 orang atau 40%"
+    ],
+    "explanation": "Migrasi bersih 80−50=30. Dibanding pertambahan total 50, bagiannya 30/50=60%.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar warga rekaan awal 1.000 orang. Selama setahun tercatat 30 kelahiran,10 kematian,80 orang masuk dan 50 keluar; kejadian saling terpisah dan lengkap. Luas wilayah tetap 5 km². Semua orang dicatat menurut aturan tempat tinggal yang sama.\n\nMengapa 80 orang masuk tidak sama dengan kenaikan total?",
+    "answer": "ada yang keluar serta lahir dan meninggal",
+    "wrong": [
+      "orang masuk selalu bukan penduduk",
+      "semua luas wilayah berubah",
+      "kematian menambah jumlah warga"
+    ],
+    "explanation": "Neraca memakai semua kejadian, bukan satu komponen. Cakupan serta aturan yang tetap memungkinkan perhitungan ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar warga rekaan awal 1.000 orang. Selama setahun tercatat 30 kelahiran,10 kematian,80 orang masuk dan 50 keluar; kejadian saling terpisah dan lengkap. Luas wilayah tetap 5 km². Semua orang dicatat menurut aturan tempat tinggal yang sama.\n\nJika 20 entri masuk ternyata salinan tambahan yang sudah dihitung, jumlah akhir yang dikoreksi ialah ....",
+    "answer": "1.030 orang",
+    "wrong": [
+      "1.070 orang",
+      "1.000 orang",
+      "1.080 orang"
+    ],
+    "explanation": "Kurangi 20 duplikasi dari 1.050. Orang unik, bukan banyak baris catatan, menjadi unit daftar ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar warga rekaan awal 1.000 orang. Selama setahun tercatat 30 kelahiran,10 kematian,80 orang masuk dan 50 keluar; kejadian saling terpisah dan lengkap. Luas wilayah tetap 5 km². Semua orang dicatat menurut aturan tempat tinggal yang sama.\n\nData ini belum cukup menentukan ....",
+    "answer": "jumlah ruang kelas tambahan yang diperlukan",
+    "wrong": [
+      "pertambahan jumlah warga",
+      "luas yang dipakai sebagai penyebut",
+      "migrasi bersih pada daftar"
+    ],
+    "explanation": "Kebutuhan sekolah memerlukan umur, kapasitas serta pilihan akses, bukan hanya jumlah seluruh penduduk.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model, daerah pusat berpenduduk 300 dan pinggiran 700. Lima tahun kemudian pusat 400 dan pinggiran 1.200. Batas serta aturan tetap. Tidak diberikan data kelahiran, kematian atau migrasi tiap bagian; kedua waktu merupakan jumlah penduduk setempat.\n\nBagian penduduk pusat berubah dari ....",
+    "answer": "30% menjadi 25%",
+    "wrong": [
+      "30% menjadi 40%",
+      "300% menjadi 400%",
+      "70% menjadi 75%"
+    ],
+    "explanation": "Awal 300/1.000=30%, akhir 400/1.600=25%. Jumlah pusat naik tetapi bagiannya turun karena gabungan tumbuh lebih cepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model, daerah pusat berpenduduk 300 dan pinggiran 700. Lima tahun kemudian pusat 400 dan pinggiran 1.200. Batas serta aturan tetap. Tidak diberikan data kelahiran, kematian atau migrasi tiap bagian; kedua waktu merupakan jumlah penduduk setempat.\n\nApa yang keliru jika pusat disebut kehilangan 100 warga karena bagiannya turun?",
+    "answer": "jumlah pusat justru bertambah 100",
+    "wrong": [
+      "bagian relatif tidak pernah bisa turun",
+      "pinggiran pasti kosong",
+      "angka 400 tidak termasuk penduduk"
+    ],
+    "explanation": "Persentase dan jumlah berbeda. Penurunan bagian tidak otomatis berarti penurunan orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model, daerah pusat berpenduduk 300 dan pinggiran 700. Lima tahun kemudian pusat 400 dan pinggiran 1.200. Batas serta aturan tetap. Tidak diberikan data kelahiran, kematian atau migrasi tiap bagian; kedua waktu merupakan jumlah penduduk setempat.\n\nApakah perubahan ini membuktikan semua tambahan pinggiran berasal dari pusat?",
+    "answer": "belum; komponen perubahan belum diketahui",
+    "wrong": [
+      "ya; dua waktu menentukan semua perjalanan",
+      "belum; jumlah pinggiran pasti salah",
+      "ya; kelahiran tidak pernah menambah warga"
+    ],
+    "explanation": "Neraca wilayah dapat dipengaruhi beberapa kejadian. Total dua waktu belum melacak asal individu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model, daerah pusat berpenduduk 300 dan pinggiran 700. Lima tahun kemudian pusat 400 dan pinggiran 1.200. Batas serta aturan tetap. Tidak diberikan data kelahiran, kematian atau migrasi tiap bagian; kedua waktu merupakan jumlah penduduk setempat.\n\nJika kapasitas pusat tetap 100 pengguna, rasio kapasitas per penduduk pusat ....",
+    "answer": "turun dari 1/3 ke 1/4",
+    "wrong": [
+      "naik dari 1/4 ke 1/3",
+      "tetap karena kapasitas sama",
+      "menjadi 100%"
+    ],
+    "explanation": "Pembilang 100 tetap, penyebut 300 ke 400 meningkat. Ini belum menilai mutu atau pemakaian sebenarnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model, daerah pusat berpenduduk 300 dan pinggiran 700. Lima tahun kemudian pusat 400 dan pinggiran 1.200. Batas serta aturan tetap. Tidak diberikan data kelahiran, kematian atau migrasi tiap bagian; kedua waktu merupakan jumlah penduduk setempat.\n\nPerencanaan yang lebih tepat memerlukan ....",
+    "answer": "komposisi sasaran dan akses di kedua bagian",
+    "wrong": [
+      "menganggap semua pinggiran kebutuhannya sama",
+      "menghapus jumlah pusat karena persentase turun",
+      "memilih bagian berwarna paling terang"
+    ],
+    "explanation": "Pertumbuhan berbeda perlu data kebutuhan serta kapasitas, tanpa menebak dari label pusat/pinggiran saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga permukiman rekaan berpenduduk P 40,Q 30,R 30. Dua calon lokasi balai X/Y memberi waktu jalan: X(P 5,Q 10,R 25 menit), Y(P 15,Q 10,R 10). Tujuan wajib semua permukiman paling lama 20 menit; sesudah itu pilih rata-rata waktu seluruh 100 warga paling kecil. Setiap warga mengikuti waktu permukimannya.\n\nCalon yang lolos syarat wajib ialah ....",
+    "answer": "Y saja",
+    "wrong": [
+      "X saja",
+      "keduanya",
+      "tidak ada"
+    ],
+    "explanation": "X gagal untuk R 25>20. Y 15,10,10 memenuhi semua, meski sebagian P waktunya lebih lama.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga permukiman rekaan berpenduduk P 40,Q 30,R 30. Dua calon lokasi balai X/Y memberi waktu jalan: X(P 5,Q 10,R 25 menit), Y(P 15,Q 10,R 10). Tujuan wajib semua permukiman paling lama 20 menit; sesudah itu pilih rata-rata waktu seluruh 100 warga paling kecil. Setiap warga mengikuti waktu permukimannya.\n\nRata-rata waktu berbobot penduduk untuk Y ialah ....",
+    "answer": "12 menit",
+    "wrong": [
+      "11,67 menit",
+      "10 menit",
+      "15 menit"
+    ],
+    "explanation": "40×15+30×10+30×10=1.200 menit-orang, dibagi 100 menjadi 12. Rata-rata tiga lokasi tanpa bobot berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga permukiman rekaan berpenduduk P 40,Q 30,R 30. Dua calon lokasi balai X/Y memberi waktu jalan: X(P 5,Q 10,R 25 menit), Y(P 15,Q 10,R 10). Tujuan wajib semua permukiman paling lama 20 menit; sesudah itu pilih rata-rata waktu seluruh 100 warga paling kecil. Setiap warga mengikuti waktu permukimannya.\n\nMengapa memilih X hanya dari kelompok P belum sesuai tujuan?",
+    "answer": "mengabaikan hambatan R dan syarat semua",
+    "wrong": [
+      "P tidak termasuk penduduk",
+      "waktu 5 selalu salah",
+      "balai tidak dapat berada dekat P"
+    ],
+    "explanation": "Tujuan mempertimbangkan seluruh permukiman dan batas maksimum, bukan kebutuhan kelompok terbesar saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga permukiman rekaan berpenduduk P 40,Q 30,R 30. Dua calon lokasi balai X/Y memberi waktu jalan: X(P 5,Q 10,R 25 menit), Y(P 15,Q 10,R 10). Tujuan wajib semua permukiman paling lama 20 menit; sesudah itu pilih rata-rata waktu seluruh 100 warga paling kecil. Setiap warga mengikuti waktu permukimannya.\n\nApakah Y pasti dapat diakses pengguna yang tidak bisa melewati tangga?",
+    "answer": "belum; kondisi jalur belum diberikan",
+    "wrong": [
+      "ya;15 menit selalu berarti tanpa tangga",
+      "tidak; seluruh jalur pasti bertangga",
+      "ya; waktu rata-rata mengganti syarat akses"
+    ],
+    "explanation": "Waktu merupakan satu dimensi akses. Kelayakan rute menurut kebutuhan pengguna perlu data tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga permukiman rekaan berpenduduk P 40,Q 30,R 30. Dua calon lokasi balai X/Y memberi waktu jalan: X(P 5,Q 10,R 25 menit), Y(P 15,Q 10,R 10). Tujuan wajib semua permukiman paling lama 20 menit; sesudah itu pilih rata-rata waktu seluruh 100 warga paling kecil. Setiap warga mengikuti waktu permukimannya.\n\nJika batas diubah menjadi 10 menit untuk semua, hasilnya ....",
+    "answer": "tidak ada yang lolos batas baru",
+    "wrong": [
+      "Y tetap lolos",
+      "X tetap lolos",
+      "keduanya lolos"
+    ],
+    "explanation": "P ke Y 15 dan R ke X 25 melampaui 10. Kriteria baru memerlukan peninjauan lokasi atau rancangan akses.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Desa A tercatat 500 penduduk. Setiap pagi 120 penduduk A bekerja ke kota dan pulang sore;80 orang dari luar datang bekerja di A. Tidak ada pindah tempat tinggal. Angka kehadiran siang mengabaikan perjalanan lain. Daftar tempat tinggal tetap berbeda dari hitungan orang yang sedang berada di A.\n\nKehadiran siang menurut model ialah ....",
+    "answer": "460 orang",
+    "wrong": [
+      "700 orang",
+      "540 orang",
+      "380 orang"
+    ],
+    "explanation": "500−120+80=460. Orang beraktivitas di lokasi tidak sama dengan jumlah penduduk tempat tinggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Desa A tercatat 500 penduduk. Setiap pagi 120 penduduk A bekerja ke kota dan pulang sore;80 orang dari luar datang bekerja di A. Tidak ada pindah tempat tinggal. Angka kehadiran siang mengabaikan perjalanan lain. Daftar tempat tinggal tetap berbeda dari hitungan orang yang sedang berada di A.\n\nJumlah penduduk A setelah perjalanan rutin itu ialah ....",
+    "answer": "500 orang",
+    "wrong": [
+      "460 orang",
+      "580 orang",
+      "620 orang"
+    ],
+    "explanation": "Tidak ada perubahan tempat tinggal. Komuter keluar/masuk tidak otomatis memindahkan keanggotaan daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Desa A tercatat 500 penduduk. Setiap pagi 120 penduduk A bekerja ke kota dan pulang sore;80 orang dari luar datang bekerja di A. Tidak ada pindah tempat tinggal. Angka kehadiran siang mengabaikan perjalanan lain. Daftar tempat tinggal tetap berbeda dari hitungan orang yang sedang berada di A.\n\nMengapa kebutuhan pasar siang dapat berbeda dari layanan tempat tinggal malam?",
+    "answer": "pengguna menurut waktu dapat berbeda",
+    "wrong": [
+      "semua orang masuk langsung menjadi penduduk baru",
+      "seluruh pekerja tidak memerlukan layanan",
+      "jumlah siang selalu sama dengan rumah"
+    ],
+    "explanation": "Perencanaan perlu unit serta waktu sasaran. Pengguna yang hadir dapat termasuk orang dari luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Desa A tercatat 500 penduduk. Setiap pagi 120 penduduk A bekerja ke kota dan pulang sore;80 orang dari luar datang bekerja di A. Tidak ada pindah tempat tinggal. Angka kehadiran siang mengabaikan perjalanan lain. Daftar tempat tinggal tetap berbeda dari hitungan orang yang sedang berada di A.\n\nJika 40 dari 120 pekerja akhirnya benar-benar pindah rumah keluar A, tanpa perubahan lain, penduduk baru ....",
+    "answer": "460 orang",
+    "wrong": [
+      "420 orang",
+      "540 orang",
+      "500 orang"
+    ],
+    "explanation": "Hanya perpindahan tempat tinggal 40 yang mengubah daftar, menjadi 500−40=460. Perjalanan rutin sisanya tidak dikurangkan lagi dari penduduk.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Desa A tercatat 500 penduduk. Setiap pagi 120 penduduk A bekerja ke kota dan pulang sore;80 orang dari luar datang bekerja di A. Tidak ada pindah tempat tinggal. Angka kehadiran siang mengabaikan perjalanan lain. Daftar tempat tinggal tetap berbeda dari hitungan orang yang sedang berada di A.\n\nCatatan yang mencegah kekeliruan ialah ....",
+    "answer": "pisahkan tempat tinggal, kunjungan dan tanggal",
+    "wrong": [
+      "jumlahkan semua perjalanan sebagai orang baru",
+      "hapus identitas unit hitungan",
+      "anggap satu kunjungan sama dengan satu kelahiran"
+    ],
+    "explanation": "Definisi yang jelas membedakan stok penduduk dari arus mobilitas serta kehadiran.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kapasitas kelas baru di wilayah rekaan 60 anak. Penduduk usia sasaran wilayah 80 anak;20 bersekolah di luar,10 anak dari luar memilih kelas di sini. Semua pilihan terkonfirmasi dan tidak tumpang tindih. Belum ada ruang tambahan.\n\nKebutuhan kelas setempat dan kekurangannya ialah ....",
+    "answer": "70 anak;kurang 10 tempat",
+    "wrong": [
+      "90 anak;kurang 30",
+      "60 anak;tidak kurang",
+      "110 anak;kurang 50"
+    ],
+    "explanation": "80−20+10=70 pengguna. Kapasitas 60 kurang 10, bukan semua penduduk sasaran otomatis bersekolah lokal.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kapasitas kelas baru di wilayah rekaan 60 anak. Penduduk usia sasaran wilayah 80 anak;20 bersekolah di luar,10 anak dari luar memilih kelas di sini. Semua pilihan terkonfirmasi dan tidak tumpang tindih. Belum ada ruang tambahan.\n\nMengapa memperluas menjadi 80 tempat belum berarti semua 80 akan dipakai?",
+    "answer": "pilihan serta kehadiran pengguna perlu dinilai",
+    "wrong": [
+      "kapasitas tidak pernah berpengaruh",
+      "anak luar selalu dilarang dalam kasus ini",
+      "jumlah penduduk pasti turun"
+    ],
+    "explanation": "Kapasitas adalah kemampuan melayani, berbeda dari pemakaian aktual. Data pilihan dapat berubah menurut waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kapasitas kelas baru di wilayah rekaan 60 anak. Penduduk usia sasaran wilayah 80 anak;20 bersekolah di luar,10 anak dari luar memilih kelas di sini. Semua pilihan terkonfirmasi dan tidak tumpang tindih. Belum ada ruang tambahan.\n\nJika batas masuk hanya memakai tempat tinggal tanpa melihat 10 pengguna luar yang sudah disepakati, analisis ....",
+    "answer": "mengubah aturan kasus dan mengabaikan pengguna",
+    "wrong": [
+      "menambah ketelitian tanpa konsekuensi",
+      "tetap sama dengan 70 secara pasti",
+      "membuktikan semua penduduk menolak"
+    ],
+    "explanation": "Keputusan perlu mengikuti aturan serta pihak terdampak yang dinyatakan, bukan diam-diam mengganti sasaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kapasitas kelas baru di wilayah rekaan 60 anak. Penduduk usia sasaran wilayah 80 anak;20 bersekolah di luar,10 anak dari luar memilih kelas di sini. Semua pilihan terkonfirmasi dan tidak tumpang tindih. Belum ada ruang tambahan.\n\nTambahan data paling relevan bagi rencana tahun depan ialah ....",
+    "answer": "perubahan angkatan serta pilihan sekolah",
+    "wrong": [
+      "warna bangku paling cerah",
+      "jumlah nama guru tanpa kapasitas",
+      "panjang judul sekolah"
+    ],
+    "explanation": "Kebutuhan berubah karena kelompok umur serta arus pengguna. Data setahun bukan jaminan semua tahun.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kapasitas kelas baru di wilayah rekaan 60 anak. Penduduk usia sasaran wilayah 80 anak;20 bersekolah di luar,10 anak dari luar memilih kelas di sini. Semua pilihan terkonfirmasi dan tidak tumpang tindih. Belum ada ruang tambahan.\n\nJika 10 pengguna yang belum tertampung diberi alternatif, apa yang perlu diperiksa?",
+    "answer": "akses dan kapasitas nyata",
+    "wrong": [
+      "hanya jarak lurus pada brosur",
+      "asal keluarga sebagai ukuran kemampuan",
+      "jumlah poster yang dibagikan"
+    ],
+    "explanation": "Alternatif perlu dapat digunakan sesuai kebutuhan, bukan sekadar disebut tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar layanan mempunyai 100 entri dari P dan 80 dari Q. Sebanyak 30 entri menunjuk orang sama yang tercatat sekali di masing-masing daftar. Selain irisan itu, tidak ada duplikasi. Layanan dapat melayani 160 orang unik.\n\nJumlah orang unik dan selisih terhadap kapasitas ialah ....",
+    "answer": "150 orang;kapasitas lebih 10",
+    "wrong": [
+      "180 orang;kurang 20",
+      "210 orang;kurang 50",
+      "130 orang;lebih 30"
+    ],
+    "explanation": "100+80−30=150. Irisan dikurangkan sekali; kapasitas 160 menyisakan 10 slot.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar layanan mempunyai 100 entri dari P dan 80 dari Q. Sebanyak 30 entri menunjuk orang sama yang tercatat sekali di masing-masing daftar. Selain irisan itu, tidak ada duplikasi. Layanan dapat melayani 160 orang unik.\n\nMengapa menjumlahkan 100+80 sebagai pengguna unik keliru?",
+    "answer": "30 orang dihitung dua kali",
+    "wrong": [
+      "kedua daftar pasti seluruhnya sama",
+      "semua entri Q tidak berlaku",
+      "kapasitas harus dikurangkan dari daftar"
+    ],
+    "explanation": "Unit layanan adalah orang unik, bukan jumlah kemunculan pada dua sumber.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar layanan mempunyai 100 entri dari P dan 80 dari Q. Sebanyak 30 entri menunjuk orang sama yang tercatat sekali di masing-masing daftar. Selain irisan itu, tidak ada duplikasi. Layanan dapat melayani 160 orang unik.\n\nJika kebutuhan tiap orang sama menurut model, prioritas berdasarkan besar daftar saja ....",
+    "answer": "perlu mempertimbangkan irisan serta aturan adil",
+    "wrong": [
+      "selalu menjamin semua terlayani",
+      "membuktikan Q tak membutuhkan layanan",
+      "boleh menghapus semua pengguna P"
+    ],
+    "explanation": "Tumpang tindih memengaruhi banyak sasaran nyata; dasar pembagian harus jelas dan dapat ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar layanan mempunyai 100 entri dari P dan 80 dari Q. Sebanyak 30 entri menunjuk orang sama yang tercatat sekali di masing-masing daftar. Selain irisan itu, tidak ada duplikasi. Layanan dapat melayani 160 orang unik.\n\nSatu orang meminta identitas rinci tidak diumumkan. Laporan publik dapat ....",
+    "answer": "memakai jumlah agregat sesuai izin",
+    "wrong": [
+      "memajang seluruh data pribadi agar dipercaya",
+      "menghapus orang itu dari layanan",
+      "menggandakan catatannya tanpa nama"
+    ],
+    "explanation": "Keterlacakan dapat dijaga melalui pemeriksaan terbatas tanpa membuka identitas yang tidak perlu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar layanan mempunyai 100 entri dari P dan 80 dari Q. Sebanyak 30 entri menunjuk orang sama yang tercatat sekali di masing-masing daftar. Selain irisan itu, tidak ada duplikasi. Layanan dapat melayani 160 orang unik.\n\nJika irisan belum diperiksa, kisaran gabungan dua daftar paling umum ialah ....",
+    "answer": "100 hingga 180 orang",
+    "wrong": [
+      "30 hingga 80 orang",
+      "selalu 150 orang tepat",
+      "180 hingga 260 orang"
+    ],
+    "explanation": "Minimum saat seluruh 80 Q termasuk 100 P, maksimum tanpa irisan 180. Nilai tepat perlu pemeriksaan identitas sesuai aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah rekaan awal 2 km² berpenduduk 600. Dua tahun kemudian luas tetap, jumlah 800. Kelompok lanjut usia awal 60 dan akhir 160, dengan definisi umur sama. Tidak ada data perpindahan tiap kelompok atau keadaan kesehatan.\n\nKepadatan dan bagian lanjut usia akhir ialah ....",
+    "answer": "400 orang/km²;20%",
+    "wrong": [
+      "300 orang/km²;20%",
+      "400 orang/km²;10%",
+      "800 orang/km²;25%"
+    ],
+    "explanation": "800÷2=400.160÷800=20%; awal 60÷600=10%, sehingga komposisi berubah selain total.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah rekaan awal 2 km² berpenduduk 600. Dua tahun kemudian luas tetap, jumlah 800. Kelompok lanjut usia awal 60 dan akhir 160, dengan definisi umur sama. Tidak ada data perpindahan tiap kelompok atau keadaan kesehatan.\n\nPerubahan bagian lanjut usia ialah ....",
+    "answer": "naik 10 poin persentase",
+    "wrong": [
+      "naik 100 poin persentase",
+      "turun 10 poin persentase",
+      "tetap karena definisinya sama"
+    ],
+    "explanation": "Dari 10% ke 20% selisih 10 poin persentase. Itu berbeda dari pertambahan relatif 100% pada persentasenya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah rekaan awal 2 km² berpenduduk 600. Dua tahun kemudian luas tetap, jumlah 800. Kelompok lanjut usia awal 60 dan akhir 160, dengan definisi umur sama. Tidak ada data perpindahan tiap kelompok atau keadaan kesehatan.\n\nApa yang belum dapat ditentukan?",
+    "answer": "jumlah kebutuhan medis tiap orang",
+    "wrong": [
+      "jumlah lanjut usia tercatat",
+      "luas wilayah yang dipakai",
+      "bagian kelompok umur akhir"
+    ],
+    "explanation": "Umur dan jumlah bukan diagnosis. Perencanaan kebutuhan spesifik memerlukan data serta pihak yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah rekaan awal 2 km² berpenduduk 600. Dua tahun kemudian luas tetap, jumlah 800. Kelompok lanjut usia awal 60 dan akhir 160, dengan definisi umur sama. Tidak ada data perpindahan tiap kelompok atau keadaan kesehatan.\n\nMengapa layanan yang sama selama dua tahun belum tentu cukup?",
+    "answer": "jumlah dan komposisi sasaran berubah",
+    "wrong": [
+      "semua orang lanjut usia identik kebutuhannya",
+      "luas tetap menjamin semua kebutuhan tetap",
+      "kepadatan menentukan diagnosis"
+    ],
+    "explanation": "Perubahan kelompok serta total dapat mengubah permintaan. Penilaian perlu menghindari asumsi seragam tentang individu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah rekaan awal 2 km² berpenduduk 600. Dua tahun kemudian luas tetap, jumlah 800. Kelompok lanjut usia awal 60 dan akhir 160, dengan definisi umur sama. Tidak ada data perpindahan tiap kelompok atau keadaan kesehatan.\n\nCatatan apa paling berguna untuk membandingkan kelompok dengan tepat?",
+    "answer": "batas umur, cakupan dan waktu pencatatan",
+    "wrong": [
+      "warna diagram saja",
+      "jumlah tanda tangan publik",
+      "asal daerah sebagai pengganti umur"
+    ],
+    "explanation": "Definisi serta cakupan yang konsisten membuat angka sebanding dan menunjukkan bila metode berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua layanan bergerak bisa dijadwalkan pagi atau sore. Kebutuhan yang terkonfirmasi: kelompok P 30 orang hanya pagi,Q 20 hanya sore,R 10 bisa keduanya. Satu sesi menampung 40 orang. Biaya satu sesi 3 kupon; anggaran 6. Tidak ada orang yang perlu dilayani dua kali pada selang ini.\n\nJadwal yang dapat mencakup semua 60 orang ialah ....",
+    "answer": "satu pagi dan satu sore",
+    "wrong": [
+      "dua pagi",
+      "dua sore",
+      "satu pagi saja"
+    ],
+    "explanation": "P perlu pagi dan Q sore. Dua sesi tersedia dalam anggaran; R dapat ditempatkan pada slot yang tersisa tanpa hitung ganda.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua layanan bergerak bisa dijadwalkan pagi atau sore. Kebutuhan yang terkonfirmasi: kelompok P 30 orang hanya pagi,Q 20 hanya sore,R 10 bisa keduanya. Satu sesi menampung 40 orang. Biaya satu sesi 3 kupon; anggaran 6. Tidak ada orang yang perlu dilayani dua kali pada selang ini.\n\nJika seluruh R ikut pagi, jumlah pagi/sore menjadi ....",
+    "answer": "40 dan 20",
+    "wrong": [
+      "30 dan 30",
+      "50 dan 10",
+      "60 dan 0"
+    ],
+    "explanation": "P 30+R 10=40, Q 20 sore; kedua sesi tidak melampaui kapasitas.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua layanan bergerak bisa dijadwalkan pagi atau sore. Kebutuhan yang terkonfirmasi: kelompok P 30 orang hanya pagi,Q 20 hanya sore,R 10 bisa keduanya. Satu sesi menampung 40 orang. Biaya satu sesi 3 kupon; anggaran 6. Tidak ada orang yang perlu dilayani dua kali pada selang ini.\n\nMengapa memaksimalkan peserta pada satu waktu saja gagal?",
+    "answer": "kelompok beda waktu terlewat",
+    "wrong": [
+      "semua orang mempunyai jadwal sama",
+      "anggaran tidak dapat dipakai dua sesi",
+      "jumlah orang unik harus dua kali"
+    ],
+    "explanation": "Tujuan semua sasaran memerlukan variasi jadwal, bukan hanya sesi yang tampak paling ramai.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua layanan bergerak bisa dijadwalkan pagi atau sore. Kebutuhan yang terkonfirmasi: kelompok P 30 orang hanya pagi,Q 20 hanya sore,R 10 bisa keduanya. Satu sesi menampung 40 orang. Biaya satu sesi 3 kupon; anggaran 6. Tidak ada orang yang perlu dilayani dua kali pada selang ini.\n\nJika anggaran turun menjadi 3, apa yang harus dilaporkan?",
+    "answer": "belum dapat mencakup semua",
+    "wrong": [
+      "semua 60 pasti bisa masuk 40 slot",
+      "P dan Q dianggap tidak punya kebutuhan",
+      "jadwal otomatis berubah tanpa konsultasi"
+    ],
+    "explanation": "Satu sesi tidak mencakup kedua kelompok dengan waktu wajib berbeda. Perlu penyesuaian atau sumber lain yang nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua layanan bergerak bisa dijadwalkan pagi atau sore. Kebutuhan yang terkonfirmasi: kelompok P 30 orang hanya pagi,Q 20 hanya sore,R 10 bisa keduanya. Satu sesi menampung 40 orang. Biaya satu sesi 3 kupon; anggaran 6. Tidak ada orang yang perlu dilayani dua kali pada selang ini.\n\nKeberhasilan pelaksanaan paling tepat diperiksa melalui ....",
+    "answer": "orang unik terlayani dan hambatan yang tersisa",
+    "wrong": [
+      "jumlah kursi kosong saja",
+      "ramainya foto tanpa daftar cakupan",
+      "banyak poster jadwal"
+    ],
+    "explanation": "Kehadiran serta akses nyata perlu ditinjau terhadap sasaran, bukan hanya kapasitas rencana.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "grade": "sd_6",
+      "material": 2,
+      "skill": "Jumlah dan kepadatan penduduk, mobilitas, perubahan komposisi, kebutuhan serta akses layanan dengan aturan pencatatan eksplisit.",
+      "authoring_file": "scripts/sd6_stage8/pengayaan-sosial-olimpiade-ips-02.txt",
+      "authoring_file_sha256": "fed4118b088c0c38921f2efb1cfba2c2fb350510d8ddcf9d611c535aef346084",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

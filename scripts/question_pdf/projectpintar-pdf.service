@@ -1,0 +1,21 @@
+[Unit]
+Description=Project Pintar private question PDF parser
+After=local-fs.target systemd-tmpfiles-setup.service
+[Service]
+Type=simple
+User=www
+Group=www
+WorkingDirectory=/www/wwwroot/study/scripts/question_pdf
+ExecStartPre=/usr/bin/mkdir -p /tmp/projectpintar-pdf
+ExecStart=/usr/bin/python3 -B /www/wwwroot/study/scripts/question_pdf/server.py
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/tmp/projectpintar-pdf
+RestrictAddressFamilies=AF_UNIX
+MemoryMax=700M
+TasksMax=8
+UMask=0007
+[Install]
+WantedBy=multi-user.target

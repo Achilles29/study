@@ -1,0 +1,15 @@
+# Kelas 7 tahap 3 — selesai dan terverifikasi
+
+1. Selesai 30 November 2026: PJOK, Informatika, Koding dan Kecerdasan Artifisial, masing-masing seluruh delapan bab. Tambahan 24 materi/2.400 aktif; tiap materi 30 mudah/30 sedang/40 sulit.
+2. Asal 1.002 baru/1.398 prasyarat terkurasi dengan ID bersama. PJOK 362/438, Informatika 320/480, Koding dan KA 320/480. Semua 960 sulit baru; tambahan 21 mudah dan21sedang kebugaran baru karena sumber lama sudah dipakai kelas7.
+3. Ada 702 soal teks pada139bacaan/kasus serta300soal komputasi dari60desain dengan5varian parameter masing-masing. Variasi bukan konteks independen dan label sulit belum dikalibrasi peserta olimpiade.
+4. Riset bagian FaseD pada tiga panduan resmi2025, Kemenkes gizi remaja, CDC panas/gegar otak, MDN jaringan, NISTAI600-1 bagian risiko dan evaluasi. Batas pembacaan tercatat RESEARCH.json dan RESEARCH-TAHAP-3.md. Tidak mengklaim membaca seluruh dokumen.
+5. Semua24ilustrasi baru dan6gambar sumber berbeda ditinjau pada lembar kontak. Total30gambar berbeda/34referensi cocok hash dan piksel tersimpan.
+6. Sebanyak300soal komputasi lolos evaluator terpisah (interpreter, enumerasi, pencarian rute, pecahan eksak) dan36perhitungan kasus tertulis terikat ke kunci. Kurasi memperbaiki28rumusan pilihan,10bahasa, kalimat jalurlempar, satu kondisi if awal, dan duplikasi pola grid sebelum terbit.
+7. Seluruh24preflightnative lulus sebelumapply. Informatika memakai kode master tik, PJOK penjaskes, KodingKA koding-ka. Tidak membuat atau mengubah master. Semua2.400 isi cocok saat baca balik termasuk prompt, opsi berurutan,kunci,pembahasan,kelas,mapel,tingkat,kesulitan,status,fingerprint,versi,media.
+8. Snapshot privat /root/backups/smp7-stage3-20261130/before.json dan after.json. Seluruh55.701soal lama,opsi,versi,metadata,cakupanawal persis tetap. Ada1.002IDbaru milik tahap3 dan1.398cakupan tambahan padaIDprasyarat.
+9. Pekerjaan paralel menambah140soal SD2 (pilihan ganda/uraian) di luar tugas ini. Snapshotakhir56.843soal=55.701awal+1.002tahap3+140eksternal. Semuanya dipertahankan; aktivitas eksternal dicatat terpisah dalam audit, tidak diklaim sebagai hasil tahap3.
+10. Kumulatif kelas7sembilanmapel/72materi/7.200aktif. Hanya24barisprogresCSVdiubah;980tautanlokal,2.400bloksoal,34entri gambar,checksum serta pengikatan sumber lulus. Sintaks Python dan duaCLI PHP lulus. Distribusi kunci A605/B563/C623/D609.
+11. Katalog/progresMD ditambah marker smp7-stage3-20261130 dengan seluruh byte awal dipertahankan. Importer stage2 tetap identik. Tidak ada agen baru,commit,deploy,atau perubahan aplikasi lain.
+12. Paket terbit dibekukan: jangan menjalankan build.py,quant.py,select_foundations.py,curate.py,images.py,document.py atau penulis ulang. Revisi konten perlu memeriksa versi serta dampak IDbersama. publish.pyapply hanya untukresume dengan digest sama.
+13. Katalog docs/kurikulum/kelas-07-smp/bank-soal/README.md. Berikutnya Seni Musik,SeniRupa,SeniTari,laluPrakarya/pengayaan. Teater,agama/kepercayaan,muatanlokal tetap dilewati. Tahap3sudah selesai; belum seluruhkelas7.

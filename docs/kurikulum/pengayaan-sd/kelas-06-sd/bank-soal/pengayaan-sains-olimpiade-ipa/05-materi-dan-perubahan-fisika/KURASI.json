@@ -1,0 +1,305 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "subject": "pengayaan-sains-olimpiade-ipa",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "812ba085deb01187f6ce6461ac0ea341b841c5717860e9cfb5f64cec52bb95ad",
+  "alignment": "Sifat bahan, perubahan wujud, pelarutan, pemisahan dan massa pada batas sistem dengan mempertimbangkan ketelitian ukur.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/05-materi-dan-perubahan-fisika/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "37 gram",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "magnet, penyaringan",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "4 gram",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "massa 50",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "A melepas",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "sebagian es mencair",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "85 gram",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "G",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "expected_meaning": "37",
+      "independent_reason": "Container5+sealed contents30+external condensation2.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "35",
+      "independent_reason": "Remove only external2, preserve sealed30 and container5.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 1,
+      "offset": 4,
+      "expected_meaning": "30",
+      "independent_reason": "Sealed water quantity constant despite phase and exterior droplets.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "60",
+      "independent_reason": "Magnet removes iron4, filter removes sand6; solution retains salt10+water50.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 2,
+      "offset": 4,
+      "expected_meaning": "10 gram garam dan 50 gram air",
+      "independent_reason": "Recover both fractions; distillate50plus residual salt10equals original solution60.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "expected_meaning": "4",
+      "independent_reason": "Capacity10limits initial14dissolved, residue4.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "60",
+      "independent_reason": "Filtrate50water+10dissolved salt; residue already removed.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 3,
+      "offset": 3,
+      "expected_meaning": "4",
+      "independent_reason": "Retained salt10versus new capacity6precipitates4new crystals.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 3,
+      "offset": 4,
+      "expected_meaning": "40",
+      "independent_reason": "After evaporation20from60, residual30water+6solute+4solid=40.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "50 gram",
+      "independent_reason": "Mass20+30=50compatible with measured mixture volume47mL; different quantities.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "6",
+      "independent_reason": "Open-vessel water40→34, closed40includes all internal phases.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 5,
+      "offset": 3,
+      "expected_meaning": "air cair, uap dan tetes",
+      "independent_reason": "Avoid counting vapor as additional to total40already containing it.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 6,
+      "offset": 2,
+      "expected_meaning": "15",
+      "independent_reason": "Melted ice loss20−5with no refreezing/outflow.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "35",
+      "independent_reason": "Total40minus remaining ice5is liquid35.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "expected_meaning": "85",
+      "independent_reason": "Air/water contents80plus wrapper5; expanded volume87does not change mass.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 7,
+      "offset": 5,
+      "expected_meaning": "85",
+      "independent_reason": "Expected85lies in stated84±1reading interval.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "case": 8,
+      "offset": 2,
+      "expected_meaning": "air dan garam",
+      "independent_reason": "FilterGpasses dissolved salt and water, not certified pure/drinkable.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "prompt_anchor": "menit keempat",
+      "expected_meaning": "8 gram",
+      "independent_reason": "Shared graph P12→10→8at0/2/4min; Q10→7→4.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "prompt_anchor": "mana yang kehilangan",
+      "expected_meaning": "Q kehilangan 6 gram",
+      "independent_reason": "Graph Q10−4=6versusP12−8=4.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "prompt_anchor": "33 gram",
+      "expected_meaning": "23 gram",
+      "independent_reason": "Gross33−container3−evaporated5−removedsolution2=23.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-7.json",
+  "editorial_findings_fixed": [
+    "30 dasar energi yang sudah masuk kelas6 dikeluarkan sebelum ekspor; diganti30dasar sumberdaya/efisiensi baru.",
+    "Kata antarpetak dan poros sebagai garis khayal diperbaiki.",
+    "Satu soal rotasi tidak lagi merujuk gambar yang tidak disertakan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan pada seluruh naskah baru.",
+    "Neraca energi panel membedakan surplus tak tertampung, isi awal dan kapasitas.",
+    "Pemisahan kode P/Q/Z dari kata kerja dirapikan setelah penyederhanaan opsi.",
+    "Gambar rangkaian diberi jarak antara kotak baterai dan sakelar B agar tidak terlihat bertumpuk.",
+    "Dua bahan sama-sama menghantar tidak disamakan nilai konduktivitasnya.",
+    "Ungkapan kemiringan belahan selatan diperjelas sebagai condong, bukan perubahan jarak.",
+    "Satuan per jam/per menit dan tanda baca perbandingan pasokan dirapikan.",
+    "210 pilihan benar yang bertele-tele diringkas secara eksplisit; syarat jawaban dipertahankan dan dibaca kembali bersama konteks."
+  ],
+  "source_review_limits": "270 dasar dipilih dari paket sains kelas5terkurasi. Pemetaan, ID/versi dan seluruh isi sumber diikat; pembacaan ulang sumber terarah terutama ukuran, fisiologi, jejaring, massa serta6butir bergambar. Tidak mengklaim audit manual baru seluruh opsi270dasar.",
+  "limits": [
+    "Pengayaan ProjectPintar melengkapi IPAS, bukan mapel wajib nasional terpisah.",
+    "Silabus OSNSD2026dibaca untuk cakupan;8unit bukan seluruh silabus dan label sulit belum dikalibrasi peserta/seleksi.",
+    "320soal sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data tubuh, cuaca, kadar, batas kebutuhan dan energi merupakan rekaan/aturan model yang dinyatakan, bukan diagnosis, target aktivitas atau ambang nyata universal.",
+    "Kegiatan memakai model, data atau demonstrasi pendamping; tidak mengarahkan peserta menatap Matahari, memakai stopkontak, mencicipi sampel, memanaskan sendiri atau membebani tubuh.",
+    "Pemeriksaan sumber, model, ekspor serta baca balik melengkapi kurasi; tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/05-materi-dan-perubahan-fisika/gambar/018-1.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "name": "018-1.png",
+      "sha256": "f58eb87faca31b6d64532d4c9ab7fe3686bf19ba76eb82704c62c6e622a82485"
+    },
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/05-materi-dan-perubahan-fisika/gambar/batas-pelarutan.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 5,
+      "name": "batas-pelarutan.png",
+      "sha256": "2126b0a5dfa91b3bd29c197c18a633cc12aeebfebe83c7bda571d80ca2636eea"
+    }
+  ]
+}

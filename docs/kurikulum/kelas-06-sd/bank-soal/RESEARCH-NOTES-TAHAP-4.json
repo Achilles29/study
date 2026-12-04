@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-24",
+  "official_guide": {
+    "url": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/33.%20Final%20Panduan%20Mata%20Pelajaran%20Panduan%20Mata%20Pelajaran%20Koding%20dan%20Kecerdasan%20Artifisial_12_Sep_2025_revisi%203.pdf",
+    "sha256": "a46d9fc35dac5f7982c0fde1340d8c2a91099e15cc84568c42693c383fde77c3",
+    "bytes": 6716002,
+    "read_scope": {
+      "text_file": "/tmp/sd6-stage4-research-kka.txt",
+      "python_splitlines_ranges": [
+        [
+          701,
+          746
+        ],
+        [
+          1135,
+          1265
+        ],
+        [
+          1419,
+          1484
+        ]
+      ],
+      "scope": "CPFaseC empat elemen, matriks kelas5/6, contoh aktivitas algoritma/logika dan AI; tidak mengklaim membaca seluruh PDF."
+    }
+  },
+  "additional_primary_sources": [
+    {
+      "url": "https://bgtkkaltim.kemendikdasmen.go.id/2026/02/13/pelajaran-koding-dan-kecerdasan-artifisial-ka-fase-c-kelas-v-dan-vi-sd-mi/",
+      "read_scope": "Badan artikel, baris134–175 hasil pembacaan web.",
+      "applied": "Status pilihan, empat elemen FaseC dan pengembangan kelas6. Tidak memakai generalisasi merek/perangkat sebagai kunci soal."
+    },
+    {
+      "url": "https://www.csunplugged.org/en/computational-thinking/",
+      "read_scope": "Pengantar5–17 dan dekomposisi/abstraksi/pengujian48–76 hasil pembacaan web.",
+      "applied": "Dekomposisi, algoritma berurutan/bersyarat/berulang, abstraksi sesuai tujuan dan pengujian pada masukan berbeda."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/teachable-machine/",
+      "read_scope": "Bagian233–256 tentang kumpulkan contoh, latih, uji, dan perbaiki.",
+      "applied": "Urutan kegiatan model klasifikasi. Tidak menggeneralisasi penyimpanan data atau perilaku produk ke semua AI."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "read_scope": "Deed bagian53–66 serta catatan atribusi81–83.",
+      "applied": "Atribusi, tautan lisensi, penandaan modifikasi; syarat kasus dinyatakan eksplisit. Tidak mengklaim menentukan kepemilikan hukum keluaran AI."
+    },
+    {
+      "url": "https://www.unicef.org/innocenti/reports/policy-guidance-ai-children",
+      "read_scope": "Highlights dan sepuluh persyaratan30–40, uraian46–49, tanggal dan informasi edisi60–66. PDF lengkap tidak diunduh.",
+      "applied": "Privasi, keselamatan, keadilan, keterbukaan, akuntabilitas dan akses belajar; aturan sekolah dalam kasus dijelaskan sendiri."
+    }
+  ],
+  "editorial_scope": {
+    "subject": "Koding dan Kecerdasan Artifisial",
+    "grade": "kelas6 SD",
+    "curriculum": "docs/kurikulum/kelas-06-sd/koding-dan-kecerdasan-artifisial.md",
+    "materials": 8,
+    "new": 380,
+    "shared_reviewed_foundations": 420,
+    "semester1": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "semester2": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "limitations": [
+      "Urutan materi aplikasi mengembangkan CPFaseC, bukan bab nasional wajib tiap kelas.",
+      "Tidak menyamakan semua elemen lintas fase dengan elemen tersendiri wajib FaseC.",
+      "Soal baru orisinal berbasis kasus; tidak menyalin soal atau teks sumber.",
+      "Label kesulitan editorial, tanpa klaim kalibrasi olimpiade formal."
+    ]
+  }
+}

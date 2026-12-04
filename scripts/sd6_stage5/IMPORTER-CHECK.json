@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-24",
+  "status": "passed",
+  "only_grade6_enrichment_allowlist_and_comment_changed": true,
+  "syntax_checks": 2,
+  "grade_pattern_cases": 29,
+  "patterns_tested": 2,
+  "unsupported_paths_rejected": 5,
+  "old_core_and_enrichment_native_checks": [
+    {
+      "status": "ready",
+      "grade": "kelas-06-sd",
+      "subject": "matematika",
+      "topic": "01-bilangan-kpk-dan-fpb-dalam-masalah",
+      "rows": 100,
+      "expected_new": 0,
+      "expected_reused": 100,
+      "images": 3,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "sulit": 40
+      },
+      "sha256_csv": "06e97e72c710329b82273a16ac5518253502d5204c5366146aa49779984aff6a"
+    },
+    {
+      "status": "ready",
+      "grade": "pengayaan-sd-kelas-05-sd",
+      "subject": "informatika-dan-literasi-digital",
+      "topic": "01-sistem-komputasi-dan-pemecahan-masalah",
+      "rows": 100,
+      "expected_new": 0,
+      "expected_reused": 100,
+      "images": 1,
+      "difficulty": {
+        "mudah": 30,
+        "sedang": 30,
+        "sulit": 40
+      },
+      "sha256_csv": "be78ebd40c21a6c6519b4376059a67d65610e0fb51ad1eff6b2d89d24011557a"
+    }
+  ]
+}

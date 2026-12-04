@@ -1,0 +1,101 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "8233bfa54d0ef0095f45ee1d74fceb185bbdaf4085cee10b35deb322af24d5b9",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "C": 25,
+    "B": 25,
+    "D": 25,
+    "A": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    1,
+    3,
+    11,
+    14,
+    20,
+    22,
+    25,
+    28,
+    29,
+    36,
+    39,
+    42,
+    47,
+    49,
+    54,
+    56,
+    60,
+    63,
+    70,
+    74,
+    87,
+    88,
+    94,
+    96
+  ],
+  "final_precision_reread": [
+    1,
+    3,
+    22,
+    28,
+    42,
+    49,
+    94,
+    96
+  ],
+  "image_references": {
+    "2": [
+      "07-dua-karya-taman.png"
+    ],
+    "4": [
+      "07-tahap-gambar-daun.png"
+    ],
+    "9": [
+      "07-dua-karya-taman.png"
+    ],
+    "16": [
+      "07-tahap-gambar-daun.png"
+    ],
+    "21": [
+      "07-dua-karya-taman.png"
+    ],
+    "31": [
+      "07-dua-karya-taman.png"
+    ],
+    "35": [
+      "07-tahap-gambar-daun.png"
+    ],
+    "45": [
+      "07-dua-karya-taman.png"
+    ],
+    "58": [
+      "07-tahap-gambar-daun.png"
+    ],
+    "98": [
+      "07-dua-karya-taman.png"
+    ]
+  },
+  "sha256_images": {
+    "07-dua-karya-taman.png": "00823160fe662207668e9d4d84a55caeef45135dfed7d9de3df30cf6987e8413",
+    "07-tahap-gambar-daun.png": "286c9b5f7894d1be69cfb81f4fb7eee1818c981dd6fc0918fc746a06e2add4d8"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 14
+  },
+  "positional_option_reference_scan": [],
+  "meaning": "Struktur dan kasus terbatas tidak menjamin kalibrasi kesulitan atau menggantikan pemeriksaan bahasa."
+}

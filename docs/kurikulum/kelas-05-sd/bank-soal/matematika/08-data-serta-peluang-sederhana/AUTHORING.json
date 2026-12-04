@@ -1,0 +1,2505 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Peminjaman buku selama lima hari berturut-turut: 8, 12, 9, 15, 6 buku. Berapa buku dipinjam selama lima hari itu?",
+    "answer": "50 buku",
+    "wrong": [
+      "51 buku",
+      "55 buku",
+      "49 buku"
+    ],
+    "explanation": "Jumlahkan seluruh catatan harian: 8 + 12 + 9 + 15 + 6 = 50.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah data",
+      "proof": {
+        "expression": "sum([8, 12, 9, 15, 6])",
+        "expected": "50",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil pengukuran tinggi lima tanaman ialah 15, 21, 18, 26, 12 cm. Berapa selisih tinggi terbesar dan terkecil?",
+    "answer": "14 cm",
+    "wrong": [
+      "15 cm",
+      "16 cm",
+      "13 cm"
+    ],
+    "explanation": "Tertinggi 26 cm, terendah 12 cm. Selisihnya 14 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jangkauan",
+      "proof": {
+        "expression": "max([15, 21, 18, 26, 12])-min([15, 21, 18, 26, 12])",
+        "expected": "14",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah saudara enam peserta: 2, 3, 2, 4, 2, 3. Angka mana yang paling sering muncul?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "5"
+    ],
+    "explanation": "Angka 2 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "modus",
+      "proof": {
+        "expression": "max(set([2, 3, 2, 4, 2, 3]),key=lambda n:[2, 3, 2, 4, 2, 3].count(n))",
+        "expected": "2",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suatu kelas berisi 28 murid. Sebanyak 17 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+    "answer": "11 murid",
+    "wrong": [
+      "12 murid",
+      "13 murid",
+      "10 murid"
+    ],
+    "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 28 − 17 = 11.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian tabel",
+      "proof": {
+        "expression": "28-17",
+        "expected": "11",
+        "unit": " murid",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada diagram gambar, satu lambang buku mewakili 2 buku. Hari Rabu ditunjukkan oleh 5 lambang penuh. Berapa buku dipinjam pada Rabu?\n[GAMBAR: piktogram.png]",
+    "answer": "10 buku",
+    "wrong": [
+      "12 buku",
+      "8 buku",
+      "11 buku"
+    ],
+    "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 5 × 2 = 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "piktogram",
+      "proof": {
+        "expression": "5*2",
+        "expected": "10",
+        "unit": " buku",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "piktogram.png": "/www/wwwroot/study/scripts/sd5_stage1/images/piktogram.png"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 4 bola merah dan 7 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+    "answer": "11 bola",
+    "wrong": [
+      "12 bola",
+      "13 bola",
+      "10 bola"
+    ],
+    "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 4 + 7 = 11.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "ruang kemungkinan",
+      "proof": {
+        "expression": "4+7",
+        "expected": "11",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peminjaman buku selama lima hari berturut-turut: 9, 13, 10, 16, 7 buku. Berapa buku dipinjam selama lima hari itu?",
+    "answer": "55 buku",
+    "wrong": [
+      "56 buku",
+      "60 buku",
+      "54 buku"
+    ],
+    "explanation": "Jumlahkan seluruh catatan harian: 9 + 13 + 10 + 16 + 7 = 55.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah data",
+      "proof": {
+        "expression": "sum([9, 13, 10, 16, 7])",
+        "expected": "55",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil pengukuran tinggi lima tanaman ialah 16, 22, 19, 27, 13 cm. Berapa selisih tinggi terbesar dan terkecil?",
+    "answer": "14 cm",
+    "wrong": [
+      "15 cm",
+      "16 cm",
+      "13 cm"
+    ],
+    "explanation": "Tertinggi 27 cm, terendah 13 cm. Selisihnya 14 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jangkauan",
+      "proof": {
+        "expression": "max([16, 22, 19, 27, 13])-min([16, 22, 19, 27, 13])",
+        "expected": "14",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah saudara enam peserta: 3, 4, 3, 5, 3, 4. Angka mana yang paling sering muncul?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "6"
+    ],
+    "explanation": "Angka 3 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "modus",
+      "proof": {
+        "expression": "max(set([3, 4, 3, 5, 3, 4]),key=lambda n:[3, 4, 3, 5, 3, 4].count(n))",
+        "expected": "3",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suatu kelas berisi 32 murid. Sebanyak 20 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+    "answer": "12 murid",
+    "wrong": [
+      "13 murid",
+      "14 murid",
+      "11 murid"
+    ],
+    "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 32 − 20 = 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian tabel",
+      "proof": {
+        "expression": "32-20",
+        "expected": "12",
+        "unit": " murid",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada diagram gambar, satu lambang buku mewakili 3 buku. Hari Rabu ditunjukkan oleh 6 lambang penuh. Berapa buku dipinjam pada Rabu?",
+    "answer": "18 buku",
+    "wrong": [
+      "21 buku",
+      "15 buku",
+      "19 buku"
+    ],
+    "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 6 × 3 = 18.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "piktogram",
+      "proof": {
+        "expression": "6*3",
+        "expected": "18",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 5 bola merah dan 8 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+    "answer": "13 bola",
+    "wrong": [
+      "14 bola",
+      "15 bola",
+      "12 bola"
+    ],
+    "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 5 + 8 = 13.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "ruang kemungkinan",
+      "proof": {
+        "expression": "5+8",
+        "expected": "13",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peminjaman buku selama lima hari berturut-turut: 10, 14, 11, 17, 8 buku. Berapa buku dipinjam selama lima hari itu?",
+    "answer": "60 buku",
+    "wrong": [
+      "61 buku",
+      "65 buku",
+      "59 buku"
+    ],
+    "explanation": "Jumlahkan seluruh catatan harian: 10 + 14 + 11 + 17 + 8 = 60.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah data",
+      "proof": {
+        "expression": "sum([10, 14, 11, 17, 8])",
+        "expected": "60",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil pengukuran tinggi lima tanaman ialah 17, 23, 20, 28, 14 cm. Berapa selisih tinggi terbesar dan terkecil?",
+    "answer": "14 cm",
+    "wrong": [
+      "15 cm",
+      "16 cm",
+      "13 cm"
+    ],
+    "explanation": "Tertinggi 28 cm, terendah 14 cm. Selisihnya 14 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jangkauan",
+      "proof": {
+        "expression": "max([17, 23, 20, 28, 14])-min([17, 23, 20, 28, 14])",
+        "expected": "14",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah saudara enam peserta: 4, 5, 4, 6, 4, 5. Angka mana yang paling sering muncul?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "7"
+    ],
+    "explanation": "Angka 4 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 4.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "modus",
+      "proof": {
+        "expression": "max(set([4, 5, 4, 6, 4, 5]),key=lambda n:[4, 5, 4, 6, 4, 5].count(n))",
+        "expected": "4",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suatu kelas berisi 36 murid. Sebanyak 23 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+    "answer": "13 murid",
+    "wrong": [
+      "14 murid",
+      "15 murid",
+      "12 murid"
+    ],
+    "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 36 − 23 = 13.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian tabel",
+      "proof": {
+        "expression": "36-23",
+        "expected": "13",
+        "unit": " murid",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada diagram gambar, satu lambang buku mewakili 4 buku. Hari Rabu ditunjukkan oleh 7 lambang penuh. Berapa buku dipinjam pada Rabu?",
+    "answer": "28 buku",
+    "wrong": [
+      "32 buku",
+      "24 buku",
+      "29 buku"
+    ],
+    "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 7 × 4 = 28.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "piktogram",
+      "proof": {
+        "expression": "7*4",
+        "expected": "28",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 6 bola merah dan 9 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+    "answer": "15 bola",
+    "wrong": [
+      "16 bola",
+      "17 bola",
+      "14 bola"
+    ],
+    "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 6 + 9 = 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "ruang kemungkinan",
+      "proof": {
+        "expression": "6+9",
+        "expected": "15",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peminjaman buku selama lima hari berturut-turut: 11, 15, 12, 18, 9 buku. Berapa buku dipinjam selama lima hari itu?",
+    "answer": "65 buku",
+    "wrong": [
+      "66 buku",
+      "70 buku",
+      "64 buku"
+    ],
+    "explanation": "Jumlahkan seluruh catatan harian: 11 + 15 + 12 + 18 + 9 = 65.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah data",
+      "proof": {
+        "expression": "sum([11, 15, 12, 18, 9])",
+        "expected": "65",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil pengukuran tinggi lima tanaman ialah 18, 24, 21, 29, 15 cm. Berapa selisih tinggi terbesar dan terkecil?",
+    "answer": "14 cm",
+    "wrong": [
+      "15 cm",
+      "16 cm",
+      "13 cm"
+    ],
+    "explanation": "Tertinggi 29 cm, terendah 15 cm. Selisihnya 14 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jangkauan",
+      "proof": {
+        "expression": "max([18, 24, 21, 29, 15])-min([18, 24, 21, 29, 15])",
+        "expected": "14",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah saudara enam peserta: 5, 6, 5, 7, 5, 6. Angka mana yang paling sering muncul?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "8"
+    ],
+    "explanation": "Angka 5 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "modus",
+      "proof": {
+        "expression": "max(set([5, 6, 5, 7, 5, 6]),key=lambda n:[5, 6, 5, 7, 5, 6].count(n))",
+        "expected": "5",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suatu kelas berisi 40 murid. Sebanyak 26 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+    "answer": "14 murid",
+    "wrong": [
+      "15 murid",
+      "16 murid",
+      "13 murid"
+    ],
+    "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 40 − 26 = 14.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian tabel",
+      "proof": {
+        "expression": "40-26",
+        "expected": "14",
+        "unit": " murid",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada diagram gambar, satu lambang buku mewakili 5 buku. Hari Rabu ditunjukkan oleh 8 lambang penuh. Berapa buku dipinjam pada Rabu?",
+    "answer": "40 buku",
+    "wrong": [
+      "45 buku",
+      "35 buku",
+      "41 buku"
+    ],
+    "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 8 × 5 = 40.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "piktogram",
+      "proof": {
+        "expression": "8*5",
+        "expected": "40",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 7 bola merah dan 10 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+    "answer": "17 bola",
+    "wrong": [
+      "18 bola",
+      "19 bola",
+      "16 bola"
+    ],
+    "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 7 + 10 = 17.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "ruang kemungkinan",
+      "proof": {
+        "expression": "7+10",
+        "expected": "17",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peminjaman buku selama lima hari berturut-turut: 12, 16, 13, 19, 10 buku. Berapa buku dipinjam selama lima hari itu?",
+    "answer": "70 buku",
+    "wrong": [
+      "71 buku",
+      "75 buku",
+      "69 buku"
+    ],
+    "explanation": "Jumlahkan seluruh catatan harian: 12 + 16 + 13 + 19 + 10 = 70.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah data",
+      "proof": {
+        "expression": "sum([12, 16, 13, 19, 10])",
+        "expected": "70",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil pengukuran tinggi lima tanaman ialah 19, 25, 22, 30, 16 cm. Berapa selisih tinggi terbesar dan terkecil?",
+    "answer": "14 cm",
+    "wrong": [
+      "15 cm",
+      "16 cm",
+      "13 cm"
+    ],
+    "explanation": "Tertinggi 30 cm, terendah 16 cm. Selisihnya 14 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jangkauan",
+      "proof": {
+        "expression": "max([19, 25, 22, 30, 16])-min([19, 25, 22, 30, 16])",
+        "expected": "14",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data jumlah saudara enam peserta: 6, 7, 6, 8, 6, 7. Angka mana yang paling sering muncul?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "9"
+    ],
+    "explanation": "Angka 6 muncul tiga kali; angka lain muncul lebih sedikit. Jadi modusnya 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "modus",
+      "proof": {
+        "expression": "max(set([6, 7, 6, 8, 6, 7]),key=lambda n:[6, 7, 6, 8, 6, 7].count(n))",
+        "expected": "6",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Suatu kelas berisi 44 murid. Sebanyak 29 memilih membaca di ruang dalam dan sisanya di teras. Setiap murid memilih tepat satu tempat. Berapa memilih teras?",
+    "answer": "15 murid",
+    "wrong": [
+      "16 murid",
+      "17 murid",
+      "14 murid"
+    ],
+    "explanation": "Dua kelompok tidak bertumpang tindih dan mencakup seluruh kelas. Banyak yang memilih teras 44 − 29 = 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian tabel",
+      "proof": {
+        "expression": "44-29",
+        "expected": "15",
+        "unit": " murid",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada diagram gambar, satu lambang buku mewakili 6 buku. Hari Rabu ditunjukkan oleh 9 lambang penuh. Berapa buku dipinjam pada Rabu?",
+    "answer": "54 buku",
+    "wrong": [
+      "60 buku",
+      "48 buku",
+      "55 buku"
+    ],
+    "explanation": "Kalikan banyak lambang dengan nilai tiap lambang: 9 × 6 = 54.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "piktogram",
+      "proof": {
+        "expression": "9*6",
+        "expected": "54",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 8 bola merah dan 11 bola biru. Semua bola berukuran sama. Ada berapa bola yang mungkin terambil pada satu pengambilan?",
+    "answer": "19 bola",
+    "wrong": [
+      "20 bola",
+      "21 bola",
+      "18 bola"
+    ],
+    "explanation": "Setiap bola di dalam kantong mungkin terambil, sehingga jumlahnya 8 + 11 = 19.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "ruang kemungkinan",
+      "proof": {
+        "expression": "8+11",
+        "expected": "19",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah halaman yang dibaca lima anak adalah 6, 8, 9, 12, 15. Berapa rata-ratanya?",
+    "answer": "10 halaman",
+    "wrong": [
+      "11 halaman",
+      "12 halaman",
+      "9 halaman"
+    ],
+    "explanation": "Jumlah seluruh halaman 50. Bagi lima pembaca: 50 ÷ 5 = 10 halaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "rata-rata",
+      "proof": {
+        "expression": "F(sum([6, 8, 9, 12, 15]),5)",
+        "expected": "10",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima hasil pengukuran adalah 13, 7, 16, 11, 9 cm. Berapa nilai tengah setelah data diurutkan?",
+    "answer": "11 cm",
+    "wrong": [
+      "12 cm",
+      "13 cm",
+      "10 cm"
+    ],
+    "explanation": "Urutan data 7, 9, 11, 13, 16. Posisi ketiga adalah 11.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median",
+      "proof": {
+        "expression": "sorted([13, 7, 16, 11, 9])[2]",
+        "expected": "11",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata lima catatan ialah 12. Empat catatan yang diketahui adalah 8, 11, 13, 15. Berapa catatan kelima?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Total harus 5 × 12 = 60. Empat data berjumlah 47, sehingga data kelima 13.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data yang hilang",
+      "proof": {
+        "expression": "5*12-sum([8, 11, 13, 15])",
+        "expected": "13",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam tabel, nilai 6 diperoleh 2 anak dan nilai 8 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+    "answer": "36/5",
+    "wrong": [
+      "41/5",
+      "46/5",
+      "31/5"
+    ],
+    "explanation": "Jumlah nilai 2 × 6 + 3 × 8 = 36. Bagi jumlah anak 5, hasilnya 36/5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "tabel frekuensi",
+      "proof": {
+        "expression": "F(2*6+3*(6+2),5)",
+        "expected": "36/5",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kantong ada 3 kartu merah dan 5 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+    "answer": "3/8",
+    "wrong": [
+      "1/2",
+      "5/8",
+      "11/8"
+    ],
+    "explanation": "Ada 3 hasil merah dari 8 kartu yang sama mungkin. Bagiannya 3/8 = 3/8.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian kejadian acak",
+      "proof": {
+        "expression": "F(3,8)",
+        "expected": "3/8",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 8 anak membaca masing-masing 5 halaman. Ada pula 12 anak lain. Jika rata-rata seluruh 20 anak adalah 7 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+    "answer": "100 halaman",
+    "wrong": [
+      "105 halaman",
+      "95 halaman",
+      "108 halaman"
+    ],
+    "explanation": "Total seluruh halaman 7 × 20. Kurangi 8 × 5 halaman kelompok pertama. Sisa 100 halaman milik kelompok kedua.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "gabungan kelompok",
+      "proof": {
+        "expression": "7*(8+12)-8*5",
+        "expected": "100",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah halaman yang dibaca lima anak adalah 7, 9, 10, 13, 16. Berapa rata-ratanya?",
+    "answer": "11 halaman",
+    "wrong": [
+      "12 halaman",
+      "13 halaman",
+      "10 halaman"
+    ],
+    "explanation": "Jumlah seluruh halaman 55. Bagi lima pembaca: 55 ÷ 5 = 11 halaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "rata-rata",
+      "proof": {
+        "expression": "F(sum([7, 9, 10, 13, 16]),5)",
+        "expected": "11",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima hasil pengukuran adalah 14, 8, 17, 12, 10 cm. Berapa nilai tengah setelah data diurutkan?",
+    "answer": "12 cm",
+    "wrong": [
+      "13 cm",
+      "14 cm",
+      "11 cm"
+    ],
+    "explanation": "Urutan data 8, 10, 12, 14, 17. Posisi ketiga adalah 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median",
+      "proof": {
+        "expression": "sorted([14, 8, 17, 12, 10])[2]",
+        "expected": "12",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata lima catatan ialah 13. Empat catatan yang diketahui adalah 9, 12, 14, 16. Berapa catatan kelima?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "Total harus 5 × 13 = 65. Empat data berjumlah 51, sehingga data kelima 14.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data yang hilang",
+      "proof": {
+        "expression": "5*13-sum([9, 12, 14, 16])",
+        "expected": "14",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam tabel, nilai 7 diperoleh 2 anak dan nilai 9 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+    "answer": "41/5",
+    "wrong": [
+      "46/5",
+      "51/5",
+      "36/5"
+    ],
+    "explanation": "Jumlah nilai 2 × 7 + 3 × 9 = 41. Bagi jumlah anak 5, hasilnya 41/5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "tabel frekuensi",
+      "proof": {
+        "expression": "F(2*7+3*(7+2),5)",
+        "expected": "41/5",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kantong ada 4 kartu merah dan 6 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+    "answer": "2/5",
+    "wrong": [
+      "1/2",
+      "3/5",
+      "7/5"
+    ],
+    "explanation": "Ada 4 hasil merah dari 10 kartu yang sama mungkin. Bagiannya 4/10 = 2/5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian kejadian acak",
+      "proof": {
+        "expression": "F(4,10)",
+        "expected": "2/5",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 10 anak membaca masing-masing 5 halaman. Ada pula 15 anak lain. Jika rata-rata seluruh 25 anak adalah 8 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+    "answer": "150 halaman",
+    "wrong": [
+      "155 halaman",
+      "145 halaman",
+      "160 halaman"
+    ],
+    "explanation": "Total seluruh halaman 8 × 25. Kurangi 10 × 5 halaman kelompok pertama. Sisa 150 halaman milik kelompok kedua.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "gabungan kelompok",
+      "proof": {
+        "expression": "8*(10+15)-10*5",
+        "expected": "150",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah halaman yang dibaca lima anak adalah 8, 10, 11, 14, 17. Berapa rata-ratanya?",
+    "answer": "12 halaman",
+    "wrong": [
+      "13 halaman",
+      "14 halaman",
+      "11 halaman"
+    ],
+    "explanation": "Jumlah seluruh halaman 60. Bagi lima pembaca: 60 ÷ 5 = 12 halaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "rata-rata",
+      "proof": {
+        "expression": "F(sum([8, 10, 11, 14, 17]),5)",
+        "expected": "12",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima hasil pengukuran adalah 15, 9, 18, 13, 11 cm. Berapa nilai tengah setelah data diurutkan?",
+    "answer": "13 cm",
+    "wrong": [
+      "14 cm",
+      "15 cm",
+      "12 cm"
+    ],
+    "explanation": "Urutan data 9, 11, 13, 15, 18. Posisi ketiga adalah 13.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median",
+      "proof": {
+        "expression": "sorted([15, 9, 18, 13, 11])[2]",
+        "expected": "13",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata lima catatan ialah 14. Empat catatan yang diketahui adalah 10, 13, 15, 17. Berapa catatan kelima?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Total harus 5 × 14 = 70. Empat data berjumlah 55, sehingga data kelima 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data yang hilang",
+      "proof": {
+        "expression": "5*14-sum([10, 13, 15, 17])",
+        "expected": "15",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam tabel, nilai 8 diperoleh 2 anak dan nilai 10 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+    "answer": "46/5",
+    "wrong": [
+      "51/5",
+      "56/5",
+      "41/5"
+    ],
+    "explanation": "Jumlah nilai 2 × 8 + 3 × 10 = 46. Bagi jumlah anak 5, hasilnya 46/5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "tabel frekuensi",
+      "proof": {
+        "expression": "F(2*8+3*(8+2),5)",
+        "expected": "46/5",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kantong ada 5 kartu merah dan 7 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+    "answer": "5/12",
+    "wrong": [
+      "1/2",
+      "7/12",
+      "17/12"
+    ],
+    "explanation": "Ada 5 hasil merah dari 12 kartu yang sama mungkin. Bagiannya 5/12 = 5/12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian kejadian acak",
+      "proof": {
+        "expression": "F(5,12)",
+        "expected": "5/12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 12 anak membaca masing-masing 5 halaman. Ada pula 18 anak lain. Jika rata-rata seluruh 30 anak adalah 9 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+    "answer": "210 halaman",
+    "wrong": [
+      "215 halaman",
+      "205 halaman",
+      "222 halaman"
+    ],
+    "explanation": "Total seluruh halaman 9 × 30. Kurangi 12 × 5 halaman kelompok pertama. Sisa 210 halaman milik kelompok kedua.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "gabungan kelompok",
+      "proof": {
+        "expression": "9*(12+18)-12*5",
+        "expected": "210",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah halaman yang dibaca lima anak adalah 9, 11, 12, 15, 18. Berapa rata-ratanya?",
+    "answer": "13 halaman",
+    "wrong": [
+      "14 halaman",
+      "15 halaman",
+      "12 halaman"
+    ],
+    "explanation": "Jumlah seluruh halaman 65. Bagi lima pembaca: 65 ÷ 5 = 13 halaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "rata-rata",
+      "proof": {
+        "expression": "F(sum([9, 11, 12, 15, 18]),5)",
+        "expected": "13",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima hasil pengukuran adalah 16, 10, 19, 14, 12 cm. Berapa nilai tengah setelah data diurutkan?",
+    "answer": "14 cm",
+    "wrong": [
+      "15 cm",
+      "16 cm",
+      "13 cm"
+    ],
+    "explanation": "Urutan data 10, 12, 14, 16, 19. Posisi ketiga adalah 14.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median",
+      "proof": {
+        "expression": "sorted([16, 10, 19, 14, 12])[2]",
+        "expected": "14",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata lima catatan ialah 15. Empat catatan yang diketahui adalah 11, 14, 16, 18. Berapa catatan kelima?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "18",
+      "15"
+    ],
+    "explanation": "Total harus 5 × 15 = 75. Empat data berjumlah 59, sehingga data kelima 16.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data yang hilang",
+      "proof": {
+        "expression": "5*15-sum([11, 14, 16, 18])",
+        "expected": "16",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam tabel, nilai 9 diperoleh 2 anak dan nilai 11 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+    "answer": "51/5",
+    "wrong": [
+      "56/5",
+      "61/5",
+      "46/5"
+    ],
+    "explanation": "Jumlah nilai 2 × 9 + 3 × 11 = 51. Bagi jumlah anak 5, hasilnya 51/5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "tabel frekuensi",
+      "proof": {
+        "expression": "F(2*9+3*(9+2),5)",
+        "expected": "51/5",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kantong ada 6 kartu merah dan 8 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+    "answer": "3/7",
+    "wrong": [
+      "1/2",
+      "4/7",
+      "10/7"
+    ],
+    "explanation": "Ada 6 hasil merah dari 14 kartu yang sama mungkin. Bagiannya 6/14 = 3/7.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian kejadian acak",
+      "proof": {
+        "expression": "F(6,14)",
+        "expected": "3/7",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 14 anak membaca masing-masing 5 halaman. Ada pula 21 anak lain. Jika rata-rata seluruh 35 anak adalah 10 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+    "answer": "280 halaman",
+    "wrong": [
+      "285 halaman",
+      "275 halaman",
+      "294 halaman"
+    ],
+    "explanation": "Total seluruh halaman 10 × 35. Kurangi 14 × 5 halaman kelompok pertama. Sisa 280 halaman milik kelompok kedua.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "gabungan kelompok",
+      "proof": {
+        "expression": "10*(14+21)-14*5",
+        "expected": "280",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jumlah halaman yang dibaca lima anak adalah 10, 12, 13, 16, 19. Berapa rata-ratanya?",
+    "answer": "14 halaman",
+    "wrong": [
+      "15 halaman",
+      "16 halaman",
+      "13 halaman"
+    ],
+    "explanation": "Jumlah seluruh halaman 70. Bagi lima pembaca: 70 ÷ 5 = 14 halaman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "rata-rata",
+      "proof": {
+        "expression": "F(sum([10, 12, 13, 16, 19]),5)",
+        "expected": "14",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima hasil pengukuran adalah 17, 11, 20, 15, 13 cm. Berapa nilai tengah setelah data diurutkan?",
+    "answer": "15 cm",
+    "wrong": [
+      "16 cm",
+      "17 cm",
+      "14 cm"
+    ],
+    "explanation": "Urutan data 11, 13, 15, 17, 20. Posisi ketiga adalah 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median",
+      "proof": {
+        "expression": "sorted([17, 11, 20, 15, 13])[2]",
+        "expected": "15",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata lima catatan ialah 16. Empat catatan yang diketahui adalah 12, 15, 17, 19. Berapa catatan kelima?",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "19",
+      "16"
+    ],
+    "explanation": "Total harus 5 × 16 = 80. Empat data berjumlah 63, sehingga data kelima 17.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data yang hilang",
+      "proof": {
+        "expression": "5*16-sum([12, 15, 17, 19])",
+        "expected": "17",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam tabel, nilai 10 diperoleh 2 anak dan nilai 12 diperoleh 3 anak. Berapa rata-rata nilai kelima anak?",
+    "answer": "56/5",
+    "wrong": [
+      "61/5",
+      "66/5",
+      "51/5"
+    ],
+    "explanation": "Jumlah nilai 2 × 10 + 3 × 12 = 56. Bagi jumlah anak 5, hasilnya 56/5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "tabel frekuensi",
+      "proof": {
+        "expression": "F(2*10+3*(10+2),5)",
+        "expected": "56/5",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kantong ada 7 kartu merah dan 9 kartu biru dengan bentuk sama. Semua kartu sama mungkin terambil. Bagian seluruh kemungkinan yang menghasilkan merah adalah ....",
+    "answer": "7/16",
+    "wrong": [
+      "1/2",
+      "9/16",
+      "23/16"
+    ],
+    "explanation": "Ada 7 hasil merah dari 16 kartu yang sama mungkin. Bagiannya 7/16 = 7/16.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "bagian kejadian acak",
+      "proof": {
+        "expression": "F(7,16)",
+        "expected": "7/16",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada 16 anak membaca masing-masing 5 halaman. Ada pula 24 anak lain. Jika rata-rata seluruh 40 anak adalah 11 halaman, berapa jumlah halaman yang dibaca kelompok kedua?",
+    "answer": "360 halaman",
+    "wrong": [
+      "365 halaman",
+      "355 halaman",
+      "376 halaman"
+    ],
+    "explanation": "Total seluruh halaman 11 × 40. Kurangi 16 × 5 halaman kelompok pertama. Sisa 360 halaman milik kelompok kedua.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "gabungan kelompok",
+      "proof": {
+        "expression": "11*(16+24)-16*5",
+        "expected": "360",
+        "unit": " halaman",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 4 bola merah, 6 biru, dan 8 hijau. Bola diambil tanpa melihat dan tidak dikembalikan. Berapa bola paling sedikit harus diambil agar pasti memperoleh ketiga warna?",
+    "answer": "15 bola",
+    "wrong": [
+      "16 bola",
+      "14 bola",
+      "17 bola"
+    ],
+    "explanation": "Dalam keadaan terburuk, dua warna dengan jumlah terbanyak terambil seluruhnya, yaitu 14 bola, tanpa mendapat merah. Satu pengambilan berikutnya memastikan warna ketiga, jadi 15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "kepastian pengambilan",
+      "proof": {
+        "expression": "max(4+6,4+8,6+8)+1",
+        "expected": "15",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 18 anak, 11 menyukai komik dan 13 menyukai cerpen. Setiap anak menyukai sedikitnya salah satu. Berapa anak menyukai keduanya?",
+    "answer": "6 anak",
+    "wrong": [
+      "7 anak",
+      "8 anak",
+      "5 anak"
+    ],
+    "explanation": "Jumlah dua kelompok 24 menghitung pembaca keduanya dua kali. Kurangi seluruh anak 18, sehingga irisan 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data beririsan",
+      "proof": {
+        "expression": "11+13-18",
+        "expected": "6",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "5 bilangan bulat antara 0 dan 10 berjumlah 38. Paling sedikit berapa bilangan harus bernilai sedikitnya 7?",
+    "answer": "2 bilangan",
+    "wrong": [
+      "3 bilangan",
+      "4 bilangan",
+      "1 bilangan"
+    ],
+    "explanation": "Bilangan yang kurang dari 7 paling besar 6. Jika k bilangan mencapai 7, jumlah paling besar 10k + 6 × (5 − k). Agar mencapai 38, sedikitnya diperlukan 2 bilangan; batas itu dapat dicapai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "batas banyak data",
+      "proof": {
+        "expression": "min(k for k in range(6)if 7*k<=38<=10*k+6*(5-k))",
+        "expected": "2",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 4 kartu merah dan 5 kartu biru; setiap kartu mempunyai nomor berbeda. Dipilih dua kartu sekaligus. Ada berapa pasangan yang terdiri atas satu merah dan satu biru?",
+    "answer": "20 pasangan",
+    "wrong": [
+      "21 pasangan",
+      "19 pasangan",
+      "24 pasangan"
+    ],
+    "explanation": "Pilih satu dari 4 kartu merah dan satu dari 5 kartu biru. Hasilnya 4 × 5 = 20; urutan pengambilan tidak membuat pasangan baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "pasangan berbeda warna",
+      "proof": {
+        "expression": "len([(a,b)for a in range(4)for b in range(5)])",
+        "expected": "20",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam tabel pilihan, A dipilih 12 anak dan B dipilih 8 anak. Beberapa anak boleh memindahkan pilihan dari A ke B. Berapa anak paling sedikit harus berpindah agar B dipilih lebih banyak daripada A?",
+    "answer": "3 anak",
+    "wrong": [
+      "4 anak",
+      "2 anak",
+      "5 anak"
+    ],
+    "explanation": "Setiap perpindahan mengurangi A satu dan menambah B satu, jadi selisih berubah dua. Perlu 3 perpindahan agar B melampaui A; dua perpindahan baru membuat seri.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "mengubah modus",
+      "proof": {
+        "expression": "next(x for x in range(13)if 8+x>12-x)",
+        "expected": "3",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima bilangan terurut memiliki dua bilangan pertama sama dengan 5 dan dua bilangan terakhir sama dengan 7. Jika rata-ratanya 6, berapa mediannya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Median adalah bilangan ketiga. Jumlah semua 5 × 6; empat bilangan yang diketahui berjumlah 24. Jadi median 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median dan rata-rata",
+      "proof": {
+        "expression": "5*6-2*(6-1)-2*(6+1)",
+        "expected": "6",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 6 bilangan bulat antara 0 dan 10 dengan jumlah 25. Paling banyak berapa bilangan di antaranya dapat bernilai sedikitnya 7?",
+    "answer": "3 bilangan",
+    "wrong": [
+      "4 bilangan",
+      "2 bilangan",
+      "5 bilangan"
+    ],
+    "explanation": "Jika ada k bilangan sedikitnya 7, jumlahnya sedikitnya 7k. Maka k paling banyak 25//7 = 3. Batas ini dapat dicapai dengan memberi nilai 7 pada 3 bilangan dan membagi sisa pada yang lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah di atas ambang",
+      "proof": {
+        "expression": "max(k for k in range(7)if 7*k<=25 and 25<=10*k+6*(6-k))",
+        "expected": "3",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong A berisi 6 bola merah dan 10 biru. Kantong B berisi 3 merah dan 2 biru. Semua bola sama mungkin terambil. Berapa bola merah harus ditambahkan ke A agar peluang memperoleh merah sama pada kedua kantong?",
+    "answer": "9 bola",
+    "wrong": [
+      "10 bola",
+      "11 bola",
+      "8 bola"
+    ],
+    "explanation": "Kantong B mempunyai perbandingan merah:biru = 3:2. Biru di A tetap 10, sehingga merah harus 10 × 3 ÷ 2 = 15. Tambahan merah 15 − 6 = 9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "menyamakan peluang dua kantong",
+      "proof": {
+        "expression": "next(x for x in range(100)if F(6+x,6+10+x)==F(3,5))",
+        "expected": "9",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 5 bola merah, 7 biru, dan 9 hijau. Bola diambil tanpa melihat dan tidak dikembalikan. Berapa bola paling sedikit harus diambil agar pasti memperoleh ketiga warna?",
+    "answer": "17 bola",
+    "wrong": [
+      "18 bola",
+      "16 bola",
+      "19 bola"
+    ],
+    "explanation": "Dalam keadaan terburuk, dua warna dengan jumlah terbanyak terambil seluruhnya, yaitu 16 bola, tanpa mendapat merah. Satu pengambilan berikutnya memastikan warna ketiga, jadi 17.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "kepastian pengambilan",
+      "proof": {
+        "expression": "max(5+7,5+9,7+9)+1",
+        "expected": "17",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 20 anak, 12 menyukai komik dan 14 menyukai cerpen. Setiap anak menyukai sedikitnya salah satu. Berapa anak menyukai keduanya?",
+    "answer": "6 anak",
+    "wrong": [
+      "7 anak",
+      "8 anak",
+      "5 anak"
+    ],
+    "explanation": "Jumlah dua kelompok 26 menghitung pembaca keduanya dua kali. Kurangi seluruh anak 20, sehingga irisan 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data beririsan",
+      "proof": {
+        "expression": "12+14-20",
+        "expected": "6",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "6 bilangan bulat antara 0 dan 10 berjumlah 46. Paling sedikit berapa bilangan harus bernilai sedikitnya 7?",
+    "answer": "3 bilangan",
+    "wrong": [
+      "4 bilangan",
+      "5 bilangan",
+      "2 bilangan"
+    ],
+    "explanation": "Bilangan yang kurang dari 7 paling besar 6. Jika k bilangan mencapai 7, jumlah paling besar 10k + 6 × (6 − k). Agar mencapai 46, sedikitnya diperlukan 3 bilangan; batas itu dapat dicapai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "batas banyak data",
+      "proof": {
+        "expression": "min(k for k in range(7)if 7*k<=46<=10*k+6*(6-k))",
+        "expected": "3",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 5 kartu merah dan 6 kartu biru; setiap kartu mempunyai nomor berbeda. Dipilih dua kartu sekaligus. Ada berapa pasangan yang terdiri atas satu merah dan satu biru?",
+    "answer": "30 pasangan",
+    "wrong": [
+      "31 pasangan",
+      "29 pasangan",
+      "35 pasangan"
+    ],
+    "explanation": "Pilih satu dari 5 kartu merah dan satu dari 6 kartu biru. Hasilnya 5 × 6 = 30; urutan pengambilan tidak membuat pasangan baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "pasangan berbeda warna",
+      "proof": {
+        "expression": "len([(a,b)for a in range(5)for b in range(6)])",
+        "expected": "30",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam tabel pilihan, A dipilih 13 anak dan B dipilih 9 anak. Beberapa anak boleh memindahkan pilihan dari A ke B. Berapa anak paling sedikit harus berpindah agar B dipilih lebih banyak daripada A?",
+    "answer": "3 anak",
+    "wrong": [
+      "4 anak",
+      "2 anak",
+      "5 anak"
+    ],
+    "explanation": "Setiap perpindahan mengurangi A satu dan menambah B satu, jadi selisih berubah dua. Perlu 3 perpindahan agar B melampaui A; dua perpindahan baru membuat seri.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "mengubah modus",
+      "proof": {
+        "expression": "next(x for x in range(14)if 9+x>13-x)",
+        "expected": "3",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima bilangan terurut memiliki dua bilangan pertama sama dengan 6 dan dua bilangan terakhir sama dengan 8. Jika rata-ratanya 7, berapa mediannya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Median adalah bilangan ketiga. Jumlah semua 5 × 7; empat bilangan yang diketahui berjumlah 28. Jadi median 7.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median dan rata-rata",
+      "proof": {
+        "expression": "5*7-2*(7-1)-2*(7+1)",
+        "expected": "7",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 7 bilangan bulat antara 0 dan 10 dengan jumlah 29. Paling banyak berapa bilangan di antaranya dapat bernilai sedikitnya 7?",
+    "answer": "4 bilangan",
+    "wrong": [
+      "5 bilangan",
+      "3 bilangan",
+      "6 bilangan"
+    ],
+    "explanation": "Jika ada k bilangan sedikitnya 7, jumlahnya sedikitnya 7k. Maka k paling banyak 29//7 = 4. Batas ini dapat dicapai dengan memberi nilai 7 pada 4 bilangan dan membagi sisa pada yang lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah di atas ambang",
+      "proof": {
+        "expression": "max(k for k in range(8)if 7*k<=29 and 29<=10*k+6*(7-k))",
+        "expected": "4",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong A berisi 8 bola merah dan 12 biru. Kantong B berisi 3 merah dan 2 biru. Semua bola sama mungkin terambil. Berapa bola merah harus ditambahkan ke A agar peluang memperoleh merah sama pada kedua kantong?",
+    "answer": "10 bola",
+    "wrong": [
+      "11 bola",
+      "12 bola",
+      "9 bola"
+    ],
+    "explanation": "Kantong B mempunyai perbandingan merah:biru = 3:2. Biru di A tetap 12, sehingga merah harus 12 × 3 ÷ 2 = 18. Tambahan merah 18 − 8 = 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "menyamakan peluang dua kantong",
+      "proof": {
+        "expression": "next(x for x in range(100)if F(8+x,8+12+x)==F(3,5))",
+        "expected": "10",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 6 bola merah, 8 biru, dan 10 hijau. Bola diambil tanpa melihat dan tidak dikembalikan. Berapa bola paling sedikit harus diambil agar pasti memperoleh ketiga warna?",
+    "answer": "19 bola",
+    "wrong": [
+      "20 bola",
+      "18 bola",
+      "21 bola"
+    ],
+    "explanation": "Dalam keadaan terburuk, dua warna dengan jumlah terbanyak terambil seluruhnya, yaitu 18 bola, tanpa mendapat merah. Satu pengambilan berikutnya memastikan warna ketiga, jadi 19.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "kepastian pengambilan",
+      "proof": {
+        "expression": "max(6+8,6+10,8+10)+1",
+        "expected": "19",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 22 anak, 13 menyukai komik dan 15 menyukai cerpen. Setiap anak menyukai sedikitnya salah satu. Berapa anak menyukai keduanya?",
+    "answer": "6 anak",
+    "wrong": [
+      "7 anak",
+      "8 anak",
+      "5 anak"
+    ],
+    "explanation": "Jumlah dua kelompok 28 menghitung pembaca keduanya dua kali. Kurangi seluruh anak 22, sehingga irisan 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data beririsan",
+      "proof": {
+        "expression": "13+15-22",
+        "expected": "6",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "7 bilangan bulat antara 0 dan 10 berjumlah 54. Paling sedikit berapa bilangan harus bernilai sedikitnya 7?",
+    "answer": "3 bilangan",
+    "wrong": [
+      "4 bilangan",
+      "5 bilangan",
+      "2 bilangan"
+    ],
+    "explanation": "Bilangan yang kurang dari 7 paling besar 6. Jika k bilangan mencapai 7, jumlah paling besar 10k + 6 × (7 − k). Agar mencapai 54, sedikitnya diperlukan 3 bilangan; batas itu dapat dicapai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "batas banyak data",
+      "proof": {
+        "expression": "min(k for k in range(8)if 7*k<=54<=10*k+6*(7-k))",
+        "expected": "3",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 6 kartu merah dan 7 kartu biru; setiap kartu mempunyai nomor berbeda. Dipilih dua kartu sekaligus. Ada berapa pasangan yang terdiri atas satu merah dan satu biru?",
+    "answer": "42 pasangan",
+    "wrong": [
+      "43 pasangan",
+      "41 pasangan",
+      "48 pasangan"
+    ],
+    "explanation": "Pilih satu dari 6 kartu merah dan satu dari 7 kartu biru. Hasilnya 6 × 7 = 42; urutan pengambilan tidak membuat pasangan baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "pasangan berbeda warna",
+      "proof": {
+        "expression": "len([(a,b)for a in range(6)for b in range(7)])",
+        "expected": "42",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam tabel pilihan, A dipilih 14 anak dan B dipilih 10 anak. Beberapa anak boleh memindahkan pilihan dari A ke B. Berapa anak paling sedikit harus berpindah agar B dipilih lebih banyak daripada A?",
+    "answer": "3 anak",
+    "wrong": [
+      "4 anak",
+      "2 anak",
+      "5 anak"
+    ],
+    "explanation": "Setiap perpindahan mengurangi A satu dan menambah B satu, jadi selisih berubah dua. Perlu 3 perpindahan agar B melampaui A; dua perpindahan baru membuat seri.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "mengubah modus",
+      "proof": {
+        "expression": "next(x for x in range(15)if 10+x>14-x)",
+        "expected": "3",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima bilangan terurut memiliki dua bilangan pertama sama dengan 7 dan dua bilangan terakhir sama dengan 9. Jika rata-ratanya 8, berapa mediannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Median adalah bilangan ketiga. Jumlah semua 5 × 8; empat bilangan yang diketahui berjumlah 32. Jadi median 8.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median dan rata-rata",
+      "proof": {
+        "expression": "5*8-2*(8-1)-2*(8+1)",
+        "expected": "8",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 8 bilangan bulat antara 0 dan 10 dengan jumlah 33. Paling banyak berapa bilangan di antaranya dapat bernilai sedikitnya 7?",
+    "answer": "4 bilangan",
+    "wrong": [
+      "5 bilangan",
+      "3 bilangan",
+      "6 bilangan"
+    ],
+    "explanation": "Jika ada k bilangan sedikitnya 7, jumlahnya sedikitnya 7k. Maka k paling banyak 33//7 = 4. Batas ini dapat dicapai dengan memberi nilai 7 pada 4 bilangan dan membagi sisa pada yang lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah di atas ambang",
+      "proof": {
+        "expression": "max(k for k in range(9)if 7*k<=33 and 33<=10*k+6*(8-k))",
+        "expected": "4",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong A berisi 10 bola merah dan 14 biru. Kantong B berisi 3 merah dan 2 biru. Semua bola sama mungkin terambil. Berapa bola merah harus ditambahkan ke A agar peluang memperoleh merah sama pada kedua kantong?",
+    "answer": "11 bola",
+    "wrong": [
+      "12 bola",
+      "13 bola",
+      "10 bola"
+    ],
+    "explanation": "Kantong B mempunyai perbandingan merah:biru = 3:2. Biru di A tetap 14, sehingga merah harus 14 × 3 ÷ 2 = 21. Tambahan merah 21 − 10 = 11.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "menyamakan peluang dua kantong",
+      "proof": {
+        "expression": "next(x for x in range(100)if F(10+x,10+14+x)==F(3,5))",
+        "expected": "11",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 7 bola merah, 9 biru, dan 11 hijau. Bola diambil tanpa melihat dan tidak dikembalikan. Berapa bola paling sedikit harus diambil agar pasti memperoleh ketiga warna?",
+    "answer": "21 bola",
+    "wrong": [
+      "22 bola",
+      "20 bola",
+      "23 bola"
+    ],
+    "explanation": "Dalam keadaan terburuk, dua warna dengan jumlah terbanyak terambil seluruhnya, yaitu 20 bola, tanpa mendapat merah. Satu pengambilan berikutnya memastikan warna ketiga, jadi 21.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "kepastian pengambilan",
+      "proof": {
+        "expression": "max(7+9,7+11,9+11)+1",
+        "expected": "21",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 24 anak, 14 menyukai komik dan 16 menyukai cerpen. Setiap anak menyukai sedikitnya salah satu. Berapa anak menyukai keduanya?",
+    "answer": "6 anak",
+    "wrong": [
+      "7 anak",
+      "8 anak",
+      "5 anak"
+    ],
+    "explanation": "Jumlah dua kelompok 30 menghitung pembaca keduanya dua kali. Kurangi seluruh anak 24, sehingga irisan 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data beririsan",
+      "proof": {
+        "expression": "14+16-24",
+        "expected": "6",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "8 bilangan bulat antara 0 dan 10 berjumlah 62. Paling sedikit berapa bilangan harus bernilai sedikitnya 7?",
+    "answer": "4 bilangan",
+    "wrong": [
+      "5 bilangan",
+      "6 bilangan",
+      "3 bilangan"
+    ],
+    "explanation": "Bilangan yang kurang dari 7 paling besar 6. Jika k bilangan mencapai 7, jumlah paling besar 10k + 6 × (8 − k). Agar mencapai 62, sedikitnya diperlukan 4 bilangan; batas itu dapat dicapai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "batas banyak data",
+      "proof": {
+        "expression": "min(k for k in range(9)if 7*k<=62<=10*k+6*(8-k))",
+        "expected": "4",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 7 kartu merah dan 8 kartu biru; setiap kartu mempunyai nomor berbeda. Dipilih dua kartu sekaligus. Ada berapa pasangan yang terdiri atas satu merah dan satu biru?",
+    "answer": "56 pasangan",
+    "wrong": [
+      "57 pasangan",
+      "55 pasangan",
+      "63 pasangan"
+    ],
+    "explanation": "Pilih satu dari 7 kartu merah dan satu dari 8 kartu biru. Hasilnya 7 × 8 = 56; urutan pengambilan tidak membuat pasangan baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "pasangan berbeda warna",
+      "proof": {
+        "expression": "len([(a,b)for a in range(7)for b in range(8)])",
+        "expected": "56",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam tabel pilihan, A dipilih 15 anak dan B dipilih 11 anak. Beberapa anak boleh memindahkan pilihan dari A ke B. Berapa anak paling sedikit harus berpindah agar B dipilih lebih banyak daripada A?",
+    "answer": "3 anak",
+    "wrong": [
+      "4 anak",
+      "2 anak",
+      "5 anak"
+    ],
+    "explanation": "Setiap perpindahan mengurangi A satu dan menambah B satu, jadi selisih berubah dua. Perlu 3 perpindahan agar B melampaui A; dua perpindahan baru membuat seri.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "mengubah modus",
+      "proof": {
+        "expression": "next(x for x in range(16)if 11+x>15-x)",
+        "expected": "3",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima bilangan terurut memiliki dua bilangan pertama sama dengan 8 dan dua bilangan terakhir sama dengan 10. Jika rata-ratanya 9, berapa mediannya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Median adalah bilangan ketiga. Jumlah semua 5 × 9; empat bilangan yang diketahui berjumlah 36. Jadi median 9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median dan rata-rata",
+      "proof": {
+        "expression": "5*9-2*(9-1)-2*(9+1)",
+        "expected": "9",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 9 bilangan bulat antara 0 dan 10 dengan jumlah 37. Paling banyak berapa bilangan di antaranya dapat bernilai sedikitnya 7?",
+    "answer": "5 bilangan",
+    "wrong": [
+      "6 bilangan",
+      "4 bilangan",
+      "7 bilangan"
+    ],
+    "explanation": "Jika ada k bilangan sedikitnya 7, jumlahnya sedikitnya 7k. Maka k paling banyak 37//7 = 5. Batas ini dapat dicapai dengan memberi nilai 7 pada 5 bilangan dan membagi sisa pada yang lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah di atas ambang",
+      "proof": {
+        "expression": "max(k for k in range(10)if 7*k<=37 and 37<=10*k+6*(9-k))",
+        "expected": "5",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong A berisi 12 bola merah dan 16 biru. Kantong B berisi 3 merah dan 2 biru. Semua bola sama mungkin terambil. Berapa bola merah harus ditambahkan ke A agar peluang memperoleh merah sama pada kedua kantong?",
+    "answer": "12 bola",
+    "wrong": [
+      "13 bola",
+      "14 bola",
+      "11 bola"
+    ],
+    "explanation": "Kantong B mempunyai perbandingan merah:biru = 3:2. Biru di A tetap 16, sehingga merah harus 16 × 3 ÷ 2 = 24. Tambahan merah 24 − 12 = 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "menyamakan peluang dua kantong",
+      "proof": {
+        "expression": "next(x for x in range(100)if F(12+x,12+16+x)==F(3,5))",
+        "expected": "12",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 8 bola merah, 10 biru, dan 12 hijau. Bola diambil tanpa melihat dan tidak dikembalikan. Berapa bola paling sedikit harus diambil agar pasti memperoleh ketiga warna?",
+    "answer": "23 bola",
+    "wrong": [
+      "24 bola",
+      "22 bola",
+      "25 bola"
+    ],
+    "explanation": "Dalam keadaan terburuk, dua warna dengan jumlah terbanyak terambil seluruhnya, yaitu 22 bola, tanpa mendapat merah. Satu pengambilan berikutnya memastikan warna ketiga, jadi 23.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "kepastian pengambilan",
+      "proof": {
+        "expression": "max(8+10,8+12,10+12)+1",
+        "expected": "23",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 26 anak, 15 menyukai komik dan 17 menyukai cerpen. Setiap anak menyukai sedikitnya salah satu. Berapa anak menyukai keduanya?",
+    "answer": "6 anak",
+    "wrong": [
+      "7 anak",
+      "8 anak",
+      "5 anak"
+    ],
+    "explanation": "Jumlah dua kelompok 32 menghitung pembaca keduanya dua kali. Kurangi seluruh anak 26, sehingga irisan 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "data beririsan",
+      "proof": {
+        "expression": "15+17-26",
+        "expected": "6",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "9 bilangan bulat antara 0 dan 10 berjumlah 70. Paling sedikit berapa bilangan harus bernilai sedikitnya 7?",
+    "answer": "4 bilangan",
+    "wrong": [
+      "5 bilangan",
+      "6 bilangan",
+      "3 bilangan"
+    ],
+    "explanation": "Bilangan yang kurang dari 7 paling besar 6. Jika k bilangan mencapai 7, jumlah paling besar 10k + 6 × (9 − k). Agar mencapai 70, sedikitnya diperlukan 4 bilangan; batas itu dapat dicapai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "batas banyak data",
+      "proof": {
+        "expression": "min(k for k in range(10)if 7*k<=70<=10*k+6*(9-k))",
+        "expected": "4",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 8 kartu merah dan 9 kartu biru; setiap kartu mempunyai nomor berbeda. Dipilih dua kartu sekaligus. Ada berapa pasangan yang terdiri atas satu merah dan satu biru?",
+    "answer": "72 pasangan",
+    "wrong": [
+      "73 pasangan",
+      "71 pasangan",
+      "80 pasangan"
+    ],
+    "explanation": "Pilih satu dari 8 kartu merah dan satu dari 9 kartu biru. Hasilnya 8 × 9 = 72; urutan pengambilan tidak membuat pasangan baru.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "pasangan berbeda warna",
+      "proof": {
+        "expression": "len([(a,b)for a in range(8)for b in range(9)])",
+        "expected": "72",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam tabel pilihan, A dipilih 16 anak dan B dipilih 12 anak. Beberapa anak boleh memindahkan pilihan dari A ke B. Berapa anak paling sedikit harus berpindah agar B dipilih lebih banyak daripada A?",
+    "answer": "3 anak",
+    "wrong": [
+      "4 anak",
+      "2 anak",
+      "5 anak"
+    ],
+    "explanation": "Setiap perpindahan mengurangi A satu dan menambah B satu, jadi selisih berubah dua. Perlu 3 perpindahan agar B melampaui A; dua perpindahan baru membuat seri.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "mengubah modus",
+      "proof": {
+        "expression": "next(x for x in range(17)if 12+x>16-x)",
+        "expected": "3",
+        "unit": " anak",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima bilangan terurut memiliki dua bilangan pertama sama dengan 9 dan dua bilangan terakhir sama dengan 11. Jika rata-ratanya 10, berapa mediannya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Median adalah bilangan ketiga. Jumlah semua 5 × 10; empat bilangan yang diketahui berjumlah 40. Jadi median 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "median dan rata-rata",
+      "proof": {
+        "expression": "5*10-2*(10-1)-2*(10+1)",
+        "expected": "10",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Ada 10 bilangan bulat antara 0 dan 10 dengan jumlah 41. Paling banyak berapa bilangan di antaranya dapat bernilai sedikitnya 7?",
+    "answer": "5 bilangan",
+    "wrong": [
+      "6 bilangan",
+      "4 bilangan",
+      "7 bilangan"
+    ],
+    "explanation": "Jika ada k bilangan sedikitnya 7, jumlahnya sedikitnya 7k. Maka k paling banyak 41//7 = 5. Batas ini dapat dicapai dengan memberi nilai 7 pada 5 bilangan dan membagi sisa pada yang lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "jumlah di atas ambang",
+      "proof": {
+        "expression": "max(k for k in range(11)if 7*k<=41 and 41<=10*k+6*(10-k))",
+        "expected": "5",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong A berisi 14 bola merah dan 18 biru. Kantong B berisi 3 merah dan 2 biru. Semua bola sama mungkin terambil. Berapa bola merah harus ditambahkan ke A agar peluang memperoleh merah sama pada kedua kantong?",
+    "answer": "13 bola",
+    "wrong": [
+      "14 bola",
+      "15 bola",
+      "12 bola"
+    ],
+    "explanation": "Kantong B mempunyai perbandingan merah:biru = 3:2. Biru di A tetap 18, sehingga merah harus 18 × 3 ÷ 2 = 27. Tambahan merah 27 − 14 = 13.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math08.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 8,
+      "skill": "menyamakan peluang dua kantong",
+      "proof": {
+        "expression": "next(x for x in range(100)if F(14+x,14+18+x)==F(3,5))",
+        "expected": "13",
+        "unit": " bola",
+        "format": "default"
+      }
+    }
+  }
+]

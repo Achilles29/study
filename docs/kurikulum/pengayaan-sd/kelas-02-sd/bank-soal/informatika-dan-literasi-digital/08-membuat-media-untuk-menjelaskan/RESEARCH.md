@@ -1,0 +1,8 @@
+# Riset sebelum penulisan
+
+1. Kurikulum internal kelas 2, semester 2 unit 8: teks/gambar, judul, urutan, satu pesan utama, memperbaiki poster terlalu ramai. Bagian ini telah dibaca sebelum menulis rangkaian unit 6–8. Jalur pengayaan Fase A, bukan bab wajib nasional.
+2. [Teach Computing: Digital writing](https://teachcomputing.org/curriculum/key-stage-1/creating-media-digital-writing). Halaman utama dan judul enam pelajaran dibaca 11 November 2026: membuat/mengubah teks dan menjelaskan pilihan. Sasaran Year 1 sebagai fondasi, bukan disamakan dengan semester Indonesia.
+3. [Teach Computing: Digital photography](https://teachcomputing.org/curriculum/key-stage-1/creating-media-digital-photography). Halaman utama Year 2 dibaca: foto dapat ditangkap, disunting, diperbaiki; gambar yang terlihat perlu ditelaah. Menggunakan foto yang relevan dan tidak menyesatkan, tanpa memerlukan akun atau teknik penyuntingan lanjut.
+4. [Teach Computing: Pictograms](https://teachcomputing.org/curriculum/key-stage-1/data-and-information-pictograms). Halaman utama Year 2 dibaca sebagai acuan penyajian informasi dengan gambar dan label. Unduhan yang memerlukan login tidak dibaca; tidak mengklaim seluruh modul.
+5. Soal menilai tujuan, pembaca, keterbacaan, kesesuaian gambar/teks, urutan, data sederhana, serta pemilihan revisi. Tantangan sulit memakai batas ruang, pilihan unsur yang mencakup informasi penting, kendala urutan, dan bukti keterbacaan. Aturan angka atau simbol dinyatakan eksplisit.
+6. Hindari menyatakan warna tertentu selalu paling terbaca untuk semua orang, font dekoratif selalu salah, atau gambar lebih banyak selalu lebih baik. Penilaian mengikuti tujuan dan kondisi soal. Izin karya dan privasi tetap diperiksa sebelum publikasi.

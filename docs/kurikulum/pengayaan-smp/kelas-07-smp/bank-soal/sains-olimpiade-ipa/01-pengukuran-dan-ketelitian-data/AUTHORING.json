@@ -1,0 +1,3790 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 3 cm dan 10 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 10,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 3 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 13 dan 23. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 13,
+      "hi": 23,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 4 cm dan 11 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 11,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 4 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "40",
+    "wrong": [
+      "41",
+      "39",
+      "42"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 14 dan 24. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 14,
+      "hi": 24,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 5 cm dan 12 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 12,
+      "b": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 5 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "52"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        5,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 15 dan 25. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 15,
+      "hi": 25,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 6 cm dan 13 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 13,
+      "b": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 6 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "60",
+    "wrong": [
+      "61",
+      "59",
+      "62"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        6,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 16 dan 26. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 16,
+      "hi": 26,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 7 cm dan 14 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 14,
+      "b": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 7 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "70",
+    "wrong": [
+      "71",
+      "69",
+      "72"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        7,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 17 dan 27. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 17,
+      "hi": 27,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 8 cm dan 15 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 15,
+      "b": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 8 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "80",
+    "wrong": [
+      "81",
+      "79",
+      "82"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 18 dan 28. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 18,
+      "hi": 28,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 9 cm dan 16 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 16,
+      "b": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 9 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "90",
+    "wrong": [
+      "91",
+      "89",
+      "92"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 19 dan 29. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 19,
+      "hi": 29,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 10 cm dan 17 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 17,
+      "b": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 10 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "99",
+      "102"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 20 dan 30. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 20,
+      "hi": 30,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 11 cm dan 18 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 18,
+      "b": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 11 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "110",
+    "wrong": [
+      "111",
+      "109",
+      "112"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        11,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 21 dan 31. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 21,
+      "hi": 31,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada penggaris, ujung benda terbaca 12 cm dan 19 cm. Berapa panjang benda?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Panjang adalah selisih posisi kedua ujung, bukan angka pada ujung kanan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "selisih-skala",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "difference",
+      "a": 19,
+      "b": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panjang contoh 12 cm dicatat dalam milimeter. Berapa nilainya?",
+    "answer": "120",
+    "wrong": [
+      "121",
+      "119",
+      "122"
+    ],
+    "explanation": "Satu sentimeter sama dengan sepuluh milimeter; kalikan panjang cm dengan sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "konversi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        12,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tanda utama termometer model bernilai 22 dan 32. Selangnya dibagi lima bagian sama. Berapa nilai satu bagian?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Selisih sepuluh dibagi lima bagian sama memberi dua satuan per bagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "skala-terkecil",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "scale_division",
+      "lo": 22,
+      "hi": 32,
+      "parts": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 3, 4, 3, 6. Berapa rata-ratanya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        3,
+        4,
+        3,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +3 g. Dengan asumsi galat tambahan tetap, benda terbaca 27 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 27,
+      "offset": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 3, 4, 3, 6. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        3,
+        4,
+        3,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 4, 5, 4, 7. Berapa rata-ratanya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        4,
+        5,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +4 g. Dengan asumsi galat tambahan tetap, benda terbaca 28 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 28,
+      "offset": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 4, 5, 4, 7. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        4,
+        5,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 5, 6, 5, 8. Berapa rata-ratanya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        5,
+        6,
+        5,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +5 g. Dengan asumsi galat tambahan tetap, benda terbaca 29 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 29,
+      "offset": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 5, 6, 5, 8. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        5,
+        6,
+        5,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 6, 7, 6, 9. Berapa rata-ratanya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        6,
+        7,
+        6,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +6 g. Dengan asumsi galat tambahan tetap, benda terbaca 30 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 30,
+      "offset": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 6, 7, 6, 9. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        6,
+        7,
+        6,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 7, 8, 7, 10. Berapa rata-ratanya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        7,
+        8,
+        7,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +7 g. Dengan asumsi galat tambahan tetap, benda terbaca 31 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 31,
+      "offset": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 7, 8, 7, 10. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        7,
+        8,
+        7,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 8, 9, 8, 11. Berapa rata-ratanya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        8,
+        9,
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +8 g. Dengan asumsi galat tambahan tetap, benda terbaca 32 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 32,
+      "offset": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 8, 9, 8, 11. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        8,
+        9,
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 9, 10, 9, 12. Berapa rata-ratanya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        9,
+        10,
+        9,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +9 g. Dengan asumsi galat tambahan tetap, benda terbaca 33 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 33,
+      "offset": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 9, 10, 9, 12. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        9,
+        10,
+        9,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 10, 11, 10, 13. Berapa rata-ratanya?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        10,
+        11,
+        10,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +10 g. Dengan asumsi galat tambahan tetap, benda terbaca 34 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 34,
+      "offset": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 10, 11, 10, 13. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        10,
+        11,
+        10,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 11, 12, 11, 14. Berapa rata-ratanya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        11,
+        12,
+        11,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +11 g. Dengan asumsi galat tambahan tetap, benda terbaca 35 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 35,
+      "offset": 11
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 11, 12, 11, 14. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        11,
+        12,
+        11,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat hasil ukur panjang dalam satuan yang sama adalah 12, 13, 12, 15. Berapa rata-ratanya?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Jumlahkan semua hasil kemudian bagi banyak pengukuran. Nilai rata-rata tidak membuktikan bebas bias alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rerata",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "mean",
+      "data": [
+        12,
+        13,
+        12,
+        15
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketika beban nol, neraca menunjukkan +12 g. Dengan asumsi galat tambahan tetap, benda terbaca 36 g. Berapa massa setelah koreksi nol?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Bacaan terlalu besar sebesar penyimpangan nol; kurangi nilai offset yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "koreksi-nol",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "offset",
+      "reading": 36,
+      "offset": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengukuran berulang memberi 12, 13, 12, 15. Berapa jangkauan hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jangkauan adalah hasil terbesar dikurangi terkecil. Ini ukuran sebaran, bukan nilai galat terhadap nilai benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "jangkauan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "range",
+      "data": [
+        12,
+        13,
+        12,
+        15
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89164",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penggaris yang bagian nolnya aus dipakai mengukur dua batang. Ujung P berada pada 3,2 cm dan 11,7 cm; ujung Q pada 5,0 cm dan 13,2 cm. Semua bacaan sudah diperiksa, batang lurus, dan skala seragam.\n\nBerapa panjang P dan Q?\n[GAMBAR:1]",
+      "explanation": "Panjang adalah selisih dua bacaan ujung, bukan angka ujung akhir. P:11,7−3,2=8,5; Q:13,2−5,0=8,2.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "1717a4b0b42c0f8e3906b01b13e4fa191f13adca74cb463958018ed7e33860ca",
+      "image_json": "{\"storage_key\":\"86975f11c3577463e36ea4250b186b1be4b108ea2d13d52ed6b94a7c74b3bc0e.png\",\"mime_type\":\"image\\/png\",\"byte_size\":31760,\"width\":1120,\"height\":680,\"sha256\":\"ca93772ee738fd091c09349d2ab4d831202d14be10ec2d437a8fb686529083da\",\"original_name\":\"ujung-batang.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356402",
+          "question_id": "89164",
+          "option_text": "P 11,7 cm; Q 13,2 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356404",
+          "question_id": "89164",
+          "option_text": "P 3,2 cm; Q 5,0 cm",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356406",
+          "question_id": "89164",
+          "option_text": "P 8,5 cm; Q 8,2 cm",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "356408",
+          "question_id": "89164",
+          "option_text": "P 14,9 cm; Q 18,2 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89164",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89164,
+      "content_version": 1,
+      "fingerprint": "1717a4b0b42c0f8e3906b01b13e4fa191f13adca74cb463958018ed7e33860ca",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 61,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89166",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penggaris yang bagian nolnya aus dipakai mengukur dua batang. Ujung P berada pada 3,2 cm dan 11,7 cm; ujung Q pada 5,0 cm dan 13,2 cm. Semua bacaan sudah diperiksa, batang lurus, dan skala seragam.\n\nBatang mana lebih panjang dan berapa selisihnya?",
+      "explanation": "Bandingkan panjang yang sudah dikurangi titik awal:8,5−8,2=0,3 cm.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "d224172c24048d1935e679803cb16003f836f19622391aa5347229e46a9ac3e2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356410",
+          "question_id": "89166",
+          "option_text": "Q lebih panjang 1,5 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356412",
+          "question_id": "89166",
+          "option_text": "keduanya sama panjang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356414",
+          "question_id": "89166",
+          "option_text": "P lebih panjang 0,3 cm",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "356416",
+          "question_id": "89166",
+          "option_text": "P lebih panjang 2,3 cm",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89166",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89166,
+      "content_version": 1,
+      "fingerprint": "d224172c24048d1935e679803cb16003f836f19622391aa5347229e46a9ac3e2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 62,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89168",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penggaris yang bagian nolnya aus dipakai mengukur dua batang. Ujung P berada pada 3,2 cm dan 11,7 cm; ujung Q pada 5,0 cm dan 13,2 cm. Semua bacaan sudah diperiksa, batang lurus, dan skala seragam.\n\nMengapa angka ujung akhir Q yang lebih besar tidak membuktikan Q lebih panjang?",
+      "explanation": "Bacaan akhir mencakup posisi awal. Rentang yang ditempati tiap batanglah yang menyatakan panjang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "0d00fa821e662783f1dfcc3f8fb71eba15b7012c1dba2f0efdf72c68003f9ff6",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356418",
+          "question_id": "89168",
+          "option_text": "skala sentimeter tidak dapat dikurangkan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356420",
+          "question_id": "89168",
+          "option_text": "P harus diukur dengan alat lain",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356422",
+          "question_id": "89168",
+          "option_text": "angka desimal selalu menambah kesalahan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356424",
+          "question_id": "89168",
+          "option_text": "kedua batang mulai pada angka yang berbeda",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89168",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89168,
+      "content_version": 1,
+      "fingerprint": "0d00fa821e662783f1dfcc3f8fb71eba15b7012c1dba2f0efdf72c68003f9ff6",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 63,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89170",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penggaris yang bagian nolnya aus dipakai mengukur dua batang. Ujung P berada pada 3,2 cm dan 11,7 cm; ujung Q pada 5,0 cm dan 13,2 cm. Semua bacaan sudah diperiksa, batang lurus, dan skala seragam.\n\nJika P digeser sehingga ujung kirinya pada 1,0 cm, ujung kanannya semestinya pada angka berapa?",
+      "explanation": "Panjangnya tetap 8,5 cm; posisi akhir menjadi 1,0+8,5=9,5 cm.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "f7ba01124e5f56871f13204c19b2c4560b425af675fb6512b9b4145c22f7b570",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356426",
+          "question_id": "89170",
+          "option_text": "10,7 cm",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356428",
+          "question_id": "89170",
+          "option_text": "8,5 cm",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356430",
+          "question_id": "89170",
+          "option_text": "12,7 cm",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356432",
+          "question_id": "89170",
+          "option_text": "9,5 cm",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89170",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89170,
+      "content_version": 1,
+      "fingerprint": "f7ba01124e5f56871f13204c19b2c4560b425af675fb6512b9b4145c22f7b570",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 64,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89172",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penggaris yang bagian nolnya aus dipakai mengukur dua batang. Ujung P berada pada 3,2 cm dan 11,7 cm; ujung Q pada 5,0 cm dan 13,2 cm. Semua bacaan sudah diperiksa, batang lurus, dan skala seragam.\n\nPemeriksaan mana paling membantu menemukan kesalahan akibat penggaris miring terhadap batang?",
+      "explanation": "Kesejajaran memengaruhi pengukuran panjang. Perbaikan harus menelaah posisi alat, bukan hanya hitungan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "2c7df8c24593b2d0fdf8c9596d99cb714f2e6ab2e1b9be01d410c44c86b0254e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356434",
+          "question_id": "89172",
+          "option_text": "ulang dengan skala sejajar batang dan baca kedua ujung",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "356436",
+          "question_id": "89172",
+          "option_text": "pilih angka ujung yang lebih besar",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356438",
+          "question_id": "89172",
+          "option_text": "ulang menjumlahkan bacaan lama saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356440",
+          "question_id": "89172",
+          "option_text": "pindahkan label P menjadi Q",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89172",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89172,
+      "content_version": 1,
+      "fingerprint": "2c7df8c24593b2d0fdf8c9596d99cb714f2e6ab2e1b9be01d410c44c86b0254e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 65,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89174",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Termometer T pada acuan yang diketahui 20 °C terbaca 22 °C. Pada acuan 30 °C terbaca 32 °C. Untuk latihan ini selisih tetap +2 °C berlaku pada seluruh rentang yang dipakai. T membaca air P 27 °C dan Q 31 °C; tidak ada perubahan suhu selama pengukuran.\n\nBerapa suhu P setelah koreksi menurut model?",
+      "explanation": "Alat membaca dua derajat terlalu tinggi. Koreksinya mengurangi 2 dari 27, bukan menambahkan 2.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "55a7236852ba5cbe917ed8dcffb70a24305b1e3414244e6fea4a31d65dcde63b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356442",
+          "question_id": "89174",
+          "option_text": "27 °C",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356444",
+          "question_id": "89174",
+          "option_text": "22 °C",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356446",
+          "question_id": "89174",
+          "option_text": "25 °C",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "356448",
+          "question_id": "89174",
+          "option_text": "29 °C",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89174",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89174,
+      "content_version": 1,
+      "fingerprint": "55a7236852ba5cbe917ed8dcffb70a24305b1e3414244e6fea4a31d65dcde63b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 66,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89176",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Termometer T pada acuan yang diketahui 20 °C terbaca 22 °C. Pada acuan 30 °C terbaca 32 °C. Untuk latihan ini selisih tetap +2 °C berlaku pada seluruh rentang yang dipakai. T membaca air P 27 °C dan Q 31 °C; tidak ada perubahan suhu selama pengukuran.\n\nBagaimana selisih suhu Q terhadap P setelah keduanya dikoreksi?",
+      "explanation": "Koreksi sama pada kedua bacaan saling menghapus dalam selisih:(31−2)−(27−2)=4.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "5af153898834735f77f89c24041e020388cc64c9813449b60c9ba52ab4dca57c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356450",
+          "question_id": "89176",
+          "option_text": "tetap 4 °C",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "356452",
+          "question_id": "89176",
+          "option_text": "menjadi 8 °C",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356454",
+          "question_id": "89176",
+          "option_text": "menjadi 6 °C",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356456",
+          "question_id": "89176",
+          "option_text": "menjadi 2 °C",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89176",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89176,
+      "content_version": 1,
+      "fingerprint": "5af153898834735f77f89c24041e020388cc64c9813449b60c9ba52ab4dca57c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 67,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89178",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Termometer T pada acuan yang diketahui 20 °C terbaca 22 °C. Pada acuan 30 °C terbaca 32 °C. Untuk latihan ini selisih tetap +2 °C berlaku pada seluruh rentang yang dipakai. T membaca air P 27 °C dan Q 31 °C; tidak ada perubahan suhu selama pengukuran.\n\nT diulang lima kali dan selalu membaca 27 °C untuk P. Apa yang belum dibuktikan oleh keseragaman itu?",
+      "explanation": "Ulangan dapat seragam tetapi tetap mempunyai penyimpangan alat. Kestabilan hasil berbeda dari kecocokan terhadap acuan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "7d01ccb766c84f530bec0d94ab0de9e96d122c4ca5fdd4822342236f28814c35",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356458",
+          "question_id": "89178",
+          "option_text": "bahwa hasil ulangnya sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356460",
+          "question_id": "89178",
+          "option_text": "bahwa T menampilkan angka 27",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356462",
+          "question_id": "89178",
+          "option_text": "bahwa bacaan tanpa koreksi sama dengan nilai acuannya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "356464",
+          "question_id": "89178",
+          "option_text": "bahwa P diuji lebih dari sekali",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89178",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89178,
+      "content_version": 1,
+      "fingerprint": "7d01ccb766c84f530bec0d94ab0de9e96d122c4ca5fdd4822342236f28814c35",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 68,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89180",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Termometer T pada acuan yang diketahui 20 °C terbaca 22 °C. Pada acuan 30 °C terbaca 32 °C. Untuk latihan ini selisih tetap +2 °C berlaku pada seluruh rentang yang dipakai. T membaca air P 27 °C dan Q 31 °C; tidak ada perubahan suhu selama pengukuran.\n\nMengapa memakai air yang suhunya hanya ditebak sebagai acuan kurang membantu?",
+      "explanation": "Acuan perlu memberi nilai pembanding yang dapat dipercaya agar selisih alat dapat dinilai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "1d87462eb7175d88db39486b8777758ccb95bc85fafb3add169e79549a73fca2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356466",
+          "question_id": "89180",
+          "option_text": "nilai pembandingnya sendiri belum diketahui dengan layak",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "356468",
+          "question_id": "89180",
+          "option_text": "acuan harus selalu lebih panas dari sampel",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356470",
+          "question_id": "89180",
+          "option_text": "semua perkiraan pasti bernilai nol",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356472",
+          "question_id": "89180",
+          "option_text": "termometer tidak dapat diuji pada air",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89180",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89180,
+      "content_version": 1,
+      "fingerprint": "1d87462eb7175d88db39486b8777758ccb95bc85fafb3add169e79549a73fca2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 69,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89182",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Termometer T pada acuan yang diketahui 20 °C terbaca 22 °C. Pada acuan 30 °C terbaca 32 °C. Untuk latihan ini selisih tetap +2 °C berlaku pada seluruh rentang yang dipakai. T membaca air P 27 °C dan Q 31 °C; tidak ada perubahan suhu selama pengukuran.\n\nBolehkah koreksi +2 °C itu langsung diterapkan pada semua termometer lain?",
+      "explanation": "Penyimpangan ditemukan pada T dalam rentang tertentu, bukan sifat wajib semua termometer.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "2c8e611e951bf4ca4532ef5168559fb027528d20cc0119c3112a125c11b8a33e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356474",
+          "question_id": "89182",
+          "option_text": "boleh, semua alat berskala°C pasti sama penyimpangannya",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356476",
+          "question_id": "89182",
+          "option_text": "tidak, tiap alat perlu diperiksa terhadap acuan yang sesuai",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "356478",
+          "question_id": "89182",
+          "option_text": "tidak, karena koreksi tidak pernah boleh digunakan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356480",
+          "question_id": "89182",
+          "option_text": "boleh, jika warna alat sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89182",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89182,
+      "content_version": 1,
+      "fingerprint": "2c8e611e951bf4ca4532ef5168559fb027528d20cc0119c3112a125c11b8a33e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 70,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89184",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Guru memberi batas hasil ukur: panjang P berada antara 10,1–10,5 cm dan Q antara 10,3–10,7 cm, termasuk batas. Dalam latihan ini setiap nilai dalam rentang masih mungkin; belum ada informasi peluang atau hasil lain.\n\nApakah data memastikan Q lebih panjang daripada P?",
+      "explanation": "P dapat 10,5 dan Q 10,3 sehingga Q lebih pendek; nilai lain dapat memberi hasil sebaliknya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "bcf619f3e289d703d612309a1c49dbb76bda22d1d3a32d6ee847e7aadf9ad029",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356482",
+          "question_id": "89184",
+          "option_text": "belum, rentang kemungkinan keduanya bertumpang tindih",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "356484",
+          "question_id": "89184",
+          "option_text": "tidak mungkin, P pasti lebih panjang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356486",
+          "question_id": "89184",
+          "option_text": "ya, karena batas atas Q lebih tinggi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356488",
+          "question_id": "89184",
+          "option_text": "ya, karena Q ditulis belakangan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89184",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89184,
+      "content_version": 1,
+      "fingerprint": "bcf619f3e289d703d612309a1c49dbb76bda22d1d3a32d6ee847e7aadf9ad029",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 71,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89186",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Guru memberi batas hasil ukur: panjang P berada antara 10,1–10,5 cm dan Q antara 10,3–10,7 cm, termasuk batas. Dalam latihan ini setiap nilai dalam rentang masih mungkin; belum ada informasi peluang atau hasil lain.\n\nPasangan nilai mana masih sesuai rentang dan membuat P lebih panjang?",
+      "explanation": "Kedua nilai pilihan benar berada dalam rentang masing-masing dan 10,5 lebih besar 10,3.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "ca0e802e6026d700204d486a4e41be6447fe1ffd3b6e90373a57157fadb8b956",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356490",
+          "question_id": "89186",
+          "option_text": "P 10,5; Q 10,3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "356492",
+          "question_id": "89186",
+          "option_text": "P 10,1; Q 10,2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356494",
+          "question_id": "89186",
+          "option_text": "P 10,0; Q 10,3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356496",
+          "question_id": "89186",
+          "option_text": "P 10,2; Q 10,7",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89186",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89186,
+      "content_version": 1,
+      "fingerprint": "ca0e802e6026d700204d486a4e41be6447fe1ffd3b6e90373a57157fadb8b956",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 72,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89188",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Guru memberi batas hasil ukur: panjang P berada antara 10,1–10,5 cm dan Q antara 10,3–10,7 cm, termasuk batas. Dalam latihan ini setiap nilai dalam rentang masih mungkin; belum ada informasi peluang atau hasil lain.\n\nApakah menyebut titik tengah 10,3 dan 10,5 sebagai nilai pasti dapat dibenarkan?",
+      "explanation": "Titik tengah dapat menjadi ringkasan, tetapi informasi yang diberikan masih mengizinkan nilai lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "106e1f8194bf1325c1bfd472c3afe3b21e795711eca863777332214ec780a5b2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356498",
+          "question_id": "89188",
+          "option_text": "ya, pembulatan menghilangkan semua variasi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356500",
+          "question_id": "89188",
+          "option_text": "tidak, karena titik tengah tak dapat dihitung",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356502",
+          "question_id": "89188",
+          "option_text": "ya, setiap rentang berarti titik tengahnya sudah diukur tepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356504",
+          "question_id": "89188",
+          "option_text": "tidak, titik tengah tidak menghapus rentang kemungkinan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89188",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89188,
+      "content_version": 1,
+      "fingerprint": "106e1f8194bf1325c1bfd472c3afe3b21e795711eca863777332214ec780a5b2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 73,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89190",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Guru memberi batas hasil ukur: panjang P berada antara 10,1–10,5 cm dan Q antara 10,3–10,7 cm, termasuk batas. Dalam latihan ini setiap nilai dalam rentang masih mungkin; belum ada informasi peluang atau hasil lain.\n\nPengukuran lanjut P 10,20–10,25 dan Q 10,40–10,45 memakai batas yang sah. Apa yang kini didukung?",
+      "explanation": "Nilai Q terkecil 10,40 masih lebih besar daripada P terbesar 10,25. Selisih tepatnya tetap berupa kemungkinan, bukan satu angka.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "bee39a534669146c523b79649fb588c850fb78acdfe728539a0a9edc7c0e49bb",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356506",
+          "question_id": "89190",
+          "option_text": "kedua panjang pasti sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356508",
+          "question_id": "89190",
+          "option_text": "selisih pasti tepat 0,20 cm",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356510",
+          "question_id": "89190",
+          "option_text": "P lebih panjang karena rentangnya lebih sempit",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356512",
+          "question_id": "89190",
+          "option_text": "Q lebih panjang pada seluruh kemungkinan baru",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89190",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89190,
+      "content_version": 1,
+      "fingerprint": "bee39a534669146c523b79649fb588c850fb78acdfe728539a0a9edc7c0e49bb",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 74,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89192",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Guru memberi batas hasil ukur: panjang P berada antara 10,1–10,5 cm dan Q antara 10,3–10,7 cm, termasuk batas. Dalam latihan ini setiap nilai dalam rentang masih mungkin; belum ada informasi peluang atau hasil lain.\n\nSebelum menerima rentang yang lebih sempit itu, apa yang perlu diperiksa?",
+      "explanation": "Menulis angka lebih rinci tidak otomatis membuat hasil lebih teliti. Metode serta kemampuan alat harus mendukungnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "f9a28c69d39f75c9bf09f6f16963eab79471eaf85bec5207d426c4a8a678ff00",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356514",
+          "question_id": "89192",
+          "option_text": "cara memperoleh batas, alat dan kondisi pengukurannya",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "356516",
+          "question_id": "89192",
+          "option_text": "jumlah angka desimal saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356518",
+          "question_id": "89192",
+          "option_text": "banyak angka desimal saja tanpa memeriksa alat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356520",
+          "question_id": "89192",
+          "option_text": "urutan P dan Q pada halaman",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89192",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89192,
+      "content_version": 1,
+      "fingerprint": "f9a28c69d39f75c9bf09f6f16963eab79471eaf85bec5207d426c4a8a678ff00",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 75,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89194",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga uji dengan alat tetes yang sama mencatat waktu untuk 20 tetes: 40,42,38 detik. Guru menjelaskan ketukan mulai dan berhenti dapat sedikit berbeda. Semua hasil sah, dan tiap uji benar-benar dijalankan ulang.\n\nBerapa rata-rata waktu per uji untuk 20 tetes?",
+      "explanation": "Jumlah 120 detik dibagi tiga uji memberi 40 detik, bukan jumlah seluruhnya sebagai waktu satu uji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "da32bc523c576d4f12b3a606c5432c0e1556f65d973cd0538411bea99144a3e2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356522",
+          "question_id": "89194",
+          "option_text": "40 detik",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "356524",
+          "question_id": "89194",
+          "option_text": "120 detik",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356526",
+          "question_id": "89194",
+          "option_text": "42 detik",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356528",
+          "question_id": "89194",
+          "option_text": "20 detik",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89194",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89194,
+      "content_version": 1,
+      "fingerprint": "da32bc523c576d4f12b3a606c5432c0e1556f65d973cd0538411bea99144a3e2",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 76,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89196",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga uji dengan alat tetes yang sama mencatat waktu untuk 20 tetes: 40,42,38 detik. Guru menjelaskan ketukan mulai dan berhenti dapat sedikit berbeda. Semua hasil sah, dan tiap uji benar-benar dijalankan ulang.\n\nApa manfaat mencatat ketiga waktu daripada hanya 40?",
+      "explanation": "Nilai rata-rata merangkum pusat, sedangkan hasil lengkap menunjukkan rentang 38–42 detik.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "364de7c90531abd0b56d7077053413bddc735f0f3c44771b25c3af7fc5474689",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356530",
+          "question_id": "89196",
+          "option_text": "semua hasil berubah menjadi tepat 40",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356532",
+          "question_id": "89196",
+          "option_text": "perbedaan reaksi pengamat pasti hilang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356534",
+          "question_id": "89196",
+          "option_text": "alat menjadi dapat mengukur tanpa batas",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356536",
+          "question_id": "89196",
+          "option_text": "variasi antarpengulangan tetap terlihat",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89196",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89196,
+      "content_version": 1,
+      "fingerprint": "364de7c90531abd0b56d7077053413bddc735f0f3c44771b25c3af7fc5474689",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 77,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89198",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga uji dengan alat tetes yang sama mencatat waktu untuk 20 tetes: 40,42,38 detik. Guru menjelaskan ketukan mulai dan berhenti dapat sedikit berbeda. Semua hasil sah, dan tiap uji benar-benar dijalankan ulang.\n\nJika memakai rata-rata itu, berapa perkiraan waktu per tetes pada rangkaian tersebut?",
+      "explanation": "Empat puluh detik untuk 20 tetes memberi 2 detik per tetes sebagai rata-rata, bukan janji setiap tetes identik.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "65ca4ec973b48704db365c8bc110473d7d5fb0c3897feefa26bc7ad54ec47408",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356538",
+          "question_id": "89198",
+          "option_text": "2 detik",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "356540",
+          "question_id": "89198",
+          "option_text": "0,5 detik",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356542",
+          "question_id": "89198",
+          "option_text": "20 detik",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356544",
+          "question_id": "89198",
+          "option_text": "40 detik",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89198",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89198,
+      "content_version": 1,
+      "fingerprint": "65ca4ec973b48704db365c8bc110473d7d5fb0c3897feefa26bc7ad54ec47408",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 78,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89200",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga uji dengan alat tetes yang sama mencatat waktu untuk 20 tetes: 40,42,38 detik. Guru menjelaskan ketukan mulai dan berhenti dapat sedikit berbeda. Semua hasil sah, dan tiap uji benar-benar dijalankan ulang.\n\nSatu kelompok menyalin catatan 40 tiga kali tanpa mengulang uji. Apa perbedaannya?",
+      "explanation": "Menggandakan catatan tidak menambah kejadian yang diuji dan tidak mengukur variasi pelaksanaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "0d320637b42d4cd0775be26e5200adfc7cf3d2fda8f079ac82e4f056a7171c28",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356546",
+          "question_id": "89200",
+          "option_text": "variasinya pasti lebih kecil secara alami",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356548",
+          "question_id": "89200",
+          "option_text": "mereka tidak memperoleh tiga hasil pengamatan baru",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "356550",
+          "question_id": "89200",
+          "option_text": "mereka sudah menguji 60 tetes baru",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356552",
+          "question_id": "89200",
+          "option_text": "cara itu lebih kuat daripada pengulangan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89200",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89200,
+      "content_version": 1,
+      "fingerprint": "0d320637b42d4cd0775be26e5200adfc7cf3d2fda8f079ac82e4f056a7171c28",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 79,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "89202",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga uji dengan alat tetes yang sama mencatat waktu untuk 20 tetes: 40,42,38 detik. Guru menjelaskan ketukan mulai dan berhenti dapat sedikit berbeda. Semua hasil sah, dan tiap uji benar-benar dijalankan ulang.\n\nPerbaikan mana paling terkait dengan variasi titik mulai dan berhenti?",
+      "explanation": "Definisi awal–akhir yang konsisten membantu mengurangi perbedaan cara pengamatan tanpa menyembunyikan data sah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 08:32:20",
+      "updated_at": "2026-11-22 08:32:20",
+      "answer_key": null,
+      "fingerprint": "caff0c74b0401ce3f65de2527b4c683e84ba44f09c6d06c0aa82cfafdf77f528",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "356554",
+          "question_id": "89202",
+          "option_text": "hapus hasil yang tidak sama dengan rata-rata",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "356556",
+          "question_id": "89202",
+          "option_text": "ganti satuan detik menjadi sentimeter",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "356558",
+          "question_id": "89202",
+          "option_text": "gunakan tetes berbeda tanpa mencatatnya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "356560",
+          "question_id": "89202",
+          "option_text": "tetapkan tanda kejadian yang sama dan latih cara pencatatan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "89202",
+          "subject_id": "40",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "pengayaan-sains-olimpiade-ipa",
+          "subject_name": "Pengayaan Sains Olimpiade IPA",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 89202,
+      "content_version": 1,
+      "fingerprint": "caff0c74b0401ce3f65de2527b4c683e84ba44f09c6d06c0aa82cfafdf77f528",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "number": 80,
+      "source_subject": "pengayaan-sains-olimpiade-ipa",
+      "target_subject": "sains-olimpiade-ipa",
+      "target_material": 1,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Volume air awal 23 mL. Setelah benda terendam seluruhnya tanpa gelembung atau air tumpah, bacaan 35 mL. Massa benda 30 g. Berapa massa jenisnya dalam g/mL?\n\n[GAMBAR: smp7-tahap5-sains-olimpiade-ipa-01.png]",
+    "answer": "5/2",
+    "wrong": [
+      "7/2",
+      "3/2",
+      "9/2"
+    ],
+    "explanation": "Volume benda adalah kenaikan 12 mL. Massa jenis =30/12=5/2 g/mL.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "perpindahan-volume",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_displacement",
+      "initial": 23,
+      "final": 35,
+      "mass": 30
+    },
+    "new_images": {
+      "smp7-tahap5-sains-olimpiade-ipa-01.png": "/www/wwwroot/study/scripts/smp7_stage5/images/sains-olimpiade-ipa-01.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P berada antara 3 dan 4 cm, Q antara 8 dan 10 cm. Dengan batas inklusif, berapa selisih Q−P terbesar yang masih sesuai?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Selisih terbesar memakai Q terbesar dan P terkecil, yaitu a+7−a=7 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rentang-selisih",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "interval_difference_max",
+      "P": [
+        3,
+        4
+      ],
+      "Q": [
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alat P selalu membaca 3 satuan di atas nilai acuan, sedangkan ulangannya rapat. Apa simpulan yang tepat?",
+    "answer": "konsisten belum berarti tepat terhadap acuan.",
+    "wrong": [
+      "ulangan rapat menghapus semua galat.",
+      "nilai acuan tidak perlu dipakai lagi.",
+      "offset pasti hilang jika data diperbanyak."
+    ],
+    "explanation": "Pengulangan yang rapat menunjukkan sebaran kecil; penyimpangan tetap terhadap acuan memerlukan koreksi atau pemeriksaan alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "akurasi-vs-konsisten",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P dicatat 13 cm dan Q 135 mm. Berapa selisih Q−P dalam mm?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Ubah P menjadi milimeter dahulu. Selisih sesudah satuan disamakan adalah lima milimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "ulang-beda-unit",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "unit_difference",
+      "cm": 13,
+      "mm": 135
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Volume air awal 24 mL. Setelah benda terendam seluruhnya tanpa gelembung atau air tumpah, bacaan 36 mL. Massa benda 30 g. Berapa massa jenisnya dalam g/mL?",
+    "answer": "5/2",
+    "wrong": [
+      "7/2",
+      "3/2",
+      "9/2"
+    ],
+    "explanation": "Volume benda adalah kenaikan 12 mL. Massa jenis =30/12=5/2 g/mL.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "perpindahan-volume",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_displacement",
+      "initial": 24,
+      "final": 36,
+      "mass": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P berada antara 4 dan 5 cm, Q antara 9 dan 11 cm. Dengan batas inklusif, berapa selisih Q−P terbesar yang masih sesuai?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Selisih terbesar memakai Q terbesar dan P terkecil, yaitu a+7−a=7 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rentang-selisih",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "interval_difference_max",
+      "P": [
+        4,
+        5
+      ],
+      "Q": [
+        9,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alat P selalu membaca 4 satuan di atas nilai acuan, sedangkan ulangannya rapat. Apa simpulan yang tepat?",
+    "answer": "konsisten belum berarti tepat terhadap acuan.",
+    "wrong": [
+      "ulangan rapat menghapus semua galat.",
+      "nilai acuan tidak perlu dipakai lagi.",
+      "offset pasti hilang jika data diperbanyak."
+    ],
+    "explanation": "Pengulangan yang rapat menunjukkan sebaran kecil; penyimpangan tetap terhadap acuan memerlukan koreksi atau pemeriksaan alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "akurasi-vs-konsisten",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P dicatat 14 cm dan Q 145 mm. Berapa selisih Q−P dalam mm?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Ubah P menjadi milimeter dahulu. Selisih sesudah satuan disamakan adalah lima milimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "ulang-beda-unit",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "unit_difference",
+      "cm": 14,
+      "mm": 145
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Volume air awal 25 mL. Setelah benda terendam seluruhnya tanpa gelembung atau air tumpah, bacaan 37 mL. Massa benda 30 g. Berapa massa jenisnya dalam g/mL?",
+    "answer": "5/2",
+    "wrong": [
+      "7/2",
+      "3/2",
+      "9/2"
+    ],
+    "explanation": "Volume benda adalah kenaikan 12 mL. Massa jenis =30/12=5/2 g/mL.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "perpindahan-volume",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_displacement",
+      "initial": 25,
+      "final": 37,
+      "mass": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P berada antara 5 dan 6 cm, Q antara 10 dan 12 cm. Dengan batas inklusif, berapa selisih Q−P terbesar yang masih sesuai?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Selisih terbesar memakai Q terbesar dan P terkecil, yaitu a+7−a=7 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rentang-selisih",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "interval_difference_max",
+      "P": [
+        5,
+        6
+      ],
+      "Q": [
+        10,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alat P selalu membaca 5 satuan di atas nilai acuan, sedangkan ulangannya rapat. Apa simpulan yang tepat?",
+    "answer": "konsisten belum berarti tepat terhadap acuan.",
+    "wrong": [
+      "ulangan rapat menghapus semua galat.",
+      "nilai acuan tidak perlu dipakai lagi.",
+      "offset pasti hilang jika data diperbanyak."
+    ],
+    "explanation": "Pengulangan yang rapat menunjukkan sebaran kecil; penyimpangan tetap terhadap acuan memerlukan koreksi atau pemeriksaan alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "akurasi-vs-konsisten",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P dicatat 15 cm dan Q 155 mm. Berapa selisih Q−P dalam mm?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Ubah P menjadi milimeter dahulu. Selisih sesudah satuan disamakan adalah lima milimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "ulang-beda-unit",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "unit_difference",
+      "cm": 15,
+      "mm": 155
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Volume air awal 26 mL. Setelah benda terendam seluruhnya tanpa gelembung atau air tumpah, bacaan 38 mL. Massa benda 30 g. Berapa massa jenisnya dalam g/mL?",
+    "answer": "5/2",
+    "wrong": [
+      "7/2",
+      "3/2",
+      "9/2"
+    ],
+    "explanation": "Volume benda adalah kenaikan 12 mL. Massa jenis =30/12=5/2 g/mL.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "perpindahan-volume",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_displacement",
+      "initial": 26,
+      "final": 38,
+      "mass": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P berada antara 6 dan 7 cm, Q antara 11 dan 13 cm. Dengan batas inklusif, berapa selisih Q−P terbesar yang masih sesuai?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Selisih terbesar memakai Q terbesar dan P terkecil, yaitu a+7−a=7 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rentang-selisih",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "interval_difference_max",
+      "P": [
+        6,
+        7
+      ],
+      "Q": [
+        11,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alat P selalu membaca 6 satuan di atas nilai acuan, sedangkan ulangannya rapat. Apa simpulan yang tepat?",
+    "answer": "konsisten belum berarti tepat terhadap acuan.",
+    "wrong": [
+      "ulangan rapat menghapus semua galat.",
+      "nilai acuan tidak perlu dipakai lagi.",
+      "offset pasti hilang jika data diperbanyak."
+    ],
+    "explanation": "Pengulangan yang rapat menunjukkan sebaran kecil; penyimpangan tetap terhadap acuan memerlukan koreksi atau pemeriksaan alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "akurasi-vs-konsisten",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P dicatat 16 cm dan Q 165 mm. Berapa selisih Q−P dalam mm?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Ubah P menjadi milimeter dahulu. Selisih sesudah satuan disamakan adalah lima milimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "ulang-beda-unit",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "unit_difference",
+      "cm": 16,
+      "mm": 165
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Volume air awal 27 mL. Setelah benda terendam seluruhnya tanpa gelembung atau air tumpah, bacaan 39 mL. Massa benda 30 g. Berapa massa jenisnya dalam g/mL?",
+    "answer": "5/2",
+    "wrong": [
+      "7/2",
+      "3/2",
+      "9/2"
+    ],
+    "explanation": "Volume benda adalah kenaikan 12 mL. Massa jenis =30/12=5/2 g/mL.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "perpindahan-volume",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "density_displacement",
+      "initial": 27,
+      "final": 39,
+      "mass": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P berada antara 7 dan 8 cm, Q antara 12 dan 14 cm. Dengan batas inklusif, berapa selisih Q−P terbesar yang masih sesuai?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Selisih terbesar memakai Q terbesar dan P terkecil, yaitu a+7−a=7 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "rentang-selisih",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "interval_difference_max",
+      "P": [
+        7,
+        8
+      ],
+      "Q": [
+        12,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Alat P selalu membaca 7 satuan di atas nilai acuan, sedangkan ulangannya rapat. Apa simpulan yang tepat?",
+    "answer": "konsisten belum berarti tepat terhadap acuan.",
+    "wrong": [
+      "ulangan rapat menghapus semua galat.",
+      "nilai acuan tidak perlu dipakai lagi.",
+      "offset pasti hilang jika data diperbanyak."
+    ],
+    "explanation": "Pengulangan yang rapat menunjukkan sebaran kecil; penyimpangan tetap terhadap acuan memerlukan koreksi atau pemeriksaan alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "akurasi-vs-konsisten",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panjang P dicatat 17 cm dan Q 175 mm. Berapa selisih Q−P dalam mm?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Ubah P menjadi milimeter dahulu. Selisih sesudah satuan disamakan adalah lima milimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 1,
+      "design": "ulang-beda-unit",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "unit_difference",
+      "cm": 17,
+      "mm": 175
+    }
+  }
+]

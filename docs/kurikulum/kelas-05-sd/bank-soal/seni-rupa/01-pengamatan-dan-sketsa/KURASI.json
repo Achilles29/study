@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "00eb7c181631d7a45ee3c50a34c4df97931b17a2bf94a9bb335d8a84ab3a8a85",
+  "alignment": "Pengamatan dan sketsa: bentuk besar, perbandingan, arah, detail, ruang sela, pandangan dan kondisi cahaya.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-rupa/01-pengamatan-dan-sketsa/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "cfdaebd17c0ae3012afcf9fb9ab5b234bde677e64b4d42194665547642575b54",
+      "expected_answer": "pindahkan gagang ke kanan dan hapus garis kotak yang terhalang",
+      "reason": "Gagang dan batas penutupan sama-sama perlu dikoreksi.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "d2e5b33c7c8e6009a4961f2053513d79c20f92999684292b1da88b4615411b5e",
+      "expected_answer": "P",
+      "reason": "12:8=6:4; Q6:6 tidak sebanding.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "7e7735397ff47957f68eac0ccfba527a05fc1f3cdb68bb6de819fb95472925d0",
+      "expected_answer": "menjadi 4",
+      "reason": "Tinggi6 adalah setengah12 sehingga lebar8 menjadi4.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "31a2cd7ae390b86ab9625ce65d3e6063cc03d5507cdb802628f51edf1b557acc",
+      "expected_answer": "catat sobekan dan bedakan tiga tulang terlihat dari tambahan ingatan",
+      "reason": "Benda khusus diamati, bukan diganti ingatan daun lain.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "e5f8cb08e87b75086d8073021daef28b8c638a33fb561c40b779cd79284df158",
+      "expected_answer": "terang di kiri, bayangan di kanan",
+      "reason": "Dua arah harus sesuai kondisi cahaya kasus.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "9bbfcaebaae224e2cdd2d63912fbec296f4402af0843e5d9c1b40c30f52c534c",
+      "expected_answer": "catat garis buku yang terlihat dan bedakan bagian yang tidak jelas",
+      "reason": "Gelas bening tidak disamakan dengan buram; bagian samar tetap terbatas.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai pengamatan, ruang, warna, tradisi, desain, konstruksi, pameran serta kritik rupa sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, batas, arah, ukuran tampak, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan bentuk, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Perspektif serta warna/kontras ditulis baru seluruhnya agar tidak dipenuhi materi lain.",
+    "Syarat benda sebanding dan objek buram/bening ditegaskan; aturan dekat besar tidak digeneralisasi ke semua ukuran asli.",
+    "Satu kalimat titik hilang pada horizon diperjelas dan istilah yang tidak sesuai kegiatan rupa disesuaikan.",
+    "Butir bayangan dasar diperjelas untuk menghindari pertanyaan negatif dengan cakupan terlalu luas.",
+    "Diagram tiga tiang dipisah menjadi panel pembanding agar tidak disalahbaca sebagai satu konstruksi lanskap.",
+    "Panah pada ilustrasi draf dibuat tunggal dan jelas bertentangan dengan teks sesuai kasus kesalahan yang diminta."
+  ],
+  "limits": [
+    "Paket bukan 800 soal baru: 360 dasar memakai ID bersama tanpa perubahan isi.",
+    "Pilihan ganda adalah latihan pemahaman pendamping; panduan resmi mengutamakan unjuk kerja dan portofolio untuk asesmen keterampilan seni rupa.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar olimpiade tertentu.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka aplikasi."
+  ]
+}

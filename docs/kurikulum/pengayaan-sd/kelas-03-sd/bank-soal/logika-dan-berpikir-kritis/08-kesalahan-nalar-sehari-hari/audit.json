@@ -1,0 +1,403 @@
+{
+  "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/logika-dan-berpikir-kritis/08-kesalahan-nalar-sehari-hari/impor.csv",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "errors": [],
+  "finite_model_checks": {
+    "checks": 37,
+    "results": [
+      {
+        "question": 61,
+        "aspect": "minimum card observations distinguishing every violating/nonviolating world",
+        "result": [
+          [
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "question": 62,
+        "aspect": "feasible striped nonstar counts from intersections",
+        "result": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "question": 63,
+        "aspect": "minimum counterexample cards covering three failed implications",
+        "result": 3
+      },
+      {
+        "question": 64,
+        "aspect": "terminal observation sets for all claims",
+        "result": [
+          [
+            "P",
+            []
+          ],
+          [
+            "Q",
+            []
+          ],
+          [
+            "R",
+            [
+              "R"
+            ]
+          ],
+          [
+            "S1",
+            []
+          ],
+          [
+            "S2",
+            []
+          ],
+          [
+            "S3",
+            []
+          ],
+          [
+            "S4",
+            []
+          ]
+        ]
+      },
+      {
+        "question": 65,
+        "aspect": "minimum existential countermodel cards",
+        "result": 2
+      },
+      {
+        "question": 66,
+        "aspect": "unobserved unique identifiers",
+        "result": [
+          "G"
+        ]
+      },
+      {
+        "question": 67,
+        "aspect": "all feasible arrangements and maximum spare capacity",
+        "result": [
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "question": 68,
+        "aspect": "truth propagation over exactly one true origin",
+        "result": [
+          2,
+          4
+        ]
+      },
+      {
+        "question": 69,
+        "aspect": "countermodels before and after every R is P",
+        "result": [
+          true,
+          false
+        ]
+      },
+      {
+        "question": 70,
+        "aspect": "B presence determines access when A false",
+        "result": [
+          true,
+          false
+        ]
+      },
+      {
+        "question": 71,
+        "aspect": "minimum available-card cover",
+        "result": [
+          2,
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "question": 72,
+        "aspect": "distinct group-test signatures and one-test lower bound",
+        "result": [
+          4,
+          true
+        ]
+      },
+      {
+        "question": 73,
+        "aspect": "no unmarked object in union with both local implications",
+        "result": false
+      },
+      {
+        "question": 74,
+        "aspect": "rain=>wet, wet=>rain, wet without rain",
+        "result": [
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "question": 75,
+        "aspect": "red counts with exactly two true reports",
+        "result": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "question": 76,
+        "aspect": "minimum C with exhaustive A/B capacity",
+        "result": 1
+      },
+      {
+        "question": 77,
+        "aspect": "violators of main and alleged reverse",
+        "result": [
+          [
+            3
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "question": 78,
+        "aspect": "inverse masses and appropriate additional measurement",
+        "result": [
+          [
+            [
+              3,
+              5
+            ]
+          ],
+          true,
+          false
+        ]
+      },
+      {
+        "question": 79,
+        "aspect": "hidden two values compatible with verified total",
+        "result": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "question": 80,
+        "aspect": "all possible unique false report identifiers",
+        "result": [
+          1,
+          2
+        ]
+      },
+      {
+        "question": 81,
+        "aspect": "all racks meeting both purpose constraints",
+        "result": [
+          "C"
+        ]
+      },
+      {
+        "question": 82,
+        "aspect": "uncovered objects when two size3 sets disjoint",
+        "result": [
+          0
+        ]
+      },
+      {
+        "question": 83,
+        "aspect": "all membership-region counts compatible with complete survey",
+        "result": [
+          [
+            3,
+            2,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "question": 84,
+        "aspect": "all initial states meeting both dated records",
+        "result": [
+          [
+            6,
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "question": 85,
+        "aspect": "minimum still inside at every legal occupancy",
+        "result": 4
+      },
+      {
+        "question": 87,
+        "aspect": "all comparison directions permitted by unknown third piece",
+        "result": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "question": 88,
+        "aspect": "counterexamples to loud=>true and quiet=>false",
+        "result": [
+          [
+            "K"
+          ],
+          [
+            "L"
+          ]
+        ]
+      },
+      {
+        "question": 89,
+        "aspect": "owners after the entire specified sequence",
+        "result": {
+          "K": "Oki",
+          "L": "Rafi",
+          "M": "Nia"
+        }
+      },
+      {
+        "question": 90,
+        "aspect": "possible other truth values after direct A verification",
+        "result": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      },
+      {
+        "question": 91,
+        "aspect": "possible truth counts around strict comparison cycle",
+        "result": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "question": 92,
+        "aspect": "minimum fields identifying any borrowing-record violation",
+        "result": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "question": 93,
+        "aspect": "minimum children for pairwise but not global common member",
+        "result": 3
+      },
+      {
+        "question": 94,
+        "aspect": "possible short/long lengths",
+        "result": [
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      {
+        "question": 96,
+        "aspect": "multiplicative relation versus nontransitive acquaintance",
+        "result": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "question": 97,
+        "aspect": "truth counts at every possible single gift location",
+        "result": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "question": 98,
+        "aspect": "all permitted partial orders",
+        "result": [
+          "ABCD",
+          "ACBD",
+          "CABD"
+        ]
+      },
+      {
+        "question": 99,
+        "aspect": "all possible length differences",
+        "result": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "manual_only_hard": [
+      86,
+      95,
+      100
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 80,
+  "shared": 20,
+  "csv_sha256": "5b866a01578d26fdc52f8d1478d8db56b1b251fd6588369647c277b95faecc43",
+  "alignment": "Sumber/klaim digital: asal bukti, konteks, tanggal/masa berlaku, independensi, kepentingan penerbit dan ketidakcukupan bukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/07-menilai-sumber-dan-klaim-digital/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "cf9a7c0037c3ffede09ae74b381ff7d585e925683a5ec33cc7b035556a3d1d38",
+      "expected_answer": "satu, yaitu catatan hitung S",
+      "reason": "Telusuri akar penyalinanS→P→Q/R.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "f4f94750aa73d43ad4393a0a4836c7da68039fefe0e9835b5de81b0e13d2d857",
+      "expected_answer": "Jumat pukul 08.30 menurut pembaruan panitia Rabu",
+      "reason": "Pembaruan pihak yang sama mengganti jam; hari unggah bukan hari berangkat.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "a157b4bf41a0c8121934913ef4e8234c1bc1975c94b4ae2ea79c32af61dbcfec",
+      "expected_answer": "foto itu menggambarkan model pameran, bukan bukti langsung kejadian hari ini",
+      "reason": "Objek model pameran2024 berbeda dari klaim bendungan kota hariini.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "715a8cf409c3b51421a2b5fc4b8cf9edcde8a8d228b748fe323efdd606a452bc",
+      "expected_answer": "dua puluh responden yang sudah menjawab",
+      "reason": "60persen=12/20, bukan12/40.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "95bdcac76c153d87f2e715393a35cb21389af17917ac1866605b94c78b8eaf15",
+      "expected_answer": "hasil satu uji P dan satu uji Q pada beban yang disebut",
+      "reason": "Catatan dua uji tidak menetapkan seluruh produk dan beban.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "b12853c6bc64de51d123bc421ccf41905548da879240bba46498a947c4c44ba7",
+      "expected_answer": "keduanya saling merujuk tanpa bukti pemeriksaan terpisah",
+      "reason": "LingkaranP↔Q tidak memberi dasar independen.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "6fb5c38659c1132f4daa97fae61e528389194a22c43082400d2f4f5bfff7cecf",
+      "expected_answer": "16",
+      "reason": "Kurangi dua hitungan ganda dari18.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "7e111fc3c02204460caad1239159379de82645ae9e7449f675a1fae0961dd671",
+      "expected_answer": "R1 dan R2 tidak boleh dibawa pulang menurut halaman kedua",
+      "reason": "Dokumen lengkap memuat pengecualian izin umum.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "946f2a1b47b2c6bde9ee55fd4c98d1c24a3f298002c843d8e511bda4bec746ee",
+      "expected_answer": "9",
+      "reason": "Enumerasi tambahan suaraA; tambahan8 menghasilkan seri.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "2b10436d2bb51b3664b173d8539ab88926fb19bbb69050672ed6fa838ddfb6d8",
+      "expected_answer": "A 12 dan B 28",
+      "reason": "Skenario seluruh20 nonrespons memilihB.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan kunci kandidat dasar dipilih menurut kesesuaian isi;320 dasar bersama dipertahankan tanpa perubahan.",
+    "Penulisan serta revisi480 butir baru memeriksa syarat, cakupan, data, arti urutan, kunci, penjelasan dan kejelasan bahasa.",
+    "Sembilan gambar berbeda dibuka serta dicocokkan dengan teks.",
+    "Seluruh800 butir ekspor diikat ke sumber; model dan pemeriksaan terarah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Kasus transformasi data diganti agar tidak mengulang pasangan data bermedian sama pada dasar.",
+    "Naskah baru divariasikan dari bentuk isian yang terlalu berulang, lalu dibaca kembali; daftar menu yang sempat hilang saat revisi dipulihkan.",
+    "Spasi di sekitar angka pada unit data, kausalitas dan representasi diperbaiki.",
+    "Empat puluh tanggapan pada kasus kutipan ditegaskan berasal dari empat puluh peserta, masing-masing satu tanggapan.",
+    "Unit sumber digital hanya memakai20 dasar umum;60 calon lain pada pola diganti seluruhnya baru dan40 dasar tambahan sumber ditulis khusus konteks digital."
+  ],
+  "limits": [
+    "320 butir dasar memakai ID bersama tanpa perubahan, bukan800 butir baru.",
+    "Rancangan adalah pengayaan aplikasi untuk satu tahun kelas5, bukan mapel wajib nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau terhadap kisi-kisi olimpiade tertentu.",
+    "Pilihan ganda perlu dilengkapi diskusi, praktik investigasi, karya dan penilaian proses.",
+    "Pemeriksaan integritas dan model terpilih tidak membuktikan seluruh kemungkinan kekeliruan semantik atau seluruh antarmuka aplikasi telah diuji."
+  ]
+}

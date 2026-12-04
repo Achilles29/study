@@ -1,0 +1,47 @@
+{
+  "status": "lulus",
+  "sha256_csv": "928b9877fb37498fd098893a55add157879f5b7ed47e255aa2a22a54a9422ae8",
+  "sha256_images": {
+    "sasaran-tiga-zona.png": "8480295053bd7ac9664a3936235fe7347b6109b61701300be2298acbbaf993bb"
+  },
+  "date": "2026-11-11",
+  "structure": {
+    "jumlah": 100,
+    "kesulitan": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "sebaran_kunci": {
+      "B": 25,
+      "C": 25,
+      "A": 25,
+      "D": 25
+    },
+    "source_key_explanation_match": 100,
+    "four_distinct_options": 100,
+    "exact_prompt_duplicates": 0,
+    "semantic_review_completed": true,
+    "full_read_count": 1,
+    "targeted_models": 36,
+    "manual_hard": [
+      64,
+      68,
+      75,
+      86
+    ],
+    "model_scope": "36 model terarah sesuai aturan rekaan; semua40sulit dibaca bersama100set, bukan model sebagai bukti semantik.",
+    "gambar_refs": [
+      6,
+      42,
+      56,
+      62,
+      67,
+      73,
+      79
+    ],
+    "image_inspection": "PNG1120×660dibuka asli: PdiA1,QdiB2,RdiC3,Sluar,TtepatgariskiriC; tujuhreferensiteks cocok, labelutuh."
+  },
+  "semantic": "Pembacaan aktual100settercatat di catatan-pembacaan.json; temuan diperbaiki dan17setdibaca ulang. Bukan klaim semantik dari audit struktur.",
+  "models": "verify_models.py:36PASS;64/68/75/86manual."
+}

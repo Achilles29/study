@@ -1,0 +1,4908 @@
+{
+  "status": "passed",
+  "checks": 687,
+  "methods": {
+    "linear": 5,
+    "linear_sorted": 5,
+    "min": 5,
+    "bubble_pass": 5,
+    "greater_count": 5,
+    "binary": 5,
+    "inversions": 5,
+    "first_index": 5,
+    "binary_max": 5,
+    "search_cost": 5,
+    "mul": 38,
+    "add": 24,
+    "identity": 56,
+    "length": 16,
+    "sub": 45,
+    "max": 3,
+    "affine": 10,
+    "sum": 8,
+    "even_count": 3,
+    "clamp": 3,
+    "minmaxsum": 3,
+    "triangular": 3,
+    "append_calls": 4,
+    "recurrence_add": 4,
+    "unique_count": 9,
+    "mean_reset_error": 4,
+    "mutate_first": 4,
+    "rejected_range": 4,
+    "binary_calls": 4,
+    "shortest": 10,
+    "discount_path": 5,
+    "limited_path": 5,
+    "visit_path": 5,
+    "parallel_capacity": 5,
+    "while_add": 5,
+    "queue_step": 5,
+    "reflect": 5,
+    "integer_inequality": 12,
+    "floor": 14,
+    "max_product": 5,
+    "interval_count": 5,
+    "min_square_sum": 5,
+    "pigeonhole": 4,
+    "triple_product": 3,
+    "pressure": 5,
+    "hydrostatic": 10,
+    "pressure_force": 5,
+    "pressure_area": 5,
+    "depth": 5,
+    "hydraulic": 5,
+    "buoyancy": 5,
+    "absolute_pressure": 5,
+    "pressure_difference": 5,
+    "equal_columns": 5,
+    "layer_pressure": 5,
+    "lower_piston_force": 5,
+    "floating_volume": 5,
+    "held_submerged": 5,
+    "hydraulic_distance": 5,
+    "raft_load": 5,
+    "depth_difference": 5,
+    "density_from_weights": 5,
+    "division": 12,
+    "echo": 4,
+    "scale": 4,
+    "density_difference": 4,
+    "sa_volume_ratio": 4,
+    "doubling": 4,
+    "difference_in_change": 4,
+    "field_count": 4,
+    "percent_remaining": 4,
+    "list_index": 15,
+    "sheet_formula": 40,
+    "mean_nonempty": 5,
+    "filtered_sum": 5,
+    "count_ge": 5,
+    "weighted_sum": 5,
+    "weighted_mean": 5,
+    "sort_column_mismatch": 5,
+    "multi_filter_sum": 5,
+    "zero_to_blank_mean_change": 5,
+    "similar_side": 15,
+    "similar_area": 5,
+    "conditional_numbers": 5,
+    "conditional_balls": 5,
+    "conditional_dice": 5,
+    "conditional_clubs": 5,
+    "reaction_mass": 5,
+    "limiting_ab": 5,
+    "equilibrium": 5,
+    "equilibrium_shift": 10
+  },
+  "records": [
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "linear-0",
+      "answer": "3",
+      "method": "linear"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "tak-ada-0",
+      "answer": "4",
+      "method": "linear_sorted"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "minimum-0",
+      "answer": "2",
+      "method": "min"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "swap-0",
+      "answer": "3",
+      "method": "bubble_pass"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "insertion-0",
+      "answer": "2",
+      "method": "greater_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "pencarian-biner-0",
+      "answer": "3",
+      "method": "binary"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "inversi-0",
+      "answer": "4",
+      "method": "inversions"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "duplikat-0",
+      "answer": "1",
+      "method": "first_index"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biner-maks-0",
+      "answer": "2",
+      "method": "binary_max"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biaya-gabungan-0",
+      "answer": "6",
+      "method": "search_cost"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "linear-1",
+      "answer": "3",
+      "method": "linear"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "tak-ada-1",
+      "answer": "4",
+      "method": "linear_sorted"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "minimum-1",
+      "answer": "3",
+      "method": "min"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "swap-1",
+      "answer": "3",
+      "method": "bubble_pass"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "insertion-1",
+      "answer": "2",
+      "method": "greater_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "pencarian-biner-1",
+      "answer": "3",
+      "method": "binary"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "inversi-1",
+      "answer": "4",
+      "method": "inversions"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "duplikat-1",
+      "answer": "1",
+      "method": "first_index"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biner-maks-1",
+      "answer": "3",
+      "method": "binary_max"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biaya-gabungan-1",
+      "answer": "7",
+      "method": "search_cost"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "linear-2",
+      "answer": "3",
+      "method": "linear"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "tak-ada-2",
+      "answer": "4",
+      "method": "linear_sorted"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "minimum-2",
+      "answer": "4",
+      "method": "min"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "swap-2",
+      "answer": "3",
+      "method": "bubble_pass"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "insertion-2",
+      "answer": "2",
+      "method": "greater_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "pencarian-biner-2",
+      "answer": "3",
+      "method": "binary"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "inversi-2",
+      "answer": "4",
+      "method": "inversions"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "duplikat-2",
+      "answer": "1",
+      "method": "first_index"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biner-maks-2",
+      "answer": "4",
+      "method": "binary_max"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biaya-gabungan-2",
+      "answer": "8",
+      "method": "search_cost"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "linear-3",
+      "answer": "3",
+      "method": "linear"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "tak-ada-3",
+      "answer": "4",
+      "method": "linear_sorted"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "minimum-3",
+      "answer": "5",
+      "method": "min"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "swap-3",
+      "answer": "3",
+      "method": "bubble_pass"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "insertion-3",
+      "answer": "2",
+      "method": "greater_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "pencarian-biner-3",
+      "answer": "3",
+      "method": "binary"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "inversi-3",
+      "answer": "4",
+      "method": "inversions"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "duplikat-3",
+      "answer": "1",
+      "method": "first_index"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biner-maks-3",
+      "answer": "5",
+      "method": "binary_max"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biaya-gabungan-3",
+      "answer": "9",
+      "method": "search_cost"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "linear-4",
+      "answer": "3",
+      "method": "linear"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "tak-ada-4",
+      "answer": "4",
+      "method": "linear_sorted"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "minimum-4",
+      "answer": "6",
+      "method": "min"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "swap-4",
+      "answer": "3",
+      "method": "bubble_pass"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "insertion-4",
+      "answer": "2",
+      "method": "greater_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "pencarian-biner-4",
+      "answer": "3",
+      "method": "binary"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "inversi-4",
+      "answer": "4",
+      "method": "inversions"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "duplikat-4",
+      "answer": "1",
+      "method": "first_index"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biner-maks-4",
+      "answer": "6",
+      "method": "binary_max"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 1,
+      "design": "biaya-gabungan-4",
+      "answer": "10",
+      "method": "search_cost"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "return-0",
+      "answer": "6",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "parameter-0",
+      "answer": "6",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "bukan-cetak-0",
+      "answer": "5",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "default-0",
+      "answer": "9",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "lokal-0",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "panjang-0",
+      "answer": "3",
+      "method": "length"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "selisih-0",
+      "answer": "9",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "argumen-ulang-0",
+      "answer": "5",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "maksimum-0",
+      "answer": "7",
+      "method": "max"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "pembungkus-0",
+      "answer": "13",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "return-1",
+      "answer": "8",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "parameter-1",
+      "answer": "12",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "bukan-cetak-1",
+      "answer": "7",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "default-1",
+      "answer": "12",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "lokal-1",
+      "answer": "4",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "panjang-1",
+      "answer": "4",
+      "method": "length"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "selisih-1",
+      "answer": "9",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "argumen-ulang-1",
+      "answer": "7",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "maksimum-1",
+      "answer": "8",
+      "method": "max"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "pembungkus-1",
+      "answer": "14",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "return-2",
+      "answer": "10",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "parameter-2",
+      "answer": "20",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "bukan-cetak-2",
+      "answer": "9",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "default-2",
+      "answer": "15",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "lokal-2",
+      "answer": "5",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "panjang-2",
+      "answer": "5",
+      "method": "length"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "selisih-2",
+      "answer": "9",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "argumen-ulang-2",
+      "answer": "9",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "maksimum-2",
+      "answer": "9",
+      "method": "max"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "pembungkus-2",
+      "answer": "15",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "komposisi-0",
+      "answer": "10",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "urutan-0",
+      "answer": "7",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "akumulasi-0",
+      "answer": "12",
+      "method": "sum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "filter-0",
+      "answer": "3",
+      "method": "even_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "nilai-balik-awal-0",
+      "answer": "4",
+      "method": "clamp"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "dua-keluaran-0",
+      "answer": "8",
+      "method": "minmaxsum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "baku-diganti-0",
+      "answer": "8",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "salinan-0",
+      "answer": "3",
+      "method": "length"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "kontrak-0",
+      "answer": "10",
+      "method": "triangular"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "modul-komposisi-0",
+      "answer": "402",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "komposisi-1",
+      "answer": "13",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "urutan-1",
+      "answer": "7",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "akumulasi-1",
+      "answer": "15",
+      "method": "sum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "filter-1",
+      "answer": "3",
+      "method": "even_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "nilai-balik-awal-1",
+      "answer": "5",
+      "method": "clamp"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "dua-keluaran-1",
+      "answer": "10",
+      "method": "minmaxsum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "baku-diganti-1",
+      "answer": "15",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "salinan-1",
+      "answer": "3",
+      "method": "length"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "kontrak-1",
+      "answer": "15",
+      "method": "triangular"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "modul-komposisi-1",
+      "answer": "503",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "komposisi-2",
+      "answer": "16",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "urutan-2",
+      "answer": "7",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "akumulasi-2",
+      "answer": "18",
+      "method": "sum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "filter-2",
+      "answer": "3",
+      "method": "even_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "nilai-balik-awal-2",
+      "answer": "6",
+      "method": "clamp"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "dua-keluaran-2",
+      "answer": "12",
+      "method": "minmaxsum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "baku-diganti-2",
+      "answer": "24",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "salinan-2",
+      "answer": "3",
+      "method": "length"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "kontrak-2",
+      "answer": "21",
+      "method": "triangular"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "modul-komposisi-2",
+      "answer": "604",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "pemanggilan-bersarang-0",
+      "answer": "8",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "samping-0",
+      "answer": "5",
+      "method": "append_calls"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "rekursi-terbatas-0",
+      "answer": "7",
+      "method": "recurrence_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "cache-0",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "keliru-reset-0",
+      "answer": "3",
+      "method": "mean_reset_error"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "alias-0",
+      "answer": "10",
+      "method": "mutate_first"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "validasi-0",
+      "answer": "4",
+      "method": "rejected_range"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "rekursi-pohon-0",
+      "answer": "15",
+      "method": "binary_calls"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "komposisi-tak-komutatif-0",
+      "answer": "-6",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "antarmuka-0",
+      "answer": "297",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "pemanggilan-bersarang-1",
+      "answer": "10",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "samping-1",
+      "answer": "5",
+      "method": "append_calls"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "rekursi-terbatas-1",
+      "answer": "9",
+      "method": "recurrence_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "cache-1",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "keliru-reset-1",
+      "answer": "11/3",
+      "method": "mean_reset_error"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "alias-1",
+      "answer": "12",
+      "method": "mutate_first"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "validasi-1",
+      "answer": "4",
+      "method": "rejected_range"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "rekursi-pohon-1",
+      "answer": "31",
+      "method": "binary_calls"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "komposisi-tak-komutatif-1",
+      "answer": "-8",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "antarmuka-1",
+      "answer": "396",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "pemanggilan-bersarang-2",
+      "answer": "12",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "samping-2",
+      "answer": "5",
+      "method": "append_calls"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "rekursi-terbatas-2",
+      "answer": "11",
+      "method": "recurrence_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "cache-2",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "keliru-reset-2",
+      "answer": "13/3",
+      "method": "mean_reset_error"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "alias-2",
+      "answer": "14",
+      "method": "mutate_first"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "validasi-2",
+      "answer": "4",
+      "method": "rejected_range"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "rekursi-pohon-2",
+      "answer": "63",
+      "method": "binary_calls"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "komposisi-tak-komutatif-2",
+      "answer": "-10",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "antarmuka-2",
+      "answer": "495",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "pemanggilan-bersarang-3",
+      "answer": "14",
+      "method": "affine"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "samping-3",
+      "answer": "5",
+      "method": "append_calls"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "rekursi-terbatas-3",
+      "answer": "13",
+      "method": "recurrence_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "cache-3",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "keliru-reset-3",
+      "answer": "5",
+      "method": "mean_reset_error"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "alias-3",
+      "answer": "16",
+      "method": "mutate_first"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "validasi-3",
+      "answer": "4",
+      "method": "rejected_range"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "rekursi-pohon-3",
+      "answer": "127",
+      "method": "binary_calls"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "komposisi-tak-komutatif-3",
+      "answer": "-12",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 3,
+      "design": "antarmuka-3",
+      "answer": "594",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "derajat-0",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-0",
+      "answer": "3",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "arah-0",
+      "answer": "5",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "isolasi-0",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "bobot-0",
+      "answer": "5",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tetangga-0",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "terpendek-0",
+      "answer": "5",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "jembatan-0",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kupon-0",
+      "answer": "8",
+      "method": "discount_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "batas-sisi-0",
+      "answer": "7",
+      "method": "limited_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-dag-0",
+      "answer": "4",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tambah-penghubung-0",
+      "answer": "3",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "hambatan-0",
+      "answer": "7",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kunjung-wajib-0",
+      "answer": "5",
+      "method": "visit_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kapasitas-0",
+      "answer": "5",
+      "method": "parallel_capacity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "derajat-1",
+      "answer": "4",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-1",
+      "answer": "4",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "arah-1",
+      "answer": "6",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "isolasi-1",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "bobot-1",
+      "answer": "7",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tetangga-1",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "terpendek-1",
+      "answer": "6",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "jembatan-1",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kupon-1",
+      "answer": "9",
+      "method": "discount_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "batas-sisi-1",
+      "answer": "9",
+      "method": "limited_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-dag-1",
+      "answer": "6",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tambah-penghubung-1",
+      "answer": "4",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "hambatan-1",
+      "answer": "8",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kunjung-wajib-1",
+      "answer": "5",
+      "method": "visit_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kapasitas-1",
+      "answer": "6",
+      "method": "parallel_capacity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "derajat-2",
+      "answer": "5",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-2",
+      "answer": "5",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "arah-2",
+      "answer": "7",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "isolasi-2",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "bobot-2",
+      "answer": "9",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tetangga-2",
+      "answer": "4",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "terpendek-2",
+      "answer": "7",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "jembatan-2",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kupon-2",
+      "answer": "10",
+      "method": "discount_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "batas-sisi-2",
+      "answer": "11",
+      "method": "limited_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-dag-2",
+      "answer": "8",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tambah-penghubung-2",
+      "answer": "5",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "hambatan-2",
+      "answer": "9",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kunjung-wajib-2",
+      "answer": "5",
+      "method": "visit_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kapasitas-2",
+      "answer": "7",
+      "method": "parallel_capacity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "derajat-3",
+      "answer": "6",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-3",
+      "answer": "6",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "arah-3",
+      "answer": "8",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "isolasi-3",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "bobot-3",
+      "answer": "11",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tetangga-3",
+      "answer": "5",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "terpendek-3",
+      "answer": "8",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "jembatan-3",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kupon-3",
+      "answer": "11",
+      "method": "discount_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "batas-sisi-3",
+      "answer": "13",
+      "method": "limited_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-dag-3",
+      "answer": "10",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tambah-penghubung-3",
+      "answer": "6",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "hambatan-3",
+      "answer": "10",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kunjung-wajib-3",
+      "answer": "5",
+      "method": "visit_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kapasitas-3",
+      "answer": "8",
+      "method": "parallel_capacity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "derajat-4",
+      "answer": "7",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-4",
+      "answer": "7",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "arah-4",
+      "answer": "9",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "isolasi-4",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "bobot-4",
+      "answer": "13",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tetangga-4",
+      "answer": "6",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "terpendek-4",
+      "answer": "9",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "jembatan-4",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kupon-4",
+      "answer": "12",
+      "method": "discount_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "batas-sisi-4",
+      "answer": "14",
+      "method": "limited_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "lintasan-dag-4",
+      "answer": "12",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "tambah-penghubung-4",
+      "answer": "7",
+      "method": "sub"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "hambatan-4",
+      "answer": "11",
+      "method": "shortest"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kunjung-wajib-4",
+      "answer": "5",
+      "method": "visit_path"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 5,
+      "design": "kapasitas-4",
+      "answer": "9",
+      "method": "parallel_capacity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "henti-0",
+      "answer": "10",
+      "method": "while_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "serentak-0",
+      "answer": "3",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "antrean-0",
+      "answer": "7",
+      "method": "queue_step"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "saldo-0",
+      "answer": "6",
+      "method": "sum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "pantul-0",
+      "answer": "1",
+      "method": "reflect"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "nol-langkah-0",
+      "answer": "5",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "henti-1",
+      "answer": "11",
+      "method": "while_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "serentak-1",
+      "answer": "4",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "antrean-1",
+      "answer": "8",
+      "method": "queue_step"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "saldo-1",
+      "answer": "7",
+      "method": "sum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "pantul-1",
+      "answer": "2",
+      "method": "reflect"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "nol-langkah-1",
+      "answer": "6",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "henti-2",
+      "answer": "12",
+      "method": "while_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "serentak-2",
+      "answer": "5",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "antrean-2",
+      "answer": "9",
+      "method": "queue_step"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "saldo-2",
+      "answer": "8",
+      "method": "sum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "pantul-2",
+      "answer": "3",
+      "method": "reflect"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "nol-langkah-2",
+      "answer": "7",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "henti-3",
+      "answer": "13",
+      "method": "while_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "serentak-3",
+      "answer": "6",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "antrean-3",
+      "answer": "10",
+      "method": "queue_step"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "saldo-3",
+      "answer": "9",
+      "method": "sum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "pantul-3",
+      "answer": "4",
+      "method": "reflect"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "nol-langkah-3",
+      "answer": "8",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "henti-4",
+      "answer": "14",
+      "method": "while_add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "serentak-4",
+      "answer": "7",
+      "method": "add"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "antrean-4",
+      "answer": "11",
+      "method": "queue_step"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "saldo-4",
+      "answer": "10",
+      "method": "sum"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "pantul-4",
+      "answer": "5",
+      "method": "reflect"
+    },
+    {
+      "subject": "informatika-kompetitif",
+      "material": 6,
+      "design": "nol-langkah-4",
+      "answer": "9",
+      "method": "identity"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-0",
+      "answer": "5",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-1",
+      "answer": "5",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-2",
+      "answer": "6",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-3",
+      "answer": "6",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-4",
+      "answer": "9",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-5",
+      "answer": "9",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-6",
+      "answer": "10",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-7",
+      "answer": "10",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-8",
+      "answer": "13",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-9",
+      "answer": "13",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-10",
+      "answer": "15",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-11",
+      "answer": "14",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-12",
+      "answer": "17",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-13",
+      "answer": "17",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-14",
+      "answer": "18",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-15",
+      "answer": "18",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-16",
+      "answer": "21",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-17",
+      "answer": "21",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-18",
+      "answer": "22",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-19",
+      "answer": "22",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-20",
+      "answer": "25",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-awal-21",
+      "answer": "25",
+      "method": "integer_inequality"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-0",
+      "answer": "36",
+      "method": "max_product"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-1",
+      "answer": "5",
+      "method": "interval_count"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-2",
+      "answer": "72",
+      "method": "min_square_sum"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-3",
+      "answer": "13",
+      "method": "pigeonhole"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-4",
+      "answer": "8",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-5",
+      "answer": "72",
+      "method": "max_product"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-6",
+      "answer": "5",
+      "method": "interval_count"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-7",
+      "answer": "242",
+      "method": "min_square_sum"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-8",
+      "answer": "23",
+      "method": "pigeonhole"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-9",
+      "answer": "13",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-10",
+      "answer": "121",
+      "method": "max_product"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-11",
+      "answer": "5",
+      "method": "interval_count"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-12",
+      "answer": "512",
+      "method": "min_square_sum"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-13",
+      "answer": "33",
+      "method": "pigeonhole"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-14",
+      "answer": "18",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-15",
+      "answer": "182",
+      "method": "max_product"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-16",
+      "answer": "5",
+      "method": "interval_count"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-17",
+      "answer": "882",
+      "method": "min_square_sum"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-18",
+      "answer": "43",
+      "method": "pigeonhole"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-19",
+      "answer": "23",
+      "method": "floor"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-20",
+      "answer": "256",
+      "method": "max_product"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-21",
+      "answer": "5",
+      "method": "interval_count"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "batas-gabungan-22",
+      "answer": "1352",
+      "method": "min_square_sum"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "tiga-faktor-0",
+      "answer": "64",
+      "method": "triple_product"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "tiga-faktor-1",
+      "answer": "80",
+      "method": "triple_product"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 7,
+      "design": "tiga-faktor-2",
+      "answer": "100",
+      "method": "triple_product"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "permukaan-0",
+      "answer": "2000",
+      "method": "pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "hidrostatik-0",
+      "answer": "1600",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "gaya-0",
+      "answer": "12",
+      "method": "pressure_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "luas-0",
+      "answer": "3/100",
+      "method": "pressure_area"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-0",
+      "answer": "1/5",
+      "method": "depth"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "beda-tekanan-0",
+      "answer": "20000",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "pascal-0",
+      "answer": "60",
+      "method": "hydraulic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-0",
+      "answer": "16",
+      "method": "buoyancy"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "absolut-0",
+      "answer": "116000",
+      "method": "absolute_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "ubah-luas-0",
+      "answer": "6000",
+      "method": "pressure_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "timbang-dalam-air-0",
+      "answer": "24",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "dua-cairan-0",
+      "answer": "8/5",
+      "method": "equal_columns"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "berlapis-0",
+      "answer": "4600",
+      "method": "layer_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "piston-beda-tinggi-0",
+      "answer": "80",
+      "method": "lower_piston_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-pecahan-0",
+      "answer": "1/125",
+      "method": "floating_volume"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "benda-ditahan-0",
+      "answer": "10",
+      "method": "held_submerged"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "volume-hidraulik-0",
+      "answer": "3",
+      "method": "hydraulic_distance"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-tambahan-0",
+      "answer": "18",
+      "method": "raft_load"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-0",
+      "answer": "6/5",
+      "method": "depth_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-0",
+      "answer": "2000",
+      "method": "density_from_weights"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "permukaan-1",
+      "answer": "3000",
+      "method": "pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "hidrostatik-1",
+      "answer": "2550",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "gaya-1",
+      "answer": "18",
+      "method": "pressure_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "luas-1",
+      "answer": "3/100",
+      "method": "pressure_area"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-1",
+      "answer": "3/10",
+      "method": "depth"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "beda-tekanan-1",
+      "answer": "30000",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "pascal-1",
+      "answer": "60",
+      "method": "hydraulic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-1",
+      "answer": "17",
+      "method": "buoyancy"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "absolut-1",
+      "answer": "125500",
+      "method": "absolute_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "ubah-luas-1",
+      "answer": "9000",
+      "method": "pressure_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "timbang-dalam-air-1",
+      "answer": "36",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "dua-cairan-1",
+      "answer": "12/5",
+      "method": "equal_columns"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "berlapis-1",
+      "answer": "5400",
+      "method": "layer_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "piston-beda-tinggi-1",
+      "answer": "100",
+      "method": "lower_piston_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-pecahan-1",
+      "answer": "9/1000",
+      "method": "floating_volume"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "benda-ditahan-1",
+      "answer": "0",
+      "method": "held_submerged"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "volume-hidraulik-1",
+      "answer": "3",
+      "method": "hydraulic_distance"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-tambahan-1",
+      "answer": "17",
+      "method": "raft_load"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-1",
+      "answer": "13/10",
+      "method": "depth_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-1",
+      "answer": "20000/9",
+      "method": "density_from_weights"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "permukaan-2",
+      "answer": "4000",
+      "method": "pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "hidrostatik-2",
+      "answer": "3600",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "gaya-2",
+      "answer": "24",
+      "method": "pressure_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "luas-2",
+      "answer": "3/100",
+      "method": "pressure_area"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-2",
+      "answer": "2/5",
+      "method": "depth"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "beda-tekanan-2",
+      "answer": "40000",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "pascal-2",
+      "answer": "60",
+      "method": "hydraulic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-2",
+      "answer": "18",
+      "method": "buoyancy"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "absolut-2",
+      "answer": "136000",
+      "method": "absolute_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "ubah-luas-2",
+      "answer": "12000",
+      "method": "pressure_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "timbang-dalam-air-2",
+      "answer": "48",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "dua-cairan-2",
+      "answer": "16/5",
+      "method": "equal_columns"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "berlapis-2",
+      "answer": "6200",
+      "method": "layer_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "piston-beda-tinggi-2",
+      "answer": "120",
+      "method": "lower_piston_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-pecahan-2",
+      "answer": "1/100",
+      "method": "floating_volume"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "benda-ditahan-2",
+      "answer": "10",
+      "method": "held_submerged"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "volume-hidraulik-2",
+      "answer": "3",
+      "method": "hydraulic_distance"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-tambahan-2",
+      "answer": "16",
+      "method": "raft_load"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-2",
+      "answer": "7/5",
+      "method": "depth_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-2",
+      "answer": "2500",
+      "method": "density_from_weights"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "permukaan-3",
+      "answer": "5000",
+      "method": "pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "hidrostatik-3",
+      "answer": "4750",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "gaya-3",
+      "answer": "30",
+      "method": "pressure_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "luas-3",
+      "answer": "3/100",
+      "method": "pressure_area"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-3",
+      "answer": "1/2",
+      "method": "depth"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "beda-tekanan-3",
+      "answer": "50000",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "pascal-3",
+      "answer": "60",
+      "method": "hydraulic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-3",
+      "answer": "19",
+      "method": "buoyancy"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "absolut-3",
+      "answer": "147500",
+      "method": "absolute_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "ubah-luas-3",
+      "answer": "15000",
+      "method": "pressure_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "timbang-dalam-air-3",
+      "answer": "60",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "dua-cairan-3",
+      "answer": "4",
+      "method": "equal_columns"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "berlapis-3",
+      "answer": "7000",
+      "method": "layer_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "piston-beda-tinggi-3",
+      "answer": "140",
+      "method": "lower_piston_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-pecahan-3",
+      "answer": "11/1000",
+      "method": "floating_volume"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "benda-ditahan-3",
+      "answer": "20",
+      "method": "held_submerged"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "volume-hidraulik-3",
+      "answer": "3",
+      "method": "hydraulic_distance"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-tambahan-3",
+      "answer": "15",
+      "method": "raft_load"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-3",
+      "answer": "3/2",
+      "method": "depth_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-3",
+      "answer": "20000/7",
+      "method": "density_from_weights"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "permukaan-4",
+      "answer": "6000",
+      "method": "pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "hidrostatik-4",
+      "answer": "6000",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "gaya-4",
+      "answer": "36",
+      "method": "pressure_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "luas-4",
+      "answer": "3/100",
+      "method": "pressure_area"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-4",
+      "answer": "3/5",
+      "method": "depth"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "beda-tekanan-4",
+      "answer": "60000",
+      "method": "hydrostatic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "pascal-4",
+      "answer": "60",
+      "method": "hydraulic"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-4",
+      "answer": "20",
+      "method": "buoyancy"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "absolut-4",
+      "answer": "160000",
+      "method": "absolute_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "ubah-luas-4",
+      "answer": "18000",
+      "method": "pressure_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "timbang-dalam-air-4",
+      "answer": "72",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "dua-cairan-4",
+      "answer": "24/5",
+      "method": "equal_columns"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "berlapis-4",
+      "answer": "7800",
+      "method": "layer_pressure"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "piston-beda-tinggi-4",
+      "answer": "160",
+      "method": "lower_piston_force"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "apung-pecahan-4",
+      "answer": "3/250",
+      "method": "floating_volume"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "benda-ditahan-4",
+      "answer": "30",
+      "method": "held_submerged"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "volume-hidraulik-4",
+      "answer": "3",
+      "method": "hydraulic_distance"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-tambahan-4",
+      "answer": "14",
+      "method": "raft_load"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-4",
+      "answer": "8/5",
+      "method": "depth_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-4",
+      "answer": "10000/3",
+      "method": "density_from_weights"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "frekuensi-0",
+      "answer": "2",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "periode-0",
+      "answer": "1/2",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "panjang-gelombang-0",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "cermin-0",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "cepat-rambat-0",
+      "answer": "6",
+      "method": "mul"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "gema-0",
+      "answer": "34",
+      "method": "echo"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "dua-cermin-0",
+      "answer": "10",
+      "method": "mul"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "periode-f-0",
+      "answer": "4",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "pantul-sudut-0",
+      "answer": "60",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "frekuensi-1",
+      "answer": "3",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "periode-1",
+      "answer": "1/2",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "panjang-gelombang-1",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "cermin-1",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "cepat-rambat-1",
+      "answer": "9",
+      "method": "mul"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "gema-1",
+      "answer": "51",
+      "method": "echo"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "dua-cermin-1",
+      "answer": "12",
+      "method": "mul"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "periode-f-1",
+      "answer": "6",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "pantul-sudut-1",
+      "answer": "55",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "frekuensi-2",
+      "answer": "4",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "periode-2",
+      "answer": "1/2",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "panjang-gelombang-2",
+      "answer": "4",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "cermin-2",
+      "answer": "4",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "cepat-rambat-2",
+      "answer": "12",
+      "method": "mul"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "gema-2",
+      "answer": "68",
+      "method": "echo"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "dua-cermin-2",
+      "answer": "14",
+      "method": "mul"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "periode-f-2",
+      "answer": "8",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "pantul-sudut-2",
+      "answer": "50",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "frekuensi-3",
+      "answer": "5",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "periode-3",
+      "answer": "1/2",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "panjang-gelombang-3",
+      "answer": "5",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "cermin-3",
+      "answer": "5",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "cepat-rambat-3",
+      "answer": "15",
+      "method": "mul"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "gema-3",
+      "answer": "85",
+      "method": "echo"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "dua-cermin-3",
+      "answer": "16",
+      "method": "mul"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "periode-f-3",
+      "answer": "10",
+      "method": "division"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 4,
+      "design": "pantul-sudut-3",
+      "answer": "45",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "skala-sel-0",
+      "answer": "20",
+      "method": "scale"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "kepadatan-sel-0",
+      "answer": "6",
+      "method": "density_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "luas-volume-0",
+      "answer": "2",
+      "method": "sa_volume_ratio"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "populasi-pembelahan-0",
+      "answer": "16",
+      "method": "doubling"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "koreksi-kontrol-0",
+      "answer": "1",
+      "method": "difference_in_change"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "bidang-pandang-0",
+      "answer": "8",
+      "method": "field_count"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "fraksi-hidup-0",
+      "answer": "80",
+      "method": "percent_remaining"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "skala-sel-1",
+      "answer": "30",
+      "method": "scale"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "kepadatan-sel-1",
+      "answer": "9",
+      "method": "density_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "luas-volume-1",
+      "answer": "2",
+      "method": "sa_volume_ratio"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "populasi-pembelahan-1",
+      "answer": "24",
+      "method": "doubling"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "koreksi-kontrol-1",
+      "answer": "2",
+      "method": "difference_in_change"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "bidang-pandang-1",
+      "answer": "12",
+      "method": "field_count"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "fraksi-hidup-1",
+      "answer": "80",
+      "method": "percent_remaining"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "skala-sel-2",
+      "answer": "40",
+      "method": "scale"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "kepadatan-sel-2",
+      "answer": "12",
+      "method": "density_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "luas-volume-2",
+      "answer": "2",
+      "method": "sa_volume_ratio"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "populasi-pembelahan-2",
+      "answer": "32",
+      "method": "doubling"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "koreksi-kontrol-2",
+      "answer": "3",
+      "method": "difference_in_change"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "bidang-pandang-2",
+      "answer": "16",
+      "method": "field_count"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "fraksi-hidup-2",
+      "answer": "80",
+      "method": "percent_remaining"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "skala-sel-3",
+      "answer": "50",
+      "method": "scale"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "kepadatan-sel-3",
+      "answer": "15",
+      "method": "density_difference"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "luas-volume-3",
+      "answer": "2",
+      "method": "sa_volume_ratio"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "populasi-pembelahan-3",
+      "answer": "40",
+      "method": "doubling"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "koreksi-kontrol-3",
+      "answer": "4",
+      "method": "difference_in_change"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "bidang-pandang-3",
+      "answer": "20",
+      "method": "field_count"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 1,
+      "design": "fraksi-hidup-3",
+      "answer": "80",
+      "method": "percent_remaining"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "indeks-0",
+      "answer": "7",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "panjang-0",
+      "answer": "4",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tambah-0",
+      "answer": "5",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "ganti-0",
+      "answer": "9",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "antrean-0",
+      "answer": "3",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tumpukan-0",
+      "answer": "5",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "indeks-1",
+      "answer": "8",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "panjang-1",
+      "answer": "4",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tambah-1",
+      "answer": "5",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "ganti-1",
+      "answer": "10",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "antrean-1",
+      "answer": "4",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tumpukan-1",
+      "answer": "6",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "indeks-2",
+      "answer": "9",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "panjang-2",
+      "answer": "4",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tambah-2",
+      "answer": "5",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "ganti-2",
+      "answer": "11",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "antrean-2",
+      "answer": "5",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tumpukan-2",
+      "answer": "7",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "indeks-3",
+      "answer": "10",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "panjang-3",
+      "answer": "4",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tambah-3",
+      "answer": "5",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "ganti-3",
+      "answer": "12",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "antrean-3",
+      "answer": "6",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tumpukan-3",
+      "answer": "8",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "indeks-4",
+      "answer": "11",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "panjang-4",
+      "answer": "4",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tambah-4",
+      "answer": "5",
+      "method": "length"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "ganti-4",
+      "answer": "13",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "antrean-4",
+      "answer": "7",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "design": "tumpukan-4",
+      "answer": "9",
+      "method": "list_index"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "jumlah-sel-0",
+      "answer": "8",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rentang-0",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sum-0",
+      "answer": "15",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "average-0",
+      "answer": "5",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "perkalian-0",
+      "answer": "12",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "pembaruan-0",
+      "answer": "10",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-0",
+      "answer": "7",
+      "method": "mean_nonempty"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "absolut-0",
+      "answer": "25",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "relatif-0",
+      "answer": "11",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "filter-jumlah-0",
+      "answer": "10",
+      "method": "filtered_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kondisi-0",
+      "answer": "2",
+      "method": "count_ge"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "biaya-baris-0",
+      "answer": "18",
+      "method": "weighted_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salin-dua-arah-0",
+      "answer": "11",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rerata-tertimbang-0",
+      "answer": "6",
+      "method": "weighted_mean"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salah-rentang-0",
+      "answer": "6",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "unik-0",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sort-rekaman-0",
+      "answer": "3",
+      "method": "sort_column_mismatch"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "duakriteria-0",
+      "answer": "9",
+      "method": "multi_filter_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "satuan-lembar-0",
+      "answer": "10000",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-nol-0",
+      "answer": "5/3",
+      "method": "zero_to_blank_mean_change"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "jumlah-sel-1",
+      "answer": "10",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rentang-1",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sum-1",
+      "answer": "18",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "average-1",
+      "answer": "6",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "perkalian-1",
+      "answer": "16",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "pembaruan-1",
+      "answer": "11",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-1",
+      "answer": "8",
+      "method": "mean_nonempty"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "absolut-1",
+      "answer": "30",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "relatif-1",
+      "answer": "12",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "filter-jumlah-1",
+      "answer": "12",
+      "method": "filtered_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kondisi-1",
+      "answer": "2",
+      "method": "count_ge"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "biaya-baris-1",
+      "answer": "22",
+      "method": "weighted_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salin-dua-arah-1",
+      "answer": "13",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rerata-tertimbang-1",
+      "answer": "6",
+      "method": "weighted_mean"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salah-rentang-1",
+      "answer": "7",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "unik-1",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sort-rekaman-1",
+      "answer": "3",
+      "method": "sort_column_mismatch"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "duakriteria-1",
+      "answer": "11",
+      "method": "multi_filter_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "satuan-lembar-1",
+      "answer": "12000",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-nol-1",
+      "answer": "2",
+      "method": "zero_to_blank_mean_change"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "jumlah-sel-2",
+      "answer": "12",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rentang-2",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sum-2",
+      "answer": "21",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "average-2",
+      "answer": "7",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "perkalian-2",
+      "answer": "20",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "pembaruan-2",
+      "answer": "12",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-2",
+      "answer": "9",
+      "method": "mean_nonempty"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "absolut-2",
+      "answer": "35",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "relatif-2",
+      "answer": "13",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "filter-jumlah-2",
+      "answer": "14",
+      "method": "filtered_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kondisi-2",
+      "answer": "2",
+      "method": "count_ge"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "biaya-baris-2",
+      "answer": "26",
+      "method": "weighted_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salin-dua-arah-2",
+      "answer": "15",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rerata-tertimbang-2",
+      "answer": "6",
+      "method": "weighted_mean"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salah-rentang-2",
+      "answer": "8",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "unik-2",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sort-rekaman-2",
+      "answer": "3",
+      "method": "sort_column_mismatch"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "duakriteria-2",
+      "answer": "13",
+      "method": "multi_filter_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "satuan-lembar-2",
+      "answer": "14000",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-nol-2",
+      "answer": "7/3",
+      "method": "zero_to_blank_mean_change"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "jumlah-sel-3",
+      "answer": "14",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rentang-3",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sum-3",
+      "answer": "24",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "average-3",
+      "answer": "8",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "perkalian-3",
+      "answer": "24",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "pembaruan-3",
+      "answer": "13",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-3",
+      "answer": "10",
+      "method": "mean_nonempty"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "absolut-3",
+      "answer": "40",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "relatif-3",
+      "answer": "14",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "filter-jumlah-3",
+      "answer": "16",
+      "method": "filtered_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kondisi-3",
+      "answer": "2",
+      "method": "count_ge"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "biaya-baris-3",
+      "answer": "30",
+      "method": "weighted_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salin-dua-arah-3",
+      "answer": "17",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rerata-tertimbang-3",
+      "answer": "6",
+      "method": "weighted_mean"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salah-rentang-3",
+      "answer": "9",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "unik-3",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sort-rekaman-3",
+      "answer": "3",
+      "method": "sort_column_mismatch"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "duakriteria-3",
+      "answer": "15",
+      "method": "multi_filter_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "satuan-lembar-3",
+      "answer": "16000",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-nol-3",
+      "answer": "8/3",
+      "method": "zero_to_blank_mean_change"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "jumlah-sel-4",
+      "answer": "16",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rentang-4",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sum-4",
+      "answer": "27",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "average-4",
+      "answer": "9",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "perkalian-4",
+      "answer": "28",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "pembaruan-4",
+      "answer": "14",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-4",
+      "answer": "11",
+      "method": "mean_nonempty"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "absolut-4",
+      "answer": "45",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "relatif-4",
+      "answer": "15",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "filter-jumlah-4",
+      "answer": "18",
+      "method": "filtered_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kondisi-4",
+      "answer": "2",
+      "method": "count_ge"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "biaya-baris-4",
+      "answer": "34",
+      "method": "weighted_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salin-dua-arah-4",
+      "answer": "19",
+      "method": "sheet_formula"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "rerata-tertimbang-4",
+      "answer": "6",
+      "method": "weighted_mean"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "salah-rentang-4",
+      "answer": "10",
+      "method": "identity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "unik-4",
+      "answer": "3",
+      "method": "unique_count"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "sort-rekaman-4",
+      "answer": "3",
+      "method": "sort_column_mismatch"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "duakriteria-4",
+      "answer": "17",
+      "method": "multi_filter_sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "satuan-lembar-4",
+      "answer": "18000",
+      "method": "mul"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "design": "kosong-nol-4",
+      "answer": "3",
+      "method": "zero_to_blank_mean_change"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "sisi-sebangun-0",
+      "answer": "10",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "luas-sebangun-0",
+      "answer": "12",
+      "method": "similar_area"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "garis-sejajar-0",
+      "answer": "5",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "bayangan-dua-0",
+      "answer": "5",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "sisi-sebangun-1",
+      "answer": "12",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "luas-sebangun-1",
+      "answer": "27",
+      "method": "similar_area"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "garis-sejajar-1",
+      "answer": "7",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "bayangan-dua-1",
+      "answer": "6",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "sisi-sebangun-2",
+      "answer": "14",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "luas-sebangun-2",
+      "answer": "48",
+      "method": "similar_area"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "garis-sejajar-2",
+      "answer": "9",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "bayangan-dua-2",
+      "answer": "7",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "sisi-sebangun-3",
+      "answer": "16",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "luas-sebangun-3",
+      "answer": "75",
+      "method": "similar_area"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "garis-sejajar-3",
+      "answer": "11",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "bayangan-dua-3",
+      "answer": "8",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "sisi-sebangun-4",
+      "answer": "18",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "luas-sebangun-4",
+      "answer": "108",
+      "method": "similar_area"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "garis-sejajar-4",
+      "answer": "13",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 4,
+      "design": "bayangan-dua-4",
+      "answer": "9",
+      "method": "similar_side"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-kartu-0",
+      "answer": "1/2",
+      "method": "conditional_numbers"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-duabola-0",
+      "answer": "1/5",
+      "method": "conditional_balls"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-jumlah-0",
+      "answer": "1/4",
+      "method": "conditional_dice"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-anggota-0",
+      "answer": "2/5",
+      "method": "conditional_clubs"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-kartu-1",
+      "answer": "1/2",
+      "method": "conditional_numbers"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-duabola-1",
+      "answer": "1/3",
+      "method": "conditional_balls"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-jumlah-1",
+      "answer": "1/5",
+      "method": "conditional_dice"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-anggota-1",
+      "answer": "2/5",
+      "method": "conditional_clubs"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-kartu-2",
+      "answer": "1/2",
+      "method": "conditional_numbers"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-duabola-2",
+      "answer": "3/7",
+      "method": "conditional_balls"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-jumlah-2",
+      "answer": "1/6",
+      "method": "conditional_dice"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-anggota-2",
+      "answer": "2/5",
+      "method": "conditional_clubs"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-kartu-3",
+      "answer": "1/2",
+      "method": "conditional_numbers"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-duabola-3",
+      "answer": "1/2",
+      "method": "conditional_balls"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-jumlah-3",
+      "answer": "0",
+      "method": "conditional_dice"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-anggota-3",
+      "answer": "2/5",
+      "method": "conditional_clubs"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-kartu-4",
+      "answer": "1/2",
+      "method": "conditional_numbers"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-duabola-4",
+      "answer": "5/9",
+      "method": "conditional_balls"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-jumlah-4",
+      "answer": "0",
+      "method": "conditional_dice"
+    },
+    {
+      "subject": "matematika-olimpiade",
+      "material": 6,
+      "design": "syarat-anggota-4",
+      "answer": "2/5",
+      "method": "conditional_clubs"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "massa-tertutup-0",
+      "answer": "8",
+      "method": "reaction_mass"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "gas-keluar-0",
+      "answer": "4",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "pembatas-partikel-0",
+      "answer": "4",
+      "method": "limiting_ab"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "sisa-partikel-0",
+      "answer": "2",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "oksida-0",
+      "answer": "2",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "massa-tertutup-1",
+      "answer": "12",
+      "method": "reaction_mass"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "gas-keluar-1",
+      "answer": "6",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "pembatas-partikel-1",
+      "answer": "6",
+      "method": "limiting_ab"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "sisa-partikel-1",
+      "answer": "3",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "oksida-1",
+      "answer": "3",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "massa-tertutup-2",
+      "answer": "16",
+      "method": "reaction_mass"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "gas-keluar-2",
+      "answer": "8",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "pembatas-partikel-2",
+      "answer": "8",
+      "method": "limiting_ab"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "sisa-partikel-2",
+      "answer": "4",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "oksida-2",
+      "answer": "4",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "massa-tertutup-3",
+      "answer": "20",
+      "method": "reaction_mass"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "gas-keluar-3",
+      "answer": "10",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "pembatas-partikel-3",
+      "answer": "10",
+      "method": "limiting_ab"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "sisa-partikel-3",
+      "answer": "5",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "oksida-3",
+      "answer": "5",
+      "method": "identity"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "massa-tertutup-4",
+      "answer": "24",
+      "method": "reaction_mass"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "gas-keluar-4",
+      "answer": "12",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "pembatas-partikel-4",
+      "answer": "12",
+      "method": "limiting_ab"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "sisa-partikel-4",
+      "answer": "6",
+      "method": "sub"
+    },
+    {
+      "subject": "sains-olimpiade-ipa",
+      "material": 6,
+      "design": "oksida-4",
+      "answer": "6",
+      "method": "identity"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "keseimbangan-0",
+      "answer": "6",
+      "method": "equilibrium"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kekurangan-0",
+      "answer": "8",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kelebihan-0",
+      "answer": "3",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-demand-0",
+      "answer": "2",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-supply-0",
+      "answer": "1",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "keseimbangan-1",
+      "answer": "7",
+      "method": "equilibrium"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kekurangan-1",
+      "answer": "10",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kelebihan-1",
+      "answer": "5",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-demand-1",
+      "answer": "2",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-supply-1",
+      "answer": "1",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "keseimbangan-2",
+      "answer": "8",
+      "method": "equilibrium"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kekurangan-2",
+      "answer": "12",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kelebihan-2",
+      "answer": "7",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-demand-2",
+      "answer": "2",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-supply-2",
+      "answer": "1",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "keseimbangan-3",
+      "answer": "9",
+      "method": "equilibrium"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kekurangan-3",
+      "answer": "14",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kelebihan-3",
+      "answer": "9",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-demand-3",
+      "answer": "2",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-supply-3",
+      "answer": "1",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "keseimbangan-4",
+      "answer": "10",
+      "method": "equilibrium"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kekurangan-4",
+      "answer": "16",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "kelebihan-4",
+      "answer": "11",
+      "method": "sub"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-demand-4",
+      "answer": "2",
+      "method": "equilibrium_shift"
+    },
+    {
+      "subject": "sosial-olimpiade-ips",
+      "material": 5,
+      "design": "geser-supply-4",
+      "answer": "1",
+      "method": "equilibrium_shift"
+    }
+  ]
+}

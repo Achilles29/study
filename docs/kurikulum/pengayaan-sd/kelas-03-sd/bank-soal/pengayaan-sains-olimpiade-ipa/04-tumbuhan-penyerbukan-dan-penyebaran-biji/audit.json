@@ -1,0 +1,50 @@
+{
+  "kelas": "sd_3",
+  "mapel": "pengayaan-sains-olimpiade-ipa",
+  "materi": "Tumbuhan, penyerbukan, dan penyebaran biji",
+  "semester": 1,
+  "jumlah_soal": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "checksum_csv": "14884d10280c08c2a6b4cc42ebe4fb265166821f1bb9d3ee39b272694c717a22",
+  "opsi": "empat opsi berbeda; tepat satu kunci per butir",
+  "sebaran_kunci": {
+    "D": 25,
+    "A": 25,
+    "B": 25,
+    "C": 25
+  },
+  "gambar": {
+    "jumlah_aset_png": 1,
+    "butir": [
+      18,
+      37,
+      80
+    ],
+    "sumber": "Satu diagram SVG baru dirender menjadi PNG dan diperiksa visual."
+  },
+  "review_status": "Kurasi penulis selesai; audit silang pengelola utama dicatat terpisah.",
+  "sha256_csv": "14884d10280c08c2a6b4cc42ebe4fb265166821f1bb9d3ee39b272694c717a22",
+  "model_checks": 39,
+  "model_questions": 39,
+  "batas_model": "39 aspek terbatas; tidak menggantikan pembacaan semantik. Nomor 92 kualitatif manual.",
+  "media": [
+    {
+      "nama": "04-lokasi-biji.png",
+      "sha256": "d0ee92c7dee22566e5bbfe31133ff823a2de539df68e8c5179400ef3f38adefa",
+      "bytes": 56335,
+      "width": 1200,
+      "height": 720,
+      "soal": [
+        18,
+        37,
+        80
+      ]
+    }
+  ],
+  "semantic_review": "Dua pembacaan lengkap 100 stimulus-kunci-bahasan; seluruh 100 setopsi pada putaranpertama,70 setopsisedang-sulit dibacaulangpada putaranakhir.",
+  "cross_revision": "96/99 diganti substantif,100 pengecoh diperbaiki;39 aspek model lulus sesudah revisi. Pemeriksaan semantik tetap terpisah."
+}

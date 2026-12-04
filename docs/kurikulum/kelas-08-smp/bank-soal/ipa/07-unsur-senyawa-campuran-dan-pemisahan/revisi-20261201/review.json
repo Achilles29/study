@@ -1,0 +1,34 @@
+{
+  "status": "siap_impor",
+  "date": "2026-12-01",
+  "sha256_csv": "0a189b10abd65394766ca69e56768bee030653207778d0ecbd13cd2fbde0a250",
+  "sha256_images": {
+    "018-1.png": "f58eb87faca31b6d64532d4c9ab7fe3686bf19ba76eb82704c62c6e622a82485",
+    "037-1.png": "f58eb87faca31b6d64532d4c9ab7fe3686bf19ba76eb82704c62c6e622a82485",
+    "062-1.png": "04825715d468fffc3dbf49850fee934df8260d2aef065600acebea06ec315d64"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Kelas8: revisi terpisah, paket awal tidak ditimpa. Kelas9: tahap tiga mapel prioritas.",
+    "Soal pakai ulang dinyatakan sebagai prasyarat dan dicatat ID/versinya.",
+    "Kasus, testlet dan varian disediakan terbuka; tingkat sulit editorial belum dikalibrasi peserta kompetisi.",
+    "Kelas9 Matematika materi2–3 adalah pengayaan transisi Fase E; tidak diklaim tuntutan wajib CP Fase D."
+  ],
+  "new_items": 20,
+  "shared_items": 80,
+  "semantic_review_completed": true,
+  "semantic_review_scope": [
+    "Semua struktur, empat opsi, kunci, sumber, versi, hash, dan duplikasi persis diperiksa.",
+    "Peninjauan editorial memeriksa cakupan, bukti, dan batas penafsiran; label sulit belum dikalibrasi pengguna atau kompetisi.",
+    "Kasus/testlet serta varian dinyatakan, bukan seluruh soal berupa ide independen.",
+    "Kelas9 Matematika materi2–3 merupakan pengayaan transisi FaseE, bukan tuntutan inti CP FaseD."
+  ],
+  "curation_record": "KURASI.json",
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

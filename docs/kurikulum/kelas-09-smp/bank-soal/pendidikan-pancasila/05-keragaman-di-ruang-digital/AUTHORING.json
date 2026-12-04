@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nStatus kesimpulan dari potongan itu ialah ....",
+    "answer": "Masih memerlukan verifikasi konteks",
+    "wrong": [
+      "Pasti mewakili seluruh ucapan",
+      "Putusan resmi",
+      "Pengakuan seluruh kelompok"
+    ],
+    "explanation": "Keterbatasan rekaman dan sumber membatasi kepastian penafsiran.",
+    "source_line": 2,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nInformasi yang belum tersedia ialah ....",
+    "answer": "Waktu dan sumber rekaman",
+    "wrong": [
+      "Keberadaan grup",
+      "Bahwa ada potongan video",
+      "Bahwa ada permintaan klarifikasi"
+    ],
+    "explanation": "Konteks asal penting untuk menilai apa yang sebenarnya diucapkan dan dibicarakan.",
+    "source_line": 3,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nSikap bertanggung jawab sebelum menyebarkan ialah ....",
+    "answer": "Memeriksa versi serta sumber yang dapat ditelusuri",
+    "wrong": [
+      "Mengirim sebanyak mungkin karena emosional",
+      "Menambah tuduhan asal kelompok",
+      "Mengganti keterangan tanpa bukti"
+    ],
+    "explanation": "Verifikasi membantu mencegah penilaian dan konflik yang dibangun dari informasi terpotong.",
+    "source_line": 4,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nMengapa versi lengkap penting?",
+    "answer": "Pemotongan dapat menghilangkan bagian yang mengubah makna",
+    "wrong": [
+      "Semua video pendek pasti palsu",
+      "Video panjang selalu benar",
+      "Tidak perlu memeriksa sumber"
+    ],
+    "explanation": "Nilai pemeriksaan terletak pada konteks, bukan panjang sebagai jaminan kebenaran.",
+    "source_line": 5,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nKesalahan menyalahkan semua orang dari kelompok seniman itu ialah ....",
+    "answer": "Memperluas dugaan tindakan individu menjadi tuduhan identitas kolektif",
+    "wrong": [
+      "Memeriksa siapa yang berbicara",
+      "Meminta waktu rekaman",
+      "Mencari konteks"
+    ],
+    "explanation": "Identitas bersama tidak membuktikan kesamaan tindakan atau tanggung jawab.",
+    "source_line": 6,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nKlarifikasi yang paling relevan menanyakan ....",
+    "answer": "Apa ucapan lengkap, konteks, dan sumbernya?",
+    "wrong": [
+      "Mengapa semua orang kelompok itu buruk?",
+      "Berapa pengikut yang setuju?",
+      "Warna pakaian siapa paling mencolok?"
+    ],
+    "explanation": "Pertanyaan diarahkan pada fakta yang memengaruhi makna, bukan prasangka.",
+    "source_line": 7,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nVersi lengkap menunjukkan kalimat yang dipotong sebenarnya dikutip untuk dikritik oleh seniman itu. Tindak lanjut yang tepat ialah ....",
+    "answer": "Mengoreksi penafsiran dan menjangkau penerima informasi awal",
+    "wrong": [
+      "Mempertahankan tuduhan karena sudah ramai",
+      "Menghapus bagian klarifikasi",
+      "Menyalahkan kelompok lain tanpa bukti"
+    ],
+    "explanation": "Perubahan konteks menuntut koreksi yang sepadan dengan penyebaran klaim awal.",
+    "source_line": 8,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nMengapa menghapus unggahan sendiri belum memastikan kerugian informasi selesai?",
+    "answer": "Salinan dan keyakinan penerima lain dapat tetap beredar",
+    "wrong": [
+      "Penghapusan selalu dilarang",
+      "Tidak ada orang yang pernah membaca",
+      "Semua penerima otomatis melihat koreksi"
+    ],
+    "explanation": "Pemulihan perlu mempertimbangkan jejak penyebaran dan pihak yang sudah menerima informasi.",
+    "source_line": 9,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nJika ucapan lengkap memang keliru, kritik yang sesuai ialah ....",
+    "answer": "Menilai isi dan dampaknya dengan bukti tanpa menyerang identitas kelompok",
+    "wrong": [
+      "Menghina seluruh komunitas",
+      "Menyebarkan alamat pribadi",
+      "Menganggap semua karya kelompok tidak bernilai"
+    ],
+    "explanation": "Kritik terhadap tindakan tidak memberi dasar untuk kebencian atau pelanggaran privasi.",
+    "source_line": 10,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di grup kelas beredar potongan video yang mengesankan seorang seniman menghina budaya lain. Versi lengkap belum diperiksa. Keterangan pada potongan tidak menyebut waktu atau sumber rekaman. Beberapa anggota meminta klarifikasi sebelum membuat penilaian tentang orang dan kelompoknya.\n\nPrinsip kebhinnekaan yang paling kuat dalam kasus ialah ....",
+    "answer": "Menjaga penilaian berbasis fakta sambil menghormati martabat pihak berbeda",
+    "wrong": [
+      "Melarang semua kritik budaya",
+      "Menyamakan semua pandangan",
+      "Membenarkan tuduhan yang populer"
+    ],
+    "explanation": "Penghormatan keragaman dapat berjalan bersama kritik yang tepat dan bertanggung jawab.",
+    "source_line": 11,
+    "testlet": "kutipan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nApa yang ditampilkan festival?",
+    "answer": "Sapaan beberapa bahasa daerah",
+    "wrong": [
+      "Satu bahasa sebagai seluruh budaya",
+      "Data semua penduduk",
+      "Seluruh aturan negara"
+    ],
+    "explanation": "Cakupan festival berupa contoh bahasa, bukan gambaran lengkap semua kebudayaan.",
+    "source_line": 13,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nBagian yang belum diverifikasi ialah ....",
+    "answer": "Terjemahan otomatis",
+    "wrong": [
+      "Keberadaan festival",
+      "Adanya peserta",
+      "Fakta bahwa panitia ingin membantu"
+    ],
+    "explanation": "Keluaran alat perlu diperiksa ketepatannya dalam konteks penggunaan.",
+    "source_line": 14,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nMasukan peserta berkaitan dengan ....",
+    "answer": "Situasi pemakaian sapaan",
+    "wrong": [
+      "Harga perangkat",
+      "Jumlah negara",
+      "Warna latar"
+    ],
+    "explanation": "Makna dan kelaziman sapaan dapat bergantung hubungan serta keadaan pemakaiannya.",
+    "source_line": 15,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nLangkah paling relevan ialah ....",
+    "answer": "Memeriksa terjemahan dan konteks bersama penutur yang memahami",
+    "wrong": [
+      "Menganggap alat pasti benar",
+      "Menghapus semua bahasa daerah",
+      "Mengganti contoh dengan ejekan"
+    ],
+    "explanation": "Verifikasi menggabungkan dukungan alat dan pengetahuan pelaku bahasa.",
+    "source_line": 16,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nMengapa satu contoh tidak mewakili semua keluarga di daerah itu?",
+    "answer": "Kebiasaan dapat bervariasi antarkeluarga dan situasi",
+    "wrong": [
+      "Bahasa tidak memiliki makna",
+      "Semua penutur selalu berbeda total",
+      "Contoh tidak pernah berguna"
+    ],
+    "explanation": "Contoh memberi wawasan terbatas yang tidak otomatis menjadi aturan universal komunitas.",
+    "source_line": 17,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nKeterangan yang lebih tepat ialah ....",
+    "answer": "Sapaan ini digunakan dalam konteks yang dijelaskan narasumber",
+    "wrong": [
+      "Semua warga selalu menyapa dengan cara ini",
+      "Tidak ada variasi apa pun",
+      "Bahasa lain tidak boleh digunakan"
+    ],
+    "explanation": "Pembatas konteks menjaga ketepatan tanpa meniadakan nilai contoh.",
+    "source_line": 18,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nPanitia menolak koreksi agar poster tetap sederhana. Risiko keputusannya ialah ....",
+    "answer": "Kemudahan tampilan mengorbankan ketepatan makna dan penghormatan budaya",
+    "wrong": [
+      "Semua koreksi pasti membuat festival gagal",
+      "Kesederhanaan selalu tidak berguna",
+      "Bahasa tidak membutuhkan konteks"
+    ],
+    "explanation": "Tampilan jelas perlu mendukung isi yang benar, bukan menggantikan akurasi.",
+    "source_line": 19,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nMengapa penggunaan bahasa nasional sebagai pengantar tidak harus menghapus bahasa daerah?",
+    "answer": "Bahasa penghubung dan pelestarian contoh lokal dapat saling mendukung",
+    "wrong": [
+      "Semua bahasa daerah wajib diganti",
+      "Setiap terjemahan pasti menghapus budaya",
+      "Tidak boleh ada komunikasi lintas daerah"
+    ],
+    "explanation": "Fungsi pengantar dapat memperluas pemahaman sambil mempertahankan asal serta konteks bahasa setempat.",
+    "source_line": 20,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nKlaim “terjemahan otomatis membuktikan satu makna tetap untuk semua situasi” lemah karena ....",
+    "answer": "Keluaran alat dan variasi konteks masih memerlukan pemeriksaan",
+    "wrong": [
+      "Alat tidak pernah menghasilkan informasi",
+      "Semua makna selalu tanpa pola",
+      "Penutur tidak boleh memberi masukan"
+    ],
+    "explanation": "Alat tidak otomatis menangkap seluruh nuansa hubungan sosial dan penggunaan bahasa.",
+    "source_line": 21,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Festival daring memuat sapaan dari beberapa bahasa daerah. Satu terjemahan dibuat otomatis dan belum diperiksa penutur. Seorang peserta menunjukkan bahwa sapaan itu biasa dipakai hanya pada situasi tertentu. Panitia ingin membuat informasi mudah dipahami tanpa menyamaratakan semua kebiasaan.\n\nBentuk evaluasi yang paling sesuai ialah ....",
+    "answer": "Penutur menilai ketepatan, pengunjung menilai keterpahaman, dan koreksi dicatat",
+    "wrong": [
+      "Jumlah poster saja",
+      "Banyaknya warna",
+      "Jumlah tanda suka tanpa membaca"
+    ],
+    "explanation": "Dua tujuan ketepatan dan akses perlu diperiksa dengan bukti yang relevan.",
+    "source_line": 22,
+    "testlet": "bahasa"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nKomunikasi awal bersifat ....",
+    "answer": "Pribadi kepada moderator",
+    "wrong": [
+      "Pengumuman publik tanpa batas",
+      "Putusan pengadilan",
+      "Iklan resmi"
+    ],
+    "explanation": "Tujuan awal membatasi asumsi tentang penyebaran lebih lanjut.",
+    "source_line": 24,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nData yang berisiko terbuka ialah ....",
+    "answer": "Nama dan nomor kontak",
+    "wrong": [
+      "Hanya judul umum",
+      "Warna latar",
+      "Jumlah hari"
+    ],
+    "explanation": "Informasi identitas dapat menambah risiko bagi pengirim keluhan.",
+    "source_line": 25,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nAlternatif yang disebut ialah ....",
+    "answer": "Ringkasan tanpa identitas yang tidak diperlukan",
+    "wrong": [
+      "Publikasi semua data",
+      "Penambahan ejekan",
+      "Perubahan nomor agar menjadi milik orang lain"
+    ],
+    "explanation": "Penjelasan masalah dapat dipisahkan dari paparan identitas pribadi.",
+    "source_line": 26,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nMengapa keluhan dapat dibahas tanpa tangkapan layar lengkap?",
+    "answer": "Tujuan penanganan tidak selalu memerlukan seluruh data pribadi",
+    "wrong": [
+      "Semua keluhan harus diabaikan",
+      "Identitas tidak pernah dilindungi",
+      "Tangkapan layar selalu tidak berguna"
+    ],
+    "explanation": "Prinsip kebutuhan informasi membantu mengurangi pengungkapan berlebihan.",
+    "source_line": 27,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nSebelum memakai materi pribadi untuk tujuan baru, perlu ....",
+    "answer": "Memeriksa izin dan batas penggunaan yang sesuai",
+    "wrong": [
+      "Menganggap penerimaan pesan berarti kepemilikan tanpa batas",
+      "Mengunggah dahulu",
+      "Membiarkan publik menebak identitas"
+    ],
+    "explanation": "Kepemilikan akses pesan tidak otomatis memberi izin menyebarkannya untuk semua tujuan.",
+    "source_line": 28,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nMenutup sebagian nama saja belum tentu cukup bila ....",
+    "answer": "Rincian lain masih mudah menunjukkan siapa pengirimnya",
+    "wrong": [
+      "Semua teks otomatis anonim",
+      "Nomor kontak tidak pernah mengidentifikasi",
+      "Tidak ada orang dalam forum"
+    ],
+    "explanation": "Perlindungan perlu menilai gabungan informasi yang masih tampil, bukan satu unsur saja.",
+    "source_line": 29,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nModerator ingin transparan tentang penyelesaian. Pilihan yang paling seimbang ialah ....",
+    "answer": "Menjelaskan masalah, langkah, dan hasil secukupnya sambil menjaga identitas yang tidak relevan",
+    "wrong": [
+      "Menyebarkan semua nomor sebagai bukti keterbukaan",
+      "Menutup seluruh informasi tindak lanjut",
+      "Mengganti fakta dengan cerita rekaan tanpa label"
+    ],
+    "explanation": "Transparansi proses dapat berjalan bersama pembatasan data pribadi.",
+    "source_line": 30,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nSetelah tangkapan tersebar, pengirim mendapat ejekan. Tindakan yang relevan ialah ....",
+    "answer": "Menghentikan penyebaran yang bermasalah, menangani ejekan, dan membahas pemulihan",
+    "wrong": [
+      "Menyalahkan pengirim karena mengeluh",
+      "Menambah unggahan identitas",
+      "Menganggap hilangnya pesan awal menghapus dampak"
+    ],
+    "explanation": "Pemulihan perlu menanggapi penyebaran dan akibat sosialnya, bukan hanya tampilan satu unggahan.",
+    "source_line": 31,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nMengapa alasan “sudah pernah diunggah orang lain” tidak otomatis membenarkan penyebaran ulang?",
+    "answer": "Pengulangan dapat memperluas kerugian dan tidak menciptakan izin baru",
+    "wrong": [
+      "Semua informasi daring selalu salah",
+      "Tidak ada tanggung jawab pada pengunggah ulang",
+      "Izin ditentukan jumlah salinan"
+    ],
+    "explanation": "Ketersediaan informasi tidak sama dengan kelayakan serta persetujuan penggunaannya.",
+    "source_line": 32,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seorang anggota mengirim keluhan pribadi kepada moderator forum budaya. Tangkapan layarnya kemudian diusulkan untuk diposting lengkap, termasuk nama dan nomor kontak. Untuk menjelaskan masalah, sebenarnya cukup ditampilkan ringkasan tanpa identitas yang tidak diperlukan.\n\nUkuran keberhasilan penanganan yang tepat ialah ....",
+    "answer": "Keluhan ditangani dan pihak terkait tidak mengalami paparan identitas yang tidak perlu",
+    "wrong": [
+      "Jumlah orang melihat tangkapan",
+      "Banyaknya komentar",
+      "Kepopuleran moderator"
+    ],
+    "explanation": "Tujuan penanganan berbeda dari menarik perhatian melalui data pribadi.",
+    "source_line": 33,
+    "testlet": "tangkapan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nKritik yang diperbolehkan diarahkan pada ....",
+    "answer": "Gagasan dan alasannya",
+    "wrong": [
+      "Asal keluarga untuk dihina",
+      "Agama sebagai ejekan",
+      "Ancaman kepada orang"
+    ],
+    "explanation": "Perbedaan pendapat dapat dibahas tanpa menyerang martabat serta identitas.",
+    "source_line": 35,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nAturan berlaku bagi ....",
+    "answer": "Semua anggota sesuai ketentuan",
+    "wrong": [
+      "Hanya anggota baru",
+      "Lawan moderator saja",
+      "Kelompok minoritas saja"
+    ],
+    "explanation": "Konsistensi penerapan penting untuk keadilan forum.",
+    "source_line": 36,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nPeninjauan diperlukan untuk ....",
+    "answer": "Memungkinkan koreksi jika aturan salah diterapkan",
+    "wrong": [
+      "Menjamin semua pelanggaran bebas",
+      "Menghapus semua ketentuan",
+      "Mempermalukan pemohon"
+    ],
+    "explanation": "Mekanisme koreksi mendukung pertanggungjawaban moderator.",
+    "source_line": 37,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nContoh kritik yang sesuai ialah ....",
+    "answer": "Data usul ini belum mencakup pengguna sore; mari lengkapi sebelum menyimpulkan.",
+    "wrong": [
+      "Orang dari daerahmu selalu buruk.",
+      "Siapa pun yang berbeda akan diancam.",
+      "Keluargamu tidak pantas ikut forum."
+    ],
+    "explanation": "Pilihan kunci menilai bukti dan isi usul tanpa serangan identitas.",
+    "source_line": 38,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nMengapa moderator perlu memberi alasan?",
+    "answer": "Agar tindakan dapat dipahami dan diperiksa kesesuaiannya",
+    "wrong": [
+      "Agar tidak ada orang boleh bertanya",
+      "Agar semua keputusan bersifat pribadi",
+      "Agar teman moderator bebas aturan"
+    ],
+    "explanation": "Penjelasan membantu konsistensi serta kesempatan mengoreksi kekeliruan.",
+    "source_line": 39,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nYang tidak otomatis menjadi penghinaan ialah ....",
+    "answer": "Ketidaksetujuan yang disampaikan dengan alasan tentang gagasan",
+    "wrong": [
+      "Ancaman terhadap orang",
+      "Ejekan atas suku",
+      "Penyebaran hinaan keluarga"
+    ],
+    "explanation": "Kritik isi tidak boleh disamakan begitu saja dengan serangan pribadi.",
+    "source_line": 40,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nModerator menghapus kritik sopan karena berbeda pilihan, tetapi membiarkan ejekan dari temannya. Masalahnya ialah ....",
+    "answer": "Aturan diterapkan tidak konsisten dan dipengaruhi kedekatan",
+    "wrong": [
+      "Semua perbedaan pendapat dilarang",
+      "Persahabatan memberi kekebalan aturan",
+      "Tidak ada keputusan yang dapat dinilai"
+    ],
+    "explanation": "Keadilan proses harus dilihat pada pola penerapan, bukan klaim netralitas.",
+    "source_line": 41,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nMengapa membiarkan ancaman atas nama kebebasan juga tidak tepat?",
+    "answer": "Kebebasan tidak menghapus perlindungan hak dan keamanan pihak lain",
+    "wrong": [
+      "Semua kritik merupakan ancaman",
+      "Forum tidak boleh memuat pendapat",
+      "Keamanan selalu berarti satu gagasan"
+    ],
+    "explanation": "Batas perilaku perlu dibedakan dari pelarangan seluruh perbedaan pandangan.",
+    "source_line": 42,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nJika komentar dihapus keliru, respons yang bertanggung jawab ialah ....",
+    "answer": "Meninjau alasan, memperbaiki keputusan, dan menjelaskan koreksi",
+    "wrong": [
+      "Mempertahankan agar moderator tidak tampak salah",
+      "Menghapus semua komentar pengguna",
+      "Mengejek pemohon"
+    ],
+    "explanation": "Kewibawaan tidak memerlukan mempertahankan kesalahan; koreksi dapat memperkuat kepercayaan.",
+    "source_line": 43,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Forum kelas memperbolehkan kritik terhadap gagasan, tetapi melarang penghinaan identitas dan ancaman. Aturan berlaku bagi semua anggota. Moderator perlu memberi alasan tindakan dan menyediakan cara meminta peninjauan bila ada kesalahan penerapan.\n\nEvaluasi moderasi yang paling lengkap melihat ....",
+    "answer": "Perlindungan dari serangan, ruang kritik, konsistensi, dan mekanisme koreksi",
+    "wrong": [
+      "Jumlah komentar dihapus saja",
+      "Banyaknya pujian moderator",
+      "Ukuran logo forum"
+    ],
+    "explanation": "Jumlah tindakan tidak menunjukkan apakah keputusan tepat dan kesempatan berdiskusi tetap terjaga.",
+    "source_line": 44,
+    "testlet": "moderasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nYang dibandingkan ialah ....",
+    "answer": "Tayangan pada dua beranda pribadi",
+    "wrong": [
+      "Hasil sensus nasional",
+      "Seluruh putusan pengadilan",
+      "Daftar semua pengguna dunia"
+    ],
+    "explanation": "Bukti terbatas pada pengalaman tayangan dua akun.",
+    "source_line": 46,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nData yang belum dikumpulkan ialah ....",
+    "answer": "Survei pendapat masyarakat",
+    "wrong": [
+      "Contoh video di beranda",
+      "Pengalaman dua siswa",
+      "Pernyataan kesimpulan"
+    ],
+    "explanation": "Tidak ada dasar pengukuran populasi yang mendukung klaim semua orang.",
+    "source_line": 47,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nKlaim “semua orang sepakat” merupakan ....",
+    "answer": "Generalisasi yang melampaui bukti",
+    "wrong": [
+      "Hasil penghitungan seluruh warga",
+      "Aturan resmi",
+      "Kesepakatan tertulis semua akun"
+    ],
+    "explanation": "Tayangan pribadi tidak otomatis mewakili ragam pendapat masyarakat.",
+    "source_line": 48,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nMengapa beranda tidak boleh langsung dianggap cermin seluruh masyarakat?",
+    "answer": "Pemilihan tayangan dapat dipengaruhi kebiasaan dan sistem rekomendasi",
+    "wrong": [
+      "Tidak ada orang yang menonton video",
+      "Semua video pasti palsu",
+      "Pendapat tidak pernah dapat diteliti"
+    ],
+    "explanation": "Konten yang terlihat bukan sampel acak seluruh pandangan pengguna.",
+    "source_line": 49,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nLangkah yang memperluas pemahaman ialah ....",
+    "answer": "Membaca sumber beragam dan memeriksa alasan serta buktinya",
+    "wrong": [
+      "Mengulang tayangan yang sama saja",
+      "Menutup semua pendapat berbeda",
+      "Menganggap jumlah suka sebagai seluruh kebenaran"
+    ],
+    "explanation": "Keragaman sumber perlu diikuti penilaian, bukan penerimaan semua klaim tanpa pemeriksaan.",
+    "source_line": 50,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nSikap menghormati perbedaan dapat ditunjukkan dengan ....",
+    "answer": "Menanyakan alasan pandangan lain tanpa ejekan identitas",
+    "wrong": [
+      "Menganggap berbeda berarti musuh",
+      "Memaksa semua orang menonton akun sama",
+      "Melarang pertanyaan"
+    ],
+    "explanation": "Dialog memungkinkan penilaian kritis tanpa meniadakan martabat orang yang berbeda.",
+    "source_line": 51,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nDua beranda berisi pandangan berbeda. Kesimpulan terkuat ialah ....",
+    "answer": "Pengalaman tayangan pribadi dapat berbeda; sebaran pendapat umum masih perlu diteliti",
+    "wrong": [
+      "Salah satu siswa tidak pernah ada",
+      "Masyarakat pasti terbagi sama besar",
+      "Keduanya sudah mencakup seluruh pendapat"
+    ],
+    "explanation": "Dua contoh menunjukkan variasi, bukan ukuran proporsi populasi.",
+    "source_line": 52,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nMengapa banyak unggahan mengulang satu klaim belum berarti banyak bukti mandiri?",
+    "answer": "Unggahan dapat bersumber pada informasi asal yang sama",
+    "wrong": [
+      "Semua pengulangan selalu salah",
+      "Tidak ada sumber yang dapat ditelusuri",
+      "Jumlah akun selalu sama dengan jumlah peneliti"
+    ],
+    "explanation": "Independensi bukti perlu dinilai dari asal dan hubungan informasi, bukan volume salinan.",
+    "source_line": 53,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nSiswa memilih hanya sumber yang membenarkan dugaan awal. Perbaikan yang relevan ialah ....",
+    "answer": "Mencari pula bukti yang dapat menguji atau membatasi dugaan",
+    "wrong": [
+      "Menambah sumber identik tanpa membaca",
+      "Menghapus semua keberatan",
+      "Menentukan hasil sebelum meneliti"
+    ],
+    "explanation": "Pemikiran kritis membutuhkan peluang merevisi pandangan berdasarkan bukti yang beragam.",
+    "source_line": 54,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua siswa membandingkan beranda media sosialnya. Keduanya sering melihat video dengan pandangan yang mirip kebiasaan tontonan masing-masing. Mereka belum melakukan survei pendapat masyarakat. Seorang siswa menyimpulkan semua orang pasti sepakat dengan isi berandanya.\n\nNilai kebhinnekaan dalam bermedia paling sesuai diwujudkan melalui ....",
+    "answer": "Keterbukaan mendengar perbedaan disertai pemeriksaan fakta dan penghormatan hak",
+    "wrong": [
+      "Menganggap semua pandangan sama benarnya tanpa bukti",
+      "Membungkam semua pendapat lain",
+      "Menyamakan identitas dengan kesalahan"
+    ],
+    "explanation": "Penghormatan manusia tidak menghilangkan kebutuhan menilai ketepatan gagasan secara kritis.",
+    "source_line": 55,
+    "testlet": "beranda"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nStatus gambar yang sebenarnya ialah ....",
+    "answer": "Ilustrasi buatan",
+    "wrong": [
+      "Foto asli kejadian terverifikasi",
+      "Arsip bertanggal dari pelaku",
+      "Kesaksian semua peserta"
+    ],
+    "explanation": "Gambar dibuat untuk menggambarkan gagasan, bukan merekam peristiwa yang diklaim.",
+    "source_line": 57,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nMasalah keterangannya ialah ....",
+    "answer": "Mengaku sebagai dokumentasi kejadian tanpa bukti",
+    "wrong": [
+      "Menyebut poster memiliki gambar",
+      "Menggunakan warna",
+      "Menampilkan judul"
+    ],
+    "explanation": "Label mengubah cara pembaca memahami kedudukan visual sebagai bukti sejarah.",
+    "source_line": 58,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nPerbaikan yang langsung relevan ialah ....",
+    "answer": "Memberi label ilustrasi dan menghapus klaim dokumentasi yang tidak didukung",
+    "wrong": [
+      "Menambah tanggal rekaan",
+      "Membuat gambar makin dramatis",
+      "Menyembunyikan asal visual"
+    ],
+    "explanation": "Kejelasan status visual menjaga pembaca tidak mengira rekonstruksi sebagai rekaman asli.",
+    "source_line": 59,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nMengapa gambar yang tampak realistis belum membuktikan kejadian?",
+    "answer": "Penampilan bukan riwayat sumber dan proses penciptaannya",
+    "wrong": [
+      "Semua gambar realistis pasti palsu",
+      "Foto tidak pernah dapat dipercaya",
+      "Kenyataan ditentukan jumlah suka"
+    ],
+    "explanation": "Verifikasi perlu menelusuri asal dan konteks, bukan kesan visual saja.",
+    "source_line": 60,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nJika dokumentasi asli tersedia, penggunaannya perlu memperhatikan ....",
+    "answer": "Konteks, izin yang relevan, dan keterangan sumber",
+    "wrong": [
+      "Hanya ukuran berkas",
+      "Nama paling terkenal",
+      "Jumlah warna"
+    ],
+    "explanation": "Kebenaran konteks dan kelayakan penggunaan merupakan bagian penyajian yang bertanggung jawab.",
+    "source_line": 61,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nYang perlu dipisahkan dalam poster ialah ....",
+    "answer": "Penjelasan budaya dan status visual pendukung",
+    "wrong": [
+      "Semua budaya menjadi satu",
+      "Warna dan martabat sebagai hal identik",
+      "Fakta dan dugaan dicampur"
+    ],
+    "explanation": "Pembaca perlu mengetahui mana informasi bersumber dan mana ilustrasi untuk membantu pemahaman.",
+    "source_line": 62,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nPanitia berkata label tidak penting selama gambar indah. Kelemahannya ialah ....",
+    "answer": "Daya tarik tidak menghapus risiko pembaca menganggap visual sebagai bukti kejadian",
+    "wrong": [
+      "Keindahan selalu bertentangan kebenaran",
+      "Semua poster tidak boleh bergambar",
+      "Gambar tidak memengaruhi pemahaman"
+    ],
+    "explanation": "Penyajian menarik dapat berjalan bersama label yang akurat, bukan menggantikannya.",
+    "source_line": 63,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nJika ilustrasi mencampur unsur dari dua tradisi berbeda, langkah yang paling bertanggung jawab ialah ....",
+    "answer": "Memeriksa konteks bersama pelaku dan menjelaskan unsur rekaan atau memperbaikinya",
+    "wrong": [
+      "Mengklaim semua tradisi memang sama",
+      "Menghapus semua masukan",
+      "Memilih nama tradisi paling populer"
+    ],
+    "explanation": "Penggabungan dapat menyesatkan tentang kekhasan budaya jika tidak diberi konteks yang benar.",
+    "source_line": 64,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nMengapa satu ciri visual aneh tidak selalu cukup untuk memastikan asal gambar?",
+    "answer": "Penilaian sumber memerlukan lebih dari dugaan terhadap satu detail",
+    "wrong": [
+      "Semua gambar dengan detail aneh pasti autentik",
+      "Asal gambar tidak dapat ditelusuri sama sekali",
+      "Label pembuat selalu tanpa batas"
+    ],
+    "explanation": "Pemeriksaan sebaiknya menggabungkan asal, catatan penggunaan, dan konteks daripada satu petunjuk yang tidak pasti.",
+    "source_line": 65,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Poster tentang tradisi memakai gambar yang dibuat untuk ilustrasi, tetapi keterangannya menyebut foto asli upacara tahun tertentu. Pembuat tidak memiliki dokumentasi kejadian itu. Panitia ingin memakai visual yang menarik sambil menjaga informasi budaya tetap akurat.\n\nKeterangan yang paling jujur ialah ....",
+    "answer": "Ilustrasi rekaan untuk pembelajaran; bukan foto upacara pada tahun yang disebut",
+    "wrong": [
+      "Foto asli semua tradisi",
+      "Bukti bahwa semua warga hadir",
+      "Dokumen sejarah pasti tanpa sumber"
+    ],
+    "explanation": "Label kunci menjelaskan fungsi gambar sekaligus batas klaimnya.",
+    "source_line": 66,
+    "testlet": "ilustrasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nSaluran utama acara ialah ....",
+    "answer": "Video langsung",
+    "wrong": [
+      "Surat cetak saja",
+      "Radio lama saja",
+      "Pertemuan tanpa media"
+    ],
+    "explanation": "Keterbatasan satu format menjadi persoalan akses pada kegiatan ini.",
+    "source_line": 68,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nSalah satu hambatan peserta ialah ....",
+    "answer": "Koneksi lemah",
+    "wrong": [
+      "Tidak adanya semua minat budaya",
+      "Jumlah provinsi",
+      "Warna pakaian"
+    ],
+    "explanation": "Kondisi koneksi dapat membatasi penggunaan video langsung.",
+    "source_line": 69,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nKebutuhan lain yang disebut ialah ....",
+    "answer": "Teks pendamping",
+    "wrong": [
+      "Kewajiban memakai satu merek",
+      "Penghapusan semua bahasa",
+      "Tambahan iklan saja"
+    ],
+    "explanation": "Format tertulis dapat membantu kelompok yang tidak terlayani dengan baik oleh video saja.",
+    "source_line": 70,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nAlternatif yang mendukung akses ialah ....",
+    "answer": "Ringkasan atau transkrip yang diperiksa sesuai isi narasumber",
+    "wrong": [
+      "Hanya menambah resolusi tertinggi",
+      "Menganggap yang gagal masuk tidak berminat",
+      "Menutup semua masukan"
+    ],
+    "explanation": "Format pendamping perlu terjangkau dan tetap menjaga makna yang benar.",
+    "source_line": 71,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nMengapa teks otomatis perlu diperiksa?",
+    "answer": "Kesalahan pengenalan dapat mengubah istilah dan makna",
+    "wrong": [
+      "Semua teks otomatis selalu salah seluruhnya",
+      "Pemeriksaan menghapus manfaat teknologi",
+      "Narasumber tidak memiliki konteks"
+    ],
+    "explanation": "Pemeriksaan dapat memanfaatkan alat sambil mengelola keterbatasannya.",
+    "source_line": 72,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nPartisipasi yang setara menuntut perhatian pada ....",
+    "answer": "Beragam kemampuan dan sarana akses",
+    "wrong": [
+      "Jumlah undangan terkirim saja",
+      "Pengguna tercepat saja",
+      "Merek perangkat panitia"
+    ],
+    "explanation": "Akses nyata tidak otomatis sama meskipun tautan dibagikan kepada semua.",
+    "source_line": 73,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nPanitia mengunggah rekaman besar tanpa alternatif lalu menyebut semua hambatan selesai. Kelemahannya ialah ....",
+    "answer": "Rekaman dapat tetap sulit diakses oleh kelompok berkoneksi lemah",
+    "wrong": [
+      "Semua rekaman pasti tidak berguna",
+      "Tidak ada peserta yang membutuhkan teks",
+      "Video selalu menggantikan semua format"
+    ],
+    "explanation": "Mengubah waktu akses belum tentu menyelesaikan hambatan ukuran berkas atau format.",
+    "source_line": 74,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nJika transkrip memperpendek jawaban, yang perlu dijaga ialah ....",
+    "answer": "Makna, batas pernyataan, dan penanda bagian yang diringkas",
+    "wrong": [
+      "Hanya jumlah kata paling sedikit",
+      "Semua bagian ketidakpastian dihapus",
+      "Klaim dibuat lebih tegas agar menarik"
+    ],
+    "explanation": "Ringkasan tidak boleh mengubah tingkat kepastian atau menghapus batas penting narasumber.",
+    "source_line": 75,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nUmpan balik hanya dikumpulkan lewat video langsung. Kelompok yang berisiko terlewat ialah ....",
+    "answer": "Peserta yang gagal mengikuti video karena hambatan akses",
+    "wrong": [
+      "Semua panitia yang hadir",
+      "Pengguna koneksi paling baik",
+      "Narasumber yang selesai berbicara"
+    ],
+    "explanation": "Metode evaluasi perlu menjangkau orang yang justru tidak berhasil memakai format utama.",
+    "source_line": 76,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pertemuan budaya daring menyediakan video langsung, tetapi belum ada teks pendamping. Beberapa peserta memakai koneksi lemah, sementara peserta lain membutuhkan keterangan tertulis. Panitia ingin memperluas partisipasi tanpa mengubah isi narasumber.\n\nUkuran perbaikan paling relevan ialah ....",
+    "answer": "Peserta dari kondisi berbeda dapat memahami isi dan menyampaikan tanggapan",
+    "wrong": [
+      "Jumlah tautan dibuat saja",
+      "Banyaknya foto layar",
+      "Ukuran logo acara"
+    ],
+    "explanation": "Tujuan inklusi perlu diuji pada pemahaman dan kesempatan, bukan jumlah sarana formal.",
+    "source_line": 77,
+    "testlet": "acara"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nIzin yang diberikan berlaku untuk ....",
+    "answer": "Ringkasan cerita tertentu",
+    "wrong": [
+      "Semua pengetahuan tanpa batas",
+      "Seluruh data pribadi",
+      "Semua cerita komunitas lain"
+    ],
+    "explanation": "Ruang izin mengikuti hal yang disampaikan serta disetujui narasumber.",
+    "source_line": 79,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nKeterangan asal yang diminta ialah ....",
+    "answer": "Komunitas sumber cerita",
+    "wrong": [
+      "Alamat pribadi semua warga",
+      "Nama samaran rekaan",
+      "Nama siswa sebagai pencipta tunggal"
+    ],
+    "explanation": "Atribusi membantu pengakuan asal pengetahuan tanpa mengklaim kepemilikan yang tidak tepat.",
+    "source_line": 80,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nBagian terbatas seharusnya ....",
+    "answer": "Tidak dipublikasikan di luar izin",
+    "wrong": [
+      "Diunggah karena menarik",
+      "Dijual kepada semua pihak",
+      "Diberi nama baru agar bebas"
+    ],
+    "explanation": "Penggantian media atau judul tidak otomatis menghapus batas yang disepakati.",
+    "source_line": 81,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nMengapa akses mendengar cerita tidak sama dengan izin menyebarkannya?",
+    "answer": "Konteks penerimaan dan penggunaan dapat berbeda",
+    "wrong": [
+      "Semua yang didengar menjadi milik pendengar",
+      "Tidak ada cerita yang boleh dibagikan",
+      "Atribusi menggantikan semua persetujuan"
+    ],
+    "explanation": "Kesempatan mengetahui tidak menciptakan hak penggunaan tanpa batas.",
+    "source_line": 82,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nKeterangan yang sesuai pada peta ialah ....",
+    "answer": "Ringkasan dengan izin, menyebut asal komunitas dan batas informasi",
+    "wrong": [
+      "Cerita asli seluruhnya ciptaan siswa",
+      "Semua tradisi memiliki satu bentuk",
+      "Pengetahuan ini boleh dipakai tanpa ketentuan apa pun"
+    ],
+    "explanation": "Penyajian perlu menjaga asal dan ruang lingkup yang benar-benar disetujui.",
+    "source_line": 83,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nSebelum menambah penggunaan baru, siswa perlu ....",
+    "answer": "Membahas tujuan dan izin yang relevan dengan narasumber atau pihak terkait",
+    "wrong": [
+      "Menganggap izin awal selalu cukup",
+      "Menghapus nama komunitas",
+      "Mengunggah dahulu tanpa memberi tahu"
+    ],
+    "explanation": "Perluasan tujuan tidak otomatis tercakup persetujuan yang terbatas.",
+    "source_line": 84,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nPembaca meminta bagian yang tidak diizinkan. Respons yang tepat ialah ....",
+    "answer": "Menjelaskan batas publikasi tanpa membuka isi terbatas",
+    "wrong": [
+      "Memberikan diam-diam agar populer",
+      "Mengaku bagian itu tidak pernah ada",
+      "Menuduh seluruh komunitas menolak pendidikan"
+    ],
+    "explanation": "Keterbukaan kepada pembaca dapat menjelaskan batas tanpa melanggar persetujuan.",
+    "source_line": 85,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nJika dua narasumber memberi variasi cerita, cara menjaga kebhinnekaan dan ketepatan ialah ....",
+    "answer": "Mencatat variasi dan konteks sumber tanpa memaksa satu versi mewakili semua",
+    "wrong": [
+      "Menghapus versi yang kurang populer",
+      "Menyebut keduanya pasti sama",
+      "Menentukan kebenaran dari jumlah pengikut"
+    ],
+    "explanation": "Keragaman di dalam komunitas perlu dapat terlihat dengan asal serta konteks yang jelas.",
+    "source_line": 86,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nMengapa banyak kunjungan peta belum membuktikan penghormatan budaya?",
+    "answer": "Jumlah akses tidak mengukur ketepatan, izin, dan pengakuan asal",
+    "wrong": [
+      "Kunjungan tidak dapat dihitung",
+      "Semua pengunjung pasti salah",
+      "Peta digital selalu merusak budaya"
+    ],
+    "explanation": "Keberhasilan memiliki dimensi substansial yang tidak tercakup statistik jangkauan.",
+    "source_line": 87,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok siswa membuat peta digital budaya daerah. Seorang narasumber mengizinkan ringkasan cerita tertentu, meminta asal komunitas dicantumkan, dan tidak mengizinkan bagian yang bersifat terbatas dipublikasikan. Siswa ingin memperluas pengetahuan tanpa mengambil alih cerita seolah karya mereka sendiri.\n\nBentuk evaluasi paling sesuai ialah ....",
+    "answer": "Pihak sumber menilai ketepatan dan batas, pengguna menilai keterpahaman",
+    "wrong": [
+      "Hanya siswa menghitung jumlah unggahan",
+      "Hanya sponsor memilih warna",
+      "Hanya pengikut paling banyak menentukan isi"
+    ],
+    "explanation": "Penilaian perlu melibatkan pengetahuan sumber dan pengalaman pembaca sesuai tujuan masing-masing.",
+    "source_line": 88,
+    "testlet": "kolaborasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nAngka 100 menghitung ....",
+    "answer": "Komentar",
+    "wrong": [
+      "Orang unik yang pasti berbeda",
+      "Semua anggota komunitas",
+      "Seluruh pemilih nasional"
+    ],
+    "explanation": "Unit yang tersedia adalah komentar, bukan individu atau populasi penuh.",
+    "source_line": 90,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nSiapa dapat memberi komentar dalam pengamatan itu?",
+    "answer": "Anggota yang terhubung saat itu",
+    "wrong": [
+      "Semua warga tanpa kecuali",
+      "Orang yang tidak hadir otomatis",
+      "Hanya panitia dari semua daerah"
+    ],
+    "explanation": "Kondisi saluran membatasi kesempatan terlibat dalam data.",
+    "source_line": 91,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nInformasi yang belum diketahui ialah ....",
+    "answer": "Jumlah orang unik yang berkomentar",
+    "wrong": [
+      "Jumlah komentar tercatat",
+      "Bahwa ada forum",
+      "Pokok jadwal acara"
+    ],
+    "explanation": "Pengulangan komentar membuat jumlah pengguna berbeda perlu dihitung terpisah.",
+    "source_line": 92,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nLaporan yang sesuai ialah ....",
+    "answer": "Ada 100 komentar dari peserta yang terhubung; jumlah orang unik belum dihitung",
+    "wrong": [
+      "Seratus orang berbeda sepakat",
+      "Seluruh komunitas memilih satu jadwal",
+      "Semua anggota telah didengar"
+    ],
+    "explanation": "Pernyataan mempertahankan unit dan keterbatasan kelompok yang terjangkau.",
+    "source_line": 93,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nMengapa komentar berulang perlu dikenali untuk menghitung dukungan orang?",
+    "answer": "Satu suara pendapat dapat muncul lebih dari satu kali",
+    "wrong": [
+      "Semua komentar pasti palsu",
+      "Pengulangan selalu melarang diskusi",
+      "Orang tidak pernah berganti pendapat"
+    ],
+    "explanation": "Unit orang dan unit kiriman harus dibedakan agar satu orang tidak dikira banyak orang.",
+    "source_line": 94,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nData tambahan yang berguna ialah ....",
+    "answer": "Orang unik serta masukan anggota yang belum terjangkau",
+    "wrong": [
+      "Jumlah emoji sebagai jumlah penduduk",
+      "Warna ikon",
+      "Nama perangkat saja"
+    ],
+    "explanation": "Tujuan keterwakilan memerlukan pemahaman siapa yang berpartisipasi dan siapa yang hilang.",
+    "source_line": 95,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nDelapan puluh komentar mendukung satu waktu. Mengapa belum sah menyebut 80% seluruh anggota mendukung?",
+    "answer": "Penyebut anggota dan pengulangan komentar belum diketahui",
+    "wrong": [
+      "Perhitungan 80/100 tidak mungkin",
+      "Dukungan tidak dapat dicatat",
+      "Seluruh komentar pasti dari satu orang"
+    ],
+    "explanation": "Persentase komentar bukan persentase individu atau populasi ketika unit serta cakupan berbeda.",
+    "source_line": 96,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nJika moderator hanya membuka evaluasi pada jam yang sama, masalah lama yang mungkin bertahan ialah ....",
+    "answer": "Anggota yang terhalang waktu tetap kurang terwakili",
+    "wrong": [
+      "Semua anggota otomatis mendapat kesempatan",
+      "Tidak ada hubungan waktu dan akses",
+      "Jumlah komentar menjadi jumlah orang"
+    ],
+    "explanation": "Perbaikan metode perlu menanggapi hambatan perekrutan, bukan mengulangnya tanpa penyesuaian.",
+    "source_line": 97,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nMengapa menolak data ini seluruhnya juga terlalu jauh?",
+    "answer": "Data tetap menggambarkan tanggapan pada forum dengan batas yang jelas",
+    "wrong": [
+      "Semua komentar sudah menjadi sensus",
+      "Batas metode tidak penting",
+      "Hasil harus selalu universal agar berguna"
+    ],
+    "explanation": "Keterbatasan membatasi klaim, bukan otomatis menghapus seluruh nilai informasi.",
+    "source_line": 98,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Forum menerima 100 komentar tentang jadwal acara. Satu orang dapat menulis lebih dari satu komentar, dan hanya anggota yang terhubung saat itu dapat ikut. Moderator belum menghitung orang unik atau pendapat anggota yang tidak hadir. Ia ingin melaporkan tanggapan tanpa mengklaim seluruh komunitas.\n\nPrinsip demokratis digital yang tepat ialah ....",
+    "answer": "Mengukur partisipasi dengan unit jelas dan berupaya menjangkau suara yang hilang",
+    "wrong": [
+      "Memilih komentar paling keras sebagai seluruh pendapat",
+      "Menghitung satu orang berkali-kali sebagai pemilih berbeda",
+      "Menganggap absen berarti setuju"
+    ],
+    "explanation": "Kejujuran data serta keterjangkauan menjadi dasar kesempatan berpendapat yang lebih adil.",
+    "source_line": 99,
+    "testlet": "statistik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nSumber salah paham yang tampak ialah ....",
+    "answer": "Makna pesan singkat tanpa konteks cukup",
+    "wrong": [
+      "Kesalahan seluruh daerah",
+      "Tidak adanya semua bahasa",
+      "Kepastian niat buruk"
+    ],
+    "explanation": "Konteks dan gaya komunikasi yang belum dikenal dapat membuat tafsir berbeda.",
+    "source_line": 101,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nMaksud penulis menurut cerita ialah ....",
+    "answer": "Memuji",
+    "wrong": [
+      "Mengancam",
+      "Menolak seluruh budaya",
+      "Membocorkan data"
+    ],
+    "explanation": "Narasi memberi informasi maksud penulis yang berbeda dari dugaan penerima.",
+    "source_line": 102,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nUsul teman ialah ....",
+    "answer": "Meminta klarifikasi dengan tenang",
+    "wrong": [
+      "Menyebarkan tuduhan massal",
+      "Membalas ejekan identitas",
+      "Menghapus seluruh pertemanan tanpa bicara"
+    ],
+    "explanation": "Klarifikasi diarahkan pada makna pesan sebelum konflik diperluas.",
+    "source_line": 103,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nPertanyaan yang paling membantu ialah ....",
+    "answer": "Maksudmu bagian mana yang menarik? Aku ingin memastikan memahami pesanmu.",
+    "wrong": [
+      "Mengapa semua orang daerahmu suka menyindir?",
+      "Kamu pasti berniat buruk, bukan?",
+      "Siapa yang harus kami ejek?"
+    ],
+    "explanation": "Pertanyaan terbuka tidak memaksakan motif dan meminta rincian maksud.",
+    "source_line": 104,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nMengapa asal daerah tidak cukup menjelaskan niat?",
+    "answer": "Gaya dan maksud individu perlu dipahami dari konteks, bukan stereotip",
+    "wrong": [
+      "Semua daerah memakai gaya identik",
+      "Tidak ada orang punya maksud",
+      "Identitas selalu menentukan seluruh perilaku"
+    ],
+    "explanation": "Penilaian komunikasi perlu menghindari generalisasi budaya terhadap setiap orang.",
+    "source_line": 105,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nCara penulis mengurangi salah paham ialah ....",
+    "answer": "Menjelaskan bagian yang dipuji dan maksudnya",
+    "wrong": [
+      "Mengejek penerima karena bertanya",
+      "Menganggap semua pembaca wajib tahu",
+      "Menambah singkatan yang tidak dipahami"
+    ],
+    "explanation": "Rincian yang relevan dapat memperjelas makna tanpa merendahkan lawan bicara.",
+    "source_line": 106,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nMengapa meminta klarifikasi berbeda dari membenarkan semua pesan?",
+    "answer": "Klarifikasi mencari makna; penilaian isi tetap dapat dilakukan setelah dipahami",
+    "wrong": [
+      "Setiap klarifikasi berarti setuju",
+      "Semua pesan harus diterima tanpa kritik",
+      "Tidak ada arti yang dapat dijelaskan"
+    ],
+    "explanation": "Memahami tidak sama dengan menyetujui, tetapi membantu kritik diarahkan pada isi sebenarnya.",
+    "source_line": 107,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nJika penerima telanjur menyebar tuduhan, langkah yang bertanggung jawab ialah ....",
+    "answer": "Mengoreksi kepada pihak yang menerima tuduhan dan menjelaskan salah paham",
+    "wrong": [
+      "Membiarkan karena pesan sudah lama",
+      "Menyalahkan semua penulis daerah itu",
+      "Mengubah cerita agar tuduhan tetap benar"
+    ],
+    "explanation": "Pemulihan perlu menanggapi jejak penyebaran serta martabat yang terpengaruh.",
+    "source_line": 108,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nPelajaran kebhinnekaan yang paling tepat ialah ....",
+    "answer": "Perbedaan gaya perlu dijembatani dengan konteks, klarifikasi, dan penghormatan",
+    "wrong": [
+      "Semua gaya harus diseragamkan",
+      "Perbedaan selalu berarti konflik",
+      "Satu kalimat membuktikan sifat seluruh komunitas"
+    ],
+    "explanation": "Keterampilan berdialog membantu hidup bersama tanpa menghapus variasi budaya.",
+    "source_line": 109,
+    "testlet": "klarifikasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam obrolan lintas daerah, seseorang menulis “Menarik sekali” tanpa penjelasan. Penerima mengira itu sindiran, sedangkan penulis bermaksud memuji. Mereka belum saling mengenal gaya berkomunikasi. Seorang teman mengusulkan menanyakan maksud dengan tenang sebelum menuduh.\n\nBukti perbaikan komunikasi yang lebih kuat ialah ....",
+    "answer": "Para pihak dapat menjelaskan maksud dengan tepat dan mengubah cara menanggapi",
+    "wrong": [
+      "Jumlah emoji bertambah",
+      "Pesan makin pendek",
+      "Satu pihak berhenti bicara karena takut"
+    ],
+    "explanation": "Pemahaman bersama dan ruang tanggapan lebih relevan daripada tanda aktivitas semata.",
+    "source_line": 110,
+    "testlet": "klarifikasi"
+  }
+]

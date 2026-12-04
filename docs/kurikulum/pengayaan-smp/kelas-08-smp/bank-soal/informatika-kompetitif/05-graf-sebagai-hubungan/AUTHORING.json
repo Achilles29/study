@@ -1,0 +1,4707 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf tak berarah mempunyai simpul pusat A dan 3 simpul luar. A dihubungkan ke setiap simpul luar tepat satu kali, tanpa sisi lain. Berapa derajat A?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Setiap sisi yang menempel pada A menyumbang satu pada derajatnya; tidak ada gelang atau sisi ganda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "derajat-0",
+      "variant": 1,
+      "case_family": "derajat",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaringan tak berarah berbentuk rantai P0–P1–…–P5; setiap sisi panjangnya 1 unit. Berapa jarak P1 ke P4?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Pada rantai hanya ada satu lintasan sederhana; jumlah sisi sama dengan selisih indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-0",
+      "variant": 1,
+      "case_family": "lintasan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 4,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute satu arah terdiri atas A→B berbobot 2, B→C berbobot 3, dan A→C berbobot 7. Berapa biaya A ke C melalui B?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Biaya lintasan A→B→C adalah jumlah dua sisinya; arah keduanya sesuai perjalanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "arah-0",
+      "variant": 1,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf memiliki dua rantai terpisah; rantai pertama berisi 3 simpul dan kedua 4 simpul. Tidak ada penghubung atau simpul lain. Berapa komponen terhubungnya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Setiap rantai terhubung di dalamnya; kedua rantai terpisah sehingga membentuk dua komponen.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "isolasi-0",
+      "variant": 1,
+      "case_family": "isolasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jalan A–B panjangnya 2 km dan B–C 3 km. Peta hanya memuat dua jalan ini. Berapa panjang perjalanan A ke C?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Karena tidak ada jalan lain, kedua ruas harus dilalui dan panjangnya dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "bobot-0",
+      "variant": 1,
+      "case_family": "bobot",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A terhubung langsung ke 2 simpul pada peta jaringan. Salah satu tetangganya terhubung lagi ke simpul Z yang tidak bertetangga dengan A. Tanpa menghitung A, berapa simpul yang dapat dicapai dalam paling banyak satu sisi?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Hanya tetangga langsung yang tercapai dalam satu sisi. Z memerlukan dua sisi sehingga tidak dihitung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tetangga-0",
+      "variant": 1,
+      "case_family": "tetangga",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf tak berarah mempunyai simpul pusat A dan 4 simpul luar. A dihubungkan ke setiap simpul luar tepat satu kali, tanpa sisi lain. Berapa derajat A?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Setiap sisi yang menempel pada A menyumbang satu pada derajatnya; tidak ada gelang atau sisi ganda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "derajat-1",
+      "variant": 2,
+      "case_family": "derajat",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaringan tak berarah berbentuk rantai P0–P1–…–P6; setiap sisi panjangnya 1 unit. Berapa jarak P1 ke P5?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Pada rantai hanya ada satu lintasan sederhana; jumlah sisi sama dengan selisih indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-1",
+      "variant": 2,
+      "case_family": "lintasan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 5,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute satu arah terdiri atas A→B berbobot 3, B→C berbobot 3, dan A→C berbobot 8. Berapa biaya A ke C melalui B?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Biaya lintasan A→B→C adalah jumlah dua sisinya; arah keduanya sesuai perjalanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "arah-1",
+      "variant": 2,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 3,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf memiliki dua rantai terpisah; rantai pertama berisi 4 simpul dan kedua 5 simpul. Tidak ada penghubung atau simpul lain. Berapa komponen terhubungnya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Setiap rantai terhubung di dalamnya; kedua rantai terpisah sehingga membentuk dua komponen.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "isolasi-1",
+      "variant": 2,
+      "case_family": "isolasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jalan A–B panjangnya 3 km dan B–C 4 km. Peta hanya memuat dua jalan ini. Berapa panjang perjalanan A ke C?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Karena tidak ada jalan lain, kedua ruas harus dilalui dan panjangnya dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "bobot-1",
+      "variant": 2,
+      "case_family": "bobot",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 3,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A terhubung langsung ke 3 simpul pada peta jaringan. Salah satu tetangganya terhubung lagi ke simpul Z yang tidak bertetangga dengan A. Tanpa menghitung A, berapa simpul yang dapat dicapai dalam paling banyak satu sisi?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Hanya tetangga langsung yang tercapai dalam satu sisi. Z memerlukan dua sisi sehingga tidak dihitung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tetangga-1",
+      "variant": 2,
+      "case_family": "tetangga",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf tak berarah mempunyai simpul pusat A dan 5 simpul luar. A dihubungkan ke setiap simpul luar tepat satu kali, tanpa sisi lain. Berapa derajat A?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Setiap sisi yang menempel pada A menyumbang satu pada derajatnya; tidak ada gelang atau sisi ganda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "derajat-2",
+      "variant": 3,
+      "case_family": "derajat",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaringan tak berarah berbentuk rantai P0–P1–…–P7; setiap sisi panjangnya 1 unit. Berapa jarak P1 ke P6?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Pada rantai hanya ada satu lintasan sederhana; jumlah sisi sama dengan selisih indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-2",
+      "variant": 3,
+      "case_family": "lintasan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 6,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute satu arah terdiri atas A→B berbobot 4, B→C berbobot 3, dan A→C berbobot 9. Berapa biaya A ke C melalui B?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Biaya lintasan A→B→C adalah jumlah dua sisinya; arah keduanya sesuai perjalanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "arah-2",
+      "variant": 3,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 4,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf memiliki dua rantai terpisah; rantai pertama berisi 5 simpul dan kedua 6 simpul. Tidak ada penghubung atau simpul lain. Berapa komponen terhubungnya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Setiap rantai terhubung di dalamnya; kedua rantai terpisah sehingga membentuk dua komponen.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "isolasi-2",
+      "variant": 3,
+      "case_family": "isolasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jalan A–B panjangnya 4 km dan B–C 5 km. Peta hanya memuat dua jalan ini. Berapa panjang perjalanan A ke C?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Karena tidak ada jalan lain, kedua ruas harus dilalui dan panjangnya dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "bobot-2",
+      "variant": 3,
+      "case_family": "bobot",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 4,
+      "b": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A terhubung langsung ke 4 simpul pada peta jaringan. Salah satu tetangganya terhubung lagi ke simpul Z yang tidak bertetangga dengan A. Tanpa menghitung A, berapa simpul yang dapat dicapai dalam paling banyak satu sisi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Hanya tetangga langsung yang tercapai dalam satu sisi. Z memerlukan dua sisi sehingga tidak dihitung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tetangga-2",
+      "variant": 3,
+      "case_family": "tetangga",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf tak berarah mempunyai simpul pusat A dan 6 simpul luar. A dihubungkan ke setiap simpul luar tepat satu kali, tanpa sisi lain. Berapa derajat A?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Setiap sisi yang menempel pada A menyumbang satu pada derajatnya; tidak ada gelang atau sisi ganda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "derajat-3",
+      "variant": 4,
+      "case_family": "derajat",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaringan tak berarah berbentuk rantai P0–P1–…–P8; setiap sisi panjangnya 1 unit. Berapa jarak P1 ke P7?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Pada rantai hanya ada satu lintasan sederhana; jumlah sisi sama dengan selisih indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-3",
+      "variant": 4,
+      "case_family": "lintasan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 7,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute satu arah terdiri atas A→B berbobot 5, B→C berbobot 3, dan A→C berbobot 10. Berapa biaya A ke C melalui B?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Biaya lintasan A→B→C adalah jumlah dua sisinya; arah keduanya sesuai perjalanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "arah-3",
+      "variant": 4,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 5,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf memiliki dua rantai terpisah; rantai pertama berisi 6 simpul dan kedua 7 simpul. Tidak ada penghubung atau simpul lain. Berapa komponen terhubungnya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Setiap rantai terhubung di dalamnya; kedua rantai terpisah sehingga membentuk dua komponen.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "isolasi-3",
+      "variant": 4,
+      "case_family": "isolasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jalan A–B panjangnya 5 km dan B–C 6 km. Peta hanya memuat dua jalan ini. Berapa panjang perjalanan A ke C?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Karena tidak ada jalan lain, kedua ruas harus dilalui dan panjangnya dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "bobot-3",
+      "variant": 4,
+      "case_family": "bobot",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 5,
+      "b": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A terhubung langsung ke 5 simpul pada peta jaringan. Salah satu tetangganya terhubung lagi ke simpul Z yang tidak bertetangga dengan A. Tanpa menghitung A, berapa simpul yang dapat dicapai dalam paling banyak satu sisi?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Hanya tetangga langsung yang tercapai dalam satu sisi. Z memerlukan dua sisi sehingga tidak dihitung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tetangga-3",
+      "variant": 4,
+      "case_family": "tetangga",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf tak berarah mempunyai simpul pusat A dan 7 simpul luar. A dihubungkan ke setiap simpul luar tepat satu kali, tanpa sisi lain. Berapa derajat A?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Setiap sisi yang menempel pada A menyumbang satu pada derajatnya; tidak ada gelang atau sisi ganda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "derajat-4",
+      "variant": 5,
+      "case_family": "derajat",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaringan tak berarah berbentuk rantai P0–P1–…–P9; setiap sisi panjangnya 1 unit. Berapa jarak P1 ke P8?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Pada rantai hanya ada satu lintasan sederhana; jumlah sisi sama dengan selisih indeks.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-4",
+      "variant": 5,
+      "case_family": "lintasan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 8,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rute satu arah terdiri atas A→B berbobot 6, B→C berbobot 3, dan A→C berbobot 11. Berapa biaya A ke C melalui B?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Biaya lintasan A→B→C adalah jumlah dua sisinya; arah keduanya sesuai perjalanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "arah-4",
+      "variant": 5,
+      "case_family": "arah",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 6,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Graf memiliki dua rantai terpisah; rantai pertama berisi 7 simpul dan kedua 8 simpul. Tidak ada penghubung atau simpul lain. Berapa komponen terhubungnya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Setiap rantai terhubung di dalamnya; kedua rantai terpisah sehingga membentuk dua komponen.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "isolasi-4",
+      "variant": 5,
+      "case_family": "isolasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jalan A–B panjangnya 6 km dan B–C 7 km. Peta hanya memuat dua jalan ini. Berapa panjang perjalanan A ke C?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Karena tidak ada jalan lain, kedua ruas harus dilalui dan panjangnya dijumlahkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "bobot-4",
+      "variant": 5,
+      "case_family": "bobot",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 6,
+      "b": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A terhubung langsung ke 6 simpul pada peta jaringan. Salah satu tetangganya terhubung lagi ke simpul Z yang tidak bertetangga dengan A. Tanpa menghitung A, berapa simpul yang dapat dicapai dalam paling banyak satu sisi?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Hanya tetangga langsung yang tercapai dalam satu sisi. Z memerlukan dua sisi sehingga tidak dihitung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tetangga-4",
+      "variant": 5,
+      "case_family": "tetangga",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112246",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 3, B–D 2, A–C 5, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "2f89e2df4016b0a43e52cd8df9d1b023f6475b47e9d03818eb71e70e81a41f98",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447220",
+          "question_id": "112246",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447221",
+          "question_id": "112246",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "447222",
+          "question_id": "112246",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447223",
+          "question_id": "112246",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112246",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112246,
+      "content_version": 1,
+      "fingerprint": "2f89e2df4016b0a43e52cd8df9d1b023f6475b47e9d03818eb71e70e81a41f98",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 31,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112248",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 3 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "e790817722f9e74db58d124c25227142a06c6d0f8d4c6117d1ab8ed45e9ab4ae",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447228",
+          "question_id": "112248",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447229",
+          "question_id": "112248",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447230",
+          "question_id": "112248",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447231",
+          "question_id": "112248",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112248",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112248,
+      "content_version": 1,
+      "fingerprint": "e790817722f9e74db58d124c25227142a06c6d0f8d4c6117d1ab8ed45e9ab4ae",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 33,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112249",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 4, B–D 2, A–C 6, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "1f3ec1d3484e769cd93d3a16ae2655b6e3d6c68748e248b549b22793fcc50236",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447232",
+          "question_id": "112249",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "447233",
+          "question_id": "112249",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447234",
+          "question_id": "112249",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447235",
+          "question_id": "112249",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112249",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112249,
+      "content_version": 1,
+      "fingerprint": "1f3ec1d3484e769cd93d3a16ae2655b6e3d6c68748e248b549b22793fcc50236",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 34,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112251",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 4 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "75109a5ae3d83335deacd4fdde33fa751eb4b7f727f707d7f333f0149af5804e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447240",
+          "question_id": "112251",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447241",
+          "question_id": "112251",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447242",
+          "question_id": "112251",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "447243",
+          "question_id": "112251",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112251",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112251,
+      "content_version": 1,
+      "fingerprint": "75109a5ae3d83335deacd4fdde33fa751eb4b7f727f707d7f333f0149af5804e",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 36,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112252",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 5, B–D 2, A–C 7, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "3329e826a7518c951b623d1a6023a9f738dddfceeb3223597c7c6175ba8f9345",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447244",
+          "question_id": "112252",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447245",
+          "question_id": "112252",
+          "option_text": "7",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "447246",
+          "question_id": "112252",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447247",
+          "question_id": "112252",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112252",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112252,
+      "content_version": 1,
+      "fingerprint": "3329e826a7518c951b623d1a6023a9f738dddfceeb3223597c7c6175ba8f9345",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 37,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112254",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 5 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "5e802208bbc68523f5f56546e072609940bca03a7d42e48685c1c392c74f16ac",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447252",
+          "question_id": "112254",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447253",
+          "question_id": "112254",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447254",
+          "question_id": "112254",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "447255",
+          "question_id": "112254",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112254",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112254,
+      "content_version": 1,
+      "fingerprint": "5e802208bbc68523f5f56546e072609940bca03a7d42e48685c1c392c74f16ac",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 39,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112255",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 6, B–D 2, A–C 8, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "1e4ed9e74c52e5c178d6c3fae9cb719749137021f7f049da6329d648bf2113ad",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447256",
+          "question_id": "112255",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447257",
+          "question_id": "112255",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447258",
+          "question_id": "112255",
+          "option_text": "8",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "447259",
+          "question_id": "112255",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112255",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112255,
+      "content_version": 1,
+      "fingerprint": "1e4ed9e74c52e5c178d6c3fae9cb719749137021f7f049da6329d648bf2113ad",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 40,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112257",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 6 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "89261c8cf025f19d8dd1dd1f4ffad0b12e9743907c090c0d3771e04573869a27",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447264",
+          "question_id": "112257",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447265",
+          "question_id": "112257",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447266",
+          "question_id": "112257",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "447267",
+          "question_id": "112257",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112257",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112257,
+      "content_version": 1,
+      "fingerprint": "89261c8cf025f19d8dd1dd1f4ffad0b12e9743907c090c0d3771e04573869a27",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 42,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112258",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 7, B–D 2, A–C 9, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "abb382307114ecacb7206c69c8cdb02e2491d4cf6184fb6b7aec1a496408cde5",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447268",
+          "question_id": "112258",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447269",
+          "question_id": "112258",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447270",
+          "question_id": "112258",
+          "option_text": "11",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447271",
+          "question_id": "112258",
+          "option_text": "9",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112258",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112258,
+      "content_version": 1,
+      "fingerprint": "abb382307114ecacb7206c69c8cdb02e2491d4cf6184fb6b7aec1a496408cde5",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 43,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112260",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 7 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "5d6f7a6d299f477609be30ddcb5164e2dd5f067fb706356787a27e8ddc61d794",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447276",
+          "question_id": "112260",
+          "option_text": "7",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "447277",
+          "question_id": "112260",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447278",
+          "question_id": "112260",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447279",
+          "question_id": "112260",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112260",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112260,
+      "content_version": 1,
+      "fingerprint": "5d6f7a6d299f477609be30ddcb5164e2dd5f067fb706356787a27e8ddc61d794",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 45,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112261",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 8, B–D 2, A–C 10, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "cc5d95d0caed5666414e05d41c9b76c71b881ac565ae2654c10d0598c22d3f3c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447280",
+          "question_id": "112261",
+          "option_text": "11",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447281",
+          "question_id": "112261",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447282",
+          "question_id": "112261",
+          "option_text": "10",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "447283",
+          "question_id": "112261",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112261",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112261,
+      "content_version": 1,
+      "fingerprint": "cc5d95d0caed5666414e05d41c9b76c71b881ac565ae2654c10d0598c22d3f3c",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 46,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112263",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 8 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "066529d6dc095f690614a6313190ef2236afab0e305485d4c0dc06b95926a0ba",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447288",
+          "question_id": "112263",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447289",
+          "question_id": "112263",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447290",
+          "question_id": "112263",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447291",
+          "question_id": "112263",
+          "option_text": "8",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112263",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112263,
+      "content_version": 1,
+      "fingerprint": "066529d6dc095f690614a6313190ef2236afab0e305485d4c0dc06b95926a0ba",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 48,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112264",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 9, B–D 2, A–C 11, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "b9dd63603aecde65b6c3fbcd8a4ffb582eed163aa543acd1bb874fef1c636366",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447292",
+          "question_id": "112264",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447293",
+          "question_id": "112264",
+          "option_text": "13",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447294",
+          "question_id": "112264",
+          "option_text": "11",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "447295",
+          "question_id": "112264",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112264",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112264,
+      "content_version": 1,
+      "fingerprint": "b9dd63603aecde65b6c3fbcd8a4ffb582eed163aa543acd1bb874fef1c636366",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 49,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112266",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 9 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "c2c455bb85d6a8d01cbdded07d0e9d1faf9049b6b33fe43d425f06c602c69756",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447300",
+          "question_id": "112266",
+          "option_text": "11",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447301",
+          "question_id": "112266",
+          "option_text": "9",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "447302",
+          "question_id": "112266",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447303",
+          "question_id": "112266",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112266",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112266,
+      "content_version": 1,
+      "fingerprint": "c2c455bb85d6a8d01cbdded07d0e9d1faf9049b6b33fe43d425f06c602c69756",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 51,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112267",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 10, B–D 2, A–C 12, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "fd4e4ae2b32a9b0213ed9d9ec14cce65f98adfa345d6b617ab0bfb80d44f98a7",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447304",
+          "question_id": "112267",
+          "option_text": "14",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447305",
+          "question_id": "112267",
+          "option_text": "11",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447306",
+          "question_id": "112267",
+          "option_text": "13",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447307",
+          "question_id": "112267",
+          "option_text": "12",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112267",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112267,
+      "content_version": 1,
+      "fingerprint": "fd4e4ae2b32a9b0213ed9d9ec14cce65f98adfa345d6b617ab0bfb80d44f98a7",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 52,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112269",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 10 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "e019a1676c34ca65f4fb67f789f7b16586cae680d5844d40486811e9339cf592",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447312",
+          "question_id": "112269",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447313",
+          "question_id": "112269",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447314",
+          "question_id": "112269",
+          "option_text": "11",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447315",
+          "question_id": "112269",
+          "option_text": "10",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112269",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112269,
+      "content_version": 1,
+      "fingerprint": "e019a1676c34ca65f4fb67f789f7b16586cae680d5844d40486811e9339cf592",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 54,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112270",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 11, B–D 2, A–C 13, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "51e51f12f57d81356693a6381efa1e2ebe6914c2b45a48adfd6b45b74e8677a5",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447316",
+          "question_id": "112270",
+          "option_text": "13",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "447317",
+          "question_id": "112270",
+          "option_text": "14",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447318",
+          "question_id": "112270",
+          "option_text": "15",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447319",
+          "question_id": "112270",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112270",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112270,
+      "content_version": 1,
+      "fingerprint": "51e51f12f57d81356693a6381efa1e2ebe6914c2b45a48adfd6b45b74e8677a5",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 55,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112272",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 11 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "708a7f6affae3b8a95d83059b8b3cafdfce9d5fe61ff775952bd6d653d950a97",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447324",
+          "question_id": "112272",
+          "option_text": "11",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "447325",
+          "question_id": "112272",
+          "option_text": "13",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447326",
+          "question_id": "112272",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447327",
+          "question_id": "112272",
+          "option_text": "12",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112272",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112272,
+      "content_version": 1,
+      "fingerprint": "708a7f6affae3b8a95d83059b8b3cafdfce9d5fe61ff775952bd6d653d950a97",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 57,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112273",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Jaringan mini memiliki sisi A–B berbiaya 12, B–D 2, A–C 14, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+      "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "d658016e7d4ab2df7b8e149791c3ab1e30bf43d9b3a1c4db9f6d19e8ea79ed2e",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447328",
+          "question_id": "112273",
+          "option_text": "15",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447329",
+          "question_id": "112273",
+          "option_text": "13",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447330",
+          "question_id": "112273",
+          "option_text": "14",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "447331",
+          "question_id": "112273",
+          "option_text": "16",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112273",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112273,
+      "content_version": 1,
+      "fingerprint": "d658016e7d4ab2df7b8e149791c3ab1e30bf43d9b3a1c4db9f6d19e8ea79ed2e",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 58,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "existing": {
+      "id": "112275",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 12 kali dari posisi 0. Berapa posisi akhirnya?",
+      "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-smp-kelas-07-smp/informatika-kompetitif/08-tantangan-algoritma-terpadu; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-30.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-30 12:13:18",
+      "updated_at": "2026-11-30 12:13:18",
+      "answer_key": null,
+      "fingerprint": "8f97f6ca8a7c8638c9c84d4da5a412ee9d143403a68f60a900806451b299d90f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "options": [
+        {
+          "id": "447336",
+          "question_id": "112275",
+          "option_text": "14",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "447337",
+          "question_id": "112275",
+          "option_text": "11",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "447338",
+          "question_id": "112275",
+          "option_text": "13",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "447339",
+          "question_id": "112275",
+          "option_text": "12",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "112275",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "basic",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "basic"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 112275,
+      "content_version": 1,
+      "fingerprint": "8f97f6ca8a7c8638c9c84d4da5a412ee9d143403a68f60a900806451b299d90f",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 60,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Graf berarah mempunyai A→B=2, B→D=4, A→C=2, C→D=3, A→D=10. Angka menyatakan biaya, tanpa sisi lain. Berapa biaya minimum A ke D?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Tiga pilihan biayanya a+4,a+3,a+8; yang melalui C paling murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "terpendek-0",
+      "variant": 1,
+      "case_family": "terpendek",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          2
+        ],
+        [
+          "B",
+          "D",
+          4
+        ],
+        [
+          "A",
+          "C",
+          2
+        ],
+        [
+          "C",
+          "D",
+          3
+        ],
+        [
+          "A",
+          "D",
+          10
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelompok simpul masing-masing merupakan graf lengkap dengan 3 dan 4 simpul. Hanya satu sisi menghubungkan kedua kelompok. Setelah sisi itu dihapus, berapa komponen tersisa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Masing-masing kelompok tetap terhubung di dalamnya, tetapi tidak saling terjangkau tanpa penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jembatan-0",
+      "variant": 1,
+      "case_family": "jembatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Graf berarah mempunyai A→B=3, B→D=4, A→C=2, C→D=4, A→D=11. Angka menyatakan biaya, tanpa sisi lain. Berapa biaya minimum A ke D?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Tiga pilihan biayanya a+4,a+3,a+8; yang melalui C paling murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "terpendek-1",
+      "variant": 2,
+      "case_family": "terpendek",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          3
+        ],
+        [
+          "B",
+          "D",
+          4
+        ],
+        [
+          "A",
+          "C",
+          2
+        ],
+        [
+          "C",
+          "D",
+          4
+        ],
+        [
+          "A",
+          "D",
+          11
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelompok simpul masing-masing merupakan graf lengkap dengan 4 dan 5 simpul. Hanya satu sisi menghubungkan kedua kelompok. Setelah sisi itu dihapus, berapa komponen tersisa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Masing-masing kelompok tetap terhubung di dalamnya, tetapi tidak saling terjangkau tanpa penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jembatan-1",
+      "variant": 2,
+      "case_family": "jembatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Graf berarah mempunyai A→B=4, B→D=4, A→C=2, C→D=5, A→D=12. Angka menyatakan biaya, tanpa sisi lain. Berapa biaya minimum A ke D?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Tiga pilihan biayanya a+4,a+3,a+8; yang melalui C paling murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "terpendek-2",
+      "variant": 3,
+      "case_family": "terpendek",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          4
+        ],
+        [
+          "B",
+          "D",
+          4
+        ],
+        [
+          "A",
+          "C",
+          2
+        ],
+        [
+          "C",
+          "D",
+          5
+        ],
+        [
+          "A",
+          "D",
+          12
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelompok simpul masing-masing merupakan graf lengkap dengan 5 dan 6 simpul. Hanya satu sisi menghubungkan kedua kelompok. Setelah sisi itu dihapus, berapa komponen tersisa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Masing-masing kelompok tetap terhubung di dalamnya, tetapi tidak saling terjangkau tanpa penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jembatan-2",
+      "variant": 3,
+      "case_family": "jembatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Graf berarah mempunyai A→B=5, B→D=4, A→C=2, C→D=6, A→D=13. Angka menyatakan biaya, tanpa sisi lain. Berapa biaya minimum A ke D?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Tiga pilihan biayanya a+4,a+3,a+8; yang melalui C paling murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "terpendek-3",
+      "variant": 4,
+      "case_family": "terpendek",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          5
+        ],
+        [
+          "B",
+          "D",
+          4
+        ],
+        [
+          "A",
+          "C",
+          2
+        ],
+        [
+          "C",
+          "D",
+          6
+        ],
+        [
+          "A",
+          "D",
+          13
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelompok simpul masing-masing merupakan graf lengkap dengan 6 dan 7 simpul. Hanya satu sisi menghubungkan kedua kelompok. Setelah sisi itu dihapus, berapa komponen tersisa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Masing-masing kelompok tetap terhubung di dalamnya, tetapi tidak saling terjangkau tanpa penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jembatan-3",
+      "variant": 4,
+      "case_family": "jembatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Graf berarah mempunyai A→B=6, B→D=4, A→C=2, C→D=7, A→D=14. Angka menyatakan biaya, tanpa sisi lain. Berapa biaya minimum A ke D?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Tiga pilihan biayanya a+4,a+3,a+8; yang melalui C paling murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "terpendek-4",
+      "variant": 5,
+      "case_family": "terpendek",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          6
+        ],
+        [
+          "B",
+          "D",
+          4
+        ],
+        [
+          "A",
+          "C",
+          2
+        ],
+        [
+          "C",
+          "D",
+          7
+        ],
+        [
+          "A",
+          "D",
+          14
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelompok simpul masing-masing merupakan graf lengkap dengan 7 dan 8 simpul. Hanya satu sisi menghubungkan kedua kelompok. Setelah sisi itu dihapus, berapa komponen tersisa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Masing-masing kelompok tetap terhubung di dalamnya, tetapi tidak saling terjangkau tanpa penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "jembatan-4",
+      "variant": 5,
+      "case_family": "jembatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91238",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nRute sah terpendek dari A ke E apa?\n[GAMBAR:1]",
+      "explanation": "Rute melalui B dilarang dan jalur langsung A–C atau D–E tidak tersedia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "91d6b775a7a229c7fc18df41ccf6846340141bc7d8db1fdf41ab507f62005f52",
+      "image_json": "{\"storage_key\":\"e49c039a6cb9119ba4739e21c3ed92cc0f71225800c6d4d823f4153540c571d1.png\",\"mime_type\":\"image\\/png\",\"byte_size\":26572,\"width\":1120,\"height\":680,\"sha256\":\"0d93ff4ef0e59f54a11444c9076682bafb11aefe259ce392b1307e870a4e493c\",\"original_name\":\"rute-audit.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364180",
+          "question_id": "91238",
+          "option_text": "A–D–C–E",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364182",
+          "question_id": "91238",
+          "option_text": "A–B–C–E",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364184",
+          "question_id": "91238",
+          "option_text": "A–C–E",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364186",
+          "question_id": "91238",
+          "option_text": "A–D–E",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91238",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91238",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "advanced",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91238,
+      "content_version": 1,
+      "fingerprint": "91d6b775a7a229c7fc18df41ccf6846340141bc7d8db1fdf41ab507f62005f52",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 71,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91240",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nRepresentasi yang cukup untuk mencari rute ini memerlukan apa?",
+      "explanation": "Abstraksi mempertahankan informasi yang memengaruhi kelayakan dan panjang rute.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "4bc2b2f185ee07f6eb8bef150005c5f75ba05859ad25c6b74f223c7060897f48",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364188",
+          "question_id": "91240",
+          "option_text": "hubungan titik, penutupan B, awal dan tujuan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364190",
+          "question_id": "91240",
+          "option_text": "panjang rute tanpa memeriksa titik wajib",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364192",
+          "question_id": "91240",
+          "option_text": "hubungan titik tanpa mencatat penutupan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364194",
+          "question_id": "91240",
+          "option_text": "nama titik tanpa hubungan jalur",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91240",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91240",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "advanced",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91240,
+      "content_version": 1,
+      "fingerprint": "4bc2b2f185ee07f6eb8bef150005c5f75ba05859ad25c6b74f223c7060897f48",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 72,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91242",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nJika D juga ditutup, keadaan tugas bagaimana?",
+      "explanation": "Kedua jalan keluar A terhalang; jalur tidak boleh diciptakan dari gambar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "28f363926ee578fb3848da45909bc704600ceb589d1ede8e2345bedecf0f2b74",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364196",
+          "question_id": "91242",
+          "option_text": "tetap A–C–E",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364198",
+          "question_id": "91242",
+          "option_text": "langsung A–E otomatis tersedia",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364200",
+          "question_id": "91242",
+          "option_text": "tak ada rute sah dari A ke E",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364202",
+          "question_id": "91242",
+          "option_text": "robot boleh melalui B karena terpaksa",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91242",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91242",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "advanced",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91242,
+      "content_version": 1,
+      "fingerprint": "28f363926ee578fb3848da45909bc704600ceb589d1ede8e2345bedecf0f2b74",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 73,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91244",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nAda usul rute A–D–C–D–C–E. Mengapa tidak menjadi jawaban terpendek?",
+      "explanation": "Rute sah dapat tetap tidak efisien karena kunjungan ulang yang tidak dibutuhkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "3a98678aea822b687452efdc2bc65c9543dc45af90ec2e76848fc34f7ca07b59",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364204",
+          "question_id": "91244",
+          "option_text": "melewati B yang ditutup",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364206",
+          "question_id": "91244",
+          "option_text": "mengulang D–C tanpa kebutuhan tambahan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364208",
+          "question_id": "91244",
+          "option_text": "tidak pernah mencapai C",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364210",
+          "question_id": "91244",
+          "option_text": "tidak pernah mencapai E",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91244",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91244",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "advanced",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91244,
+      "content_version": 1,
+      "fingerprint": "3a98678aea822b687452efdc2bc65c9543dc45af90ec2e76848fc34f7ca07b59",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 74,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91246",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nApa yang harus berubah agar A–D–E dapat dianggap sah tanpa C?",
+      "explanation": "Rute itu kehilangan jalur D–E dan melanggar kewajiban mengunjungi C.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "c876014f4ab4e6d7766387c56961c0b93102c372ed6da727d09e3649c30dec3e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364212",
+          "question_id": "91246",
+          "option_text": "baik hubungan D–E maupun syarat kunjungan C",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364214",
+          "question_id": "91246",
+          "option_text": "hanya mengganti urutan nama D dan E",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364216",
+          "question_id": "91246",
+          "option_text": "hanya menghapus kewajiban C",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364218",
+          "question_id": "91246",
+          "option_text": "hanya menambah jalur D–E",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91246",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        },
+        {
+          "question_id": "91246",
+          "subject_id": "56",
+          "grade_id": "9",
+          "difficulty": "advanced",
+          "subject": "informatika-kompetitif",
+          "subject_name": "Pengayaan Informatika Kompetitif",
+          "subject_status": "active",
+          "grade": "smp_7"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91246,
+      "content_version": 1,
+      "fingerprint": "c876014f4ab4e6d7766387c56961c0b93102c372ed6da727d09e3649c30dec3e",
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/informatika-kompetitif/08-tantangan-algoritma-terpadu",
+      "number": 75,
+      "source_subject": "informatika-kompetitif",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=4, B→D=8, A→C=3, C→D=10. Kupon boleh membagi dua biaya tepat satu sisi; tidak wajib dipakai. Berapa biaya terkecil A ke D?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Periksa kedua lintasan serta pilihan sisi yang didiskon. Jalur melalui C dengan diskon pada C→D memberi a+6, dan tidak ada pilihan yang lebih murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kupon-0",
+      "variant": 1,
+      "case_family": "kupon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "discount_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          4
+        ],
+        [
+          "B",
+          "D",
+          8
+        ],
+        [
+          "A",
+          "C",
+          3
+        ],
+        [
+          "C",
+          "D",
+          10
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=1, B→C=1, C→D=2, A→C=5, A→D=10. Perjalanan memakai paling banyak dua sisi. Berapa biaya minimum A ke D?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Rute murah A–B–C–D dilarang karena tiga sisi. Bandingkan biaya A–C–D dengan A–D; ambil yang lebih kecil. Batas dua sisi harus diterapkan sebelum memilih rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "batas-sisi-0",
+      "variant": 1,
+      "case_family": "batas-sisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "limited_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          2
+        ],
+        [
+          "A",
+          "C",
+          5
+        ],
+        [
+          "A",
+          "D",
+          10
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "max_edges": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf satu arah berlapis: S menuju tiap simpul pada lapis pertama yang berisi 2 simpul. Tiap simpul lapis pertama menuju kedua simpul lapis kedua. Kedua simpul lapis kedua menuju T. Tidak ada sisi lain. Berapa lintasan S ke T?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Pilih satu dari a simpul lapis pertama dan satu dari 2 simpul lapis kedua; setiap pasangan menentukan satu lintasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-dag-0",
+      "variant": 1,
+      "case_family": "lintasan-dag",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 2,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf tak berarah memiliki 4 komponen terpisah. Sisi baru dapat menghubungkan dua simpul mana pun. Berapa sisi baru minimum agar semua komponen terhubung?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Satu sisi dapat mengurangi jumlah komponen paling banyak satu; k komponen memerlukan dan cukup k−1 penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tambah-penghubung-0",
+      "variant": 1,
+      "case_family": "tambah-penghubung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 4,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=2, B→D=2, A→C=3, C→D=4, B→C=1. Sisi B→D ditutup. Berapa biaya minimum A ke D yang masih tersedia?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Bandingkan A–C–D (a+5) dan A–B–C–D (2a+3); untuk a≥2 nilai minimum adalah a+5, dengan seri saat a=2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hambatan-0",
+      "variant": 1,
+      "case_family": "hambatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          2
+        ],
+        [
+          "A",
+          "C",
+          3
+        ],
+        [
+          "C",
+          "D",
+          4
+        ],
+        [
+          "B",
+          "C",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=2, A→C=1, C→B=1, B→D=3, C→D=1. Perjalanan A ke D wajib singgah di B. Berapa biaya minimumnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Jalur sangat murah lewat C langsung ke D tidak memenuhi syarat B. Biaya ke B minimum 2, lalu B→D menambah 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kunjung-wajib-0",
+      "variant": 1,
+      "case_family": "kunjung-wajib",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "visit_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          2
+        ],
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "D",
+          3
+        ],
+        [
+          "C",
+          "D",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "via": "B"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua lintasan A ke D tidak berbagi sisi: A–B–D berkapasitas 2 dan 4 paket, A–C–D berkapasitas 3 dan 3 paket. Paket boleh dibagi ke kedua lintasan. Berapa total maksimum yang terkirim dalam satu putaran?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Setiap lintasan dibatasi sisi berkapasitas terkecil. Kapasitas kedua lintasan dapat dijumlahkan karena tidak berbagi sisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kapasitas-0",
+      "variant": 1,
+      "case_family": "kapasitas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "parallel_capacity",
+      "paths": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=6, B→D=8, A→C=4, C→D=10. Kupon boleh membagi dua biaya tepat satu sisi; tidak wajib dipakai. Berapa biaya terkecil A ke D?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Periksa kedua lintasan serta pilihan sisi yang didiskon. Jalur melalui C dengan diskon pada C→D memberi a+6, dan tidak ada pilihan yang lebih murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kupon-1",
+      "variant": 2,
+      "case_family": "kupon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "discount_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          6
+        ],
+        [
+          "B",
+          "D",
+          8
+        ],
+        [
+          "A",
+          "C",
+          4
+        ],
+        [
+          "C",
+          "D",
+          10
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=1, B→C=1, C→D=3, A→C=6, A→D=11. Perjalanan memakai paling banyak dua sisi. Berapa biaya minimum A ke D?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Rute murah A–B–C–D dilarang karena tiga sisi. Bandingkan biaya A–C–D dengan A–D; ambil yang lebih kecil. Batas dua sisi harus diterapkan sebelum memilih rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "batas-sisi-1",
+      "variant": 2,
+      "case_family": "batas-sisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "limited_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          3
+        ],
+        [
+          "A",
+          "C",
+          6
+        ],
+        [
+          "A",
+          "D",
+          11
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "max_edges": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf satu arah berlapis: S menuju tiap simpul pada lapis pertama yang berisi 3 simpul. Tiap simpul lapis pertama menuju kedua simpul lapis kedua. Kedua simpul lapis kedua menuju T. Tidak ada sisi lain. Berapa lintasan S ke T?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Pilih satu dari a simpul lapis pertama dan satu dari 2 simpul lapis kedua; setiap pasangan menentukan satu lintasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-dag-1",
+      "variant": 2,
+      "case_family": "lintasan-dag",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 3,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf tak berarah memiliki 5 komponen terpisah. Sisi baru dapat menghubungkan dua simpul mana pun. Berapa sisi baru minimum agar semua komponen terhubung?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Satu sisi dapat mengurangi jumlah komponen paling banyak satu; k komponen memerlukan dan cukup k−1 penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tambah-penghubung-1",
+      "variant": 2,
+      "case_family": "tambah-penghubung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 5,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=3, B→D=2, A→C=3, C→D=5, B→C=1. Sisi B→D ditutup. Berapa biaya minimum A ke D yang masih tersedia?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Bandingkan A–C–D (a+5) dan A–B–C–D (2a+3); untuk a≥2 nilai minimum adalah a+5, dengan seri saat a=2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hambatan-1",
+      "variant": 2,
+      "case_family": "hambatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          3
+        ],
+        [
+          "A",
+          "C",
+          3
+        ],
+        [
+          "C",
+          "D",
+          5
+        ],
+        [
+          "B",
+          "C",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=3, A→C=1, C→B=1, B→D=3, C→D=1. Perjalanan A ke D wajib singgah di B. Berapa biaya minimumnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Jalur sangat murah lewat C langsung ke D tidak memenuhi syarat B. Biaya ke B minimum 2, lalu B→D menambah 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kunjung-wajib-1",
+      "variant": 2,
+      "case_family": "kunjung-wajib",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "visit_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          3
+        ],
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "D",
+          3
+        ],
+        [
+          "C",
+          "D",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "via": "B"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua lintasan A ke D tidak berbagi sisi: A–B–D berkapasitas 3 dan 5 paket, A–C–D berkapasitas 3 dan 4 paket. Paket boleh dibagi ke kedua lintasan. Berapa total maksimum yang terkirim dalam satu putaran?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Setiap lintasan dibatasi sisi berkapasitas terkecil. Kapasitas kedua lintasan dapat dijumlahkan karena tidak berbagi sisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kapasitas-1",
+      "variant": 2,
+      "case_family": "kapasitas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "parallel_capacity",
+      "paths": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=8, B→D=8, A→C=5, C→D=10. Kupon boleh membagi dua biaya tepat satu sisi; tidak wajib dipakai. Berapa biaya terkecil A ke D?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Periksa kedua lintasan serta pilihan sisi yang didiskon. Jalur melalui C dengan diskon pada C→D memberi a+6, dan tidak ada pilihan yang lebih murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kupon-2",
+      "variant": 3,
+      "case_family": "kupon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "discount_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          8
+        ],
+        [
+          "B",
+          "D",
+          8
+        ],
+        [
+          "A",
+          "C",
+          5
+        ],
+        [
+          "C",
+          "D",
+          10
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=1, B→C=1, C→D=4, A→C=7, A→D=12. Perjalanan memakai paling banyak dua sisi. Berapa biaya minimum A ke D?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Rute murah A–B–C–D dilarang karena tiga sisi. Bandingkan biaya A–C–D dengan A–D; ambil yang lebih kecil. Batas dua sisi harus diterapkan sebelum memilih rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "batas-sisi-2",
+      "variant": 3,
+      "case_family": "batas-sisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "limited_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          4
+        ],
+        [
+          "A",
+          "C",
+          7
+        ],
+        [
+          "A",
+          "D",
+          12
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "max_edges": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf satu arah berlapis: S menuju tiap simpul pada lapis pertama yang berisi 4 simpul. Tiap simpul lapis pertama menuju kedua simpul lapis kedua. Kedua simpul lapis kedua menuju T. Tidak ada sisi lain. Berapa lintasan S ke T?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Pilih satu dari a simpul lapis pertama dan satu dari 2 simpul lapis kedua; setiap pasangan menentukan satu lintasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-dag-2",
+      "variant": 3,
+      "case_family": "lintasan-dag",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf tak berarah memiliki 6 komponen terpisah. Sisi baru dapat menghubungkan dua simpul mana pun. Berapa sisi baru minimum agar semua komponen terhubung?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Satu sisi dapat mengurangi jumlah komponen paling banyak satu; k komponen memerlukan dan cukup k−1 penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tambah-penghubung-2",
+      "variant": 3,
+      "case_family": "tambah-penghubung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 6,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=4, B→D=2, A→C=3, C→D=6, B→C=1. Sisi B→D ditutup. Berapa biaya minimum A ke D yang masih tersedia?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Bandingkan A–C–D (a+5) dan A–B–C–D (2a+3); untuk a≥2 nilai minimum adalah a+5, dengan seri saat a=2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hambatan-2",
+      "variant": 3,
+      "case_family": "hambatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          4
+        ],
+        [
+          "A",
+          "C",
+          3
+        ],
+        [
+          "C",
+          "D",
+          6
+        ],
+        [
+          "B",
+          "C",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=4, A→C=1, C→B=1, B→D=3, C→D=1. Perjalanan A ke D wajib singgah di B. Berapa biaya minimumnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Jalur sangat murah lewat C langsung ke D tidak memenuhi syarat B. Biaya ke B minimum 2, lalu B→D menambah 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kunjung-wajib-2",
+      "variant": 3,
+      "case_family": "kunjung-wajib",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "visit_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          4
+        ],
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "D",
+          3
+        ],
+        [
+          "C",
+          "D",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "via": "B"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua lintasan A ke D tidak berbagi sisi: A–B–D berkapasitas 4 dan 6 paket, A–C–D berkapasitas 3 dan 5 paket. Paket boleh dibagi ke kedua lintasan. Berapa total maksimum yang terkirim dalam satu putaran?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Setiap lintasan dibatasi sisi berkapasitas terkecil. Kapasitas kedua lintasan dapat dijumlahkan karena tidak berbagi sisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kapasitas-2",
+      "variant": 3,
+      "case_family": "kapasitas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "parallel_capacity",
+      "paths": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=10, B→D=8, A→C=6, C→D=10. Kupon boleh membagi dua biaya tepat satu sisi; tidak wajib dipakai. Berapa biaya terkecil A ke D?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Periksa kedua lintasan serta pilihan sisi yang didiskon. Jalur melalui C dengan diskon pada C→D memberi a+6, dan tidak ada pilihan yang lebih murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kupon-3",
+      "variant": 4,
+      "case_family": "kupon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "discount_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          10
+        ],
+        [
+          "B",
+          "D",
+          8
+        ],
+        [
+          "A",
+          "C",
+          6
+        ],
+        [
+          "C",
+          "D",
+          10
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=1, B→C=1, C→D=5, A→C=8, A→D=13. Perjalanan memakai paling banyak dua sisi. Berapa biaya minimum A ke D?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Rute murah A–B–C–D dilarang karena tiga sisi. Bandingkan biaya A–C–D dengan A–D; ambil yang lebih kecil. Batas dua sisi harus diterapkan sebelum memilih rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "batas-sisi-3",
+      "variant": 4,
+      "case_family": "batas-sisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "limited_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          5
+        ],
+        [
+          "A",
+          "C",
+          8
+        ],
+        [
+          "A",
+          "D",
+          13
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "max_edges": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf satu arah berlapis: S menuju tiap simpul pada lapis pertama yang berisi 5 simpul. Tiap simpul lapis pertama menuju kedua simpul lapis kedua. Kedua simpul lapis kedua menuju T. Tidak ada sisi lain. Berapa lintasan S ke T?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Pilih satu dari a simpul lapis pertama dan satu dari 2 simpul lapis kedua; setiap pasangan menentukan satu lintasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-dag-3",
+      "variant": 4,
+      "case_family": "lintasan-dag",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf tak berarah memiliki 7 komponen terpisah. Sisi baru dapat menghubungkan dua simpul mana pun. Berapa sisi baru minimum agar semua komponen terhubung?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Satu sisi dapat mengurangi jumlah komponen paling banyak satu; k komponen memerlukan dan cukup k−1 penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tambah-penghubung-3",
+      "variant": 4,
+      "case_family": "tambah-penghubung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 7,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=5, B→D=2, A→C=3, C→D=7, B→C=1. Sisi B→D ditutup. Berapa biaya minimum A ke D yang masih tersedia?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Bandingkan A–C–D (a+5) dan A–B–C–D (2a+3); untuk a≥2 nilai minimum adalah a+5, dengan seri saat a=2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hambatan-3",
+      "variant": 4,
+      "case_family": "hambatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          5
+        ],
+        [
+          "A",
+          "C",
+          3
+        ],
+        [
+          "C",
+          "D",
+          7
+        ],
+        [
+          "B",
+          "C",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=5, A→C=1, C→B=1, B→D=3, C→D=1. Perjalanan A ke D wajib singgah di B. Berapa biaya minimumnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Jalur sangat murah lewat C langsung ke D tidak memenuhi syarat B. Biaya ke B minimum 2, lalu B→D menambah 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kunjung-wajib-3",
+      "variant": 4,
+      "case_family": "kunjung-wajib",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "visit_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          5
+        ],
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "D",
+          3
+        ],
+        [
+          "C",
+          "D",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "via": "B"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua lintasan A ke D tidak berbagi sisi: A–B–D berkapasitas 5 dan 7 paket, A–C–D berkapasitas 3 dan 6 paket. Paket boleh dibagi ke kedua lintasan. Berapa total maksimum yang terkirim dalam satu putaran?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Setiap lintasan dibatasi sisi berkapasitas terkecil. Kapasitas kedua lintasan dapat dijumlahkan karena tidak berbagi sisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kapasitas-3",
+      "variant": 4,
+      "case_family": "kapasitas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "parallel_capacity",
+      "paths": [
+        [
+          5,
+          7
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=12, B→D=8, A→C=7, C→D=10. Kupon boleh membagi dua biaya tepat satu sisi; tidak wajib dipakai. Berapa biaya terkecil A ke D?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Periksa kedua lintasan serta pilihan sisi yang didiskon. Jalur melalui C dengan diskon pada C→D memberi a+6, dan tidak ada pilihan yang lebih murah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kupon-4",
+      "variant": 5,
+      "case_family": "kupon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "discount_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          12
+        ],
+        [
+          "B",
+          "D",
+          8
+        ],
+        [
+          "A",
+          "C",
+          7
+        ],
+        [
+          "C",
+          "D",
+          10
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah: A→B=1, B→C=1, C→D=6, A→C=9, A→D=14. Perjalanan memakai paling banyak dua sisi. Berapa biaya minimum A ke D?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "Rute murah A–B–C–D dilarang karena tiga sisi. Bandingkan biaya A–C–D dengan A–D; ambil yang lebih kecil. Batas dua sisi harus diterapkan sebelum memilih rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "batas-sisi-4",
+      "variant": 5,
+      "case_family": "batas-sisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "limited_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          6
+        ],
+        [
+          "A",
+          "C",
+          9
+        ],
+        [
+          "A",
+          "D",
+          14
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "max_edges": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf satu arah berlapis: S menuju tiap simpul pada lapis pertama yang berisi 6 simpul. Tiap simpul lapis pertama menuju kedua simpul lapis kedua. Kedua simpul lapis kedua menuju T. Tidak ada sisi lain. Berapa lintasan S ke T?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Pilih satu dari a simpul lapis pertama dan satu dari 2 simpul lapis kedua; setiap pasangan menentukan satu lintasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "lintasan-dag-4",
+      "variant": 5,
+      "case_family": "lintasan-dag",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf tak berarah memiliki 8 komponen terpisah. Sisi baru dapat menghubungkan dua simpul mana pun. Berapa sisi baru minimum agar semua komponen terhubung?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Satu sisi dapat mengurangi jumlah komponen paling banyak satu; k komponen memerlukan dan cukup k−1 penghubung.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "tambah-penghubung-4",
+      "variant": 5,
+      "case_family": "tambah-penghubung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 8,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=6, B→D=2, A→C=3, C→D=8, B→C=1. Sisi B→D ditutup. Berapa biaya minimum A ke D yang masih tersedia?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Bandingkan A–C–D (a+5) dan A–B–C–D (2a+3); untuk a≥2 nilai minimum adalah a+5, dengan seri saat a=2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hambatan-4",
+      "variant": 5,
+      "case_family": "hambatan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "shortest",
+      "edges": [
+        [
+          "A",
+          "B",
+          6
+        ],
+        [
+          "A",
+          "C",
+          3
+        ],
+        [
+          "C",
+          "D",
+          8
+        ],
+        [
+          "B",
+          "C",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Graf berarah A→B=6, A→C=1, C→B=1, B→D=3, C→D=1. Perjalanan A ke D wajib singgah di B. Berapa biaya minimumnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Jalur sangat murah lewat C langsung ke D tidak memenuhi syarat B. Biaya ke B minimum 2, lalu B→D menambah 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kunjung-wajib-4",
+      "variant": 5,
+      "case_family": "kunjung-wajib",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "visit_path",
+      "edges": [
+        [
+          "A",
+          "B",
+          6
+        ],
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "B",
+          1
+        ],
+        [
+          "B",
+          "D",
+          3
+        ],
+        [
+          "C",
+          "D",
+          1
+        ]
+      ],
+      "start": "A",
+      "end": "D",
+      "via": "B"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua lintasan A ke D tidak berbagi sisi: A–B–D berkapasitas 6 dan 8 paket, A–C–D berkapasitas 3 dan 7 paket. Paket boleh dibagi ke kedua lintasan. Berapa total maksimum yang terkirim dalam satu putaran?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Setiap lintasan dibatasi sisi berkapasitas terkecil. Kapasitas kedua lintasan dapat dijumlahkan karena tidak berbagi sisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kapasitas-4",
+      "variant": 5,
+      "case_family": "kapasitas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "parallel_capacity",
+      "paths": [
+        [
+          6,
+          8
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    }
+  }
+]

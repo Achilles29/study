@@ -1,0 +1,311 @@
+﻿mapel,kelas,tingkat,soal,a,b,c,d,kunci,bahasan,gambar,kesulitan
+tik,smp_9,basic,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Nilai yang menjadi penanda ialah ...",7,0,4,−2,B,"Kontrak menetapkan nol sebagai penanda, berbeda dari bilangan negatif yang masih sah.",,mudah
+tik,smp_9,basic,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Data sah sebelum penanda pada contoh ialah ...","4,−2,0,7",4 dan −2,7 saja,4 saja,B,Empat dan minus dua mendahului nol. Tujuh terletak setelah penanda sehingga tidak termasuk.,,mudah
+tik,smp_9,basic,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Nilai awal total ialah ...",0,7,−2,4,A,Inisialisasi dilakukan sebelum pembacaan daftar dan dinyatakan nol.,,mudah
+tik,smp_9,basic,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Jumlah yang diminta pada contoh ialah ...",9,0,4,2,D,Empat ditambah minus dua menghasilkan dua. Nol penanda dan tujuh sesudahnya tidak dihitung.,,sedang
+tik,smp_9,basic,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Versi awal juga memberi 2. Mengapa urutan salah belum tampak dari hasil angka?",Program membaca tujuh tetapi menghapusnya lagi,Bilangan negatif otomatis diabaikan,Menambahkan penanda nol tidak mengubah total,Semua penanda selalu boleh dihitung,C,"Nol bersifat netral pada penjumlahan, sehingga satu keluaran ini dapat menutupi perbedaan proses.",,sedang
+tik,smp_9,basic,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Langkah yang membuat penanda benar-benar tidak diproses sebagai data ialah ...",Hapus semua bilangan negatif,Periksa penanda sebelum menambahkan x,Pindahkan total=0 ke setiap langkah,Tambahkan x dua kali,B,"Pemeriksaan awal menghentikan putaran sebelum pengolahan penanda, sesuai definisi tugas.",,sedang
+tik,smp_9,advanced,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Program diperluas untuk menghitung banyak data selain jumlahnya. Jika penanda tetap dihitung sebelum pemeriksaan, hasil banyak pada contoh menjadi ...","3, padahal yang sah 2","1, padahal yang sah 2","2, sama dengan yang sah","4, padahal yang sah 3",A,"Empat, minus dua, dan nol terlanjur menaikkan pencacah, walaupun jumlah tetap dua. Ukuran tambahan mengungkap kesalahan yang tersembunyi.",,sulit
+tik,smp_9,advanced,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Mengapa menguji jumlah saja pada banyak contoh berpenanda nol tetap belum membedakan urutan kedua versi itu?",Banyak uji selalu membuat kedua versi benar,Nol tidak pernah dapat muncul pada masukan,"Penambahan nol selalu netral, meskipun semantik memasukkan penanda tetap berbeda",Bilangan negatif membuat semua jumlah sama,C,Kebutuhan proses atau keluaran tambahan seperti banyak data diperlukan untuk memperlihatkan perbedaan ini; angka jumlah dapat tetap setara.,,sulit
+tik,smp_9,advanced,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Versi lain berhenti pada x≤0. Contoh mana membedakannya dari kontrak yang benar?","[4,0,7]","[4,7]","[4,−2,0,7]","[0,7]",C,"Pada contoh pertama, versi salah berhenti di minus dua dan memberi empat, padahal minus dua sah dan hasil benar dua. Kandidat lain tidak memuat negatif sah sebelum akhir.",,sulit
+tik,smp_9,advanced,"Program menjumlahkan bilangan sampai penanda 0, yang tidak dihitung. Negatif selain penanda adalah data sah. Versi awal: total=0; baca setiap x dari kiri; tambahkan x ke total; jika x=0, berhenti. Data contoh [4,−2,0,7]. Jika penanda tidak ada, seluruh data dibaca. Pengembang ingin memastikan urutan pemeriksaan dan pengolahan sesuai kontrak.
+
+Uji regresi setelah perbaikan sebaiknya mencakup ...",Hanya contoh positif yang sama diulang,Hanya daftar yang sengaja sudah berisi hasil akhir,Hanya panjang nama fungsi,"Penanda di awal, negatif sah, tanpa penanda, dan hitungan data selain jumlah",D,"Kasus uji perlu mencakup perbedaan semantik, batas, dan keluaran yang menjadi kontrak, bukan satu contoh yang tidak membedakan.",,sulit
+tik,smp_9,basic,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Panjang D ialah ...",16,3,1,4,D,Ada empat elemen dalam daftar; banyak elemen berbeda dari jumlah nilainya.,,mudah
+tik,smp_9,basic,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Elemen pada posisi 3 ialah ...",5,8,1,2,B,Posisi dihitung mulai satu sehingga elemen ketiga bernilai delapan.,,mudah
+tik,smp_9,basic,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Posisi terakhir yang seharusnya dibaca ialah ...",5,0,3,4,D,"Pada daftar panjang empat dengan posisi mulai satu, posisi sah terakhir adalah empat.",,mudah
+tik,smp_9,basic,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Hasil versi salah pada D ialah ...",15,11,16,10,A,"Program membaca posisi satu, dua, tiga: lima ditambah dua ditambah delapan sama dengan lima belas, tanpa elemen terakhir satu.",,sedang
+tik,smp_9,basic,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Jumlah yang benar ialah ...",16,14,8,15,A,Keempat elemen dijumlahkan: 5+2+8+1=16.,,sedang
+tik,smp_9,basic,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Perbaikan batas atas pengulangan ialah ...","Sampai n, termasuk n",Mulai posisi 0 hingga n,Hanya baca posisi n,"Sampai n+1, termasuk n+1",A,Seluruh posisi sah satu sampai n perlu dibaca. Memperluas sampai n+1 justru mengakses di luar daftar.,,sedang
+tik,smp_9,advanced,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Masukan mana membuat kesalahan melewatkan elemen akhir tersembunyi dari jumlah?","[5,2,8,1]","[5,2,8,0]","[5,2,8,−1]","[5,2,8,3]",B,"Elemen terakhir nol tidak mengubah jumlah, sehingga versi yang mengabaikannya kebetulan memberi hasil sama.",,sulit
+tik,smp_9,advanced,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Program lain menghitung rata-rata dengan jumlah versi salah tetapi pembagi n. Untuk D, hasilnya ialah ...","3,75",4,15,5,A,"Jumlah salah lima belas dibagi empat menghasilkan tiga koma tujuh lima, bukan rata-rata benar empat.",,sulit
+tik,smp_9,advanced,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Pada daftar satu elemen [9], versi salah dengan rentang 1 sampai 0 tidak menjalankan langkah. Dampaknya ialah ...",Menghasilkan 0 padahal seharusnya 9,Menghasilkan 9 karena elemen pertama selalu otomatis dibaca,Mengakses posisi 2 pada setiap percobaan,Menghasilkan 18 karena dua batas sama,A,Rentang kosong membuat tidak ada penambahan. Kasus satu elemen mengungkap batas yang terlewat secara langsung.,,sulit
+tik,smp_9,advanced,"Daftar D=[5,2,8,1] memakai posisi mulai 1. Program harus menjumlahkan semua elemen. Versi salah mengulang i dari 1 sampai n−1, termasuk kedua batas, dengan n=panjang D. Setiap langkah menambah D[i] ke total yang semula 0. Daftar kosong harus menghasilkan 0 tanpa membaca elemen.
+
+Mengapa mengubah semua penomoran menjadi mulai 0 tanpa menyesuaikan akses bukan perbaikan yang cukup?",Daftar berisi empat elemen harus selalu punya lima posisi,Posisi nol selalu dilarang dalam semua bahasa,Nama i menjamin penomoran otomatis berubah,Konvensi posisi dan seluruh batas akses harus konsisten,D,"Perubahan konvensi memengaruhi awal, akhir, dan pemetaan akses. Mengubah satu bagian saja dapat membuat kesalahan baru.",,sulit
+tik,smp_9,basic,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Hubungan dua syarat menurut kebutuhan ialah ...",Keduanya harus gagal,Usia tidak perlu diperiksa,Keduanya harus terpenuhi,Salah satu saja cukup,C,Kebutuhan memakai dan sehingga usia serta kelengkapan sama-sama menjadi syarat wajib.,,mudah
+tik,smp_9,basic,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Peserta yang jelas memenuhi kedua syarat ialah ...",D,B,C,A,D,"A berusia tiga belas dan formulirnya lengkap, sesuai kedua batas yang ditentukan.",,mudah
+tik,smp_9,basic,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Jenis nilai variabel lengkap ialah ...",Waktu mulai,Daftar seluruh usia,Bilangan jarak,Benar atau salah,D,"Variabel lengkap adalah kondisi logis, bukan angka usia atau daftar peserta.",,mudah
+tik,smp_9,basic,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Peserta yang diterima versi salah ialah ...",A dan B,"A, B, C, D",A saja,"A, B, C",D,"A memenuhi dua syarat; B usia cukup; C formulir lengkap. Operator atau menerima ketiganya, sedangkan D gagal keduanya.",,sedang
+tik,smp_9,basic,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Peserta yang diterima menurut kebutuhan benar ialah ...",A dan B,A dan C,A saja,B dan C,C,"B dan C masing-masing gagal satu syarat wajib, sehingga hanya A lolos.",,sedang
+tik,smp_9,basic,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Perbaikan logika yang sesuai ialah ...",Abaikan lengkap jika usia diketahui,Ganti usia minimal menjadi usia tepat 12,Balik semua hasil menjadi kebalikannya,Ganti atau menjadi dan,D,"Kesalahan terletak pada hubungan dua syarat, bukan batas usia yang sudah sesuai kebutuhan.",,sedang
+tik,smp_9,advanced,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Uji A dan D saja tidak mengungkap kesalahan karena ...",A dan D memakai usia yang sama,Operator dan serta atau selalu setara,D tidak boleh menjadi masukan pengujian,Kedua operator memberi hasil sama ketika dua kondisi sama-sama benar atau sama-sama salah,D,"Perbedaan terlihat pada kondisi campuran, yaitu satu benar dan satu salah. Uji harus mencakup kombinasi itu.",,sulit
+tik,smp_9,advanced,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Himpunan uji terkecil yang memuat contoh untuk dua bentuk salah-terima yang berbeda ialah ...",B dan C,A dan D,A dan B,C dan D,A,B menunjukkan formulir gagal tetapi usia cukup; C menunjukkan usia gagal tetapi formulir lengkap. Keduanya diterima keliru oleh atau.,,sulit
+tik,smp_9,advanced,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Jika aturan baru adalah usia minimal 12 atau izin khusus, apakah mengganti semua operator atau di seluruh proyek menjadi dan tepat?","Ya, operator atau selalu menunjukkan bug","Ya, karena perbaikan pertama berlaku untuk semua aturan","Tidak, karena semua operator dan pasti salah","Tidak, tiap keputusan harus diperiksa terhadap kebutuhannya sendiri",D,Operator yang benar bergantung pada hubungan syarat yang dimaksud. Perbaikan tidak dilakukan lewat penggantian global tanpa menilai konteks.,,sulit
+tik,smp_9,advanced,"Pendaftaran klub menerima peserta jika usia minimal 12 dan formulir lengkap. Variabel lengkap bernilai benar atau salah. Versi program keliru memakai “usia≥12 atau lengkap”. Contoh peserta: A usia 13 lengkap; B usia 13 belum lengkap; C usia 11 lengkap; D usia 11 belum lengkap. Ini aturan kegiatan fiktif, bukan ketentuan hukum.
+
+Data uji batas usia yang relevan setelah perbaikan ialah ...",Usia 11 dan 12 dengan kelengkapan yang dikendalikan,Hanya nama peserta yang berbeda,Hanya usia 20 dan 30 yang lengkap,Semua usia diubah menjadi 12 tanpa memeriksa kelengkapan,A,Nilai tepat di bawah dan pada ambang memeriksa batas inklusif. Kondisi kelengkapan juga perlu jelas agar hasil dapat ditafsirkan.,,sulit
+tik,smp_9,basic,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+Sesudah B=A, jumlah daftar yang dirujuk A dan B ialah ...",Tidak ada daftar,Satu daftar bersama,Dua daftar independen,Empat daftar,B,Konvensi penugasan pada stimulus menyatakan keduanya memakai objek daftar yang sama.,,mudah
+tik,smp_9,basic,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+Perintah untuk membuat daftar terpisah pada kasus ini ialah ...",Hapus A,B=salin(A),B=A,A=B tanpa nilai B,B,"Fungsi salin didefinisikan menghasilkan daftar baru dengan nilai awal sama, sesuai kebutuhan independensi pada contoh datar ini.",,mudah
+tik,smp_9,basic,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+Masukan A harus tetap ...",[],"[2,4]",[6],"[2,4,6]",B,"Kebutuhan menegaskan masukan tidak diubah; daftar hasil boleh berbeda, tetapi A tetap seperti semula.",,mudah
+tik,smp_9,basic,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+B=A lalu tambahkan 6 ke B. Nilai yang dilihat A menjadi ...","[2,4,6]",[6],"[2,4]","[6,2,4]",A,"A dan B merujuk daftar yang sama, sehingga penambahan melalui B tampak pula melalui A.",,sedang
+tik,smp_9,basic,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+B=salin(A) lalu tambahkan 6 ke B, dengan A mula-mula [2,4]. Hasil A dan B ialah ...","A=[2,4,6], B=[2,4,6]","A=[], B=[6]","A=[2,4], B=[2,4,6]","A=[2,4], B=[6]",C,Salinan terpisah membuat perubahan B tidak mengubah daftar masukan pada kasus yang dijelaskan.,,sedang
+tik,smp_9,basic,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+Kesalahan versi yang memakai B=A berkaitan dengan ...",Efek perubahan pada masukan bersama,Jumlah elemen yang tidak dapat dihitung,Rumus penjumlahan yang selalu salah,Nama variabel yang terlalu pendek,A,"Bug muncul karena hubungan referensi dan kebutuhan menjaga masukan, bukan karena angka enam tidak sah.",,sedang
+tik,smp_9,advanced,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+Uji hanya memeriksa isi B dan menyatakan lolos ketika [2,4,6]. Kekurangannya ialah ...",Isi B pasti salah dalam semua versi,Belum memeriksa keutuhan A yang juga termasuk kontrak,A tidak mungkin diperiksa setelah program selesai,Hasil baru tidak boleh memiliki elemen tambahan,B,"Dua versi dapat menghasilkan B sama, tetapi efek pada A berbeda. Pengujian perlu mencakup kedua bagian kebutuhan.",,sulit
+tik,smp_9,advanced,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+Pengembang memakai salin(A), tetapi kemudian mengurutkan A asli sebelum hasil dikembalikan. Apakah kebutuhan terjaga?",Pasti terjaga karena satu salinan sudah pernah dibuat,Tidak perlu dinilai jika contoh A kebetulan terurut,"Belum tentu; perubahan A tetap harus diperiksa, bukan hanya keberadaan salinan",Pasti terjaga selama B memiliki panjang benar,C,Pembuatan salinan tidak mengizinkan perubahan lain terhadap sumber. Contoh yang sudah terurut juga dapat menyembunyikan efek pengurutan.,,sulit
+tik,smp_9,advanced,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+Masukan yang lebih langsung mengungkap pengurutan sumber secara tidak sengaja ialah ...","[2,2]","[2,4]",[],"[4,2]",D,Daftar empat lalu dua akan berubah jika diurutkan menaik; tiga kandidat lain dapat tampak tetap meskipun pengurutan dilakukan.,,sulit
+tik,smp_9,advanced,"Dalam pseudocode ini, penugasan B=A membuat B merujuk daftar yang sama dengan A. Menambahkan elemen ke B juga mengubah daftar yang dilihat A. Fungsi salin(A) membuat daftar baru dengan nilai awal sama; semua elemennya bilangan, tanpa struktur bertingkat. Kebutuhan: membuat hasil baru tanpa mengubah masukan A=[2,4].
+
+Mengapa kesimpulan kasus ini tidak boleh langsung diperluas ke semua daftar bertingkat?",Salinan selalu menghapus seluruh struktur bertingkat,Nama salin menjamin semua bahasa berperilaku identik,Kontrak salin hanya dijelaskan untuk daftar datar dengan elemen bilangan,Semua daftar bertingkat pasti terpisah penuh tanpa aturan,C,Perilaku penyalinan struktur bersarang memerlukan definisi tambahan. Tidak tepat mengasumsikan rincian yang tidak ada pada stimulus.,,sulit
+tik,smp_9,basic,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Yang dihitung menurut kebutuhan ialah ...",Jumlah seluruh bilangan,Akumulasi semua panggilan sejak program dibuka,Banyak nilai positif pada panggilan saat itu,Hanya nilai terakhir,C,Kontrak memisahkan tiap panggilan. Riwayat panggilan lain tidak seharusnya menambah hasilnya.,,mudah
+tik,smp_9,basic,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Nilai 0 pada syarat positif ...",Menghentikan fungsi,Menghapus seluruh hitungan,Tidak menambah hitungan,Menambah satu,C,"Positif berarti lebih dari nol, sehingga nol tidak termasuk.",,mudah
+tik,smp_9,basic,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Banyak positif pada daftar pertama ialah ...",3,4,2,1,C,"Dua dan tiga positif, sedangkan minus satu tidak menambah hitungan.",,mudah
+tik,smp_9,basic,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Hasil dua panggilan versi salah berturut-turut ialah ...",3 lalu 4,2 lalu 1,1 lalu 2,2 lalu 3,D,"Panggilan pertama menaikkan n ke dua. Panggilan kedua menambah satu lagi dari lima sehingga hasil tiga, bukan satu.",,sedang
+tik,smp_9,basic,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Hasil dua panggilan yang benar seharusnya ...",2 lalu 1,3 lalu 1,1 lalu 1,2 lalu 3,A,Masing-masing daftar dihitung sendiri tanpa membawa penghitung sebelumnya.,,sedang
+tik,smp_9,basic,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Perbaikan yang sesuai ialah ...",Tetapkan hasil sama dengan panjang data,Tambahkan satu hanya pada panggilan pertama,Mulai n=0 sebelum setiap elemen,Mulai penghitung lokal 0 pada setiap panggilan,D,"Penghitung diinisialisasi per panggilan, tetapi tetap dipertahankan antarelemen agar hitungannya tidak hilang.",,sedang
+tik,smp_9,advanced,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Mengapa uji yang selalu memulai proses baru sebelum satu panggilan dapat melewatkan bug ini?",Satu panggilan tidak pernah bisa diperiksa,Semua uji terpisah pasti tidak berguna,Setiap proses baru membuat data selalu negatif,Penghitung bersama kembali 0 sehingga ketergantungan riwayat belum terlihat,D,Kegagalan memerlukan riwayat beberapa panggilan pada keadaan yang sama. Uji tunggal dari awal bersih dapat kebetulan sesuai.,,sulit
+tik,smp_9,advanced,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Sesudah dua panggilan versi salah, hitung([]) menghasilkan ...","0, sama dengan kebutuhan","1, karena daftar kosong dianggap satu","3, padahal yang benar 0","2, karena panggilan terakhir diabaikan",C,Tanpa elemen positif n tidak berubah dan tetap tiga. Ini memperlihatkan kebocoran keadaan lama ke kebutuhan daftar kosong.,,sulit
+tik,smp_9,advanced,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Perbaikan “atur n=0 pada setiap elemen” menghasilkan apa untuk [2,−1,3]?","2, sesuai kebutuhan","1, bukan 2","3, sesuai panjang",0 pada semua data,B,Penghitung terhapus tiap langkah dan hanya elemen terakhir tiga menaikkannya menjadi satu. Lokasi inisialisasi penting.,,sulit
+tik,smp_9,advanced,"Fungsi hitung(data) dimaksudkan mengembalikan banyak nilai positif pada satu panggilan. Versi salah memakai penghitung bersama n yang semula 0 dan tidak diatur ulang saat fungsi dipanggil. Untuk tiap x positif, tambahkan 1 ke n lalu kembalikan n setelah semua elemen dibaca. Dua panggilan berturut-turut: hitung([2,−1,3]), lalu hitung([0,5]).
+
+Uji regresi yang paling terkait masalah ialah ...","Beberapa panggilan berurutan, termasuk kosong, pada proses yang sama",Hanya ukuran tampilan hasil,Hanya nilai maksimum semua daftar,Hanya satu panggilan positif setelah memulai ulang,A,"Perilaku yang salah bergantung pada riwayat, sehingga pengujian perlu mempertahankan keadaan antar-panggilan sebagaimana penggunaan yang dituju.",,sulit
+tik,smp_9,basic,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Nilai awal k ialah ...",4,3,1,0,D,"Keadaan awal dinyatakan nol, yang juga memenuhi kondisi genap.",debug-cabang-k.png,mudah
+tik,smp_9,basic,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Kondisi untuk masuk pengulangan ialah ...",k>4,k<4,k tidak boleh nol,k=4 saja,B,"Selama k lebih kecil dari empat, tubuh pengulangan dijalankan.",debug-cabang-k.png,mudah
+tik,smp_9,basic,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Cabang yang dijalankan pertama ialah ...",Cabang selain itu yang menambah k,Cabang genap yang mencatat k,Langsung keluar karena k=0,Tidak ada cabang,B,Nol genap sehingga putaran pertama memakai cabang pencatatan tanpa penambahan pada versi salah.,debug-cabang-k.png,mudah
+tik,smp_9,basic,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Sesudah satu putaran versi salah, k bernilai ...",1,4,2,0,D,Cabang genap tidak mengubah k. Keadaan tetap nol sehingga tidak ada kemajuan menuju batas berhenti.,debug-cabang-k.png,sedang
+tik,smp_9,basic,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Apa yang terjadi jika versi salah diteruskan dengan kondisi sama?",Nol dicatat berulang dan proses tidak maju,Program mencatat nol sekali lalu selesai,k langsung menjadi empat,"Hasil pasti [0,2]",A,Selalu k nol membuat kondisi tetap benar dan cabang yang sama terus dijalankan.,debug-cabang-k.png,sedang
+tik,smp_9,basic,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Perbaikan yang sesuai kebutuhan ialah ...",Tambahkan hanya pada cabang ganjil seperti semula,Tambahkan k satu setelah percabangan pada setiap putaran,Ubah kondisi menjadi k≤4 tanpa perubahan lain,Hapus kondisi berhenti,B,Pembaruan di luar percabangan memastikan kemajuan satu pada setiap iterasi sambil mempertahankan pemilihan genap.,debug-cabang-k.png,sedang
+tik,smp_9,advanced,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Hasil catatan versi yang benar ialah ...","[0,2]","[0,1,2,3]","[2,4]","[0,2,4]",A,"k diperiksa untuk nol, satu, dua, tiga; hanya nol dan dua genap. Nilai empat tidak masuk karena batasnya ketat.",debug-cabang-k.png,sulit
+tik,smp_9,advanced,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Jika penambahan dilakukan sebelum pemeriksaan genap pada tiap putaran, dengan kondisi awal tetap k<4, hasil menjadi ...","[2,4]","[0,2,4]","[0,2]","[1,3]",A,"Nilai yang diperiksa di tubuh kini satu, dua, tiga, empat. Kondisi masuk terakhir diperiksa ketika k masih tiga, sehingga empat terlanjur dicatat.",debug-cabang-k.png,sulit
+tik,smp_9,advanced,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Ukuran kemajuan yang menjelaskan versi benar akan berhenti ialah ...",Banyak catatan selalu bertambah satu setiap putaran,Jumlah cabang program makin sedikit,Nilai k selalu tetap nol,Sisa 4−k turun satu setiap putaran saat masih berjalan,D,k bertambah satu tanpa pengecualian hingga empat. Banyak catatan tidak selalu berubah karena nilai ganjil tidak dicatat.,debug-cabang-k.png,sulit
+tik,smp_9,advanced,"Pseudocode mulai k=0. Selama k<4, jika k genap maka catat k; selain itu tambahkan 1 ke k. Karena penambahan hanya berada pada cabang selain itu, program perlu ditinjau sebelum dijalankan tanpa batas. Versi yang diinginkan mencatat bilangan genap dari 0 sampai 3 dan selalu maju satu pada setiap putaran.
+[GAMBAR: debug-cabang-k.png]
+
+Untuk memeriksa versi salah secara aman dalam alat uji, tindakan yang sesuai ialah ...",Biarkan berjalan tanpa batas sampai hasil muncul,Hapus bukti keadaan awal,Anggap proses selesai karena tidak menampilkan pesan kesalahan,Batasi jumlah langkah simulasi dan periksa keadaan berulang,D,Batas langkah membantu mengungkap ketidakmajuan tanpa menggantung pengujian. Tidak adanya pesan bukan bukti penghentian.,debug-cabang-k.png,sulit
+tik,smp_9,basic,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Teks yang tidak sah ialah ...",“x”,“5”,“3”,“0”,A,Huruf x tidak merepresentasikan bilangan yang diizinkan; tiga teks lainnya dapat menjadi bilangan tak negatif.,,mudah
+tik,smp_9,basic,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Posisi teks tidak sah ialah ...",3,2,1,4,B,Urutan daftar menempatkan x di elemen kedua dengan penomoran mulai satu.,,mudah
+tik,smp_9,basic,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Teks “0” setelah konversi merupakan ...",Status gagal,Bilangan satu,Penanda berhenti wajib,Bilangan nol yang sah,D,"Kebutuhan membolehkan tak negatif dan tidak menetapkan nol sebagai penanda, sehingga nol tetap sah.",,mudah
+tik,smp_9,basic,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Jumlah nilai sah ialah ...",13,3,9,8,D,Tiga ditambah nol ditambah lima menghasilkan delapan. Masukan x tidak dijadikan angka acak.,,sedang
+tik,smp_9,basic,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Banyak masukan ditolak ialah ...",2,0,4,1,D,"Hanya x ditolak pada daftar contoh, sehingga pencacah gagal bernilai satu.",,sedang
+tik,smp_9,basic,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Penanganan yang menjaga informasi masalah ialah ...",Hapus seluruh daftar sumber,Selalu anggap teks tak dikenal bernilai satu,Catat posisi gagal dan lanjutkan sesuai aturan pengolahan nilai sah,Ganti setiap gagal menjadi nol tanpa penanda,C,Penolakan menjadi keluaran yang diminta. Menggantinya diam-diam dengan nilai sah menghilangkan informasi kegagalan.,,sedang
+tik,smp_9,advanced,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Mengganti x dengan nol menghasilkan jumlah tetap 8. Mengapa belum memenuhi kebutuhan?",Nol tidak boleh digunakan pada semua program,Hitungan masukan ditolak dan makna kegagalan hilang walaupun jumlah kebetulan sama,Teks x seharusnya selalu menghasilkan nilai delapan,Jumlah delapan pasti salah secara aritmetika,B,Kebutuhan memiliki dua keluaran dan makna validitas. Kecocokan satu total tidak membuktikan keduanya terpenuhi.,,sulit
+tik,smp_9,advanced,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Jika uji hanya berisi teks angka positif, kelemahan cakupannya ialah ...",Seluruh uji pasti tidak dapat dijalankan,Angka positif tidak termasuk masukan sah,Tidak menguji konversi gagal dan nol sah,Semua jenis kesalahan telah terwakili,C,Kasus gagal dan batas nol merupakan bagian kontrak yang tidak dilalui masukan positif biasa.,,sulit
+tik,smp_9,advanced,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Versi baru menghentikan seluruh pengolahan saat x gagal. Untuk daftar contoh, hasil jumlah parsial menjadi ...",0,8,3,5,C,Hanya teks tiga di posisi pertama yang telah diproses. Penghentian mengabaikan nol serta lima berikutnya dan berbeda dari kebutuhan lanjutkan.,,sulit
+tik,smp_9,advanced,"Program menerima daftar teks [“3”,“x”,“0”,“5”]. Setiap teks yang dapat diubah menjadi bilangan bulat tak negatif masuk penjumlahan; yang tidak sah dicatat bersama posisinya. Posisi mulai 1. Kebutuhan meminta jumlah nilai sah dan banyak masukan ditolak. Teks “x” tidak dapat dikonversi menurut aturan ini.
+
+Laporan debugging yang paling dapat ditindaklanjuti memuat ...",Hanya kalimat “program aneh” tanpa contoh,Hanya nama pembuat program tanpa perilaku,Hanya foto warna tombol,"Masukan contoh, aturan yang diharapkan, keluaran nyata, dan posisi gagal",D,Contoh terukur dan perbedaan hasil membantu mengulang kegagalan serta menilai apakah perbaikan memenuhi kebutuhan.,,sulit
+tik,smp_9,basic,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Besaran yang harus dibandingkan dengan 100 ialah ...",Total sebelum potongan,Harga satuan saja,Jumlah barang saja,Nilai potongan,A,"Kebutuhan menetapkan ambang berdasarkan total harga kali jumlah, bukan salah satu faktor secara terpisah.",,mudah
+tik,smp_9,basic,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Untuk harga 20 dan jumlah 5, totalnya ...",25,100,20,15,B,Perkalian dua puluh dengan lima menghasilkan seratus satuan biaya.,,mudah
+tik,smp_9,basic,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Nilai potongan ketika syarat terpenuhi ialah ...",1,0 selalu,10,100,C,"Aturan memberikan potongan tetap sepuluh, bukan sepuluh persen atau seratus.",,mudah
+tik,smp_9,basic,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Hasil akhir yang benar untuk harga 20 jumlah 5 ialah ...",110,90,95,100,B,"Total seratus memenuhi ambang inklusif, lalu dikurangi sepuluh menjadi sembilan puluh.",,sedang
+tik,smp_9,basic,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Versi salah menghasilkan ...",100,95,0,90,A,"Jumlah lima kurang dari seratus sehingga versi salah tidak memberi potongan, meskipun total sebenarnya memenuhi syarat.",,sedang
+tik,smp_9,basic,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Perbaikan pemeriksaan ialah ...",Gunakan total≥100,Berikan potongan untuk semua total,Gunakan jumlah>100 saja,Gunakan harga≥100 saja,A,Nilai dan batas harus mengikuti definisi kebutuhan: total sebelum potongan minimal seratus.,,sedang
+tik,smp_9,advanced,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Uji harga 1 jumlah 100 kebetulan lolos pada kedua versi karena ...",Versi salah telah benar untuk seluruh masukan,Jumlah barang tidak pernah memengaruhi total,Total dan jumlah sama-sama mencapai ambang pada masukan itu,Potongan seharusnya tidak diberikan sama sekali,C,"Satu masukan membuat dua besaran kebetulan sama, sehingga tidak membedakan variabel yang salah diperiksa.",,sulit
+tik,smp_9,advanced,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Masukan mana paling langsung menguji kesetaraan tepat di ambang tanpa membuat jumlah juga 100?","Harga 10, jumlah 9","Harga 5, jumlah 10","Harga 25, jumlah 4","Harga 1, jumlah 100",C,"Dua puluh lima kali empat tepat seratus, sedangkan jumlah empat. Ini memeriksa batas total sekaligus membedakan pemeriksaan jumlah.",,sulit
+tik,smp_9,advanced,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Jika pengembang mengganti syarat menjadi total>100, kasus mana menunjukkan kesalahan batas?","Harga 20, jumlah 5","Harga 20, jumlah 6","Harga 20, jumlah 4","Harga 1, jumlah 0",A,"Total seratus tepat harus mendapat potongan menurut minimal, tetapi syarat ketat lebih besar menolaknya. Nilai di atas dan di bawah tidak membedakan kedua batas.",,sulit
+tik,smp_9,advanced,"Aturan latihan kasir: total=harga×jumlah untuk satu barang; jika total minimal 100, potongan 10, selain itu 0. Hasil akhir total−potongan. Semua bilangan satuan biaya bulat tak negatif. Versi salah memeriksa jumlah minimal 100, bukan total. Tidak ada pajak atau aturan lain.
+
+Cara uji yang lebih lengkap menggabungkan ...",Hanya harga nol tanpa kasus lain,"Total di bawah, tepat, di atas ambang serta variasi faktor yang memberi total sama",Hanya jumlah barang seratus pada semua percobaan,Hanya satu transaksi dengan hasil akhir positif,B,"Variasi faktor membantu mengungkap variabel yang tertukar, sedangkan nilai sekitar ambang menguji batas keputusan.",,sulit
+tik,smp_9,basic,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Arah setelah satu belok kanan dari utara ialah ...",Barat,Timur,Selatan,Utara,B,Urutan arah yang didefinisikan menempatkan timur sesudah utara untuk belok kanan.,,mudah
+tik,smp_9,basic,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Belok kanan sendiri mengubah ...",Semua koordinat menjadi nol,"Arah, bukan posisi",Posisi y dua langkah,Posisi x dua langkah,B,Gerak belok tidak memindahkan robot menurut konvensi stimulus; maju merupakan tindakan yang mengubah posisi.,,mudah
+tik,smp_9,basic,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Posisi setelah maju dua dari keadaan awal ialah ...","(2,0)","(0,2)","(0,−2)","(−2,0)",B,Arah utara menambah y; dua langkah menghasilkan nol pada x dan dua pada y.,,mudah
+tik,smp_9,basic,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Keadaan setelah satu putaran lengkap ialah ...","(2,0), utara","(0,2), timur","(0,0), timur","(0,2), utara",B,"Robot maju dua ke utara lalu berbelok kanan, sehingga posisi nol,dua dan arah timur.",,sedang
+tik,smp_9,basic,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Posisi setelah empat putaran yang benar ialah ...","(0,2)","(2,0)","(2,2)","(0,0)",D,Empat sisi dua langkah membentuk persegi tertutup dan kembali ke posisi awal.,,sedang
+tik,smp_9,basic,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Arah akhir setelah empat putaran ialah ...",Selatan,Timur,Utara,Barat,C,Empat belok kanan mengembalikan arah ke utara sesuai putaran empat arah.,,sedang
+tik,smp_9,advanced,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Jika pengulangan salah hanya tiga kali, posisi dan arah akhirnya ialah ...","(2,2), selatan","(0,2), timur","(2,0), barat","(0,0), utara",C,"Sesudah tiga sisi robot berada di dua,nol. Tiga belok kanan mengarahkannya ke barat, sehingga sisi penutup belum dikerjakan.",,sulit
+tik,smp_9,advanced,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Program lain berbelok dahulu lalu maju dua, tetap empat kali. Apa yang dapat disimpulkan?","Posisi dan arah akhir sama, tetapi urutan lintasan berbeda",Arah akhir pasti barat,"Posisi akhir pasti (2,2)",Seluruh lintasan pasti identik karena keadaan akhir sama,A,"Versi itu mulai ke timur, bukan utara, lalu menutup persegi lain. Pemeriksaan akhir saja tidak menjamin urutan gerak yang diminta.",,sulit
+tik,smp_9,advanced,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Bukti uji yang paling langsung membedakan dua urutan itu ialah ...",Keadaan setelah tindakan pertama,Hanya panjang total lintasan,Hanya koordinat setelah empat putaran,Hanya arah setelah empat belokan,A,"Tindakan pertama asli berpindah ke utara, sedangkan versi lain hanya berubah arah ke timur. Ukuran akhir yang disebut tetap sama.",,sulit
+tik,smp_9,advanced,"Robot mulai di (0,0) menghadap utara. Maju menambah y satu ketika utara, menambah x satu ketika timur, mengurangi y satu ketika selatan, dan mengurangi x satu ketika barat. Belok kanan mengubah arah utara→timur→selatan→barat→utara tanpa mengubah posisi. Program wajib empat kali menjalankan “maju dua langkah, lalu belok kanan”. Tidak ada rintangan.
+
+Mengapa kebutuhan lintasan harus ditentukan sebelum menyebut versi kedua salah atau setara?",Semua program dengan empat putaran selalu identik,Kesetaraan keadaan akhir berbeda dari kesetaraan urutan tindakan yang mungkin diwajibkan,Arah robot tidak pernah menjadi bagian kontrak,Nama maju otomatis membuat semua lintasan sah,B,Penilaian bug mengikuti kontrak yang diminta. Dua proses dapat setara untuk tujuan akhir tetapi berbeda untuk tugas urutan lintasan.,,sulit
+tik,smp_9,basic,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Hasil yang diharapkan pada contoh ialah ...",−4,−2,0,−7,B,Minus dua adalah bilangan terbesar di antara tiga masukan negatif; nol tidak ada dalam daftar.,,mudah
+tik,smp_9,basic,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Nilai awal versi salah ialah ...",−4,−2,0,−7,C,Kode mengawali kandidat dengan nol yang tidak harus menjadi anggota masukan.,,mudah
+tik,smp_9,basic,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Mengapa tidak ada elemen contoh menggantikan nol?",Seluruh nilai lebih kecil dari nol,Semua nilainya sama,Daftar tidak dibaca karena kosong,Operator lebih besar selalu berarti lebih kecil,A,Ketiga nilai negatif gagal syarat x>0 sehingga kandidat yang tidak sah tetap dipertahankan.,,mudah
+tik,smp_9,basic,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Perbaikan yang sesuai untuk daftar tidak kosong ialah ...",Ganti awal menjadi 1,Urutkan nama pengguna,Awali terbesar dengan elemen pertama lalu periksa sisanya,Abaikan semua negatif,C,"Kandidat awal menjadi anggota data, lalu perbandingan menemukan maksimum sebenarnya termasuk pada daftar seluruhnya negatif.",,sedang
+tik,smp_9,basic,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Untuk masukan [−9], versi yang diperbaiki seharusnya memberi ...",Tidak ada hasil karena hanya satu,0,9,−9,D,Daftar tidak kosong dengan satu elemen memiliki maksimum elemen itu sendiri.,,sedang
+tik,smp_9,basic,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Sebelum mendukung daftar kosong, tim perlu ...",Menyebut nol pasti maksimum data kosong,Menentukan hasil atau status khususnya dalam kontrak,Menyalin hasil panggilan sebelumnya,Membaca elemen pertama yang tidak ada,B,"Perluasan masukan memerlukan definisi perilaku, karena daftar kosong tidak mempunyai elemen maksimum dari datanya.",,sedang
+tik,smp_9,advanced,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Mengganti nilai awal menjadi −1000 belum merupakan perbaikan umum karena ...",Masukan sah dapat seluruhnya lebih kecil daripada −1000,Semua bilangan negatif pasti lebih besar daripada −1000,Perbaikan hanya perlu cocok pada satu contoh laporan,Nilai awal tidak pernah memengaruhi maksimum,A,Kandidat konstan tetap berisiko tidak menjadi anggota dan lebih besar daripada semua nilai sah; contoh di bawah minus seribu membantahnya.,,sulit
+tik,smp_9,advanced,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Masukan yang paling langsung membantah perbaikan awal −1000 ialah ...","[−1000,−900]","[−4,−2,−7]","[−2000,−1500]","[0,2,7]",C,"Pada kandidat pertama tidak ada nilai melebihi minus seribu, sehingga hasil keliru tetap minus seribu, bukan minus seribu lima ratus.",,sulit
+tik,smp_9,advanced,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Uji regresi yang paling sesuai meliputi ...",Hanya contoh laporan yang sama tanpa variasi,Hanya angka positif yang selalu bertambah,"Satu elemen, semua negatif, duplikat maksimum, dan campuran bertanda",Hanya panjang daftar tanpa memeriksa nilai hasil,C,"Kasus bervariasi memeriksa batas serta perilaku yang tetap dijanjikan setelah perubahan, bukan hanya satu bug yang telah diketahui.",,sulit
+tik,smp_9,advanced,"Aplikasi menghitung nilai terbesar pada daftar tidak kosong. Pengguna melaporkan: masukan [−4,−2,−7] memberi 0, padahal seharusnya −2. Kode mengisi terbesar=0, lalu menggantinya dengan x jika x>terbesar. Tim hendak memperbaiki kasus ini dan menjaga perilaku yang sudah dijanjikan; masukan kosong belum didefinisikan.
+
+Sesudah semua uji terpilih lolos, pernyataan yang tepat ialah ...",Tidak perlu menyimpan hasil uji lagi,Seluruh kemungkinan masukan otomatis terbukti dari banyaknya uji,Bukti mendukung kasus yang diuji; cakupan dan alasan algoritma tetap perlu dinilai,Tidak ada perubahan masa depan yang dapat menimbulkan bug,C,Pengujian memberi bukti terarah dengan batas cakupan. Penalaran tentang kontrak dan proses tetap membantu menilai kasus di luar contoh yang dijalankan.,,sulit

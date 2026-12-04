@@ -1,0 +1,104 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "fb639fcdc63b06ca7ec58c7274b33629b2a82163e88022afa2f19cf43b0f34ad",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "D": 25,
+    "C": 25,
+    "A": 25,
+    "B": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "sha256_csv": "f0b1a4fb4d6c7360a0d01739bbb19c5c98b7ece23bfe37be62bd657e9c64cb49",
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    12,
+    29,
+    32,
+    67,
+    70,
+    78,
+    79,
+    85,
+    86,
+    92,
+    96
+  ],
+  "final_precision_reread": [
+    67,
+    86
+  ],
+  "image_references": {
+    "2": [
+      "08-kartu-karya.png"
+    ],
+    "6": [
+      "08-denah-pameran.png"
+    ],
+    "10": [
+      "08-kartu-karya.png"
+    ],
+    "15": [
+      "08-denah-pameran.png"
+    ],
+    "21": [
+      "08-kartu-karya.png"
+    ],
+    "24": [
+      "08-kartu-karya.png"
+    ],
+    "31": [
+      "08-kartu-karya.png"
+    ],
+    "32": [
+      "08-denah-pameran.png"
+    ],
+    "36": [
+      "08-denah-pameran.png"
+    ],
+    "43": [
+      "08-kartu-karya.png"
+    ],
+    "51": [
+      "08-denah-pameran.png"
+    ],
+    "61": [
+      "08-denah-pameran.png"
+    ],
+    "62": [
+      "08-denah-pameran.png"
+    ],
+    "81": [
+      "08-kartu-karya.png"
+    ],
+    "84": [
+      "08-denah-pameran.png"
+    ],
+    "88": [
+      "08-denah-pameran.png"
+    ]
+  },
+  "sha256_images": {
+    "08-denah-pameran.png": "79016d01e78ad7e3779f584005757c123fb6e7efb10e1e3eba00f9d8f6252df3",
+    "08-kartu-karya.png": "047c9d7dc41513007a921284ab37838628110563ffbc2343f5ed8c4967a40efc"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 17
+  },
+  "notes": [
+    "Kedua PNG final dibuka pada ukuran asli dan 16 rujukan diperiksa.",
+    "Kasus rute, jadwal, pengelompokan dan penempatan terbatas diperiksa melalui enumerasi; bukan bukti kalibrasi kesulitan empiris.",
+    "Sebutan pilihan pertama/kedua pada bahasan jadwal diganti dengan isi tugas agar tidak menunjuk posisi opsi teracak."
+  ]
+}

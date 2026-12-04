@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "2de0349feab50ffc7d81a6565f41f3a5aafd7c1b98985201a6b1d0d9ebaf0c91",
+  "alignment": "Teknik vokal atau instrumen: artikulasi, ketepatan nada, pernapasan nyaman, perpindahan tuts, akhir bunyi dan teknik sesuai sumber.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/04-teknik-vokal-atau-instrumen/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "93673da61de0ea846126da27d55fc15d5643fed0aadd24f446cca384eb3bf47e",
+      "expected_answer": "ketepatan nada pembuka dan waktu akhir bersama",
+      "reason": "Data keberhasilan terbatas pada aspek serta bagian yang diamati.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "ffb46b29a12fed932ce1fa0eb512843f13fc9c847ee419c136aabb100e4f2d86",
+      "expected_answer": "do masih ikut dibunyikan saat seharusnya hanya re",
+      "reason": "Peralihan tuts menilai satu nada pada ketukan 2, bukan tumpukan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "6e238491da58be71ec41386816b483fc2447e66d2c2cef271597905966e6e52f",
+      "expected_answer": "durasi dan akhir bunyi juga bagian tugas",
+      "reason": "Awal tepat belum menjamin penghentian getaran sesuai tugas.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "eed8102cce00c338b644ae8300c5821db0093e05144b14451311bc03959100e7",
+      "expected_answer": "P mencocokkan tinggi nada, Q melatih waktu masuk",
+      "reason": "Warna suara bukan kesalahan; tinggi dan waktu mempunyai sasaran berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 4,
+      "question_sha256": "56eed2b2ea75b3b4072d23505d23a8686613e3a477e86ecb5e32e2110a1879e9",
+      "expected_answer": "lembut mengubah dinamika, bukan otomatis membuat bunyi singkat terpisah",
+      "reason": "Artikulasi dan dinamika dibedakan dengan legenda eksplisit.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai unsur, notasi, komposisi, penyajian serta evaluasi musik sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, pola, waktu dan cakupan bukti dicocokkan dengan konteks.",
+    "Legenda notasi dan aturan khusus kasus disebut; waktu, batas frasa dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Empat puluh dasar lama dikeluarkan untuk memberi ruang cakupan ekspresi, frasa, konteks alat daerah dan dokumentasi.",
+    "Butir dasar dengan pembahasan rujukan urutan opsi dikeluarkan dari paket baru; isi kelas sumber tidak diubah.",
+    "Sejumlah pengecoh baru yang terlalu jauh dari konteks diganti alternatif musikal.",
+    "Sumber nada tahan diperjelas menjadi pianika agar contoh tidak menggantung pada kemampuan alat kayu yang tidak ditentukan.",
+    "Legenda titik, diam, batas frasa dan birama serta aturan kasus penggunaan rekaman dijelaskan dalam konteks."
+  ],
+  "limits": [
+    "Bukan 800 butir baru: 440 dasar memakai ID bersama tanpa mengubah isi sumber.",
+    "Model terpilih serta pemeriksaan integritas tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau diklaim sebagai standar olimpiade tertentu.",
+    "Soal tertulis tidak menggantikan praktik mendengar, bernyanyi, memainkan, mencipta dan menilai musik."
+  ]
+}

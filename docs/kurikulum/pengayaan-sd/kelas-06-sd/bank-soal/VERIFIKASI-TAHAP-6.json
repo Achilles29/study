@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "date": "2026-11-25",
+  "materials": 8,
+  "questions": 800,
+  "new": 410,
+  "shared": 390,
+  "csv_review_curation_receipt_hashes_match": 8,
+  "readable_blocks_match": 800,
+  "local_markdown_links_valid": 1588,
+  "only_authorized_progress_rows_changed": 8,
+  "prior_progress_document_preserved": true,
+  "php_importer_and_snapshot_syntax_valid": true,
+  "prior_stage_reports_preserved": true,
+  "native_preflight_checks": 8,
+  "native_readback_exact_matches": 800,
+  "importer_files_unchanged_from_baseline": true,
+  "remaining_enrichment_materials": 24,
+  "python_syntax_files": 12,
+  "errors": [],
+  "materials_verified": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "number": 1,
+      "csv_sha256": "5edb24217a521eb09127eeb4ecbfc0b29399f7bf307aeda125dc23215644d563",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "number": 2,
+      "csv_sha256": "3a7de96ea2c761082a5937197199e2e4bb1c80b6e91dee2529ddbdff637b02fe",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "number": 3,
+      "csv_sha256": "9ae28d020fce5cb98cb9535c948276b4f8901191102d1b590043a148eacdd548",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "number": 4,
+      "csv_sha256": "d78c1fcf9312c6c7135d6f16efa8413cdfdec84b960a95f1297b4a3e10dcb072",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "number": 5,
+      "csv_sha256": "f2609970f48ba9d585a895218ccd863307898bf3eafa24b561067774eb6e8f06",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "number": 6,
+      "csv_sha256": "5dfd8db289c1171e61fec34f4b1715691bda67b77c39dbe68c8b47fcf93e2b9c",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "number": 7,
+      "csv_sha256": "520c707005d3c2e6e8204d3482d970f2d134ec4f9e83b4f3af82adaf2af2e20c",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "number": 8,
+      "csv_sha256": "1ca52bf7f3ea26fb207717def2da051b859a178e1dd1511d49317382f7c29c31",
+      "status": "passed"
+    }
+  ],
+  "limits": [
+    "File integrity and readback support curation; they are not an exhaustive interface or real-user calibration test."
+  ]
+}

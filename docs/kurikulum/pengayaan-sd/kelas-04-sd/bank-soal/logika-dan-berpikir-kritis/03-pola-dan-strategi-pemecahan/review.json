@@ -1,0 +1,36 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "fef71542851e6d8320d27c67e1e8c066113afbcaa4be67b2ca20ef049456af1b",
+  "sha256_images": {
+    "061-1.png": "8c06dbe1c9cc12e164bec414515e06282931d3cb423b8c6f53f9afabb3d0b19a",
+    "066-1.png": "60a8d82116c5303dd1e3d970a4dd21951c344acb40b8607ccae2ca85cfca1d67"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Pola dan strategi: susunan, rute, dekomposisi, bekerja mundur, batas bawah dan kelengkapan.",
+    "Butir bersama mempertahankan ID/versi Fase B; butir baru dicatat terpisah. Kesulitan editorial belum diuji empiris."
+  ],
+  "new_items": 30,
+  "shared_phase_b_items": 70,
+  "semantic_review_completed": true,
+  "semantic_review": "VERIFIKASI.json",
+  "structural_audit": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "visual_review_completed": true,
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

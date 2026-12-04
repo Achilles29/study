@@ -1,0 +1,30 @@
+{
+  "kelas": "sd_3",
+  "mapel": "seni-musik",
+  "materi": "Notasi sederhana",
+  "semester": 1,
+  "jumlah": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "sha256_csv": "474095d8a93c512a9dbc10463bcc0ab06c783ed8781c867e2b54223569c6e61d",
+  "keys": {
+    "C": 25,
+    "B": 25,
+    "A": 25,
+    "D": 25
+  },
+  "independent_models": 37,
+  "hard_max_character_similarity": 0.5402,
+  "images": 0,
+  "corrections": [
+    "Nomor44: kelompok pembanding diubah agar awal bunyinya memang berbeda.",
+    "Nomor84: syarat nada ketiga ditambahkan untuk menolak pilihan kedua yang semula juga sah.",
+    "Nomor87: syarat awal diam ditambahkan sehingga hanya satu pilihan memenuhi.",
+    "Nomor71/80/85: ditingkatkan menjadi perhitungan beberapa tahap atau diagnosis dua kesalahan.",
+    "Rootaudit: mudah1/15diubah penerapan,30diberi legenda mandiri;hard95membandingkan bunyi berlangsung/awalbunyi dua pemain;100menggabungkan urutan dan durasi.",
+    "Semua rangkaian yang memuat titik tahan dibatasi bracket, termasuk nomor95, sehingga titik durasi tidak menyatu dengan titik akhir kalimat."
+  ]
+}

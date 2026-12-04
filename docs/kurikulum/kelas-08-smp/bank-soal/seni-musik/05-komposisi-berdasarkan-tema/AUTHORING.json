@@ -1,0 +1,4542 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema hujan di halaman. Pada rancangan, mereka menulis sasaran: bunyi tetes terpisah lalu makin rapat.\n\nPilihan yang paling langsung mengikuti sasaran ialah …. ",
+    "answer": "ketukan renggang di awal lalu rapat menuju tengah",
+    "wrong": [
+      "ketukan rapat sejak awal sampai akhir",
+      "seluruh bagian dibuat hening tanpa tetes",
+      "tinggi nada saja diubah tanpa mengubah jarak ketukan"
+    ],
+    "explanation": "Jawaban mengikuti perubahan bunyi yang secara eksplisit diminta dalam rancangan, bukan penilaian bahwa satu gaya selalu lebih baik.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hujan-tujuan-01",
+      "variant": 2,
+      "case_family": "hujan-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema hujan di halaman. Pada rancangan, mereka menulis sasaran: bunyi tetes terpisah lalu makin rapat.\n\nApa yang berfungsi sebagai acuan mengevaluasi komposisi?",
+    "answer": "sasaran bunyi yang tertulis",
+    "wrong": [
+      "warna map kelompok saja",
+      "jumlah huruf judul saja",
+      "usia penonton yang tidak disebut"
+    ],
+    "explanation": "Evaluasi karya perlu mengacu pada tujuan artistik yang disepakati agar saran tidak hanya berupa selera tanpa kriteria.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hujan-tujuan-02",
+      "variant": 3,
+      "case_family": "hujan-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema hujan di halaman. Pada rancangan, mereka menulis sasaran: bunyi tetes terpisah lalu makin rapat.\n\nYang sedang dirancang kelompok terutama adalah …. ",
+    "answer": "susunan bunyi untuk menyampaikan tema",
+    "wrong": [
+      "daftar harga seluruh alat",
+      "jadwal bus penonton",
+      "ukuran halaman sekolah"
+    ],
+    "explanation": "Rancangan menghubungkan tema dengan pilihan bunyi; data lain tidak menjadi pokok kasus.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hujan-tujuan-03",
+      "variant": 4,
+      "case_family": "hujan-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema kereta menjauh. Pada rancangan, mereka menulis sasaran: bunyi kuat lalu perlahan melemah.\n\nPilihan yang paling langsung mengikuti sasaran ialah …. ",
+    "answer": "dinamika berangsur lebih lembut",
+    "wrong": [
+      "seluruh bagian berangsur lebih kuat",
+      "jumlah pemain saja ditulis tanpa perubahan bunyi",
+      "kecepatan diganti tetapi kekuatan bunyi dinyatakan tetap"
+    ],
+    "explanation": "Jawaban mengikuti perubahan bunyi yang secara eksplisit diminta dalam rancangan, bukan penilaian bahwa satu gaya selalu lebih baik.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kereta-tujuan-01",
+      "variant": 2,
+      "case_family": "kereta-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema kereta menjauh. Pada rancangan, mereka menulis sasaran: bunyi kuat lalu perlahan melemah.\n\nApa yang berfungsi sebagai acuan mengevaluasi komposisi?",
+    "answer": "sasaran bunyi yang tertulis",
+    "wrong": [
+      "warna map kelompok saja",
+      "jumlah huruf judul saja",
+      "usia penonton yang tidak disebut"
+    ],
+    "explanation": "Evaluasi karya perlu mengacu pada tujuan artistik yang disepakati agar saran tidak hanya berupa selera tanpa kriteria.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kereta-tujuan-02",
+      "variant": 3,
+      "case_family": "kereta-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema kereta menjauh. Pada rancangan, mereka menulis sasaran: bunyi kuat lalu perlahan melemah.\n\nYang sedang dirancang kelompok terutama adalah …. ",
+    "answer": "susunan bunyi untuk menyampaikan tema",
+    "wrong": [
+      "daftar harga seluruh alat",
+      "jadwal bus penonton",
+      "ukuran halaman sekolah"
+    ],
+    "explanation": "Rancangan menghubungkan tema dengan pilihan bunyi; data lain tidak menjadi pokok kasus.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kereta-tujuan-03",
+      "variant": 4,
+      "case_family": "kereta-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema pagi yang perlahan ramai. Pada rancangan, mereka menulis sasaran: lapisan bunyi bertambah satu per satu.\n\nPilihan yang paling langsung mengikuti sasaran ialah …. ",
+    "answer": "masuknya lapisan diatur bertahap",
+    "wrong": [
+      "semua lapisan langsung masuk serentak",
+      "semua lapisan dihapus sampai akhir",
+      "nama lagu diganti tanpa mengubah lapisan"
+    ],
+    "explanation": "Jawaban mengikuti perubahan bunyi yang secara eksplisit diminta dalam rancangan, bukan penilaian bahwa satu gaya selalu lebih baik.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pagi-tujuan-01",
+      "variant": 2,
+      "case_family": "pagi-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema pagi yang perlahan ramai. Pada rancangan, mereka menulis sasaran: lapisan bunyi bertambah satu per satu.\n\nApa yang berfungsi sebagai acuan mengevaluasi komposisi?",
+    "answer": "sasaran bunyi yang tertulis",
+    "wrong": [
+      "warna map kelompok saja",
+      "jumlah huruf judul saja",
+      "usia penonton yang tidak disebut"
+    ],
+    "explanation": "Evaluasi karya perlu mengacu pada tujuan artistik yang disepakati agar saran tidak hanya berupa selera tanpa kriteria.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pagi-tujuan-02",
+      "variant": 3,
+      "case_family": "pagi-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok mencipta musik bertema pagi yang perlahan ramai. Pada rancangan, mereka menulis sasaran: lapisan bunyi bertambah satu per satu.\n\nYang sedang dirancang kelompok terutama adalah …. ",
+    "answer": "susunan bunyi untuk menyampaikan tema",
+    "wrong": [
+      "daftar harga seluruh alat",
+      "jadwal bus penonton",
+      "ukuran halaman sekolah"
+    ],
+    "explanation": "Rancangan menghubungkan tema dengan pilihan bunyi; data lain tidak menjadi pokok kasus.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pagi-tujuan-03",
+      "variant": 4,
+      "case_family": "pagi-tujuan",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tema utama lagu memakai motif do–mi–sol. Untuk menandai kembalinya gagasan awal, pilihan paling langsung ialah ….",
+    "answer": "memunculkan kembali motif yang dikenali",
+    "wrong": [
+      "menghapus seluruh bunyi tema awal",
+      "mengganti judul saja",
+      "menukar semua alat tanpa motif kembali"
+    ],
+    "explanation": "Pengulangan motif yang dapat dikenali memberi hubungan dengan bagian awal; timbre dapat berbeda tanpa menghapus identitas gagasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "motif-0",
+      "variant": 1,
+      "case_family": "motif",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagian A menggunakan motif do–mi–sol. Komposer menginginkan B berbeda lalu kembali ke A. Susunan yang sesuai ialah ….",
+    "answer": "A–B–A",
+    "wrong": [
+      "A–A–A tanpa perubahan",
+      "B saja tanpa A",
+      "diam sepanjang karya"
+    ],
+    "explanation": "Susunan A–B–A memuat bagian berbeda di tengah dan kembali ke gagasan A.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kontras-0",
+      "variant": 1,
+      "case_family": "kontras",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam satu birama model terdapat 4 ketuk. Motif mempunyai bunyi berdurasi 1 ketuk. Sisa birama ingin diisi istirahat. Durasi istirahat yang sesuai ialah …. ",
+    "answer": "3 ketuk",
+    "wrong": [
+      "4 ketuk",
+      "5 ketuk",
+      "6 ketuk"
+    ],
+    "explanation": "Jumlah durasi bunyi dan istirahat harus sama dengan empat ketuk pada model birama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ritme-0",
+      "variant": 1,
+      "case_family": "ritme",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Komposisi memakai suara ketukan kayu pada A dan bunyi lonceng pada B. Kedua bagian sama-sama 60 ketuk per menit dan kuat bunyinya dinyatakan sama. Perubahan paling langsung adalah ….",
+    "answer": "warna bunyi atau timbre",
+    "wrong": [
+      "tempo pasti makin cepat",
+      "dinamika pasti makin keras",
+      "semua nada pasti lebih rendah"
+    ],
+    "explanation": "Sumber bunyi berbeda menghasilkan karakter bunyi berbeda; tempo dan kekuatan sudah ditetapkan sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "warna-bunyi-0",
+      "variant": 1,
+      "case_family": "warna-bunyi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tiga kelompok akan memainkan motif do–mi–sol. Agar urutan bunyi dapat diingat bersama, mereka perlu ….",
+    "answer": "catatan atau notasi yang disepakati",
+    "wrong": [
+      "hanya warna pakaian yang sama",
+      "menutup semua petunjuk urutan",
+      "mengandalkan judul tanpa urutan"
+    ],
+    "explanation": "Notasi yang dipahami bersama merekam urutan dan dapat memuat durasi atau petunjuk lain sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "notasi-0",
+      "variant": 1,
+      "case_family": "notasi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Karya berdurasi 30 detik dibatasi untuk aula kecil dan bunyi lembut. Pilihan awal paling sesuai ialah ….",
+    "answer": "memilih sumber bunyi yang dapat dikendalikan lembut dalam ruang itu",
+    "wrong": [
+      "memilih alat paling keras tanpa uji",
+      "mengabaikan ruang karena judul sudah lembut",
+      "menentukan mutu hanya dari ukuran alat"
+    ],
+    "explanation": "Pilihan alat dan cara memainkan perlu sesuai tujuan serta ruang; besar alat tidak otomatis menentukan mutu.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ruang-0",
+      "variant": 1,
+      "case_family": "ruang",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memakai motif asli sendiri do–mi–sol, lalu menyisipkan satu melodi dari karya lain dengan izin sesuai ketentuan. Catatan karya sebaiknya ….",
+    "answer": "membedakan bagian ciptaan sendiri dan bagian yang diambil beserta sumber",
+    "wrong": [
+      "mengaku seluruh melodi ciptaan sendiri",
+      "menghapus nama pencipta sumber",
+      "menulis hanya harga alat"
+    ],
+    "explanation": "Pencatatan sumber menjaga kejelasan kepengarangan; izin tidak mengubah karya orang lain menjadi ciptaan kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "atribusi-0",
+      "variant": 1,
+      "case_family": "atribusi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tema utama lagu memakai motif re–fa–la. Untuk menandai kembalinya gagasan awal, pilihan paling langsung ialah ….",
+    "answer": "memunculkan kembali motif yang dikenali",
+    "wrong": [
+      "menghapus seluruh bunyi tema awal",
+      "mengganti judul saja",
+      "menukar semua alat tanpa motif kembali"
+    ],
+    "explanation": "Pengulangan motif yang dapat dikenali memberi hubungan dengan bagian awal; timbre dapat berbeda tanpa menghapus identitas gagasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "motif-1",
+      "variant": 2,
+      "case_family": "motif",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagian A menggunakan motif re–fa–la. Komposer menginginkan B berbeda lalu kembali ke A. Susunan yang sesuai ialah ….",
+    "answer": "A–B–A",
+    "wrong": [
+      "A–A–A tanpa perubahan",
+      "B saja tanpa A",
+      "diam sepanjang karya"
+    ],
+    "explanation": "Susunan A–B–A memuat bagian berbeda di tengah dan kembali ke gagasan A.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kontras-1",
+      "variant": 2,
+      "case_family": "kontras",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam satu birama model terdapat 4 ketuk. Motif mempunyai bunyi berdurasi 2 ketuk. Sisa birama ingin diisi istirahat. Durasi istirahat yang sesuai ialah …. ",
+    "answer": "2 ketuk",
+    "wrong": [
+      "3 ketuk",
+      "4 ketuk",
+      "5 ketuk"
+    ],
+    "explanation": "Jumlah durasi bunyi dan istirahat harus sama dengan empat ketuk pada model birama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ritme-1",
+      "variant": 2,
+      "case_family": "ritme",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Komposisi memakai suara ketukan kayu pada A dan bunyi lonceng pada B. Kedua bagian sama-sama 70 ketuk per menit dan kuat bunyinya dinyatakan sama. Perubahan paling langsung adalah ….",
+    "answer": "warna bunyi atau timbre",
+    "wrong": [
+      "tempo pasti makin cepat",
+      "dinamika pasti makin keras",
+      "semua nada pasti lebih rendah"
+    ],
+    "explanation": "Sumber bunyi berbeda menghasilkan karakter bunyi berbeda; tempo dan kekuatan sudah ditetapkan sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "warna-bunyi-1",
+      "variant": 2,
+      "case_family": "warna-bunyi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tiga kelompok akan memainkan motif re–fa–la. Agar urutan bunyi dapat diingat bersama, mereka perlu ….",
+    "answer": "catatan atau notasi yang disepakati",
+    "wrong": [
+      "hanya warna pakaian yang sama",
+      "menutup semua petunjuk urutan",
+      "mengandalkan judul tanpa urutan"
+    ],
+    "explanation": "Notasi yang dipahami bersama merekam urutan dan dapat memuat durasi atau petunjuk lain sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "notasi-1",
+      "variant": 2,
+      "case_family": "notasi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Karya berdurasi 40 detik dibatasi untuk aula kecil dan bunyi lembut. Pilihan awal paling sesuai ialah ….",
+    "answer": "memilih sumber bunyi yang dapat dikendalikan lembut dalam ruang itu",
+    "wrong": [
+      "memilih alat paling keras tanpa uji",
+      "mengabaikan ruang karena judul sudah lembut",
+      "menentukan mutu hanya dari ukuran alat"
+    ],
+    "explanation": "Pilihan alat dan cara memainkan perlu sesuai tujuan serta ruang; besar alat tidak otomatis menentukan mutu.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ruang-1",
+      "variant": 2,
+      "case_family": "ruang",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memakai motif asli sendiri re–fa–la, lalu menyisipkan satu melodi dari karya lain dengan izin sesuai ketentuan. Catatan karya sebaiknya ….",
+    "answer": "membedakan bagian ciptaan sendiri dan bagian yang diambil beserta sumber",
+    "wrong": [
+      "mengaku seluruh melodi ciptaan sendiri",
+      "menghapus nama pencipta sumber",
+      "menulis hanya harga alat"
+    ],
+    "explanation": "Pencatatan sumber menjaga kejelasan kepengarangan; izin tidak mengubah karya orang lain menjadi ciptaan kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "atribusi-1",
+      "variant": 2,
+      "case_family": "atribusi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tema utama lagu memakai motif mi–sol–si. Untuk menandai kembalinya gagasan awal, pilihan paling langsung ialah ….",
+    "answer": "memunculkan kembali motif yang dikenali",
+    "wrong": [
+      "menghapus seluruh bunyi tema awal",
+      "mengganti judul saja",
+      "menukar semua alat tanpa motif kembali"
+    ],
+    "explanation": "Pengulangan motif yang dapat dikenali memberi hubungan dengan bagian awal; timbre dapat berbeda tanpa menghapus identitas gagasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "motif-2",
+      "variant": 3,
+      "case_family": "motif",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagian A menggunakan motif mi–sol–si. Komposer menginginkan B berbeda lalu kembali ke A. Susunan yang sesuai ialah ….",
+    "answer": "A–B–A",
+    "wrong": [
+      "A–A–A tanpa perubahan",
+      "B saja tanpa A",
+      "diam sepanjang karya"
+    ],
+    "explanation": "Susunan A–B–A memuat bagian berbeda di tengah dan kembali ke gagasan A.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kontras-2",
+      "variant": 3,
+      "case_family": "kontras",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam satu birama model terdapat 4 ketuk. Motif mempunyai bunyi berdurasi 3 ketuk. Sisa birama ingin diisi istirahat. Durasi istirahat yang sesuai ialah …. ",
+    "answer": "1 ketuk",
+    "wrong": [
+      "2 ketuk",
+      "3 ketuk",
+      "4 ketuk"
+    ],
+    "explanation": "Jumlah durasi bunyi dan istirahat harus sama dengan empat ketuk pada model birama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ritme-2",
+      "variant": 3,
+      "case_family": "ritme",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Komposisi memakai suara ketukan kayu pada A dan bunyi lonceng pada B. Kedua bagian sama-sama 80 ketuk per menit dan kuat bunyinya dinyatakan sama. Perubahan paling langsung adalah ….",
+    "answer": "warna bunyi atau timbre",
+    "wrong": [
+      "tempo pasti makin cepat",
+      "dinamika pasti makin keras",
+      "semua nada pasti lebih rendah"
+    ],
+    "explanation": "Sumber bunyi berbeda menghasilkan karakter bunyi berbeda; tempo dan kekuatan sudah ditetapkan sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "warna-bunyi-2",
+      "variant": 3,
+      "case_family": "warna-bunyi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tiga kelompok akan memainkan motif mi–sol–si. Agar urutan bunyi dapat diingat bersama, mereka perlu ….",
+    "answer": "catatan atau notasi yang disepakati",
+    "wrong": [
+      "hanya warna pakaian yang sama",
+      "menutup semua petunjuk urutan",
+      "mengandalkan judul tanpa urutan"
+    ],
+    "explanation": "Notasi yang dipahami bersama merekam urutan dan dapat memuat durasi atau petunjuk lain sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "notasi-2",
+      "variant": 3,
+      "case_family": "notasi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Karya berdurasi 50 detik dibatasi untuk aula kecil dan bunyi lembut. Pilihan awal paling sesuai ialah ….",
+    "answer": "memilih sumber bunyi yang dapat dikendalikan lembut dalam ruang itu",
+    "wrong": [
+      "memilih alat paling keras tanpa uji",
+      "mengabaikan ruang karena judul sudah lembut",
+      "menentukan mutu hanya dari ukuran alat"
+    ],
+    "explanation": "Pilihan alat dan cara memainkan perlu sesuai tujuan serta ruang; besar alat tidak otomatis menentukan mutu.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ruang-2",
+      "variant": 3,
+      "case_family": "ruang",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memakai motif asli sendiri mi–sol–si, lalu menyisipkan satu melodi dari karya lain dengan izin sesuai ketentuan. Catatan karya sebaiknya ….",
+    "answer": "membedakan bagian ciptaan sendiri dan bagian yang diambil beserta sumber",
+    "wrong": [
+      "mengaku seluruh melodi ciptaan sendiri",
+      "menghapus nama pencipta sumber",
+      "menulis hanya harga alat"
+    ],
+    "explanation": "Pencatatan sumber menjaga kejelasan kepengarangan; izin tidak mengubah karya orang lain menjadi ciptaan kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "atribusi-2",
+      "variant": 3,
+      "case_family": "atribusi",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema hujan di halaman mempunyai sasaran bunyi tetes terpisah lalu makin rapat. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nLangkah revisi yang paling terarah ialah …. ",
+    "answer": "mengubah unsur yang terkait sasaran lalu merekam ulang bagian itu",
+    "wrong": [
+      "mengganti seluruh nama anggota",
+      "mengabaikan rekaman karena judul sudah sesuai",
+      "menambah alat tanpa memeriksa sasaran"
+    ],
+    "explanation": "Revisi terarah menghubungkan kekurangan yang terdengar dengan unsur sasaran, lalu memeriksa hasil perubahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hujan-uji-01",
+      "variant": 2,
+      "case_family": "hujan-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema hujan di halaman mempunyai sasaran bunyi tetes terpisah lalu makin rapat. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nAgar perbandingan dua versi berguna, kelompok sebaiknya …. ",
+    "answer": "mencatat bagian yang diubah dan menggunakan bagian dengar yang sebanding",
+    "wrong": [
+      "menghapus versi awal sebelum didengar",
+      "membandingkan cuplikan berbeda tanpa keterangan",
+      "menilai dari warna sampul rekaman saja"
+    ],
+    "explanation": "Catatan perubahan dan cuplikan sebanding membantu menilai apakah revisi mendekati sasaran yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hujan-uji-02",
+      "variant": 3,
+      "case_family": "hujan-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema hujan di halaman mempunyai sasaran bunyi tetes terpisah lalu makin rapat. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nKalimat refleksi yang paling dapat diperiksa ialah …. ",
+    "answer": "Perubahan pada unsur sasaran terdengar pada bagian yang ditandai di dua rekaman.",
+    "wrong": [
+      "Versi kedua pasti terbaik untuk semua orang di dunia.",
+      "Judul membuktikan setiap bunyi sudah sesuai.",
+      "Karena ada rekaman, latihan tidak diperlukan."
+    ],
+    "explanation": "Refleksi berbasis bagian rekaman dapat ditelusuri; klaim universal dan penilaian berdasarkan judul melampaui bukti.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "hujan-uji-03",
+      "variant": 4,
+      "case_family": "hujan-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema kereta menjauh mempunyai sasaran bunyi kuat lalu perlahan melemah. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nLangkah revisi yang paling terarah ialah …. ",
+    "answer": "mengubah unsur yang terkait sasaran lalu merekam ulang bagian itu",
+    "wrong": [
+      "mengganti seluruh nama anggota",
+      "mengabaikan rekaman karena judul sudah sesuai",
+      "menambah alat tanpa memeriksa sasaran"
+    ],
+    "explanation": "Revisi terarah menghubungkan kekurangan yang terdengar dengan unsur sasaran, lalu memeriksa hasil perubahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kereta-uji-01",
+      "variant": 2,
+      "case_family": "kereta-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema kereta menjauh mempunyai sasaran bunyi kuat lalu perlahan melemah. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nAgar perbandingan dua versi berguna, kelompok sebaiknya …. ",
+    "answer": "mencatat bagian yang diubah dan menggunakan bagian dengar yang sebanding",
+    "wrong": [
+      "menghapus versi awal sebelum didengar",
+      "membandingkan cuplikan berbeda tanpa keterangan",
+      "menilai dari warna sampul rekaman saja"
+    ],
+    "explanation": "Catatan perubahan dan cuplikan sebanding membantu menilai apakah revisi mendekati sasaran yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kereta-uji-02",
+      "variant": 3,
+      "case_family": "kereta-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema kereta menjauh mempunyai sasaran bunyi kuat lalu perlahan melemah. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nKalimat refleksi yang paling dapat diperiksa ialah …. ",
+    "answer": "Perubahan pada unsur sasaran terdengar pada bagian yang ditandai di dua rekaman.",
+    "wrong": [
+      "Versi kedua pasti terbaik untuk semua orang di dunia.",
+      "Judul membuktikan setiap bunyi sudah sesuai.",
+      "Karena ada rekaman, latihan tidak diperlukan."
+    ],
+    "explanation": "Refleksi berbasis bagian rekaman dapat ditelusuri; klaim universal dan penilaian berdasarkan judul melampaui bukti.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kereta-uji-03",
+      "variant": 4,
+      "case_family": "kereta-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema pagi yang perlahan ramai mempunyai sasaran lapisan bunyi bertambah satu per satu. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nLangkah revisi yang paling terarah ialah …. ",
+    "answer": "mengubah unsur yang terkait sasaran lalu merekam ulang bagian itu",
+    "wrong": [
+      "mengganti seluruh nama anggota",
+      "mengabaikan rekaman karena judul sudah sesuai",
+      "menambah alat tanpa memeriksa sasaran"
+    ],
+    "explanation": "Revisi terarah menghubungkan kekurangan yang terdengar dengan unsur sasaran, lalu memeriksa hasil perubahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pagi-uji-01",
+      "variant": 2,
+      "case_family": "pagi-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema pagi yang perlahan ramai mempunyai sasaran lapisan bunyi bertambah satu per satu. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nAgar perbandingan dua versi berguna, kelompok sebaiknya …. ",
+    "answer": "mencatat bagian yang diubah dan menggunakan bagian dengar yang sebanding",
+    "wrong": [
+      "menghapus versi awal sebelum didengar",
+      "membandingkan cuplikan berbeda tanpa keterangan",
+      "menilai dari warna sampul rekaman saja"
+    ],
+    "explanation": "Catatan perubahan dan cuplikan sebanding membantu menilai apakah revisi mendekati sasaran yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pagi-uji-02",
+      "variant": 3,
+      "case_family": "pagi-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komposisi kelompok bertema pagi yang perlahan ramai mempunyai sasaran lapisan bunyi bertambah satu per satu. Rekaman pertama belum menonjolkan perubahan itu. Kelompok mempunyai waktu satu kali uji tambahan.\n\nKalimat refleksi yang paling dapat diperiksa ialah …. ",
+    "answer": "Perubahan pada unsur sasaran terdengar pada bagian yang ditandai di dua rekaman.",
+    "wrong": [
+      "Versi kedua pasti terbaik untuk semua orang di dunia.",
+      "Judul membuktikan setiap bunyi sudah sesuai.",
+      "Karena ada rekaman, latihan tidak diperlukan."
+    ],
+    "explanation": "Refleksi berbasis bagian rekaman dapat ditelusuri; klaim universal dan penilaian berdasarkan judul melampaui bukti.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "pagi-uji-03",
+      "variant": 4,
+      "case_family": "pagi-uji",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Motif awal do–mi–sol. Versi baru mempertahankan urutan tinggi nada, tetapi semua durasi dibuat dua kali lebih panjang. Unsur yang pasti berubah ialah ….",
+    "answer": "durasi motif",
+    "wrong": [
+      "nama pencipta wajib berubah",
+      "semua nada menjadi lebih tinggi",
+      "sumber bunyi wajib menjadi alat lain"
+    ],
+    "explanation": "Menggandakan durasi mengubah panjang waktu motif; tidak menentukan perubahan tinggi nada atau timbre.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "variasi-motif-0",
+      "variant": 1,
+      "case_family": "variasi-motif",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua bagian memakai motif do–mi–sol dan do–re–fa. Kelompok ingin pendengar mengenali akhir sebagai kembalinya awal, tetapi dengan dinamika lebih lembut. Revisi paling sesuai ialah ….",
+    "answer": "mengulang motif awal dengan kekuatan bunyi lebih rendah",
+    "wrong": [
+      "menghapus motif awal pada akhir",
+      "mengganti seluruh nada dengan motif lain tanpa hubungan",
+      "menulis kata lembut pada sampul saja"
+    ],
+    "explanation": "Identitas motif mendukung pengenalan, sedangkan dinamika lebih rendah memberi variasi yang diminta.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kembali-0",
+      "variant": 1,
+      "case_family": "kembali",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok mempertahankan tempo 60 ketuk per menit, tetapi mengisi satu ketuk dengan dua bunyi pendek pada bagian B. Pernyataan yang tepat ialah ….",
+    "answer": "pola ritme lebih rapat tanpa tempo ketukan harus berubah",
+    "wrong": [
+      "tempo pasti menjadi dua kali lipat",
+      "setiap nada pasti naik satu oktaf",
+      "durasi ketuk harus nol"
+    ],
+    "explanation": "Kerapatan peristiwa dalam ketuk berbeda dari laju ketukan dasar; lebih banyak bunyi tidak otomatis mempercepat tempo.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ketuk-tetap-0",
+      "variant": 1,
+      "case_family": "ketuk-tetap",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga pendengar menyebut cuplikan 20 detik terlalu padat untuk tujuan suasana tenang. Revisi yang paling berkaitan ialah ….",
+    "answer": "menguji pengurangan lapisan atau ruang istirahat sambil mempertahankan tema",
+    "wrong": [
+      "mengganti nama file tanpa mengubah bunyi",
+      "menambah semua alat secara serentak tanpa mendengar",
+      "menolak semua masukan karena tiga orang tidak pernah berguna"
+    ],
+    "explanation": "Masukan terbatas dapat menjadi dasar uji, bukan vonis universal. Pengurangan kepadatan relevan dengan tujuan suasana yang ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "uji-pendengar-0",
+      "variant": 1,
+      "case_family": "uji-pendengar",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penyanyi mampu nyaman pada rentang yang telah diuji, tetapi motif do–mi–sol versi aransemen berada di luar rentang itu. Langkah yang tepat ialah ….",
+    "answer": "menyesuaikan nada dasar atau motif lalu menguji kenyamanan kembali",
+    "wrong": [
+      "memaksa suara demi mengikuti tulisan",
+      "menilai mutu hanya dari nada tertinggi",
+      "menghapus semua catatan kemampuan"
+    ],
+    "explanation": "Komposisi untuk pemain tertentu perlu mempertimbangkan kemampuan; penyesuaian diikuti uji lebih masuk akal daripada pemaksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "rentang-0",
+      "variant": 1,
+      "case_family": "rentang",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi A direkam dekat alat, versi B dari belakang aula. Kelompok membandingkan kekuatan bunyi motif do–mi–sol. Keterbatasan utama ialah ….",
+    "answer": "posisi rekaman berbeda dapat memengaruhi hasil perbandingan",
+    "wrong": [
+      "judul lagu tidak sama panjang",
+      "semua mikrofon tidak dapat merekam",
+      "motif pasti hilang karena jarak"
+    ],
+    "explanation": "Jarak dan posisi memengaruhi hasil rekaman; perbandingan dinamika perlu kondisi yang sebanding atau batas yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "batas-rekaman-0",
+      "variant": 1,
+      "case_family": "batas-rekaman",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menulis: “Motif do–mi–sol diulang, tetapi pendengar belum mengenali kembali tema.” Tindak lanjut paling relevan ialah ….",
+    "answer": "memeriksa bagian pengulangan serta unsur yang menutupinya, lalu menguji revisi",
+    "wrong": [
+      "menganggap pengulangan tertulis menjamin persepsi semua orang",
+      "menghapus seluruh hasil dengar",
+      "mengganti sumber referensi tanpa perubahan musik"
+    ],
+    "explanation": "Tujuan komposisi berkaitan dengan bunyi yang terdengar, bukan rencana saja. Pemeriksaan unsur penghalang memberi arah revisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "refleksi-cipta-0",
+      "variant": 1,
+      "case_family": "refleksi-cipta",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Motif awal re–fa–la. Versi baru mempertahankan urutan tinggi nada, tetapi semua durasi dibuat dua kali lebih panjang. Unsur yang pasti berubah ialah ….",
+    "answer": "durasi motif",
+    "wrong": [
+      "nama pencipta wajib berubah",
+      "semua nada menjadi lebih tinggi",
+      "sumber bunyi wajib menjadi alat lain"
+    ],
+    "explanation": "Menggandakan durasi mengubah panjang waktu motif; tidak menentukan perubahan tinggi nada atau timbre.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "variasi-motif-1",
+      "variant": 2,
+      "case_family": "variasi-motif",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua bagian memakai motif re–fa–la dan re–mi–sol. Kelompok ingin pendengar mengenali akhir sebagai kembalinya awal, tetapi dengan dinamika lebih lembut. Revisi paling sesuai ialah ….",
+    "answer": "mengulang motif awal dengan kekuatan bunyi lebih rendah",
+    "wrong": [
+      "menghapus motif awal pada akhir",
+      "mengganti seluruh nada dengan motif lain tanpa hubungan",
+      "menulis kata lembut pada sampul saja"
+    ],
+    "explanation": "Identitas motif mendukung pengenalan, sedangkan dinamika lebih rendah memberi variasi yang diminta.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kembali-1",
+      "variant": 2,
+      "case_family": "kembali",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok mempertahankan tempo 70 ketuk per menit, tetapi mengisi satu ketuk dengan dua bunyi pendek pada bagian B. Pernyataan yang tepat ialah ….",
+    "answer": "pola ritme lebih rapat tanpa tempo ketukan harus berubah",
+    "wrong": [
+      "tempo pasti menjadi dua kali lipat",
+      "setiap nada pasti naik satu oktaf",
+      "durasi ketuk harus nol"
+    ],
+    "explanation": "Kerapatan peristiwa dalam ketuk berbeda dari laju ketukan dasar; lebih banyak bunyi tidak otomatis mempercepat tempo.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ketuk-tetap-1",
+      "variant": 2,
+      "case_family": "ketuk-tetap",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga pendengar menyebut cuplikan 25 detik terlalu padat untuk tujuan suasana tenang. Revisi yang paling berkaitan ialah ….",
+    "answer": "menguji pengurangan lapisan atau ruang istirahat sambil mempertahankan tema",
+    "wrong": [
+      "mengganti nama file tanpa mengubah bunyi",
+      "menambah semua alat secara serentak tanpa mendengar",
+      "menolak semua masukan karena tiga orang tidak pernah berguna"
+    ],
+    "explanation": "Masukan terbatas dapat menjadi dasar uji, bukan vonis universal. Pengurangan kepadatan relevan dengan tujuan suasana yang ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "uji-pendengar-1",
+      "variant": 2,
+      "case_family": "uji-pendengar",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penyanyi mampu nyaman pada rentang yang telah diuji, tetapi motif re–fa–la versi aransemen berada di luar rentang itu. Langkah yang tepat ialah ….",
+    "answer": "menyesuaikan nada dasar atau motif lalu menguji kenyamanan kembali",
+    "wrong": [
+      "memaksa suara demi mengikuti tulisan",
+      "menilai mutu hanya dari nada tertinggi",
+      "menghapus semua catatan kemampuan"
+    ],
+    "explanation": "Komposisi untuk pemain tertentu perlu mempertimbangkan kemampuan; penyesuaian diikuti uji lebih masuk akal daripada pemaksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "rentang-1",
+      "variant": 2,
+      "case_family": "rentang",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi A direkam dekat alat, versi B dari belakang aula. Kelompok membandingkan kekuatan bunyi motif re–fa–la. Keterbatasan utama ialah ….",
+    "answer": "posisi rekaman berbeda dapat memengaruhi hasil perbandingan",
+    "wrong": [
+      "judul lagu tidak sama panjang",
+      "semua mikrofon tidak dapat merekam",
+      "motif pasti hilang karena jarak"
+    ],
+    "explanation": "Jarak dan posisi memengaruhi hasil rekaman; perbandingan dinamika perlu kondisi yang sebanding atau batas yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "batas-rekaman-1",
+      "variant": 2,
+      "case_family": "batas-rekaman",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menulis: “Motif re–fa–la diulang, tetapi pendengar belum mengenali kembali tema.” Tindak lanjut paling relevan ialah ….",
+    "answer": "memeriksa bagian pengulangan serta unsur yang menutupinya, lalu menguji revisi",
+    "wrong": [
+      "menganggap pengulangan tertulis menjamin persepsi semua orang",
+      "menghapus seluruh hasil dengar",
+      "mengganti sumber referensi tanpa perubahan musik"
+    ],
+    "explanation": "Tujuan komposisi berkaitan dengan bunyi yang terdengar, bukan rencana saja. Pemeriksaan unsur penghalang memberi arah revisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "refleksi-cipta-1",
+      "variant": 2,
+      "case_family": "refleksi-cipta",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Motif awal mi–sol–si. Versi baru mempertahankan urutan tinggi nada, tetapi semua durasi dibuat dua kali lebih panjang. Unsur yang pasti berubah ialah ….",
+    "answer": "durasi motif",
+    "wrong": [
+      "nama pencipta wajib berubah",
+      "semua nada menjadi lebih tinggi",
+      "sumber bunyi wajib menjadi alat lain"
+    ],
+    "explanation": "Menggandakan durasi mengubah panjang waktu motif; tidak menentukan perubahan tinggi nada atau timbre.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "variasi-motif-2",
+      "variant": 3,
+      "case_family": "variasi-motif",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua bagian memakai motif mi–sol–si dan mi–fa–la. Kelompok ingin pendengar mengenali akhir sebagai kembalinya awal, tetapi dengan dinamika lebih lembut. Revisi paling sesuai ialah ….",
+    "answer": "mengulang motif awal dengan kekuatan bunyi lebih rendah",
+    "wrong": [
+      "menghapus motif awal pada akhir",
+      "mengganti seluruh nada dengan motif lain tanpa hubungan",
+      "menulis kata lembut pada sampul saja"
+    ],
+    "explanation": "Identitas motif mendukung pengenalan, sedangkan dinamika lebih rendah memberi variasi yang diminta.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "kembali-2",
+      "variant": 3,
+      "case_family": "kembali",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok mempertahankan tempo 80 ketuk per menit, tetapi mengisi satu ketuk dengan dua bunyi pendek pada bagian B. Pernyataan yang tepat ialah ….",
+    "answer": "pola ritme lebih rapat tanpa tempo ketukan harus berubah",
+    "wrong": [
+      "tempo pasti menjadi dua kali lipat",
+      "setiap nada pasti naik satu oktaf",
+      "durasi ketuk harus nol"
+    ],
+    "explanation": "Kerapatan peristiwa dalam ketuk berbeda dari laju ketukan dasar; lebih banyak bunyi tidak otomatis mempercepat tempo.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "ketuk-tetap-2",
+      "variant": 3,
+      "case_family": "ketuk-tetap",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga pendengar menyebut cuplikan 30 detik terlalu padat untuk tujuan suasana tenang. Revisi yang paling berkaitan ialah ….",
+    "answer": "menguji pengurangan lapisan atau ruang istirahat sambil mempertahankan tema",
+    "wrong": [
+      "mengganti nama file tanpa mengubah bunyi",
+      "menambah semua alat secara serentak tanpa mendengar",
+      "menolak semua masukan karena tiga orang tidak pernah berguna"
+    ],
+    "explanation": "Masukan terbatas dapat menjadi dasar uji, bukan vonis universal. Pengurangan kepadatan relevan dengan tujuan suasana yang ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "uji-pendengar-2",
+      "variant": 3,
+      "case_family": "uji-pendengar",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penyanyi mampu nyaman pada rentang yang telah diuji, tetapi motif mi–sol–si versi aransemen berada di luar rentang itu. Langkah yang tepat ialah ….",
+    "answer": "menyesuaikan nada dasar atau motif lalu menguji kenyamanan kembali",
+    "wrong": [
+      "memaksa suara demi mengikuti tulisan",
+      "menilai mutu hanya dari nada tertinggi",
+      "menghapus semua catatan kemampuan"
+    ],
+    "explanation": "Komposisi untuk pemain tertentu perlu mempertimbangkan kemampuan; penyesuaian diikuti uji lebih masuk akal daripada pemaksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "rentang-2",
+      "variant": 3,
+      "case_family": "rentang",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi A direkam dekat alat, versi B dari belakang aula. Kelompok membandingkan kekuatan bunyi motif mi–sol–si. Keterbatasan utama ialah ….",
+    "answer": "posisi rekaman berbeda dapat memengaruhi hasil perbandingan",
+    "wrong": [
+      "judul lagu tidak sama panjang",
+      "semua mikrofon tidak dapat merekam",
+      "motif pasti hilang karena jarak"
+    ],
+    "explanation": "Jarak dan posisi memengaruhi hasil rekaman; perbandingan dinamika perlu kondisi yang sebanding atau batas yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "batas-rekaman-2",
+      "variant": 3,
+      "case_family": "batas-rekaman",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menulis: “Motif mi–sol–si diulang, tetapi pendengar belum mengenali kembali tema.” Tindak lanjut paling relevan ialah ….",
+    "answer": "memeriksa bagian pengulangan serta unsur yang menutupinya, lalu menguji revisi",
+    "wrong": [
+      "menganggap pengulangan tertulis menjamin persepsi semua orang",
+      "menghapus seluruh hasil dengar",
+      "mengganti sumber referensi tanpa perubahan musik"
+    ],
+    "explanation": "Tujuan komposisi berkaitan dengan bunyi yang terdengar, bukan rencana saja. Pemeriksaan unsur penghalang memberi arah revisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "seni-musik",
+      "grade": "smp_8",
+      "material": 5,
+      "design": "refleksi-cipta-2",
+      "variant": 3,
+      "case_family": "refleksi-cipta",
+      "authoring_file": "scripts/smp8_remaining/arts.py",
+      "authoring_file_sha256": "01293eb73b283506e0441e4094f76b16ea03d16dbbe5d9b3089de6b0415d0f7c"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97780",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Melodi pendek kelas ialah do–re–mi–do, masing-masing satu ketukan. Tugas aransemen meminta melodi itu tetap utuh, ditambah iringan ketuk pada ketukan 1 dan 3. Pada rancangan P, pemain melodi tetap memainkan empat nada tersebut. Pada Q, nada kedua diganti sol dan iringan dimainkan pada semua ketukan.\n\nRancangan yang paling sesuai tugas ialah ....\n[GAMBAR:1]",
+      "explanation": "Tugas menetapkan identitas melodi serta letak iringan; perubahan Q justru mengganti dua syarat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "f2547567fddef7afad22d2cffb3ff6c568e13b585d6d1c8ea725ab9c3d11886b",
+      "image_json": "{\"storage_key\":\"ad8d78e64b6e4c716c034994441fe2b739173f7557b70fddf134ce3ff337ff4c.png\",\"mime_type\":\"image\\/png\",\"byte_size\":34523,\"width\":1120,\"height\":680,\"sha256\":\"375b3c296ff3b98942de525341276c94f639de30a996eb4ccc87a7f4505d3f3b\",\"original_name\":\"seni-musik-05-diagram.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390348",
+          "question_id": "97780",
+          "option_text": "P, tetapi melodi kedua harus diganti sol",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390350",
+          "question_id": "97780",
+          "option_text": "Q, dengan semua pemain membunyikan melodi baru",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390352",
+          "question_id": "97780",
+          "option_text": "Q, karena perubahan nada selalu termasuk syarat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390354",
+          "question_id": "97780",
+          "option_text": "P, dengan iringan pada 1 dan 3",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97780",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97780,
+      "content_version": 1,
+      "fingerprint": "f2547567fddef7afad22d2cffb3ff6c568e13b585d6d1c8ea725ab9c3d11886b",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 61,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84454",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk karya pendek, A ditetapkan sebagai do–re–mi–do, B sebagai sol–mi–re–do, satu nada satu ketukan dalam satu oktaf. Bentuk yang dipilih A–B–A. Bagian terakhir harus mengembalikan A persis, bukan variasinya.\n\nSusunan yang memenuhi rancangan ialah ....\n[GAMBAR:1]",
+      "explanation": "Bentuk A–B–A mengembalikan motif pertama pada penutup. Bagian terakhir perlu sama urutan nadanya dengan A.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "39c2a6f12ef2b0feb02e9f7b24af9cfe5f1cfcf95037f11bcf8789a933532b22",
+      "image_json": "{\"storage_key\":\"e1cab130c60230c257818d6cc9729790a13298f998bbc864869abaf7c8171b91.png\",\"mime_type\":\"image\\/png\",\"byte_size\":26982,\"width\":1200,\"height\":480,\"sha256\":\"14ebc99aff8468f75f70d98eba5df8af91c1d1c57b4ca4a3f997c79e4ef5f03d\",\"original_name\":\"bentuk-aba.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337562",
+          "question_id": "84454",
+          "option_text": "do–re–mi–do / do–re–mi–do / sol–mi–re–do",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337564",
+          "question_id": "84454",
+          "option_text": "sol–mi–re–do / do–re–mi–do / sol–mi–re–do",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337566",
+          "question_id": "84454",
+          "option_text": "do–re–mi–do / sol–mi–re–do / do–mi–re–do",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337568",
+          "question_id": "84454",
+          "option_text": "do–re–mi–do / sol–mi–re–do / do–re–mi–do",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84454",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84454,
+      "content_version": 1,
+      "fingerprint": "39c2a6f12ef2b0feb02e9f7b24af9cfe5f1cfcf95037f11bcf8789a933532b22",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 61,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97782",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Melodi pendek kelas ialah do–re–mi–do, masing-masing satu ketukan. Tugas aransemen meminta melodi itu tetap utuh, ditambah iringan ketuk pada ketukan 1 dan 3. Pada rancangan P, pemain melodi tetap memainkan empat nada tersebut. Pada Q, nada kedua diganti sol dan iringan dimainkan pada semua ketukan.\n\nApa yang dapat diubah tanpa melanggar ketentuan melodi pada tugas ini?",
+      "explanation": "Instrumen dapat diganti tanpa mengubah urutan nada serta waktu yang secara khusus diminta tetap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "3a6b0137a8d5375fd5d91758f8da249aa72e135c37888205f0707e11cad152c2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390356",
+          "question_id": "97782",
+          "option_text": "nada re diganti sol",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390358",
+          "question_id": "97782",
+          "option_text": "do akhir dihapus",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390360",
+          "question_id": "97782",
+          "option_text": "instrumen, dengan nada serta durasi tetap",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "390362",
+          "question_id": "97782",
+          "option_text": "semua nada ditahan dua ketukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97782",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97782,
+      "content_version": 1,
+      "fingerprint": "3a6b0137a8d5375fd5d91758f8da249aa72e135c37888205f0707e11cad152c2",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 62,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84456",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk karya pendek, A ditetapkan sebagai do–re–mi–do, B sebagai sol–mi–re–do, satu nada satu ketukan dalam satu oktaf. Bentuk yang dipilih A–B–A. Bagian terakhir harus mengembalikan A persis, bukan variasinya.\n\nPembuat menukar dua nada tengah A terakhir. Apa status bagian penutupnya?",
+      "explanation": "Menukar re dan mi mengubah urutan tengah. Awal serta akhir sama belum menjadikan seluruh motif identik.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "06563694182b5f59bb7fca1d39975e643dab2128914027139a9c384a247ca9a0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337570",
+          "question_id": "84456",
+          "option_text": "berubah menjadi B secara otomatis",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337572",
+          "question_id": "84456",
+          "option_text": "tetap persis karena awal dan akhirnya sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337574",
+          "question_id": "84456",
+          "option_text": "tidak mempunyai melodi sama sekali",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337576",
+          "question_id": "84456",
+          "option_text": "variasi A, bukan pengulangan persis A",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84456",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84456,
+      "content_version": 1,
+      "fingerprint": "06563694182b5f59bb7fca1d39975e643dab2128914027139a9c384a247ca9a0",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 62,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97784",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Melodi pendek kelas ialah do–re–mi–do, masing-masing satu ketukan. Tugas aransemen meminta melodi itu tetap utuh, ditambah iringan ketuk pada ketukan 1 dan 3. Pada rancangan P, pemain melodi tetap memainkan empat nada tersebut. Pada Q, nada kedua diganti sol dan iringan dimainkan pada semua ketukan.\n\nMengapa tambahan iringan bukan berarti semua pemain harus memainkan melodi?",
+      "explanation": "Aransemen membagi peran yang saling berkaitan, bukan selalu menggandakan satu garis.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "d438bc6daaff591de4469de6741386c18603e719230accadf1be1a38b2bcc167",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390364",
+          "question_id": "97784",
+          "option_text": "alat ritmis tidak mempunyai bunyi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390366",
+          "question_id": "97784",
+          "option_text": "pengiring memiliki pola serta fungsi sendiri",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "390368",
+          "question_id": "97784",
+          "option_text": "melodi hanya boleh dimainkan satu alat di semua karya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390370",
+          "question_id": "97784",
+          "option_text": "iringan tidak perlu mengikuti ketukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97784",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97784,
+      "content_version": 1,
+      "fingerprint": "d438bc6daaff591de4469de6741386c18603e719230accadf1be1a38b2bcc167",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 63,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84458",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk karya pendek, A ditetapkan sebagai do–re–mi–do, B sebagai sol–mi–re–do, satu nada satu ketukan dalam satu oktaf. Bentuk yang dipilih A–B–A. Bagian terakhir harus mengembalikan A persis, bukan variasinya.\n\nSebelum menambah iringan, catatan minimum apa yang menjaga bentuk karya dapat diulang?",
+      "explanation": "Bentuk memerlukan susunan bagian, sementara isi tiap bagian memerlukan nada dan waktunya. Judul saja tidak merekam musiknya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "87d54b7dbfc6a453bf5462845256fb6b6bc93a8364191f8d83c88afe9295f2ca",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337578",
+          "question_id": "84458",
+          "option_text": "urutan bagian serta nada dan durasi tiap bagian",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "337580",
+          "question_id": "84458",
+          "option_text": "hanya jumlah alat yang tersedia",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337582",
+          "question_id": "84458",
+          "option_text": "hanya warna alat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337584",
+          "question_id": "84458",
+          "option_text": "hanya judul karya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84458",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84458,
+      "content_version": 1,
+      "fingerprint": "87d54b7dbfc6a453bf5462845256fb6b6bc93a8364191f8d83c88afe9295f2ca",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 63,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97786",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Melodi pendek kelas ialah do–re–mi–do, masing-masing satu ketukan. Tugas aransemen meminta melodi itu tetap utuh, ditambah iringan ketuk pada ketukan 1 dan 3. Pada rancangan P, pemain melodi tetap memainkan empat nada tersebut. Pada Q, nada kedua diganti sol dan iringan dimainkan pada semua ketukan.\n\nJika iringan menutupi re dan mi, revisi yang paling terkait ialah ....",
+      "explanation": "Kejelasan melodi dapat dipulihkan melalui penataan bagian pendukung.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "2d6f599644002fe52488efe5a420a5990bfa989d838af61c88fca1e6148ceceb",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390372",
+          "question_id": "97786",
+          "option_text": "tata kepadatan atau kekuatan pengiring",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "390374",
+          "question_id": "97786",
+          "option_text": "menaikkan volume seluruh alat tanpa mendengar",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390376",
+          "question_id": "97786",
+          "option_text": "mengubah re dan mi menjadi diam",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390378",
+          "question_id": "97786",
+          "option_text": "menambah semua pukulan agar merata",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97786",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97786,
+      "content_version": 1,
+      "fingerprint": "2d6f599644002fe52488efe5a420a5990bfa989d838af61c88fca1e6148ceceb",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 64,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84460",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk karya pendek, A ditetapkan sebagai do–re–mi–do, B sebagai sol–mi–re–do, satu nada satu ketukan dalam satu oktaf. Bentuk yang dipilih A–B–A. Bagian terakhir harus mengembalikan A persis, bukan variasinya.\n\nBerapa ketukan karya tanpa tambahan jeda?",
+      "explanation": "Tiga bagian masing-masing empat ketukan memberi dua belas ketukan. Pengulangan A tetap mengambil waktu empat ketukan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "e07673510fb1eaefd6ec1102df25c9dfec72893ba6a0faca45fec36c33d50d31",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337586",
+          "question_id": "84460",
+          "option_text": "delapan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337588",
+          "question_id": "84460",
+          "option_text": "dua belas",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "337590",
+          "question_id": "84460",
+          "option_text": "enam belas",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337592",
+          "question_id": "84460",
+          "option_text": "sepuluh",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84460",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84460,
+      "content_version": 1,
+      "fingerprint": "e07673510fb1eaefd6ec1102df25c9dfec72893ba6a0faca45fec36c33d50d31",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 64,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97788",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Melodi pendek kelas ialah do–re–mi–do, masing-masing satu ketukan. Tugas aransemen meminta melodi itu tetap utuh, ditambah iringan ketuk pada ketukan 1 dan 3. Pada rancangan P, pemain melodi tetap memainkan empat nada tersebut. Pada Q, nada kedua diganti sol dan iringan dimainkan pada semua ketukan.\n\nBukti bahwa tugas sudah tercapai ialah ....",
+      "explanation": "Penilaian mengikuti dua syarat musikal, bukan banyaknya alat atau kesamaan tugas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "d975016d898281a736a6e9712f2b8beceff3c653aab9087c9a35559fd653d42c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390380",
+          "question_id": "97788",
+          "option_text": "semua pemain mempunyai pola identik",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390382",
+          "question_id": "97788",
+          "option_text": "judul karya berubah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390384",
+          "question_id": "97788",
+          "option_text": "jumlah alat paling banyak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390386",
+          "question_id": "97788",
+          "option_text": "melodi utuh, iringan pada tempatnya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97788",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97788,
+      "content_version": 1,
+      "fingerprint": "d975016d898281a736a6e9712f2b8beceff3c653aab9087c9a35559fd653d42c",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 65,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84462",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk karya pendek, A ditetapkan sebagai do–re–mi–do, B sebagai sol–mi–re–do, satu nada satu ketukan dalam satu oktaf. Bentuk yang dipilih A–B–A. Bagian terakhir harus mengembalikan A persis, bukan variasinya.\n\nJika ingin memperpendek karya tetapi tetap memakai bentuk A–B–A dengan isi persis, apa kendalanya?",
+      "explanation": "Dengan isi dan durasi setiap bagian tetap, mengurangi bagian mengubah bentuk. Revisi memerlukan meninjau kembali syarat yang disepakati.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "63f34134dc24f46f92d90f3178c16ff141f3754f35717bbb442b9f49d0b46a46",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337594",
+          "question_id": "84462",
+          "option_text": "menghapus A terakhir tetap mempertahankan A–B–A",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337596",
+          "question_id": "84462",
+          "option_text": "durasi dapat berkurang tanpa perubahan apa pun",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337598",
+          "question_id": "84462",
+          "option_text": "menghapus B selalu membuat karya lebih lengkap",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337600",
+          "question_id": "84462",
+          "option_text": "menghapus satu bagian akan mengubah bentuk yang diwajibkan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84462",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84462,
+      "content_version": 1,
+      "fingerprint": "63f34134dc24f46f92d90f3178c16ff141f3754f35717bbb442b9f49d0b46a46",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 65,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97790",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aransemen dua frasa memakai melodi M pada frasa pertama dan jawaban J pada frasa kedua. Alat pengiring mengulang pola empat ketukan [bunyi, diam, bunyi, diam] selama kedua frasa. Guru menyebut pola pengiring berulang ini ostinato dalam latihan. Melodi tidak mengikuti pola bunyi-diam yang sama.\n\nBagian yang berfungsi sebagai ostinato ialah ....",
+      "explanation": "Ostinato pada konteks ialah pola pendukung yang dipertahankan berulang, bukan seluruh bahan melodi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "8e782288900633f1ab8f8e3e1b2d3c4a694e341d1aa3fc4fdb980ab0565eb940",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390388",
+          "question_id": "97790",
+          "option_text": "diam yang terjadi karena alat rusak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390390",
+          "question_id": "97790",
+          "option_text": "seluruh nada melodi yang berubah pada J",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390392",
+          "question_id": "97790",
+          "option_text": "judul frasa pertama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390394",
+          "question_id": "97790",
+          "option_text": "pola pengiring yang berulang",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97790",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97790,
+      "content_version": 1,
+      "fingerprint": "8e782288900633f1ab8f8e3e1b2d3c4a694e341d1aa3fc4fdb980ab0565eb940",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 66,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84464",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Komposisi empat ketukan hanya boleh memakai do, mi, dan diam. Setiap posisi satu ketukan. Syaratnya: mulai do, berakhir mi, tepat satu ketukan diam, serta tidak ada nada di luar do dan mi.\n\nRancangan mana memenuhi seluruh syarat?",
+      "explanation": "Kunci dimulai do, diakhiri mi, hanya satu diam, dan tidak memakai nada di luar dua pilihan. Semua syarat diperiksa bersama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "fbe45ad580c229cf6cf336367eb8d36b77e8f9f2344ee12eb504dbc503a93434",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337602",
+          "question_id": "84464",
+          "option_text": "do–diam–do–mi",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "337604",
+          "question_id": "84464",
+          "option_text": "diam–do–mi–mi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337606",
+          "question_id": "84464",
+          "option_text": "do–mi–re–mi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337608",
+          "question_id": "84464",
+          "option_text": "do–diam–diam–mi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84464",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84464,
+      "content_version": 1,
+      "fingerprint": "fbe45ad580c229cf6cf336367eb8d36b77e8f9f2344ee12eb504dbc503a93434",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 66,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97792",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aransemen dua frasa memakai melodi M pada frasa pertama dan jawaban J pada frasa kedua. Alat pengiring mengulang pola empat ketukan [bunyi, diam, bunyi, diam] selama kedua frasa. Guru menyebut pola pengiring berulang ini ostinato dalam latihan. Melodi tidak mengikuti pola bunyi-diam yang sama.\n\nJika pemain pengiring mengubah pola setiap ulangan tanpa kesepakatan, apa yang hilang?",
+      "explanation": "Perubahan bebas menghilangkan pengulangan yang menjadi fungsi rancangan pengiring.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "8e0bed2918fac5b2694026dd6c1b6fbd9d87803e003fe9a99d6bd3bffa32e17e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390396",
+          "question_id": "97792",
+          "option_text": "acuan pola tetap hilang",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "390398",
+          "question_id": "97792",
+          "option_text": "fungsi nama alat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390400",
+          "question_id": "97792",
+          "option_text": "jumlah pemain pada kelompok",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390402",
+          "question_id": "97792",
+          "option_text": "kemungkinan adanya nada melodi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97792",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97792,
+      "content_version": 1,
+      "fingerprint": "8e0bed2918fac5b2694026dd6c1b6fbd9d87803e003fe9a99d6bd3bffa32e17e",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 67,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84466",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Komposisi empat ketukan hanya boleh memakai do, mi, dan diam. Setiap posisi satu ketukan. Syaratnya: mulai do, berakhir mi, tepat satu ketukan diam, serta tidak ada nada di luar do dan mi.\n\nDari syarat itu, apakah letak diam sudah pasti pada ketukan 2?",
+      "explanation": "Ketukan pertama dan terakhir sudah ditentukan. Satu diam dapat berada pada posisi kedua atau ketiga selama syarat lain dipenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "756ce172416ea69465242dd1fa92c252f1571bedce8391aa9c57466adee4548c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337610",
+          "question_id": "84466",
+          "option_text": "ya, semua komposisi harus diam pada 2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337612",
+          "question_id": "84466",
+          "option_text": "belum, karena awal juga boleh diam",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337614",
+          "question_id": "84466",
+          "option_text": "belum, diam juga dapat ditempatkan pada ketukan 3",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "337616",
+          "question_id": "84466",
+          "option_text": "ya, mi tidak boleh berada di tengah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84466",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84466,
+      "content_version": 1,
+      "fingerprint": "756ce172416ea69465242dd1fa92c252f1571bedce8391aa9c57466adee4548c",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 67,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97794",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aransemen dua frasa memakai melodi M pada frasa pertama dan jawaban J pada frasa kedua. Alat pengiring mengulang pola empat ketukan [bunyi, diam, bunyi, diam] selama kedua frasa. Guru menyebut pola pengiring berulang ini ostinato dalam latihan. Melodi tidak mengikuti pola bunyi-diam yang sama.\n\nMengapa M/J masih dapat dibedakan di atas pengiring yang sama?",
+      "explanation": "Bagian-bagian musik dapat bervariasi secara berbeda dalam satu susunan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "b6ac750ebcef547bb66bae70d378af95326b26bba927df27e70fccba486558dc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390404",
+          "question_id": "97794",
+          "option_text": "pengiring yang sama membuat semua melodi identik",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390406",
+          "question_id": "97794",
+          "option_text": "melodi dapat berubah di atas pola tetap",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "390408",
+          "question_id": "97794",
+          "option_text": "frasa kedua tidak mempunyai waktu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390410",
+          "question_id": "97794",
+          "option_text": "pola berulang menghapus tinggi nada",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97794",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97794,
+      "content_version": 1,
+      "fingerprint": "b6ac750ebcef547bb66bae70d378af95326b26bba927df27e70fccba486558dc",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 68,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84468",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Komposisi empat ketukan hanya boleh memakai do, mi, dan diam. Setiap posisi satu ketukan. Syaratnya: mulai do, berakhir mi, tepat satu ketukan diam, serta tidak ada nada di luar do dan mi.\n\nRancangan do–mi–diam–mi akan diubah hanya dengan memindahkan diam satu posisi lebih awal. Hasilnya ialah ....",
+      "explanation": "Memindahkan diam dari 3 ke 2 menukar posisinya dengan mi sebelumnya. Awal do dan mi penutup tetap.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "79a30914641f02d5952bd8f5f6767e372eb92c2146d43110df0bb02c6c69bdb0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337618",
+          "question_id": "84468",
+          "option_text": "diam–do–mi–mi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337620",
+          "question_id": "84468",
+          "option_text": "do–mi–mi–diam",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337622",
+          "question_id": "84468",
+          "option_text": "do–diam–diam–mi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337624",
+          "question_id": "84468",
+          "option_text": "do–diam–mi–mi",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84468",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84468,
+      "content_version": 1,
+      "fingerprint": "79a30914641f02d5952bd8f5f6767e372eb92c2146d43110df0bb02c6c69bdb0",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 68,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97796",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aransemen dua frasa memakai melodi M pada frasa pertama dan jawaban J pada frasa kedua. Alat pengiring mengulang pola empat ketukan [bunyi, diam, bunyi, diam] selama kedua frasa. Guru menyebut pola pengiring berulang ini ostinato dalam latihan. Melodi tidak mengikuti pola bunyi-diam yang sama.\n\nCara menguji keseimbangan aransemen ialah ....",
+      "explanation": "Hubungan melodi dan pengiring perlu dinilai dalam bagian yang benar-benar disusun.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "a7426ecc5ae42ca13bf42615affaba3bd0926d2e142e0e571d4337fac4e67915",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390412",
+          "question_id": "97796",
+          "option_text": "mengganti setiap warna bunyi sekaligus",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390414",
+          "question_id": "97796",
+          "option_text": "mendengar hanya ketukan pertama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390416",
+          "question_id": "97796",
+          "option_text": "dengarkan dua frasa dengan pengiring",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "390418",
+          "question_id": "97796",
+          "option_text": "menghitung berapa alat tanpa memainkannya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97796",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97796,
+      "content_version": 1,
+      "fingerprint": "a7426ecc5ae42ca13bf42615affaba3bd0926d2e142e0e571d4337fac4e67915",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 69,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84470",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Komposisi empat ketukan hanya boleh memakai do, mi, dan diam. Setiap posisi satu ketukan. Syaratnya: mulai do, berakhir mi, tepat satu ketukan diam, serta tidak ada nada di luar do dan mi.\n\nPembuat menambahkan re untuk membuat variasi. Apa yang harus dilakukan terhadap rancangan tugas?",
+      "explanation": "Re berada di luar do dan mi. Eksplorasi boleh dibahas sebagai versi lain, tetapi tidak boleh dinyatakan memenuhi syarat lama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "721b7e3ae852c5e6df32e1f9859375bb3359e21e92394827c16a71d33d9abc3b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337626",
+          "question_id": "84470",
+          "option_text": "hapus keterangan sumber tanpa mendengar hasil",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337628",
+          "question_id": "84470",
+          "option_text": "anggap semua batas komposisi tidak mempunyai fungsi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337630",
+          "question_id": "84470",
+          "option_text": "sebut re sebagai mi agar tetap dianggap memenuhi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337632",
+          "question_id": "84470",
+          "option_text": "akui bahwa versi baru keluar dari batas nada yang disepakati",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84470",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84470,
+      "content_version": 1,
+      "fingerprint": "721b7e3ae852c5e6df32e1f9859375bb3359e21e92394827c16a71d33d9abc3b",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 69,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97798",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aransemen dua frasa memakai melodi M pada frasa pertama dan jawaban J pada frasa kedua. Alat pengiring mengulang pola empat ketukan [bunyi, diam, bunyi, diam] selama kedua frasa. Guru menyebut pola pengiring berulang ini ostinato dalam latihan. Melodi tidak mengikuti pola bunyi-diam yang sama.\n\nRevisi yang tetap menjaga fungsi ostinato ialah ....",
+      "explanation": "Dinamika dapat disesuaikan sambil mempertahankan ciri pola berulang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "5f03eb6c46d980579fcf16ff80fef071f77de1486787039c83cff7b7f563f6eb",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390420",
+          "question_id": "97798",
+          "option_text": "memainkan melodi J pada seluruh alat tanpa pola lama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390422",
+          "question_id": "97798",
+          "option_text": "mengubah jumlah ketukan setiap frasa",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390424",
+          "question_id": "97798",
+          "option_text": "dinamika lebih lembut, pola tetap",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "390426",
+          "question_id": "97798",
+          "option_text": "menghilangkan bunyi pada tempat acak tiap ulangan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97798",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97798,
+      "content_version": 1,
+      "fingerprint": "5f03eb6c46d980579fcf16ff80fef071f77de1486787039c83cff7b7f563f6eb",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 70,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84472",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Komposisi empat ketukan hanya boleh memakai do, mi, dan diam. Setiap posisi satu ketukan. Syaratnya: mulai do, berakhir mi, tepat satu ketukan diam, serta tidak ada nada di luar do dan mi.\n\nMengapa dua jawaban musikal berbeda dapat sama-sama memenuhi tugas?",
+      "explanation": "Batas awal, akhir, bahan nada dan jumlah diam masih memberi beberapa pilihan susunan. Kreativitas dapat berlangsung di dalam batas yang jelas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "945080ba029ae7c6e62fb254c949533ca7f4480ef2093182f32f89fc32a82129",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337634",
+          "question_id": "84472",
+          "option_text": "semua nada otomatis benar meski melanggar syarat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337636",
+          "question_id": "84472",
+          "option_text": "setiap karya empat ketukan pasti sama bunyinya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337638",
+          "question_id": "84472",
+          "option_text": "syarat membatasi unsur tertentu tanpa menentukan semua posisi",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "337640",
+          "question_id": "84472",
+          "option_text": "komposisi tidak dapat diperiksa dengan kriteria",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84472",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84472,
+      "content_version": 1,
+      "fingerprint": "945080ba029ae7c6e62fb254c949533ca7f4480ef2093182f32f89fc32a82129",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 70,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97800",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas membuat aransemen bersahutan. Frasa melodi A dijawab B dengan tinggi awal berbeda, lalu keduanya menutup serempak pada nada do. Pengiring berhenti pada dua ketukan sebelum penutup agar bunyi penutup jelas. Tidak ada perubahan tempo pada ruang diam pengiring.\n\nApa fungsi ruang diam pengiring pada rancangan itu?",
+      "explanation": "Diam satu bagian dapat menata tekstur tanpa menghentikan aliran waktu kelompok.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "32c48cf39ff87c341699ea34a85e80ffb0fd1dc483ceef83fa6c9d5170bee288",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390428",
+          "question_id": "97800",
+          "option_text": "menandai bahwa alat tidak boleh masuk lagi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390430",
+          "question_id": "97800",
+          "option_text": "menghentikan tempo seluruh kelompok",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390432",
+          "question_id": "97800",
+          "option_text": "kontras sebelum penutup bersama",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "390434",
+          "question_id": "97800",
+          "option_text": "menghapus kewajiban menghitung dua ketukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97800",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97800,
+      "content_version": 1,
+      "fingerprint": "32c48cf39ff87c341699ea34a85e80ffb0fd1dc483ceef83fa6c9d5170bee288",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 71,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84474",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok membuat pola tubuh delapan ketukan. Bagian A empat ketukan: tepuk–diam–ketuk paha–diam. Bagian B harus mempertahankan waktu bunyi A, tetapi menukar sumber tepuk dan ketuk paha. Gerak dilakukan nyaman sesuai arahan guru.\n\nBagian B yang tepat ialah ....",
+      "explanation": "Bunyi tetap pada posisi 1 dan 3, tetapi sumber keduanya ditukar. Posisi diam tidak dipindahkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "206ad154a365d620decceb275dee04d5a90d32bac7d8fb9eac88b157ed4da09a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337642",
+          "question_id": "84474",
+          "option_text": "tepuk–ketuk paha–diam–diam",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337644",
+          "question_id": "84474",
+          "option_text": "ketuk paha–tepuk–diam–diam",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337646",
+          "question_id": "84474",
+          "option_text": "ketuk paha–diam–tepuk–diam",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "337648",
+          "question_id": "84474",
+          "option_text": "diam–tepuk–diam–ketuk paha",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84474",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84474,
+      "content_version": 1,
+      "fingerprint": "206ad154a365d620decceb275dee04d5a90d32bac7d8fb9eac88b157ed4da09a",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 71,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97802",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas membuat aransemen bersahutan. Frasa melodi A dijawab B dengan tinggi awal berbeda, lalu keduanya menutup serempak pada nada do. Pengiring berhenti pada dua ketukan sebelum penutup agar bunyi penutup jelas. Tidak ada perubahan tempo pada ruang diam pengiring.\n\nAgar penutup tetap serempak, pengiring perlu ....",
+      "explanation": "Keserentakan setelah jeda memerlukan acuan waktu serta masuk yang jelas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "20d82197be82173a851e5b6797b59d662ee1fbf17ab214b7e9e20c6e4cf4d203",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390436",
+          "question_id": "97802",
+          "option_text": "hitung diam dan ikuti tanda masuk",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "390438",
+          "question_id": "97802",
+          "option_text": "mengulang A untuk mengisi diam",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390440",
+          "question_id": "97802",
+          "option_text": "masuk ketika merasa cukup lama tanpa acuan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390442",
+          "question_id": "97802",
+          "option_text": "menunggu bunyi penonton",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97802",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97802,
+      "content_version": 1,
+      "fingerprint": "20d82197be82173a851e5b6797b59d662ee1fbf17ab214b7e9e20c6e4cf4d203",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 72,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84476",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok membuat pola tubuh delapan ketukan. Bagian A empat ketukan: tepuk–diam–ketuk paha–diam. Bagian B harus mempertahankan waktu bunyi A, tetapi menukar sumber tepuk dan ketuk paha. Gerak dilakukan nyaman sesuai arahan guru.\n\nUnsur apa yang tetap dan apa yang berubah?",
+      "explanation": "Pertukaran sumber tidak mengubah posisi waktu yang telah ditetapkan. Ciri bunyi pada posisi itu dapat berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "3d61d8de7a6fefffc056294bd5b5f9e43d023f99a1de75c401043a4216548f0d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337650",
+          "question_id": "84476",
+          "option_text": "pola waktu tetap, warna sumber pada tiap posisi berubah",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "337652",
+          "question_id": "84476",
+          "option_text": "tinggi semua nada naik dua tingkat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337654",
+          "question_id": "84476",
+          "option_text": "jumlah ketukan berubah, sumber tetap",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337656",
+          "question_id": "84476",
+          "option_text": "tempo berubah, seluruh sumber tetap",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84476",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84476,
+      "content_version": 1,
+      "fingerprint": "3d61d8de7a6fefffc056294bd5b5f9e43d023f99a1de75c401043a4216548f0d",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 72,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97804",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas membuat aransemen bersahutan. Frasa melodi A dijawab B dengan tinggi awal berbeda, lalu keduanya menutup serempak pada nada do. Pengiring berhenti pada dua ketukan sebelum penutup agar bunyi penutup jelas. Tidak ada perubahan tempo pada ruang diam pengiring.\n\nJika A/B terus bermain melodi masing-masing di penutup, apa yang tidak terpenuhi?",
+      "explanation": "Rancangan meminta perubahan dari bersahutan menjadi akhir bersama pada nada tertentu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "cdc1446fbe175a55d45a8a6b505001d72a17c13d58a99d391773da95cbbe01e2",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390444",
+          "question_id": "97804",
+          "option_text": "perbedaan tinggi awal dua frasa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390446",
+          "question_id": "97804",
+          "option_text": "adanya pengiring sebelum jeda",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390448",
+          "question_id": "97804",
+          "option_text": "jumlah kelompok pembawa melodi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390450",
+          "question_id": "97804",
+          "option_text": "penyatuan pada nada do",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97804",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97804,
+      "content_version": 1,
+      "fingerprint": "cdc1446fbe175a55d45a8a6b505001d72a17c13d58a99d391773da95cbbe01e2",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 73,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84478",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok membuat pola tubuh delapan ketukan. Bagian A empat ketukan: tepuk–diam–ketuk paha–diam. Bagian B harus mempertahankan waktu bunyi A, tetapi menukar sumber tepuk dan ketuk paha. Gerak dilakukan nyaman sesuai arahan guru.\n\nPemain menambah tepuk pada posisi 2 B. Apa akibatnya terhadap tugas?",
+      "explanation": "Menambah bunyi pada posisi yang semula diam mengubah pola waktu, meskipun panjang bagian dapat tetap empat ketukan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "c1254395725dc4390aa59053eb48e285631d57d58f95d1fb413c4b0556e76c9a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337658",
+          "question_id": "84478",
+          "option_text": "warna bunyi semua sumber menjadi sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337660",
+          "question_id": "84478",
+          "option_text": "jumlah ketukan otomatis menjadi lima",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337662",
+          "question_id": "84478",
+          "option_text": "pola waktu B tidak lagi sama dengan A",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "337664",
+          "question_id": "84478",
+          "option_text": "A berubah meskipun tidak dimainkan ulang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84478",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84478,
+      "content_version": 1,
+      "fingerprint": "c1254395725dc4390aa59053eb48e285631d57d58f95d1fb413c4b0556e76c9a",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 73,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97806",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas membuat aransemen bersahutan. Frasa melodi A dijawab B dengan tinggi awal berbeda, lalu keduanya menutup serempak pada nada do. Pengiring berhenti pada dua ketukan sebelum penutup agar bunyi penutup jelas. Tidak ada perubahan tempo pada ruang diam pengiring.\n\nBentuk latihan yang paling terarah ialah ....",
+      "explanation": "Tiga unsur tersebut memuat titik koordinasi yang menentukan akhir aransemen.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "c6861e45b9b610d161f99d2a8a733c827e18684f2d7e438f16798a38bee6fb07",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390452",
+          "question_id": "97806",
+          "option_text": "mengulang pembuka A saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390454",
+          "question_id": "97806",
+          "option_text": "memainkan tiap bagian bebas tanpa batas",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390456",
+          "question_id": "97806",
+          "option_text": "mengganti seluruh lagu sebelum mencoba sambungan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390458",
+          "question_id": "97806",
+          "option_text": "akhir B–jeda–penutup bersama",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97806",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97806,
+      "content_version": 1,
+      "fingerprint": "c6861e45b9b610d161f99d2a8a733c827e18684f2d7e438f16798a38bee6fb07",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 74,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84480",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok membuat pola tubuh delapan ketukan. Bagian A empat ketukan: tepuk–diam–ketuk paha–diam. Bagian B harus mempertahankan waktu bunyi A, tetapi menukar sumber tepuk dan ketuk paha. Gerak dilakukan nyaman sesuai arahan guru.\n\nUntuk mengingat karya tanpa rekaman, catatan yang paling membantu ialah ....",
+      "explanation": "Catatan perlu merekam kapan bunyi atau diam terjadi serta sumber yang digunakan. Legenda membuat simbol dapat dibaca bersama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "85c2d160e2146fecbfdda84c37db23cc3d9784a1316e6231e4d6435bfdb82547",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337666",
+          "question_id": "84480",
+          "option_text": "judul lagu lain yang disukai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337668",
+          "question_id": "84480",
+          "option_text": "nama anggota tanpa peran bunyi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337670",
+          "question_id": "84480",
+          "option_text": "delapan posisi waktu dengan tanda sumber dan diam yang dijelaskan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "337672",
+          "question_id": "84480",
+          "option_text": "daftar nada tanpa posisi sumber dan diam",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84480",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84480,
+      "content_version": 1,
+      "fingerprint": "85c2d160e2146fecbfdda84c37db23cc3d9784a1316e6231e4d6435bfdb82547",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 74,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97808",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas membuat aransemen bersahutan. Frasa melodi A dijawab B dengan tinggi awal berbeda, lalu keduanya menutup serempak pada nada do. Pengiring berhenti pada dua ketukan sebelum penutup agar bunyi penutup jelas. Tidak ada perubahan tempo pada ruang diam pengiring.\n\nApa yang perlu dicatat dalam partitur sederhana?",
+      "explanation": "Notasi berfungsi mengomunikasikan keputusan struktur serta hubungan waktu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "bdfe80f648ecf63c1acebbcce2a5dec9cbacca1fcbf0f3f0832b1f0891bfe2a3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390460",
+          "question_id": "97808",
+          "option_text": "semua alat harus mempunyai pola sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390462",
+          "question_id": "97808",
+          "option_text": "hanya warna pakaian pemain",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390464",
+          "question_id": "97808",
+          "option_text": "giliran, lama diam dan tempat penutup",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "390466",
+          "question_id": "97808",
+          "option_text": "judul tanpa urutan bagian",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97808",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97808,
+      "content_version": 1,
+      "fingerprint": "bdfe80f648ecf63c1acebbcce2a5dec9cbacca1fcbf0f3f0832b1f0891bfe2a3",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 75,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84482",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok membuat pola tubuh delapan ketukan. Bagian A empat ketukan: tepuk–diam–ketuk paha–diam. Bagian B harus mempertahankan waktu bunyi A, tetapi menukar sumber tepuk dan ketuk paha. Gerak dilakukan nyaman sesuai arahan guru.\n\nJika satu gerak tidak nyaman bagi pemain, cara mempertahankan gagasan karya ialah ....",
+      "explanation": "Gagasan pola waktu dapat dipertahankan sambil menyesuaikan sumber melalui arahan guru. Revisi perlu dinyatakan dan dicoba bersama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "fe7708d16f81d70d8a6f7ce29adca73406046756ac623ec08325847e13455aa9",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337674",
+          "question_id": "84482",
+          "option_text": "ganti tempo setiap kali gerak itu muncul",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337676",
+          "question_id": "84482",
+          "option_text": "memaksa gerak agar catatan tidak berubah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337678",
+          "question_id": "84482",
+          "option_text": "hapus seluruh waktu diam tanpa diskusi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337680",
+          "question_id": "84482",
+          "option_text": "pilih sumber aman lain pada posisi waktu yang sama lalu uji hasilnya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84482",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84482,
+      "content_version": 1,
+      "fingerprint": "fe7708d16f81d70d8a6f7ce29adca73406046756ac623ec08325847e13455aa9",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 75,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97810",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tersedia pianika pembawa melodi, tepuk sebagai iringan, dan bunyi lonceng penutup. Kelompok ingin bagian awal tipis, bagian tengah lebih penuh, lalu akhir kembali tipis. Semua alat layak dipakai. Tujuan perubahan terutama tekstur atau banyak-sedikitnya lapisan bunyi, bukan menaikkan tempo.\n\nRencana paling sesuai ialah ....",
+      "explanation": "Penambahan dan pengurangan lapisan mengikuti kurva tipis–penuh–tipis yang ditetapkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "c88595224cb1c5788f23b5e73714d1ac45c2acd0e2ffb71ddc5f214dd7bfa199",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390468",
+          "question_id": "97810",
+          "option_text": "awal semua alat, tengah hanya pianika, akhir semua alat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390470",
+          "question_id": "97810",
+          "option_text": "awal pianika; tengah tambah tepuk; akhir tipis",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "390472",
+          "question_id": "97810",
+          "option_text": "setiap bagian hanya pianika tetapi tempo makin cepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390474",
+          "question_id": "97810",
+          "option_text": "semua alat berbunyi terus dari awal sampai akhir",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97810",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97810,
+      "content_version": 1,
+      "fingerprint": "c88595224cb1c5788f23b5e73714d1ac45c2acd0e2ffb71ddc5f214dd7bfa199",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 76,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84484",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lirik asli kelas untuk contoh ini adalah “Ki-ta sa-yang bu-mi”, enam suku kata. Pembuat ingin satu awal nada untuk tiap suku kata, urut tanpa pengulangan kata. Nada terakhir boleh ditahan dua ketukan; semua nada sebelumnya satu ketukan.\n\nBerapa awal nada yang dibutuhkan?",
+      "explanation": "Ada enam suku kata: ki, ta, sa, yang, bu, mi. Satu awal nada untuk setiap suku kata membutuhkan enam awal nada.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "d95511e66cf1949a0857e74d19808b38cf67806c9dde7901eedf4c7f98020b10",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337682",
+          "question_id": "84484",
+          "option_text": "enam",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "337684",
+          "question_id": "84484",
+          "option_text": "tujuh",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337686",
+          "question_id": "84484",
+          "option_text": "lima",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337688",
+          "question_id": "84484",
+          "option_text": "delapan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84484",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84484,
+      "content_version": 1,
+      "fingerprint": "d95511e66cf1949a0857e74d19808b38cf67806c9dde7901eedf4c7f98020b10",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 76,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97812",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tersedia pianika pembawa melodi, tepuk sebagai iringan, dan bunyi lonceng penutup. Kelompok ingin bagian awal tipis, bagian tengah lebih penuh, lalu akhir kembali tipis. Semua alat layak dipakai. Tujuan perubahan terutama tekstur atau banyak-sedikitnya lapisan bunyi, bukan menaikkan tempo.\n\nMengapa memainkan pianika lebih keras belum sama dengan menambah lapisan?",
+      "explanation": "Kekuatan dan jumlah/peran lapisan bunyi merupakan aspek berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "1f85b701d2438b0b04d453f9f207c9f7e7ac93096b71903b2ed3a2fcfccca8e4",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390476",
+          "question_id": "97812",
+          "option_text": "bunyi keras pasti terdiri atas banyak instrumen",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390478",
+          "question_id": "97812",
+          "option_text": "pianika tidak mempunyai dinamika",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390480",
+          "question_id": "97812",
+          "option_text": "dinamika berbeda dari jumlah lapisan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "390482",
+          "question_id": "97812",
+          "option_text": "tekstur hanya menunjukkan tinggi nada",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97812",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97812,
+      "content_version": 1,
+      "fingerprint": "1f85b701d2438b0b04d453f9f207c9f7e7ac93096b71903b2ed3a2fcfccca8e4",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 77,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84486",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lirik asli kelas untuk contoh ini adalah “Ki-ta sa-yang bu-mi”, enam suku kata. Pembuat ingin satu awal nada untuk tiap suku kata, urut tanpa pengulangan kata. Nada terakhir boleh ditahan dua ketukan; semua nada sebelumnya satu ketukan.\n\nJika nada terakhir ditahan dua ketukan, lama seluruh frasa ialah ....",
+      "explanation": "Lima nada awal masing-masing satu ketukan dan nada terakhir dua ketukan. Totalnya tujuh, dengan enam awal nada.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "44bc3bad27d39c82aed5dcd4055c10affdd2b43cda886f0063e3ef02f3ec57f5",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337690",
+          "question_id": "84486",
+          "option_text": "tujuh ketukan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "337692",
+          "question_id": "84486",
+          "option_text": "dua belas ketukan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337694",
+          "question_id": "84486",
+          "option_text": "enam ketukan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337696",
+          "question_id": "84486",
+          "option_text": "delapan ketukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84486",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84486,
+      "content_version": 1,
+      "fingerprint": "44bc3bad27d39c82aed5dcd4055c10affdd2b43cda886f0063e3ef02f3ec57f5",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 77,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97814",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tersedia pianika pembawa melodi, tepuk sebagai iringan, dan bunyi lonceng penutup. Kelompok ingin bagian awal tipis, bagian tengah lebih penuh, lalu akhir kembali tipis. Semua alat layak dipakai. Tujuan perubahan terutama tekstur atau banyak-sedikitnya lapisan bunyi, bukan menaikkan tempo.\n\nApa yang perlu diatur agar bagian tengah tidak menutupi melodi?",
+      "explanation": "Lapisan tambahan perlu mendukung, bukan otomatis mengalahkan materi utama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "bb204992d96c3aadc50176b5e764b539671670945b0e34a32f68dc718edba731",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390484",
+          "question_id": "97814",
+          "option_text": "menghapus melodi di tengah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390486",
+          "question_id": "97814",
+          "option_text": "mempercepat semua alat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390488",
+          "question_id": "97814",
+          "option_text": "kekuatan serta kepadatan tepuk",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "390490",
+          "question_id": "97814",
+          "option_text": "meminta pianika berhenti tanpa perubahan rancangan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97814",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97814,
+      "content_version": 1,
+      "fingerprint": "bb204992d96c3aadc50176b5e764b539671670945b0e34a32f68dc718edba731",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 78,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84488",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lirik asli kelas untuk contoh ini adalah “Ki-ta sa-yang bu-mi”, enam suku kata. Pembuat ingin satu awal nada untuk tiap suku kata, urut tanpa pengulangan kata. Nada terakhir boleh ditahan dua ketukan; semua nada sebelumnya satu ketukan.\n\nPemain memulai nada terakhir dua kali untuk menutup dua ketukan. Apa yang berbeda dari rencana?",
+      "explanation": "Rencana menahan satu awal nada pada suku kata terakhir. Memulai ulang menambah artikulasi yang tidak diminta.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "ad9fe05f9bd321182f7dc7f00d795efec5f0ac29d6d89e9ef818fb2a56070c05",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337698",
+          "question_id": "84488",
+          "option_text": "satu nada tahan berubah menjadi dua awal nada",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "337700",
+          "question_id": "84488",
+          "option_text": "tempo pasti melambat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337702",
+          "question_id": "84488",
+          "option_text": "semua nada awal menjadi diam",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337704",
+          "question_id": "84488",
+          "option_text": "jumlah suku kata asli bertambah dengan sendirinya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84488",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84488,
+      "content_version": 1,
+      "fingerprint": "ad9fe05f9bd321182f7dc7f00d795efec5f0ac29d6d89e9ef818fb2a56070c05",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 78,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97816",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tersedia pianika pembawa melodi, tepuk sebagai iringan, dan bunyi lonceng penutup. Kelompok ingin bagian awal tipis, bagian tengah lebih penuh, lalu akhir kembali tipis. Semua alat layak dipakai. Tujuan perubahan terutama tekstur atau banyak-sedikitnya lapisan bunyi, bukan menaikkan tempo.\n\nJika lonceng berbunyi sepanjang akhir, apa perlu diperiksa?",
+      "explanation": "Perubahan durasi sebuah peran dapat mengubah susunan yang direncanakan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "0ff9d3d1a675dd01bc71ea579be9ed994641415d74426228cb3fd8597fa5d5cf",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390492",
+          "question_id": "97816",
+          "option_text": "apakah judul lagu mempunyai huruf yang sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390494",
+          "question_id": "97816",
+          "option_text": "peran lonceng terhadap tekstur akhir",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "390496",
+          "question_id": "97816",
+          "option_text": "apakah nama alat paling panjang",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "390498",
+          "question_id": "97816",
+          "option_text": "apakah semua pemain menyukai warna lonceng",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97816",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97816,
+      "content_version": 1,
+      "fingerprint": "0ff9d3d1a675dd01bc71ea579be9ed994641415d74426228cb3fd8597fa5d5cf",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 79,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84490",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lirik asli kelas untuk contoh ini adalah “Ki-ta sa-yang bu-mi”, enam suku kata. Pembuat ingin satu awal nada untuk tiap suku kata, urut tanpa pengulangan kata. Nada terakhir boleh ditahan dua ketukan; semua nada sebelumnya satu ketukan.\n\nApa yang sebaiknya diperiksa sebelum frasa dipakai dalam lagu utuh?",
+      "explanation": "Penempatan kata perlu terdengar utuh ketika dinyanyikan, bukan hanya terlihat sesuai jumlah pada kertas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "72e9da0018853c60aee35f7f9c5cfd07bcd685391b1462b53e51cb0f4330dac1",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337706",
+          "question_id": "84490",
+          "option_text": "cara memainkan alat yang tidak dipakai pada frasa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337708",
+          "question_id": "84490",
+          "option_text": "hanya tinggi nada pembuka",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337710",
+          "question_id": "84490",
+          "option_text": "kecocokan penempatan suku kata, nada, dan alur waktunya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "337712",
+          "question_id": "84490",
+          "option_text": "hanya banyak pemain yang tersedia",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84490",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84490,
+      "content_version": 1,
+      "fingerprint": "72e9da0018853c60aee35f7f9c5cfd07bcd685391b1462b53e51cb0f4330dac1",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 79,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "97818",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tersedia pianika pembawa melodi, tepuk sebagai iringan, dan bunyi lonceng penutup. Kelompok ingin bagian awal tipis, bagian tengah lebih penuh, lalu akhir kembali tipis. Semua alat layak dipakai. Tujuan perubahan terutama tekstur atau banyak-sedikitnya lapisan bunyi, bukan menaikkan tempo.\n\nBukti yang paling kuat untuk menilai tekstur ialah ....",
+      "explanation": "Tekstur terjadi sepanjang waktu melalui hubungan lapisan yang masuk dan keluar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-06-sd/seni-musik/05-aransemen-sederhana; CP 046/H/KR/2025; 2026-11-23.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-23 15:49:29",
+      "updated_at": "2026-11-23 15:49:29",
+      "answer_key": null,
+      "fingerprint": "130c9870df4ac0e2adaa961df7770498c7300b442d5f1499a863a55472bcd077",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "390500",
+          "question_id": "97818",
+          "option_text": "panjang teks program",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "390502",
+          "question_id": "97818",
+          "option_text": "jumlah penonton yang berdiri",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "390504",
+          "question_id": "97818",
+          "option_text": "urutan masuk dan keluar tiap lapisan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "390506",
+          "question_id": "97818",
+          "option_text": "foto semua alat sebelum dimainkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "97818",
+          "subject_id": "28",
+          "grade_id": "8",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_6"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 97818,
+      "content_version": 1,
+      "fingerprint": "130c9870df4ac0e2adaa961df7770498c7300b442d5f1499a863a55472bcd077",
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "number": 80,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "84492",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lirik asli kelas untuk contoh ini adalah “Ki-ta sa-yang bu-mi”, enam suku kata. Pembuat ingin satu awal nada untuk tiap suku kata, urut tanpa pengulangan kata. Nada terakhir boleh ditahan dua ketukan; semua nada sebelumnya satu ketukan.\n\nJika pembuat ingin satu suku kata memakai dua nada, apa yang perlu diubah?",
+      "explanation": "Dua nada pada satu suku kata merupakan pilihan musikal lain, tetapi tidak lagi mengikuti batas satu awal nada per suku kata yang ditetapkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/seni-musik/05-komposisi-pendek; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 09:00:37",
+      "updated_at": "2026-11-21 09:00:37",
+      "answer_key": null,
+      "fingerprint": "01b5a05e96ba2ff3fa1022201a0a75026998b22dca09f0ba053aff20c013684e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "337714",
+          "question_id": "84492",
+          "option_text": "warna sumber bunyi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "337716",
+          "question_id": "84492",
+          "option_text": "nama semua suku kata",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "337718",
+          "question_id": "84492",
+          "option_text": "asal bahasa kata bumi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "337720",
+          "question_id": "84492",
+          "option_text": "ketentuan satu awal nada per suku kata pada rancangan awal",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "84492",
+          "subject_id": "28",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "seni-musik",
+          "subject_name": "Seni Musik",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 84492,
+      "content_version": 1,
+      "fingerprint": "01b5a05e96ba2ff3fa1022201a0a75026998b22dca09f0ba053aff20c013684e",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek",
+      "number": 80,
+      "source_subject": "seni-musik",
+      "target_subject": "seni-musik",
+      "target_material": 5,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  }
+]

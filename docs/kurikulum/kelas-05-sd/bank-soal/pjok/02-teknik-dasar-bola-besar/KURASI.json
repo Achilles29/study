@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 41,
+  "shared": 59,
+  "csv_sha256": "ff5992465c2589348b083a58de48b8fb72856a4f66b611ed50ff9312e1597124",
+  "alignment": "Teknik bola besar: kontrol, umpan, giring, perkenaan serta penyesuaian posisi dan laju.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pjok/02-teknik-dasar-bola-besar/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "69267681b5b3ed9b2c48feb628c034f84bba4dc1f1f2c95d24123b5e9a36d7ed",
+      "expected_answer": "menyelaraskan arah kaki tumpu dan bidang sentuh dengan sasaran",
+      "reason": "Temuan terkait arah kaki tumpu/bidang sentuh, bukan kekurangan jangkauan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 5,
+      "question_sha256": "dad4a32da9d768e790998d6e8d59d1c53956a004139ccb7de9d6209664e7267c",
+      "expected_answer": "bola masih dapat lepas dari jangkauan sesudah sentuhan",
+      "reason": "Kontak sesaat tidak sama dengan bola dikuasai.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "ab214ed3e24971eb7fec7839e7b81ba4271b4b0db7536146e6c06eee20518d6b",
+      "expected_answer": "bola mengikuti lintasan yang diminta dan dikuasai pasangan",
+      "reason": "Tugas mencakup pantulan yang diminta dan penguasaan penerima.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai teknik/keputusan gerak, bukan matematika yang hanya dilabeli olahraga.",
+    "Sembilan gambar berbeda dibuka; bentuk, data, label, dan panah dicocokkan dengan konteks.",
+    "Aturan modifikasi disebut dalam soal; satuan data, keadaan pengukuran dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dasar atletik ditulis baru untuk menghindari naskah satuan menempel serta dominasi hitungan pada sumber lama.",
+    "Satu dasar bola besar diganti agar bahasa pilihan jawaban natural.",
+    "Kalimat tentang laju bola kecil diperjelas.",
+    "Larangan lari membawa bola dan posisi C di luar zona akhir ditegaskan agar kunci strategi tidak menambahkan asumsi.",
+    "Penjelasan waktu peralihan ritmik diperjelas.",
+    "Kepala panah diagram dukungan ditempatkan di luar lingkaran pemain agar terlihat."
+  ],
+  "limits": [
+    "Dasar bersama mempertahankan ID dan isi, bukan salinan; paket bukan 800 butir baru.",
+    "Pemeriksaan otomatis dan model terpilih tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau dijamin sebagai kisi-kisi lomba tertentu.",
+    "Soal pengetahuan tidak menggantikan praktik gerak dengan guru; data latihan bukan diagnosis atau resep latihan universal."
+  ]
+}

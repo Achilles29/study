@@ -1,0 +1,3072 @@
+{
+  "bahasa-indonesia": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "bahasa-inggris": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "informatika": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "ips": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "koding-dan-kecerdasan-artifisial": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "pendidikan-pancasila": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "pjok": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "prakarya-budi-daya": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "prakarya-kerajinan": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "prakarya-pengolahan": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "prakarya-rekayasa": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "seni-musik": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "seni-rupa": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "seni-tari": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "informatika-kompetitif": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "logika-dan-riset": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "matematika-olimpiade": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "sains-olimpiade-ipa": {
+    "1": [
+      {
+        "difficulty": "mudah",
+        "prompt": "Ujung akar bawang diperiksa dengan mikroskop. Unit kecil yang tersusun rapat terlihat berulang. Unit dasar kehidupan yang sedang diamati adalah …. ",
+        "answer": "sel",
+        "wrong": [
+          "organ",
+          "sistem organ",
+          "populasi"
+        ],
+        "explanation": "Sel adalah unit struktural dan fungsional dasar makhluk hidup; akar merupakan organ yang tersusun dari banyak sel.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-01",
+          "variant": 2,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Bagian sel membatasi isi sel dari lingkungan dan mengatur pertukaran zat. Bagian itu ialah …. ",
+        "answer": "membran plasma",
+        "wrong": [
+          "kromosom",
+          "nukleolus",
+          "dinding pembuluh"
+        ],
+        "explanation": "Membran plasma menjadi batas selektif; tidak semua zat dapat melintasinya dengan cara dan laju sama.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-02",
+          "variant": 3,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Sel daun hijau memiliki organel yang menangkap energi cahaya untuk fotosintesis. Organel yang dimaksud adalah …. ",
+        "answer": "kloroplas",
+        "wrong": [
+          "ribosom",
+          "lisosom",
+          "sentriol"
+        ],
+        "explanation": "Kloroplas mengandung sistem penangkap cahaya untuk fotosintesis; bukan semua sel tumbuhan memiliki kloroplas.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-03",
+          "variant": 4,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Pada preparat sel hewan, bagian yang menyimpan sebagian besar DNA tampak dibatasi membran. Bagian itu adalah …. ",
+        "answer": "inti sel",
+        "wrong": [
+          "dinding sel",
+          "vakuola kontraktil",
+          "ruang antarsel"
+        ],
+        "explanation": "Pada sel hewan eukariotik, sebagian besar DNA berada di inti; sedikit DNA juga terdapat di mitokondria.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-04",
+          "variant": 5,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Ribosom berperan langsung dalam proses …. ",
+        "answer": "pembuatan protein",
+        "wrong": [
+          "penyimpanan seluruh air tubuh",
+          "pemantulan cahaya",
+          "pembentukan dinding kaca"
+        ],
+        "explanation": "Ribosom merangkai asam amino menjadi protein berdasarkan informasi yang diterjemahkan sel.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-05",
+          "variant": 6,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Sel otot banyak memerlukan ATP untuk bekerja. Organel yang penting dalam respirasi aerob penghasil ATP adalah …. ",
+        "answer": "mitokondria",
+        "wrong": [
+          "dinding sel",
+          "nukleolus saja",
+          "vakuola makanan saja"
+        ],
+        "explanation": "Mitokondria berperan dalam respirasi aerob yang menghasilkan ATP; mitokondria tidak membuat makanan melalui fotosintesis.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-06",
+          "variant": 7,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Epidermis bawang mempunyai batas luar kaku di luar membran. Struktur yang membantu menopang bentuk sel tersebut ialah …. ",
+        "answer": "dinding sel",
+        "wrong": [
+          "selubung saraf",
+          "kapsul sendi",
+          "pupil"
+        ],
+        "explanation": "Dinding sel tumbuhan terletak di luar membran plasma dan membantu menopang serta melindungi sel.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-07",
+          "variant": 8,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Sel tumbuhan dewasa sering memiliki ruang besar berisi cairan yang membantu menjaga tekanan turgor. Ruang itu adalah …. ",
+        "answer": "vakuola sentral",
+        "wrong": [
+          "alveolus",
+          "kapiler",
+          "kromatid"
+        ],
+        "explanation": "Vakuola sentral menyimpan cairan dan zat terlarut, serta berperan dalam tekanan turgor sel tumbuhan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-08",
+          "variant": 9,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Sekelompok sel dengan fungsi sejenis membentuk …. ",
+        "answer": "jaringan",
+        "wrong": [
+          "ekosistem",
+          "individu baru selalu",
+          "komunitas"
+        ],
+        "explanation": "Jaringan merupakan organisasi beberapa sel yang bekerja dalam fungsi tertentu; organ dapat tersusun dari beberapa jaringan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-09",
+          "variant": 10,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Otot, jaringan saraf, dan jaringan ikat bekerja bersama di jantung. Dalam organisasi kehidupan, jantung termasuk …. ",
+        "answer": "organ",
+        "wrong": [
+          "organel",
+          "molekul tunggal",
+          "populasi"
+        ],
+        "explanation": "Organ tersusun dari beberapa jaringan yang bekerja bersama menjalankan fungsi tertentu.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-10",
+          "variant": 11,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Hewan dan tumbuhan sama-sama memiliki …. ",
+        "answer": "membran plasma dan ribosom",
+        "wrong": [
+          "dinding sel dan kloroplas pada semua selnya",
+          "akar dan batang",
+          "stomata dan rambut akar"
+        ],
+        "explanation": "Membran plasma dan ribosom terdapat pada sel hewan maupun tumbuhan; dinding sel dan kloroplas bukan ciri sel hewan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-11",
+          "variant": 12,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Bakteri tetap dapat membuat protein meskipun tidak mempunyai inti bermembran. Struktur yang tetap dimilikinya untuk pembuatan protein adalah …. ",
+        "answer": "ribosom",
+        "wrong": [
+          "kloroplas wajib",
+          "inti sel hewan",
+          "dinding dari tulang"
+        ],
+        "explanation": "Sel prokariotik seperti bakteri mempunyai ribosom; tidak adanya inti bermembran bukan berarti tidak memiliki DNA atau mesin pembuat protein.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-12",
+          "variant": 13,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Cairan dan bagian sel di antara membran plasma dan inti pada sel eukariotik disebut bagian dari …. ",
+        "answer": "sitoplasma",
+        "wrong": [
+          "rongga dada",
+          "lapisan ozon",
+          "xilem dewasa saja"
+        ],
+        "explanation": "Sitoplasma mencakup sitosol dan komponen di luar inti yang berada dalam membran plasma.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-13",
+          "variant": 14,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Sebuah gambar memperlihatkan organisme bersel satu. Manakah pernyataan yang tepat? ",
+        "answer": "satu selnya menjalankan fungsi kehidupan organisme itu",
+        "wrong": [
+          "organisme itu pasti tidak memiliki DNA",
+          "sel itu tidak memerlukan energi",
+          "organisme itu pasti tersusun dari banyak organ"
+        ],
+        "explanation": "Organisme uniseluler menjalankan fungsi kehidupan dalam satu sel; bentuk organisasinya berbeda dari organisme multiseluler.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-14",
+          "variant": 15,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Akar menyerap air melalui sel rambut akar. Bentuk memanjang rambut akar terutama membantu …. ",
+        "answer": "memperluas permukaan kontak dengan tanah",
+        "wrong": [
+          "mengubah akar menjadi daun",
+          "meniadakan kebutuhan air",
+          "menggantikan seluruh jaringan pengangkut"
+        ],
+        "explanation": "Rambut akar menambah luas permukaan kontak, mendukung penyerapan; fungsi pengangkutan tetap melibatkan jaringan lain.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-15",
+          "variant": 16,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Lapisan sel yang rapat menutupi permukaan bagian tubuh tumbuhan. Fungsi perlindungan ini berkaitan dengan jaringan …. ",
+        "answer": "epidermis",
+        "wrong": [
+          "otot lurik",
+          "darah merah",
+          "tulang rawan"
+        ],
+        "explanation": "Epidermis membatasi permukaan tubuh tumbuhan dan membantu perlindungan; jenis jaringan hewan pada opsi lain tidak sesuai.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-16",
+          "variant": 17,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Air diangkut dari akar menuju bagian atas tumbuhan terutama melalui …. ",
+        "answer": "xilem",
+        "wrong": [
+          "floem saja untuk semua air",
+          "epidermis hewan",
+          "ribosom"
+        ],
+        "explanation": "Xilem berperan mengangkut air dan mineral; floem terutama mengangkut hasil fotosintesis dari sumber ke bagian yang memerlukan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-17",
+          "variant": 18,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Hasil fotosintesis dari daun dapat diangkut ke bagian tumbuhan lain melalui …. ",
+        "answer": "floem",
+        "wrong": [
+          "neuron",
+          "alveolus",
+          "pembuluh limfa hewan"
+        ],
+        "explanation": "Floem mengangkut zat organik hasil fotosintesis; arah transport bergantung hubungan sumber dan tempat penggunaan atau penyimpanan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-18",
+          "variant": 19,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Pada mikroskop cahaya, bagian yang digunakan mata untuk melihat bayangan adalah …. ",
+        "answer": "lensa okuler",
+        "wrong": [
+          "meja benda",
+          "penjepit preparat",
+          "kaki mikroskop"
+        ],
+        "explanation": "Okuler merupakan lensa di sisi mata; objektif berada di dekat preparat dan membentuk bayangan yang kemudian diperbesar okuler.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-19",
+          "variant": 20,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Lensa yang letaknya paling dekat dengan preparat pada mikroskop disebut …. ",
+        "answer": "objektif",
+        "wrong": [
+          "okuler",
+          "diafragma mata",
+          "cermin datar kamar"
+        ],
+        "explanation": "Objektif adalah lensa dekat objek; penggantian objektif dapat mengubah perbesaran dan luas bidang pandang.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-20",
+          "variant": 21,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Preparat terlalu gelap, tetapi fokus sudah benar. Pengaturan yang langsung berkaitan dengan banyaknya cahaya adalah …. ",
+        "answer": "diafragma atau sumber cahaya",
+        "wrong": [
+          "mengganti nama sampel",
+          "menambah umur sampel",
+          "menghitung jumlah kromosom"
+        ],
+        "explanation": "Diafragma dan sumber cahaya mengatur pencahayaan; memutar fokus tidak dengan sendirinya menambah cahaya.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-21",
+          "variant": 22,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Saat pindah ke objektif berperbesaran tinggi, mengapa pengamatan dimulai dari objek yang sudah berada di tengah? ",
+        "answer": "bidang pandang mengecil sehingga objek mudah keluar dari pandangan",
+        "wrong": [
+          "sel selalu membesar di dalam preparat",
+          "DNA langsung bertambah",
+          "semua warna preparat hilang"
+        ],
+        "explanation": "Pusatkan objek pada perbesaran rendah agar masih terlihat ketika bidang pandang menyempit pada perbesaran lebih tinggi.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-22",
+          "variant": 23,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Larutan pewarna pada preparat digunakan sesuai petunjuk guru. Tujuan utamanya dalam pengamatan sel adalah …. ",
+        "answer": "meningkatkan kontras bagian tertentu",
+        "wrong": [
+          "membuat sel pasti hidup selamanya",
+          "mengubah semua sel menjadi bakteri",
+          "menghitung massa tubuh"
+        ],
+        "explanation": "Pewarna dapat memperjelas struktur tertentu dengan meningkatkan kontras; sebagian teknik pewarnaan justru menggunakan preparat yang tidak hidup.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-23",
+          "variant": 24,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Oksigen bergerak dari daerah berkonsentrasi tinggi ke rendah melalui lintasan yang dapat dilaluinya. Perpindahan bersih semacam ini disebut …. ",
+        "answer": "difusi",
+        "wrong": [
+          "pembelahan organ",
+          "fotosintesis",
+          "pembuahan"
+        ],
+        "explanation": "Difusi merupakan perpindahan bersih partikel mengikuti perbedaan konsentrasi; arah bersih berbeda dari gerak acak tiap partikel.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-24",
+          "variant": 25,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Osmosis secara khusus berkaitan dengan perpindahan …. ",
+        "answer": "air melalui membran selektif",
+        "wrong": [
+          "semua zat padat melalui dinding kaca",
+          "cahaya melalui inti",
+          "seluruh organ ke tempat baru"
+        ],
+        "explanation": "Osmosis adalah perpindahan air melalui membran selektif yang dipengaruhi perbedaan potensial air; pada model sederhana dibahas melalui kepekatan larutan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-25",
+          "variant": 26,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Sel penjaga mengapit pori stomata pada daun. Struktur yang diapit itu berkaitan langsung dengan …. ",
+        "answer": "pertukaran gas dan pelepasan uap air",
+        "wrong": [
+          "pengunyahan makanan",
+          "pembentukan tulang",
+          "pendengaran"
+        ],
+        "explanation": "Stomata merupakan pori yang memungkinkan pertukaran gas dan keluarnya uap air; bukaan dipengaruhi keadaan sel penjaga.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-26",
+          "variant": 27,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Jaringan saraf membawa informasi melalui sel khusus yang disebut …. ",
+        "answer": "neuron",
+        "wrong": [
+          "eritrosit tumbuhan",
+          "rambut akar",
+          "sel penjaga"
+        ],
+        "explanation": "Neuron merupakan sel jaringan saraf yang berperan menerima dan meneruskan informasi dalam bentuk sinyal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-27",
+          "variant": 28,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Jaringan otot berbeda dari jaringan pelindung karena sel otot memiliki kemampuan khusus untuk …. ",
+        "answer": "berkontraksi",
+        "wrong": [
+          "membuat dinding kaca",
+          "menjadi kloroplas",
+          "menghentikan semua reaksi kimia"
+        ],
+        "explanation": "Kemampuan kontraksi mendukung gerak; jaringan yang menutup permukaan memiliki struktur dan peran berbeda.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-28",
+          "variant": 29,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Dua gambar sel diperbesar berbeda. Untuk membandingkan ukuran asli sel, informasi yang paling diperlukan ialah …. ",
+        "answer": "skala atau perbesaran masing-masing gambar",
+        "wrong": [
+          "warna bingkai halaman",
+          "nama fotografer saja",
+          "harga kertas gambar"
+        ],
+        "explanation": "Ukuran gambar tidak sama dengan ukuran asli; skala atau perbesaran diperlukan agar perbandingan adil.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-29",
+          "variant": 30,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Model sel dibuat dari plastisin. Mengapa model itu perlu disertai penjelasan keterbatasan? ",
+        "answer": "warna dan ukuran bagiannya belum tentu menyerupai sel sebenarnya",
+        "wrong": [
+          "semua bagian plastisin pasti hidup",
+          "model selalu lebih akurat daripada pengamatan",
+          "model tidak boleh digunakan untuk belajar"
+        ],
+        "explanation": "Model menyederhanakan struktur; penjelasan keterbatasan mencegah warna atau proporsi model dianggap sebagai fakta biologis.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-dasar-30",
+          "variant": 31,
+          "case_family": "sel-dasar",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sel akar dan sel daun berasal dari tumbuhan yang sama. Sel akar yang diamati tidak memiliki kloroplas. Kesimpulan yang dapat dipertahankan adalah …. ",
+        "answer": "tidak semua sel tumbuhan berfotosintesis",
+        "wrong": [
+          "akar itu pasti bukan bagian tumbuhan",
+          "semua sel daun tidak mempunyai DNA",
+          "tumbuhan tidak memerlukan respirasi"
+        ],
+        "explanation": "Fungsi sel berbeda menurut jaringan; akar biasanya tidak terkena cahaya dan tidak memiliki kloroplas seperti jaringan daun hijau.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-01",
+          "variant": 2,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sel hewan dimasukkan ke larutan yang lebih encer daripada isi sel. Dalam model ini membran dapat dilalui air, zat terlarut tidak dapat keluar, dan proses aktif diabaikan. Arah perpindahan air bersih mula-mula adalah …. ",
+        "answer": "masuk ke sel",
+        "wrong": [
+          "keluar dari sel",
+          "selalu nol tanpa memandang kepekatan",
+          "berubah menjadi aliran protein"
+        ],
+        "explanation": "Pada model larutan encer, air bergerak bersih menuju sisi lebih pekat melalui membran selektif; ini bukan ramalan seluruh respons sel nyata.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-02",
+          "variant": 3,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sel tumbuhan layu setelah diletakkan dalam larutan garam pekat. Jika membran masih utuh dan larutan lebih pekat daripada isi sel, penjelasan awal yang sesuai adalah …. ",
+        "answer": "air keluar dan tekanan turgor berkurang",
+        "wrong": [
+          "garam selalu mengubah sel menjadi hewan",
+          "dinding sel berubah menjadi inti",
+          "air masuk sehingga isi sel pasti makin tegang"
+        ],
+        "explanation": "Perbedaan kepekatan dapat membuat air keluar secara osmosis; berkurangnya turgor berkaitan dengan kelayuan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-03",
+          "variant": 4,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Dua sel memiliki ukuran luar sama. Sel A mempunyai lebih banyak lipatan membran pada bagian pertukaran zat. Dalam kondisi lain sama, lipatan itu terutama menambah …. ",
+        "answer": "luas permukaan pertukaran",
+        "wrong": [
+          "jumlah organ dalam tubuh",
+          "diameter luar yang wajib lebih besar",
+          "volume inti yang pasti nol"
+        ],
+        "explanation": "Lipatan menambah luas permukaan tanpa harus memperbesar ukuran luar dengan proporsi sama; ini dapat mendukung pertukaran zat.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-04",
+          "variant": 5,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sel X mempunyai inti bermembran dan dinding sel, tetapi kloroplas tidak tampak. Mengapa data ini belum cukup untuk menyebut X sel hewan? ",
+        "answer": "sel tumbuhan tertentu juga tidak memiliki kloroplas",
+        "wrong": [
+          "semua sel hewan memiliki dinding sel",
+          "inti bermembran hanya milik bakteri",
+          "tidak tampaknya kloroplas membuktikan tidak ada membran"
+        ],
+        "explanation": "Dinding sel bukan ciri umum sel hewan; sel akar tumbuhan dapat memiliki inti dan dinding tanpa kloroplas.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-05",
+          "variant": 6,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Suatu zat berpindah melawan gradien konsentrasi dengan bantuan protein membran dan energi sel. Proses ini lebih sesuai dengan …. ",
+        "answer": "transpor aktif",
+        "wrong": [
+          "difusi sederhana tanpa energi",
+          "aliran cahaya",
+          "pembelahan seluruh jaringan"
+        ],
+        "explanation": "Transpor melawan gradien memerlukan sumber energi dan mekanisme pengangkut; berbeda dari difusi sederhana mengikuti gradien.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-06",
+          "variant": 7,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sel akar menyerap ion mineral tertentu meskipun konsentrasinya di dalam sel sudah lebih tinggi. Data tambahan manakah mendukung keterlibatan transpor aktif? ",
+        "answer": "penyerapan menurun saat pasokan energi sel dibatasi dalam percobaan terkontrol",
+        "wrong": [
+          "warna label berubah",
+          "pot sampel diganti namanya",
+          "pengamat duduk lebih dekat"
+        ],
+        "explanation": "Ketergantungan pada energi dalam kondisi terkontrol mendukung peran transpor aktif; data ini tetap perlu dinilai bersama pengendalian faktor lain.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-07",
+          "variant": 8,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sebuah preparat tampak mempunyai banyak ruang kosong karena sel rusak saat ditutup kaca. Tindakan ilmiah yang tepat ialah …. ",
+        "answer": "menyiapkan ulang preparat dan membandingkan hasilnya",
+        "wrong": [
+          "menganggap semua ruang kosong sebagai inti",
+          "menghapus catatan kerusakan",
+          "menyimpulkan semua jaringan selalu berongga"
+        ],
+        "explanation": "Artefak preparasi dapat menyerupai struktur; mengulang preparasi dan mencatat prosedur membantu membedakannya dari ciri jaringan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-08",
+          "variant": 9,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Dua kelompok menghitung sel pada bidang pandang berbeda luas. Agar kepadatan dapat dibandingkan, mereka perlu …. ",
+        "answer": "membagi jumlah sel dengan luas pengamatan yang sesuai",
+        "wrong": [
+          "membandingkan jumlah mentah saja",
+          "mengubah nama kelompok",
+          "menggunakan warna pena sama saja"
+        ],
+        "explanation": "Kepadatan menyatakan jumlah per satuan luas; jumlah mentah dari luas berbeda tidak langsung sebanding.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-09",
+          "variant": 10,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Mikroskop membuat bayangan lebih besar, tetapi dua titik berdekatan masih menyatu. Masalah yang belum teratasi terutama ialah …. ",
+        "answer": "daya pisah atau resolusi",
+        "wrong": [
+          "jumlah huruf pada label",
+          "banyaknya kaki mikroskop",
+          "arah tulisan buku"
+        ],
+        "explanation": "Perbesaran membesarkan bayangan; kemampuan memisahkan dua titik bergantung resolusi, bukan perbesaran semata.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-10",
+          "variant": 11,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Objektif diperbesar, lalu bagian sel keluar dari fokus. Langkah yang aman pada mikroskop sekolah sesuai petunjuk alat adalah …. ",
+        "answer": "menggunakan pengatur halus sambil menjaga jarak objektif dari preparat",
+        "wrong": [
+          "menekan objektif kuat ke kaca",
+          "mengetuk preparat dengan objektif",
+          "memutar pengatur kasar tanpa memperhatikan jarak"
+        ],
+        "explanation": "Perbesaran tinggi biasanya memiliki jarak kerja kecil; pengatur halus dan pengawasan jarak membantu mencegah benturan objektif dengan kaca.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-11",
+          "variant": 12,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Daun tetap melakukan respirasi ketika tidak ada cahaya. Pernyataan yang menjelaskan hal ini adalah …. ",
+        "answer": "fotosintesis dan respirasi merupakan proses berbeda",
+        "wrong": [
+          "mitokondria hanya ada pada hewan",
+          "tanpa cahaya semua reaksi sel berhenti seketika",
+          "respirasi selalu menghasilkan klorofil"
+        ],
+        "explanation": "Respirasi menghasilkan ATP dari pemecahan zat organik dan dapat berlangsung tanpa cahaya; fotosintesis memerlukan energi cahaya untuk tahap penangkapannya.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-12",
+          "variant": 13,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Jaringan daun memiliki banyak kloroplas, sedangkan jaringan otot memiliki banyak mitokondria. Hubungan yang paling tepat adalah …. ",
+        "answer": "kelimpahan organel berkaitan dengan fungsi khusus sel",
+        "wrong": [
+          "semua organel dapat saling mengganti tanpa batas",
+          "sel otot berfotosintesis lebih tinggi",
+          "jumlah organel tidak pernah berhubungan dengan fungsi"
+        ],
+        "explanation": "Sel terspesialisasi memiliki perangkat yang mendukung kebutuhannya; kloroplas mendukung fotosintesis dan mitokondria mendukung produksi ATP aerob.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-13",
+          "variant": 14,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Satu sel ragi membentuk tunas yang kemudian dapat menjadi individu baru. Peristiwa ini menunjukkan …. ",
+        "answer": "organisme uniseluler dapat berkembang biak",
+        "wrong": [
+          "semua jaringan selalu berasal dari tunas ragi",
+          "ragi tidak memiliki materi genetik",
+          "setiap tunas merupakan organ hewan"
+        ],
+        "explanation": "Ragi merupakan organisme uniseluler eukariotik; pertunasan adalah salah satu cara perkembangbiakannya.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-14",
+          "variant": 15,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Jaringan penutup di sisi luar akar berbeda susunannya dari jaringan pengangkut di dalam. Mengapa satu organ mempunyai lebih dari satu jaringan? ",
+        "answer": "organ menjalankan fungsi yang memerlukan kerja beberapa jaringan",
+        "wrong": [
+          "jaringan selalu dapat bekerja tanpa sel",
+          "setiap jaringan adalah organisme terpisah",
+          "semua jaringan mempunyai fungsi identik"
+        ],
+        "explanation": "Struktur organisasi organ memadukan fungsi perlindungan, penyerapan, pengangkutan, dan dukungan melalui jaringan berbeda.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-15",
+          "variant": 16,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Dalam sampel air, benda bergerak mengikuti arus. Mengapa gerak itu saja belum cukup untuk menyebutnya organisme? ",
+        "answer": "benda mati juga dapat dipindahkan arus",
+        "wrong": [
+          "semua benda bergerak pasti sel hidup",
+          "organisme tidak pernah bergerak",
+          "arus membuktikan adanya inti"
+        ],
+        "explanation": "Gerak akibat gaya luar bukan bukti tunggal kehidupan. Perlu bukti struktur sel dan proses kehidupan lain dengan pengamatan yang tepat.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-16",
+          "variant": 17,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sampel A diamati hidup, sampel B telah difiksasi. Mengapa keduanya tidak langsung dapat dibandingkan untuk laju pergerakan organel? ",
+        "answer": "fiksasi menghentikan proses hidup dan dapat mengubah keadaan sampel",
+        "wrong": [
+          "sampel hidup tidak memiliki organel",
+          "fiksasi selalu mempercepat semua gerak",
+          "huruf A menentukan kecepatan"
+        ],
+        "explanation": "Perlakuan preparasi berbeda memengaruhi proses yang diukur; kondisi sampel harus sebanding untuk membandingkan laju.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-17",
+          "variant": 18,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Larutan luar dan dalam sel dibuat sama kepekatannya dalam model sederhana, dan membran tetap dapat dilalui air. Pernyataan yang tepat ialah …. ",
+        "answer": "air tetap bergerak dua arah tetapi tidak ada perpindahan bersih awal",
+        "wrong": [
+          "semua molekul air berhenti total",
+          "membran berubah menjadi kaca",
+          "air hanya dapat masuk"
+        ],
+        "explanation": "Keseimbangan dinamis memungkinkan gerak dua arah; jumlah rata-rata yang masuk dan keluar sama sehingga perpindahan bersih nol.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-18",
+          "variant": 19,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Pengamatan mikroskop hanya memperlihatkan batas sel dan inti; mitokondria tidak terlihat jelas. Kesimpulan yang tepat adalah …. ",
+        "answer": "alat atau preparasi mungkin belum cukup untuk menampakkannya",
+        "wrong": [
+          "sel itu pasti tidak mempunyai mitokondria",
+          "inti pasti mitokondria yang membesar",
+          "semua organel lain telah hilang"
+        ],
+        "explanation": "Tidak teramati berbeda dari tidak ada. Resolusi, kontras, pewarnaan, dan jenis sel perlu dipertimbangkan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-19",
+          "variant": 20,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Seorang murid menggambar semua inti sel tepat di pusat. Pada preparat, beberapa inti berada dekat tepi. Perbaikan gambar yang tepat ialah …. ",
+        "answer": "mengikuti letak inti yang teramati dan mencatat variasinya",
+        "wrong": [
+          "memindahkan semua inti ke pusat agar seragam",
+          "menghapus sel yang tidak cocok",
+          "menganggap inti dekat tepi sebagai debu tanpa pemeriksaan"
+        ],
+        "explanation": "Gambar ilmiah merekam pengamatan; model umum tidak boleh memaksa semua spesimen memiliki tata letak identik.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-20",
+          "variant": 21,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Dinding sel tumbuhan tetap terlihat, tetapi isi sel sedikit menjauh darinya pada larutan pekat. Fenomena ini paling sesuai dengan …. ",
+        "answer": "plasmolisis akibat keluarnya air",
+        "wrong": [
+          "terbentuknya tulang baru",
+          "hilangnya seluruh dinding sel",
+          "fotosintesis yang berlipat dua pasti"
+        ],
+        "explanation": "Air keluar mengurangi volume protoplas; membran dapat menjauh dari dinding. Dinding dan membran merupakan struktur berbeda.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-21",
+          "variant": 22,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sel tumbuhan dikembalikan dari larutan pekat ke air yang lebih encer. Jika sel masih hidup dan membran utuh, perubahan awal yang mungkin adalah …. ",
+        "answer": "air masuk dan turgor dapat meningkat",
+        "wrong": [
+          "dinding sel langsung larut seluruhnya",
+          "inti wajib membelah saat itu juga",
+          "semua protein berubah menjadi garam"
+        ],
+        "explanation": "Arah bersih air mengikuti perbedaan potensial air; pemulihan turgor mungkin terjadi jika kerusakan tidak menetap.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-22",
+          "variant": 23,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Dua irisan batang dibuat dengan ketebalan berbeda. Irisan tebal tampak memiliki lapisan bertumpuk. Mengapa ketebalan perlu dikendalikan? ",
+        "answer": "sel yang saling menutupi dapat mengaburkan struktur dan hitungan",
+        "wrong": [
+          "ketebalan menentukan nama tumbuhan",
+          "irisan tebal selalu tidak memiliki sel",
+          "irisan tipis selalu menghilangkan DNA"
+        ],
+        "explanation": "Ketebalan memengaruhi cahaya dan tumpang tindih objek; irisan sebanding membuat perbandingan lebih dapat dipercaya.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-23",
+          "variant": 24,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Satu gambar sel di buku berbentuk kotak, tetapi sel hewan pada preparat lebih tidak beraturan. Penjelasan yang tepat ialah …. ",
+        "answer": "bentuk sel dipengaruhi struktur dan fungsi, gambar buku dapat disederhanakan",
+        "wrong": [
+          "semua sel nyata wajib berbentuk kotak",
+          "sel yang tidak kotak pasti bukan sel",
+          "gambar membuktikan hewan mempunyai dinding sel"
+        ],
+        "explanation": "Sel memiliki ragam bentuk; dinding sel tumbuhan memberi penopang berbeda dari membran sel hewan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-24",
+          "variant": 25,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sel rambut akar dan sel penjaga sama-sama sel tumbuhan. Hal yang paling membedakan peran keduanya ialah …. ",
+        "answer": "rambut akar mendukung penyerapan, sel penjaga mengatur bukaan stomata",
+        "wrong": [
+          "rambut akar menyusun jantung, sel penjaga menyusun tulang",
+          "keduanya tidak memiliki membran",
+          "keduanya selalu berfungsi sebagai neuron"
+        ],
+        "explanation": "Diferensiasi membuat sel menjalankan peran khusus walau berasal dari organisme yang sama.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-25",
+          "variant": 26,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Pada pemotongan daun, tampak epidermis luar dan jaringan berkloroplas di bagian dalam. Data ini paling langsung mendukung bahwa …. ",
+        "answer": "satu organ terdiri atas jaringan dengan ciri berbeda",
+        "wrong": [
+          "setiap jaringan merupakan spesies berbeda",
+          "epidermis bukan bagian daun",
+          "daun tidak tersusun dari sel"
+        ],
+        "explanation": "Pengamatan beberapa jaringan dalam satu daun memperlihatkan organisasi di atas tingkat sel.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-26",
+          "variant": 27,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Sebuah sel masih memiliki DNA tetapi ribosomnya tidak berfungsi. Proses yang paling langsung terganggu adalah …. ",
+        "answer": "pembuatan protein baru",
+        "wrong": [
+          "masuknya cahaya ke mata pengamat",
+          "gerak meja mikroskop",
+          "pencetakan label sampel"
+        ],
+        "explanation": "DNA menyimpan informasi, sedangkan ribosom diperlukan untuk menerjemahkan informasi menjadi rantai protein.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-27",
+          "variant": 28,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Preparat dari satu daun menunjukkan beberapa sel rusak. Mengapa hasilnya tidak cukup untuk menyatakan semua sel spesies itu mudah rusak? ",
+        "answer": "sampel kecil dan kerusakan saat preparasi belum disingkirkan",
+        "wrong": [
+          "semua sel dalam spesies selalu identik keadaannya",
+          "kerusakan kaca membuktikan pewarisan sifat",
+          "satu daun mewakili setiap kondisi tanpa batas"
+        ],
+        "explanation": "Generalisasi membutuhkan sampel dan kontrol lebih luas; kerusakan prosedural merupakan penjelasan alternatif.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-28",
+          "variant": 29,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Dalam diagram, panah menunjukkan sel → jaringan → organ → sistem organ. Panah itu terutama menjelaskan …. ",
+        "answer": "tingkat organisasi yang makin kompleks",
+        "wrong": [
+          "urutan satu sel berubah menjadi semua spesies",
+          "perpindahan energi cahaya saja",
+          "ukuran setiap organel yang selalu sama"
+        ],
+        "explanation": "Diagram menghubungkan tingkat organisasi pada organisme multiseluler, bukan proses bahwa satu sel secara langsung menjadi sistem organ tanpa pembentukan jaringan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-29",
+          "variant": 30,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Mengapa foto mikroskop yang dipotong dan diperbesar lagi perlu memakai batang skala yang ikut berubah proporsional? ",
+        "answer": "angka perbesaran cetak dapat berubah, sedangkan batang skala yang menyatu dengan foto tetap memberi acuan",
+        "wrong": [
+          "pemotongan otomatis mengubah ukuran asli sel",
+          "batang skala hanya hiasan",
+          "semua foto harus mempunyai ukuran halaman sama"
+        ],
+        "explanation": "Pembesaran tampilan mengubah ukuran gambar; batang skala yang diperbesar bersama objek mempertahankan perbandingan panjang asli.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "sel-terapan-30",
+          "variant": 31,
+          "case_family": "sel-terapan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Pada foto mikroskop, batang skala 20 μm tercetak sepanjang 8 mm. Panjang sel pada cetakan yang sama 8 mm. Berapa panjang asli sel dalam μm?",
+        "answer": "20",
+        "wrong": [
+          "22",
+          "24",
+          "18"
+        ],
+        "explanation": "Perbandingan panjang sel dengan batang skala sama pada foto. Panjang asli = panjang cetak sel/8 ×20 μm.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "skala-sel-0",
+          "variant": 1,
+          "case_family": "skala-sel",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "scale",
+          "picture": 8,
+          "bar": 8,
+          "actual": 20
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Bidang A seluas 2 mm² memuat 40 sel, bidang B seluas 5 mm² memuat 70 sel. Berapa sel/mm² selisih kepadatan A dikurangi B?",
+        "answer": "6",
+        "wrong": [
+          "7",
+          "8",
+          "5"
+        ],
+        "explanation": "Kepadatan A=10a dan B=7a sel/mm². Membandingkan jumlah mentah akan menyesatkan karena luasnya berbeda.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "kepadatan-sel-0",
+          "variant": 1,
+          "case_family": "kepadatan-sel",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "density_difference",
+          "count1": 40,
+          "area1": 2,
+          "count2": 70,
+          "area2": 5
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua model sel berbentuk kubus mempunyai rusuk 2 μm dan 4 μm. Berapa kali rasio luas permukaan terhadap volume kubus kecil dibanding kubus besar? Anggap seluruh permukaan bertukar zat.",
+        "answer": "2",
+        "wrong": [
+          "4",
+          "8",
+          "1"
+        ],
+        "explanation": "Untuk kubus, rasio luas/volume=6/s. Ketika rusuk dilipatduakan, rasio turun menjadi setengah, sehingga rasio kubus kecil dua kali rasio kubus besar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "luas-volume-0",
+          "variant": 1,
+          "case_family": "luas-volume",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "sa_volume_ratio",
+          "small": 2,
+          "large": 4
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Model kultur dimulai dengan 2 sel. Setiap 30 menit semua sel membelah sekali menjadi dua, tanpa kematian. Sesudah 90 menit, berapa sel menurut model?",
+        "answer": "16",
+        "wrong": [
+          "12",
+          "18",
+          "8"
+        ],
+        "explanation": "Terdapat tiga putaran pembelahan; jumlah dikalikan 2³, bukan sekadar ditambah dua pada setiap putaran.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "populasi-pembelahan-0",
+          "variant": 1,
+          "case_family": "populasi-pembelahan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "doubling",
+          "start": 2,
+          "rounds": 3
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua irisan tanaman masing-masing bermassa awal 10 g. Setelah perlakuan, massa irisan uji menjadi 12 g, kontrol menjadi 11 g. Dalam analisis ini perubahan bersih didefinisikan sebagai kenaikan uji dikurangi kenaikan kontrol. Berapa perubahan bersihnya dalam gram?",
+        "answer": "1",
+        "wrong": [
+          "2",
+          "3",
+          "4"
+        ],
+        "explanation": "Kenaikan uji a gram dan kontrol 1 gram; perubahan bersih menurut definisi yang diberikan adalah a−1. Data massa tidak langsung membuktikan mekanisme tunggal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "koreksi-kontrol-0",
+          "variant": 1,
+          "case_family": "koreksi-kontrol",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "difference_in_change",
+          "initial1": 10,
+          "final1": 12,
+          "initial2": 10,
+          "final2": 11
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Bidang pandang mikroskop berbentuk lingkaran. Ketika objektif diganti, diameter bidang menjadi setengah semula. Kepadatan sel dianggap seragam, dan bidang awal memuat 32 sel. Berapa sel yang diharapkan pada bidang baru?",
+        "answer": "8",
+        "wrong": [
+          "16",
+          "4",
+          "32"
+        ],
+        "explanation": "Luas lingkaran sebanding kuadrat diameter; diameter setengah berarti luas seperempat. Perkiraan jumlah sel menjadi seperempat, dengan asumsi kepadatan seragam.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "bidang-pandang-0",
+          "variant": 1,
+          "case_family": "bidang-pandang",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "field_count",
+          "old_count": 32,
+          "diameter_ratio": "1/2"
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Pewarna uji dalam model memberi label mati pada sel bermembran bocor. Sampel berisi 40 sel, dan 8 berlabel mati. Berapa persen sel yang tidak berlabel mati? Pewarna tidak dipakai untuk menilai fungsi organel lain.",
+        "answer": "80",
+        "wrong": [
+          "20",
+          "75",
+          "85"
+        ],
+        "explanation": "Sel tidak berlabel sebanyak 16a dari total 20a, yakni 80%. Hasil ini merupakan indikator dalam model pewarna, bukan bukti bahwa seluruh fungsi sel normal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "fraksi-hidup-0",
+          "variant": 1,
+          "case_family": "fraksi-hidup",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "percent_remaining",
+          "total": 40,
+          "removed": 8
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua ruang bervolume tetap sama, L dan R, masing-masing 1 mL. L mengandung 2 mg gula, R 5 mg. Dinding pemisah tidak dapat dilalui gula; tidak ada reaksi dan tidak ada aliran air. Partikel yang boleh lewat berdifusi mengikuti gradien. Kesimpulan yang sesuai untuk gula ialah ….",
+        "answer": "perbedaan konsentrasi gula tidak hilang lewat perpindahan gula",
+        "wrong": [
+          "gula di L pasti menjadi nol seketika",
+          "jumlah gula gabungan pasti bertambah",
+          "gula otomatis berubah menjadi protein"
+        ],
+        "explanation": "Ikuti sifat membran yang dinyatakan. Difusi hanya menyamakan zat yang bisa melewati pemisah; total gula tetap karena tidak ada reaksi atau aliran keluar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "membran-menahan-gula-0",
+          "variant": 1,
+          "case_family": "membran-menahan-gula",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "qualitative",
+          "rule": "selective_membrane",
+          "permeable": false
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua ruang bervolume tetap sama, L dan R, masing-masing 1 mL. L mengandung 2 mg gula, R 5 mg. Dinding pemisah dapat dilalui gula; tidak ada reaksi dan tidak ada aliran air. Partikel yang boleh lewat berdifusi mengikuti gradien. Kesimpulan yang sesuai untuk gula ialah ….",
+        "answer": "konsentrasi gula dapat mendekati sama di kedua sisi",
+        "wrong": [
+          "gula di L pasti menjadi nol seketika",
+          "jumlah gula gabungan pasti bertambah",
+          "gula otomatis berubah menjadi protein"
+        ],
+        "explanation": "Ikuti sifat membran yang dinyatakan. Difusi hanya menyamakan zat yang bisa melewati pemisah; total gula tetap karena tidak ada reaksi atau aliran keluar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "membran-melewatkan-gula-0",
+          "variant": 1,
+          "case_family": "membran-melewatkan-gula",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "qualitative",
+          "rule": "selective_membrane",
+          "permeable": true
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Empat potongan jaringan identik direndam selama 10 menit. Air murni membuatnya lebih kaku, larutan pekat membuatnya lebih lemas, kontrol tanpa perendaman hampir tetap. Semua perlakuan diulang. Peneliti mengklaim bahwa perubahan ini membuktikan DNA berubah dalam hitungan menit. Tanggapan paling kuat ialah ….",
+        "answer": "perubahan turgor akibat perpindahan air cukup menjelaskan data tanpa bukti perubahan DNA",
+        "wrong": [
+          "DNA pasti hilang seluruhnya pada setiap perendaman",
+          "pengulangan membuat semua dugaan otomatis benar",
+          "hasil kontrol tidak perlu dipakai karena hampir tetap"
+        ],
+        "explanation": "Data kekakuan sejalan dengan perubahan kandungan air dan turgor. Klaim perubahan DNA memerlukan pengukuran DNA; lama perendaman saja tidak menyediakan bukti itu.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "penyebab-turgor-0",
+          "variant": 1,
+          "case_family": "penyebab-turgor",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Pada foto mikroskop, batang skala 20 μm tercetak sepanjang 8 mm. Panjang sel pada cetakan yang sama 12 mm. Berapa panjang asli sel dalam μm?",
+        "answer": "30",
+        "wrong": [
+          "32",
+          "34",
+          "28"
+        ],
+        "explanation": "Perbandingan panjang sel dengan batang skala sama pada foto. Panjang asli = panjang cetak sel/8 ×20 μm.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "skala-sel-1",
+          "variant": 2,
+          "case_family": "skala-sel",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "scale",
+          "picture": 12,
+          "bar": 8,
+          "actual": 20
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Bidang A seluas 2 mm² memuat 60 sel, bidang B seluas 5 mm² memuat 105 sel. Berapa sel/mm² selisih kepadatan A dikurangi B?",
+        "answer": "9",
+        "wrong": [
+          "10",
+          "11",
+          "8"
+        ],
+        "explanation": "Kepadatan A=10a dan B=7a sel/mm². Membandingkan jumlah mentah akan menyesatkan karena luasnya berbeda.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "kepadatan-sel-1",
+          "variant": 2,
+          "case_family": "kepadatan-sel",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "density_difference",
+          "count1": 60,
+          "area1": 2,
+          "count2": 105,
+          "area2": 5
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua model sel berbentuk kubus mempunyai rusuk 3 μm dan 6 μm. Berapa kali rasio luas permukaan terhadap volume kubus kecil dibanding kubus besar? Anggap seluruh permukaan bertukar zat.",
+        "answer": "2",
+        "wrong": [
+          "4",
+          "8",
+          "1"
+        ],
+        "explanation": "Untuk kubus, rasio luas/volume=6/s. Ketika rusuk dilipatduakan, rasio turun menjadi setengah, sehingga rasio kubus kecil dua kali rasio kubus besar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "luas-volume-1",
+          "variant": 2,
+          "case_family": "luas-volume",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "sa_volume_ratio",
+          "small": 3,
+          "large": 6
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Model kultur dimulai dengan 3 sel. Setiap 30 menit semua sel membelah sekali menjadi dua, tanpa kematian. Sesudah 90 menit, berapa sel menurut model?",
+        "answer": "24",
+        "wrong": [
+          "18",
+          "27",
+          "12"
+        ],
+        "explanation": "Terdapat tiga putaran pembelahan; jumlah dikalikan 2³, bukan sekadar ditambah dua pada setiap putaran.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "populasi-pembelahan-1",
+          "variant": 2,
+          "case_family": "populasi-pembelahan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "doubling",
+          "start": 3,
+          "rounds": 3
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua irisan tanaman masing-masing bermassa awal 10 g. Setelah perlakuan, massa irisan uji menjadi 13 g, kontrol menjadi 11 g. Dalam analisis ini perubahan bersih didefinisikan sebagai kenaikan uji dikurangi kenaikan kontrol. Berapa perubahan bersihnya dalam gram?",
+        "answer": "2",
+        "wrong": [
+          "3",
+          "4",
+          "5"
+        ],
+        "explanation": "Kenaikan uji a gram dan kontrol 1 gram; perubahan bersih menurut definisi yang diberikan adalah a−1. Data massa tidak langsung membuktikan mekanisme tunggal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "koreksi-kontrol-1",
+          "variant": 2,
+          "case_family": "koreksi-kontrol",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "difference_in_change",
+          "initial1": 10,
+          "final1": 13,
+          "initial2": 10,
+          "final2": 11
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Bidang pandang mikroskop berbentuk lingkaran. Ketika objektif diganti, diameter bidang menjadi setengah semula. Kepadatan sel dianggap seragam, dan bidang awal memuat 48 sel. Berapa sel yang diharapkan pada bidang baru?",
+        "answer": "12",
+        "wrong": [
+          "24",
+          "6",
+          "48"
+        ],
+        "explanation": "Luas lingkaran sebanding kuadrat diameter; diameter setengah berarti luas seperempat. Perkiraan jumlah sel menjadi seperempat, dengan asumsi kepadatan seragam.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "bidang-pandang-1",
+          "variant": 2,
+          "case_family": "bidang-pandang",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "field_count",
+          "old_count": 48,
+          "diameter_ratio": "1/2"
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Pewarna uji dalam model memberi label mati pada sel bermembran bocor. Sampel berisi 60 sel, dan 12 berlabel mati. Berapa persen sel yang tidak berlabel mati? Pewarna tidak dipakai untuk menilai fungsi organel lain.",
+        "answer": "80",
+        "wrong": [
+          "20",
+          "75",
+          "85"
+        ],
+        "explanation": "Sel tidak berlabel sebanyak 16a dari total 20a, yakni 80%. Hasil ini merupakan indikator dalam model pewarna, bukan bukti bahwa seluruh fungsi sel normal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "fraksi-hidup-1",
+          "variant": 2,
+          "case_family": "fraksi-hidup",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "percent_remaining",
+          "total": 60,
+          "removed": 12
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua ruang bervolume tetap sama, L dan R, masing-masing 1 mL. L mengandung 3 mg gula, R 6 mg. Dinding pemisah tidak dapat dilalui gula; tidak ada reaksi dan tidak ada aliran air. Partikel yang boleh lewat berdifusi mengikuti gradien. Kesimpulan yang sesuai untuk gula ialah ….",
+        "answer": "perbedaan konsentrasi gula tidak hilang lewat perpindahan gula",
+        "wrong": [
+          "gula di L pasti menjadi nol seketika",
+          "jumlah gula gabungan pasti bertambah",
+          "gula otomatis berubah menjadi protein"
+        ],
+        "explanation": "Ikuti sifat membran yang dinyatakan. Difusi hanya menyamakan zat yang bisa melewati pemisah; total gula tetap karena tidak ada reaksi atau aliran keluar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "membran-menahan-gula-1",
+          "variant": 2,
+          "case_family": "membran-menahan-gula",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "qualitative",
+          "rule": "selective_membrane",
+          "permeable": false
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua ruang bervolume tetap sama, L dan R, masing-masing 1 mL. L mengandung 3 mg gula, R 6 mg. Dinding pemisah dapat dilalui gula; tidak ada reaksi dan tidak ada aliran air. Partikel yang boleh lewat berdifusi mengikuti gradien. Kesimpulan yang sesuai untuk gula ialah ….",
+        "answer": "konsentrasi gula dapat mendekati sama di kedua sisi",
+        "wrong": [
+          "gula di L pasti menjadi nol seketika",
+          "jumlah gula gabungan pasti bertambah",
+          "gula otomatis berubah menjadi protein"
+        ],
+        "explanation": "Ikuti sifat membran yang dinyatakan. Difusi hanya menyamakan zat yang bisa melewati pemisah; total gula tetap karena tidak ada reaksi atau aliran keluar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "membran-melewatkan-gula-1",
+          "variant": 2,
+          "case_family": "membran-melewatkan-gula",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "qualitative",
+          "rule": "selective_membrane",
+          "permeable": true
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Empat potongan jaringan identik direndam selama 15 menit. Air murni membuatnya lebih kaku, larutan pekat membuatnya lebih lemas, kontrol tanpa perendaman hampir tetap. Semua perlakuan diulang. Peneliti mengklaim bahwa perubahan ini membuktikan DNA berubah dalam hitungan menit. Tanggapan paling kuat ialah ….",
+        "answer": "perubahan turgor akibat perpindahan air cukup menjelaskan data tanpa bukti perubahan DNA",
+        "wrong": [
+          "DNA pasti hilang seluruhnya pada setiap perendaman",
+          "pengulangan membuat semua dugaan otomatis benar",
+          "hasil kontrol tidak perlu dipakai karena hampir tetap"
+        ],
+        "explanation": "Data kekakuan sejalan dengan perubahan kandungan air dan turgor. Klaim perubahan DNA memerlukan pengukuran DNA; lama perendaman saja tidak menyediakan bukti itu.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "penyebab-turgor-1",
+          "variant": 2,
+          "case_family": "penyebab-turgor",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Pada foto mikroskop, batang skala 20 μm tercetak sepanjang 8 mm. Panjang sel pada cetakan yang sama 16 mm. Berapa panjang asli sel dalam μm?",
+        "answer": "40",
+        "wrong": [
+          "42",
+          "44",
+          "38"
+        ],
+        "explanation": "Perbandingan panjang sel dengan batang skala sama pada foto. Panjang asli = panjang cetak sel/8 ×20 μm.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "skala-sel-2",
+          "variant": 3,
+          "case_family": "skala-sel",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "scale",
+          "picture": 16,
+          "bar": 8,
+          "actual": 20
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Bidang A seluas 2 mm² memuat 80 sel, bidang B seluas 5 mm² memuat 140 sel. Berapa sel/mm² selisih kepadatan A dikurangi B?",
+        "answer": "12",
+        "wrong": [
+          "13",
+          "14",
+          "11"
+        ],
+        "explanation": "Kepadatan A=10a dan B=7a sel/mm². Membandingkan jumlah mentah akan menyesatkan karena luasnya berbeda.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "kepadatan-sel-2",
+          "variant": 3,
+          "case_family": "kepadatan-sel",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "density_difference",
+          "count1": 80,
+          "area1": 2,
+          "count2": 140,
+          "area2": 5
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua model sel berbentuk kubus mempunyai rusuk 4 μm dan 8 μm. Berapa kali rasio luas permukaan terhadap volume kubus kecil dibanding kubus besar? Anggap seluruh permukaan bertukar zat.",
+        "answer": "2",
+        "wrong": [
+          "4",
+          "8",
+          "1"
+        ],
+        "explanation": "Untuk kubus, rasio luas/volume=6/s. Ketika rusuk dilipatduakan, rasio turun menjadi setengah, sehingga rasio kubus kecil dua kali rasio kubus besar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "luas-volume-2",
+          "variant": 3,
+          "case_family": "luas-volume",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "sa_volume_ratio",
+          "small": 4,
+          "large": 8
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Model kultur dimulai dengan 4 sel. Setiap 30 menit semua sel membelah sekali menjadi dua, tanpa kematian. Sesudah 90 menit, berapa sel menurut model?",
+        "answer": "32",
+        "wrong": [
+          "24",
+          "36",
+          "16"
+        ],
+        "explanation": "Terdapat tiga putaran pembelahan; jumlah dikalikan 2³, bukan sekadar ditambah dua pada setiap putaran.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "populasi-pembelahan-2",
+          "variant": 3,
+          "case_family": "populasi-pembelahan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "doubling",
+          "start": 4,
+          "rounds": 3
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua irisan tanaman masing-masing bermassa awal 10 g. Setelah perlakuan, massa irisan uji menjadi 14 g, kontrol menjadi 11 g. Dalam analisis ini perubahan bersih didefinisikan sebagai kenaikan uji dikurangi kenaikan kontrol. Berapa perubahan bersihnya dalam gram?",
+        "answer": "3",
+        "wrong": [
+          "4",
+          "5",
+          "6"
+        ],
+        "explanation": "Kenaikan uji a gram dan kontrol 1 gram; perubahan bersih menurut definisi yang diberikan adalah a−1. Data massa tidak langsung membuktikan mekanisme tunggal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "koreksi-kontrol-2",
+          "variant": 3,
+          "case_family": "koreksi-kontrol",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "difference_in_change",
+          "initial1": 10,
+          "final1": 14,
+          "initial2": 10,
+          "final2": 11
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Bidang pandang mikroskop berbentuk lingkaran. Ketika objektif diganti, diameter bidang menjadi setengah semula. Kepadatan sel dianggap seragam, dan bidang awal memuat 64 sel. Berapa sel yang diharapkan pada bidang baru?",
+        "answer": "16",
+        "wrong": [
+          "32",
+          "8",
+          "64"
+        ],
+        "explanation": "Luas lingkaran sebanding kuadrat diameter; diameter setengah berarti luas seperempat. Perkiraan jumlah sel menjadi seperempat, dengan asumsi kepadatan seragam.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "bidang-pandang-2",
+          "variant": 3,
+          "case_family": "bidang-pandang",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "field_count",
+          "old_count": 64,
+          "diameter_ratio": "1/2"
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Pewarna uji dalam model memberi label mati pada sel bermembran bocor. Sampel berisi 80 sel, dan 16 berlabel mati. Berapa persen sel yang tidak berlabel mati? Pewarna tidak dipakai untuk menilai fungsi organel lain.",
+        "answer": "80",
+        "wrong": [
+          "20",
+          "75",
+          "85"
+        ],
+        "explanation": "Sel tidak berlabel sebanyak 16a dari total 20a, yakni 80%. Hasil ini merupakan indikator dalam model pewarna, bukan bukti bahwa seluruh fungsi sel normal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "fraksi-hidup-2",
+          "variant": 3,
+          "case_family": "fraksi-hidup",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "percent_remaining",
+          "total": 80,
+          "removed": 16
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua ruang bervolume tetap sama, L dan R, masing-masing 1 mL. L mengandung 4 mg gula, R 7 mg. Dinding pemisah tidak dapat dilalui gula; tidak ada reaksi dan tidak ada aliran air. Partikel yang boleh lewat berdifusi mengikuti gradien. Kesimpulan yang sesuai untuk gula ialah ….",
+        "answer": "perbedaan konsentrasi gula tidak hilang lewat perpindahan gula",
+        "wrong": [
+          "gula di L pasti menjadi nol seketika",
+          "jumlah gula gabungan pasti bertambah",
+          "gula otomatis berubah menjadi protein"
+        ],
+        "explanation": "Ikuti sifat membran yang dinyatakan. Difusi hanya menyamakan zat yang bisa melewati pemisah; total gula tetap karena tidak ada reaksi atau aliran keluar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "membran-menahan-gula-2",
+          "variant": 3,
+          "case_family": "membran-menahan-gula",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "qualitative",
+          "rule": "selective_membrane",
+          "permeable": false
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua ruang bervolume tetap sama, L dan R, masing-masing 1 mL. L mengandung 4 mg gula, R 7 mg. Dinding pemisah dapat dilalui gula; tidak ada reaksi dan tidak ada aliran air. Partikel yang boleh lewat berdifusi mengikuti gradien. Kesimpulan yang sesuai untuk gula ialah ….",
+        "answer": "konsentrasi gula dapat mendekati sama di kedua sisi",
+        "wrong": [
+          "gula di L pasti menjadi nol seketika",
+          "jumlah gula gabungan pasti bertambah",
+          "gula otomatis berubah menjadi protein"
+        ],
+        "explanation": "Ikuti sifat membran yang dinyatakan. Difusi hanya menyamakan zat yang bisa melewati pemisah; total gula tetap karena tidak ada reaksi atau aliran keluar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "membran-melewatkan-gula-2",
+          "variant": 3,
+          "case_family": "membran-melewatkan-gula",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "qualitative",
+          "rule": "selective_membrane",
+          "permeable": true
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Empat potongan jaringan identik direndam selama 20 menit. Air murni membuatnya lebih kaku, larutan pekat membuatnya lebih lemas, kontrol tanpa perendaman hampir tetap. Semua perlakuan diulang. Peneliti mengklaim bahwa perubahan ini membuktikan DNA berubah dalam hitungan menit. Tanggapan paling kuat ialah ….",
+        "answer": "perubahan turgor akibat perpindahan air cukup menjelaskan data tanpa bukti perubahan DNA",
+        "wrong": [
+          "DNA pasti hilang seluruhnya pada setiap perendaman",
+          "pengulangan membuat semua dugaan otomatis benar",
+          "hasil kontrol tidak perlu dipakai karena hampir tetap"
+        ],
+        "explanation": "Data kekakuan sejalan dengan perubahan kandungan air dan turgor. Klaim perubahan DNA memerlukan pengukuran DNA; lama perendaman saja tidak menyediakan bukti itu.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "penyebab-turgor-2",
+          "variant": 3,
+          "case_family": "penyebab-turgor",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Pada foto mikroskop, batang skala 20 μm tercetak sepanjang 8 mm. Panjang sel pada cetakan yang sama 20 mm. Berapa panjang asli sel dalam μm?",
+        "answer": "50",
+        "wrong": [
+          "52",
+          "54",
+          "48"
+        ],
+        "explanation": "Perbandingan panjang sel dengan batang skala sama pada foto. Panjang asli = panjang cetak sel/8 ×20 μm.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "skala-sel-3",
+          "variant": 4,
+          "case_family": "skala-sel",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "scale",
+          "picture": 20,
+          "bar": 8,
+          "actual": 20
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Bidang A seluas 2 mm² memuat 100 sel, bidang B seluas 5 mm² memuat 175 sel. Berapa sel/mm² selisih kepadatan A dikurangi B?",
+        "answer": "15",
+        "wrong": [
+          "16",
+          "17",
+          "14"
+        ],
+        "explanation": "Kepadatan A=10a dan B=7a sel/mm². Membandingkan jumlah mentah akan menyesatkan karena luasnya berbeda.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "kepadatan-sel-3",
+          "variant": 4,
+          "case_family": "kepadatan-sel",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "density_difference",
+          "count1": 100,
+          "area1": 2,
+          "count2": 175,
+          "area2": 5
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua model sel berbentuk kubus mempunyai rusuk 5 μm dan 10 μm. Berapa kali rasio luas permukaan terhadap volume kubus kecil dibanding kubus besar? Anggap seluruh permukaan bertukar zat.",
+        "answer": "2",
+        "wrong": [
+          "4",
+          "8",
+          "1"
+        ],
+        "explanation": "Untuk kubus, rasio luas/volume=6/s. Ketika rusuk dilipatduakan, rasio turun menjadi setengah, sehingga rasio kubus kecil dua kali rasio kubus besar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "luas-volume-3",
+          "variant": 4,
+          "case_family": "luas-volume",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "sa_volume_ratio",
+          "small": 5,
+          "large": 10
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Model kultur dimulai dengan 5 sel. Setiap 30 menit semua sel membelah sekali menjadi dua, tanpa kematian. Sesudah 90 menit, berapa sel menurut model?",
+        "answer": "40",
+        "wrong": [
+          "30",
+          "45",
+          "20"
+        ],
+        "explanation": "Terdapat tiga putaran pembelahan; jumlah dikalikan 2³, bukan sekadar ditambah dua pada setiap putaran.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "populasi-pembelahan-3",
+          "variant": 4,
+          "case_family": "populasi-pembelahan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "doubling",
+          "start": 5,
+          "rounds": 3
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua irisan tanaman masing-masing bermassa awal 10 g. Setelah perlakuan, massa irisan uji menjadi 15 g, kontrol menjadi 11 g. Dalam analisis ini perubahan bersih didefinisikan sebagai kenaikan uji dikurangi kenaikan kontrol. Berapa perubahan bersihnya dalam gram?",
+        "answer": "4",
+        "wrong": [
+          "5",
+          "6",
+          "7"
+        ],
+        "explanation": "Kenaikan uji a gram dan kontrol 1 gram; perubahan bersih menurut definisi yang diberikan adalah a−1. Data massa tidak langsung membuktikan mekanisme tunggal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "koreksi-kontrol-3",
+          "variant": 4,
+          "case_family": "koreksi-kontrol",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "difference_in_change",
+          "initial1": 10,
+          "final1": 15,
+          "initial2": 10,
+          "final2": 11
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Bidang pandang mikroskop berbentuk lingkaran. Ketika objektif diganti, diameter bidang menjadi setengah semula. Kepadatan sel dianggap seragam, dan bidang awal memuat 80 sel. Berapa sel yang diharapkan pada bidang baru?",
+        "answer": "20",
+        "wrong": [
+          "40",
+          "10",
+          "80"
+        ],
+        "explanation": "Luas lingkaran sebanding kuadrat diameter; diameter setengah berarti luas seperempat. Perkiraan jumlah sel menjadi seperempat, dengan asumsi kepadatan seragam.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "bidang-pandang-3",
+          "variant": 4,
+          "case_family": "bidang-pandang",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "field_count",
+          "old_count": 80,
+          "diameter_ratio": "1/2"
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Pewarna uji dalam model memberi label mati pada sel bermembran bocor. Sampel berisi 100 sel, dan 20 berlabel mati. Berapa persen sel yang tidak berlabel mati? Pewarna tidak dipakai untuk menilai fungsi organel lain.",
+        "answer": "80",
+        "wrong": [
+          "20",
+          "75",
+          "85"
+        ],
+        "explanation": "Sel tidak berlabel sebanyak 16a dari total 20a, yakni 80%. Hasil ini merupakan indikator dalam model pewarna, bukan bukti bahwa seluruh fungsi sel normal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "fraksi-hidup-3",
+          "variant": 4,
+          "case_family": "fraksi-hidup",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "percent_remaining",
+          "total": 100,
+          "removed": 20
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua ruang bervolume tetap sama, L dan R, masing-masing 1 mL. L mengandung 5 mg gula, R 8 mg. Dinding pemisah tidak dapat dilalui gula; tidak ada reaksi dan tidak ada aliran air. Partikel yang boleh lewat berdifusi mengikuti gradien. Kesimpulan yang sesuai untuk gula ialah ….",
+        "answer": "perbedaan konsentrasi gula tidak hilang lewat perpindahan gula",
+        "wrong": [
+          "gula di L pasti menjadi nol seketika",
+          "jumlah gula gabungan pasti bertambah",
+          "gula otomatis berubah menjadi protein"
+        ],
+        "explanation": "Ikuti sifat membran yang dinyatakan. Difusi hanya menyamakan zat yang bisa melewati pemisah; total gula tetap karena tidak ada reaksi atau aliran keluar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "membran-menahan-gula-3",
+          "variant": 4,
+          "case_family": "membran-menahan-gula",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "qualitative",
+          "rule": "selective_membrane",
+          "permeable": false
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Dua ruang bervolume tetap sama, L dan R, masing-masing 1 mL. L mengandung 5 mg gula, R 8 mg. Dinding pemisah dapat dilalui gula; tidak ada reaksi dan tidak ada aliran air. Partikel yang boleh lewat berdifusi mengikuti gradien. Kesimpulan yang sesuai untuk gula ialah ….",
+        "answer": "konsentrasi gula dapat mendekati sama di kedua sisi",
+        "wrong": [
+          "gula di L pasti menjadi nol seketika",
+          "jumlah gula gabungan pasti bertambah",
+          "gula otomatis berubah menjadi protein"
+        ],
+        "explanation": "Ikuti sifat membran yang dinyatakan. Difusi hanya menyamakan zat yang bisa melewati pemisah; total gula tetap karena tidak ada reaksi atau aliran keluar.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "membran-melewatkan-gula-3",
+          "variant": 4,
+          "case_family": "membran-melewatkan-gula",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": {
+          "kind": "qualitative",
+          "rule": "selective_membrane",
+          "permeable": true
+        }
+      },
+      {
+        "difficulty": "sulit",
+        "prompt": "Empat potongan jaringan identik direndam selama 25 menit. Air murni membuatnya lebih kaku, larutan pekat membuatnya lebih lemas, kontrol tanpa perendaman hampir tetap. Semua perlakuan diulang. Peneliti mengklaim bahwa perubahan ini membuktikan DNA berubah dalam hitungan menit. Tanggapan paling kuat ialah ….",
+        "answer": "perubahan turgor akibat perpindahan air cukup menjelaskan data tanpa bukti perubahan DNA",
+        "wrong": [
+          "DNA pasti hilang seluruhnya pada setiap perendaman",
+          "pengulangan membuat semua dugaan otomatis benar",
+          "hasil kontrol tidak perlu dipakai karena hampir tetap"
+        ],
+        "explanation": "Data kekakuan sejalan dengan perubahan kandungan air dan turgor. Klaim perubahan DNA memerlukan pengukuran DNA; lama perendaman saja tidak menyediakan bukti itu.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 1,
+          "design": "penyebab-turgor-3",
+          "variant": 4,
+          "case_family": "penyebab-turgor",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      }
+    ],
+    "2": [
+      {
+        "difficulty": "mudah",
+        "prompt": "Saat tubuh perlu membuang karbon dioksida hasil metabolisme, sistem yang langsung mengeluarkannya ke udara adalah …. ",
+        "answer": "sistem pernapasan",
+        "wrong": [
+          "sistem rangka",
+          "sistem reproduksi",
+          "sistem pencernaan saja"
+        ],
+        "explanation": "Karbon dioksida dari jaringan dibawa darah ke paru-paru dan dikeluarkan melalui pernapasan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-awal-01",
+          "variant": 2,
+          "case_family": "homeostasis-awal",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Ginjal menyaring darah dan mengatur komposisi cairan tubuh. Hasil yang dialirkan dari ginjal menuju kandung kemih ialah …. ",
+        "answer": "urine",
+        "wrong": [
+          "empedu",
+          "udara inspirasi",
+          "air liur"
+        ],
+        "explanation": "Urine mengalir melalui ureter ke kandung kemih; ginjal juga berperan menjaga keseimbangan cairan dan zat terlarut.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-awal-02",
+          "variant": 3,
+          "case_family": "homeostasis-awal",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Pembuluh yang membawa darah keluar dari jantung disebut …. ",
+        "answer": "arteri",
+        "wrong": [
+          "vena selalu",
+          "ureter",
+          "trakea"
+        ],
+        "explanation": "Arteri ditentukan oleh arah aliran menjauhi jantung, bukan selalu oleh kandungan oksigen.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-awal-03",
+          "variant": 4,
+          "case_family": "homeostasis-awal",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Pembuluh yang mengembalikan darah menuju jantung disebut …. ",
+        "answer": "vena",
+        "wrong": [
+          "arteri selalu",
+          "kerongkongan",
+          "bronkus"
+        ],
+        "explanation": "Vena ditentukan oleh arah menuju jantung; kandungan oksigennya bergantung sirkuit yang dilalui.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-awal-04",
+          "variant": 5,
+          "case_family": "homeostasis-awal",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Kelenjar keringat berada terutama pada organ …. ",
+        "answer": "kulit",
+        "wrong": [
+          "lambung",
+          "limpa",
+          "pankreas"
+        ],
+        "explanation": "Kulit memiliki kelenjar keringat; penguapan keringat dapat membantu pelepasan panas tubuh.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-awal-05",
+          "variant": 6,
+          "case_family": "homeostasis-awal",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Alveolus memiliki dinding tipis dan banyak kapiler di sekitarnya. Fungsi yang didukung struktur ini adalah …. ",
+        "answer": "pertukaran gas",
+        "wrong": [
+          "pengunyahan",
+          "penyaringan cahaya",
+          "penyimpanan urine"
+        ],
+        "explanation": "Jarak difusi yang pendek dan hubungan dengan kapiler mendukung pertukaran oksigen dan karbon dioksida.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-awal-06",
+          "variant": 7,
+          "case_family": "homeostasis-awal",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Penyaringan zat dari darah dalam pembentukan urine berlangsung pada struktur ginjal bernama …. ",
+        "answer": "nefron",
+        "wrong": [
+          "alveolus",
+          "vili usus",
+          "pupil"
+        ],
+        "explanation": "Nefron merupakan unit fungsional ginjal yang menjalankan filtrasi serta proses pengaturan melalui reabsorpsi dan sekresi.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-awal-07",
+          "variant": 8,
+          "case_family": "homeostasis-awal",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "mudah",
+        "prompt": "Kestabilan keadaan dalam tubuh dalam rentang yang sesuai disebut …. ",
+        "answer": "homeostasis",
+        "wrong": [
+          "erosi",
+          "stratifikasi",
+          "refraksi"
+        ],
+        "explanation": "Homeostasis adalah pengaturan kondisi internal dalam rentang, bukan keadaan yang tidak pernah berubah sama sekali.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-awal-08",
+          "variant": 9,
+          "case_family": "homeostasis-awal",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Darah pada arteri paru-paru menuju paru-paru dan relatif miskin oksigen. Mengapa ini tidak bertentangan dengan istilah arteri? ",
+        "answer": "arteri ditentukan oleh arah keluar dari jantung",
+        "wrong": [
+          "semua arteri wajib kaya oksigen",
+          "arteri tidak mengandung darah",
+          "paru-paru berada di luar sistem sirkulasi"
+        ],
+        "explanation": "Klasifikasi arteri berdasarkan arah aliran. Arteri pulmonalis tetap arteri meski darahnya relatif miskin oksigen.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-01",
+          "variant": 2,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Saat berolahraga ringan sesuai kemampuan, kebutuhan ATP otot meningkat. Hubungan sistem yang paling sesuai adalah …. ",
+        "answer": "peredaran darah dan pernapasan menyesuaikan pengiriman oksigen serta pembuangan karbon dioksida",
+        "wrong": [
+          "tulang berubah menjadi paru-paru",
+          "darah berhenti agar oksigen terkumpul",
+          "semua pertukaran gas berpindah ke lambung"
+        ],
+        "explanation": "Kerja otot berkaitan dengan peningkatan kebutuhan metabolik; sirkulasi dan respirasi bekerja bersama mendukung kebutuhan itu tanpa menetapkan angka denyut universal.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-02",
+          "variant": 3,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Penguapan keringat membantu mendinginkan kulit karena …. ",
+        "answer": "penguapan memerlukan energi yang dapat diambil dari permukaan kulit",
+        "wrong": [
+          "keringat selalu bersuhu nol derajat",
+          "garam berubah langsung menjadi oksigen",
+          "air yang menguap menambah panas tanpa batas"
+        ],
+        "explanation": "Perubahan air menjadi uap membutuhkan energi; penguapan dari permukaan dapat membawa panas, walau efektivitasnya dipengaruhi lingkungan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-03",
+          "variant": 4,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Mengapa satu hasil pengukuran suhu setelah berlari belum cukup untuk mendiagnosis penyakit? ",
+        "answer": "aktivitas, cara ukur, dan kondisi lain memengaruhi hasil",
+        "wrong": [
+          "setiap kenaikan suhu pasti penyakit yang sama",
+          "alat ukur tidak pernah salah",
+          "suhu tidak berhubungan dengan tubuh"
+        ],
+        "explanation": "Pengukuran tunggal perlu konteks dan penilaian yang sesuai. Soal ini menilai keterbatasan data, bukan memberikan diagnosis individual.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-04",
+          "variant": 5,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Ginjal menghasilkan urine melalui filtrasi dan pengaturan lebih lanjut. Mengapa urine bukan sekadar darah tanpa sel darah? ",
+        "answer": "air serta zat terlarut mengalami penyerapan kembali dan sekresi",
+        "wrong": [
+          "semua protein darah wajib keluar ke urine",
+          "urine selalu sama komposisinya dengan plasma",
+          "ginjal hanya menyimpan cairan tanpa memprosesnya"
+        ],
+        "explanation": "Setelah filtrasi, tubulus mengubah komposisi cairan melalui reabsorpsi dan sekresi; komposisi urine akhir berbeda dari plasma.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-05",
+          "variant": 6,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Dinding usus halus mempunyai banyak lipatan dan vili. Keuntungan struktur ini ialah …. ",
+        "answer": "luas permukaan penyerapan bertambah",
+        "wrong": [
+          "panjang tubuh otomatis berlipat dua",
+          "makanan tidak perlu dicerna",
+          "darah tidak diperlukan lagi"
+        ],
+        "explanation": "Lipatan dan vili memperluas permukaan yang mendukung penyerapan zat gizi, kemudian zat diangkut melalui jalur sirkulasi terkait.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-06",
+          "variant": 7,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Mengapa organ yang berbeda perlu bekerja bersama mempertahankan kondisi tubuh? ",
+        "answer": "perubahan satu sistem memengaruhi ketersediaan zat dan kondisi sistem lain",
+        "wrong": [
+          "setiap organ hidup sebagai individu terpisah",
+          "homeostasis berarti semua organ berhenti",
+          "semua organ melakukan fungsi identik"
+        ],
+        "explanation": "Tubuh merupakan sistem terintegrasi; pertukaran gas, transport, ekskresi, dan pengaturan saling berkaitan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-07",
+          "variant": 8,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Dalam model pengaturan suhu, peningkatan suhu memicu respons yang menurunkannya menuju rentang semula. Pola ini termasuk …. ",
+        "answer": "umpan balik negatif",
+        "wrong": [
+          "umpan balik yang selalu memperbesar penyimpangan",
+          "perubahan tanpa respons",
+          "penciptaan energi dari ketiadaan"
+        ],
+        "explanation": "Umpan balik negatif melawan arah penyimpangan; kata negatif tidak berarti responsnya merugikan.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-08",
+          "variant": 9,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Mengapa diagram peredaran darah perlu menampilkan panah arah, bukan hanya warna merah dan biru? ",
+        "answer": "warna adalah konvensi, sedangkan panah menjelaskan arah aliran",
+        "wrong": [
+          "darah vena manusia selalu berwarna biru terang",
+          "arah aliran tidak dapat digambar",
+          "warna membuktikan jumlah sel yang tepat"
+        ],
+        "explanation": "Warna pada diagram membantu membedakan kondisi relatif; darah manusia tidak menjadi biru. Panah diperlukan untuk hubungan alirannya.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-09",
+          "variant": 10,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      },
+      {
+        "difficulty": "sedang",
+        "prompt": "Pengamatan menunjukkan frekuensi napas dua murid berbeda setelah aktivitas yang tampak sama. Kesimpulan paling hati-hati adalah …. ",
+        "answer": "perbedaan itu perlu dinilai bersama intensitas nyata, kondisi individu, dan cara ukur",
+        "wrong": [
+          "murid dengan napas lebih cepat pasti memiliki penyakit tertentu",
+          "semua murid wajib mempunyai angka yang sama",
+          "satu pengamatan membuktikan kapasitas paru seumur hidup"
+        ],
+        "explanation": "Data dipengaruhi berbagai faktor; satu perbandingan tidak cukup untuk diagnosis atau penilaian kemampuan permanen.",
+        "source": {
+          "kind": "baru",
+          "subject": "sains-olimpiade-ipa",
+          "grade": "smp_8",
+          "material": 2,
+          "design": "homeostasis-hubungan-10",
+          "variant": 11,
+          "case_family": "homeostasis-hubungan",
+          "authoring_file": "scripts/smp8_remaining/life.py",
+          "authoring_file_sha256": "23bd785266fc6688a33768b9d46e4d96593902925d998cb734bbe98980dc4ec0"
+        },
+        "certificate": null
+      }
+    ],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "sosial-olimpiade-ips": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  }
+}

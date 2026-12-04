@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelas ingin menyelidiki waktu antre. Pertanyaan yang dapat diperiksa ialah ....",
+    "answer": "berapa menit waktu tunggu pada jam yang ditentukan?",
+    "wrong": [
+      "apakah semua orang pasti tidak suka antre selamanya?",
+      "mengapa semua antrean selalu buruk?",
+      "siapa yang paling hebat tanpa kriteria?"
+    ],
+    "explanation": "Pertanyaan pertama menetapkan hal yang dapat diamati dan batas waktu, sehingga data yang diperlukan lebih jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum mengumpulkan data, tujuan penyelidikan perlu dijelaskan agar ....",
+    "answer": "bukti yang dicari sesuai pertanyaan",
+    "wrong": [
+      "hasil selalu sesuai harapan",
+      "semua jawaban menjadi sama",
+      "tidak perlu memeriksa metode"
+    ],
+    "explanation": "Tujuan membantu memilih pengamatan dan sumber yang relevan, bukan memaksa hasil tertentu.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan pengamatan yang membantu pemeriksa memuat ....",
+    "answer": "objek, waktu, cara, dan hasil",
+    "wrong": [
+      "pujian kepada kelompok saja",
+      "jawaban akhir tanpa asal",
+      "warna sampul tanpa isi"
+    ],
+    "explanation": "Rincian tersebut menjelaskan apa yang diamati serta bagaimana data diperoleh sehingga hasil dapat ditelusuri.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dugaan awal dalam penyelidikan sebaiknya diperlakukan sebagai ....",
+    "answer": "gagasan yang masih perlu diuji",
+    "wrong": [
+      "hasil yang pasti benar",
+      "alasan menghapus data berbeda",
+      "pengganti semua pengamatan"
+    ],
+    "explanation": "Dugaan dapat menuntun pemeriksaan, tetapi statusnya berbeda dari kesimpulan yang sudah didukung bukti.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim mengukur panjang dengan sentimeter. Keterangan satuan diperlukan karena ....",
+    "answer": "angka panjang perlu makna ukuran yang jelas",
+    "wrong": [
+      "semua angka pasti dalam meter",
+      "satuan membuat hasil otomatis benar",
+      "angka tanpa satuan selalu nol"
+    ],
+    "explanation": "Nilai yang sama dapat bermakna berbeda bila satuannya berbeda. Satuan membantu pemeriksaan dan perbandingan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Buku sumber yang benar-benar dipakai sebaiknya dicatat supaya ....",
+    "answer": "pembaca dapat menelusuri dasar informasi",
+    "wrong": [
+      "nama sumber menggantikan isi bukti",
+      "semua halaman buku pasti mendukung klaim",
+      "hasil tidak perlu diperiksa lagi"
+    ],
+    "explanation": "Catatan sumber menunjukkan asal informasi yang dipakai, tetapi isinya tetap perlu sesuai dengan klaim.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu pot belum diperiksa. Status yang jujur pada data ialah ....",
+    "answer": "belum diamati",
+    "wrong": [
+      "tidak ada tanaman",
+      "tanaman pasti rusak",
+      "sama dengan pot lain"
+    ],
+    "explanation": "Tidak ada pengamatan belum memberi hasil positif atau negatif. Nilai tidak boleh diisi berdasarkan tebakan pot lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam perbandingan kertas, tujuan menguji jenis bahan. Faktor yang sengaja dibedakan ialah ....",
+    "answer": "jenis kertas",
+    "wrong": [
+      "ukuran kertas sekaligus semua hal lain",
+      "nama pengamat saja",
+      "angka hasil yang diharapkan"
+    ],
+    "explanation": "Perbedaan yang diselidiki perlu jelas. Faktor relevan lain diupayakan sebanding agar hasil lebih dapat ditafsirkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil yang berbeda dari dugaan awal perlu ....",
+    "answer": "dicatat dan ditinjau seperti hasil sah lainnya",
+    "wrong": [
+      "dihapus sebelum laporan",
+      "diganti agar sesuai dugaan",
+      "disimpan hanya jika menyenangkan"
+    ],
+    "explanation": "Temuan berbeda dapat membantah atau membatasi dugaan dan memberi arah perbaikan. Menyembunyikannya membuat bukti tidak lengkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim ingin tahu jumlah buku, tetapi hanya memotret sampul satu buku. Kekurangannya ialah ....",
+    "answer": "bukti belum mencakup hal yang ingin dihitung",
+    "wrong": [
+      "foto sampul tidak pernah berguna",
+      "jumlah selalu dapat ditebak dari satu foto",
+      "satu buku pasti mewakili semua rak"
+    ],
+    "explanation": "Bukti dinilai menurut pertanyaan. Foto satu sampul belum menunjukkan banyak buku dalam cakupan yang lebih luas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kesimpulan penyelidikan sebaiknya ....",
+    "answer": "menjawab pertanyaan sesuai bukti yang tersedia",
+    "wrong": [
+      "selalu sama dengan pendapat pertama",
+      "mengabaikan hasil yang sulit",
+      "memuat semua topik tanpa sumber"
+    ],
+    "explanation": "Kesimpulan menghubungkan data dengan pertanyaan, dan perlu dibatasi bila buktinya belum mencakup seluruh sasaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa perbedaan data dan rekomendasi?",
+    "answer": "data menyatakan temuan, rekomendasi mengusulkan tindakan",
+    "wrong": [
+      "keduanya selalu hasil pengamatan langsung",
+      "rekomendasi tidak pernah perlu alasan",
+      "data hanya berarti pendapat paling populer"
+    ],
+    "explanation": "Saran tindakan dapat dibangun dari data, tetapi saran itu belum merupakan kejadian yang sudah dilaksanakan atau diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat menampilkan grafik, judul dan sumber membantu pembaca ....",
+    "answer": "mengetahui cakupan dan asal angkanya",
+    "wrong": [
+      "mengubah semua data menjadi benar",
+      "menghapus kebutuhan skala",
+      "menebak nama semua responden"
+    ],
+    "explanation": "Pembaca perlu tahu apa yang dihitung, pada kelompok dan waktu apa, serta sumber yang dapat ditelusuri.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu kesalahan ditemukan pada tabel. Langkah yang tepat ialah ....",
+    "answer": "cocokkan sumber lalu koreksi dan catat alasannya",
+    "wrong": [
+      "ganti semua angka secara acak",
+      "hapus sumber agar tidak berbeda",
+      "anggap seluruh tabel pasti salah"
+    ],
+    "explanation": "Perbaikan diarahkan oleh bukti. Satu kesalahan tidak menentukan seluruh bagian lain, tetapi bagian terkait juga perlu ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ketika mempresentasikan hasil, bagian yang belum diketahui sebaiknya ....",
+    "answer": "dinyatakan jelas",
+    "wrong": [
+      "diisi dari dugaan tanpa penanda",
+      "dianggap pasti tidak ada",
+      "dihapus dari semua catatan"
+    ],
+    "explanation": "Menyebut batas informasi membantu pembaca menilai kesimpulan secara tepat, tanpa menyamakan ketidaktahuan dengan hasil pengamatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Agar kelompok lain dapat mengulang percobaan, laporan perlu menjelaskan ....",
+    "answer": "alat, langkah, kondisi, dan ukuran hasil",
+    "wrong": [
+      "hanya nama pemenang",
+      "warna halaman saja",
+      "hasil yang wajib ditiru"
+    ],
+    "explanation": "Pengulangan memerlukan metode, bukan perintah memperoleh jawaban sama. Hasil ulang dapat berbeda dan perlu ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klaim “semua jalur benar” diperiksa pada satu dari lima jalur. Cakupan pemeriksaannya ....",
+    "answer": "baru satu jalur, belum seluruh klaim",
+    "wrong": [
+      "sudah lima jalur karena satu contoh cukup",
+      "membuktikan empat lainnya salah",
+      "membuktikan semua denah benar"
+    ],
+    "explanation": "Klaim menyeluruh memerlukan dukungan pada seluruh cakupan yang dinyatakan. Satu jalur baru memberi hasil tentang bagian itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim memperoleh dua angka berbeda dari dua waktu. Sebelum menyebutnya bertentangan, perlu ....",
+    "answer": "memeriksa apakah keadaan dan waktu memang sebanding",
+    "wrong": [
+      "memilih angka terbesar",
+      "menghapus angka yang pertama",
+      "menganggap semua perubahan mustahil"
+    ],
+    "explanation": "Keadaan dapat berubah menurut waktu. Perbandingan perlu mempertimbangkan konteks, bukan angka saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pertanyaan audiens yang paling membantu menilai bukti ialah ....",
+    "answer": "“Dari mana angka itu dan bagaimana dihitung?”",
+    "wrong": [
+      "“Siapa yang paling keras berbicara?”",
+      "“Warna apa yang kamu paling sukai?”",
+      "“Bisakah hasil gagal disembunyikan?”"
+    ],
+    "explanation": "Pertanyaan pertama menelusuri asal serta cara memperoleh angka yang menopang kesimpulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika data contoh dibuat untuk latihan, keterangan yang tepat ialah ....",
+    "answer": "data rekaan, bukan pengamatan nyata",
+    "wrong": [
+      "hasil lapangan semua siswa",
+      "catatan resmi tanpa pemeriksaan",
+      "data pasti dari kemarin"
+    ],
+    "explanation": "Status rekaan membedakan bahan latihan dari kejadian yang benar-benar diamati, meskipun hitungannya tetap dapat diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kelompok investigasi, pembagian tugas perlu disertai ....",
+    "answer": "cara menyatukan hasil dan memeriksa kecocokannya",
+    "wrong": [
+      "izin mengubah semua hasil agar seragam",
+      "larangan berbagi metode antartim",
+      "anggapan bahwa tiap bagian otomatis cocok"
+    ],
+    "explanation": "Bagian yang benar sendiri belum menjamin hasil gabungan konsisten. Hubungan, format, dan cakupan perlu disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sampel hanya dari klub menggambar. Kesimpulan tentang seluruh sekolah harus ....",
+    "answer": "menyebut batas atau menambah cakupan yang sesuai",
+    "wrong": [
+      "dianggap pasti berlaku tanpa data lain",
+      "menghapus nama klub dari sumber",
+      "menyalin jawaban klub menjadi semua siswa"
+    ],
+    "explanation": "Pemilihan responden dapat membatasi representasi. Menggandakan jawaban tidak menambah kelompok yang belum ditanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Revisi karya perlu diuji kembali karena ....",
+    "answer": "perubahan belum otomatis memenuhi tujuan",
+    "wrong": [
+      "semua revisi pasti gagal",
+      "versi baru selalu lebih salah",
+      "uji awal tidak pernah berguna"
+    ],
+    "explanation": "Pengujian melihat apakah masalah teratasi dan apakah bagian lain ikut terpengaruh setelah perubahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nama penulis terkenal pada sumber ....",
+    "answer": "belum cukup tanpa kecocokan isi dan bukti",
+    "wrong": [
+      "menjamin semua klaim pasti benar",
+      "membuktikan sumber lain salah",
+      "menghapus kebutuhan membaca bagian relevan"
+    ],
+    "explanation": "Reputasi dapat membantu mengenali penulis, tetapi klaim tertentu tetap perlu ditelaah sesuai dukungan dan tujuannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek menghitung pilihan warna tanpa kebutuhan identitas. Data yang tidak perlu dikumpulkan ialah ....",
+    "answer": "alamat rumah peserta",
+    "wrong": [
+      "pilihan warna",
+      "jumlah jawaban sah",
+      "batas waktu pengumpulan"
+    ],
+    "explanation": "Alamat tidak mendukung tujuan ringkasan pilihan. Minimisasi data menjaga fokus dan mengurangi paparan identitas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah hasil disebut “sementara”. Keterangan itu menunjukkan ....",
+    "answer": "pemeriksaan atau pengumpulan belum selesai seluruhnya",
+    "wrong": [
+      "semua hasil pasti salah",
+      "angka tidak boleh dicatat",
+      "kesimpulan sudah berlaku tanpa batas"
+    ],
+    "explanation": "Hasil sementara dapat berguna bila cakupan dan bagian yang belum selesai dinyatakan jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Menemukan satu contoh sah yang bertentangan dengan klaim “semua” dapat ....",
+    "answer": "membantah klaim menyeluruh itu",
+    "wrong": [
+      "membuktikan seluruh contoh lain salah",
+      "menghapus keberadaan objek yang diperiksa",
+      "membuat pengamatan tidak sah otomatis"
+    ],
+    "explanation": "Satu anggota yang gagal memenuhi sifat yang diwajibkan cukup menolak klaim semua, tanpa menentukan setiap anggota lainnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum membandingkan dua waktu penyelesaian tugas, yang perlu jelas ialah ....",
+    "answer": "tugas dan kondisi pengukuran sebanding",
+    "wrong": [
+      "nama peserta sama panjang",
+      "warna alat pencatat sama",
+      "jawaban harus sama dengan dugaan"
+    ],
+    "explanation": "Waktu dapat dipengaruhi tugas, alat, aturan, serta kondisi. Perbandingan perlu melihat faktor yang relevan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kalimat “kami menyarankan uji lanjutan” merupakan ....",
+    "answer": "rekomendasi langkah berikut",
+    "wrong": [
+      "hasil uji yang sudah dilakukan",
+      "bukti semua dugaan benar",
+      "catatan angka pengamatan"
+    ],
+    "explanation": "Saran menyatakan tindakan yang diusulkan, bukan mengklaim kegiatan itu sudah terjadi atau hasilnya sudah diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan versi berguna terutama untuk ....",
+    "answer": "menghubungkan temuan dengan karya yang benar-benar diuji",
+    "wrong": [
+      "menjamin nomor terbesar selalu sempurna",
+      "mengganti seluruh sumber bukti",
+      "menghapus kesalahan versi lama dari riwayat"
+    ],
+    "explanation": "Perubahan karya dapat mengubah hasil. Penanda versi membantu pemeriksa mengetahui artefak mana yang mendasari kesimpulan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelompok memakai istilah “berhasil”: P artinya selesai, Q selesai tanpa bantuan. Sebelum menggabungkan hasil, mereka perlu ....",
+    "answer": "jelaskan dan selaraskan ukuran sesuai pertanyaan",
+    "wrong": [
+      "jumlahkan semua angka tanpa peninjauan",
+      "anggap kata sama menjamin makna sama",
+      "ganti nama P menjadi Q"
+    ],
+    "explanation": "Definisi berbeda menilai hal berbeda. Kesimpulan gabungan perlu ukuran yang sebanding atau pemisahan yang dinyatakan jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 12 kartu jawaban, dua di antaranya merupakan salinan tambahan dari jawaban yang sudah tercatat. Aturan satu peserta satu jawaban. Sesudah dikonfirmasi, jumlah jawaban unik ialah ....",
+    "answer": "10",
+    "wrong": [
+      "12",
+      "14",
+      "6"
+    ],
+    "explanation": "Dua salinan tambahan dikeluarkan, sehingga 12 − 2 = 10 jawaban unik yang tercakup.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan menyebut tiga uji, tetapi ketiga baris disalin dari satu pengamatan. Pernyataan yang tepat ialah ....",
+    "answer": "ada tiga catatan, tetapi baru satu uji nyata",
+    "wrong": [
+      "tiga baris menjamin tiga pengamatan",
+      "satu uji tidak pernah menghasilkan data",
+      "semua salinan menjadi uji baru jika diberi tanggal"
+    ],
+    "explanation": "Asal tiap nilai menentukan banyak pengamatan, bukan jumlah baris yang ditulis.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setelah poster dikoreksi, tabel pendamping masih memakai nilai lama. Apa yang perlu dilakukan?",
+    "answer": "selaraskan semua keluaran yang bergantung pada data itu",
+    "wrong": [
+      "biarkan karena satu bagian sudah benar",
+      "ubah poster kembali ke angka lama",
+      "hapus alasan koreksi"
+    ],
+    "explanation": "Perbaikan perlu diterapkan pada bagian yang saling terkait agar pembaca tidak menerima dua informasi yang tidak konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Hipotesis “semua pembaca paham simbol” didukung empat pembaca yang paham dan satu yang tidak. Statusnya ialah ....",
+    "answer": "terbantah pada uji ini meskipun sebagian berhasil",
+    "wrong": [
+      "terbukti karena empat lebih dari satu",
+      "belum diuji sama sekali",
+      "pasti benar untuk semua pembaca lain"
+    ],
+    "explanation": "Klaim semua gagal jika ada satu kontra contoh yang sah. Keberhasilan sebagian tetap dapat dilaporkan tanpa mempertahankan kata semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua usul alat harus memenuhi batas biaya 10 kupon dan dapat dipakai semua anggota. P biaya 8 tetapi tidak dapat dipakai satu anggota; Q biaya 10 dan dapat dipakai semuanya. Pilihan yang lolos ialah ....",
+    "answer": "Q",
+    "wrong": [
+      "P",
+      "keduanya",
+      "tidak ada karena Q tepat 10"
+    ],
+    "explanation": "Batas sepuluh mencakup nilai sepuluh. Q memenuhi biaya serta akses, sedangkan P gagal pada syarat semua anggota.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Selama uji, bentuk petunjuk dan tingkat kesulitan tugas berubah sekaligus. Hasil lebih cepat belum membuktikan ....",
+    "answer": "petunjuk baru satu-satunya penyebab",
+    "wrong": [
+      "ada hasil waktu yang dicatat",
+      "dua unsur telah berubah",
+      "tugas baru dikerjakan lebih cepat dalam uji"
+    ],
+    "explanation": "Pengaruh kesulitan belum dipisahkan dari petunjuk. Perbaikan hasil bersama tidak menentukan satu sebab saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata tiga waktu 2, 4, 9 menit ialah 5. Pernyataan yang masih perlu ditolak ialah ....",
+    "answer": "semua peserta selesai tepat 5 menit",
+    "wrong": [
+      "jumlah waktunya 15 menit",
+      "rata-rata dihitung dari tiga data",
+      "ada peserta yang lebih lama dari rata-rata"
+    ],
+    "explanation": "Rata-rata lima merangkum total, bukan menyatakan setiap nilai sama. Daftar justru memuat 2,4,9.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim memilih hanya hari sepi untuk menilai waktu antre “sehari-hari”. Kelemahan yang perlu disebut ialah ....",
+    "answer": "kondisi ramai belum terwakili",
+    "wrong": [
+      "semua angka hari sepi pasti palsu",
+      "hari ramai tidak pernah dapat diamati",
+      "jumlah pengamat otomatis terlalu banyak"
+    ],
+    "explanation": "Pemilihan kondisi tertentu membatasi generalisasi. Data sah tetap perlu dibaca menurut kondisi yang dicakup.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sumber lama menyebut jadwal Selasa, pengumuman pengganti menyebut Rabu mulai pekan ini. Untuk kegiatan pekan ini, catatan perlu ....",
+    "answer": "mengikuti pembaruan yang relevan dan mencatat masa berlaku",
+    "wrong": [
+      "merata-ratakan menjadi pertengahan hari",
+      "memilih jadwal dengan lebih banyak salinan",
+      "mengabaikan pengumuman pengganti"
+    ],
+    "explanation": "Perbedaan waktu keberlakuan dapat menjelaskan dua sumber. Pilihan mengikuti pembaruan yang memang mengganti jadwal pada periode tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catatan asli 4, 6, 8 disalin menjadi 4, 9, 8 lalu dijumlahkan benar sebagai 21. Kesalahan pertama ada pada ....",
+    "answer": "penyalinan nilai kedua",
+    "wrong": [
+      "penjumlahan 4+9+8",
+      "nilai pertama yang tetap 4",
+      "jumlah baris yang tetap tiga"
+    ],
+    "explanation": "Total 21 sesuai salinan yang keliru. Sumber kesalahan muncul lebih awal ketika enam menjadi sembilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ketiga kelompok memberi hasil berbeda. Apa yang perlu diketahui sebelum memilih satu sebagai acuan?",
+    "answer": "metode, kondisi, cakupan, dan bukti asal tiap hasil",
+    "wrong": [
+      "kelompok yang paling populer",
+      "hasil yang paling mendukung penulis",
+      "warna sampul paling cerah"
+    ],
+    "explanation": "Perbedaan dapat berasal dari pengukuran atau konteks. Penilaian memerlukan dasar relevan, bukan selera atau dukungan pendapat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebagian data hilang, tetapi tim mengisi dengan dugaan rata-rata tanpa penanda lalu menyebut seluruhnya teramati. Masalahnya ialah ....",
+    "answer": "dugaan disajikan seolah hasil pengamatan",
+    "wrong": [
+      "rata-rata tidak pernah boleh dihitung",
+      "semua data hilang pasti bernilai nol",
+      "pengamatan tidak perlu waktu"
+    ],
+    "explanation": "Perkiraan dapat dipakai untuk tujuan tertentu bila status dan metodenya jelas. Ia tidak boleh disamarkan sebagai pengamatan langsung.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Presentasi menampilkan gambar ruang terpotong lalu mengklaim semua meja kosong. Tindak lanjut yang paling relevan ialah ....",
+    "answer": "periksa bagian ruang yang belum tercakup",
+    "wrong": [
+      "perbesar hanya meja yang sudah tampak",
+      "hitung warna meja di foto",
+      "ganti judul agar lebih tegas"
+    ],
+    "explanation": "Klaim seluruh ruangan memerlukan bukti di luar bagian teramati. Memperbesar potongan sama tidak menambah cakupan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Bukti yang lebih kuat untuk klaim jumlah rak ialah hitungan lengkap dengan aturan jelas. Mengapa empat salinannya tidak menambah empat hitungan mandiri?",
+    "answer": "keempatnya berasal dari pengamatan yang sama",
+    "wrong": [
+      "nama berkas berbeda selalu berarti objek berbeda",
+      "menyalin membuat jumlah rak bertambah",
+      "semua salinan pasti rusak"
+    ],
+    "explanation": "Independensi bukti bergantung pada asal pemeriksaan. Salinan dapat menyampaikan bukti, tetapi tidak membuat pengamatan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek ingin meningkatkan pemahaman, tetapi uji hanya menanyakan warna favorit. Kekurangannya ialah ....",
+    "answer": "ukuran hasil tidak menguji tujuan pemahaman",
+    "wrong": [
+      "warna favorit pasti sama dengan paham",
+      "semua warna harus dihapus dari proyek",
+      "jawaban selera tidak pernah dapat dicatat"
+    ],
+    "explanation": "Pengumpulan perlu sesuai pertanyaan. Selera visual dan kemampuan memahami petunjuk merupakan hal berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seseorang menyimpulkan karena dugaan awal belum terbantah, maka pasti benar. Tanggapan yang tepat ialah ....",
+    "answer": "belum terbantah tidak sama dengan terbukti benar",
+    "wrong": [
+      "semua dugaan pasti salah",
+      "bukti tidak dapat mengubah kesimpulan",
+      "hasil yang belum diperiksa pasti mendukung"
+    ],
+    "explanation": "Ketiadaan kontra contoh pada pencarian terbatas belum meniadakan semua alternatif. Dukungan tetap perlu sesuai cakupan klaim.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Versi A dan B sama-sama memenuhi tujuan utama; A lebih cepat tetapi lebih mahal. Jika biaya maksimum wajib 6 dan A memakai 8, B 5, keputusan sesuai batas ialah ....",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "keduanya wajib diterima",
+      "A karena kecepatan menghapus batas biaya"
+    ],
+    "explanation": "Keunggulan pada satu unsur tidak mengatasi kegagalan syarat wajib. B tetap berada di dalam batas biaya yang ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua label tertukar setelah grafik diurutkan. Angka sumber benar. Apa yang paling langsung diperiksa?",
+    "answer": "kecocokan nama kategori dengan nilainya",
+    "wrong": [
+      "popularitas pembuat grafik",
+      "jenis huruf semua halaman",
+      "nomor versi aplikasi saja"
+    ],
+    "explanation": "Pengurutan harus menjaga pasangan kategori–nilai. Angka benar tetap dapat menyesatkan bila diberikan pada kelompok yang salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seorang pembaca berhasil membuka tautan sumber. Hal itu belum membuktikan ....",
+    "answer": "isi sumber mendukung klaim yang dirujuk",
+    "wrong": [
+      "alamat dapat diakses pada uji itu",
+      "halaman sumber tersedia saat dibuka",
+      "pemeriksa dapat melanjutkan membaca isinya"
+    ],
+    "explanation": "Keberhasilan akses berbeda dari kecocokan bukti. Bagian yang relevan masih perlu dibaca dan dibandingkan dengan klaim.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim merevisi simpulan sesudah menemukan kontra contoh sah. Sikap itu ....",
+    "answer": "dapat memperkuat kejujuran dan ketepatan laporan",
+    "wrong": [
+      "selalu menunjukkan tidak boleh dipercaya",
+      "harus disembunyikan dari audiens",
+      "membuktikan semua temuan awal palsu"
+    ],
+    "explanation": "Revisi berbukti memperbaiki hubungan kesimpulan dengan data. Riwayat perubahan sebaiknya jelas, bukan dihapus.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Hanya tiga dari lima label diuji terbaca. Dua sisanya belum dicoba. Keterangan yang sesuai ialah ....",
+    "answer": "tiga label terbaca pada uji; dua belum diperiksa",
+    "wrong": [
+      "semua label sudah terbaca",
+      "dua label belum diuji pasti gagal",
+      "tidak ada label yang berhasil"
+    ],
+    "explanation": "Keterangan mempertahankan hasil yang sudah ada dan batas yang belum diperiksa tanpa mengisi kekosongan dengan kepastian.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam penelitian rekaan, P dan Q berbeda hasil karena mungkin berbeda kondisi awal. Data tambahan yang relevan ialah ....",
+    "answer": "keadaan awal dan aturan pembagian kondisi",
+    "wrong": [
+      "warna tas penulis",
+      "jumlah pujian untuk hasil P",
+      "nama kelompok yang lebih singkat"
+    ],
+    "explanation": "Informasi awal membantu menilai apakah perbandingan cukup sebanding untuk pertanyaan yang dituju.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek disetujui untuk dibaca di kelas, lalu hendak dipasang terbuka. Pemeriksaan yang masih diperlukan ialah ....",
+    "answer": "izin tujuan baru dan bahan yang layak diumumkan",
+    "wrong": [
+      "hanya ukuran huruf judul",
+      "jumlah orang yang menunggu unggahan",
+      "mengganti tanggal tanpa melihat isi"
+    ],
+    "explanation": "Perubahan audiens dapat mengubah kebutuhan privasi serta batas penggunaan bahan. Izin satu konteks tidak otomatis mencakup semua konteks.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data menunjukkan pilihan A 7 dan B 5 dari 12 jawaban. Untuk klaim “A unggul dua pada responden”, alasan yang tepat ialah ....",
+    "answer": "7−5=2 dalam dua belas jawaban itu",
+    "wrong": [
+      "A pasti terbaik untuk semua orang",
+      "B tidak pernah layak dipilih",
+      "jumlah seluruh sekolah pasti dua belas"
+    ],
+    "explanation": "Perhitungan mendukung selisih pada cakupan responden, bukan penilaian universal terhadap mutu atau pilihan orang lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada sesi tanya jawab, pertanyaan tentang satu angka belum terjawab. Tindakan yang paling jujur ialah ....",
+    "answer": "catat untuk diperiksa dan nyatakan belum dapat menjawab pasti",
+    "wrong": [
+      "karang sumber agar presentasi lancar",
+      "tuduh penanya tidak mendukung tim",
+      "ganti angka tanpa memeriksa"
+    ],
+    "explanation": "Mengakui batas saat ini lebih tepat daripada mengarang. Pertanyaan dapat menjadi langkah pemeriksaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Penguji meminta semua hasil sah dicatat sebelum menentukan versi terbaik. Manfaat aturan itu ialah ....",
+    "answer": "mengurangi pemilihan hasil hanya yang menguntungkan",
+    "wrong": [
+      "menjamin seluruh versi sama baik",
+      "menghapus semua perbedaan peserta",
+      "menentukan pemenang sebelum uji"
+    ],
+    "explanation": "Pencatatan menyeluruh menjaga bukti negatif dan positif tersedia untuk penilaian, bukan dipilih sesudah melihat hasil yang disukai.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim menguji prototipe pada satu kelas lalu menyebutnya cocok untuk seluruh jenjang. Masalah cakupannya ialah ....",
+    "answer": "jenjang lain belum termasuk bukti uji",
+    "wrong": [
+      "kelas yang diuji pasti tidak cocok",
+      "semua prototipe wajib dipakai tanpa uji",
+      "satu kelas berarti semua kelas sama"
+    ],
+    "explanation": "Keberhasilan terbatas dapat menjadi awal pengembangan, tetapi tidak menjamin konteks usia, kebutuhan, dan tugas yang belum diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Temuan menunjukkan tiga petunjuk membantu dan satu simbol membingungkan. Revisi yang paling terarah ialah ....",
+    "answer": "perbaiki simbol sambil mempertahankan bagian yang terbukti membantu",
+    "wrong": [
+      "hapus seluruh proyek tanpa melihat peran bagian",
+      "pertahankan semua simbol agar konsisten",
+      "ubah hasil pengamatan agar seluruhnya positif"
+    ],
+    "explanation": "Perbaikan menargetkan masalah yang diketahui tanpa otomatis membuang manfaat yang masih didukung bukti.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah rekomendasi mencantumkan alasan, bukti, risiko, dan rencana cek ulang. Kelebihannya ialah ....",
+    "answer": "orang lain dapat menilai dasar dan batas keputusan",
+    "wrong": [
+      "semua risiko otomatis hilang",
+      "rekomendasi menjadi fakta yang sudah terjadi",
+      "tidak ada lagi kebutuhan umpan balik"
+    ],
+    "explanation": "Keterbukaan dasar serta batas membuat keputusan dapat ditinjau dan diperbaiki, bukan menjadikannya jaminan tanpa risiko.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08-dasar.txt",
+      "authoring_file_sha256": "31b641ecfc727b7a54adda336eafb06fc862bd8bbf747a77e9842bb2b84341b1",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menyelidiki antrean perpustakaan. Pada tiga pengamatan sebelum papan petunjuk dipasang, waktu tunggu 6, 7, 8 menit. Sesudah dipasang, 3, 4, 5 menit, tetapi jumlah loket juga bertambah dari satu menjadi dua. Pertanyaan awal: apakah papan petunjuk membantu mengurangi waktu tunggu?\n\nTemuan langsung yang didukung angka ialah ....\n[GAMBAR: sebelum-sesudah-antrean.png]",
+    "answer": "waktu sesudah lebih rendah pada ketiga pengamatan",
+    "wrong": [
+      "papan saja terbukti mengurangi tepat 3 menit di semua keadaan",
+      "loket tambahan tidak mungkin berpengaruh",
+      "semua pengunjung selalu menunggu 4 menit"
+    ],
+    "explanation": "Daftar sesudah mempunyai nilai lebih rendah dan rata-rata turun dari tujuh menjadi empat. Namun dua perubahan terjadi bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "sebelum-sesudah-antrean.png": "/www/wwwroot/study/scripts/sd6_stage6/images/sebelum-sesudah-antrean.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menyelidiki antrean perpustakaan. Pada tiga pengamatan sebelum papan petunjuk dipasang, waktu tunggu 6, 7, 8 menit. Sesudah dipasang, 3, 4, 5 menit, tetapi jumlah loket juga bertambah dari satu menjadi dua. Pertanyaan awal: apakah papan petunjuk membantu mengurangi waktu tunggu?\n\nMengapa kesimpulan sebab masih terbatas?",
+    "answer": "papan dan jumlah loket berubah bersamaan",
+    "wrong": [
+      "enam angka tidak boleh dibandingkan",
+      "semua pengamatan harus mempunyai nilai sama",
+      "antrean tidak dapat diukur dalam menit"
+    ],
+    "explanation": "Loket tambahan adalah penjelasan alternatif yang belum dipisahkan dari pengaruh papan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menyelidiki antrean perpustakaan. Pada tiga pengamatan sebelum papan petunjuk dipasang, waktu tunggu 6, 7, 8 menit. Sesudah dipasang, 3, 4, 5 menit, tetapi jumlah loket juga bertambah dari satu menjadi dua. Pertanyaan awal: apakah papan petunjuk membantu mengurangi waktu tunggu?\n\nRancangan lanjutan yang lebih menyasar pertanyaan awal ialah ....",
+    "answer": "bandingkan ada/tidaknya papan dengan loket dan kondisi sebanding",
+    "wrong": [
+      "ubah papan, loket, dan jam layanan sekaligus",
+      "pilih hanya waktu yang paling rendah",
+      "hapus keterangan jumlah loket"
+    ],
+    "explanation": "Pengujian perlu mempertahankan faktor relevan lain agar perbedaan papan dapat ditinjau dengan lebih jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menyelidiki antrean perpustakaan. Pada tiga pengamatan sebelum papan petunjuk dipasang, waktu tunggu 6, 7, 8 menit. Sesudah dipasang, 3, 4, 5 menit, tetapi jumlah loket juga bertambah dari satu menjadi dua. Pertanyaan awal: apakah papan petunjuk membantu mengurangi waktu tunggu?\n\nRata-rata sebelum dan sesudah pada data ini ialah ....",
+    "answer": "7 dan 4 menit",
+    "wrong": [
+      "6 dan 3 menit",
+      "8 dan 5 menit",
+      "21 dan 12 menit"
+    ],
+    "explanation": "Jumlah awal dua puluh satu dibagi tiga menjadi tujuh, sesudah dua belas dibagi tiga menjadi empat. Ringkasan tetap bukan bukti sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim menyelidiki antrean perpustakaan. Pada tiga pengamatan sebelum papan petunjuk dipasang, waktu tunggu 6, 7, 8 menit. Sesudah dipasang, 3, 4, 5 menit, tetapi jumlah loket juga bertambah dari satu menjadi dua. Pertanyaan awal: apakah papan petunjuk membantu mengurangi waktu tunggu?\n\nRekomendasi awal yang paling bertanggung jawab ialah ....",
+    "answer": "catat hasil gabungan lalu uji peran papan",
+    "wrong": [
+      "umumkan papan pasti menggantikan kebutuhan loket",
+      "hapus semua hasil karena belum membuktikan sebab",
+      "sebut papan gagal karena bukti belum tunggal"
+    ],
+    "explanation": "Belum terbukti sebab khusus bukan berarti perubahan tidak berguna. Laporan dapat menyatakan hasil sambil merencanakan bukti yang lebih tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Investigasi mengukur tiga pita dalam sentimeter. Catatan asli A = 5, B = 7, C = 8. Salinan tim menulis A = 5, B = 9, C = 8 dan memberi total 22. Poster memakai total 22 dari salinan. Catatan asli telah diperiksa terhadap pengukuran.\n\nTahap pertama yang perlu dibetulkan ialah ....",
+    "answer": "koreksi salinan B menjadi 7",
+    "wrong": [
+      "pengukuran A yang sudah cocok",
+      "nama poster tanpa angka",
+      "urutan warna pita"
+    ],
+    "explanation": "Selisih muncul saat menyalin B, sebelum total dan poster dibuat. Memperbaiki sumber antara mencegah kesalahan diteruskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Investigasi mengukur tiga pita dalam sentimeter. Catatan asli A = 5, B = 7, C = 8. Salinan tim menulis A = 5, B = 9, C = 8 dan memberi total 22. Poster memakai total 22 dari salinan. Catatan asli telah diperiksa terhadap pengukuran.\n\nTotal yang sesuai catatan asli ialah ....",
+    "answer": "20 cm",
+    "wrong": [
+      "22 cm",
+      "18 cm",
+      "24 cm"
+    ],
+    "explanation": "Lima ditambah tujuh ditambah delapan adalah dua puluh sentimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Investigasi mengukur tiga pita dalam sentimeter. Catatan asli A = 5, B = 7, C = 8. Salinan tim menulis A = 5, B = 9, C = 8 dan memberi total 22. Poster memakai total 22 dari salinan. Catatan asli telah diperiksa terhadap pengukuran.\n\nMengapa membetulkan total pada poster saja belum lengkap?",
+    "answer": "salinan sumber masih salah dan bisa dipakai ulang",
+    "wrong": [
+      "angka poster selalu memperbaiki tabel otomatis",
+      "catatan asli harus diubah agar berjumlah 22",
+      "kesalahan salin tidak pernah memengaruhi keluaran"
+    ],
+    "explanation": "Perbaikan perlu mencakup data acuan yang salah dan semua keluaran yang bergantung padanya, bukan hanya tampilan akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Investigasi mengukur tiga pita dalam sentimeter. Catatan asli A = 5, B = 7, C = 8. Salinan tim menulis A = 5, B = 9, C = 8 dan memberi total 22. Poster memakai total 22 dari salinan. Catatan asli telah diperiksa terhadap pengukuran.\n\nJejak bukti yang memungkinkan pemeriksaan ulang ialah ....",
+    "answer": "objek, data asli, koreksi, poster",
+    "wrong": [
+      "poster saja tanpa sumber",
+      "nama pembuat tanpa data",
+      "angka paling besar dari semua versi"
+    ],
+    "explanation": "Rangkaian tersebut memperlihatkan asal angka serta perubahan yang dilakukan sehingga pembaca dapat menelusuri alasan koreksi.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Investigasi mengukur tiga pita dalam sentimeter. Catatan asli A = 5, B = 7, C = 8. Salinan tim menulis A = 5, B = 9, C = 8 dan memberi total 22. Poster memakai total 22 dari salinan. Catatan asli telah diperiksa terhadap pengukuran.\n\nJika satu pita diukur ulang pada hari berbeda dan nilainya berubah, apa yang perlu dilakukan?",
+    "answer": "catat waktu dan kondisi pengamatan baru",
+    "wrong": [
+      "hapus catatan awal agar tak ada dua angka",
+      "anggap pengukuran lama pasti bohong",
+      "rata-ratakan semua angka tanpa mengetahui tujuannya"
+    ],
+    "explanation": "Perubahan keadaan atau metode perlu ditinjau. Riwayat membantu membedakan koreksi kesalahan dari pengamatan baru pada kondisi berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mempunyai waktu pemeriksaan enam menit. Klaim A “jumlah kursi 12” sudah didukung hitungan lengkap yang diperiksa; pemeriksaan ulangnya perlu empat menit. Klaim B “semua label rak benar” baru didukung dua dari enam label; memeriksa empat label tersisa perlu enam menit. Tujuan tahap ini menutup kekurangan bukti terbesar yang masih diketahui, bukan mencari hasil yang menyenangkan.\n\nPrioritas yang paling sesuai tujuan ialah ....",
+    "answer": "periksa empat label tersisa untuk klaim B",
+    "wrong": [
+      "ulang klaim A saja lalu sebut seluruh laporan lengkap",
+      "ganti judul B agar tampak meyakinkan",
+      "hapus label yang belum diperiksa dari daftar rak"
+    ],
+    "explanation": "B mempunyai celah bukti yang jelas dan dapat diperiksa dengan waktu tersedia. A sudah mempunyai dukungan lengkap pada cakupannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mempunyai waktu pemeriksaan enam menit. Klaim A “jumlah kursi 12” sudah didukung hitungan lengkap yang diperiksa; pemeriksaan ulangnya perlu empat menit. Klaim B “semua label rak benar” baru didukung dua dari enam label; memeriksa empat label tersisa perlu enam menit. Tujuan tahap ini menutup kekurangan bukti terbesar yang masih diketahui, bukan mencari hasil yang menyenangkan.\n\nJika satu label ternyata salah, apa akibatnya?",
+    "answer": "klaim semua label benar perlu dikoreksi",
+    "wrong": [
+      "jumlah kursi otomatis bukan 12",
+      "semua label lain pasti salah",
+      "seluruh investigasi tidak boleh dilaporkan"
+    ],
+    "explanation": "Temuan langsung memengaruhi klaim tentang label, bukan fakta kursi atau keadaan label lain yang belum ditentukan oleh satu kasus.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mempunyai waktu pemeriksaan enam menit. Klaim A “jumlah kursi 12” sudah didukung hitungan lengkap yang diperiksa; pemeriksaan ulangnya perlu empat menit. Klaim B “semua label rak benar” baru didukung dua dari enam label; memeriksa empat label tersisa perlu enam menit. Tujuan tahap ini menutup kekurangan bukti terbesar yang masih diketahui, bukan mencari hasil yang menyenangkan.\n\nMengapa hasil yang tidak sesuai harapan tetap penting?",
+    "answer": "menentukan batas klaim dan sasaran perbaikan",
+    "wrong": [
+      "hanya hasil baik yang disebut bukti",
+      "kegagalan membuat pemeriksaan tidak sah",
+      "angka salah harus disembunyikan agar tim sepakat"
+    ],
+    "explanation": "Investigasi menilai klaim, sehingga temuan penyangkal dapat lebih berguna daripada mengulang dukungan yang sudah lengkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mempunyai waktu pemeriksaan enam menit. Klaim A “jumlah kursi 12” sudah didukung hitungan lengkap yang diperiksa; pemeriksaan ulangnya perlu empat menit. Klaim B “semua label rak benar” baru didukung dua dari enam label; memeriksa empat label tersisa perlu enam menit. Tujuan tahap ini menutup kekurangan bukti terbesar yang masih diketahui, bukan mencari hasil yang menyenangkan.\n\nJika waktu hanya tiga menit dan pemeriksaan B tidak dapat dituntaskan, laporan sebaiknya ....",
+    "answer": "sebutkan hasil sementara dan bagian yang belum diperiksa",
+    "wrong": [
+      "tetap sebut semua enam label benar",
+      "anggap empat label tersisa pasti salah",
+      "isi hasil dari perkiraan anggota"
+    ],
+    "explanation": "Keterbatasan waktu tidak membenarkan mengarang hasil. Cakupan parsial tetap dapat dilaporkan dengan batas yang jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mempunyai waktu pemeriksaan enam menit. Klaim A “jumlah kursi 12” sudah didukung hitungan lengkap yang diperiksa; pemeriksaan ulangnya perlu empat menit. Klaim B “semua label rak benar” baru didukung dua dari enam label; memeriksa empat label tersisa perlu enam menit. Tujuan tahap ini menutup kekurangan bukti terbesar yang masih diketahui, bukan mencari hasil yang menyenangkan.\n\nBagian rencana yang membantu menghindari prioritas asal-asalan ialah ....",
+    "answer": "daftar klaim, bukti yang ada, celah, dan biaya pemeriksaan",
+    "wrong": [
+      "urutan klaim menurut warna judul saja",
+      "nama anggota yang paling terkenal",
+      "hanya jumlah halaman akhir"
+    ],
+    "explanation": "Pemetaan kebutuhan bukti serta sumber daya menghubungkan kegiatan pemeriksaan dengan tujuan penyelidikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok menguji daya serap dua jenis kertas. Kelompok pertama mencatat jenis kertas, ukuran potongan, banyak air, dan lama tunggu. Kelompok kedua hanya menerima kesimpulan “P lebih baik”. Mereka ingin melakukan pengulangan yang sebanding dengan pendampingan guru.\n\nApa yang perlu diminta sebelum mengulang?",
+    "answer": "prosedur, kondisi, dan arti lebih baik",
+    "wrong": [
+      "logo kelompok pertama saja",
+      "nama pembuat kertas tanpa prosedur",
+      "jawaban yang harus diperoleh agar sama"
+    ],
+    "explanation": "Kesimpulan tidak menjelaskan cara menghasilkan dan menilai data. Pengulangan membutuhkan prosedur serta ukuran hasil yang jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok menguji daya serap dua jenis kertas. Kelompok pertama mencatat jenis kertas, ukuran potongan, banyak air, dan lama tunggu. Kelompok kedua hanya menerima kesimpulan “P lebih baik”. Mereka ingin melakukan pengulangan yang sebanding dengan pendampingan guru.\n\nMengapa arti “lebih baik” harus dijelaskan?",
+    "answer": "ukuran yang dimaksud dapat berbeda",
+    "wrong": [
+      "semua orang pasti memakai arti sama",
+      "kata itu tidak boleh dipakai dalam investigasi",
+      "jenis kertas otomatis menentukan satu ukuran"
+    ],
+    "explanation": "Kriteria hasil menentukan apa yang diukur dan bagaimana dua hasil dibandingkan. Istilah umum tanpa batas dapat memunculkan penilaian berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok menguji daya serap dua jenis kertas. Kelompok pertama mencatat jenis kertas, ukuran potongan, banyak air, dan lama tunggu. Kelompok kedua hanya menerima kesimpulan “P lebih baik”. Mereka ingin melakukan pengulangan yang sebanding dengan pendampingan guru.\n\nJika kelompok kedua memakai potongan dua kali lebih besar untuk P saja, apa masalahnya?",
+    "answer": "ukuran potongan menjadi perbedaan tambahan",
+    "wrong": [
+      "pengulangan tidak boleh memakai kelompok berbeda",
+      "air tidak lagi dapat dihitung",
+      "nama P dan Q menjadi tertukar otomatis"
+    ],
+    "explanation": "Hasil dapat dipengaruhi jumlah bahan, bukan jenis kertas saja. Kondisi perlu sebanding untuk pertanyaan yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok menguji daya serap dua jenis kertas. Kelompok pertama mencatat jenis kertas, ukuran potongan, banyak air, dan lama tunggu. Kelompok kedua hanya menerima kesimpulan “P lebih baik”. Mereka ingin melakukan pengulangan yang sebanding dengan pendampingan guru.\n\nHasil ulang berbeda dari awal. Tanggapan yang tepat ialah ....",
+    "answer": "tinjau metode, kondisi, dan variasi",
+    "wrong": [
+      "tuduh kelompok pertama mengarang tanpa pemeriksaan",
+      "hapus hasil baru agar tampak cocok",
+      "anggap semua uji pasti memberi hasil identik"
+    ],
+    "explanation": "Perbedaan memerlukan penelusuran, bukan tuduhan atau penyembunyian. Pengulangan dapat mengungkap batas hasil awal maupun masalah metode.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok menguji daya serap dua jenis kertas. Kelompok pertama mencatat jenis kertas, ukuran potongan, banyak air, dan lama tunggu. Kelompok kedua hanya menerima kesimpulan “P lebih baik”. Mereka ingin melakukan pengulangan yang sebanding dengan pendampingan guru.\n\nLaporan yang paling membantu pemeriksa ialah ....",
+    "answer": "metode, semua hasil yang sah, dan batasnya",
+    "wrong": [
+      "hasil yang paling mendukung pilihan tim saja",
+      "satu foto tanpa ukuran",
+      "kalimat pasti benar tanpa asal data"
+    ],
+    "explanation": "Keterlacakan prosedur serta data memungkinkan orang lain menilai apakah perbedaan berasal dari kondisi, ukuran, atau hal yang masih belum diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek memilih waktu membaca ingin mengetahui pilihan siswa menurut kelas. Guru mengizinkan satu jawaban per peserta dengan kupon anonim dan pengumuman berupa jumlah per kelas. Alamat rumah dan nomor telepon tidak diperlukan. Seorang anggota ingin memajang foto formulir lengkap untuk menunjukkan laporan jujur.\n\nTanggapan yang paling tepat ialah ....",
+    "answer": "laporkan dengan jujur tanpa membuka identitas yang tidak perlu",
+    "wrong": [
+      "semua data wajib terbuka agar disebut penelitian",
+      "alamat harus ditambahkan meskipun tidak ditanya",
+      "jumlah per kelas tidak pernah dapat diperiksa"
+    ],
+    "explanation": "Transparansi dapat berupa metode, rekap, serta pemeriksaan terbatas oleh pihak berwenang; tidak harus membuka setiap identitas kepada publik.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek memilih waktu membaca ingin mengetahui pilihan siswa menurut kelas. Guru mengizinkan satu jawaban per peserta dengan kupon anonim dan pengumuman berupa jumlah per kelas. Alamat rumah dan nomor telepon tidak diperlukan. Seorang anggota ingin memajang foto formulir lengkap untuk menunjukkan laporan jujur.\n\nBahan publik yang sesuai izin ialah ....",
+    "answer": "ringkasan pilihan per kelas",
+    "wrong": [
+      "foto formulir dengan nomor telepon",
+      "daftar lengkap kupon beserta identitas tambahan",
+      "semua catatan pribadi anggota tim"
+    ],
+    "explanation": "Izin membatasi keluaran pada jumlah per kelas. Keberadaan data di tangan tim bukan persetujuan untuk semua publikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek memilih waktu membaca ingin mengetahui pilihan siswa menurut kelas. Guru mengizinkan satu jawaban per peserta dengan kupon anonim dan pengumuman berupa jumlah per kelas. Alamat rumah dan nomor telepon tidak diperlukan. Seorang anggota ingin memajang foto formulir lengkap untuk menunjukkan laporan jujur.\n\nJika satu kupon terkirim dua kali, langkah yang mendukung kejujuran ialah ....",
+    "answer": "konfirmasi duplikasi, lalu hitung satu jawaban per peserta",
+    "wrong": [
+      "hitung keduanya agar sampel terlihat besar",
+      "hapus semua jawaban pada kelas itu",
+      "ubah salah satu jawaban menjadi pilihan lain"
+    ],
+    "explanation": "Pembersihan perlu mengikuti aturan dan bukti asal kiriman, bukan membuat jumlah atau hasil yang diinginkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek memilih waktu membaca ingin mengetahui pilihan siswa menurut kelas. Guru mengizinkan satu jawaban per peserta dengan kupon anonim dan pengumuman berupa jumlah per kelas. Alamat rumah dan nomor telepon tidak diperlukan. Seorang anggota ingin memajang foto formulir lengkap untuk menunjukkan laporan jujur.\n\nCara memberi akses pemeriksaan yang sesuai ialah ....",
+    "answer": "guru memeriksa dengan akses terbatas",
+    "wrong": [
+      "bagikan seluruh rahasia akun proyek",
+      "biarkan semua pengunjung mengubah jawaban",
+      "minta peserta menulis alamat untuk meyakinkan pembaca"
+    ],
+    "explanation": "Peninjauan oleh pihak berwenang dapat mendukung validitas tanpa membuka data rinci dan kontrol kepada semua orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek memilih waktu membaca ingin mengetahui pilihan siswa menurut kelas. Guru mengizinkan satu jawaban per peserta dengan kupon anonim dan pengumuman berupa jumlah per kelas. Alamat rumah dan nomor telepon tidak diperlukan. Seorang anggota ingin memajang foto formulir lengkap untuk menunjukkan laporan jujur.\n\nApa yang perlu dinyatakan bila baru sebagian kelas menjawab?",
+    "answer": "cakupan responden dan kelas yang belum terwakili",
+    "wrong": [
+      "seluruh sekolah sudah memberi pilihan",
+      "yang belum menjawab pasti setuju pilihan terbanyak",
+      "semua jawaban parsial otomatis tidak sah"
+    ],
+    "explanation": "Laporan perlu mempertahankan batas bukti agar ringkasan tidak disalahartikan sebagai hasil seluruh sasaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penyelidikan menilai klaim “semua jalur pada denah mengarah ke pintu keluar yang benar”. Denah mempunyai empat jalur A, B, C, D. Tiga jalur sudah ditelusuri benar; D belum. Satu foto hanya menunjukkan awal D, bukan ujungnya. Kondisi denah tetap selama penyelidikan.\n\nStatus klaim sebelum D ditelusuri ialah ....",
+    "answer": "belum terkonfirmasi untuk seluruh denah",
+    "wrong": [
+      "sudah terbukti karena tiga lebih banyak dari satu",
+      "sudah terbukti salah karena foto terpotong",
+      "pasti benar karena awal D terlihat"
+    ],
+    "explanation": "Tiga jalur mendukung sebagian klaim. Foto awal tidak menunjukkan apakah tujuan akhirnya benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penyelidikan menilai klaim “semua jalur pada denah mengarah ke pintu keluar yang benar”. Denah mempunyai empat jalur A, B, C, D. Tiga jalur sudah ditelusuri benar; D belum. Satu foto hanya menunjukkan awal D, bukan ujungnya. Kondisi denah tetap selama penyelidikan.\n\nBukti yang paling langsung menutup celah ialah ....",
+    "answer": "telusuri D sampai tujuan sebenarnya",
+    "wrong": [
+      "ambil foto lebih dekat pada awal A",
+      "hitung banyak warna pada denah",
+      "minta pendapat pembuat tanpa meninjau jalur"
+    ],
+    "explanation": "Pemeriksaan harus mencakup bagian klaim yang masih belum diketahui, bukan mengulang informasi yang sudah tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penyelidikan menilai klaim “semua jalur pada denah mengarah ke pintu keluar yang benar”. Denah mempunyai empat jalur A, B, C, D. Tiga jalur sudah ditelusuri benar; D belum. Satu foto hanya menunjukkan awal D, bukan ujungnya. Kondisi denah tetap selama penyelidikan.\n\nJika D ternyata salah arah, rekomendasi yang relevan ialah ....",
+    "answer": "perbaiki D dan tinjau bagian terkait",
+    "wrong": [
+      "hapus hasil A, B, C yang sudah benar",
+      "nyatakan semua denah di sekolah salah",
+      "ubah nama pintu tanpa meninjau akibat"
+    ],
+    "explanation": "Temuan memberi sasaran perbaikan tertentu. Bagian lain tetap perlu dipertahankan atau diperiksa sesuai hubungannya, bukan dituduh salah semua.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penyelidikan menilai klaim “semua jalur pada denah mengarah ke pintu keluar yang benar”. Denah mempunyai empat jalur A, B, C, D. Tiga jalur sudah ditelusuri benar; D belum. Satu foto hanya menunjukkan awal D, bukan ujungnya. Kondisi denah tetap selama penyelidikan.\n\nJika semua empat jalur benar setelah revisi, laporan yang tepat ialah ....",
+    "answer": "empat jalur pada versi revisi ini sudah ditelusuri benar",
+    "wrong": [
+      "semua versi denah masa depan pasti benar",
+      "pemeriksaan sebelum revisi sebenarnya tidak menemukan salah",
+      "semua rute nyata di luar denah telah diperiksa"
+    ],
+    "explanation": "Laporan mengikat hasil pada versi dan cakupan yang benar-benar diuji serta tidak menghapus riwayat koreksi.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Penyelidikan menilai klaim “semua jalur pada denah mengarah ke pintu keluar yang benar”. Denah mempunyai empat jalur A, B, C, D. Tiga jalur sudah ditelusuri benar; D belum. Satu foto hanya menunjukkan awal D, bukan ujungnya. Kondisi denah tetap selama penyelidikan.\n\nMengapa nomor versi penting pada bukti presentasi?",
+    "answer": "membedakan hasil sebelum dan sesudah perubahan",
+    "wrong": [
+      "membuat semua jalur otomatis benar",
+      "menggantikan pemeriksaan rute",
+      "membuktikan versi paling besar selalu paling tepat"
+    ],
+    "explanation": "Kesimpulan dapat merujuk artefak berbeda jika versi tidak jelas. Penanda membantu menelusuri data dan revisi yang menjadi dasar klaim.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima peserta uji membutuhkan waktu 1, 1, 1, 1, 11 menit untuk menemukan sumber pada presentasi. Semua waktu sudah diperiksa benar. Tim menghitung rata-rata 3 menit dan ingin menulis “setiap pembaca menemukan sumber dalam 3 menit”.\n\nApa yang salah pada kalimat tersebut?",
+    "answer": "rata-rata dianggap nilai setiap peserta",
+    "wrong": [
+      "jumlah waktu sebenarnya bukan 15",
+      "rata-rata tidak boleh memakai lima orang",
+      "angka 11 pasti salah karena berbeda"
+    ],
+    "explanation": "Total lima belas dibagi lima benar tiga, tetapi waktu individual tidak sama. Satu peserta bahkan sebelas menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima peserta uji membutuhkan waktu 1, 1, 1, 1, 11 menit untuk menemukan sumber pada presentasi. Semua waktu sudah diperiksa benar. Tim menghitung rata-rata 3 menit dan ingin menulis “setiap pembaca menemukan sumber dalam 3 menit”.\n\nPenyajian yang lebih jujur ialah ....",
+    "answer": "rata-rata 3 menit; empat peserta 1 menit, satu peserta 11 menit",
+    "wrong": [
+      "semua peserta tepat 3 menit",
+      "hapus 11 agar hasil rata",
+      "tulis 1 menit tanpa menyebut peserta lain"
+    ],
+    "explanation": "Rincian sebaran menunjukkan hambatan yang tersembunyi oleh satu angka ringkas, tanpa menghapus hasil sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima peserta uji membutuhkan waktu 1, 1, 1, 1, 11 menit untuk menemukan sumber pada presentasi. Semua waktu sudah diperiksa benar. Tim menghitung rata-rata 3 menit dan ingin menulis “setiap pembaca menemukan sumber dalam 3 menit”.\n\nPertanyaan lanjutan yang paling membantu revisi ialah ....",
+    "answer": "telusuri hambatan peserta 11 menit",
+    "wrong": [
+      "bagaimana membuang angka yang tidak disukai?",
+      "siapa yang paling memuji presentasi?",
+      "warna mana yang membuat angka 3 lebih besar?"
+    ],
+    "explanation": "Temuan digunakan untuk menelusuri hambatan dan memperbaiki komunikasi, bukan mengubah bukti agar tampak baik.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima peserta uji membutuhkan waktu 1, 1, 1, 1, 11 menit untuk menemukan sumber pada presentasi. Semua waktu sudah diperiksa benar. Tim menghitung rata-rata 3 menit dan ingin menulis “setiap pembaca menemukan sumber dalam 3 menit”.\n\nApakah lima peserta cukup menjamin semua pembaca akan punya pola yang sama?",
+    "answer": "tidak; terbatas pada kondisi uji",
+    "wrong": [
+      "ya; lima selalu mewakili semua orang",
+      "ya; rata-rata menjamin setiap hasil berikut",
+      "tidak; karena semua hasil uji pasti palsu"
+    ],
+    "explanation": "Sampel terbatas tidak memberi jaminan universal. Hasilnya tetap berguna untuk konteks yang diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima peserta uji membutuhkan waktu 1, 1, 1, 1, 11 menit untuk menemukan sumber pada presentasi. Semua waktu sudah diperiksa benar. Tim menghitung rata-rata 3 menit dan ingin menulis “setiap pembaca menemukan sumber dalam 3 menit”.\n\nSetelah tata letak sumber direvisi, uji yang paling relevan ialah ....",
+    "answer": "coba tugas menemukan sumber dengan kriteria waktu yang jelas",
+    "wrong": [
+      "nilai hanya judul yang terdengar menarik",
+      "hitung jumlah halaman tanpa membaca",
+      "pilih hasil terbaik lama tanpa uji baru"
+    ],
+    "explanation": "Revisi perlu diperiksa pada tugas yang sebelumnya menimbulkan kesulitan, dengan ukuran hasil yang dapat dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengusulkan kartu petunjuk baru untuk permainan. Tiga dari empat kelompok uji lebih cepat selesai, tetapi satu kelompok bingung pada simbol. Bukti belum mencakup kelompok lain. Syarat proyek adalah petunjuk membantu tanpa menghilangkan akses peserta. Waktu masih tersedia untuk revisi dan uji terbatas lagi.\n\nRekomendasi yang paling sesuai bukti ialah ....",
+    "answer": "perbaiki simbol, pertahankan manfaat, lalu uji kembali",
+    "wrong": [
+      "terapkan ke semua orang tanpa menyebut hambatan",
+      "tolak semua bagian karena satu kelompok bingung",
+      "hapus catatan kelompok yang tidak berhasil"
+    ],
+    "explanation": "Bukti campuran perlu dihubungkan ke keputusan yang proporsional. Keberhasilan tidak meniadakan hambatan, dan satu hambatan tidak menghapus seluruh manfaat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengusulkan kartu petunjuk baru untuk permainan. Tiga dari empat kelompok uji lebih cepat selesai, tetapi satu kelompok bingung pada simbol. Bukti belum mencakup kelompok lain. Syarat proyek adalah petunjuk membantu tanpa menghilangkan akses peserta. Waktu masih tersedia untuk revisi dan uji terbatas lagi.\n\nApa yang perlu dibedakan pada presentasi?",
+    "answer": "temuan, tafsir, batas, rekomendasi",
+    "wrong": [
+      "hanya pendapat akhir tanpa data",
+      "nama aplikasi dan warna sampul saja",
+      "hasil yang disukai dan yang disembunyikan"
+    ],
+    "explanation": "Pembaca perlu melihat dasar rekomendasi serta bagian yang masih merupakan penafsiran atau rencana, bukan hasil yang sudah diamati.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengusulkan kartu petunjuk baru untuk permainan. Tiga dari empat kelompok uji lebih cepat selesai, tetapi satu kelompok bingung pada simbol. Bukti belum mencakup kelompok lain. Syarat proyek adalah petunjuk membantu tanpa menghilangkan akses peserta. Waktu masih tersedia untuk revisi dan uji terbatas lagi.\n\nBukti keberhasilan revisi simbol yang paling langsung ialah ....",
+    "answer": "makna simbol dipahami kelompok uji",
+    "wrong": [
+      "pembuat merasa simbol lebih indah",
+      "nama simbol lebih panjang",
+      "jumlah pujian pada poster bertambah"
+    ],
+    "explanation": "Tujuan perbaikan adalah pemahaman dan akses terhadap petunjuk. Ukuran itu harus diuji, bukan diganti selera visual.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengusulkan kartu petunjuk baru untuk permainan. Tiga dari empat kelompok uji lebih cepat selesai, tetapi satu kelompok bingung pada simbol. Bukti belum mencakup kelompok lain. Syarat proyek adalah petunjuk membantu tanpa menghilangkan akses peserta. Waktu masih tersedia untuk revisi dan uji terbatas lagi.\n\nJika uji berikut justru menemukan hambatan baru, tim sebaiknya ....",
+    "answer": "laporkan hambatan dan revisi keputusan",
+    "wrong": [
+      "sembunyikan karena sudah pernah merevisi",
+      "pertahankan klaim semua terbantu tanpa meninjau",
+      "ubah hasil menjadi keberhasilan"
+    ],
+    "explanation": "Investigasi berlanjut melalui bukti baru. Riwayat perbaikan tidak membenarkan mengabaikan masalah berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengusulkan kartu petunjuk baru untuk permainan. Tiga dari empat kelompok uji lebih cepat selesai, tetapi satu kelompok bingung pada simbol. Bukti belum mencakup kelompok lain. Syarat proyek adalah petunjuk membantu tanpa menghilangkan akses peserta. Waktu masih tersedia untuk revisi dan uji terbatas lagi.\n\nKesimpulan akhir yang dapat dipertanggungjawabkan ialah ....",
+    "answer": "cakupan uji, hasil, dan batas pemeriksaan",
+    "wrong": [
+      "nyatakan tidak ada kemungkinan salah selamanya",
+      "anggap setiap saran pasti fakta",
+      "hapus semua metode supaya ringkas"
+    ],
+    "explanation": "Kesimpulan kuat dapat jelas sekaligus terbatas. Menyatakan batas membantu orang lain menilai penggunaan hasil secara tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_6",
+      "material": 8,
+      "skill": "Pertanyaan investigasi, rancangan/metode, jejak sumber, data dan analisis, batas bukti, rekomendasi dan presentasi yang dapat ditinjau.",
+      "authoring_file": "scripts/sd6_stage6/logika-dan-berpikir-kritis-08.txt",
+      "authoring_file_sha256": "408da18c56118bbc169932c9b35d80a2761d1b941585c3e0c2b6cc68ea2f885f",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

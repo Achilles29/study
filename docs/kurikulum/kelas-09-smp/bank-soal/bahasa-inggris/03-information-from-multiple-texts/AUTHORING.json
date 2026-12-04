@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nWhen is the workshop?",
+    "answer": "Saturday morning",
+    "wrong": [
+      "Thursday afternoon",
+      "Saturday evening",
+      "Friday noon"
+    ],
+    "explanation": "Jadwal kegiatan tercantum pada A; tenggat pendaftaran adalah informasi berbeda.",
+    "source_line": 2,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nWhat is the registration fee?",
+    "answer": "There is no fee.",
+    "wrong": [
+      "It depends on travel distance.",
+      "It is not free for pupils.",
+      "It is the same as a bus ticket."
+    ],
+    "explanation": "A secara jelas menyebut pendaftaran gratis.",
+    "source_line": 3,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nWhat should applicants wait for?",
+    "answer": "A confirmation message",
+    "wrong": [
+      "A new sketchbook",
+      "A travel bill",
+      "A newspaper interview"
+    ],
+    "explanation": "B meminta menunggu konfirmasi sebelum menyusun rencana perjalanan.",
+    "source_line": 4,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nHow are the two texts related?",
+    "answer": "B clarifies a limit on the registration described in A.",
+    "wrong": [
+      "B changes the workshop to Thursday.",
+      "B announces a new fee.",
+      "B says the workshop has already ended."
+    ],
+    "explanation": "B menjelaskan bahwa pengajuan formulir tidak menjamin tempat.",
+    "source_line": 5,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nWhich detail remains unchanged in B?",
+    "answer": "The advertised Saturday schedule",
+    "wrong": [
+      "Every applicant's acceptance",
+      "The room's unlimited capacity",
+      "A guaranteed place for all"
+    ],
+    "explanation": "B tidak menyebut perubahan waktu, tetapi membatasi kepastian penerimaan.",
+    "source_line": 6,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nA pupil submitted the form on time. What is known?",
+    "answer": "The request was submitted, but a place still needs confirmation.",
+    "wrong": [
+      "The pupil is certainly accepted.",
+      "The pupil must pay a fee.",
+      "The workshop starts on Thursday."
+    ],
+    "explanation": "Pengajuan tepat waktu belum sama dengan konfirmasi tempat.",
+    "source_line": 7,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nWhich combined message is most accurate?",
+    "answer": "Register free by Thursday noon for Saturday's workshop, then wait for a place confirmation.",
+    "wrong": [
+      "All timely applicants have a place on Thursday.",
+      "Pay before Saturday to guarantee a seat.",
+      "The workshop is cancelled because requests increased."
+    ],
+    "explanation": "Ringkasan mempertahankan tenggat, jadwal, biaya, dan batas penerimaan.",
+    "source_line": 8,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nWhich new claim would contradict B?",
+    "answer": "Every submitted form guarantees a seat.",
+    "wrong": [
+      "Requests exceed room capacity.",
+      "A confirmation is needed.",
+      "Travel plans should wait."
+    ],
+    "explanation": "B secara eksplisit menolak jaminan tempat dari pengiriman formulir saja.",
+    "source_line": 9,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nWhat should an applicant clarify before buying a non-refundable ticket?",
+    "answer": "Whether their place has been confirmed",
+    "wrong": [
+      "Whether registration is free",
+      "Whether Saturday follows Friday",
+      "Whether a form exists"
+    ],
+    "explanation": "Ketidakpastian yang relevan bagi keputusan perjalanan adalah penerimaan tempat.",
+    "source_line": 10,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Notice A: The sketching workshop is on Saturday, 9–11 a.m. Register by Thursday noon. Registration is free.\nMessage B: We have received more requests than the room can hold. Please wait for a confirmation message before making travel plans. Sending the form does not guarantee a place.\n\nWhy is A alone insufficient for deciding that a place is secured?",
+    "answer": "It gives the process deadline but not the capacity-related confirmation rule.",
+    "wrong": [
+      "It gives no day at all.",
+      "It requires a fee.",
+      "It describes a different subject."
+    ],
+    "explanation": "B menambah aturan yang mengubah penafsiran pengajuan menjadi belum pasti diterima.",
+    "source_line": 11,
+    "testlet": "workshop"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nHow many copies does the library own?",
+    "answer": "Three",
+    "wrong": [
+      "One",
+      "Two",
+      "Four"
+    ],
+    "explanation": "Jumlah koleksi tiga tidak sama dengan jumlah yang dapat dipinjam hari ini.",
+    "source_line": 13,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nWhich copy is being worked on?",
+    "answer": "The copy under repair",
+    "wrong": [
+      "Every copy",
+      "The borrowed copy necessarily",
+      "The catalogue itself"
+    ],
+    "explanation": "Catatan menyebut satu eksemplar sedang diperbaiki.",
+    "source_line": 14,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nWhat can a visitor do with the reading-only copy?",
+    "answer": "Read it inside the library",
+    "wrong": [
+      "Take it home without permission",
+      "Sell it",
+      "Send it to repair automatically"
+    ],
+    "explanation": "B membatasi penggunaan eksemplar tersebut di dalam perpustakaan.",
+    "source_line": 15,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nWhat distinction do the texts make together?",
+    "answer": "Ownership of copies differs from home-loan availability.",
+    "wrong": [
+      "Every owned copy is on the shelf.",
+      "The catalogue lists a book the library never owned.",
+      "All copies can be borrowed today."
+    ],
+    "explanation": "Status koleksi dan ketersediaan layanan peminjaman merupakan informasi berbeda.",
+    "source_line": 16,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nWhy is “Three copies to take home today” inaccurate?",
+    "answer": "The current statuses do not allow any home loan today.",
+    "wrong": [
+      "The library owns only one copy.",
+      "The book is not in the catalogue.",
+      "Reading indoors is forbidden."
+    ],
+    "explanation": "Tiga eksemplar memiliki pembatasan masing-masing sehingga tidak ada yang siap dibawa pulang.",
+    "source_line": 17,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nWhich source answers today's borrowing question most directly?",
+    "answer": "The desk note",
+    "wrong": [
+      "The number of pages not given",
+      "The title alone",
+      "A different library's website"
+    ],
+    "explanation": "B memberi status terkini yang diperlukan untuk menjawab ketersediaan hari ini.",
+    "source_line": 18,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nWhich summary preserves both sources?",
+    "answer": "The library owns three copies, but none can be taken home today.",
+    "wrong": [
+      "The library owns no copy.",
+      "All three copies have been lost.",
+      "The catalogue guarantees immediate borrowing."
+    ],
+    "explanation": "Ringkasan membedakan jumlah kepemilikan dari kondisi penggunaan saat ini.",
+    "source_line": 19,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nWhich question remains unanswered?",
+    "answer": "When a copy will become available for home loan",
+    "wrong": [
+      "How many copies are owned",
+      "Whether one is on loan",
+      "Whether one is reading-only"
+    ],
+    "explanation": "Teks tidak memberikan tanggal penyelesaian perbaikan atau pengembalian.",
+    "source_line": 20,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nA reader says the catalogue must be false. What is the best response?",
+    "answer": "Both texts can be true because they describe different aspects.",
+    "wrong": [
+      "B proves no copy ever existed.",
+      "A guarantees all copies are usable.",
+      "The reading-only copy counts as two."
+    ],
+    "explanation": "Tidak ada pertentangan antara kepemilikan tiga buku dan ketiadaan buku untuk dipinjam pulang.",
+    "source_line": 21,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Catalogue A: The new local-history book is listed in the library collection. Three copies are owned by the library.\nDesk note B: One copy is on loan, one is being repaired, and one is for reading in the library only. No copy is available to take home today.\n\nWhich revision to the catalogue would help readers most?",
+    "answer": "Add current loan-status information or a link to it.",
+    "wrong": [
+      "Remove the book's title.",
+      "Claim all owned copies are always available.",
+      "Replace copy numbers with visitor names."
+    ],
+    "explanation": "Pembaruan status membantu menghubungkan informasi koleksi dengan keputusan penggunaan layanan.",
+    "source_line": 22,
+    "testlet": "library"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhich venue has a roof?",
+    "answer": "The hall",
+    "wrong": [
+      "The garden",
+      "Both venues",
+      "Neither venue"
+    ],
+    "explanation": "B menyebut aula beratap, sedangkan A menyatakan taman tanpa atap.",
+    "source_line": 24,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nHow many visitors are expected?",
+    "answer": "Thirty-five",
+    "wrong": [
+      "Thirty",
+      "Forty",
+      "Seventy"
+    ],
+    "explanation": "Jumlah sasaran kegiatan berbeda dari kapasitas masing-masing tempat.",
+    "source_line": 25,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhich venue has wider paths according to the cards?",
+    "answer": "The garden",
+    "wrong": [
+      "The hall entrance",
+      "Both are described as identical.",
+      "No path is mentioned."
+    ],
+    "explanation": "A memberi informasi jalur lebar pada taman.",
+    "source_line": 26,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhich requirement does the garden meet?",
+    "answer": "Space for the expected number",
+    "wrong": [
+      "Shelter from rain",
+      "A guaranteed indoor room",
+      "A covered entrance for everyone"
+    ],
+    "explanation": "Kapasitas 40 mencukupi 35, tetapi taman tidak memiliki atap.",
+    "source_line": 27,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhat limitation does the hall have?",
+    "answer": "Its stated capacity is below the expected number.",
+    "wrong": [
+      "It has no roof.",
+      "It has no entrance.",
+      "It holds more than forty visitors."
+    ],
+    "explanation": "Kapasitas aula 30 lebih kecil dari 35 pengunjung yang diperkirakan.",
+    "source_line": 28,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhat is the main relationship between A and B?",
+    "answer": "They offer different strengths and limitations.",
+    "wrong": [
+      "They describe the same features.",
+      "B cancels all facts in A.",
+      "Both guarantee every requirement."
+    ],
+    "explanation": "Dua kartu memberi kelebihan dan kekurangan yang berbeda, bukan dua versi satu tempat.",
+    "source_line": 29,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhich decision is supported by all the information?",
+    "answer": "Neither venue yet meets every stated need without further arrangements.",
+    "wrong": [
+      "Choose the hall because thirty-five is below thirty.",
+      "Choose the garden because it has a roof.",
+      "Both already meet every condition."
+    ],
+    "explanation": "Taman gagal syarat perlindungan hujan, aula gagal kapasitas, dan tambahan belum dikonfirmasi.",
+    "source_line": 30,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhich question would most help make the hall feasible?",
+    "answer": "Can suitable additional space and accessible entry be confirmed?",
+    "wrong": [
+      "What is the garden's favourite colour?",
+      "Why are there weekdays?",
+      "Does the hall's name have one word?"
+    ],
+    "explanation": "Pertanyaan kunci menanggapi kapasitas dan akses yang relevan dengan keterbatasan aula.",
+    "source_line": 31,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhy would averaging the two capacities be misleading for choosing a single venue?",
+    "answer": "A combined average does not create usable space at either venue.",
+    "wrong": [
+      "Capacities cannot be numbers.",
+      "Both venues are necessarily connected.",
+      "Average capacity is always zero."
+    ],
+    "explanation": "Rata-rata 35 tidak mengubah kapasitas nyata tempat yang dipilih.",
+    "source_line": 32,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Venue card A: The garden has wide paths and space for forty visitors, but no roof.\nVenue card B: The hall has a roof and space for thirty visitors; its entrance is narrower.\nThe class expects thirty-five visitors and needs shelter if rain occurs. No extra space has yet been confirmed.\n\nWhich combined report avoids assuming an unconfirmed solution?",
+    "answer": "The garden fits the group but lacks shelter; the hall offers shelter but needs a capacity solution.",
+    "wrong": [
+      "The hall's extra room is booked.",
+      "The garden has a new roof.",
+      "All visitors have agreed not to attend."
+    ],
+    "explanation": "Ringkasan tidak mengubah kemungkinan pengaturan tambahan menjadi fakta yang sudah terjamin.",
+    "source_line": 33,
+    "testlet": "venues"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nWhat is the new departure time?",
+    "answer": "7.30 a.m.",
+    "wrong": [
+      "8 a.m.",
+      "2 p.m.",
+      "7.30 p.m."
+    ],
+    "explanation": "Pembaruan Rabu mengganti jam keberangkatan awal.",
+    "source_line": 35,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nWhat should pupils bring?",
+    "answer": "A packed lunch",
+    "wrong": [
+      "A cooking stove",
+      "A tent for the night",
+      "A repair tool kit"
+    ],
+    "explanation": "Ketentuan bekal tetap sama dan berasal dari jadwal awal.",
+    "source_line": 36,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nWhy did departure change?",
+    "answer": "Roadworks",
+    "wrong": [
+      "A new lunch menu",
+      "A cancelled museum visit",
+      "A school holiday"
+    ],
+    "explanation": "Alasan yang dinyatakan adalah pekerjaan jalan.",
+    "source_line": 37,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nWhich information from Monday remains valid?",
+    "answer": "The 2 p.m. return time",
+    "wrong": [
+      "The 8 a.m. departure",
+      "A new overnight stay",
+      "A changed lunch rule"
+    ],
+    "explanation": "Pembaruan menyatakan jam kembali dan bekal tidak berubah.",
+    "source_line": 38,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nHow much earlier is the departure?",
+    "answer": "Thirty minutes",
+    "wrong": [
+      "Two hours",
+      "Fifteen minutes",
+      "One day"
+    ],
+    "explanation": "Perbedaan 8.00 dan 7.30 adalah setengah jam.",
+    "source_line": 39,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nHow should the two texts be read?",
+    "answer": "Use the original details except where the update changes them.",
+    "wrong": [
+      "Ignore both texts.",
+      "Use Monday's departure because it came first.",
+      "Assume every detail changed."
+    ],
+    "explanation": "Pesan baru mengubah satu bagian secara jelas sambil mempertahankan bagian lain.",
+    "source_line": 40,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nWhich final notice combines the details correctly?",
+    "answer": "Leave at 7.30 a.m., return at 2 p.m., and bring a packed lunch.",
+    "wrong": [
+      "Leave at 8 a.m. and return at 7.30 p.m.",
+      "Return at noon without lunch.",
+      "Stay overnight because the road is closed."
+    ],
+    "explanation": "Ringkasan menjaga perubahan waktu berangkat dan dua ketentuan yang tetap.",
+    "source_line": 41,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nWhat mistake would follow from reading only the first timetable?",
+    "answer": "Arriving for the old departure time",
+    "wrong": [
+      "Bringing a packed lunch",
+      "Expecting a 2 p.m. return",
+      "Knowing the destination"
+    ],
+    "explanation": "Jadwal awal belum memuat waktu baru sehingga dapat membuat siswa terlambat keberangkatan.",
+    "source_line": 42,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nWhich statement is not established by either text?",
+    "answer": "The journey will take exactly thirty minutes longer.",
+    "wrong": [
+      "Roadworks affected the plan.",
+      "The return is still at 2 p.m.",
+      "Pupils need lunch."
+    ],
+    "explanation": "Berangkat lebih awal tidak memberikan durasi perjalanan yang pasti atau penyebab tunggal selisih durasi.",
+    "source_line": 43,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Monday timetable: The museum bus leaves school at 8 a.m. and returns at 2 p.m. Bring a packed lunch.\nWednesday update: Roadworks require an earlier departure, at 7.30 a.m. The return time and lunch arrangement remain unchanged. Use the timetable with this update.\n\nWhy should the update retain the unchanged details?",
+    "answer": "Readers need a coherent final plan, not just a changed number.",
+    "wrong": [
+      "Unchanged details are always false.",
+      "The original message must disappear without trace.",
+      "A number alone explains every rule."
+    ],
+    "explanation": "Penggabungan yang jelas mengurangi risiko pembaca salah menganggap semua ketentuan berubah.",
+    "source_line": 44,
+    "testlet": "bus"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nWhat does A count?",
+    "answer": "Entries into the room",
+    "wrong": [
+      "Only unique people",
+      "Books repaired",
+      "Teachers in the town"
+    ],
+    "explanation": "Definisi kunjungan adalah setiap kedatangan, termasuk yang berulang.",
+    "source_line": 46,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nHow many different readers answered B?",
+    "answer": "Forty",
+    "wrong": [
+      "One hundred and twenty",
+      "Eighty",
+      "Two hundred"
+    ],
+    "explanation": "B mencatat 40 responden berbeda, bukan seluruh pengunjung unik.",
+    "source_line": 47,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nCould a person be counted more than once in A?",
+    "answer": "Yes, if they entered more than once.",
+    "wrong": [
+      "No, entries are always unique people.",
+      "Only if they repaired a book.",
+      "The passage says every visitor came once."
+    ],
+    "explanation": "Penghitungan setiap kedatangan memungkinkan satu orang terhitung berulang.",
+    "source_line": 48,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nWhy cannot 120 visits be read as 120 different people?",
+    "answer": "Repeat entries may belong to the same person.",
+    "wrong": [
+      "There were no readers.",
+      "Visits have no definition.",
+      "All readers answered B."
+    ],
+    "explanation": "Unit kunjungan berbeda dari individu sehingga jumlahnya tidak langsung setara.",
+    "source_line": 49,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nWhat is a limitation shared by the two sources?",
+    "answer": "Neither gives all unique weekly users.",
+    "wrong": [
+      "Neither contains any number.",
+      "Both count only books.",
+      "Both prove everyone visits daily."
+    ],
+    "explanation": "Batas tersebut dinyatakan langsung pada penutup gabungan sumber.",
+    "source_line": 50,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nWhat does B mainly add?",
+    "answer": "Information from a defined group of respondents",
+    "wrong": [
+      "A complete census of every visit",
+      "A repair schedule",
+      "Proof of all readers' opinions"
+    ],
+    "explanation": "B memberi jawaban sampel tertentu, bukan pencatatan menyeluruh semua pengguna.",
+    "source_line": 51,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nWhich calculation would be unjustified?",
+    "answer": "Treating forty respondents as exactly one-third of all unique weekly readers",
+    "wrong": [
+      "Subtracting 40 from 120 as arithmetic only",
+      "Noting that 120 is a visit total",
+      "Reporting forty respondents"
+    ],
+    "explanation": "Jumlah seluruh orang unik tidak tersedia sehingga proporsi terhadap populasi itu tidak dapat ditentukan.",
+    "source_line": 52,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nWhich combined statement is accurate?",
+    "answer": "There were 120 recorded visits and forty survey respondents; the total unique users is unknown.",
+    "wrong": [
+      "There were exactly 160 unique users.",
+      "All 120 visitors completed the survey.",
+      "Each respondent entered exactly three times."
+    ],
+    "explanation": "Ringkasan mempertahankan dua unit dan batas informasi tanpa menjumlahkannya sebagai orang.",
+    "source_line": 53,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nWhat additional record would answer the unique-user question?",
+    "answer": "A privacy-protecting way to identify repeat visits within the week",
+    "wrong": [
+      "More pictures of the door",
+      "Only the room's total floor area",
+      "The survey title in a larger font"
+    ],
+    "explanation": "Penghitungan orang unik memerlukan pembeda kunjungan berulang tanpa menyebarkan identitas pribadi.",
+    "source_line": 54,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Report A: The reading room recorded 120 visits in one week. A visit was counted each time someone entered.\nSurvey B: Forty different readers answered a question about their usual visiting day. Some respondents visited more than once. Neither source counts all unique readers who used the room that week.\n\nWhy might B not represent all users' preferred visiting days?",
+    "answer": "The selection of respondents and missing groups are not explained.",
+    "wrong": [
+      "Forty opinions must always be wrong.",
+      "A visiting day cannot be recorded.",
+      "Repeat visitors cannot answer questions."
+    ],
+    "explanation": "Keterwakilan memerlukan pengetahuan tentang pemilihan responden serta kelompok yang tidak tercakup.",
+    "source_line": 55,
+    "testlet": "survey"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nWhat is free on Sunday?",
+    "answer": "Entry to the main galleries",
+    "wrong": [
+      "Every special tour automatically",
+      "Travel to the museum",
+      "Every item in the shop"
+    ],
+    "explanation": "A membedakan masuk galeri utama dari layanan tur khusus.",
+    "source_line": 57,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nWhat requires a separate reservation?",
+    "answer": "A special guided tour",
+    "wrong": [
+      "Reading the email",
+      "Entering the main galleries on Sunday",
+      "Looking at the museum page"
+    ],
+    "explanation": "Ketentuan reservasi berlaku bagi tur berpemandu khusus.",
+    "source_line": 58,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nDoes B confirm a tour place?",
+    "answer": "No, it confirms receipt of a request.",
+    "wrong": [
+      "Yes, every request is accepted.",
+      "It confirms a train ticket.",
+      "It says all galleries are closed."
+    ],
+    "explanation": "Email secara eksplisit bukan konfirmasi pemesanan.",
+    "source_line": 59,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nWhat can the recipient still do without tour confirmation?",
+    "answer": "Visit the main galleries",
+    "wrong": [
+      "Join any guided tour for certain",
+      "Use every service free",
+      "Change the museum's rules"
+    ],
+    "explanation": "B mempertahankan kesempatan mengunjungi galeri meskipun tur belum pasti.",
+    "source_line": 60,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nWhy do the texts not contradict each other?",
+    "answer": "General entry and special tours have different conditions.",
+    "wrong": [
+      "Both describe different museums.",
+      "Free entry means every tour is guaranteed.",
+      "B changes Sunday to Monday."
+    ],
+    "explanation": "Ketentuan berlaku untuk jenis layanan berbeda dalam museum yang sama.",
+    "source_line": 61,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nWhich phrase in B limits certainty?",
+    "answer": "not a booking confirmation",
+    "wrong": [
+      "main galleries as a name",
+      "museum page as a title",
+      "Sunday alone"
+    ],
+    "explanation": "Ungkapan tersebut menghindarkan penerima dari menyamakan pengajuan dengan pemesanan sah.",
+    "source_line": 62,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nWhich plan follows both sources?",
+    "answer": "Visit the galleries if desired, but wait for tour confirmation before relying on a tour place.",
+    "wrong": [
+      "Assume the email reserves every tour.",
+      "Stay away because all entry is forbidden.",
+      "Pay an unstated gallery fee."
+    ],
+    "explanation": "Rencana membedakan layanan yang dapat diakses dari layanan yang masih menunggu keputusan.",
+    "source_line": 63,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nA notice says “Free Sunday entry guarantees a guided tour.” What is wrong?",
+    "answer": "It merges two services whose conditions differ.",
+    "wrong": [
+      "It correctly repeats both texts.",
+      "It only changes punctuation.",
+      "It gives the museum's address."
+    ],
+    "explanation": "Gratis masuk galeri tidak sama dengan kepastian tempat tur khusus.",
+    "source_line": 64,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nWhat remains unknown?",
+    "answer": "Whether this particular tour request will be accepted",
+    "wrong": [
+      "Whether the email was received",
+      "Whether main-gallery entry is free on Sunday",
+      "Whether special tours need reservations"
+    ],
+    "explanation": "Status hasil permohonan belum diputuskan dalam email.",
+    "source_line": 65,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Museum page A: Entry to the main galleries is free on Sunday. Special guided tours require a separate reservation.\nEmail B: Your request for a guided tour has been received. Places are limited, and this email is not a booking confirmation. You may still visit the main galleries without joining a tour.\n\nWhich single heading covers the combined guidance?",
+    "answer": "Free Gallery Entry, Separate Tour Booking",
+    "wrong": [
+      "All Tours Confirmed",
+      "The Museum Is Closed",
+      "Every Service Needs a Ticket"
+    ],
+    "explanation": "Judul menjaga perbedaan dua jalur layanan beserta ketentuannya.",
+    "source_line": 66,
+    "testlet": "museumbooking"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nWhat is the reusable cup's purchase price?",
+    "answer": "30 tokens",
+    "wrong": [
+      "5 tokens",
+      "10 tokens",
+      "50 tokens"
+    ],
+    "explanation": "Harga awal A adalah 30 token, bukan biaya tiap pemakaian B.",
+    "source_line": 68,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nHow is B charged?",
+    "answer": "5 tokens for each use",
+    "wrong": [
+      "30 tokens once",
+      "No charge ever",
+      "10 tokens for all uses"
+    ],
+    "explanation": "Penawaran B memerlukan pembayaran kembali pada setiap penggunaan.",
+    "source_line": 69,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nHow many uses are assumed for A?",
+    "answer": "Ten",
+    "wrong": [
+      "Three",
+      "Five",
+      "Thirty"
+    ],
+    "explanation": "Umur pakai sepuluh kali merupakan asumsi eksplisit perbandingan ini.",
+    "source_line": 70,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nWhat is B's total cost for ten uses?",
+    "answer": "50 tokens",
+    "wrong": [
+      "5 tokens",
+      "30 tokens",
+      "300 tokens"
+    ],
+    "explanation": "Sepuluh pemakaian masing-masing 5 token menghasilkan 50 token.",
+    "source_line": 71,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nWhat is A's average cost over ten uses?",
+    "answer": "3 tokens per use",
+    "wrong": [
+      "30 tokens per use",
+      "5 tokens per use",
+      "10 tokens per use"
+    ],
+    "explanation": "Harga 30 dibagi sepuluh penggunaan menghasilkan 3 token per penggunaan.",
+    "source_line": 72,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nWhy is the assumption about lifespan important?",
+    "answer": "Repeated use affects the cost comparison.",
+    "wrong": [
+      "It guarantees no cup ever breaks.",
+      "It proves every environmental effect is zero.",
+      "It changes the meaning of tokens."
+    ],
+    "explanation": "Jumlah penggunaan menentukan pembagian biaya awal dan kebutuhan membeli pengganti.",
+    "source_line": 73,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nUnder the stated assumptions, when are total costs first equal?",
+    "answer": "At six uses",
+    "wrong": [
+      "At one use",
+      "At ten uses only",
+      "At thirty uses"
+    ],
+    "explanation": "Biaya B 6×5=30, sama dengan biaya pembelian A.",
+    "source_line": 74,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nWhich conclusion goes beyond the texts?",
+    "answer": "A has a lower environmental impact in every possible condition.",
+    "wrong": [
+      "A costs less over ten assumed uses.",
+      "B costs 50 tokens for ten uses.",
+      "The comparison ignores extra costs by assumption."
+    ],
+    "explanation": "Dampak lingkungan menyeluruh tidak diukur; asumsi biaya tidak membuktikan seluruh dampak.",
+    "source_line": 75,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nIf A lasts only four uses, which new information is needed for ten uses?",
+    "answer": "The cost and usable life of replacement cups",
+    "wrong": [
+      "The poster's colour",
+      "The seller's favourite drink",
+      "The number of letters in reusable"
+    ],
+    "explanation": "Perubahan umur pakai mengubah kebutuhan pengadaan sehingga hitungan awal harus ditinjau.",
+    "source_line": 76,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Offer A: A reusable cup costs 30 tokens and may be used repeatedly if maintained.\nOffer B: A disposable cup costs 5 tokens for each use.\nFor this comparison, one reusable cup lasts ten uses and has no added cost; both options meet the same stated need. The comparison is about cost, not a full environmental assessment.\n\nWhich summary states both result and limit?",
+    "answer": "A is cheaper over the assumed ten uses, but this is not a complete environmental comparison.",
+    "wrong": [
+      "A is always better in every way.",
+      "B is free after one use.",
+      "The two offers cost the same at ten uses."
+    ],
+    "explanation": "Kesimpulan mempertahankan hasil biaya serta batas jenis penilaian.",
+    "source_line": 77,
+    "testlet": "cups"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nWhich seedlings were taller in A?",
+    "answer": "Those near the window",
+    "wrong": [
+      "Those in every garden",
+      "Those not planted",
+      "Those in the cupboard not mentioned"
+    ],
+    "explanation": "A membatasi hasil pada kelompok dekat jendela dalam uji tersebut.",
+    "source_line": 79,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nWhat differed besides location?",
+    "answer": "Water amounts",
+    "wrong": [
+      "The number of weeks observed",
+      "The school year in all countries",
+      "The meaning of taller"
+    ],
+    "explanation": "B menyebut perbedaan air yang penting untuk menilai sebab.",
+    "source_line": 80,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nHow many seedlings were in each group?",
+    "answer": "Three",
+    "wrong": [
+      "Two",
+      "Six",
+      "Ten"
+    ],
+    "explanation": "Jumlah keseluruhan dua kelompok enam, tetapi setiap kelompok tiga.",
+    "source_line": 81,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nWhat does B add to A?",
+    "answer": "Method details that limit a causal conclusion",
+    "wrong": [
+      "A new result about every plant",
+      "Proof that no seedling grew",
+      "A guarantee about sunlight"
+    ],
+    "explanation": "Catatan metode membantu menilai kekuatan penafsiran terhadap hasil tinggi tanaman.",
+    "source_line": 82,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nWhy cannot location alone be named as the certain cause?",
+    "answer": "Water also differed between groups.",
+    "wrong": [
+      "Three means no observation occurred.",
+      "Windows cannot affect any plant.",
+      "All conditions were identical."
+    ],
+    "explanation": "Dua faktor berubah sehingga sumbangan masing-masing belum terpisah.",
+    "source_line": 83,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nWhich wording is most accurate?",
+    "answer": "The window group was taller in this small trial.",
+    "wrong": [
+      "All plants everywhere grow taller at windows.",
+      "Water had no possible role.",
+      "The trial proves a universal rule."
+    ],
+    "explanation": "Frasa pembatas mempertahankan cakupan dan tidak mengubah pengamatan menjadi klaim universal.",
+    "source_line": 84,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nWhich combined sentence best preserves both texts?",
+    "answer": "The window seedlings were taller, but water differences and the small groups limit the conclusion.",
+    "wrong": [
+      "Sunlight alone caused every difference.",
+      "The method shows all results were invented.",
+      "Every seedling had identical conditions."
+    ],
+    "explanation": "Ringkasan menggabungkan hasil dan batas metode tanpa menghapus pengamatan.",
+    "source_line": 85,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nWhich next trial would better examine location?",
+    "answer": "Use more comparable seedlings and keep other relevant conditions consistent.",
+    "wrong": [
+      "Change water and soil differently in every group.",
+      "Choose only the tallest plants afterwards.",
+      "Omit the method notes."
+    ],
+    "explanation": "Kesebandingan dan pengendalian faktor lain membantu menilai hubungan lokasi dengan hasil.",
+    "source_line": 86,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nWhy is the number of seedlings relevant to the strength of a general claim?",
+    "answer": "A very small trial may not represent wider variation.",
+    "wrong": [
+      "Three seedlings always represent every species.",
+      "Numbers replace all method information.",
+      "Group size alone proves a cause."
+    ],
+    "explanation": "Ukuran dan pemilihan kelompok memengaruhi keluasan hasil yang dapat diwakili.",
+    "source_line": 87,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Report A: In our small trial, seedlings near the window were taller after two weeks.\nMethod note B: The window group received more water than the corner group. Each group contained only three seedlings.\nThe reports describe a classroom trial, not a general test of all plants.\n\nA summary keeps A but omits B. What changes for the reader?",
+    "answer": "The result may seem more conclusive than the method supports.",
+    "wrong": [
+      "The measured height automatically changes.",
+      "The number of windows doubles.",
+      "The trial becomes a story about travel."
+    ],
+    "explanation": "Penghilangan pembatas dapat memperkuat kesan kepastian tanpa menambah bukti.",
+    "source_line": 88,
+    "testlet": "plants"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nWhat is the volunteer task?",
+    "answer": "Labelling donated books",
+    "wrong": [
+      "Selling cameras",
+      "Guiding every visitor",
+      "Repairing a bus"
+    ],
+    "explanation": "A mendefinisikan kegiatan sukarela yang ditawarkan.",
+    "source_line": 90,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nHow long is the scheduled session?",
+    "answer": "Two hours",
+    "wrong": [
+      "One hour",
+      "Three hours",
+      "A full day"
+    ],
+    "explanation": "Rentang 9 hingga 11 adalah dua jam.",
+    "source_line": 91,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nWhat has one participant requested?",
+    "answer": "Not to appear in public photos",
+    "wrong": [
+      "To cancel all book work",
+      "To sell the books",
+      "To extend the session overnight"
+    ],
+    "explanation": "B menyebut permintaan khusus terkait publikasi foto orang.",
+    "source_line": 92,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nIs photography a necessary part of the volunteer task?",
+    "answer": "No, A says it is not required.",
+    "wrong": [
+      "Yes, every volunteer must be photographed.",
+      "Only if a book has a label.",
+      "The task is entirely photography."
+    ],
+    "explanation": "Ketentuan tugas dan dokumentasi dipisahkan secara jelas.",
+    "source_line": 93,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nWhat documentation can proceed without identifiable participant photos?",
+    "answer": "Pictures of books and materials",
+    "wrong": [
+      "Publishing everyone's identity",
+      "Using the objector's portrait",
+      "Assuming consent from attendance"
+    ],
+    "explanation": "B menawarkan cara dokumentasi kegiatan dengan menampilkan objek pekerjaan.",
+    "source_line": 94,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nHow do A and B fit together?",
+    "answer": "B explains documentation choices while A describes the work.",
+    "wrong": [
+      "B changes book labelling into a camera course.",
+      "A guarantees photo permission.",
+      "B cancels the session."
+    ],
+    "explanation": "Dua teks saling melengkapi pada aspek tugas dan pengelolaan dokumentasi.",
+    "source_line": 95,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nWhich response respects both the task and the request?",
+    "answer": "Let the participant help with labels and keep them out of identifiable public photos.",
+    "wrong": [
+      "Exclude the participant from all work.",
+      "Publish the portrait because attendance means consent.",
+      "Cancel book labelling because one photo is declined."
+    ],
+    "explanation": "Partisipasi tugas tidak harus bergantung pada persetujuan publikasi foto yang tidak diperlukan.",
+    "source_line": 96,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nWhich inference is unsupported?",
+    "answer": "Every participant has agreed to identifiable photos.",
+    "wrong": [
+      "One person has raised a preference.",
+      "Materials can be photographed.",
+      "The task can be documented in another way."
+    ],
+    "explanation": "B meminta persetujuan terpisah; kehadiran tidak membuktikan semua orang menyetujui publikasi identitas.",
+    "source_line": 97,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nWhich combined notice is clearest?",
+    "answer": "Help label books from 9–11; public participant photos need separate agreement.",
+    "wrong": [
+      "Photography is compulsory for all volunteers.",
+      "Books may only be labelled after portraits are posted.",
+      "The task lasts all day and includes selling cameras."
+    ],
+    "explanation": "Ringkasan mempertahankan waktu, kegiatan, serta ketentuan dokumentasi.",
+    "source_line": 98,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Call A: Volunteers will help label donated books from 9 to 11 a.m. No photography is required for the task.\nMessage B: One participant has asked not to appear in public photos. The organiser will record the work using pictures of books and materials unless participants separately agree to identifiable photos.\n\nWhy does “separately agree” matter?",
+    "answer": "It distinguishes task participation from permission for identifiable photos.",
+    "wrong": [
+      "It means all photos are prohibited.",
+      "It changes the session's duration.",
+      "It gives a new address."
+    ],
+    "explanation": "Persetujuan atas satu kegiatan tidak otomatis mencakup penggunaan identitas pada kegiatan berbeda.",
+    "source_line": 99,
+    "testlet": "volunteers"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nWhat did the group plan before meeting?",
+    "answer": "To choose a garden site",
+    "wrong": [
+      "To close the school",
+      "To publish a finished garden map",
+      "To sell all plants"
+    ],
+    "explanation": "A menyatakan tujuan yang masih berupa rencana.",
+    "source_line": 101,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nHow many sites were discussed?",
+    "answer": "Two",
+    "wrong": [
+      "One",
+      "Four",
+      "Ten"
+    ],
+    "explanation": "B memberi jumlah alternatif yang dibahas.",
+    "source_line": 102,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nWhat information was requested?",
+    "answer": "Water-access data",
+    "wrong": [
+      "Everyone's private password",
+      "The price of a concert",
+      "The school's song list"
+    ],
+    "explanation": "Data akses air diperlukan sebelum menetapkan pilihan.",
+    "source_line": 103,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nWhy do the notes differ?",
+    "answer": "One describes a plan, the other the actual outcome so far.",
+    "wrong": [
+      "They must describe different groups.",
+      "A records a completed vote.",
+      "B was written before A."
+    ],
+    "explanation": "Perbedaan waktu penulisan dan status tindakan menjelaskan hubungan dua catatan.",
+    "source_line": 104,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nWhat is the current decision status?",
+    "answer": "No final site is selected.",
+    "wrong": [
+      "Both sites are final.",
+      "The first site is confirmed.",
+      "The garden is finished."
+    ],
+    "explanation": "B secara jelas menyebut keputusan akhir belum dibuat.",
+    "source_line": 105,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nWhich verb best reports the meeting accurately?",
+    "answer": "discussed",
+    "wrong": [
+      "completed every plan",
+      "confirmed a final site",
+      "planted all seedlings"
+    ],
+    "explanation": "Tindakan yang terbukti adalah pembahasan alternatif, bukan keputusan atau pelaksanaan kebun.",
+    "source_line": 106,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nWhich headline would misrepresent the pair?",
+    "answer": "Garden Site Finally Selected",
+    "wrong": [
+      "Group Requests More Information",
+      "Two Sites Discussed",
+      "Decision Awaits Water Data"
+    ],
+    "explanation": "Judul terpilih bertentangan dengan status keputusan pada catatan terbaru.",
+    "source_line": 107,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nA reader says A proves B is false. What is the best explanation?",
+    "answer": "An intended outcome can differ from what actually happens.",
+    "wrong": [
+      "Plans always become facts.",
+      "The notes cannot concern the same meeting.",
+      "A future plan is a completed decision."
+    ],
+    "explanation": "Rencana dan realisasi berbeda tahap sehingga dua catatan dapat benar pada konteks masing-masing.",
+    "source_line": 108,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nWhich synthesis best maintains the timeline?",
+    "answer": "The group intended to choose a site, but postponed the decision until it had water-access data.",
+    "wrong": [
+      "The group chose both sites before discussing them.",
+      "The garden was completed during the meeting.",
+      "Water data were ignored after a final vote."
+    ],
+    "explanation": "Ringkasan menjaga tujuan awal, pelaksanaan diskusi, dan alasan keputusan belum ditetapkan.",
+    "source_line": 109,
+    "testlet": "meeting"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Note A, written before the meeting: The group plans to choose a garden site today.\nNote B, written after the meeting: Members discussed two sites but asked for water-access data before deciding. No final site has been selected.\nBoth notes refer to the same group and meeting.\n\nWhat evidence would be needed before reporting a final choice?",
+    "answer": "A later, verifiable decision identifying the chosen site",
+    "wrong": [
+      "The old plan alone",
+      "A photograph of any garden",
+      "The longer of the two notes"
+    ],
+    "explanation": "Status final memerlukan bukti keputusan berikutnya, bukan harapan awal atau ilustrasi umum.",
+    "source_line": 110,
+    "testlet": "meeting"
+  }
+]

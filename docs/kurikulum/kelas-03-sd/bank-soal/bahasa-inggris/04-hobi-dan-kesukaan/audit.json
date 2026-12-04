@@ -1,0 +1,66 @@
+{
+  "title": "Hobi dan kesukaan",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "D": 25,
+    "B": 25,
+    "C": 25
+  },
+  "maximum_prompt_similarity": 0.8411,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "9427ff6263b1c660b36a43d33814b64a55339fd57af357ffb71b36486ec48250",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca seluruh 100 stimulus dan pembahasan terhadap topik hobi Fase B semester 1; memisahkan kesukaan, kemampuan, favorit, frekuensi, dan kehadiran. Menjaga kalimat Inggris sederhana; petunjuk penalaran dapat berbahasa Indonesia. Poster klub dibuat orisinal dan dibaca secara visual."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: membaca seluruh 100 kunci dan 40 set opsi sulit. Memperbaiki rujukan gender pada 63, pernyataan pilihan klub pada 53, kedekatan pengecoh 83/89/96/97/100, batas survei 93, serta benturan waktu pada 92. Soal 77 diubah agar tidak mengulang keputusan dua klub pada 73."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: membaca kembali 100 pasangan stimulus–kunci–bahasan dalam CSV setelah pengacakan dan seluruh 40 opsi sulit. Memperkuat 65 dengan empat urutan, 67 tiga perubahan sikap, 79 pergantian isi tas, 80 dua kendala jadwal, 98 dua perluasan makna, dan 99 dua pembaruan kartu. Memeriksa sumber–CSV 100/100; enumerasi independen urutan 65, irisan 61, tumpang tindih 84, alias 90, pembaruan 99; memeriksa empat marker poster 15/39/64/92 serta ketepatan kolom gambar."
+    }
+  ],
+  "media": {
+    "question_numbers": [
+      15,
+      39,
+      64,
+      92
+    ],
+    "png_sha256": {
+      "04-klub-sekolah.png": "002ff1c33f11fd8cd2bd721b874b8f315e89cc4b3adcbf1a5c70bae29ea5fc2d"
+    },
+    "dimensions": {
+      "04-klub-sekolah.png": [
+        1000,
+        970
+      ]
+    },
+    "svg_sha256": {
+      "04-klub-sekolah.svg": "a646a610bb311e1581525a672f25fa3292acddffba31d1d1c6770eeb40d495f9"
+    },
+    "visually_reviewed": true
+  },
+  "cross_review_revisions": {
+    "items": [
+      25,
+      83,
+      89,
+      95,
+      98
+    ],
+    "notes": "83 pembagian paket dua orang dengan batas isi; 89 kemampuan baru dan kehadiran; 95 pembaruan survei dua tahap; 25 membedakan minat dan tindakan; 98 cakupan all books."
+  }
+}

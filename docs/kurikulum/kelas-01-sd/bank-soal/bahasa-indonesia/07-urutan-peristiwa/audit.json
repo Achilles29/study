@@ -10,6 +10,16 @@
   },
   "gambar": [
     "07-010.png",
+    "07-050.png",
+    "07-080.png"
+  ],
+  "checks": {
+    "unique_prompt": true,
+    "four_distinct_options": true,
+    "valid_key": true
+  },
+  "original_image_references": [
+    "07-010.png",
     "07-020.png",
     "07-030.png",
     "07-040.png",
@@ -20,9 +30,6 @@
     "07-090.png",
     "07-100.png"
   ],
-  "checks": {
-    "unique_prompt": true,
-    "four_distinct_options": true,
-    "valid_key": true
-  }
+  "latest_revision": "REVISION-LANGUAGE-20261204-02.json",
+  "sha256_csv": "fd7afe41e48ffdebaa05ba68883fb1f888701b8a42182f511806413897613c80"
 }

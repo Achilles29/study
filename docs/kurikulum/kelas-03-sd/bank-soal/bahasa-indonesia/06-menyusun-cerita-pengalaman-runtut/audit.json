@@ -1,0 +1,39 @@
+{
+  "title": "Menyusun cerita pengalaman runtut",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "C": 25,
+    "D": 25,
+    "A": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.6136,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "fb9b190296cd7d9162f4fe7eeeb26ec2c217703b400f862384291861af4a74e9",
+  "author_review_rounds": 4,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1 penulisan dan pembacaan naskah100butir sesuai semester2. Terdeteksi rancangan66 tidak mungkin diselesaikan dengan satu pertukaran; diganti menjadi satu pemindahan kalimat dan keempat alternatif diuji ulang. Kata kerja pelaku pada53 disamakan persis dengan stimulus agar tidak mengubah menyiapkan menjadi membawa."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2 kurasi seluruh40hard terhadap kronologi,kunci,dan opsi:12butir dirapatkan pengecohnya,74dan93 ditulis ulang menjadi evaluasi hasil/dua ringkasan. Butir91 diganti agar tidak mengulang pola poster74. Dua label pada78 diperjelas; kilas balik82 diberi acuan pagi hari yang sama;89 memperjelas medali hasil penampilan. Semua bahasan revisi disinkronkan."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3 pembacaan ulang pasangan stimulus–kunci dan audit pascapengacakan100butir. CSV diverifikasi kembali terhadap naskah:100kunci,pilihan,dan bahasan cocok. Pengujian alternatif urutan61/78/99 serta pemindahan66 memberikan tepat satu jawaban; hari relatif69/79/92 diperiksa tersendiri. Audit opsiunik,30/30/40,kunci25tiaphuruf,rujukan posisiopsi0,dan duplikatprompt0."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 atas audit silang100butir: kronologi89 ditegaskan kesalahan pagi hari penampilan;65 diperbaiki kalimat tanyanya. Pengecoh26/46/47/82/83/95 diganti relevan dengan fakta dan hubungan cerita, beserta bahasannya.87 ditulis ulang untuk menilai dua informasi sama-sama belum diketahui;96 menuntut kesesuaian3peran dan2versi daftar. Semua butir perubahan dibaca ulang bersama empat pilihan sesudah serialisasi. Pemeriksaan root kemudian memperjelas61 bahwa saran Kakak diberikan setelah melihat percobaan pertama, mengunci5sebelum4dengan bukti eksplisit dan meniadakan alternatif saransebelumtes."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "cfea5f42a2eba48cc060cf93d5794115210678b836698f082a3433a1dd719811",
+  "sha256_images": {},
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "20 paparan suara orisinal digunakan untuk 100 pertanyaan berbeda: 30 mudah, 30 sedang, 40 sulit.",
+    "Soal di aplikasi memuat pemutar suara dan pertanyaan; transkrip disimpan terpisah untuk pemeriksaan.",
+    "Paparan melatih informasi pokok, detail, urutan, kondisi, perbedaan sumber dan batas kesimpulan.",
+    "20 rekaman telah diperiksa hash, encoding/decode dan transkripsi ASR small; 10 paparan juga diperiksa dengan ASR medium. Keterbatasan pendengaran manusia dicatat di AUDIO-REVIEW.json."
+  ],
+  "new_items": 100,
+  "shared_phase_b_items": 0,
+  "semantic_review_completed": true,
+  "sha256_audio": {
+    "ea3fe2009c9dbb9aa181fb183122244aa84e9ae297e37b24dee4f777e1c6a95a.mp3": "ea3fe2009c9dbb9aa181fb183122244aa84e9ae297e37b24dee4f777e1c6a95a",
+    "887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f.mp3": "887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f",
+    "916d79c1741ceaa544b8b7d32d50cd576fd4af636485bfebffcf24dbb56f1ade.mp3": "916d79c1741ceaa544b8b7d32d50cd576fd4af636485bfebffcf24dbb56f1ade",
+    "78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b.mp3": "78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b",
+    "7dc662b6a70bbed0a7311278d5559349ec10481e73c3fc44559e3090a6522b33.mp3": "7dc662b6a70bbed0a7311278d5559349ec10481e73c3fc44559e3090a6522b33",
+    "7f862644bfc19983678169ce2b1aa39a29da180dd02fb25349deecd8add49ff0.mp3": "7f862644bfc19983678169ce2b1aa39a29da180dd02fb25349deecd8add49ff0",
+    "64a0b6cbba81d37a67ee7d6ae12266f85a0202834f884f783e789075d7210160.mp3": "64a0b6cbba81d37a67ee7d6ae12266f85a0202834f884f783e789075d7210160",
+    "0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b.mp3": "0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b",
+    "1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3.mp3": "1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3",
+    "9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9.mp3": "9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9",
+    "4a04a7952624d71b4fe68d6c8ec34593b48484e5ef8abd08bad92d073d3e8b3c.mp3": "4a04a7952624d71b4fe68d6c8ec34593b48484e5ef8abd08bad92d073d3e8b3c",
+    "8a3bd5418fa071145a498e45f7f5bb47abafe10a3340ef8d71bacb566650303a.mp3": "8a3bd5418fa071145a498e45f7f5bb47abafe10a3340ef8d71bacb566650303a",
+    "d38f240c92f30d4240c9a696b810c88e7e3ae31e00230207d4ade856f223b85f.mp3": "d38f240c92f30d4240c9a696b810c88e7e3ae31e00230207d4ade856f223b85f",
+    "c5998cf1cd0e3f8faa73755012da205f7d7fc5b8121101d92b83179f21047df6.mp3": "c5998cf1cd0e3f8faa73755012da205f7d7fc5b8121101d92b83179f21047df6",
+    "e14351f27b8d72ef519f1ec1910dc663ddd85ddfbea593f023d134da85f0c4c8.mp3": "e14351f27b8d72ef519f1ec1910dc663ddd85ddfbea593f023d134da85f0c4c8",
+    "859cfc0dc0d81a66448191c87204a7812d4798cab60542e5f65682105815d519.mp3": "859cfc0dc0d81a66448191c87204a7812d4798cab60542e5f65682105815d519",
+    "8e12ad830d0f18e37a53afe862995c3be53bb9ffec10783c49198cc133c2b822.mp3": "8e12ad830d0f18e37a53afe862995c3be53bb9ffec10783c49198cc133c2b822",
+    "e708e3065469ef71ca7e20e3136a40d1847533dc324888a0c1b1a7ee7214d2ab.mp3": "e708e3065469ef71ca7e20e3136a40d1847533dc324888a0c1b1a7ee7214d2ab",
+    "07231527592e58a3cfbe257ec76464a77b71c9965057a3c06be62132ac465dec.mp3": "07231527592e58a3cfbe257ec76464a77b71c9965057a3c06be62132ac465dec",
+    "52e3011d6c7e299a435da9a09129a3e65b63e74b751bc09c4581deb7260797cc.mp3": "52e3011d6c7e299a435da9a09129a3e65b63e74b751bc09c4581deb7260797cc"
+  },
+  "human_auditory_review": false,
+  "audio_review": "AUDIO-REVIEW.json",
+  "curation_notes": [
+    "Pemeriksaan seluruh 100 soal terhadap isi paparan, kunci, pembahasan dan makna pembatas.",
+    "Istilah petugas perpustakaan diselaraskan; petunjuk berkumpul dibedakan dari mulai gerak latihan utama; sumber dan waktu laporan dipertahankan."
+  ]
+}

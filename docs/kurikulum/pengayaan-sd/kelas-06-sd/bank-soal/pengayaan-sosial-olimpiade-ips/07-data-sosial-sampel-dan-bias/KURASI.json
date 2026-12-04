@@ -1,0 +1,218 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "subject": "pengayaan-sosial-olimpiade-ips",
+  "material": 7,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "7a5181b64e07cf759b68fbdffd7390402736a51b18792c65548c462f4cfa6a9a",
+  "alignment": "Unit responden, persentase, sampel dan nonrespons, pertanyaan netral, grafik serta perubahan cakupan; kesimpulan sosial sesuai bukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/07-data-sosial-sampel-dan-bias/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "80% dari 30",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "18 hingga 38",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "naik pada P dan Q",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "35 rumah",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "3 kunjungan",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "dua aspek",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "56 dari 100",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "6 dari 9",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "expected_meaning": "80% dari 30",
+      "independent_reason": "Denominator actual respondents30, not all100targets.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "8",
+      "independent_reason": "Worst case all remaining choices B;7new Aallows25–25tie,8ensures26–24.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 2,
+      "offset": 4,
+      "expected_meaning": "60% dari 30",
+      "independent_reason": "18/30respondents60%;18/50targets36%measures a different denominator.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "sama-sama 8 dari 12",
+      "independent_reason": "Both within-RT rates increase while pooled rate remains8/12due changed composition.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 3,
+      "offset": 4,
+      "expected_meaning": "individu tak dilacak",
+      "independent_reason": "Repeated cross-sections do not establish every household changed.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "15",
+      "independent_reason": "Air-only count subtracts intersection10from25.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 4,
+      "offset": 3,
+      "expected_meaning": "5",
+      "independent_reason": "Neither need equals40minus union35, not complement of intersection.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "expected_meaning": "25%",
+      "independent_reason": "Increase3on initial12is25%; drawn ratio4is not data ratio.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "expected_meaning": "56",
+      "independent_reason": "Population-weighted estimate48+8, not unweighted average50%.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 7,
+      "offset": 3,
+      "expected_meaning": "estimasi",
+      "independent_reason": "56is estimated population count under assumption, only10supporters directly observed.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "case": 8,
+      "offset": 5,
+      "expected_meaning": "A 5,B 4",
+      "independent_reason": "Correct one existing miscoded answer A→B, preserve nine choices.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-8.json",
+  "editorial_findings_fixed": [
+    "Dasar budaya kelas5yang sudah seluruhnya dipakai pada kelas6dikeluarkan; kependudukan/budaya/data sosial ditulis penuh baru.",
+    "Dua rute sama-sama minimum5km dinyatakan dalam satu opsi benar, bukan memaksa satu rute unik.",
+    "Tidak memilih kedua diubah menjadi tidak memilih air maupun transportasi untuk menghindari tafsir bukan keduanya sekaligus.",
+    "Koreksi salah salin suara dijelaskan sebagai kesalahan yang telah ada pada rekap, bukan transaksi baru.",
+    "Kasus lokasi perpustakaan dibedakan data serta prioritasnya dari kasus balai; kini dua calon lolos, biaya menentukan pilihan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan; riwayat dokumen, peristiwa serta unggahan dipisahkan.",
+    "Lima stem ditulis ulang untuk menutup jawaban ganda, membedakan sampel/populasi dan memperjelas pengurangan irisan.",
+    "Rencana X dipakai konsisten pada kasus perpustakaan; satuan harga pada gambar dikoreksi menjadi kupon, sama dengan soal.",
+    "Pilihan benar diringkas secara eksplisit dan label kelompok yang menempel diperbaiki sebelum ekspor."
+  ],
+  "source_review_limits": "300 dasar dari paket sosial kelas5terkurasi dipertahankan utuh. Semua ID/versi/isi diikat; pembacaan ulang terarah terutama unit hitung, peta, kronologi, ekonomi serta8butir bergambar. Tidak mengklaim audit manual baru seluruh opsi300dasar.",
+  "limits": [
+    "Pengayaan Project Pintar melengkapi IPAS, bukan mapel wajib nasional tersendiri.",
+    "Silabus OSN SD2026dibaca untuk cakupan;8unit bukan seluruh silabus, kesulitan belum dikalibrasi peserta/seleksi.",
+    "320sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data sosial, ambang, kriteria pembagian dan biaya adalah rekaan eksplisit; sejarah Indonesia yang nyata dibedakan dari kasus rekaan.",
+    "Aturan izin rekaman berlaku pada kesepakatan kasus, bukan ringkasan hukum universal. Anggaran tidak meminta pendapatan keluarga dan tidak memberi rekomendasi produk keuangan.",
+    "Pembacaan, perhitungan dan baca balik melengkapi kurasi; bukan jaminan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/07-data-sosial-sampel-dan-bias/gambar/grafik-sumbu-terpotong.png",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 7,
+      "name": "grafik-sumbu-terpotong.png",
+      "sha256": "18f7fbad21bf4ed6b4d201797de94c1d8658463b31fe92f65240e4cd304ec980"
+    }
+  ]
+}

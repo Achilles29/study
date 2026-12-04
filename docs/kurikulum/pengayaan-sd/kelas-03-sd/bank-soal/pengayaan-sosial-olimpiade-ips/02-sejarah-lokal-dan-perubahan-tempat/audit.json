@@ -1,0 +1,64 @@
+{
+  "kelas": "sd_3",
+  "mapel": "pengayaan-sosial-olimpiade-ips",
+  "materi": "Sejarah lokal dan perubahan tempat",
+  "semester": 1,
+  "jumlah_soal": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "checksum_csv": "16002f6e17ba5f95359728c6fe50b01391eed933557f5e7ac2922840d14dfa99",
+  "opsi": "empat opsi berbeda; tepat satu kunci per butir",
+  "sebaran_kunci": {
+    "A": 25,
+    "C": 25,
+    "B": 25,
+    "D": 25
+  },
+  "gambar": {
+    "aset": [
+      "02-arsip-balai-soka.png"
+    ],
+    "butir": [
+      4,
+      11,
+      31,
+      64
+    ],
+    "sumber": "SVG diagram asli,direnderPNG;inspeksi visual dicatat terpisah."
+  },
+  "review_status": "Menunggu audit silang pengelola utama sebelum impor.",
+  "sha256_csv": "16002f6e17ba5f95359728c6fe50b01391eed933557f5e7ac2922840d14dfa99",
+  "sha256_images": {
+    "02-arsip-balai-soka.png": "da117b2143968ff3d6cfe46db896803dc4aa6ca418c6f33d8663aba910eed08a"
+  },
+  "status": "siap_impor",
+  "review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Seluruh100naskah/400opsi/kunci/bahasan dibaca dalam kelompok1–45,46–75,76–100; kesesuaian sejarah lokal semester1, cakupan foto, sumber cerita, dan tingkat kepastian. PNG asli1440×780 dibuka, seluruh label terbaca.",
+      "changes": "63 menjadi asal bukti per klaim;82 menjadi dua kemungkinan jumlah jendela;96 minimaks dua perubahan fungsi;99 penelusuran tahun dengan satu label benar; opsi84/88/94/98/100 didekatkan."
+    },
+    {
+      "round": 2,
+      "scope": "Seluruh100CSV stimulus–kunci–bahasan dibaca empat kelompok25;34model formal dibaca sumbernya dan dijalankan.",
+      "changes": "37 hapus anggapan tersirat awal penggunaan harus di antara foto;73 perjelas bahwa kedua pesta berlangsung pada tahun sama."
+    },
+    {
+      "round": 3,
+      "scope": "Seluruh400opsi teracak dibaca:1–30,31–60,61–70,71–80,81–90,91–100. Semua40sulit dibaca kembali penuh; duplikasi/pengecoh/kerancuan sumber diperiksa. Tujuh set37/65/69/70/73/75/80 final dibaca lengkap28opsi/kunci/bahasan setelah revisi;34model dijalankan ulang.",
+      "changes": "80 diganti optimasi cakupan dua calon narasumber per kemungkinan tahun;65/69/70/75 opsi dibuat lebih relevan. Tidak ada rujukan posisi opsi di bahasan."
+    }
+  ],
+  "model_count": 37,
+  "cross_review": {
+    "reviewer": "Arts",
+    "full_version": "bd3907cf5a4e79b74d2afb64a2b8d5191c871f2c282bfc748d62e01d1a815115",
+    "full_scope": "100set/400opsi/kunci/bahasan,1PNG4refs,34modelsource/run;primerCP29–31/NARA/LoC/NPS. Tidak ada kunci salah/ganda/konflik gambar.",
+    "findings": "75/84/88/98 terlalu dekat materi atau operasi lebih mudah;70/100 komentar pengecoh membocorkan kesalahan.",
+    "author_followup": "Empat pengganti substantif75/84/88/98 dan dua revisi pengecoh70/100 dibaca lengkap24opsi/kunci/bahasan;37model final seluruhsumber dibaca/run lulus.84 satuan umur dalam tahun penuh ditegaskan,100spasi kecil dirapikan;dua set itu dibaca ulang. Menunggu reread terbatas Arts."
+  }
+}

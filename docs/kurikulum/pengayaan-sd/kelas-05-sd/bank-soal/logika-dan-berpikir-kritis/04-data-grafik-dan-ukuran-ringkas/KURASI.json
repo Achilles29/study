@@ -1,0 +1,195 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "4a5925e342fd553d219503ac9d4544a6ed857f9d71dbd351bbbdb60994caba25",
+  "alignment": "Data/grafik/ukuran ringkas: frekuensi, rentang, median awal, rata-rata, pencilan, skala dan kesimpulan yang sesuai pertanyaan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/04-data-grafik-dan-ukuran-ringkas/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "e0cf3ec9157d6ca8bc0cddeeb968ba333ed4692b8eda172d74c6a448281248db",
+      "expected_answer": "6 dan 3",
+      "reason": "Mean dan median dihitung pada daftar lengkap.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "f330bdcd90317cf983e5a2cd19e96d48952766d7b8683fa43c8b751d885d93c1",
+      "expected_answer": "7 dan 10",
+      "reason": "Bandingkan penambahan konstanta dan penggandaan semua nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "9d74a46657d416c64bffda0a109c2c87a45a7ee1313ec6c6444ac798ebd615eb",
+      "expected_answer": "5",
+      "reason": "Urutkan2,4,6,8 lalu ambil rata-rata dua tengah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "4aa9464ea36facd5db5ab65822c55a7b91f33674c705879164d6e5c78735b97d",
+      "expected_answer": "tidak cocok dengan perbandingan jumlah 12 terhadap 8",
+      "reason": "Panjang terpotong tidak memiliki rasio yang sama dengan jumlah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "46e3b0d078765903df233054f5d935e4fb99ac51fb74ae7c5cf55073b8d13a55",
+      "expected_answer": "5 dan 4",
+      "reason": "Total dibagi jumlah murid pada masing-masing kelas.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "3129ace2e779d382d1f3d94ec59aeec7bf2bed84d37631a04a99ad6e986cf5ec",
+      "expected_answer": "6",
+      "reason": "Jumlah frekuensi, bukan jumlah kategori.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "806b09ae35f46c7a70b2ccfe6f819e0cb6587ffac430457368b79cfdb17bcdfc",
+      "expected_answer": "5 dan 6",
+      "reason": "Median posisi ketiga5 dan mean30/5.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "acac2b9cdb4f9bce9128e06fc383f439abee9d0771c11e9d300823d086f0d365",
+      "expected_answer": "3",
+      "reason": "Mean dua hari diketahui, bukan tiga hari dengan nilai rekaan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "e0cf3ec9157d6ca8bc0cddeeb968ba333ed4692b8eda172d74c6a448281248db",
+      "expected_answer": "6 dan 3",
+      "reason": "Mean dan median diverifikasi pustaka statistik.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "ecd217e02de962c418a5620e5a342edd45482f1fc57b753853df4b5d9540440b",
+      "expected_answer": "16",
+      "reason": "Selisih maksimum minimum.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "7fab22c73b22aac3ff0221feccfec00ae4bf322eee35a22a4adb0a549ceeacd9",
+      "expected_answer": "5 dan 6",
+      "reason": "Mean20/4 dan rentang8−2.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "322fe6504675f1c10bfd632715f250eecbfa0b62e99f61a1d4418f6ed13c20a4",
+      "expected_answer": "4,4",
+      "reason": "Rata-rata gabungan berbobot banyak murid, bukan mean dua mean.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "a315e38fb343fe4473f792963703c733151b9ceb908911130b030644bb416dd8",
+      "expected_answer": "5",
+      "reason": "Nilai dikalikan kemunculannya.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "9fdea1fe94afe97ac70b2cc2e8ab841beadd81ffa952530e3de7ce35e0a4a833",
+      "expected_answer": "1",
+      "reason": "Median dua posisi tengah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "eb462865c837dafdbfc9756cff85b5a8b2480b03dfe9c996d9dabfb800b99f98",
+      "expected_answer": "2",
+      "reason": "Rentang nilai, bukan rentang frekuensi.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "1ef4e5017c4caf5231047e539d4a9b4c8bd6c0d5d93c36d6c93ef243a1d9ff46",
+      "expected_answer": "3",
+      "reason": "NilaiRabu3 teramati.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 4,
+      "question_sha256": "2829feef60fa8ad91248c35c102c702d50ebea45a598d73977a52db71122a4d3",
+      "expected_answer": "5",
+      "reason": "NilaiRabu9 teramati.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan kunci kandidat dasar dipilih menurut kesesuaian isi;320 dasar bersama dipertahankan tanpa perubahan.",
+    "Penulisan serta revisi480 butir baru memeriksa syarat, cakupan, data, arti urutan, kunci, penjelasan dan kejelasan bahasa.",
+    "Sembilan gambar berbeda dibuka serta dicocokkan dengan teks.",
+    "Seluruh800 butir ekspor diikat ke sumber; model dan pemeriksaan terarah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Kasus transformasi data diganti agar tidak mengulang pasangan data bermedian sama pada dasar.",
+    "Naskah baru divariasikan dari bentuk isian yang terlalu berulang, lalu dibaca kembali; daftar menu yang sempat hilang saat revisi dipulihkan.",
+    "Spasi di sekitar angka pada unit data, kausalitas dan representasi diperbaiki.",
+    "Empat puluh tanggapan pada kasus kutipan ditegaskan berasal dari empat puluh peserta, masing-masing satu tanggapan.",
+    "Unit sumber digital hanya memakai20 dasar umum;60 calon lain pada pola diganti seluruhnya baru dan40 dasar tambahan sumber ditulis khusus konteks digital."
+  ],
+  "limits": [
+    "320 butir dasar memakai ID bersama tanpa perubahan, bukan800 butir baru.",
+    "Rancangan adalah pengayaan aplikasi untuk satu tahun kelas5, bukan mapel wajib nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau terhadap kisi-kisi olimpiade tertentu.",
+    "Pilihan ganda perlu dilengkapi diskusi, praktik investigasi, karya dan penilaian proses.",
+    "Pemeriksaan integritas dan model terpilih tidak membuktikan seluruh kemungkinan kekeliruan semantik atau seluruh antarmuka aplikasi telah diuji."
+  ]
+}

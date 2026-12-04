@@ -1,0 +1,35 @@
+e|Pada grid, timur menambah x. Dari(3,2)bergerak 4 petak timur. Posisi akhir?|(7,2)|(3,6)|(1,2)|(7,6)|Gerak ke timur menambah komponen pertama: x=3+4=7, sedangkan y tetap 2. Titiknya (7,2).
+e|Utara menambah y. Dari(3,2)bergerak 3 petak utara. Posisi?|(3,5)|(6,2)|(3,1)|(5,3)|y bertambah 3 sementara x 3 tetap.
+e|Koordinat(6,4)ditulis(x, y). Nilai x?|6|4|10|2|Komponen pertama adalah x.
+e|Dari(5,4), dua petak barat menurunkan x sebanyak 2. Posisi baru?|(3,4)|(7,4)|(5,2)|(3,2)|Barat mengubah 5 menjadi 3; y tidak berubah.
+e|Titik dengan x 2 dan y 5 ditulis bagaimana?|(2,5)|(5,2)|(2,2)|(5,5)|Urutan yang ditetapkan x lebih dahulu, lalu y.
+e|A=(1,2), B=(6,2). Jarak mengikuti garis petak horizontal?|5 petak|1 petak|6 petak|7 petak|Selisih x 6−1=5, y tetap.
+e|C=(3,1), D=(3,7). Jarak vertikal?|6 petak|3 petak|7 petak|8 petak|Nilai x sama, sehingga jarak vertikal adalah selisih y, yaitu 7−1=6 petak.
+e|Dua titik berbeda mempunyai xsama. Garis penghubungnya sejajar arah mana pada grid biasa?|utara-selatan|timur-barat|kedua arah sekaligus|tidak ada arah walau titik berbeda|Hanya y berbeda, sehingga garis vertikal.
+e|Persegi panjang mempunyai sudut(0,0),(4,0),(4,3). Sudut keempat?|(0,3)|(3,0)|(4,4)|(0,4)|Koordinat x sisi kiri 0 dan y sisi atas 3.
+e|Pada sistem(x, y), titik dengan y 0 terletak pada apa?|sumbu x|sumbu y saja untuk semua x|selalu titik(0,0)|selalu di luar grid|Sumbu x mempunyai koordinat vertikal nol.
+e|Titik asal tempat kedua sumbu bertemu ditulis apa?|(0,0)|(1,1)|(0,1)|(1,0)|Kedua komponen di titik asal bernilai nol.
+e|Mulai(0,0), dua langkah utara dan tidak bergerak timur. Posisi?|(0,2)|(2,0)|(2,2)|(0,0)|x 0 tetap, y bertambah 2.
+e|Satu sisi petak mewakili 5 m. Rute empat langkah sepanjang sisi petak panjangnya?|20 m|4 m|9 m|25 m|Empat langkah masing-masing lima meter memberi jarak 4×5=20 m.
+e|Kolom bernomor dari kiri menentukan x, baris dari bawah menentukan y. Kolom 4 baris 2 memberi titik apa?|(4,2)|(2,4)|(4,4)|(2,2)|Urutan koordinat mengikuti definisi kolom lalu baris.
+e|Dari(2,3), dua langkah timur lalu satu selatan. Posisi?|(4,2)|(4,4)|(2,4)|(3,2)|Dua langkah timur mengubah x menjadi 4, satu selatan mengubah y menjadi 2. Hasil (4,2).
+m|Dari(2,2)bergerak 3 timur dan 4 utara. Posisi?|(5,6)|(6,5)|(3,4)|(5,4)|Kedua komponen ditambah menurut arah masing-masing.
+m|Perubahan dari(3,1)ke(8,5)ialah apa?|5 timur dan 4 utara|5 barat dan 4 selatan|4 timur dan 5 utara|11 timur dan 6 utara|Selisih koordinat adalah(5,4), bukan jumlahnya.
+m|Mulai(1,1):4 timur,2 utara,1 barat. Posisi akhir?|(4,3)|(5,3)|(6,3)|(4,1)|Perubahan mendatar 4−1=3 dan tegak 2. Dari (1,1) titik akhir (4,3).
+m|Grid membatasi 0≤x, y≤5. Titik(4,4)digeser 2 kanan 1 atas. Bagaimana hasilnya?|(6,5), di luar batas x|(6,5), tetap di dalam semua batas|(2,3), di dalam|(4,4), tak berubah|x 6 melampaui 5 meski y 5 masih sesuai.
+m|Sudut persegi panjang(1,1),(6,1),(6,4),(1,4). Luas dalam petak satuan?|15 satuan persegi|8 satuan persegi|16 satuan persegi|30 satuan persegi|Lebar 5 dan tinggi 3, luas 15.
+m|Sudut persegi panjang(1,1),(6,1),(6,4),(1,4). Keliling mengikuti garis petak?|16 satuan|8 satuan|15 satuan|30 satuan|Selisih koordinat memberi sisi 5 dan 3. Kelilingnya 2×(5+3)=16 satuan.
+m|Dari(3,2)ke(7,5)hanya melalui langkah timur/utara, jarak terpendek?|7 langkah|1 langkah|4 langkah|12 langkah|Empat timur dan tiga utara berjumlah 7.
+m|Daerah 2≤x≤6 dan 1≤y≤4 memuat titik mana?|(5,3)|(1,3)|(5,5)|(7,2)|Kedua komponen kunci berada pada rentang yang diminta.
+m|Aturan: pindah ke sisi berlawanan garis x 3 dengan jarak sama, y tetap. Hasil titik(1,4)?|(5,4)|(4,1)|(3,4)|(1,2)|Jarak 2 di kiri 3 dipindah 2 di kanan, menjadi 5.
+m|Aturan: jarak ke garis y 2 dipertahankan di sisi berlawanan, x tetap. Hasil(3,1)?|(3,3)|(1,3)|(3,1)|(3,2)|Titik semula 1 di bawah garis 2; pasangan 1 di atasnya y 3.
+m|Tiga kolom penuh tingginya 2,1,3 kubus pada posisi berbeda. Banyak kubus?|6 kubus|3 kubus|5 kubus|9 kubus|Setiap tinggi menyatakan jumlah kubus dalam satu kolom penuh. Total 2+1+3=6 kubus.
+m|Satu sisi petak mewakili 2 m. Rute 3 timur lalu 4 utara panjangnya?|14 m|2 m|7 m|24 m|Tiga langkah timur dan empat utara berjumlah tujuh langkah. Panjangnya 7×2=14 m.
+m|Jaring-jaring kubus terdiri atas enam persegi sisi 3 cm. Luas kertas tanpa tab perekat?|54 cm²|18 cm²|27 cm²|36 cm²|Enam bidang×9 cm²=54 cm².
+m|Dua bidang berhadapan pada kubus bagaimana hubungan rusuknya?|tidak berbagi rusuk|selalu berbagi satu rusuk|berimpit menjadi satu bidang|selalu berbagi empat rusuk|Bidang berhadapan berada pada sisi yang terpisah, berbeda dari bidang bertetangga.
+m|Dua baris kolom kubus mempunyai tinggi[1,2]dan[3,1]. Tampak depan mengambil maksimum tiap kolom. Banyak persegi tampak depan?|5 persegi|3 persegi|4 persegi|7 persegi|Maksimum kolom pertama 3 dan kedua 2; jumlah 5.
+m|Semua titik sudut sebuah bangun digeser kanan 2 petak dan atas 1 petak. Luasnya bagaimana?|tetap jika bentuk tidak diubah|menjadi dua kali selalu|bertambah tiga satuan selalu|menjadi setengah selalu|Geseran yang sama tidak mengubah jarak antartitik atau luas.
+m|Panah utara pada denah mengarah ke kanan kertas. Timur pada denah mengarah ke mana?|bawah kertas|atas kertas|kiri kertas|kanan kertas juga|Timur seperempat putaran searah jarum jam dari utara; dari kanan menjadi bawah.
+m|Baris A–D dari atas ke bawah, kolom 1–5 dari kiri ke kanan. Dari B 2 bergerak 2 kanan 1 bawah. Kode akhir?|C 4|A 4|C 3|D 4|Kolom 2 menjadi 4, baris B turun satu menjadi C.
+m|A=(0,1), B=(4,1), gerak hanya timur/barat/utara/selatan. Titik(2,1)wajib dilewati. Apakah rute lurus 4 langkah memenuhi?|ya, titik wajib berada pada ruas langsung|tidak, wajib selalu memutar|tidak, karena harus melewati asal|ya, karena semua rute panjangnya sama|Empat langkah timur melewati x 2 pada y 1.
+m|Grid 0≤x, y≤2. Dari(0,0)ke(2,0)tak boleh melewati(1,0), gerak sepanjang sisi petak. Panjang rute terpendek?|4 langkah|2 langkah|3 langkah|6 langkah|Naik satu, dua timur, turun satu memberi 4. Rute 2 langkah langsung terhalang.

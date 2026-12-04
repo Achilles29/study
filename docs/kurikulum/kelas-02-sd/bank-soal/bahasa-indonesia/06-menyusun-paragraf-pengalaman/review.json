@@ -1,0 +1,21 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "79f54116cd2b381e1741dd67f27b69d2a6853147abe74c7c32894a172018717d",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan dan pembahasan terisi.",
+    "answers": "Soal, semua pilihan, kunci, dan pembahasan ditinjau; hasil ekspor seluruh butir dicocokkan dengan sumber. Delapan soal urutan diuji terhadap model batasan independen.",
+    "similarity": "Tidak ada kemiripan teks ≥75% di dalam materi dan tidak ada kemiripan ≥90% terhadap 239 soal Bahasa Indonesia kelas 2 yang tercatat saat pemeriksaan; ini bukan bukti tidak adanya kemiripan makna.",
+    "curriculum": "Semester 2 peta lokal; pilihan ganda menilai keputusan penyusunan paragraf, bukan seluruh kemampuan menulis bebas. Soal sulit menggunakan pengayaan pengurutan, penyuntingan, rujukan, dan penggabungan beberapa petunjuk. Bukan soal resmi lomba dan tingkat kesulitan belum diuji pada peserta lomba.",
+    "revisions": "Memperbaiki asumsi waktu dan penggunaan alat, informasi yang tidak disebut, pengecoh yang tidak wajar, serta meragamkan dan memperkuat penalaran pada butir sulit."
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 46442,
+    "last_question_id": 46640,
+    "verification": "100 soal, pilihan, kunci, pembahasan, status, dan distribusi dicocokkan dengan database"
+  }
+}

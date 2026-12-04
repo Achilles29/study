@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "c1353d2eb5739203527a50aad2667c106424b41366f0365f9016c917397c4ee4",
+  "alignment": "Perspektif sederhana: ukuran tampak benda sebanding, tumpang tindih, satu titik hilang, sudut pandang dan konsistensi petunjuk ruang.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-rupa/02-perspektif-sederhana/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "95d0566d3f804148167ab0d3e3f4476aa58dda11e27884b472935261fc0479f7",
+      "expected_answer": "tiang asli R pasti paling tinggi",
+      "reason": "Ketiga tinggi asli dinyatakan sama; ukuran gambar bukan fakta fisik.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "f6653eca907101d9a3836a6da4db0801ce13d98248c46624792f099e7ea0b795",
+      "expected_answer": "arahkan kembali sisi kanan menuju T",
+      "reason": "Model satu titik: garis searah menjauh memakai acuan yang sama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "07e218a142185bcbb9f25619da2b47bd2929ea82dd1926b2f5a3128d8542b243",
+      "expected_answer": "A–B–C dari depan",
+      "reason": "Hubungan penutupan A menutup B dan B menutup C, semua buram.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "0006c87db1f5a80acd30a76a189f4fb97e3013a4f12dc4c35e990a304317ac09",
+      "expected_answer": "ukuran asli kedua objek juga berbeda",
+      "reason": "Miniatur dekat dan pohon besar jauh tidak memenuhi syarat benda sebanding.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "0ff40e91e810141c9410569f69d0821b67fdb98a01574339115c86fd57a7adcb",
+      "expected_answer": "garis tegak bidang depan tidak sama arah ruang dengan garis lantai yang menjauh",
+      "reason": "Tidak semua garis dipaksa menuju satu titik hilang.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "927ee0eab6c9a1bd8605e0ea3300e70cac00619b7787d341da8bab9268d55b71",
+      "expected_answer": "mengolah dua pandangan cangkir menjadi satu karya",
+      "reason": "Penggabungan boleh sebagai pilihan, dibedakan dari salinan satu pandangan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai pengamatan, ruang, warna, tradisi, desain, konstruksi, pameran serta kritik rupa sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, batas, arah, ukuran tampak, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan bentuk, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Perspektif serta warna/kontras ditulis baru seluruhnya agar tidak dipenuhi materi lain.",
+    "Syarat benda sebanding dan objek buram/bening ditegaskan; aturan dekat besar tidak digeneralisasi ke semua ukuran asli.",
+    "Satu kalimat titik hilang pada horizon diperjelas dan istilah yang tidak sesuai kegiatan rupa disesuaikan.",
+    "Butir bayangan dasar diperjelas untuk menghindari pertanyaan negatif dengan cakupan terlalu luas.",
+    "Diagram tiga tiang dipisah menjadi panel pembanding agar tidak disalahbaca sebagai satu konstruksi lanskap.",
+    "Panah pada ilustrasi draf dibuat tunggal dan jelas bertentangan dengan teks sesuai kasus kesalahan yang diminta."
+  ],
+  "limits": [
+    "Paket bukan 800 soal baru: 360 dasar memakai ID bersama tanpa perubahan isi.",
+    "Pilihan ganda adalah latihan pemahaman pendamping; panduan resmi mengutamakan unjuk kerja dan portofolio untuk asesmen keterampilan seni rupa.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar olimpiade tertentu.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka aplikasi."
+  ]
+}

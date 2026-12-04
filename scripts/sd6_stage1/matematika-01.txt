@@ -1,0 +1,48 @@
+@ Dua bilangan bulat a<b masing-masing antara 20 dan 70, termasuk batas. FPB keduanya 6 dan KPK keduanya 180. Semua pertanyaan berikut memakai pasangan yang memenuhi seluruh syarat.
+h|Pasangan bilangan itu apa?|30 dan 36|18 dan 60|12 dan 90|24 dan 45|Tuliskan a=6 x, b=6 y. x dan y saling prima, xy=30. Batas bilangan menyisakan x=5, y=6.
+h|Berapa jumlah a dan b?|66|60|72|108|Tiga puluh ditambah tiga puluh enam sama dengan enam puluh enam.
+h|Berapa hasil kali a dan b?|1080|186|540|2160|Hasil kali dua bilangan sama dengan FPB×KPK, yaitu 6×180.
+h|Berapa FPB dari a+b dan a×b?|6|3|12|18|FPB(66,1080)=6; dapat diperiksa melalui sisa pembagian.
+h|Dari 1 sampai 180, berapa bilangan habis dibagi a atau b, dengan yang memenuhi keduanya dihitung sekali?|10|11|9|12|Ada 6 kelipatan 30 dan 5 kelipatan 36. Kelipatan bersama 180 dihitung dua kali, jadi 6+5−1=10.
+@ Pada garis waktu latihan, bel A berbunyi mulai menit 0 lalu setiap 12 menit. Bel B pertama kali pada menit 6 lalu setiap 18 menit. Semua waktu dinyatakan sejak menit 0 dan tidak ada bunyi di luar pola ini.
+h|Pada menit berapa A dan B pertama kali berbunyi bersama?|24 menit|18 menit|36 menit|6 menit|Kelipatan 12 yang juga berbentuk 6+18 k pertama adalah 24.
+h|Bunyi bersama pertama setelah menit 100 terjadi pada menit berapa?|132 menit|108 menit|120 menit|144 menit|Pertemuan terjadi 24,60,96,132 dan seterusnya; yang pertama sesudah 100 ialah 132.
+h|Berapa pertemuan A dan B dari menit 0 sampai 120, termasuk kedua batas?|3|2|4|5|Pertemuan yang masuk rentang adalah 24,60 dan 96.
+h|Bel C mulai menit 0 dan berulang setiap 24 menit. Setelah pertemuan ketiganya pada menit 24, kapan ketiganya bersama lagi?|96 menit|48 menit|60 menit|72 menit|Pertemuan A/B berjarak 36. Yang juga kelipatan 24 setelah 24 adalah 96.
+h|Berapa kali A berbunyi dari menit 0 sampai pertemuan A/B ketiga, termasuk bunyi awal?|9|8|10|7|Pertemuan ketiga pada 96; bunyi A pada 0,12,...,96 sebanyak 96/12+1=9.
+@ Panitia mempunyai 72 pensil,96 penghapus dan 120 penggaris. Semuanya dibagi menjadi paket identik tanpa sisa, dengan jumlah paket sebanyak mungkin. Semua barang tiap jenis dibagi sama banyak.
+h|Berapa paket terbanyak?|24 paket|12 paket|48 paket|6 paket|Banyak paket harus membagi 72,96,120. FPB ketiganya 24.
+h|Isi satu paket bagaimana?|3 pensil, 4 penghapus, 5 penggaris|4 pensil, 3 penghapus, 5 penggaris|3 pensil, 5 penghapus, 4 penggaris|6 pensil, 8 penghapus, 10 penggaris|Bagi setiap persediaan dengan 24, bukan menjumlahkannya dahulu.
+h|Berapa seluruh benda di dua paket?|24|12|18|36|Satu paket berisi 3+4+5=12 benda; dua paket 24.
+h|Jika sebelum dibagi enam pensil hilang, berapa paket identik terbanyak dari persediaan baru?|6 paket|24 paket|12 paket|18 paket|FPB(66,96,120)=6, sehingga jumlah paket berubah menjadi 6.
+h|Hanya pensil boleh ditambah. Dapatkah jumlah paket identik tanpa sisa dibuat lebih dari 24?|tidak, karena jumlah paket juga harus membagi 96 dan 120|ya, setiap tambahan satu pensil menambah satu paket|ya, cukup menambah 24 pensil|ya, penghapus dan penggaris boleh diabaikan|FPB 96 dan 120 adalah 24. Menambah jenis lain saja tidak mengubah batas itu.
+@ Bilangan N lebih dari 200 dan kurang dari 400. N habis dibagi 8 dan 9, serta jumlah ketiga digitnya 18. Pembalikan digit berarti menukar urutan ratusan-puluhan-satuan, tanpa mengubah digit.
+h|Berapakah N?|288|216|360|324|Kelipatan 72 dalam rentang adalah 216,288,360. Hanya 288 berjumlah digit 18.
+h|Berapa selisih bilangan hasil pembalikan digit dengan N?|594|606|576|882|Pembalikan 288 menjadi 882;882−288=594.
+h|Berapa hasil N dibagi 24?|12|8|24|36|Dua ratus delapan puluh delapan dibagi dua puluh empat sama dengan dua belas.
+h|Kelipatan bersama 8 dan 9 yang pertama sesudah N ialah berapa?|360|296|297|324|Kelipatan bersama berjarak 72;288+72=360.
+h|Jika batas atas diganti 1000 dan syarat lain tetap, bilangan terbesar yang mungkin berapa?|936|864|972|984|Periksa kelipatan 72 di bawah 1000 dengan jumlah digit 18; yang terbesar 936.
+@ Lantai 84 cm×126 cm ditutup ubin persegi bersisi bilangan bulat sentimeter. Rusuk ubin sejajar sisi lantai, tanpa celah, tumpang tindih atau pemotongan. Ukuran ubin harus sama untuk seluruh lantai.
+h|Sisi ubin terbesar yang mungkin?|42 cm|21 cm|28 cm|63 cm|Sisi membagi 84 dan 126; yang terbesar FPB(84,126)=42.
+h|Berapa ubin diperlukan jika memakai ukuran terbesar?|6 ubin|5 ubin|12 ubin|9 ubin|Ada 84/42=2 baris dan 126/42=3 kolom, sehingga 6 ubin.
+h|Jika sisi ubin tidak boleh melebihi 20 cm, berapa ukuran terbesar yang masih memenuhi?|14 cm|20 cm|21 cm|12 cm|Pembagi 42 yang tidak lebih dari 20:1,2,3,6,7,14. Terbesar 14.
+h|Ada berapa pilihan ukuran sisi bulat positif yang dapat dipakai?|8|4|7|14|Pembagi 42 adalah 1,2,3,6,7,14,21,42. Semua membagi kedua sisi lantai.
+h|Jika memilih sisi 21 cm, berapa ubin diperlukan?|24 ubin|12 ubin|18 ubin|6 ubin|Empat baris dikali enam kolom menghasilkan 24 ubin.
+@ Suatu bilangan bulat N lebih dari 100 dan kurang dari 200. Jika dibagi 6 sisanya 5, dibagi 8 sisanya 7, dan dibagi 5 sisanya 2. Ketiga syarat berlaku sekaligus.
+h|Tentukan N.|167|119|143|191|Dua syarat pertama memberi N+1 kelipatan 24. Di rentang itu 119,143,167,191; hanya 167 bersisa 2 saat dibagi 5.
+h|Tambahan terkecil agar N menjadi kelipatan 6 sekaligus 8?|1|2|0|3|N+1=168 merupakan kelipatan 24, sehingga tambahan 1 cukup.
+h|Berapa FPB dari N+1 dan 120?|24|12|48|6|FPB 168 dan 120 adalah 24.
+h|Jika rentang menjadi 100<N<300, berapa bilangan memenuhi?|2|1|3|4|Solusinya 167 dan 287; pola ketiga sisa berulang tiap 120.
+h|Berapa selisih dua solusi berurutan bila rentang tidak dibatasi?|120|24|30|240|Selisih harus kelipatan 6,8 dan 5. KPK ketiganya 120.
+@ Lima bilangan ganjil positif berurutan berjumlah 225. Setiap bilangan berikutnya lebih besar 2 dari sebelumnya. Pertanyaan KPK memakai bilangan pertama dan terakhir dari kelompok itu.
+h|Bilangan terbesar berapa?|49|45|47|51|Rata-rata sekaligus bilangan tengah 45; urutannya 41,43,45,47,49.
+h|Jumlah tiga bilangan tengah berapa?|135|129|141|225|Tiga bilangan tengah 43+45+47=135.
+h|FPB kelima bilangan berapa?|1|2|0|3|Dua ganjil berurutan seperti 41 dan 43 sudah saling prima, sehingga faktor bersama semua hanya 1.
+h|KPK bilangan pertama dan terakhir berapa?|2009|90|2000|1960|FPB 41 dan 49=1. KPK=41×49=2009.
+h|Lima bilangan ganjil berikutnya, mulai sesudah 49, berjumlah berapa?|275|235|250|225|Kelompok berikut 51,53,55,57,59; jumlahnya 5×55=275.
+@ Dua bilangan bulat positif a<b mempunyai FPB 12 dan jumlah 132. Tuliskan a=12 x dan b=12 y. x dan y harus saling prima, x<y, dan x+y=11.
+h|Ada berapa pasangan a, b?|5|4|6|10|Pasangan x, y:1/10,2/9,3/8,4/7,5/6. Semuanya saling prima.
+h|KPK terbesar yang mungkin berapa?|360|120|720|132|KPK=12 xy. Produk terbesar pada x=5, y=6, jadi 12×30=360.
+h|Pasangan yang memberi KPK terbesar?|60 dan 72|12 dan 120|24 dan 108|48 dan 84|Pasangan x, y paling dekat 5 dan 6 memberi produk terbesar untuk jumlah tetap 11.
+h|KPK terkecil yang mungkin berapa?|120|12|132|240|Produk xy terkecil 1×10, sehingga KPK 12×10=120.
+h|Dapatkah dua bilangan berjumlah 132 mempunyai FPB 24?|tidak, karena jumlah dua kelipatan 24 juga harus kelipatan 24|ya, karena 132 lebih besar dari 24|ya, cukup salah satunya kelipatan 24|ya, semua jumlah punya FPB berapa pun|132 bukan kelipatan 24, jadi kedua bilangan tidak mungkin sama-sama kelipatan 24.

@@ -1,0 +1,9 @@
+# Riset dan batas soal
+
+1. [Panduan resmi Matematika2025](https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf), diakses10November2026. FaseB mengukur panjang dan massa dengan satuan baku serta menghubungkan satuan yang dekat. Dalam bahasa sehari-hari buku sering menyebut berat; bank ini menggunakan massa untuk pembacaan gram/kilogram.
+2. [Pemetaan CP resmi, elemen Pengukuran FaseB](https://pskp.kemendikdasmen.go.id/file/download/1751862360_file.pdf), diakses10November2026. Hubungan cm–m dan pengukuran berat/panjang menjadi acuan tingkat dasar.
+3. [BIPM:SI base units](https://www.bipm.org/en/measurement-units/si-base-units), diakses10November2026, menetapkan meter untuk panjang,kilogram untuk massa,dan sekon untuk waktu. Tidak diminta definisi fisika konstanta SI.
+4. [NIST:Writing with SI Units](https://www.nist.gov/pml/owm/writing-si-metric-system-units), diakses10November2026, memberi contoh1kg=1.000g. [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure) menjadi acuan satuan waktu yang dipakai bersama SI:1min=60s dan1h=60min.
+5. [Kurikulum lokal kelas3](../../../matematika.md) secara eksplisit memasukkan waktu. Materi jam/jadwal adalah rancangan tersebut, bukan klaim bahwa CP2025 menentukan satu bab jam wajib pada semesterini.
+6. Semua perhitungan menggunakan bilangan cacah, tanpa desimal, kecepatan formal, persamaan huruf, atau konversi bertingkat panjang yang jauh. Penalaran lomba diperdalam melalui batas kapasitas, aturan pemotongan, galat, dan jadwal, bukan angka yang besar.
+7. Pada sambungan, penguranganpanjang dinyatakan eksplisit; pada kerf/serbuk potong, bahan hilang dinyatakan2cmsetiappemotongan. Pada waktu lintas hari, hari berikut disebut. Massa isi dibedakan dari wadah dan pembacaan timbangan bergalat.

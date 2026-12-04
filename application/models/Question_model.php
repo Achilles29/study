@@ -23,6 +23,7 @@ class Question_model extends CI_Model
 		}
 		foreach ($questions as $question)
 		{
+			if($question['question_type']==='essay'){if(trim($question['prompt'])===''||trim($question['explanation'])===''||trim($question['answer_key']??'')===''||trim($question['source_note'])===''||!in_array($question['rights_status'],array('owned','licensed','public_domain'),TRUE))return FALSE;continue;}
 			if ($question['question_type'] !== 'single_choice' || trim($question['prompt']) === '' || trim((string) $question['explanation']) === '' || trim((string) $question['source_note']) === '' || ! in_array($question['rights_status'], array('owned', 'licensed', 'public_domain'), TRUE) || count($question['options']) !== 4)
 			{
 				return FALSE;
@@ -61,6 +62,8 @@ class Question_model extends CI_Model
 				return FALSE;
 			}
 		}
+		$type=$data['question_type']??'single_choice';if(!in_array($type,array('single_choice','essay'),TRUE))return FALSE;
+		if($type==='essay')return in_array($data['rights_status']??'',array('owned','licensed','public_domain'),TRUE)&&is_string($data['answer_key']??NULL)&&mb_check_encoding($data['answer_key'],'UTF-8')&&trim($data['answer_key'])!==''&&mb_strlen($data['answer_key'])<=5000;
 		if ( ! isset($data['rights_status'], $data['correct'], $data['options']) || ! in_array($data['rights_status'], array('owned', 'licensed', 'public_domain'), TRUE) || ! is_int($data['correct']) || $data['correct'] < 0 || $data['correct'] > 3 || ! is_array($data['options']) || array_keys($data['options']) !== array(0, 1, 2, 3))
 		{
 			return FALSE;
@@ -107,7 +110,7 @@ class Question_model extends CI_Model
 			return FALSE;
 		}
 		$now = gmdate('Y-m-d H:i:s');
-		$row = array('prompt' => trim($data['prompt']), 'explanation' => trim($data['explanation']), 'source_note' => trim($data['source_note']), 'rights_status' => $data['rights_status'], 'status' => 'draft', 'content_version' => $question ? (int) $question['content_version'] + 1 : 1, 'reviewed_by_user_id' => NULL, 'updated_at' => $now);
+		$row = array('question_type'=>$data['question_type']??'single_choice','answer_key'=>($data['question_type']??'single_choice')==='essay'?trim($data['answer_key']):NULL,'prompt' => trim($data['prompt']), 'explanation' => trim($data['explanation']), 'source_note' => trim($data['source_note']), 'rights_status' => $data['rights_status'], 'status' => 'draft', 'content_version' => $question ? (int) $question['content_version'] + 1 : 1, 'reviewed_by_user_id' => NULL, 'updated_at' => $now);
 		if ($question)
 		{
 			$this->db->where('id', (int) $question_id)->update('st_questions', $row);
@@ -119,7 +122,7 @@ class Question_model extends CI_Model
 			$this->db->insert('st_questions', $row);
 			$question_id = (int) $this->db->insert_id();
 		}
-		foreach ($data['options'] as $index => $text)
+		foreach ((($data['question_type']??'single_choice')==='essay'?array():$data['options']) as $index => $text)
 		{
 			$this->db->insert('st_question_options', array('question_id' => (int) $question_id, 'option_text' => trim($text), 'is_correct' => $index === $data['correct'] ? 1 : 0, 'sort_order' => $index));
 		}

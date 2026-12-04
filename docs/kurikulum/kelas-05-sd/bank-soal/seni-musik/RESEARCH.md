@@ -1,0 +1,47 @@
+# Riset dan kurasi Seni Musik kelas 5 SD
+
+Tanggal pemeriksaan: 21 November 2026. Paket mengikuti delapan materi pada [rancangan tahunan aplikasi](../../seni-musik.md). Pembagian kelas dan semester merupakan rancangan Project Pintar; CP nasional menetapkan capaian fase, bukan delapan bab baku yang wajib sama di semua sekolah.
+
+## Acuan pembelajaran dan konsep
+
+1. [Panduan Mata Pelajaran Seni Musik Fase A–F, Kemendikdasmen 2025](https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf) dibaca pada bagian Fase C serta uraian unsur, notasi, teknik, dan refleksi. Arah yang dipakai adalah penerapan unsur musik, eksplorasi variasi, penciptaan pola sederhana, dan umpan balik memakai istilah yang tepat. Paket merupakan sebagian penjabaran untuk kelas 5, bukan klaim seluruh capaian kelas V–VI tuntas melalui pilihan ganda.
+2. [UNESCO: Indonesian Angklung](https://ich.unesco.org/en/RL/indonesian-angklung-00393) dan [UNESCO: Gamelan](https://ich.unesco.org/en/RL/gamelan-01607). Uraian pada hasil penelusuran resmi memuat bahan/cara bunyi angklung, koordinasi pemain, serta pengertian perangkat dan ansambel gamelan. Pembukaan langsung laman terkena pemeriksaan pengunjung; tidak diklaim seluruh lampiran nominasi dibaca. Soal tidak menyamakan semua angklung dalam satu sistem nada atau menganggap satu pola kelas sebagai pola seluruh gamelan.
+3. [NIDCD: Taking Care of Your Voice](https://www.nidcd.nih.gov/health/taking-care-your-voice) dibaca untuk perawatan suara, istirahat, cairan, dan menghindari pemaksaan suara. Butir memakai tindakan sederhana berupa berhenti dan memberi tahu guru ketika sakit, serta penyesuaian latihan. Tidak ada diagnosis, obat, dosis, atau latihan ekstrem.
+4. Semua notasi posisi, kode bunyi/diam, aturan penilaian, serta kesepakatan penggunaan rekaman dijelaskan dalam konteks. Aturan izin pada contoh sekolah merupakan ketentuan rekaan untuk kasus itu, bukan nasihat hukum. Simbol titik pada kartu khusus tidak dipaksakan sebagai satu arti universal pada semua sistem notasi.
+
+## Pemeriksaan fakta musik daerah
+
+1. Bungong Jeumpa dan cempaka diperiksa pada [Booklet Bunga Kemendikbud](https://repositori.kemendikdasmen.go.id/26136/1/Booklet%20Bunga_.pdf). Yang dipakai hanya kaitan Aceh dan nama/tema bunga; klaim kesehatan bunga tidak diambil.
+2. Apuse diperiksa pada [Modul Guru Kelas 6 Tema 4 Subtema 1](https://repositori.kemendikdasmen.go.id/22557/1/Modul%20Guru%20Kelas%206%20Tema%204%20Subtema%201.pdf): kawasan Papua dan perpisahan cucu dengan kakek-nenek. Tidak menetapkan batas provinsi administratif terbaru atau menambahkan cerita yang tidak diberikan.
+3. Anging Mammiri serta konteks kerinduan diperiksa pada [Balai Bahasa Sulawesi Selatan](https://balaibahasasulsel.kemendikdasmen.go.id/duta-bahasa/teman-bahasa-manba/bahasa-daerah-melalui-budaya-kesastraan/makassar/anging-mammiri-anging/). Kata dan makna perlu dipahami dalam kalimat serta konteks, bukan hanya ditebak dari tempo.
+4. Keterangan Manuk Dadali dari Jawa Barat diperiksa secara visual pada gambar partitur halaman cetak 22 dalam [Modul Seni Budaya VIII, Modul 6](https://repositori.kemendikdasmen.go.id/35721/1/Seni%20Budaya%20VIII%20Modul%206.pdf). Partitur menjadi bahan pengecekan identitas; tidak disalin sebagai gambar bank soal atau dikutip liriknya. Tautan buku digital bahasa Sunda yang tercatat pada riset lama tidak dapat diunduh ulang karena 404; keterbatasan akses itu tidak disamarkan sebagai pembacaan baru.
+5. Soleram–Riau dan sekitarnya diperiksa pada [Panduan Guru Seni Musik Kelas I edisi revisi](https://repositori.kemendikdasmen.go.id/35947/1/Seni_Musik_BG_KLS_I_Rev.pdf), bagian pengenalan lagu daerah. Kicir-kicir dalam konteks Betawi diperiksa pada [BPMP Jakarta](https://bpmpjkt.kemendikdasmen.go.id/tanjidor-di-lpmp-dki-jakarta/). Hanya isi artikel yang relevan dipakai; tautan luar yang tidak berkaitan pada laman diabaikan.
+6. Tidak ada salinan lirik lagu daerah pada paket. Frasa “Ki-ta sa-yang bu-mi” adalah contoh pendek asli untuk penempatan suku kata. Lagu P, kasus narasumber, pengantar dan aturan latihan rekaan diberi konteks sehingga tidak dianggap fakta sebuah tradisi tertentu.
+
+## Pemetaan delapan materi
+
+1. **Unsur musik dan ekspresi, semester 1.** Tempo, dinamika, tinggi, kontur, aksen, pola waktu dan warna bunyi. Lima puluh dasar dipilih dari tempo/dinamika kelas 4; sepuluh dasar baru memperluas unsur dan ekspresi; empat puluh soal sulit baru membandingkan perubahan dan unsur tetap.
+2. **Notasi serta frase, semester 1.** Lima puluh dasar dari membaca pola notasi kelas 4; sepuluh dasar baru tentang frasa dan waktu; empat puluh sulit baru menghubungkan nada tahan, diam, batas frasa/birama, dan bentuk. Setiap legenda yang memengaruhi jawaban dicantumkan.
+3. **Musik daerah dan konteks, semester 1.** Lima puluh dasar dari ragam musik Nusantara kelas 4; sepuluh dasar baru tentang alat dan konteks; empat puluh sulit baru menelaah sumber, fungsi, variasi, penyesuaian, dan batas klaim budaya. Selera pendengar dibedakan dari informasi asal karya.
+4. **Teknik vokal atau instrumen, semester 1.** Enam puluh dasar dari teknik vokal serta alat kelas 4 dan empat puluh sulit baru. Cakupan: artikulasi, ketepatan nada, napas nyaman, perpindahan tuts, pengakhiran getaran, perawatan dan penyesuaian sumber. Teknik khusus yang bergantung pada alat mengikuti contoh guru pada kasus.
+5. **Komposisi pendek, semester 2.** Enam puluh dasar motif melodi kelas 4 dan empat puluh sulit baru. Karya diperiksa melalui bahan nada yang tersedia, bentuk, variasi, durasi, hubungan suku kata, ruang bunyi dan proses pemilihan versi. Hitungan dipakai untuk keputusan musikal, bukan menjadi latihan aritmetika yang berdiri sendiri.
+6. **Latihan ansambel, semester 2.** Enam puluh dasar aransemen kelompok kelas 4 dan empat puluh sulit baru tentang saling mengisi, masuk setelah diam, keseimbangan, tanda, pergantian alat, serah tugas dan konsistensi. Berhasil sendiri tidak dianggap otomatis berhasil dalam gabungan.
+7. **Pertunjukan dan dokumentasi, semester 2.** Lima puluh dasar pertunjukan musik kelas 4, sepuluh dasar baru dokumentasi, dan empat puluh sulit baru. Penilaian mencakup kesiapan musikal, bukti visual/audio, cakupan rekaman, penanda bagian, versi revisi dan kontribusi. Administrasi berkas selalu dihubungkan dengan evaluasi musiknya.
+8. **Kritik yang membangun, semester 2.** Enam puluh dasar apresiasi dengan alasan kelas 4 dan empat puluh sulit baru. Cakupan: bukti bunyi, selera, dugaan, istilah musikal, prioritas, keterbatasan uji dan saran yang dapat dicoba.
+
+## Kurasi, perbaikan, dan bukti impor
+
+1. Seluruh 480 calon dasar dibaca kembali bersama kunci serta pembahasan. Empat puluh dikeluarkan untuk memberi ruang cakupan kelas 5; 440 terpilih diperiksa kembali dengan semua opsi berurutan. ID, isi, opsi, versi dan media dasar terpilih tetap. Alasan pemetaan tersimpan per butir pada ASAL-BUTIR.json.
+2. Salah satu dasar yang dikeluarkan mempunyai pembahasan yang merujuk “urutan pertama”. Paket baru menghindari rujukan posisi opsi yang dapat membingungkan. Isi sumber kelas lain tidak diedit dalam pekerjaan ini.
+3. Seluruh 360 naskah baru ditinjau saat penulisan dan pada pembacaan pascapenulisan. Pengecoh yang terlalu jauh dari konteks diperbaiki menjadi alternatif musikal. Contoh nada tahan diperjelas memakai pianika sehingga tidak menggantung pada kemampuan alat kayu yang belum ditentukan.
+4. [Pemeriksaan sumber](VERIFIKASI.json) mengikat 800 butir ke naskah baru atau isi bank dasar, termasuk jawaban setelah pengacakan. Terdapat 42 pemeriksaan terarah: awal nada dibedakan dari durasi tahan, istirahat tetap dihitung, garis pembagi tidak menambah waktu, awal melodi sesudah delapan ketukan berada pada 9, dan kesimpulan evaluasi tidak melampaui rekaman.
+5. Sepuluh gambar berbeda dipakai pada sepuluh soal. Delapan diagram baru serta dua gambar dasar dibuka untuk pemeriksaan visual. Semua angka, posisi, label, cakupan dan legenda dicocokkan dengan konteks. Informasi yang diperlukan juga tersedia dalam teks; soal tidak meminta mendengar rekaman yang tidak disediakan.
+6. Pemeriksaan native delapan paket dilakukan sebelum impor. [Audit bank](AUDIT-IMPOR.json) mencocokkan 800/800 prompt, opsi berurutan, kunci, pembahasan, mapel, kelas, tingkat, status serta media dengan sumber. Hash dan piksel gambar hasil simpan juga cocok.
+7. Keadaan awal 5.122 cakupan kelas 5 serta masing-masing 11.200 cakupan kelas 3 dan kelas 4 tetap terjaga. Progres CSV hanya mengubah delapan materi Seni Musik menjadi aktif. Paket terbit dibekukan; koreksi lanjutan harus tercatat dan memperhitungkan kelas lain pada ID bersama.
+
+## Batas dan kelanjutan
+
+1. Paket berisi **360 soal baru dan 440 dasar bersama**, bukan 800 soal baru. Seluruh 320 soal sulit baru memakai 64 konteks; tidak disebut 320 konteks berbeda.
+2. Kesulitan adalah penilaian editorial, belum kalibrasi pada peserta. Tidak ada klaim bahwa Seni Musik mempunyai kisi-kisi OSN atau standar olimpiade tunggal. Penalaran lanjut tetap memakai prasyarat yang dijelaskan sesuai kelas.
+3. Pilihan ganda tidak menggantikan praktik menyimak, bernyanyi, memainkan alat, mencipta, dan memberi tanggapan pada musik nyata. Pemeriksaan berkas serta baca balik bank bukan pengujian seluruh antarmuka aplikasi.
+4. Pekerjaan berikutnya mengikuti [pedoman mutu](../../../PEDOMAN-MUTU-BANK-SOAL.md). Urutan setelah Seni Musik adalah Seni Rupa, lalu Seni Tari kelas 5.

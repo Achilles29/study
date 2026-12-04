@@ -1,0 +1,1349 @@
+{
+  "grade": "sd_2",
+  "status": "complete",
+  "active_subject_masters_verified": 13,
+  "materials_verified": 104,
+  "questions_verified": 10400,
+  "difficulty": {
+    "mudah": 3120,
+    "sedang": 3120,
+    "sulit": 4160
+  },
+  "expected_final_materials": 104,
+  "expected_final_questions": 10400,
+  "excluded_subjects": [
+    "Muatan Lokal",
+    "Pendidikan Agama/Kepercayaan",
+    "Seni Teater"
+  ],
+  "theatre_materials_excluded": 8,
+  "image_questions": 693,
+  "private_assets_verified": 130,
+  "checks": [
+    "CSV/review/receipt SHA",
+    "100 rows and30/30/40per material",
+    "unique source and database identities/fingerprints",
+    "published subject/grade/difficulty scopes",
+    "all prompts/explanations/options/keys read back",
+    "one correct option/four distinct options",
+    "source image manifests/order/markers",
+    "private media byte size/SHA/magic"
+  ],
+  "subjects": {
+    "bahasa-indonesia": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "bahasa-inggris": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "matematika": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "pendidikan-pancasila": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "pjok": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "seni-musik": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "seni-rupa": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "seni-tari": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "informatika-dan-literasi-digital": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "koding-dan-kecerdasan-artifisial-pradasar": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "logika-dan-berpikir-kritis": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "pengayaan-sains-olimpiade-ipa": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    },
+    "pengayaan-sosial-olimpiade-ips": {
+      "materials": 8,
+      "questions": 800,
+      "mudah": 240,
+      "sedang": 240,
+      "sulit": 320
+    }
+  },
+  "materials": [
+    {
+      "subject": "bahasa-indonesia",
+      "semester": 1,
+      "material": 1,
+      "title": "Menyimak cerita dan menemukan tokoh",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-indonesia/01-menyimak-cerita-dan-menemukan-tokoh",
+      "sha256_csv": "67edaff47f2a7376b9f0d78fd9175b3f91e6396b2ba2c85570311675dd55fe62",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "semester": 1,
+      "material": 2,
+      "title": "Berbicara sopan dan bertanya untuk klarifikasi",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-indonesia/02-berbicara-sopan-dan-bertanya-untuk-klarifikasi",
+      "sha256_csv": "b6574d99b3234a80d2bd765fcaf6e76c0a90b5ec308f5bd8c5089ff32aac0630",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "semester": 1,
+      "material": 3,
+      "title": "Membaca lancar teks pendek",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-indonesia/03-membaca-lancar-teks-pendek",
+      "sha256_csv": "31acf346d4c4bc4aab181488e45abb5c2d6c4242566590273d9807e59c739624",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "semester": 1,
+      "material": 4,
+      "title": "Memahami petunjuk dan informasi sehari-hari",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-indonesia/04-memahami-petunjuk-dan-informasi-sehari-hari",
+      "sha256_csv": "9e0ca695e7e7d77bb5b69a9a033de7a7b722b1bcc24d2b7823127603cf2ade17",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "semester": 2,
+      "material": 5,
+      "title": "Menulis kalimat dengan ejaan awal",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-indonesia/05-menulis-kalimat-dengan-ejaan-awal",
+      "sha256_csv": "94ba59712fb9c9c08e14d7651298589e30b642b0d05909c967182b13d7751152",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "semester": 2,
+      "material": 6,
+      "title": "Menyusun paragraf pengalaman",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-indonesia/06-menyusun-paragraf-pengalaman",
+      "sha256_csv": "79f54116cd2b381e1741dd67f27b69d2a6853147abe74c7c32894a172018717d",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "semester": 2,
+      "material": 7,
+      "title": "Membedakan fakta sederhana dan pendapat",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-indonesia/07-membedakan-fakta-sederhana-dan-pendapat",
+      "sha256_csv": "69a1b23a1a14368ddacd6d745cb1840aef9203aad988793194162777903af789",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "semester": 2,
+      "material": 8,
+      "title": "Menceritakan kembali bacaan secara runtut",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-indonesia/08-menceritakan-kembali-bacaan-secara-runtut",
+      "sha256_csv": "6352864eb325fa8d2469c6fe34b56ada7bebfb467aab6ed692cc436adb33da96",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "bahasa-inggris",
+      "semester": 1,
+      "material": 1,
+      "title": "Sapaan dan ungkapan sopan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-inggris/01-sapaan-dan-ungkapan-sopan",
+      "sha256_csv": "e33476096dfeacec5729a32e18ac40a4ceac0bb63f9d90c08a4346d37b6d084b",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "bahasa-inggris",
+      "semester": 1,
+      "material": 2,
+      "title": "Angka, waktu, dan hari",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-inggris/02-angka-waktu-dan-hari",
+      "sha256_csv": "b60df195f1858cd28760eef369bb1220b151271a295ab4f4ab5e6f17a959f2c9",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "bahasa-inggris",
+      "semester": 1,
+      "material": 3,
+      "title": "Kegiatan harian",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-inggris/03-kegiatan-harian",
+      "sha256_csv": "d3ea671c84efa4e009e6c8f8880b2093cc26e812ffc5a1b51586c029d1989adb",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "bahasa-inggris",
+      "semester": 1,
+      "material": 4,
+      "title": "Tempat di sekolah",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-inggris/04-tempat-di-sekolah",
+      "sha256_csv": "6fb3f4e6ec869d55b98849bbf07946b1ba7788715698e3dc37d729c1982ac3ec",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "bahasa-inggris",
+      "semester": 2,
+      "material": 5,
+      "title": "Makanan dan minuman",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-inggris/05-makanan-dan-minuman",
+      "sha256_csv": "eed4f078ab59e1b56f1409ec48a6febc17af2e37c199e413a2a66526c032ac8c",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "bahasa-inggris",
+      "semester": 2,
+      "material": 6,
+      "title": "Deskripsi benda sederhana",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-inggris/06-deskripsi-benda-sederhana",
+      "sha256_csv": "8fff34c56b112c56d12f7a6c1bd1700d90db9cac045424eea07b159e4d8199f8",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "bahasa-inggris",
+      "semester": 2,
+      "material": 7,
+      "title": "Cerita gambar dengan kalimat pendek",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-inggris/07-cerita-gambar-dengan-kalimat-pendek",
+      "sha256_csv": "fcc14292d82449980fa09d0e146694c425643bf5cbbdae6d5ca66455f4fefa2a",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "bahasa-inggris",
+      "semester": 2,
+      "material": 8,
+      "title": "Percakapan berpasangan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/bahasa-inggris/08-percakapan-berpasangan",
+      "sha256_csv": "7a880e400f19675d4ae3eebaee832505f0b375c1459154fc4aecba87b93434e1",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "matematika",
+      "semester": 1,
+      "material": 1,
+      "title": "Nilai tempat sampai 100",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/matematika/01-nilai-tempat-sampai-100",
+      "sha256_csv": "925fb19e9cb54fae9f9a60c98341e15da34ec79ad6179e9249e687cecf971a75",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "matematika",
+      "semester": 1,
+      "material": 2,
+      "title": "Penjumlahan dan pengurangan sampai 100",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/matematika/02-penjumlahan-dan-pengurangan-sampai-100",
+      "sha256_csv": "1da2682883b4f9a03ec050a5a1286273edfc8215fe2e5e550999a0a1cb64e13d",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "matematika",
+      "semester": 1,
+      "material": 3,
+      "title": "Perkalian sebagai kelompok sama banyak",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/matematika/03-perkalian-sebagai-kelompok-sama-banyak",
+      "sha256_csv": "0ca108eab50bc85934792356c79f2add1d074862d69fcfad100be04d53245067",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "matematika",
+      "semester": 1,
+      "material": 4,
+      "title": "Pembagian sebagai berbagi sama banyak",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/matematika/04-pembagian-sebagai-berbagi-sama-banyak",
+      "sha256_csv": "2d32af705ee9f58754402a34fb281cc6f518dc114e39c726a85a2aaf7fdffeff",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "matematika",
+      "semester": 2,
+      "material": 5,
+      "title": "Pecahan setengah dan seperempat",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/matematika/05-pecahan-setengah-dan-seperempat",
+      "sha256_csv": "ccc29540b0f2ea4a40f16e099e16ff416d1e26c646ae8f51b3d15f1fe08b28b4",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "matematika",
+      "semester": 2,
+      "material": 6,
+      "title": "Pola, kesetaraan, dan kalimat matematika",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/matematika/06-pola-kesetaraan-dan-kalimat-matematika",
+      "sha256_csv": "b46a7d770898901076802602890d620ae9feecf1aae754fe1fcf3f48b6b72ceb",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "matematika",
+      "semester": 2,
+      "material": 7,
+      "title": "Bangun, posisi, pengukuran, dan waktu",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/matematika/07-bangun-posisi-pengukuran-dan-waktu",
+      "sha256_csv": "d6ed09d20f98375ebd11ba979286f80d33dc488105aea23a490c0a371fd1c336",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "matematika",
+      "semester": 2,
+      "material": 8,
+      "title": "Data dan diagram gambar",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/matematika/08-data-dan-diagram-gambar",
+      "sha256_csv": "6d2daec7de1e6673c23caf6327c8cdc77640b2c0690a7d0b5fad0579de1ea5b2",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 0
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "semester": 1,
+      "material": 1,
+      "title": "Makna sederhana sila Pancasila",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pendidikan-pancasila/01-makna-sederhana-sila-pancasila",
+      "sha256_csv": "d31507498ebf635553f733dd06698d5af101ad65cf66d1b8e7cab792f499f9d8",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "semester": 1,
+      "material": 2,
+      "title": "Aturan bersama dan alasannya",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pendidikan-pancasila/02-aturan-bersama-dan-alasannya",
+      "sha256_csv": "80f84c5b2b8396f3e1b583a0540daa4cbb52a2c18c29c471ced6abc1db640e96",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "semester": 1,
+      "material": 3,
+      "title": "Hak serta kewajiban di rumah",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pendidikan-pancasila/03-hak-serta-kewajiban-di-rumah",
+      "sha256_csv": "bf5a6ea0a9924fab4aa0c3bdfcfe54b3a6929a1aff1448514b05e3f1b0663b7b",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "semester": 1,
+      "material": 4,
+      "title": "Hak serta kewajiban di sekolah",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pendidikan-pancasila/04-hak-serta-kewajiban-di-sekolah",
+      "sha256_csv": "7d822b349e38aef400f244e24a1e45a421e62dcbaadf2e9f5fc27a9309fa0874",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "semester": 2,
+      "material": 5,
+      "title": "Keragaman bahasa dan kebiasaan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pendidikan-pancasila/05-keragaman-bahasa-dan-kebiasaan",
+      "sha256_csv": "fe31bccaeb1e9763f8ccf9633ae1ced681b1e108cd7710cfa3cb28d625aa684a",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "semester": 2,
+      "material": 6,
+      "title": "Gotong royong di lingkungan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pendidikan-pancasila/06-gotong-royong-di-lingkungan",
+      "sha256_csv": "625a51588ee5f1ed4bbcf171436b2bf975410a558ae26b6ff24ebb018a3f123e",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "semester": 2,
+      "material": 7,
+      "title": "Musyawarah dan keputusan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pendidikan-pancasila/07-musyawarah-dan-keputusan",
+      "sha256_csv": "f22bb837cff1237716c15ce8781bd32b2c634cb61cd70d74e05df6907f8e7b76",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "semester": 2,
+      "material": 8,
+      "title": "Menjaga simbol serta ruang bersama",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pendidikan-pancasila/08-menjaga-simbol-serta-ruang-bersama",
+      "sha256_csv": "8467457c851e4fe8c7d9ba8133fa538b592b7f90019b5e0dfe34d456ae2419c1",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "pjok",
+      "semester": 1,
+      "material": 1,
+      "title": "Variasi berjalan, berlari, dan melompat",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pjok/01-variasi-berjalan-berlari-dan-melompat",
+      "sha256_csv": "2ccce69c41c91984ee439571d90d2564b45cfa6a465cede979d62d26e11eb700",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pjok",
+      "semester": 1,
+      "material": 2,
+      "title": "Keseimbangan serta kelincahan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pjok/02-keseimbangan-serta-kelincahan",
+      "sha256_csv": "1faed850dfdbb5532c5f8abe789d1f518293d612404af3f8c4a75eb34f5b1a0f",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "pjok",
+      "semester": 1,
+      "material": 3,
+      "title": "Melempar dan menangkap",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pjok/03-melempar-dan-menangkap",
+      "sha256_csv": "928b9877fb37498fd098893a55add157879f5b7ed47e255aa2a22a54a9422ae8",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pjok",
+      "semester": 1,
+      "material": 4,
+      "title": "Permainan kerja sama",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pjok/04-permainan-kerja-sama",
+      "sha256_csv": "b324220d4cd95fc559b8cbda859d60840fc002fbf46e0775bc1eb773aff76689",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pjok",
+      "semester": 2,
+      "material": 5,
+      "title": "Gerak berirama berpasangan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pjok/05-gerak-berirama-berpasangan",
+      "sha256_csv": "6bc21cfa0648d393152f40acee154063260e312eb293460fe881ba7555114289",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pjok",
+      "semester": 2,
+      "material": 6,
+      "title": "Kebugaran dasar",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pjok/06-kebugaran-dasar",
+      "sha256_csv": "639a464bdc69550d8730809d9039cb714c0b2cfaa3139e355fc308edfceb1f64",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pjok",
+      "semester": 2,
+      "material": 7,
+      "title": "Kebersihan diri dan lingkungan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pjok/07-kebersihan-diri-dan-lingkungan",
+      "sha256_csv": "23870e5b106cba87b4d9390b6f05b5cb3b06ece3edeb1225238fab88673e967b",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "pjok",
+      "semester": 2,
+      "material": 8,
+      "title": "Keselamatan serta sikap sportif",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/pjok/08-keselamatan-serta-sikap-sportif",
+      "sha256_csv": "bfa1fb05e02d53d7506899868f0d876063219147ab1b536326f7a2e44caf9038",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "seni-musik",
+      "semester": 1,
+      "material": 1,
+      "title": "Pola irama pendek",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-musik/01-pola-irama-pendek",
+      "sha256_csv": "e143e190fdde048a5d0e008e6c0cc665f367bd1a1bb376a3260a476f6b06a8a3",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-musik",
+      "semester": 1,
+      "material": 2,
+      "title": "Tempo cepat dan lambat",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-musik/02-tempo-cepat-dan-lambat",
+      "sha256_csv": "b34283fecc4848b22b62fea9ee9943b9135b28b73a4efa5237ce4528d95106df",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-musik",
+      "semester": 1,
+      "material": 3,
+      "title": "Dinamika sederhana",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-musik/03-dinamika-sederhana",
+      "sha256_csv": "6927bec9f5689eac1c2be74a81989e62f9af66540eb26b54dd21e1a91c4d56de",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "seni-musik",
+      "semester": 1,
+      "material": 4,
+      "title": "Lagu daerah anak",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-musik/04-lagu-daerah-anak",
+      "sha256_csv": "0f97a2c5e049be990e2420feebb978d8464c551e598dd11897adfd7729889d2c",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "seni-musik",
+      "semester": 2,
+      "material": 5,
+      "title": "Alat musik sederhana",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-musik/05-alat-musik-sederhana",
+      "sha256_csv": "7462ecf1e781d0da757644a0026aae7562c8c1499e87f773579da0fdff67516c",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-musik",
+      "semester": 2,
+      "material": 6,
+      "title": "Bermain musik berkelompok",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-musik/06-bermain-musik-berkelompok",
+      "sha256_csv": "98cdd98b2084aba9c71be62fb84a296fcd0163c30dcf9c9833c1214753571b50",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "seni-musik",
+      "semester": 2,
+      "material": 7,
+      "title": "Membuat pola bunyi",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-musik/07-membuat-pola-bunyi",
+      "sha256_csv": "2b0cb68d5ccebfbd5b81e105573a64e8328372486ee58c2452e8fa85bed9a782",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "seni-musik",
+      "semester": 2,
+      "material": 8,
+      "title": "Menanggapi penampilan teman",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-musik/08-menanggapi-penampilan-teman",
+      "sha256_csv": "fd7ff8db8b7958d33d2bad52a5c1dab86a7b7860769689965ec4af3a22e606be",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "seni-rupa",
+      "semester": 1,
+      "material": 1,
+      "title": "Garis, warna, dan pola",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-rupa/01-garis-warna-dan-pola",
+      "sha256_csv": "a8d10a0765dfda1f7aeba12f5367aed68e158da9da506d12005a5d764b46edb5",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 3
+    },
+    {
+      "subject": "seni-rupa",
+      "semester": 1,
+      "material": 2,
+      "title": "Mengamati objek dekat",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-rupa/02-mengamati-objek-dekat",
+      "sha256_csv": "70f89084422873f968d47a64d8da8ca8f03a5a50d9bdf28402660653cf4402d7",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-rupa",
+      "semester": 1,
+      "material": 3,
+      "title": "Menggambar ruang sederhana",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-rupa/03-menggambar-ruang-sederhana",
+      "sha256_csv": "191b143eb0b8711c70453f9e7cd40bed9b7988e860634507a74efa86a0d68338",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 3
+    },
+    {
+      "subject": "seni-rupa",
+      "semester": 1,
+      "material": 4,
+      "title": "Cetak dan kolase",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-rupa/04-cetak-dan-kolase",
+      "sha256_csv": "186f8b2b37f8511cf666aa2b2ed60be5d081fc1c98df257470e28dceea7a7996",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-rupa",
+      "semester": 2,
+      "material": 5,
+      "title": "Bentuk tiga dimensi",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-rupa/05-bentuk-tiga-dimensi",
+      "sha256_csv": "a93e886390d1dda91e1320865ed6587c18d3a010b248477fcfdb8d2554e729a1",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 3
+    },
+    {
+      "subject": "seni-rupa",
+      "semester": 2,
+      "material": 6,
+      "title": "Motif dari lingkungan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-rupa/06-motif-dari-lingkungan",
+      "sha256_csv": "eccd33403eba497a55b6b1a64f3e488a43011818d26066d4e7ff07b4b6780874",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 3
+    },
+    {
+      "subject": "seni-rupa",
+      "semester": 2,
+      "material": 7,
+      "title": "Berbagi cerita karya",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-rupa/07-berbagi-cerita-karya",
+      "sha256_csv": "8233bfa54d0ef0095f45ee1d74fceb185bbdaf4085cee10b35deb322af24d5b9",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-rupa",
+      "semester": 2,
+      "material": 8,
+      "title": "Pameran kecil",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-rupa/08-pameran-kecil",
+      "sha256_csv": "fb639fcdc63b06ca7ec58c7274b33629b2a82163e88022afa2f19cf43b0f34ad",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-tari",
+      "semester": 1,
+      "material": 1,
+      "title": "Arah dan level gerak",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-tari/01-arah-dan-level-gerak",
+      "sha256_csv": "944e7cfa7be84477b074b6be8f3a3c7e92d36975a88e7635e2e390ec77fec85f",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-tari",
+      "semester": 1,
+      "material": 2,
+      "title": "Tempo serta irama",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-tari/02-tempo-serta-irama",
+      "sha256_csv": "ab54057285d8b158ed55a226c4cc8bf85a591b97ea8d9a87c4f16088c39c3780",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-tari",
+      "semester": 1,
+      "material": 3,
+      "title": "Gerak dari kegiatan harian",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-tari/03-gerak-dari-kegiatan-harian",
+      "sha256_csv": "bb061fca5a0d5930c7a513c0211a4af4f95b45c8c61347e92b1df51f0cc70b8d",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "seni-tari",
+      "semester": 1,
+      "material": 4,
+      "title": "Motif tari daerah",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-tari/04-motif-tari-daerah",
+      "sha256_csv": "d8101be0a66a805d84c1e242b5f6a35661a122ded27734ede954338d50f7df6e",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-tari",
+      "semester": 2,
+      "material": 5,
+      "title": "Gerak berpasangan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-tari/05-gerak-berpasangan",
+      "sha256_csv": "d1d80d5ca35b28b1c2e2939e3d2119977bd8f894f4e8b114e6764ff767b98480",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-tari",
+      "semester": 2,
+      "material": 6,
+      "title": "Pola lantai sederhana",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-tari/06-pola-lantai-sederhana",
+      "sha256_csv": "1020e714d02bd4416e236df08d82e90b8cb28b0850fa7aa5854efcddec0849fe",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-tari",
+      "semester": 2,
+      "material": 7,
+      "title": "Rangkaian kelompok",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-tari/07-rangkaian-kelompok",
+      "sha256_csv": "1a052139bddc6e45321fdea3af007ba33618663731cfbad27661656438622a4a",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "seni-tari",
+      "semester": 2,
+      "material": 8,
+      "title": "Menanggapi penampilan",
+      "folder": "docs/kurikulum/kelas-02-sd/bank-soal/seni-tari/08-menanggapi-penampilan",
+      "sha256_csv": "bccc7a45d81d2704d6a53a263ab9bfe80a9af699a029796557bc7b8e517f6e7b",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "semester": 1,
+      "material": 1,
+      "title": "Perangkat, program, dan data",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/informatika-dan-literasi-digital/01-perangkat-program-dan-data",
+      "sha256_csv": "ea2ad187299a59d821f37e274cd96cb07dfbffeae30ca4e69acff642384cbbea",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "semester": 1,
+      "material": 2,
+      "title": "Masukan, proses, dan keluaran",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/informatika-dan-literasi-digital/02-masukan-proses-dan-keluaran",
+      "sha256_csv": "da9b16e8cffeca79ac5229bd9590c5ef0f081c40340f17fc3a4f9ea653f85e26",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "semester": 1,
+      "material": 3,
+      "title": "Mengelola berkas dan karya",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/informatika-dan-literasi-digital/03-mengelola-berkas-dan-karya",
+      "sha256_csv": "7e745de904465ae09c491ea7f2638c58b2b266fe01da6d5e1bae81625cb8918b",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "semester": 1,
+      "material": 4,
+      "title": "Mencari informasi dengan pendamping",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/informatika-dan-literasi-digital/04-mencari-informasi-dengan-pendamping",
+      "sha256_csv": "082ce8fb99979ecc992c1d6148223f7ed5491f2ffe49681e40e0753094f60f1a",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "semester": 2,
+      "material": 5,
+      "title": "Mengenali sumber dan fakta dasar",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/informatika-dan-literasi-digital/05-mengenali-sumber-dan-fakta-dasar",
+      "sha256_csv": "54452199d4c13c67782cc1156433472f771fe5bd8c4694d382c602699ecd9ae5",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 3
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "semester": 2,
+      "material": 6,
+      "title": "Jejak digital dan izin",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/informatika-dan-literasi-digital/06-jejak-digital-dan-izin",
+      "sha256_csv": "c70128d329400cfee8f48322b4dcda49aa12bca388e410696226e1c549995431",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "semester": 2,
+      "material": 7,
+      "title": "Keamanan dan kata sandi",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/informatika-dan-literasi-digital/07-keamanan-dan-kata-sandi",
+      "sha256_csv": "1694f106e5b2ea17502c4fd17e1c54b0b9e8a1e3fda04ea5fd0f17e513335222",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "semester": 2,
+      "material": 8,
+      "title": "Membuat media untuk menjelaskan",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/informatika-dan-literasi-digital/08-membuat-media-untuk-menjelaskan",
+      "sha256_csv": "1cdcb458eb9c68f77092de1f640180e5e653b9f8a717974282c5dea121c1fd18",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "semester": 1,
+      "material": 1,
+      "title": "Algoritma untuk tugas sehari-hari",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-algoritma-untuk-tugas-sehari-hari",
+      "sha256_csv": "7b64c95d7c4b03034f7ea57d19f1e942ecbbd87e1567d07a5d582ee9d83e5b66",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "semester": 1,
+      "material": 2,
+      "title": "Urutan, pengulangan, dan efisiensi",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-pengulangan-dan-efisiensi",
+      "sha256_csv": "24b29913e65483e874b64d27fce3a24aa3f50b0faecb9c1d270ee573750b1d93",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "semester": 1,
+      "material": 3,
+      "title": "Kondisi dan keputusan bercabang",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-kondisi-dan-keputusan-bercabang",
+      "sha256_csv": "84ca24469bdfbb0cdf060bc79ab275ea6166dce725981a38d4640b5234269dfc",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "semester": 1,
+      "material": 4,
+      "title": "Mencari dan memperbaiki bug",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-mencari-dan-memperbaiki-bug",
+      "sha256_csv": "ab002b114c7f08f0daee6a3ca56e5f7a52b3a0147ca37da8444276808362960e",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "semester": 2,
+      "material": 5,
+      "title": "Data, label, dan pengelompokan",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/05-data-label-dan-pengelompokan",
+      "sha256_csv": "f1c19ff90f6ce42663b5deb9f77648786c0bc88c37783aaa7b5f6bd3adbb5096",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "semester": 2,
+      "material": 6,
+      "title": "Apa yang dapat dan tak dapat dilakukan AI",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/06-apa-yang-dapat-dan-tak-dapat-dilakukan-ai",
+      "sha256_csv": "4e8a6acf903e3d25b2aba53412bd5ef443cd89cf0e9dcf085f689658081bef8d",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "semester": 2,
+      "material": 7,
+      "title": "Contoh yang adil dan beragam",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/07-contoh-yang-adil-dan-beragam",
+      "sha256_csv": "628e705930a619c3b23f89e0eca55b17f57ca95426263121c34d5a60634be883",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "semester": 2,
+      "material": 8,
+      "title": "Etika, izin, dan bantuan dewasa",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/08-etika-izin-dan-bantuan-dewasa",
+      "sha256_csv": "24bcb2021cd97087cedfbe44ee7309354bb936144a984e33cedbdb4110994a3f",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "semester": 1,
+      "material": 1,
+      "title": "Fakta, pendapat, dan pertanyaan",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/logika-dan-berpikir-kritis/01-fakta-pendapat-dan-pertanyaan",
+      "sha256_csv": "631dbe873f722dbef57bdd8dd5658dce55243f91046d9dd771c7cd1296b47c7c",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "semester": 1,
+      "material": 2,
+      "title": "Kriteria klasifikasi",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/logika-dan-berpikir-kritis/02-kriteria-klasifikasi",
+      "sha256_csv": "5345fb07509d90ac1f8ffbd9ef056dc49981456531cd00d6d2eb2bfa0767a06d",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "semester": 1,
+      "material": 3,
+      "title": "Pola dan aturan alternatif",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/logika-dan-berpikir-kritis/03-pola-dan-aturan-alternatif",
+      "sha256_csv": "858ec1de4cc6e38f5da7003d9ce6a8ef5764b5bc19c9174dc9af2c29f605c175",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "semester": 1,
+      "material": 4,
+      "title": "Urutan dan kendala sederhana",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/logika-dan-berpikir-kritis/04-urutan-dan-kendala-sederhana",
+      "sha256_csv": "2cfe01a878bae62b8ce795e19d60799761b0449a96d243ca8f7bfc38ca2edf32",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "semester": 2,
+      "material": 5,
+      "title": "Deduksi dari petunjuk",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/logika-dan-berpikir-kritis/05-deduksi-dari-petunjuk",
+      "sha256_csv": "0d2094ed781c36a665dfbd3c19196d41de01291f3b70aa43464ce6c499478daa",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "semester": 2,
+      "material": 6,
+      "title": "Sebab-akibat dan penjelasan lain",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/logika-dan-berpikir-kritis/06-sebab-akibat-dan-penjelasan-lain",
+      "sha256_csv": "2abe0677598f5a8af0503ca1fd3ed8fde4187bf78cbbd81e300269f825a9a133",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "semester": 2,
+      "material": 7,
+      "title": "Pilihan adil dan konsekuensi",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/logika-dan-berpikir-kritis/07-pilihan-adil-dan-konsekuensi",
+      "sha256_csv": "f7d40ada6732b52becb7542e0a1707b96202b56e82f99845563624d154f93d23",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "semester": 2,
+      "material": 8,
+      "title": "Kesimpulan dan bukti",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/logika-dan-berpikir-kritis/08-kesimpulan-dan-bukti",
+      "sha256_csv": "fd05f9328df0354d59a4da9ea6315664978163506e9208f5cf00a541fe2f1d71",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "semester": 1,
+      "material": 1,
+      "title": "Kebutuhan dan daur hidup",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-kebutuhan-dan-daur-hidup",
+      "sha256_csv": "0edd14c7dc2923d70b7811ce72514a9c9805806585dcab547dd328bd70562a8c",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "semester": 1,
+      "material": 2,
+      "title": "Hubungan sederhana dalam habitat",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sains-olimpiade-ipa/02-hubungan-sederhana-dalam-habitat",
+      "sha256_csv": "071db9ad281fdf74dab72b5b0e13c31145996a41eafb0e1b2128c750b792b47c",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "semester": 1,
+      "material": 3,
+      "title": "Bahan, campuran, dan pemilihan alat",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sains-olimpiade-ipa/03-bahan-campuran-dan-pemilihan-alat",
+      "sha256_csv": "3976a59fc0648e826edc9e7430490309adf286ad534698e950ae19bd4574b446",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "semester": 1,
+      "material": 4,
+      "title": "Perubahan karena pemanasan dan pendinginan",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sains-olimpiade-ipa/04-perubahan-karena-pemanasan-dan-pendinginan",
+      "sha256_csv": "2a8d660a11813c761a7dd5c644a50ca41d672b97647bd3faf3c726a31ab0b148",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "semester": 2,
+      "material": 5,
+      "title": "Cahaya dan bayangan",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sains-olimpiade-ipa/05-cahaya-dan-bayangan",
+      "sha256_csv": "4f789cb4ba29a87d3aff3cd386c7c6b4bc1d2e045b2d6ef22b7ce3bed7b78606",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "semester": 2,
+      "material": 6,
+      "title": "Bunyi dan getaran",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sains-olimpiade-ipa/06-bunyi-dan-getaran",
+      "sha256_csv": "266494b0d65672fd9e1064a35d67ac5943a2399ac78dec8cbf22650795b46c83",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "semester": 2,
+      "material": 7,
+      "title": "Gaya dan gerak benda",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sains-olimpiade-ipa/07-gaya-dan-gerak-benda",
+      "sha256_csv": "c1e8331c2d432a152e7a21d62a002272c016f5d741b37f513d34a88e94ec08c2",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "semester": 2,
+      "material": 8,
+      "title": "Data pengamatan dan kesimpulan",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sains-olimpiade-ipa/08-data-pengamatan-dan-kesimpulan",
+      "sha256_csv": "ef4c4c926e5c318bd8d2e817b01b9a2458b00ba3f6303e263786ff46fe383240",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "semester": 1,
+      "material": 1,
+      "title": "Keluarga besar dan hubungan sosial",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-keluarga-besar-dan-hubungan-sosial",
+      "sha256_csv": "dc971f39f51fe67985af8d173b61e94a3dd6e17e8f62c885412c39b68de2e425",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "semester": 1,
+      "material": 2,
+      "title": "Aturan, hak, dan tanggung jawab",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/02-aturan-hak-dan-tanggung-jawab",
+      "sha256_csv": "430a2e60234d6a174149656ec17e379fe52440a97a6bd94a0de0e4845dba4ec1",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "semester": 1,
+      "material": 3,
+      "title": "Waktu, kenangan, dan sumber cerita",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/03-waktu-kenangan-dan-sumber-cerita",
+      "sha256_csv": "7283dfc77320083a1a476dcfed4d03060263b161c16747de71664fd995077397",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "semester": 1,
+      "material": 4,
+      "title": "Peta sederhana dan simbol",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/04-peta-sederhana-dan-simbol",
+      "sha256_csv": "63d4ef10ff1fb9352c615840879526a2b8b4e5cd600d9966c4a61588f8e065d3",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 2
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "semester": 2,
+      "material": 5,
+      "title": "Uang, harga, dan keputusan",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/05-uang-harga-dan-keputusan",
+      "sha256_csv": "9970f2eb3eb5fc3fb1d3734bb1fdab2799ef72402e94d9d98e00950f5b672f5c",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "semester": 2,
+      "material": 6,
+      "title": "Barang, jasa, dan proses produksi",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-barang-jasa-dan-proses-produksi",
+      "sha256_csv": "f214a13e00d2d3a7d8bfbb088ce095acbf3bcd37d64ab99f64529af5e1f8eb7d",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "semester": 2,
+      "material": 7,
+      "title": "Lingkungan alam dan cara hidup",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/07-lingkungan-alam-dan-cara-hidup",
+      "sha256_csv": "8a63846863ea0bb25eb5c26f8f38db1651a60f23c5b26e09e15ccfff0fc6ed68",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "semester": 2,
+      "material": 8,
+      "title": "Wawancara dan kesimpulan",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-wawancara-dan-kesimpulan",
+      "sha256_csv": "73808217e9de4ff48aafd95478b19125c713f3b2e99e5924415840aabfdded39",
+      "questions": 100,
+      "readback_exact_matches": 100,
+      "images": 1
+    }
+  ],
+  "database_rows_outside_curriculum_packages": 1381,
+  "errors": [],
+  "post_import_revisions": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-wawancara-dan-kesimpulan",
+      "details": "revisi-061.json",
+      "number": 61,
+      "question_id": 66362,
+      "content_version": 2
+    }
+  ],
+  "curriculum_mapping": {
+    "grade": "sd_2",
+    "curriculum_subject_files": 13,
+    "material_titles_checked": 104,
+    "semester_assignment_checked": 104,
+    "errors": []
+  },
+  "new_materials_published": 89,
+  "new_questions_published": 8900,
+  "previous_materials_verified": 15,
+  "previous_questions_verified": 1500,
+  "source_image_files_verified": 130,
+  "new_material_research_documents": 89,
+  "manuscript_consistency": {
+    "new_materials": 89,
+    "questions": 8900,
+    "prompts_options_keys_explanations": "matched",
+    "audio_story_links": "matched",
+    "errors": []
+  },
+  "document_links": {
+    "documents_checked": 335,
+    "local_links_checked": 2245,
+    "errors": []
+  },
+  "audio": {
+    "question_recordings": 100,
+    "mp3_files_verified": 100,
+    "native_audio_players_verified": 100,
+    "transcripts_reviewed": 100,
+    "second_recognizer_cases": 28,
+    "origin_http_checks": [
+      {
+        "number": 1,
+        "GET": 200,
+        "sha256_matched": true
+      },
+      {
+        "number": 50,
+        "GET": 200,
+        "sha256_matched": true
+      },
+      {
+        "number": 100,
+        "GET": 200,
+        "sha256_matched": true
+      },
+      {
+        "HEAD": 200,
+        "length_matched": true
+      },
+      {
+        "range_GET": 206,
+        "bytes": 32
+      },
+      {
+        "unsatisfiable_range": 416
+      }
+    ],
+    "auditory_review": false,
+    "method": "MP3 hash/size/signal/decode, story-to-recording association, all transcriptions compared with text/options/keys/explanations, targeted second recognition and regeneration. No claim of listening with ears."
+  },
+  "notes": [
+    "Total covers 104 curriculum packages; older database questions outside these packages remain separate.",
+    "All 13 target subject masters are active; theatre, religion/belief and local content remain excluded.",
+    "Difficulty is editorial and has not been statistically calibrated on learners."
+  ]
+}

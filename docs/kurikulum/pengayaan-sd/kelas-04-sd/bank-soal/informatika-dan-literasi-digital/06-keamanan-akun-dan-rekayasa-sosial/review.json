@@ -1,0 +1,35 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "8236a36182823df51cd9bad124f7f6466ea1d4fe4834b1203fb2cd7bab7e8de4",
+  "sha256_images": {
+    "pesan-hadiah.png": "25aaaf9e62969600e8725bab9601bbbc1a11aa9416a8c287ce26c37139979771"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Keamanan akun dan rekayasa sosial melalui pesan rekaan; verifikasi independen dan pendampingan.",
+    "Butir bersama mempertahankan ID/versi Fase B; butir baru dicatat terpisah. Kesulitan editorial belum diuji empiris."
+  ],
+  "new_items": 100,
+  "shared_phase_b_items": 0,
+  "semantic_review_completed": true,
+  "semantic_review": "VERIFIKASI.json",
+  "structural_audit": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-akun-dan-rekayasa-sosial/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "visual_review_completed": true,
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

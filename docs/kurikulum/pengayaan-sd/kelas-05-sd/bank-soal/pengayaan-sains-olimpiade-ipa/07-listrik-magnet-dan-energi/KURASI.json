@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "14fee92ad8e85d2dcdb44d40e5781375ad2e47ea6f6baec79b4c8ccdc5788302",
+  "alignment": "Rangkaian, penghantar, magnet dan aliran energi; pembandingan kondisi serta penelusuran gangguan aman.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/07-listrik-magnet-dan-energi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "181e529be01826ec86d31e30013546683b2decb9074f1bcb8bebf8f20493ed33",
+      "expected_answer": "sambungan kabel dan kontak sakelar pada jalur model",
+      "reason": "Sumber dan beban sudah lolos uji; jalur masih perlu diperiksa.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "d9f597f29378d2651c88138dcad790ab41a8230252c1d232450762885d76cac8",
+      "expected_answer": "B saja",
+      "reason": "UdanBtertutup, Aterbuka.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "ff312c6ab0da5da69413d1175d426e20506dfad6376d4bd29062c3480eb0b6d4",
+      "expected_answer": "P dapat menghantarkan cukup arus untuk indikator pada uji itu",
+      "reason": "Indikator menyala mendukung kelancaran jalur pada kondisi itu, bukan semua sifat bahan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "54fc2afd4ca494c4f223baeace262292ba2bff2c744c55d47647917fabe6d3f6",
+      "expected_answer": "N",
+      "reason": "KutubX menolakN sehingga sejenis.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "3ed89471315b35ceca42419edce1b137206e710e0813cd7f698c30f98e8fa83e",
+      "expected_answer": "pengaruh magnet dapat bekerja melalui kedua lembar pada susunan itu",
+      "reason": "Tarikan teramati tanpa sentuhan melalui bahan yang disebut.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "12d2d82941f4ed2bcf3f23272eb53f70ab59f3946f91c5ac19a8a940ae56af35",
+      "expected_answer": "ya,10+8+6=24",
+      "reason": "Semua keluaran sesuai masukan pada batas tanpa simpanan berubah.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "284d818c4126411760ecde01545fa007befd237e2dec2683b6114be39c24728e",
+      "expected_answer": "A",
+      "reason": "Btakcukupcahaya,Cmemenuhi tapi masukan lebih besarA.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "69aaa8a03561cd0c07625424d1ecc3c48f6a10912780d536d8fa0de0b244fb3e",
+      "expected_answer": "sumber dan kondisi lain ikut berbeda",
+      "reason": "Banyak lilitan tidak dipisahkan dari sumber dan kondisi uji.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "c01683ae943b26c69379e45f379e3f8a8cd10f942fba5cb017f6a08f375c238f",
+      "expected_answer": "kedua lampu padam",
+      "reason": "UtamaUterbuka memutusdua cabang.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "2de7ace0c412aa7658c9853dc56db3986f89639beb9aacb92d3399029fbc89a6",
+      "expected_answer": "B tetap dapat menyala",
+      "reason": "CabangBtetaplintasanmandiri.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "9807e312094dbfae381ae01345fec675f31f04e26f6c0e1d659caa11d20d8bc4",
+      "expected_answer": "S",
+      "reason": "UjunglawandariN.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "e765f790ce4bdf424884a2708b9d7cfc1cb210d63e5f9974f99c03f274c80517",
+      "expected_answer": "tarik-menarik",
+      "reason": "NberhadapanS.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "5e00f43e6b2aea4f0a7e9028714eaa20e317de974aca25a41a52352e7a5f1d45",
+      "expected_answer": "8 satuan",
+      "reason": "Tujuan gerak memakai keluaran8.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "d61f7ad50ad484c4e3a612a172d0e60365e79259f0fb606ca72239cba19d2847",
+      "expected_answer": "3 satuan",
+      "reason": "Masukan8−cahaya5, panas satu-satunya lain.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "d5efcef8a10964d55fc6493d585a5478cf2f59fe7e1abb7a87855d0dc1d14961",
+      "expected_answer": "B",
+      "reason": "Semua memenuhi5danBmasukan8terendah.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Kandidat dasar dipilih dari IPAS dan pengayaan sains kelas4 menurut kesesuaian materi;307 butir bersama dipertahankan tanpa perubahan.",
+    "493 butir baru ditinjau saat penulisan dan kurasi; syarat model, fungsi organ, bahan versus energi, lintasan, sifat bahan dan batas simpulan diperiksa.",
+    "Dua belas gambar berbeda dibuka dan dicocokkan dengan angka, label, arah serta kunci.",
+    "Seluruh800 butir ekspor diikat ke sumber;105 pemeriksaan terarah dan31 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Enam belas kandidat lama dengan salah ketik P ada pada soal atau pembahasan dikeluarkan dan diganti baru, tanpa mengubah butir bersama.",
+    "Unit fotosintesis serta cahaya/bunyi seluruhnya baru; dasar sistem organ dibatasi23 butir agar tidak didominasi pengenalan indra.",
+    "Satu dasar awan yang promptnya sudah ada pada bank kelas5 dikeluarkan dan diganti butir tentang alat ukur cuaca.",
+    "Spasi kata, angka dan satuan diperbaiki; pengecoh yang hanya menyinggung nama atau warna tak relevan diganti kekeliruan konsep yang berkaitan.",
+    "Satuan bunyi linear simulasi dibedakan dari desibel; lintasan gema pergi-pulang dibedakan dari jarak dinding.",
+    "Batas sistem massa/energi, kapasitas larut rekaan, syarat batu terendam dan model bayangan diberikan eksplisit."
+  ],
+  "limits": [
+    "307 dasar memakai ID bersama, bukan800 butir baru.",
+    "Pengayaan aplikasi melengkapi IPAS; sumber internasional tidak dianggap penetapan jenjang kurikulum Indonesia.",
+    "Kesulitan editorial belum dikalibrasi pada peserta atau kisi-kisi olimpiade tertentu.",
+    "Data rekaan, model sederhana dan gambar memiliki batas yang disebut; angka bukan diagnosis atau petunjuk menguji diri hingga tidak nyaman.",
+    "Praktik aman, investigasi dan penilaian proses tetap diperlukan.",
+    "Integritas ekspor serta model terpilih tidak membuktikan ketiadaan mutlak semua kesalahan semantik atau bahwa semua antarmuka telah diuji."
+  ]
+}

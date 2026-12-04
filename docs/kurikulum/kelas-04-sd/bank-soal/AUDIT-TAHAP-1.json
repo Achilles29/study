@@ -1,0 +1,264 @@
+{
+  "date": "2026-11-17",
+  "status": "complete",
+  "scope": "Tahap 1 kelas 4: Matematika, Bahasa Indonesia, IPAS.",
+  "active_materials": 24,
+  "verified_questions": 2400,
+  "unique_question_ids": 2400,
+  "unique_stems_including_visual_information": 2400,
+  "distinct_text_only_stems": 2398,
+  "exact_database_content_matches": 2400,
+  "difficulty": {
+    "mudah": 720,
+    "sedang": 720,
+    "sulit": 960
+  },
+  "new_items": 669,
+  "shared_phase_b_items": 1731,
+  "media": {
+    "source_image_files": 34,
+    "distinct_stored_images": 31,
+    "question_image_references": 64,
+    "recordings": 20,
+    "questions_with_recording": 100,
+    "public_audio_get_sha_matches": 20,
+    "audio_head_and_byte_range_passed": true,
+    "human_auditory_review": false
+  },
+  "published_grade_counts": {
+    "sd_1": 10400,
+    "sd_3": 11200,
+    "sd_4": 4800
+  },
+  "checks": [
+    "Status terbit dan cakupan kelas/mapel/tingkat sesuai.",
+    "Prompt, empat opsi berurutan, satu kunci, pembahasan, tingkat kesulitan dan fingerprint cocok dengan berkas.",
+    "Butir bersama memakai ID dan versi isi sumber; tidak diklon ke entri baru.",
+    "Hash dan pembacaan gambar benar; piksel PNG sama dengan lampiran sumber.",
+    "Seluruh 20 rekaman tersedia dan hash cocok melalui HTTP; HEAD dan byte range berhasil."
+  ],
+  "limits": [
+    "Label kesulitan belum dikalibrasi empiris pada peserta.",
+    "Rekaman diperiksa teknis dan transkripsi ASR; belum didengarkan peninjau manusia.",
+    "Tahap ini mencakup tiga mapel prioritas, bukan semua mapel kelas 4."
+  ],
+  "errors": [],
+  "materials": [
+    {
+      "subject": "matematika",
+      "material": "01-bilangan-besar-dan-operasi-campuran",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "6c46acf47fb2828e239e23e77f2eaa9727e99ce162148271ca18fea6dabab7c6",
+      "status": "published"
+    },
+    {
+      "subject": "matematika",
+      "material": "02-faktor-kelipatan-dan-bilangan-prima",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "e503f07c502f6c85645c2fd42c90864a7bc62c94d8dfdc19e27269bedce11c6c",
+      "status": "published"
+    },
+    {
+      "subject": "matematika",
+      "material": "03-pecahan-senilai-dan-perbandingan",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "84440dc79dcde2866c0fedcc95c3ddd593dcb17c698c1e86cec31dc1392502c0",
+      "status": "published"
+    },
+    {
+      "subject": "matematika",
+      "material": "04-desimal-dan-hubungan-dengan-pecahan",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "2b88d9b0f7c2d0ffeddc7e58f9091e4f4196eb0443de89d4aed9075352cf7813",
+      "status": "published"
+    },
+    {
+      "subject": "matematika",
+      "material": "05-pola-dan-kalimat-matematika",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "b0b518ea7055a2f3e84bd8a56d9c338ecde8946f0bb54540148a79ba5a099df9",
+      "status": "published"
+    },
+    {
+      "subject": "matematika",
+      "material": "06-sudut-garis-dan-bangun-datar",
+      "verified_questions": 100,
+      "new": 99,
+      "shared_phase_b": 1,
+      "sha256_csv": "b92ae347bb934a824822cb706ebc72838f298aad4e6b50e455374543a746fa66",
+      "status": "published"
+    },
+    {
+      "subject": "matematika",
+      "material": "07-keliling-luas-dan-satuan",
+      "verified_questions": 100,
+      "new": 20,
+      "shared_phase_b": 80,
+      "sha256_csv": "4f9bcbfe28896576c644d8d016eae938809a33fc2849248301a47e9326952b2f",
+      "status": "published"
+    },
+    {
+      "subject": "matematika",
+      "material": "08-data-dan-interpretasi-diagram",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "6c2c603f2b7840ce4bdf60ddd4d646bd38438ed1e9f6a3a99f8a00f482ed7f05",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": "01-membaca-teks-informasi-dan-menemukan-gagasan-utama",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "ac2041385cbafa0af418b9a5e172ecc2194b4795bb5960642baae645a3d94931",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": "02-mendeskripsikan-objek-berdasarkan-pengamatan",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "5de72494c89db315da90c4ec4998a5c822b4a75a8b5073de83a7bd2820c610c6",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": "03-menulis-prosedur-dengan-langkah-jelas",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "398a0e6920a4fb337e6d64d3d0ec8a65703c773e1e0903f32cda703b56ab5a87",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": "04-membaca-cerita-dan-menganalisis-tokoh-serta-alur",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "b94f56f1fe7a97e2079a62c89451bd82adaa5588a9362cca9f4187e9a5349ba2",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": "05-menyimak-paparan-dan-mencatat-informasi",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "cfea5f42a2eba48cc060cf93d5794115210678b836698f082a3433a1dd719811",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": "06-menulis-laporan-pengamatan",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "33988ac9f985f82c10fe96474d1491747535f0e713fd770ca731f43b44d7bcd4",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": "07-berdiskusi-dengan-alasan-dan-tanggapan-sopan",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "e5a5d071b460c8c3e08db37e562ab62d03160b21e04833281ad4f2370c80c50d",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": "08-menyunting-tulisan-serta-mempresentasikannya",
+      "verified_questions": 100,
+      "new": 20,
+      "shared_phase_b": 80,
+      "sha256_csv": "368ed649d520a9de9ebe4195986b9db5ba19b22a85e4bafb9e1cf821f797ecea",
+      "status": "published"
+    },
+    {
+      "subject": "ipas",
+      "material": "01-proses-inkuiri-dan-pencatatan-data",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "f2b919d678b91e0acc290b86cb38b670af6ffd44707cc7a0206102c3ef853559",
+      "status": "published"
+    },
+    {
+      "subject": "ipas",
+      "material": "02-sistem-tubuh-dan-kebiasaan-sehat",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "a027d6e1cfb6229962acd470647921853dc46382f91cb38f7d15a597317e2b96",
+      "status": "published"
+    },
+    {
+      "subject": "ipas",
+      "material": "03-daur-hidup-serta-pelestarian-makhluk-hidup",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "be7062d7d34aa8df49f08d2b501c31f743832cc0e8f519a730f4accfab98836f",
+      "status": "published"
+    },
+    {
+      "subject": "ipas",
+      "material": "04-gaya-gerak-dan-energi",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "fb2b723f80b43120772cb939cf47be1d50b651bb3669de50a8f628be9316de0e",
+      "status": "published"
+    },
+    {
+      "subject": "ipas",
+      "material": "05-perubahan-materi-serta-pemanfaatannya",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "b313792525abb5228e402da97581bc465b60821b71306cf82bcaa4704c92c65b",
+      "status": "published"
+    },
+    {
+      "subject": "ipas",
+      "material": "06-peta-dan-bentang-alam-indonesia",
+      "verified_questions": 100,
+      "new": 50,
+      "shared_phase_b": 50,
+      "sha256_csv": "10f2c37aac997f554f4d5902e4aebc813bb573d4fa5eb507e6ebc61bea65e6d8",
+      "status": "published"
+    },
+    {
+      "subject": "ipas",
+      "material": "07-keberagaman-budaya-serta-interaksi-sosial",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "97d38bb85450fa32aac03c48d98c54d7d230b5e9fd1f34edfb8cf9b0914e999b",
+      "status": "published"
+    },
+    {
+      "subject": "ipas",
+      "material": "08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya",
+      "verified_questions": 100,
+      "new": 20,
+      "shared_phase_b": 80,
+      "sha256_csv": "0a11e559a20d944a7029ec2608dc2491132dfa84af8cccc8780225e569370ec8",
+      "status": "published"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "csv_sha256": "7df1045e5d51e8bb4a8b082812c87722fbc9af425f30146da83ed9e9529797c8",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/08-percakapan-dan-proyek-kelompok/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "question_sha256": "12e583dfd6fa66be73eeb1be04e8835bd22a201f1d2468bce945e48359333ac5",
+      "expected_answer": "Monday.",
+      "reason": "Irisan ketersediaan Lani, Bimo, dan Cika ialah Senin.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "question_sha256": "a96266466dc727ab67a01c69182f334e00e12b9a51cd42e3a04e73b248d67de1",
+      "expected_answer": "No, she only confirms Monday.",
+      "reason": "Konfirmasi Senin tidak membuktikan penolakan Selasa.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "question_sha256": "24317fc78b8c610b188b522c553706195ca81dba10c4904f61c5c2765cd3c6c1",
+      "expected_answer": "No, it proposes checking a possible cause.",
+      "reason": "Usul memeriksa dugaan penyebab bukan hasil pemeriksaan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "question_sha256": "853792e35f9e1b60412a23516e8ca7673606c5ac6ce65d2b7f4e019fc860cb63",
+      "expected_answer": "The model is complete, but labels and their check remain.",
+      "reason": "Model selesai; label dan pemeriksaannya belum selesai.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan soal ditulis dalam sepuluh konteks beragam per materi.",
+    "Pembacaan ulang mencakup rujukan pronomina, urutan, pengecualian, rencana/hasil, satu kunci dan pembahasan.",
+    "Pilihan diacak lalu kunci serta pembahasan dicocokkan ke sumber. Delapan gambar dibuka untuk pemeriksaan visual."
+  ],
+  "limits": [
+    "Pemeriksaan struktur dan jangkar terpilih tidak menjamin semua penafsiran semantik.",
+    "Label kesulitan editorial belum diuji empiris atau disamakan dengan kisi-kisi lomba tertentu.",
+    "Pilihan ganda menguji keputusan membaca/menulis serta respons dialog; praktik lisan, menyimak, dan tulisan bebas tetap diperlukan."
+  ]
+}

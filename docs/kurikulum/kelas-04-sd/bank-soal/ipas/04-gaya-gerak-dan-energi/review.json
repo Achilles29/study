@@ -1,0 +1,29 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "fb2b723f80b43120772cb939cf47be1d50b651bb3669de50a8f628be9316de0e",
+  "sha256_images": {
+    "063-1.png": "3c9e7a30c9a177790adecd826fe9db2c1dbc173e3c164b3f1cd93d3d9161cb9e",
+    "078-1.png": "65a3d91529334b48d17b3452b32c47757bd5c2afad0e3948c6762df05c805c04",
+    "100-1.png": "0552cf6a4ad6192f85034913ce14ebdc6a7919a9797ce7df766487e5bf9017ad"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "50 butir gaya dan gerak serta 50 butir energi dan perubahannya.",
+    "Prioritas pemilihan gaya mencakup dorongan/tarikan, arah, gesekan, magnet dan kendali pembanding percobaan."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "curation_notes": [
+    "Butir bersama Fase B diambil dari naskah yang sudah dikurasi, memakai isi terbaru bank terbit; asal dan nomor soal tercatat satu per satu.",
+    "Butir baru dibaca bersama empat opsi, kunci dan pembahasan; konteks, batas klaim dan data yang diperlukan diperiksa.",
+    "Distribusi 30/30/40, keunikan prompt dan empat opsi, hash berkas gambar serta kecocokan data sumber diperiksa sebelum impor.",
+    "Hitungan peta dan soal baru yang dapat dienumerasi diperiksa terpisah pada VERIFIKASI-INDEPENDEN.json."
+  ]
+}

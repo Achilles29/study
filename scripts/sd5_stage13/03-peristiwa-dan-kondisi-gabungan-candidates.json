@@ -1,0 +1,116 @@
+[
+  {
+    "number": 23,
+    "question": {
+      "id": "74382",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "P ada model, jika tombol A ditekan, layar menampilkan bunga. Sebelum ada tekanan tombol dan tanpa pemicu lain, program ....",
+      "explanation": "Tindakan yang dimaksud menunggu peristiwa. Ketiadaan pemicu tidak berarti semua keadaan lain hilang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/koding-dan-kecerdasan-artifisial-pradasar/03-peristiwa-dan-kondisi-gabungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:37",
+      "updated_at": "2026-11-18 10:22:37",
+      "answer_key": null,
+      "fingerprint": "6027c97732d7302798b900659b853bcb787a4ae0c33095de44fc28f239b2e04e",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "297522",
+          "question_id": "74382",
+          "option_text": "pasti menampilkan bunga dua kali",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "297524",
+          "question_id": "74382",
+          "option_text": "mengubah tombol menjadi B",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "297526",
+          "question_id": "74382",
+          "option_text": "belum menjalankan tindakan bunga tersebut",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "297528",
+          "question_id": "74382",
+          "option_text": "menghapus semua data",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 54,
+    "question": {
+      "id": "74402",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "P ada model, satu tombol hanya diproses sekali tiap peristiwa tekan. Tombol ditekan dua kali terpisah, tiap tekan menambah dua pada skor awal nol. Hasil ialah ....",
+      "explanation": "Dua peristiwa masing-masing tambah dua memberi empat. Aturan pemrosesan sekali per tekan mencegah asumsi pengulangan saat tombol ditahan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/koding-dan-kecerdasan-artifisial-pradasar/03-peristiwa-dan-kondisi-gabungan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-18 10:22:37",
+      "updated_at": "2026-11-18 10:22:37",
+      "answer_key": null,
+      "fingerprint": "b1f0c797731d8a66cc759b59d54abc6123e1cc1714ffb2fb2c227fc23359d32d",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "297602",
+          "question_id": "74402",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "297604",
+          "question_id": "74402",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "297606",
+          "question_id": "74402",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "297608",
+          "question_id": "74402",
+          "option_text": "4",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  }
+]

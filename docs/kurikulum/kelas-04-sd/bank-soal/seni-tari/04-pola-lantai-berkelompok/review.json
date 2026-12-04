@@ -1,0 +1,44 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "db1ae5e62b93969cc73b1b9344d7892ce05e9b3a6bdba4d5fa546274c504575e",
+  "sha256_images": {
+    "003-1.png": "0f0e803c81bd0d254c50df92ffd2e3e13006582cc993fc750d29bd34ce1345f6",
+    "005-1.png": "0f0e803c81bd0d254c50df92ffd2e3e13006582cc993fc750d29bd34ce1345f6",
+    "038-1.png": "0b219679652a49d89e8ccd1e9df87d351ef9a1b74b05724a5b8fabcda6aed84b",
+    "054-1.png": "0b219679652a49d89e8ccd1e9df87d351ef9a1b74b05724a5b8fabcda6aed84b",
+    "063-1.png": "a6b3cd987f3fc680955ca2ce64ce06dc392d49f82793facd91dae9507e251885",
+    "067-1.png": "74fd0a5f99a0ecfd07e8117b155b15ac8336c47741deda875fe6984eab39746d",
+    "070-1.png": "738501141a8df8d571d996d9b5ad6be001c777915ab4f688a5ed0cabd8a3790b",
+    "072-1.png": "a4f5c74589832e9a1cb3074c151842a257b2422f45184b93e64dee9aa8aca731",
+    "090-1.png": "a4f5c74589832e9a1cb3074c151842a257b2422f45184b93e64dee9aa8aca731",
+    "094-1.png": "dbe5525d6ff2946073d7cc4b2b8b29812e4d6c0e402ce0322ac8b6204e4d56bf"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Pola lantai kelompok, acuan ruang, susunan/lintasan dan keterkaitan waktu menurut model yang eksplisit.",
+    "Butir Fase B memakai ID, versi isi dan opsi terbit yang sama setelah pencocokan topik. Catatan asal setiap butir dapat ditelusuri; tidak mengklon bank kelas 3.",
+    "Pilihan ganda melatih pengetahuan dan penalaran; asesmen praktik/portofolio tetap diperlukan. Tingkat sulit belum dikalibrasi empiris dan bukan klaim silabus olimpiade seni resmi."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "review_date": "2026-11-18",
+  "review_rounds": [
+    "Riset panduan 2025 dan pemetaan delapan materi kelas 4; butir Fase B dipilih berdasarkan topik serta catatan kurasi sumber.",
+    "Draf pelengkap ditinjau untuk syarat, satu kunci, pengecoh dan pembahasan; hitungan yang tidak selaras, izin katalog publik, serta durasi/sumber isyarat diperjelas sebelum ekspor final.",
+    "Audit seluruh 100 baris, opsi berbeda, kunci, 30/30/40, keunikan prompt, marker dan hash media. Pemeriksaan model terbatas serta verifier sumber dijalankan; gambar tahap ini dibuka."
+  ],
+  "verification_report": "../VERIFIKASI-INDEPENDEN.json",
+  "limitations": [
+    "Butir bersama mempertahankan isi dan versi terbit yang telah dikurasi; pemeriksaan tahap ini mencakup kecocokan topik, isi bank terkini, struktur/media, dan menjalankan ulang model sumber.",
+    "Model terbatas dan pemeriksaan editorial tidak menjamin kesulitan empiris atau bebas kesalahan mutlak. Tidak menggantikan praktik/portofolio seni."
+  ],
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

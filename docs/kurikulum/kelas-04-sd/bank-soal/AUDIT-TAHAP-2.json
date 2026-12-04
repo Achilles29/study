@@ -1,0 +1,266 @@
+{
+  "date": "2026-11-17",
+  "status": "complete",
+  "scope": "Tahap 2 kelas 4: Pendidikan Pancasila, Bahasa Inggris, PJOK.",
+  "prior_stage_and_current_unique_questions": 4800,
+  "no_overlap_with_stage1_question_ids": true,
+  "active_materials": 24,
+  "verified_questions": 2400,
+  "unique_question_ids": 2400,
+  "unique_stems_including_visual_information": 2400,
+  "distinct_text_only_stems": 2400,
+  "exact_database_content_matches": 2400,
+  "difficulty": {
+    "mudah": 720,
+    "sedang": 720,
+    "sulit": 960
+  },
+  "new_items": 840,
+  "shared_phase_b_items": 1560,
+  "media": {
+    "source_image_files": 49,
+    "distinct_stored_images": 19,
+    "question_image_references": 81,
+    "recordings": 20,
+    "questions_with_recording": 100,
+    "public_audio_get_sha_matches": 20,
+    "audio_head_and_byte_range_passed": true,
+    "human_auditory_review": false
+  },
+  "published_grade_counts": {
+    "sd_1": 10400,
+    "sd_3": 11200,
+    "sd_4": 4800
+  },
+  "checks": [
+    "Status terbit dan cakupan kelas/mapel/tingkat sesuai.",
+    "Prompt, empat opsi berurutan, satu kunci, pembahasan, tingkat kesulitan dan fingerprint cocok dengan berkas.",
+    "Butir bersama memakai ID dan versi isi sumber; tidak diklon ke entri baru.",
+    "Hash dan pembacaan gambar benar; piksel PNG sama dengan lampiran sumber.",
+    "Seluruh 20 rekaman tersedia dan hash cocok melalui HTTP; HEAD dan byte range berhasil."
+  ],
+  "limits": [
+    "Label kesulitan belum dikalibrasi empiris pada peserta.",
+    "Rekaman diperiksa teknis dan transkripsi ASR; belum didengarkan peninjau manusia.",
+    "Tahap ini mencakup tiga mapel urutan 2; tahap 1 tetap diperiksa terpisah."
+  ],
+  "errors": [],
+  "materials": [
+    {
+      "subject": "pendidikan-pancasila",
+      "material": "01-sejarah-dan-makna-nilai-pancasila",
+      "verified_questions": 100,
+      "new": 60,
+      "shared_phase_b": 40,
+      "sha256_csv": "9d3de4cefe02b6fac273311fbde25eed84d063d9a19f86767112b5d3183f8bf6",
+      "status": "published"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": "02-konstitusi-dan-aturan-sederhana",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "62a558a7af3002dca03bce57b9a3b355c37834e577718daa2fad2e6a26b867a3",
+      "status": "published"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": "03-hak-serta-kewajiban-warga-sekolah",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "2fa132c5bca67d81f91da14b44241c5e8593e2bccc70bdd0bcd16559ec51459b",
+      "status": "published"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": "04-keberagaman-agama-dan-budaya",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "40f1b5add2d8788822db9571b133b2de939b001a1e5d3a08116e1a7d7e4e248e",
+      "status": "published"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": "05-bhinneka-tunggal-ika-dalam-praktik",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "b0b0fe45c76574c99024925997e914856b8c0c867e251f21b7e3137b61a052a6",
+      "status": "published"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": "06-musyawarah-serta-keputusan-adil",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "dc121dada067aeced7dabe36fbfef3e82d52652b24b77bc92c117861ba5b5413",
+      "status": "published"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": "07-wilayah-indonesia-dan-persatuan",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "992b4886a23d997a67cbe978a517213cf050b04c1aef3db00c38848e93b81453",
+      "status": "published"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": "08-proyek-kepedulian-lingkungan-bersama",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "0b3bb63479524fe0b7c8c38676c80bd2ae86d8648878cc78a748227ed74f5f97",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": "01-menceritakan-kegiatan-sehari-hari",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "79e97848fd14528ef470658753b4ae96f54450e021942da47a3c2a9b021bdb1f",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": "02-bertanya-dan-menjawab-waktu",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "8a8e6df2d5827d530ad0f8c68f01012673f37e70e55cb884d86debd1243f7ab2",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": "03-mendeskripsikan-tempat",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "57281b5a24c668fe21c18b366974f42b7f744308c831e29d9274a834acbfa551",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": "04-makanan-dan-kebiasaan-sehat",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "457217c85d62222f4fa324921e9917060f00fbd2070620d2ad7a07714e3c70c5",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": "05-hobi-serta-kemampuan",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "0942e25a42568e9eb027e5b5d02b4af6be7298cc7cf4a8e65a7b75d987cdf4a7",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": "06-cerita-pengalaman-pendek",
+      "verified_questions": 100,
+      "new": 50,
+      "shared_phase_b": 50,
+      "sha256_csv": "c2a1723b9bbc55f63737f139272ec1077b40c3676246fbe4b59d9a8205af9ace",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": "07-membaca-teks-fungsional-sederhana",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "da7d2574d4103c46416513979d40ec25796c7c0ccf9b51a889b3b3211bb0339b",
+      "status": "published"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": "08-presentasi-lisan-singkat",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "539128fe09f804561408b56f24cafc58dd9ec54a6324a0aad7bb7e2bdc606f2a",
+      "status": "published"
+    },
+    {
+      "subject": "pjok",
+      "material": "01-kombinasi-lokomotor-dan-manipulatif",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "e78efd49d20b745bbcda7cba6a6f8a5f0866b9c7ebc11dbd8a54e02b3c60efa0",
+      "status": "published"
+    },
+    {
+      "subject": "pjok",
+      "material": "02-permainan-bola-kecil",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "a34d18395626636d56e6f393178544800643cf401d8703693abccedd3940c785",
+      "status": "published"
+    },
+    {
+      "subject": "pjok",
+      "material": "03-permainan-bola-besar",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "31f7afe8ba71bab1ad24b26e13d4717af6de8e5f888d29f65a548cfef75d438a",
+      "status": "published"
+    },
+    {
+      "subject": "pjok",
+      "material": "04-atletik-dasar",
+      "verified_questions": 100,
+      "new": 100,
+      "shared_phase_b": 0,
+      "sha256_csv": "c16a26b0284224add060510f9a7a2444c777a98531582ed6aac83d9f8103b021",
+      "status": "published"
+    },
+    {
+      "subject": "pjok",
+      "material": "05-senam-lantai-sederhana",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "f80c15e6896e5e1ced8d1acbae584b59e524df07f6548d5bcb8c2a2bb57a5472",
+      "status": "published"
+    },
+    {
+      "subject": "pjok",
+      "material": "06-aktivitas-ritmik",
+      "verified_questions": 100,
+      "new": 0,
+      "shared_phase_b": 100,
+      "sha256_csv": "ce788e25f4b351ccca6d3137fd3d475ba5f2ffcf0c3ffff1558161970cacf9cc",
+      "status": "published"
+    },
+    {
+      "subject": "pjok",
+      "material": "07-kebugaran-dan-pemanasan",
+      "verified_questions": 100,
+      "new": 30,
+      "shared_phase_b": 70,
+      "sha256_csv": "584d6915b842d4fd7145d042d6c16965c924824dd822a7408e7bfef24972ab2c",
+      "status": "published"
+    },
+    {
+      "subject": "pjok",
+      "material": "08-kesehatan-tubuh-serta-pencegahan-cedera",
+      "verified_questions": 100,
+      "new": 20,
+      "shared_phase_b": 80,
+      "sha256_csv": "7f0f8c9667afba679b475ac6101841bc121a5ec268d5c20ec99a69f9b8cb6a07",
+      "status": "published"
+    }
+  ]
+}

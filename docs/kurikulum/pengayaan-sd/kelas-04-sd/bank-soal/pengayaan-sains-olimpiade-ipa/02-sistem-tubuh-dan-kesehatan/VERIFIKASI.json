@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "60 pancaindra/respons dan 40 pelengkap organ/sistem tubuh; tanpa diagnosis.",
+  "new_author_files": [
+    "science-02.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "science-02.txt",
+      "line": 26,
+      "question_sha256": "9e274bfe1d8b2c5c880ae2a9f16ee5a0e0e934e040bbb68c840cc77792cd5862",
+      "result": "passed"
+    },
+    {
+      "file": "science-02.txt",
+      "line": 27,
+      "question_sha256": "93bbbc63a5c9b72b3a8624cb39c42a15f058d8e93bff846adc64bac1ae2ddc17",
+      "result": "passed"
+    },
+    {
+      "file": "science-02.txt",
+      "line": 30,
+      "question_sha256": "47ea7f801a16d9d4d42b2d485e8c2c6aee26aa5cad3c0ea18f2742566914edb3",
+      "result": "passed"
+    },
+    {
+      "file": "science-02.txt",
+      "line": 36,
+      "question_sha256": "921d76efbbe67621e2c57834e6bde00c97e00f16bfdd4bef92797ceedaa0e975",
+      "result": "passed"
+    },
+    {
+      "file": "science-02.txt",
+      "line": 40,
+      "question_sha256": "b933968269f585ff2fbcd687740f0d670749f86a306e345a8f980264b3b0384c",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/pengayaan-sains-olimpiade-ipa/02-pancaindra-dan-respons-tubuh",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

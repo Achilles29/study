@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "csv_sha256": "fafc0444ceafca240b322d8f71e70ff52dd75c81d87d41b8fd20d2ba109c81cd",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/01-kegiatan-dan-jadwal/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "question_sha256": "25b11d14669b5338c3977a56cc7aac8bd05f5d48b9ebf1cdeb7e145247450960",
+      "expected_answer": "Twenty minutes.",
+      "reason": "Dua sesi × 10 menit = 20 menit.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "question_sha256": "a78a2fcb6bebae8c6850727585b52b659ad41a66fd862d87df3ad846be6e57da",
+      "expected_answer": "One hundred minutes.",
+      "reason": "Lima hari × 20 menit = 100 menit; Sabtu tidak diketahui.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "question_sha256": "cc12df1e6639c7963faadd9399192b5fb6244078921db59a49158676f0799be3",
+      "expected_answer": "Friday.",
+      "reason": "Jumat 30 menit, Selasa 15 menit sebelum bus berangkat.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "question_sha256": "1e17b79f4c0b590a833dc040365ecfd53d4b9bfaeec15e29dda18ff119fe0256",
+      "expected_answer": "Having breakfast.",
+      "reason": "Konteks diperjelas: pemeriksaan serta pemilihan buku terjadi saat berkemas setelah sarapan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan soal ditulis dalam sepuluh konteks beragam per materi.",
+    "Pembacaan ulang mencakup rujukan pronomina, urutan, pengecualian, rencana/hasil, satu kunci dan pembahasan.",
+    "Pilihan diacak lalu kunci serta pembahasan dicocokkan ke sumber. Delapan gambar dibuka untuk pemeriksaan visual."
+  ],
+  "limits": [
+    "Pemeriksaan struktur dan jangkar terpilih tidak menjamin semua penafsiran semantik.",
+    "Label kesulitan editorial belum diuji empiris atau disamakan dengan kisi-kisi lomba tertentu.",
+    "Pilihan ganda menguji keputusan membaca/menulis serta respons dialog; praktik lisan, menyimak, dan tulisan bebas tetap diperlukan."
+  ]
+}

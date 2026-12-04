@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "816d8bdf25db1a28b4051ca8471cc1f2ff7e6346566c3de66adf65776c2742f2",
+  "alignment": "Fotosintesis, respirasi, sumber materi pertumbuhan dan aliran materi/energi; kontrol percobaan tanaman.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/04-fotosintesis-respirasi-dan-aliran-materi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "32fc655583351df2e8b922a9a6aac30313e73d9a1db5ddb56a0ba4542fbe02a4",
+      "expected_answer": "P 3 g dan Q 1 g",
+      "reason": "Massa kering akhir dikurangi awal masing-masing.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "061b21e8e834302aac9c8c504b5080b62b26a34fcffa4a3ae58d7881a019af7c",
+      "expected_answer": "penerimaan cahaya",
+      "reason": "Perlakuan yang dirancang berbeda adalah tutup cahaya.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "a94ae35538cef9389e4a4b82f08c07ca086b2a7b0bcc441382ca4bdddc6cf7a3",
+      "expected_answer": "penghasilan oksigen melalui fotosintesis melebihi pemakaiannya dalam respirasi pada uji itu",
+      "reason": "Hasil bersih positif dapat terjadi meski respirasi tetap berlangsung.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "7d261b31159458a89fbfa239fab770cab8be7250ea2f4e6cf52810a2cabdc527",
+      "expected_answer": "cadangan biji dapat menopang pertumbuhan awal tanpa fotosintesis aktif",
+      "reason": "Pertumbuhan awal tidak menghapus syarat cahaya fotosintesis.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "496165589dfedbd7bc3171668c0f5fd808699384ffebc1d1047824c8c16cae77",
+      "expected_answer": "tanah padat selalu wajib sebagai satu-satunya asal seluruh bahan tubuh tanaman",
+      "reason": "Air, udara dan mineral pada hidroponik membantah klaim tanah sebagai satu-satunya asal semua bahan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "b9624b5b7d936a8614ac67de89cda3a0a09cfcc211ac3fe52016279af1a20050",
+      "expected_answer": "sebagian materi dapat didaur ulang, energi tidak berputar kembali menjadi cahaya Matahari melalui pengurai",
+      "reason": "Siklus bahan dibedakan dari aliran energi.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "fba387835e21526747eddd59f2af9401f3b24069493d10faa33edd2c1a74d82b",
+      "expected_answer": "jumlah gelembung terlihat per menit",
+      "reason": "Hitungan belum memberi volume gas atau identitas lengkap gas.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "6d0e130625b482a93a6c8bc453e0c6ab9d2dc3471c7f6c137b482da24db8c017",
+      "expected_answer": "kecukupan air berkaitan dengan hasil lebih baik pada kondisi yang dicoba",
+      "reason": "Dua taraf tidak membuktikan manfaat air tanpa batas.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "afefd3c5ef29f792aad4adb0a3c830a03d95ffa8bbe110ef1ed4b3b3984764d2",
+      "expected_answer": "tidak, pada model penghasilannya 6 satuan",
+      "reason": "Produksi−respirasi=bersih;6−2=4.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 0,
+      "basic_index": 31,
+      "question_sha256": "43f66f317f35da88b5f69d1fa63b596216333e4f4a023d507f6aa44c449c1644",
+      "expected_answer": "P bertambah 5 cm, Q 3 cm",
+      "reason": "8−3dan8−5.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 0,
+      "basic_index": 37,
+      "question_sha256": "7d4b5c31b0fea11aab3cc904b1e347a0924d7020ae01b201e6556145632b1a0b",
+      "expected_answer": "4 satuan",
+      "reason": "7−3.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 0,
+      "basic_index": 46,
+      "question_sha256": "8113a705a97b470c248a9427b586060a48f42597d1d14c0a8dad6d6af9e2d6d5",
+      "expected_answer": "tambahan 2 g bahan kering menurut metode itu",
+      "reason": "6−4=2.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Kandidat dasar dipilih dari IPAS dan pengayaan sains kelas4 menurut kesesuaian materi;307 butir bersama dipertahankan tanpa perubahan.",
+    "493 butir baru ditinjau saat penulisan dan kurasi; syarat model, fungsi organ, bahan versus energi, lintasan, sifat bahan dan batas simpulan diperiksa.",
+    "Dua belas gambar berbeda dibuka dan dicocokkan dengan angka, label, arah serta kunci.",
+    "Seluruh800 butir ekspor diikat ke sumber;105 pemeriksaan terarah dan31 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Enam belas kandidat lama dengan salah ketik P ada pada soal atau pembahasan dikeluarkan dan diganti baru, tanpa mengubah butir bersama.",
+    "Unit fotosintesis serta cahaya/bunyi seluruhnya baru; dasar sistem organ dibatasi23 butir agar tidak didominasi pengenalan indra.",
+    "Satu dasar awan yang promptnya sudah ada pada bank kelas5 dikeluarkan dan diganti butir tentang alat ukur cuaca.",
+    "Spasi kata, angka dan satuan diperbaiki; pengecoh yang hanya menyinggung nama atau warna tak relevan diganti kekeliruan konsep yang berkaitan.",
+    "Satuan bunyi linear simulasi dibedakan dari desibel; lintasan gema pergi-pulang dibedakan dari jarak dinding.",
+    "Batas sistem massa/energi, kapasitas larut rekaan, syarat batu terendam dan model bayangan diberikan eksplisit."
+  ],
+  "limits": [
+    "307 dasar memakai ID bersama, bukan800 butir baru.",
+    "Pengayaan aplikasi melengkapi IPAS; sumber internasional tidak dianggap penetapan jenjang kurikulum Indonesia.",
+    "Kesulitan editorial belum dikalibrasi pada peserta atau kisi-kisi olimpiade tertentu.",
+    "Data rekaan, model sederhana dan gambar memiliki batas yang disebut; angka bukan diagnosis atau petunjuk menguji diri hingga tidak nyaman.",
+    "Praktik aman, investigasi dan penilaian proses tetap diperlukan.",
+    "Integritas ekspor serta model terpilih tidak membuktikan ketiadaan mutlak semua kesalahan semantik atau bahwa semua antarmuka telah diuji."
+  ]
+}

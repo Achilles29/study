@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "cd49b57a07d9550c9642719a8083c5ff4fcab76c244b9c4af7269c49b59610ab",
+  "alignment": "Berpikir komputasional tanpa gawai: dekomposisi, abstraksi, representasi, ketergantungan dan penelusuran solusi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial/01-berpikir-komputasional-tanpa-gawai/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "f4f5324e24b056b62cc329b77937f2d6f13a03299c3e3ed1c701be1e950d5a85",
+      "expected_answer": "4",
+      "reason": "C baru dapat memakai hasil A dan B pada giliran setelah B selesai.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "f2223d04d0e52b204d45b5d3dbb5a965f712cd63a2f19cd74f32820e65876d0a",
+      "expected_answer": "status ketersediaan dan aturan peminjaman",
+      "reason": "Letak buku tidak menentukan izin maupun ketersediaannya.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "d6308982e6c2bb4365bb929fa37b4c7f96d06751704217656c152fa472e0d75c",
+      "expected_answer": "petak 3 ganda dan petak 8 belum mendapat kelompok",
+      "reason": "Gabungan tugas menyebut 3 dua kali dan tidak menyebut 8.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "b84c5a82b6cb2d4b5db457984dfa6731effef3669bfb95a78f64e20331734b30",
+      "expected_answer": "cara memeriksa nama, dengan pemeriksaan isi menurut jenis paket",
+      "reason": "Pemeriksaan nama umum, isi merah dan biru berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "450199a6ca4792b3f9bff09d5c6922762d88c91871c3b27bab669d65710a2567",
+      "expected_answer": "batas arah jalur P–Q",
+      "reason": "Garis tanpa panah menghilangkan larangan Q menuju P.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "5b55c9791e55c11a6a73265a2d72531c02399df041ce0b0455448f2403289f3e",
+      "expected_answer": "versi hasil yang benar belum diterima tahap berikutnya",
+      "reason": "V2 sudah disetujui, penerima masih memakai V1.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "75a9b206d7d4c2de72406746975c22709bfff4cae742aed189489512d314d3a8",
+      "expected_answer": "lingkaran–segitiga–kotak",
+      "reason": "Ambil mendahului periksa, periksa mendahului taruh.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "9a7fb70c8980422735d76233346a842cbed68a5b0edc850b12a099151eba9598",
+      "expected_answer": "untuk membedakan peserta serta menelusuri giliran masing-masing",
+      "reason": "Status yang sama tidak menyamakan identitas.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "3eedef44b5a208ec0ac681e675e79fe18ed0f76a1d1c99c08b5e626db870a1f9",
+      "expected_answer": "tetap giliran 4",
+      "reason": "Memendekkan A tidak memajukan selesainya B.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "1a2e3ed630a8191339173c2c94a8e1096476e7f1a3011ff6d0d28e04464b475a",
+      "expected_answer": "B menjadi 2 giliran, yang lain tetap",
+      "reason": "Model max(2,2)+1 menghasilkan akhir giliran 3.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "ad6bdc395b0e1034e71afe19c142f18bed13f0d85977735cda2ba9b3e0d0691f",
+      "expected_answer": "ubah tugas B dari petak 3 menjadi petak 8",
+      "reason": "Penggantian 3 duplikat oleh 8 menutup seluruh petak tepat sekali.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "7f4936b5fe6107d7cd8969a880d544c638459a024f67d428f5b882a6b956f25f",
+      "expected_answer": "P–Q–R–Q",
+      "reason": "P-Q satu arah dipakai searah, Q-R dua arah memungkinkan kembali ke Q.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai dekomposisi, algoritma, kondisi, program visual, data, KA, privasi serta pengembangan proyek sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; diagram hubungan, denah, blok, tabel uji, contoh klasifikasi, izin dan keadaan permainan dicocokkan dengan konteks.",
+    "Aturan, legenda serta keadaan awal disebut; urutan peristiwa, perubahan nilai, batas kondisi, kecukupan data dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dua dasar dengan salah ketik P ada diganti baru tanpa mengubah sumber.",
+    "Keadaan awal skor pada kasus Ulang dinyatakan eksplisit untuk soal perbandingan tanpa reset.",
+    "Kasus percabangan awal diganti stok dan antrean agar tidak mengulang soal dasar merah-bulat.",
+    "Karakter tak terlihat pada satu pengecoh dihapus.",
+    "Pengecoh gerak/putar yang dapat dibaca sebagai efek sah diganti agar satu jawaban tetap jelas.",
+    "Sebanyak 61 set pengecoh baru ditinjau agar tetap berkaitan dengan konsep yang diuji."
+  ],
+  "limits": [
+    "358 butir dasar digunakan bersama dari pengayaan pradasar kelas 4 yang relevan, isi tetap; bukan 800 butir baru.",
+    "Label sulit editorial belum kalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Pemrograman visual dan proyek mengikuti delapan topik aplikasi; bukan klaim pembagian bab nasional atau seluruh CP dua tahun Fase C tercakup.",
+    "Aturan blok/simulasi disebut di soal; model sederhana bukan cara semua KA bekerja.",
+    "Praktik membuat program, proyek nyata dan penilaian proses tetap diperlukan.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka."
+  ]
+}

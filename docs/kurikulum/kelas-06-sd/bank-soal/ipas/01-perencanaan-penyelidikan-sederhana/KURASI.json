@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "ipas",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "adc7cbb113c6c02e067331f8cfa97758f3fc931c3f47700879c889e1fd5ded55",
+  "alignment": "Pertanyaan yang dapat diselidiki, variabel, pembanding, pengukuran, ulangan, keselamatan dan bukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/ipas/01-perencanaan-penyelidikan-sederhana/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "banyak lapisan",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "P 27°C dan Q 31°C",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "cahaya juga berbeda",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "uap",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tinggi tongkat dibuat sama",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "jenis dan ketebalan",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "paku lebih ringan",
+      "status": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "mengikuti urutan",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "computed": "P 27°C dan Q 31°C"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "case": 2,
+      "offset": 2,
+      "computed": "4°C"
+    }
+  ],
+  "math_verification": "../../VERIFIKASI-ISI-TAHAP-1.json",
+  "editorial_findings_fixed": [
+    "Batas ruas jalan diperjelas: hanya D terlarang; A dan B tetap dapat diinjak.",
+    "84 pembahasan numerik diperjelas;108 set opsi numerik dan58 set opsi kontekstual diperbaiki.",
+    "Kata yang menyatu dan pemisahan kata tak tepat diperbaiki pada naskah baru saja.",
+    "Rasio setara 4:6 bukan pengecoh sah sebelum tugas menyebut bentuk paling sederhana; syarat itu kini eksplisit.",
+    "Gambar rangkaian diberi titik kontak sakelar utama; seluruh gambar dibuka bersama konteks."
+  ],
+  "source_review_limits": "1.120 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Label sulit adalah editorial dan belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru memakai192konteks, lima pertanyaan menilai aspek berbeda setiap konteks.",
+    "Sebagian pendalaman seperti peluang berurutan, rata-rata dan volume mengikuti rancangan aplikasi, bukan daftar bab nasional baku kelas6.",
+    "Pilihan ganda tidak menggantikan praktik, menyimak, karya tulis, presentasi atau pemeriksaan kesehatan.",
+    "Pemeriksaan otomatis mendukung pembacaan, tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/ipas/01-perencanaan-penyelidikan-sederhana/gambar/001-1.png",
+      "subject": "ipas",
+      "material": 1,
+      "name": "001-1.png",
+      "sha256": "c9c617f9ce672062b6cfc1ad99fd51f4cee5f022066cd81d344126f50585b56b"
+    },
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/ipas/01-perencanaan-penyelidikan-sederhana/gambar/lapisan-saringan.png",
+      "subject": "ipas",
+      "material": 1,
+      "name": "lapisan-saringan.png",
+      "sha256": "045fc447b6e7ea2b00419ac05baf4b3169d9b74fb9eac71c2fd314418d3b21be"
+    }
+  ]
+}

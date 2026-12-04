@@ -1,0 +1,96 @@
+{
+  "title": "Petunjuk arah sederhana",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "C": 25,
+    "A": 25,
+    "B": 25,
+    "D": 25
+  },
+  "maximum_prompt_similarity": 0.6364,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "823ef7df67290b4d4fcf6b337e059d9a9591eb9038d7e934d3cd58cef82d33ed",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca 100 stimulus–kunci–bahasan dan seluruh 40 set opsi sulit terhadap topik arah Fase B semester 2. Memeriksa arah hadap sebelum left/right, titik awal, tujuan, before/after, jumlah ruas, larangan ruas, dan urutan. Menegaskan pohon 55 setelah gate; mengganti east zero yang tidak natural pada 92 menjadi Wait here."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: membaca ulang seluruh 100 stimulus dengan kunci setelah pengacakan dan 40 soal sulit. Memperbaiki pengecoh 66/96 agar tetap berkaitan informasi arah; membedakan 83 dari 63 dengan belokan terbuka; 84 menjadi perubahan acuan guru–murid, 93 menimbang waktu kedatangan dan menunggu, serta 99 menelusuri arah awal dari hasil akhir."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: memeriksa kembali 100 kunci dan semua pembahasan yang direvisi. Validasi source–CSV 100/100; solver graf mandiri untuk 65/80/85/95/98 dan rute 61/70; simulator arah 62/67/75/99; pemeriksaan seluruh 16 marker gambar. Peta PNG dibuka secara visual, label dan jalan sesuai koordinat serta seluruh soal gambar."
+    }
+  ],
+  "media": {
+    "question_numbers": [
+      14,
+      32,
+      41,
+      54,
+      61,
+      65,
+      70,
+      73,
+      77,
+      80,
+      85,
+      89,
+      93,
+      95,
+      98,
+      100
+    ],
+    "png_sha256": {
+      "06-learning-park.png": "421347babbba5db15f5acdc7b3928b4f2417220e344f6a012d25eacd3668c9de"
+    },
+    "dimensions": {
+      "06-learning-park.png": [
+        1000,
+        830
+      ]
+    },
+    "svg_sha256": {
+      "06-learning-park.svg": "7ed5b3719cc029c8e1a3e2f05ef161fde7b90558e8b7e4acdebc7ec8c50645fe"
+    },
+    "visually_reviewed": true
+  },
+  "independent_validation": {
+    "source_to_csv": 100,
+    "graph_shortest_path": [
+      65,
+      80,
+      85,
+      95,
+      98
+    ],
+    "graph_route": [
+      61,
+      70
+    ],
+    "orientation_simulator": [
+      62,
+      67,
+      75,
+      99
+    ]
+  },
+  "cross_review_revisions": {
+    "items": [
+      69,
+      88,
+      96
+    ],
+    "notes": "69 perubahan belokan pertama memengaruhi dua acuan berikut;88 posisi digabung dari dua deretan dan tiga relasi;96 dua salinan diputuskan dengan sumber urutan terverifikasi."
+  }
+}

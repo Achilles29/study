@@ -1,0 +1,2505 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Faktor persekutuan terbesar dari 24 dan 36 adalah ....",
+    "answer": "12",
+    "wrong": [
+      "24",
+      "6",
+      "13"
+    ],
+    "explanation": "12 membagi kedua bilangan tanpa sisa. Tidak ada faktor bersama yang lebih besar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor persekutuan",
+      "proof": {
+        "expression": "max(d for d in range(1,25)if 24%d==36%d==0)",
+        "expected": "12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "24 pensil dan 36 penghapus akan dibuat paket identik tanpa sisa. Setiap paket memuat kedua jenis barang. Berapa paket paling banyak yang dapat dibuat?\n[GAMBAR: bahan-paket.png]",
+    "answer": "12 paket",
+    "wrong": [
+      "13 paket",
+      "11 paket",
+      "24 paket"
+    ],
+    "explanation": "Jumlah paket harus membagi habis 24 dan 36. Jumlah terbesar adalah FPB keduanya, 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "paket terbanyak",
+      "proof": {
+        "expression": "max(d for d in range(1,25)if 24%d==36%d==0)",
+        "expected": "12",
+        "unit": " paket",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "bahan-paket.png": "/www/wwwroot/study/scripts/sd5_stage1/images/bahan-paket.png"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tali sepanjang 24 cm dan 36 cm dipotong sama panjang tanpa sisa. Berapa panjang terbesar setiap potongan?",
+    "answer": "12 cm",
+    "wrong": [
+      "13 cm",
+      "11 cm",
+      "24 cm"
+    ],
+    "explanation": "Ukuran potongan harus faktor kedua panjang. Ukuran terbesar 12 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "panjang potongan",
+      "proof": {
+        "expression": "max(d for d in range(1,25)if 24%d==36%d==0)",
+        "expected": "12",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 24 buku merah dan 36 buku biru dibagi menjadi paket identik sebanyak mungkin. Berapa buku merah dalam setiap paket?",
+    "answer": "2 buku",
+    "wrong": [
+      "3 buku",
+      "4 buku",
+      "1 buku"
+    ],
+    "explanation": "Ada FPB(24, 36) = 12 paket. Isi merah tiap paket 24 ÷ 12 = 2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "isi paket",
+      "proof": {
+        "expression": "24//max(d for d in range(1,25)if 24%d==36%d==0)",
+        "expected": "2",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapa banyak bilangan bulat positif yang merupakan faktor bersama 24 dan 36?",
+    "answer": "6 bilangan",
+    "wrong": [
+      "7 bilangan",
+      "5 bilangan",
+      "8 bilangan"
+    ],
+    "explanation": "Faktor bersama kedua bilangan adalah 1, 2, 3, 4, 6, 12. Ada 6 faktor.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak faktor bersama",
+      "proof": {
+        "expression": "sum(24%d==36%d==0 for d in range(1,25))",
+        "expected": "6",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pembilang dan penyebut pecahan 24/36 hendak dibagi bilangan yang sama agar langsung menjadi bentuk paling sederhana. Bilangan pembagi itu adalah ....",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "24",
+      "11"
+    ],
+    "explanation": "Gunakan FPB pembilang dan penyebut: 12. Setelah dibagi, pecahan menjadi 2/3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pecahan paling sederhana",
+      "proof": {
+        "expression": "max(d for d in range(1,25)if 24%d==36%d==0)",
+        "expected": "12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Faktor persekutuan terbesar dari 32 dan 48 adalah ....",
+    "answer": "16",
+    "wrong": [
+      "32",
+      "8",
+      "17"
+    ],
+    "explanation": "16 membagi kedua bilangan tanpa sisa. Tidak ada faktor bersama yang lebih besar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor persekutuan",
+      "proof": {
+        "expression": "max(d for d in range(1,33)if 32%d==48%d==0)",
+        "expected": "16",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "32 pensil dan 48 penghapus akan dibuat paket identik tanpa sisa. Setiap paket memuat kedua jenis barang. Berapa paket paling banyak yang dapat dibuat?",
+    "answer": "16 paket",
+    "wrong": [
+      "17 paket",
+      "15 paket",
+      "32 paket"
+    ],
+    "explanation": "Jumlah paket harus membagi habis 32 dan 48. Jumlah terbesar adalah FPB keduanya, 16.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "paket terbanyak",
+      "proof": {
+        "expression": "max(d for d in range(1,33)if 32%d==48%d==0)",
+        "expected": "16",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tali sepanjang 32 cm dan 48 cm dipotong sama panjang tanpa sisa. Berapa panjang terbesar setiap potongan?",
+    "answer": "16 cm",
+    "wrong": [
+      "17 cm",
+      "15 cm",
+      "32 cm"
+    ],
+    "explanation": "Ukuran potongan harus faktor kedua panjang. Ukuran terbesar 16 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "panjang potongan",
+      "proof": {
+        "expression": "max(d for d in range(1,33)if 32%d==48%d==0)",
+        "expected": "16",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 32 buku merah dan 48 buku biru dibagi menjadi paket identik sebanyak mungkin. Berapa buku merah dalam setiap paket?",
+    "answer": "2 buku",
+    "wrong": [
+      "3 buku",
+      "4 buku",
+      "1 buku"
+    ],
+    "explanation": "Ada FPB(32, 48) = 16 paket. Isi merah tiap paket 32 ÷ 16 = 2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "isi paket",
+      "proof": {
+        "expression": "32//max(d for d in range(1,33)if 32%d==48%d==0)",
+        "expected": "2",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapa banyak bilangan bulat positif yang merupakan faktor bersama 32 dan 48?",
+    "answer": "5 bilangan",
+    "wrong": [
+      "6 bilangan",
+      "4 bilangan",
+      "7 bilangan"
+    ],
+    "explanation": "Faktor bersama kedua bilangan adalah 1, 2, 4, 8, 16. Ada 5 faktor.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak faktor bersama",
+      "proof": {
+        "expression": "sum(32%d==48%d==0 for d in range(1,33))",
+        "expected": "5",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pembilang dan penyebut pecahan 32/48 hendak dibagi bilangan yang sama agar langsung menjadi bentuk paling sederhana. Bilangan pembagi itu adalah ....",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "32",
+      "15"
+    ],
+    "explanation": "Gunakan FPB pembilang dan penyebut: 16. Setelah dibagi, pecahan menjadi 2/3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pecahan paling sederhana",
+      "proof": {
+        "expression": "max(d for d in range(1,33)if 32%d==48%d==0)",
+        "expected": "16",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Faktor persekutuan terbesar dari 42 dan 70 adalah ....",
+    "answer": "14",
+    "wrong": [
+      "28",
+      "7",
+      "15"
+    ],
+    "explanation": "14 membagi kedua bilangan tanpa sisa. Tidak ada faktor bersama yang lebih besar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor persekutuan",
+      "proof": {
+        "expression": "max(d for d in range(1,43)if 42%d==70%d==0)",
+        "expected": "14",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "42 pensil dan 70 penghapus akan dibuat paket identik tanpa sisa. Setiap paket memuat kedua jenis barang. Berapa paket paling banyak yang dapat dibuat?",
+    "answer": "14 paket",
+    "wrong": [
+      "15 paket",
+      "13 paket",
+      "28 paket"
+    ],
+    "explanation": "Jumlah paket harus membagi habis 42 dan 70. Jumlah terbesar adalah FPB keduanya, 14.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "paket terbanyak",
+      "proof": {
+        "expression": "max(d for d in range(1,43)if 42%d==70%d==0)",
+        "expected": "14",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tali sepanjang 42 cm dan 70 cm dipotong sama panjang tanpa sisa. Berapa panjang terbesar setiap potongan?",
+    "answer": "14 cm",
+    "wrong": [
+      "15 cm",
+      "13 cm",
+      "28 cm"
+    ],
+    "explanation": "Ukuran potongan harus faktor kedua panjang. Ukuran terbesar 14 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "panjang potongan",
+      "proof": {
+        "expression": "max(d for d in range(1,43)if 42%d==70%d==0)",
+        "expected": "14",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 42 buku merah dan 70 buku biru dibagi menjadi paket identik sebanyak mungkin. Berapa buku merah dalam setiap paket?",
+    "answer": "3 buku",
+    "wrong": [
+      "4 buku",
+      "5 buku",
+      "2 buku"
+    ],
+    "explanation": "Ada FPB(42, 70) = 14 paket. Isi merah tiap paket 42 ÷ 14 = 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "isi paket",
+      "proof": {
+        "expression": "42//max(d for d in range(1,43)if 42%d==70%d==0)",
+        "expected": "3",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapa banyak bilangan bulat positif yang merupakan faktor bersama 42 dan 70?",
+    "answer": "4 bilangan",
+    "wrong": [
+      "5 bilangan",
+      "3 bilangan",
+      "6 bilangan"
+    ],
+    "explanation": "Faktor bersama kedua bilangan adalah 1, 2, 7, 14. Ada 4 faktor.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak faktor bersama",
+      "proof": {
+        "expression": "sum(42%d==70%d==0 for d in range(1,43))",
+        "expected": "4",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pembilang dan penyebut pecahan 42/70 hendak dibagi bilangan yang sama agar langsung menjadi bentuk paling sederhana. Bilangan pembagi itu adalah ....",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "28",
+      "13"
+    ],
+    "explanation": "Gunakan FPB pembilang dan penyebut: 14. Setelah dibagi, pecahan menjadi 3/5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pecahan paling sederhana",
+      "proof": {
+        "expression": "max(d for d in range(1,43)if 42%d==70%d==0)",
+        "expected": "14",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Faktor persekutuan terbesar dari 54 dan 72 adalah ....",
+    "answer": "18",
+    "wrong": [
+      "36",
+      "9",
+      "19"
+    ],
+    "explanation": "18 membagi kedua bilangan tanpa sisa. Tidak ada faktor bersama yang lebih besar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor persekutuan",
+      "proof": {
+        "expression": "max(d for d in range(1,55)if 54%d==72%d==0)",
+        "expected": "18",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "54 pensil dan 72 penghapus akan dibuat paket identik tanpa sisa. Setiap paket memuat kedua jenis barang. Berapa paket paling banyak yang dapat dibuat?",
+    "answer": "18 paket",
+    "wrong": [
+      "19 paket",
+      "17 paket",
+      "36 paket"
+    ],
+    "explanation": "Jumlah paket harus membagi habis 54 dan 72. Jumlah terbesar adalah FPB keduanya, 18.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "paket terbanyak",
+      "proof": {
+        "expression": "max(d for d in range(1,55)if 54%d==72%d==0)",
+        "expected": "18",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tali sepanjang 54 cm dan 72 cm dipotong sama panjang tanpa sisa. Berapa panjang terbesar setiap potongan?",
+    "answer": "18 cm",
+    "wrong": [
+      "19 cm",
+      "17 cm",
+      "36 cm"
+    ],
+    "explanation": "Ukuran potongan harus faktor kedua panjang. Ukuran terbesar 18 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "panjang potongan",
+      "proof": {
+        "expression": "max(d for d in range(1,55)if 54%d==72%d==0)",
+        "expected": "18",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 54 buku merah dan 72 buku biru dibagi menjadi paket identik sebanyak mungkin. Berapa buku merah dalam setiap paket?",
+    "answer": "3 buku",
+    "wrong": [
+      "4 buku",
+      "5 buku",
+      "2 buku"
+    ],
+    "explanation": "Ada FPB(54, 72) = 18 paket. Isi merah tiap paket 54 ÷ 18 = 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "isi paket",
+      "proof": {
+        "expression": "54//max(d for d in range(1,55)if 54%d==72%d==0)",
+        "expected": "3",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapa banyak bilangan bulat positif yang merupakan faktor bersama 54 dan 72?",
+    "answer": "6 bilangan",
+    "wrong": [
+      "7 bilangan",
+      "5 bilangan",
+      "8 bilangan"
+    ],
+    "explanation": "Faktor bersama kedua bilangan adalah 1, 2, 3, 6, 9, 18. Ada 6 faktor.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak faktor bersama",
+      "proof": {
+        "expression": "sum(54%d==72%d==0 for d in range(1,55))",
+        "expected": "6",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pembilang dan penyebut pecahan 54/72 hendak dibagi bilangan yang sama agar langsung menjadi bentuk paling sederhana. Bilangan pembagi itu adalah ....",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "36",
+      "17"
+    ],
+    "explanation": "Gunakan FPB pembilang dan penyebut: 18. Setelah dibagi, pecahan menjadi 3/4.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pecahan paling sederhana",
+      "proof": {
+        "expression": "max(d for d in range(1,55)if 54%d==72%d==0)",
+        "expected": "18",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Faktor persekutuan terbesar dari 60 dan 84 adalah ....",
+    "answer": "12",
+    "wrong": [
+      "24",
+      "6",
+      "13"
+    ],
+    "explanation": "12 membagi kedua bilangan tanpa sisa. Tidak ada faktor bersama yang lebih besar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor persekutuan",
+      "proof": {
+        "expression": "max(d for d in range(1,61)if 60%d==84%d==0)",
+        "expected": "12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "60 pensil dan 84 penghapus akan dibuat paket identik tanpa sisa. Setiap paket memuat kedua jenis barang. Berapa paket paling banyak yang dapat dibuat?",
+    "answer": "12 paket",
+    "wrong": [
+      "13 paket",
+      "11 paket",
+      "24 paket"
+    ],
+    "explanation": "Jumlah paket harus membagi habis 60 dan 84. Jumlah terbesar adalah FPB keduanya, 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "paket terbanyak",
+      "proof": {
+        "expression": "max(d for d in range(1,61)if 60%d==84%d==0)",
+        "expected": "12",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tali sepanjang 60 cm dan 84 cm dipotong sama panjang tanpa sisa. Berapa panjang terbesar setiap potongan?",
+    "answer": "12 cm",
+    "wrong": [
+      "13 cm",
+      "11 cm",
+      "24 cm"
+    ],
+    "explanation": "Ukuran potongan harus faktor kedua panjang. Ukuran terbesar 12 cm.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "panjang potongan",
+      "proof": {
+        "expression": "max(d for d in range(1,61)if 60%d==84%d==0)",
+        "expected": "12",
+        "unit": " cm",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 60 buku merah dan 84 buku biru dibagi menjadi paket identik sebanyak mungkin. Berapa buku merah dalam setiap paket?",
+    "answer": "5 buku",
+    "wrong": [
+      "6 buku",
+      "7 buku",
+      "4 buku"
+    ],
+    "explanation": "Ada FPB(60, 84) = 12 paket. Isi merah tiap paket 60 ÷ 12 = 5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "isi paket",
+      "proof": {
+        "expression": "60//max(d for d in range(1,61)if 60%d==84%d==0)",
+        "expected": "5",
+        "unit": " buku",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapa banyak bilangan bulat positif yang merupakan faktor bersama 60 dan 84?",
+    "answer": "6 bilangan",
+    "wrong": [
+      "7 bilangan",
+      "5 bilangan",
+      "8 bilangan"
+    ],
+    "explanation": "Faktor bersama kedua bilangan adalah 1, 2, 3, 4, 6, 12. Ada 6 faktor.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak faktor bersama",
+      "proof": {
+        "expression": "sum(60%d==84%d==0 for d in range(1,61))",
+        "expected": "6",
+        "unit": " bilangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pembilang dan penyebut pecahan 60/84 hendak dibagi bilangan yang sama agar langsung menjadi bentuk paling sederhana. Bilangan pembagi itu adalah ....",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "24",
+      "11"
+    ],
+    "explanation": "Gunakan FPB pembilang dan penyebut: 12. Setelah dibagi, pecahan menjadi 5/7.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pecahan paling sederhana",
+      "proof": {
+        "expression": "max(d for d in range(1,61)if 60%d==84%d==0)",
+        "expected": "12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Panitia memiliki 36 kartu merah, 48 biru, dan 60 kuning. Semua dijadikan paket identik sebanyak mungkin tanpa sisa. Berapa kartu seluruhnya dalam tiap paket?",
+    "answer": "12 kartu",
+    "wrong": [
+      "13 kartu",
+      "14 kartu",
+      "11 kartu"
+    ],
+    "explanation": "Jumlah paket FPB(36, 48, 60) = 12. Total isi per paket (36 + 48 + 60) ÷ 12 = 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "tiga jenis barang",
+      "proof": {
+        "expression": "(36+48+60)//max(d for d in range(1,37)if 36%d==48%d==60%d==0)",
+        "expected": "12",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tali 36 cm dan 48 cm dipotong menjadi bagian sama panjang yang paling panjang, tanpa sisa. Berapa jumlah potongan dari kedua tali?",
+    "answer": "7 potongan",
+    "wrong": [
+      "8 potongan",
+      "6 potongan",
+      "9 potongan"
+    ],
+    "explanation": "Panjang setiap bagian FPB(36, 48) = 12 cm, sehingga jumlahnya 3 + 4.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "jumlah potongan",
+      "proof": {
+        "expression": "(36+48)//gcd(36,48)",
+        "expected": "7",
+        "unit": " potongan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "36 peserta putra dan 48 peserta putri akan dibagi ke beberapa kelompok. Jumlah putra sama di setiap kelompok, begitu pula jumlah putri. Jika harus ada sedikitnya 3 kelompok, berapa pilihan jumlah kelompok yang mungkin?",
+    "answer": "4 pilihan",
+    "wrong": [
+      "5 pilihan",
+      "6 pilihan",
+      "3 pilihan"
+    ],
+    "explanation": "Jumlah kelompok harus faktor bersama dan memenuhi batas. Pilihannya 3, 4, 6, 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pilihan kelompok",
+      "proof": {
+        "expression": "sum(36%d==48%d==0 and d>=3 for d in range(1,37))",
+        "expected": "4",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi panjang 36 cm × 48 cm ditutup persegi-persegi sama besar tanpa dipotong. Sisi persegi harus bilangan bulat sentimeter dan sebesar mungkin. Berapa persegi yang diperlukan?",
+    "answer": "12 persegi",
+    "wrong": [
+      "13 persegi",
+      "14 persegi",
+      "11 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(36, 48) = 12. Ada 3 kolom dan 4 baris, total 12 persegi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ubin persegi",
+      "proof": {
+        "expression": "(36//gcd(36,48))*(48//gcd(36,48))",
+        "expected": "12",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah memuat 37 dan 49 kelereng. Setelah masing-masing disisihkan 1 kelereng, sisanya dibagi ke kantong-kantong dengan isi sama dan sebanyak mungkin per kantong. Berapa isi setiap kantong?",
+    "answer": "12 kelereng",
+    "wrong": [
+      "13 kelereng",
+      "11 kelereng",
+      "24 kelereng"
+    ],
+    "explanation": "Sisa yang dikantongi 36 dan 48. Isi terbesar yang membagi habis keduanya adalah FPB = 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa sama",
+      "proof": {
+        "expression": "max(d for d in range(1,37)if 36%d==48%d==0)",
+        "expected": "12",
+        "unit": " kelereng",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "36 jeruk dan 48 apel dibuat paket identik tanpa sisa. Karena wadah terbatas, jumlah paket harus kurang dari 12. Berapa jumlah paket terbanyak yang masih mungkin?",
+    "answer": "6 paket",
+    "wrong": [
+      "7 paket",
+      "5 paket",
+      "12 paket"
+    ],
+    "explanation": "Cari faktor bersama yang lebih kecil dari 12. Yang terbesar adalah 6; FPB saja tidak langsung dipakai karena terkena batas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor di bawah batas",
+      "proof": {
+        "expression": "max(d for d in range(1,12)if 36%d==48%d==0)",
+        "expected": "6",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Panitia memiliki 42 kartu merah, 56 biru, dan 70 kuning. Semua dijadikan paket identik sebanyak mungkin tanpa sisa. Berapa kartu seluruhnya dalam tiap paket?",
+    "answer": "12 kartu",
+    "wrong": [
+      "13 kartu",
+      "14 kartu",
+      "11 kartu"
+    ],
+    "explanation": "Jumlah paket FPB(42, 56, 70) = 14. Total isi per paket (42 + 56 + 70) ÷ 14 = 12.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "tiga jenis barang",
+      "proof": {
+        "expression": "(42+56+70)//max(d for d in range(1,43)if 42%d==56%d==70%d==0)",
+        "expected": "12",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tali 42 cm dan 56 cm dipotong menjadi bagian sama panjang yang paling panjang, tanpa sisa. Berapa jumlah potongan dari kedua tali?",
+    "answer": "7 potongan",
+    "wrong": [
+      "8 potongan",
+      "6 potongan",
+      "9 potongan"
+    ],
+    "explanation": "Panjang setiap bagian FPB(42, 56) = 14 cm, sehingga jumlahnya 3 + 4.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "jumlah potongan",
+      "proof": {
+        "expression": "(42+56)//gcd(42,56)",
+        "expected": "7",
+        "unit": " potongan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "42 peserta putra dan 56 peserta putri akan dibagi ke beberapa kelompok. Jumlah putra sama di setiap kelompok, begitu pula jumlah putri. Jika harus ada sedikitnya 4 kelompok, berapa pilihan jumlah kelompok yang mungkin?",
+    "answer": "2 pilihan",
+    "wrong": [
+      "3 pilihan",
+      "4 pilihan",
+      "1 pilihan"
+    ],
+    "explanation": "Jumlah kelompok harus faktor bersama dan memenuhi batas. Pilihannya 7, 14.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pilihan kelompok",
+      "proof": {
+        "expression": "sum(42%d==56%d==0 and d>=4 for d in range(1,43))",
+        "expected": "2",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi panjang 42 cm × 56 cm ditutup persegi-persegi sama besar tanpa dipotong. Sisi persegi harus bilangan bulat sentimeter dan sebesar mungkin. Berapa persegi yang diperlukan?",
+    "answer": "12 persegi",
+    "wrong": [
+      "13 persegi",
+      "14 persegi",
+      "11 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(42, 56) = 14. Ada 3 kolom dan 4 baris, total 12 persegi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ubin persegi",
+      "proof": {
+        "expression": "(42//gcd(42,56))*(56//gcd(42,56))",
+        "expected": "12",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah memuat 44 dan 58 kelereng. Setelah masing-masing disisihkan 2 kelereng, sisanya dibagi ke kantong-kantong dengan isi sama dan sebanyak mungkin per kantong. Berapa isi setiap kantong?",
+    "answer": "14 kelereng",
+    "wrong": [
+      "15 kelereng",
+      "13 kelereng",
+      "28 kelereng"
+    ],
+    "explanation": "Sisa yang dikantongi 42 dan 56. Isi terbesar yang membagi habis keduanya adalah FPB = 14.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa sama",
+      "proof": {
+        "expression": "max(d for d in range(1,43)if 42%d==56%d==0)",
+        "expected": "14",
+        "unit": " kelereng",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "42 jeruk dan 56 apel dibuat paket identik tanpa sisa. Karena wadah terbatas, jumlah paket harus kurang dari 14. Berapa jumlah paket terbanyak yang masih mungkin?",
+    "answer": "7 paket",
+    "wrong": [
+      "8 paket",
+      "6 paket",
+      "14 paket"
+    ],
+    "explanation": "Cari faktor bersama yang lebih kecil dari 14. Yang terbesar adalah 7; FPB saja tidak langsung dipakai karena terkena batas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor di bawah batas",
+      "proof": {
+        "expression": "max(d for d in range(1,14)if 42%d==56%d==0)",
+        "expected": "7",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Panitia memiliki 48 kartu merah, 72 biru, dan 96 kuning. Semua dijadikan paket identik sebanyak mungkin tanpa sisa. Berapa kartu seluruhnya dalam tiap paket?",
+    "answer": "9 kartu",
+    "wrong": [
+      "10 kartu",
+      "11 kartu",
+      "8 kartu"
+    ],
+    "explanation": "Jumlah paket FPB(48, 72, 96) = 24. Total isi per paket (48 + 72 + 96) ÷ 24 = 9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "tiga jenis barang",
+      "proof": {
+        "expression": "(48+72+96)//max(d for d in range(1,49)if 48%d==72%d==96%d==0)",
+        "expected": "9",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tali 48 cm dan 72 cm dipotong menjadi bagian sama panjang yang paling panjang, tanpa sisa. Berapa jumlah potongan dari kedua tali?",
+    "answer": "5 potongan",
+    "wrong": [
+      "6 potongan",
+      "4 potongan",
+      "7 potongan"
+    ],
+    "explanation": "Panjang setiap bagian FPB(48, 72) = 24 cm, sehingga jumlahnya 2 + 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "jumlah potongan",
+      "proof": {
+        "expression": "(48+72)//gcd(48,72)",
+        "expected": "5",
+        "unit": " potongan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "48 peserta putra dan 72 peserta putri akan dibagi ke beberapa kelompok. Jumlah putra sama di setiap kelompok, begitu pula jumlah putri. Jika harus ada sedikitnya 5 kelompok, berapa pilihan jumlah kelompok yang mungkin?",
+    "answer": "4 pilihan",
+    "wrong": [
+      "5 pilihan",
+      "6 pilihan",
+      "3 pilihan"
+    ],
+    "explanation": "Jumlah kelompok harus faktor bersama dan memenuhi batas. Pilihannya 6, 8, 12, 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pilihan kelompok",
+      "proof": {
+        "expression": "sum(48%d==72%d==0 and d>=5 for d in range(1,49))",
+        "expected": "4",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi panjang 48 cm × 72 cm ditutup persegi-persegi sama besar tanpa dipotong. Sisi persegi harus bilangan bulat sentimeter dan sebesar mungkin. Berapa persegi yang diperlukan?",
+    "answer": "6 persegi",
+    "wrong": [
+      "7 persegi",
+      "8 persegi",
+      "5 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(48, 72) = 24. Ada 2 kolom dan 3 baris, total 6 persegi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ubin persegi",
+      "proof": {
+        "expression": "(48//gcd(48,72))*(72//gcd(48,72))",
+        "expected": "6",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah memuat 51 dan 75 kelereng. Setelah masing-masing disisihkan 3 kelereng, sisanya dibagi ke kantong-kantong dengan isi sama dan sebanyak mungkin per kantong. Berapa isi setiap kantong?",
+    "answer": "24 kelereng",
+    "wrong": [
+      "25 kelereng",
+      "23 kelereng",
+      "48 kelereng"
+    ],
+    "explanation": "Sisa yang dikantongi 48 dan 72. Isi terbesar yang membagi habis keduanya adalah FPB = 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa sama",
+      "proof": {
+        "expression": "max(d for d in range(1,49)if 48%d==72%d==0)",
+        "expected": "24",
+        "unit": " kelereng",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "48 jeruk dan 72 apel dibuat paket identik tanpa sisa. Karena wadah terbatas, jumlah paket harus kurang dari 24. Berapa jumlah paket terbanyak yang masih mungkin?",
+    "answer": "12 paket",
+    "wrong": [
+      "13 paket",
+      "11 paket",
+      "24 paket"
+    ],
+    "explanation": "Cari faktor bersama yang lebih kecil dari 24. Yang terbesar adalah 12; FPB saja tidak langsung dipakai karena terkena batas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor di bawah batas",
+      "proof": {
+        "expression": "max(d for d in range(1,24)if 48%d==72%d==0)",
+        "expected": "12",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Panitia memiliki 54 kartu merah, 81 biru, dan 108 kuning. Semua dijadikan paket identik sebanyak mungkin tanpa sisa. Berapa kartu seluruhnya dalam tiap paket?",
+    "answer": "9 kartu",
+    "wrong": [
+      "10 kartu",
+      "11 kartu",
+      "8 kartu"
+    ],
+    "explanation": "Jumlah paket FPB(54, 81, 108) = 27. Total isi per paket (54 + 81 + 108) ÷ 27 = 9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "tiga jenis barang",
+      "proof": {
+        "expression": "(54+81+108)//max(d for d in range(1,55)if 54%d==81%d==108%d==0)",
+        "expected": "9",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tali 54 cm dan 81 cm dipotong menjadi bagian sama panjang yang paling panjang, tanpa sisa. Berapa jumlah potongan dari kedua tali?",
+    "answer": "5 potongan",
+    "wrong": [
+      "6 potongan",
+      "4 potongan",
+      "7 potongan"
+    ],
+    "explanation": "Panjang setiap bagian FPB(54, 81) = 27 cm, sehingga jumlahnya 2 + 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "jumlah potongan",
+      "proof": {
+        "expression": "(54+81)//gcd(54,81)",
+        "expected": "5",
+        "unit": " potongan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "54 peserta putra dan 81 peserta putri akan dibagi ke beberapa kelompok. Jumlah putra sama di setiap kelompok, begitu pula jumlah putri. Jika harus ada sedikitnya 6 kelompok, berapa pilihan jumlah kelompok yang mungkin?",
+    "answer": "2 pilihan",
+    "wrong": [
+      "3 pilihan",
+      "4 pilihan",
+      "1 pilihan"
+    ],
+    "explanation": "Jumlah kelompok harus faktor bersama dan memenuhi batas. Pilihannya 9, 27.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pilihan kelompok",
+      "proof": {
+        "expression": "sum(54%d==81%d==0 and d>=6 for d in range(1,55))",
+        "expected": "2",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi panjang 54 cm × 81 cm ditutup persegi-persegi sama besar tanpa dipotong. Sisi persegi harus bilangan bulat sentimeter dan sebesar mungkin. Berapa persegi yang diperlukan?",
+    "answer": "6 persegi",
+    "wrong": [
+      "7 persegi",
+      "8 persegi",
+      "5 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(54, 81) = 27. Ada 2 kolom dan 3 baris, total 6 persegi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ubin persegi",
+      "proof": {
+        "expression": "(54//gcd(54,81))*(81//gcd(54,81))",
+        "expected": "6",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah memuat 58 dan 85 kelereng. Setelah masing-masing disisihkan 4 kelereng, sisanya dibagi ke kantong-kantong dengan isi sama dan sebanyak mungkin per kantong. Berapa isi setiap kantong?",
+    "answer": "27 kelereng",
+    "wrong": [
+      "28 kelereng",
+      "26 kelereng",
+      "54 kelereng"
+    ],
+    "explanation": "Sisa yang dikantongi 54 dan 81. Isi terbesar yang membagi habis keduanya adalah FPB = 27.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa sama",
+      "proof": {
+        "expression": "max(d for d in range(1,55)if 54%d==81%d==0)",
+        "expected": "27",
+        "unit": " kelereng",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "54 jeruk dan 81 apel dibuat paket identik tanpa sisa. Karena wadah terbatas, jumlah paket harus kurang dari 27. Berapa jumlah paket terbanyak yang masih mungkin?",
+    "answer": "9 paket",
+    "wrong": [
+      "10 paket",
+      "8 paket",
+      "27 paket"
+    ],
+    "explanation": "Cari faktor bersama yang lebih kecil dari 27. Yang terbesar adalah 9; FPB saja tidak langsung dipakai karena terkena batas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor di bawah batas",
+      "proof": {
+        "expression": "max(d for d in range(1,27)if 54%d==81%d==0)",
+        "expected": "9",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Panitia memiliki 60 kartu merah, 90 biru, dan 150 kuning. Semua dijadikan paket identik sebanyak mungkin tanpa sisa. Berapa kartu seluruhnya dalam tiap paket?",
+    "answer": "10 kartu",
+    "wrong": [
+      "11 kartu",
+      "12 kartu",
+      "9 kartu"
+    ],
+    "explanation": "Jumlah paket FPB(60, 90, 150) = 30. Total isi per paket (60 + 90 + 150) ÷ 30 = 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "tiga jenis barang",
+      "proof": {
+        "expression": "(60+90+150)//max(d for d in range(1,61)if 60%d==90%d==150%d==0)",
+        "expected": "10",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tali 60 cm dan 90 cm dipotong menjadi bagian sama panjang yang paling panjang, tanpa sisa. Berapa jumlah potongan dari kedua tali?",
+    "answer": "5 potongan",
+    "wrong": [
+      "6 potongan",
+      "4 potongan",
+      "7 potongan"
+    ],
+    "explanation": "Panjang setiap bagian FPB(60, 90) = 30 cm, sehingga jumlahnya 2 + 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "jumlah potongan",
+      "proof": {
+        "expression": "(60+90)//gcd(60,90)",
+        "expected": "5",
+        "unit": " potongan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "60 peserta putra dan 90 peserta putri akan dibagi ke beberapa kelompok. Jumlah putra sama di setiap kelompok, begitu pula jumlah putri. Jika harus ada sedikitnya 7 kelompok, berapa pilihan jumlah kelompok yang mungkin?",
+    "answer": "3 pilihan",
+    "wrong": [
+      "4 pilihan",
+      "5 pilihan",
+      "2 pilihan"
+    ],
+    "explanation": "Jumlah kelompok harus faktor bersama dan memenuhi batas. Pilihannya 10, 15, 30.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pilihan kelompok",
+      "proof": {
+        "expression": "sum(60%d==90%d==0 and d>=7 for d in range(1,61))",
+        "expected": "3",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan persegi panjang 60 cm × 90 cm ditutup persegi-persegi sama besar tanpa dipotong. Sisi persegi harus bilangan bulat sentimeter dan sebesar mungkin. Berapa persegi yang diperlukan?",
+    "answer": "6 persegi",
+    "wrong": [
+      "7 persegi",
+      "8 persegi",
+      "5 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(60, 90) = 30. Ada 2 kolom dan 3 baris, total 6 persegi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ubin persegi",
+      "proof": {
+        "expression": "(60//gcd(60,90))*(90//gcd(60,90))",
+        "expected": "6",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua wadah memuat 65 dan 95 kelereng. Setelah masing-masing disisihkan 5 kelereng, sisanya dibagi ke kantong-kantong dengan isi sama dan sebanyak mungkin per kantong. Berapa isi setiap kantong?",
+    "answer": "30 kelereng",
+    "wrong": [
+      "31 kelereng",
+      "29 kelereng",
+      "60 kelereng"
+    ],
+    "explanation": "Sisa yang dikantongi 60 dan 90. Isi terbesar yang membagi habis keduanya adalah FPB = 30.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa sama",
+      "proof": {
+        "expression": "max(d for d in range(1,61)if 60%d==90%d==0)",
+        "expected": "30",
+        "unit": " kelereng",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "60 jeruk dan 90 apel dibuat paket identik tanpa sisa. Karena wadah terbatas, jumlah paket harus kurang dari 30. Berapa jumlah paket terbanyak yang masih mungkin?",
+    "answer": "15 paket",
+    "wrong": [
+      "16 paket",
+      "14 paket",
+      "30 paket"
+    ],
+    "explanation": "Cari faktor bersama yang lebih kecil dari 30. Yang terbesar adalah 15; FPB saja tidak langsung dipakai karena terkena batas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "faktor di bawah batas",
+      "proof": {
+        "expression": "max(d for d in range(1,30)if 60%d==90%d==0)",
+        "expected": "15",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan 83 dan 119 masing-masing bersisa 2 jika dibagi bilangan yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Pembagi harus membagi habis 81 dan 117, serta lebih besar dari sisa 2. FPB kedua bilangan itu 9.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "menentukan pembagi dari sisa",
+      "proof": {
+        "expression": "max(d for d in range(3,84)if 83%d==119%d==2)",
+        "expected": "9",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan pembagi meninggalkan sisa 2 pada 38 dan sisa 4 pada 64. Berapa pembagi terbesar yang memenuhi kedua keterangan itu?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Kurangi sisa masing-masing: 36 dan 60. FPB-nya 12, dan 12 lebih besar daripada kedua sisa.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa berbeda",
+      "proof": {
+        "expression": "max(d for d in range(5,39)if 38%d==2 and 64%d==4)",
+        "expected": "12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga bilangan 42, 66, dan 102 dibagi oleh bilangan yang sama dan menghasilkan sisa yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Karena sisanya sama, pembagi membagi selisih 24 dan 60. FPB selisih itu 12; periksa bahwa ketiga sisa memang sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa belum diketahui",
+      "proof": {
+        "expression": "max(d for d in range(1,103)if 42%d==66%d==102%d)",
+        "expected": "12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan berjumlah 51, mempunyai FPB 3 dan KPK 180. Berapakah bilangan yang lebih besar?",
+    "answer": "36",
+    "wrong": [
+      "39",
+      "33",
+      "42"
+    ],
+    "explanation": "Bagi keduanya dengan FPB 3. Dua hasilnya saling prima, berjumlah 17 dan berproduk 60, yaitu 5 dan 12. Bilangan lebih besar 12 × 3 = 36.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pasangan FPB-KPK",
+      "proof": {
+        "expression": "next(b for a in range(1,51)for b in range(a+1,51)if a+b==51 and gcd(a,b)==3 and lcm(a,b)==180)",
+        "expected": "36",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa pasangan bilangan bulat positif berbeda yang jumlahnya 48 dan FPB-nya 6? Urutan kedua bilangan tidak dibedakan.",
+    "answer": "2 pasangan",
+    "wrong": [
+      "3 pasangan",
+      "4 pasangan",
+      "1 pasangan"
+    ],
+    "explanation": "Tulis kedua bilangan sebagai 6 × p dan 6 × q. Cari p < q, p + q = 8, dan FPB(p, q) = 1. Pasangan yang memenuhi (1,7) dan (3,5), sehingga ada 2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak pasangan",
+      "proof": {
+        "expression": "sum(gcd(a,b)==6 for a in range(1,48)for b in range(a+1,48)if a+b==48)",
+        "expected": "2",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tersedia 84 kartu A dan 126 kartu B. Semua dibuat paket identik tanpa sisa. Isi setiap paket paling banyak 21 kartu. Berapa pilihan jumlah paket yang memenuhi semua syarat?",
+    "answer": "3 pilihan",
+    "wrong": [
+      "4 pilihan",
+      "2 pilihan",
+      "5 pilihan"
+    ],
+    "explanation": "Jumlah paket harus faktor bersama 84 dan 126; isi tiap paket (84+126) ÷ jumlah paket tidak boleh lebih dari 21. Ada 3 pilihan jumlah paket yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "dua batas paket",
+      "proof": {
+        "expression": "sum(84%d==126%d==0 and(84+126)//d<=21 for d in range(1,43))",
+        "expected": "3",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan 48 cm × 72 cm ditutup persegi sama besar dengan sisi bilangan bulat tanpa sisa. Ukuran sisi terbesar tidak boleh dipakai. Berapa persegi paling sedikit yang diperlukan?",
+    "answer": "24 persegi",
+    "wrong": [
+      "25 persegi",
+      "23 persegi",
+      "30 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(48, 72) = 24. Pilih faktor bersama terbesar di bawah 24, lalu hitung jumlah persegi dari banyak baris dikali kolom. Hasilnya 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ukuran persegi kedua",
+      "proof": {
+        "expression": "min((48//d)*(72//d)for d in range(1,24)if 48%d==72%d==0)",
+        "expected": "24",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan mula-mula 35 dan 50. Keduanya ditambah bilangan bulat positif yang sama sehingga FPB hasilnya sedikitnya 10. Berapa tambahan terkecil?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Selisih kedua bilangan tetap 15, sehingga FPB baru harus membagi selisih itu. Periksa penambahan positif dari yang terkecil; tambahan 10 adalah yang pertama memberi FPB sedikitnya 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "penambahan sama",
+      "proof": {
+        "expression": "next(x for x in range(1,100)if gcd(35+x,50+x)>=10)",
+        "expected": "10",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan 94 dan 130 masing-masing bersisa 2 jika dibagi bilangan yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Pembagi harus membagi habis 92 dan 128, serta lebih besar dari sisa 2. FPB kedua bilangan itu 4.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "menentukan pembagi dari sisa",
+      "proof": {
+        "expression": "max(d for d in range(3,95)if 94%d==130%d==2)",
+        "expected": "4",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan pembagi meninggalkan sisa 2 pada 56 dan sisa 4 pada 94. Berapa pembagi terbesar yang memenuhi kedua keterangan itu?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Kurangi sisa masing-masing: 54 dan 90. FPB-nya 18, dan 18 lebih besar daripada kedua sisa.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa berbeda",
+      "proof": {
+        "expression": "max(d for d in range(5,57)if 56%d==2 and 94%d==4)",
+        "expected": "18",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga bilangan 54, 90, dan 126 dibagi oleh bilangan yang sama dan menghasilkan sisa yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Karena sisanya sama, pembagi membagi selisih 36 dan 72. FPB selisih itu 36; periksa bahwa ketiga sisa memang sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa belum diketahui",
+      "proof": {
+        "expression": "max(d for d in range(1,127)if 54%d==90%d==126%d)",
+        "expected": "36",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan berjumlah 68, mempunyai FPB 4 dan KPK 240. Berapakah bilangan yang lebih besar?",
+    "answer": "48",
+    "wrong": [
+      "52",
+      "44",
+      "56"
+    ],
+    "explanation": "Bagi keduanya dengan FPB 4. Dua hasilnya saling prima, berjumlah 17 dan berproduk 60, yaitu 5 dan 12. Bilangan lebih besar 12 × 4 = 48.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pasangan FPB-KPK",
+      "proof": {
+        "expression": "next(b for a in range(1,68)for b in range(a+1,68)if a+b==68 and gcd(a,b)==4 and lcm(a,b)==240)",
+        "expected": "48",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa pasangan bilangan bulat positif berbeda yang jumlahnya 56 dan FPB-nya 7? Urutan kedua bilangan tidak dibedakan.",
+    "answer": "2 pasangan",
+    "wrong": [
+      "3 pasangan",
+      "4 pasangan",
+      "1 pasangan"
+    ],
+    "explanation": "Tulis kedua bilangan sebagai 7 × p dan 7 × q. Cari p < q, p + q = 8, dan FPB(p, q) = 1. Pasangan yang memenuhi (1,7) dan (3,5), sehingga ada 2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak pasangan",
+      "proof": {
+        "expression": "sum(gcd(a,b)==7 for a in range(1,56)for b in range(a+1,56)if a+b==56)",
+        "expected": "2",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tersedia 96 kartu A dan 144 kartu B. Semua dibuat paket identik tanpa sisa. Isi setiap paket paling banyak 24 kartu. Berapa pilihan jumlah paket yang memenuhi semua syarat?",
+    "answer": "4 pilihan",
+    "wrong": [
+      "5 pilihan",
+      "3 pilihan",
+      "6 pilihan"
+    ],
+    "explanation": "Jumlah paket harus faktor bersama 96 dan 144; isi tiap paket (96+144) ÷ jumlah paket tidak boleh lebih dari 24. Ada 4 pilihan jumlah paket yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "dua batas paket",
+      "proof": {
+        "expression": "sum(96%d==144%d==0 and(96+144)//d<=24 for d in range(1,49))",
+        "expected": "4",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan 60 cm × 90 cm ditutup persegi sama besar dengan sisi bilangan bulat tanpa sisa. Ukuran sisi terbesar tidak boleh dipakai. Berapa persegi paling sedikit yang diperlukan?",
+    "answer": "24 persegi",
+    "wrong": [
+      "25 persegi",
+      "23 persegi",
+      "30 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(60, 90) = 30. Pilih faktor bersama terbesar di bawah 30, lalu hitung jumlah persegi dari banyak baris dikali kolom. Hasilnya 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ukuran persegi kedua",
+      "proof": {
+        "expression": "min((60//d)*(90//d)for d in range(1,30)if 60%d==90%d==0)",
+        "expected": "24",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan mula-mula 42 dan 60. Keduanya ditambah bilangan bulat positif yang sama sehingga FPB hasilnya sedikitnya 10. Berapa tambahan terkecil?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Selisih kedua bilangan tetap 18, sehingga FPB baru harus membagi selisih itu. Periksa penambahan positif dari yang terkecil; tambahan 12 adalah yang pertama memberi FPB sedikitnya 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "penambahan sama",
+      "proof": {
+        "expression": "next(x for x in range(1,100)if gcd(42+x,60+x)>=10)",
+        "expected": "12",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan 107 dan 155 masing-masing bersisa 2 jika dibagi bilangan yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Pembagi harus membagi habis 105 dan 153, serta lebih besar dari sisa 2. FPB kedua bilangan itu 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "menentukan pembagi dari sisa",
+      "proof": {
+        "expression": "max(d for d in range(3,108)if 107%d==155%d==2)",
+        "expected": "3",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan pembagi meninggalkan sisa 2 pada 74 dan sisa 4 pada 124. Berapa pembagi terbesar yang memenuhi kedua keterangan itu?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Kurangi sisa masing-masing: 72 dan 120. FPB-nya 24, dan 24 lebih besar daripada kedua sisa.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa berbeda",
+      "proof": {
+        "expression": "max(d for d in range(5,75)if 74%d==2 and 124%d==4)",
+        "expected": "24",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga bilangan 68, 116, dan 164 dibagi oleh bilangan yang sama dan menghasilkan sisa yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Karena sisanya sama, pembagi membagi selisih 48 dan 96. FPB selisih itu 48; periksa bahwa ketiga sisa memang sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa belum diketahui",
+      "proof": {
+        "expression": "max(d for d in range(1,165)if 68%d==116%d==164%d)",
+        "expected": "48",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan berjumlah 85, mempunyai FPB 5 dan KPK 300. Berapakah bilangan yang lebih besar?",
+    "answer": "60",
+    "wrong": [
+      "65",
+      "55",
+      "70"
+    ],
+    "explanation": "Bagi keduanya dengan FPB 5. Dua hasilnya saling prima, berjumlah 17 dan berproduk 60, yaitu 5 dan 12. Bilangan lebih besar 12 × 5 = 60.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pasangan FPB-KPK",
+      "proof": {
+        "expression": "next(b for a in range(1,85)for b in range(a+1,85)if a+b==85 and gcd(a,b)==5 and lcm(a,b)==300)",
+        "expected": "60",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa pasangan bilangan bulat positif berbeda yang jumlahnya 64 dan FPB-nya 8? Urutan kedua bilangan tidak dibedakan.",
+    "answer": "2 pasangan",
+    "wrong": [
+      "3 pasangan",
+      "4 pasangan",
+      "1 pasangan"
+    ],
+    "explanation": "Tulis kedua bilangan sebagai 8 × p dan 8 × q. Cari p < q, p + q = 8, dan FPB(p, q) = 1. Pasangan yang memenuhi (1,7) dan (3,5), sehingga ada 2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak pasangan",
+      "proof": {
+        "expression": "sum(gcd(a,b)==8 for a in range(1,64)for b in range(a+1,64)if a+b==64)",
+        "expected": "2",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tersedia 108 kartu A dan 162 kartu B. Semua dibuat paket identik tanpa sisa. Isi setiap paket paling banyak 27 kartu. Berapa pilihan jumlah paket yang memenuhi semua syarat?",
+    "answer": "3 pilihan",
+    "wrong": [
+      "4 pilihan",
+      "2 pilihan",
+      "5 pilihan"
+    ],
+    "explanation": "Jumlah paket harus faktor bersama 108 dan 162; isi tiap paket (108+162) ÷ jumlah paket tidak boleh lebih dari 27. Ada 3 pilihan jumlah paket yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "dua batas paket",
+      "proof": {
+        "expression": "sum(108%d==162%d==0 and(108+162)//d<=27 for d in range(1,55))",
+        "expected": "3",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan 72 cm × 108 cm ditutup persegi sama besar dengan sisi bilangan bulat tanpa sisa. Ukuran sisi terbesar tidak boleh dipakai. Berapa persegi paling sedikit yang diperlukan?",
+    "answer": "24 persegi",
+    "wrong": [
+      "25 persegi",
+      "23 persegi",
+      "30 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(72, 108) = 36. Pilih faktor bersama terbesar di bawah 36, lalu hitung jumlah persegi dari banyak baris dikali kolom. Hasilnya 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ukuran persegi kedua",
+      "proof": {
+        "expression": "min((72//d)*(108//d)for d in range(1,36)if 72%d==108%d==0)",
+        "expected": "24",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan mula-mula 49 dan 70. Keduanya ditambah bilangan bulat positif yang sama sehingga FPB hasilnya sedikitnya 10. Berapa tambahan terkecil?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "Selisih kedua bilangan tetap 21, sehingga FPB baru harus membagi selisih itu. Periksa penambahan positif dari yang terkecil; tambahan 14 adalah yang pertama memberi FPB sedikitnya 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "penambahan sama",
+      "proof": {
+        "expression": "next(x for x in range(1,100)if gcd(49+x,70+x)>=10)",
+        "expected": "14",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan 116 dan 164 masing-masing bersisa 2 jika dibagi bilangan yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Pembagi harus membagi habis 114 dan 162, serta lebih besar dari sisa 2. FPB kedua bilangan itu 6.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "menentukan pembagi dari sisa",
+      "proof": {
+        "expression": "max(d for d in range(3,117)if 116%d==164%d==2)",
+        "expected": "6",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan pembagi meninggalkan sisa 2 pada 92 dan sisa 4 pada 154. Berapa pembagi terbesar yang memenuhi kedua keterangan itu?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Kurangi sisa masing-masing: 90 dan 150. FPB-nya 30, dan 30 lebih besar daripada kedua sisa.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa berbeda",
+      "proof": {
+        "expression": "max(d for d in range(5,93)if 92%d==2 and 154%d==4)",
+        "expected": "30",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga bilangan 79, 127, dan 175 dibagi oleh bilangan yang sama dan menghasilkan sisa yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Karena sisanya sama, pembagi membagi selisih 48 dan 96. FPB selisih itu 48; periksa bahwa ketiga sisa memang sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa belum diketahui",
+      "proof": {
+        "expression": "max(d for d in range(1,176)if 79%d==127%d==175%d)",
+        "expected": "48",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan berjumlah 102, mempunyai FPB 6 dan KPK 360. Berapakah bilangan yang lebih besar?",
+    "answer": "72",
+    "wrong": [
+      "78",
+      "66",
+      "84"
+    ],
+    "explanation": "Bagi keduanya dengan FPB 6. Dua hasilnya saling prima, berjumlah 17 dan berproduk 60, yaitu 5 dan 12. Bilangan lebih besar 12 × 6 = 72.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pasangan FPB-KPK",
+      "proof": {
+        "expression": "next(b for a in range(1,102)for b in range(a+1,102)if a+b==102 and gcd(a,b)==6 and lcm(a,b)==360)",
+        "expected": "72",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa pasangan bilangan bulat positif berbeda yang jumlahnya 72 dan FPB-nya 9? Urutan kedua bilangan tidak dibedakan.",
+    "answer": "2 pasangan",
+    "wrong": [
+      "3 pasangan",
+      "4 pasangan",
+      "1 pasangan"
+    ],
+    "explanation": "Tulis kedua bilangan sebagai 9 × p dan 9 × q. Cari p < q, p + q = 8, dan FPB(p, q) = 1. Pasangan yang memenuhi (1,7) dan (3,5), sehingga ada 2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak pasangan",
+      "proof": {
+        "expression": "sum(gcd(a,b)==9 for a in range(1,72)for b in range(a+1,72)if a+b==72)",
+        "expected": "2",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tersedia 120 kartu A dan 180 kartu B. Semua dibuat paket identik tanpa sisa. Isi setiap paket paling banyak 30 kartu. Berapa pilihan jumlah paket yang memenuhi semua syarat?",
+    "answer": "6 pilihan",
+    "wrong": [
+      "7 pilihan",
+      "5 pilihan",
+      "8 pilihan"
+    ],
+    "explanation": "Jumlah paket harus faktor bersama 120 dan 180; isi tiap paket (120+180) ÷ jumlah paket tidak boleh lebih dari 30. Ada 6 pilihan jumlah paket yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "dua batas paket",
+      "proof": {
+        "expression": "sum(120%d==180%d==0 and(120+180)//d<=30 for d in range(1,61))",
+        "expected": "6",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan 84 cm × 126 cm ditutup persegi sama besar dengan sisi bilangan bulat tanpa sisa. Ukuran sisi terbesar tidak boleh dipakai. Berapa persegi paling sedikit yang diperlukan?",
+    "answer": "24 persegi",
+    "wrong": [
+      "25 persegi",
+      "23 persegi",
+      "30 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(84, 126) = 42. Pilih faktor bersama terbesar di bawah 42, lalu hitung jumlah persegi dari banyak baris dikali kolom. Hasilnya 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ukuran persegi kedua",
+      "proof": {
+        "expression": "min((84//d)*(126//d)for d in range(1,42)if 84%d==126%d==0)",
+        "expected": "24",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan mula-mula 56 dan 80. Keduanya ditambah bilangan bulat positif yang sama sehingga FPB hasilnya sedikitnya 10. Berapa tambahan terkecil?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Selisih kedua bilangan tetap 24, sehingga FPB baru harus membagi selisih itu. Periksa penambahan positif dari yang terkecil; tambahan 4 adalah yang pertama memberi FPB sedikitnya 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "penambahan sama",
+      "proof": {
+        "expression": "next(x for x in range(1,100)if gcd(56+x,80+x)>=10)",
+        "expected": "4",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan 137 dan 185 masing-masing bersisa 2 jika dibagi bilangan yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Pembagi harus membagi habis 135 dan 183, serta lebih besar dari sisa 2. FPB kedua bilangan itu 3.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "menentukan pembagi dari sisa",
+      "proof": {
+        "expression": "max(d for d in range(3,138)if 137%d==185%d==2)",
+        "expected": "3",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah bilangan pembagi meninggalkan sisa 2 pada 110 dan sisa 4 pada 184. Berapa pembagi terbesar yang memenuhi kedua keterangan itu?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Kurangi sisa masing-masing: 108 dan 180. FPB-nya 36, dan 36 lebih besar daripada kedua sisa.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa berbeda",
+      "proof": {
+        "expression": "max(d for d in range(5,111)if 110%d==2 and 184%d==4)",
+        "expected": "36",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tiga bilangan 91, 151, dan 211 dibagi oleh bilangan yang sama dan menghasilkan sisa yang sama. Berapa pembagi terbesar yang mungkin?",
+    "answer": "60",
+    "wrong": [
+      "61",
+      "59",
+      "62"
+    ],
+    "explanation": "Karena sisanya sama, pembagi membagi selisih 60 dan 120. FPB selisih itu 60; periksa bahwa ketiga sisa memang sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "sisa belum diketahui",
+      "proof": {
+        "expression": "max(d for d in range(1,212)if 91%d==151%d==211%d)",
+        "expected": "60",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan berjumlah 119, mempunyai FPB 7 dan KPK 420. Berapakah bilangan yang lebih besar?",
+    "answer": "84",
+    "wrong": [
+      "91",
+      "77",
+      "98"
+    ],
+    "explanation": "Bagi keduanya dengan FPB 7. Dua hasilnya saling prima, berjumlah 17 dan berproduk 60, yaitu 5 dan 12. Bilangan lebih besar 12 × 7 = 84.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "pasangan FPB-KPK",
+      "proof": {
+        "expression": "next(b for a in range(1,119)for b in range(a+1,119)if a+b==119 and gcd(a,b)==7 and lcm(a,b)==420)",
+        "expected": "84",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berapa pasangan bilangan bulat positif berbeda yang jumlahnya 80 dan FPB-nya 10? Urutan kedua bilangan tidak dibedakan.",
+    "answer": "2 pasangan",
+    "wrong": [
+      "3 pasangan",
+      "4 pasangan",
+      "1 pasangan"
+    ],
+    "explanation": "Tulis kedua bilangan sebagai 10 × p dan 10 × q. Cari p < q, p + q = 8, dan FPB(p, q) = 1. Pasangan yang memenuhi (1,7) dan (3,5), sehingga ada 2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "banyak pasangan",
+      "proof": {
+        "expression": "sum(gcd(a,b)==10 for a in range(1,80)for b in range(a+1,80)if a+b==80)",
+        "expected": "2",
+        "unit": " pasangan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tersedia 132 kartu A dan 198 kartu B. Semua dibuat paket identik tanpa sisa. Isi setiap paket paling banyak 33 kartu. Berapa pilihan jumlah paket yang memenuhi semua syarat?",
+    "answer": "4 pilihan",
+    "wrong": [
+      "5 pilihan",
+      "3 pilihan",
+      "6 pilihan"
+    ],
+    "explanation": "Jumlah paket harus faktor bersama 132 dan 198; isi tiap paket (132+198) ÷ jumlah paket tidak boleh lebih dari 33. Ada 4 pilihan jumlah paket yang memenuhi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "dua batas paket",
+      "proof": {
+        "expression": "sum(132%d==198%d==0 and(132+198)//d<=33 for d in range(1,67))",
+        "expected": "4",
+        "unit": " pilihan",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan 96 cm × 144 cm ditutup persegi sama besar dengan sisi bilangan bulat tanpa sisa. Ukuran sisi terbesar tidak boleh dipakai. Berapa persegi paling sedikit yang diperlukan?",
+    "answer": "24 persegi",
+    "wrong": [
+      "25 persegi",
+      "23 persegi",
+      "30 persegi"
+    ],
+    "explanation": "Sisi terbesar FPB(96, 144) = 48. Pilih faktor bersama terbesar di bawah 48, lalu hitung jumlah persegi dari banyak baris dikali kolom. Hasilnya 24.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "ukuran persegi kedua",
+      "proof": {
+        "expression": "min((96//d)*(144//d)for d in range(1,48)if 96%d==144%d==0)",
+        "expected": "24",
+        "unit": " persegi",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua bilangan mula-mula 63 dan 90. Keduanya ditambah bilangan bulat positif yang sama sehingga FPB hasilnya sedikitnya 10. Berapa tambahan terkecil?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "20",
+      "17"
+    ],
+    "explanation": "Selisih kedua bilangan tetap 27, sehingga FPB baru harus membagi selisih itu. Periksa penambahan positif dari yang terkecil; tambahan 18 adalah yang pertama memberi FPB sedikitnya 10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math_factors.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 3,
+      "skill": "penambahan sama",
+      "proof": {
+        "expression": "next(x for x in range(1,100)if gcd(63+x,90+x)>=10)",
+        "expected": "18",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  }
+]

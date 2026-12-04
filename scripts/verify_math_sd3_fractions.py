@@ -1,0 +1,56 @@
+import pathlib,csv,json,itertools
+from fractions import Fraction as F
+p=pathlib.Path('/www/wwwroot/study/docs/kurikulum/kelas-03-sd/bank-soal/matematika/04-pecahan-satuan-dan-pecahan-senilai/impor.csv');r=list(csv.DictReader(p.open(encoding='utf-8-sig',newline='')));actual=[x[x['kunci'].lower()] for x in r[60:]];e=[]
+e.append(F(len({(i,j) for i in range(3) for j in range(4) if i==0 or j==0}),12))
+e.append(F(len({(i,j) for i in range(4) for j in range(4) if i<2 or j>=2}),16))
+a=[n for n in range(1,101) if F(n,4)-F(n,6)==2];assert a==[24];e.append(a[0])
+a=[n for n in range(1,101) if F(n,3)+F(n,5)==16];assert a==[30];e.append(a[0])
+e.append(F(12+9,36))
+e.append(F(len([n for n in range(25) if n%3==2]),25))
+e.append(16//2-12//4)
+e.append(next(n for n in range(1,49) if n%2==n%3==n%4==0))
+e.append(F((12-4)//2,(12-4)//2+(12-4)))
+e.append(F(12-4,12+12-4))
+e.append(9*3-8*2)
+e.append(F(24//2+24//3-4,24))
+e.append(F((24-24//4)//3,24))
+assert 6*F(1,18)==F(1,3) and 6*F(1,18)!=F(1,2)
+e.append('tidak, karena potongan baru tidak semuanya sama luas')
+assert F(2,6)==F(1,3);e.append('3 potong dan 1/3 utuh')
+e.append(max(F(1,d) for d in range(2,61) if 60%d==0 and 4<60//d<7))
+e.append(min(F(1,d) for d in range(2,101) if F(1,8)<F(1,d)<F(1,5)))
+assert F(1,4)/2==F(1,2)/4 and F(1,4)/2!=F(1,3)/3;e.append('potongan A dan B saja')
+e.append(sum(F(1,6)<F(1,d)<F(1,2) for d in range(2,11)))
+cards=[F(1,2),F(2,4),F(3,6),F(4,8),F(2,3)];e.append(sum(cards[i]==cards[j]==F(1,2) for i in range(5) for j in range(i+1,5)))
+e.append(F(24-12-8,24))
+left=24-6;left-=left//3;e.append(F(left,24))
+e.append((9+3)*2)
+e.append(F(60-20-15,60))
+e.append(F(3+4,12+12))
+e.append(F(4+2+1,4+4+4))
+e.append(F(24-12-6-3,24))
+a=[A for A in range(1,36) if F(A,4)==F(36-A,2)];assert a==[24];e.append(a[0])
+e.append(F(8,8+12))
+e.append(F(len(set(range(3,19,3))|set(range(4,19,4))),18))
+v=F(32)
+for _ in range(4):v/=2
+e.append(v)
+A=20;B=(A//2)*4;e.append(F(A,A+B))
+e.append(F(abs(24//3-(24//8)*3),24))
+e.append(F(12-6-(12-6)//3,12))
+read=40//5+40//4;read+=(40-read)//2;e.append(F(read,40))
+e.append(F(9-9//3,18))
+assert F(1+1,1+1+2+2)==F(1,3);e.append('karena panjang dicat 2 cm dari total 6 cm, dan empat bagian tidak sama panjang')
+e.append((F(60,6)/2-F(60,5)/3)/60)
+units=[F(1,2),F(1,3),F(1,4),F(1,6)];a=[(x,y) for x,y in itertools.combinations(units,2) if (x+y)*12==7];assert a==[(F(1,3),F(1,4))];e.append('1/3 dan 1/4')
+a=[n for n in range(1,101) if n%6==0 and n//2-(n//2)//3==8];assert a==[24];e.append(a[0])
+assert len(e)==40
+for i,(x,ans) in enumerate(zip(e,actual),61):
+ if isinstance(x,str):assert x==ans,(i,x,ans)
+ else:assert F(x)==F(ans),(i,x,ans)
+for i,x in enumerate(r,1):
+ options=[x[c] for c in 'abcd']
+ try:values=[F(y) for y in options]
+ except ValueError:continue
+ assert len(set(values))==4,(i,options)
+print(json.dumps({'hard_models_checked':40,'key_mismatches':0,'equivalent_option_duplicates':0}))

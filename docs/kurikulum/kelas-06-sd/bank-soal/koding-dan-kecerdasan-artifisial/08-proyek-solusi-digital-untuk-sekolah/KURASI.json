@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-24",
+  "status": "passed",
+  "subject": "koding-dan-kecerdasan-artifisial",
+  "material": 8,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "84e9beecdfa3f417f7f1675a1944eb377539946a78f04c50ee6e41ba75143cb3",
+  "alignment": "Proyek solusi digital sekolah: kebutuhan pengguna, rancangan, uji cabang, pengelolaan data, perubahan versi dan evaluasi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial/08-proyek-solusi-digital-untuk-sekolah/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "catatan lokal berkode rak",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "kode B2, jumlah 0",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "beri identitas transaksi",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "9",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "sepakati format jumlah",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tambahkan teks status",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "cabang penolakan dan pembatalan",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "tahan perluasan",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "expected": "9",
+      "reason": "Stale overwrite computes10−1, losing the earlier +2.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 4,
+      "offset": 2,
+      "expected": "11",
+      "reason": "Sequential intended operations10+2−1 retain both changes.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "expected": "kode B2, jumlah 0",
+      "reason": "Three validations checked on each offered input;0 is a valid count.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "case": 2,
+      "offset": 4,
+      "expected": "jumlah harus bilangan bulat",
+      "reason": "2.5 passes sign but fails integer constraint.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-4.json",
+  "editorial_findings_fixed": [
+    "Spasi angka, arah, koordinat dan satuan pada dua naskah awal diperbaiki secara terbatas.",
+    "Dua soal algoritma dasar dikembangkan menjadi penelusuran keadaan pena dan lintasan antara, bukan menyalin pertanyaan dasar.",
+    "Makna cabang selain itu diperjelas sebagai nilai yang mencapai cabang tersebut, bukan ungkapan lolos yang ambigu.",
+    "Uji perbedaan AND/OR dan negasi diperjelas dengan laporan masukan–keputusan agar tidak memiliki dua opsi benar.",
+    "Pengecoh pada sejumlah soal dipusatkan pada kegagalan pemeriksaan yang relevan; dua pilihan benar yang terlalu panjang diimbangi pilihan alternatif bermakna.",
+    "Opsi petugas membantu C diganti mengerjakan C agar tidak menyiratkan dua petugas pada tahap yang dibatasi satu petugas.",
+    "Label nomor dan bentuk pada diagram kartu dipisahkan setelah bertumpuk pada pratinjau."
+  ],
+  "source_review_limits": "420 dasar berasal dari paket kelas5 yang sudah terkurasi. Seluruh prompt dan kunci dasar dibaca untuk pemetaan prasyarat; isi, urutan opsi, kunci, penjelasan, ID dan versi diikat ke sumber tanpa diedit. Pemeriksaan tambahan hitungan dan kedua gambar dasar dilakukan. Tidak mengklaim penulisan atau kurasi manual penuh baru seluruh opsi dasar.",
+  "limits": [
+    "Label sulit editorial memakai penalaran kasus FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "320 sulit memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Koding dan KA adalah mapel pilihan; delapan materi mengikuti urutan tahunan aplikasi, bukan bab nasional baku.",
+    "Simulasi program dan model dalam soal memiliki aturan eksplisit; bukan klaim perilaku semua produk AI atau platform pemrograman.",
+    "Aturan izin dan batas tugas dinyatakan dalam kasus; pembahasan bukan penetapan hukum umum atas hak cipta hasil AI.",
+    "Pilihan ganda melengkapi, tidak menggantikan, praktik proyek, pemrograman visual dan penggunaan AI yang didampingi.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial/08-proyek-solusi-digital-untuk-sekolah/gambar/versi-stok.png",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 8,
+      "name": "versi-stok.png",
+      "sha256": "46f4a3aa61ba96b29af057487ab5643c9b915657097ea4a9c7433c20536c368a"
+    }
+  ]
+}

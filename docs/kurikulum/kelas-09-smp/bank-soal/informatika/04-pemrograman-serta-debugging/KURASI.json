@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "subject": "informatika",
+  "material": 4,
+  "questions": 100,
+  "source_sha256": "373686ea83bfb40193d567ec4decbb9b318d5319a9bba84f6f6ef96770fee978",
+  "sha256_csv": "1de52ce41a8a0fed0b7bb2cadcc0c5d2b4bbb95c0fcb01c964d23c854a69ab25",
+  "editorial": [
+    "Cakupan: debugging pseudocode dengan kontrak jelas, sentinel nol, batas indeks satu-based, operator logis, referensi daftar datar, keadaan antar-panggilan, penghentian, konversi gagal, variabel yang salah diperiksa, lintasan robot, dan maksimum negatif.",
+    "Pembacaan ulang memastikan nol penanda netral untuk jumlah tetapi bukan hitungan; hasil yang sama tidak otomatis membuktikan alur setara. Perubahan kontrak di setiap soal dinyatakan dan tidak bergantung soal lain.",
+    "Penelusuran memeriksa kondisi campuran and/or, batas tepat seratus, urutan tambah/periksa genap, riwayat panggilan, serta dua lintasan dengan keadaan akhir sama. Semua cuplikan pseudocode memakai konvensi yang dinyatakan, bukan ketergantungan versi Python.",
+    "Diagram versi salah diperiksa langsung: dua cabang kembali ke kondisi k<4, penambahan hanya pada cabang ganjil. Panah dan label dilihat pada ukuran penuh; petunjuk gambar cocok dengan teks."
+  ],
+  "selected_numeric_checks": 47,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ]
+}

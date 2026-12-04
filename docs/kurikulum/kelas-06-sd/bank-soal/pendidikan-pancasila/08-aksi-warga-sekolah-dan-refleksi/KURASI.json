@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "pendidikan-pancasila",
+  "material": 8,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "f3fc8b67c854bc010754e790710a160639e29c4e6c53e13eecced06ca2ccb3ba",
+  "alignment": "Aksi warga sekolah, pembagian peran, pelaksanaan, pertanggungjawaban, evaluasi dan refleksi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "pengecualian kebutuhan",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "membetulkan kategori",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "kelayakan",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "tanpa bukti",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tugas lain",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tanpa mengarang",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "pengaturan penyimpanan",
+      "status": "passed"
+    },
+    {
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "koreksi yang jelas",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/pendidikan-pancasila/08-aksi-warga-sekolah-dan-refleksi/gambar/pendidikan-pancasila-08-diagram.png",
+      "subject": "pendidikan-pancasila",
+      "material": 8,
+      "name": "pendidikan-pancasila-08-diagram.png",
+      "sha256": "955159339efe0ab35bca809549eb82ea7e21adc25f989156aec87bee6458eda2"
+    }
+  ]
+}

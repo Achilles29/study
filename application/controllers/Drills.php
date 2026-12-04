@@ -8,7 +8,7 @@ class Drills extends MY_Controller
  private function key($context){$s=$this->input->post('start_token',FALSE);if(!is_string($s)||!preg_match('/\A([a-f0-9]{32})\.([a-f0-9]{64})\z/',$s,$m)||!hash_equals(hash_hmac('sha256',$this->current_user['id'].':'.$context.':'.$m[1],$this->config->item('encryption_key')),$m[2])){show_error('Muat ulang formulir sebelum memulai.',400);exit;}return hash('sha256',$s);}
  public function index()
  {
-  $this->require_http_methods(array('GET','HEAD','POST'));$grade=study_learner_grade_filter($this->current_user);$error='';$values=array('grade_id'=>(string)(study_grades()[$grade]['id']??''),'subject_id'=>'','question_difficulty'=>'','count'=>'10','minutes'=>'20','option_shuffle'=>'1')+Practice_sheet::defaults();
+  $this->require_http_methods(array('GET','HEAD','POST'));$grade=study_learner_grade_filter($this->current_user);$error='';$values=array('grade_id'=>(string)(study_grades()[$grade]['id']??''),'subject_id'=>'','question_difficulty'=>'','question_kind'=>'mixed','count'=>'10','minutes'=>'20','option_shuffle'=>'1')+Practice_sheet::defaults();
   if($this->input->method(TRUE)==='POST'){
    foreach(array_keys($values) as $k){$values[$k]=$this->input->post($k,FALSE)??(Practice_sheet::defaults()[$k]??NULL);}$r=$this->Standalone_model->start($this->current_user,$values,$this->key('mandiri'));
    if($r['ok']){redirect('latihan/percobaan/'.$r['id'],'location',303);return;}$this->output->set_status_header($r['code']??503);$error=$r['message']??'Latihan belum dapat dimulai. Periksa isian dan riwayat sebelum mencoba lagi; jangan mengirim berulang.';

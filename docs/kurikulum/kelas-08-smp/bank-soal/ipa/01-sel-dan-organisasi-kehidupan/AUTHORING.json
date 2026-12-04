@@ -1,0 +1,2285 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang mengatur pertukaran zat dengan lingkungan ialah …",
+    "answer": "membran sel.",
+    "wrong": [
+      "inti sebagai pintu tunggal semua zat.",
+      "dinding sel sebagai pengganti seluruh membran.",
+      "ruang kosong tanpa pembatas."
+    ],
+    "explanation": "Membran sel menjadi batas selektif pertukaran zat; dinding sel bila ada tidak menggantikan seluruh fungsi membran.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang terutama menyimpan informasi genetik pada sel contoh ialah …",
+    "answer": "inti sel.",
+    "wrong": [
+      "dinding sel sebagai tempat seluruh gen.",
+      "cairan di luar preparat.",
+      "lensa mikroskop."
+    ],
+    "explanation": "Sel contoh berinti; sebagian besar DNA pada sel eukariot berada dalam inti. Pernyataan ini tidak menyebut setiap DNA hanya ada di inti.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "inti",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bagian tempat berbagai komponen sel berada dan banyak reaksi berlangsung disebut …",
+    "answer": "sitoplasma.",
+    "wrong": [
+      "lensa objektif.",
+      "udara di ruang kelas.",
+      "dinding kotak penyimpanan."
+    ],
+    "explanation": "Sitoplasma mencakup bagian sel di luar inti yang memuat cairan serta komponen sel; lensa bukan bagian sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sitoplasma",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Status dinding sel menurut pengamatan yang diberikan ialah …",
+    "answer": "tidak ditemukan.",
+    "wrong": [
+      "belum ada catatan sama sekali.",
+      "pasti hanya ada pada semua hewan.",
+      "hilang karena semua sel berinti."
+    ],
+    "explanation": "Gunakan catatan contoh yang dinyatakan, bukan menganggap inti dan dinding sel saling menggantikan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "catatan-dinding",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Preparat sel epitel pipi diamati dengan lensa okuler 10× dan objektif 30×. Berapa perbesaran total?",
+    "answer": "300",
+    "wrong": [
+      "301",
+      "299",
+      "302"
+    ],
+    "explanation": "Perbesaran total merupakan hasil kali perbesaran dua lensa, bukan penjumlahannya.",
+    "certificate": {
+      "kind": "magnification",
+      "ocular": 10,
+      "objective": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-perbesaran",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Kesimpulan umum tentang kedudukan sel yang sesuai ialah …",
+    "answer": "sel merupakan unit dasar kehidupan.",
+    "wrong": [
+      "setiap sel selalu sama dengan satu organ manusia.",
+      "semua sel harus mempunyai kloroplas.",
+      "organ lebih kecil daripada molekul penyusunnya."
+    ],
+    "explanation": "Sel adalah unit struktural dan fungsional dasar kehidupan; jaringan dan organ pada organisme multisel tersusun dari sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "unit-kehidupan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang mengatur pertukaran zat dengan lingkungan ialah …",
+    "answer": "membran sel.",
+    "wrong": [
+      "inti sebagai pintu tunggal semua zat.",
+      "dinding sel sebagai pengganti seluruh membran.",
+      "ruang kosong tanpa pembatas."
+    ],
+    "explanation": "Membran sel menjadi batas selektif pertukaran zat; dinding sel bila ada tidak menggantikan seluruh fungsi membran.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang terutama menyimpan informasi genetik pada sel contoh ialah …",
+    "answer": "inti sel.",
+    "wrong": [
+      "dinding sel sebagai tempat seluruh gen.",
+      "cairan di luar preparat.",
+      "lensa mikroskop."
+    ],
+    "explanation": "Sel contoh berinti; sebagian besar DNA pada sel eukariot berada dalam inti. Pernyataan ini tidak menyebut setiap DNA hanya ada di inti.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "inti",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bagian tempat berbagai komponen sel berada dan banyak reaksi berlangsung disebut …",
+    "answer": "sitoplasma.",
+    "wrong": [
+      "lensa objektif.",
+      "udara di ruang kelas.",
+      "dinding kotak penyimpanan."
+    ],
+    "explanation": "Sitoplasma mencakup bagian sel di luar inti yang memuat cairan serta komponen sel; lensa bukan bagian sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sitoplasma",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Status dinding sel menurut pengamatan yang diberikan ialah …",
+    "answer": "ditemukan.",
+    "wrong": [
+      "belum ada catatan sama sekali.",
+      "pasti hanya ada pada semua hewan.",
+      "hilang karena semua sel berinti."
+    ],
+    "explanation": "Gunakan catatan contoh yang dinyatakan, bukan menganggap inti dan dinding sel saling menggantikan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "catatan-dinding",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Preparat sel epidermis umbi bawang diamati dengan lensa okuler 10× dan objektif 40×. Berapa perbesaran total?",
+    "answer": "400",
+    "wrong": [
+      "401",
+      "399",
+      "402"
+    ],
+    "explanation": "Perbesaran total merupakan hasil kali perbesaran dua lensa, bukan penjumlahannya.",
+    "certificate": {
+      "kind": "magnification",
+      "ocular": 10,
+      "objective": 40
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-perbesaran",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Kesimpulan umum tentang kedudukan sel yang sesuai ialah …",
+    "answer": "sel merupakan unit dasar kehidupan.",
+    "wrong": [
+      "setiap sel selalu sama dengan satu organ manusia.",
+      "semua sel harus mempunyai kloroplas.",
+      "organ lebih kecil daripada molekul penyusunnya."
+    ],
+    "explanation": "Sel adalah unit struktural dan fungsional dasar kehidupan; jaringan dan organ pada organisme multisel tersusun dari sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "unit-kehidupan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang mengatur pertukaran zat dengan lingkungan ialah …",
+    "answer": "membran sel.",
+    "wrong": [
+      "inti sebagai pintu tunggal semua zat.",
+      "dinding sel sebagai pengganti seluruh membran.",
+      "ruang kosong tanpa pembatas."
+    ],
+    "explanation": "Membran sel menjadi batas selektif pertukaran zat; dinding sel bila ada tidak menggantikan seluruh fungsi membran.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang terutama menyimpan informasi genetik pada sel contoh ialah …",
+    "answer": "inti sel.",
+    "wrong": [
+      "dinding sel sebagai tempat seluruh gen.",
+      "cairan di luar preparat.",
+      "lensa mikroskop."
+    ],
+    "explanation": "Sel contoh berinti; sebagian besar DNA pada sel eukariot berada dalam inti. Pernyataan ini tidak menyebut setiap DNA hanya ada di inti.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "inti",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bagian tempat berbagai komponen sel berada dan banyak reaksi berlangsung disebut …",
+    "answer": "sitoplasma.",
+    "wrong": [
+      "lensa objektif.",
+      "udara di ruang kelas.",
+      "dinding kotak penyimpanan."
+    ],
+    "explanation": "Sitoplasma mencakup bagian sel di luar inti yang memuat cairan serta komponen sel; lensa bukan bagian sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sitoplasma",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Status dinding sel menurut pengamatan yang diberikan ialah …",
+    "answer": "ditemukan.",
+    "wrong": [
+      "belum ada catatan sama sekali.",
+      "pasti hanya ada pada semua hewan.",
+      "hilang karena semua sel berinti."
+    ],
+    "explanation": "Gunakan catatan contoh yang dinyatakan, bukan menganggap inti dan dinding sel saling menggantikan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "catatan-dinding",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Preparat sel daun hijau diamati dengan lensa okuler 10× dan objektif 50×. Berapa perbesaran total?",
+    "answer": "500",
+    "wrong": [
+      "501",
+      "499",
+      "502"
+    ],
+    "explanation": "Perbesaran total merupakan hasil kali perbesaran dua lensa, bukan penjumlahannya.",
+    "certificate": {
+      "kind": "magnification",
+      "ocular": 10,
+      "objective": 50
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-perbesaran",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Kesimpulan umum tentang kedudukan sel yang sesuai ialah …",
+    "answer": "sel merupakan unit dasar kehidupan.",
+    "wrong": [
+      "setiap sel selalu sama dengan satu organ manusia.",
+      "semua sel harus mempunyai kloroplas.",
+      "organ lebih kecil daripada molekul penyusunnya."
+    ],
+    "explanation": "Sel adalah unit struktural dan fungsional dasar kehidupan; jaringan dan organ pada organisme multisel tersusun dari sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "unit-kehidupan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang mengatur pertukaran zat dengan lingkungan ialah …",
+    "answer": "membran sel.",
+    "wrong": [
+      "inti sebagai pintu tunggal semua zat.",
+      "dinding sel sebagai pengganti seluruh membran.",
+      "ruang kosong tanpa pembatas."
+    ],
+    "explanation": "Membran sel menjadi batas selektif pertukaran zat; dinding sel bila ada tidak menggantikan seluruh fungsi membran.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang terutama menyimpan informasi genetik pada sel contoh ialah …",
+    "answer": "inti sel.",
+    "wrong": [
+      "dinding sel sebagai tempat seluruh gen.",
+      "cairan di luar preparat.",
+      "lensa mikroskop."
+    ],
+    "explanation": "Sel contoh berinti; sebagian besar DNA pada sel eukariot berada dalam inti. Pernyataan ini tidak menyebut setiap DNA hanya ada di inti.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "inti",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bagian tempat berbagai komponen sel berada dan banyak reaksi berlangsung disebut …",
+    "answer": "sitoplasma.",
+    "wrong": [
+      "lensa objektif.",
+      "udara di ruang kelas.",
+      "dinding kotak penyimpanan."
+    ],
+    "explanation": "Sitoplasma mencakup bagian sel di luar inti yang memuat cairan serta komponen sel; lensa bukan bagian sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sitoplasma",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Status dinding sel menurut pengamatan yang diberikan ialah …",
+    "answer": "ditemukan.",
+    "wrong": [
+      "belum ada catatan sama sekali.",
+      "pasti hanya ada pada semua hewan.",
+      "hilang karena semua sel berinti."
+    ],
+    "explanation": "Gunakan catatan contoh yang dinyatakan, bukan menganggap inti dan dinding sel saling menggantikan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "catatan-dinding",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Preparat sel rambut akar diamati dengan lensa okuler 10× dan objektif 60×. Berapa perbesaran total?",
+    "answer": "600",
+    "wrong": [
+      "601",
+      "599",
+      "602"
+    ],
+    "explanation": "Perbesaran total merupakan hasil kali perbesaran dua lensa, bukan penjumlahannya.",
+    "certificate": {
+      "kind": "magnification",
+      "ocular": 10,
+      "objective": 60
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-perbesaran",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Kesimpulan umum tentang kedudukan sel yang sesuai ialah …",
+    "answer": "sel merupakan unit dasar kehidupan.",
+    "wrong": [
+      "setiap sel selalu sama dengan satu organ manusia.",
+      "semua sel harus mempunyai kloroplas.",
+      "organ lebih kecil daripada molekul penyusunnya."
+    ],
+    "explanation": "Sel adalah unit struktural dan fungsional dasar kehidupan; jaringan dan organ pada organisme multisel tersusun dari sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "unit-kehidupan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang mengatur pertukaran zat dengan lingkungan ialah …",
+    "answer": "membran sel.",
+    "wrong": [
+      "inti sebagai pintu tunggal semua zat.",
+      "dinding sel sebagai pengganti seluruh membran.",
+      "ruang kosong tanpa pembatas."
+    ],
+    "explanation": "Membran sel menjadi batas selektif pertukaran zat; dinding sel bila ada tidak menggantikan seluruh fungsi membran.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Struktur yang terutama menyimpan informasi genetik pada sel contoh ialah …",
+    "answer": "inti sel.",
+    "wrong": [
+      "dinding sel sebagai tempat seluruh gen.",
+      "cairan di luar preparat.",
+      "lensa mikroskop."
+    ],
+    "explanation": "Sel contoh berinti; sebagian besar DNA pada sel eukariot berada dalam inti. Pernyataan ini tidak menyebut setiap DNA hanya ada di inti.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "inti",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bagian tempat berbagai komponen sel berada dan banyak reaksi berlangsung disebut …",
+    "answer": "sitoplasma.",
+    "wrong": [
+      "lensa objektif.",
+      "udara di ruang kelas.",
+      "dinding kotak penyimpanan."
+    ],
+    "explanation": "Sitoplasma mencakup bagian sel di luar inti yang memuat cairan serta komponen sel; lensa bukan bagian sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sitoplasma",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Status dinding sel menurut pengamatan yang diberikan ialah …",
+    "answer": "ditemukan.",
+    "wrong": [
+      "belum ada catatan sama sekali.",
+      "pasti hanya ada pada semua hewan.",
+      "hilang karena semua sel berinti."
+    ],
+    "explanation": "Gunakan catatan contoh yang dinyatakan, bukan menganggap inti dan dinding sel saling menggantikan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "catatan-dinding",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Preparat sel ragi diamati dengan lensa okuler 10× dan objektif 70×. Berapa perbesaran total?",
+    "answer": "700",
+    "wrong": [
+      "701",
+      "699",
+      "702"
+    ],
+    "explanation": "Perbesaran total merupakan hasil kali perbesaran dua lensa, bukan penjumlahannya.",
+    "certificate": {
+      "kind": "magnification",
+      "ocular": 10,
+      "objective": 70
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-perbesaran",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Kesimpulan umum tentang kedudukan sel yang sesuai ialah …",
+    "answer": "sel merupakan unit dasar kehidupan.",
+    "wrong": [
+      "setiap sel selalu sama dengan satu organ manusia.",
+      "semua sel harus mempunyai kloroplas.",
+      "organ lebih kecil daripada molekul penyusunnya."
+    ],
+    "explanation": "Sel adalah unit struktural dan fungsional dasar kehidupan; jaringan dan organ pada organisme multisel tersusun dari sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "unit-kehidupan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Mengapa ketiadaan kloroplas saja tidak cukup untuk menetapkan bahwa sampel berasal dari hewan?",
+    "answer": "sebagian sel tumbuhan dan sel jamur juga tidak berkloroplas.",
+    "wrong": [
+      "semua sel tanpa kloroplas pasti hewan.",
+      "kloroplas bukan pernah bagian sel.",
+      "warna preparat selalu menentukan kerajaan makhluk hidup."
+    ],
+    "explanation": "Sel akar atau umbi tumbuhan dan sel jamur memberi contoh mengapa satu ciri negatif tidak cukup untuk klasifikasi itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "kloroplas-tidak-universal",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Jika dinding sel ada, mengapa membran tetap diperlukan?",
+    "answer": "kedua struktur mempunyai fungsi yang tidak sama.",
+    "wrong": [
+      "dinding membuat pertukaran zat tidak perlu diatur.",
+      "inti otomatis berfungsi sebagai membran luar.",
+      "organisme tidak memerlukan batas sel."
+    ],
+    "explanation": "Dinding mendukung bentuk dan perlindungan; membran berperan selektif dalam pertukaran zat. Keberadaan satu tidak menghapus fungsi lain.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran-dinding",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pelajaran yang memakai preparat sel epitel pipi, kelas membandingkan banyak sel otot manusia dengan organ lambung. Sekumpulan sel otot sejenis yang bekerja bersama disebut …",
+    "answer": "jaringan otot.",
+    "wrong": [
+      "satu molekul lambung.",
+      "satu sistem pencernaan lengkap.",
+      "satu kloroplas besar."
+    ],
+    "explanation": "Jaringan tersusun dari sel-sel yang berhubungan dalam fungsi. Organ seperti lambung tersusun dari beberapa jenis jaringan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sel-ke-jaringan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada gambar sel epitel pipi, batang skala 10 µm digambar sepanjang 2 cm. Panjang sel pada gambar 3 cm dengan pembesaran seragam. Berapa panjang sel yang direpresentasikan dalam µm?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Gunakan rasio batang skala: setiap cm gambar mewakili lima mikrometer; tidak memakai panjang gambar sebagai ukuran asli.",
+    "certificate": {
+      "kind": "cell_scale",
+      "scale_micrometers": 10,
+      "scale_cm": 2,
+      "image_cm": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ukuran-dari-skala",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dalam pembahasan respirasi sel, struktur yang berkaitan erat dengan pembentukan banyak ATP pada sel eukariot ialah …",
+    "answer": "mitokondria.",
+    "wrong": [
+      "dinding sel sebagai pembuat semua ATP.",
+      "lensa okuler di luar sel.",
+      "kertas label preparat."
+    ],
+    "explanation": "Mitokondria berperan dalam respirasi sel dan pembentukan ATP; tidak berarti semua tahap atau seluruh ATP hanya berasal dari organel itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organel-energi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua jenis sel dalam satu organisme dapat berbeda bentuk terutama karena …",
+    "answer": "spesialisasi bentuk dan fungsi.",
+    "wrong": [
+      "semua sel pasti berasal dari kerajaan berbeda.",
+      "bentuk tidak pernah berkaitan fungsi.",
+      "satu organisme hanya boleh memiliki satu jenis sel."
+    ],
+    "explanation": "Organisme multisel memiliki sel terspesialisasi; perbedaan bentuk tidak langsung menunjukkan organisme berbeda.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "bukan-semua-sel-identik",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Mengapa ketiadaan kloroplas saja tidak cukup untuk menetapkan bahwa sampel berasal dari hewan?",
+    "answer": "sebagian sel tumbuhan dan sel jamur juga tidak berkloroplas.",
+    "wrong": [
+      "semua sel tanpa kloroplas pasti hewan.",
+      "kloroplas bukan pernah bagian sel.",
+      "warna preparat selalu menentukan kerajaan makhluk hidup."
+    ],
+    "explanation": "Sel akar atau umbi tumbuhan dan sel jamur memberi contoh mengapa satu ciri negatif tidak cukup untuk klasifikasi itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "kloroplas-tidak-universal",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Jika dinding sel ada, mengapa membran tetap diperlukan?",
+    "answer": "kedua struktur mempunyai fungsi yang tidak sama.",
+    "wrong": [
+      "dinding membuat pertukaran zat tidak perlu diatur.",
+      "inti otomatis berfungsi sebagai membran luar.",
+      "organisme tidak memerlukan batas sel."
+    ],
+    "explanation": "Dinding mendukung bentuk dan perlindungan; membran berperan selektif dalam pertukaran zat. Keberadaan satu tidak menghapus fungsi lain.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran-dinding",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pelajaran yang memakai preparat sel epidermis umbi bawang, kelas membandingkan banyak sel otot manusia dengan organ lambung. Sekumpulan sel otot sejenis yang bekerja bersama disebut …",
+    "answer": "jaringan otot.",
+    "wrong": [
+      "satu molekul lambung.",
+      "satu sistem pencernaan lengkap.",
+      "satu kloroplas besar."
+    ],
+    "explanation": "Jaringan tersusun dari sel-sel yang berhubungan dalam fungsi. Organ seperti lambung tersusun dari beberapa jenis jaringan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sel-ke-jaringan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada gambar sel epidermis umbi bawang, batang skala 10 µm digambar sepanjang 2 cm. Panjang sel pada gambar 4 cm dengan pembesaran seragam. Berapa panjang sel yang direpresentasikan dalam µm?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Gunakan rasio batang skala: setiap cm gambar mewakili lima mikrometer; tidak memakai panjang gambar sebagai ukuran asli.",
+    "certificate": {
+      "kind": "cell_scale",
+      "scale_micrometers": 10,
+      "scale_cm": 2,
+      "image_cm": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ukuran-dari-skala",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dalam pembahasan respirasi sel, struktur yang berkaitan erat dengan pembentukan banyak ATP pada sel eukariot ialah …",
+    "answer": "mitokondria.",
+    "wrong": [
+      "dinding sel sebagai pembuat semua ATP.",
+      "lensa okuler di luar sel.",
+      "kertas label preparat."
+    ],
+    "explanation": "Mitokondria berperan dalam respirasi sel dan pembentukan ATP; tidak berarti semua tahap atau seluruh ATP hanya berasal dari organel itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organel-energi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua jenis sel dalam satu organisme dapat berbeda bentuk terutama karena …",
+    "answer": "spesialisasi bentuk dan fungsi.",
+    "wrong": [
+      "semua sel pasti berasal dari kerajaan berbeda.",
+      "bentuk tidak pernah berkaitan fungsi.",
+      "satu organisme hanya boleh memiliki satu jenis sel."
+    ],
+    "explanation": "Organisme multisel memiliki sel terspesialisasi; perbedaan bentuk tidak langsung menunjukkan organisme berbeda.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "bukan-semua-sel-identik",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Mengapa ketiadaan kloroplas saja tidak cukup untuk menetapkan bahwa sampel berasal dari hewan?",
+    "answer": "sebagian sel tumbuhan dan sel jamur juga tidak berkloroplas.",
+    "wrong": [
+      "semua sel tanpa kloroplas pasti hewan.",
+      "kloroplas bukan pernah bagian sel.",
+      "warna preparat selalu menentukan kerajaan makhluk hidup."
+    ],
+    "explanation": "Sel akar atau umbi tumbuhan dan sel jamur memberi contoh mengapa satu ciri negatif tidak cukup untuk klasifikasi itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "kloroplas-tidak-universal",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Jika dinding sel ada, mengapa membran tetap diperlukan?",
+    "answer": "kedua struktur mempunyai fungsi yang tidak sama.",
+    "wrong": [
+      "dinding membuat pertukaran zat tidak perlu diatur.",
+      "inti otomatis berfungsi sebagai membran luar.",
+      "organisme tidak memerlukan batas sel."
+    ],
+    "explanation": "Dinding mendukung bentuk dan perlindungan; membran berperan selektif dalam pertukaran zat. Keberadaan satu tidak menghapus fungsi lain.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran-dinding",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pelajaran yang memakai preparat sel daun hijau, kelas membandingkan banyak sel otot manusia dengan organ lambung. Sekumpulan sel otot sejenis yang bekerja bersama disebut …",
+    "answer": "jaringan otot.",
+    "wrong": [
+      "satu molekul lambung.",
+      "satu sistem pencernaan lengkap.",
+      "satu kloroplas besar."
+    ],
+    "explanation": "Jaringan tersusun dari sel-sel yang berhubungan dalam fungsi. Organ seperti lambung tersusun dari beberapa jenis jaringan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sel-ke-jaringan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada gambar sel daun hijau, batang skala 10 µm digambar sepanjang 2 cm. Panjang sel pada gambar 5 cm dengan pembesaran seragam. Berapa panjang sel yang direpresentasikan dalam µm?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "24",
+      "27"
+    ],
+    "explanation": "Gunakan rasio batang skala: setiap cm gambar mewakili lima mikrometer; tidak memakai panjang gambar sebagai ukuran asli.",
+    "certificate": {
+      "kind": "cell_scale",
+      "scale_micrometers": 10,
+      "scale_cm": 2,
+      "image_cm": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ukuran-dari-skala",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dalam pembahasan respirasi sel, struktur yang berkaitan erat dengan pembentukan banyak ATP pada sel eukariot ialah …",
+    "answer": "mitokondria.",
+    "wrong": [
+      "dinding sel sebagai pembuat semua ATP.",
+      "lensa okuler di luar sel.",
+      "kertas label preparat."
+    ],
+    "explanation": "Mitokondria berperan dalam respirasi sel dan pembentukan ATP; tidak berarti semua tahap atau seluruh ATP hanya berasal dari organel itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organel-energi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua jenis sel dalam satu organisme dapat berbeda bentuk terutama karena …",
+    "answer": "spesialisasi bentuk dan fungsi.",
+    "wrong": [
+      "semua sel pasti berasal dari kerajaan berbeda.",
+      "bentuk tidak pernah berkaitan fungsi.",
+      "satu organisme hanya boleh memiliki satu jenis sel."
+    ],
+    "explanation": "Organisme multisel memiliki sel terspesialisasi; perbedaan bentuk tidak langsung menunjukkan organisme berbeda.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "bukan-semua-sel-identik",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Mengapa ketiadaan kloroplas saja tidak cukup untuk menetapkan bahwa sampel berasal dari hewan?",
+    "answer": "sebagian sel tumbuhan dan sel jamur juga tidak berkloroplas.",
+    "wrong": [
+      "semua sel tanpa kloroplas pasti hewan.",
+      "kloroplas bukan pernah bagian sel.",
+      "warna preparat selalu menentukan kerajaan makhluk hidup."
+    ],
+    "explanation": "Sel akar atau umbi tumbuhan dan sel jamur memberi contoh mengapa satu ciri negatif tidak cukup untuk klasifikasi itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "kloroplas-tidak-universal",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Jika dinding sel ada, mengapa membran tetap diperlukan?",
+    "answer": "kedua struktur mempunyai fungsi yang tidak sama.",
+    "wrong": [
+      "dinding membuat pertukaran zat tidak perlu diatur.",
+      "inti otomatis berfungsi sebagai membran luar.",
+      "organisme tidak memerlukan batas sel."
+    ],
+    "explanation": "Dinding mendukung bentuk dan perlindungan; membran berperan selektif dalam pertukaran zat. Keberadaan satu tidak menghapus fungsi lain.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran-dinding",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pelajaran yang memakai preparat sel rambut akar, kelas membandingkan banyak sel otot manusia dengan organ lambung. Sekumpulan sel otot sejenis yang bekerja bersama disebut …",
+    "answer": "jaringan otot.",
+    "wrong": [
+      "satu molekul lambung.",
+      "satu sistem pencernaan lengkap.",
+      "satu kloroplas besar."
+    ],
+    "explanation": "Jaringan tersusun dari sel-sel yang berhubungan dalam fungsi. Organ seperti lambung tersusun dari beberapa jenis jaringan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sel-ke-jaringan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada gambar sel rambut akar, batang skala 10 µm digambar sepanjang 2 cm. Panjang sel pada gambar 6 cm dengan pembesaran seragam. Berapa panjang sel yang direpresentasikan dalam µm?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Gunakan rasio batang skala: setiap cm gambar mewakili lima mikrometer; tidak memakai panjang gambar sebagai ukuran asli.",
+    "certificate": {
+      "kind": "cell_scale",
+      "scale_micrometers": 10,
+      "scale_cm": 2,
+      "image_cm": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ukuran-dari-skala",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dalam pembahasan respirasi sel, struktur yang berkaitan erat dengan pembentukan banyak ATP pada sel eukariot ialah …",
+    "answer": "mitokondria.",
+    "wrong": [
+      "dinding sel sebagai pembuat semua ATP.",
+      "lensa okuler di luar sel.",
+      "kertas label preparat."
+    ],
+    "explanation": "Mitokondria berperan dalam respirasi sel dan pembentukan ATP; tidak berarti semua tahap atau seluruh ATP hanya berasal dari organel itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organel-energi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua jenis sel dalam satu organisme dapat berbeda bentuk terutama karena …",
+    "answer": "spesialisasi bentuk dan fungsi.",
+    "wrong": [
+      "semua sel pasti berasal dari kerajaan berbeda.",
+      "bentuk tidak pernah berkaitan fungsi.",
+      "satu organisme hanya boleh memiliki satu jenis sel."
+    ],
+    "explanation": "Organisme multisel memiliki sel terspesialisasi; perbedaan bentuk tidak langsung menunjukkan organisme berbeda.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "bukan-semua-sel-identik",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Mengapa ketiadaan kloroplas saja tidak cukup untuk menetapkan bahwa sampel berasal dari hewan?",
+    "answer": "sebagian sel tumbuhan dan sel jamur juga tidak berkloroplas.",
+    "wrong": [
+      "semua sel tanpa kloroplas pasti hewan.",
+      "kloroplas bukan pernah bagian sel.",
+      "warna preparat selalu menentukan kerajaan makhluk hidup."
+    ],
+    "explanation": "Sel akar atau umbi tumbuhan dan sel jamur memberi contoh mengapa satu ciri negatif tidak cukup untuk klasifikasi itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "kloroplas-tidak-universal",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Jika dinding sel ada, mengapa membran tetap diperlukan?",
+    "answer": "kedua struktur mempunyai fungsi yang tidak sama.",
+    "wrong": [
+      "dinding membuat pertukaran zat tidak perlu diatur.",
+      "inti otomatis berfungsi sebagai membran luar.",
+      "organisme tidak memerlukan batas sel."
+    ],
+    "explanation": "Dinding mendukung bentuk dan perlindungan; membran berperan selektif dalam pertukaran zat. Keberadaan satu tidak menghapus fungsi lain.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "membran-dinding",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam pelajaran yang memakai preparat sel ragi, kelas membandingkan banyak sel otot manusia dengan organ lambung. Sekumpulan sel otot sejenis yang bekerja bersama disebut …",
+    "answer": "jaringan otot.",
+    "wrong": [
+      "satu molekul lambung.",
+      "satu sistem pencernaan lengkap.",
+      "satu kloroplas besar."
+    ],
+    "explanation": "Jaringan tersusun dari sel-sel yang berhubungan dalam fungsi. Organ seperti lambung tersusun dari beberapa jenis jaringan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "sel-ke-jaringan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada gambar sel ragi, batang skala 10 µm digambar sepanjang 2 cm. Panjang sel pada gambar 7 cm dengan pembesaran seragam. Berapa panjang sel yang direpresentasikan dalam µm?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "34",
+      "37"
+    ],
+    "explanation": "Gunakan rasio batang skala: setiap cm gambar mewakili lima mikrometer; tidak memakai panjang gambar sebagai ukuran asli.",
+    "certificate": {
+      "kind": "cell_scale",
+      "scale_micrometers": 10,
+      "scale_cm": 2,
+      "image_cm": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ukuran-dari-skala",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dalam pembahasan respirasi sel, struktur yang berkaitan erat dengan pembentukan banyak ATP pada sel eukariot ialah …",
+    "answer": "mitokondria.",
+    "wrong": [
+      "dinding sel sebagai pembuat semua ATP.",
+      "lensa okuler di luar sel.",
+      "kertas label preparat."
+    ],
+    "explanation": "Mitokondria berperan dalam respirasi sel dan pembentukan ATP; tidak berarti semua tahap atau seluruh ATP hanya berasal dari organel itu.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organel-energi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua jenis sel dalam satu organisme dapat berbeda bentuk terutama karena …",
+    "answer": "spesialisasi bentuk dan fungsi.",
+    "wrong": [
+      "semua sel pasti berasal dari kerajaan berbeda.",
+      "bentuk tidak pernah berkaitan fungsi.",
+      "satu organisme hanya boleh memiliki satu jenis sel."
+    ],
+    "explanation": "Organisme multisel memiliki sel terspesialisasi; perbedaan bentuk tidak langsung menunjukkan organisme berbeda.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "bukan-semua-sel-identik",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Satu irisan tipis tidak menampakkan inti. Mengapa belum sah menyatakan sel contoh pasti tidak berinti?",
+    "answer": "bidang irisan mungkin tidak melewati inti.",
+    "wrong": [
+      "setiap irisan wajib memuat seluruh organel.",
+      "inti yang tidak tampak pasti telah menjadi kloroplas.",
+      "pengamatan sebagian menghapus catatan preparat lain."
+    ],
+    "explanation": "Irisan hanya mewakili bagian tertentu; posisi bidang dan teknik preparasi dapat membatasi struktur yang terlihat.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "potongan-bukan-keseluruhan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk menelaah pertukaran zat pada sel epitel pipi, sel dimodelkan sebagai kubus sisi 3 satuan. Berapa rasio luas permukaan terhadap volume? Model ini tidak menganggap sel nyata berbentuk kubus sempurna.\n\n[GAMBAR: smp8-tahap1-ipa-01.png]",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Luas kubus 6a² dan volume a³. Rasionya 6/a; ukuran lebih besar mengubah rasio, bukan sekadar memperbesar kedua besaran sama kali.",
+    "certificate": {
+      "kind": "cell_surface_volume",
+      "side": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "luas-volume-model",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    },
+    "new_images": {
+      "smp8-tahap1-ipa-01.png": "/www/wwwroot/study/scripts/smp8_batch1/images/ipa-01.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sel P terlihat memiliki lebih banyak mitokondria daripada Q. Klaim yang paling hati-hati ialah …",
+    "answer": "perbedaan itu relevan dengan kebutuhan energi, tetapi laju ATP perlu bukti tambahan.",
+    "wrong": [
+      "laju ATP P pasti selalu dua kali Q.",
+      "Q tidak mungkin melakukan respirasi sel.",
+      "jumlah organel membuktikan semua kondisi metabolisme sama."
+    ],
+    "explanation": "Jumlah struktur memberi petunjuk fungsi, tetapi laju metabolisme juga bergantung kondisi dan tidak ditentukan satu hitungan saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-organel-bukti",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua sel terspesialisasi berbeda bentuk, tetapi keduanya menjalankan fungsi normal. Mengapa perbedaan bentuk belum membuktikan salah satunya rusak?",
+    "answer": "fungsi berbeda dapat didukung bentuk yang berbeda.",
+    "wrong": [
+      "semua sel normal wajib berbentuk bulat sama besar.",
+      "setiap bentuk berbeda berarti mutasi berbahaya.",
+      "bentuk tidak dapat diamati sama sekali."
+    ],
+    "explanation": "Variasi bentuk normal berkaitan spesialisasi. Penilaian kerusakan memerlukan bukti yang sesuai, bukan kemiripan rupa saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "diferensiasi-vs-kerusakan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada perbesaran awal, lebar bidang pandang untuk sel epitel pipi 600 µm. Perbesaran dinaikkan tiga kali dengan sistem optik yang sama. Dengan hubungan lebar berbanding terbalik perbesaran, berapa lebar bidang baru?",
+    "answer": "200",
+    "wrong": [
+      "201",
+      "199",
+      "202"
+    ],
+    "explanation": "Perbesaran tiga kali mempersempit lebar bidang menjadi sepertiganya. Ini model optik dengan asumsi yang dinyatakan.",
+    "certificate": {
+      "kind": "field_of_view",
+      "initial": 600,
+      "factor": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "lapangan-pandang",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sampel P diberi pewarna lebih pekat dan tampak lebih gelap daripada Q. Apa yang belum terbukti dari beda gelap itu?",
+    "answer": "bahwa aktivitas metabolisme P pasti lebih tinggi.",
+    "wrong": [
+      "bahwa perlakuan pewarna berbeda.",
+      "bahwa gambar dapat menunjukkan kontras berbeda.",
+      "bahwa cara preparasi perlu dicatat."
+    ],
+    "explanation": "Intensitas tampilan dipengaruhi preparasi; perbedaan warna tidak otomatis mengukur laju aktivitas sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "pewarnaan-bukan-aktivitas",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada diskusi setelah mengamati sel epitel pipi, murid menyatakan lambung hanyalah kumpulan satu jenis jaringan. Koreksi yang tepat ialah …",
+    "answer": "organ tersusun dari beberapa jaringan yang bekerja terkait.",
+    "wrong": [
+      "organ selalu hanya satu sel tanpa bagian lain.",
+      "jaringan tersusun dari beberapa sistem organ.",
+      "sistem organ selalu lebih sederhana daripada satu sel."
+    ],
+    "explanation": "Lambung memiliki beberapa jenis jaringan dan berhubungan dengan organ lain dalam sistem pencernaan; tingkatan organisasi tidak dipertukarkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organ-dan-sistem",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epitel pipi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel tidak ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bukti tambahan yang paling tepat untuk membandingkan struktur contoh dengan sel lain ialah …",
+    "answer": "pengamatan sebanding dengan metode dan batas deteksi yang dicatat.",
+    "wrong": [
+      "membandingkan foto tanpa mengetahui perbesarannya.",
+      "menganggap gambar paling besar berasal dari sel paling besar.",
+      "memilih warna yang paling menyerupai sampul buku."
+    ],
+    "explanation": "Perbandingan memerlukan acuan skala dan teknik yang sesuai; ukuran gambar atau warna tanpa konteks dapat menyesatkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ciri-tambahan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Satu irisan tipis tidak menampakkan inti. Mengapa belum sah menyatakan sel contoh pasti tidak berinti?",
+    "answer": "bidang irisan mungkin tidak melewati inti.",
+    "wrong": [
+      "setiap irisan wajib memuat seluruh organel.",
+      "inti yang tidak tampak pasti telah menjadi kloroplas.",
+      "pengamatan sebagian menghapus catatan preparat lain."
+    ],
+    "explanation": "Irisan hanya mewakili bagian tertentu; posisi bidang dan teknik preparasi dapat membatasi struktur yang terlihat.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "potongan-bukan-keseluruhan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk menelaah pertukaran zat pada sel epidermis umbi bawang, sel dimodelkan sebagai kubus sisi 4 satuan. Berapa rasio luas permukaan terhadap volume? Model ini tidak menganggap sel nyata berbentuk kubus sempurna.",
+    "answer": "3/2",
+    "wrong": [
+      "5/2",
+      "1/2",
+      "7/2"
+    ],
+    "explanation": "Luas kubus 6a² dan volume a³. Rasionya 6/a; ukuran lebih besar mengubah rasio, bukan sekadar memperbesar kedua besaran sama kali.",
+    "certificate": {
+      "kind": "cell_surface_volume",
+      "side": 4
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "luas-volume-model",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sel P terlihat memiliki lebih banyak mitokondria daripada Q. Klaim yang paling hati-hati ialah …",
+    "answer": "perbedaan itu relevan dengan kebutuhan energi, tetapi laju ATP perlu bukti tambahan.",
+    "wrong": [
+      "laju ATP P pasti selalu dua kali Q.",
+      "Q tidak mungkin melakukan respirasi sel.",
+      "jumlah organel membuktikan semua kondisi metabolisme sama."
+    ],
+    "explanation": "Jumlah struktur memberi petunjuk fungsi, tetapi laju metabolisme juga bergantung kondisi dan tidak ditentukan satu hitungan saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-organel-bukti",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua sel terspesialisasi berbeda bentuk, tetapi keduanya menjalankan fungsi normal. Mengapa perbedaan bentuk belum membuktikan salah satunya rusak?",
+    "answer": "fungsi berbeda dapat didukung bentuk yang berbeda.",
+    "wrong": [
+      "semua sel normal wajib berbentuk bulat sama besar.",
+      "setiap bentuk berbeda berarti mutasi berbahaya.",
+      "bentuk tidak dapat diamati sama sekali."
+    ],
+    "explanation": "Variasi bentuk normal berkaitan spesialisasi. Penilaian kerusakan memerlukan bukti yang sesuai, bukan kemiripan rupa saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "diferensiasi-vs-kerusakan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada perbesaran awal, lebar bidang pandang untuk sel epidermis umbi bawang 600 µm. Perbesaran dinaikkan tiga kali dengan sistem optik yang sama. Dengan hubungan lebar berbanding terbalik perbesaran, berapa lebar bidang baru?",
+    "answer": "200",
+    "wrong": [
+      "201",
+      "199",
+      "202"
+    ],
+    "explanation": "Perbesaran tiga kali mempersempit lebar bidang menjadi sepertiganya. Ini model optik dengan asumsi yang dinyatakan.",
+    "certificate": {
+      "kind": "field_of_view",
+      "initial": 600,
+      "factor": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "lapangan-pandang",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sampel P diberi pewarna lebih pekat dan tampak lebih gelap daripada Q. Apa yang belum terbukti dari beda gelap itu?",
+    "answer": "bahwa aktivitas metabolisme P pasti lebih tinggi.",
+    "wrong": [
+      "bahwa perlakuan pewarna berbeda.",
+      "bahwa gambar dapat menunjukkan kontras berbeda.",
+      "bahwa cara preparasi perlu dicatat."
+    ],
+    "explanation": "Intensitas tampilan dipengaruhi preparasi; perbedaan warna tidak otomatis mengukur laju aktivitas sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "pewarnaan-bukan-aktivitas",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada diskusi setelah mengamati sel epidermis umbi bawang, murid menyatakan lambung hanyalah kumpulan satu jenis jaringan. Koreksi yang tepat ialah …",
+    "answer": "organ tersusun dari beberapa jaringan yang bekerja terkait.",
+    "wrong": [
+      "organ selalu hanya satu sel tanpa bagian lain.",
+      "jaringan tersusun dari beberapa sistem organ.",
+      "sistem organ selalu lebih sederhana daripada satu sel."
+    ],
+    "explanation": "Lambung memiliki beberapa jenis jaringan dan berhubungan dengan organ lain dalam sistem pencernaan; tingkatan organisasi tidak dipertukarkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organ-dan-sistem",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel epidermis umbi bawang, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bukti tambahan yang paling tepat untuk membandingkan struktur contoh dengan sel lain ialah …",
+    "answer": "pengamatan sebanding dengan metode dan batas deteksi yang dicatat.",
+    "wrong": [
+      "membandingkan foto tanpa mengetahui perbesarannya.",
+      "menganggap gambar paling besar berasal dari sel paling besar.",
+      "memilih warna yang paling menyerupai sampul buku."
+    ],
+    "explanation": "Perbandingan memerlukan acuan skala dan teknik yang sesuai; ukuran gambar atau warna tanpa konteks dapat menyesatkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ciri-tambahan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Satu irisan tipis tidak menampakkan inti. Mengapa belum sah menyatakan sel contoh pasti tidak berinti?",
+    "answer": "bidang irisan mungkin tidak melewati inti.",
+    "wrong": [
+      "setiap irisan wajib memuat seluruh organel.",
+      "inti yang tidak tampak pasti telah menjadi kloroplas.",
+      "pengamatan sebagian menghapus catatan preparat lain."
+    ],
+    "explanation": "Irisan hanya mewakili bagian tertentu; posisi bidang dan teknik preparasi dapat membatasi struktur yang terlihat.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "potongan-bukan-keseluruhan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk menelaah pertukaran zat pada sel daun hijau, sel dimodelkan sebagai kubus sisi 5 satuan. Berapa rasio luas permukaan terhadap volume? Model ini tidak menganggap sel nyata berbentuk kubus sempurna.",
+    "answer": "6/5",
+    "wrong": [
+      "11/5",
+      "1/5",
+      "16/5"
+    ],
+    "explanation": "Luas kubus 6a² dan volume a³. Rasionya 6/a; ukuran lebih besar mengubah rasio, bukan sekadar memperbesar kedua besaran sama kali.",
+    "certificate": {
+      "kind": "cell_surface_volume",
+      "side": 5
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "luas-volume-model",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sel P terlihat memiliki lebih banyak mitokondria daripada Q. Klaim yang paling hati-hati ialah …",
+    "answer": "perbedaan itu relevan dengan kebutuhan energi, tetapi laju ATP perlu bukti tambahan.",
+    "wrong": [
+      "laju ATP P pasti selalu dua kali Q.",
+      "Q tidak mungkin melakukan respirasi sel.",
+      "jumlah organel membuktikan semua kondisi metabolisme sama."
+    ],
+    "explanation": "Jumlah struktur memberi petunjuk fungsi, tetapi laju metabolisme juga bergantung kondisi dan tidak ditentukan satu hitungan saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-organel-bukti",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua sel terspesialisasi berbeda bentuk, tetapi keduanya menjalankan fungsi normal. Mengapa perbedaan bentuk belum membuktikan salah satunya rusak?",
+    "answer": "fungsi berbeda dapat didukung bentuk yang berbeda.",
+    "wrong": [
+      "semua sel normal wajib berbentuk bulat sama besar.",
+      "setiap bentuk berbeda berarti mutasi berbahaya.",
+      "bentuk tidak dapat diamati sama sekali."
+    ],
+    "explanation": "Variasi bentuk normal berkaitan spesialisasi. Penilaian kerusakan memerlukan bukti yang sesuai, bukan kemiripan rupa saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "diferensiasi-vs-kerusakan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada perbesaran awal, lebar bidang pandang untuk sel daun hijau 600 µm. Perbesaran dinaikkan tiga kali dengan sistem optik yang sama. Dengan hubungan lebar berbanding terbalik perbesaran, berapa lebar bidang baru?",
+    "answer": "200",
+    "wrong": [
+      "201",
+      "199",
+      "202"
+    ],
+    "explanation": "Perbesaran tiga kali mempersempit lebar bidang menjadi sepertiganya. Ini model optik dengan asumsi yang dinyatakan.",
+    "certificate": {
+      "kind": "field_of_view",
+      "initial": 600,
+      "factor": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "lapangan-pandang",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sampel P diberi pewarna lebih pekat dan tampak lebih gelap daripada Q. Apa yang belum terbukti dari beda gelap itu?",
+    "answer": "bahwa aktivitas metabolisme P pasti lebih tinggi.",
+    "wrong": [
+      "bahwa perlakuan pewarna berbeda.",
+      "bahwa gambar dapat menunjukkan kontras berbeda.",
+      "bahwa cara preparasi perlu dicatat."
+    ],
+    "explanation": "Intensitas tampilan dipengaruhi preparasi; perbedaan warna tidak otomatis mengukur laju aktivitas sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "pewarnaan-bukan-aktivitas",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada diskusi setelah mengamati sel daun hijau, murid menyatakan lambung hanyalah kumpulan satu jenis jaringan. Koreksi yang tepat ialah …",
+    "answer": "organ tersusun dari beberapa jaringan yang bekerja terkait.",
+    "wrong": [
+      "organ selalu hanya satu sel tanpa bagian lain.",
+      "jaringan tersusun dari beberapa sistem organ.",
+      "sistem organ selalu lebih sederhana daripada satu sel."
+    ],
+    "explanation": "Lambung memiliki beberapa jenis jaringan dan berhubungan dengan organ lain dalam sistem pencernaan; tingkatan organisasi tidak dipertukarkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organ-dan-sistem",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel daun hijau, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bukti tambahan yang paling tepat untuk membandingkan struktur contoh dengan sel lain ialah …",
+    "answer": "pengamatan sebanding dengan metode dan batas deteksi yang dicatat.",
+    "wrong": [
+      "membandingkan foto tanpa mengetahui perbesarannya.",
+      "menganggap gambar paling besar berasal dari sel paling besar.",
+      "memilih warna yang paling menyerupai sampul buku."
+    ],
+    "explanation": "Perbandingan memerlukan acuan skala dan teknik yang sesuai; ukuran gambar atau warna tanpa konteks dapat menyesatkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ciri-tambahan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Satu irisan tipis tidak menampakkan inti. Mengapa belum sah menyatakan sel contoh pasti tidak berinti?",
+    "answer": "bidang irisan mungkin tidak melewati inti.",
+    "wrong": [
+      "setiap irisan wajib memuat seluruh organel.",
+      "inti yang tidak tampak pasti telah menjadi kloroplas.",
+      "pengamatan sebagian menghapus catatan preparat lain."
+    ],
+    "explanation": "Irisan hanya mewakili bagian tertentu; posisi bidang dan teknik preparasi dapat membatasi struktur yang terlihat.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "potongan-bukan-keseluruhan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk menelaah pertukaran zat pada sel rambut akar, sel dimodelkan sebagai kubus sisi 6 satuan. Berapa rasio luas permukaan terhadap volume? Model ini tidak menganggap sel nyata berbentuk kubus sempurna.",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Luas kubus 6a² dan volume a³. Rasionya 6/a; ukuran lebih besar mengubah rasio, bukan sekadar memperbesar kedua besaran sama kali.",
+    "certificate": {
+      "kind": "cell_surface_volume",
+      "side": 6
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "luas-volume-model",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sel P terlihat memiliki lebih banyak mitokondria daripada Q. Klaim yang paling hati-hati ialah …",
+    "answer": "perbedaan itu relevan dengan kebutuhan energi, tetapi laju ATP perlu bukti tambahan.",
+    "wrong": [
+      "laju ATP P pasti selalu dua kali Q.",
+      "Q tidak mungkin melakukan respirasi sel.",
+      "jumlah organel membuktikan semua kondisi metabolisme sama."
+    ],
+    "explanation": "Jumlah struktur memberi petunjuk fungsi, tetapi laju metabolisme juga bergantung kondisi dan tidak ditentukan satu hitungan saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-organel-bukti",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua sel terspesialisasi berbeda bentuk, tetapi keduanya menjalankan fungsi normal. Mengapa perbedaan bentuk belum membuktikan salah satunya rusak?",
+    "answer": "fungsi berbeda dapat didukung bentuk yang berbeda.",
+    "wrong": [
+      "semua sel normal wajib berbentuk bulat sama besar.",
+      "setiap bentuk berbeda berarti mutasi berbahaya.",
+      "bentuk tidak dapat diamati sama sekali."
+    ],
+    "explanation": "Variasi bentuk normal berkaitan spesialisasi. Penilaian kerusakan memerlukan bukti yang sesuai, bukan kemiripan rupa saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "diferensiasi-vs-kerusakan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada perbesaran awal, lebar bidang pandang untuk sel rambut akar 600 µm. Perbesaran dinaikkan tiga kali dengan sistem optik yang sama. Dengan hubungan lebar berbanding terbalik perbesaran, berapa lebar bidang baru?",
+    "answer": "200",
+    "wrong": [
+      "201",
+      "199",
+      "202"
+    ],
+    "explanation": "Perbesaran tiga kali mempersempit lebar bidang menjadi sepertiganya. Ini model optik dengan asumsi yang dinyatakan.",
+    "certificate": {
+      "kind": "field_of_view",
+      "initial": 600,
+      "factor": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "lapangan-pandang",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sampel P diberi pewarna lebih pekat dan tampak lebih gelap daripada Q. Apa yang belum terbukti dari beda gelap itu?",
+    "answer": "bahwa aktivitas metabolisme P pasti lebih tinggi.",
+    "wrong": [
+      "bahwa perlakuan pewarna berbeda.",
+      "bahwa gambar dapat menunjukkan kontras berbeda.",
+      "bahwa cara preparasi perlu dicatat."
+    ],
+    "explanation": "Intensitas tampilan dipengaruhi preparasi; perbedaan warna tidak otomatis mengukur laju aktivitas sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "pewarnaan-bukan-aktivitas",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada diskusi setelah mengamati sel rambut akar, murid menyatakan lambung hanyalah kumpulan satu jenis jaringan. Koreksi yang tepat ialah …",
+    "answer": "organ tersusun dari beberapa jaringan yang bekerja terkait.",
+    "wrong": [
+      "organ selalu hanya satu sel tanpa bagian lain.",
+      "jaringan tersusun dari beberapa sistem organ.",
+      "sistem organ selalu lebih sederhana daripada satu sel."
+    ],
+    "explanation": "Lambung memiliki beberapa jenis jaringan dan berhubungan dengan organ lain dalam sistem pencernaan; tingkatan organisasi tidak dipertukarkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organ-dan-sistem",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel rambut akar, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bukti tambahan yang paling tepat untuk membandingkan struktur contoh dengan sel lain ialah …",
+    "answer": "pengamatan sebanding dengan metode dan batas deteksi yang dicatat.",
+    "wrong": [
+      "membandingkan foto tanpa mengetahui perbesarannya.",
+      "menganggap gambar paling besar berasal dari sel paling besar.",
+      "memilih warna yang paling menyerupai sampul buku."
+    ],
+    "explanation": "Perbandingan memerlukan acuan skala dan teknik yang sesuai; ukuran gambar atau warna tanpa konteks dapat menyesatkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ciri-tambahan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Satu irisan tipis tidak menampakkan inti. Mengapa belum sah menyatakan sel contoh pasti tidak berinti?",
+    "answer": "bidang irisan mungkin tidak melewati inti.",
+    "wrong": [
+      "setiap irisan wajib memuat seluruh organel.",
+      "inti yang tidak tampak pasti telah menjadi kloroplas.",
+      "pengamatan sebagian menghapus catatan preparat lain."
+    ],
+    "explanation": "Irisan hanya mewakili bagian tertentu; posisi bidang dan teknik preparasi dapat membatasi struktur yang terlihat.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "potongan-bukan-keseluruhan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Untuk menelaah pertukaran zat pada sel ragi, sel dimodelkan sebagai kubus sisi 7 satuan. Berapa rasio luas permukaan terhadap volume? Model ini tidak menganggap sel nyata berbentuk kubus sempurna.",
+    "answer": "6/7",
+    "wrong": [
+      "13/7",
+      "20/7",
+      "27/7"
+    ],
+    "explanation": "Luas kubus 6a² dan volume a³. Rasionya 6/a; ukuran lebih besar mengubah rasio, bukan sekadar memperbesar kedua besaran sama kali.",
+    "certificate": {
+      "kind": "cell_surface_volume",
+      "side": 7
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "luas-volume-model",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sel P terlihat memiliki lebih banyak mitokondria daripada Q. Klaim yang paling hati-hati ialah …",
+    "answer": "perbedaan itu relevan dengan kebutuhan energi, tetapi laju ATP perlu bukti tambahan.",
+    "wrong": [
+      "laju ATP P pasti selalu dua kali Q.",
+      "Q tidak mungkin melakukan respirasi sel.",
+      "jumlah organel membuktikan semua kondisi metabolisme sama."
+    ],
+    "explanation": "Jumlah struktur memberi petunjuk fungsi, tetapi laju metabolisme juga bergantung kondisi dan tidak ditentukan satu hitungan saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "jumlah-organel-bukti",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Dua sel terspesialisasi berbeda bentuk, tetapi keduanya menjalankan fungsi normal. Mengapa perbedaan bentuk belum membuktikan salah satunya rusak?",
+    "answer": "fungsi berbeda dapat didukung bentuk yang berbeda.",
+    "wrong": [
+      "semua sel normal wajib berbentuk bulat sama besar.",
+      "setiap bentuk berbeda berarti mutasi berbahaya.",
+      "bentuk tidak dapat diamati sama sekali."
+    ],
+    "explanation": "Variasi bentuk normal berkaitan spesialisasi. Penilaian kerusakan memerlukan bukti yang sesuai, bukan kemiripan rupa saja.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "diferensiasi-vs-kerusakan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada perbesaran awal, lebar bidang pandang untuk sel ragi 600 µm. Perbesaran dinaikkan tiga kali dengan sistem optik yang sama. Dengan hubungan lebar berbanding terbalik perbesaran, berapa lebar bidang baru?",
+    "answer": "200",
+    "wrong": [
+      "201",
+      "199",
+      "202"
+    ],
+    "explanation": "Perbesaran tiga kali mempersempit lebar bidang menjadi sepertiganya. Ini model optik dengan asumsi yang dinyatakan.",
+    "certificate": {
+      "kind": "field_of_view",
+      "initial": 600,
+      "factor": 3
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "lapangan-pandang",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Sampel P diberi pewarna lebih pekat dan tampak lebih gelap daripada Q. Apa yang belum terbukti dari beda gelap itu?",
+    "answer": "bahwa aktivitas metabolisme P pasti lebih tinggi.",
+    "wrong": [
+      "bahwa perlakuan pewarna berbeda.",
+      "bahwa gambar dapat menunjukkan kontras berbeda.",
+      "bahwa cara preparasi perlu dicatat."
+    ],
+    "explanation": "Intensitas tampilan dipengaruhi preparasi; perbedaan warna tidak otomatis mengukur laju aktivitas sel.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "pewarnaan-bukan-aktivitas",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada diskusi setelah mengamati sel ragi, murid menyatakan lambung hanyalah kumpulan satu jenis jaringan. Koreksi yang tepat ialah …",
+    "answer": "organ tersusun dari beberapa jaringan yang bekerja terkait.",
+    "wrong": [
+      "organ selalu hanya satu sel tanpa bagian lain.",
+      "jaringan tersusun dari beberapa sistem organ.",
+      "sistem organ selalu lebih sederhana daripada satu sel."
+    ],
+    "explanation": "Lambung memiliki beberapa jenis jaringan dan berhubungan dengan organ lain dalam sistem pencernaan; tingkatan organisasi tidak dipertukarkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "organ-dan-sistem",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada preparat sel ragi, guru memperlihatkan membran sel, sitoplasma, dan inti. Dinding sel ditemukan; kloroplas tidak ditemukan. Catatan ini tentang contoh yang diperiksa, bukan semua jenis sel kelompoknya. Bukti tambahan yang paling tepat untuk membandingkan struktur contoh dengan sel lain ialah …",
+    "answer": "pengamatan sebanding dengan metode dan batas deteksi yang dicatat.",
+    "wrong": [
+      "membandingkan foto tanpa mengetahui perbesarannya.",
+      "menganggap gambar paling besar berasal dari sel paling besar.",
+      "memilih warna yang paling menyerupai sampul buku."
+    ],
+    "explanation": "Perbandingan memerlukan acuan skala dan teknik yang sesuai; ukuran gambar atau warna tanpa konteks dapat menyesatkan.",
+    "certificate": null,
+    "source": {
+      "kind": "baru",
+      "subject": "ipa",
+      "grade": "smp_8",
+      "material": 1,
+      "design": "ciri-tambahan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/science_bank.py",
+      "authoring_file_sha256": "9cea76e7828fa6e3c06849e8519fa23401cf4176fa160f8ea747f7ce4b42456a"
+    }
+  }
+]

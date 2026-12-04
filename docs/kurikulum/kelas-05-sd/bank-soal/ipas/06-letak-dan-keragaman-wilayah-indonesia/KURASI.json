@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "subject": "ipas",
+  "grade": "sd_5",
+  "material": "Letak dan keragaman wilayah Indonesia",
+  "semester": "2",
+  "questions": 100,
+  "csv_sha256": "ec7ca567e4551065880e7bd90051fd1eff33431374979e021b8e3aed5e564d57",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/ipas/06-letak-dan-keragaman-wilayah-indonesia/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "scope_bound_items": 100,
+  "numeric_certificates": 0,
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 6,
+      "question_sha256": "6e862b1fa5dcb60809bcb1f56b90f9280a766178adc7e8b2ff81300c189d1224",
+      "expected_answer": "2 jam",
+      "calculation": "11-1-8",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 6,
+      "question_sha256": "6ab738b4ccd280ac51678220f2bc72763ed24c5bf6485cbd730f503180da77c0",
+      "expected_answer": "15.00 WIT",
+      "calculation": "11+1+1+2",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 6,
+      "question_sha256": "37229a00a94456936f26dfe847b7002a3ae514a32654308524eba985e4c9cc3c",
+      "expected_answer": "1,5 km",
+      "calculation": "F(3*50000,100000)",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 6,
+      "question_sha256": "c076af70e6f00f4cf4749f0d5d37c838fee07a3c3fca3f3341b63c19cfb1c8d0",
+      "expected_answer": "3,5 km",
+      "calculation": "F((3+4)*50000,100000)",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 6,
+      "question_sha256": "88b7d724f1b06c0b7bacf2a9db6a0c2924d97d184550ce695f1898b79f108b4f",
+      "expected_answer": "P 50 orang per km², Q 30 orang per km²",
+      "calculation": "(100//2,150//5)",
+      "factual_source": null,
+      "result": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Mapel dan materi dicocokkan dengan rancangan kelas 5/Fase C.",
+    "Naskah, pilihan, satu kunci dan pembahasan ditinjau saat penulisan dan kurasi ulang.",
+    "Keadaan angka/syarat dan keterbacaan gambar diperiksa; kesalahan draf dicatat pada acuan kurasi."
+  ],
+  "limits": [
+    "Checks document bounded calculations, explicit factual anchors, and editorial curation; not an absolute guarantee or empirical difficulty calibration."
+  ]
+}

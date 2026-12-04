@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "subject": "pjok",
+  "material": 1,
+  "questions": 100,
+  "source_sha256": "6dda3dc4024512bffa0ed05ef6f322fe10f8b6ec1c7d746b457b2703e30445d0",
+  "sha256_csv": "c95f632bf072a6931f65ca9ff9300fe78876d0aed1e26054d9fb30967e90588b",
+  "editorial": [
+    "Telaah kesesuaian: seluruh soal tetap tentang taktik permainan beregu, transisi, ruang, komunikasi, aturan modifikasi, dan evaluasi latihan.",
+    "Kurasi awal mengganti seluruh 40 draf sulit yang terlalu condong ke kombinatorika/probabilitas dengan analisis situasi olahraga; draf itu belum pernah diimpor.",
+    "Kurasi kunci: memilih keputusan berdasarkan informasi eksplisit; jalur lanjutan yang belum diketahui tidak dianggap pasti terbuka; pengamatan pendek tidak dijadikan jaminan universal.",
+    "Aturan tiga detik, tiga sentuhan, nonkontak, dan kewajiban setiap pemain menerima dinyatakan sebagai aturan latihan. Tidak menyamakan semuanya dengan regulasi pertandingan resmi."
+  ],
+  "selected_numeric_checks": 2,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ]
+}

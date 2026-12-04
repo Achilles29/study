@@ -1,0 +1,4542 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nFungsi aturan dalam kasus ini terutama ialah ….",
+    "answer": "mengoordinasikan penggunaan sumber daya bersama",
+    "wrong": [
+      "membuat satu orang selalu bebas dari kewajiban",
+      "menghapus semua pengguna",
+      "mengganti catatan dengan dugaan"
+    ],
+    "explanation": "Aturan membantu menata tindakan antarorang agar penggunaan bersama tidak hanya bergantung kehendak satu pihak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "fungsi-0",
+      "variant": 1,
+      "case_family": "fungsi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nMengapa pihak terdampak perlu dikenali?",
+    "answer": "kebutuhan dan dampak keputusan tidak terbatas pada pengurus",
+    "wrong": [
+      "hanya pengurus yang memiliki martabat",
+      "semua pengguna pasti mempunyai kebutuhan identik",
+      "orang yang tidak hadir tidak pernah terdampak"
+    ],
+    "explanation": "Lembaga melayani hubungan sosial; dampak dapat dirasakan pihak di luar pembuat keputusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pihak-0",
+      "variant": 1,
+      "case_family": "pihak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCatatan keputusan berguna agar ….",
+    "answer": "alasan dan pelaksanaan dapat ditelusuri",
+    "wrong": [
+      "semua data pribadi diumumkan tanpa kebutuhan",
+      "setiap keluhan hilang otomatis",
+      "pengurus bebas mengubah sejarah diam-diam"
+    ],
+    "explanation": "Dokumentasi mendukung akuntabilitas dan evaluasi, dengan informasi pribadi dibatasi sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "catatan-0",
+      "variant": 1,
+      "case_family": "catatan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCara keluhan yang baik seharusnya ….",
+    "answer": "dapat digunakan tanpa harus dekat dengan pengurus",
+    "wrong": [
+      "hanya terbuka untuk keluarga ketua",
+      "mengharuskan ejekan publik",
+      "menolak setiap masukan berbeda"
+    ],
+    "explanation": "Akses pada pengaduan perlu adil dan aman; kedekatan pribadi bukan syarat legitimasi keluhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "keluhan-0",
+      "variant": 1,
+      "case_family": "keluhan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPembagian tugas pengurus sebaiknya ….",
+    "answer": "jelas agar tanggung jawab pelaksanaan diketahui",
+    "wrong": [
+      "sengaja tidak ditulis agar tak dapat diperiksa",
+      "selalu berubah tanpa pemberitahuan",
+      "hanya mengikuti suara paling keras"
+    ],
+    "explanation": "Kejelasan peran membantu koordinasi dan penelusuran ketika kegiatan tidak berjalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tugas-0",
+      "variant": 1,
+      "case_family": "tugas",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nKeikutsertaan satu kelompok dalam mengelola sumber bersama ….",
+    "answer": "tidak otomatis menghapus hak pihak terdampak lain",
+    "wrong": [
+      "membuat semua orang lain kehilangan suara",
+      "menjamin semua keputusan pasti benar",
+      "menghapus kebutuhan aturan"
+    ],
+    "explanation": "Pengelolaan bersama tetap perlu memperhatikan pihak yang menggunakan atau terdampak sumber daya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "hak-0",
+      "variant": 1,
+      "case_family": "hak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nFungsi aturan dalam kasus ini terutama ialah ….",
+    "answer": "mengoordinasikan penggunaan sumber daya bersama",
+    "wrong": [
+      "membuat satu orang selalu bebas dari kewajiban",
+      "menghapus semua pengguna",
+      "mengganti catatan dengan dugaan"
+    ],
+    "explanation": "Aturan membantu menata tindakan antarorang agar penggunaan bersama tidak hanya bergantung kehendak satu pihak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "fungsi-1",
+      "variant": 2,
+      "case_family": "fungsi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nMengapa pihak terdampak perlu dikenali?",
+    "answer": "kebutuhan dan dampak keputusan tidak terbatas pada pengurus",
+    "wrong": [
+      "hanya pengurus yang memiliki martabat",
+      "semua pengguna pasti mempunyai kebutuhan identik",
+      "orang yang tidak hadir tidak pernah terdampak"
+    ],
+    "explanation": "Lembaga melayani hubungan sosial; dampak dapat dirasakan pihak di luar pembuat keputusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pihak-1",
+      "variant": 2,
+      "case_family": "pihak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCatatan keputusan berguna agar ….",
+    "answer": "alasan dan pelaksanaan dapat ditelusuri",
+    "wrong": [
+      "semua data pribadi diumumkan tanpa kebutuhan",
+      "setiap keluhan hilang otomatis",
+      "pengurus bebas mengubah sejarah diam-diam"
+    ],
+    "explanation": "Dokumentasi mendukung akuntabilitas dan evaluasi, dengan informasi pribadi dibatasi sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "catatan-1",
+      "variant": 2,
+      "case_family": "catatan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCara keluhan yang baik seharusnya ….",
+    "answer": "dapat digunakan tanpa harus dekat dengan pengurus",
+    "wrong": [
+      "hanya terbuka untuk keluarga ketua",
+      "mengharuskan ejekan publik",
+      "menolak setiap masukan berbeda"
+    ],
+    "explanation": "Akses pada pengaduan perlu adil dan aman; kedekatan pribadi bukan syarat legitimasi keluhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "keluhan-1",
+      "variant": 2,
+      "case_family": "keluhan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPembagian tugas pengurus sebaiknya ….",
+    "answer": "jelas agar tanggung jawab pelaksanaan diketahui",
+    "wrong": [
+      "sengaja tidak ditulis agar tak dapat diperiksa",
+      "selalu berubah tanpa pemberitahuan",
+      "hanya mengikuti suara paling keras"
+    ],
+    "explanation": "Kejelasan peran membantu koordinasi dan penelusuran ketika kegiatan tidak berjalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tugas-1",
+      "variant": 2,
+      "case_family": "tugas",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nKeikutsertaan satu kelompok dalam mengelola sumber bersama ….",
+    "answer": "tidak otomatis menghapus hak pihak terdampak lain",
+    "wrong": [
+      "membuat semua orang lain kehilangan suara",
+      "menjamin semua keputusan pasti benar",
+      "menghapus kebutuhan aturan"
+    ],
+    "explanation": "Pengelolaan bersama tetap perlu memperhatikan pihak yang menggunakan atau terdampak sumber daya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "hak-1",
+      "variant": 2,
+      "case_family": "hak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nFungsi aturan dalam kasus ini terutama ialah ….",
+    "answer": "mengoordinasikan penggunaan sumber daya bersama",
+    "wrong": [
+      "membuat satu orang selalu bebas dari kewajiban",
+      "menghapus semua pengguna",
+      "mengganti catatan dengan dugaan"
+    ],
+    "explanation": "Aturan membantu menata tindakan antarorang agar penggunaan bersama tidak hanya bergantung kehendak satu pihak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "fungsi-2",
+      "variant": 3,
+      "case_family": "fungsi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nMengapa pihak terdampak perlu dikenali?",
+    "answer": "kebutuhan dan dampak keputusan tidak terbatas pada pengurus",
+    "wrong": [
+      "hanya pengurus yang memiliki martabat",
+      "semua pengguna pasti mempunyai kebutuhan identik",
+      "orang yang tidak hadir tidak pernah terdampak"
+    ],
+    "explanation": "Lembaga melayani hubungan sosial; dampak dapat dirasakan pihak di luar pembuat keputusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pihak-2",
+      "variant": 3,
+      "case_family": "pihak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCatatan keputusan berguna agar ….",
+    "answer": "alasan dan pelaksanaan dapat ditelusuri",
+    "wrong": [
+      "semua data pribadi diumumkan tanpa kebutuhan",
+      "setiap keluhan hilang otomatis",
+      "pengurus bebas mengubah sejarah diam-diam"
+    ],
+    "explanation": "Dokumentasi mendukung akuntabilitas dan evaluasi, dengan informasi pribadi dibatasi sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "catatan-2",
+      "variant": 3,
+      "case_family": "catatan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCara keluhan yang baik seharusnya ….",
+    "answer": "dapat digunakan tanpa harus dekat dengan pengurus",
+    "wrong": [
+      "hanya terbuka untuk keluarga ketua",
+      "mengharuskan ejekan publik",
+      "menolak setiap masukan berbeda"
+    ],
+    "explanation": "Akses pada pengaduan perlu adil dan aman; kedekatan pribadi bukan syarat legitimasi keluhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "keluhan-2",
+      "variant": 3,
+      "case_family": "keluhan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPembagian tugas pengurus sebaiknya ….",
+    "answer": "jelas agar tanggung jawab pelaksanaan diketahui",
+    "wrong": [
+      "sengaja tidak ditulis agar tak dapat diperiksa",
+      "selalu berubah tanpa pemberitahuan",
+      "hanya mengikuti suara paling keras"
+    ],
+    "explanation": "Kejelasan peran membantu koordinasi dan penelusuran ketika kegiatan tidak berjalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tugas-2",
+      "variant": 3,
+      "case_family": "tugas",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nKeikutsertaan satu kelompok dalam mengelola sumber bersama ….",
+    "answer": "tidak otomatis menghapus hak pihak terdampak lain",
+    "wrong": [
+      "membuat semua orang lain kehilangan suara",
+      "menjamin semua keputusan pasti benar",
+      "menghapus kebutuhan aturan"
+    ],
+    "explanation": "Pengelolaan bersama tetap perlu memperhatikan pihak yang menggunakan atau terdampak sumber daya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "hak-2",
+      "variant": 3,
+      "case_family": "hak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nFungsi aturan dalam kasus ini terutama ialah ….",
+    "answer": "mengoordinasikan penggunaan sumber daya bersama",
+    "wrong": [
+      "membuat satu orang selalu bebas dari kewajiban",
+      "menghapus semua pengguna",
+      "mengganti catatan dengan dugaan"
+    ],
+    "explanation": "Aturan membantu menata tindakan antarorang agar penggunaan bersama tidak hanya bergantung kehendak satu pihak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "fungsi-3",
+      "variant": 4,
+      "case_family": "fungsi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nMengapa pihak terdampak perlu dikenali?",
+    "answer": "kebutuhan dan dampak keputusan tidak terbatas pada pengurus",
+    "wrong": [
+      "hanya pengurus yang memiliki martabat",
+      "semua pengguna pasti mempunyai kebutuhan identik",
+      "orang yang tidak hadir tidak pernah terdampak"
+    ],
+    "explanation": "Lembaga melayani hubungan sosial; dampak dapat dirasakan pihak di luar pembuat keputusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pihak-3",
+      "variant": 4,
+      "case_family": "pihak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCatatan keputusan berguna agar ….",
+    "answer": "alasan dan pelaksanaan dapat ditelusuri",
+    "wrong": [
+      "semua data pribadi diumumkan tanpa kebutuhan",
+      "setiap keluhan hilang otomatis",
+      "pengurus bebas mengubah sejarah diam-diam"
+    ],
+    "explanation": "Dokumentasi mendukung akuntabilitas dan evaluasi, dengan informasi pribadi dibatasi sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "catatan-3",
+      "variant": 4,
+      "case_family": "catatan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCara keluhan yang baik seharusnya ….",
+    "answer": "dapat digunakan tanpa harus dekat dengan pengurus",
+    "wrong": [
+      "hanya terbuka untuk keluarga ketua",
+      "mengharuskan ejekan publik",
+      "menolak setiap masukan berbeda"
+    ],
+    "explanation": "Akses pada pengaduan perlu adil dan aman; kedekatan pribadi bukan syarat legitimasi keluhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "keluhan-3",
+      "variant": 4,
+      "case_family": "keluhan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPembagian tugas pengurus sebaiknya ….",
+    "answer": "jelas agar tanggung jawab pelaksanaan diketahui",
+    "wrong": [
+      "sengaja tidak ditulis agar tak dapat diperiksa",
+      "selalu berubah tanpa pemberitahuan",
+      "hanya mengikuti suara paling keras"
+    ],
+    "explanation": "Kejelasan peran membantu koordinasi dan penelusuran ketika kegiatan tidak berjalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tugas-3",
+      "variant": 4,
+      "case_family": "tugas",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nKeikutsertaan satu kelompok dalam mengelola sumber bersama ….",
+    "answer": "tidak otomatis menghapus hak pihak terdampak lain",
+    "wrong": [
+      "membuat semua orang lain kehilangan suara",
+      "menjamin semua keputusan pasti benar",
+      "menghapus kebutuhan aturan"
+    ],
+    "explanation": "Pengelolaan bersama tetap perlu memperhatikan pihak yang menggunakan atau terdampak sumber daya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "hak-3",
+      "variant": 4,
+      "case_family": "hak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nFungsi aturan dalam kasus ini terutama ialah ….",
+    "answer": "mengoordinasikan penggunaan sumber daya bersama",
+    "wrong": [
+      "membuat satu orang selalu bebas dari kewajiban",
+      "menghapus semua pengguna",
+      "mengganti catatan dengan dugaan"
+    ],
+    "explanation": "Aturan membantu menata tindakan antarorang agar penggunaan bersama tidak hanya bergantung kehendak satu pihak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "fungsi-4",
+      "variant": 5,
+      "case_family": "fungsi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nMengapa pihak terdampak perlu dikenali?",
+    "answer": "kebutuhan dan dampak keputusan tidak terbatas pada pengurus",
+    "wrong": [
+      "hanya pengurus yang memiliki martabat",
+      "semua pengguna pasti mempunyai kebutuhan identik",
+      "orang yang tidak hadir tidak pernah terdampak"
+    ],
+    "explanation": "Lembaga melayani hubungan sosial; dampak dapat dirasakan pihak di luar pembuat keputusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pihak-4",
+      "variant": 5,
+      "case_family": "pihak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCatatan keputusan berguna agar ….",
+    "answer": "alasan dan pelaksanaan dapat ditelusuri",
+    "wrong": [
+      "semua data pribadi diumumkan tanpa kebutuhan",
+      "setiap keluhan hilang otomatis",
+      "pengurus bebas mengubah sejarah diam-diam"
+    ],
+    "explanation": "Dokumentasi mendukung akuntabilitas dan evaluasi, dengan informasi pribadi dibatasi sesuai kebutuhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "catatan-4",
+      "variant": 5,
+      "case_family": "catatan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nCara keluhan yang baik seharusnya ….",
+    "answer": "dapat digunakan tanpa harus dekat dengan pengurus",
+    "wrong": [
+      "hanya terbuka untuk keluarga ketua",
+      "mengharuskan ejekan publik",
+      "menolak setiap masukan berbeda"
+    ],
+    "explanation": "Akses pada pengaduan perlu adil dan aman; kedekatan pribadi bukan syarat legitimasi keluhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "keluhan-4",
+      "variant": 5,
+      "case_family": "keluhan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPembagian tugas pengurus sebaiknya ….",
+    "answer": "jelas agar tanggung jawab pelaksanaan diketahui",
+    "wrong": [
+      "sengaja tidak ditulis agar tak dapat diperiksa",
+      "selalu berubah tanpa pemberitahuan",
+      "hanya mengikuti suara paling keras"
+    ],
+    "explanation": "Kejelasan peran membantu koordinasi dan penelusuran ketika kegiatan tidak berjalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tugas-4",
+      "variant": 5,
+      "case_family": "tugas",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nKeikutsertaan satu kelompok dalam mengelola sumber bersama ….",
+    "answer": "tidak otomatis menghapus hak pihak terdampak lain",
+    "wrong": [
+      "membuat semua orang lain kehilangan suara",
+      "menjamin semua keputusan pasti benar",
+      "menghapus kebutuhan aturan"
+    ],
+    "explanation": "Pengelolaan bersama tetap perlu memperhatikan pihak yang menggunakan atau terdampak sumber daya.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "hak-4",
+      "variant": 5,
+      "case_family": "hak",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan irigasi tertulis jelas, tetapi pelanggaran sering dibiarkan. Analisis yang tepat ialah ….",
+    "answer": "mutu aturan perlu dinilai bersama pelaksanaan dan tindak lanjut",
+    "wrong": [
+      "aturan tertulis pasti cukup tanpa tindakan",
+      "semua pengguna pasti melanggar",
+      "catatan tidak perlu dibaca"
+    ],
+    "explanation": "Lembaga bukan hanya teks aturan; kepatuhan, pengawasan, dan proses tindak lanjut memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pelaksanaan-0",
+      "variant": 1,
+      "case_family": "pelaksanaan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus irigasi hanya mendengar pihak yang hadir paling sering. Risikonya ialah ….",
+    "answer": "kebutuhan pihak yang sulit hadir dapat terabaikan",
+    "wrong": [
+      "semua kepentingan pasti terwakili",
+      "ketidakhadiran selalu berarti tidak butuh",
+      "keluhan tidak pernah relevan"
+    ],
+    "explanation": "Partisipasi dipengaruhi waktu dan akses; frekuensi hadir bukan ukuran tunggal kebutuhan atau hak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dominasi-0",
+      "variant": 1,
+      "case_family": "dominasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nDua kelompok pengguna irigasi berselisih tentang giliran. Langkah awal paling relevan ialah ….",
+    "answer": "memeriksa aturan, catatan penggunaan, dan kebutuhan kedua pihak",
+    "wrong": [
+      "langsung menyalahkan kelompok yang lebih kecil",
+      "menghapus semua jadwal tanpa pengganti",
+      "menentukan pemenang dari nama kelompok"
+    ],
+    "explanation": "Penyelesaian berbasis aturan dan data lebih adil daripada prasangka jumlah atau kedekatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "konflik-0",
+      "variant": 1,
+      "case_family": "konflik",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nBeberapa pengguna irigasi memperoleh manfaat tetapi tidak ikut tugas yang disepakati. Apa yang perlu dibahas?",
+    "answer": "kejelasan kewajiban, hambatan berpartisipasi, dan pembagian beban",
+    "wrong": [
+      "bahwa semua yang absen pasti malas",
+      "bahwa manfaat tidak perlu aturan",
+      "bahwa identitas keluarga menentukan hak"
+    ],
+    "explanation": "Masalah tindakan kolektif perlu memeriksa aturan dan hambatan nyata; label moral saja tidak menjelaskan semua keadaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "insentif-0",
+      "variant": 1,
+      "case_family": "insentif",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus irigasi menyatakan berhasil karena rapat sering dilakukan. Bukti tambahan yang lebih dekat dengan hasil ialah ….",
+    "answer": "apakah layanan dan penggunaan sumber memenuhi tujuan serta keluhan ditangani",
+    "wrong": [
+      "jumlah foto rapat saja",
+      "ukuran spanduk saja",
+      "banyaknya pujian tanpa keterangan"
+    ],
+    "explanation": "Frekuensi kegiatan merupakan keluaran proses, bukan otomatis hasil bagi pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "evaluasi-0",
+      "variant": 1,
+      "case_family": "evaluasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: irigasi mengelola air saluran. Pihak yang terdampak meliputi petani hulu dan hilir. Aturan awal memuat jadwal giliran dan pemeriksaan aliran. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan baru irigasi membantu sebagian pengguna tetapi menyulitkan pihak lain. Tindak lanjut yang tepat ialah ….",
+    "answer": "menilai dampak berbeda dan menguji penyesuaian yang tetap memenuhi tujuan",
+    "wrong": [
+      "mengabaikan pihak yang kesulitan karena jumlahnya kecil",
+      "menyatakan semua dampak identik",
+      "menghapus bukti yang tidak sesuai"
+    ],
+    "explanation": "Keadilan pengelolaan membutuhkan pemeriksaan dampak distribusi, bukan rata-rata atau mayoritas saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perbaikan-0",
+      "variant": 1,
+      "case_family": "perbaikan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan perpustakaan warga tertulis jelas, tetapi pelanggaran sering dibiarkan. Analisis yang tepat ialah ….",
+    "answer": "mutu aturan perlu dinilai bersama pelaksanaan dan tindak lanjut",
+    "wrong": [
+      "aturan tertulis pasti cukup tanpa tindakan",
+      "semua pengguna pasti melanggar",
+      "catatan tidak perlu dibaca"
+    ],
+    "explanation": "Lembaga bukan hanya teks aturan; kepatuhan, pengawasan, dan proses tindak lanjut memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pelaksanaan-1",
+      "variant": 2,
+      "case_family": "pelaksanaan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus perpustakaan warga hanya mendengar pihak yang hadir paling sering. Risikonya ialah ….",
+    "answer": "kebutuhan pihak yang sulit hadir dapat terabaikan",
+    "wrong": [
+      "semua kepentingan pasti terwakili",
+      "ketidakhadiran selalu berarti tidak butuh",
+      "keluhan tidak pernah relevan"
+    ],
+    "explanation": "Partisipasi dipengaruhi waktu dan akses; frekuensi hadir bukan ukuran tunggal kebutuhan atau hak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dominasi-1",
+      "variant": 2,
+      "case_family": "dominasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nDua kelompok pengguna perpustakaan warga berselisih tentang giliran. Langkah awal paling relevan ialah ….",
+    "answer": "memeriksa aturan, catatan penggunaan, dan kebutuhan kedua pihak",
+    "wrong": [
+      "langsung menyalahkan kelompok yang lebih kecil",
+      "menghapus semua jadwal tanpa pengganti",
+      "menentukan pemenang dari nama kelompok"
+    ],
+    "explanation": "Penyelesaian berbasis aturan dan data lebih adil daripada prasangka jumlah atau kedekatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "konflik-1",
+      "variant": 2,
+      "case_family": "konflik",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nBeberapa pengguna perpustakaan warga memperoleh manfaat tetapi tidak ikut tugas yang disepakati. Apa yang perlu dibahas?",
+    "answer": "kejelasan kewajiban, hambatan berpartisipasi, dan pembagian beban",
+    "wrong": [
+      "bahwa semua yang absen pasti malas",
+      "bahwa manfaat tidak perlu aturan",
+      "bahwa identitas keluarga menentukan hak"
+    ],
+    "explanation": "Masalah tindakan kolektif perlu memeriksa aturan dan hambatan nyata; label moral saja tidak menjelaskan semua keadaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "insentif-1",
+      "variant": 2,
+      "case_family": "insentif",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus perpustakaan warga menyatakan berhasil karena rapat sering dilakukan. Bukti tambahan yang lebih dekat dengan hasil ialah ….",
+    "answer": "apakah layanan dan penggunaan sumber memenuhi tujuan serta keluhan ditangani",
+    "wrong": [
+      "jumlah foto rapat saja",
+      "ukuran spanduk saja",
+      "banyaknya pujian tanpa keterangan"
+    ],
+    "explanation": "Frekuensi kegiatan merupakan keluaran proses, bukan otomatis hasil bagi pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "evaluasi-1",
+      "variant": 2,
+      "case_family": "evaluasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: perpustakaan warga mengelola buku bersama. Pihak yang terdampak meliputi peminjam dan pengelola. Aturan awal memuat pencatatan pinjam dan pengembalian. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan baru perpustakaan warga membantu sebagian pengguna tetapi menyulitkan pihak lain. Tindak lanjut yang tepat ialah ….",
+    "answer": "menilai dampak berbeda dan menguji penyesuaian yang tetap memenuhi tujuan",
+    "wrong": [
+      "mengabaikan pihak yang kesulitan karena jumlahnya kecil",
+      "menyatakan semua dampak identik",
+      "menghapus bukti yang tidak sesuai"
+    ],
+    "explanation": "Keadilan pengelolaan membutuhkan pemeriksaan dampak distribusi, bukan rata-rata atau mayoritas saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perbaikan-1",
+      "variant": 2,
+      "case_family": "perbaikan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan kebun bersama tertulis jelas, tetapi pelanggaran sering dibiarkan. Analisis yang tepat ialah ….",
+    "answer": "mutu aturan perlu dinilai bersama pelaksanaan dan tindak lanjut",
+    "wrong": [
+      "aturan tertulis pasti cukup tanpa tindakan",
+      "semua pengguna pasti melanggar",
+      "catatan tidak perlu dibaca"
+    ],
+    "explanation": "Lembaga bukan hanya teks aturan; kepatuhan, pengawasan, dan proses tindak lanjut memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pelaksanaan-2",
+      "variant": 3,
+      "case_family": "pelaksanaan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus kebun bersama hanya mendengar pihak yang hadir paling sering. Risikonya ialah ….",
+    "answer": "kebutuhan pihak yang sulit hadir dapat terabaikan",
+    "wrong": [
+      "semua kepentingan pasti terwakili",
+      "ketidakhadiran selalu berarti tidak butuh",
+      "keluhan tidak pernah relevan"
+    ],
+    "explanation": "Partisipasi dipengaruhi waktu dan akses; frekuensi hadir bukan ukuran tunggal kebutuhan atau hak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dominasi-2",
+      "variant": 3,
+      "case_family": "dominasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nDua kelompok pengguna kebun bersama berselisih tentang giliran. Langkah awal paling relevan ialah ….",
+    "answer": "memeriksa aturan, catatan penggunaan, dan kebutuhan kedua pihak",
+    "wrong": [
+      "langsung menyalahkan kelompok yang lebih kecil",
+      "menghapus semua jadwal tanpa pengganti",
+      "menentukan pemenang dari nama kelompok"
+    ],
+    "explanation": "Penyelesaian berbasis aturan dan data lebih adil daripada prasangka jumlah atau kedekatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "konflik-2",
+      "variant": 3,
+      "case_family": "konflik",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nBeberapa pengguna kebun bersama memperoleh manfaat tetapi tidak ikut tugas yang disepakati. Apa yang perlu dibahas?",
+    "answer": "kejelasan kewajiban, hambatan berpartisipasi, dan pembagian beban",
+    "wrong": [
+      "bahwa semua yang absen pasti malas",
+      "bahwa manfaat tidak perlu aturan",
+      "bahwa identitas keluarga menentukan hak"
+    ],
+    "explanation": "Masalah tindakan kolektif perlu memeriksa aturan dan hambatan nyata; label moral saja tidak menjelaskan semua keadaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "insentif-2",
+      "variant": 3,
+      "case_family": "insentif",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus kebun bersama menyatakan berhasil karena rapat sering dilakukan. Bukti tambahan yang lebih dekat dengan hasil ialah ….",
+    "answer": "apakah layanan dan penggunaan sumber memenuhi tujuan serta keluhan ditangani",
+    "wrong": [
+      "jumlah foto rapat saja",
+      "ukuran spanduk saja",
+      "banyaknya pujian tanpa keterangan"
+    ],
+    "explanation": "Frekuensi kegiatan merupakan keluaran proses, bukan otomatis hasil bagi pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "evaluasi-2",
+      "variant": 3,
+      "case_family": "evaluasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: kebun bersama mengelola petak dan alat kebun. Pihak yang terdampak meliputi kelompok penanam dan penjaga alat. Aturan awal memuat jadwal perawatan dan catatan alat. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan baru kebun bersama membantu sebagian pengguna tetapi menyulitkan pihak lain. Tindak lanjut yang tepat ialah ….",
+    "answer": "menilai dampak berbeda dan menguji penyesuaian yang tetap memenuhi tujuan",
+    "wrong": [
+      "mengabaikan pihak yang kesulitan karena jumlahnya kecil",
+      "menyatakan semua dampak identik",
+      "menghapus bukti yang tidak sesuai"
+    ],
+    "explanation": "Keadilan pengelolaan membutuhkan pemeriksaan dampak distribusi, bukan rata-rata atau mayoritas saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perbaikan-2",
+      "variant": 3,
+      "case_family": "perbaikan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan pasar komunitas tertulis jelas, tetapi pelanggaran sering dibiarkan. Analisis yang tepat ialah ….",
+    "answer": "mutu aturan perlu dinilai bersama pelaksanaan dan tindak lanjut",
+    "wrong": [
+      "aturan tertulis pasti cukup tanpa tindakan",
+      "semua pengguna pasti melanggar",
+      "catatan tidak perlu dibaca"
+    ],
+    "explanation": "Lembaga bukan hanya teks aturan; kepatuhan, pengawasan, dan proses tindak lanjut memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pelaksanaan-3",
+      "variant": 4,
+      "case_family": "pelaksanaan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus pasar komunitas hanya mendengar pihak yang hadir paling sering. Risikonya ialah ….",
+    "answer": "kebutuhan pihak yang sulit hadir dapat terabaikan",
+    "wrong": [
+      "semua kepentingan pasti terwakili",
+      "ketidakhadiran selalu berarti tidak butuh",
+      "keluhan tidak pernah relevan"
+    ],
+    "explanation": "Partisipasi dipengaruhi waktu dan akses; frekuensi hadir bukan ukuran tunggal kebutuhan atau hak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dominasi-3",
+      "variant": 4,
+      "case_family": "dominasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nDua kelompok pengguna pasar komunitas berselisih tentang giliran. Langkah awal paling relevan ialah ….",
+    "answer": "memeriksa aturan, catatan penggunaan, dan kebutuhan kedua pihak",
+    "wrong": [
+      "langsung menyalahkan kelompok yang lebih kecil",
+      "menghapus semua jadwal tanpa pengganti",
+      "menentukan pemenang dari nama kelompok"
+    ],
+    "explanation": "Penyelesaian berbasis aturan dan data lebih adil daripada prasangka jumlah atau kedekatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "konflik-3",
+      "variant": 4,
+      "case_family": "konflik",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nBeberapa pengguna pasar komunitas memperoleh manfaat tetapi tidak ikut tugas yang disepakati. Apa yang perlu dibahas?",
+    "answer": "kejelasan kewajiban, hambatan berpartisipasi, dan pembagian beban",
+    "wrong": [
+      "bahwa semua yang absen pasti malas",
+      "bahwa manfaat tidak perlu aturan",
+      "bahwa identitas keluarga menentukan hak"
+    ],
+    "explanation": "Masalah tindakan kolektif perlu memeriksa aturan dan hambatan nyata; label moral saja tidak menjelaskan semua keadaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "insentif-3",
+      "variant": 4,
+      "case_family": "insentif",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus pasar komunitas menyatakan berhasil karena rapat sering dilakukan. Bukti tambahan yang lebih dekat dengan hasil ialah ….",
+    "answer": "apakah layanan dan penggunaan sumber memenuhi tujuan serta keluhan ditangani",
+    "wrong": [
+      "jumlah foto rapat saja",
+      "ukuran spanduk saja",
+      "banyaknya pujian tanpa keterangan"
+    ],
+    "explanation": "Frekuensi kegiatan merupakan keluaran proses, bukan otomatis hasil bagi pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "evaluasi-3",
+      "variant": 4,
+      "case_family": "evaluasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: pasar komunitas mengelola tempat berdagang. Pihak yang terdampak meliputi pedagang dan pengguna jalan. Aturan awal memuat penataan tempat dan jalur yang disepakati. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan baru pasar komunitas membantu sebagian pengguna tetapi menyulitkan pihak lain. Tindak lanjut yang tepat ialah ….",
+    "answer": "menilai dampak berbeda dan menguji penyesuaian yang tetap memenuhi tujuan",
+    "wrong": [
+      "mengabaikan pihak yang kesulitan karena jumlahnya kecil",
+      "menyatakan semua dampak identik",
+      "menghapus bukti yang tidak sesuai"
+    ],
+    "explanation": "Keadilan pengelolaan membutuhkan pemeriksaan dampak distribusi, bukan rata-rata atau mayoritas saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perbaikan-3",
+      "variant": 4,
+      "case_family": "perbaikan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan bank sampah tertulis jelas, tetapi pelanggaran sering dibiarkan. Analisis yang tepat ialah ….",
+    "answer": "mutu aturan perlu dinilai bersama pelaksanaan dan tindak lanjut",
+    "wrong": [
+      "aturan tertulis pasti cukup tanpa tindakan",
+      "semua pengguna pasti melanggar",
+      "catatan tidak perlu dibaca"
+    ],
+    "explanation": "Lembaga bukan hanya teks aturan; kepatuhan, pengawasan, dan proses tindak lanjut memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "pelaksanaan-4",
+      "variant": 5,
+      "case_family": "pelaksanaan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus bank sampah hanya mendengar pihak yang hadir paling sering. Risikonya ialah ….",
+    "answer": "kebutuhan pihak yang sulit hadir dapat terabaikan",
+    "wrong": [
+      "semua kepentingan pasti terwakili",
+      "ketidakhadiran selalu berarti tidak butuh",
+      "keluhan tidak pernah relevan"
+    ],
+    "explanation": "Partisipasi dipengaruhi waktu dan akses; frekuensi hadir bukan ukuran tunggal kebutuhan atau hak.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dominasi-4",
+      "variant": 5,
+      "case_family": "dominasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nDua kelompok pengguna bank sampah berselisih tentang giliran. Langkah awal paling relevan ialah ….",
+    "answer": "memeriksa aturan, catatan penggunaan, dan kebutuhan kedua pihak",
+    "wrong": [
+      "langsung menyalahkan kelompok yang lebih kecil",
+      "menghapus semua jadwal tanpa pengganti",
+      "menentukan pemenang dari nama kelompok"
+    ],
+    "explanation": "Penyelesaian berbasis aturan dan data lebih adil daripada prasangka jumlah atau kedekatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "konflik-4",
+      "variant": 5,
+      "case_family": "konflik",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nBeberapa pengguna bank sampah memperoleh manfaat tetapi tidak ikut tugas yang disepakati. Apa yang perlu dibahas?",
+    "answer": "kejelasan kewajiban, hambatan berpartisipasi, dan pembagian beban",
+    "wrong": [
+      "bahwa semua yang absen pasti malas",
+      "bahwa manfaat tidak perlu aturan",
+      "bahwa identitas keluarga menentukan hak"
+    ],
+    "explanation": "Masalah tindakan kolektif perlu memeriksa aturan dan hambatan nyata; label moral saja tidak menjelaskan semua keadaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "insentif-4",
+      "variant": 5,
+      "case_family": "insentif",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nPengurus bank sampah menyatakan berhasil karena rapat sering dilakukan. Bukti tambahan yang lebih dekat dengan hasil ialah ….",
+    "answer": "apakah layanan dan penggunaan sumber memenuhi tujuan serta keluhan ditangani",
+    "wrong": [
+      "jumlah foto rapat saja",
+      "ukuran spanduk saja",
+      "banyaknya pujian tanpa keterangan"
+    ],
+    "explanation": "Frekuensi kegiatan merupakan keluaran proses, bukan otomatis hasil bagi pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "evaluasi-4",
+      "variant": 5,
+      "case_family": "evaluasi",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kasus lembaga rekaan: bank sampah mengelola tempat penyimpanan bahan terpilah. Pihak yang terdampak meliputi penyetor dan petugas angkut. Aturan awal memuat jadwal setoran serta pengangkutan. Pengurus wajib mencatat keputusan dan menyediakan cara menyampaikan keluhan. Keikutsertaan mengelola tidak menghapus hak pengguna lain.\n\nAturan baru bank sampah membantu sebagian pengguna tetapi menyulitkan pihak lain. Tindak lanjut yang tepat ialah ….",
+    "answer": "menilai dampak berbeda dan menguji penyesuaian yang tetap memenuhi tujuan",
+    "wrong": [
+      "mengabaikan pihak yang kesulitan karena jumlahnya kecil",
+      "menyatakan semua dampak identik",
+      "menghapus bukti yang tidak sesuai"
+    ],
+    "explanation": "Keadilan pengelolaan membutuhkan pemeriksaan dampak distribusi, bukan rata-rata atau mayoritas saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sosial-olimpiade-ips",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perbaikan-4",
+      "variant": 5,
+      "case_family": "perbaikan",
+      "authoring_file": "scripts/smp8_remaining/social.py",
+      "authoring_file_sha256": "95472ed68158beb4740a92cad2cb61ef795d58a5eadc271029edcbacbba2406f"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82832",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok memilih lokasi membaca. Ruang A paling luas tetapi sedang diperbaiki. Ruang B lebih kecil dan aman dipakai. Kedua ruang cukup untuk jumlah anggota. Tujuan utama adalah membaca bersama dengan aman.\n\nPilihan yang paling sesuai dengan tujuan ialah ....\n[GAMBAR:1]",
+      "explanation": "Syarat aman dan cukup terpenuhi di B; paling luas bukan kebutuhan penentu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "8fcfb85c8243040f6733245061803c3c41213d96ca4c21ac3b16907ce2fd5228",
+      "image_json": "{\"storage_key\":\"c92a7d816ecc7e23e9eb9882d84b2878c9403cb09c3b2223501d8296cd365ec1.png\",\"mime_type\":\"image\\/png\",\"byte_size\":24916,\"width\":1260,\"height\":370,\"sha256\":\"e072f4cfd2d6c1be16ca3469f5ccdbe98404a4ec318c228886d0d95673cc7513\",\"original_name\":\"pilihan-ruang.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331074",
+          "question_id": "82832",
+          "option_text": "membagi anggota menurut teman dekat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331076",
+          "question_id": "82832",
+          "option_text": "memaksakan ruang yang sedang diperbaiki",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331078",
+          "question_id": "82832",
+          "option_text": "Ruang A hanya karena paling luas",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331080",
+          "question_id": "82832",
+          "option_text": "Ruang B karena cukup dan aman dipakai",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82832",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82832,
+      "content_version": 1,
+      "fingerprint": "8fcfb85c8243040f6733245061803c3c41213d96ca4c21ac3b16907ce2fd5228",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 61,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82834",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok memilih lokasi membaca. Ruang A paling luas tetapi sedang diperbaiki. Ruang B lebih kecil dan aman dipakai. Kedua ruang cukup untuk jumlah anggota. Tujuan utama adalah membaca bersama dengan aman.\n\nMengapa alasan “paling luas” belum cukup?",
+      "explanation": "Keputusan perlu menilai seluruh kebutuhan relevan, bukan satu kelebihan saja.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "5448f3dd3236ac0dd25aef3c327ff1e228af15bab37f7f60fef9e696fc0fe9c5",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331082",
+          "question_id": "82834",
+          "option_text": "ada syarat keselamatan yang juga harus dipenuhi",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331084",
+          "question_id": "82834",
+          "option_text": "semua perbaikan pasti sudah selesai",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331086",
+          "question_id": "82834",
+          "option_text": "luas ruangan tidak pernah berguna",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331088",
+          "question_id": "82834",
+          "option_text": "ruang kecil selalu lebih baik",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82834",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82834,
+      "content_version": 1,
+      "fingerprint": "5448f3dd3236ac0dd25aef3c327ff1e228af15bab37f7f60fef9e696fc0fe9c5",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 62,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82836",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok memilih lokasi membaca. Ruang A paling luas tetapi sedang diperbaiki. Ruang B lebih kecil dan aman dipakai. Kedua ruang cukup untuk jumlah anggota. Tujuan utama adalah membaca bersama dengan aman.\n\nJika ada usul memakai A setelah perbaikan, informasi yang diperlukan ialah ....",
+      "explanation": "Usul bersyarat memerlukan kepastian keadaan yang menjadi syaratnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "747301b64ccbab146f6526f27e91536336f96d99c73a7650753b437d356a6e3e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331090",
+          "question_id": "82836",
+          "option_text": "kapan ruang dinyatakan aman dan siap",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331092",
+          "question_id": "82836",
+          "option_text": "siapa yang paling menyukai warna dinding",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331094",
+          "question_id": "82836",
+          "option_text": "siapa yang duduk paling depan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331096",
+          "question_id": "82836",
+          "option_text": "berapa orang memuji pengusul",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82836",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82836,
+      "content_version": 1,
+      "fingerprint": "747301b64ccbab146f6526f27e91536336f96d99c73a7650753b437d356a6e3e",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 63,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82838",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok memilih lokasi membaca. Ruang A paling luas tetapi sedang diperbaiki. Ruang B lebih kecil dan aman dipakai. Kedua ruang cukup untuk jumlah anggota. Tujuan utama adalah membaca bersama dengan aman.\n\nTanggapan terhadap pengusul A sebaiknya ....",
+      "explanation": "Musyawarah menilai alasan tanpa menyerang martabat pengusul.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "3dfe725ff2175b803fad894a5410498c442cfb025857aef19f1b43fa5a40b3ab",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331098",
+          "question_id": "82838",
+          "option_text": "menganggap semua penjelasannya pasti bohong",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331100",
+          "question_id": "82838",
+          "option_text": "melarang ia mengusulkan lagi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331102",
+          "question_id": "82838",
+          "option_text": "mengejek karena usulnya tidak terpilih",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331104",
+          "question_id": "82838",
+          "option_text": "menghargai alasannya sambil menunjukkan syarat yang belum terpenuhi",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82838",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82838,
+      "content_version": 1,
+      "fingerprint": "3dfe725ff2175b803fad894a5410498c442cfb025857aef19f1b43fa5a40b3ab",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 64,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82840",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok memilih lokasi membaca. Ruang A paling luas tetapi sedang diperbaiki. Ruang B lebih kecil dan aman dipakai. Kedua ruang cukup untuk jumlah anggota. Tujuan utama adalah membaca bersama dengan aman.\n\nApa yang perlu ditulis dalam keputusan?",
+      "explanation": "Alasan membuat hasil keputusan dapat dipahami serta diperiksa bersama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "fdb3493bcd730b8e53c07342e872eb8a0749a8e5b6ec88f28fbcfeb05a4d5e16",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331106",
+          "question_id": "82840",
+          "option_text": "lokasi dan alasan berdasarkan kebutuhan bersama",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331108",
+          "question_id": "82840",
+          "option_text": "hanya nama pendukung terbanyak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331110",
+          "question_id": "82840",
+          "option_text": "semua dugaan sebagai fakta",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331112",
+          "question_id": "82840",
+          "option_text": "julukan bagi pihak yang berbeda",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82840",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82840,
+      "content_version": 1,
+      "fingerprint": "fdb3493bcd730b8e53c07342e872eb8a0749a8e5b6ec88f28fbcfeb05a4d5e16",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 65,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82842",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pilihan kegiatan mendapat dukungan hampir seimbang. Pilihan pertama memerlukan alat yang belum tersedia. Pilihan kedua dapat dilaksanakan dengan alat yang ada. Anggota ingin memeriksa kemungkinan meminjam sebelum memilih.\n\nLangkah paling sesuai ialah ....",
+      "explanation": "Informasi yang belum ada perlu dilengkapi agar alasan keputusan kuat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "65a11b7da56291d0f95cacfbfce9eb7bd86e77550efb1521731fac5a688e5663",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331114",
+          "question_id": "82842",
+          "option_text": "memilih berdasarkan tepuk tangan saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331116",
+          "question_id": "82842",
+          "option_text": "menganggap alat pasti datang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331118",
+          "question_id": "82842",
+          "option_text": "mencari informasi ketersediaan pinjaman sebelum menetapkan keputusan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331120",
+          "question_id": "82842",
+          "option_text": "menghapus suara pihak yang bertanya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82842",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82842,
+      "content_version": 1,
+      "fingerprint": "65a11b7da56291d0f95cacfbfce9eb7bd86e77550efb1521731fac5a688e5663",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 66,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82844",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pilihan kegiatan mendapat dukungan hampir seimbang. Pilihan pertama memerlukan alat yang belum tersedia. Pilihan kedua dapat dilaksanakan dengan alat yang ada. Anggota ingin memeriksa kemungkinan meminjam sebelum memilih.\n\nApa beda usul meminjam dan alat sudah tersedia?",
+      "explanation": "Rencana mendapatkan sarana belum membuktikan sarana itu dapat dipakai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "3d3f251733c7c012cdffb8b9c058e36ea9d7dbcd5636cdd0ef7308630cc5452f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331122",
+          "question_id": "82844",
+          "option_text": "keduanya selalu sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331124",
+          "question_id": "82844",
+          "option_text": "usul pasti berarti penolakan proyek",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331126",
+          "question_id": "82844",
+          "option_text": "usul masih memerlukan konfirmasi pelaksanaan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331128",
+          "question_id": "82844",
+          "option_text": "alat tidak pernah memerlukan pemeriksaan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82844",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82844,
+      "content_version": 1,
+      "fingerprint": "3d3f251733c7c012cdffb8b9c058e36ea9d7dbcd5636cdd0ef7308630cc5452f",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 67,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82846",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pilihan kegiatan mendapat dukungan hampir seimbang. Pilihan pertama memerlukan alat yang belum tersedia. Pilihan kedua dapat dilaksanakan dengan alat yang ada. Anggota ingin memeriksa kemungkinan meminjam sebelum memilih.\n\nJika pinjaman ditolak, kelompok perlu ....",
+      "explanation": "Musyawarah perlu memperbarui penilaian ketika informasi relevan berubah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "0e1f3adb1c5ace4226ace51b4501c8d113fa9a184eaf1871ae7d183c8dc2d86d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331130",
+          "question_id": "82846",
+          "option_text": "menyalahkan semua pendukung usul",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331132",
+          "question_id": "82846",
+          "option_text": "menyembunyikan penolakan dari anggota",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331134",
+          "question_id": "82846",
+          "option_text": "meninjau pilihan berdasarkan keadaan baru",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331136",
+          "question_id": "82846",
+          "option_text": "menulis bahwa alat sudah tersedia",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82846",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82846,
+      "content_version": 1,
+      "fingerprint": "0e1f3adb1c5ace4226ace51b4501c8d113fa9a184eaf1871ae7d183c8dc2d86d",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 68,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82848",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pilihan kegiatan mendapat dukungan hampir seimbang. Pilihan pertama memerlukan alat yang belum tersedia. Pilihan kedua dapat dilaksanakan dengan alat yang ada. Anggota ingin memeriksa kemungkinan meminjam sebelum memilih.\n\nPendapat minoritas sebaiknya ....",
+      "explanation": "Banyak pendukung bukan satu-satunya ukuran mutu alasan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "fa3c43bfbb655de312c24ef31152a0a382dbe9550fe2e7a4629b112ce5be3672",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331138",
+          "question_id": "82848",
+          "option_text": "dihapus agar rapat cepat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331140",
+          "question_id": "82848",
+          "option_text": "diterima otomatis tanpa penilaian",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331142",
+          "question_id": "82848",
+          "option_text": "didengar dan dinilai alasannya meski dukungannya sedikit",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331144",
+          "question_id": "82848",
+          "option_text": "dilarang dicatat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82848",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82848,
+      "content_version": 1,
+      "fingerprint": "fa3c43bfbb655de312c24ef31152a0a382dbe9550fe2e7a4629b112ce5be3672",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 69,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82850",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pilihan kegiatan mendapat dukungan hampir seimbang. Pilihan pertama memerlukan alat yang belum tersedia. Pilihan kedua dapat dilaksanakan dengan alat yang ada. Anggota ingin memeriksa kemungkinan meminjam sebelum memilih.\n\nUkuran keputusan yang dapat dipertanggungjawabkan ialah ....",
+      "explanation": "Keputusan bersama memerlukan hubungan jelas antara tujuan, bukti, dan pilihan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "5e70bc6fb93ae68d5c9cd4ece477b84ee871dff0b521f322b454e28c1b8a5d4f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331146",
+          "question_id": "82850",
+          "option_text": "tidak ada anggota boleh bertanya",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331148",
+          "question_id": "82850",
+          "option_text": "hasil tidak pernah boleh ditinjau",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331150",
+          "question_id": "82850",
+          "option_text": "ketua selalu mendapat pilihan pribadinya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331152",
+          "question_id": "82850",
+          "option_text": "alasan sesuai tujuan dan informasi yang telah diperiksa",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82850",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82850,
+      "content_version": 1,
+      "fingerprint": "5e70bc6fb93ae68d5c9cd4ece477b84ee871dff0b521f322b454e28c1b8a5d4f",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 70,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82852",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam rapat kelas, satu anak sering memotong pembicaraan. Tiga anak belum sempat mengajukan usul. Pemandu ingin merapikan giliran tanpa melarang anggota aktif berbicara sama sekali.\n\nPengaturan yang paling adil ialah ....",
+      "explanation": "Pengaturan giliran menjaga hak semua anggota tanpa mencabut hak pihak tertentu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "24d82cf09c98c35d0587a09ae762094dd2e1b7921cbc1392591493e56c32a295",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331154",
+          "question_id": "82852",
+          "option_text": "hanya menerima usul tertulis dari ketua",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331156",
+          "question_id": "82852",
+          "option_text": "melarang semua anggota aktif selamanya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331158",
+          "question_id": "82852",
+          "option_text": "memberi giliran yang jelas agar yang belum berbicara mendapat kesempatan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331160",
+          "question_id": "82852",
+          "option_text": "membiarkan anggota paling cepat terus berbicara",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82852",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82852,
+      "content_version": 1,
+      "fingerprint": "24d82cf09c98c35d0587a09ae762094dd2e1b7921cbc1392591493e56c32a295",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 71,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82854",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam rapat kelas, satu anak sering memotong pembicaraan. Tiga anak belum sempat mengajukan usul. Pemandu ingin merapikan giliran tanpa melarang anggota aktif berbicara sama sekali.\n\nMengapa rapat ramai belum tentu partisipatif?",
+      "explanation": "Partisipasi dinilai dari akses berbagai anggota, bukan sekadar banyaknya suara.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "ebc8f31a5c27d3f417afd13b61e6bd94bc594753da537edde4e7997969dac97f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331162",
+          "question_id": "82854",
+          "option_text": "anggota yang diam pasti setuju",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331164",
+          "question_id": "82854",
+          "option_text": "anggota aktif pasti tidak punya gagasan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331166",
+          "question_id": "82854",
+          "option_text": "semua rapat harus tanpa suara",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331168",
+          "question_id": "82854",
+          "option_text": "suara banyak dapat berasal dari sedikit orang yang mendominasi",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82854",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82854,
+      "content_version": 1,
+      "fingerprint": "ebc8f31a5c27d3f417afd13b61e6bd94bc594753da537edde4e7997969dac97f",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 72,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82856",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam rapat kelas, satu anak sering memotong pembicaraan. Tiga anak belum sempat mengajukan usul. Pemandu ingin merapikan giliran tanpa melarang anggota aktif berbicara sama sekali.\n\nApa tugas pendengar saat menunggu giliran?",
+      "explanation": "Mendengar merupakan bagian aktif dari pertimbangan bersama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "9cd2110371ff4cd58fab74683cb01a5415bc71163a8804fb6dd75152a1ab55ea",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331170",
+          "question_id": "82856",
+          "option_text": "menganggap menunggu berarti kalah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331172",
+          "question_id": "82856",
+          "option_text": "menyusun ejekan untuk pengusul",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331174",
+          "question_id": "82856",
+          "option_text": "mengabaikan semua usul selain miliknya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331176",
+          "question_id": "82856",
+          "option_text": "memahami alasan pihak lain dan mencatat hal yang perlu diperjelas",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82856",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82856,
+      "content_version": 1,
+      "fingerprint": "9cd2110371ff4cd58fab74683cb01a5415bc71163a8804fb6dd75152a1ab55ea",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 73,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82858",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam rapat kelas, satu anak sering memotong pembicaraan. Tiga anak belum sempat mengajukan usul. Pemandu ingin merapikan giliran tanpa melarang anggota aktif berbicara sama sekali.\n\nJika seorang anak memilih menulis usul, pemandu sebaiknya ....",
+      "explanation": "Cara penyampaian berbeda tetap perlu memperoleh akses penilaian yang setara.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "a5537a67dbf1de3c97aae029b6e1b6a80df5aa08555d133623e8c6f4be50844d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331178",
+          "question_id": "82858",
+          "option_text": "menganggap usul tertulis tidak sah tanpa alasan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331180",
+          "question_id": "82858",
+          "option_text": "membuang usul setelah rapat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331182",
+          "question_id": "82858",
+          "option_text": "mengganti nama pengusul dengan nama ketua",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331184",
+          "question_id": "82858",
+          "option_text": "memastikan usulnya tetap dibaca dan dipertimbangkan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82858",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82858,
+      "content_version": 1,
+      "fingerprint": "a5537a67dbf1de3c97aae029b6e1b6a80df5aa08555d133623e8c6f4be50844d",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 74,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82860",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam rapat kelas, satu anak sering memotong pembicaraan. Tiga anak belum sempat mengajukan usul. Pemandu ingin merapikan giliran tanpa melarang anggota aktif berbicara sama sekali.\n\nTanda perbaikan proses ialah ....",
+      "explanation": "Ukuran harus berkaitan dengan hambatan giliran yang hendak diperbaiki.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "a204ccc1673f2fb0f2b764a0d7240b7195752ff9db6505012793aaaac21b73ea",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331186",
+          "question_id": "82860",
+          "option_text": "lebih banyak anggota dapat menyampaikan alasan tanpa dipotong",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331188",
+          "question_id": "82860",
+          "option_text": "semua anggota memakai kalimat yang sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331190",
+          "question_id": "82860",
+          "option_text": "anggota yang belum berbicara dihapus dari daftar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331192",
+          "question_id": "82860",
+          "option_text": "rapat selesai dengan ketakutan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82860",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82860,
+      "content_version": 1,
+      "fingerprint": "a204ccc1673f2fb0f2b764a0d7240b7195752ff9db6505012793aaaac21b73ea",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 75,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82862",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok sudah menyepakati tujuan mengurangi sampah bekal. Satu usul melarang semua wadah sekali pakai mulai besok. Anggota lain mengingatkan sebagian keluarga belum memiliki wadah guna ulang.\n\nTanggapan yang paling mempertimbangkan tujuan dan keadaan ialah ....",
+      "explanation": "Tujuan dapat dijaga dengan cara yang mempertimbangkan hambatan nyata.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "51b0646cedc99dc0a03534864bcc0e5e2400149e0b228af6bd02d6d501838687",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331194",
+          "question_id": "82862",
+          "option_text": "membahas tahap peralihan serta dukungan akses wadah",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331196",
+          "question_id": "82862",
+          "option_text": "menganggap semua keluarga mempunyai sarana sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331198",
+          "question_id": "82862",
+          "option_text": "menghukum keluarga yang belum punya wadah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331200",
+          "question_id": "82862",
+          "option_text": "membatalkan semua upaya mengurangi sampah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82862",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82862,
+      "content_version": 1,
+      "fingerprint": "51b0646cedc99dc0a03534864bcc0e5e2400149e0b228af6bd02d6d501838687",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 76,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82864",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok sudah menyepakati tujuan mengurangi sampah bekal. Satu usul melarang semua wadah sekali pakai mulai besok. Anggota lain mengingatkan sebagian keluarga belum memiliki wadah guna ulang.\n\nPertanyaan yang paling relevan sebelum menetapkan waktu ialah ....",
+      "explanation": "Informasi dukungan menentukan kelayakan dan keadilan pelaksanaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "04e479f5fa2fe381cd3aa346d283542bd8989da4dcbeaef8a5c346c2a9426520",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331202",
+          "question_id": "82864",
+          "option_text": "dukungan apa yang tersedia bagi keluarga yang belum memiliki wadah",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331204",
+          "question_id": "82864",
+          "option_text": "warna wadah mana yang paling populer",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331206",
+          "question_id": "82864",
+          "option_text": "siapa yang setuju paling cepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331208",
+          "question_id": "82864",
+          "option_text": "siapa yang memakai tas paling mahal",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82864",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82864,
+      "content_version": 1,
+      "fingerprint": "04e479f5fa2fe381cd3aa346d283542bd8989da4dcbeaef8a5c346c2a9426520",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 77,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82866",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok sudah menyepakati tujuan mengurangi sampah bekal. Satu usul melarang semua wadah sekali pakai mulai besok. Anggota lain mengingatkan sebagian keluarga belum memiliki wadah guna ulang.\n\nApa yang harus dibedakan saat menanggapi keberatan?",
+      "explanation": "Keberatan pada waktu atau sarana tidak otomatis menolak tujuan lingkungan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "e21a286ecb4809275fb2fc71e4980754d6e80a19aecac16380a9fee172b9528f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331210",
+          "question_id": "82866",
+          "option_text": "keberatan dan tidak peduli selalu identik",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331212",
+          "question_id": "82866",
+          "option_text": "menolak tujuan dan meminta penyesuaian cara pelaksanaan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "331214",
+          "question_id": "82866",
+          "option_text": "setuju dan memiliki pendapat selalu sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331216",
+          "question_id": "82866",
+          "option_text": "keluarga berbeda dan keluarga bersalah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82866",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82866,
+      "content_version": 1,
+      "fingerprint": "e21a286ecb4809275fb2fc71e4980754d6e80a19aecac16380a9fee172b9528f",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 78,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82868",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok sudah menyepakati tujuan mengurangi sampah bekal. Satu usul melarang semua wadah sekali pakai mulai besok. Anggota lain mengingatkan sebagian keluarga belum memiliki wadah guna ulang.\n\nUsul peralihan perlu dinilai dari ....",
+      "explanation": "Kriteria keputusan menggabungkan tujuan serta akses pelaksanaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "bfe5019bb5074c4592c00f1387b17b9b18ff9b5194e868d7a7f3229a82645d1d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331218",
+          "question_id": "82868",
+          "option_text": "keseragaman merek wadah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331220",
+          "question_id": "82868",
+          "option_text": "kemampuan mengurangi sampah sambil memberi kesempatan mengikuti",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "331222",
+          "question_id": "82868",
+          "option_text": "kemampuannya mempermalukan penolak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331224",
+          "question_id": "82868",
+          "option_text": "jumlah hadiah bagi ketua",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82868",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82868,
+      "content_version": 1,
+      "fingerprint": "bfe5019bb5074c4592c00f1387b17b9b18ff9b5194e868d7a7f3229a82645d1d",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 79,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82870",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok sudah menyepakati tujuan mengurangi sampah bekal. Satu usul melarang semua wadah sekali pakai mulai besok. Anggota lain mengingatkan sebagian keluarga belum memiliki wadah guna ulang.\n\nLaporan musyawarah yang tepat ialah ....",
+      "explanation": "Ringkasan harus mempertahankan perbedaan antara tujuan dan rancangan pelaksanaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "6d87e326842effef505939fd5fd02eef2478e7d9892f182e28a6025459adcc69",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331226",
+          "question_id": "82870",
+          "option_text": "tidak ada keluarga membutuhkan penyesuaian",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331228",
+          "question_id": "82870",
+          "option_text": "semua penanya menolak kebersihan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331230",
+          "question_id": "82870",
+          "option_text": "tujuan tetap, sedangkan cara dan waktunya dibahas agar dapat dijalankan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331232",
+          "question_id": "82870",
+          "option_text": "larangan sudah pasti berjalan tanpa kendala",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82870",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82870,
+      "content_version": 1,
+      "fingerprint": "6d87e326842effef505939fd5fd02eef2478e7d9892f182e28a6025459adcc69",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 80,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82872",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kelompok menyukai usul berbeda. Setelah memeriksa kebutuhan, mereka menyusun pilihan gabungan. Pilihan itu masih memerlukan pembagian peran dan jadwal yang belum ditentukan.\n\nApa yang sudah dicapai?",
+      "explanation": "Kesepakatan arah berbeda dari rincian pelaksanaan yang masih terbuka.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "c0c0863228fb799dd9376be9b8a52830fbe701f7996a2ea878fea5c86c67eaaf",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331234",
+          "question_id": "82872",
+          "option_text": "semua tugas sudah selesai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331236",
+          "question_id": "82872",
+          "option_text": "tidak ada hasil sama sekali",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331238",
+          "question_id": "82872",
+          "option_text": "jadwal lengkap sudah disahkan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331240",
+          "question_id": "82872",
+          "option_text": "arah pilihan gabungan, belum seluruh rencana pelaksanaan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82872",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82872,
+      "content_version": 1,
+      "fingerprint": "c0c0863228fb799dd9376be9b8a52830fbe701f7996a2ea878fea5c86c67eaaf",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 81,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82874",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kelompok menyukai usul berbeda. Setelah memeriksa kebutuhan, mereka menyusun pilihan gabungan. Pilihan itu masih memerlukan pembagian peran dan jadwal yang belum ditentukan.\n\nLangkah lanjutan yang paling berguna ialah ....",
+      "explanation": "Pelaksanaan memerlukan tanggung jawab dan waktu yang jelas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "94a58cfa006586f524891c0f015dacb1970fa762873918481ea7a3dd9c0da7a3",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331242",
+          "question_id": "82874",
+          "option_text": "menentukan peran, waktu, dan cara memeriksa hasil",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331244",
+          "question_id": "82874",
+          "option_text": "menghapus alasan pilihan gabungan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331246",
+          "question_id": "82874",
+          "option_text": "menyatakan semua sudah terlaksana",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331248",
+          "question_id": "82874",
+          "option_text": "mengulang ejekan terhadap pilihan awal",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82874",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82874,
+      "content_version": 1,
+      "fingerprint": "94a58cfa006586f524891c0f015dacb1970fa762873918481ea7a3dd9c0da7a3",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 82,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82876",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kelompok menyukai usul berbeda. Setelah memeriksa kebutuhan, mereka menyusun pilihan gabungan. Pilihan itu masih memerlukan pembagian peran dan jadwal yang belum ditentukan.\n\nMengapa pilihan gabungan perlu tetap diperiksa?",
+      "explanation": "Mutu pilihan ditentukan kesesuaian kebutuhan, bukan sekadar banyaknya unsur usul.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "c9e500caa9ba3fd08d4639f2832934a496d3bf19ab97a1677eef4bac1011552d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331250",
+          "question_id": "82876",
+          "option_text": "gabungan belum tentu memenuhi semua kebutuhan hanya karena memuat dua usul",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331252",
+          "question_id": "82876",
+          "option_text": "kesepakatan tidak memerlukan alasan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331254",
+          "question_id": "82876",
+          "option_text": "semua gabungan pasti gagal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331256",
+          "question_id": "82876",
+          "option_text": "dua pihak tidak boleh bekerja sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82876",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82876,
+      "content_version": 1,
+      "fingerprint": "c9e500caa9ba3fd08d4639f2832934a496d3bf19ab97a1677eef4bac1011552d",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 83,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82878",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kelompok menyukai usul berbeda. Setelah memeriksa kebutuhan, mereka menyusun pilihan gabungan. Pilihan itu masih memerlukan pembagian peran dan jadwal yang belum ditentukan.\n\nJika satu syarat ternyata belum terpenuhi, kelompok sebaiknya ....",
+      "explanation": "Peninjauan terarah memungkinkan perbaikan tanpa mengabaikan hasil yang masih berguna.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "34823ca48e95868153bff574c6cd8bc8379c1e9559f5e818e5edf43864755d63",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331258",
+          "question_id": "82878",
+          "option_text": "menyalahkan pengusul tanpa pembahasan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331260",
+          "question_id": "82878",
+          "option_text": "menyembunyikan syarat itu dari laporan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331262",
+          "question_id": "82878",
+          "option_text": "meninjau bagian yang bermasalah berdasarkan alasan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331264",
+          "question_id": "82878",
+          "option_text": "membatalkan semua hubungan antarkelompok",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82878",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82878,
+      "content_version": 1,
+      "fingerprint": "34823ca48e95868153bff574c6cd8bc8379c1e9559f5e818e5edf43864755d63",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 84,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82880",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua kelompok menyukai usul berbeda. Setelah memeriksa kebutuhan, mereka menyusun pilihan gabungan. Pilihan itu masih memerlukan pembagian peran dan jadwal yang belum ditentukan.\n\nBukti musyawarah menghasilkan tindak lanjut ialah ....",
+      "explanation": "Hasil musyawarah perlu diterjemahkan menjadi tindakan yang dapat ditinjau.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "70f4f9edee5eb2f02587c8ea946b4760eb11b68d3b1b775b45659c499051fa4c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331266",
+          "question_id": "82880",
+          "option_text": "foto semua orang duduk di ruangan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331268",
+          "question_id": "82880",
+          "option_text": "jumlah kursi rapat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331270",
+          "question_id": "82880",
+          "option_text": "tugas disepakati dan diperiksa pelaksanaannya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331272",
+          "question_id": "82880",
+          "option_text": "hanya kata setuju pada sampul laporan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82880",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82880,
+      "content_version": 1,
+      "fingerprint": "70f4f9edee5eb2f02587c8ea946b4760eb11b68d3b1b775b45659c499051fa4c",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 85,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82882",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ketua menyatakan suatu pilihan pasti terbaik karena didukung teman terbanyak. Seorang anggota membawa catatan bahwa pilihan itu tidak memenuhi batas waktu yang disepakati.\n\nTindakan yang tepat ialah ....",
+      "explanation": "Informasi tentang syarat pelaksanaan relevan meski disampaikan satu orang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "ee1782bcfd6678cfb027b5314631d69166e550009e2d1d5e05441a7c9496a418",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331274",
+          "question_id": "82882",
+          "option_text": "menghapus catatan karena penulisnya sedikit pendukung",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331276",
+          "question_id": "82882",
+          "option_text": "melarang anggota berbeda pendapat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331278",
+          "question_id": "82882",
+          "option_text": "memeriksa catatan batas waktu sebelum mempertahankan pilihan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331280",
+          "question_id": "82882",
+          "option_text": "menganggap popularitas menjamin kelayakan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82882",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82882,
+      "content_version": 1,
+      "fingerprint": "ee1782bcfd6678cfb027b5314631d69166e550009e2d1d5e05441a7c9496a418",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 86,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82884",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ketua menyatakan suatu pilihan pasti terbaik karena didukung teman terbanyak. Seorang anggota membawa catatan bahwa pilihan itu tidak memenuhi batas waktu yang disepakati.\n\nApa kelemahan alasan ketua?",
+      "explanation": "Jumlah dukungan dan kelayakan merupakan dua hal yang perlu dibedakan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "218ed1fd425185fb6d1a7416c2417f30125ff7833e84a764eee29d21c7ee54ce",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331282",
+          "question_id": "82884",
+          "option_text": "batas waktu tidak pernah penting",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331284",
+          "question_id": "82884",
+          "option_text": "dukungan banyak tidak membuktikan seluruh syarat terpenuhi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "331286",
+          "question_id": "82884",
+          "option_text": "setiap pilihan harus didukung satu orang saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331288",
+          "question_id": "82884",
+          "option_text": "banyak pendukung selalu tidak boleh ada",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82884",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82884,
+      "content_version": 1,
+      "fingerprint": "218ed1fd425185fb6d1a7416c2417f30125ff7833e84a764eee29d21c7ee54ce",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 87,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82886",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ketua menyatakan suatu pilihan pasti terbaik karena didukung teman terbanyak. Seorang anggota membawa catatan bahwa pilihan itu tidak memenuhi batas waktu yang disepakati.\n\nKalimat keberatan yang beralasan ialah ....",
+      "explanation": "Keberatan menunjuk hubungan pilihan dan syarat, bukan menyerang pribadi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "de98b8e91ca87a01fa4f04f1ca538b05085a25776f1fe9634b1f55e9bbb936d0",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331290",
+          "question_id": "82886",
+          "option_text": "orang yang memilih itu tidak berguna",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331292",
+          "question_id": "82886",
+          "option_text": "temanmu pasti selalu salah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331294",
+          "question_id": "82886",
+          "option_text": "pilihan ini melewati batas waktu pada catatan jadwal",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331296",
+          "question_id": "82886",
+          "option_text": "kamu tidak boleh memimpin karena aku tidak suka",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82886",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82886,
+      "content_version": 1,
+      "fingerprint": "de98b8e91ca87a01fa4f04f1ca538b05085a25776f1fe9634b1f55e9bbb936d0",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 88,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82888",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ketua menyatakan suatu pilihan pasti terbaik karena didukung teman terbanyak. Seorang anggota membawa catatan bahwa pilihan itu tidak memenuhi batas waktu yang disepakati.\n\nJika catatan terbukti keliru, anggota yang membawanya sebaiknya ....",
+      "explanation": "Keterbukaan pada koreksi berlaku bagi semua pihak dalam musyawarah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "fe30fffc1cc2b4314c8a6fc0c8bfaa60e2e45802f57e05d4af6720b6164e4197",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331298",
+          "question_id": "82888",
+          "option_text": "menyembunyikan sumber agar tetap menang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331300",
+          "question_id": "82888",
+          "option_text": "melarang pemeriksaan berikutnya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331302",
+          "question_id": "82888",
+          "option_text": "mengakui koreksi dan memperbarui penilaiannya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331304",
+          "question_id": "82888",
+          "option_text": "menuduh semua pemeriksa memusuhi dirinya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82888",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82888,
+      "content_version": 1,
+      "fingerprint": "fe30fffc1cc2b4314c8a6fc0c8bfaa60e2e45802f57e05d4af6720b6164e4197",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 89,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82890",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ketua menyatakan suatu pilihan pasti terbaik karena didukung teman terbanyak. Seorang anggota membawa catatan bahwa pilihan itu tidak memenuhi batas waktu yang disepakati.\n\nTujuan memeriksa bukti bersama ialah ....",
+      "explanation": "Bukti digunakan untuk memperbaiki keputusan, bukan sebagai alat serangan pribadi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "31408729d04c0cd8f4819f3823616d2266e4c58b2ed99ae4cc37ffb6acf3fbf8",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331306",
+          "question_id": "82890",
+          "option_text": "menghapus hak mengajukan usul",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331308",
+          "question_id": "82890",
+          "option_text": "memastikan ketua tidak pernah berubah pikiran",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331310",
+          "question_id": "82890",
+          "option_text": "membantu keputusan yang sesuai kebutuhan, bukan sekadar memenangkan pihak",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331312",
+          "question_id": "82890",
+          "option_text": "mencari orang untuk dipermalukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82890",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82890,
+      "content_version": 1,
+      "fingerprint": "31408729d04c0cd8f4819f3823616d2266e4c58b2ed99ae4cc37ffb6acf3fbf8",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 90,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82892",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rapat awal menyepakati dua kriteria: aman dan terjangkau. Sesudah satu pilihan unggul, pendukungnya mengusulkan mengganti kriteria menjadi “paling terkenal” tanpa alasan perubahan kebutuhan.\n\nMasalah utama perubahan tersebut ialah ....",
+      "explanation": "Perubahan perlu alasan yang relevan, bukan hanya menggeser peluang pilihan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "22b9ce46d8ecb21ba7bf6f23cc59181068949a61e204548984e7a90c936008ed",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331314",
+          "question_id": "82892",
+          "option_text": "pilihan terkenal selalu buruk",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331316",
+          "question_id": "82892",
+          "option_text": "kesepakatan tidak boleh dicatat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331318",
+          "question_id": "82892",
+          "option_text": "kriteria diubah untuk menguntungkan pilihan tertentu tanpa dasar kebutuhan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331320",
+          "question_id": "82892",
+          "option_text": "semua kriteria dilarang berubah selamanya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82892",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82892,
+      "content_version": 1,
+      "fingerprint": "22b9ce46d8ecb21ba7bf6f23cc59181068949a61e204548984e7a90c936008ed",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 91,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82894",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rapat awal menyepakati dua kriteria: aman dan terjangkau. Sesudah satu pilihan unggul, pendukungnya mengusulkan mengganti kriteria menjadi “paling terkenal” tanpa alasan perubahan kebutuhan.\n\nCara menilai usul perubahan secara adil ialah ....",
+      "explanation": "Kriteria bersama perlu diketahui dan dipertanggungjawabkan kepada pihak terdampak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "74cf9d0c65ae038471df2bcf91c23ad8e95b1b8baa942bdf50eeab2421a7374d",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331322",
+          "question_id": "82894",
+          "option_text": "menghapus kriteria aman tanpa penjelasan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331324",
+          "question_id": "82894",
+          "option_text": "langsung menerima karena pendukungnya ramai",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331326",
+          "question_id": "82894",
+          "option_text": "memeriksa alasan kebutuhan dan membahasnya dengan semua pihak",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331328",
+          "question_id": "82894",
+          "option_text": "merahasiakan kriteria baru sampai hasil diumumkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82894",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82894,
+      "content_version": 1,
+      "fingerprint": "74cf9d0c65ae038471df2bcf91c23ad8e95b1b8baa942bdf50eeab2421a7374d",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 92,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82896",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rapat awal menyepakati dua kriteria: aman dan terjangkau. Sesudah satu pilihan unggul, pendukungnya mengusulkan mengganti kriteria menjadi “paling terkenal” tanpa alasan perubahan kebutuhan.\n\nJika kebutuhan memang berubah, kelompok dapat ....",
+      "explanation": "Peninjauan terbuka membedakan pembaruan beralasan dari manipulasi hasil.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "0ea3574034ba82c4c4b07b7c74ece1e1e86938d5102f74c4e8e88885a946e991",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331330",
+          "question_id": "82896",
+          "option_text": "mengganti hasil diam-diam tanpa membahas kriteria",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331332",
+          "question_id": "82896",
+          "option_text": "menolak semua informasi tambahan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331334",
+          "question_id": "82896",
+          "option_text": "menganggap kebutuhan baru pasti tidak penting",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331336",
+          "question_id": "82896",
+          "option_text": "meninjau kriteria secara terbuka sebelum menilai kembali pilihan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82896",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82896,
+      "content_version": 1,
+      "fingerprint": "0ea3574034ba82c4c4b07b7c74ece1e1e86938d5102f74c4e8e88885a946e991",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 93,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82898",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rapat awal menyepakati dua kriteria: aman dan terjangkau. Sesudah satu pilihan unggul, pendukungnya mengusulkan mengganti kriteria menjadi “paling terkenal” tanpa alasan perubahan kebutuhan.\n\nApa manfaat menentukan kriteria sebelum memilih?",
+      "explanation": "Kriteria memberi dasar pembandingan yang tidak hanya bergantung pada kesukaan pribadi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "3990ce9ceccd806e8bbd371e9368a0b7b61826dca0591904db5213ff8327af3b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331338",
+          "question_id": "82898",
+          "option_text": "menghapus semua kemungkinan perbaikan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331340",
+          "question_id": "82898",
+          "option_text": "menjamin semua orang punya selera sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331342",
+          "question_id": "82898",
+          "option_text": "membantu menilai pilihan secara lebih konsisten",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331344",
+          "question_id": "82898",
+          "option_text": "membuat suara anggota tidak diperlukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82898",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82898,
+      "content_version": 1,
+      "fingerprint": "3990ce9ceccd806e8bbd371e9368a0b7b61826dca0591904db5213ff8327af3b",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 94,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82900",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rapat awal menyepakati dua kriteria: aman dan terjangkau. Sesudah satu pilihan unggul, pendukungnya mengusulkan mengganti kriteria menjadi “paling terkenal” tanpa alasan perubahan kebutuhan.\n\nCatatan yang perlu dipertahankan bila ada perubahan ialah ....",
+      "explanation": "Jejak alasan membantu anggota memahami serta memeriksa perubahan keputusan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "45f531b630d7a6cbe439c510c5acca13bad83307dd852cf9335c973a97e3f75a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331346",
+          "question_id": "82900",
+          "option_text": "julukan bagi penanya",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331348",
+          "question_id": "82900",
+          "option_text": "kriteria lama, alasan perubahan, dan kriteria baru",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "331350",
+          "question_id": "82900",
+          "option_text": "hanya nama pemenang",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331352",
+          "question_id": "82900",
+          "option_text": "semua alasan yang sengaja dihapus",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82900",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82900,
+      "content_version": 1,
+      "fingerprint": "45f531b630d7a6cbe439c510c5acca13bad83307dd852cf9335c973a97e3f75a",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 95,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82902",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menyetujui kegiatan luar ruang jika tempat dinyatakan siap oleh guru. Pengumuman sementara menulis “Kegiatan pasti di luar”, padahal pemeriksaan belum dilakukan.\n\nPengumuman yang tepat ialah ....",
+      "explanation": "Kesepakatan masih bersyarat dan harus dilaporkan demikian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "f41113412913f45ed4b4ec500546a1b2d015dc230da08dda34f8f09f79b5d948",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331354",
+          "question_id": "82902",
+          "option_text": "kegiatan pasti di luar tanpa syarat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331356",
+          "question_id": "82902",
+          "option_text": "tempat sudah diperiksa meski belum",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331358",
+          "question_id": "82902",
+          "option_text": "kegiatan direncanakan di luar jika tempat dinyatakan siap",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331360",
+          "question_id": "82902",
+          "option_text": "kegiatan pasti dibatalkan selamanya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82902",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82902,
+      "content_version": 1,
+      "fingerprint": "f41113412913f45ed4b4ec500546a1b2d015dc230da08dda34f8f09f79b5d948",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 96,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82904",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menyetujui kegiatan luar ruang jika tempat dinyatakan siap oleh guru. Pengumuman sementara menulis “Kegiatan pasti di luar”, padahal pemeriksaan belum dilakukan.\n\nApa yang belum diketahui?",
+      "explanation": "Pemeriksaan belum dilakukan sehingga hasilnya belum dapat dinyatakan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "4001fb693f68141fd20327e64d73efe7be8fc1ed246433e5186e65438bc1b12e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331362",
+          "question_id": "82904",
+          "option_text": "hasil pemeriksaan kesiapan tempat",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331364",
+          "question_id": "82904",
+          "option_text": "siapa yang memeriksa",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331366",
+          "question_id": "82904",
+          "option_text": "adanya rencana kegiatan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331368",
+          "question_id": "82904",
+          "option_text": "bahwa keputusan memiliki syarat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82904",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82904,
+      "content_version": 1,
+      "fingerprint": "4001fb693f68141fd20327e64d73efe7be8fc1ed246433e5186e65438bc1b12e",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 97,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82906",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menyetujui kegiatan luar ruang jika tempat dinyatakan siap oleh guru. Pengumuman sementara menulis “Kegiatan pasti di luar”, padahal pemeriksaan belum dilakukan.\n\nMengapa persetujuan rapat bukan jaminan tempat siap?",
+      "explanation": "Keputusan dan fakta pelaksanaan berasal dari proses yang berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "02048a8643fd2818414de1f30f56cd6d0cc6005f2175d907e5ff7fc80ee3cebf",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331370",
+          "question_id": "82906",
+          "option_text": "semua rapat selalu tidak sah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331372",
+          "question_id": "82906",
+          "option_text": "rapat menetapkan rencana, sedangkan kesiapan memerlukan pemeriksaan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "331374",
+          "question_id": "82906",
+          "option_text": "persetujuan menghapus kondisi nyata",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331376",
+          "question_id": "82906",
+          "option_text": "tempat tidak pernah bisa dinilai",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82906",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82906,
+      "content_version": 1,
+      "fingerprint": "02048a8643fd2818414de1f30f56cd6d0cc6005f2175d907e5ff7fc80ee3cebf",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 98,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82908",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menyetujui kegiatan luar ruang jika tempat dinyatakan siap oleh guru. Pengumuman sementara menulis “Kegiatan pasti di luar”, padahal pemeriksaan belum dilakukan.\n\nJika tempat tidak siap, tindakan sesuai kesepakatan ialah ....",
+      "explanation": "Rencana bersyarat perlu disesuaikan ketika syaratnya tidak terpenuhi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "7c37639a421b88a0f4770d94699199436f36bf492af1bf5408d69f59479e261b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331378",
+          "question_id": "82908",
+          "option_text": "tetap keluar karena poster terlanjur dicetak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "331380",
+          "question_id": "82908",
+          "option_text": "meminta guru mengubah hasil pemeriksaan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331382",
+          "question_id": "82908",
+          "option_text": "membahas alternatif tanpa mengklaim syarat awal terpenuhi",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "331384",
+          "question_id": "82908",
+          "option_text": "menyembunyikan kondisi dari peserta",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82908",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82908,
+      "content_version": 1,
+      "fingerprint": "7c37639a421b88a0f4770d94699199436f36bf492af1bf5408d69f59479e261b",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 99,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "82910",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok menyetujui kegiatan luar ruang jika tempat dinyatakan siap oleh guru. Pengumuman sementara menulis “Kegiatan pasti di luar”, padahal pemeriksaan belum dilakukan.\n\nTanggung jawab penyampai hasil musyawarah ialah ....",
+      "explanation": "Penyampaian yang tepat menjaga anggota memahami status keputusan sebenarnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; kelas-05-sd/pendidikan-pancasila/05-musyawarah-dengan-alasan; CP 046/H/KR/2025; 2026-11-21.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-21 00:37:37",
+      "updated_at": "2026-11-21 00:37:37",
+      "answer_key": null,
+      "fingerprint": "29fe37c67831a48523286e9a30dddbf7f47ffc413e532c1a18a1a79eb8c77e48",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "331386",
+          "question_id": "82910",
+          "option_text": "menyebut keputusan beserta syarat dan hal yang masih menunggu kepastian",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "331388",
+          "question_id": "82910",
+          "option_text": "mengubah dugaan menjadi kepastian",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "331390",
+          "question_id": "82910",
+          "option_text": "menyampaikan hanya pilihan pribadinya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "331392",
+          "question_id": "82910",
+          "option_text": "menghapus semua syarat agar mudah dibaca",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "82910",
+          "subject_id": "8",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "ppkn",
+          "subject_name": "Pendidikan Pancasila",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 82910,
+      "content_version": 1,
+      "fingerprint": "29fe37c67831a48523286e9a30dddbf7f47ffc413e532c1a18a1a79eb8c77e48",
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/05-musyawarah-dengan-alasan",
+      "number": 100,
+      "source_subject": "pendidikan-pancasila",
+      "target_subject": "sosial-olimpiade-ips",
+      "target_material": 4,
+      "alignment": "Pakai ulang latihan terkurasi yang sesuai topik sebagai prasyarat/asesmen FaseD; bukan soal atau ide baru. Isi, opsi, kunci, versi sumber tetap."
+    }
+  }
+]

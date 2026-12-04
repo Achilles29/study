@@ -1,0 +1,343 @@
+{
+  "model_checks": 32,
+  "butir_berbeda": 31,
+  "hasil": [
+    {
+      "soal": 61,
+      "model": "Batas kelompok sesudah satu pertanyaan dan keunikan dua jawaban",
+      "hasil": [
+        2,
+        2,
+        4
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 62,
+      "model": "Dua kenaikan penerangan, satu kenaikan ukuran, pembanding silang",
+      "hasil": [
+        4,
+        1,
+        3,
+        true
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 63,
+      "model": "Dua hipotesis berbeda prediksi pada kombinasi silang",
+      "hasil": [
+        [
+          "biru",
+          "redup"
+        ],
+        [
+          "hijau",
+          "terang"
+        ]
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 64,
+      "model": "Enumerasi semua pemasangan yang melayani tiga keadaan",
+      "hasil": [
+        5,
+        [
+          "gelang"
+        ]
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 65,
+      "model": "Jumlah dan maksimum waktu tanggapan",
+      "hasil": [
+        8,
+        9,
+        5,
+        3
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 66,
+      "model": "Memisahkan rekaman pengenalan, gerak tangan, dan perintah belum tersedia",
+      "hasil": [
+        3,
+        1,
+        1
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 67,
+      "model": "Enam pengenalan berlawanan poster, paling banyak satu kesalahan di mana pun",
+      "hasil": 5,
+      "status": "lulus"
+    },
+    {
+      "soal": 68,
+      "model": "Hanya aroma berubah; perbandingan lain memerlukan audit semantik",
+      "hasil": [
+        0
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 69,
+      "model": "Cocok kata tiga, cocok warna satu; uji kotak polos dibaca manual",
+      "hasil": [
+        3,
+        1
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 71,
+      "model": "Membandingkan bagian benar, bukan total mentah",
+      "hasil": [
+        "3/4",
+        "3/4"
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 72,
+      "model": "Mencocokkan empat hipotesis dengan tepat satu salah catat",
+      "hasil": {
+        "P": [
+          3
+        ],
+        "Q": [
+          1,
+          2,
+          4
+        ],
+        "R": [
+          1,
+          3,
+          4
+        ],
+        "S": [
+          1,
+          2,
+          3
+        ]
+      },
+      "status": "lulus"
+    },
+    {
+      "soal": 73,
+      "model": "Identifikasi kandidat tepat satu kesalahan pada tiga petunjuk",
+      "hasil": [
+        "P",
+        "R"
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 75,
+      "model": "Kelengkapan pesan pada format yang dapat diterima Lela",
+      "hasil": [
+        "tunggu guru"
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 76,
+      "model": "Enumerasi waktu bulat dalam dua interval terbuka",
+      "hasil": [
+        4
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 76.1,
+      "model": "Contoh nonbulat membantah kepastian selang empat",
+      "hasil": "5",
+      "status": "lulus"
+    },
+    {
+      "soal": 77,
+      "model": "Enumerasi seluruh pasangan jalur yang mencakup peserta",
+      "hasil": [
+        2,
+        3
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 79,
+      "model": "Dua faktor berubah bersamaan, bukan satu",
+      "hasil": 2,
+      "status": "lulus"
+    },
+    {
+      "soal": 80,
+      "model": "Model himpunan konkret jumlah benar tiap cara dan belum tercakup",
+      "hasil": [
+        6,
+        6,
+        3,
+        1
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 82,
+      "model": "Offset jam seragam tidak mengubah durasi",
+      "hasil": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 83,
+      "model": "Inferensi ambang diskret dan jaminan untuk seluruh kemungkinan",
+      "hasil": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        5,
+        true
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 84,
+      "model": "Tepat satu salah catat memaksa salah pada aroma",
+      "hasil": [
+        "B"
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 85,
+      "model": "Ukuran dan pengalaman berubah pada perbandingan awal",
+      "hasil": 2,
+      "status": "lulus"
+    },
+    {
+      "soal": 86,
+      "model": "Model tanda arah dan urutan laju; 32/40 serta pengali hanya contoh matematis, bukan norma suhu kulit atau uji sentuh",
+      "hasil": [
+        true,
+        true
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 89,
+      "model": "Gabungan OR tanda aktif dengan bel diam",
+      "hasil": [
+        "P"
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 90,
+      "model": "Ukuran tampak dan luas asli dua objek tetap dibedakan",
+      "hasil": [
+        4,
+        6,
+        6,
+        6
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 91,
+      "model": "Balik laporan kanan dan gabung satu kartu tengah yang sama",
+      "hasil": [
+        [
+          "bintang",
+          "bulan",
+          "lingkaran",
+          "segitiga",
+          "bulan"
+        ],
+        2
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 92,
+      "model": "Enumerasi seluruh pasangan kelompok lima dari delapan",
+      "hasil": [
+        0,
+        3
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 94,
+      "model": "Pasangan kesalahan tersisa tidak menentukan kartu empat",
+      "hasil": [
+        3,
+        true,
+        false
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 96,
+      "model": "Empat batas perubahan; awal akhir berbeda berarti ganjil",
+      "hasil": [
+        1,
+        3
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 97,
+      "model": "Simulasi antrean tanggapan berurutan dan sela waktu kosong",
+      "hasil": [
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 98,
+      "model": "Seluruh permutasi dengan satu informasi negatif dan satu catatan dibantah",
+      "hasil": [
+        "BAC",
+        "BCA",
+        "CAB"
+      ],
+      "status": "lulus"
+    },
+    {
+      "soal": 100,
+      "model": "Batas keadaan tersulit pada dua pilihan pertanyaan pertama",
+      "hasil": [
+        2,
+        3
+      ],
+      "status": "lulus"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "question_number": 61,
+  "status": "usulan_satu_set_belum_diterapkan",
+  "published_csv_sha256": "6d7dceacb81fdbf3772b9080d1b29cf98df2ca7afc4092e29a25421e2ccf26d9",
+  "package": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-02-sd/bank-soal/pengayaan-sosial-olimpiade-ips/08-wawancara-dan-kesimpulan",
+  "finding": "Batas eksklusif tempat Rani/Sari tidak ada pada gambar atau stem lama. Pernyataan pernah membaca di satu tempat tidak meniadakan membaca di tempat lain pada hari sama. Karena itu, tepat dua sama tempat belum terjamin pada stem lama.",
+  "old_counterexample": "Rani membaca di perpustakaan dan juga rumah kemarin; Sari membaca di rumah; Bima tepat di rumah. Semua pernyataan lama benar, tetapi ketiganya memiliki tempat rumah yang sama, sehingga kunci tepat dua tidak pasti.",
+  "reason_bounded_model_missed": "Model61 sebelumnya memasukkan satu lokasi tetap untuk Rani/Sari sebagai asumsi. Asumsi itu belum dinyatakan secara eksklusif pada narasi. Ini kekurangan cakupan semantik model, bukan kegagalan enumerasi dua cabang Bima.",
+  "old_row": {
+    "mapel": "pengayaan-sosial-olimpiade-ips",
+    "kelas": "sd_2",
+    "tingkat": "advanced",
+    "soal": "[GAMBAR: 08-tiga-jawaban.png] Bima kemudian menjelaskan bahwa kemarin ia membaca tepat di salah satu tempat: rumah atau perpustakaan, tetapi belum memastikan yang mana kepada penanya. Dengan tempat Rani dan Sari pada kartu, apa yang pasti tentang ketiga anak kemarin?",
+    "a": "Tidak ada dua anak yang memiliki tempat membaca sama.",
+    "b": "Ketiganya membaca di perpustakaan.",
+    "c": "Rani dan Bima pasti membaca di perpustakaan, Sari di rumah.",
+    "d": "Tepat dua memiliki tempat membaca yang sama; Bima bisa sama tempatnya dengan Rani atau dengan Sari.",
+    "kunci": "D",
+    "bahasan": "Rani di perpustakaan dan Sari di rumah. Jika Bima di perpustakaan, ia memiliki tempat sama dengan Rani; jika di rumah, sama dengan Sari. Kedua kemungkinan memberi tepat dua di satu tempat dan satu di tempat lain, tetapi pasangannya belum pasti. Tempat sama juga tidak membuktikan mereka duduk atau membaca bersama.",
+    "gambar": "08-tiga-jawaban.png",
+    "kesulitan": "sulit"
+  },
+  "proposed_row": {
+    "mapel": "pengayaan-sosial-olimpiade-ips",
+    "kelas": "sd_2",
+    "tingkat": "advanced",
+    "soal": "[GAMBAR: 08-tiga-jawaban.png] Dalam soal ini, Rani dan Sari kemarin masing-masing hanya membaca di tempat yang disebut pada kartu. Bima kemudian menjelaskan bahwa kemarin ia membaca tepat di salah satu tempat: rumah atau perpustakaan, tetapi belum memastikan yang mana kepada penanya. Dengan tempat Rani dan Sari pada kartu, apa yang pasti tentang ketiga anak kemarin?",
+    "a": "Tidak ada dua anak yang memiliki tempat membaca sama.",
+    "b": "Ketiganya membaca di perpustakaan.",
+    "c": "Rani dan Bima pasti membaca di perpustakaan, Sari di rumah.",
+    "d": "Tepat dua memiliki tempat membaca yang sama; Bima bisa sama tempatnya dengan Rani atau dengan Sari.",
+    "kunci": "D",
+    "bahasan": "Dalam batas soal ini, Rani hanya membaca di perpustakaan dan Sari hanya di rumah. Jika Bima di perpustakaan, tempatnya sama dengan Rani; jika di rumah, sama dengan Sari. Kedua kemungkinan memberi tepat dua anak di satu tempat dan satu di tempat lain, tetapi pasangannya belum pasti. Tempat sama tidak membuktikan mereka duduk atau membaca bersama.",
+    "gambar": "08-tiga-jawaban.png",
+    "kesulitan": "sulit"
+  },
+  "changed_fields": [
+    "soal",
+    "bahasan"
+  ],
+  "unchanged": "Empat opsi, kunci D, tingkat advanced, kesulitan sulit, mapel/kelas, serta PNG dan manifest media tetap.",
+  "source_change": {
+    "number": 61,
+    "replace_prompt_with": "[GAMBAR: 08-tiga-jawaban.png] Dalam soal ini, Rani dan Sari kemarin masing-masing hanya membaca di tempat yang disebut pada kartu. Bima kemudian menjelaskan bahwa kemarin ia membaca tepat di salah satu tempat: rumah atau perpustakaan, tetapi belum memastikan yang mana kepada penanya. Dengan tempat Rani dan Sari pada kartu, apa yang pasti tentang ketiga anak kemarin?",
+    "replace_explanation_with": "Dalam batas soal ini, Rani hanya membaca di perpustakaan dan Sari hanya di rumah. Jika Bima di perpustakaan, tempatnya sama dengan Rani; jika di rumah, sama dengan Sari. Kedua kemungkinan memberi tepat dua anak di satu tempat dan satu di tempat lain, tetapi pasangannya belum pasti. Tempat sama tidak membuktikan mereka duduk atau membaca bersama."
+  },
+  "manual_review": {
+    "complete_set_reread": true,
+    "options": 4,
+    "key": "D",
+    "reason": "Batas satu lokasi untuk dua anak kini eksplisit. Bima tepat satu dari dua pilihan; kedua cabang menghasilkan satu pasangan sama tempat, dengan pasangan berbeda, sehingga tepat dua terjamin dan identitas pasangan belum pasti. Semua pengecoh tetap tidak terjamin."
+  },
+  "finite_proof": [
+    {
+      "bima": "rumah",
+      "same_place_pairs": [
+        [
+          "Sari",
+          "Bima"
+        ]
+      ],
+      "all_three_same_place": false
+    },
+    {
+      "bima": "perpustakaan",
+      "same_place_pairs": [
+        [
+          "Rani",
+          "Bima"
+        ]
+      ],
+      "all_three_same_place": false
+    }
+  ],
+  "application_owner": "root; tidak mengimpor ulang100, tidak mengubah paket/media melalui script ini."
+}

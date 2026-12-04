@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "5a92d5e61f110831ac63206eff9ad5a2f6462092253a21b18cb6898c463fd410",
+  "alignment": "Perangkat keras/lunak, alur data lokal/internet, layanan, salinan, gangguan dan data minimum yang boleh dikirim.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-sistem-komputer-dan-internet-dasar/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "c6ac0b1857800cc0d882d8eaf0192498b8cf1c18aee3224fc0306146a4f87578",
+      "expected_answer": "T dan S",
+      "reason": "Gambar lokal dan unggah selesai; G belum unduh.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "e62b87e68d8248bb10ced65f8c6564bab0abb16e290f3b108d96613495b26992",
+      "expected_answer": "A mengirim D ke printer P melalui jaringan lokal",
+      "reason": "Putus W hanya jalur luar; jalur lokal tetap bekerja.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "3b25a8d3f0c294601d2db8909502d53257c9983835c66f749ad8e84bd2dce43b",
+      "expected_answer": "2",
+      "reason": "Kedatangan3,1,1 belum memuat nomor2.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "96388b0e0cb36886d67618396b98a1d04f7dcd4dde5c6d2e036a9b297f4d52fe",
+      "expected_answer": "hapus rincian pribadi yang tidak diperlukan dan tinjau penggunaan bersama pendamping",
+      "reason": "Identitas anak tak diperlukan; izin pengiriman belum ada.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "95608c62458d5c1c27231da8cbf255c2a97b4ef41183002feb0a9ee0189585f5",
+      "expected_answer": "penulis ubah, guru komentar, pengunjung tanpa akses",
+      "reason": "Hak sesuai tugas minimum yang diberikan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "df7f2835cbd631086c226fbaad73ef8fc041dd25d4e895137da66e5175edba22",
+      "expected_answer": "Q",
+      "reason": "Q sudah versi3, P lokal versi2.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "3cfb3b1790e43acb72dd1747de709d9bf3d45bbe040a9fc8567aeeb8693a1f2c",
+      "expected_answer": "suara dapat masuk meski kamera mati",
+      "reason": "Mikrofon aktif merupakan masukan terpisah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "5cbe4cd03c59f063914294858d58f06ae488c26c4da3e98c23a7607f3ad3ba3f",
+      "expected_answer": "persediaan kertas melalui petugas",
+      "reason": "Bukti pengiriman, antrean dan daya sudah baik; keluaran fisik kehabisan kertas.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "3fefda6266b469f32aeeac4c675d1ca4ee9e128f5ed94883eafe3c9b5904f265",
+      "expected_answer": "2",
+      "reason": "Dua identitas paket walau tiga kedatangan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "6c0f4cd25af4780d2d3b1f87c3c6ecb5f0a27b2d67acbd3b17fa31c398fd17c9",
+      "expected_answer": "AIR",
+      "reason": "Isi disusun nomor1,2,3.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "088322ff01358598164fe83177327e8c20eb98d07eb94816ba6b609138c982ea",
+      "expected_answer": "3",
+      "reason": "Tiap klik menambah pekerjaan, tak digabung.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "99 dasar relevan dipilih dari paket Koding/KA dan aksesibilitas kelas4 yang sudah terbit; ID serta seluruh isi sumber tetap.",
+    "701 butir baru dibaca saat penulisan dan kurasi; fungsi, keadaan, batas, data uji, makna sumber serta proyek bertanggung jawab diperiksa.",
+    "121 set pengecoh diperbaiki dan satu syarat perencanaan waktu diperjelas sebelum penerbitan.",
+    "Sembilan gambar berbeda dibuka bersama konteksnya; satu gambar sumber sengaja memuat draf salah untuk diaudit.",
+    "Seluruh800 ekspor diikat ke sumber setelah pengacakan;105 pemeriksaan terarah dan38 model/perhitungan terpisah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ]
+}

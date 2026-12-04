@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "fbbb80eb93059cf80dddf937dab6c563458ca8b07cfdf4e7371fcb5106d23fcf",
+  "alignment": "Kritik yang membangun: istilah musik tepat, bukti bunyi, selera, prioritas dan saran teruji sesuai sasaran musikal.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/08-kritik-yang-membangun/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "1203ff34a2387b86e02f0c57dbf2b4717b3a85abd145a41aad874860da93b0a4",
+      "expected_answer": "B",
+      "reason": "Komentar B menunjuk frasa dan keseimbangan; A selera, C dugaan proses.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "86a41f413cb914cc59d2c85781512ff462c0e159633f9ab68efd6e27136c14d4",
+      "expected_answer": "bahwa tempo saja menyebabkan kata B kurang jelas",
+      "reason": "Tempo, iringan dan posisi mikrofon berubah bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 5,
+      "question_sha256": "8aa022b8d8969864ff5a12db57fd70ee351713c96905148ce9cc6d875328afef",
+      "expected_answer": "ada kemajuan pada 6, sedangkan 8 masih perlu dilatih",
+      "reason": "Perbaikan sebagian tidak diubah menjadi berhasil semua atau gagal semua.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "467ce631bd22e5822ef9b763b5c2a4961414f63f7f8a8c6f91a85cad544039e7",
+      "expected_answer": "dua dari tiga penutup serempak; konsistensi masih perlu dilatih",
+      "reason": "Dua keberhasilan dan satu belum; tidak jaminan setiap pentas.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "869c7d14c57f6be67b8d67ffe10764f433ef40cdeafee3a694727bcf1499bc95",
+      "expected_answer": "B",
+      "reason": "Artikulasi pada tempo yang disepakati lebih langsung sesuai sasaran dibanding selera mempercepat.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai unsur, notasi, komposisi, penyajian serta evaluasi musik sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, pola, waktu dan cakupan bukti dicocokkan dengan konteks.",
+    "Legenda notasi dan aturan khusus kasus disebut; waktu, batas frasa dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Empat puluh dasar lama dikeluarkan untuk memberi ruang cakupan ekspresi, frasa, konteks alat daerah dan dokumentasi.",
+    "Butir dasar dengan pembahasan rujukan urutan opsi dikeluarkan dari paket baru; isi kelas sumber tidak diubah.",
+    "Sejumlah pengecoh baru yang terlalu jauh dari konteks diganti alternatif musikal.",
+    "Sumber nada tahan diperjelas menjadi pianika agar contoh tidak menggantung pada kemampuan alat kayu yang tidak ditentukan.",
+    "Legenda titik, diam, batas frasa dan birama serta aturan kasus penggunaan rekaman dijelaskan dalam konteks."
+  ],
+  "limits": [
+    "Bukan 800 butir baru: 440 dasar memakai ID bersama tanpa mengubah isi sumber.",
+    "Model terpilih serta pemeriksaan integritas tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau diklaim sebagai standar olimpiade tertentu.",
+    "Soal tertulis tidak menggantikan praktik mendengar, bernyanyi, memainkan, mencipta dan menilai musik."
+  ]
+}

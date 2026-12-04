@@ -1,0 +1,378 @@
+{
+  "title": "Identitas dan keragaman budaya",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "B": 25,
+    "A": 25,
+    "C": 25,
+    "D": 25
+  },
+  "maximum_prompt_similarity": 0.6593,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "067401324cd57e5ae5b76ae0d6d9b30e4f52c74bb651e157a516b4b7880b728b",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca 100 stimulus, kunci, bahasan, serta seluruh opsi. Memeriksa fakta budaya pada sumber primer dan ketepatan batas Fase B. Menandai hard yang terlalu langsung, pertanyaan negatif yang kurang tegas, dan dua pola yang terlalu dekat dengan paket lain."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: membaca ulang seluruh 40 set sulit setelah penulisan ulang substansial dan pemeriksaan pengecoh. Mengganti 84/86/94/95, memperkuat 69/72/75/77/96/97, memperjelas status proses batik pada 63, dan melengkapi bukti cara baca A/B pada 67. Memeriksa sumber, privasi, serta tidak menebak identitas dari penampilan."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: membaca ulang 100 pasangan kunci dan bahasan, memeriksa khusus butir yang berubah, menyelaraskan seluruh sumber dengan CSV sesudah pengacakan, serta menguji model terpisah untuk bagian numerik/logika. Soal kualitatif tetap diperiksa lewat pembacaan, tidak diklaim terverifikasi solver."
+    }
+  ],
+  "source_csv_exact_matches": 100,
+  "independent_models": {
+    "62": {
+      "result": [
+        [
+          "P",
+          "Q"
+        ]
+      ],
+      "expected": [
+        [
+          "P",
+          "Q"
+        ]
+      ],
+      "method": "Enumerasi subset relawan; tiap pengunjung mempunyai bahasa bersama setidaknya satu relawan"
+    },
+    "65": {
+      "result": [
+        "Deni"
+      ],
+      "expected": [
+        "Deni"
+      ],
+      "method": "Counterexample pasti, bukan data tempatlahir yang belum diberikan"
+    },
+    "67": {
+      "result": [
+        4,
+        [
+          [
+            "P",
+            "Q"
+          ]
+        ]
+      ],
+      "expected": [
+        4,
+        [
+          [
+            "P",
+            "Q"
+          ]
+        ]
+      ],
+      "method": "Enumerasi gabungan sumber menurut cakupan tiga bagian yang belum diperiksa serta total waktu."
+    },
+    "69": {
+      "result": [
+        2,
+        2,
+        4
+      ],
+      "expected": [
+        2,
+        2,
+        4
+      ],
+      "method": "Dua gerak sumber, tiga tambahan dikurangi satu dibuang; hasilakhir empat"
+    },
+    "70": {
+      "result": [
+        [
+          "source",
+          "Cici",
+          "Bela",
+          "Ari",
+          "visitor"
+        ]
+      ],
+      "expected": [
+        [
+          "source",
+          "Cici",
+          "Bela",
+          "Ari",
+          "visitor"
+        ]
+      ],
+      "method": "Cocokkan setiap tepi rantai menurut irisan bahasa, tiga penerjemah tersedia"
+    },
+    "71": {
+      "result": [],
+      "expected": [],
+      "method": "Dini mulai0durasi6; Ema mulai4–6durasi6; wajibjeda1tanpaoverlap"
+    },
+    "72": {
+      "result": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "expected": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "method": "Terapkan hanya perpindahan yang sudah terjadi, tempatlahir tidakberubah"
+    },
+    "74": {
+      "result": 2,
+      "expected": 2,
+      "method": "Dua foto bermotif sama tanpa penghubungproses tetap mempunyai dua penetapan asal yang mungkin"
+    },
+    "75": {
+      "result": [
+        "A",
+        "B",
+        "A",
+        "C",
+        "B",
+        "A",
+        "C",
+        "C"
+      ],
+      "expected": [
+        "A",
+        "B",
+        "A",
+        "C",
+        "B",
+        "A",
+        "C",
+        "C"
+      ],
+      "method": "Simulasi dua serahterima alat pada jeda setelah nada4dan6"
+    },
+    "76": {
+      "result": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "expected": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "method": "Enumerasi pengalokasian6anak ke P/Jawaatau Q/Sunda, kapasitasmasing4; kunci4/2termasukrencanasah, tidakdiklaimunikglobal"
+    },
+    "77": {
+      "result": [
+        true,
+        false,
+        true
+      ],
+      "expected": [
+        true,
+        false,
+        true
+      ],
+      "method": "Dua aturan sapaan rekaan: sasaran+waktu, bukan fakta semua budaya"
+    },
+    "81": {
+      "result": [
+        [
+          "J",
+          "Solo"
+        ]
+      ],
+      "expected": [
+        [
+          "J",
+          "Solo"
+        ]
+      ],
+      "method": "Enumerasi6×6penetapanbahasa/kota, setiapjenisunik, terapkansemuapetunjuk"
+    },
+    "83": {
+      "result": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "expected": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "method": "Bedakan jumlahkeluarga denganbanyak anak, tanpa peringkatnilaibahasa"
+    },
+    "91": {
+      "result": [
+        4,
+        1
+      ],
+      "expected": [
+        4,
+        1
+      ],
+      "method": "Irisan1tidakdihitungdua kali; satuorangtidakmemilikiketerangan minatP/Q"
+    },
+    "92": {
+      "result": [
+        [
+          "Q",
+          "P",
+          "P"
+        ]
+      ],
+      "expected": [
+        [
+          "Q",
+          "P",
+          "P"
+        ]
+      ],
+      "method": "Cocokkan bahasa DAN jalurkomunikasi; bantuanPbolehbergiliran"
+    },
+    "94": {
+      "result": [
+        "ABCD"
+      ],
+      "expected": [
+        "ABCD"
+      ],
+      "method": "Enumerasi24urutan; A pertama, B sebelumD, bahasa bergantian"
+    },
+    "95": {
+      "result": [
+        [
+          "music",
+          "dance",
+          "game"
+        ],
+        [
+          "dance",
+          "game",
+          "music"
+        ]
+      ],
+      "expected": [
+        [
+          "music",
+          "dance",
+          "game"
+        ],
+        [
+          "dance",
+          "game",
+          "music"
+        ]
+      ],
+      "method": "Enumerasi6pembagian satuperanperanak, tiapkesediaan harusdipenuhi"
+    },
+    "96": {
+      "result": [
+        5,
+        1
+      ],
+      "expected": [
+        5,
+        1
+      ],
+      "method": "Empatformulir+satubuktirekaman, satujenisdatakeluargakeenambelumada"
+    },
+    "97": {
+      "result": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "method": "Periksa tiga durasi, dua batas izin, waktu tunggu, satu pendamping, dan batas akhir pada empat jadwal; menit dihitung sejak tengah malam."
+    },
+    "99": {
+      "result": [
+        [
+          "Q",
+          "R"
+        ]
+      ],
+      "expected": [
+        [
+          "Q",
+          "R"
+        ]
+      ],
+      "method": "Gabungan2contoh mencakupduabahasa,duakegiatan,danriwayatpindah"
+    },
+    "78": {
+      "result": {
+        "A": "P",
+        "B": "P",
+        "C": "B",
+        "D": "A"
+      },
+      "expected": {
+        "A": "P",
+        "B": "P",
+        "C": "B",
+        "D": "A"
+      },
+      "method": "Telusuri setiap pengajar dalam dua cabang; perubahan penutup C tidak mengubah orang yang mengajarinya."
+    }
+  },
+  "model_checked_questions": 21,
+  "csv_sha256": "067401324cd57e5ae5b76ae0d6d9b30e4f52c74bb651e157a516b4b7880b728b",
+  "cross_review_followup": [
+    {
+      "changes": [
+        67,
+        69,
+        78,
+        82,
+        91,
+        97
+      ],
+      "note": "Tindak lanjut silang Science: enam set lengkap dibaca ulang, arti91 dibatasi pada pengakuan yang tercatat; penggantian67/78/82/97 substantif; 69 tepat dua gerak pelatih."
+    }
+  ]
+}

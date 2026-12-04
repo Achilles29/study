@@ -1,0 +1,36 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-18",
+  "sha256_csv": "ab85d34cd78b4da3b413b3a764393ed5003c7231c8078d5d1ac22ba2b331c533",
+  "sha256_images": {
+    "062-1.png": "6068dd003dbfd0e470e5aa9f0726bc78ffb254f5774f89c90528ff0fb85b3a9b",
+    "083-1.png": "c7c4b1b3399f5195458cae145aa9d57f22c6e46f6a1d6df6d7cefa33f591e67c"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Komponen perangkat serta model aliran masukan/proses/simpan/keluaran.",
+    "Butir bersama mempertahankan ID/versi Fase B; butir baru dicatat terpisah. Kesulitan editorial belum diuji empiris."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "semantic_review": "VERIFIKASI.json",
+  "structural_audit": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/informatika-dan-literasi-digital/01-komponen-dan-alur-informasi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "visual_review_completed": true,
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

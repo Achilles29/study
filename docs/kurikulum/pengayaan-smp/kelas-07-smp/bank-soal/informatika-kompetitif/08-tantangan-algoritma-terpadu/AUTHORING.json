@@ -1,0 +1,3855 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 3 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 3 kartu P dan 5 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 11 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 11,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 4 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 4 kartu P dan 6 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 14 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 14,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 5 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 5 kartu P dan 7 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "34",
+      "37"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 17 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 17,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 6 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 6 kartu P dan 8 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "48",
+    "wrong": [
+      "49",
+      "47",
+      "50"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        6,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 20 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 20,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 7 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 7 kartu P dan 9 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "63",
+    "wrong": [
+      "64",
+      "62",
+      "65"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 23 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 23,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 8 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 8 kartu P dan 10 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "80",
+    "wrong": [
+      "81",
+      "79",
+      "82"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 26 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 26,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 9 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 9 kartu P dan 11 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "99",
+    "wrong": [
+      "100",
+      "98",
+      "101"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        9,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 29 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 29,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 10 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 10 kartu P dan 12 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "120",
+    "wrong": [
+      "121",
+      "119",
+      "122"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        10,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 32 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 32,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 11 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 11 kartu P dan 13 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "143",
+    "wrong": [
+      "144",
+      "142",
+      "145"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        11,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 35 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 35,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Algoritma membaca 12 data sekali dan melakukan satu pemeriksaan pada tiap data. Berapa pemeriksaan?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Satu pemeriksaan untuk setiap data menghasilkan jumlah yang sama dengan banyak data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-linear",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "identity",
+      "N": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada 12 kartu P dan 14 kartu Q. Setiap P dipasangkan dengan setiap Q. Berapa pasangan diperiksa?",
+    "answer": "168",
+    "wrong": [
+      "169",
+      "167",
+      "170"
+    ],
+    "explanation": "Gunakan aturan kali karena setiap pilihan P dipadukan dengan setiap Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "biaya-kuadrat",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        12,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Robot menempatkan kartu ke kotak bernomor sisa pembagian 3. Kartu bernomor 38 masuk kotak berapa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Bilangan 3a+2 mempunyai sisa dua ketika dibagi tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "sisa-bagi",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "mod",
+      "N": 38,
+      "mod": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 3, B–D 2, A–C 5, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 13, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "42",
+    "wrong": [
+      "43",
+      "41",
+      "44"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 13
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 3 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 4, B–D 2, A–C 6, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 14, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "56",
+    "wrong": [
+      "57",
+      "55",
+      "58"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 14
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 4 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 5, B–D 2, A–C 7, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 15, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "56",
+    "wrong": [
+      "57",
+      "55",
+      "58"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 15
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 5 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 6, B–D 2, A–C 8, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 16, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 16
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 6 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 7, B–D 2, A–C 9, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          7,
+          2
+        ],
+        [
+          9,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 17, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "72",
+    "wrong": [
+      "73",
+      "71",
+      "74"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 17
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 7 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 8, B–D 2, A–C 10, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          8,
+          2
+        ],
+        [
+          10,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 18, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "90",
+    "wrong": [
+      "91",
+      "89",
+      "92"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 18
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 8 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 9, B–D 2, A–C 11, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          9,
+          2
+        ],
+        [
+          11,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 19, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "90",
+    "wrong": [
+      "91",
+      "89",
+      "92"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 19
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 9 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 10, B–D 2, A–C 12, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          10,
+          2
+        ],
+        [
+          12,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 20, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "110",
+    "wrong": [
+      "111",
+      "109",
+      "112"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 20
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 10 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 11, B–D 2, A–C 13, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 21, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "110",
+    "wrong": [
+      "111",
+      "109",
+      "112"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 21
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 11 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 11
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan mini memiliki sisi A–B berbiaya 12, B–D 2, A–C 14, C–D 1. Sisi dua arah dan biaya dijumlah. Berapa biaya rute termurah A ke D?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Bandingkan rute A–B–D dan A–C–D; putaran tambahan tidak menghemat karena semua biaya positif.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "graf-jalur",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "two_paths",
+      "routes": [
+        [
+          12,
+          2
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menyimpan bilangan genap dari 1 sampai 22, lalu menghitung jumlah nilainya. Berapa hasil?",
+    "answer": "132",
+    "wrong": [
+      "133",
+      "131",
+      "134"
+    ],
+    "explanation": "Saring dengan kondisi genap kemudian jumlahkan nilai yang lolos, bukan banyaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "penyaring",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "sum_even",
+      "N": 22
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan robot: ulangi gerak kanan 2 lalu kiri 1 sebanyak 12 kali dari posisi 0. Berapa posisi akhirnya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Setiap siklus memberi perubahan bersih satu ke kanan; jumlahkan a siklus.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "dua-langkah",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "net_cycles",
+      "steps": [
+        2,
+        -1
+      ],
+      "cycles": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91218",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nUrutan mana memenuhi seluruh ketergantungan?",
+      "explanation": "A,B,C,D harus tetap berurutan; P tidak mengubah ketergantungan itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "879147ae1995f0e55ac17faeb0d8bf0e9d4c82ee75320a01b7bc0eb6ef6f6d0f",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364100",
+          "question_id": "91218",
+          "option_text": "A–C–B–P–D",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364102",
+          "question_id": "91218",
+          "option_text": "A–B–D–C–P",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364104",
+          "question_id": "91218",
+          "option_text": "B–A–P–C–D",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364106",
+          "question_id": "91218",
+          "option_text": "P–A–B–C–D",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91218",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91218,
+      "content_version": 1,
+      "fingerprint": "879147ae1995f0e55ac17faeb0d8bf0e9d4c82ee75320a01b7bc0eb6ef6f6d0f",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 61,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91220",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nJika A dan B sudah selesai, pekerjaan pengukuran mana harus mendahului D?",
+      "explanation": "D memerlukan catatan akhir C, bukan sekadar persiapan papan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "8ceff3b979daf474bfcceae2ea1d14d29eda7f76378911f31edfff25aea8dca8",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364108",
+          "question_id": "91220",
+          "option_text": "C",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364110",
+          "question_id": "91220",
+          "option_text": "B harus diulang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364112",
+          "question_id": "91220",
+          "option_text": "A harus dihapus",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364114",
+          "question_id": "91220",
+          "option_text": "P saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91220",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91220,
+      "content_version": 1,
+      "fingerprint": "8ceff3b979daf474bfcceae2ea1d14d29eda7f76378911f31edfff25aea8dca8",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 62,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91222",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nMengapa membagi “ukur pemakaian” menjadi A sampai D membantu pemeriksaan?",
+      "explanation": "Dekomposisi memperlihatkan peran dan ketergantungan setiap langkah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "1da1693b80b00d895c3a8c8a6878d11d625217d77ca9d0d2c4bad92b54af33bc",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364116",
+          "question_id": "91222",
+          "option_text": "semua pengukuran otomatis benar",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364118",
+          "question_id": "91222",
+          "option_text": "titik kehilangan data atau salah urut dapat dilacak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364120",
+          "question_id": "91222",
+          "option_text": "volume air pasti turun",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364122",
+          "question_id": "91222",
+          "option_text": "papan kode menggantikan pengukuran",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91222",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91222,
+      "content_version": 1,
+      "fingerprint": "1da1693b80b00d895c3a8c8a6878d11d625217d77ca9d0d2c4bad92b54af33bc",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 63,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91224",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nTim mengganti urutan C dan D. Data apa belum tersedia saat D dijalankan?",
+      "explanation": "Selisih akhir-awal memerlukan kedua hasil pengukuran.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "3ee67736678ef96c31ed851137a5f4fb4364032a187798361e1e9e79a55e6475",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364124",
+          "question_id": "91224",
+          "option_text": "kode pekerjaan A",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364126",
+          "question_id": "91224",
+          "option_text": "catatan bahwa B selesai",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364128",
+          "question_id": "91224",
+          "option_text": "volume awal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364130",
+          "question_id": "91224",
+          "option_text": "volume akhir",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91224",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91224,
+      "content_version": 1,
+      "fingerprint": "3ee67736678ef96c31ed851137a5f4fb4364032a187798361e1e9e79a55e6475",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 64,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91226",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tim membuat algoritma hemat air. Ada empat pekerjaan: A mencatat volume awal, B membuka aliran selama waktu uji, C mencatat volume akhir, D menghitung selisih. Syaratnya A sebelum B, B sebelum C, dan C sebelum D. Menyiapkan papan kode P tidak memakai alat ukur dan boleh kapan saja. Semua pekerjaan dikerjakan sekali.\n\nPapan P selesai, tetapi B belum dilakukan. Apakah tujuan pengukuran sudah tercapai?",
+      "explanation": "P hanya mendukung penandaan; rangkaian pengukuran belum selesai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "0f9b5af4c19a0db51a8c1bb82c3550d87a788748dcdc2f06daae3f38bc1e3c22",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364132",
+          "question_id": "91226",
+          "option_text": "belum karena P wajib terakhir",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364134",
+          "question_id": "91226",
+          "option_text": "sudah karena semua kode tertulis",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364136",
+          "question_id": "91226",
+          "option_text": "belum, persiapan berbeda dari hasil ukur",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364138",
+          "question_id": "91226",
+          "option_text": "sudah karena P boleh kapan saja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91226",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91226,
+      "content_version": 1,
+      "fingerprint": "0f9b5af4c19a0db51a8c1bb82c3550d87a788748dcdc2f06daae3f38bc1e3c22",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 65,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91228",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nPasangan hasil untuk K1,K2,K3 yang sesuai apa?",
+      "explanation": "K1 selesai pada cabang aktif; K3 masih memerlukan informasi tetes.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "1b7a60e551609d265146076be44a9b89dcb745491469d887acc2932c340b4079",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364140",
+          "question_id": "91228",
+          "option_text": "tunggu, normal, periksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364142",
+          "question_id": "91228",
+          "option_text": "tunggu, periksa, data kurang",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364144",
+          "question_id": "91228",
+          "option_text": "data kurang, periksa, normal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364146",
+          "question_id": "91228",
+          "option_text": "periksa, periksa, normal",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91228",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91228,
+      "content_version": 1,
+      "fingerprint": "1b7a60e551609d265146076be44a9b89dcb745491469d887acc2932c340b4079",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 66,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91230",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nMengapa status tetes K1 tidak wajib dicari untuk keputusan saat itu?",
+      "explanation": "Kebutuhan data bergantung pada cabang, bukan asumsi tentang kondisi keran.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "a970ee3fafb680cf603946e46ea006d7cc5c4a4364e1620af60133a16ca9128c",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364148",
+          "question_id": "91230",
+          "option_text": "cabang aktif telah menentukan tunggu",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364150",
+          "question_id": "91230",
+          "option_text": "semua keran aktif pasti tidak bocor",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364152",
+          "question_id": "91230",
+          "option_text": "status tetes sama dengan status aktif",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364154",
+          "question_id": "91230",
+          "option_text": "informasi hilang selalu boleh diabaikan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91230",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91230,
+      "content_version": 1,
+      "fingerprint": "a970ee3fafb680cf603946e46ea006d7cc5c4a4364e1620af60133a16ca9128c",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 67,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91232",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nTim menyimpan kode dan warna saja. Mengapa algoritma tak dapat dijalankan lengkap?",
+      "explanation": "Masukan perlu memuat informasi yang menjadi dasar keputusan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "7d33f19d8e4c683f3fa3272aec5fe2218d528f5c429dd9f9fd8b4e68115599b4",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364156",
+          "question_id": "91232",
+          "option_text": "semua status hilang dianggap normal",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364158",
+          "question_id": "91232",
+          "option_text": "jumlah kode dianggap cukup menggantikan status",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364160",
+          "question_id": "91232",
+          "option_text": "warna keran dianggap sama dengan pemakaian",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364162",
+          "question_id": "91232",
+          "option_text": "status aktif dan tetes tidak tersedia",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91232",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91232,
+      "content_version": 1,
+      "fingerprint": "7d33f19d8e4c683f3fa3272aec5fe2218d528f5c429dd9f9fd8b4e68115599b4",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 68,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91234",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nK3 kemudian diketahui tidak menetes. Hasil barunya?",
+      "explanation": "K3 tidak aktif dan tidak menetes, sesuai cabang normal.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "156693d002d4725a35e17d2ca99f125b006296692ab72490e6f862b7a571c2e5",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364164",
+          "question_id": "91234",
+          "option_text": "tunggu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364166",
+          "question_id": "91234",
+          "option_text": "normal",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364168",
+          "question_id": "91234",
+          "option_text": "periksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364170",
+          "question_id": "91234",
+          "option_text": "tetap data kurang untuk semua keadaan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91234",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91234,
+      "content_version": 1,
+      "fingerprint": "156693d002d4725a35e17d2ca99f125b006296692ab72490e6f862b7a571c2e5",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 69,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91236",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada simulasi audit keran, “aktif” berarti sedang dipakai. Aturan keputusan berurutan: jika aktif, tandai tunggu; jika tidak aktif dan menetes, tandai periksa; jika tidak aktif dan tidak menetes, tandai normal. Jika salah satu informasi yang dibutuhkan belum diketahui, tandai data kurang. K1 aktif, status tetes tidak diketahui; K2 tidak aktif dan menetes; K3 tidak aktif, status tetes tidak diketahui.\n\nPenggantian “data kurang” menjadi “normal” tanpa pengamatan menyalahi apa?",
+      "explanation": "Tidak diketahui tidak sama dengan diketahui tidak menetes.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "0acfd5dce53210c96a06cae399e8f4563311ed592dbd9384e3d39d32a8519d67",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364172",
+          "question_id": "91236",
+          "option_text": "aturan bahwa semua keran harus diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364174",
+          "question_id": "91236",
+          "option_text": "kewajiban menghapus kode",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364176",
+          "question_id": "91236",
+          "option_text": "pembedaan ketiadaan bukti dan bukti kondisi",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364178",
+          "question_id": "91236",
+          "option_text": "syarat bahwa keran aktif selalu bocor",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91236",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91236,
+      "content_version": 1,
+      "fingerprint": "0acfd5dce53210c96a06cae399e8f4563311ed592dbd9384e3d39d32a8519d67",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 70,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91238",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nRute sah terpendek dari A ke E apa?\n[GAMBAR:1]",
+      "explanation": "Rute melalui B dilarang dan jalur langsung A–C atau D–E tidak tersedia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "91d6b775a7a229c7fc18df41ccf6846340141bc7d8db1fdf41ab507f62005f52",
+      "image_json": "{\"storage_key\":\"e49c039a6cb9119ba4739e21c3ed92cc0f71225800c6d4d823f4153540c571d1.png\",\"mime_type\":\"image\\/png\",\"byte_size\":26572,\"width\":1120,\"height\":680,\"sha256\":\"0d93ff4ef0e59f54a11444c9076682bafb11aefe259ce392b1307e870a4e493c\",\"original_name\":\"rute-audit.png\",\"text_markers_version\":1}",
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364180",
+          "question_id": "91238",
+          "option_text": "A–D–C–E",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364182",
+          "question_id": "91238",
+          "option_text": "A–B–C–E",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364184",
+          "question_id": "91238",
+          "option_text": "A–C–E",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364186",
+          "question_id": "91238",
+          "option_text": "A–D–E",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91238",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91238,
+      "content_version": 1,
+      "fingerprint": "91d6b775a7a229c7fc18df41ccf6846340141bc7d8db1fdf41ab507f62005f52",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 71,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91240",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nRepresentasi yang cukup untuk mencari rute ini memerlukan apa?",
+      "explanation": "Abstraksi mempertahankan informasi yang memengaruhi kelayakan dan panjang rute.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "4bc2b2f185ee07f6eb8bef150005c5f75ba05859ad25c6b74f223c7060897f48",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364188",
+          "question_id": "91240",
+          "option_text": "hubungan titik, penutupan B, awal dan tujuan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364190",
+          "question_id": "91240",
+          "option_text": "panjang rute tanpa memeriksa titik wajib",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364192",
+          "question_id": "91240",
+          "option_text": "hubungan titik tanpa mencatat penutupan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364194",
+          "question_id": "91240",
+          "option_text": "nama titik tanpa hubungan jalur",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91240",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91240,
+      "content_version": 1,
+      "fingerprint": "4bc2b2f185ee07f6eb8bef150005c5f75ba05859ad25c6b74f223c7060897f48",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 72,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91242",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nJika D juga ditutup, keadaan tugas bagaimana?",
+      "explanation": "Kedua jalan keluar A terhalang; jalur tidak boleh diciptakan dari gambar.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "28f363926ee578fb3848da45909bc704600ceb589d1ede8e2345bedecf0f2b74",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364196",
+          "question_id": "91242",
+          "option_text": "tetap A–C–E",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364198",
+          "question_id": "91242",
+          "option_text": "langsung A–E otomatis tersedia",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364200",
+          "question_id": "91242",
+          "option_text": "tak ada rute sah dari A ke E",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364202",
+          "question_id": "91242",
+          "option_text": "robot boleh melalui B karena terpaksa",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91242",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91242,
+      "content_version": 1,
+      "fingerprint": "28f363926ee578fb3848da45909bc704600ceb589d1ede8e2345bedecf0f2b74",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 73,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91244",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nAda usul rute A–D–C–D–C–E. Mengapa tidak menjadi jawaban terpendek?",
+      "explanation": "Rute sah dapat tetap tidak efisien karena kunjungan ulang yang tidak dibutuhkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "3a98678aea822b687452efdc2bc65c9543dc45af90ec2e76848fc34f7ca07b59",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364204",
+          "question_id": "91244",
+          "option_text": "melewati B yang ditutup",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364206",
+          "question_id": "91244",
+          "option_text": "mengulang D–C tanpa kebutuhan tambahan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "364208",
+          "question_id": "91244",
+          "option_text": "tidak pernah mencapai C",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364210",
+          "question_id": "91244",
+          "option_text": "tidak pernah mencapai E",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91244",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91244,
+      "content_version": 1,
+      "fingerprint": "3a98678aea822b687452efdc2bc65c9543dc45af90ec2e76848fc34f7ca07b59",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 74,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91246",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Robot audit berada di A. Jalur yang boleh dilalui dua arah hanya A–B, B–C, A–D, D–C, dan C–E. Setiap jalur memerlukan satu langkah. Robot wajib mengunjungi tempat catatan C sebelum titik akhir E. B ditutup sehingga tidak boleh dilewati. Gambar tidak menambahkan jalur lain.\n\nApa yang harus berubah agar A–D–E dapat dianggap sah tanpa C?",
+      "explanation": "Rute itu kehilangan jalur D–E dan melanggar kewajiban mengunjungi C.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "c876014f4ab4e6d7766387c56961c0b93102c372ed6da727d09e3649c30dec3e",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364212",
+          "question_id": "91246",
+          "option_text": "baik hubungan D–E maupun syarat kunjungan C",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364214",
+          "question_id": "91246",
+          "option_text": "hanya mengganti urutan nama D dan E",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364216",
+          "question_id": "91246",
+          "option_text": "hanya menghapus kewajiban C",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364218",
+          "question_id": "91246",
+          "option_text": "hanya menambah jalur D–E",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91246",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91246,
+      "content_version": 1,
+      "fingerprint": "c876014f4ab4e6d7766387c56961c0b93102c372ed6da727d09e3649c30dec3e",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 75,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91248",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nKeluaran yang tepat?",
+      "explanation": "R2 sudah diperiksa; R1 hanya dicatat sekali pada kemunculan pertama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "c952dfcc9b1856788348cffe4618309746251fdcb018683bcab71d848c5a809b",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364220",
+          "question_id": "91248",
+          "option_text": "R1, R3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364222",
+          "question_id": "91248",
+          "option_text": "R2 saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364224",
+          "question_id": "91248",
+          "option_text": "R1, R1, R3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364226",
+          "question_id": "91248",
+          "option_text": "R3, R1",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91248",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91248,
+      "content_version": 1,
+      "fingerprint": "c952dfcc9b1856788348cffe4618309746251fdcb018683bcab71d848c5a809b",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 76,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91250",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nAgar R1 tidak masuk dua kali, catatan tambahan apa berguna?",
+      "explanation": "Daftar kode keluaran mencegah penambahan identitas yang sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "47f3cccef5bf15b1a1f0d74ee49d74f0d0d8b12357c6ee06ae5d1be911d85b77",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364228",
+          "question_id": "91250",
+          "option_text": "banyak seluruh baris saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364230",
+          "question_id": "91250",
+          "option_text": "jumlah R2 yang sudah diperiksa saja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364232",
+          "question_id": "91250",
+          "option_text": "kode yang sudah dimasukkan ke keluaran",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364234",
+          "question_id": "91250",
+          "option_text": "kode baris terakhir saja tanpa riwayat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91250",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91250,
+      "content_version": 1,
+      "fingerprint": "47f3cccef5bf15b1a1f0d74ee49d74f0d0d8b12357c6ee06ae5d1be911d85b77",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 77,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91252",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nMenghitung tiga baris “belum” sebagai tiga benda keliru karena apa?",
+      "explanation": "Duplikasi catatan R1 membuat jumlah baris lebih banyak daripada benda berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "0b69a7e80313832281f03c292dbbc3444fed953546cf84fb8fca96561f42974a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364236",
+          "question_id": "91252",
+          "option_text": "unit baris berbeda dari unit benda",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "364238",
+          "question_id": "91252",
+          "option_text": "R2 tidak mempunyai kode",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364240",
+          "question_id": "91252",
+          "option_text": "R3 sebenarnya sudah diperiksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "364242",
+          "question_id": "91252",
+          "option_text": "semua baris harus dihapus",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91252",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91252,
+      "content_version": 1,
+      "fingerprint": "0b69a7e80313832281f03c292dbbc3444fed953546cf84fb8fca96561f42974a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 78,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91254",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nJika urutan pertama R3 dipindah ke depan, tetapi status tetap, bagaimana keluaran?",
+      "explanation": "Aturan urutan mengikuti kemunculan pertama dalam daftar masukan terbaru.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "cbfb8de3acb641f4857732f0998094b55b6e95ff619130d716f6637574a04f88",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364244",
+          "question_id": "91254",
+          "option_text": "R1, R1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364246",
+          "question_id": "91254",
+          "option_text": "R3, R2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364248",
+          "question_id": "91254",
+          "option_text": "R3, R1",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364250",
+          "question_id": "91254",
+          "option_text": "R1, R3 tetap wajib",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91254",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91254,
+      "content_version": 1,
+      "fingerprint": "cbfb8de3acb641f4857732f0998094b55b6e95ff619130d716f6637574a04f88",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 79,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "existing": {
+      "id": "91256",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu tugas berisi kode benda dan status diperiksa. Ada daftar R1 belum, R2 sudah, R1 belum, R3 belum. Dua baris R1 merujuk benda yang sama. Algoritma harus menghasilkan daftar benda berbeda yang belum diperiksa, mempertahankan urutan kemunculan pertama. Pemeriksaan tidak mengubah data selama penyusunan daftar.\n\nTim mengganti tujuan menjadi menghitung baris yang belum. Apa yang harus ditinjau?",
+      "explanation": "Tujuan baru memakai unit baris sehingga penghapusan duplikat tidak lagi otomatis tepat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-05-sd/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-22.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-22 15:25:57",
+      "updated_at": "2026-11-22 15:25:57",
+      "answer_key": null,
+      "fingerprint": "4b8c2d0f7393a6de6f5a3425a92fb2a0eb69ff9edc42ff6a222717831b01880a",
+      "image_json": null,
+      "question_difficulty": "hard",
+      "options": [
+        {
+          "id": "364252",
+          "question_id": "91256",
+          "option_text": "hanya mempertahankan penghapusan duplikat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "364254",
+          "question_id": "91256",
+          "option_text": "hanya mengganti urutan kode tanpa unit hitung",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "364256",
+          "question_id": "91256",
+          "option_text": "aturan penghapusan duplikat dan bentuk keluaran",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "364258",
+          "question_id": "91256",
+          "option_text": "hanya memilih semua baris berstatus sudah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ],
+      "scopes": [
+        {
+          "question_id": "91256",
+          "subject_id": "46",
+          "grade_id": "7",
+          "difficulty": "advanced",
+          "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+          "subject_name": "Koding dan Kecerdasan Artifisial Pradasar",
+          "subject_status": "active",
+          "grade": "sd_5"
+        }
+      ],
+      "scope_difficulty": "advanced"
+    },
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "question_id": 91256,
+      "content_version": 1,
+      "fingerprint": "4b8c2d0f7393a6de6f5a3425a92fb2a0eb69ff9edc42ff6a222717831b01880a",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "number": 80,
+      "source_subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "target_subject": "informatika-kompetitif",
+      "target_material": 8,
+      "alignment": "Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor."
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot harus maju tepat 6 petak. Setiap perintah maju 1 atau 2 petak; urutan perintah dibedakan. Ada berapa urutan?\n\n[GAMBAR: smp7-tahap5-informatika-kompetitif-08.png]",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "12",
+      "15"
+    ],
+    "explanation": "Jumlah cara menuju petak k ialah cara ke k−1 ditambah cara ke k−2. Mulai dari satu cara menuju nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "tangga-dinamis",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "steps_count",
+      "N": 6,
+      "steps": [
+        1,
+        2
+      ]
+    },
+    "new_images": {
+      "smp7-tahap5-informatika-kompetitif-08.png": "/www/wwwroot/study/scripts/smp7_stage5/images/informatika-kompetitif-08.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot memiliki 9 token. Operasi P memakai 3 token menghasilkan 5 poin, Q 4 menghasilkan 7, R 5 menghasilkan 9. Operasi boleh diulang dan sisa token boleh ada. Berapa poin maksimum?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Periksa kombinasi banyak tiap operasi yang tidak melampaui token. Pilihan terbaik tidak selalu sekadar operasi dengan poin per token tertinggi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "optimasi-token",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "knapsack_points",
+      "items": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "budget": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "3 tugas dibagi kepada P dan Q; keduanya boleh mendapat nol. Banyak tugas P tidak boleh melebihi dua kali Q. Ada berapa pasangan alokasi?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Tentukan Q dari total lalu uji batas P≤2Q. Setiap pasangan alokasi dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "alokasi-berkendala",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "allocation",
+      "N": 3,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma A memakai n² pemeriksaan dan B memakai 3n+1. Untuk n bulat positif, berapa n terkecil agar B lebih sedikit?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Uji pertidaksamaan n²>an+1 pada bilangan bulat positif dari kecil; nilai sebelumnya belum memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "strategi-perbandingan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "quadratic_threshold",
+      "a": 3,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot harus maju tepat 7 petak. Setiap perintah maju 1 atau 2 petak; urutan perintah dibedakan. Ada berapa urutan?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Jumlah cara menuju petak k ialah cara ke k−1 ditambah cara ke k−2. Mulai dari satu cara menuju nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "tangga-dinamis",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "steps_count",
+      "N": 7,
+      "steps": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot memiliki 10 token. Operasi P memakai 3 token menghasilkan 5 poin, Q 4 menghasilkan 7, R 5 menghasilkan 9. Operasi boleh diulang dan sisa token boleh ada. Berapa poin maksimum?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Periksa kombinasi banyak tiap operasi yang tidak melampaui token. Pilihan terbaik tidak selalu sekadar operasi dengan poin per token tertinggi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "optimasi-token",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "knapsack_points",
+      "items": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "budget": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "4 tugas dibagi kepada P dan Q; keduanya boleh mendapat nol. Banyak tugas P tidak boleh melebihi dua kali Q. Ada berapa pasangan alokasi?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Tentukan Q dari total lalu uji batas P≤2Q. Setiap pasangan alokasi dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "alokasi-berkendala",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "allocation",
+      "N": 4,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma A memakai n² pemeriksaan dan B memakai 4n+1. Untuk n bulat positif, berapa n terkecil agar B lebih sedikit?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Uji pertidaksamaan n²>an+1 pada bilangan bulat positif dari kecil; nilai sebelumnya belum memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "strategi-perbandingan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "quadratic_threshold",
+      "a": 4,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot harus maju tepat 8 petak. Setiap perintah maju 1 atau 2 petak; urutan perintah dibedakan. Ada berapa urutan?",
+    "answer": "34",
+    "wrong": [
+      "35",
+      "33",
+      "36"
+    ],
+    "explanation": "Jumlah cara menuju petak k ialah cara ke k−1 ditambah cara ke k−2. Mulai dari satu cara menuju nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "tangga-dinamis",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "steps_count",
+      "N": 8,
+      "steps": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot memiliki 11 token. Operasi P memakai 3 token menghasilkan 5 poin, Q 4 menghasilkan 7, R 5 menghasilkan 9. Operasi boleh diulang dan sisa token boleh ada. Berapa poin maksimum?",
+    "answer": "19",
+    "wrong": [
+      "20",
+      "18",
+      "21"
+    ],
+    "explanation": "Periksa kombinasi banyak tiap operasi yang tidak melampaui token. Pilihan terbaik tidak selalu sekadar operasi dengan poin per token tertinggi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "optimasi-token",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "knapsack_points",
+      "items": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "budget": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "5 tugas dibagi kepada P dan Q; keduanya boleh mendapat nol. Banyak tugas P tidak boleh melebihi dua kali Q. Ada berapa pasangan alokasi?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Tentukan Q dari total lalu uji batas P≤2Q. Setiap pasangan alokasi dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "alokasi-berkendala",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "allocation",
+      "N": 5,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma A memakai n² pemeriksaan dan B memakai 5n+1. Untuk n bulat positif, berapa n terkecil agar B lebih sedikit?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Uji pertidaksamaan n²>an+1 pada bilangan bulat positif dari kecil; nilai sebelumnya belum memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "strategi-perbandingan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "quadratic_threshold",
+      "a": 5,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot harus maju tepat 9 petak. Setiap perintah maju 1 atau 2 petak; urutan perintah dibedakan. Ada berapa urutan?",
+    "answer": "55",
+    "wrong": [
+      "56",
+      "54",
+      "57"
+    ],
+    "explanation": "Jumlah cara menuju petak k ialah cara ke k−1 ditambah cara ke k−2. Mulai dari satu cara menuju nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "tangga-dinamis",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "steps_count",
+      "N": 9,
+      "steps": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot memiliki 12 token. Operasi P memakai 3 token menghasilkan 5 poin, Q 4 menghasilkan 7, R 5 menghasilkan 9. Operasi boleh diulang dan sisa token boleh ada. Berapa poin maksimum?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Periksa kombinasi banyak tiap operasi yang tidak melampaui token. Pilihan terbaik tidak selalu sekadar operasi dengan poin per token tertinggi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "optimasi-token",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "knapsack_points",
+      "items": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "budget": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "6 tugas dibagi kepada P dan Q; keduanya boleh mendapat nol. Banyak tugas P tidak boleh melebihi dua kali Q. Ada berapa pasangan alokasi?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Tentukan Q dari total lalu uji batas P≤2Q. Setiap pasangan alokasi dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "alokasi-berkendala",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "allocation",
+      "N": 6,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma A memakai n² pemeriksaan dan B memakai 6n+1. Untuk n bulat positif, berapa n terkecil agar B lebih sedikit?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Uji pertidaksamaan n²>an+1 pada bilangan bulat positif dari kecil; nilai sebelumnya belum memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "strategi-perbandingan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "quadratic_threshold",
+      "a": 6,
+      "b": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot harus maju tepat 10 petak. Setiap perintah maju 1 atau 2 petak; urutan perintah dibedakan. Ada berapa urutan?",
+    "answer": "89",
+    "wrong": [
+      "90",
+      "88",
+      "91"
+    ],
+    "explanation": "Jumlah cara menuju petak k ialah cara ke k−1 ditambah cara ke k−2. Mulai dari satu cara menuju nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "tangga-dinamis",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "steps_count",
+      "N": 10,
+      "steps": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot memiliki 13 token. Operasi P memakai 3 token menghasilkan 5 poin, Q 4 menghasilkan 7, R 5 menghasilkan 9. Operasi boleh diulang dan sisa token boleh ada. Berapa poin maksimum?",
+    "answer": "23",
+    "wrong": [
+      "24",
+      "22",
+      "25"
+    ],
+    "explanation": "Periksa kombinasi banyak tiap operasi yang tidak melampaui token. Pilihan terbaik tidak selalu sekadar operasi dengan poin per token tertinggi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "optimasi-token",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "knapsack_points",
+      "items": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "budget": 13
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "7 tugas dibagi kepada P dan Q; keduanya boleh mendapat nol. Banyak tugas P tidak boleh melebihi dua kali Q. Ada berapa pasangan alokasi?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Tentukan Q dari total lalu uji batas P≤2Q. Setiap pasangan alokasi dihitung sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "alokasi-berkendala",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "allocation",
+      "N": 7,
+      "multiplier": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Algoritma A memakai n² pemeriksaan dan B memakai 7n+1. Untuk n bulat positif, berapa n terkecil agar B lebih sedikit?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Uji pertidaksamaan n²>an+1 pada bilangan bulat positif dari kecil; nilai sebelumnya belum memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_7",
+      "material": 8,
+      "design": "strategi-perbandingan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/info_new.py",
+      "authoring_file_sha256": "aca9a980e6f4f8db51d33a0967e109dfeb62fa33ad189862ca57f12a7ce4e994"
+    },
+    "certificate": {
+      "kind": "quadratic_threshold",
+      "a": 7,
+      "b": 1
+    }
+  }
+]

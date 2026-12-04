@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 60,
+  "shared": 40,
+  "csv_sha256": "5e175c6e466cdd1cb22cc683ac975a3e4062f64abf00b2a362ef6a1576eda850",
+  "alignment": "Gizi dan kebersihan dasar dilengkapi penalaran label, dukungan kesehatan serta pengelolaan respons emosi dalam olahraga.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pjok/08-gizi-kebersihan-serta-pengelolaan-emosi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "af7dcf8b8e8aa1a76f92c905994282ec21c74a4519dcc8ee7db72298b20431d7",
+      "expected_answer": "A dan B sama-sama 12 g gula total",
+      "reason": "6×300/150=12; 4×300/100=12, bukan rekomendasi porsi.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 4,
+      "question_sha256": "b74e5fb881f07f9db9ae3cba1a3ec1ccf4d322b91518ac73612906a252f18d5e",
+      "expected_answer": "tidak, keterangan gula tambahan perlu dibedakan dari gula total",
+      "reason": "Gula total dapat mencakup gula alami dan tambahan; istilah tidak disamakan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 5,
+      "question_sha256": "c2fedfba097be48164d1db65f77ce3f1e937cae97ddb53dc0d06251e00ce5e52",
+      "expected_answer": "ada kemungkinan tangan terkotori kembali, sehingga kebersihannya perlu dipulihkan",
+      "reason": "Peluang kontaminasi tidak disajikan sebagai diagnosis penyakit.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "8d17cf163f8b38ee0840f7d1b4dfe904216e2193bc3d576aabae53497b953060",
+      "expected_answer": "berhenti dan menyampaikan keluhan kepada guru",
+      "reason": "Keluhan tetap perlu dilaporkan meski ingin menyamai hasil teman.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 5,
+      "question_sha256": "baa852a8ce34d40f6504571e5738fc0192208e70f2918fa8ba755545ea62ad59",
+      "expected_answer": "dukungan membantu pada penampilan itu, dan perkembangan masih dapat ditinjau",
+      "reason": "Perbaikan satu penampilan tidak menjamin seluruh penampilan berikutnya.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai teknik/keputusan gerak, bukan matematika yang hanya dilabeli olahraga.",
+    "Sembilan gambar berbeda dibuka; bentuk, data, label, dan panah dicocokkan dengan konteks.",
+    "Aturan modifikasi disebut dalam soal; satuan data, keadaan pengukuran dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dasar atletik ditulis baru untuk menghindari naskah satuan menempel serta dominasi hitungan pada sumber lama.",
+    "Satu dasar bola besar diganti agar bahasa pilihan jawaban natural.",
+    "Kalimat tentang laju bola kecil diperjelas.",
+    "Larangan lari membawa bola dan posisi C di luar zona akhir ditegaskan agar kunci strategi tidak menambahkan asumsi.",
+    "Penjelasan waktu peralihan ritmik diperjelas.",
+    "Kepala panah diagram dukungan ditempatkan di luar lingkaran pemain agar terlihat."
+  ],
+  "limits": [
+    "Dasar bersama mempertahankan ID dan isi, bukan salinan; paket bukan 800 butir baru.",
+    "Pemeriksaan otomatis dan model terpilih tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau dijamin sebagai kisi-kisi lomba tertentu.",
+    "Soal pengetahuan tidak menggantikan praktik gerak dengan guru; data latihan bukan diagnosis atau resep latihan universal."
+  ]
+}

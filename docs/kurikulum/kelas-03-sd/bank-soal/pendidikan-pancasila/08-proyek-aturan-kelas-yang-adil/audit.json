@@ -1,0 +1,64 @@
+{
+  "title": "Proyek aturan kelas yang adil",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "8a48e437525ec8d5e7a85b7a8e379ebdf736e2581a4d60193043c2e5854fe37d",
+  "author_review_rounds": 3,
+  "cross_review_followup": {
+    "reviewer": "Arts melalui root",
+    "changes": [
+      "58 memerlukan kesepakatan kelas dan izin pemilik atau tetap bahan bersama.",
+      "73 menggabungkan daftar tumpang tindih tanpa menyamakan pernyataan paham dengan bukti tindakan.",
+      "78 membedakan kejadian giliran dan peminat berbeda pada dua urutan.",
+      "79 diganti penelaahan silang empat rancangan tanpa menghitung diri atau penelaah berulang.",
+      "85 mengganti perbandingan satu faktor dengan cakupan persetujuan/cetak/versi yang diuji.",
+      "95 diganti pemilihan dua kasus yang membedakan empat rumusan; berbeda dari diagnosis100.",
+      "96 tiga pengecoh mempunyai angka dan alasan yang konsisten."
+    ],
+    "reread": "Seluruh tujuh set direvisi dibaca lengkap dari CSV;26 model terbatas lulus; menunggu tinjauan root."
+  },
+  "model_checks": 26,
+  "model_questions": [
+    61,
+    63,
+    65,
+    66,
+    67,
+    68,
+    69,
+    73,
+    74,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    83,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    93,
+    95,
+    96,
+    99
+  ],
+  "model_limitations": "Aspek yang dinyatakan pada verify_models.py saja; seluruh semantik, kesesuaian fase, tingkat sulit dan naturalitas tetap dibaca manual.",
+  "sha256_images": {}
+}

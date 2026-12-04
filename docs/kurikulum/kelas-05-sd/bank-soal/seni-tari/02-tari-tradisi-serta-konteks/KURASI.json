@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "bae6821116f31ce6857ff32575d77d88be819acb64fc69fc2d3f349eed89104c",
+  "alignment": "Tari tradisi serta konteks: sumber, versi, unsur pendukung, makna menurut sumber, penyesuaian pembelajaran dan pengakuan kontribusi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-tari/02-tari-tradisi-serta-konteks/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "f0438d74c982642e4610192f2643b9eeddea681558aa5e4243132942021d97ff",
+      "expected_answer": "bagian yang dipilih memang lebih sedikit",
+      "reason": "Pemilihan1,2,5 dibanding5bagian tidak membuktikan kemampuan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 4,
+      "question_sha256": "699dc344b9e055bbd231e56d5d3bbc3e62ed0fc8eda52b6f4453e7248e8713e5",
+      "expected_answer": "keterangan satu tari diperluas ke semua tari wilayah itu",
+      "reason": "SamanGayoAceh bukan semua tari wilayah.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "8f66d4b3fc03ec9be81b44d07b2594f691c27b616ebae72a5950ba300a8ee9b5",
+      "expected_answer": "sumber budaya Minangkabau; lokasi foto Bandung; properti kelas disesuaikan",
+      "reason": "Asal, lokasi foto dan penyesuaian dibedakan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "004a3db6bed582c2d8de72de4ced0bc0d71e80c1ff2fc88455febae5d50b322c",
+      "expected_answer": "telapak menghadap atas",
+      "reason": "Dikonfirmasi pada buku dokumentasi Pakarena Salonreng, konteks halaman25.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "f40d1ed7c347d37dce26266c3c28e1d59d751a28671a3a3602679b92dd409ece",
+      "expected_answer": "kemiripan bentuk belum memastikan makna B sama dengan A",
+      "reason": "Makna memerlukan konteks sumberB.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai gerak/makna, tradisi, kendali, iringan, komposisi, properti/kostum, pentas serta ulasan tari sesuai materi.",
+    "Dua belas gambar berbeda dibuka; label, arah, jangkauan, rentang waktu, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan gerak, model ruang, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Teknik gerak aman dan properti/kostum ditulis baru seluruhnya agar cakupan sesuai.",
+    "Satu soal dasar properti yang semula menyebut model tadi dilengkapi seluruh datanya agar mandiri.",
+    "Rentang waktu, motif bergiliran, dan rute baru dibedakan dari model dasar sumber untuk menghindari pengulangan butir.",
+    "Acuan penonton, arah tubuh versus perjalanan, serta ruang pusat versus sapuan dijelaskan.",
+    "Model titik dan petak dibatasi sebagai skema penalaran, bukan jaminan keselamatan atau ukuran universal."
+  ],
+  "limits": [
+    "Paket bukan 800 butir baru: 360 dasar memakai ID bersama dengan isi tetap.",
+    "Model terpilih dan integritas tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar lomba tertentu.",
+    "Soal tertulis tidak menggantikan praktik menari, pendampingan, refleksi dan penilaian proses."
+  ]
+}

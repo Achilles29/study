@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-24",
+  "official_documents": {
+    "struktur": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/1752637369_manage_file.pdf",
+      "bytes": 630960,
+      "sha256": "2fab2e91fc07efd3243b83c6bec383b6997083079fcada9b13359f4aff357325",
+      "read_scope": "Python splitlines1134–1202: tabel kelasVI dan status pilihan; 1246–1278: struktur SMP kelasVII–VIII."
+    },
+    "cp": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+      "bytes": 14936309,
+      "sha256": "f8e5f478de4dc1790bfc800104135f992c8fe6cb2d8f770f46b616932a2aec34",
+      "read_scope": "Python splitlines6580–6640: konteks Informatika dan integrasi SD tanpa CP A/B/C; 12788–12804: Koding/KA FaseC, khusus literasi digital. Tidak mengklaim seluruhPDF dibaca."
+    }
+  },
+  "primary_sources_read": [
+    {
+      "url": "https://support.google.com/websearch/answer/134479?hl=id",
+      "read_scope": "Bagian21–36,60–92,120–126; strategi kata kunci, relevansi, sumber dan tanggal.",
+      "applied": "Perbaikan pencarian sesuai kebutuhan; posisi hasil tidak dijadikan jaminan benar."
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+      "read_scope": "Bagian96–105,274–304,356–448.",
+      "applied": "Kesesuaian tujuan; bedakan kelengkapan, duplikasi, konsistensi, kebaruan, format dan ketepatan. Kasus serta angkanya dibuat sendiri."
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams",
+      "read_scope": "Bagian59–120: peniruan, tekanan, kontak terpisah, pelaporan dan paparan informasi.",
+      "applied": "Simulasi pesan rekaan, konfirmasi terpisah dan laporan dengan pendamping; tidak memakai saluran pelaporan Inggris sebagai prosedur sekolah Indonesia."
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/password-managers",
+      "read_scope": "Bagian53–69 dan83–92 tentang sandi unik, langkah tambahan dan perangkat bersama.",
+      "applied": "Pemakaian ulang, pengelolaan oleh guru, batas menyimpan rahasia pada perangkat umum. Tidak merekomendasikan produk tertentu atau meminta sandi nyata."
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/always-back-up-your-most-important-data",
+      "read_scope": "Bagian65–83,137–172 dan189–201.",
+      "applied": "Cadangan terpisah, isi dan waktu salinan, pengujian pemulihan. Tidak menyalin kuota layanan atau klaim absolut perlindungan."
+    },
+    {
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "read_scope": "Bagian102–127,150–210,442–447,580–599,660–681,739–758.",
+      "applied": "Pilihan visual sesuai pertanyaan; informasi sumber dan alternatif teks; dasar batang dan skala; data hilang dibedakan dari nol. Tidak mengajarkan semua sumbu grafik wajib nol."
+    },
+    {
+      "url": "https://www.w3.org/WAI/media/av/",
+      "read_scope": "Bagian90–119: kebutuhan akses bunyi dan visual, takarir serta transkrip.",
+      "applied": "Alternatif mempertahankan ucapan, bunyi penanda dan gerak penting; uji sesuai audiens. Bukan klaim audit kepatuhan WCAG seluruh produk."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "read_scope": "Bagian53–66 dan81–83 tentang atribusi, lisensi, modifikasi serta hak lain.",
+      "applied": "Asal, izin dan suntingan dibedakan. Soal menggunakan ketentuan izin yang tertulis dalam kasus, bukan klaim bebas memakai semua bahan sekolah."
+    }
+  ],
+  "unavailable_sources": [
+    {
+      "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+      "result": "403 saat membuka; tidak mengklaim membaca isi."
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+      "result": "403 saat membuka; sumber terbuka NCSC dipakai sebagai pengganti."
+    }
+  ],
+  "curriculum": {
+    "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/informatika-dan-literasi-digital.md",
+    "status": "Pengayaan editorial Project Pintar; bukan Informatika wajib nasional SD.",
+    "semester1": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "semester2": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "materials": 8,
+    "questions": 800,
+    "new": 380,
+    "shared_foundations": 420,
+    "mapping": {
+      "1": "60 dasar sistem dari unit1 kelas5",
+      "2": "60 dasar pencarian dari unit3 kelas5",
+      "3": "33 dasar kualitas/sampel dari unit4 kelas5,27 dasar baru dan40 sulit baru",
+      "4": "60 dasar jaringan/privasi dari unit5 kelas5",
+      "5": "60 dasar keamanan dari unit6 kelas5",
+      "6": "27 dasar grafik dari unit4 kelas5,33 dasar baru dan40 sulit baru",
+      "7": "60 dasar karya/atribusi dari unit7 kelas5",
+      "8": "60 dasar berkas/kolaborasi dari unit2 kelas5 sebagai prasyarat pengelolaan proyek;40 sulit baru integrasi proyek"
+    }
+  }
+}

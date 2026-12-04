@@ -1,0 +1,170 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "972db9bb15247a7ca51ec9c4e424f823e137ee81df77124f8f2519e6bbcc5716",
+  "alignment": "Internet dan identitas: pertukaran data, hubungan perangkat/layanan, salinan/akses, izin aplikasi, data minimum, autentikasi dan jejak.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/05-internet-layanan-dan-perlindungan-identitas/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "5394c1ad197339db13021336d6a7ca6e322379745093c2a30e838aef40f2bb71",
+      "expected_answer": "A–H–J–S",
+      "reason": "Rute melaluiJ tetap utuh saatK-Sputus.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "7e32d11bdc6c75b28016ee2e692a88a0a5aa56996e476bb42861bd7e4302bf9b",
+      "expected_answer": "Nia masih boleh P lewat izin langsung; Rafi tidak mendapat akses P atau Q dari aturan yang disebut",
+      "reason": "Cabut kelompok tidak mencabut izin langsung dalam model.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "35a3638d3536571a58e78f7c61ffce4cd0bd3bec64f44d7590efd1fa3fa9cfa7",
+      "expected_answer": "jangan beri izin tambahan itu; minta pendamping meninjau layanan atau cara lain",
+      "reason": "Tugas jadwal tidak memakai mic,kontak,lokasi.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "986671b104e10e32a881a439a1884212935b2bbdec9b03b25818fefaf34cc529",
+      "expected_answer": "belum ada bukti diterima dari status serta tanda K6 yang tersedia",
+      "reason": "K7Antre berbeda dari tandaK6diterima.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "c02c947108b3edf2f68cb08877d5f750d542ce4cebc5386fc3227a728f4db132",
+      "expected_answer": "A saja",
+      "reason": "Hari6 hanya A punya kartu berlaku dan hakP.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "fb4012a094448bcbe331687e515f4f2417618b46fefeb8473c81b55c9981ad70",
+      "expected_answer": "pilihan tiap anak dapat dihubungkan kembali dengan nama",
+      "reason": "Daftar kode dan pemetaan nama digabung membuka hubungan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "264164a86a27afba93f9736fa5545cd792fc92661776efe8dbafceb5949d1bf3",
+      "expected_answer": "waktu membuka bukan waktu isi diperbarui",
+      "reason": "V1lokal tidak ikut pembaruanV2.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "90f2446eb66323e97808678b811e86e54afcc552a2af4c4fb4a6ce27b671a848",
+      "expected_answer": "ringkasan jumlah yang dibutuhkan tanpa rincian pengamat dan kontak",
+      "reason": "Kebutuhan timtataletak hanya ringkasan jumlah.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "7678c67ea28bf437049f27c118230c54688af34bd053507b7f81b729b6912dff",
+      "expected_answer": "A tidak lagi mempunyai jalur ke S pada model",
+      "reason": "Dua cabang masing-masing terputus.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "4aac22a177807500eceb720521c52f657556ff7c13d459e5bd70c18f9837cf38",
+      "expected_answer": "A–H",
+      "reason": "Seluruh ruteAkeSmemakaiAH; cabanglainmasihadapengganti.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "929318835ffaf28fd645a69f0ad59a2107adff10d28804c6d81c9b5775a6082f",
+      "expected_answer": "izin langsung P juga perlu ditinjau dan dicabut oleh pengelola",
+      "reason": "Izinlangsungterpisahmenurutmodeltetapada.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "544f3eae81318017c1c9a9cfeb9f8f07f7a767300a56d535d7cf428c9a8c41c6",
+      "expected_answer": "masih memenuhi masa berlaku serta hak P",
+      "reason": "Batas7ikutditerima menurutkonteks.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "8e2872f6739831fdc9a9f65d288b700accdb9f375c1a22376ed46539379a642b",
+      "expected_answer": "belum cukup bila daftar penghubung tetap dibagikan bersamanya",
+      "reason": "Gabunganinformasi tetap membuka identitas.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "e751ad7137bbbfc867cd0ef416ab4f397b3b483f68df8b84db861bd7858e54cb",
+      "expected_answer": "kemampuan membuka lagi bergantung ketersediaan salinan luring yang belum disebut",
+      "reason": "Tidakadajanji cacheluringQ pada deskripsi.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai sistem, kolaborasi berkas, evaluasi sumber, representasi data, layanan/identitas, keamanan, desain serta dampak sosial sesuai materi.",
+    "Sebelas gambar berbeda dibuka; alur, cabang versi, asal informasi, piktogram, jaringan, jalur konfirmasi, urutan serta skor minat dicocokkan dengan konteks.",
+    "Aturan model dan legenda disebut; kebutuhan fungsi, penyerahan versi, cakupan bukti, satuan, hak/izin dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

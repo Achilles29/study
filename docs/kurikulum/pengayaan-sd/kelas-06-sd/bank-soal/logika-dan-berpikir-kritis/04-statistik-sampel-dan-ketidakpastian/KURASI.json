@@ -1,0 +1,330 @@
+{
+  "date": "2026-11-25",
+  "status": "passed",
+  "subject": "logika-dan-berpikir-kritis",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "d78c1fcf9312c6c7135d6f16efa8413cdfdec84b960a95f1297b4a3e10dcb072",
+  "alignment": "Sebaran data kecil, rata-rata/nilai tengah yang dijelaskan, pencilan, sampel dan nonrespons, ketidakpastian serta generalisasi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/04-statistik-sampel-dan-ketidakpastian/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "4 dan 2",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "rata-rata sama 4",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "belum pasti",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "P 3/4",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tidak; selisihnya",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "2, 4, 6",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "belum; nilai",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "Senin 10/14",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "expected": "4 dan 2",
+      "reason": "Independent mean20/5 and median third ordered value2.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 1,
+      "offset": 4,
+      "expected": "3 dan 2",
+      "reason": "Changed high observation lowers mean, leaves median2.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "expected": "rentang P 2 dan Q 8",
+      "reason": "Same sum12 and n3, different ranges.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 2,
+      "offset": 3,
+      "expected": "sama-sama 4",
+      "reason": "Middle of each sorted3-value sample.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 3,
+      "offset": 2,
+      "expected": "6 sampai 12",
+      "reason": "Enumerate all allocations of6 nonrespondents.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 3,
+      "offset": 3,
+      "expected": "A 6, B 10",
+      "reason": "All six remaining chooseB.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 3,
+      "offset": 4,
+      "expected": "3",
+      "reason": "2 extraA gives8/8 tie;3 gives9/7 strict lead.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "expected": "P 3/4, Q 1/2",
+      "reason": "Sample proportions use separate denominators.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 4,
+      "offset": 2,
+      "expected": "8 dari 14",
+      "reason": "Pool disjoint respondents by counts, not unweighted proportion average.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "expected": "2, 3, dan 2",
+      "reason": "All deviations exceed tolerance1.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 5,
+      "offset": 3,
+      "expected": "10, 11, 10",
+      "reason": "Apply declared trial correction and check each tolerance.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "expected": "2, 4, 6",
+      "reason": "Enumerate discrete missing values; interval does not imply every intermediate value possible.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 6,
+      "offset": 2,
+      "expected": "x = 9",
+      "reason": "Mean5 requires missing9, outside allowed set.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 6,
+      "offset": 3,
+      "expected": "6",
+      "reason": "Mean4 fixes total12 and x6.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 6,
+      "offset": 4,
+      "expected": "6 dan 4",
+      "reason": "Mean and median are distinct for2,4,12.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 7,
+      "offset": 2,
+      "expected": "2,5",
+      "reason": "Use bucket minima1,1,4,4.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 7,
+      "offset": 3,
+      "expected": "4,5",
+      "reason": "Use bucket maxima3,3,6,6.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 7,
+      "offset": 4,
+      "expected": "1, 3, 4, 6",
+      "reason": "Exactly two values per stated bin.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "expected": "Senin 10/14, Selasa 6/10",
+      "reason": "Group counts yield opposite aggregate direction from both within-group changes.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 8,
+      "offset": 2,
+      "expected": "P naik",
+      "reason": "Both P and Q observed proportions rise.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "case": 8,
+      "offset": 3,
+      "expected": "bobot kelompok",
+      "reason": "P weight10/14 falls to2/10, shifting composition toward lower-rateQ.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "prompt_anchor": "Data 2,2,8",
+      "expected": "4",
+      "reason": "Sum12 divided3.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "prompt_anchor": "Empat angka mempunyai rata-rata 6",
+      "expected": "8",
+      "reason": "Total24 minus4+5+7=16 gives8.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "prompt_anchor": "Rata-rata hasil 4,6,8",
+      "expected": "7",
+      "reason": "Add10: total28/n4.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-6.json",
+  "editorial_findings_fixed": [
+    "Batas kedatangan hari paket diperjelas agar belum tiba sebelum tenggat tidak disamakan dengan terlambat.",
+    "Dua opsi pecahan setara dihindari pada hitungan responden: 8/14 menjadi satu-satunya pilihan nilai yang cocok.",
+    "Aturan ambilan merata pada dua soal dasar peluang dipertegas.",
+    "Dua pengecoh pecahan 1/2 dan2/4 yang senilai pada satu soal diganti agar tidak menjadi pilihan berulang.",
+    "Kasus tim dua orang diberi larangan pasangan C–D sehingga mengembangkan dasar pencacahan kelas5, bukan mengulang pertanyaan dasar enam pasangan.",
+    "Ringkasan pilihan klaim semua lengkap gugur diperjelas agar tidak terbaca seluruh bukti gugur.",
+    "117 pilihan benar baru diringkas; pilihan yang terlalu padat kemudian diperhalus kembali pada 38 butir. Dua salinan tambahan pada kasus jawaban unik diperjelas."
+  ],
+  "source_review_limits": "390 dasar dipilih dari paket logika kelas5 yang telah terkurasi. Pemilihan topik, prompt, opsi, kunci, penjelasan, ID dan versi diikat ke sumber; pembacaan ulang dilakukan terarah terutama pada pencacahan, statistik dan6butir bergambar. Tidak mengklaim kurasi manual penuh baru seluruh opsi390dasar.",
+  "limits": [
+    "Jalur pengayaan lintas mata pelajaran Project Pintar, bukan mapel Logika wajib nasional atau daftar bab pemerintah.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau seleksi olimpiade tertentu;320butir sulit baru berbagi64konteks.",
+    "Pencacahan, pecahan peluang, nilai tengah dan rentang memakai model kecil serta definisi yang dinyatakan, tanpa klaim semua merupakan bab wajib kelas6.",
+    "Hubungan, sebab, aturan dan algoritma rekomendasi dibatasi oleh kasus rekaan yang diberikan; bukan klaim faktual tentang semua layanan atau dampak kesehatan.",
+    "Sanggahan menilai alasan, versi dan bukti; penilaian moral atau pribadi tidak dijadikan pengganti kriteria soal.",
+    "Pilihan ganda melengkapi diskusi, eksperimen aman, benda konkret dan proyek; pemeriksaan tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/04-statistik-sampel-dan-ketidakpastian/gambar/bagian-dan-gabungan.png",
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 4,
+      "name": "bagian-dan-gabungan.png",
+      "sha256": "2405ae2a6930f293c7f27002346d65bdcc7dfdb9e1fc745a609868481f91e4d2"
+    }
+  ]
+}

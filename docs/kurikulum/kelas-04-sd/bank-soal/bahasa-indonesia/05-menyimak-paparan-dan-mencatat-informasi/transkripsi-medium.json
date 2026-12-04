@@ -1,0 +1,137 @@
+{
+  "recognizer": "whisper.cpp medium, Indonesian, 3 threads",
+  "human_auditory_review": false,
+  "records": [
+    {
+      "case": 2,
+      "audio_sha256": "887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f",
+      "story_sha256": "3288d03b672c155a0858fbd487276b5d70c135925784a0583de1ad7ff8e72aac",
+      "story": "Petugas perpustakaan mengadakan layanan perbaikan buku pada Sabtu pagi di balai warga. Warga membawa buku yang halamannya lepas atau sampulnya rusak. Petugas menerima buku di meja pendaftaran dan memberikan nomor tanda terima. Buku diambil kembali setelah pemilik diberi kabar bahwa pemeriksaan serta perbaikannya selesai. Alat perbaikan hanya digunakan bersama pendamping.",
+      "transcript": "Petugas perpustakaan mengadakan layanan perbaikan buku pada sabtu pagi di balai warga. Warga membawa buku yang halamannya lepas atau sampulnya rusak. Petugas menerima buku di meja pendaftaran dan memberikan nomor tanda terima. Buku diambil kembali setelah pemilik diberi kabar bahwa pemeriksaan serta perbaikannya selesai. Alat perbaikan hanya digunakan bersama pendamping.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 4,
+      "audio_sha256": "78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b",
+      "story_sha256": "4f30d96774d50cbb4bc6b3d4888548f0ff9baa76e82bdefdb8382619ccd5bdb8",
+      "story": "Balai kota membuka ruang permainan tradisional pada Minggu siang. Pengunjung dapat melihat alat permainan gasing dan congklak. Papan penjelas cara bermain juga tersedia. Alat yang diberi pita biru boleh dicoba setelah petugas mendampingi. Benda tanpa pita hanya dipajang untuk dilihat. Sebelum keluar, pengunjung mengembalikan alat percobaan ke meja petugas.",
+      "transcript": "Balai kota membuka ruang permainan tradisional pada minggu siang. Pengunjung dapat melihat alat permainan gasing dan congklak. Papan penjelas cara bermain juga tersedia. Alat yang diberi pita biru boleh dicoba setelah petugas mendampini. Benda tanpa pita hanya dipajang untuk dilihat. Sebelum keluar, pengunjung mengembalikan alat perkobaan ke meja petugas.",
+      "similarity": 0.9592,
+      "changes": [
+        {
+          "source": "mendampingi",
+          "recognized": "mendampini"
+        },
+        {
+          "source": "percobaan",
+          "recognized": "perkobaan"
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "audio_sha256": "0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b",
+      "story_sha256": "fcad6da219799b13804b8895be13de97c55eef2b2ae10094625e5d1f5e5d5272",
+      "story": "Murid menimbang kertas bekas bersama petugas. Catatan pertama berisi massa kertas beserta keranjangnya. Agar mengetahui massa kertas saja, massa keranjang kosong perlu dikurangkan. Semua kelompok menggunakan satuan yang sama. Laporan akhir menuliskan massa kertas tanpa wadah, sehingga jumlah dari beberapa kelompok dapat dibandingkan dengan pengertian yang serupa.",
+      "transcript": "Murid menimbang kertas bekas bersama petugas. Catatan pertama berisi masa kertas beserta keranjangnya. Agar mengetahui masa kertas saja, masa keranjang kosong perlu dikurangkan. Semua kelompok menggunakan satuan yang sama. Laporan akhir menuliskan masa kertas tanpa wadah, sehingga jumlah dari beberapa kelompok dapat dibandingkan dengan pengertian yang serupa.",
+      "similarity": 0.9149,
+      "changes": [
+        {
+          "source": "massa",
+          "recognized": "masa"
+        },
+        {
+          "source": "massa",
+          "recognized": "masa"
+        },
+        {
+          "source": "massa",
+          "recognized": "masa"
+        },
+        {
+          "source": "massa",
+          "recognized": "masa"
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "audio_sha256": "1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3",
+      "story_sha256": "30ddbe7cb20b777267ca46a0a7cae8de05c4d12df9ba6f05b1c8398f6d5e3438",
+      "story": "Buku cerita sekarang berada di lemari dekat papan tulis. Buku pengetahuan berada di lemari dekat pintu. Kartu petunjuk lama belum semuanya diganti. Pembaca diminta melihat label terbaru pada lemari atau bertanya kepada petugas jika kartu lama berbeda. Pemindahan letak tidak mengubah aturan menjaga buku dan mengembalikannya setelah dipakai.",
+      "transcript": "Buku cerita sekarang berada di lemari dekat papan tulis. Buku pengetahuan berada di lemari dekat pintu. Kartu petunjuk lama belum semuanya diganti. Pembaca diminta melihat label terbaru pada lemari atau bertanya kepada petugas jika kartu lama berbeda. Pemindahan letak tidak mengubah aturan menjaga buku dan mengembalikannya setelah dipakai.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 10,
+      "audio_sha256": "9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9",
+      "story_sha256": "4bb9b9e52312f05328c577480f3453052aaf39f88876dddaa405e95950235196",
+      "story": "Papan pameran dibuat melalui beberapa peran. Tim bahan menyiapkan karton, tim gambar membuat ilustrasi, dan tim tulisan meringkas penjelasan. Pencatat menuliskan seluruh nama yang membantu sesuai tugasnya. Orang yang menyalin tulisan ke papan tidak otomatis menjadi sumber semua penjelasan. Sebelum dipajang, isi papan diperiksa bersama agar gambar dan tulisan merujuk pada objek yang sama.",
+      "transcript": "Papan pameran dibuat melalui beberapa peran. Tim bahan menyiapkan karton, tim gambar membuat ilustrasi, dan tim tulisan merengkas penjelasan. Pencatat menuliskan seluruh nama yang membantu sesuai tugasnya. Orang yang menyalin tulisan ke papan tidak otomatis menjadi sumber semua penjelasan. Sebelum dipajang, isi papan diperiksa bersama agar gambar dan tulisan merujuk pada objek yang sama.",
+      "similarity": 0.9815,
+      "changes": [
+        {
+          "source": "meringkas",
+          "recognized": "merengkas"
+        }
+      ]
+    },
+    {
+      "case": 11,
+      "audio_sha256": "4a04a7952624d71b4fe68d6c8ec34593b48484e5ef8abd08bad92d073d3e8b3c",
+      "story_sha256": "9a04dee2bc2af9ae9f3f95e1c496cf1823fc03fd5d96ad9a9faf95fa8a06234e",
+      "story": "Pagi hari, petugas mencatat delapan buku perlu diperbaiki. Menjelang siang, lima buku selesai direkatkan sampulnya. Dari lima itu, hanya tiga yang sudah diperiksa lengkap. Ketiga buku itu boleh dipinjam. Dua lainnya masih menunggu pemeriksaan halaman. Tiga buku di luar kelompok lima belum selesai diperbaiki. Catatan akhir memisahkan selesainya perbaikan sampul dari selesainya pemeriksaan semua bagian buku.",
+      "transcript": "Pagi hari, petugas mencatat delapan buku perlu diperbaiki. Menjelang siang, lima buku selesai direkatkan sampulnya. Dari lima itu, hanya tiga yang sudah diperiksa lengkap. Ketiga buku itu boleh dipinjam. Dua lainnya masih menunggu pemeriksaan halaman. Tiga buku di luar kelompok lima belum selesai diperbaiki. Catatan akhir memisahkan selesainya perbaikan sampul dari selesainya pemeriksaan semua Bagian Buku",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 17,
+      "audio_sha256": "8e12ad830d0f18e37a53afe862995c3be53bb9ffec10783c49198cc133c2b822",
+      "story_sha256": "92dab29065a8bd7a6180b74cbf68df267b8f7d1972504200b10faab571e208c5",
+      "story": "Petugas mencatat dua belas kartu bacaan tersimpan di lemari pada pagi hari. Empat kartu kemudian dipinjam keluar. Sebelum sore, dua dari empat kartu itu dikembalikan, sedangkan dua kartu baru ditambahkan. Catatan membedakan kartu yang kembali dari kartu baru. Semua peristiwa itu terjadi sebelum pemeriksaan sore, dan tidak ada perubahan lain yang disebutkan.",
+      "transcript": "Petugas mencatat dua belas kartu bacaan tersimpan di lemari pada pagi hari. Empat kartu kemudian dipinjam keluar. Sebelum sore, dua dari empat kartu itu dikembalikan, sedangkan dua kartu baru ditambahkan. Catatan membedakan kartu yang kembali dari kartu baru. Semua peristiwa itu terjadi sebelum pemeriksaan sore, dan tidak ada perubahan lain yang disebutkan.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 18,
+      "audio_sha256": "e708e3065469ef71ca7e20e3136a40d1847533dc324888a0c1b1a7ee7214d2ab",
+      "story_sha256": "088c09aa543800cbabb2e9f227b5a919e0ffa19825bfe0e86bd59586ec47c463",
+      "story": "Dalam latihan kelompok, satu bunyi pendek berarti berhenti di tempat aman. Dua bunyi pendek berarti berkumpul setelah berhenti, sedangkan bunyi panjang berarti bersiap, bukan langsung mulai. Gerak latihan utama baru dimulai setelah pendamping memberi aba-aba mulai. Petugas menjelaskan seluruh tanda sebelum latihan agar peserta tidak mengartikan setiap bunyi sebagai izin bergerak.",
+      "transcript": "Dalam latihan kelompok, satu bunyi pendek berarti berhenti di tempat aman. Dua bunyi pendek berarti berkumpul setelah berhenti, sedangkan bunyi panjang berarti bersiap, bukan langsung mulai. Gerak latihan utama baru dimulai setelah pendamping memberi aba-aba mulai. Petugas menjelaskan seluruh tandas sebelum latihan agar peserta tidak mengartikan setiap bunyi sebagai izin bergerak.",
+      "similarity": 0.9808,
+      "changes": [
+        {
+          "source": "tanda",
+          "recognized": "tandas"
+        }
+      ]
+    },
+    {
+      "case": 19,
+      "audio_sha256": "07231527592e58a3cfbe257ec76464a77b71c9965057a3c06be62132ac465dec",
+      "story_sha256": "2aa3ef2805d85a089e2609c6ed7c1930ced7432fb1b13a7551f5f3c12760b7c6",
+      "story": "Sebuah gelas berisi air dingin diamati dari luar. Bagian luarnya mula-mula kering dan gelas tidak bocor. Beberapa saat kemudian tampak titik air di permukaan luar. Penjelasan yang dibacakan menyebut uap air di udara sekitar dapat mengembun pada permukaan dingin. Dalam contoh ini, titik air luar dijelaskan berasal dari udara, bukan air yang bocor dari dalam gelas.",
+      "transcript": "Sebuah gelas berisi air dingin diamati dari luar. Bagian luarnya mula-mula kering dan gelas tidak bocor. Beberapa saat kemudian tampak titik air di permukaan luar, penjelasan yang dibacakan menyebut uap air di udara sekitar dapat mengembun pada permukaan dingin. Dalam contoh ini, titik air luar dijelaskan berasal dari udara, bukan air yang bocor dari dalam gelas.",
+      "similarity": 1.0,
+      "changes": []
+    },
+    {
+      "case": 20,
+      "audio_sha256": "52e3011d6c7e299a435da9a09129a3e65b63e74b751bc09c4581deb7260797cc",
+      "story_sha256": "7fb8aa93a855c2186d72aaa042670e1c4f1a840783cffd13319f982c5c9fc5bc",
+      "story": "Dalam laporan pameran, pengunjung mengatakan ruang terasa nyaman. Petugas mencatat bahwa tempat duduk ditata berjarak dan jalur keluar tidak terhalang saat diperiksa pagi itu. Reporter memasukkan keduanya sebagai keterangan berbeda: penilaian pengunjung dan hasil pemeriksaan petugas. Reporter tidak menulis bahwa semua pengunjung pasti merasa sama atau bahwa jalur tidak mungkin berubah sepanjang hari.",
+      "transcript": "Dalam laporan pameran, pengunjung mengatakan ruang terasa nyaman. Petugas mencatat bahwa tempat duduk di tata berjarak dan jalur keluar tidak terhalang saat diperiksa pagi itu. Reporter memasukkan keduanya sebagai keterangan berbeda, penilaian pengunjung dan hasil pemeriksaan petugas. Reporter tidak menulis bahwa semua pengunjung pasti merasa sama atau bahwa jalur tidak mungkin berubah sepanjang hari.",
+      "similarity": 0.972,
+      "changes": [
+        {
+          "source": "ditata",
+          "recognized": "di tata"
+        }
+      ]
+    }
+  ]
+}

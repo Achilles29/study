@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nPersoalan proyek ialah ....",
+    "answer": "Pemilihan lokasi pasar",
+    "wrong": [
+      "Pemilihan bahasa nasional",
+      "Perubahan musim",
+      "Penghitungan umur bumi"
+    ],
+    "explanation": "Kasus menilai lokasi layanan ekonomi berdasarkan biaya serta akses warga.",
+    "source_line": 2,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nBiaya lokasi A ialah ....",
+    "answer": "8 kupon",
+    "wrong": [
+      "10 kupon",
+      "12 kupon",
+      "14 kupon"
+    ],
+    "explanation": "Delapan adalah biaya; angka lain dalam data dapat berupa biaya B atau waktu tempuh.",
+    "source_line": 3,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nBatas waktu akses yang ditetapkan ialah ....",
+    "answer": "15 menit",
+    "wrong": [
+      "10 menit",
+      "16 menit",
+      "8 menit"
+    ],
+    "explanation": "Kriteria berlaku untuk kedua permukiman, bukan hanya rata-ratanya.",
+    "source_line": 4,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nLokasi yang memenuhi anggaran ialah ....",
+    "answer": "A dan B",
+    "wrong": [
+      "A saja",
+      "B saja",
+      "Tidak ada"
+    ],
+    "explanation": "Biaya A 8 dan B 10 tidak melebihi anggaran 10.",
+    "source_line": 5,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nLokasi yang memenuhi batas waktu dari kedua permukiman ialah ....",
+    "answer": "A saja",
+    "wrong": [
+      "B saja",
+      "Keduanya",
+      "Tidak ada"
+    ],
+    "explanation": "A memerlukan 12 dan 14 menit; B gagal untuk Q yang membutuhkan 16 menit.",
+    "source_line": 6,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nPilihan sesuai seluruh syarat ialah ....",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "Keduanya selalu sama",
+      "Tidak dapat dinilai karena tidak ada kriteria"
+    ],
+    "explanation": "A memenuhi biaya dan batas tiap permukiman sekaligus.",
+    "source_line": 7,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nMengapa memilih B hanya karena lebih cepat dari P tidak memadai?",
+    "answer": "Kebutuhan Q dan batas 15 menit terabaikan",
+    "wrong": [
+      "B melampaui anggaran",
+      "A tidak memiliki waktu tempuh",
+      "P tidak termasuk sasaran"
+    ],
+    "explanation": "Keputusan harus memenuhi seluruh kriteria, bukan manfaat satu kelompok saja.",
+    "source_line": 8,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nJika batas diubah menjadi 13 menit tanpa perubahan lain, hasil kelayakannya ialah ....",
+    "answer": "Tidak ada lokasi memenuhi seluruh batas akses",
+    "wrong": [
+      "A tetap memenuhi semua",
+      "B memenuhi semua",
+      "Keduanya memenuhi"
+    ],
+    "explanation": "A gagal untuk Q 14 menit dan B gagal untuk Q 16 menit.",
+    "source_line": 9,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nSebelum membawa rekomendasi simulasi ke lapangan, perlu ....",
+    "answer": "Memeriksa rute nyata, kondisi pengguna, dan biaya yang relevan",
+    "wrong": [
+      "Menganggap angka model pasti sama di semua tempat",
+      "Memilih lokasi dengan nama terpendek",
+      "Menghapus kriteria akses"
+    ],
+    "explanation": "Model membantu bernalar tetapi rekomendasi nyata memerlukan verifikasi asumsi dan kondisi lapangan.",
+    "source_line": 10,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok menilai dua lokasi pasar dalam simulasi. A memerlukan 8 kupon, waktu jalan dari permukiman P 12 menit dan Q 14 menit. B memerlukan 10 kupon, waktu dari P 8 menit dan Q 16 menit. Anggaran 10 kupon; syaratnya kedua permukiman dapat mencapai pasar paling lama 15 menit.\n\n[GAMBAR: akses-pasar.png]\n\nAkses dihitung dari pusat permukiman saja. Batas rekomendasi yang perlu disebut ialah ....",
+    "answer": "Rumah yang jauh dari pusat mungkin mengalami waktu berbeda",
+    "wrong": [
+      "Semua rumah pasti berjarak sama",
+      "Pusat mewakili setiap pengguna tanpa pengecualian",
+      "Waktu tempuh tidak memiliki arti"
+    ],
+    "explanation": "Titik pengukuran membatasi siapa yang paling tepat diwakili oleh hasil.",
+    "source_line": 11,
+    "testlet": "pasar"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nUkuran yang dilaporkan ialah ....",
+    "answer": "Rata-rata waktu tunggu",
+    "wrong": [
+      "Jumlah penduduk",
+      "Luas koperasi",
+      "Harga barang ekspor"
+    ],
+    "explanation": "Ukuran waktu tunggu berbeda dari banyak pengguna atau kapasitas wilayah.",
+    "source_line": 13,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nKelompok yang belum tercakup dalam waktu selesai ialah ....",
+    "answer": "Orang yang keluar sebelum selesai",
+    "wrong": [
+      "Semua petugas",
+      "Semua pengguna selesai",
+      "Seluruh anggota koperasi nasional"
+    ],
+    "explanation": "Catatan mengecualikan pengalaman enam orang yang belum menyelesaikan proses.",
+    "source_line": 14,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nPerubahan rerata yang tercatat ialah ....",
+    "answer": "Turun 4 menit",
+    "wrong": [
+      "Naik 4 menit",
+      "Turun 20 menit",
+      "Tetap"
+    ],
+    "explanation": "Selisih 12−8=4 menit pada kelompok yang dicatat.",
+    "source_line": 15,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nMengapa jam pengamatan disamakan?",
+    "answer": "Mengurangi perbedaan kondisi waktu sebagai pembanding",
+    "wrong": [
+      "Menjamin semua sebab sudah terisolasi",
+      "Menghapus kebutuhan data pengguna",
+      "Membuat jumlah orang pasti sama"
+    ],
+    "explanation": "Kesamaan jam membantu perbandingan tetapi tidak menjamin seluruh kondisi lain identik.",
+    "source_line": 16,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nPertanyaan tambahan yang paling relevan ialah ....",
+    "answer": "Mengapa pengguna keluar dan apakah tetap memperoleh layanan",
+    "wrong": [
+      "Apa warna tas semua pengguna?",
+      "Siapa penyanyi favorit petugas?",
+      "Berapa panjang slogan?"
+    ],
+    "explanation": "Alasan keluar dapat menunjukkan hambatan yang tidak terlihat pada pengguna yang berhasil selesai.",
+    "source_line": 17,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nLaporan awal sebaiknya menyatakan ....",
+    "answer": "Waktu membaik pada pengguna selesai, pengalaman yang keluar belum lengkap",
+    "wrong": [
+      "Semua pengguna kini terlayani lebih baik",
+      "Tidak ada perubahan apa pun",
+      "Enam orang pasti tidak membutuhkan layanan"
+    ],
+    "explanation": "Klaim harus menjaga cakupan pengukuran dan tidak menebak alasan kelompok yang belum diteliti.",
+    "source_line": 18,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nJika pengguna yang menunggu paling lama cenderung keluar, akibat pada rerata pengguna selesai dapat berupa ....",
+    "answer": "Rerata tampak lebih rendah daripada pengalaman seluruh pengguna",
+    "wrong": [
+      "Rerata pasti menjadi nol",
+      "Jumlah penduduk meningkat",
+      "Semua pengguna selesai pasti menunggu lebih lama"
+    ],
+    "explanation": "Pengeluaran kelompok tertentu dari data dapat membuat hasil agregat tampak lebih baik.",
+    "source_line": 19,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nUji berikutnya paling kuat bila mencatat ....",
+    "answer": "Seluruh kedatangan, durasi, status selesai, dan alasan keluar jika bersedia",
+    "wrong": [
+      "Pengguna tercepat saja",
+      "Hanya jumlah poster",
+      "Hanya petugas yang menyukai jadwal"
+    ],
+    "explanation": "Pencatatan proses lengkap membantu membedakan kecepatan dari akses dan penyelesaian.",
+    "source_line": 20,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nJumlah pengaduan turun karena loket pengaduan ditutup bersamaan. Makna datanya ialah ....",
+    "answer": "Penurunan laporan belum membuktikan penurunan masalah",
+    "wrong": [
+      "Semua masalah pasti hilang",
+      "Penutupan selalu meningkatkan mutu",
+      "Tidak ada kaitan saluran dengan laporan"
+    ],
+    "explanation": "Pelaporan dipengaruhi kesempatan mengadu sehingga perubahan saluran perlu diperhitungkan.",
+    "source_line": 21,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di loket koperasi, rerata tunggu turun dari 12 menjadi 8 menit sesudah jadwal baru. Namun catatan hanya mencakup pengguna yang selesai dilayani. Enam orang keluar sebelum selesai dan belum diwawancarai. Jam pengamatan sebelum dan sesudah sama.\n\nMengapa enam orang tidak boleh otomatis diberi durasi nol?",
+    "answer": "Tidak selesai bukan berarti tidak pernah menunggu",
+    "wrong": [
+      "Semua yang keluar pasti menunggu 8 menit",
+      "Durasi harus selalu sama",
+      "Angka nol selalu mewakili data hilang"
+    ],
+    "explanation": "Status tidak tercatat harus dibedakan dari pengukuran nol agar hasil tidak terdistorsi.",
+    "source_line": 22,
+    "testlet": "antrean"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nPopulasi sasaran yang ingin dipahami ialah ....",
+    "answer": "Pedagang pasar yang menjadi cakupan proyek",
+    "wrong": [
+      "Hanya 20 responden selamanya",
+      "Seluruh penduduk dunia",
+      "Semua wisatawan"
+    ],
+    "explanation": "Sasaran penelitian lebih luas daripada kelompok awal yang berhasil diwawancarai.",
+    "source_line": 24,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nKelompok yang sudah diwawancarai ialah ....",
+    "answer": "20 pedagang pagi di pintu utama",
+    "wrong": [
+      "Semua pedagang sore",
+      "Seluruh kios belakang",
+      "Semua penjual bergerak"
+    ],
+    "explanation": "Komposisi sampel harus dinyatakan sesuai orang dan lokasi yang benar-benar dijangkau.",
+    "source_line": 25,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nFungsi pengumpulan lanjutan ialah ....",
+    "answer": "Melengkapi kelompok yang belum terwakili",
+    "wrong": [
+      "Mengganti jawaban dengan dugaan",
+      "Mengulang satu responden sebanyak mungkin",
+      "Menghapus seluruh temuan awal"
+    ],
+    "explanation": "Penambahan cakupan menanggapi batas sampel awal tanpa harus membuang informasi yang sudah benar.",
+    "source_line": 26,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nMengapa waktu wawancara penting?",
+    "answer": "Jam berjualan memengaruhi siapa yang dapat ditemui",
+    "wrong": [
+      "Semua pedagang hadir sepanjang hari",
+      "Waktu menentukan semua pendapat",
+      "Survei tidak boleh pagi"
+    ],
+    "explanation": "Cara menjangkau responden dapat mengecualikan kelompok dengan jadwal berbeda.",
+    "source_line": 27,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nRencana paling sesuai ialah ....",
+    "answer": "Mengunjungi waktu dan bagian pasar yang belum tercakup",
+    "wrong": [
+      "Hanya menambah responden di titik awal",
+      "Meminta satu orang menebak jawaban kios belakang",
+      "Mengaku sudah sensus"
+    ],
+    "explanation": "Perluasan metode perlu mengikuti jenis kelompok yang hilang dari data.",
+    "source_line": 28,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nKesimpulan awal yang boleh disampaikan ialah ....",
+    "answer": "Kebutuhan responden awal dengan batas cakupan jelas",
+    "wrong": [
+      "Pendapat semua pedagang pasti sama",
+      "Pedagang sore tidak punya kebutuhan",
+      "Semua kios belakang setuju"
+    ],
+    "explanation": "Hasil sampel terbatas tidak otomatis dapat digeneralisasi ke seluruh populasi sasaran.",
+    "source_line": 29,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nSurvei meminta hanya orang yang puas untuk menjawab. Bias yang paling mungkin ialah ....",
+    "answer": "Pengalaman negatif kurang terwakili sejak perekrutan",
+    "wrong": [
+      "Semua responden pasti berbohong",
+      "Jumlah kios tidak dapat diketahui",
+      "Tidak ada hasil yang dapat dicatat"
+    ],
+    "explanation": "Penyaringan berdasarkan kepuasan membuat sampel tidak mewakili ragam pengalaman yang hendak dievaluasi.",
+    "source_line": 30,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nLima pedagang mengisi dua kali, total formulir 25. Bila tidak ada penggandaan lain, orang unik berjumlah ....",
+    "answer": "20",
+    "wrong": [
+      "25",
+      "30",
+      "15"
+    ],
+    "explanation": "Lima formulir merupakan isian tambahan orang yang sama sehingga 25−5=20 orang unik.",
+    "source_line": 31,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nApa yang perlu dilaporkan jika sebagian pedagang menolak diwawancarai?",
+    "answer": "Jumlah dan pola ketidakresponsan tanpa menebak motif pribadi",
+    "wrong": [
+      "Jawaban rekaan sebagai pengganti",
+      "Nama lengkap penolak untuk dipermalukan",
+      "Klaim bahwa mereka setuju"
+    ],
+    "explanation": "Ketidakresponsan dapat memengaruhi keterwakilan dan perlu dicatat tanpa melanggar privasi atau mengarang alasan.",
+    "source_line": 32,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok memetakan kebutuhan pedagang pasar. Mereka menyurvei 20 pedagang yang berjualan pagi di pintu utama. Pedagang sore, kios belakang, dan penjual bergerak belum dijangkau. Hasil awal dipakai untuk menyusun rencana pengumpulan data lanjutan.\n\nDua survei memakai pertanyaan berbeda: kebutuhan air dan kepuasan kebersihan. Mengapa jawabannya tidak langsung dapat dijumlahkan?",
+    "answer": "Keduanya mengukur konsep yang berbeda",
+    "wrong": [
+      "Semua angka survei pasti sama",
+      "Jumlah responden selalu identik",
+      "Konsep tidak memengaruhi interpretasi"
+    ],
+    "explanation": "Penggabungan memerlukan definisi ukuran dan hubungan yang jelas, bukan karena sama-sama berasal dari pasar.",
+    "source_line": 33,
+    "testlet": "pengumpulan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nRancangan berbiaya lebih rendah ialah ....",
+    "answer": "Q",
+    "wrong": [
+      "P",
+      "Keduanya sama",
+      "Tidak diketahui"
+    ],
+    "explanation": "Q memerlukan 6 kupon, sedangkan P 8 kupon.",
+    "source_line": 35,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nRancangan yang melayani lebih banyak orang total ialah ....",
+    "answer": "P",
+    "wrong": [
+      "Q",
+      "Keduanya sama",
+      "Tidak ada"
+    ],
+    "explanation": "P melayani 50 orang dan Q 30 orang, terlepas kondisi akses awalnya.",
+    "source_line": 36,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nWarga tanpa akses yang dilayani Q berjumlah ....",
+    "answer": "30 orang",
+    "wrong": [
+      "20 orang",
+      "50 orang",
+      "80 orang"
+    ],
+    "explanation": "Seluruh 30 penerima Q sebelumnya tidak memiliki akses.",
+    "source_line": 37,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nApakah kedua rancangan dapat didanai bersama?",
+    "answer": "Tidak, biaya gabungan 14 melebihi anggaran",
+    "wrong": [
+      "Ya, karena masing-masing di bawah 10",
+      "Ya, biaya gabungan 8",
+      "Tidak, karena keduanya lebih dari 10"
+    ],
+    "explanation": "Kelayakan gabungan harus menghitung 8+6, bukan memeriksa setiap rancangan secara terpisah saja.",
+    "source_line": 38,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nJika prioritas menutup kekurangan akses terbanyak, pilihan sesuai data ialah ....",
+    "answer": "Q",
+    "wrong": [
+      "P",
+      "Keduanya selalu identik",
+      "Tidak dapat memakai kondisi awal"
+    ],
+    "explanation": "Q menjangkau 30 orang tanpa akses, lebih banyak daripada 20 pada P.",
+    "source_line": 39,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nJika syaratnya melayani setidaknya 40 orang total, yang memenuhi ialah ....",
+    "answer": "P saja",
+    "wrong": [
+      "Q saja",
+      "Keduanya",
+      "Tidak ada"
+    ],
+    "explanation": "P melayani 50, Q 30; hasil bergantung pada kriteria yang dinyatakan.",
+    "source_line": 40,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nMengapa label terbaik tidak dapat ditentukan dari biaya saja?",
+    "answer": "Tujuan akses dan jumlah penerima dapat menghasilkan prioritas berbeda",
+    "wrong": [
+      "Harga tidak pernah relevan",
+      "Semua rancangan pasti setara",
+      "Jumlah penerima tidak dapat dinilai"
+    ],
+    "explanation": "Pemilihan memerlukan kriteria yang jelas; murah, banyak penerima, dan menutup kesenjangan bukan ukuran identik.",
+    "source_line": 41,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nBiaya per warga yang sebelumnya tanpa akses ialah ....",
+    "answer": "P 0,4 kupon; Q 0,2 kupon",
+    "wrong": [
+      "P 0,16; Q 0,2",
+      "P 2,5; Q 5",
+      "P 8; Q 6"
+    ],
+    "explanation": "Perhitungan memakai 8/20 dan 6/30, sesuai sasaran warga yang belum terlayani.",
+    "source_line": 42,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nAngka biaya P ternyata belum memasukkan perawatan. Sebelum keputusan final, perlu ....",
+    "answer": "Memeriksa biaya operasional kedua rancangan dengan batas yang sama",
+    "wrong": [
+      "Menganggap biaya awal sudah seluruh biaya",
+      "Menghapus data Q",
+      "Memilih P karena penerima total besar"
+    ],
+    "explanation": "Perbandingan adil menuntut komponen biaya sebanding dan kemampuan mempertahankan layanan.",
+    "source_line": 43,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rancangan air bersih dinilai dalam simulasi. P berbiaya 8 kupon, melayani 50 orang termasuk 20 warga yang sebelumnya tanpa akses. Q berbiaya 6 kupon, melayani 30 orang yang semuanya sebelumnya tanpa akses. Anggaran 10; setiap rancangan tidak dapat dibagi.\n\nData jumlah penerima belum menunjukkan ....",
+    "answer": "Mutu air dan keberlanjutan layanan yang benar-benar diterima",
+    "wrong": [
+      "Jumlah orang yang ditargetkan",
+      "Biaya rancangan pada model",
+      "Perbedaan akses awal yang dinyatakan"
+    ],
+    "explanation": "Keluaran jumlah perlu dilengkapi pemeriksaan mutu, penggunaan nyata, dan keberlanjutan.",
+    "source_line": 44,
+    "testlet": "airpilihan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nPorsi yang disiapkan setiap hari ialah ....",
+    "answer": "100",
+    "wrong": [
+      "20",
+      "10",
+      "200"
+    ],
+    "explanation": "Seratus merupakan jumlah per hari; 200 adalah total dua hari.",
+    "source_line": 46,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nSisa pada hari kedua ialah ....",
+    "answer": "10 porsi",
+    "wrong": [
+      "20 porsi",
+      "90 porsi",
+      "100 porsi"
+    ],
+    "explanation": "Data 10 porsi menunjukkan sisa, bukan otomatis sampah yang terbuang.",
+    "source_line": 47,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nTujuan proyek mencakup ....",
+    "answer": "Mengurangi pemborosan sambil menjaga kecukupan",
+    "wrong": [
+      "Mengurangi semua porsi tanpa melihat kebutuhan",
+      "Menambah sisa",
+      "Menghentikan pencatatan"
+    ],
+    "explanation": "Dua tujuan perlu dipertimbangkan bersama agar pengurangan tidak merugikan kebutuhan makan.",
+    "source_line": 48,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nPenurunan sisa yang tercatat ialah ....",
+    "answer": "10 porsi",
+    "wrong": [
+      "30 porsi",
+      "50 porsi",
+      "100 porsi"
+    ],
+    "explanation": "Sisa turun dari 20 ke 10, sehingga selisihnya 10 porsi.",
+    "source_line": 49,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nMengapa sisa tidak boleh langsung disamakan dengan sampah?",
+    "answer": "Sebagian mungkin dibawa atau dimanfaatkan dengan cara lain",
+    "wrong": [
+      "Semua sisa pasti dimakan",
+      "Tidak ada makanan terbuang",
+      "Satuan porsi tidak dapat dipakai"
+    ],
+    "explanation": "Status akhir makanan belum dipisahkan dalam data sehingga klaim pemborosan perlu dibatasi.",
+    "source_line": 50,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nCatatan tambahan paling relevan ialah ....",
+    "answer": "Tujuan akhir sisa dan pengalaman kecukupan pengguna",
+    "wrong": [
+      "Warna nampan saja",
+      "Nama semua pembeli",
+      "Jumlah foto menu"
+    ],
+    "explanation": "Evaluasi perlu mengetahui pemborosan nyata sekaligus apakah kebutuhan makan tetap terpenuhi.",
+    "source_line": 51,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nKlaim “sampah pangan turun 50%” belum cukup didukung karena ....",
+    "answer": "Yang terukur baru sisa, bukan bagian yang benar-benar dibuang",
+    "wrong": [
+      "Dua hari selalu mewakili setahun",
+      "Persentase tidak dapat dihitung",
+      "Sisa tidak berubah"
+    ],
+    "explanation": "Sisa memang turun separuh, tetapi variabel itu belum identik dengan massa atau porsi sampah.",
+    "source_line": 52,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nJika porsi hari kedua ternyata lebih kecil, masalah perbandingannya ialah ....",
+    "answer": "Satuan porsi belum menjamin jumlah makanan yang sebanding",
+    "wrong": [
+      "Ukuran porsi tidak pernah penting",
+      "Semua porsi pasti identik",
+      "Jumlah pengunjung sudah salah otomatis"
+    ],
+    "explanation": "Kuantitas makanan perlu definisi ukuran yang tetap agar perubahan tidak semata akibat porsi berbeda.",
+    "source_line": 53,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nUji lanjutan yang lebih informatif ialah ....",
+    "answer": "Mengamati beberapa hari sebanding dengan ukuran porsi dan alur sisa jelas",
+    "wrong": [
+      "Memilih hari terbaik saja",
+      "Menghapus hari banyak sisa",
+      "Mengubah tujuan setelah melihat hasil"
+    ],
+    "explanation": "Pengulangan dan definisi yang konsisten memperkuat penilaian serta mengurangi pemilihan hasil yang menguntungkan.",
+    "source_line": 54,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Selama dua hari dengan jumlah pengunjung sama, kantin menyiapkan 100 porsi per hari. Hari pertama tersisa 20 porsi, hari kedua 10. Catatan belum memisahkan porsi dimakan, dibawa pulang, dan terbuang. Kelompok ingin mengurangi pemborosan pangan tanpa mengurangi kecukupan makan.\n\nSiswa mengurangi sisa dengan tidak melayani antrean terakhir. Evaluasinya ialah ....",
+    "answer": "Satu indikator membaik dengan mengorbankan kecukupan layanan",
+    "wrong": [
+      "Proyek pasti berhasil karena sisa sedikit",
+      "Pengguna tak terlayani tidak perlu dihitung",
+      "Tujuan makan tidak berkaitan proyek"
+    ],
+    "explanation": "Keberhasilan harus diuji terhadap semua tujuan, bukan menekan satu angka dengan memindahkan kerugian.",
+    "source_line": 55,
+    "testlet": "kantin"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nHasil yang diamati ialah ....",
+    "answer": "Penjualan kios turun",
+    "wrong": [
+      "Semua kios tutup permanen",
+      "Semua harga turun",
+      "Penduduk kota hilang"
+    ],
+    "explanation": "Bacaan menyebut perubahan penjualan, bukan memastikan akibat yang lebih luas.",
+    "source_line": 57,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nSalah satu faktor yang berubah ialah ....",
+    "answer": "Rute angkutan",
+    "wrong": [
+      "Jumlah benua",
+      "Dasar negara",
+      "Bahasa nasional"
+    ],
+    "explanation": "Rute angkutan dan pekerjaan jalan merupakan perubahan konteks dalam kasus.",
+    "source_line": 58,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nPernyataan pemilik tentang sebab perlu diperlakukan sebagai ....",
+    "answer": "Dugaan yang dapat diuji",
+    "wrong": [
+      "Putusan akhir tanpa bukti",
+      "Angka penjualan otomatis",
+      "Catatan cuaca resmi"
+    ],
+    "explanation": "Pengalaman pelaku memberi hipotesis penting tetapi penjelasan sebab memerlukan pemeriksaan.",
+    "source_line": 59,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nMengapa urutan setelah perubahan rute belum membuktikan sebab tunggal?",
+    "answer": "Pekerjaan jalan juga mengubah akses",
+    "wrong": [
+      "Penjualan tidak dapat dihitung",
+      "Semua rute identik",
+      "Pemilik kios pasti salah"
+    ],
+    "explanation": "Ada faktor lain yang berubah bersamaan sehingga pengaruh rute belum terisolasi.",
+    "source_line": 60,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nData tambahan yang sesuai ialah ....",
+    "answer": "Arus pengunjung, akses jalan, dan penjualan lintas waktu",
+    "wrong": [
+      "Warna kios saja",
+      "Panjang nama pasar",
+      "Ukuran seragam petugas"
+    ],
+    "explanation": "Data tersebut terkait mekanisme akses dan pembelian yang menjadi pertanyaan proyek.",
+    "source_line": 61,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nLaporan awal paling cermat ialah ....",
+    "answer": "Penjualan turun pada periode dua perubahan akses; penyebab masih diteliti",
+    "wrong": [
+      "Rute pasti satu-satunya penyebab",
+      "Tidak ada perubahan apa pun",
+      "Jalan pasti menjelaskan semua"
+    ],
+    "explanation": "Pernyataan menjaga hasil pengamatan dan batas penafsiran secara bersamaan.",
+    "source_line": 62,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nPembanding yang membantu menilai pengaruh penutupan jalan ialah ....",
+    "answer": "Kios dengan kondisi serupa tetapi tingkat gangguan akses berbeda",
+    "wrong": [
+      "Kios negara lain tanpa konteks",
+      "Hanya kios terlaris",
+      "Hanya minggu promosi besar"
+    ],
+    "explanation": "Pembanding perlu relevan dan kesebandingan kondisinya diuji agar perbedaan lain tidak mendominasi.",
+    "source_line": 63,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nPeneliti menghapus kios yang penjualannya naik karena tidak sesuai dugaan. Kekeliruannya ialah ....",
+    "answer": "Memilih data untuk mempertahankan kesimpulan awal",
+    "wrong": [
+      "Memeriksa variasi hasil",
+      "Mencatat semua pengamatan",
+      "Membandingkan konteks"
+    ],
+    "explanation": "Data yang berbeda justru dapat membantu menguji penjelasan dan menemukan faktor pembeda.",
+    "source_line": 64,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nSetelah jalan dibuka, sebagian penjualan pulih sementara rute tetap. Dugaan yang layak diperkuat ialah ....",
+    "answer": "Gangguan jalan mungkin berkontribusi, tetapi faktor lain tetap perlu diperiksa",
+    "wrong": [
+      "Rute pasti tidak punya pengaruh apa pun",
+      "Semua perubahan disebabkan musim tanpa data",
+      "Tidak ada penjualan sebelumnya"
+    ],
+    "explanation": "Pola ini memberi informasi tentang peran akses jalan, namun belum membuktikan seluruh sebab secara tunggal.",
+    "source_line": 65,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok meneliti sepinya kios. Data penjualan turun setelah rute angkutan berubah, tetapi pada saat sama jalan depan pasar diperbaiki dan sebagian akses tertutup. Pemilik kios memberi dugaan berbeda. Kelompok belum memiliki pembanding yang sebanding.\n\nMengapa rekomendasi bisa bersifat sementara?",
+    "answer": "Bukti awal dapat membantu tindakan terbatas sambil diuji dan diperbaiki",
+    "wrong": [
+      "Rekomendasi harus selalu tanpa dasar",
+      "Semua keputusan wajib menunggu pengetahuan sempurna",
+      "Data awal tidak pernah berguna"
+    ],
+    "explanation": "Ketidakpastian dapat dikelola dengan batas tindakan, pemantauan, dan kesiapan mengubah usul.",
+    "source_line": 66,
+    "testlet": "bukti"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nPerubahan layanan yang diuji ialah ....",
+    "answer": "Jam buka sore",
+    "wrong": [
+      "Penggantian seluruh buku",
+      "Penutupan perpustakaan",
+      "Penghapusan semua aturan"
+    ],
+    "explanation": "Jam layanan ditambah atau disesuaikan untuk menjangkau pengguna dengan kegiatan berbeda.",
+    "source_line": 68,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nKunjungan sesudah uji berjumlah ....",
+    "answer": "55 per pekan",
+    "wrong": [
+      "40 per pekan",
+      "15 per pekan",
+      "95 per pekan"
+    ],
+    "explanation": "Data akhir mencatat kunjungan, bukan otomatis banyak orang berbeda.",
+    "source_line": 69,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nKebutuhan khusus yang disebut ialah ....",
+    "answer": "Pendampingan dan waktu pulang sebagian anak",
+    "wrong": [
+      "Semua pengguna datang sendiri",
+      "Semua warga bekerja malam",
+      "Tidak ada pembaca anak"
+    ],
+    "explanation": "Pengaturan waktu perlu memperhatikan situasi kelompok pengguna yang berbeda.",
+    "source_line": 70,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nKenaikan kunjungan ialah ....",
+    "answer": "15",
+    "wrong": [
+      "55",
+      "40",
+      "95"
+    ],
+    "explanation": "Selisih 55−40=15 kunjungan per pekan.",
+    "source_line": 71,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nMengapa kunjungan tidak sama dengan orang unik?",
+    "answer": "Satu orang dapat datang beberapa kali",
+    "wrong": [
+      "Semua orang hanya boleh datang sekali",
+      "Kunjungan selalu lebih sedikit dari orang",
+      "Orang tidak dapat dicatat"
+    ],
+    "explanation": "Unit transaksi kunjungan dan individu pengguna harus dibedakan dalam pencatatan.",
+    "source_line": 72,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nEvaluasi akses sebaiknya mencakup ....",
+    "answer": "Siapa yang terbantu dan siapa yang menghadapi hambatan baru",
+    "wrong": [
+      "Total kunjungan saja",
+      "Warna buku",
+      "Jumlah poster"
+    ],
+    "explanation": "Perubahan dapat menguntungkan satu kelompok sambil menyulitkan kelompok lain.",
+    "source_line": 73,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nKunjungan naik 37,5%. Klaim bahwa orang berbeda naik 37,5% ....",
+    "answer": "Belum didukung tanpa data pengunjung unik",
+    "wrong": [
+      "Pasti benar karena satuannya sama",
+      "Pasti turun tepat 37,5%",
+      "Tidak dapat menghitung kenaikan kunjungan"
+    ],
+    "explanation": "Persentase kunjungan 15/40, tetapi individu unik merupakan ukuran lain yang belum dicatat.",
+    "source_line": 74,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nPilihan jadwal paling layak diuji untuk menanggapi dua kebutuhan ialah ....",
+    "answer": "Beberapa sesi dengan akses anak dan pekerja yang dipantau",
+    "wrong": [
+      "Hanya paling malam untuk semua",
+      "Menutup seluruh sesi lama tanpa menilai pengguna",
+      "Melarang anak datang"
+    ],
+    "explanation": "Alternatif waktu dapat diuji terhadap kebutuhan nyata tanpa menganggap satu jadwal sesuai semua.",
+    "source_line": 75,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nJika biaya petugas naik melebihi anggaran, data yang perlu ditimbang bersama kunjungan ialah ....",
+    "answer": "Biaya operasi, mutu layanan, dan cakupan pengguna",
+    "wrong": [
+      "Jumlah pujian saja",
+      "Banyaknya foto rak",
+      "Nama perpustakaan"
+    ],
+    "explanation": "Keberlanjutan layanan memerlukan kecocokan manfaat dengan sumber daya dan kondisi pengguna.",
+    "source_line": 76,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Perpustakaan kampung mencoba jam sore agar lebih banyak pekerja dapat datang. Jumlah kunjungan naik dari 40 menjadi 55 per pekan, tetapi catatan belum membedakan kunjungan berulang dari pengunjung unik. Sebagian anak memerlukan pendamping pulang sebelum gelap.\n\nSurvei kepuasan dibuka hanya saat jam baru. Kelompok yang terlewat mungkin ....",
+    "answer": "Pengguna lama yang kini tidak dapat hadir",
+    "wrong": [
+      "Semua pengguna baru",
+      "Petugas yang hadir",
+      "Pengunjung yang mengisi formulir"
+    ],
+    "explanation": "Survei pada lokasi dan waktu layanan baru dapat tidak menjangkau orang yang justru kehilangan akses.",
+    "source_line": 77,
+    "testlet": "perpustakaan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nLayanan tujuan pada peta ialah ....",
+    "answer": "Halte",
+    "wrong": [
+      "Pelabuhan internasional",
+      "Bandara",
+      "Kantor pajak"
+    ],
+    "explanation": "Fokus proyek adalah akses pejalan menuju titik angkutan yang disebut.",
+    "source_line": 79,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nData yang sudah tersedia ialah ....",
+    "answer": "Jarak",
+    "wrong": [
+      "Semua kondisi rute",
+      "Jumlah semua pengguna",
+      "Biaya semua pekerjaan"
+    ],
+    "explanation": "Peta awal belum mencakup berbagai kondisi yang memengaruhi kelayakan akses.",
+    "source_line": 80,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nPelibatan warga membantu memperoleh ....",
+    "answer": "Pengalaman penggunaan rute",
+    "wrong": [
+      "Jaminan semua jalan sama",
+      "Penghapusan kebutuhan verifikasi",
+      "Pengganti seluruh kewenangan"
+    ],
+    "explanation": "Pengguna dapat menunjukkan hambatan yang tidak tampak pada ukuran jarak saja.",
+    "source_line": 81,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nRute terpendek belum tentu paling mudah karena ....",
+    "answer": "Kondisi jalur dan kebutuhan pengguna dapat berbeda",
+    "wrong": [
+      "Jarak tidak memiliki kegunaan",
+      "Semua trotoar identik",
+      "Halte tidak memiliki lokasi"
+    ],
+    "explanation": "Akses nyata dipengaruhi hambatan fisik dan kondisi pengguna selain panjang lintasan.",
+    "source_line": 82,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nPeta yang diperbarui perlu menambahkan ....",
+    "answer": "Keterangan kondisi jalur dan batas informasi",
+    "wrong": [
+      "Warna tanpa legenda",
+      "Nama pribadi pengguna",
+      "Dugaan yang ditulis sebagai fakta"
+    ],
+    "explanation": "Peta sebaiknya menjelaskan unsur yang diukur dan hal yang belum diverifikasi.",
+    "source_line": 83,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nMengapa perlu koordinasi pengelola berwenang?",
+    "answer": "Perbaikan ruang publik memiliki tanggung jawab dan prosedur",
+    "wrong": [
+      "Siswa boleh mengubah jalan sendiri tanpa izin",
+      "Warga tidak boleh memberi usul",
+      "Data tidak berkaitan rencana"
+    ],
+    "explanation": "Usul berbasis bukti perlu disampaikan melalui pihak yang memiliki kewenangan menindaklanjuti.",
+    "source_line": 84,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nRute A 300 m memiliki tangga, B 450 m memiliki jalur landai yang layak menurut pemeriksaan. Bagi pengguna kursi roda, pemilihan perlu ....",
+    "answer": "Mengutamakan kelayakan akses, bukan jarak terpendek saja",
+    "wrong": [
+      "Selalu memilih A karena lebih pendek",
+      "Menganggap kedua rute pasti setara",
+      "Menilai dari warna peta"
+    ],
+    "explanation": "Keterjangkauan bergantung pada hambatan nyata sesuai pengguna, bukan sekadar panjang rute.",
+    "source_line": 85,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nPeta diuji hanya oleh siswa tanpa hambatan mobilitas. Batas kesimpulannya ialah ....",
+    "answer": "Belum cukup mewakili pengalaman pengguna alat bantu",
+    "wrong": [
+      "Semua kelompok pasti mengalami hal sama",
+      "Peta tidak boleh digunakan sama sekali",
+      "Pengguna lain tidak relevan"
+    ],
+    "explanation": "Variasi kemampuan dan kebutuhan memerlukan pelibatan pengguna yang relevan untuk menilai akses.",
+    "source_line": 86,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nJalur diperbaiki tetapi sering tertutup barang dagangan. Pelajaran evaluasinya ialah ....",
+    "answer": "Fungsi akses memerlukan pengelolaan penggunaan setelah pembangunan",
+    "wrong": [
+      "Pembangunan fisik tidak pernah berguna",
+      "Semua pedagang harus dilarang bekerja",
+      "Kondisi harian tidak perlu dicatat"
+    ],
+    "explanation": "Sarana yang baik dapat kehilangan fungsi jika penggunaan dan pemeliharaan tidak mendukung.",
+    "source_line": 87,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Siswa memetakan jalan menuju halte. Peta menunjukkan jarak, tetapi belum memuat trotoar terputus, penyeberangan, kemiringan, atau kebutuhan pengguna alat bantu. Mereka berencana memeriksa rute bersama warga dan pengelola yang berwenang.\n\nRekomendasi paling bertanggung jawab sebelum seluruh rute diperiksa ialah ....",
+    "answer": "Menyebut ruas terverifikasi dan bagian yang masih perlu pemeriksaan",
+    "wrong": [
+      "Melabeli semua rute pasti mudah",
+      "Menghapus catatan hambatan",
+      "Memilih kesimpulan terpendek"
+    ],
+    "explanation": "Cakupan informasi harus jelas agar pengguna tidak menganggap area yang belum dinilai sudah terjamin.",
+    "source_line": 88,
+    "testlet": "peta"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nAnggaran yang tersedia ialah ....",
+    "answer": "12 kupon",
+    "wrong": [
+      "5 kupon",
+      "7 kupon",
+      "4 kupon"
+    ],
+    "explanation": "Dua belas merupakan batas dana keseluruhan, bukan biaya satu kegiatan.",
+    "source_line": 90,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nMasalah yang paling jelas dalam data ialah ....",
+    "answer": "Keterlambatan pengangkutan",
+    "wrong": [
+      "Tidak ada wadah sama sekali",
+      "Kurangnya mural sebagai penyebab terbukti",
+      "Semua sampah hilang"
+    ],
+    "explanation": "Rencana perlu menanggapi masalah yang teridentifikasi, bukan sekadar kegiatan yang mudah terlihat.",
+    "source_line": 91,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nPilihan yang langsung menanggapi masalah itu ialah ....",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "Tidak ada"
+    ],
+    "explanation": "Perbaikan jadwal angkut berkaitan langsung dengan keterlambatan yang ditemukan.",
+    "source_line": 92,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nBiaya A dan B bersama ialah ....",
+    "answer": "12 kupon",
+    "wrong": [
+      "9 kupon",
+      "11 kupon",
+      "16 kupon"
+    ],
+    "explanation": "Jumlah 5+7=12 sesuai batas dana, meskipun kebutuhan A masih perlu dinilai.",
+    "source_line": 93,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nBiaya B dan C bersama ialah ....",
+    "answer": "11 kupon",
+    "wrong": [
+      "12 kupon",
+      "9 kupon",
+      "7 kupon"
+    ],
+    "explanation": "Jumlah 7+4=11 sehingga tersisa 1 kupon.",
+    "source_line": 94,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nMengapa dana cukup belum berarti semua kegiatan layak dipilih?",
+    "answer": "Kegiatan harus relevan dan bermanfaat terhadap tujuan",
+    "wrong": [
+      "Biaya tidak pernah penting",
+      "Semua kegiatan pasti punya dampak sama",
+      "Anggaran tidak boleh tersisa"
+    ],
+    "explanation": "Kelayakan mencakup hubungan dengan masalah dan manfaat, bukan penyerapan dana saja.",
+    "source_line": 95,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nJika hanya satu tahap awal dipilih berdasar bukti, prioritas paling kuat ialah ....",
+    "answer": "B, disertai pemantauan penumpukan dan pelaksanaan jadwal",
+    "wrong": [
+      "A karena benda baru paling terlihat",
+      "C karena paling murah",
+      "Semua pilihan wajib dilakukan walau melebihi dana"
+    ],
+    "explanation": "B menanggapi hambatan yang disebut dan perlu diuji melalui hasil, bukan dianggap pasti berhasil.",
+    "source_line": 96,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nMural selesai lalu jumlah foto proyek naik. Mengapa belum membuktikan tujuan kebersihan tercapai?",
+    "answer": "Ukuran dokumentasi tidak mengukur penumpukan sampah",
+    "wrong": [
+      "Mural pasti menambah sampah",
+      "Foto tidak pernah berguna",
+      "Semua warga menolak mural"
+    ],
+    "explanation": "Indikator harus terkait masalah yang hendak diatasi, bukan hanya keluaran kegiatan pendukung.",
+    "source_line": 97,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nJadwal diperbaiki tetapi kendaraan sering rusak. Penyesuaian kajian perlu ....",
+    "answer": "Memeriksa kapasitas operasi dan pemeliharaan sebagai hambatan tambahan",
+    "wrong": [
+      "Menganggap jadwal di atas kertas cukup",
+      "Menghapus data keterlambatan",
+      "Menambah mural sebagai satu-satunya solusi"
+    ],
+    "explanation": "Pelaksanaan bergantung pada sumber daya yang memungkinkan jadwal dijalankan.",
+    "source_line": 98,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Proyek kebersihan memiliki anggaran 12 kupon. Pilihan A menambah wadah, biaya 5; B memperbaiki jadwal angkut, biaya 7; C membuat mural, biaya 4. Data menunjukkan wadah cukup, tetapi pengangkutan sering terlambat. Tujuan utama ialah mengurangi penumpukan pada jadwal ramai.\n\nUntuk menilai hasil tanpa memindahkan masalah, pengamatan perlu mencakup ....",
+    "answer": "Titik asal, jadwal angkut, dan tempat tujuan penanganan",
+    "wrong": [
+      "Lokasi yang paling bersih saja",
+      "Jam sesudah petugas lewat saja",
+      "Foto saat peresmian"
+    ],
+    "explanation": "Batas evaluasi perlu menelusuri alur agar pemindahan penumpukan tidak salah dianggap pengurangan keseluruhan.",
+    "source_line": 99,
+    "testlet": "anggaran"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nBagian metode menjelaskan ....",
+    "answer": "Cara informasi dikumpulkan dan dianalisis",
+    "wrong": [
+      "Semua kesimpulan tanpa proses",
+      "Nama semua warga",
+      "Pujian penulis"
+    ],
+    "explanation": "Metode memungkinkan pembaca memahami bagaimana hasil diperoleh dan apa keterbatasannya.",
+    "source_line": 101,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nIdentitas yang tidak diperlukan sebaiknya ....",
+    "answer": "Tidak ditampilkan",
+    "wrong": [
+      "Dijadikan hiasan laporan",
+      "Disebar ke semua akun",
+      "Dipakai untuk mengejek"
+    ],
+    "explanation": "Perlindungan privasi perlu dijaga meskipun proyek bertujuan memberi manfaat publik.",
+    "source_line": 102,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nTemuan berbeda dari dugaan awal sebaiknya ....",
+    "answer": "Tetap dilaporkan dan ditelaah",
+    "wrong": [
+      "Dihapus otomatis",
+      "Diubah angkanya",
+      "Diganti dengan harapan"
+    ],
+    "explanation": "Integritas penelitian menuntut bukti tidak dipilih hanya untuk membenarkan dugaan.",
+    "source_line": 103,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nRekomendasi yang baik menghubungkan ....",
+    "answer": "Masalah, bukti, pilihan tindakan, dan batasnya",
+    "wrong": [
+      "Warna sampul dan nama sponsor saja",
+      "Slogan dan pujian",
+      "Jumlah foto tanpa analisis"
+    ],
+    "explanation": "Hubungan yang jelas membuat usul dapat dinilai berdasarkan kebutuhan dan hasil penyelidikan.",
+    "source_line": 104,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nRencana evaluasi perlu memuat ....",
+    "answer": "Indikator, waktu, dan penanggung jawab yang jelas",
+    "wrong": [
+      "Janji selalu berhasil",
+      "Larangan perubahan",
+      "Hanya tanggal peresmian"
+    ],
+    "explanation": "Pemantauan memerlukan definisi hasil dan tata cara pemeriksaan setelah tindakan dijalankan.",
+    "source_line": 105,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nRujukan sumber membantu ....",
+    "answer": "Menelusuri dasar informasi",
+    "wrong": [
+      "Menjamin semua penafsiran identik",
+      "Menghapus kebutuhan memeriksa fakta",
+      "Menjadikan pendapat sebagai aturan"
+    ],
+    "explanation": "Keterlacakan memungkinkan pembaca menguji sumber dan kesesuaian penggunaan informasinya.",
+    "source_line": 106,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nKesimpulan menyebut seluruh kelurahan, tetapi data hanya dua gang. Perbaikan yang tepat ialah ....",
+    "answer": "Membatasi cakupan klaim atau memperluas pengumpulan data secara layak",
+    "wrong": [
+      "Mengganti nama gang menjadi kelurahan",
+      "Mengisi wilayah lain dengan perkiraan tanpa label",
+      "Menghapus metode"
+    ],
+    "explanation": "Keluasan kesimpulan harus sebanding dengan cakupan dan keterwakilan bukti.",
+    "source_line": 107,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nPenanggung jawab proyek juga menilai hasilnya sendiri tanpa membuka data. Penguatan yang relevan ialah ....",
+    "answer": "Pemeriksaan yang dapat ditelusuri dan masukan pihak lain",
+    "wrong": [
+      "Menghapus semua penilaian",
+      "Meminta pujian lebih banyak",
+      "Merahasiakan kriteria"
+    ],
+    "explanation": "Keterbukaan metode dan pemeriksaan mengurangi risiko hasil dipilih hanya untuk kepentingan pelaksana.",
+    "source_line": 108,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nTarget diturunkan setelah hasil diketahui tanpa penjelasan, lalu proyek disebut berhasil. Masalahnya ialah ....",
+    "answer": "Kriteria diubah untuk menyesuaikan hasil tanpa transparansi",
+    "wrong": [
+      "Semua target tidak boleh pernah direvisi",
+      "Hasil tidak perlu dibandingkan",
+      "Evaluasi hanya membutuhkan nama proyek"
+    ],
+    "explanation": "Revisi dapat dilakukan dengan alasan terbuka, tetapi perubahan tersembunyi merusak makna perbandingan tujuan dan hasil.",
+    "source_line": 109,
+    "testlet": "pelaporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laporan proyek memuat pertanyaan, metode, data, analisis, rekomendasi, dan rencana evaluasi. Sumber yang dikutip dicatat; jawaban warga disamarkan bila identitas tidak diperlukan. Temuan yang tidak sesuai dugaan awal tetap ditampilkan.\n\nLaporan akhir paling jujur ketika bukti belum lengkap ialah ....",
+    "answer": "Menjelaskan hasil yang didukung, ketidakpastian, dan tindak lanjut",
+    "wrong": [
+      "Mengklaim seluruh masalah selesai",
+      "Menyembunyikan kelompok tak terjangkau",
+      "Menghapus temuan yang berbeda"
+    ],
+    "explanation": "Kejujuran cakupan membantu keputusan bertahap dan mencegah pembaca memperlakukan dugaan sebagai kepastian.",
+    "source_line": 110,
+    "testlet": "pelaporan"
+  }
+]

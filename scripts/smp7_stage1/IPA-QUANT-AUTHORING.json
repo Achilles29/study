@@ -1,0 +1,5433 @@
+{
+  "2": [
+    {
+      "difficulty": "mudah",
+      "prompt": "Panjang pita 3 m diukur untuk menata jalur pengamatan. Berapa panjang tersebut dalam sentimeter?",
+      "answer": "300 cm",
+      "wrong": [
+        "200 cm",
+        "250 cm",
+        "350 cm"
+      ],
+      "explanation": "Satu meter sama dengan 100 cm, sehingga nilai meter dikalikan 100.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "konversi panjang",
+        "design": "konversi panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Neraca menunjukkan massa wadah kosong 10 g dan wadah berisi pasir 45 g. Berapa massa pasir?",
+      "answer": "35 g",
+      "wrong": [
+        "33 g",
+        "34 g",
+        "36 g"
+      ],
+      "explanation": "Massa isi diperoleh dengan mengurangi massa gabungan dengan massa wadah kosong.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa dan wadah",
+        "design": "massa dan wadah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Untuk mengukur panjang daun secara langsung, alat yang paling sesuai dari pilihan berikut ialah …",
+      "answer": "penggaris",
+      "wrong": [
+        "neraca",
+        "termometer",
+        "stopwatch"
+      ],
+      "explanation": "Pilih alat yang memang dirancang untuk besaran yang diminta, bukan alat untuk besaran lain.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "alat dan besaran",
+        "design": "alat dan besaran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Ujung kiri batang sejajar tanda 2 cm dan ujung kanan sejajar tanda 9 cm pada penggaris. Berapa panjang batang?",
+      "answer": "7 cm",
+      "wrong": [
+        "5 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "explanation": "Panjang adalah pembacaan akhir dikurangi awal: 9−2=7 cm.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "selisih dua tanda",
+        "design": "selisih dua tanda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Batu tak berpori dicelupkan seluruhnya ke gelas ukur. Air naik dari 20 mL menjadi 33 mL tanpa tumpah atau gelembung. Berapa volume batu?",
+      "answer": "13 cm³",
+      "wrong": [
+        "11 cm³",
+        "12 cm³",
+        "14 cm³"
+      ],
+      "explanation": "Volume batu sama dengan kenaikan volume air pada kondisi pencelupan yang disebutkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "volume perpindahan air",
+        "design": "volume perpindahan air"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Neraca menunjukkan 1 g saat kosong dan 36 g saat benda diletakkan. Anggap kesalahan nol tetap untuk rentang ini. Berapa massa benda setelah koreksi?",
+      "answer": "35 g",
+      "wrong": [
+        "33 g",
+        "34 g",
+        "36 g"
+      ],
+      "explanation": "Kesalahan nol positif dikurangi dari pembacaan: 36−1=35 g.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "koreksi nol neraca",
+        "design": "koreksi nol neraca"
+      },
+      "certificate": {
+        "kind": "zero_offset",
+        "zero": 1,
+        "reading": 36,
+        "answer": 35
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Alat analog memiliki skala terkecil 1/10 cm. Dalam latihan ini, ketidakpastian pembacaan ditetapkan setengah skala terkecil. Berapa ketidakpastian tersebut?",
+      "answer": "1/20 cm",
+      "wrong": [
+        "1/10 cm",
+        "3/20 cm",
+        "1/4 cm"
+      ],
+      "explanation": "Gunakan aturan yang ditetapkan: ketidakpastian = ½×skala terkecil. Ini bukan aturan universal untuk semua alat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "resolusi dan ketidakpastian yang ditetapkan",
+        "design": "resolusi dan ketidakpastian yang ditetapkan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Empat pengukuran panjang dalam mm ialah 20, 21, 19, 20. Berapa rata-ratanya, tanpa menganggap rata-rata menghilangkan semua kesalahan alat?",
+      "answer": "20 mm",
+      "wrong": [
+        "18 mm",
+        "19 mm",
+        "21 mm"
+      ],
+      "explanation": "Jumlah empat hasil dibagi empat. Ulangan merangkum variasi acak, tetapi kesalahan sistematis tetap perlu diperiksa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rata-rata ulangan",
+        "design": "rata-rata ulangan"
+      },
+      "certificate": {
+        "kind": "mean",
+        "values": [
+          20,
+          21,
+          19,
+          20
+        ],
+        "answer": "20"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua puluh lembar bahan identik ditumpuk rapat tanpa celah. Ketebalan total setelah mengurangi alas 10 mm. Berapa perkiraan tebal satu lembar?",
+      "answer": "1/2 mm",
+      "wrong": [
+        "3/5 mm",
+        "2/5 mm",
+        "7/10 mm"
+      ],
+      "explanation": "Bagi ketebalan total dengan 20. Asumsi lembar identik dan tanpa celah penting agar pembagian mewakili tebal satu lembar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "ukuran benda kecil bertumpuk",
+        "design": "ukuran benda kecil bertumpuk"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Siswa mengukur waktu 20 ayunan lengkap sebesar 30 s. Berapa perkiraan waktu satu ayunan lengkap?",
+      "answer": "3/2 s",
+      "wrong": [
+        "7/4 s",
+        "5/4 s",
+        "2 s"
+      ],
+      "explanation": "Pengukuran banyak ayunan lalu dibagi jumlahnya mengurangi pengaruh relatif keterlambatan reaksi dibanding mengukur satu ayunan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "waktu satu ayunan dari total",
+        "design": "waktu satu ayunan dari total"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Hasil pengukuran berulang terendah 48 g dan tertinggi 52 g. Berapa lebar rentang hasil teramati?",
+      "answer": "4 g",
+      "wrong": [
+        "2 g",
+        "3 g",
+        "5 g"
+      ],
+      "explanation": "Rentang=52−48=4 g. Rentang ulangan bukan jaminan seluruh kesalahan pengukuran hanya sebesar itu.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rentang hasil bukan kepastian",
+        "design": "rentang hasil bukan kepastian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Massa benda 30 g. Volume air berubah dari 20 menjadi 30 mL ketika benda terendam penuh tanpa tumpah. Berapa massa jenis rata-rata benda?",
+      "answer": "3 g/cm³",
+      "wrong": [
+        "5/2 g/cm³",
+        "7/2 g/cm³",
+        "4 g/cm³"
+      ],
+      "explanation": "Volume=10 cm³. Massa jenis=massa/volume=30/10=3 g/cm³.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa jenis dari dua pengukuran",
+        "design": "massa jenis dari dua pengukuran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Setiap pengukuran panjang memakai alat dengan kesalahan nol positif 1/5 cm yang belum dikoreksi. Sebanyak 5 hasil dijumlahkan. Anggap galat tetap dan tiap panjang diukur terpisah dari nol alat. Berapa kelebihan total akibat galat nol?",
+      "answer": "1 cm",
+      "wrong": [
+        "6/5 cm",
+        "4/5 cm",
+        "7/5 cm"
+      ],
+      "explanation": "Setiap hasil kelebihan sebesar galat nol. Penjumlahan N hasil menambah galat yang sama sebanyak N kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "galat nol berulang penjumlahan",
+        "design": "galat nol berulang penjumlahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Panjang pita 4 m diukur untuk menata jalur pengamatan. Berapa panjang tersebut dalam sentimeter?",
+      "answer": "400 cm",
+      "wrong": [
+        "300 cm",
+        "350 cm",
+        "450 cm"
+      ],
+      "explanation": "Satu meter sama dengan 100 cm, sehingga nilai meter dikalikan 100.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "konversi panjang",
+        "design": "konversi panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Neraca menunjukkan massa wadah kosong 11 g dan wadah berisi pasir 47 g. Berapa massa pasir?",
+      "answer": "36 g",
+      "wrong": [
+        "34 g",
+        "35 g",
+        "37 g"
+      ],
+      "explanation": "Massa isi diperoleh dengan mengurangi massa gabungan dengan massa wadah kosong.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa dan wadah",
+        "design": "massa dan wadah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Untuk mengukur massa batu secara langsung, alat yang paling sesuai dari pilihan berikut ialah …",
+      "answer": "neraca",
+      "wrong": [
+        "penggaris",
+        "termometer",
+        "gelas ukur"
+      ],
+      "explanation": "Pilih alat yang memang dirancang untuk besaran yang diminta, bukan alat untuk besaran lain.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "alat dan besaran",
+        "design": "alat dan besaran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Ujung kiri batang sejajar tanda 3 cm dan ujung kanan sejajar tanda 10 cm pada penggaris. Berapa panjang batang?",
+      "answer": "7 cm",
+      "wrong": [
+        "5 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "explanation": "Panjang adalah pembacaan akhir dikurangi awal: 10−3=7 cm.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "selisih dua tanda",
+        "design": "selisih dua tanda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Batu tak berpori dicelupkan seluruhnya ke gelas ukur. Air naik dari 22 mL menjadi 36 mL tanpa tumpah atau gelembung. Berapa volume batu?",
+      "answer": "14 cm³",
+      "wrong": [
+        "12 cm³",
+        "13 cm³",
+        "15 cm³"
+      ],
+      "explanation": "Volume batu sama dengan kenaikan volume air pada kondisi pencelupan yang disebutkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "volume perpindahan air",
+        "design": "volume perpindahan air"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Neraca menunjukkan 2 g saat kosong dan 38 g saat benda diletakkan. Anggap kesalahan nol tetap untuk rentang ini. Berapa massa benda setelah koreksi?",
+      "answer": "36 g",
+      "wrong": [
+        "34 g",
+        "35 g",
+        "37 g"
+      ],
+      "explanation": "Kesalahan nol positif dikurangi dari pembacaan: 38−2=36 g.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "koreksi nol neraca",
+        "design": "koreksi nol neraca"
+      },
+      "certificate": {
+        "kind": "zero_offset",
+        "zero": 2,
+        "reading": 38,
+        "answer": 36
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Alat analog memiliki skala terkecil 1/5 cm. Dalam latihan ini, ketidakpastian pembacaan ditetapkan setengah skala terkecil. Berapa ketidakpastian tersebut?",
+      "answer": "1/10 cm",
+      "wrong": [
+        "1/5 cm",
+        "3/10 cm",
+        "1/2 cm"
+      ],
+      "explanation": "Gunakan aturan yang ditetapkan: ketidakpastian = ½×skala terkecil. Ini bukan aturan universal untuk semua alat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "resolusi dan ketidakpastian yang ditetapkan",
+        "design": "resolusi dan ketidakpastian yang ditetapkan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Empat pengukuran panjang dalam mm ialah 21, 22, 20, 21. Berapa rata-ratanya, tanpa menganggap rata-rata menghilangkan semua kesalahan alat?",
+      "answer": "21 mm",
+      "wrong": [
+        "19 mm",
+        "20 mm",
+        "22 mm"
+      ],
+      "explanation": "Jumlah empat hasil dibagi empat. Ulangan merangkum variasi acak, tetapi kesalahan sistematis tetap perlu diperiksa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rata-rata ulangan",
+        "design": "rata-rata ulangan"
+      },
+      "certificate": {
+        "kind": "mean",
+        "values": [
+          21,
+          22,
+          20,
+          21
+        ],
+        "answer": "21"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua puluh lembar bahan identik ditumpuk rapat tanpa celah. Ketebalan total setelah mengurangi alas 12 mm. Berapa perkiraan tebal satu lembar?",
+      "answer": "3/5 mm",
+      "wrong": [
+        "7/10 mm",
+        "1/2 mm",
+        "4/5 mm"
+      ],
+      "explanation": "Bagi ketebalan total dengan 20. Asumsi lembar identik dan tanpa celah penting agar pembagian mewakili tebal satu lembar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "ukuran benda kecil bertumpuk",
+        "design": "ukuran benda kecil bertumpuk"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Siswa mengukur waktu 20 ayunan lengkap sebesar 35 s. Berapa perkiraan waktu satu ayunan lengkap?",
+      "answer": "7/4 s",
+      "wrong": [
+        "2 s",
+        "3/2 s",
+        "9/4 s"
+      ],
+      "explanation": "Pengukuran banyak ayunan lalu dibagi jumlahnya mengurangi pengaruh relatif keterlambatan reaksi dibanding mengukur satu ayunan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "waktu satu ayunan dari total",
+        "design": "waktu satu ayunan dari total"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Hasil pengukuran berulang terendah 58 g dan tertinggi 62 g. Berapa lebar rentang hasil teramati?",
+      "answer": "4 g",
+      "wrong": [
+        "2 g",
+        "3 g",
+        "5 g"
+      ],
+      "explanation": "Rentang=62−58=4 g. Rentang ulangan bukan jaminan seluruh kesalahan pengukuran hanya sebesar itu.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rentang hasil bukan kepastian",
+        "design": "rentang hasil bukan kepastian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Massa benda 33 g. Volume air berubah dari 21 menjadi 32 mL ketika benda terendam penuh tanpa tumpah. Berapa massa jenis rata-rata benda?",
+      "answer": "3 g/cm³",
+      "wrong": [
+        "5/2 g/cm³",
+        "7/2 g/cm³",
+        "4 g/cm³"
+      ],
+      "explanation": "Volume=11 cm³. Massa jenis=massa/volume=33/11=3 g/cm³.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa jenis dari dua pengukuran",
+        "design": "massa jenis dari dua pengukuran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Setiap pengukuran panjang memakai alat dengan kesalahan nol positif 3/10 cm yang belum dikoreksi. Sebanyak 6 hasil dijumlahkan. Anggap galat tetap dan tiap panjang diukur terpisah dari nol alat. Berapa kelebihan total akibat galat nol?",
+      "answer": "9/5 cm",
+      "wrong": [
+        "21/10 cm",
+        "3/2 cm",
+        "12/5 cm"
+      ],
+      "explanation": "Setiap hasil kelebihan sebesar galat nol. Penjumlahan N hasil menambah galat yang sama sebanyak N kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "galat nol berulang penjumlahan",
+        "design": "galat nol berulang penjumlahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Panjang pita 5 m diukur untuk menata jalur pengamatan. Berapa panjang tersebut dalam sentimeter?",
+      "answer": "500 cm",
+      "wrong": [
+        "400 cm",
+        "450 cm",
+        "550 cm"
+      ],
+      "explanation": "Satu meter sama dengan 100 cm, sehingga nilai meter dikalikan 100.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "konversi panjang",
+        "design": "konversi panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Neraca menunjukkan massa wadah kosong 12 g dan wadah berisi pasir 49 g. Berapa massa pasir?",
+      "answer": "37 g",
+      "wrong": [
+        "35 g",
+        "36 g",
+        "38 g"
+      ],
+      "explanation": "Massa isi diperoleh dengan mengurangi massa gabungan dengan massa wadah kosong.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa dan wadah",
+        "design": "massa dan wadah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Untuk mengukur lama ayunan secara langsung, alat yang paling sesuai dari pilihan berikut ialah …",
+      "answer": "stopwatch",
+      "wrong": [
+        "neraca",
+        "penggaris",
+        "termometer"
+      ],
+      "explanation": "Pilih alat yang memang dirancang untuk besaran yang diminta, bukan alat untuk besaran lain.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "alat dan besaran",
+        "design": "alat dan besaran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Ujung kiri batang sejajar tanda 4 cm dan ujung kanan sejajar tanda 11 cm pada penggaris. Berapa panjang batang?",
+      "answer": "7 cm",
+      "wrong": [
+        "5 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "explanation": "Panjang adalah pembacaan akhir dikurangi awal: 11−4=7 cm.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "selisih dua tanda",
+        "design": "selisih dua tanda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Batu tak berpori dicelupkan seluruhnya ke gelas ukur. Air naik dari 24 mL menjadi 39 mL tanpa tumpah atau gelembung. Berapa volume batu?",
+      "answer": "15 cm³",
+      "wrong": [
+        "13 cm³",
+        "14 cm³",
+        "16 cm³"
+      ],
+      "explanation": "Volume batu sama dengan kenaikan volume air pada kondisi pencelupan yang disebutkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "volume perpindahan air",
+        "design": "volume perpindahan air"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Neraca menunjukkan 3 g saat kosong dan 40 g saat benda diletakkan. Anggap kesalahan nol tetap untuk rentang ini. Berapa massa benda setelah koreksi?",
+      "answer": "37 g",
+      "wrong": [
+        "35 g",
+        "36 g",
+        "38 g"
+      ],
+      "explanation": "Kesalahan nol positif dikurangi dari pembacaan: 40−3=37 g.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "koreksi nol neraca",
+        "design": "koreksi nol neraca"
+      },
+      "certificate": {
+        "kind": "zero_offset",
+        "zero": 3,
+        "reading": 40,
+        "answer": 37
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Alat analog memiliki skala terkecil 3/10 cm. Dalam latihan ini, ketidakpastian pembacaan ditetapkan setengah skala terkecil. Berapa ketidakpastian tersebut?",
+      "answer": "3/20 cm",
+      "wrong": [
+        "3/10 cm",
+        "9/20 cm",
+        "3/4 cm"
+      ],
+      "explanation": "Gunakan aturan yang ditetapkan: ketidakpastian = ½×skala terkecil. Ini bukan aturan universal untuk semua alat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "resolusi dan ketidakpastian yang ditetapkan",
+        "design": "resolusi dan ketidakpastian yang ditetapkan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Empat pengukuran panjang dalam mm ialah 22, 23, 21, 22. Berapa rata-ratanya, tanpa menganggap rata-rata menghilangkan semua kesalahan alat?",
+      "answer": "22 mm",
+      "wrong": [
+        "20 mm",
+        "21 mm",
+        "23 mm"
+      ],
+      "explanation": "Jumlah empat hasil dibagi empat. Ulangan merangkum variasi acak, tetapi kesalahan sistematis tetap perlu diperiksa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rata-rata ulangan",
+        "design": "rata-rata ulangan"
+      },
+      "certificate": {
+        "kind": "mean",
+        "values": [
+          22,
+          23,
+          21,
+          22
+        ],
+        "answer": "22"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua puluh lembar bahan identik ditumpuk rapat tanpa celah. Ketebalan total setelah mengurangi alas 14 mm. Berapa perkiraan tebal satu lembar?",
+      "answer": "7/10 mm",
+      "wrong": [
+        "4/5 mm",
+        "3/5 mm",
+        "9/10 mm"
+      ],
+      "explanation": "Bagi ketebalan total dengan 20. Asumsi lembar identik dan tanpa celah penting agar pembagian mewakili tebal satu lembar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "ukuran benda kecil bertumpuk",
+        "design": "ukuran benda kecil bertumpuk"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Siswa mengukur waktu 20 ayunan lengkap sebesar 40 s. Berapa perkiraan waktu satu ayunan lengkap?",
+      "answer": "2 s",
+      "wrong": [
+        "9/4 s",
+        "7/4 s",
+        "5/2 s"
+      ],
+      "explanation": "Pengukuran banyak ayunan lalu dibagi jumlahnya mengurangi pengaruh relatif keterlambatan reaksi dibanding mengukur satu ayunan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "waktu satu ayunan dari total",
+        "design": "waktu satu ayunan dari total"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Hasil pengukuran berulang terendah 68 g dan tertinggi 72 g. Berapa lebar rentang hasil teramati?",
+      "answer": "4 g",
+      "wrong": [
+        "2 g",
+        "3 g",
+        "5 g"
+      ],
+      "explanation": "Rentang=72−68=4 g. Rentang ulangan bukan jaminan seluruh kesalahan pengukuran hanya sebesar itu.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rentang hasil bukan kepastian",
+        "design": "rentang hasil bukan kepastian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Massa benda 36 g. Volume air berubah dari 22 menjadi 34 mL ketika benda terendam penuh tanpa tumpah. Berapa massa jenis rata-rata benda?",
+      "answer": "3 g/cm³",
+      "wrong": [
+        "5/2 g/cm³",
+        "7/2 g/cm³",
+        "4 g/cm³"
+      ],
+      "explanation": "Volume=12 cm³. Massa jenis=massa/volume=36/12=3 g/cm³.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa jenis dari dua pengukuran",
+        "design": "massa jenis dari dua pengukuran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Setiap pengukuran panjang memakai alat dengan kesalahan nol positif 2/5 cm yang belum dikoreksi. Sebanyak 7 hasil dijumlahkan. Anggap galat tetap dan tiap panjang diukur terpisah dari nol alat. Berapa kelebihan total akibat galat nol?",
+      "answer": "14/5 cm",
+      "wrong": [
+        "16/5 cm",
+        "12/5 cm",
+        "18/5 cm"
+      ],
+      "explanation": "Setiap hasil kelebihan sebesar galat nol. Penjumlahan N hasil menambah galat yang sama sebanyak N kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "galat nol berulang penjumlahan",
+        "design": "galat nol berulang penjumlahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Panjang pita 6 m diukur untuk menata jalur pengamatan. Berapa panjang tersebut dalam sentimeter?",
+      "answer": "600 cm",
+      "wrong": [
+        "500 cm",
+        "550 cm",
+        "650 cm"
+      ],
+      "explanation": "Satu meter sama dengan 100 cm, sehingga nilai meter dikalikan 100.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "konversi panjang",
+        "design": "konversi panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Neraca menunjukkan massa wadah kosong 13 g dan wadah berisi pasir 51 g. Berapa massa pasir?",
+      "answer": "38 g",
+      "wrong": [
+        "36 g",
+        "37 g",
+        "39 g"
+      ],
+      "explanation": "Massa isi diperoleh dengan mengurangi massa gabungan dengan massa wadah kosong.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa dan wadah",
+        "design": "massa dan wadah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Untuk mengukur suhu air secara langsung, alat yang paling sesuai dari pilihan berikut ialah …",
+      "answer": "termometer",
+      "wrong": [
+        "neraca",
+        "penggaris",
+        "stopwatch"
+      ],
+      "explanation": "Pilih alat yang memang dirancang untuk besaran yang diminta, bukan alat untuk besaran lain.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "alat dan besaran",
+        "design": "alat dan besaran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Ujung kiri batang sejajar tanda 5 cm dan ujung kanan sejajar tanda 12 cm pada penggaris. Berapa panjang batang?",
+      "answer": "7 cm",
+      "wrong": [
+        "5 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "explanation": "Panjang adalah pembacaan akhir dikurangi awal: 12−5=7 cm.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "selisih dua tanda",
+        "design": "selisih dua tanda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Batu tak berpori dicelupkan seluruhnya ke gelas ukur. Air naik dari 26 mL menjadi 42 mL tanpa tumpah atau gelembung. Berapa volume batu?",
+      "answer": "16 cm³",
+      "wrong": [
+        "14 cm³",
+        "15 cm³",
+        "17 cm³"
+      ],
+      "explanation": "Volume batu sama dengan kenaikan volume air pada kondisi pencelupan yang disebutkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "volume perpindahan air",
+        "design": "volume perpindahan air"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Neraca menunjukkan 4 g saat kosong dan 42 g saat benda diletakkan. Anggap kesalahan nol tetap untuk rentang ini. Berapa massa benda setelah koreksi?",
+      "answer": "38 g",
+      "wrong": [
+        "36 g",
+        "37 g",
+        "39 g"
+      ],
+      "explanation": "Kesalahan nol positif dikurangi dari pembacaan: 42−4=38 g.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "koreksi nol neraca",
+        "design": "koreksi nol neraca"
+      },
+      "certificate": {
+        "kind": "zero_offset",
+        "zero": 4,
+        "reading": 42,
+        "answer": 38
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Alat analog memiliki skala terkecil 2/5 cm. Dalam latihan ini, ketidakpastian pembacaan ditetapkan setengah skala terkecil. Berapa ketidakpastian tersebut?",
+      "answer": "1/5 cm",
+      "wrong": [
+        "2/5 cm",
+        "3/5 cm",
+        "1 cm"
+      ],
+      "explanation": "Gunakan aturan yang ditetapkan: ketidakpastian = ½×skala terkecil. Ini bukan aturan universal untuk semua alat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "resolusi dan ketidakpastian yang ditetapkan",
+        "design": "resolusi dan ketidakpastian yang ditetapkan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Empat pengukuran panjang dalam mm ialah 23, 24, 22, 23. Berapa rata-ratanya, tanpa menganggap rata-rata menghilangkan semua kesalahan alat?",
+      "answer": "23 mm",
+      "wrong": [
+        "21 mm",
+        "22 mm",
+        "24 mm"
+      ],
+      "explanation": "Jumlah empat hasil dibagi empat. Ulangan merangkum variasi acak, tetapi kesalahan sistematis tetap perlu diperiksa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rata-rata ulangan",
+        "design": "rata-rata ulangan"
+      },
+      "certificate": {
+        "kind": "mean",
+        "values": [
+          23,
+          24,
+          22,
+          23
+        ],
+        "answer": "23"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua puluh lembar bahan identik ditumpuk rapat tanpa celah. Ketebalan total setelah mengurangi alas 16 mm. Berapa perkiraan tebal satu lembar?",
+      "answer": "4/5 mm",
+      "wrong": [
+        "9/10 mm",
+        "7/10 mm",
+        "1 mm"
+      ],
+      "explanation": "Bagi ketebalan total dengan 20. Asumsi lembar identik dan tanpa celah penting agar pembagian mewakili tebal satu lembar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "ukuran benda kecil bertumpuk",
+        "design": "ukuran benda kecil bertumpuk"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Siswa mengukur waktu 20 ayunan lengkap sebesar 45 s. Berapa perkiraan waktu satu ayunan lengkap?",
+      "answer": "9/4 s",
+      "wrong": [
+        "5/2 s",
+        "2 s",
+        "11/4 s"
+      ],
+      "explanation": "Pengukuran banyak ayunan lalu dibagi jumlahnya mengurangi pengaruh relatif keterlambatan reaksi dibanding mengukur satu ayunan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "waktu satu ayunan dari total",
+        "design": "waktu satu ayunan dari total"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Hasil pengukuran berulang terendah 78 g dan tertinggi 82 g. Berapa lebar rentang hasil teramati?",
+      "answer": "4 g",
+      "wrong": [
+        "2 g",
+        "3 g",
+        "5 g"
+      ],
+      "explanation": "Rentang=82−78=4 g. Rentang ulangan bukan jaminan seluruh kesalahan pengukuran hanya sebesar itu.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rentang hasil bukan kepastian",
+        "design": "rentang hasil bukan kepastian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Massa benda 39 g. Volume air berubah dari 23 menjadi 36 mL ketika benda terendam penuh tanpa tumpah. Berapa massa jenis rata-rata benda?",
+      "answer": "3 g/cm³",
+      "wrong": [
+        "5/2 g/cm³",
+        "7/2 g/cm³",
+        "4 g/cm³"
+      ],
+      "explanation": "Volume=13 cm³. Massa jenis=massa/volume=39/13=3 g/cm³.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa jenis dari dua pengukuran",
+        "design": "massa jenis dari dua pengukuran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Setiap pengukuran panjang memakai alat dengan kesalahan nol positif 1/2 cm yang belum dikoreksi. Sebanyak 8 hasil dijumlahkan. Anggap galat tetap dan tiap panjang diukur terpisah dari nol alat. Berapa kelebihan total akibat galat nol?",
+      "answer": "4 cm",
+      "wrong": [
+        "9/2 cm",
+        "7/2 cm",
+        "5 cm"
+      ],
+      "explanation": "Setiap hasil kelebihan sebesar galat nol. Penjumlahan N hasil menambah galat yang sama sebanyak N kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "galat nol berulang penjumlahan",
+        "design": "galat nol berulang penjumlahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Panjang pita 7 m diukur untuk menata jalur pengamatan. Berapa panjang tersebut dalam sentimeter?",
+      "answer": "700 cm",
+      "wrong": [
+        "600 cm",
+        "650 cm",
+        "750 cm"
+      ],
+      "explanation": "Satu meter sama dengan 100 cm, sehingga nilai meter dikalikan 100.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "konversi panjang",
+        "design": "konversi panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Neraca menunjukkan massa wadah kosong 14 g dan wadah berisi pasir 53 g. Berapa massa pasir?",
+      "answer": "39 g",
+      "wrong": [
+        "37 g",
+        "38 g",
+        "40 g"
+      ],
+      "explanation": "Massa isi diperoleh dengan mengurangi massa gabungan dengan massa wadah kosong.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa dan wadah",
+        "design": "massa dan wadah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Untuk mengukur volume air secara langsung, alat yang paling sesuai dari pilihan berikut ialah …",
+      "answer": "gelas ukur",
+      "wrong": [
+        "neraca",
+        "penggaris",
+        "stopwatch"
+      ],
+      "explanation": "Pilih alat yang memang dirancang untuk besaran yang diminta, bukan alat untuk besaran lain.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "alat dan besaran",
+        "design": "alat dan besaran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Ujung kiri batang sejajar tanda 6 cm dan ujung kanan sejajar tanda 13 cm pada penggaris. Berapa panjang batang?",
+      "answer": "7 cm",
+      "wrong": [
+        "5 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "explanation": "Panjang adalah pembacaan akhir dikurangi awal: 13−6=7 cm.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "selisih dua tanda",
+        "design": "selisih dua tanda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Batu tak berpori dicelupkan seluruhnya ke gelas ukur. Air naik dari 28 mL menjadi 45 mL tanpa tumpah atau gelembung. Berapa volume batu?",
+      "answer": "17 cm³",
+      "wrong": [
+        "15 cm³",
+        "16 cm³",
+        "18 cm³"
+      ],
+      "explanation": "Volume batu sama dengan kenaikan volume air pada kondisi pencelupan yang disebutkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "volume perpindahan air",
+        "design": "volume perpindahan air"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Neraca menunjukkan 5 g saat kosong dan 44 g saat benda diletakkan. Anggap kesalahan nol tetap untuk rentang ini. Berapa massa benda setelah koreksi?",
+      "answer": "39 g",
+      "wrong": [
+        "37 g",
+        "38 g",
+        "40 g"
+      ],
+      "explanation": "Kesalahan nol positif dikurangi dari pembacaan: 44−5=39 g.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "koreksi nol neraca",
+        "design": "koreksi nol neraca"
+      },
+      "certificate": {
+        "kind": "zero_offset",
+        "zero": 5,
+        "reading": 44,
+        "answer": 39
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Alat analog memiliki skala terkecil 1/2 cm. Dalam latihan ini, ketidakpastian pembacaan ditetapkan setengah skala terkecil. Berapa ketidakpastian tersebut?",
+      "answer": "1/4 cm",
+      "wrong": [
+        "1/2 cm",
+        "3/4 cm",
+        "5/4 cm"
+      ],
+      "explanation": "Gunakan aturan yang ditetapkan: ketidakpastian = ½×skala terkecil. Ini bukan aturan universal untuk semua alat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "resolusi dan ketidakpastian yang ditetapkan",
+        "design": "resolusi dan ketidakpastian yang ditetapkan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Empat pengukuran panjang dalam mm ialah 24, 25, 23, 24. Berapa rata-ratanya, tanpa menganggap rata-rata menghilangkan semua kesalahan alat?",
+      "answer": "24 mm",
+      "wrong": [
+        "22 mm",
+        "23 mm",
+        "25 mm"
+      ],
+      "explanation": "Jumlah empat hasil dibagi empat. Ulangan merangkum variasi acak, tetapi kesalahan sistematis tetap perlu diperiksa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rata-rata ulangan",
+        "design": "rata-rata ulangan"
+      },
+      "certificate": {
+        "kind": "mean",
+        "values": [
+          24,
+          25,
+          23,
+          24
+        ],
+        "answer": "24"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua puluh lembar bahan identik ditumpuk rapat tanpa celah. Ketebalan total setelah mengurangi alas 18 mm. Berapa perkiraan tebal satu lembar?",
+      "answer": "9/10 mm",
+      "wrong": [
+        "1 mm",
+        "4/5 mm",
+        "11/10 mm"
+      ],
+      "explanation": "Bagi ketebalan total dengan 20. Asumsi lembar identik dan tanpa celah penting agar pembagian mewakili tebal satu lembar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "ukuran benda kecil bertumpuk",
+        "design": "ukuran benda kecil bertumpuk"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Siswa mengukur waktu 20 ayunan lengkap sebesar 50 s. Berapa perkiraan waktu satu ayunan lengkap?",
+      "answer": "5/2 s",
+      "wrong": [
+        "11/4 s",
+        "9/4 s",
+        "3 s"
+      ],
+      "explanation": "Pengukuran banyak ayunan lalu dibagi jumlahnya mengurangi pengaruh relatif keterlambatan reaksi dibanding mengukur satu ayunan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "waktu satu ayunan dari total",
+        "design": "waktu satu ayunan dari total"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Hasil pengukuran berulang terendah 88 g dan tertinggi 92 g. Berapa lebar rentang hasil teramati?",
+      "answer": "4 g",
+      "wrong": [
+        "2 g",
+        "3 g",
+        "5 g"
+      ],
+      "explanation": "Rentang=92−88=4 g. Rentang ulangan bukan jaminan seluruh kesalahan pengukuran hanya sebesar itu.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "rentang hasil bukan kepastian",
+        "design": "rentang hasil bukan kepastian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Massa benda 42 g. Volume air berubah dari 24 menjadi 38 mL ketika benda terendam penuh tanpa tumpah. Berapa massa jenis rata-rata benda?",
+      "answer": "3 g/cm³",
+      "wrong": [
+        "5/2 g/cm³",
+        "7/2 g/cm³",
+        "4 g/cm³"
+      ],
+      "explanation": "Volume=14 cm³. Massa jenis=massa/volume=42/14=3 g/cm³.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "massa jenis dari dua pengukuran",
+        "design": "massa jenis dari dua pengukuran"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Setiap pengukuran panjang memakai alat dengan kesalahan nol positif 3/5 cm yang belum dikoreksi. Sebanyak 9 hasil dijumlahkan. Anggap galat tetap dan tiap panjang diukur terpisah dari nol alat. Berapa kelebihan total akibat galat nol?",
+      "answer": "27/5 cm",
+      "wrong": [
+        "6 cm",
+        "24/5 cm",
+        "33/5 cm"
+      ],
+      "explanation": "Setiap hasil kelebihan sebesar galat nol. Penjumlahan N hasil menambah galat yang sama sebanyak N kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 2,
+        "skill": "galat nol berulang penjumlahan",
+        "design": "galat nol berulang penjumlahan"
+      },
+      "certificate": null
+    }
+  ],
+  "6": [
+    {
+      "difficulty": "mudah",
+      "prompt": "Suhu air naik dari 20 °C menjadi 30 °C. Berapa kenaikan suhunya?",
+      "answer": "10 °C",
+      "wrong": [
+        "8 °C",
+        "9 °C",
+        "11 °C"
+      ],
+      "explanation": "Kenaikan suhu adalah suhu akhir dikurangi suhu awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "perubahan suhu",
+        "design": "perubahan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Peristiwa gagang sendok logam ikut panas ketika ujung lain berada dalam air panas. Mekanisme yang paling langsung digambarkan ialah …",
+      "answer": "konduksi",
+      "wrong": [
+        "konveksi",
+        "radiasi",
+        "penguapan"
+      ],
+      "explanation": "Konduksi melalui interaksi pada bahan, konveksi melalui perpindahan massa fluida, dan radiasi dapat melewati ruang hampa. Cocokkan mekanisme dengan peristiwa yang dinyatakan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "cara perpindahan kalor",
+        "design": "cara perpindahan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Batang model panjangnya 10 cm sebelum dipanaskan dan 11 cm setelahnya. Berapa pertambahan panjangnya?",
+      "answer": "1 cm",
+      "wrong": [
+        "-1 cm",
+        "0 cm",
+        "2 cm"
+      ],
+      "explanation": "Pertambahan panjang diperoleh dari panjang akhir dikurangi panjang awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian panjang",
+        "design": "pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Fungsi utama baju tebal yang memerangkap udara dalam konteks suhu ialah …",
+      "answer": "memperlambat perpindahan kalor dari tubuh",
+      "wrong": [
+        "menciptakan kalor tanpa sumber",
+        "membuat suhu tubuh sama dengan es",
+        "menghapus seluruh perpindahan energi"
+      ],
+      "explanation": "Isolasi memperlambat perpindahan energi, sedangkan celah rel menampung perubahan panjang. Keduanya tidak menciptakan atau menghilangkan energi begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "fungsi isolasi dan ruang muai",
+        "design": "fungsi isolasi dan ruang muai"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pada peristiwa es mencair, arah perubahan wujudnya ialah …",
+      "answer": "padat menjadi cair",
+      "wrong": [
+        "cair menjadi padat",
+        "cair menjadi gas",
+        "gas menjadi cair"
+      ],
+      "explanation": "Nama perubahan wujud ditentukan keadaan awal dan akhir zat, bukan sekadar apakah terlihat atau tidak.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah perubahan wujud",
+        "design": "arah perubahan wujud"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pilih satuan yang sesuai untuk mencatat suhu dalam percobaan termal.",
+      "answer": "derajat Celsius",
+      "wrong": [
+        "joule",
+        "gram",
+        "meter"
+      ],
+      "explanation": "Satuan harus sesuai jenis besaran; suhu dan energi kalor merupakan besaran yang berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "besaran dan satuan kalor",
+        "design": "besaran dan satuan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 1/2 kg mempunyai kalor jenis 400 J/(kg·°C). Tanpa perubahan wujud dan tanpa kehilangan kalor, berapa energi untuk menaikkan suhunya 10 °C?",
+      "answer": "2000 J",
+      "wrong": [
+        "1600 J",
+        "1800 J",
+        "2200 J"
+      ],
+      "explanation": "Gunakan Q=m×c×ΔT dengan massa dalam kilogram. Asumsi tidak ada perubahan wujud dan kalor hilang dinyatakan dalam soal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi pemanasan",
+        "design": "energi pemanasan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua benda bersuhu 65 °C dan 25 °C disentuhkan dalam wadah terisolasi. Sebelum setimbang, arah perpindahan kalor neto ialah …",
+      "answer": "dari benda lebih panas ke benda lebih dingin.",
+      "wrong": [
+        "dari benda dingin ke benda panas tanpa masukan energi.",
+        "kedua benda tidak dapat bertukar energi.",
+        "selalu menuju benda bermassa lebih besar saja."
+      ],
+      "explanation": "Perbedaan suhu menentukan arah perpindahan kalor neto secara spontan, bukan massa saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah aliran kalor",
+        "design": "arah aliran kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 2 kg dengan kalor jenis 200 J/(kg·°C) menerima 800 J tanpa kehilangan kalor atau perubahan wujud. Berapa kenaikan suhunya?",
+      "answer": "2 °C",
+      "wrong": [
+        "0 °C",
+        "1 °C",
+        "3 °C"
+      ],
+      "explanation": "ΔT=Q/(m×c). Masukkan energi, massa, dan kalor jenis dalam satuan yang konsisten.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kenaikan suhu dari energi",
+        "design": "kenaikan suhu dari energi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua batang bahan sama masing-masing sepanjang 2 m dan 4 m mengalami kenaikan suhu sama. Dalam model pemuaian linear, jika batang pendek memanjang 2 mm, berapa pertambahan batang panjang?",
+      "answer": "4 mm",
+      "wrong": [
+        "2 mm",
+        "3 mm",
+        "5 mm"
+      ],
+      "explanation": "Untuk bahan dan kenaikan suhu sama, pertambahan panjang sebanding dengan panjang awal. Batang dua kali panjang memuai dua kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio pemuaian panjang",
+        "design": "rasio pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Zat murni model A melebur pada 0 °C pada tekanan tetap. Selama padatan dan cairan masih ada, suhunya tetap meski terus menerima kalor. Energi pada tahap itu terutama digunakan untuk …",
+      "answer": "perubahan wujud, bukan menaikkan suhu selama peleburan.",
+      "wrong": [
+        "menurunkan massa menjadi nol.",
+        "menghentikan gerak semua partikel.",
+        "menaikkan suhu es tanpa batas."
+      ],
+      "explanation": "Kalor laten mengubah keadaan zat selama proses perubahan wujud pada kondisi model, sehingga suhu dapat tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu tetap saat melebur",
+        "design": "suhu tetap saat melebur"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dalam pembahasan logam dan kayu pada suhu ruang yang sama, penjelasan yang paling tepat ialah …",
+      "answer": "logam terasa lebih dingin karena lebih cepat menghantarkan kalor dari tangan",
+      "wrong": [
+        "benda yang terasa lebih dingin pasti selalu bersuhu lebih rendah.",
+        "sentuhan saja memberikan suhu tepat dalam derajat.",
+        "bahan isolator menciptakan energi tanpa sumber."
+      ],
+      "explanation": "Rasa panas atau dingin dipengaruhi laju aliran kalor; pengukuran suhu memerlukan alat yang sesuai. Jangan menyentuh benda panas untuk menguji.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu dan kesan sentuh",
+        "design": "suhu dan kesan sentuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Air 1 kg pada 20 °C dicampur air 2 kg pada 60 °C. Kalor jenis sama, wadah diabaikan, tidak ada kalor hilang atau perubahan wujud. Berapa suhu akhir?",
+      "answer": "140/3 °C",
+      "wrong": [
+        "125/3 °C",
+        "134/3 °C",
+        "146/3 °C"
+      ],
+      "explanation": "Energi yang dilepas air panas sama dengan yang diterima air dingin. Karena kalor jenis sama, suhu akhir adalah rata-rata berbobot massa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "campuran air terisolasi",
+        "design": "campuran air terisolasi"
+      },
+      "certificate": {
+        "kind": "mixture",
+        "masses": [
+          1,
+          2
+        ],
+        "temperatures": [
+          20,
+          60
+        ],
+        "answer": "140/3"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas memasok 1800 J. Sebanyak 600 J mengalir ke lingkungan; sisanya diterima bahan 2 kg yang naik suhu 3 °C tanpa berubah wujud. Berapa kalor jenis bahan?",
+      "answer": "200 J/(kg·°C)",
+      "wrong": [
+        "100 J/(kg·°C)",
+        "150 J/(kg·°C)",
+        "250 J/(kg·°C)"
+      ],
+      "explanation": "Kurangi energi yang hilang dari energi pemanas. Energi yang diterima bahan adalah 1200 kali faktor yang sama dengan massanya; c=Q_bahan/(m×ΔT)=200 J/(kg·°C).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "menentukan kalor jenis",
+        "design": "menentukan kalor jenis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Zat murni 1 kg mula-mula tepat pada titik lebur. Kalor lebur 200000 J/kg dan kalor jenis cairan 4000 J/(kg·°C). Berapa energi untuk meleburkannya seluruhnya lalu menaikkan suhu cairan 5 °C, tanpa kehilangan kalor?",
+      "answer": "220000 J",
+      "wrong": [
+        "180000 J",
+        "200000 J",
+        "240000 J"
+      ],
+      "explanation": "Jumlahkan energi peleburan mL dan energi kenaikan suhu mcΔT; jangan memakai kenaikan suhu untuk tahap melebur.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi dua tahap",
+        "design": "energi dua tahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Batang panjang awal 2 m, koefisien muai panjang 0,00001/°C, dipanaskan sehingga suhu naik 50 °C. Dengan ΔL=αL₀ΔT, berapa pertambahan panjang dalam mm?",
+      "answer": "1 mm",
+      "wrong": [
+        "1/2 mm",
+        "3/2 mm",
+        "2 mm"
+      ],
+      "explanation": "Hitung pertambahan dalam meter dahulu, lalu kalikan 1000 untuk menjadi milimeter.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian dan konversi satuan",
+        "design": "pemuaian dan konversi satuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua bahan menerima energi sama tanpa kehilangan kalor. A bermassa 2 kg dengan c=200 J/(kg·°C); B 1 kg dengan c=400 J/(kg·°C). Berapa rasio kenaikan suhu A terhadap B?",
+      "answer": "1",
+      "wrong": [
+        "5/4",
+        "3/4",
+        "3/2"
+      ],
+      "explanation": "Untuk Q sama, ΔT berbanding terbalik dengan m×c. Jadi ΔT_A/ΔT_B=(m_B c_B)/(m_A c_A).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio kenaikan suhu",
+        "design": "rasio kenaikan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Penyelidikan hendak menguji jenis pembungkus. Rancangan mana paling membantu memisahkan pengaruh faktor tersebut?",
+      "answer": "samakan wadah, volume, suhu awal, ketebalan, dan lama uji.",
+      "wrong": [
+        "ubah volume serta suhu awal untuk tiap bahan.",
+        "bandingkan botol terbuka besar dengan botol tertutup kecil.",
+        "gunakan perbedaan rasa sentuh sebagai satu-satunya suhu."
+      ],
+      "explanation": "Faktor sasaran divariasikan, sedangkan faktor lain yang memengaruhi perpindahan kalor dijaga sebanding. Rancangan juga perlu ulangan dan prosedur aman.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kontrol percobaan isolator",
+        "design": "kontrol percobaan isolator"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas model berdaya 1000 W digunakan selama 1 × 10 s. Hanya setengah energi listrik masuk ke air. Berapa energi yang diterima air?",
+      "answer": "5000 J",
+      "wrong": [
+        "3000 J",
+        "4000 J",
+        "6000 J"
+      ],
+      "explanation": "Energi listrik=P×waktu. Energi ke air adalah setengahnya menurut kondisi yang diberikan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemanas dengan energi berguna",
+        "design": "pemanas dengan energi berguna"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam model sambungan, celah awal 1 mm menyempit 0,1 mm untuk setiap kenaikan 1 °C. Berapa kenaikan suhu sampai celah tepat tertutup?",
+      "answer": "10 °C",
+      "wrong": [
+        "8 °C",
+        "9 °C",
+        "11 °C"
+      ],
+      "explanation": "Celah tertutup ketika penyempitan total sama dengan celah awal; bagi celah oleh penyempitan per derajat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "batas celah pemuaian",
+        "design": "batas celah pemuaian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Suhu air naik dari 25 °C menjadi 36 °C. Berapa kenaikan suhunya?",
+      "answer": "11 °C",
+      "wrong": [
+        "9 °C",
+        "10 °C",
+        "12 °C"
+      ],
+      "explanation": "Kenaikan suhu adalah suhu akhir dikurangi suhu awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "perubahan suhu",
+        "design": "perubahan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Peristiwa air hangat naik dan air lebih dingin turun di dalam wadah. Mekanisme yang paling langsung digambarkan ialah …",
+      "answer": "konveksi",
+      "wrong": [
+        "konduksi saja",
+        "radiasi saja",
+        "pembekuan"
+      ],
+      "explanation": "Konduksi melalui interaksi pada bahan, konveksi melalui perpindahan massa fluida, dan radiasi dapat melewati ruang hampa. Cocokkan mekanisme dengan peristiwa yang dinyatakan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "cara perpindahan kalor",
+        "design": "cara perpindahan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Batang model panjangnya 11 cm sebelum dipanaskan dan 12 cm setelahnya. Berapa pertambahan panjangnya?",
+      "answer": "1 cm",
+      "wrong": [
+        "-1 cm",
+        "0 cm",
+        "2 cm"
+      ],
+      "explanation": "Pertambahan panjang diperoleh dari panjang akhir dikurangi panjang awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian panjang",
+        "design": "pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Fungsi utama gagang panci berlapis bahan isolator dalam konteks suhu ialah …",
+      "answer": "menghambat aliran kalor menuju tangan",
+      "wrong": [
+        "membuat air mendidih tanpa pemanasan",
+        "meniadakan massa panci",
+        "mengubah logam menjadi gas"
+      ],
+      "explanation": "Isolasi memperlambat perpindahan energi, sedangkan celah rel menampung perubahan panjang. Keduanya tidak menciptakan atau menghilangkan energi begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "fungsi isolasi dan ruang muai",
+        "design": "fungsi isolasi dan ruang muai"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pada peristiwa air membeku, arah perubahan wujudnya ialah …",
+      "answer": "cair menjadi padat",
+      "wrong": [
+        "padat menjadi cair",
+        "cair menjadi gas",
+        "gas menjadi cair"
+      ],
+      "explanation": "Nama perubahan wujud ditentukan keadaan awal dan akhir zat, bukan sekadar apakah terlihat atau tidak.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah perubahan wujud",
+        "design": "arah perubahan wujud"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pilih satuan yang sesuai untuk mencatat kalor sebagai energi dalam percobaan termal.",
+      "answer": "joule",
+      "wrong": [
+        "derajat Celsius",
+        "kilogram",
+        "meter"
+      ],
+      "explanation": "Satuan harus sesuai jenis besaran; suhu dan energi kalor merupakan besaran yang berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "besaran dan satuan kalor",
+        "design": "besaran dan satuan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 1 kg mempunyai kalor jenis 400 J/(kg·°C). Tanpa perubahan wujud dan tanpa kehilangan kalor, berapa energi untuk menaikkan suhunya 11 °C?",
+      "answer": "4400 J",
+      "wrong": [
+        "4000 J",
+        "4200 J",
+        "4600 J"
+      ],
+      "explanation": "Gunakan Q=m×c×ΔT dengan massa dalam kilogram. Asumsi tidak ada perubahan wujud dan kalor hilang dinyatakan dalam soal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi pemanasan",
+        "design": "energi pemanasan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua benda bersuhu 70 °C dan 30 °C disentuhkan dalam wadah terisolasi. Sebelum setimbang, arah perpindahan kalor neto ialah …",
+      "answer": "dari benda lebih panas ke benda lebih dingin.",
+      "wrong": [
+        "dari benda dingin ke benda panas tanpa masukan energi.",
+        "kedua benda tidak dapat bertukar energi.",
+        "selalu menuju benda bermassa lebih besar saja."
+      ],
+      "explanation": "Perbedaan suhu menentukan arah perpindahan kalor neto secara spontan, bukan massa saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah aliran kalor",
+        "design": "arah aliran kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 3 kg dengan kalor jenis 200 J/(kg·°C) menerima 1200 J tanpa kehilangan kalor atau perubahan wujud. Berapa kenaikan suhunya?",
+      "answer": "2 °C",
+      "wrong": [
+        "0 °C",
+        "1 °C",
+        "3 °C"
+      ],
+      "explanation": "ΔT=Q/(m×c). Masukkan energi, massa, dan kalor jenis dalam satuan yang konsisten.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kenaikan suhu dari energi",
+        "design": "kenaikan suhu dari energi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua batang bahan sama masing-masing sepanjang 3 m dan 6 m mengalami kenaikan suhu sama. Dalam model pemuaian linear, jika batang pendek memanjang 2 mm, berapa pertambahan batang panjang?",
+      "answer": "4 mm",
+      "wrong": [
+        "2 mm",
+        "3 mm",
+        "5 mm"
+      ],
+      "explanation": "Untuk bahan dan kenaikan suhu sama, pertambahan panjang sebanding dengan panjang awal. Batang dua kali panjang memuai dua kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio pemuaian panjang",
+        "design": "rasio pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Zat murni model B melebur pada 10 °C pada tekanan tetap. Selama padatan dan cairan masih ada, suhunya tetap meski terus menerima kalor. Energi pada tahap itu terutama digunakan untuk …",
+      "answer": "perubahan wujud, bukan menaikkan suhu selama peleburan.",
+      "wrong": [
+        "menurunkan massa menjadi nol.",
+        "menghentikan gerak semua partikel.",
+        "menaikkan suhu es tanpa batas."
+      ],
+      "explanation": "Kalor laten mengubah keadaan zat selama proses perubahan wujud pada kondisi model, sehingga suhu dapat tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu tetap saat melebur",
+        "design": "suhu tetap saat melebur"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dalam pembahasan kain kering dan pelat logam pada suhu ruang sama, penjelasan yang paling tepat ialah …",
+      "answer": "pelat terasa lebih dingin karena aliran kalor dari tangan lebih cepat",
+      "wrong": [
+        "benda yang terasa lebih dingin pasti selalu bersuhu lebih rendah.",
+        "sentuhan saja memberikan suhu tepat dalam derajat.",
+        "bahan isolator menciptakan energi tanpa sumber."
+      ],
+      "explanation": "Rasa panas atau dingin dipengaruhi laju aliran kalor; pengukuran suhu memerlukan alat yang sesuai. Jangan menyentuh benda panas untuk menguji.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu dan kesan sentuh",
+        "design": "suhu dan kesan sentuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Air 2 kg pada 20 °C dicampur air 3 kg pada 60 °C. Kalor jenis sama, wadah diabaikan, tidak ada kalor hilang atau perubahan wujud. Berapa suhu akhir?",
+      "answer": "44 °C",
+      "wrong": [
+        "39 °C",
+        "42 °C",
+        "46 °C"
+      ],
+      "explanation": "Energi yang dilepas air panas sama dengan yang diterima air dingin. Karena kalor jenis sama, suhu akhir adalah rata-rata berbobot massa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "campuran air terisolasi",
+        "design": "campuran air terisolasi"
+      },
+      "certificate": {
+        "kind": "mixture",
+        "masses": [
+          2,
+          3
+        ],
+        "temperatures": [
+          20,
+          60
+        ],
+        "answer": "44"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas memasok 3600 J. Sebanyak 1200 J mengalir ke lingkungan; sisanya diterima bahan 4 kg yang naik suhu 3 °C tanpa berubah wujud. Berapa kalor jenis bahan?",
+      "answer": "200 J/(kg·°C)",
+      "wrong": [
+        "100 J/(kg·°C)",
+        "150 J/(kg·°C)",
+        "250 J/(kg·°C)"
+      ],
+      "explanation": "Kurangi energi yang hilang dari energi pemanas. Energi yang diterima bahan adalah 1200 kali faktor yang sama dengan massanya; c=Q_bahan/(m×ΔT)=200 J/(kg·°C).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "menentukan kalor jenis",
+        "design": "menentukan kalor jenis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Zat murni 2 kg mula-mula tepat pada titik lebur. Kalor lebur 200000 J/kg dan kalor jenis cairan 4000 J/(kg·°C). Berapa energi untuk meleburkannya seluruhnya lalu menaikkan suhu cairan 5 °C, tanpa kehilangan kalor?",
+      "answer": "440000 J",
+      "wrong": [
+        "400000 J",
+        "420000 J",
+        "460000 J"
+      ],
+      "explanation": "Jumlahkan energi peleburan mL dan energi kenaikan suhu mcΔT; jangan memakai kenaikan suhu untuk tahap melebur.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi dua tahap",
+        "design": "energi dua tahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Batang panjang awal 3 m, koefisien muai panjang 0,00001/°C, dipanaskan sehingga suhu naik 50 °C. Dengan ΔL=αL₀ΔT, berapa pertambahan panjang dalam mm?",
+      "answer": "3/2 mm",
+      "wrong": [
+        "1 mm",
+        "2 mm",
+        "5/2 mm"
+      ],
+      "explanation": "Hitung pertambahan dalam meter dahulu, lalu kalikan 1000 untuk menjadi milimeter.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian dan konversi satuan",
+        "design": "pemuaian dan konversi satuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua bahan menerima energi sama tanpa kehilangan kalor. A bermassa 3 kg dengan c=200 J/(kg·°C); B 2 kg dengan c=400 J/(kg·°C). Berapa rasio kenaikan suhu A terhadap B?",
+      "answer": "4/3",
+      "wrong": [
+        "19/12",
+        "13/12",
+        "11/6"
+      ],
+      "explanation": "Untuk Q sama, ΔT berbanding terbalik dengan m×c. Jadi ΔT_A/ΔT_B=(m_B c_B)/(m_A c_A).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio kenaikan suhu",
+        "design": "rasio kenaikan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Penyelidikan hendak menguji ketebalan pembungkus. Rancangan mana paling membantu memisahkan pengaruh faktor tersebut?",
+      "answer": "gunakan bahan sama dengan ketebalan berbeda; samakan kondisi lain.",
+      "wrong": [
+        "ubah jenis bahan dan ketebalannya sekaligus.",
+        "ubah volume air bersama ketebalan tanpa mencatat.",
+        "bandingkan saat suhu awal dan lama uji berbeda."
+      ],
+      "explanation": "Faktor sasaran divariasikan, sedangkan faktor lain yang memengaruhi perpindahan kalor dijaga sebanding. Rancangan juga perlu ulangan dan prosedur aman.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kontrol percobaan isolator",
+        "design": "kontrol percobaan isolator"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas model berdaya 1000 W digunakan selama 2 × 10 s. Hanya setengah energi listrik masuk ke air. Berapa energi yang diterima air?",
+      "answer": "10000 J",
+      "wrong": [
+        "8000 J",
+        "9000 J",
+        "11000 J"
+      ],
+      "explanation": "Energi listrik=P×waktu. Energi ke air adalah setengahnya menurut kondisi yang diberikan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemanas dengan energi berguna",
+        "design": "pemanas dengan energi berguna"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam model sambungan, celah awal 3/2 mm menyempit 0,1 mm untuk setiap kenaikan 1 °C. Berapa kenaikan suhu sampai celah tepat tertutup?",
+      "answer": "15 °C",
+      "wrong": [
+        "13 °C",
+        "14 °C",
+        "16 °C"
+      ],
+      "explanation": "Celah tertutup ketika penyempitan total sama dengan celah awal; bagi celah oleh penyempitan per derajat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "batas celah pemuaian",
+        "design": "batas celah pemuaian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Suhu air naik dari 30 °C menjadi 42 °C. Berapa kenaikan suhunya?",
+      "answer": "12 °C",
+      "wrong": [
+        "10 °C",
+        "11 °C",
+        "13 °C"
+      ],
+      "explanation": "Kenaikan suhu adalah suhu akhir dikurangi suhu awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "perubahan suhu",
+        "design": "perubahan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Peristiwa energi Matahari mencapai Bumi melalui ruang hampir hampa. Mekanisme yang paling langsung digambarkan ialah …",
+      "answer": "radiasi",
+      "wrong": [
+        "konveksi udara antariksa",
+        "konduksi melalui udara",
+        "pengembunan"
+      ],
+      "explanation": "Konduksi melalui interaksi pada bahan, konveksi melalui perpindahan massa fluida, dan radiasi dapat melewati ruang hampa. Cocokkan mekanisme dengan peristiwa yang dinyatakan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "cara perpindahan kalor",
+        "design": "cara perpindahan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Batang model panjangnya 12 cm sebelum dipanaskan dan 13 cm setelahnya. Berapa pertambahan panjangnya?",
+      "answer": "1 cm",
+      "wrong": [
+        "-1 cm",
+        "0 cm",
+        "2 cm"
+      ],
+      "explanation": "Pertambahan panjang diperoleh dari panjang akhir dikurangi panjang awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian panjang",
+        "design": "pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Fungsi utama celah sambungan pada model rel dalam konteks suhu ialah …",
+      "answer": "memberi ruang saat rel memuai",
+      "wrong": [
+        "membuat rel selalu menyusut saat panas",
+        "mengganti fungsi roda kereta",
+        "membuat panjang rel pasti tetap"
+      ],
+      "explanation": "Isolasi memperlambat perpindahan energi, sedangkan celah rel menampung perubahan panjang. Keduanya tidak menciptakan atau menghilangkan energi begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "fungsi isolasi dan ruang muai",
+        "design": "fungsi isolasi dan ruang muai"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pada peristiwa air menguap, arah perubahan wujudnya ialah …",
+      "answer": "cair menjadi gas",
+      "wrong": [
+        "padat menjadi cair",
+        "cair menjadi padat",
+        "gas menjadi cair"
+      ],
+      "explanation": "Nama perubahan wujud ditentukan keadaan awal dan akhir zat, bukan sekadar apakah terlihat atau tidak.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah perubahan wujud",
+        "design": "arah perubahan wujud"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pilih satuan yang sesuai untuk mencatat massa bahan dalam percobaan termal.",
+      "answer": "kilogram",
+      "wrong": [
+        "joule",
+        "derajat Celsius",
+        "sekon"
+      ],
+      "explanation": "Satuan harus sesuai jenis besaran; suhu dan energi kalor merupakan besaran yang berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "besaran dan satuan kalor",
+        "design": "besaran dan satuan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 3/2 kg mempunyai kalor jenis 400 J/(kg·°C). Tanpa perubahan wujud dan tanpa kehilangan kalor, berapa energi untuk menaikkan suhunya 12 °C?",
+      "answer": "7200 J",
+      "wrong": [
+        "6800 J",
+        "7000 J",
+        "7400 J"
+      ],
+      "explanation": "Gunakan Q=m×c×ΔT dengan massa dalam kilogram. Asumsi tidak ada perubahan wujud dan kalor hilang dinyatakan dalam soal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi pemanasan",
+        "design": "energi pemanasan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua benda bersuhu 55 °C dan 15 °C disentuhkan dalam wadah terisolasi. Sebelum setimbang, arah perpindahan kalor neto ialah …",
+      "answer": "dari benda lebih panas ke benda lebih dingin.",
+      "wrong": [
+        "dari benda dingin ke benda panas tanpa masukan energi.",
+        "kedua benda tidak dapat bertukar energi.",
+        "selalu menuju benda bermassa lebih besar saja."
+      ],
+      "explanation": "Perbedaan suhu menentukan arah perpindahan kalor neto secara spontan, bukan massa saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah aliran kalor",
+        "design": "arah aliran kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 4 kg dengan kalor jenis 200 J/(kg·°C) menerima 1600 J tanpa kehilangan kalor atau perubahan wujud. Berapa kenaikan suhunya?",
+      "answer": "2 °C",
+      "wrong": [
+        "0 °C",
+        "1 °C",
+        "3 °C"
+      ],
+      "explanation": "ΔT=Q/(m×c). Masukkan energi, massa, dan kalor jenis dalam satuan yang konsisten.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kenaikan suhu dari energi",
+        "design": "kenaikan suhu dari energi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua batang bahan sama masing-masing sepanjang 4 m dan 8 m mengalami kenaikan suhu sama. Dalam model pemuaian linear, jika batang pendek memanjang 2 mm, berapa pertambahan batang panjang?",
+      "answer": "4 mm",
+      "wrong": [
+        "2 mm",
+        "3 mm",
+        "5 mm"
+      ],
+      "explanation": "Untuk bahan dan kenaikan suhu sama, pertambahan panjang sebanding dengan panjang awal. Batang dua kali panjang memuai dua kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio pemuaian panjang",
+        "design": "rasio pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Zat murni model C melebur pada 20 °C pada tekanan tetap. Selama padatan dan cairan masih ada, suhunya tetap meski terus menerima kalor. Energi pada tahap itu terutama digunakan untuk …",
+      "answer": "perubahan wujud, bukan menaikkan suhu selama peleburan.",
+      "wrong": [
+        "menurunkan massa menjadi nol.",
+        "menghentikan gerak semua partikel.",
+        "menaikkan suhu es tanpa batas."
+      ],
+      "explanation": "Kalor laten mengubah keadaan zat selama proses perubahan wujud pada kondisi model, sehingga suhu dapat tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu tetap saat melebur",
+        "design": "suhu tetap saat melebur"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dalam pembahasan gagang logam dan gagang isolator pada panci hangat, penjelasan yang paling tepat ialah …",
+      "answer": "isolator memperlambat penghantaran kalor ke tangan",
+      "wrong": [
+        "benda yang terasa lebih dingin pasti selalu bersuhu lebih rendah.",
+        "sentuhan saja memberikan suhu tepat dalam derajat.",
+        "bahan isolator menciptakan energi tanpa sumber."
+      ],
+      "explanation": "Rasa panas atau dingin dipengaruhi laju aliran kalor; pengukuran suhu memerlukan alat yang sesuai. Jangan menyentuh benda panas untuk menguji.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu dan kesan sentuh",
+        "design": "suhu dan kesan sentuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Air 3 kg pada 20 °C dicampur air 4 kg pada 60 °C. Kalor jenis sama, wadah diabaikan, tidak ada kalor hilang atau perubahan wujud. Berapa suhu akhir?",
+      "answer": "300/7 °C",
+      "wrong": [
+        "265/7 °C",
+        "286/7 °C",
+        "314/7 °C"
+      ],
+      "explanation": "Energi yang dilepas air panas sama dengan yang diterima air dingin. Karena kalor jenis sama, suhu akhir adalah rata-rata berbobot massa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "campuran air terisolasi",
+        "design": "campuran air terisolasi"
+      },
+      "certificate": {
+        "kind": "mixture",
+        "masses": [
+          3,
+          4
+        ],
+        "temperatures": [
+          20,
+          60
+        ],
+        "answer": "300/7"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas memasok 5400 J. Sebanyak 1800 J mengalir ke lingkungan; sisanya diterima bahan 6 kg yang naik suhu 3 °C tanpa berubah wujud. Berapa kalor jenis bahan?",
+      "answer": "200 J/(kg·°C)",
+      "wrong": [
+        "100 J/(kg·°C)",
+        "150 J/(kg·°C)",
+        "250 J/(kg·°C)"
+      ],
+      "explanation": "Kurangi energi yang hilang dari energi pemanas. Energi yang diterima bahan adalah 1200 kali faktor yang sama dengan massanya; c=Q_bahan/(m×ΔT)=200 J/(kg·°C).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "menentukan kalor jenis",
+        "design": "menentukan kalor jenis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Zat murni 3 kg mula-mula tepat pada titik lebur. Kalor lebur 200000 J/kg dan kalor jenis cairan 4000 J/(kg·°C). Berapa energi untuk meleburkannya seluruhnya lalu menaikkan suhu cairan 5 °C, tanpa kehilangan kalor?",
+      "answer": "660000 J",
+      "wrong": [
+        "620000 J",
+        "640000 J",
+        "680000 J"
+      ],
+      "explanation": "Jumlahkan energi peleburan mL dan energi kenaikan suhu mcΔT; jangan memakai kenaikan suhu untuk tahap melebur.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi dua tahap",
+        "design": "energi dua tahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Batang panjang awal 4 m, koefisien muai panjang 0,00001/°C, dipanaskan sehingga suhu naik 50 °C. Dengan ΔL=αL₀ΔT, berapa pertambahan panjang dalam mm?",
+      "answer": "2 mm",
+      "wrong": [
+        "3/2 mm",
+        "5/2 mm",
+        "3 mm"
+      ],
+      "explanation": "Hitung pertambahan dalam meter dahulu, lalu kalikan 1000 untuk menjadi milimeter.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian dan konversi satuan",
+        "design": "pemuaian dan konversi satuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua bahan menerima energi sama tanpa kehilangan kalor. A bermassa 4 kg dengan c=200 J/(kg·°C); B 3 kg dengan c=400 J/(kg·°C). Berapa rasio kenaikan suhu A terhadap B?",
+      "answer": "3/2",
+      "wrong": [
+        "7/4",
+        "5/4",
+        "2"
+      ],
+      "explanation": "Untuk Q sama, ΔT berbanding terbalik dengan m×c. Jadi ΔT_A/ΔT_B=(m_B c_B)/(m_A c_A).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio kenaikan suhu",
+        "design": "rasio kenaikan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Penyelidikan hendak menguji pengaruh tutup wadah. Rancangan mana paling membantu memisahkan pengaruh faktor tersebut?",
+      "answer": "bandingkan wadah sama bertutup dan terbuka dengan kondisi awal sama.",
+      "wrong": [
+        "gunakan satu wadah besar dingin dan satu kecil panas.",
+        "ubah bahan wadah serta volume sekaligus.",
+        "pilih hasil suhu akhir tanpa mencatat suhu awal."
+      ],
+      "explanation": "Faktor sasaran divariasikan, sedangkan faktor lain yang memengaruhi perpindahan kalor dijaga sebanding. Rancangan juga perlu ulangan dan prosedur aman.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kontrol percobaan isolator",
+        "design": "kontrol percobaan isolator"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas model berdaya 1000 W digunakan selama 3 × 10 s. Hanya setengah energi listrik masuk ke air. Berapa energi yang diterima air?",
+      "answer": "15000 J",
+      "wrong": [
+        "13000 J",
+        "14000 J",
+        "16000 J"
+      ],
+      "explanation": "Energi listrik=P×waktu. Energi ke air adalah setengahnya menurut kondisi yang diberikan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemanas dengan energi berguna",
+        "design": "pemanas dengan energi berguna"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam model sambungan, celah awal 2 mm menyempit 0,1 mm untuk setiap kenaikan 1 °C. Berapa kenaikan suhu sampai celah tepat tertutup?",
+      "answer": "20 °C",
+      "wrong": [
+        "18 °C",
+        "19 °C",
+        "21 °C"
+      ],
+      "explanation": "Celah tertutup ketika penyempitan total sama dengan celah awal; bagi celah oleh penyempitan per derajat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "batas celah pemuaian",
+        "design": "batas celah pemuaian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Suhu air naik dari 35 °C menjadi 48 °C. Berapa kenaikan suhunya?",
+      "answer": "13 °C",
+      "wrong": [
+        "11 °C",
+        "12 °C",
+        "14 °C"
+      ],
+      "explanation": "Kenaikan suhu adalah suhu akhir dikurangi suhu awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "perubahan suhu",
+        "design": "perubahan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Peristiwa satu ujung batang logam dipanaskan dan bagian sebelahnya ikut panas. Mekanisme yang paling langsung digambarkan ialah …",
+      "answer": "konduksi",
+      "wrong": [
+        "konveksi zat padat",
+        "pengembunan",
+        "pembekuan"
+      ],
+      "explanation": "Konduksi melalui interaksi pada bahan, konveksi melalui perpindahan massa fluida, dan radiasi dapat melewati ruang hampa. Cocokkan mekanisme dengan peristiwa yang dinyatakan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "cara perpindahan kalor",
+        "design": "cara perpindahan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Batang model panjangnya 13 cm sebelum dipanaskan dan 14 cm setelahnya. Berapa pertambahan panjangnya?",
+      "answer": "1 cm",
+      "wrong": [
+        "-1 cm",
+        "0 cm",
+        "2 cm"
+      ],
+      "explanation": "Pertambahan panjang diperoleh dari panjang akhir dikurangi panjang awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian panjang",
+        "design": "pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Fungsi utama dinding termos berlapis dan berjarak dalam konteks suhu ialah …",
+      "answer": "mengurangi perpindahan kalor",
+      "wrong": [
+        "menciptakan air panas baru",
+        "membuat suhu selalu nol",
+        "menghilangkan semua energi"
+      ],
+      "explanation": "Isolasi memperlambat perpindahan energi, sedangkan celah rel menampung perubahan panjang. Keduanya tidak menciptakan atau menghilangkan energi begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "fungsi isolasi dan ruang muai",
+        "design": "fungsi isolasi dan ruang muai"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pada peristiwa uap air mengembun, arah perubahan wujudnya ialah …",
+      "answer": "gas menjadi cair",
+      "wrong": [
+        "padat menjadi cair",
+        "cair menjadi padat",
+        "cair menjadi gas"
+      ],
+      "explanation": "Nama perubahan wujud ditentukan keadaan awal dan akhir zat, bukan sekadar apakah terlihat atau tidak.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah perubahan wujud",
+        "design": "arah perubahan wujud"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pilih satuan yang sesuai untuk mencatat lama pemanasan dalam percobaan termal.",
+      "answer": "sekon",
+      "wrong": [
+        "joule",
+        "derajat Celsius",
+        "kilogram"
+      ],
+      "explanation": "Satuan harus sesuai jenis besaran; suhu dan energi kalor merupakan besaran yang berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "besaran dan satuan kalor",
+        "design": "besaran dan satuan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 2 kg mempunyai kalor jenis 400 J/(kg·°C). Tanpa perubahan wujud dan tanpa kehilangan kalor, berapa energi untuk menaikkan suhunya 13 °C?",
+      "answer": "10400 J",
+      "wrong": [
+        "10000 J",
+        "10200 J",
+        "10600 J"
+      ],
+      "explanation": "Gunakan Q=m×c×ΔT dengan massa dalam kilogram. Asumsi tidak ada perubahan wujud dan kalor hilang dinyatakan dalam soal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi pemanasan",
+        "design": "energi pemanasan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua benda bersuhu 80 °C dan 20 °C disentuhkan dalam wadah terisolasi. Sebelum setimbang, arah perpindahan kalor neto ialah …",
+      "answer": "dari benda lebih panas ke benda lebih dingin.",
+      "wrong": [
+        "dari benda dingin ke benda panas tanpa masukan energi.",
+        "kedua benda tidak dapat bertukar energi.",
+        "selalu menuju benda bermassa lebih besar saja."
+      ],
+      "explanation": "Perbedaan suhu menentukan arah perpindahan kalor neto secara spontan, bukan massa saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah aliran kalor",
+        "design": "arah aliran kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 5 kg dengan kalor jenis 200 J/(kg·°C) menerima 2000 J tanpa kehilangan kalor atau perubahan wujud. Berapa kenaikan suhunya?",
+      "answer": "2 °C",
+      "wrong": [
+        "0 °C",
+        "1 °C",
+        "3 °C"
+      ],
+      "explanation": "ΔT=Q/(m×c). Masukkan energi, massa, dan kalor jenis dalam satuan yang konsisten.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kenaikan suhu dari energi",
+        "design": "kenaikan suhu dari energi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua batang bahan sama masing-masing sepanjang 5 m dan 10 m mengalami kenaikan suhu sama. Dalam model pemuaian linear, jika batang pendek memanjang 2 mm, berapa pertambahan batang panjang?",
+      "answer": "4 mm",
+      "wrong": [
+        "2 mm",
+        "3 mm",
+        "5 mm"
+      ],
+      "explanation": "Untuk bahan dan kenaikan suhu sama, pertambahan panjang sebanding dengan panjang awal. Batang dua kali panjang memuai dua kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio pemuaian panjang",
+        "design": "rasio pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Zat murni model D melebur pada 30 °C pada tekanan tetap. Selama padatan dan cairan masih ada, suhunya tetap meski terus menerima kalor. Energi pada tahap itu terutama digunakan untuk …",
+      "answer": "perubahan wujud, bukan menaikkan suhu selama peleburan.",
+      "wrong": [
+        "menurunkan massa menjadi nol.",
+        "menghentikan gerak semua partikel.",
+        "menaikkan suhu es tanpa batas."
+      ],
+      "explanation": "Kalor laten mengubah keadaan zat selama proses perubahan wujud pada kondisi model, sehingga suhu dapat tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu tetap saat melebur",
+        "design": "suhu tetap saat melebur"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dalam pembahasan dua wadah hangat, satu berlapis isolator, penjelasan yang paling tepat ialah …",
+      "answer": "isolator dapat memperlambat pendinginan ke lingkungan",
+      "wrong": [
+        "benda yang terasa lebih dingin pasti selalu bersuhu lebih rendah.",
+        "sentuhan saja memberikan suhu tepat dalam derajat.",
+        "bahan isolator menciptakan energi tanpa sumber."
+      ],
+      "explanation": "Rasa panas atau dingin dipengaruhi laju aliran kalor; pengukuran suhu memerlukan alat yang sesuai. Jangan menyentuh benda panas untuk menguji.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu dan kesan sentuh",
+        "design": "suhu dan kesan sentuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Air 4 kg pada 20 °C dicampur air 5 kg pada 60 °C. Kalor jenis sama, wadah diabaikan, tidak ada kalor hilang atau perubahan wujud. Berapa suhu akhir?",
+      "answer": "380/9 °C",
+      "wrong": [
+        "335/9 °C",
+        "362/9 °C",
+        "398/9 °C"
+      ],
+      "explanation": "Energi yang dilepas air panas sama dengan yang diterima air dingin. Karena kalor jenis sama, suhu akhir adalah rata-rata berbobot massa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "campuran air terisolasi",
+        "design": "campuran air terisolasi"
+      },
+      "certificate": {
+        "kind": "mixture",
+        "masses": [
+          4,
+          5
+        ],
+        "temperatures": [
+          20,
+          60
+        ],
+        "answer": "380/9"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas memasok 7200 J. Sebanyak 2400 J mengalir ke lingkungan; sisanya diterima bahan 8 kg yang naik suhu 3 °C tanpa berubah wujud. Berapa kalor jenis bahan?",
+      "answer": "200 J/(kg·°C)",
+      "wrong": [
+        "100 J/(kg·°C)",
+        "150 J/(kg·°C)",
+        "250 J/(kg·°C)"
+      ],
+      "explanation": "Kurangi energi yang hilang dari energi pemanas. Energi yang diterima bahan adalah 1200 kali faktor yang sama dengan massanya; c=Q_bahan/(m×ΔT)=200 J/(kg·°C).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "menentukan kalor jenis",
+        "design": "menentukan kalor jenis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Zat murni 4 kg mula-mula tepat pada titik lebur. Kalor lebur 200000 J/kg dan kalor jenis cairan 4000 J/(kg·°C). Berapa energi untuk meleburkannya seluruhnya lalu menaikkan suhu cairan 5 °C, tanpa kehilangan kalor?",
+      "answer": "880000 J",
+      "wrong": [
+        "840000 J",
+        "860000 J",
+        "900000 J"
+      ],
+      "explanation": "Jumlahkan energi peleburan mL dan energi kenaikan suhu mcΔT; jangan memakai kenaikan suhu untuk tahap melebur.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi dua tahap",
+        "design": "energi dua tahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Batang panjang awal 5 m, koefisien muai panjang 0,00001/°C, dipanaskan sehingga suhu naik 50 °C. Dengan ΔL=αL₀ΔT, berapa pertambahan panjang dalam mm?",
+      "answer": "5/2 mm",
+      "wrong": [
+        "2 mm",
+        "3 mm",
+        "7/2 mm"
+      ],
+      "explanation": "Hitung pertambahan dalam meter dahulu, lalu kalikan 1000 untuk menjadi milimeter.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian dan konversi satuan",
+        "design": "pemuaian dan konversi satuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua bahan menerima energi sama tanpa kehilangan kalor. A bermassa 5 kg dengan c=200 J/(kg·°C); B 4 kg dengan c=400 J/(kg·°C). Berapa rasio kenaikan suhu A terhadap B?",
+      "answer": "8/5",
+      "wrong": [
+        "37/20",
+        "27/20",
+        "21/10"
+      ],
+      "explanation": "Untuk Q sama, ΔT berbanding terbalik dengan m×c. Jadi ΔT_A/ΔT_B=(m_B c_B)/(m_A c_A).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio kenaikan suhu",
+        "design": "rasio kenaikan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Penyelidikan hendak menguji warna permukaan penyerap cahaya. Rancangan mana paling membantu memisahkan pengaruh faktor tersebut?",
+      "answer": "gunakan permukaan dan ukuran sama, warna berbeda, serta penyinaran sebanding.",
+      "wrong": [
+        "ubah warna dan jarak ke lampu bersamaan.",
+        "bandingkan satu benda di tempat teduh dan satu dekat lampu.",
+        "ubah massa serta bahan tanpa memperhatikan warna."
+      ],
+      "explanation": "Faktor sasaran divariasikan, sedangkan faktor lain yang memengaruhi perpindahan kalor dijaga sebanding. Rancangan juga perlu ulangan dan prosedur aman.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kontrol percobaan isolator",
+        "design": "kontrol percobaan isolator"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas model berdaya 1000 W digunakan selama 4 × 10 s. Hanya setengah energi listrik masuk ke air. Berapa energi yang diterima air?",
+      "answer": "20000 J",
+      "wrong": [
+        "18000 J",
+        "19000 J",
+        "21000 J"
+      ],
+      "explanation": "Energi listrik=P×waktu. Energi ke air adalah setengahnya menurut kondisi yang diberikan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemanas dengan energi berguna",
+        "design": "pemanas dengan energi berguna"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam model sambungan, celah awal 5/2 mm menyempit 0,1 mm untuk setiap kenaikan 1 °C. Berapa kenaikan suhu sampai celah tepat tertutup?",
+      "answer": "25 °C",
+      "wrong": [
+        "23 °C",
+        "24 °C",
+        "26 °C"
+      ],
+      "explanation": "Celah tertutup ketika penyempitan total sama dengan celah awal; bagi celah oleh penyempitan per derajat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "batas celah pemuaian",
+        "design": "batas celah pemuaian"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Suhu air naik dari 40 °C menjadi 54 °C. Berapa kenaikan suhunya?",
+      "answer": "14 °C",
+      "wrong": [
+        "12 °C",
+        "13 °C",
+        "15 °C"
+      ],
+      "explanation": "Kenaikan suhu adalah suhu akhir dikurangi suhu awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "perubahan suhu",
+        "design": "perubahan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Peristiwa udara hangat bergerak naik dari dekat pemanas model. Mekanisme yang paling langsung digambarkan ialah …",
+      "answer": "konveksi",
+      "wrong": [
+        "konduksi saja",
+        "radiasi saja",
+        "pelelehan"
+      ],
+      "explanation": "Konduksi melalui interaksi pada bahan, konveksi melalui perpindahan massa fluida, dan radiasi dapat melewati ruang hampa. Cocokkan mekanisme dengan peristiwa yang dinyatakan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "cara perpindahan kalor",
+        "design": "cara perpindahan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Batang model panjangnya 14 cm sebelum dipanaskan dan 15 cm setelahnya. Berapa pertambahan panjangnya?",
+      "answer": "1 cm",
+      "wrong": [
+        "-1 cm",
+        "0 cm",
+        "2 cm"
+      ],
+      "explanation": "Pertambahan panjang diperoleh dari panjang akhir dikurangi panjang awal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian panjang",
+        "design": "pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Fungsi utama bahan penghantar buruk di alas benda hangat dalam konteks suhu ialah …",
+      "answer": "memperlambat kalor menuju meja",
+      "wrong": [
+        "membuat benda tidak mempunyai suhu",
+        "menambah massa tanpa bahan",
+        "menciptakan kalor tanpa perubahan"
+      ],
+      "explanation": "Isolasi memperlambat perpindahan energi, sedangkan celah rel menampung perubahan panjang. Keduanya tidak menciptakan atau menghilangkan energi begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "fungsi isolasi dan ruang muai",
+        "design": "fungsi isolasi dan ruang muai"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pada peristiwa kapur barus menyublim, arah perubahan wujudnya ialah …",
+      "answer": "padat menjadi gas",
+      "wrong": [
+        "padat menjadi cair",
+        "cair menjadi padat",
+        "cair menjadi gas"
+      ],
+      "explanation": "Nama perubahan wujud ditentukan keadaan awal dan akhir zat, bukan sekadar apakah terlihat atau tidak.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah perubahan wujud",
+        "design": "arah perubahan wujud"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Pilih satuan yang sesuai untuk mencatat panjang batang dalam percobaan termal.",
+      "answer": "meter",
+      "wrong": [
+        "joule",
+        "kilogram",
+        "derajat Celsius"
+      ],
+      "explanation": "Satuan harus sesuai jenis besaran; suhu dan energi kalor merupakan besaran yang berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "besaran dan satuan kalor",
+        "design": "besaran dan satuan kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 5/2 kg mempunyai kalor jenis 400 J/(kg·°C). Tanpa perubahan wujud dan tanpa kehilangan kalor, berapa energi untuk menaikkan suhunya 14 °C?",
+      "answer": "14000 J",
+      "wrong": [
+        "13600 J",
+        "13800 J",
+        "14200 J"
+      ],
+      "explanation": "Gunakan Q=m×c×ΔT dengan massa dalam kilogram. Asumsi tidak ada perubahan wujud dan kalor hilang dinyatakan dalam soal.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi pemanasan",
+        "design": "energi pemanasan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua benda bersuhu 50 °C dan 10 °C disentuhkan dalam wadah terisolasi. Sebelum setimbang, arah perpindahan kalor neto ialah …",
+      "answer": "dari benda lebih panas ke benda lebih dingin.",
+      "wrong": [
+        "dari benda dingin ke benda panas tanpa masukan energi.",
+        "kedua benda tidak dapat bertukar energi.",
+        "selalu menuju benda bermassa lebih besar saja."
+      ],
+      "explanation": "Perbedaan suhu menentukan arah perpindahan kalor neto secara spontan, bukan massa saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "arah aliran kalor",
+        "design": "arah aliran kalor"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Bahan bermassa 6 kg dengan kalor jenis 200 J/(kg·°C) menerima 2400 J tanpa kehilangan kalor atau perubahan wujud. Berapa kenaikan suhunya?",
+      "answer": "2 °C",
+      "wrong": [
+        "0 °C",
+        "1 °C",
+        "3 °C"
+      ],
+      "explanation": "ΔT=Q/(m×c). Masukkan energi, massa, dan kalor jenis dalam satuan yang konsisten.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kenaikan suhu dari energi",
+        "design": "kenaikan suhu dari energi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dua batang bahan sama masing-masing sepanjang 6 m dan 12 m mengalami kenaikan suhu sama. Dalam model pemuaian linear, jika batang pendek memanjang 2 mm, berapa pertambahan batang panjang?",
+      "answer": "4 mm",
+      "wrong": [
+        "2 mm",
+        "3 mm",
+        "5 mm"
+      ],
+      "explanation": "Untuk bahan dan kenaikan suhu sama, pertambahan panjang sebanding dengan panjang awal. Batang dua kali panjang memuai dua kali.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio pemuaian panjang",
+        "design": "rasio pemuaian panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Zat murni model E melebur pada 40 °C pada tekanan tetap. Selama padatan dan cairan masih ada, suhunya tetap meski terus menerima kalor. Energi pada tahap itu terutama digunakan untuk …",
+      "answer": "perubahan wujud, bukan menaikkan suhu selama peleburan.",
+      "wrong": [
+        "menurunkan massa menjadi nol.",
+        "menghentikan gerak semua partikel.",
+        "menaikkan suhu es tanpa batas."
+      ],
+      "explanation": "Kalor laten mengubah keadaan zat selama proses perubahan wujud pada kondisi model, sehingga suhu dapat tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu tetap saat melebur",
+        "design": "suhu tetap saat melebur"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Dalam pembahasan permukaan yang sama diukur dengan termometer lalu disentuh, penjelasan yang paling tepat ialah …",
+      "answer": "kesan sentuh tidak menggantikan pengukuran suhu",
+      "wrong": [
+        "benda yang terasa lebih dingin pasti selalu bersuhu lebih rendah.",
+        "sentuhan saja memberikan suhu tepat dalam derajat.",
+        "bahan isolator menciptakan energi tanpa sumber."
+      ],
+      "explanation": "Rasa panas atau dingin dipengaruhi laju aliran kalor; pengukuran suhu memerlukan alat yang sesuai. Jangan menyentuh benda panas untuk menguji.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "suhu dan kesan sentuh",
+        "design": "suhu dan kesan sentuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Air 5 kg pada 20 °C dicampur air 6 kg pada 60 °C. Kalor jenis sama, wadah diabaikan, tidak ada kalor hilang atau perubahan wujud. Berapa suhu akhir?",
+      "answer": "460/11 °C",
+      "wrong": [
+        "405/11 °C",
+        "438/11 °C",
+        "482/11 °C"
+      ],
+      "explanation": "Energi yang dilepas air panas sama dengan yang diterima air dingin. Karena kalor jenis sama, suhu akhir adalah rata-rata berbobot massa.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "campuran air terisolasi",
+        "design": "campuran air terisolasi"
+      },
+      "certificate": {
+        "kind": "mixture",
+        "masses": [
+          5,
+          6
+        ],
+        "temperatures": [
+          20,
+          60
+        ],
+        "answer": "460/11"
+      }
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas memasok 9000 J. Sebanyak 3000 J mengalir ke lingkungan; sisanya diterima bahan 10 kg yang naik suhu 3 °C tanpa berubah wujud. Berapa kalor jenis bahan?",
+      "answer": "200 J/(kg·°C)",
+      "wrong": [
+        "100 J/(kg·°C)",
+        "150 J/(kg·°C)",
+        "250 J/(kg·°C)"
+      ],
+      "explanation": "Kurangi energi yang hilang dari energi pemanas. Energi yang diterima bahan adalah 1200 kali faktor yang sama dengan massanya; c=Q_bahan/(m×ΔT)=200 J/(kg·°C).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "menentukan kalor jenis",
+        "design": "menentukan kalor jenis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Zat murni 5 kg mula-mula tepat pada titik lebur. Kalor lebur 200000 J/kg dan kalor jenis cairan 4000 J/(kg·°C). Berapa energi untuk meleburkannya seluruhnya lalu menaikkan suhu cairan 5 °C, tanpa kehilangan kalor?",
+      "answer": "1100000 J",
+      "wrong": [
+        "1060000 J",
+        "1080000 J",
+        "1120000 J"
+      ],
+      "explanation": "Jumlahkan energi peleburan mL dan energi kenaikan suhu mcΔT; jangan memakai kenaikan suhu untuk tahap melebur.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "energi dua tahap",
+        "design": "energi dua tahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Batang panjang awal 6 m, koefisien muai panjang 0,00001/°C, dipanaskan sehingga suhu naik 50 °C. Dengan ΔL=αL₀ΔT, berapa pertambahan panjang dalam mm?",
+      "answer": "3 mm",
+      "wrong": [
+        "5/2 mm",
+        "7/2 mm",
+        "4 mm"
+      ],
+      "explanation": "Hitung pertambahan dalam meter dahulu, lalu kalikan 1000 untuk menjadi milimeter.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemuaian dan konversi satuan",
+        "design": "pemuaian dan konversi satuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua bahan menerima energi sama tanpa kehilangan kalor. A bermassa 6 kg dengan c=200 J/(kg·°C); B 5 kg dengan c=400 J/(kg·°C). Berapa rasio kenaikan suhu A terhadap B?",
+      "answer": "5/3",
+      "wrong": [
+        "23/12",
+        "17/12",
+        "13/6"
+      ],
+      "explanation": "Untuk Q sama, ΔT berbanding terbalik dengan m×c. Jadi ΔT_A/ΔT_B=(m_B c_B)/(m_A c_A).",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "rasio kenaikan suhu",
+        "design": "rasio kenaikan suhu"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Penyelidikan hendak menguji gerak udara saat pendinginan. Rancangan mana paling membantu memisahkan pengaruh faktor tersebut?",
+      "answer": "gunakan benda sama pada aliran udara berbeda, dengan suhu awal dan waktu sama.",
+      "wrong": [
+        "ubah ukuran benda dan suhu awal bersama aliran udara.",
+        "bandingkan logam panas dengan kayu dingin.",
+        "pilih pembacaan waktu berbeda tanpa menyesuaikan."
+      ],
+      "explanation": "Faktor sasaran divariasikan, sedangkan faktor lain yang memengaruhi perpindahan kalor dijaga sebanding. Rancangan juga perlu ulangan dan prosedur aman.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "kontrol percobaan isolator",
+        "design": "kontrol percobaan isolator"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Pemanas model berdaya 1000 W digunakan selama 5 × 10 s. Hanya setengah energi listrik masuk ke air. Berapa energi yang diterima air?",
+      "answer": "25000 J",
+      "wrong": [
+        "23000 J",
+        "24000 J",
+        "26000 J"
+      ],
+      "explanation": "Energi listrik=P×waktu. Energi ke air adalah setengahnya menurut kondisi yang diberikan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "pemanas dengan energi berguna",
+        "design": "pemanas dengan energi berguna"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam model sambungan, celah awal 3 mm menyempit 0,1 mm untuk setiap kenaikan 1 °C. Berapa kenaikan suhu sampai celah tepat tertutup?",
+      "answer": "30 °C",
+      "wrong": [
+        "28 °C",
+        "29 °C",
+        "31 °C"
+      ],
+      "explanation": "Celah tertutup ketika penyempitan total sama dengan celah awal; bagi celah oleh penyempitan per derajat.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 6,
+        "skill": "batas celah pemuaian",
+        "design": "batas celah pemuaian"
+      },
+      "certificate": null
+    }
+  ],
+  "7": [
+    {
+      "difficulty": "mudah",
+      "prompt": "Kereta mainan bergerak lurus menempuh 20 m dalam 5 s dengan kelajuan tetap. Berapa kelajuannya?",
+      "answer": "4 m/s",
+      "wrong": [
+        "2 m/s",
+        "3 m/s",
+        "5 m/s"
+      ],
+      "explanation": "Kelajuan=jarak/waktu=20/5=4 m/s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan konstan",
+        "design": "kelajuan konstan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Model kendaraan bergerak lurus dengan kelajuan tetap 2 m/s selama 4 s. Berapa jaraknya?",
+      "answer": "8 m",
+      "wrong": [
+        "6 m",
+        "7 m",
+        "9 m"
+      ],
+      "explanation": "Jarak=kelajuan×waktu ketika kelajuan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak dari kelajuan",
+        "design": "jarak dari kelajuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Robot bergerak dengan kelajuan tetap 2 m/s menempuh 12 m. Berapa waktu yang diperlukan?",
+      "answer": "6 s",
+      "wrong": [
+        "4 s",
+        "5 s",
+        "7 s"
+      ],
+      "explanation": "Waktu=jarak/kelajuan=12/2=6 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "waktu tempuh",
+        "design": "waktu tempuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar pada balok masing-masing 10 N ke kanan dan 3 N ke kiri. Berapa besar resultan gaya?",
+      "answer": "7 N",
+      "wrong": [
+        "5 N",
+        "6 N",
+        "8 N"
+      ],
+      "explanation": "Gaya berlawanan dikurangkan; resultan ke kanan karena gaya kanan lebih besar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya berlawanan",
+        "design": "gaya berlawanan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar 3 N dan 5 N bekerja searah pada benda. Berapa besar resultannya?",
+      "answer": "8 N",
+      "wrong": [
+        "6 N",
+        "7 N",
+        "9 N"
+      ],
+      "explanation": "Gaya-gaya yang searah dijumlahkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya searah",
+        "design": "gaya searah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dalam keadaan siswa duduk dalam bus yang bergerak, pernyataan yang sesuai ialah …",
+      "answer": "siswa diam relatif terhadap kursi bus",
+      "wrong": [
+        "benda pasti diam terhadap semua titik di Bumi.",
+        "gerak tidak pernah bergantung acuan.",
+        "semua benda di sekitar pasti mempunyai kelajuan sama."
+      ],
+      "explanation": "Gerak dinilai relatif terhadap acuan tertentu; diam terhadap kendaraan tidak sama dengan diam terhadap tanah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "acuan gerak",
+        "design": "acuan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Sebuah model menempuh 40 m selama 4 s, lalu berhenti 2 s. Berapa kelajuan rata-rata sepanjang seluruh waktu itu?",
+      "answer": "20/3 m/s",
+      "wrong": [
+        "37/6 m/s",
+        "43/6 m/s",
+        "23/3 m/s"
+      ],
+      "explanation": "Kelajuan rata-rata memakai total jarak dibagi seluruh waktu, termasuk waktu berhenti.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan rata-rata dengan berhenti",
+        "design": "kelajuan rata-rata dengan berhenti"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 10 m ke timur lalu 4 m ke barat pada satu garis. Berapa besar perpindahan akhirnya?",
+      "answer": "6 m",
+      "wrong": [
+        "4 m",
+        "5 m",
+        "7 m"
+      ],
+      "explanation": "Perpindahan bergantung posisi akhir dikurangi awal; arah berlawanan mengurangi perpindahan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "perpindahan satu garis",
+        "design": "perpindahan satu garis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 10 m ke timur lalu 4 m ke barat. Berapa total jarak yang ditempuh?",
+      "answer": "14 m",
+      "wrong": [
+        "12 m",
+        "13 m",
+        "15 m"
+      ],
+      "explanation": "Jarak menjumlahkan panjang semua lintasan tanpa mengurangkan arah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak beda perpindahan",
+        "design": "jarak beda perpindahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Balok bermassa 2 kg menerima resultan gaya mendatar 6 N. Dengan F=m×a, berapa percepatannya?",
+      "answer": "3 m/s²",
+      "wrong": [
+        "1 m/s²",
+        "2 m/s²",
+        "4 m/s²"
+      ],
+      "explanation": "Percepatan=resultan gaya/massa. Gunakan resultan, bukan salah satu gaya saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "resultan dan percepatan",
+        "design": "resultan dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Kelajuan benda pada gerak lurus searah berubah dari 2 m/s menjadi 10 m/s dalam 4 s. Berapa percepatan rata-ratanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Percepatan rata-rata=(kecepatan akhir−awal)/waktu; arah gerak dinyatakan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "percepatan rata-rata",
+        "design": "percepatan rata-rata"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Untuk keadaan buku tetap diam pada meja datar, pernyataan yang paling tepat ialah …",
+      "answer": "gaya gravitasi dan gaya normal dapat saling menyeimbangkan",
+      "wrong": [
+        "setiap benda bergerak pasti mendapat resultan searah gerak.",
+        "benda diam tidak mungkin mengalami gaya apa pun.",
+        "arah gaya tidak berhubungan dengan perubahan kecepatan."
+      ],
+      "explanation": "Resultan gaya berkaitan dengan perubahan kecepatan. Gaya dapat saling menyeimbangkan pada benda diam atau bergerak berkecepatan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya dan keadaan gerak",
+        "design": "gaya dan keadaan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model menempuh 6 m pada kelajuan tetap 2 m/s lalu 6 m pada 3 m/s, tanpa berhenti. Berapa kelajuan rata-rata seluruh lintasan?",
+      "answer": "12/5 m/s",
+      "wrong": [
+        "5/2 m/s",
+        "23/10 m/s",
+        "13/5 m/s"
+      ],
+      "explanation": "Total jarak 2d; total waktu d/2+d/3=5d/6. Rasionya 12/5 m/s, bukan rata-rata aritmetika kedua kelajuan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rata-rata dua lintasan sama panjang",
+        "design": "rata-rata dua lintasan sama panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok 4 kg ditarik 20 N ke kanan. Gaya gesek 4 N ke kiri; tidak ada gaya mendatar lain. Berapa percepatannya?",
+      "answer": "4 m/s²",
+      "wrong": [
+        "2 m/s²",
+        "3 m/s²",
+        "5 m/s²"
+      ],
+      "explanation": "Resultan=20−4=16 N. Percepatan=16/4=4 m/s² ke kanan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya gesek dan percepatan",
+        "design": "gaya gesek dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua balok bersentuhan bermassa 2 kg dan 4 kg bergerak bersama di bidang tanpa gesekan. Gaya luar mendatar 12 N diberikan pada sistem. Berapa percepatan keduanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Massa total 6 kg; a=F/m_total=12/6=2 m/s².",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "massa gabungan ditarik",
+        "design": "massa gabungan ditarik"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Robot A bergerak lurus 2 m/s. Robot B mulai dari titik sama 3 s kemudian dan bergerak 3 m/s searah A. Berapa detik sejak B mulai sampai menyusul A?",
+      "answer": "6 s",
+      "wrong": [
+        "4 s",
+        "5 s",
+        "7 s"
+      ],
+      "explanation": "Saat B mulai, A unggul 6 m. Kelajuan relatif B terhadap A 1 m/s, jadi waktu menyusul 6 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kejar waktu mulai berbeda",
+        "design": "kejar waktu mulai berbeda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Posisi robot pada satu garis mula-mula 0 m. Pada detik 3, posisinya 12 m; kemudian tetap di sana selama 5 s, lalu kembali ke 0 m dalam 3 s. Berapa kelajuan rata-rata selama seluruh perjalanan?",
+      "answer": "24/11 m/s",
+      "wrong": [
+        "107/44 m/s",
+        "85/44 m/s",
+        "59/22 m/s"
+      ],
+      "explanation": "Total jarak dua kali jarak terjauh, sedangkan total waktu mencakup perjalanan pergi, jeda, dan perjalanan pulang.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "grafik posisi bertahap",
+        "design": "grafik posisi bertahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok A mendorong B dengan gaya 6 N ke kanan. Pada A juga bekerja gaya luar 14 N ke kanan dan gesekan 2 N ke kiri; tidak ada gaya mendatar lain. Berapa resultan mendatar pada A?",
+      "answer": "6 N",
+      "wrong": [
+        "4 N",
+        "5 N",
+        "7 N"
+      ],
+      "explanation": "B mendorong A sebesar 6 N ke kiri sebagai pasangan aksi–reaksi. Resultan pada A=(14)−6−2=6 N ke kanan. Pasangan gaya bekerja pada benda berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya aksi reaksi",
+        "design": "gaya aksi reaksi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model bergerak lurus dengan kecepatan awal 2 m/s ke timur dan percepatan tetap 1 m/s² ke timur selama 3 s. Berapa kecepatan akhirnya?",
+      "answer": "5 m/s",
+      "wrong": [
+        "3 m/s",
+        "4 m/s",
+        "6 m/s"
+      ],
+      "explanation": "Kecepatan akhir v=v₀+a×t; semua arah dinyatakan sama.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kecepatan perubahan tetap",
+        "design": "kecepatan perubahan tetap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam penyelidikan gaya gesek, kelompok ingin menilai jenis permukaan. Pilihan rancangan yang paling tepat ialah …",
+      "answer": "gunakan balok serta beban sama, ubah permukaan, dan bandingkan gaya saat laju tetap.",
+      "wrong": [
+        "ubah beban dan permukaan bersamaan.",
+        "tarik satu balok mendatar dan lainnya miring.",
+        "bandingkan gaya awal dan gaya meluncur sebagai keadaan sama."
+      ],
+      "explanation": "Rancangan harus sesuai pertanyaan dan membedakan faktor sasaran dari faktor lain. Pada laju tetap, resultan gaya mendatar nol; tahap awal dan tahap meluncur jangan dicampur begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rancangan uji gaya gesek",
+        "design": "rancangan uji gaya gesek"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Kereta mainan bergerak lurus menempuh 25 m dalam 5 s dengan kelajuan tetap. Berapa kelajuannya?",
+      "answer": "5 m/s",
+      "wrong": [
+        "3 m/s",
+        "4 m/s",
+        "6 m/s"
+      ],
+      "explanation": "Kelajuan=jarak/waktu=25/5=5 m/s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan konstan",
+        "design": "kelajuan konstan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Model kendaraan bergerak lurus dengan kelajuan tetap 3 m/s selama 5 s. Berapa jaraknya?",
+      "answer": "15 m",
+      "wrong": [
+        "13 m",
+        "14 m",
+        "16 m"
+      ],
+      "explanation": "Jarak=kelajuan×waktu ketika kelajuan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak dari kelajuan",
+        "design": "jarak dari kelajuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Robot bergerak dengan kelajuan tetap 2 m/s menempuh 14 m. Berapa waktu yang diperlukan?",
+      "answer": "7 s",
+      "wrong": [
+        "5 s",
+        "6 s",
+        "8 s"
+      ],
+      "explanation": "Waktu=jarak/kelajuan=14/2=7 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "waktu tempuh",
+        "design": "waktu tempuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar pada balok masing-masing 11 N ke kanan dan 4 N ke kiri. Berapa besar resultan gaya?",
+      "answer": "7 N",
+      "wrong": [
+        "5 N",
+        "6 N",
+        "8 N"
+      ],
+      "explanation": "Gaya berlawanan dikurangkan; resultan ke kanan karena gaya kanan lebih besar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya berlawanan",
+        "design": "gaya berlawanan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar 4 N dan 6 N bekerja searah pada benda. Berapa besar resultannya?",
+      "answer": "10 N",
+      "wrong": [
+        "8 N",
+        "9 N",
+        "11 N"
+      ],
+      "explanation": "Gaya-gaya yang searah dijumlahkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya searah",
+        "design": "gaya searah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dalam keadaan buku terletak pada meja kereta bergerak, pernyataan yang sesuai ialah …",
+      "answer": "buku diam relatif terhadap meja kereta",
+      "wrong": [
+        "benda pasti diam terhadap semua titik di Bumi.",
+        "gerak tidak pernah bergantung acuan.",
+        "semua benda di sekitar pasti mempunyai kelajuan sama."
+      ],
+      "explanation": "Gerak dinilai relatif terhadap acuan tertentu; diam terhadap kendaraan tidak sama dengan diam terhadap tanah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "acuan gerak",
+        "design": "acuan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Sebuah model menempuh 44 m selama 4 s, lalu berhenti 3 s. Berapa kelajuan rata-rata sepanjang seluruh waktu itu?",
+      "answer": "44/7 m/s",
+      "wrong": [
+        "81/14 m/s",
+        "95/14 m/s",
+        "51/7 m/s"
+      ],
+      "explanation": "Kelajuan rata-rata memakai total jarak dibagi seluruh waktu, termasuk waktu berhenti.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan rata-rata dengan berhenti",
+        "design": "kelajuan rata-rata dengan berhenti"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 11 m ke timur lalu 5 m ke barat pada satu garis. Berapa besar perpindahan akhirnya?",
+      "answer": "6 m",
+      "wrong": [
+        "4 m",
+        "5 m",
+        "7 m"
+      ],
+      "explanation": "Perpindahan bergantung posisi akhir dikurangi awal; arah berlawanan mengurangi perpindahan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "perpindahan satu garis",
+        "design": "perpindahan satu garis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 11 m ke timur lalu 5 m ke barat. Berapa total jarak yang ditempuh?",
+      "answer": "16 m",
+      "wrong": [
+        "14 m",
+        "15 m",
+        "17 m"
+      ],
+      "explanation": "Jarak menjumlahkan panjang semua lintasan tanpa mengurangkan arah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak beda perpindahan",
+        "design": "jarak beda perpindahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Balok bermassa 3 kg menerima resultan gaya mendatar 9 N. Dengan F=m×a, berapa percepatannya?",
+      "answer": "3 m/s²",
+      "wrong": [
+        "1 m/s²",
+        "2 m/s²",
+        "4 m/s²"
+      ],
+      "explanation": "Percepatan=resultan gaya/massa. Gunakan resultan, bukan salah satu gaya saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "resultan dan percepatan",
+        "design": "resultan dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Kelajuan benda pada gerak lurus searah berubah dari 3 m/s menjadi 11 m/s dalam 4 s. Berapa percepatan rata-ratanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Percepatan rata-rata=(kecepatan akhir−awal)/waktu; arah gerak dinyatakan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "percepatan rata-rata",
+        "design": "percepatan rata-rata"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Untuk keadaan kereta bergerak lurus dengan kecepatan tetap, pernyataan yang paling tepat ialah …",
+      "answer": "resultan gaya dapat nol meskipun benda bergerak",
+      "wrong": [
+        "setiap benda bergerak pasti mendapat resultan searah gerak.",
+        "benda diam tidak mungkin mengalami gaya apa pun.",
+        "arah gaya tidak berhubungan dengan perubahan kecepatan."
+      ],
+      "explanation": "Resultan gaya berkaitan dengan perubahan kecepatan. Gaya dapat saling menyeimbangkan pada benda diam atau bergerak berkecepatan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya dan keadaan gerak",
+        "design": "gaya dan keadaan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model menempuh 7 m pada kelajuan tetap 2 m/s lalu 7 m pada 3 m/s, tanpa berhenti. Berapa kelajuan rata-rata seluruh lintasan?",
+      "answer": "12/5 m/s",
+      "wrong": [
+        "5/2 m/s",
+        "23/10 m/s",
+        "13/5 m/s"
+      ],
+      "explanation": "Total jarak 2d; total waktu d/2+d/3=5d/6. Rasionya 12/5 m/s, bukan rata-rata aritmetika kedua kelajuan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rata-rata dua lintasan sama panjang",
+        "design": "rata-rata dua lintasan sama panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok 4 kg ditarik 22 N ke kanan. Gaya gesek 6 N ke kiri; tidak ada gaya mendatar lain. Berapa percepatannya?",
+      "answer": "4 m/s²",
+      "wrong": [
+        "2 m/s²",
+        "3 m/s²",
+        "5 m/s²"
+      ],
+      "explanation": "Resultan=22−6=16 N. Percepatan=16/4=4 m/s² ke kanan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya gesek dan percepatan",
+        "design": "gaya gesek dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua balok bersentuhan bermassa 3 kg dan 6 kg bergerak bersama di bidang tanpa gesekan. Gaya luar mendatar 18 N diberikan pada sistem. Berapa percepatan keduanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Massa total 9 kg; a=F/m_total=18/9=2 m/s².",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "massa gabungan ditarik",
+        "design": "massa gabungan ditarik"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Robot A bergerak lurus 3 m/s. Robot B mulai dari titik sama 3 s kemudian dan bergerak 4 m/s searah A. Berapa detik sejak B mulai sampai menyusul A?",
+      "answer": "9 s",
+      "wrong": [
+        "7 s",
+        "8 s",
+        "10 s"
+      ],
+      "explanation": "Saat B mulai, A unggul 9 m. Kelajuan relatif B terhadap A 1 m/s, jadi waktu menyusul 9 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kejar waktu mulai berbeda",
+        "design": "kejar waktu mulai berbeda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Posisi robot pada satu garis mula-mula 0 m. Pada detik 4, posisinya 16 m; kemudian tetap di sana selama 6 s, lalu kembali ke 0 m dalam 4 s. Berapa kelajuan rata-rata selama seluruh perjalanan?",
+      "answer": "16/7 m/s",
+      "wrong": [
+        "71/28 m/s",
+        "57/28 m/s",
+        "39/14 m/s"
+      ],
+      "explanation": "Total jarak dua kali jarak terjauh, sedangkan total waktu mencakup perjalanan pergi, jeda, dan perjalanan pulang.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "grafik posisi bertahap",
+        "design": "grafik posisi bertahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok A mendorong B dengan gaya 9 N ke kanan. Pada A juga bekerja gaya luar 17 N ke kanan dan gesekan 2 N ke kiri; tidak ada gaya mendatar lain. Berapa resultan mendatar pada A?",
+      "answer": "6 N",
+      "wrong": [
+        "4 N",
+        "5 N",
+        "7 N"
+      ],
+      "explanation": "B mendorong A sebesar 9 N ke kiri sebagai pasangan aksi–reaksi. Resultan pada A=(17)−9−2=6 N ke kanan. Pasangan gaya bekerja pada benda berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya aksi reaksi",
+        "design": "gaya aksi reaksi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model bergerak lurus dengan kecepatan awal 2 m/s ke timur dan percepatan tetap 2 m/s² ke timur selama 3 s. Berapa kecepatan akhirnya?",
+      "answer": "8 m/s",
+      "wrong": [
+        "6 m/s",
+        "7 m/s",
+        "9 m/s"
+      ],
+      "explanation": "Kecepatan akhir v=v₀+a×t; semua arah dinyatakan sama.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kecepatan perubahan tetap",
+        "design": "kecepatan perubahan tetap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam penyelidikan gaya gesek, kelompok ingin menilai beban pada balok. Pilihan rancangan yang paling tepat ialah …",
+      "answer": "gunakan balok dan permukaan sama, ubah beban, lalu ukur gaya saat laju tetap.",
+      "wrong": [
+        "ubah jenis balok serta permukaan saat beban ditambah.",
+        "pakai satu gaya awal tanpa mencatat massa.",
+        "ubah arah tarikan sekaligus dengan beban."
+      ],
+      "explanation": "Rancangan harus sesuai pertanyaan dan membedakan faktor sasaran dari faktor lain. Pada laju tetap, resultan gaya mendatar nol; tahap awal dan tahap meluncur jangan dicampur begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rancangan uji gaya gesek",
+        "design": "rancangan uji gaya gesek"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Kereta mainan bergerak lurus menempuh 30 m dalam 5 s dengan kelajuan tetap. Berapa kelajuannya?",
+      "answer": "6 m/s",
+      "wrong": [
+        "4 m/s",
+        "5 m/s",
+        "7 m/s"
+      ],
+      "explanation": "Kelajuan=jarak/waktu=30/5=6 m/s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan konstan",
+        "design": "kelajuan konstan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Model kendaraan bergerak lurus dengan kelajuan tetap 4 m/s selama 6 s. Berapa jaraknya?",
+      "answer": "24 m",
+      "wrong": [
+        "22 m",
+        "23 m",
+        "25 m"
+      ],
+      "explanation": "Jarak=kelajuan×waktu ketika kelajuan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak dari kelajuan",
+        "design": "jarak dari kelajuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Robot bergerak dengan kelajuan tetap 2 m/s menempuh 16 m. Berapa waktu yang diperlukan?",
+      "answer": "8 s",
+      "wrong": [
+        "6 s",
+        "7 s",
+        "9 s"
+      ],
+      "explanation": "Waktu=jarak/kelajuan=16/2=8 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "waktu tempuh",
+        "design": "waktu tempuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar pada balok masing-masing 12 N ke kanan dan 5 N ke kiri. Berapa besar resultan gaya?",
+      "answer": "7 N",
+      "wrong": [
+        "5 N",
+        "6 N",
+        "8 N"
+      ],
+      "explanation": "Gaya berlawanan dikurangkan; resultan ke kanan karena gaya kanan lebih besar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya berlawanan",
+        "design": "gaya berlawanan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar 5 N dan 7 N bekerja searah pada benda. Berapa besar resultannya?",
+      "answer": "12 N",
+      "wrong": [
+        "10 N",
+        "11 N",
+        "13 N"
+      ],
+      "explanation": "Gaya-gaya yang searah dijumlahkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya searah",
+        "design": "gaya searah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dalam keadaan penumpang duduk di kapal yang melaju, pernyataan yang sesuai ialah …",
+      "answer": "penumpang diam relatif terhadap bangku kapal",
+      "wrong": [
+        "benda pasti diam terhadap semua titik di Bumi.",
+        "gerak tidak pernah bergantung acuan.",
+        "semua benda di sekitar pasti mempunyai kelajuan sama."
+      ],
+      "explanation": "Gerak dinilai relatif terhadap acuan tertentu; diam terhadap kendaraan tidak sama dengan diam terhadap tanah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "acuan gerak",
+        "design": "acuan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Sebuah model menempuh 48 m selama 4 s, lalu berhenti 4 s. Berapa kelajuan rata-rata sepanjang seluruh waktu itu?",
+      "answer": "6 m/s",
+      "wrong": [
+        "11/2 m/s",
+        "13/2 m/s",
+        "7 m/s"
+      ],
+      "explanation": "Kelajuan rata-rata memakai total jarak dibagi seluruh waktu, termasuk waktu berhenti.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan rata-rata dengan berhenti",
+        "design": "kelajuan rata-rata dengan berhenti"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 12 m ke timur lalu 6 m ke barat pada satu garis. Berapa besar perpindahan akhirnya?",
+      "answer": "6 m",
+      "wrong": [
+        "4 m",
+        "5 m",
+        "7 m"
+      ],
+      "explanation": "Perpindahan bergantung posisi akhir dikurangi awal; arah berlawanan mengurangi perpindahan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "perpindahan satu garis",
+        "design": "perpindahan satu garis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 12 m ke timur lalu 6 m ke barat. Berapa total jarak yang ditempuh?",
+      "answer": "18 m",
+      "wrong": [
+        "16 m",
+        "17 m",
+        "19 m"
+      ],
+      "explanation": "Jarak menjumlahkan panjang semua lintasan tanpa mengurangkan arah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak beda perpindahan",
+        "design": "jarak beda perpindahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Balok bermassa 4 kg menerima resultan gaya mendatar 12 N. Dengan F=m×a, berapa percepatannya?",
+      "answer": "3 m/s²",
+      "wrong": [
+        "1 m/s²",
+        "2 m/s²",
+        "4 m/s²"
+      ],
+      "explanation": "Percepatan=resultan gaya/massa. Gunakan resultan, bukan salah satu gaya saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "resultan dan percepatan",
+        "design": "resultan dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Kelajuan benda pada gerak lurus searah berubah dari 4 m/s menjadi 12 m/s dalam 4 s. Berapa percepatan rata-ratanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Percepatan rata-rata=(kecepatan akhir−awal)/waktu; arah gerak dinyatakan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "percepatan rata-rata",
+        "design": "percepatan rata-rata"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Untuk keadaan dua tarikan mendatar sama besar berlawanan, pernyataan yang paling tepat ialah …",
+      "answer": "resultan mendatar nol",
+      "wrong": [
+        "setiap benda bergerak pasti mendapat resultan searah gerak.",
+        "benda diam tidak mungkin mengalami gaya apa pun.",
+        "arah gaya tidak berhubungan dengan perubahan kecepatan."
+      ],
+      "explanation": "Resultan gaya berkaitan dengan perubahan kecepatan. Gaya dapat saling menyeimbangkan pada benda diam atau bergerak berkecepatan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya dan keadaan gerak",
+        "design": "gaya dan keadaan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model menempuh 8 m pada kelajuan tetap 2 m/s lalu 8 m pada 3 m/s, tanpa berhenti. Berapa kelajuan rata-rata seluruh lintasan?",
+      "answer": "12/5 m/s",
+      "wrong": [
+        "5/2 m/s",
+        "23/10 m/s",
+        "13/5 m/s"
+      ],
+      "explanation": "Total jarak 2d; total waktu d/2+d/3=5d/6. Rasionya 12/5 m/s, bukan rata-rata aritmetika kedua kelajuan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rata-rata dua lintasan sama panjang",
+        "design": "rata-rata dua lintasan sama panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok 4 kg ditarik 24 N ke kanan. Gaya gesek 8 N ke kiri; tidak ada gaya mendatar lain. Berapa percepatannya?",
+      "answer": "4 m/s²",
+      "wrong": [
+        "2 m/s²",
+        "3 m/s²",
+        "5 m/s²"
+      ],
+      "explanation": "Resultan=24−8=16 N. Percepatan=16/4=4 m/s² ke kanan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya gesek dan percepatan",
+        "design": "gaya gesek dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua balok bersentuhan bermassa 4 kg dan 8 kg bergerak bersama di bidang tanpa gesekan. Gaya luar mendatar 24 N diberikan pada sistem. Berapa percepatan keduanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Massa total 12 kg; a=F/m_total=24/12=2 m/s².",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "massa gabungan ditarik",
+        "design": "massa gabungan ditarik"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Robot A bergerak lurus 4 m/s. Robot B mulai dari titik sama 3 s kemudian dan bergerak 5 m/s searah A. Berapa detik sejak B mulai sampai menyusul A?",
+      "answer": "12 s",
+      "wrong": [
+        "10 s",
+        "11 s",
+        "13 s"
+      ],
+      "explanation": "Saat B mulai, A unggul 12 m. Kelajuan relatif B terhadap A 1 m/s, jadi waktu menyusul 12 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kejar waktu mulai berbeda",
+        "design": "kejar waktu mulai berbeda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Posisi robot pada satu garis mula-mula 0 m. Pada detik 5, posisinya 20 m; kemudian tetap di sana selama 7 s, lalu kembali ke 0 m dalam 5 s. Berapa kelajuan rata-rata selama seluruh perjalanan?",
+      "answer": "40/17 m/s",
+      "wrong": [
+        "177/68 m/s",
+        "143/68 m/s",
+        "97/34 m/s"
+      ],
+      "explanation": "Total jarak dua kali jarak terjauh, sedangkan total waktu mencakup perjalanan pergi, jeda, dan perjalanan pulang.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "grafik posisi bertahap",
+        "design": "grafik posisi bertahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok A mendorong B dengan gaya 12 N ke kanan. Pada A juga bekerja gaya luar 20 N ke kanan dan gesekan 2 N ke kiri; tidak ada gaya mendatar lain. Berapa resultan mendatar pada A?",
+      "answer": "6 N",
+      "wrong": [
+        "4 N",
+        "5 N",
+        "7 N"
+      ],
+      "explanation": "B mendorong A sebesar 12 N ke kiri sebagai pasangan aksi–reaksi. Resultan pada A=(20)−12−2=6 N ke kanan. Pasangan gaya bekerja pada benda berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya aksi reaksi",
+        "design": "gaya aksi reaksi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model bergerak lurus dengan kecepatan awal 2 m/s ke timur dan percepatan tetap 3 m/s² ke timur selama 3 s. Berapa kecepatan akhirnya?",
+      "answer": "11 m/s",
+      "wrong": [
+        "9 m/s",
+        "10 m/s",
+        "12 m/s"
+      ],
+      "explanation": "Kecepatan akhir v=v₀+a×t; semua arah dinyatakan sama.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kecepatan perubahan tetap",
+        "design": "kecepatan perubahan tetap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam penyelidikan gaya gesek, kelompok ingin menilai gaya awal dan saat meluncur. Pilihan rancangan yang paling tepat ialah …",
+      "answer": "catat kedua tahap secara terpisah pada balok dan permukaan sama dengan ulangan.",
+      "wrong": [
+        "sebut gaya awal dan gaya saat meluncur pasti sama tanpa mengukur.",
+        "bandingkan dua balok berbeda tanpa catatan beban.",
+        "ambil angka terbesar saja tanpa menyebut tahap."
+      ],
+      "explanation": "Rancangan harus sesuai pertanyaan dan membedakan faktor sasaran dari faktor lain. Pada laju tetap, resultan gaya mendatar nol; tahap awal dan tahap meluncur jangan dicampur begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rancangan uji gaya gesek",
+        "design": "rancangan uji gaya gesek"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Kereta mainan bergerak lurus menempuh 35 m dalam 5 s dengan kelajuan tetap. Berapa kelajuannya?",
+      "answer": "7 m/s",
+      "wrong": [
+        "5 m/s",
+        "6 m/s",
+        "8 m/s"
+      ],
+      "explanation": "Kelajuan=jarak/waktu=35/5=7 m/s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan konstan",
+        "design": "kelajuan konstan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Model kendaraan bergerak lurus dengan kelajuan tetap 5 m/s selama 7 s. Berapa jaraknya?",
+      "answer": "35 m",
+      "wrong": [
+        "33 m",
+        "34 m",
+        "36 m"
+      ],
+      "explanation": "Jarak=kelajuan×waktu ketika kelajuan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak dari kelajuan",
+        "design": "jarak dari kelajuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Robot bergerak dengan kelajuan tetap 2 m/s menempuh 18 m. Berapa waktu yang diperlukan?",
+      "answer": "9 s",
+      "wrong": [
+        "7 s",
+        "8 s",
+        "10 s"
+      ],
+      "explanation": "Waktu=jarak/kelajuan=18/2=9 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "waktu tempuh",
+        "design": "waktu tempuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar pada balok masing-masing 13 N ke kanan dan 6 N ke kiri. Berapa besar resultan gaya?",
+      "answer": "7 N",
+      "wrong": [
+        "5 N",
+        "6 N",
+        "8 N"
+      ],
+      "explanation": "Gaya berlawanan dikurangkan; resultan ke kanan karena gaya kanan lebih besar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya berlawanan",
+        "design": "gaya berlawanan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar 6 N dan 8 N bekerja searah pada benda. Berapa besar resultannya?",
+      "answer": "14 N",
+      "wrong": [
+        "12 N",
+        "13 N",
+        "15 N"
+      ],
+      "explanation": "Gaya-gaya yang searah dijumlahkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya searah",
+        "design": "gaya searah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dalam keadaan tas terletak pada sepeda yang bergerak, pernyataan yang sesuai ialah …",
+      "answer": "tas diam relatif terhadap rak sepeda",
+      "wrong": [
+        "benda pasti diam terhadap semua titik di Bumi.",
+        "gerak tidak pernah bergantung acuan.",
+        "semua benda di sekitar pasti mempunyai kelajuan sama."
+      ],
+      "explanation": "Gerak dinilai relatif terhadap acuan tertentu; diam terhadap kendaraan tidak sama dengan diam terhadap tanah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "acuan gerak",
+        "design": "acuan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Sebuah model menempuh 52 m selama 4 s, lalu berhenti 5 s. Berapa kelajuan rata-rata sepanjang seluruh waktu itu?",
+      "answer": "52/9 m/s",
+      "wrong": [
+        "95/18 m/s",
+        "113/18 m/s",
+        "61/9 m/s"
+      ],
+      "explanation": "Kelajuan rata-rata memakai total jarak dibagi seluruh waktu, termasuk waktu berhenti.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan rata-rata dengan berhenti",
+        "design": "kelajuan rata-rata dengan berhenti"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 13 m ke timur lalu 7 m ke barat pada satu garis. Berapa besar perpindahan akhirnya?",
+      "answer": "6 m",
+      "wrong": [
+        "4 m",
+        "5 m",
+        "7 m"
+      ],
+      "explanation": "Perpindahan bergantung posisi akhir dikurangi awal; arah berlawanan mengurangi perpindahan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "perpindahan satu garis",
+        "design": "perpindahan satu garis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 13 m ke timur lalu 7 m ke barat. Berapa total jarak yang ditempuh?",
+      "answer": "20 m",
+      "wrong": [
+        "18 m",
+        "19 m",
+        "21 m"
+      ],
+      "explanation": "Jarak menjumlahkan panjang semua lintasan tanpa mengurangkan arah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak beda perpindahan",
+        "design": "jarak beda perpindahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Balok bermassa 5 kg menerima resultan gaya mendatar 15 N. Dengan F=m×a, berapa percepatannya?",
+      "answer": "3 m/s²",
+      "wrong": [
+        "1 m/s²",
+        "2 m/s²",
+        "4 m/s²"
+      ],
+      "explanation": "Percepatan=resultan gaya/massa. Gunakan resultan, bukan salah satu gaya saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "resultan dan percepatan",
+        "design": "resultan dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Kelajuan benda pada gerak lurus searah berubah dari 5 m/s menjadi 13 m/s dalam 4 s. Berapa percepatan rata-ratanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Percepatan rata-rata=(kecepatan akhir−awal)/waktu; arah gerak dinyatakan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "percepatan rata-rata",
+        "design": "percepatan rata-rata"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Untuk keadaan benda kecepatannya berubah arah, pernyataan yang paling tepat ialah …",
+      "answer": "benda mengalami percepatan meski kelajuannya dapat tetap",
+      "wrong": [
+        "setiap benda bergerak pasti mendapat resultan searah gerak.",
+        "benda diam tidak mungkin mengalami gaya apa pun.",
+        "arah gaya tidak berhubungan dengan perubahan kecepatan."
+      ],
+      "explanation": "Resultan gaya berkaitan dengan perubahan kecepatan. Gaya dapat saling menyeimbangkan pada benda diam atau bergerak berkecepatan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya dan keadaan gerak",
+        "design": "gaya dan keadaan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model menempuh 9 m pada kelajuan tetap 2 m/s lalu 9 m pada 3 m/s, tanpa berhenti. Berapa kelajuan rata-rata seluruh lintasan?",
+      "answer": "12/5 m/s",
+      "wrong": [
+        "5/2 m/s",
+        "23/10 m/s",
+        "13/5 m/s"
+      ],
+      "explanation": "Total jarak 2d; total waktu d/2+d/3=5d/6. Rasionya 12/5 m/s, bukan rata-rata aritmetika kedua kelajuan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rata-rata dua lintasan sama panjang",
+        "design": "rata-rata dua lintasan sama panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok 4 kg ditarik 26 N ke kanan. Gaya gesek 10 N ke kiri; tidak ada gaya mendatar lain. Berapa percepatannya?",
+      "answer": "4 m/s²",
+      "wrong": [
+        "2 m/s²",
+        "3 m/s²",
+        "5 m/s²"
+      ],
+      "explanation": "Resultan=26−10=16 N. Percepatan=16/4=4 m/s² ke kanan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya gesek dan percepatan",
+        "design": "gaya gesek dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua balok bersentuhan bermassa 5 kg dan 10 kg bergerak bersama di bidang tanpa gesekan. Gaya luar mendatar 30 N diberikan pada sistem. Berapa percepatan keduanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Massa total 15 kg; a=F/m_total=30/15=2 m/s².",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "massa gabungan ditarik",
+        "design": "massa gabungan ditarik"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Robot A bergerak lurus 5 m/s. Robot B mulai dari titik sama 3 s kemudian dan bergerak 6 m/s searah A. Berapa detik sejak B mulai sampai menyusul A?",
+      "answer": "15 s",
+      "wrong": [
+        "13 s",
+        "14 s",
+        "16 s"
+      ],
+      "explanation": "Saat B mulai, A unggul 15 m. Kelajuan relatif B terhadap A 1 m/s, jadi waktu menyusul 15 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kejar waktu mulai berbeda",
+        "design": "kejar waktu mulai berbeda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Posisi robot pada satu garis mula-mula 0 m. Pada detik 6, posisinya 24 m; kemudian tetap di sana selama 8 s, lalu kembali ke 0 m dalam 6 s. Berapa kelajuan rata-rata selama seluruh perjalanan?",
+      "answer": "12/5 m/s",
+      "wrong": [
+        "53/20 m/s",
+        "43/20 m/s",
+        "29/10 m/s"
+      ],
+      "explanation": "Total jarak dua kali jarak terjauh, sedangkan total waktu mencakup perjalanan pergi, jeda, dan perjalanan pulang.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "grafik posisi bertahap",
+        "design": "grafik posisi bertahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok A mendorong B dengan gaya 15 N ke kanan. Pada A juga bekerja gaya luar 23 N ke kanan dan gesekan 2 N ke kiri; tidak ada gaya mendatar lain. Berapa resultan mendatar pada A?",
+      "answer": "6 N",
+      "wrong": [
+        "4 N",
+        "5 N",
+        "7 N"
+      ],
+      "explanation": "B mendorong A sebesar 15 N ke kiri sebagai pasangan aksi–reaksi. Resultan pada A=(23)−15−2=6 N ke kanan. Pasangan gaya bekerja pada benda berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya aksi reaksi",
+        "design": "gaya aksi reaksi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model bergerak lurus dengan kecepatan awal 2 m/s ke timur dan percepatan tetap 4 m/s² ke timur selama 3 s. Berapa kecepatan akhirnya?",
+      "answer": "14 m/s",
+      "wrong": [
+        "12 m/s",
+        "13 m/s",
+        "15 m/s"
+      ],
+      "explanation": "Kecepatan akhir v=v₀+a×t; semua arah dinyatakan sama.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kecepatan perubahan tetap",
+        "design": "kecepatan perubahan tetap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam penyelidikan gaya gesek, kelompok ingin menilai pengulangan hasil gaya gesek. Pilihan rancangan yang paling tepat ialah …",
+      "answer": "ulang lintasan dengan balok, beban, permukaan, dan laju sebanding.",
+      "wrong": [
+        "salin satu angka menjadi lima ulangan.",
+        "minta lima orang membaca satu angka sebagai lima percobaan.",
+        "ubah semua kondisi tiap ulangan tanpa mencatat."
+      ],
+      "explanation": "Rancangan harus sesuai pertanyaan dan membedakan faktor sasaran dari faktor lain. Pada laju tetap, resultan gaya mendatar nol; tahap awal dan tahap meluncur jangan dicampur begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rancangan uji gaya gesek",
+        "design": "rancangan uji gaya gesek"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Kereta mainan bergerak lurus menempuh 40 m dalam 5 s dengan kelajuan tetap. Berapa kelajuannya?",
+      "answer": "8 m/s",
+      "wrong": [
+        "6 m/s",
+        "7 m/s",
+        "9 m/s"
+      ],
+      "explanation": "Kelajuan=jarak/waktu=40/5=8 m/s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan konstan",
+        "design": "kelajuan konstan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Model kendaraan bergerak lurus dengan kelajuan tetap 6 m/s selama 8 s. Berapa jaraknya?",
+      "answer": "48 m",
+      "wrong": [
+        "46 m",
+        "47 m",
+        "49 m"
+      ],
+      "explanation": "Jarak=kelajuan×waktu ketika kelajuan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak dari kelajuan",
+        "design": "jarak dari kelajuan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Robot bergerak dengan kelajuan tetap 2 m/s menempuh 20 m. Berapa waktu yang diperlukan?",
+      "answer": "10 s",
+      "wrong": [
+        "8 s",
+        "9 s",
+        "11 s"
+      ],
+      "explanation": "Waktu=jarak/kelajuan=20/2=10 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "waktu tempuh",
+        "design": "waktu tempuh"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar pada balok masing-masing 14 N ke kanan dan 7 N ke kiri. Berapa besar resultan gaya?",
+      "answer": "7 N",
+      "wrong": [
+        "5 N",
+        "6 N",
+        "8 N"
+      ],
+      "explanation": "Gaya berlawanan dikurangkan; resultan ke kanan karena gaya kanan lebih besar.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya berlawanan",
+        "design": "gaya berlawanan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dua gaya mendatar 7 N dan 9 N bekerja searah pada benda. Berapa besar resultannya?",
+      "answer": "16 N",
+      "wrong": [
+        "14 N",
+        "15 N",
+        "17 N"
+      ],
+      "explanation": "Gaya-gaya yang searah dijumlahkan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya searah",
+        "design": "gaya searah"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "mudah",
+      "prompt": "Dalam keadaan kotak pada ban berjalan tanpa bergeser, pernyataan yang sesuai ialah …",
+      "answer": "kotak diam relatif terhadap permukaan ban",
+      "wrong": [
+        "benda pasti diam terhadap semua titik di Bumi.",
+        "gerak tidak pernah bergantung acuan.",
+        "semua benda di sekitar pasti mempunyai kelajuan sama."
+      ],
+      "explanation": "Gerak dinilai relatif terhadap acuan tertentu; diam terhadap kendaraan tidak sama dengan diam terhadap tanah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "acuan gerak",
+        "design": "acuan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Sebuah model menempuh 56 m selama 4 s, lalu berhenti 6 s. Berapa kelajuan rata-rata sepanjang seluruh waktu itu?",
+      "answer": "28/5 m/s",
+      "wrong": [
+        "51/10 m/s",
+        "61/10 m/s",
+        "33/5 m/s"
+      ],
+      "explanation": "Kelajuan rata-rata memakai total jarak dibagi seluruh waktu, termasuk waktu berhenti.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kelajuan rata-rata dengan berhenti",
+        "design": "kelajuan rata-rata dengan berhenti"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 14 m ke timur lalu 8 m ke barat pada satu garis. Berapa besar perpindahan akhirnya?",
+      "answer": "6 m",
+      "wrong": [
+        "4 m",
+        "5 m",
+        "7 m"
+      ],
+      "explanation": "Perpindahan bergantung posisi akhir dikurangi awal; arah berlawanan mengurangi perpindahan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "perpindahan satu garis",
+        "design": "perpindahan satu garis"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Robot bergerak 14 m ke timur lalu 8 m ke barat. Berapa total jarak yang ditempuh?",
+      "answer": "22 m",
+      "wrong": [
+        "20 m",
+        "21 m",
+        "23 m"
+      ],
+      "explanation": "Jarak menjumlahkan panjang semua lintasan tanpa mengurangkan arah.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "jarak beda perpindahan",
+        "design": "jarak beda perpindahan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Balok bermassa 6 kg menerima resultan gaya mendatar 18 N. Dengan F=m×a, berapa percepatannya?",
+      "answer": "3 m/s²",
+      "wrong": [
+        "1 m/s²",
+        "2 m/s²",
+        "4 m/s²"
+      ],
+      "explanation": "Percepatan=resultan gaya/massa. Gunakan resultan, bukan salah satu gaya saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "resultan dan percepatan",
+        "design": "resultan dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Kelajuan benda pada gerak lurus searah berubah dari 6 m/s menjadi 14 m/s dalam 4 s. Berapa percepatan rata-ratanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Percepatan rata-rata=(kecepatan akhir−awal)/waktu; arah gerak dinyatakan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "percepatan rata-rata",
+        "design": "percepatan rata-rata"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sedang",
+      "prompt": "Untuk keadaan balok dipercepat ke kanan, pernyataan yang paling tepat ialah …",
+      "answer": "resultan gaya mengarah ke kanan",
+      "wrong": [
+        "setiap benda bergerak pasti mendapat resultan searah gerak.",
+        "benda diam tidak mungkin mengalami gaya apa pun.",
+        "arah gaya tidak berhubungan dengan perubahan kecepatan."
+      ],
+      "explanation": "Resultan gaya berkaitan dengan perubahan kecepatan. Gaya dapat saling menyeimbangkan pada benda diam atau bergerak berkecepatan tetap.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya dan keadaan gerak",
+        "design": "gaya dan keadaan gerak"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model menempuh 10 m pada kelajuan tetap 2 m/s lalu 10 m pada 3 m/s, tanpa berhenti. Berapa kelajuan rata-rata seluruh lintasan?",
+      "answer": "12/5 m/s",
+      "wrong": [
+        "5/2 m/s",
+        "23/10 m/s",
+        "13/5 m/s"
+      ],
+      "explanation": "Total jarak 2d; total waktu d/2+d/3=5d/6. Rasionya 12/5 m/s, bukan rata-rata aritmetika kedua kelajuan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rata-rata dua lintasan sama panjang",
+        "design": "rata-rata dua lintasan sama panjang"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok 4 kg ditarik 28 N ke kanan. Gaya gesek 12 N ke kiri; tidak ada gaya mendatar lain. Berapa percepatannya?",
+      "answer": "4 m/s²",
+      "wrong": [
+        "2 m/s²",
+        "3 m/s²",
+        "5 m/s²"
+      ],
+      "explanation": "Resultan=28−12=16 N. Percepatan=16/4=4 m/s² ke kanan.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya gesek dan percepatan",
+        "design": "gaya gesek dan percepatan"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dua balok bersentuhan bermassa 6 kg dan 12 kg bergerak bersama di bidang tanpa gesekan. Gaya luar mendatar 36 N diberikan pada sistem. Berapa percepatan keduanya?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "0 m/s²",
+        "1 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "Massa total 18 kg; a=F/m_total=36/18=2 m/s².",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "massa gabungan ditarik",
+        "design": "massa gabungan ditarik"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Robot A bergerak lurus 6 m/s. Robot B mulai dari titik sama 3 s kemudian dan bergerak 7 m/s searah A. Berapa detik sejak B mulai sampai menyusul A?",
+      "answer": "18 s",
+      "wrong": [
+        "16 s",
+        "17 s",
+        "19 s"
+      ],
+      "explanation": "Saat B mulai, A unggul 18 m. Kelajuan relatif B terhadap A 1 m/s, jadi waktu menyusul 18 s.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kejar waktu mulai berbeda",
+        "design": "kejar waktu mulai berbeda"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Posisi robot pada satu garis mula-mula 0 m. Pada detik 7, posisinya 28 m; kemudian tetap di sana selama 9 s, lalu kembali ke 0 m dalam 7 s. Berapa kelajuan rata-rata selama seluruh perjalanan?",
+      "answer": "56/23 m/s",
+      "wrong": [
+        "247/92 m/s",
+        "201/92 m/s",
+        "135/46 m/s"
+      ],
+      "explanation": "Total jarak dua kali jarak terjauh, sedangkan total waktu mencakup perjalanan pergi, jeda, dan perjalanan pulang.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "grafik posisi bertahap",
+        "design": "grafik posisi bertahap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Balok A mendorong B dengan gaya 18 N ke kanan. Pada A juga bekerja gaya luar 26 N ke kanan dan gesekan 2 N ke kiri; tidak ada gaya mendatar lain. Berapa resultan mendatar pada A?",
+      "answer": "6 N",
+      "wrong": [
+        "4 N",
+        "5 N",
+        "7 N"
+      ],
+      "explanation": "B mendorong A sebesar 18 N ke kiri sebagai pasangan aksi–reaksi. Resultan pada A=(26)−18−2=6 N ke kanan. Pasangan gaya bekerja pada benda berbeda.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "gaya aksi reaksi",
+        "design": "gaya aksi reaksi"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Model bergerak lurus dengan kecepatan awal 2 m/s ke timur dan percepatan tetap 5 m/s² ke timur selama 3 s. Berapa kecepatan akhirnya?",
+      "answer": "17 m/s",
+      "wrong": [
+        "15 m/s",
+        "16 m/s",
+        "18 m/s"
+      ],
+      "explanation": "Kecepatan akhir v=v₀+a×t; semua arah dinyatakan sama.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "kecepatan perubahan tetap",
+        "design": "kecepatan perubahan tetap"
+      },
+      "certificate": null
+    },
+    {
+      "difficulty": "sulit",
+      "prompt": "Dalam penyelidikan gaya gesek, kelompok ingin menilai arah tarikan pada pembacaan gaya. Pilihan rancangan yang paling tepat ialah …",
+      "answer": "jelaskan dan samakan arah tarikan ketika membandingkan dua permukaan.",
+      "wrong": [
+        "campurkan hasil tarikan miring dan mendatar tanpa membedakan.",
+        "ganti beban pada satu permukaan saja.",
+        "hitung gaya dengan warna balok saja."
+      ],
+      "explanation": "Rancangan harus sesuai pertanyaan dan membedakan faktor sasaran dari faktor lain. Pada laju tetap, resultan gaya mendatar nol; tahap awal dan tahap meluncur jangan dicampur begitu saja.",
+      "source": {
+        "kind": "baru",
+        "subject": "ipa",
+        "grade": "smp_7",
+        "material": 7,
+        "skill": "rancangan uji gaya gesek",
+        "design": "rancangan uji gaya gesek"
+      },
+      "certificate": null
+    }
+  ]
+}

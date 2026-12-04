@@ -1,0 +1,280 @@
+{
+  "date": "2026-11-24",
+  "status": "passed",
+  "subject": "koding-dan-kecerdasan-artifisial",
+  "material": 3,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "2d098f3bc12c7c85e54531fb51e2e2217a17f7f5413a57b17648fe5e6ebf4050",
+  "alignment": "Pemrograman visual dengan kondisi: jika/selain itu, AND/OR/NOT yang dijelaskan, variabel, kejadian serta uji batas.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial/03-pemrograman-visual-dengan-kondisi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "skor 6, lampu menyala",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "sah–belum selesai: aturan menolak",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "4→P, 5→Q, 10→R",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "1",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "P = 9, Q = 6",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "3 dan 3 kali",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "7; 2 → 3 → 6 → 7",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "P ya, G tidak",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "expected": "skor 6, lampu menyala",
+      "reason": "Update precedes condition.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 1,
+      "offset": 2,
+      "expected": "skor 6, lampu padam",
+      "reason": "Check-before-update observes old score4.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 1,
+      "offset": 4,
+      "expected": "2",
+      "reason": "Starting3 reaches5 then7; target≥6 is reached on second event.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "expected": "sah–belum selesai: aturan menolak",
+      "reason": "AND and OR differ exactly on the two mixed states.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 2,
+      "offset": 4,
+      "expected": "keduanya menolak",
+      "reason": "Both operators false for two false inputs.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "expected": "4→P, 5→Q, 10→R",
+      "reason": "Partition with inclusive lower, exclusive upper boundaries.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 3,
+      "offset": 3,
+      "expected": "cabang kedua tidak pernah",
+      "reason": "Reversed nested thresholds make the second branch unreachable.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "expected": "1",
+      "reason": "Boolean latch blocks second submission on the same item.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 4,
+      "offset": 4,
+      "expected": "7",
+      "reason": "Reset per item, retain points; two items add2 to5.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "expected": "P = 9, Q = 6",
+      "reason": "Independent if statements observe updated value; else-if does not run after first branch.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 5,
+      "offset": 2,
+      "expected": "6",
+      "reason": "Reversing independent tests prevents first ≥6 addition.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "expected": "3 dan 3 kali",
+      "reason": "Four iterations but only three guarded updates.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 6,
+      "offset": 4,
+      "expected": "1",
+      "reason": "Start2 permits only the first update.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 6,
+      "offset": 3,
+      "expected": "nilai akhir menjadi 4",
+      "reason": "Inclusive comparison adds once at3.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "expected": "7;",
+      "reason": "State trace2,3,6,7 under sequential events ABA.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 7,
+      "offset": 2,
+      "expected": "6",
+      "reason": "State trace2,4,5,6 for BAA.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 7,
+      "offset": 4,
+      "expected": "5",
+      "reason": "Stale B reads initial2 instead of updated3, then final A adds1.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "case": 8,
+      "offset": 2,
+      "expected": "P tidak–G ya: aturan diam",
+      "reason": "Parenthesized negation is not equivalent to P AND NOT G; closed-door states prove difference.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-4.json",
+  "editorial_findings_fixed": [
+    "Spasi angka, arah, koordinat dan satuan pada dua naskah awal diperbaiki secara terbatas.",
+    "Dua soal algoritma dasar dikembangkan menjadi penelusuran keadaan pena dan lintasan antara, bukan menyalin pertanyaan dasar.",
+    "Makna cabang selain itu diperjelas sebagai nilai yang mencapai cabang tersebut, bukan ungkapan lolos yang ambigu.",
+    "Uji perbedaan AND/OR dan negasi diperjelas dengan laporan masukan–keputusan agar tidak memiliki dua opsi benar.",
+    "Pengecoh pada sejumlah soal dipusatkan pada kegagalan pemeriksaan yang relevan; dua pilihan benar yang terlalu panjang diimbangi pilihan alternatif bermakna.",
+    "Opsi petugas membantu C diganti mengerjakan C agar tidak menyiratkan dua petugas pada tahap yang dibatasi satu petugas.",
+    "Label nomor dan bentuk pada diagram kartu dipisahkan setelah bertumpuk pada pratinjau."
+  ],
+  "source_review_limits": "420 dasar berasal dari paket kelas5 yang sudah terkurasi. Seluruh prompt dan kunci dasar dibaca untuk pemetaan prasyarat; isi, urutan opsi, kunci, penjelasan, ID dan versi diikat ke sumber tanpa diedit. Pemeriksaan tambahan hitungan dan kedua gambar dasar dilakukan. Tidak mengklaim penulisan atau kurasi manual penuh baru seluruh opsi dasar.",
+  "limits": [
+    "Label sulit editorial memakai penalaran kasus FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "320 sulit memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Koding dan KA adalah mapel pilihan; delapan materi mengikuti urutan tahunan aplikasi, bukan bab nasional baku.",
+    "Simulasi program dan model dalam soal memiliki aturan eksplisit; bukan klaim perilaku semua produk AI atau platform pemrograman.",
+    "Aturan izin dan batas tugas dinyatakan dalam kasus; pembahasan bukan penetapan hukum umum atas hak cipta hasil AI.",
+    "Pilihan ganda melengkapi, tidak menggantikan, praktik proyek, pemrograman visual dan penggunaan AI yang didampingi.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial/03-pemrograman-visual-dengan-kondisi/gambar/blok-skor.png",
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "name": "blok-skor.png",
+      "sha256": "47f3419900f53fe78b6f8d7359b9d757cdbbec1b715b39dde4c912309d2b60f3"
+    }
+  ]
+}

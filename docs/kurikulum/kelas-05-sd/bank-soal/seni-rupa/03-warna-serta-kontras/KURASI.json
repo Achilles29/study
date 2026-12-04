@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "9172d71b73ee0d3b67c0064e7307e9a3f1998b998a538df6437e8d5a729bc337",
+  "alignment": "Warna serta kontras: hue, nilai, palet, model cat RYB yang dijelaskan, fokus, pemisahan bentuk dan akses pembacaan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-rupa/03-warna-serta-kontras/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "13e21efea408328a040bc4c2006a6c106d0b73aa2976c596629b86d2b2043cb2",
+      "expected_answer": "Q paling disukai semua pembaca",
+      "reason": "Keterbacaan pada uji terbatas berbeda dari selera universal.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "2bb97fe6eb1d5aa52df18523600699003c5cab6ae4fe560101a6de905411eb3f",
+      "expected_answer": "tambahkan simbol serta nama kategori yang berbeda",
+      "reason": "Informasi tidak bergantung hue saja, tetap terbaca pada abu-abu.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "4ae0ef99f66c45b437a07e7db33803cfc73b6d32995793e6b1dbc0d4eaf13da5",
+      "expected_answer": "biru–jingga",
+      "reason": "Model cat RYB eksplisit: merah+kuning jingga; biru-jingga berhadapan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "ac2d663de8da32a2c55a95f3b585d2040ce63c5e1c61bb8a0047659cbdbd11a0",
+      "expected_answer": "buat latar lebih terang",
+      "reason": "Objek gelap harus tetap; penyesuaian nilai latar langsung menguji pemisahan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "4f3ac58291b007d0662785b90c12e265976ce223e89286f835efc847c52b31b6",
+      "expected_answer": "palet serta variasi nilai dipilih; tanggapan pengamat dapat berbeda",
+      "reason": "Nama warna dan tujuan tidak menjamin emosi semua pengamat.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai pengamatan, ruang, warna, tradisi, desain, konstruksi, pameran serta kritik rupa sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, batas, arah, ukuran tampak, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan bentuk, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Perspektif serta warna/kontras ditulis baru seluruhnya agar tidak dipenuhi materi lain.",
+    "Syarat benda sebanding dan objek buram/bening ditegaskan; aturan dekat besar tidak digeneralisasi ke semua ukuran asli.",
+    "Satu kalimat titik hilang pada horizon diperjelas dan istilah yang tidak sesuai kegiatan rupa disesuaikan.",
+    "Butir bayangan dasar diperjelas untuk menghindari pertanyaan negatif dengan cakupan terlalu luas.",
+    "Diagram tiga tiang dipisah menjadi panel pembanding agar tidak disalahbaca sebagai satu konstruksi lanskap.",
+    "Panah pada ilustrasi draf dibuat tunggal dan jelas bertentangan dengan teks sesuai kasus kesalahan yang diminta."
+  ],
+  "limits": [
+    "Paket bukan 800 soal baru: 360 dasar memakai ID bersama tanpa perubahan isi.",
+    "Pilihan ganda adalah latihan pemahaman pendamping; panduan resmi mengutamakan unjuk kerja dan portofolio untuk asesmen keterampilan seni rupa.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar olimpiade tertentu.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka aplikasi."
+  ]
+}

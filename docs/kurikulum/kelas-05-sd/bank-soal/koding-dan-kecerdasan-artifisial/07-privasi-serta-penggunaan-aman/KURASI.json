@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "dfb370f175debd05d2e90dda50fb6e113cf7f4bbfbb884125980dd476da1e185",
+  "alignment": "Privasi dan penggunaan aman: minimisasi data, izin, pelaporan, verifikasi isi, bantuan KA, sumber dan publikasi aman.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial/07-privasi-serta-penggunaan-aman/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "7c107dae6e0ad4984e64de444db6ca6b2ff66f54a40857b1064b2f064b86acce",
+      "expected_answer": "kode rekaan dan pilihan buku saja",
+      "reason": "Tujuan hitung pilihan tidak memerlukan telepon dan alamat.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "37c4d481b6d17ba974e88f12f8bb75c89ea92092106eb8c7d286bb92fd0f3482",
+      "expected_answer": "B setelah ditinjau sesuai aturan kelas",
+      "reason": "B hanya memuat karya sendiri; A masih memuat wajah.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "b0cda3d41ad1026ee6ff3585a52d62005904584b3373f82ccc8eab831e169471",
+      "expected_answer": "lima pot diamati, tiga tercatat kering",
+      "reason": "Hanya itu data pengamatan; saran penyiraman bukan hasil ukur.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "96a9e5c6f1c207197f8446eb4557259c10997ca4a1d2d73fc5c8d284a691c15a",
+      "expected_answer": "Sabtu sesuai pengumuman resmi yang berlaku",
+      "reason": "Acuan resmi relevan, halaman tanaman tidak mendukung Jumat.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "24ad7107119808283bd71ab259714e34673ec7be3cf687145d015e6e4e5c60fb",
+      "expected_answer": "keluar melalui tombol Keluar dan minta pendamping meninjau penyimpanan sandi",
+      "reason": "Ketentuan eksplisit menyebut tutup tab belum mengakhiri sesi.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "f7bb7c7c51065eedeb5cc963c0b5536a5f83efaad5d16bda221cb0a59c59db3b",
+      "expected_answer": "hentikan penggunaan bagian itu dan minta pendamping meninjau",
+      "reason": "Label alat tidak menghilangkan dampak isi merendahkan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "97b61780dd8058a5c915074f2fed75097687839af400ad0fbe9010188c430258",
+      "expected_answer": "izin G untuk tujuan terbuka",
+      "reason": "Cakupan awal G hanya latihan kelas.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "0475a32725e2f58554eedf5c16b3be91b859d36cdaa3d02d23782085fe1b6981",
+      "expected_answer": "Lala memakai penjelasan lalu berkarya sendiri, Dodi menyalin jawaban yang tidak diizinkan",
+      "reason": "Kesesuaian jenis bantuan terhadap aturan, bukan label saja.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "0fe515c7d3cb343e713f2b3a42b788b49ccce3ee58de6c5af0f2d07f2db98ead",
+      "expected_answer": "belum menghilangkan informasi yang dapat menunjuk keluarga",
+      "reason": "Alamat dan telepon tetap pengenal meski nama diubah.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "ce225393c7d188ff54b7f65350288dc88a208afb2c0865c39a2ff875dee51e71",
+      "expected_answer": "perlu meninjau izin untuk tujuan baru itu",
+      "reason": "Izin kelas tertutup tidak menyatakan izin layanan luar.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "168ca65b2c6f9a65ef99fccdf736271717276d48ad15a771e7a50082e6c3850a",
+      "expected_answer": "data dari pengamatan Sari; KA membantu usulan tata letak",
+      "reason": "Pemisahan asal data dan bentuk bantuan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 5,
+      "question_sha256": "43b93bc411cc2f793da706fde0031bf061844dc7f3932fb98f0e4a81f56af0d2",
+      "expected_answer": "menjelaskan bantuan tetapi tidak membetulkan hari acara",
+      "reason": "Kredit alat tidak memperbaiki faktaJumat yang salah.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "10f1f9f03d5c4796af8e2093963fa944388c64fa6ae6e8d790a957c8031067fe",
+      "expected_answer": "belum cukup membuktikan sesi telah diakhiri menurut aturan",
+      "reason": "Penutupan tab bukan mekanisme keluar pada model.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "94ab7a7de4b1844af30c37a8267bc7b708c5f89f35eac163efaa0913c9437b82",
+      "expected_answer": "memberi kredit, tetapi tidak otomatis memperluas izin G",
+      "reason": "Izin terbatas berbeda dari atribusi.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "7ddfcc6436a3c362bd2513256a5499669f39cef90ebd473d62921f4f00cbbbeb",
+      "expected_answer": "belum, bagian yang harus dikerjakan sendiri tetap perlu diperbaiki sesuai arahan guru",
+      "reason": "Pengakuan bantuan tidak mengubah batas pengerjaan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai dekomposisi, algoritma, kondisi, program visual, data, KA, privasi serta pengembangan proyek sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; diagram hubungan, denah, blok, tabel uji, contoh klasifikasi, izin dan keadaan permainan dicocokkan dengan konteks.",
+    "Aturan, legenda serta keadaan awal disebut; urutan peristiwa, perubahan nilai, batas kondisi, kecukupan data dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dua dasar dengan salah ketik P ada diganti baru tanpa mengubah sumber.",
+    "Keadaan awal skor pada kasus Ulang dinyatakan eksplisit untuk soal perbandingan tanpa reset.",
+    "Kasus percabangan awal diganti stok dan antrean agar tidak mengulang soal dasar merah-bulat.",
+    "Karakter tak terlihat pada satu pengecoh dihapus.",
+    "Pengecoh gerak/putar yang dapat dibaca sebagai efek sah diganti agar satu jawaban tetap jelas.",
+    "Sebanyak 61 set pengecoh baru ditinjau agar tetap berkaitan dengan konsep yang diuji."
+  ],
+  "limits": [
+    "358 butir dasar digunakan bersama dari pengayaan pradasar kelas 4 yang relevan, isi tetap; bukan 800 butir baru.",
+    "Label sulit editorial belum kalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Pemrograman visual dan proyek mengikuti delapan topik aplikasi; bukan klaim pembagian bab nasional atau seluruh CP dua tahun Fase C tercakup.",
+    "Aturan blok/simulasi disebut di soal; model sederhana bukan cara semua KA bekerja.",
+    "Praktik membuat program, proyek nyata dan penilaian proses tetap diperlukan.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka."
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "pjok",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "bea357f417472a9dc0a3e77d709b4e3575cc6b2bc1a14371264b4eaf88968c97",
+  "alignment": "Atletik: lari, estafet, lompat, lempar, mutu teknik dan pencatatan kemajuan yang sebanding.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/pjok/04-atletik-dan-pencatatan-kemajuan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "lintasan berubah",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "menyelaraskan waktu",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "mengurangi laju",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "arah dan sektor",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "ritme langkah",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "titik mulai",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "jenis benda",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "kebutuhan keterampilan",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "pjok",
+      "material": 4,
+      "case": 6,
+      "offset": 3,
+      "expected": "satu lari",
+      "reason": "Two stopwatches time one run with different start procedures; no before-after improvement.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/pjok/04-atletik-dan-pencatatan-kemajuan/gambar/pjok-04-diagram.png",
+      "subject": "pjok",
+      "material": 4,
+      "name": "pjok-04-diagram.png",
+      "sha256": "680abd4448a7a3f339d336288007f62df55d7cebd51c1421b3e3b1e8d4f620f9"
+    }
+  ]
+}

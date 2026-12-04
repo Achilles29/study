@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "be78ebd40c21a6c6519b4376059a67d65610e0fb51ad1eff6b2d89d24011557a",
+  "alignment": "Sistem komputasi: hubungan perangkat, program, data, manusia, masukan/proses/keluaran, batas tugas dan solusi pencatatan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/01-sistem-komputasi-dan-pemecahan-masalah/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "e4381d60c1f391cb971e799611bae6f153e86da1663512b5d7ed7695e217016c",
+      "expected_answer": "tampilkan judul dan ketersediaan, batasi catatan peminjam untuk petugas berizin",
+      "reason": "Kebutuhan umum tidak memerlukan riwayat pribadi.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "37027ba140b0823b7ad69487028ee7100292c0b070b5b31f805427dd5b8ef00f",
+      "expected_answer": "rekam dan simpan di P, lalu pindahkan salinan ke Q untuk didengar",
+      "reason": "Masukan dan simpan di P, keluaran suara di Q.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "970b5857234a20b25bbc31f6f96f67cd8ab068a715c32174f283e637912860e4",
+      "expected_answer": "angka masukan B sudah berbeda dari jumlah sebenarnya",
+      "reason": "4+8=12 benar terhadap masukan, tetapi B nyata6.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "3be23956ee70928dba1010ec9a1b5744b33040a07b55533d434a8a599af9c69f",
+      "expected_answer": "membaca salinan lokal dan menyiapkan koreksi yang disimpan di P",
+      "reason": "Kemampuan lokal tetap tersedia tanpa jaringan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "590a21dabbeb7278ead672d324fab9e3367de30e95ecf8290bc179c93f0c1e40",
+      "expected_answer": "aturan atau masukan pemilihan foto pada program",
+      "reason": "Foto benar tersimpan, layar menampilkan pilihan program dengan tepat.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "9fc8d5e1ab861dac75176f265a0d2b7471959e31a40f61dcbb5f61f5aa8bec85",
+      "expected_answer": "P",
+      "reason": "P menyimpan nilai dan waktu yang diperlukan untuk perbandingan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "5186f4a86763d8520b0574dec0602f6854b228b090315eb8763711b8e96b15f6",
+      "expected_answer": "C",
+      "reason": "C satu-satunya rancangan memuat tombol, layar dan speaker.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "39a059a2917cb53eb7a15e9369ff1f9d338d1b3d622c4840e65f2c3f5241f215",
+      "expected_answer": "belum mencocokkan angka masukan dengan catatan hitung",
+      "reason": "Pemeriksaan hitung tidak mencakup salah penyalinan7 menjadi1.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "2100007ce9d5dcb252d43fe629a3897245e02145aaba131cabc8cb7046523a95",
+      "expected_answer": "masukkan 4 serta 6 yang sudah diperiksa, lalu cocokkan hasil dengan 10",
+      "reason": "Nilai sumber benar dijadikan masukan pembanding tahap penjumlahan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "70cf15d9d9f108d711607393833ca089f77ab77defbcaeff724de675c04e1e1c",
+      "expected_answer": "menyimpan perubahan setelah koreksi",
+      "reason": "Simpan eksplisit diperlukan; layar10 tidak mengubah simpanan12 sendiri.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "75ab5bd01d5edde8d2985751b8a6d9fa847c34b516ec2a46166dc4ed6ae59d75",
+      "expected_answer": "A atau C",
+      "reason": "Tanpa bunyi wajib, dua rancangan berlatar layar mencukupi.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai sistem, kolaborasi berkas, evaluasi sumber, representasi data, layanan/identitas, keamanan, desain serta dampak sosial sesuai materi.",
+    "Sebelas gambar berbeda dibuka; alur, cabang versi, asal informasi, piktogram, jaringan, jalur konfirmasi, urutan serta skor minat dicocokkan dengan konteks.",
+    "Aturan model dan legenda disebut; kebutuhan fungsi, penyerahan versi, cakupan bukti, satuan, hak/izin dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

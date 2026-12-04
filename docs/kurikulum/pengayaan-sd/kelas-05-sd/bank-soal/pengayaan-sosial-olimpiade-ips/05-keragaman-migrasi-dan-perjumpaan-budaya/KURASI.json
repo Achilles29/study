@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "fead668b4a661edc94f34b5d30a70514f356ca29290bafa49315d9c3641bc112",
+  "alignment": "Keragaman, migrasi dan perjumpaan budaya: perpindahan tempat tinggal, pertukaran, perubahan serta pengalaman berbagai pihak.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sosial-olimpiade-ips/05-keragaman-migrasi-dan-perjumpaan-budaya/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "4328d5b961e9223a19676f0f53dc40450125a0ebf03a448754cfff1cff1bf060",
+      "expected_answer": "Rina",
+      "reason": "Hanya Rina mengubah tempat tinggal untuk menetap menurut definisi model.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "8c12b61808490b66fbbcd24d3cef4a8eb146922f328ddd38ce09092e608d2d5f",
+      "expected_answer": "108",
+      "reason": "100+12−7+4−1.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "aeaac8236fa620a559a2751753db5595511b03323d3349f3d3a166534e796ef6",
+      "expected_answer": "perjumpaan dapat menghasilkan penyesuaian dari beberapa sumber",
+      "reason": "UnsurikatanAdanpeganganB digabung, bukan seluruhbudaya disamakan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "82ba82383794956ff30550db91ed7dd3442a252d4da9ffe62c612a64332e47a1",
+      "expected_answer": "seseorang dapat memakai beberapa bahasa sesuai konteks",
+      "reason": "Rumah danperjumpaan punya kebutuhanbahasa berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "5aeb26b55fbfa454cf00d95def64818cd657ac79b75611c5facd44abd9c0cb44",
+      "expected_answer": "manfaat dan beban dapat berbeda menurut peran serta lokasi",
+      "reason": "Penjualan naik tidak menghapus biaya dan gangguan akses pihaklain.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "60c459e1ed22c2dfcb0a774a6ec5d035fbeb41bec40620485f14da2db518a462",
+      "expected_answer": "akses terhadap informasi yang dapat dipahami",
+      "reason": "Masalahbentukpenyampaian, bukan cap kemampuan seluruhkeluarga.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "e4d6dadab316d9021d7307427927ef9825d92a737ba63767153d2a4ab3d5c738",
+      "expected_answer": "terdapat variasi aturan dari sumber belajar yang berbeda",
+      "reason": "Nama sama tidak menetapkan aturan atau asal paling awal.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "84855098e285f615e1e04c6ac00cfb345d8b12494103b25f74c1e2a5d6aa55c9",
+      "expected_answer": "3 peristiwa,2 orang",
+      "reason": "Adua kali, Bsatu kali; identitas tetap.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "dc39ba69cfe4ac180242e5eecbc09ed0992277ea06bb8230d2a38e0f4c592e78",
+      "expected_answer": "5 orang",
+      "reason": "Migrasi12−7terpisahdarinaturalkelahiran4−kematian1.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "50f875b04c020b610e050df43b779982e12fece892f4f0739f9b49a5ea215f33",
+      "expected_answer": "1 orang",
+      "reason": "HanyaBtinggaldiQpadaakhir.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 5,
+      "question_sha256": "9f2e65a801bef6682b8287fbaf38979f8c256c9c0afeaf6431f5c718aea43d2f",
+      "expected_answer": "A yang sama dapat tercatat pada beberapa jenis atau tahap peristiwa",
+      "reason": "TigaarusmemuatAduakalibukanorangketiga.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "417 dasar yang relevan dipilih dari paket sosial terbit dan dipertahankan dengan ID serta isi sumber; asal lebih awal tetap tercatat.",
+    "383 butir baru ditelaah saat penulisan dan kurasi; bukti praaksara, fakta sejarah versus ilustrasi, migrasi, peran ekonomi dan batas simpulan diperiksa.",
+    "Sebelas gambar berbeda dibuka dan dicocokkan dengan teks, angka, label dan kunci.",
+    "Seluruh 800 butir ekspor diikat ke sumber; 96 pemeriksaan terarah dan 42 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat lama dengan P ada dikeluarkan dan diganti baru, tanpa mengubah sumber bersama.",
+    "Masyarakat praaksara seluruhnya baru; fakta sejarah Indonesia dibedakan dari kartu atau kasus rekaan.",
+    "Kasus migrasi diperbaiki: tiga perpindahan dari dua orang tidak disamakan dengan dua kedatangan yang memang dapat berasal dari dua orang berbeda.",
+    "Pertanyaan kotak sesudah perbaikan diperjelas agar menanyakan kekurangan kini, bukan seluruh tambahan dari keadaan awal.",
+    "Pengertian praaksara diperjelas menjadi sebelum penggunaan tulisan, bukan meninggalkan penggunaan tulisan.",
+    "Pengecoh tak relevan, spasi angka serta rujukan urutan kesukaan diperbaiki; rujukan itu tidak diarahkan ke posisi opsi.",
+    "Kotak peristiwa1945 yang mendekati tepi gambar digeser agar seluruh bingkai dan label terlihat."
+  ],
+  "limits": [
+    "417 dasar dipakai bersama tanpa perubahan, bukan800 butir baru.",
+    "Pengayaan melengkapi dimensi sosial IPAS, bukan penetapan mata pelajaran wajib baru.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau kisi-kisi seleksi olimpiade tertentu.",
+    "Kasus rekaan, skema letak serta urutan sumber tidak menjadi arsip sejarah nyata atau peta navigasi.",
+    "Kegiatan investigasi, wawancara dengan persetujuan, penalaran terbuka dan penilaian proses tetap diperlukan.",
+    "Integritas data dan model terpilih tidak menjamin ketiadaan mutlak kekeliruan semantik atau bahwa semua antarmuka sudah diuji."
+  ]
+}

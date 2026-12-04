@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-23",
+  "official_guides": {
+    "musik": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+      "sha256": "6473194b6a884d8677e24d5e3f8efc7d3d2d76ad18b05c868e1caf0cb8bea9bf",
+      "bytes": 6422486,
+      "reviewed": "CP Fase C pada teks splitlines667–699; materi nada/irama/melodi1805–1834 serta notasi1996–2013. Beberapa contoh kontekstual juga dibaca; bukan seluruh panduan."
+    },
+    "rupa": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf",
+      "sha256": "8963bfbabdcc04c5f739a9da8639258120b14d0471472ddf3c86b4df798ccfd1",
+      "bytes": 18753006,
+      "reviewed": "CP Fase C splitlines573–605; unsur/prinsip1738–1771 serta bagian eksplorasi bahan, kolase, model dan pameran. Tidak mengadopsi seluruh daftar aktivitas sebagai kewajiban kelas6."
+    },
+    "tari": {
+      "url": "https://repositori.kemendikdasmen.go.id/33632/1/21.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Tari_12_09_2025_Revisi%203.pdf",
+      "sha256": "bb363b5c4edcaa32e6487b913c87d035690e06af0d96fa79d51b378ea1c17051",
+      "bytes": 10930869,
+      "reviewed": "CP Fase C splitlines725–759; kajian bentuk penyajian1478–1518 dan bagian desain kelompok. Pembedaan hadap/lintasan, waktu/tenaga serta susunan kelompok mengikuti pengembangan aplikasi."
+    }
+  },
+  "sources_read": [
+    {
+      "url": "https://asia-archive.si.edu/essays/article-hynson/",
+      "used": "Smithsonian, bagian Indonesian Angklung paragraf35–46: tabung/bingkai bambu, cara goyang, ragam penyetelan serta permainan pergiliran. Tidak mengklaim semua angklung hanya satu tinggi; pembagian satu nada dinyatakan khusus perangkat latihan."
+    },
+    {
+      "url": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/lesson-plans/batik-textile-connections-from-china-to-today/",
+      "used": "Smithsonian, Background/Vocabulary tentang prinsip perintang tekstil Tiongkok serta contoh krayon-kertas. Halaman berlabel middle/high school; hanya fakta teknik diambil dan disesuaikan, bukan seluruh kegiatan dianggap standar SD. Tidak meminta murid memakai malam panas."
+    },
+    {
+      "url": "https://www.indonesia.travel/id/id/destination/sumatra/aceh/saman-dance",
+      "used": "Halaman resmi pariwisata, bagian asal Gayo/Aceh serta hubungan tepuk, tubuh dan syair. Tidak menyalin klaim pencipta tunggal, tanggal atau jumlah penari sebagai aturan semua penyajian."
+    }
+  ],
+  "access_notes": [
+    "Tiga panduan resmi berhasil diunduh dan diekstrak; hash dicatat. Bagian yang disebut dibaca, bukan seluruh panduan.",
+    "Python splitlines memperlakukan form-feed sebagai batas baris; rentang pembacaan CP diperiksa dengan cara itu agar tidak salah mengambil bagian Fase D.",
+    "Halaman UNESCO angklung, batik dan Saman serta variasi tautannya meminta JavaScript/verifikasi. Tidak mengklaim membaca isi penuh; sumber konsep yang benar-benar terbuka dicatat terpisah.",
+    "Kelas/semester mengikuti rancangan tahunan Project Pintar yang mengembangkan Fase C kelas5–6, bukan bab nasional baku.",
+    "Notasi, legenda dan acuan arah khusus dijelaskan dalam soal; motif serta diagram baru dibuat untuk latihan ini, bukan salinan lagu atau karya visual dari sumber."
+  ],
+  "scope": {
+    "materials": 24,
+    "questions": 2400,
+    "new": 1110,
+    "shared": 1290,
+    "new_hard_cases": 192,
+    "new_hard_questions": 960,
+    "date": "2026-11-23"
+  }
+}

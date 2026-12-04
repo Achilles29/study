@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-27",
+  "downloaded_sources": {
+    "kka": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/33.%20Final%20Panduan%20Mata%20Pelajaran%20Panduan%20Mata%20Pelajaran%20Koding%20dan%20Kecerdasan%20Artifisial_12_Sep_2025_revisi%203.pdf",
+      "sha256": "a46d9fc35dac5f7982c0fde1340d8c2a91099e15cc84568c42693c383fde77c3",
+      "bytes": 6716002,
+      "file": "/tmp/sd6-stage9-research-kka.pdf",
+      "format": "pdf"
+    },
+    "cp": {
+      "url": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+      "sha256": "f8e5f478de4dc1790bfc800104135f992c8fe6cb2d8f770f46b616932a2aec34",
+      "bytes": 14936309,
+      "file": "/tmp/sd6-stage9-research-cp.pdf",
+      "format": "pdf"
+    },
+    "scratch": {
+      "url": "https://www.scratchfoundation.org/learn/learning-library/debugging",
+      "sha256": "9c2675c60e69845b5de6ca67c09f9f021313945d3a1391db8be4e546e8cc63af",
+      "bytes": 120052,
+      "file": "/tmp/sd6-stage9-research-scratch.html",
+      "format": "html"
+    },
+    "split": {
+      "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+      "sha256": "7d0d68f3d73d35f48c3b7a6c728054f6bc36a4dd2e18551270ac3ae9f25167d6",
+      "bytes": 155568,
+      "file": "/tmp/sd6-stage9-research-split.html",
+      "format": "html"
+    },
+    "bias": {
+      "url": "https://developers.google.com/machine-learning/crash-course/fairness/evaluating-for-bias",
+      "sha256": "7081c8b21f175c1a084c20eed6b1620544321ad9cec6cc164fd2453aeacb474e",
+      "bytes": 145467,
+      "file": "/tmp/sd6-stage9-research-bias.html",
+      "format": "html"
+    },
+    "unesco": {
+      "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research?hub=66973",
+      "sha256": "d1f9c0ef1e1a8436c1c91493ca6465b21e66bba948f35a3e0c9962b1a7f13df0",
+      "bytes": 189142,
+      "file": "/tmp/sd6-stage9-research-unesco.html",
+      "format": "html"
+    },
+    "cisa": {
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf",
+      "sha256": "c98f28c0bd11d9b23381c91a24dd8f5678c6c746b6f5e867476bf308abe980fa",
+      "bytes": 73682,
+      "file": "/tmp/sd6-stage9-research-cisa.html",
+      "format": "html",
+      "resolved_url": "https://www.cisa.gov/topics/cybersecurity-best-practices",
+      "read_scope": "Requested tip-sheet URL redirected to HTML Cybersecurity Best Practices; introductory cyber-hygiene section read, not a PDF. No claim full tip sheet read."
+    },
+    "faq": {
+      "url": "https://kodingka.kemendikdasmen.go.id/soal-sering-ditanya/",
+      "sha256": "6620d9692aa42ff5fbfd3cae07dd87943fad97fc64e4db5cc8e48c5531eb83d3",
+      "bytes": 74902,
+      "file": "/tmp/sd6-stage9-research-faq.html",
+      "format": "html"
+    }
+  },
+  "read_scopes": {
+    "kka": "Extracted lines701–746: four FaseC elements;1135–1265: grade5/6mapping;1419–1484: contextual AI/algorithm examples. Entire PDF not claimed read.",
+    "cp": "Extracted lines12420–12520: elements and FaseC CP; later FaseD distinguished. Enrichment is an editorial extension, not a claim all detail compulsory in grade6.",
+    "scratch": "Definition and linked-resource description body: sequence, events, conditionals, data and iterative debugging. Linked guides/videos not claimed opened.",
+    "split": "Full main article Training,validation,and test sets through exercises; independent test, repeated-use wear, duplicates, changing real-world conditions. Advanced ML math omitted; scenarios simplified with explicit assumptions.",
+    "bias": "Main body aggregate metrics can mask minority-subset failures. Later demographic-parity/equality pages not opened; no universal fairness formula claimed.",
+    "unesco": "Main article Towards a human-centered approach through six guide objectives; privacy, appropriate independence, validation and human agency. Full48pagebook not downloaded/read; no product age rule inferred.",
+    "cisa": "Requested tip-sheet URL redirected to HTML Cybersecurity Best Practices; introductory cyber-hygiene section read, not a PDF. No claim full tip sheet read.",
+    "faq": "Official FAQ body: grade5/6optional status and ethical contextual/project learning. Transitional/outdated wording and hardware figures not used as current universal requirements."
+  },
+  "mapping": {
+    "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+    "grade": "sd_6",
+    "topics": 8,
+    "semester1": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "semester2": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "new": 471,
+    "shared": 329,
+    "source_grade": "sd_5",
+    "source_topic_by_target": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "7": 7,
+      "8": 8
+    },
+    "source_selected": {
+      "1": "30easy+30medium",
+      "2": "30easy+29medium;source#43excluded",
+      "3": "30easy",
+      "4": "30easy+30medium",
+      "7": "30easy+30medium",
+      "8": "30easy+30medium"
+    },
+    "new_basic": "1medium unit2;30medium unit3;30easy+30medium each units5/6",
+    "all_hard_new": 320,
+    "hard_contexts": 64,
+    "exact_id_and_normalized_prompt_overlap_with_11200_old_grade6_scopes": 0
+  },
+  "limits": [
+    "Supports national optional KKA FaseC; eight annual enrichment chapters are ProjectPintar editorial sequence, not separate compulsory subject or official competition syllabus.",
+    "Model values, policy thresholds, permission agreements, costs and outcomes are explicitly fictional. Scores are not probabilities unless calibrated; no such calibration claimed.",
+    "Unplugged or accompanied simulations; no child accounts, sensitive student data or independent high-impact decisions requested.",
+    "330published foundations retain identity/version/content. Mapping and targeted reread are not a new manual option-by-option audit of every shared item."
+  ]
+}

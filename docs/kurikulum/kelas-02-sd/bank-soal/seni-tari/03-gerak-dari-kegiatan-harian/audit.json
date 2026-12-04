@@ -1,0 +1,81 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "bb061fca5a0d5930c7a513c0211a4af4f95b45c8c61347e92b1df51f0cc70b8d",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "A": 25,
+    "D": 25,
+    "B": 25,
+    "C": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "sha256_csv": "76277aab66e95a464c3760820f829c67fd3f60fba61d672d4868e23e1c73192a",
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    10,
+    11,
+    27,
+    32,
+    35,
+    55,
+    73,
+    82,
+    89,
+    92,
+    98,
+    99
+  ],
+  "final_precision_reread": [
+    11,
+    89
+  ],
+  "image_references": {
+    "3": [
+      "03-adegan-berkebun.png"
+    ],
+    "8": [
+      "03-adegan-berkebun.png"
+    ],
+    "15": [
+      "03-adegan-berkebun.png"
+    ],
+    "32": [
+      "03-adegan-berkebun.png"
+    ],
+    "42": [
+      "03-adegan-berkebun.png"
+    ],
+    "52": [
+      "03-adegan-berkebun.png"
+    ],
+    "69": [
+      "03-adegan-berkebun.png"
+    ],
+    "81": [
+      "03-adegan-berkebun.png"
+    ]
+  },
+  "sha256_images": {
+    "03-adegan-berkebun.png": "9ea9bc883618305a2c4cf39088b0ba3a248808d97e1521d8e360a51edb0ccb24"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 15
+  },
+  "notes": [
+    "PNG final dibuka pada ukuran asli dan delapan rujukan cocok.",
+    "Lima soal sulit diganti secara substantif untuk konvers pernyataan, versi bidang, keputusan ya/tidak, pemilihan/prasyarat, dan ketahanan ketika satu paket tak terlihat.",
+    "Urutan adegan pada gambar merupakan cerita kelas yang dinyatakan dalam soal, bukan aturan universal penanaman."
+  ],
+  "limitations": "Kurasi penulis dan kasus model terbatas; belum kalibrasi kesulitan empiris atau sertifikasi olimpiade resmi."
+}

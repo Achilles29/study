@@ -1,0 +1,1502 @@
+[
+  {
+    "number": 1,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor persekutuan",
+    "proof": {
+      "expression": "max(d for d in range(1,25)if 24%d==36%d==0)",
+      "expected": "12",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 2,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "paket terbanyak",
+    "proof": {
+      "expression": "max(d for d in range(1,25)if 24%d==36%d==0)",
+      "expected": "12",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 3,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "panjang potongan",
+    "proof": {
+      "expression": "max(d for d in range(1,25)if 24%d==36%d==0)",
+      "expected": "12",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 4,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "isi paket",
+    "proof": {
+      "expression": "24//max(d for d in range(1,25)if 24%d==36%d==0)",
+      "expected": "2",
+      "unit": " buku",
+      "format": "default"
+    }
+  },
+  {
+    "number": 5,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak faktor bersama",
+    "proof": {
+      "expression": "sum(24%d==36%d==0 for d in range(1,25))",
+      "expected": "6",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 6,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pecahan paling sederhana",
+    "proof": {
+      "expression": "max(d for d in range(1,25)if 24%d==36%d==0)",
+      "expected": "12",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 7,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor persekutuan",
+    "proof": {
+      "expression": "max(d for d in range(1,33)if 32%d==48%d==0)",
+      "expected": "16",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 8,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "paket terbanyak",
+    "proof": {
+      "expression": "max(d for d in range(1,33)if 32%d==48%d==0)",
+      "expected": "16",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 9,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "panjang potongan",
+    "proof": {
+      "expression": "max(d for d in range(1,33)if 32%d==48%d==0)",
+      "expected": "16",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 10,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "isi paket",
+    "proof": {
+      "expression": "32//max(d for d in range(1,33)if 32%d==48%d==0)",
+      "expected": "2",
+      "unit": " buku",
+      "format": "default"
+    }
+  },
+  {
+    "number": 11,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak faktor bersama",
+    "proof": {
+      "expression": "sum(32%d==48%d==0 for d in range(1,33))",
+      "expected": "5",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 12,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pecahan paling sederhana",
+    "proof": {
+      "expression": "max(d for d in range(1,33)if 32%d==48%d==0)",
+      "expected": "16",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 13,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor persekutuan",
+    "proof": {
+      "expression": "max(d for d in range(1,43)if 42%d==70%d==0)",
+      "expected": "14",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 14,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "paket terbanyak",
+    "proof": {
+      "expression": "max(d for d in range(1,43)if 42%d==70%d==0)",
+      "expected": "14",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 15,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "panjang potongan",
+    "proof": {
+      "expression": "max(d for d in range(1,43)if 42%d==70%d==0)",
+      "expected": "14",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 16,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "isi paket",
+    "proof": {
+      "expression": "42//max(d for d in range(1,43)if 42%d==70%d==0)",
+      "expected": "3",
+      "unit": " buku",
+      "format": "default"
+    }
+  },
+  {
+    "number": 17,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak faktor bersama",
+    "proof": {
+      "expression": "sum(42%d==70%d==0 for d in range(1,43))",
+      "expected": "4",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 18,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pecahan paling sederhana",
+    "proof": {
+      "expression": "max(d for d in range(1,43)if 42%d==70%d==0)",
+      "expected": "14",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 19,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor persekutuan",
+    "proof": {
+      "expression": "max(d for d in range(1,55)if 54%d==72%d==0)",
+      "expected": "18",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 20,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "paket terbanyak",
+    "proof": {
+      "expression": "max(d for d in range(1,55)if 54%d==72%d==0)",
+      "expected": "18",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 21,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "panjang potongan",
+    "proof": {
+      "expression": "max(d for d in range(1,55)if 54%d==72%d==0)",
+      "expected": "18",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 22,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "isi paket",
+    "proof": {
+      "expression": "54//max(d for d in range(1,55)if 54%d==72%d==0)",
+      "expected": "3",
+      "unit": " buku",
+      "format": "default"
+    }
+  },
+  {
+    "number": 23,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak faktor bersama",
+    "proof": {
+      "expression": "sum(54%d==72%d==0 for d in range(1,55))",
+      "expected": "6",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 24,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pecahan paling sederhana",
+    "proof": {
+      "expression": "max(d for d in range(1,55)if 54%d==72%d==0)",
+      "expected": "18",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 25,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor persekutuan",
+    "proof": {
+      "expression": "max(d for d in range(1,61)if 60%d==84%d==0)",
+      "expected": "12",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 26,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "paket terbanyak",
+    "proof": {
+      "expression": "max(d for d in range(1,61)if 60%d==84%d==0)",
+      "expected": "12",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 27,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "panjang potongan",
+    "proof": {
+      "expression": "max(d for d in range(1,61)if 60%d==84%d==0)",
+      "expected": "12",
+      "unit": " cm",
+      "format": "default"
+    }
+  },
+  {
+    "number": 28,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "isi paket",
+    "proof": {
+      "expression": "60//max(d for d in range(1,61)if 60%d==84%d==0)",
+      "expected": "5",
+      "unit": " buku",
+      "format": "default"
+    }
+  },
+  {
+    "number": 29,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak faktor bersama",
+    "proof": {
+      "expression": "sum(60%d==84%d==0 for d in range(1,61))",
+      "expected": "6",
+      "unit": " bilangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 30,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pecahan paling sederhana",
+    "proof": {
+      "expression": "max(d for d in range(1,61)if 60%d==84%d==0)",
+      "expected": "12",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 31,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "tiga jenis barang",
+    "proof": {
+      "expression": "(36+48+60)//max(d for d in range(1,37)if 36%d==48%d==60%d==0)",
+      "expected": "12",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 32,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "jumlah potongan",
+    "proof": {
+      "expression": "(36+48)//gcd(36,48)",
+      "expected": "7",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 33,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pilihan kelompok",
+    "proof": {
+      "expression": "sum(36%d==48%d==0 and d>=3 for d in range(1,37))",
+      "expected": "4",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 34,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ubin persegi",
+    "proof": {
+      "expression": "(36//gcd(36,48))*(48//gcd(36,48))",
+      "expected": "12",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 35,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa sama",
+    "proof": {
+      "expression": "max(d for d in range(1,37)if 36%d==48%d==0)",
+      "expected": "12",
+      "unit": " kelereng",
+      "format": "default"
+    }
+  },
+  {
+    "number": 36,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor di bawah batas",
+    "proof": {
+      "expression": "max(d for d in range(1,12)if 36%d==48%d==0)",
+      "expected": "6",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 37,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "tiga jenis barang",
+    "proof": {
+      "expression": "(42+56+70)//max(d for d in range(1,43)if 42%d==56%d==70%d==0)",
+      "expected": "12",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 38,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "jumlah potongan",
+    "proof": {
+      "expression": "(42+56)//gcd(42,56)",
+      "expected": "7",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 39,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pilihan kelompok",
+    "proof": {
+      "expression": "sum(42%d==56%d==0 and d>=4 for d in range(1,43))",
+      "expected": "2",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 40,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ubin persegi",
+    "proof": {
+      "expression": "(42//gcd(42,56))*(56//gcd(42,56))",
+      "expected": "12",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 41,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa sama",
+    "proof": {
+      "expression": "max(d for d in range(1,43)if 42%d==56%d==0)",
+      "expected": "14",
+      "unit": " kelereng",
+      "format": "default"
+    }
+  },
+  {
+    "number": 42,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor di bawah batas",
+    "proof": {
+      "expression": "max(d for d in range(1,14)if 42%d==56%d==0)",
+      "expected": "7",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 43,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "tiga jenis barang",
+    "proof": {
+      "expression": "(48+72+96)//max(d for d in range(1,49)if 48%d==72%d==96%d==0)",
+      "expected": "9",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 44,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "jumlah potongan",
+    "proof": {
+      "expression": "(48+72)//gcd(48,72)",
+      "expected": "5",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 45,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pilihan kelompok",
+    "proof": {
+      "expression": "sum(48%d==72%d==0 and d>=5 for d in range(1,49))",
+      "expected": "4",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 46,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ubin persegi",
+    "proof": {
+      "expression": "(48//gcd(48,72))*(72//gcd(48,72))",
+      "expected": "6",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 47,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa sama",
+    "proof": {
+      "expression": "max(d for d in range(1,49)if 48%d==72%d==0)",
+      "expected": "24",
+      "unit": " kelereng",
+      "format": "default"
+    }
+  },
+  {
+    "number": 48,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor di bawah batas",
+    "proof": {
+      "expression": "max(d for d in range(1,24)if 48%d==72%d==0)",
+      "expected": "12",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 49,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "tiga jenis barang",
+    "proof": {
+      "expression": "(54+81+108)//max(d for d in range(1,55)if 54%d==81%d==108%d==0)",
+      "expected": "9",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 50,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "jumlah potongan",
+    "proof": {
+      "expression": "(54+81)//gcd(54,81)",
+      "expected": "5",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 51,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pilihan kelompok",
+    "proof": {
+      "expression": "sum(54%d==81%d==0 and d>=6 for d in range(1,55))",
+      "expected": "2",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 52,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ubin persegi",
+    "proof": {
+      "expression": "(54//gcd(54,81))*(81//gcd(54,81))",
+      "expected": "6",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 53,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa sama",
+    "proof": {
+      "expression": "max(d for d in range(1,55)if 54%d==81%d==0)",
+      "expected": "27",
+      "unit": " kelereng",
+      "format": "default"
+    }
+  },
+  {
+    "number": 54,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor di bawah batas",
+    "proof": {
+      "expression": "max(d for d in range(1,27)if 54%d==81%d==0)",
+      "expected": "9",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 55,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "tiga jenis barang",
+    "proof": {
+      "expression": "(60+90+150)//max(d for d in range(1,61)if 60%d==90%d==150%d==0)",
+      "expected": "10",
+      "unit": " kartu",
+      "format": "default"
+    }
+  },
+  {
+    "number": 56,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "jumlah potongan",
+    "proof": {
+      "expression": "(60+90)//gcd(60,90)",
+      "expected": "5",
+      "unit": " potongan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 57,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pilihan kelompok",
+    "proof": {
+      "expression": "sum(60%d==90%d==0 and d>=7 for d in range(1,61))",
+      "expected": "3",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 58,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ubin persegi",
+    "proof": {
+      "expression": "(60//gcd(60,90))*(90//gcd(60,90))",
+      "expected": "6",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 59,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa sama",
+    "proof": {
+      "expression": "max(d for d in range(1,61)if 60%d==90%d==0)",
+      "expected": "30",
+      "unit": " kelereng",
+      "format": "default"
+    }
+  },
+  {
+    "number": 60,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "faktor di bawah batas",
+    "proof": {
+      "expression": "max(d for d in range(1,30)if 60%d==90%d==0)",
+      "expected": "15",
+      "unit": " paket",
+      "format": "default"
+    }
+  },
+  {
+    "number": 61,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "menentukan pembagi dari sisa",
+    "proof": {
+      "expression": "max(d for d in range(3,84)if 83%d==119%d==2)",
+      "expected": "9",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 62,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "max(d for d in range(5,39)if 38%d==2 and 64%d==4)",
+      "expected": "12",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 63,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa belum diketahui",
+    "proof": {
+      "expression": "max(d for d in range(1,103)if 42%d==66%d==102%d)",
+      "expected": "12",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 64,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pasangan FPB-KPK",
+    "proof": {
+      "expression": "next(b for a in range(1,51)for b in range(a+1,51)if a+b==51 and gcd(a,b)==3 and lcm(a,b)==180)",
+      "expected": "36",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 65,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak pasangan",
+    "proof": {
+      "expression": "sum(gcd(a,b)==6 for a in range(1,48)for b in range(a+1,48)if a+b==48)",
+      "expected": "2",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 66,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "dua batas paket",
+    "proof": {
+      "expression": "sum(84%d==126%d==0 and(84+126)//d<=21 for d in range(1,43))",
+      "expected": "3",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 67,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ukuran persegi kedua",
+    "proof": {
+      "expression": "min((48//d)*(72//d)for d in range(1,24)if 48%d==72%d==0)",
+      "expected": "24",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 68,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "penambahan sama",
+    "proof": {
+      "expression": "next(x for x in range(1,100)if gcd(35+x,50+x)>=10)",
+      "expected": "10",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 69,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "menentukan pembagi dari sisa",
+    "proof": {
+      "expression": "max(d for d in range(3,95)if 94%d==130%d==2)",
+      "expected": "4",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 70,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "max(d for d in range(5,57)if 56%d==2 and 94%d==4)",
+      "expected": "18",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 71,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa belum diketahui",
+    "proof": {
+      "expression": "max(d for d in range(1,127)if 54%d==90%d==126%d)",
+      "expected": "36",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 72,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pasangan FPB-KPK",
+    "proof": {
+      "expression": "next(b for a in range(1,68)for b in range(a+1,68)if a+b==68 and gcd(a,b)==4 and lcm(a,b)==240)",
+      "expected": "48",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 73,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak pasangan",
+    "proof": {
+      "expression": "sum(gcd(a,b)==7 for a in range(1,56)for b in range(a+1,56)if a+b==56)",
+      "expected": "2",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 74,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "dua batas paket",
+    "proof": {
+      "expression": "sum(96%d==144%d==0 and(96+144)//d<=24 for d in range(1,49))",
+      "expected": "4",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 75,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ukuran persegi kedua",
+    "proof": {
+      "expression": "min((60//d)*(90//d)for d in range(1,30)if 60%d==90%d==0)",
+      "expected": "24",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 76,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "penambahan sama",
+    "proof": {
+      "expression": "next(x for x in range(1,100)if gcd(42+x,60+x)>=10)",
+      "expected": "12",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 77,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "menentukan pembagi dari sisa",
+    "proof": {
+      "expression": "max(d for d in range(3,108)if 107%d==155%d==2)",
+      "expected": "3",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 78,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "max(d for d in range(5,75)if 74%d==2 and 124%d==4)",
+      "expected": "24",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 79,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa belum diketahui",
+    "proof": {
+      "expression": "max(d for d in range(1,165)if 68%d==116%d==164%d)",
+      "expected": "48",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 80,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pasangan FPB-KPK",
+    "proof": {
+      "expression": "next(b for a in range(1,85)for b in range(a+1,85)if a+b==85 and gcd(a,b)==5 and lcm(a,b)==300)",
+      "expected": "60",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 81,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak pasangan",
+    "proof": {
+      "expression": "sum(gcd(a,b)==8 for a in range(1,64)for b in range(a+1,64)if a+b==64)",
+      "expected": "2",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 82,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "dua batas paket",
+    "proof": {
+      "expression": "sum(108%d==162%d==0 and(108+162)//d<=27 for d in range(1,55))",
+      "expected": "3",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 83,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ukuran persegi kedua",
+    "proof": {
+      "expression": "min((72//d)*(108//d)for d in range(1,36)if 72%d==108%d==0)",
+      "expected": "24",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 84,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "penambahan sama",
+    "proof": {
+      "expression": "next(x for x in range(1,100)if gcd(49+x,70+x)>=10)",
+      "expected": "14",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 85,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "menentukan pembagi dari sisa",
+    "proof": {
+      "expression": "max(d for d in range(3,117)if 116%d==164%d==2)",
+      "expected": "6",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 86,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "max(d for d in range(5,93)if 92%d==2 and 154%d==4)",
+      "expected": "30",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 87,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa belum diketahui",
+    "proof": {
+      "expression": "max(d for d in range(1,176)if 79%d==127%d==175%d)",
+      "expected": "48",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 88,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pasangan FPB-KPK",
+    "proof": {
+      "expression": "next(b for a in range(1,102)for b in range(a+1,102)if a+b==102 and gcd(a,b)==6 and lcm(a,b)==360)",
+      "expected": "72",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 89,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak pasangan",
+    "proof": {
+      "expression": "sum(gcd(a,b)==9 for a in range(1,72)for b in range(a+1,72)if a+b==72)",
+      "expected": "2",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 90,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "dua batas paket",
+    "proof": {
+      "expression": "sum(120%d==180%d==0 and(120+180)//d<=30 for d in range(1,61))",
+      "expected": "6",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 91,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ukuran persegi kedua",
+    "proof": {
+      "expression": "min((84//d)*(126//d)for d in range(1,42)if 84%d==126%d==0)",
+      "expected": "24",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 92,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "penambahan sama",
+    "proof": {
+      "expression": "next(x for x in range(1,100)if gcd(56+x,80+x)>=10)",
+      "expected": "4",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 93,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "menentukan pembagi dari sisa",
+    "proof": {
+      "expression": "max(d for d in range(3,138)if 137%d==185%d==2)",
+      "expected": "3",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 94,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa berbeda",
+    "proof": {
+      "expression": "max(d for d in range(5,111)if 110%d==2 and 184%d==4)",
+      "expected": "36",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 95,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "sisa belum diketahui",
+    "proof": {
+      "expression": "max(d for d in range(1,212)if 91%d==151%d==211%d)",
+      "expected": "60",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 96,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "pasangan FPB-KPK",
+    "proof": {
+      "expression": "next(b for a in range(1,119)for b in range(a+1,119)if a+b==119 and gcd(a,b)==7 and lcm(a,b)==420)",
+      "expected": "84",
+      "unit": "",
+      "format": "default"
+    }
+  },
+  {
+    "number": 97,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "banyak pasangan",
+    "proof": {
+      "expression": "sum(gcd(a,b)==10 for a in range(1,80)for b in range(a+1,80)if a+b==80)",
+      "expected": "2",
+      "unit": " pasangan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 98,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "dua batas paket",
+    "proof": {
+      "expression": "sum(132%d==198%d==0 and(132+198)//d<=33 for d in range(1,67))",
+      "expected": "4",
+      "unit": " pilihan",
+      "format": "default"
+    }
+  },
+  {
+    "number": 99,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "ukuran persegi kedua",
+    "proof": {
+      "expression": "min((96//d)*(144//d)for d in range(1,48)if 96%d==144%d==0)",
+      "expected": "24",
+      "unit": " persegi",
+      "format": "default"
+    }
+  },
+  {
+    "number": 100,
+    "kind": "baru",
+    "authoring_file": "scripts/sd5_stage1/math_factors.py",
+    "subject": "matematika",
+    "grade": "sd_5",
+    "material": 3,
+    "skill": "penambahan sama",
+    "proof": {
+      "expression": "next(x for x in range(1,100)if gcd(63+x,90+x)>=10)",
+      "expected": "18",
+      "unit": "",
+      "format": "default"
+    }
+  }
+]

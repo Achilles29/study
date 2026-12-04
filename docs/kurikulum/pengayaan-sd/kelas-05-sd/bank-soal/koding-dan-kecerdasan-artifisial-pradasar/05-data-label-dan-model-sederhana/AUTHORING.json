@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim ingin membedakan daun bertepi rata dan bergerigi. Label yang sesuai ialah apa?",
+    "answer": "rata dan bergerigi",
+    "wrong": [
+      "besar dan kecil",
+      "baru dan lama",
+      "mahal dan murah"
+    ],
+    "explanation": "Label harus sesuai kategori yang menjadi tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada kartu data buah, bentuk dan warna merupakan apa?",
+    "answer": "ciri masukan",
+    "wrong": [
+      "izin penggunaan",
+      "nama penguji",
+      "hasil cetak"
+    ],
+    "explanation": "Ciri menggambarkan objek yang dipakai model untuk membedakan kategori.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Contoh yang dipakai untuk membentuk pola model disebut apa?",
+    "answer": "data latihan",
+    "wrong": [
+      "data yang wajib dirahasiakan seluruhnya",
+      "hasil akhir semua pengguna",
+      "catatan harga perangkat"
+    ],
+    "explanation": "Data latihan digunakan ketika model membentuk pola.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk menguji kemampuan pada contoh baru, data uji sebaiknya bagaimana?",
+    "answer": "belum dipakai sebagai contoh latihan",
+    "wrong": [
+      "salinan semua contoh latihan",
+      "hanya judul contoh latihan",
+      "angka hasil yang sudah dihafal"
+    ],
+    "explanation": "Data terpisah memberi informasi tentang kinerja pada contoh yang tidak dilatihkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu objek mendapat label “bulat” dari Raka dan “tidak bulat” dari Sita. Apa yang perlu diperjelas?",
+    "answer": "aturan pemberian label",
+    "wrong": [
+      "warna kertas data",
+      "nama file gambar",
+      "jumlah pensil"
+    ],
+    "explanation": "Perbedaan label dapat berasal dari kriteria yang belum disepakati.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data hanya memuat foto daun di meja putih. Kondisi apa yang belum terwakili?",
+    "answer": "daun pada latar lain",
+    "wrong": [
+      "daun di meja putih",
+      "foto yang sudah dikumpulkan",
+      "warna putih pada latar"
+    ],
+    "explanation": "Keterwakilan dinilai terhadap variasi yang akan ditemui saat digunakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nomor kartu dipakai hanya sebagai identitas, bukan ciri bentuk. Fungsi nomor ialah apa?",
+    "answer": "membedakan catatan objek",
+    "wrong": [
+      "menentukan kategori otomatis",
+      "membuktikan semua bentuk sama",
+      "menggantikan foto objek"
+    ],
+    "explanation": "Identitas catatan berbeda dari ciri yang relevan untuk klasifikasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Label benar untuk latihan telah disepakati guru berdasarkan aturan. Model memberi label lain. Bagian mana merupakan prediksi?",
+    "answer": "label dari model",
+    "wrong": [
+      "nama guru",
+      "tanggal lembar data",
+      "nomor kartu"
+    ],
+    "explanation": "Prediksi adalah keluaran model yang dibandingkan dengan acuan label.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Foto yang terlalu gelap membuat tepi benda tidak terlihat. Masalah datanya apa?",
+    "answer": "ciri yang diperlukan sulit diamati",
+    "wrong": [
+      "jumlah kategori pasti bertambah",
+      "semua label otomatis benar",
+      "benda pasti berwarna hitam"
+    ],
+    "explanation": "Mutu masukan dapat menghalangi pembacaan ciri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tujuan model mengelompokkan benda menurut bahan. Ciri yang paling relevan?",
+    "answer": "bahan penyusun",
+    "wrong": [
+      "alamat pemilik",
+      "nama teman pembawa",
+      "tanggal ulang tahun pembuat"
+    ],
+    "explanation": "Ciri dipilih karena berkaitan langsung dengan kategori bahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu foto disalin lima kali. Apakah ini menjadi lima benda berbeda?",
+    "answer": "tidak, identitas objek tetap sama",
+    "wrong": [
+      "ya, setiap file menciptakan benda",
+      "ya, jika namanya berbeda",
+      "pasti jika ukurannya kecil"
+    ],
+    "explanation": "Duplikasi berkas tidak menambah keragaman benda asal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Label “perlu diperiksa” digunakan saat foto tak jelas. Manfaatnya apa?",
+    "answer": "menandai ketidakpastian untuk ditinjau",
+    "wrong": [
+      "membuktikan semua prediksi salah",
+      "menghapus kebutuhan aturan",
+      "mengganti semua kategori dengan satu"
+    ],
+    "explanation": "Ketidakpastian tidak dipaksa menjadi kategori pasti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika data latihan hanya berisi sendok, apa yang belum dipelajari dari contoh?",
+    "answer": "variasi garpu yang belum diberikan",
+    "wrong": [
+      "variasi sendok yang sudah diberikan",
+      "salinan foto sendok yang sama",
+      "jumlah file sendok yang sudah dicatat"
+    ],
+    "explanation": "Kategori atau variasi yang tak dicontohkan belum terwakili dalam latihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim mencatat panjang daun dalam sentimeter. Catatan “8” tanpa satuan berisiko apa?",
+    "answer": "ditafsirkan memakai satuan berbeda",
+    "wrong": [
+      "selalu menjadi nilai nol",
+      "otomatis berubah menjadi foto",
+      "pasti berarti delapan meter"
+    ],
+    "explanation": "Satuan diperlukan untuk menafsirkan angka secara konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data berimbang untuk dua kelas, dengan 6 contoh tiap kelas, mempunyai jumlah berapa?",
+    "answer": "12",
+    "wrong": [
+      "6",
+      "2",
+      "18"
+    ],
+    "explanation": "Jumlah kedua kategori dijumlahkan, bukan hanya satu kelasnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pemetaan kolom “warna” dan “label” tertukar. Apa yang perlu diperbaiki?",
+    "answer": "arti dan isi kolom",
+    "wrong": [
+      "hanya urutan baris tanpa isi kolom",
+      "hanya mengacak label agar beragam",
+      "hanya mengganti semua judul menjadi data"
+    ],
+    "explanation": "Kolom harus menyimpan jenis informasi yang sesuai judulnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model diminta membedakan jenis benda, tetapi foto juga memuat nama lengkap anak. Apa yang sebaiknya dilakukan?",
+    "answer": "hindari rincian pribadi yang tidak diperlukan",
+    "wrong": [
+      "jadikan nama sebagai ciri utama",
+      "umumkan semua nama untuk latihan",
+      "anggap nama membuat label pasti benar"
+    ],
+    "explanation": "Pemilihan data menjaga relevansi dan privasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan label menyebut lingkaran bertepi utuh. Gambar sebagian tertutup belum memperlihatkan tepinya. Status yang hati-hati?",
+    "answer": "belum dapat dipastikan dari gambar itu",
+    "wrong": [
+      "pasti lingkaran",
+      "pasti bukan lingkaran",
+      "otomatis segitiga"
+    ],
+    "explanation": "Ciri penentu belum terlihat, sehingga klaim pasti tidak didukung.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum menilai prediksi, label acuan perlu bagaimana?",
+    "answer": "diperiksa konsistensinya",
+    "wrong": [
+      "diubah mengikuti semua prediksi",
+      "dihapus dari seluruh catatan",
+      "dipilih ulang supaya hasil selalu benar"
+    ],
+    "explanation": "Acuan yang salah akan menghasilkan penilaian model yang menyesatkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Menambah contoh baru dari sudut berbeda terutama memperluas apa?",
+    "answer": "variasi masukan",
+    "wrong": [
+      "jaminan kesempurnaan",
+      "jumlah kelas wajib",
+      "izin publikasi otomatis"
+    ],
+    "explanation": "Variasi sudut dapat mengurangi ketergantungan pada satu tampilan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data uji hanya berisi satu kategori dari dua kategori sasaran. Apa kekurangannya?",
+    "answer": "kategori lainnya belum diuji",
+    "wrong": [
+      "semua kategori pasti sama baik",
+      "model pasti tidak berjalan",
+      "data latihan harus dihapus"
+    ],
+    "explanation": "Cakupan pengujian belum meliputi kedua kategori.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hasil model yang ragu sebaiknya dicatat sebagai apa?",
+    "answer": "kasus yang perlu ditinjau",
+    "wrong": [
+      "bukti manusia salah",
+      "izin membuang catatan",
+      "jaminan kategori baru"
+    ],
+    "explanation": "Keraguan memberi informasi tentang batas model untuk tindak lanjut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Nama label ditulis “plastik” dan “Plastik” tetapi dimaksud kategori sama. Apa yang perlu disepakati?",
+    "answer": "penulisan label yang konsisten",
+    "wrong": [
+      "menganggap setiap variasi huruf kategori baru",
+      "mengganti label tiap baris tanpa aturan",
+      "membiarkan ejaan menentukan bahan berbeda"
+    ],
+    "explanation": "Penyeragaman label mencegah kategori tak sengaja terpecah oleh penulisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum mengumpulkan contoh, tim perlu menetapkan apa?",
+    "answer": "tujuan dan kategori yang hendak dibedakan",
+    "wrong": [
+      "hasil semua prediksi",
+      "angka keberhasilan sempurna",
+      "nama semua pemilik benda"
+    ],
+    "explanation": "Tujuan mengarahkan ciri, kategori dan data yang diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model diuji pada foto baru tanpa mengubahnya dahulu. Tahap ini terutama untuk apa?",
+    "answer": "menilai prediksi pada data baru",
+    "wrong": [
+      "melatih ulang dengan jawaban uji",
+      "mengganti label agar selalu cocok",
+      "menambah hiasan foto"
+    ],
+    "explanation": "Evaluasi membandingkan keluaran dengan acuan pada contoh terpisah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kolom panjang kosong artinya belum ada catatan. Apakah pasti panjangnya nol?",
+    "answer": "tidak",
+    "wrong": [
+      "ya, untuk semua benda",
+      "ya, jika fotonya kecil",
+      "pasti jika barisnya terakhir"
+    ],
+    "explanation": "Ketiadaan data berbeda dari hasil pengukuran nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua foto diambil dari benda yang sama. Kode asal yang sama membantu apa?",
+    "answer": "mengenali hubungan kedua foto",
+    "wrong": [
+      "mengubahnya menjadi dua benda",
+      "menjamin label selalu berbeda",
+      "menentukan harga kamera"
+    ],
+    "explanation": "Identitas asal membantu mencegah perhitungan atau pemisahan yang keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Aturan awal membedakan ukuran kecil/besar. Jika kini ingin membedakan bahan, apa perlu ditinjau?",
+    "answer": "label dan ciri yang dipakai",
+    "wrong": [
+      "hanya ukuran dari tujuan lama",
+      "hanya jumlah contoh tanpa label baru",
+      "hanya urutan kode tanpa bahan"
+    ],
+    "explanation": "Tujuan baru mengubah informasi dan kategori yang relevan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Guru menyediakan contoh tiruan tanpa identitas orang. Anak dapat belajar klasifikasi tanpa apa?",
+    "answer": "mengunggah foto pribadi",
+    "wrong": [
+      "memeriksa label",
+      "membaca ciri",
+      "membandingkan hasil"
+    ],
+    "explanation": "Pembelajaran dapat menggunakan benda atau data aman yang sudah disiapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan sumber data menjelaskan dari mana foto diperoleh. Mengapa berguna?",
+    "answer": "menelusuri asal dan izin penggunaan",
+    "wrong": [
+      "membuktikan model selalu benar",
+      "menggantikan ciri visual",
+      "menjamin semua foto terbaru"
+    ],
+    "explanation": "Asal data membantu peninjauan kualitas dan penggunaan yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Latihan berisi 8 kartu segitiga dan 2 persegi. Untuk sama banyak tanpa menghapus data, apa yang perlu ditambahkan?",
+    "answer": "6 persegi",
+    "wrong": [
+      "6 segitiga",
+      "2 persegi",
+      "8 segitiga"
+    ],
+    "explanation": "Persegi perlu bertambah dari dua menjadi delapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda A difoto dari dua sisi. Sisi depan masuk latihan, sisi belakang masuk uji. Apa perlu diperhatikan?",
+    "answer": "uji belum sepenuhnya memakai benda asal yang baru",
+    "wrong": [
+      "pasti ada dua benda berbeda",
+      "foto kedua tidak mengandung data",
+      "semua pemisahan sudah pasti mandiri"
+    ],
+    "explanation": "Foto berbeda dari objek yang sama dapat membawa kemiripan asal ke data uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model selalu memilih merah untuk benda bulat karena semua contoh bulat berlatar merah. Data tambahan mana membantu memeriksa dugaan itu?",
+    "answer": "benda bulat pada beberapa warna latar",
+    "wrong": [
+      "lebih banyak salinan foto merah yang sama",
+      "judul foto lebih panjang",
+      "foto tanpa benda sama sekali saja"
+    ],
+    "explanation": "Mengubah latar sambil mempertahankan bentuk membantu menguji ketergantungan pada latar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan label: panjang kurang dari 5 cm kecil, lainnya besar. Benda tepat 5 cm mendapat label apa?",
+    "answer": "besar",
+    "wrong": [
+      "kecil",
+      "dua label sekaligus",
+      "tanpa label karena batas tak jelas"
+    ],
+    "explanation": "Selain kurang dari lima mencakup lima sendiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data uji 10 kartu memberi 7 cocok acuan, 2 salah dan 1 ragu. Laporan yang tepat?",
+    "answer": "7 cocok, 2 salah, 1 ragu dari 10",
+    "wrong": [
+      "9 pasti benar",
+      "semua 10 benar",
+      "hanya tujuh kartu pernah diuji"
+    ],
+    "explanation": "Kategori hasil perlu dipertahankan, bukan keraguan diubah menjadi benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim mengganti label tiga kartu setelah menemukan aturan lama tak konsisten. Apa perlu ikut disimpan?",
+    "answer": "alasan dan versi aturan label",
+    "wrong": [
+      "hanya jumlah label yang berubah tanpa sebab",
+      "hanya nilai prediksi terakhir",
+      "hanya hasil yang sudah cocok"
+    ],
+    "explanation": "Jejak perubahan memungkinkan pemeriksa memahami acuan yang digunakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua penilai memakai aturan yang sama, tetapi berbeda pada foto buram. Tindak lanjut yang terarah?",
+    "answer": "tinjau foto dan kriteria bersama",
+    "wrong": [
+      "pilih penilai yang namanya lebih pendek",
+      "anggap semua data harus dihapus",
+      "ubah hasil model menjadi acuan"
+    ],
+    "explanation": "Perbedaan perlu ditelusuri pada bukti serta definisi, bukan identitas penilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tugas memisahkan bentuk lingkaran/persegi. Kode berkas kebetulan memuat huruf L/P sesuai label. Menggunakan kode sebagai ciri berisiko apa?",
+    "answer": "model memakai petunjuk label, bukan bentuk",
+    "wrong": [
+      "model pasti memahami semua bentuk",
+      "semua foto menjadi tidak berguna",
+      "kode selalu menentukan bahan benda"
+    ],
+    "explanation": "Petunjuk jawaban tersembunyi tidak mewakili ciri yang ingin dipelajari.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data baru berisi daun musim hujan, sedangkan latihan hanya daun kering. Apa yang perlu diuji?",
+    "answer": "kinerja pada variasi daun baru tersebut",
+    "wrong": [
+      "hasil lama pada daun kering saja",
+      "jumlah foto tanpa kondisi",
+      "kecocokan nama kategori tanpa uji"
+    ],
+    "explanation": "Perubahan kondisi masukan dapat memengaruhi pola yang dikenali model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Untuk membandingkan dua model, tim memakai set uji sama yang belum dilatihkan pada keduanya. Apa manfaatnya?",
+    "answer": "perbandingan menggunakan contoh yang setara",
+    "wrong": [
+      "menjamin keduanya benar",
+      "menghilangkan semua bias",
+      "menggantikan data acuan"
+    ],
+    "explanation": "Set yang sama menjaga salah satu dasar perbandingan, tanpa jaminan mutlak.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan label menyebut ada lubang/tidak. Lubang tertutup bayangan pada foto. Perbaikan data yang relevan?",
+    "answer": "ambil gambar yang memperlihatkan ciri dengan jelas",
+    "wrong": [
+      "tambahkan alamat pemilik",
+      "ganti kategori menjadi nama teman",
+      "hapus satuan panjang saja"
+    ],
+    "explanation": "Mutu foto diperbaiki agar ciri penentu dapat diamati.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sepuluh salinan foto yang sama dimasukkan untuk menyeimbangkan jumlah kategori. Apa keterbatasannya?",
+    "answer": "jumlah seimbang belum berarti variasi cukup",
+    "wrong": [
+      "semua salinan menjadi objek baru",
+      "model pasti bebas kesalahan",
+      "set uji tidak lagi dibutuhkan"
+    ],
+    "explanation": "Keseimbangan jumlah tidak menjamin keragaman contoh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim memberi label berdasarkan bahan, tetapi benda tersusun dari kayu dan logam. Aturan hanya menyediakan satu bahan. Apa perlu dilakukan?",
+    "answer": "jelaskan penanganan bahan campuran",
+    "wrong": [
+      "memilih bahan menurut nama pemilik",
+      "menyatakan benda pasti plastik",
+      "menghapus semua benda tunggal"
+    ],
+    "explanation": "Kategori harus menangani keadaan campuran yang mungkin muncul.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model membuat 8 prediksi benar dari 10 pada gambar terang. Apakah hasil itu menjamin kinerja sama pada gambar gelap?",
+    "answer": "tidak, kondisi gelap perlu diuji",
+    "wrong": [
+      "ya, jumlah benar sudah banyak",
+      "ya, terang tidak memengaruhi masukan",
+      "pasti lebih baik tanpa data"
+    ],
+    "explanation": "Kesimpulan dibatasi kondisi yang diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat foto asal benda K1 tersebar dalam data. Untuk membagi menurut benda, bagaimana penempatannya?",
+    "answer": "semua foto K1 berada pada kelompok pemisahan yang sama",
+    "wrong": [
+      "satu foto K1 wajib di setiap kelompok",
+      "semua foto diberi kode asal baru",
+      "foto asal tidak perlu dicatat"
+    ],
+    "explanation": "Pengelompokan menurut asal mengurangi kebocoran antarset.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Set uji dipakai berulang untuk memperbaiki model. Mengapa perlu contoh penilaian baru?",
+    "answer": "hasil dapat menyesuaikan contoh uji yang sudah dikenal",
+    "wrong": [
+      "contoh lama otomatis salah label",
+      "jumlah kategori harus berkurang",
+      "semua foto perlu dihapus"
+    ],
+    "explanation": "Uji yang terus memandu perubahan tidak lagi menjadi pemeriksaan akhir yang benar-benar baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kategori A diuji 9 kali dan B sekali. Laporan total bagus, tetapi apa perlu dilihat juga?",
+    "answer": "hasil tiap kategori dan cakupannya",
+    "wrong": [
+      "hanya jumlah benar gabungan",
+      "hanya kategori yang paling sering muncul",
+      "hanya satu contoh sukses dari A"
+    ],
+    "explanation": "Total dapat menutupi kelemahan pada kategori yang jarang muncul.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data panjang P 40 mm dan Q 4 cm dimasukkan tanpa menyamakan satuan. Apa yang dapat terjadi?",
+    "answer": "nilai seolah berbeda besar walau setara",
+    "wrong": [
+      "P pasti sepuluh kali lebih panjang",
+      "Q pasti lebih berat",
+      "kedua label pasti sama benar"
+    ],
+    "explanation": "Empat sentimeter sama dengan empat puluh milimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu foto diputar tetapi label bentuk seharusnya tetap sama. Uji ini menilai apa?",
+    "answer": "ketahanan prediksi terhadap perubahan arah yang tidak mengubah kategori",
+    "wrong": [
+      "kemampuan membedakan dua benda baru tanpa gambar",
+      "perubahan kategori bentuk yang sebenarnya tidak terjadi",
+      "keberhasilan jaringan mengirim semua data saja"
+    ],
+    "explanation": "Perubahan yang tak mengubah kategori dapat dipakai menguji konsistensi model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Acuan memberi label “rata”, prediksi “bergerigi”. Sebelum menyebut model salah, apa perlu dipastikan?",
+    "answer": "acuan sesuai foto dan aturan",
+    "wrong": [
+      "prediksi selalu lebih benar daripada acuan",
+      "acuan cukup mempunyai nama kategori",
+      "semua perbedaan selalu kesalahan pengamat"
+    ],
+    "explanation": "Evaluasi bergantung pada mutu acuan, bukan hanya keluaran model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tujuan data seimbang bagi dua kelas tidak menjamin model adil untuk semua latar karena apa?",
+    "answer": "variasi latar juga dapat tidak terwakili",
+    "wrong": [
+      "jumlah kelas menentukan semua keadaan",
+      "label cukup menggantikan foto",
+      "keseimbangan berarti seluruh kemungkinan lengkap"
+    ],
+    "explanation": "Keterwakilan mempunyai lebih dari satu dimensi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada 12 benda asal terdapat 24 foto. Untuk melaporkan benda berbeda, jumlah yang benar?",
+    "answer": "12 benda",
+    "wrong": [
+      "24 benda",
+      "36 benda",
+      "2 benda"
+    ],
+    "explanation": "Unit hitung benda asal berbeda dari banyak foto.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model gagal pada benda sebagian tertutup. Pilihan perbaikan paling relevan?",
+    "answer": "tambahkan contoh kondisi tertutup yang berlabel jelas dan uji terpisah",
+    "wrong": [
+      "salin contoh terbuka saja tanpa variasi baru",
+      "salin semua jawaban uji ke laporan",
+      "hapus hasil gagal dari ringkasan"
+    ],
+    "explanation": "Perbaikan menyasar variasi masukan dan harus diuji tanpa kebocoran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perubahan aturan label dari warna ke bentuk dilakukan tanpa memperbarui data lama. Apa risikonya?",
+    "answer": "contoh mengikuti tujuan yang tidak lagi sama",
+    "wrong": [
+      "semua gambar menjadi kosong",
+      "jumlah objek otomatis bertambah",
+      "warna benda berubah fisik"
+    ],
+    "explanation": "Label lama tidak otomatis cocok dengan definisi kategori baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah kolom memuat prediksi, tetapi diberi judul “fakta pasti”. Revisi yang tepat?",
+    "answer": "ubah judul agar status keluaran model jelas",
+    "wrong": [
+      "hapus seluruh data acuan",
+      "ganti semua prediksi agar sama",
+      "tambahkan nama murid"
+    ],
+    "explanation": "Prediksi adalah keluaran model yang dapat keliru, bukan fakta otomatis.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Foto dari satu kelas saja dipakai untuk klaim semua kondisi sekolah. Apa yang perlu dibatasi?",
+    "answer": "cakupan generalisasi",
+    "wrong": [
+      "hanya jumlah kategori di kamus",
+      "hanya urutan baris",
+      "hanya nama kelompok tanpa kondisi foto"
+    ],
+    "explanation": "Sampel terbatas belum mendukung klaim atas semua keadaan sekolah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kartu label rusak sehingga tanda kategori hilang. Tindakan yang tepat sebelum latihan?",
+    "answer": "pulihkan label berdasarkan bukti dan aturan",
+    "wrong": [
+      "tebak agar jumlah cepat lengkap",
+      "ikuti prediksi model sebagai satu-satunya acuan",
+      "anggap semuanya kategori terbesar"
+    ],
+    "explanation": "Label tidak boleh dikarang demi melengkapi data.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim menyimpan data mentah dan versi yang dibersihkan. Manfaatnya?",
+    "answer": "perubahan dapat ditelusuri ke asal",
+    "wrong": [
+      "semua versi pasti sama",
+      "uji tidak perlu lagi",
+      "model pasti tidak bias"
+    ],
+    "explanation": "Data asal membantu audit penghapusan, koreksi dan pemilihan contoh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika model boleh menjawab ragu, kriteria ragu perlu bagaimana?",
+    "answer": "dinyatakan dan diterapkan konsisten",
+    "wrong": [
+      "diubah agar laporan selalu baik",
+      "hanya diketahui satu anggota",
+      "ditentukan setelah melihat jawaban benar"
+    ],
+    "explanation": "Aturan yang jelas mencegah ketidakpastian dicatat secara sewenang-wenang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setelah semua kesalahan uji diperbaiki dengan melihat jawabannya, model diuji pada kartu sama. Hasil sempurna menunjukkan apa?",
+    "answer": "cocok pada kartu yang telah memandu perbaikan",
+    "wrong": [
+      "pasti sempurna pada seluruh benda baru",
+      "tak ada kebutuhan uji berikutnya",
+      "semua data lama salah"
+    ],
+    "explanation": "Kinerja pada data yang dikenal belum membuktikan generalisasi ke contoh baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05-dasar.txt",
+      "authoring_file_sha256": "823f6cf1ad9619f050ce183bba9aaf957dd2649de811df6d193cb455bdc8bba2",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data foto berasal dari enam benda A,B,C,D,E,F; setiap benda difoto depan dan samping. Benda A,B,C berlabel bundar, D,E,F berlabel bersudut. Pemisahan latihan/uji harus berdasarkan benda asal: dua foto dari satu benda tidak boleh terpisah. Set uji harus memuat satu benda tiap label; sisanya untuk latihan.\n\nPilihan benda uji yang memenuhi syarat?\n[GAMBAR: benda-dan-foto.png]",
+    "answer": "A dan D",
+    "wrong": [
+      "A dan B",
+      "D dan E",
+      "A saja"
+    ],
+    "explanation": "A dan D mewakili kedua label; kedua foto tiap benda ikut kelompok yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "benda-dan-foto.png": "/www/wwwroot/study/scripts/sd5_stage13/images/benda-dan-foto.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data foto berasal dari enam benda A,B,C,D,E,F; setiap benda difoto depan dan samping. Benda A,B,C berlabel bundar, D,E,F berlabel bersudut. Pemisahan latihan/uji harus berdasarkan benda asal: dua foto dari satu benda tidak boleh terpisah. Set uji harus memuat satu benda tiap label; sisanya untuk latihan.\n\nBerapa foto berada pada set uji yang sah tersebut?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "6",
+      "8"
+    ],
+    "explanation": "Dua benda, masing-masing dua foto, menghasilkan empat foto.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data foto berasal dari enam benda A,B,C,D,E,F; setiap benda difoto depan dan samping. Benda A,B,C berlabel bundar, D,E,F berlabel bersudut. Pemisahan latihan/uji harus berdasarkan benda asal: dua foto dari satu benda tidak boleh terpisah. Set uji harus memuat satu benda tiap label; sisanya untuk latihan.\n\nBerapa benda berbeda tersisa untuk latihan?",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "6",
+      "2"
+    ],
+    "explanation": "Enam benda dikurangi dua benda uji, bukan dikurangi jumlah fotonya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data foto berasal dari enam benda A,B,C,D,E,F; setiap benda difoto depan dan samping. Benda A,B,C berlabel bundar, D,E,F berlabel bersudut. Pemisahan latihan/uji harus berdasarkan benda asal: dua foto dari satu benda tidak boleh terpisah. Set uji harus memuat satu benda tiap label; sisanya untuk latihan.\n\nMengapa membagi foto depan A ke latihan dan samping A ke uji melanggar rancangan?",
+    "answer": "asal benda yang sama bocor ke dua kelompok",
+    "wrong": [
+      "dua foto harus selalu berlabel berbeda",
+      "A tidak punya bentuk",
+      "foto samping pasti rusak"
+    ],
+    "explanation": "Rancangan mensyaratkan pemisahan pada unit benda, bukan berkas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data foto berasal dari enam benda A,B,C,D,E,F; setiap benda difoto depan dan samping. Benda A,B,C berlabel bundar, D,E,F berlabel bersudut. Pemisahan latihan/uji harus berdasarkan benda asal: dua foto dari satu benda tidak boleh terpisah. Set uji harus memuat satu benda tiap label; sisanya untuk latihan.\n\nJika semua benda uji bundar, apa yang tidak bisa dinilai pada set itu?",
+    "answer": "prediksi untuk benda bersudut",
+    "wrong": [
+      "prediksi untuk bundar yang diuji",
+      "jumlah foto yang diterima",
+      "label acuan benda bundar"
+    ],
+    "explanation": "Kategori yang absen belum mempunyai hasil evaluasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label bahan: “tunggal” jika satu bahan penyusun, “campuran” jika lebih dari satu bahan penyusun. Warna dan ukuran tidak dipakai. Kartu P kayu saja dengan dua warna; Q kayu dan logam dengan satu warna; R plastik saja. Semua keterangan bahan sudah diperiksa.\n\nUrutan label P,Q,R?",
+    "answer": "tunggal, campuran, tunggal",
+    "wrong": [
+      "campuran, tunggal, tunggal",
+      "campuran, campuran, tunggal",
+      "tunggal, tunggal, campuran"
+    ],
+    "explanation": "Banyak warna bukan banyak bahan; hanya Q memiliki dua bahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label bahan: “tunggal” jika satu bahan penyusun, “campuran” jika lebih dari satu bahan penyusun. Warna dan ukuran tidak dipakai. Kartu P kayu saja dengan dua warna; Q kayu dan logam dengan satu warna; R plastik saja. Semua keterangan bahan sudah diperiksa.\n\nPenilai memberi P campuran karena dua warna. Apa yang perlu diperbaiki?",
+    "answer": "penerapan definisi label, bukan data warna",
+    "wrong": [
+      "bahan P menjadi logam",
+      "nama penilai",
+      "seluruh tujuan menjadi warna tanpa persetujuan"
+    ],
+    "explanation": "Label harus mengikuti bahan yang menjadi sasaran, bukan ciri pengalih.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label bahan: “tunggal” jika satu bahan penyusun, “campuran” jika lebih dari satu bahan penyusun. Warna dan ukuran tidak dipakai. Kartu P kayu saja dengan dua warna; Q kayu dan logam dengan satu warna; R plastik saja. Semua keterangan bahan sudah diperiksa.\n\nData tambahan mana relevan untuk benda yang bahannya belum diketahui?",
+    "answer": "keterangan bahan dari sumber yang layak",
+    "wrong": [
+      "jumlah warna tanpa informasi bahan",
+      "nomor baris benda saja",
+      "prediksi lama tanpa sumber bahan"
+    ],
+    "explanation": "Bahan penentu label perlu dibuktikan dari informasi yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label bahan: “tunggal” jika satu bahan penyusun, “campuran” jika lebih dari satu bahan penyusun. Warna dan ukuran tidak dipakai. Kartu P kayu saja dengan dua warna; Q kayu dan logam dengan satu warna; R plastik saja. Semua keterangan bahan sudah diperiksa.\n\nJika tujuan diganti menjadi satu warna/banyak warna, apa yang berubah?",
+    "answer": "definisi label dan acuan kategori",
+    "wrong": [
+      "bahan fisik semua benda",
+      "jumlah benda pasti bertambah",
+      "seluruh foto harus dianggap palsu"
+    ],
+    "explanation": "Perubahan tujuan memerlukan pelabelan ulang sesuai ciri warna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label bahan: “tunggal” jika satu bahan penyusun, “campuran” jika lebih dari satu bahan penyusun. Warna dan ukuran tidak dipakai. Kartu P kayu saja dengan dua warna; Q kayu dan logam dengan satu warna; R plastik saja. Semua keterangan bahan sudah diperiksa.\n\nApakah Q pasti berat karena campuran?",
+    "answer": "belum, jumlah bahan tidak memberi massa",
+    "wrong": [
+      "ya, semua campuran lebih berat",
+      "tidak, semua campuran selalu ringan",
+      "pasti sama berat dengan P"
+    ],
+    "explanation": "Label komposisi tidak memberikan nilai massa atau ukuran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Latihan klasifikasi penutup wadah memuat 10 benda bulat dan 4 bersudut. Tim boleh menambah contoh tetapi tidak menghapus. Syarat baru: kedua label sama banyak; tiap tambahan harus benda asal berbeda, bukan foto duplikat. Ada pilihan paket X berisi 6 benda bersudut baru, Y 6 salinan satu foto bersudut, Z 6 benda bulat baru.\n\nPaket mana memenuhi kedua syarat?",
+    "answer": "X",
+    "wrong": [
+      "Y",
+      "Z",
+      "semua paket"
+    ],
+    "explanation": "X menambah enam benda bersudut berbeda sehingga kedua label masing-masing sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Latihan klasifikasi penutup wadah memuat 10 benda bulat dan 4 bersudut. Tim boleh menambah contoh tetapi tidak menghapus. Syarat baru: kedua label sama banyak; tiap tambahan harus benda asal berbeda, bukan foto duplikat. Ada pilihan paket X berisi 6 benda bersudut baru, Y 6 salinan satu foto bersudut, Z 6 benda bulat baru.\n\nMengapa Y belum memenuhi maksud keragaman?",
+    "answer": "jumlah file bertambah, benda berbeda hanya satu",
+    "wrong": [
+      "salinan pasti tak dapat dibuka",
+      "semua label bersudut hilang",
+      "jumlah foto tidak boleh lebih dari empat"
+    ],
+    "explanation": "Berkas duplikat tidak setara dengan enam benda asal baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Latihan klasifikasi penutup wadah memuat 10 benda bulat dan 4 bersudut. Tim boleh menambah contoh tetapi tidak menghapus. Syarat baru: kedua label sama banyak; tiap tambahan harus benda asal berbeda, bukan foto duplikat. Ada pilihan paket X berisi 6 benda bersudut baru, Y 6 salinan satu foto bersudut, Z 6 benda bulat baru.\n\nSesudah X, berapa total benda latihan?",
+    "answer": "20",
+    "wrong": [
+      "14",
+      "16",
+      "24"
+    ],
+    "explanation": "Sepuluh bulat dan sepuluh bersudut berjumlah dua puluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Latihan klasifikasi penutup wadah memuat 10 benda bulat dan 4 bersudut. Tim boleh menambah contoh tetapi tidak menghapus. Syarat baru: kedua label sama banyak; tiap tambahan harus benda asal berbeda, bukan foto duplikat. Ada pilihan paket X berisi 6 benda bersudut baru, Y 6 salinan satu foto bersudut, Z 6 benda bulat baru.\n\nApakah seimbang jumlah menjamin semua sudut pengambilan terwakili?",
+    "answer": "tidak, variasi sudut tetap perlu diperiksa",
+    "wrong": [
+      "ya, keseimbangan jumlah mencakup semuanya",
+      "ya, label menentukan arah kamera",
+      "tidak, karena dua label tak boleh seimbang"
+    ],
+    "explanation": "Keterwakilan bentuk dan sudut merupakan dimensi yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Latihan klasifikasi penutup wadah memuat 10 benda bulat dan 4 bersudut. Tim boleh menambah contoh tetapi tidak menghapus. Syarat baru: kedua label sama banyak; tiap tambahan harus benda asal berbeda, bukan foto duplikat. Ada pilihan paket X berisi 6 benda bersudut baru, Y 6 salinan satu foto bersudut, Z 6 benda bulat baru.\n\nUntuk menilai perbaikan, foto paket X sebaiknya tidak sekaligus dipakai sebagai apa?",
+    "answer": "satu-satunya set uji baru yang diklaim belum dilatihkan",
+    "wrong": [
+      "data latihan yang sudah dicatat",
+      "contoh kategori bersudut",
+      "sumber informasi variasi latihan"
+    ],
+    "explanation": "Contoh yang dipakai melatih tidak menjadi penilaian mandiri pada data baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada data uji berlabel, ada lima benda kategori A dan lima B. Model menjawab benar pada semua lima A, benar pada dua B, salah pada dua B, dan ragu pada satu B. Ragu dicatat terpisah dan tidak dihitung benar. Kesepakatan laporan harus menyertakan semua sepuluh uji.\n\nLaporan hasil keseluruhan yang tepat?",
+    "answer": "7 benar, 2 salah, 1 ragu",
+    "wrong": [
+      "8 benar, 2 salah",
+      "7 benar dari 7 uji",
+      "5 benar, 5 tidak diuji"
+    ],
+    "explanation": "Semua sepuluh hasil dicatat; ragu tidak dipindah ke benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada data uji berlabel, ada lima benda kategori A dan lima B. Model menjawab benar pada semua lima A, benar pada dua B, salah pada dua B, dan ragu pada satu B. Ragu dicatat terpisah dan tidak dihitung benar. Kesepakatan laporan harus menyertakan semua sepuluh uji.\n\nKategori mana perlu perhatian lebih dari hasil ini?",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "keduanya pasti sama",
+      "tak satu pun karena mayoritas benar"
+    ],
+    "explanation": "B mempunyai dua kesalahan dan satu ragu, sedangkan A semuanya benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada data uji berlabel, ada lima benda kategori A dan lima B. Model menjawab benar pada semua lima A, benar pada dua B, salah pada dua B, dan ragu pada satu B. Ragu dicatat terpisah dan tidak dihitung benar. Kesepakatan laporan harus menyertakan semua sepuluh uji.\n\nMenghapus satu kasus ragu dari penyebut tanpa keterangan bermasalah karena apa?",
+    "answer": "cakupan uji tampak berbeda dari yang dilakukan",
+    "wrong": [
+      "model otomatis lebih akurat",
+      "kategori B berubah menjadi A",
+      "semua label A menjadi salah"
+    ],
+    "explanation": "Pelaporan harus mempertahankan kasus yang diuji atau menjelaskan aturan pengecualian.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada data uji berlabel, ada lima benda kategori A dan lima B. Model menjawab benar pada semua lima A, benar pada dua B, salah pada dua B, dan ragu pada satu B. Ragu dicatat terpisah dan tidak dihitung benar. Kesepakatan laporan harus menyertakan semua sepuluh uji.\n\nData perbaikan yang lebih terarah dipilih berdasarkan apa?",
+    "answer": "ciri dan kondisi pada B yang salah atau ragu",
+    "wrong": [
+      "hanya contoh A yang sudah benar",
+      "jumlah file tanpa ciri kegagalan",
+      "hanya total keberhasilan tanpa rinciannya"
+    ],
+    "explanation": "Analisis pola kegagalan membantu menyasar variasi yang kurang terwakili.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada data uji berlabel, ada lima benda kategori A dan lima B. Model menjawab benar pada semua lima A, benar pada dua B, salah pada dua B, dan ragu pada satu B. Ragu dicatat terpisah dan tidak dihitung benar. Kesepakatan laporan harus menyertakan semua sepuluh uji.\n\nSesudah perbaikan, mengapa A tetap perlu diuji ulang?",
+    "answer": "perubahan dapat menurunkan perilaku yang semula baik",
+    "wrong": [
+      "A pasti salah setelah semua perbaikan",
+      "semua A perlu ganti label",
+      "uji lama tidak boleh disimpan"
+    ],
+    "explanation": "Pengujian menjaga agar perbaikan B tidak merusak hasil kategori lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengklasifikasi daun rata/bergerigi. Semua foto latihan rata di atas alas putih; semua bergerigi di atas alas hitam. Model sangat baik pada foto latihan. Tim menyiapkan uji silang dengan daun yang kategorinya sudah diperiksa, tanpa mengganti bentuk daun.\n\nPasangan uji yang paling langsung memisahkan latar dan tepi?",
+    "answer": "rata di alas hitam, bergerigi di alas putih",
+    "wrong": [
+      "rata di putih, bergerigi di hitam saja",
+      "dua salinan foto latihan rata",
+      "dua foto alas tanpa daun saja"
+    ],
+    "explanation": "Uji silang mematahkan hubungan latar dengan label yang ada pada latihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengklasifikasi daun rata/bergerigi. Semua foto latihan rata di atas alas putih; semua bergerigi di atas alas hitam. Model sangat baik pada foto latihan. Tim menyiapkan uji silang dengan daun yang kategorinya sudah diperiksa, tanpa mengganti bentuk daun.\n\nJika rata di hitam diprediksi bergerigi, apa dugaan yang layak diuji lebih lanjut?",
+    "answer": "model mungkin bergantung pada alas",
+    "wrong": [
+      "alas pasti mengubah tepi daun",
+      "label acuan harus selalu ikut prediksi",
+      "semua daun hitam tak nyata"
+    ],
+    "explanation": "Satu hasil mendukung penyelidikan ketergantungan latar, bukan kepastian tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengklasifikasi daun rata/bergerigi. Semua foto latihan rata di atas alas putih; semua bergerigi di atas alas hitam. Model sangat baik pada foto latihan. Tim menyiapkan uji silang dengan daun yang kategorinya sudah diperiksa, tanpa mengganti bentuk daun.\n\nPerbaikan kumpulan latihan yang relevan?",
+    "answer": "kedua kategori muncul pada beragam alas",
+    "wrong": [
+      "tambahkan salinan hitam untuk bergerigi saja",
+      "hapus semua catatan tepi",
+      "pakai nama murid sebagai ciri"
+    ],
+    "explanation": "Variasi silang membantu model tidak mengandalkan petunjuk latar yang keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengklasifikasi daun rata/bergerigi. Semua foto latihan rata di atas alas putih; semua bergerigi di atas alas hitam. Model sangat baik pada foto latihan. Tim menyiapkan uji silang dengan daun yang kategorinya sudah diperiksa, tanpa mengganti bentuk daun.\n\nCiri yang seharusnya menjadi dasar kategori dalam tugas ini?",
+    "answer": "bentuk tepi daun",
+    "wrong": [
+      "warna alas",
+      "kode kamera",
+      "urutan kemunculan foto"
+    ],
+    "explanation": "Tujuan klasifikasi ditentukan oleh tepi, bukan ciri yang kebetulan berkaitan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mengklasifikasi daun rata/bergerigi. Semua foto latihan rata di atas alas putih; semua bergerigi di atas alas hitam. Model sangat baik pada foto latihan. Tim menyiapkan uji silang dengan daun yang kategorinya sudah diperiksa, tanpa mengganti bentuk daun.\n\nUji silang berhasil pada dua foto. Klaim yang didukung?",
+    "answer": "berhasil pada dua kondisi foto tersebut",
+    "wrong": [
+      "bebas pengaruh latar pada semua keadaan",
+      "semua bentuk daun sudah terwakili",
+      "tidak memerlukan contoh baru"
+    ],
+    "explanation": "Cakupan bukti tetap terbatas, meski uji sengaja dibuat lebih informatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label ukuran: pendek jika panjang kurang dari 6 cm; panjang jika paling sedikit 6 cm. Data mentah P=60 mm, Q=5 cm, R=70 mm. Kolom baku harus memakai cm. Nilai hilang ditandai kosong dan tidak boleh otomatis diganti nol.\n\nPasangan nilai baku P,Q,R?",
+    "answer": "6,5,7 cm",
+    "wrong": [
+      "60,5,70 cm",
+      "0,6;5;0,7 cm",
+      "6,50,7 cm"
+    ],
+    "explanation": "Sepuluh milimeter sama dengan satu sentimeter.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label ukuran: pendek jika panjang kurang dari 6 cm; panjang jika paling sedikit 6 cm. Data mentah P=60 mm, Q=5 cm, R=70 mm. Kolom baku harus memakai cm. Nilai hilang ditandai kosong dan tidak boleh otomatis diganti nol.\n\nUrutan label yang sesuai?",
+    "answer": "panjang, pendek, panjang",
+    "wrong": [
+      "pendek, pendek, panjang",
+      "panjang, panjang, pendek",
+      "pendek, panjang, pendek"
+    ],
+    "explanation": "Enam masuk paling sedikit enam; lima kurang dan tujuh lebih.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label ukuran: pendek jika panjang kurang dari 6 cm; panjang jika paling sedikit 6 cm. Data mentah P=60 mm, Q=5 cm, R=70 mm. Kolom baku harus memakai cm. Nilai hilang ditandai kosong dan tidak boleh otomatis diganti nol.\n\nMengapa P tepat pada kasus batas?",
+    "answer": "nilainya sama dengan ambang 6 cm",
+    "wrong": [
+      "nomor kodenya pertama",
+      "satuannya semula mm",
+      "semua data mm adalah batas"
+    ],
+    "explanation": "Batas ditentukan nilai setelah penyamaan satuan, bukan jenis tulisannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label ukuran: pendek jika panjang kurang dari 6 cm; panjang jika paling sedikit 6 cm. Data mentah P=60 mm, Q=5 cm, R=70 mm. Kolom baku harus memakai cm. Nilai hilang ditandai kosong dan tidak boleh otomatis diganti nol.\n\nKartu S belum diukur. Jika kosong diubah 0 dan dilabel pendek, masalahnya?",
+    "answer": "ketiadaan pengukuran berubah menjadi data seolah nyata",
+    "wrong": [
+      "nol tidak pernah bisa ditulis",
+      "semua label pendek salah",
+      "S pasti lebih dari enam"
+    ],
+    "explanation": "Nilai hilang harus dipertahankan statusnya sampai ada data yang sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Aturan label ukuran: pendek jika panjang kurang dari 6 cm; panjang jika paling sedikit 6 cm. Data mentah P=60 mm, Q=5 cm, R=70 mm. Kolom baku harus memakai cm. Nilai hilang ditandai kosong dan tidak boleh otomatis diganti nol.\n\nCatatan pembersihan yang membantu audit?",
+    "answer": "konversi satuan, aturan label, dan data yang belum lengkap",
+    "wrong": [
+      "hanya angka hasil akhir tanpa asal",
+      "hanya jumlah baris yang tersisa",
+      "hanya label terbaru tanpa aturan perubahan"
+    ],
+    "explanation": "Jejak perubahan memungkinkan pembaca menelusuri nilai dan keputusan label.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu foto berkode benda K1,K2,K3,K4. K1 dan K2 berlabel daun; K3 dan K4 bukan daun. Nama berkas masing-masing daun_K1, daun_K2, bukan_K3, bukan_K4. Model latihan ternyata membaca nama berkas, bukan piksel. Uji yang dimaksud sekolah adalah mengenali gambar, bukan membaca label dari nama.\n\nMengapa keberhasilan pada empat berkas itu menyesatkan tentang pengenalan gambar?",
+    "answer": "nama berkas sudah memberi jawaban label",
+    "wrong": [
+      "gambar pasti semuanya kosong",
+      "semua nama berkas harus dilarang",
+      "model tidak menghasilkan keluaran"
+    ],
+    "explanation": "Petunjuk jawaban bocor melalui masukan yang tidak dimaksud sebagai dasar tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu foto berkode benda K1,K2,K3,K4. K1 dan K2 berlabel daun; K3 dan K4 bukan daun. Nama berkas masing-masing daun_K1, daun_K2, bukan_K3, bukan_K4. Model latihan ternyata membaca nama berkas, bukan piksel. Uji yang dimaksud sekolah adalah mengenali gambar, bukan membaca label dari nama.\n\nUji diagnosis paling langsung?",
+    "answer": "gambar sama dengan nama netral yang tidak membocorkan kategori",
+    "wrong": [
+      "foto sama dan nama sama terus",
+      "nama tetap membocorkan label pada gambar baru",
+      "hanya menambah salinan latihan tanpa uji gambar"
+    ],
+    "explanation": "Menghilangkan petunjuk nama memeriksa apakah sistem dapat memakai gambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu foto berkode benda K1,K2,K3,K4. K1 dan K2 berlabel daun; K3 dan K4 bukan daun. Nama berkas masing-masing daun_K1, daun_K2, bukan_K3, bukan_K4. Model latihan ternyata membaca nama berkas, bukan piksel. Uji yang dimaksud sekolah adalah mengenali gambar, bukan membaca label dari nama.\n\nJika piksel diubah tetapi nama tetap dan hasil tetap, apa yang masih perlu diuji?",
+    "answer": "ketergantungan pada nama dibanding isi gambar",
+    "wrong": [
+      "apakah semua gambar nyata berubah bahan",
+      "apakah keyboard rusak",
+      "apakah kategori harus dihapus"
+    ],
+    "explanation": "Perilaku itu mengarahkan pemeriksaan masukan yang benar-benar dipakai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu foto berkode benda K1,K2,K3,K4. K1 dan K2 berlabel daun; K3 dan K4 bukan daun. Nama berkas masing-masing daun_K1, daun_K2, bukan_K3, bukan_K4. Model latihan ternyata membaca nama berkas, bukan piksel. Uji yang dimaksud sekolah adalah mengenali gambar, bukan membaca label dari nama.\n\nDalam rancangan baru, kode asal disimpan untuk audit tetapi tidak diberikan sebagai ciri. Tujuannya?",
+    "answer": "menelusuri objek tanpa membocorkan label ke model",
+    "wrong": [
+      "menghilangkan seluruh jejak asal",
+      "menjamin prediksi sempurna",
+      "mengubah setiap kode menjadi label"
+    ],
+    "explanation": "Identitas dapat dipakai pengelola untuk audit tanpa menjadi petunjuk prediksi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu foto berkode benda K1,K2,K3,K4. K1 dan K2 berlabel daun; K3 dan K4 bukan daun. Nama berkas masing-masing daun_K1, daun_K2, bukan_K3, bukan_K4. Model latihan ternyata membaca nama berkas, bukan piksel. Uji yang dimaksud sekolah adalah mengenali gambar, bukan membaca label dari nama.\n\nApa perlu diperiksa setelah menutup kebocoran nama?",
+    "answer": "hasil pada gambar baru dengan acuan yang benar",
+    "wrong": [
+      "hanya hasil lama yang sudah dihafal",
+      "hanya jumlah file",
+      "hanya urutan kode"
+    ],
+    "explanation": "Perbaikan jalur data perlu diikuti penilaian pengenalan yang memang menjadi tujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model diminta mengenali wadah layak/tidak layak berdasarkan foto retak yang terlihat. Foto A jelas menunjukkan retak, B jelas tanpa retak, C tertutup kain sehingga bagian penentu tidak tampak. Aturan latihan memberi “ragu” untuk ciri yang tak dapat diamati. Kesimpulan dari foto tidak menjamin semua sifat keselamatan wadah.\n\nLabel acuan yang tepat untuk C dalam aturan ini?",
+    "answer": "ragu",
+    "wrong": [
+      "layak pasti",
+      "tidak layak pasti",
+      "ikuti nama pemilik"
+    ],
+    "explanation": "Kondisi penentu tersembunyi, sehingga tidak ada dasar memilih dua kategori pasti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model diminta mengenali wadah layak/tidak layak berdasarkan foto retak yang terlihat. Foto A jelas menunjukkan retak, B jelas tanpa retak, C tertutup kain sehingga bagian penentu tidak tampak. Aturan latihan memberi “ragu” untuk ciri yang tak dapat diamati. Kesimpulan dari foto tidak menjamin semua sifat keselamatan wadah.\n\nData tambahan yang relevan untuk C?",
+    "answer": "foto baru yang memperlihatkan bagian penentu secara aman",
+    "wrong": [
+      "foto penutup kain saja tanpa membuka ciri",
+      "nomor kode tanpa foto baru",
+      "prediksi lama yang diulang lebih sering"
+    ],
+    "explanation": "Kekurangan informasi visual ditangani dengan masukan yang menampilkan ciri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model diminta mengenali wadah layak/tidak layak berdasarkan foto retak yang terlihat. Foto A jelas menunjukkan retak, B jelas tanpa retak, C tertutup kain sehingga bagian penentu tidak tampak. Aturan latihan memberi “ragu” untuk ciri yang tak dapat diamati. Kesimpulan dari foto tidak menjamin semua sifat keselamatan wadah.\n\nMengapa “tak terlihat retak” pada C tidak sama dengan B?",
+    "answer": "bagian yang perlu dilihat pada C tertutup",
+    "wrong": [
+      "C pasti retak",
+      "B pasti tak bisa dipakai",
+      "semua foto selalu sama lengkap"
+    ],
+    "explanation": "Ketiadaan bukti karena tertutup berbeda dari pengamatan bagian yang jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model diminta mengenali wadah layak/tidak layak berdasarkan foto retak yang terlihat. Foto A jelas menunjukkan retak, B jelas tanpa retak, C tertutup kain sehingga bagian penentu tidak tampak. Aturan latihan memberi “ragu” untuk ciri yang tak dapat diamati. Kesimpulan dari foto tidak menjamin semua sifat keselamatan wadah.\n\nMengganti semua ragu menjadi layak agar laporan lebih bagus bagaimana?",
+    "answer": "menyembunyikan keterbatasan bukti",
+    "wrong": [
+      "menambah kualitas masukan",
+      "membuktikan semua wadah utuh",
+      "mengurangi kebutuhan foto"
+    ],
+    "explanation": "Keputusan pasti tanpa informasi tidak memperbaiki kemampuan model.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model diminta mengenali wadah layak/tidak layak berdasarkan foto retak yang terlihat. Foto A jelas menunjukkan retak, B jelas tanpa retak, C tertutup kain sehingga bagian penentu tidak tampak. Aturan latihan memberi “ragu” untuk ciri yang tak dapat diamati. Kesimpulan dari foto tidak menjamin semua sifat keselamatan wadah.\n\nPernyataan keluaran yang paling bertanggung jawab?",
+    "answer": "hasil sesuai ciri foto yang terlihat, bukan sertifikat keselamatan",
+    "wrong": [
+      "semua wadah berlabel layak pasti aman untuk semua penggunaan",
+      "foto mengukur seluruh sifat bahan",
+      "ragu berarti wadah tak pernah ada"
+    ],
+    "explanation": "Tugas foto terbatas pada ciri yang diamati dan aturan latihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 5,
+      "authoring_file": "scripts/sd5_stage13/pradasar-05.txt",
+      "authoring_file_sha256": "c6b0b6e8356167f1fe7bb7c6fab08a14795265f81a9e29a37baa3b981de06ab0",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

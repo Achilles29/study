@@ -1,0 +1,33 @@
+{
+  "kelas": "sd_3",
+  "mapel": "seni-rupa",
+  "materi": "Motif hias daerah",
+  "semester": 1,
+  "jumlah": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "sha256_csv": "12862aeed09722a52cac9e5079628480a21e324f3867123248eaef78c2d5cc23",
+  "key_distribution": {
+    "C": 25,
+    "B": 25,
+    "D": 25,
+    "A": 25
+  },
+  "finite_models": 29,
+  "hard_max_character_similarity": 0.3889,
+  "images": 2,
+  "image_questions": [
+    87,
+    97
+  ],
+  "manual_checks": [
+    "Putaran1: FaseB/materi4semester1 diperiksa; kawung/parang/MegaMendung dirujuk sumber primer, nama motif tidak disimpulkan hanya dari warna atau tempat pembelian.",
+    "Putaran2:100stem-kunci-bahasan dibaca;29model terbatas lulus. Kejelasan pasangan kelopak, ciri cap, orientasi radial, dan ruang tepi diperbaiki. Seluruh batas hitungan ditelusuri.",
+    "Putaran3:40setopsi sulit dibaca sesudah pengacakan. Sebagian tugas sumber dan sambungan yang terlalu mirip diganti: siklus lapisan mustahil, dua pencerminan, uji proses cap, lingkaran9tempat, dua sumbu simetri, dan sumber saling menyalin. Pengecoh yang tak relevan diganti. Dua PNG dibuka dan cocok dengan ukuran/posisi soal.",
+    "Tindak lanjut audit silang:39menegaskan titik pada sumbu tangkai.92diganti menjadi menghitung semua urutanempatkegiatan dengan prasyarat,95menjadi pemulihan tigalabel lewat eliminasi bertahap.29model lulus ulang;duaPNG tidak berubah.",
+    "76diganti sepenuhnya dari siklus lapisan ke ruang kemungkinan empat kelopak bertitik dari delapan: sama setelah setengah putaran tetapi berbeda setelah seperempat putaran.Enumerasi70pilihan awal menghasilkan6simetri setengah,2juga seperempat,sehingga4valid.Model lulus ulang,duaPNG tetap."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "2b88d9b0f7c2d0ffeddc7e58f9091e4f4196eb0443de89d4aed9075352cf7813",
+  "sha256_images": {
+    "kisi-10x10-warna-13.png": "5f344f237ded603469bddd3f97f44c1b502d176158cbe41c124abce1042f62d6",
+    "kisi-10x10-warna-27.png": "272405a52ca365da0ed60897354cb3097fec9a819038069cd82ab05b19f1a7e9",
+    "kisi-10x10-warna-48.png": "7a6bbc58df3f2778beaede8b917258c444b49ccfc3b363d7f623527f660892ba"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Desimal dibatasi persepuluhan dan perseratusan, dihubungkan dengan pecahan, kisi, garis bilangan, serta ukuran.",
+    "40 desain berbeda, tiap desain mempunyai dua atau tiga data; tidak memakai satu kalimat pembuka berulang.",
+    "40 sulit menuntut enumerasi, optimasi digit, batas rentang, gabungan data, serta penalaran ukuran menggunakan perseratus bulat."
+  ],
+  "new_items": 100,
+  "shared_phase_b_items": 0,
+  "semantic_review_completed": true,
+  "review_notes": [
+    "Cakupan dibaca terhadap rancangan kelas 4 dan CP Fase B. Butir bersama mengikuti versi aktif setelah kurasi sumber, bukan salinan draf lama.",
+    "249 butir baru ditinjau dari desain, batas, kunci, dan pembahasan. Pertanyaan berlabel sketsa/kartu nomor yang hanya mengulang isi diganti dengan kasus berbeda.",
+    "Pencarian independen menemukan maksimum penjumlahan dua prima dari kartu 1,3,7,9 adalah 128; kunci dan pembahasan telah diperbaiki sebelum impor.",
+    "33 pemeriksaan independen pada prima, optimasi ukuran, sudut, dan hitungan bangun lulus. Distribusi 30/30/40 serta kelengkapan opsi diperiksa pada CSV final."
+  ]
+}

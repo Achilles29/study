@@ -1,0 +1,279 @@
+{
+  "date": "2026-11-24",
+  "status": "passed",
+  "subject": "informatika-dan-literasi-digital",
+  "material": 6,
+  "questions": 100,
+  "new": 73,
+  "shared": 27,
+  "csv_sha256": "e746a9177e8bcc131f0da45295f98aff607c02434b6f087d445dec7bd2202522",
+  "alignment": "Tabel/grafik sesuai pertanyaan, skala dan legenda, penyebut perbandingan, nilai hilang dan narasi visual yang jujur.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/06-pengolahan-data-dan-komunikasi-visual/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "panjang tampak dua kali",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "P 3/4 hadir",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "Rabu belum dicatat",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "A 2½ lambang",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "20 pilihan",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "panjang sama",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "Februari ke Maret",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "cakupan seluruh sekolah",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "expected": "dua kali",
+      "reason": "Visible lengths2 and4 exaggerate ratio; underlying12 and14 are not double.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 1,
+      "offset": 3,
+      "expected": "dua buku",
+      "reason": "Source count difference2 is invariant under chart redesign.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "expected": "3/4",
+      "reason": "Denominator-aware attendance proportions give opposite ordering from raw counts.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 2,
+      "offset": 2,
+      "expected": "Q lebih banyak",
+      "reason": "Raw attendance9 versus6 answers count question, not rate question.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 3,
+      "offset": 4,
+      "expected": "15",
+      "reason": "Subtotal known days does not impute missing Wednesday.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 3,
+      "offset": 5,
+      "expected": "18",
+      "reason": "Add confirmed Wednesday3 and recompute full total18.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "expected": "2½",
+      "reason": "Four books per symbol yields2.5 and1.5 symbols.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 4,
+      "offset": 3,
+      "expected": "seperempat",
+      "reason": "Full and half symbols encode only even counts;7 requires a quarter or different chart.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "expected": "20 pilihan",
+      "reason": "Whole is20 choices, not10 distinct people; repeated category choices explicitly permitted.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 5,
+      "offset": 4,
+      "expected": "9 dari 20",
+      "reason": "Reading share uses20-choice denominator.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 6,
+      "offset": 3,
+      "expected": "dua kali",
+      "reason": "Tuesday B8 is double A4.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 6,
+      "offset": 4,
+      "expected": "dua kali",
+      "reason": "Both series double, but absolute increments2 and4 differ.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "expected": "turun",
+      "reason": "February10 to March9 contradicts monotonic monthly rise.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "case": 7,
+      "offset": 4,
+      "expected": "total 22",
+      "reason": "Peak February10, total3+10+9=22.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "prompt_anchor": "tempat yang memperoleh jawaban terbanyak",
+      "expected": "teras",
+      "reason": "Source graph labels Teras5, Pojok4, Taman3.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "prompt_anchor": "dua kalimat",
+      "expected": "dua jawaban",
+      "reason": "Same source graph:5−3=2, total12.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "prompt_anchor": "3 orang datang dua kali",
+      "expected": "7 orang dan 10",
+      "reason": "3+4 unique people;3×2+4=10 visits.",
+      "status": "passed"
+    },
+    {
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "prompt_anchor": "4 jawaban dari 5",
+      "expected": "A lebih besar",
+      "reason": "4/5 >6/10=3/5, compare with common denominator.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-5.json",
+  "editorial_findings_fixed": [
+    "188 pilihan benar diringkas untuk mengurangi petunjuk jawaban terpanjang; maksud dibaca kembali bersama pengecoh dan penjelasan.",
+    "27 dasar grafik dipindahkan dari unit3 kualitas data ke unit6 visualisasi. Diganti27 dasar baru yang sesuai kualitas data; unit6 tidak menghitung ulang ID yang sama.",
+    "Alternatif akses video diperjelas: takarir ucapan/bel serta uraian teks/suara untuk gerak penting.",
+    "Angka rekaan, waktu data, data belum diperiksa, salinan konten dan izin penggunaan dibatasi secara eksplisit."
+  ],
+  "source_review_limits": "420 dasar dipilih dari paket pengayaan digital kelas5 yang telah terkurasi. Pemetaan, identitas, opsi, kunci, penjelasan dan versi diikat persis ke sumber; pembacaan sumber terarah terutama pada data/grafik, jaringan, keamanan, izin dan versi berkas. Tidak mengklaim pembacaan manual penuh baru semua opsi420dasar. Seluruh3gambar dasar dibuka dengan konteks butir yang menggunakannya.",
+  "limits": [
+    "Pengayaan Project Pintar sesuai tahap perkembangan kelas5–6; bukan mapel Informatika wajib nasional SD atau klaim CP Informatika FaseC tersendiri.",
+    "320 sulit memakai64konteks, lima pertanyaan berbeda per konteks; kesulitan editorial belum dikalibrasi peserta atau standar seleksi tertentu.",
+    "Jaringan, layanan dan kebijakan izin memakai aturan yang dinyatakan pada kasus, bukan jaminan perilaku semua produk.",
+    "Latihan keamanan tanpa akun, sandi atau tautan nyata; tindakan akun/perangkat dilakukan dengan pengelola dewasa.",
+    "Ketentuan penggunaan karya dinyatakan dalam soal; bukan penetapan hukum umum atas semua karya digital.",
+    "Pilihan ganda melengkapi praktik, diskusi dan proyek; pemeriksaan bukan jaminan bebas kesalahan mutlak atau uji seluruh antarmuka."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/06-pengolahan-data-dan-komunikasi-visual/gambar/001-1.png",
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "name": "001-1.png",
+      "sha256": "19cdcb9ef07ad70ffc07767a449b01be52d7a9c041469fad92a3ea8c80536f7f"
+    },
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/informatika-dan-literasi-digital/06-pengolahan-data-dan-komunikasi-visual/gambar/draf-sumbu-terpotong.png",
+      "subject": "informatika-dan-literasi-digital",
+      "material": 6,
+      "name": "draf-sumbu-terpotong.png",
+      "sha256": "22e127108bfbbac9f42a66190f57ffaaeb459c2dbd6765b5a48faec600b0573d"
+    }
+  ]
+}

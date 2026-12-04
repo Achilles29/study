@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "subject": "informatika",
+  "material": 1,
+  "questions": 100,
+  "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+  "sha256_csv": "c24f7a4c9f8607e589caf818850ecdb04de27c7421a3b369a36ef7fe26071db3",
+  "editorial": [
+    "Telaah kesesuaian: pemodelan, batas, ukuran biaya, data unik, pencarian, rute kecil, penjadwalan, cakupan, dan contoh tandingan strategi lokal.",
+    "Kurasi kunci mencakup perbedaan kurang dari versus minimal, seri, masukan kosong, biaya persiapan, batas akses, serta biaya waktu dan memori yang berbeda.",
+    "Memperbaiki butir 67 agar aturan pemuatan terdapat dalam stimulus lengkap; tidak bergantung pada soal sebelumnya.",
+    "Optimasi diperiksa dengan enumerasi semua pilihan pada masalah kecil. Tidak memakai label algoritma maju tanpa definisi yang diperlukan siswa."
+  ],
+  "selected_numeric_checks": 47,
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ]
+}

@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nPerangkat yang memasukkan jawaban pada contoh ialah ...",
+    "answer": "Keyboard",
+    "wrong": [
+      "Layar",
+      "Pengeras suara",
+      "Proyektor"
+    ],
+    "explanation": "Keyboard mengirim masukan yang kemudian diolah, sedangkan layar pada alur ini menampilkan keluaran.",
+    "source_line": 2,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nKomponen yang menjalankan instruksi pengolahan ialah ...",
+    "answer": "Prosesor",
+    "wrong": [
+      "Berkas hasil",
+      "Kertas laporan",
+      "Kabel layar saja"
+    ],
+    "explanation": "Prosesor menjalankan instruksi; data dan program tetap memerlukan bagian sistem lain yang sesuai.",
+    "source_line": 3,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nRingkasan pada layar merupakan ...",
+    "answer": "Keluaran",
+    "wrong": [
+      "Kode jaringan wajib",
+      "Penyimpanan permanen yang pasti",
+      "Masukan keyboard"
+    ],
+    "explanation": "Peran komponen ditentukan penggunaan dalam alur. Menampilkan hasil tidak otomatis menyimpannya sebagai berkas.",
+    "source_line": 4,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nProgram sudah menampilkan hasil tetapi proses simpan belum selesai. Jika daya hilang, kesimpulan yang tepat ialah ...",
+    "answer": "Hasil belum dapat dianggap tersimpan permanen sesuai kondisi contoh",
+    "wrong": [
+      "Hasil pasti aman hanya karena pernah terlihat",
+      "Semua berkas lama pasti ikut terhapus",
+      "Layar menggantikan penyimpanan"
+    ],
+    "explanation": "Kontrak alur menyatakan proses simpan harus selesai. Tampilan merupakan bukti berbeda dari keberhasilan penyimpanan.",
+    "source_line": 5,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nKomputer menerima angka benar tetapi menghitung dengan aturan yang salah. Bagian yang paling terkait untuk ditinjau ialah ...",
+    "answer": "Logika program pengolahan",
+    "wrong": [
+      "Warna keyboard",
+      "Nama layar",
+      "Panjang judul berkas"
+    ],
+    "explanation": "Kebenaran masukan belum menjamin aturan proses benar. Gejala ini lebih langsung berkaitan dengan logika daripada dekorasi perangkat.",
+    "source_line": 6,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nMengapa keluaran yang benar belum membuktikan semua bagian sistem selalu sehat?",
+    "answer": "Satu hasil hanya menunjukkan perilaku pada kondisi dan tugas yang diamati",
+    "wrong": [
+      "Satu keluaran selalu berarti seluruh penyimpanan rusak",
+      "Prosesor tidak pernah memerlukan pengujian",
+      "Semua komponen memiliki fungsi sama"
+    ],
+    "explanation": "Bukti terbatas tidak diperluas menjadi kepastian seluruh keadaan perangkat, masukan, dan layanan.",
+    "source_line": 7,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nBerkas lama dapat dibuka, tetapi perubahan terbaru hilang setelah daya mati. Hipotesis yang sesuai untuk diperiksa ialah ...",
+    "answer": "Keberhasilan proses simpan perubahan terakhir",
+    "wrong": [
+      "Seluruh penyimpanan pasti kosong",
+      "Semua masukan keyboard pasti salah",
+      "Layar harus selalu dianggap menyimpan berkas"
+    ],
+    "explanation": "Data lama yang masih ada membatasi klaim kerusakan total. Penelusuran diarahkan ke tahap perubahan yang belum terbukti tersimpan.",
+    "source_line": 8,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nLayar tidak menampilkan hasil, tetapi berkas ringkasan yang benar sudah ada. Mengapa belum tepat menyebut pengolahan pasti gagal?",
+    "answer": "Ada bukti hasil tersimpan; jalur tampilan perlu diperiksa terpisah",
+    "wrong": [
+      "Berkas benar membuktikan seluruh layar pasti berfungsi",
+      "Tidak terlihat berarti tidak pernah ada proses",
+      "Semua penyimpanan otomatis memperbaiki tampilan"
+    ],
+    "explanation": "Alur memiliki beberapa tahap. Bukti keluaran berkas dapat membedakan pengolahan dari penyajian di layar.",
+    "source_line": 9,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nSatu perangkat layar sentuh dipakai memasukkan pilihan dan menampilkan hasil. Perannya ialah ...",
+    "answer": "Masukan dan keluaran pada penggunaan tersebut",
+    "wrong": [
+      "Masukan saja pada semua keadaan",
+      "Keluaran saja karena berbentuk layar",
+      "Penyimpanan permanen seluruh jawaban"
+    ],
+    "explanation": "Satu perangkat dapat menjalankan lebih dari satu fungsi. Pengelompokan mengikuti fungsi yang digunakan, bukan nama fisiknya saja.",
+    "source_line": 10,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Komputer kelas menerima jawaban dari keyboard, menjalankan aturan pemeriksaan melalui prosesor, memakai RAM sebagai ruang kerja saat program berjalan, menyimpan berkas hasil pada penyimpanan, lalu menampilkan ringkasan di layar. Pada contoh ini, hasil baru dianggap tersimpan permanen setelah proses simpan selesai dengan benar.\n\nUji alur yang paling lengkap memeriksa ...",
+    "answer": "Masukan, hasil proses, keberhasilan simpan, dan tampilan menurut kebutuhan",
+    "wrong": [
+      "Hanya apakah tombol daya menyala",
+      "Hanya ukuran layar",
+      "Hanya banyak kabel terpasang"
+    ],
+    "explanation": "Keberhasilan satu tahap tidak menggantikan semua kebutuhan. Pemeriksaan perlu mengikuti hasil yang dijanjikan pada setiap hubungan.",
+    "source_line": 11,
+    "testlet": "alur"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nRAM berfungsi terutama sebagai ...",
+    "answer": "Ruang kerja data dan program yang sedang dipakai",
+    "wrong": [
+      "Tempat semua berkas selalu tersimpan tanpa daya",
+      "Pengganti layar",
+      "Nama alamat web"
+    ],
+    "explanation": "Dalam model dasar, RAM mendukung kegiatan berjalan, berbeda dari penyimpanan berkas yang dijelaskan terpisah.",
+    "source_line": 13,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nKapasitas RAM simulasi ialah ...",
+    "answer": "8 unit",
+    "wrong": [
+      "2 unit",
+      "3 unit",
+      "7 unit"
+    ],
+    "explanation": "Delapan merupakan kapasitas yang tersedia seluruhnya; nilai lain menggambarkan pemakaian bagian tertentu.",
+    "source_line": 14,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nPemakaian sistem sendiri ialah ...",
+    "answer": "2 unit",
+    "wrong": [
+      "8 unit",
+      "3 unit",
+      "1 unit"
+    ],
+    "explanation": "Sistem menempati dua unit sebelum kebutuhan aplikasi diperhitungkan.",
+    "source_line": 15,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nTotal RAM terpakai sebelum C dibuka ialah ...",
+    "answer": "7 unit",
+    "wrong": [
+      "5 unit",
+      "6 unit",
+      "9 unit"
+    ],
+    "explanation": "Sistem dua ditambah A tiga ditambah B dua menghasilkan tujuh.",
+    "source_line": 16,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nSisa RAM sebelum C dibuka ialah ...",
+    "answer": "1 unit",
+    "wrong": [
+      "2 unit",
+      "3 unit",
+      "7 unit"
+    ],
+    "explanation": "Kapasitas delapan dikurangi pemakaian tujuh menyisakan satu unit.",
+    "source_line": 17,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nApakah C dapat ditambahkan tanpa perubahan dalam model ini?",
+    "answer": "Tidak, kebutuhan 2 melampaui sisa 1",
+    "wrong": [
+      "Ya, karena disk masih kosong",
+      "Ya, karena semua aplikasi selalu berbagi",
+      "Tidak, karena RAM sudah terpakai delapan"
+    ],
+    "explanation": "Model meniadakan mekanisme lain. Ruang disk kosong tidak otomatis menjadi tambahan RAM menurut ketentuan ini.",
+    "source_line": 18,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nJika B ditutup dan seluruh 2 unitnya dibebaskan, keadaan setelah C dibuka ialah ...",
+    "answer": "Terpakai 7 unit, tersisa 1",
+    "wrong": [
+      "Terpakai 9 unit, tersisa −1",
+      "Terpakai 5 unit, tersisa 3",
+      "Terpakai 8 unit, tersisa 0"
+    ],
+    "explanation": "Tujuh dikurangi dua B lalu ditambah dua C tetap tujuh. Semua hitungan mengikuti model pemakaian yang dinyatakan.",
+    "source_line": 19,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nMengapa model ini tidak boleh dianggap memprediksi persis semua komputer nyata?",
+    "answer": "Pengelolaan memori nyata dapat memiliki mekanisme yang sengaja tidak dimasukkan",
+    "wrong": [
+      "Semua komputer nyata selalu memiliki delapan unit",
+      "Pemakaian RAM tidak pernah dapat diukur",
+      "Disk dan RAM selalu komponen fisik yang sama"
+    ],
+    "explanation": "Simulasi menjelaskan hubungan kapasitas tertentu. Asumsi pembatasnya perlu diingat ketika diterapkan pada sistem yang lebih kompleks.",
+    "source_line": 20,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nPengguna menambah ruang penyimpanan berkas, tetapi RAM model tetap 8. Apa dampak pada syarat C sebelum B ditutup?",
+    "answer": "Tidak mengubah sisa RAM yang didefinisikan model",
+    "wrong": [
+      "C otomatis muat karena semua kapasitas sama jenis",
+      "RAM otomatis menjadi sepuluh",
+      "A dan B otomatis ditutup"
+    ],
+    "explanation": "Dua sumber daya dibedakan dalam kebutuhan. Penambahan satu jenis kapasitas tidak otomatis mengubah jenis lain.",
+    "source_line": 21,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi komputer, RAM tersedia 8 unit kapasitas. Sistem memakai 2 unit; aplikasi A memakai 3; B memakai 2. Aplikasi C memerlukan 2 unit tambahan. Pemakaian dijumlahkan, tidak ada kompresi, berbagi memori, atau pemindahan ke disk pada simulasi ini. Penyimpanan berkas terpisah dan masih memiliki banyak ruang kosong.\n\nPemeriksaan yang paling relevan sebelum menyimpulkan aplikasi harus dihapus ialah ...",
+    "answer": "Kebutuhan sumber daya dan proses yang berjalan sesuai lingkungan sebenarnya",
+    "wrong": [
+      "Hanya ukuran judul aplikasi",
+      "Hanya warna ikon",
+      "Hanya banyak berkas musik"
+    ],
+    "explanation": "Gejala keterbatasan perlu ditelusuri pada sumber daya serta kondisi nyata, bukan langsung menetapkan satu tindakan dari simulasi sederhana.",
+    "source_line": 22,
+    "testlet": "memori"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nBerapa tugas yang menunggu dijalankan?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "7"
+    ],
+    "explanation": "A dan B adalah dua tugas, sedangkan tujuh adalah jumlah langkah pekerjaan keduanya.",
+    "source_line": 24,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nKebutuhan kerja A ialah ...",
+    "answer": "4 langkah",
+    "wrong": [
+      "2 langkah",
+      "3 langkah",
+      "7 langkah"
+    ],
+    "explanation": "Empat langkah merupakan seluruh pekerjaan A; dua merupakan jatah maksimum tiap giliran.",
+    "source_line": 25,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nFungsi penjadwal pada simulasi ialah ...",
+    "answer": "Mengatur giliran penggunaan pemroses",
+    "wrong": [
+      "Mengubah seluruh tugas menjadi berkas gambar",
+      "Menentukan warna layar",
+      "Menyamakan semua kebutuhan langkah"
+    ],
+    "explanation": "Penjadwal membagi kesempatan sumber daya pemrosesan menurut aturan yang dinyatakan.",
+    "source_line": 26,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nUrutan tugas selama empat milidetik pertama ialah ...",
+    "answer": "A,A,B,B",
+    "wrong": [
+      "A,B,A,B",
+      "A,A,A,A",
+      "B,B,A,A"
+    ],
+    "explanation": "A mendapat dua langkah pertama lalu B dua langkah berikutnya sesuai jatah giliran.",
+    "source_line": 27,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nWaktu hingga semua pekerjaan selesai ialah ...",
+    "answer": "7 milidetik",
+    "wrong": [
+      "4 milidetik",
+      "5 milidetik",
+      "8 milidetik"
+    ],
+    "explanation": "Jumlah langkah empat ditambah tiga adalah tujuh dan tidak ada biaya tambahan atau pelaksanaan serentak.",
+    "source_line": 28,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nTugas A selesai pada akhir milidetik ke ...",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "5",
+      "7"
+    ],
+    "explanation": "A berjalan pada waktu satu,dua,lima,enam sehingga langkah keempatnya selesai pada enam.",
+    "source_line": 29,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nMengapa pergantian cepat dapat membuat dua tugas tampak berjalan bersama bagi pengguna?",
+    "answer": "Giliran dapat terseling tanpa kedua tugas berjalan pada saat sama di inti simulasi",
+    "wrong": [
+      "Satu inti pada model selalu mengeksekusi dua langkah tepat bersamaan",
+      "Semua giliran pasti memerlukan dua inti",
+      "Kesan pengguna menghapus kebutuhan sumber daya"
+    ],
+    "explanation": "Kebersamaan yang terlihat tidak sama dengan paralel pada satu saat. Model memakai selang giliran yang terdefinisi.",
+    "source_line": 30,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nJika setiap perpindahan antartugas memerlukan 1 milidetik dan aturan giliran tetap, waktu selesai seluruhnya menjadi ...",
+    "answer": "10 milidetik",
+    "wrong": [
+      "7 milidetik",
+      "9 milidetik",
+      "11 milidetik"
+    ],
+    "explanation": "Kelompok pelaksanaan A–B–A–B memiliki tiga perpindahan. Tujuh langkah kerja ditambah tiga biaya menjadi sepuluh.",
+    "source_line": 31,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nAturan diganti menjadi A diselesaikan dahulu, kemudian B, tanpa biaya perpindahan. Apa yang berubah?",
+    "answer": "A selesai lebih awal, waktu total tetap 7 milidetik",
+    "wrong": [
+      "Waktu total pasti menjadi empat",
+      "B selesai sebelum A",
+      "Kebutuhan langkah keduanya otomatis berkurang"
+    ],
+    "explanation": "A kini selesai pada empat, bukan enam; total pekerjaan masih tujuh. Perubahan jadwal berbeda dari mengurangi kerja.",
+    "source_line": 32,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu inti pemroses simulasi menangani tugas A sebanyak 4 langkah dan B sebanyak 3 langkah. Setiap langkah tepat 1 milidetik. Penjadwal memberi giliran paling banyak 2 langkah, dimulai A lalu B, mengulang tugas yang belum selesai. Biaya perpindahan giliran diabaikan; hanya satu tugas berjalan pada satu saat.\n\nMengapa hasil simulasi ini belum membuktikan aplikasi A selalu lebih cepat pada semua perangkat?",
+    "answer": "Kebutuhan langkah, sumber daya, dan aturan lingkungan lain belum diketahui",
+    "wrong": [
+      "Semua perangkat memakai aturan dua langkah yang sama",
+      "Nama tugas menentukan kecepatannya secara universal",
+      "Model tidak dapat menghasilkan satu pun informasi"
+    ],
+    "explanation": "Kesimpulan dibatasi asumsi yang dinyatakan, bukan diperlakukan sebagai tolok ukur perangkat atau aplikasi dunia nyata.",
+    "source_line": 33,
+    "testlet": "jadwal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nPerangkat penghubung antarkomputer pada jaringan lokal yang disebut ialah ...",
+    "answer": "Switch W",
+    "wrong": [
+      "Layar K1",
+      "Keyboard K2",
+      "Berkas S"
+    ],
+    "explanation": "W menyediakan hubungan lokal sesuai susunan yang dinyatakan, sedangkan komponen lain mempunyai peran berbeda.",
+    "source_line": 35,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nPerangkat yang menghubungkan jaringan lokal ke luar ialah ...",
+    "answer": "Router R",
+    "wrong": [
+      "Switch sebagai pengganti seluruh jaringan luar",
+      "Keyboard",
+      "Monitor"
+    ],
+    "explanation": "R mempunyai peran jalur antarjaringan dalam kasus ini; susunan nyata bisa menggabungkan beberapa fungsi pada satu kotak.",
+    "source_line": 36,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nServer berkas lokal bernama ...",
+    "answer": "S",
+    "wrong": [
+      "K1",
+      "K2",
+      "R"
+    ],
+    "explanation": "Stimulus menempatkan layanan berkas pada S, terpisah dari fungsi router dan komputer pemakai.",
+    "source_line": 37,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nKetika sambungan luar R putus, K1 masih dapat ...",
+    "answer": "Mengakses layanan S melalui jalur lokal yang tetap berfungsi",
+    "wrong": [
+      "Menganggap semua jaringan lokal ikut hilang",
+      "Mengakses semua situs luar tanpa jalur alternatif",
+      "Memastikan S berpindah menjadi router"
+    ],
+    "explanation": "Layanan S dinyatakan tidak membutuhkan jaringan luar, dan jalur lokalnya tetap tersedia.",
+    "source_line": 38,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nJalur lokal K1 menuju S pada susunan ini melalui ...",
+    "answer": "W",
+    "wrong": [
+      "Sambungan luar R terlebih dahulu",
+      "Layar K2",
+      "Keyboard server"
+    ],
+    "explanation": "K1 dan S sama-sama terhubung ke switch W, sehingga komunikasi lokal tidak perlu melewati jaringan luar pada kasus yang diberikan.",
+    "source_line": 39,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nPerbedaan penting jaringan lokal dan internet ialah ...",
+    "answer": "Jaringan lokal dapat menyediakan layanan sendiri tanpa selalu memakai internet",
+    "wrong": [
+      "Keduanya selalu putus bersama",
+      "Jaringan lokal hanya ada jika browser membuka situs luar",
+      "Internet sama dengan satu kabel keyboard"
+    ],
+    "explanation": "Ketersediaan layanan bergantung lokasi dan ketergantungannya. Hubungan lokal tidak identik dengan akses jaringan luas.",
+    "source_line": 40,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nK1 dapat membuka S tetapi gagal ke situs luar. Bukti itu mendukung ...",
+    "answer": "Sebagian jalur lokal berfungsi, sedangkan jalur luar perlu ditinjau",
+    "wrong": [
+      "Semua komponen K1 pasti rusak",
+      "Server S pasti tidak hidup",
+      "Seluruh internet di semua tempat pasti mati"
+    ],
+    "explanation": "Keberhasilan satu jalur membatasi dugaan kegagalan total. Penyebab akses luar masih perlu ditelusuri sesuai cakupan data.",
+    "source_line": 41,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nKabel S–W kemudian terlepas. Apa akibat yang langsung sesuai diagram?",
+    "answer": "K1 dan K2 kehilangan jalur ke S melalui kabel itu",
+    "wrong": [
+      "K1 dan K2 pasti tidak lagi saling terhubung",
+      "Semua perangkat otomatis berpindah alamat",
+      "R otomatis memperbaiki kabel S"
+    ],
+    "explanation": "Gangguan satu sambungan memengaruhi hubungan yang menggunakannya, bukan membuktikan setiap hubungan lain ikut terputus.",
+    "source_line": 42,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nSatu kotak perangkat memiliki fungsi router dan titik akses Wi-Fi. Bagaimana menjelaskannya?",
+    "answer": "Fungsi berbeda dapat digabung dalam perangkat yang sama",
+    "wrong": [
+      "Router dan titik akses selalu arti yang identik",
+      "Semua Wi-Fi pasti menyediakan jaringan luar",
+      "Fungsi perangkat ditentukan hanya warnanya"
+    ],
+    "explanation": "Pengelompokan peran tidak mengharuskan selalu ada kotak terpisah; koneksi nirkabel sendiri belum menjamin akses luar.",
+    "source_line": 43,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Laboratorium memiliki komputer K1 dan K2, server lokal S, switch W, serta router R yang menghubungkan jaringan lokal ke jaringan luar. K1, K2, S, dan R tersambung ke W. Alamat telah diatur benar. Dalam kasus ini, layanan berkas S tidak membutuhkan jaringan luar. Sambungan R ke luar putus, sedangkan kabel lokal dan perangkat tetap berfungsi.\n[GAMBAR: jaringan-lokal-berkas.png]\n\nMengapa ikon Wi-Fi terhubung belum membuktikan semua layanan internet dapat dipakai?",
+    "answer": "Hubungan ke titik akses berbeda dari keberhasilan jalur dan layanan di luarnya",
+    "wrong": [
+      "Ikon itu selalu palsu",
+      "Wi-Fi tidak pernah bisa dipakai internet",
+      "Semua alamat web ditentukan oleh kekuatan sinyal saja"
+    ],
+    "explanation": "Akses terdiri atas beberapa hubungan dan layanan, sehingga satu indikator tidak mewakili seluruh alur.",
+    "source_line": 44,
+    "testlet": "lokal"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nFungsi DNS pada alur ialah ...",
+    "answer": "Mencari alamat yang terkait nama layanan",
+    "wrong": [
+      "Menyimpan seluruh isi halaman web sebagai tugas wajib",
+      "Menjalankan semua program pengguna",
+      "Mengubah keyboard menjadi router"
+    ],
+    "explanation": "DNS menangani informasi penamaan dan sumber daya terkait, bukan otomatis seluruh pemrosesan halaman.",
+    "source_line": 46,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nSetelah alamat diperoleh, halaman diminta kepada ...",
+    "answer": "Layanan web pada alamat tujuan",
+    "wrong": [
+      "Keyboard pengguna",
+      "Catatan waktu CPU",
+      "Satu berkas nama tanpa jaringan"
+    ],
+    "explanation": "Pencarian alamat merupakan tahap sebelum hubungan dengan layanan web; keduanya tidak disamakan.",
+    "source_line": 47,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nNama belajar.example pada kasus berperan sebagai ...",
+    "answer": "Nama layanan yang dicari",
+    "wrong": [
+      "Skor kecepatan prosesor",
+      "Jumlah paket pasti",
+      "Sandi administrator"
+    ],
+    "explanation": "Nama memudahkan penyebutan sumber daya; tidak dengan sendirinya menjelaskan kecepatan atau hak akses.",
+    "source_line": 48,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nDNS memberi alamat benar tetapi server web tidak merespons. Kesimpulan yang tepat ialah ...",
+    "answer": "Pencarian nama berhasil, layanan tujuan masih bermasalah atau tidak terjangkau",
+    "wrong": [
+      "DNS pasti gagal karena halaman belum tampil",
+      "Seluruh keyboard tidak berfungsi",
+      "Nama tidak boleh digunakan lagi"
+    ],
+    "explanation": "Tahap yang berhasil dan yang belum berhasil perlu dipisahkan agar penelusuran tidak diarahkan ke komponen tanpa bukti.",
+    "source_line": 49,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nPada model tanpa cache, DNS gagal memberi alamat. Tahap yang belum dapat dijalankan memakai alur biasa ialah ...",
+    "answer": "Menghubungi server berdasarkan hasil pencarian nama itu",
+    "wrong": [
+      "Mengetik nama di komputer",
+      "Menyalakan layar",
+      "Menyimpan berkas lokal yang tidak terkait"
+    ],
+    "explanation": "Tidak ada hasil alamat yang dibutuhkan tahap berikutnya. Ini tidak berarti seluruh kegiatan komputer lokal ikut gagal.",
+    "source_line": 50,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nPerubahan alamat server perlu diikuti ...",
+    "answer": "Pembaruan informasi penamaan sesuai pengelolaan layanan",
+    "wrong": [
+      "Perubahan warna layar semua pengguna",
+      "Penghapusan semua berkas lokal",
+      "Penggantian nama setiap pengguna"
+    ],
+    "explanation": "Hubungan nama dan alamat perlu sesuai keadaan layanan; rincian pembaruan serta cache dapat berbeda pada sistem nyata.",
+    "source_line": 51,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nKomputer dapat membuka layanan lain tetapi satu nama gagal dicari. Mengapa belum tepat menyimpulkan seluruh internet putus?",
+    "answer": "Gangguan dapat terbatas pada nama atau layanan tertentu",
+    "wrong": [
+      "Semua pencarian nama selalu bergantung satu halaman yang sama",
+      "Satu nama gagal membuktikan seluruh jaringan luar mati",
+      "Layanan lain yang berhasil pasti hanya gambar lama tanpa bukti"
+    ],
+    "explanation": "Keberhasilan layanan lain memberi batas pada cakupan gangguan. Penelusuran perlu memeriksa tahap yang gagal, bukan menggeneralisasi dari satu nama.",
+    "source_line": 52,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nJika cache alamat diperkenalkan, apa yang berubah dari asumsi awal?",
+    "answer": "Sebagian akses mungkin memakai alamat tersimpan tanpa pencarian baru pada setiap permintaan",
+    "wrong": [
+      "DNS tidak lagi memiliki fungsi di seluruh internet",
+      "Cache pasti selalu memuat alamat terbaru selamanya",
+      "Server web otomatis pindah ke RAM pengguna"
+    ],
+    "explanation": "Cache dapat mengubah alur aktual dan kesegaran informasi. Karena soal awal meniadakannya, perlu menyatakan asumsi baru saat menafsirkan kasus.",
+    "source_line": 53,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nCatatan DNS masih menunjuk alamat lama setelah server dipindah. Pemeriksaan yang relevan ialah ...",
+    "answer": "Kesesuaian catatan dan masa berlaku informasi yang tersimpan",
+    "wrong": [
+      "Hanya warna ikon browser",
+      "Hanya panjang nama layanan",
+      "Anggapan alamat lama pasti tetap berfungsi"
+    ],
+    "explanation": "Perubahan penamaan dan penyimpanan sementara dapat terkait masalah akses; perlu memeriksa informasi aktual, bukan sekadar nama yang tetap sama.",
+    "source_line": 54,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada simulasi akses web, komputer mencari alamat layanan belajar.example melalui DNS, kemudian menghubungi alamat hasilnya untuk meminta halaman. DNS mempunyai catatan alamat tertentu; server web berada pada peran terpisah. Untuk soal ini tidak ada cache atau alamat alternatif, dan setiap tahap diperiksa secara tersendiri.\n\nMengapa mengetahui alamat belum menjamin hak membuka semua isi layanan?",
+    "answer": "Alamat tujuan berbeda dari aturan akses dan ketersediaan sumber daya",
+    "wrong": [
+      "DNS otomatis memberi izin administrator",
+      "Setiap alamat hanya boleh memuat halaman publik",
+      "Semua layanan pada satu alamat memiliki hak identik"
+    ],
+    "explanation": "Penemuan tujuan tidak sama dengan otorisasi atau keberhasilan sumber daya yang diminta.",
+    "source_line": 55,
+    "testlet": "nama"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nPihak yang mengirim permintaan awal ialah ...",
+    "answer": "Browser C",
+    "wrong": [
+      "Penyimpanan sebagai pengguna",
+      "Printer lokal",
+      "Berkas ringkasan sendiri"
+    ],
+    "explanation": "C berperan sebagai klien yang meminta sumber daya kepada server.",
+    "source_line": 57,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nPihak yang menyiapkan tanggapan pada permintaan pertama ialah ...",
+    "answer": "Server W",
+    "wrong": [
+      "Keyboard C",
+      "Layar yang menjadi database",
+      "Nama berkas semata"
+    ],
+    "explanation": "W menangani permintaan dan menggunakan data layanannya sebelum mengembalikan tanggapan.",
+    "source_line": 58,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nCache browser merupakan ...",
+    "answer": "Salinan tersimpan yang dapat digunakan sesuai aturan",
+    "wrong": [
+      "Jaminan semua data selalu terbaru",
+      "Pengganti semua server selamanya",
+      "Jenis kabel jaringan"
+    ],
+    "explanation": "Cache dapat mengurangi kebutuhan pengambilan ulang tetapi berlaku menurut kebijakan dan konteks tertentu.",
+    "source_line": 59,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nPada permintaan yang memenuhi kondisi cache di stimulus, browser dapat ...",
+    "answer": "Memakai tanggapan tersimpan tanpa meminta isi baru ke W",
+    "wrong": [
+      "Memastikan data sumber W baru saja diperiksa saat itu",
+      "Menghapus semua server dari jaringan",
+      "Menganggap tidak ada tanggapan pertama"
+    ],
+    "explanation": "Penggunaan salinan dimungkinkan oleh kondisi yang dinyatakan; itu bukan bukti pengambilan data terkini dari sumber pada saat itu.",
+    "source_line": 60,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nHalaman lama masih terlihat ketika server tidak dapat dihubungi. Mengapa ini mungkin terjadi?",
+    "answer": "Browser dapat memiliki salinan dari akses sebelumnya",
+    "wrong": [
+      "Melihat halaman selalu membuktikan server sedang hidup",
+      "Penyimpanan lokal tidak pernah memuat halaman",
+      "Server otomatis berada di layar"
+    ],
+    "explanation": "Tampilan dapat berasal dari data yang sudah tersimpan, sehingga gejala harus dibaca bersama asal dan waktu datanya.",
+    "source_line": 61,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nUntuk memeriksa apakah sumber baru dapat diambil, pengamat perlu ...",
+    "answer": "Menguji pengambilan yang benar-benar menuju layanan dan memeriksa hasilnya",
+    "wrong": [
+      "Hanya melihat gambar halaman lama",
+      "Hanya menyalakan monitor",
+      "Hanya menghitung banyak tab"
+    ],
+    "explanation": "Tugas membedakan salinan lokal dari akses layanan baru memerlukan bukti jalur yang sesuai, bukan tampilan semata.",
+    "source_line": 62,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nCache masih berlaku tetapi data di server sudah berubah. Kesimpulan yang tepat ialah ...",
+    "answer": "Pengguna dapat melihat salinan yang belum mencerminkan perubahan terbaru",
+    "wrong": [
+      "Cache yang berlaku selalu identik dengan data terbaru setiap detik",
+      "Server tidak boleh berubah selama ada cache",
+      "Seluruh jaringan pasti gagal"
+    ],
+    "explanation": "Aturan masa berlaku tidak otomatis menjanjikan kesamaan real-time dengan sumber. Kesegaran sesuai kebutuhan perlu dirancang.",
+    "source_line": 63,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nMengapa tanggapan dari server belum menjamin hasil perhitungannya benar?",
+    "answer": "Keterhubungan dan kebenaran logika layanan adalah dua aspek berbeda",
+    "wrong": [
+      "Semua server selalu menghitung salah",
+      "Jaringan otomatis membuktikan aturan program",
+      "Format tanggapan menentukan semua nilai kebenaran"
+    ],
+    "explanation": "Pengiriman yang berhasil membuktikan satu bagian alur, sedangkan hasil proses perlu diperiksa terhadap kebutuhan dan data.",
+    "source_line": 64,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nServer menerima permintaan tetapi tampilan C tidak berubah. Apa langkah penelusuran yang lebih tepat?",
+    "answer": "Periksa tanggapan, proses di klien, dan keadaan cache sesuai bukti",
+    "wrong": [
+      "Langsung simpulkan DNS selalu penyebab",
+      "Langsung hapus seluruh data sumber",
+      "Anggap semua permintaan yang sampai pasti tampil benar"
+    ],
+    "explanation": "Alur setelah permintaan masih memiliki beberapa tahap. Bukti penerimaan saja belum menunjukkan tahap mana yang gagal.",
+    "source_line": 65,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Browser C meminta ringkasan kepada server W melalui jaringan. Pada permintaan pertama W membaca data dari penyimpanan layanan lalu mengirim tanggapan. Browser boleh menyimpan tanggapan sesuai kebijakan cache. Pada kasus berikut, cache yang disebut masih berlaku, dan pengguna meminta sumber daya yang sama tanpa kewajiban pemeriksaan ulang.\n\nMengapa peran klien dan server tidak harus menentukan jenis fisik komputer selamanya?",
+    "answer": "Peran ditentukan fungsi dalam hubungan tertentu",
+    "wrong": [
+      "Server harus selalu perangkat paling besar",
+      "Klien tidak dapat pernah menjalankan layanan lain",
+      "Semua perangkat memiliki peran tunggal yang tidak berubah"
+    ],
+    "explanation": "Komputer dapat menyediakan dan meminta layanan pada konteks berbeda; istilah peran tidak semata ukuran atau bentuk perangkat.",
+    "source_line": 66,
+    "testlet": "web"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nAlamat router G ialah ...",
+    "answer": "10.1.2.1",
+    "wrong": [
+      "10.1.2.10",
+      "10.1.2.11",
+      "10.1.3.1"
+    ],
+    "explanation": "Stimulus menetapkan alamat G sebagai titik rujukan router pada model jaringan latihan.",
+    "source_line": 68,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nK1 dan K2 berada pada jaringan yang sama menurut model karena ...",
+    "answer": "Tiga bagian awal alamatnya sama",
+    "wrong": [
+      "Bagian terakhir wajib sama",
+      "Keduanya harus memakai nama sama",
+      "Semua alamat 10 selalu satu jaringan pada model"
+    ],
+    "explanation": "Aturan lokal ditentukan tiga bagian awal, bukan sekadar angka pertama atau identitas pengguna.",
+    "source_line": 69,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nAlamat unik berarti ...",
+    "answer": "Dua perangkat berbeda tidak memakai alamat sama pada jaringan ini",
+    "wrong": [
+      "Setiap perangkat harus memiliki layar sama",
+      "Nama pengguna harus berupa angka alamat",
+      "Semua alamat selalu bersifat publik"
+    ],
+    "explanation": "Syarat keunikan mencegah tumpang tindih identitas alamat dalam ruang jaringan yang ditetapkan.",
+    "source_line": 70,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nAlamat yang belum dipakai dan sesuai jaringan latihan ialah ...",
+    "answer": "10.1.2.12",
+    "wrong": [
+      "10.1.2.10",
+      "10.1.2.1",
+      "10.1.3.12"
+    ],
+    "explanation": "Dua belas belum dipakai dan tiga bagian awal cocok; kandidat lain sudah digunakan atau berbeda jaringan menurut model.",
+    "source_line": 71,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nK3 diberi 10.1.2.11 seperti K2. Masalah yang perlu diperiksa ialah ...",
+    "answer": "Duplikasi alamat",
+    "wrong": [
+      "Panjang kabel pasti nol",
+      "DNS wajib berubah menjadi K3",
+      "Seluruh alamat otomatis menjadi publik"
+    ],
+    "explanation": "Dua perangkat melanggar syarat unik. Dampak nyata dapat beragam sehingga diperlukan penelusuran konfigurasi.",
+    "source_line": 72,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nAlamat 10.1.3.12 menurut aturan model berada ...",
+    "answer": "Di jaringan lokal yang berbeda dari K1",
+    "wrong": [
+      "Pada jaringan yang sama hanya karena diawali 10",
+      "Pada alamat K1 yang sama",
+      "Di luar seluruh jaringan yang mungkin"
+    ],
+    "explanation": "Bagian ketiga berbeda dari dua menjadi tiga, sehingga aturan kesamaan tiga bagian awal tidak terpenuhi.",
+    "source_line": 73,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nK1 mendapat alamat jaringan benar tetapi tidak diberi jalur ke luar. Apa yang dapat disimpulkan?",
+    "answer": "Kesamaan jaringan lokal belum menjamin konfigurasi akses luar lengkap",
+    "wrong": [
+      "Semua hubungan lokal pasti gagal",
+      "Alamat privat tidak pernah dapat dipakai layanan lokal",
+      "DNS otomatis menyediakan semua rute"
+    ],
+    "explanation": "Alamat merupakan satu unsur konfigurasi. Rute serta layanan lain perlu tersedia untuk tujuan yang berbeda.",
+    "source_line": 74,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nMengapa dua sekolah dapat memakai alamat privat sama pada jaringan terpisah tanpa berarti perangkatnya sama?",
+    "answer": "Ruang alamat privat digunakan dalam konteks jaringan masing-masing",
+    "wrong": [
+      "Alamat sama selalu menunjukkan orang yang sama",
+      "Alamat privat adalah pengenal global yang wajib unik di seluruh dunia",
+      "Nama sekolah ditentukan oleh alamat terakhir"
+    ],
+    "explanation": "Keunikan pada jaringan yang berinteraksi berbeda dari identitas global. Contoh ini tidak mengasumsikan kedua jaringan sedang digabung tanpa penyesuaian.",
+    "source_line": 75,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nDua jaringan yang memakai alamat tumpang tindih akan digabung. Hal yang perlu direncanakan ialah ...",
+    "answer": "Pengelolaan alamat dan jalur agar tidak bertabrakan pada rancangan baru",
+    "wrong": [
+      "Hanya nama tampilan sekolah",
+      "Anggapan tidak ada perubahan karena sebelumnya terpisah",
+      "Pemindahan semua berkas ke layar"
+    ],
+    "explanation": "Perubahan batas hubungan dapat membuat konfigurasi yang semula sah secara terpisah perlu disesuaikan bersama.",
+    "source_line": 76,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jaringan latihan menggunakan alamat privat 10.1.2.x dengan x 1–254. Pada model ini, perangkat dengan tiga bagian awal sama berada pada jaringan lokal yang sama. Router lokal bernama G memakai 10.1.2.1. K1 memakai 10.1.2.10, K2 10.1.2.11. Setiap perangkat harus mempunyai alamat unik. Alamat adalah ilustrasi, bukan target koneksi nyata.\n\nMengapa aturan tiga bagian awal pada soal tidak boleh digeneralisasi ke semua jaringan IPv4?",
+    "answer": "Batas jaringan nyata bergantung konfigurasi prefiks atau masker yang berlaku",
+    "wrong": [
+      "Semua jaringan nyata hanya memakai satu bagian",
+      "IPv4 tidak memiliki bagian jaringan",
+      "Alamat privat selalu menghapus kebutuhan konfigurasi"
+    ],
+    "explanation": "Soal memberi model khusus agar jelas. Penggunaan nyata perlu membaca prefiks, bukan menganggap satu pembagian selalu berlaku.",
+    "source_line": 77,
+    "testlet": "alamat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nSatuan ukuran berkas pada stimulus ialah ...",
+    "answer": "Megabyte",
+    "wrong": [
+      "Megabit per detik",
+      "Milidetik",
+      "Jumlah paket tetap"
+    ],
+    "explanation": "MB menyatakan besar data dalam byte, sedangkan Mb per detik menyatakan laju bit.",
+    "source_line": 79,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nSatu byte pada ketentuan soal setara ...",
+    "answer": "8 bit",
+    "wrong": [
+      "1 bit",
+      "10 bit",
+      "1.000 bit"
+    ],
+    "explanation": "Konversi delapan bit per byte diberikan secara eksplisit agar ukuran dan laju dapat disamakan.",
+    "source_line": 80,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nBesaran 8 Mb per detik adalah ...",
+    "answer": "Laju transfer bit",
+    "wrong": [
+      "Ukuran berkas yang selalu delapan byte",
+      "Waktu tunggu server",
+      "Kapasitas RAM pasti"
+    ],
+    "explanation": "Laju menunjukkan banyak bit per waktu, berbeda dari besar berkas dan sumber daya pemrosesan.",
+    "source_line": 81,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nUkuran 12 MB dalam Mb ialah ...",
+    "answer": "96 Mb",
+    "wrong": [
+      "12 Mb",
+      "1,5 Mb",
+      "120 Mb"
+    ],
+    "explanation": "Dua belas juta byte dikalikan delapan menghasilkan sembilan puluh enam juta bit.",
+    "source_line": 82,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nWaktu transfer menurut model ialah ...",
+    "answer": "12 detik",
+    "wrong": [
+      "1,5 detik",
+      "8 detik",
+      "96 detik"
+    ],
+    "explanation": "Sembilan puluh enam Mb dibagi delapan Mb per detik menghasilkan dua belas detik.",
+    "source_line": 83,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nJika laju menjadi 16 Mb per detik dengan kondisi lain tetap, waktunya ...",
+    "answer": "6 detik",
+    "wrong": [
+      "12 detik",
+      "24 detik",
+      "16 detik"
+    ],
+    "explanation": "Laju dua kali lipat membuat waktu untuk jumlah data tetap menjadi setengah pada model tanpa biaya lain.",
+    "source_line": 84,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nDua perangkat berbagi total 8 Mb per detik secara sama rata dan masing-masing mengirim 12 MB bersamaan. Waktu tiap pengiriman ialah ...",
+    "answer": "24 detik",
+    "wrong": [
+      "12 detik",
+      "6 detik",
+      "48 detik"
+    ],
+    "explanation": "Tiap perangkat mendapat empat Mb per detik, sehingga 96/4=24 detik. Pembagian laju dinyatakan dalam soal.",
+    "source_line": 85,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nJalur memiliki dua bagian berkapasitas 8 dan 4 Mb per detik. Bila aliran panjang dibatasi bagian paling lambat dan biaya lain diabaikan, laju maksimum model ialah ...",
+    "answer": "4 Mb per detik",
+    "wrong": [
+      "12 Mb per detik",
+      "8 Mb per detik",
+      "2 Mb per detik"
+    ],
+    "explanation": "Kapasitas tidak dijumlahkan untuk bagian berurutan; bagian empat membatasi aliran menurut asumsi yang diberikan.",
+    "source_line": 86,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nMengapa waktu nyata belum tentu persis 12 detik meskipun label sambungan 8 Mb per detik?",
+    "answer": "Biaya protokol, pembagian kapasitas, dan keadaan jaringan tidak dimasukkan model",
+    "wrong": [
+      "Semua byte pada sistem nyata selalu satu bit",
+      "Label laju selalu sama dengan waktu berkas",
+      "Semua pengiriman nyata pasti lebih cepat daripada model"
+    ],
+    "explanation": "Hasil merupakan batas model dengan asumsi tertentu. Kondisi nyata dapat menambah waktu atau mengubah laju efektif.",
+    "source_line": 87,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Berkas berukuran 12 MB dikirim melalui sambungan 8 Mb per detik. Untuk simulasi ini 1 MB=1.000.000 byte, 1 byte=8 bit, dan 1 Mb=1.000.000 bit. Laju tetap, tanpa biaya tambahan atau waktu tunggu. Huruf B besar berarti byte dan b kecil bit.\n\nPengamat membagi 12 dengan 8 dan menyebut 1,5 detik. Kekeliruannya ialah ...",
+    "answer": "Belum menyamakan byte dan bit",
+    "wrong": [
+      "Memakai terlalu banyak angka desimal",
+      "Seharusnya menambah ukuran dan laju",
+      "Menganggap ukuran data diketahui"
+    ],
+    "explanation": "Pembagian besar data dengan laju memerlukan satuan yang konsisten; perbedaan B dan b berpengaruh faktor delapan.",
+    "source_line": 88,
+    "testlet": "transfer"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nKomponen yang berkaitan dengan pemrosesan permintaan di layanan ialah ...",
+    "answer": "Proses server 30 ms",
+    "wrong": [
+      "Transfer isi 10 ms",
+      "Pencarian nama 20 ms",
+      "Waktu perjalanan 40 ms"
+    ],
+    "explanation": "Setiap komponen diberi fungsi sendiri; waktu server berbeda dari pencarian nama dan pengiriman data.",
+    "source_line": 90,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nWaktu perjalanan 40 ms pada model mencakup ...",
+    "answer": "Permintaan dan balasan bersama",
+    "wrong": [
+      "Permintaan saja yang wajib dikalikan dua lagi",
+      "Ukuran RAM",
+      "Banyak byte berkas"
+    ],
+    "explanation": "Stimulus secara khusus menetapkan dua arah sudah tercakup untuk menghindari penghitungan ganda.",
+    "source_line": 91,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nSatuan ms berarti ...",
+    "answer": "Milidetik",
+    "wrong": [
+      "Megabyte",
+      "Megabit",
+      "Meter per detik"
+    ],
+    "explanation": "Waktu kecil pada model memakai milidetik, bukan satuan besar data atau laju.",
+    "source_line": 92,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nWaktu total menurut model ialah ...",
+    "answer": "100 ms",
+    "wrong": [
+      "60 ms",
+      "140 ms",
+      "80 ms"
+    ],
+    "explanation": "Dua puluh ditambah empat puluh ditambah tiga puluh ditambah sepuluh sama dengan seratus milidetik.",
+    "source_line": 93,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nJika transfer isi dipercepat menjadi 5 ms, total baru ialah ...",
+    "answer": "95 ms",
+    "wrong": [
+      "50 ms",
+      "90 ms",
+      "105 ms"
+    ],
+    "explanation": "Hanya komponen transfer turun lima milidetik, sehingga total seratus menjadi sembilan puluh lima.",
+    "source_line": 94,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nJika pencarian nama tidak diperlukan karena informasi alamat tersimpan yang berlaku, total model menjadi ...",
+    "answer": "80 ms",
+    "wrong": [
+      "20 ms",
+      "60 ms",
+      "120 ms"
+    ],
+    "explanation": "Komponen dua puluh dihilangkan, sedangkan empat puluh, tiga puluh, dan sepuluh tetap dijumlahkan.",
+    "source_line": 95,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nMengapa menggandakan laju transfer tidak otomatis membagi dua seluruh waktu buka pada model?",
+    "answer": "Komponen tunggu dan pemrosesan lain tetap ada",
+    "wrong": [
+      "Semua komponen selalu berbanding terbalik dengan laju transfer",
+      "Pencarian nama otomatis menjadi nol",
+      "Waktu perjalanan harus selalu dikalikan dua lagi"
+    ],
+    "explanation": "Transfer hanyalah sepuluh dari seratus milidetik awal, sehingga mempercepatnya tidak mengubah tiga komponen lain tanpa asumsi tambahan.",
+    "source_line": 96,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nPengamat menghitung waktu perjalanan dua kali dan mendapat 140 ms. Apa masalahnya?",
+    "answer": "Komponen dua arah sudah tercakup dalam 40 ms",
+    "wrong": [
+      "Server seharusnya selalu tidak membutuhkan waktu",
+      "Transfer isi seharusnya dihapus",
+      "Pencarian nama harus dihitung tiga kali"
+    ],
+    "explanation": "Penafsiran definisi komponen mencegah penghitungan biaya yang sama berulang kali.",
+    "source_line": 97,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nJika tujuan mengurangi waktu total sebanyak mungkin dengan meniadakan satu komponen yang boleh dihapus pada simulasi, pilihan terbesar ialah ...",
+    "answer": "Waktu perjalanan 40 ms",
+    "wrong": [
+      "Pencarian nama 20 ms",
+      "Proses server 30 ms",
+      "Transfer isi 10 ms"
+    ],
+    "explanation": "Pada tugas aritmetika ini, pengurangan terbesar berasal dari komponen terbesar. Ini bukan pernyataan bahwa perjalanan dapat benar-benar dihapus pada jaringan nyata.",
+    "source_line": 98,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model waktu membuka sumber daya terdiri atas pencarian nama 20 ms, perjalanan permintaan dan balasan bersama 40 ms, proses server 30 ms, serta transfer isi 10 ms. Keempat komponen berjalan berurutan tanpa tumpang tindih dan dijumlahkan. Untuk kasus ini, waktu perjalanan sudah mencakup kedua arah.\n\nMengapa dua sambungan dengan laju tinggi sama masih dapat terasa berbeda saat membuka halaman kecil?",
+    "answer": "Waktu tunggu dan proses selain transfer dapat berbeda",
+    "wrong": [
+      "Laju sama menjamin seluruh komponen sama",
+      "Ukuran layar menentukan semua perjalanan paket",
+      "Semua halaman kecil selalu tanpa jaringan"
+    ],
+    "explanation": "Kinerja yang dirasakan bergantung beberapa komponen; label kapasitas satu bagian tidak mencakup semuanya.",
+    "source_line": 99,
+    "testlet": "tunggu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nBukti yang mendukung S sedang memberi layanan setidaknya kepada satu klien ialah ...",
+    "answer": "K2 berhasil mendapat respons",
+    "wrong": [
+      "K1 gagal",
+      "Nama server pendek",
+      "Warna titik akses"
+    ],
+    "explanation": "Keberhasilan K2 merupakan bukti terbatas tentang jalur dan layanan yang digunakannya pada waktu pengamatan.",
+    "source_line": 101,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nKomputer yang memerlukan penelusuran lebih lanjut ialah ...",
+    "answer": "K1",
+    "wrong": [
+      "K2 sebagai satu-satunya yang gagal",
+      "Semua perangkat di dunia",
+      "Tidak ada"
+    ],
+    "explanation": "K1 belum berhasil, sementara penyebab khususnya belum ditentukan oleh data yang tersedia.",
+    "source_line": 102,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nInformasi yang belum diketahui tentang K1 meliputi ...",
+    "answer": "Alamat, sinyal, dan konfigurasinya",
+    "wrong": [
+      "Bahwa K2 pernah mendapat respons",
+      "Bahwa layanan bernama S",
+      "Bahwa ada titik akses A"
+    ],
+    "explanation": "Ketiadaan data ini membatasi penetapan satu penyebab pasti pada perangkat atau jalur K1.",
+    "source_line": 103,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nKesimpulan yang paling wajar ialah ...",
+    "answer": "Gangguan belum terbukti meliputi seluruh server atau semua pengguna",
+    "wrong": [
+      "Server pasti mati untuk semua orang",
+      "Semua komputer pasti memakai alamat sama",
+      "Sinyal K1 pasti nol"
+    ],
+    "explanation": "Keberhasilan K2 membatasi klaim kegagalan total, tetapi belum menunjukkan secara pasti mengapa K1 gagal.",
+    "source_line": 104,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nLangkah pemeriksaan awal yang relevan ialah ...",
+    "answer": "Bandingkan konfigurasi dan hubungan K1 dengan kondisi yang diketahui bekerja",
+    "wrong": [
+      "Langsung hapus semua berkas S",
+      "Ubah semua alamat sekaligus tanpa catatan",
+      "Nyatakan DNS pasti penyebab tanpa mengujinya"
+    ],
+    "explanation": "Perbandingan terarah dapat membantu mempersempit masalah sambil mempertahankan bukti dan koordinasi.",
+    "source_line": 105,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nJika ternyata K1 salah alamat tujuan sementara jalur lainnya sehat, koreksi yang terkait ialah ...",
+    "answer": "Memperbaiki alamat tujuan sesuai rancangan",
+    "wrong": [
+      "Mengganti seluruh server tanpa pemeriksaan",
+      "Menghapus semua data K2",
+      "Menambah kapasitas layar"
+    ],
+    "explanation": "Penyebab yang telah ditemukan ditangani pada bagian relevan; tindakan luas tanpa alasan dapat mengganggu bagian yang berfungsi.",
+    "source_line": 106,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nMengapa mengganti titik akses, alamat, dan server sekaligus menyulitkan penilaian perbaikan?",
+    "answer": "Pengaruh tiap perubahan sulit dipisahkan",
+    "wrong": [
+      "Semua perubahan pasti selalu gagal",
+      "Titik akses tidak pernah memengaruhi jaringan",
+      "Keberhasilan baru membuktikan semua dugaan lama benar"
+    ],
+    "explanation": "Perubahan serentak mengaburkan hubungan sebab sehingga pengujian terarah dan pencatatan lebih membantu diagnosis.",
+    "source_line": 107,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nK1 kemudian berhasil sekali setelah dimulai ulang. Klaim yang tepat ialah ...",
+    "answer": "Ada keberhasilan pada percobaan baru, tetapi kestabilan dan penyebab awal masih perlu diperiksa",
+    "wrong": [
+      "Seluruh akar masalah pasti teratasi permanen",
+      "Semua jaringan lama pasti rusak",
+      "Pengulangan tidak memberi informasi apa pun"
+    ],
+    "explanation": "Satu keberhasilan bermakna tetapi tidak menjamin masalah sesekali hilang atau menjelaskan penyebabnya tanpa bukti tambahan.",
+    "source_line": 108,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nCatatan penelusuran yang paling berguna memuat ...",
+    "answer": "Waktu, layanan tujuan, gejala, konfigurasi relevan, serta hasil tiap pemeriksaan",
+    "wrong": [
+      "Hanya kalimat “internet jelek” tanpa konteks",
+      "Hanya merek meja",
+      "Hanya jumlah foto perangkat"
+    ],
+    "explanation": "Catatan yang dapat diulang membantu membedakan gangguan klien, jalur, penamaan, dan layanan sesuai bukti.",
+    "source_line": 109,
+    "testlet": "penelusuran"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada jaringan sekolah, K1 dan K2 terhubung lewat titik akses A menuju layanan lokal S. K1 gagal membuka S, K2 berhasil pada saat hampir sama. Catatan menunjukkan S merespons K2, tetapi belum ada data alamat, sinyal, atau konfigurasi K1. Pengamat tidak diizinkan mengubah perangkat tanpa koordinasi; kasus ini hanya latihan penalaran.\n\nMengapa bukti K2 berhasil tidak menjamin setiap jalur K1 sehat?",
+    "answer": "Dua klien dapat memiliki keadaan atau bagian jalur berbeda",
+    "wrong": [
+      "Semua klien selalu memiliki konfigurasi identik",
+      "Server yang hidup otomatis memperbaiki semua kabel",
+      "Layanan lokal selalu membutuhkan internet luar"
+    ],
+    "explanation": "Penelusuran mempertimbangkan bagian yang sama dan yang berbeda, bukan menyamakan seluruh kondisi hanya karena tujuan layanannya sama.",
+    "source_line": 110,
+    "testlet": "penelusuran"
+  }
+]

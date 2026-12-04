@@ -1,0 +1,10 @@
+# Riset: Warna dan suasana — kelas 3, semester 1
+
+1. Paket mengikuti materi ketiga pada [peta Seni Rupa kelas 3](../../../seni-rupa.md). Urutan bab/semester adalah rancangan Project Pintar; CP Fase B mencakup kelas 3–4.
+2. [Panduan Seni Rupa 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf), halaman cetak 35–37, mendukung eksplorasi warna, percobaan campuran, dan alasan pemilihan warna dalam karya.
+3. [Panduan Guru Seni Rupa kelas III edisi revisi](https://buku.kemendikdasmen.go.id/katalog/panduan-guru-seni-rupa-untuk-sdmi-kelas-iii-edisi-revisi), penulis Insanul Qisti Barriyah dan Aditya Aditama Putri, ISBN 978-634-00-3152-2, halaman cetak 31–32 dan bagian pembahasan warna, dipakai untuk model warna cat merah–kuning–biru. Dokumen buku primer juga diperiksa melalui [PDF buku](https://static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Seni_Rupa_BG_KLS_III_Rev.pdf), dengan metadata penulis/penerbit sama pada katalog resmi.
+4. Campuran merah–kuning→jingga, kuning–biru→hijau, dan merah–biru→ungu dipakai sebagai model pembelajaran cat pada lingkaran warna tradisional. Ini tidak disamakan dengan pencampuran cahaya layar. Soal percobaan lanjutan memberikan data hasilnya bila memerlukan kesimpulan khusus.
+5. Suasana warna dibahas menurut tujuan pembuat dan konteks. Tidak menetapkan merah pasti membuat semua orang marah, biru pasti sedih, atau satu palet selalu benar bagi semua karya.
+6. Terang-gelap, jenis warna, dan banyak cat dipisahkan. Perkiraan campuran yang dituliskan sebagai jumlah sendok/tetes adalah model kasus dengan bahan sama, bukan jaminan hasil identik untuk seluruh merek atau pigmen.
+7. Tidak membebankan teori warna tersier, warna layar RGB, pigmen cetak CMYK, atau psikologi warna formal. Riset diperiksa 10 November 2026; semua soal ditulis sendiri.
+8. Empat diagram dibuat sendiri dari SVG. Hasil tumpang plastik pada soal merupakan data percobaan hipotetis yang disebut eksplisit, bukan aturan untuk semua warna/pigmen/plastik. Hubungan ukuran lembar dan hasil transformasi diperiksa pada PNG yang benar-benar disertakan.

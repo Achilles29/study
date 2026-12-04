@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 42,
+  "shared": 58,
+  "csv_sha256": "8fa8aab512051a722c868fa5b58596ba6088452061a63a7454277df4116f8d35",
+  "alignment": "Percabangan dalam kegiatan harian: syarat, DAN/ATAU, batas, prioritas, keadaan dan pengujian cabang.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial/03-percabangan-dalam-kegiatan-harian/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "871fe05f4c98a7ba49c56dcb8ab497cff9c434112eed40327f138953d5d75975",
+      "expected_answer": "P menerima 2, Q menunggu, stok 0",
+      "reason": "Pemrosesan stok terbaru dan tanpa pemberian sebagian.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "088f4f46b609e0b736b73739d8c10e6b72c4ecf85dad0bc34d0597fa1bb3828e",
+      "expected_answer": "3 dan 6",
+      "reason": "Batas inklusif berbeda dari perbandingan ketat pada dua ujung.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "8d796dbdf125523b97d0e819d2881cbe1ababac32d13abddbba210566846f8fb",
+      "expected_answer": "Diam",
+      "reason": "Cabang STOP diprioritaskan dan berhenti pada satu hasil.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "516f141d58a550e1e71cbb761c7d08111f19183815cbf3630196baf159e59c5f",
+      "expected_answer": "1",
+      "reason": "Hanya satu Ambil terjadi pada keadaan Buka.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "9dfd80b97c56d9a18eef67f878584fbb39b249ed3bb4a2f44da7c9d28c1e3e35",
+      "expected_answer": "belum dapat dipastikan",
+      "reason": "B belum terbaca tidak sama dengan B TIDAK.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "c68df03ba646325e19a52aab5d7b963b1688977cbf0e1259eb511d9d630c75b9",
+      "expected_answer": "Q, R, S",
+      "reason": "Pembalikan gabungan menolak hanya kartu merah-bergaris.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "a9bdfacc67ac807fdfe5c78b35004cc568ce1c3ec5ffceec91982e910b163eab",
+      "expected_answer": "7",
+      "reason": "Dua pemeriksaan membaca nilai terbaru.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "04626c8b41b3931d121da3c7c9eba228745efd19d5dd493539e852d3134d7154",
+      "expected_answer": "Q dan S",
+      "reason": "Warna yang diizinkan tetap harus utuh.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "f0f7ef345d9ae32c9f8d2fc1705ca5319492ae6d7243a7acd31949eff5c36e33",
+      "expected_answer": "Q menerima 1, P menunggu, stok 1",
+      "reason": "Permintaan penuh tidak dapat dipenuhi sebagian.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "d5d73c30f5f1a3e905b64d4f1e7fac051000b2b5422e1caed93d052b52dc681e",
+      "expected_answer": "kartu dengan STOP dan panah",
+      "reason": "Dua prioritas memilih berbeda hanya pada dua ciri benar.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "9227b8fe1746a14ed88d133fe5077b7017a53c04670d2db898c2dccf56e6cf7e",
+      "expected_answer": "Tutup",
+      "reason": "Keadaan terakhir setelah Selesai tidak berubah oleh Ambil yang diabaikan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "981dde53cc74a5d3d5523967f86dd12bbff83d15497e442901a1ea62716a4ad7",
+      "expected_answer": "2",
+      "reason": "Mulai baru sebelum Ambil terakhir memungkinkan tambahan satu.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "afb90ff9adc7516b170a61a8c5e8d1b5fbba7a3fec1c28d04314d5b6336cfc9e",
+      "expected_answer": "S saja",
+      "reason": "Dua negasi terpisah berbeda dari negasi gabungan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "b2677ff3edf846f1045b4f93af4bf7ae86ecebcab8b60dbc2f26715b5b7a41e0",
+      "expected_answer": "6",
+      "reason": "Jika kondisi kedua memakai nilai awal4, hanya tambahan2 berlangsung.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "af5158bfbec04301c730dce281906c80dd9aaa740704b9e80979d60b77f7d741",
+      "expected_answer": "6",
+      "reason": "Jika-selainitu tidak masuk kedua cabang dari awal4.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "999f77cc28a78375b3106ee4eceb60d1786dbe4e43e1ec08965f218314d5b2cf",
+      "expected_answer": "P ikut diterima sehingga hasil berubah",
+      "reason": "Merah ATAU (biru DAN utuh) menerima merah-sobek, berbeda dari aturan awal.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai dekomposisi, algoritma, kondisi, program visual, data, KA, privasi serta pengembangan proyek sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; diagram hubungan, denah, blok, tabel uji, contoh klasifikasi, izin dan keadaan permainan dicocokkan dengan konteks.",
+    "Aturan, legenda serta keadaan awal disebut; urutan peristiwa, perubahan nilai, batas kondisi, kecukupan data dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dua dasar dengan salah ketik P ada diganti baru tanpa mengubah sumber.",
+    "Keadaan awal skor pada kasus Ulang dinyatakan eksplisit untuk soal perbandingan tanpa reset.",
+    "Kasus percabangan awal diganti stok dan antrean agar tidak mengulang soal dasar merah-bulat.",
+    "Karakter tak terlihat pada satu pengecoh dihapus.",
+    "Pengecoh gerak/putar yang dapat dibaca sebagai efek sah diganti agar satu jawaban tetap jelas.",
+    "Sebanyak 61 set pengecoh baru ditinjau agar tetap berkaitan dengan konsep yang diuji."
+  ],
+  "limits": [
+    "358 butir dasar digunakan bersama dari pengayaan pradasar kelas 4 yang relevan, isi tetap; bukan 800 butir baru.",
+    "Label sulit editorial belum kalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Pemrograman visual dan proyek mengikuti delapan topik aplikasi; bukan klaim pembagian bab nasional atau seluruh CP dua tahun Fase C tercakup.",
+    "Aturan blok/simulasi disebut di soal; model sederhana bukan cara semua KA bekerja.",
+    "Praktik membuat program, proyek nyata dan penilaian proses tetap diperlukan.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 44,
+  "shared": 56,
+  "csv_sha256": "c7aa75a18a208052804eaf57c208e1c806b50fb7b579ce6ee1ed0c5239c38ac9",
+  "alignment": "Bumi/cuaca: daur air, data cuaca, habitat/permukaan, risiko lokal dan keputusan mitigasi berdasarkan bukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/08-bumi-cuaca-dan-mitigasi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "7ebbf6731744163cf1ad41725c8b8b7bd05443f448584050669ea06f4d516800",
+      "expected_answer": "keduanya 1,2 cm",
+      "reason": "Kedua volume dibagi luas memberi tinggi sama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "7b03a5e386f78e030d4b664b823ebc289cd0e9735a30cc4019a569fe0649c89d",
+      "expected_answer": "hari 1 dan 2 sama-sama 6 °C",
+      "reason": "Selisih30−24 dan31−25 sama6, bukan menilai suhu akhir saja.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "13eb0a73ab43f2af71801e37599237259ecad6df22a0c3cb92c1430ae1ed6a3d",
+      "expected_answer": "keduanya berjumlah 10 sesuai masukan",
+      "reason": "2+7+1=10 dan7+2+1=10.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "2adfa6eec836ec43be915b837a43afaaac75d487d0eed877a7abc9b028464c85",
+      "expected_answer": "menuju C melalui jalur resmi bersama pendamping sesuai arahan petugas",
+      "reason": "Tidak melintasi genangan atau penutupan demi rute pendek.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "ad73002aab63929937c60a31c8a7cdc6df59c95f41bb0c1c978f23e30e1d64ef",
+      "expected_answer": "yang berubah menjadi gas terutama air, garam tertinggal pada kondisi itu",
+      "reason": "Penguapan air dibedakan dari perpindahan tetes larutan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "2184b4fc7fa7a6a60837fe01e7ddfd32b33ad34791164612470a8a696c2624c4",
+      "expected_answer": "25 unit",
+      "reason": "40+3×5−3×10.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "1aecf922ee18f1fdaa01cedd967036ce86889abaa9cac94305af7d5e07d6dde6",
+      "expected_answer": "keadaan saluran juga berbeda",
+      "reason": "Dua faktor berubah, perlu pembanding untuk memisahkan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "96cb75268703db002bff2ed0566995b8ffc863b918719d79c68229db21315ed5",
+      "expected_answer": "tidak, peluang 70 persen bukan kepastian setiap lokasi selalu hujan",
+      "reason": "Prakiraan mengacu kejadian pada wilayah dan periode, bukan janji hasil tunggal.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "fb677b0a08aa473b3a5ac8485d142c3eddb4c5b723a7bcf93505afa31bcd2087",
+      "expected_answer": "12 mm",
+      "reason": "1,2cmdikalikan10.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "e82a997f95ebdc81cd710f80190aae3b33d1eac33b63b61ed592a3b9b73560b7",
+      "expected_answer": "20 unit",
+      "reason": "Satumasukan5hilang, 25−5.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Kandidat dasar dipilih dari IPAS dan pengayaan sains kelas4 menurut kesesuaian materi;307 butir bersama dipertahankan tanpa perubahan.",
+    "493 butir baru ditinjau saat penulisan dan kurasi; syarat model, fungsi organ, bahan versus energi, lintasan, sifat bahan dan batas simpulan diperiksa.",
+    "Dua belas gambar berbeda dibuka dan dicocokkan dengan angka, label, arah serta kunci.",
+    "Seluruh800 butir ekspor diikat ke sumber;105 pemeriksaan terarah dan31 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Enam belas kandidat lama dengan salah ketik P ada pada soal atau pembahasan dikeluarkan dan diganti baru, tanpa mengubah butir bersama.",
+    "Unit fotosintesis serta cahaya/bunyi seluruhnya baru; dasar sistem organ dibatasi23 butir agar tidak didominasi pengenalan indra.",
+    "Satu dasar awan yang promptnya sudah ada pada bank kelas5 dikeluarkan dan diganti butir tentang alat ukur cuaca.",
+    "Spasi kata, angka dan satuan diperbaiki; pengecoh yang hanya menyinggung nama atau warna tak relevan diganti kekeliruan konsep yang berkaitan.",
+    "Satuan bunyi linear simulasi dibedakan dari desibel; lintasan gema pergi-pulang dibedakan dari jarak dinding.",
+    "Batas sistem massa/energi, kapasitas larut rekaan, syarat batu terendam dan model bayangan diberikan eksplisit."
+  ],
+  "limits": [
+    "307 dasar memakai ID bersama, bukan800 butir baru.",
+    "Pengayaan aplikasi melengkapi IPAS; sumber internasional tidak dianggap penetapan jenjang kurikulum Indonesia.",
+    "Kesulitan editorial belum dikalibrasi pada peserta atau kisi-kisi olimpiade tertentu.",
+    "Data rekaan, model sederhana dan gambar memiliki batas yang disebut; angka bukan diagnosis atau petunjuk menguji diri hingga tidak nyaman.",
+    "Praktik aman, investigasi dan penilaian proses tetap diperlukan.",
+    "Integritas ekspor serta model terpilih tidak membuktikan ketiadaan mutlak semua kesalahan semantik atau bahwa semua antarmuka telah diuji."
+  ]
+}

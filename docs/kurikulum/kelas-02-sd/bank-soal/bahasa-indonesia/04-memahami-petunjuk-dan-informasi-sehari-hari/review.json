@@ -1,0 +1,21 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "9e0ca695e7e7d77bb5b69a9a033de7a7b722b1bcc24d2b7823127603cf2ade17",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan dan pembahasan terisi",
+    "answers": "Kunci dan konteks ditinjau; 40 jawaban sulit diperiksa dengan model urutan, kendala, perhitungan, atau contoh tandingan",
+    "similarity": "Tidak ada kemiripan teks ≥75% dalam draf atau terhadap draf komunikasi yang diperiksa; tidak ada kemiripan ≥90% dengan 39 soal Bahasa Indonesia kelas 2 dalam bank. Ini tidak membuktikan ketiadaan semua kemiripan makna.",
+    "curriculum": "Semester 1 peta lokal; soal sulit berupa pengayaan penalaran atas petunjuk dan informasi; tidak diklaim sebagai soal resmi lomba",
+    "revisions": "Memperjelas syarat, batas waktu, pilihan dan informasi yang tidak dapat disimpulkan; memperbaiki pengurai label A dalam pilihan."
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 39842,
+    "last_question_id": 40040,
+    "verification": "100 soal, pilihan, kunci, pembahasan, status, dan distribusi dicocokkan dengan database"
+  }
+}

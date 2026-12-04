@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "subject": "ipas",
+  "grade": "sd_5",
+  "material": "Organ tubuh manusia dan kesehatan",
+  "semester": "1",
+  "questions": 100,
+  "csv_sha256": "b6a03f7bd83b50aa378431c8f12f24851f756d174b6bef9427ebf8abcbeb3f56",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/ipas/02-organ-tubuh-manusia-dan-kesehatan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "scope_bound_items": 100,
+  "numeric_certificates": 0,
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "08b8de1606934093570c5c3c9577e6d379f69bcd9e7d12d4d8a3c0da03210c5e",
+      "expected_answer": "turun 28 denyut per menit dari menit 0 ke 4",
+      "calculation": "110-82",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "790cd8e3b6b7eaede6728194e30d9bea7a59631ad77b2e8dc4e1c32f83ab8085",
+      "expected_answer": "usus halus",
+      "calculation": null,
+      "factual_source": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "04e709724ae225811b3ba653636a2fa9606404f0e86ef66e0594c00bef2d8f79",
+      "expected_answer": "kerongkongan",
+      "calculation": null,
+      "factual_source": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "73645d22a0e4bc951696e87298b685ddd49acf91c6368d624d51dd930d783443",
+      "expected_answer": "bronkus",
+      "calculation": null,
+      "factual_source": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "7393803187e0df363007f8726bc7a0eac4edd6808c6edcfa54e79f2c4bd441c0",
+      "expected_answer": "alveolus yang dikelilingi pembuluh kapiler",
+      "calculation": null,
+      "factual_source": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "402ced1141fc2c99e3a1bd8ca31f6d48585b5dee08fcb7b89327d0ca2fdc76e0",
+      "expected_answer": "arteri",
+      "calculation": null,
+      "factual_source": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "b083f0f46d6bf3b1cea4419fd113e3338146fc6a8443e456b7e55528c16b6585",
+      "expected_answer": "vena",
+      "calculation": null,
+      "factual_source": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "abea167c9108c6f939fc1cb1f133c04a70968c941afeb97a8d610c600493f36e",
+      "expected_answer": "ureter",
+      "calculation": null,
+      "factual_source": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 2,
+      "question_sha256": "c7d25901a1fbb153210a40384c424804f14747d8ce9e87bfc42f929781d4d66b",
+      "expected_answer": "menyimpan urine sementara sebelum dikeluarkan",
+      "calculation": null,
+      "factual_source": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "result": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Mapel dan materi dicocokkan dengan rancangan kelas 5/Fase C.",
+    "Naskah, pilihan, satu kunci dan pembahasan ditinjau saat penulisan dan kurasi ulang.",
+    "Keadaan angka/syarat dan keterbacaan gambar diperiksa; kesalahan draf dicatat pada acuan kurasi."
+  ],
+  "limits": [
+    "Checks document bounded calculations, explicit factual anchors, and editorial curation; not an absolute guarantee or empirical difficulty calibration."
+  ]
+}

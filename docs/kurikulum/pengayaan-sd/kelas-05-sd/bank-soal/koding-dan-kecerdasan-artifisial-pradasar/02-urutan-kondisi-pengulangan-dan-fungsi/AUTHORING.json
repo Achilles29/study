@@ -1,0 +1,2110 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Blok “ucapkan halo” diletakkan dalam definisi fungsi salam, tetapi fungsi belum dipanggil. Apa yang terjadi pada model yang hanya menjalankan panggilan?",
+    "answer": "halo belum diucapkan",
+    "wrong": [
+      "halo otomatis diucapkan sekali",
+      "halo otomatis diulang terus",
+      "definisi langsung menghapus program"
+    ],
+    "explanation": "Mendefinisikan fungsi menyimpan langkah; panggilan menjalankannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi bingkai berisi “gambar kotak, lalu gambar titik”. Satu panggilan menghasilkan apa?",
+    "answer": "kotak lalu titik",
+    "wrong": [
+      "titik lalu kotak",
+      "dua kotak tanpa titik",
+      "dua titik tanpa kotak"
+    ],
+    "explanation": "Isi fungsi dijalankan menurut urutan yang ditulis.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perintah “ulangi 4 kali: cap satu bintang” menghasilkan berapa bintang?",
+    "answer": "4",
+    "wrong": [
+      "1",
+      "3",
+      "5"
+    ],
+    "explanation": "Satu cap dijalankan pada masing-masing empat pengulangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika tombol ditekan, tokoh melompat. Tombol belum ditekan dan tidak ada pemicu lain. Tokoh bagaimana?",
+    "answer": "belum melompat",
+    "wrong": [
+      "melompat sekali otomatis",
+      "melompat empat kali",
+      "terus melompat tanpa henti"
+    ],
+    "explanation": "Peristiwa yang memicu tindakan belum terjadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perintah berhenti saat penghitung mencapai 6 memakai angka 6 sebagai apa?",
+    "answer": "batas pemeriksaan",
+    "wrong": [
+      "nilai awal yang wajib selalu enam",
+      "jumlah penekanan yang sudah terjadi",
+      "besar penambahan pada tiap putaran"
+    ],
+    "explanation": "Nilai batas menentukan kapan kondisi berhenti terpenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi langkah(n) berarti maju n petak. Panggilan langkah(3) menggerakkan bidak berapa petak?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Angka pada panggilan mengisi nilai n untuk pelaksanaan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kondisi “hujan DAN ada payung” benar ketika apa?",
+    "answer": "hujan dan payung keduanya ada",
+    "wrong": [
+      "hanya hujan, payung tidak ada",
+      "tidak hujan, hanya payung ada",
+      "tidak hujan dan payung tidak ada"
+    ],
+    "explanation": "DAN menuntut kedua syarat terpenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam aturan “jika kartu merah, cap; selain itu lewati”, kartu biru mendapat tindakan apa?",
+    "answer": "lewati",
+    "wrong": [
+      "cap dua kali",
+      "cap sekali",
+      "ganti kartu menjadi merah"
+    ],
+    "explanation": "Biru tidak memenuhi kondisi merah sehingga cabang selain itu berlaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengulangan dengan jumlah nol tidak menjalankan isinya. Berapa kali bunyi muncul dari “ulangi 0 kali: bunyi”?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "tak berhingga"
+    ],
+    "explanation": "Aturan menyatakan tidak ada putaran ketika jumlah nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Urutan “nyalakan, tunggu, padamkan” berbeda dari “padamkan, tunggu, nyalakan” dalam hal apa?",
+    "answer": "keadaan akhir lampu",
+    "wrong": [
+      "jumlah perintah selalu bertambah",
+      "waktu tunggu selalu hilang",
+      "banyak lampu wajib menjadi dua"
+    ],
+    "explanation": "Urutan pertama berakhir padam, kedua berakhir menyala.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagian program yang dapat diberi nama dan dipanggil kembali disebut apa pada latihan ini?",
+    "answer": "fungsi",
+    "wrong": [
+      "gambar latar",
+      "kartu uji",
+      "hasil survei"
+    ],
+    "explanation": "Fungsi mengelompokkan langkah agar dapat dipanggil kembali.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tokoh harus maju jika jalan terbuka. Apa yang perlu dibaca sebelum memutuskan maju?",
+    "answer": "keadaan jalan",
+    "wrong": [
+      "jumlah langkah program tanpa kondisi jalan",
+      "posisi akhir yang belum dijalankan",
+      "hasil putaran lama tanpa memeriksa jalan kini"
+    ],
+    "explanation": "Kondisi keputusan memerlukan informasi tentang jalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi capDua membuat dua cap. Jika dipanggil dua kali, jumlah cap menjadi berapa?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Dua cap per panggilan dikali dua panggilan menghasilkan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perintah “putar kanan” berarti mengubah hadap di tempat. Apa yang tetap pada saat perintah itu saja dijalankan?",
+    "answer": "posisi petak",
+    "wrong": [
+      "arah hadap",
+      "nama arah kanan",
+      "sudut hadap awal"
+    ],
+    "explanation": "Berputar di tempat tidak memindahkan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Syarat “skor lebih dari 7” belum terpenuhi oleh nilai mana?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "10"
+    ],
+    "explanation": "Lebih dari tujuh tidak memasukkan tujuh sendiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi tanda(teks) menampilkan teks yang diberikan. Dalam tanda(\"Selesai\"), masukannya apa?",
+    "answer": "kata Selesai",
+    "wrong": [
+      "nama fungsi tanda",
+      "jumlah panggilan sebelumnya",
+      "nilai parameter dari panggilan lain"
+    ],
+    "explanation": "Teks pada panggilan menjadi masukan untuk fungsi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lampu mulai padam. Perintah nyalakan dijalankan, lalu padamkan. Keadaan akhir?",
+    "answer": "padam",
+    "wrong": [
+      "menyala",
+      "berkedip terus",
+      "tidak pernah berubah"
+    ],
+    "explanation": "Perintah terakhir memadamkan lampu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah cabang hanya dijalankan saat syarat benar. Saat syarat salah dan tak ada cabang lain, apa yang terjadi?",
+    "answer": "isi cabang itu dilewati",
+    "wrong": [
+      "isi cabang dijalankan dua kali",
+      "syarat otomatis diubah benar",
+      "seluruh program pasti dihapus"
+    ],
+    "explanation": "Cabang bersyarat tidak dijalankan bila syaratnya salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada fungsi tambahDua, skor diperbarui dengan menambah 2. Skor awal 0, satu panggilan memberi nilai berapa?",
+    "answer": "2",
+    "wrong": [
+      "0",
+      "1",
+      "4"
+    ],
+    "explanation": "Panggilan menerapkan satu penambahan dua pada nilai awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kondisi “ada kartu merah ATAU biru” berarti cukup tersedia apa?",
+    "answer": "sedikitnya salah satu warna itu",
+    "wrong": [
+      "kedua warna wajib sekaligus",
+      "warna hijau saja",
+      "tidak ada kartu sama sekali"
+    ],
+    "explanation": "ATAU inklusif benar jika salah satu atau kedua syarat terpenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagian dalam tanda kurung pada “ulangi 3 kali [maju, cap]” dijalankan bagaimana?",
+    "answer": "maju lalu cap pada setiap putaran",
+    "wrong": [
+      "maju sekali, cap tiga kali",
+      "maju tiga kali tanpa cap",
+      "cap sekali sebelum seluruh gerak"
+    ],
+    "explanation": "Seluruh isi kelompok merupakan satu putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi disebut “kembaliAwal” agar pembaca mudah memahami apa?",
+    "answer": "tujuan bagian program itu",
+    "wrong": [
+      "jaminan bahwa isinya pasti benar",
+      "ukuran memori komputer",
+      "jumlah baris yang harus sama"
+    ],
+    "explanation": "Nama yang jelas membantu membaca tujuan, tetapi isinya tetap perlu diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum menunggu sampai air penuh, sensor perlu diperiksa kembali agar apa?",
+    "answer": "perubahan keadaan dapat diketahui",
+    "wrong": [
+      "nilai sensor awal pasti berlaku selamanya",
+      "wadah otomatis kosong pada tiap pemeriksaan",
+      "kondisi penuh tidak perlu dibaca lagi"
+    ],
+    "explanation": "Pengulangan pemeriksaan memungkinkan respons terhadap keadaan terbaru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah program visual memakai dua blok terpisah: “jika merah” dan “jika bulat”. Kartu merah bulat dapat memenuhi berapa kondisi?",
+    "answer": "2",
+    "wrong": [
+      "0",
+      "1",
+      "3"
+    ],
+    "explanation": "Karena terpisah, kedua kondisi dapat benar untuk kartu yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi panggil bel berbunyi sekali setiap dipanggil. Menambahkan fungsi ke daftar tanpa memanggilnya menghasilkan apa?",
+    "answer": "bel belum berbunyi",
+    "wrong": [
+      "bel berbunyi satu kali",
+      "bel berbunyi sesuai panjang nama",
+      "bel berbunyi selamanya"
+    ],
+    "explanation": "Daftar definisi tidak menjadi pelaksanaan otomatis dalam model ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pemeriksaan “apakah tombol ditekan?” memberikan jenis hasil apa?",
+    "answer": "benar atau salah",
+    "wrong": [
+      "jumlah tekan yang wajib selalu satu",
+      "durasi menunggu dalam menit saja",
+      "nama tombol sebagai teks keluaran"
+    ],
+    "explanation": "Kondisi menguji keadaan dengan hasil logika.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi salam(nama) dipanggil dengan \"Raka\". Bagian yang dapat diganti pada panggilan lain ialah apa?",
+    "answer": "nilai nama yang diberikan",
+    "wrong": [
+      "seluruh arti fungsi harus hilang",
+      "jumlah komputer wajib bertambah",
+      "urutan semua fungsi dibalik"
+    ],
+    "explanation": "Parameter memungkinkan variasi masukan tanpa menulis ulang isi fungsi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Urutan A–B diulang tiga kali. Simbol terakhir yang dihasilkan apa?",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "tidak ada simbol"
+    ],
+    "explanation": "Setiap putaran berakhir B, termasuk putaran terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat program menunggu tombol, waktu tunggu tidak ditentukan. Pernyataan mana tepat?",
+    "answer": "lama menunggu bergantung pada peristiwa tombol",
+    "wrong": [
+      "wajib tepat satu detik",
+      "wajib tepat lima menit",
+      "pasti nol detik untuk semua keadaan"
+    ],
+    "explanation": "Menunggu peristiwa berbeda dari menunggu durasi tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Blok selesai dipasang setelah pengulangan. Kapan blok itu dijalankan pada urutan biasa?",
+    "answer": "sesudah seluruh pengulangan berakhir",
+    "wrong": [
+      "sebelum putaran pertama",
+      "di tengah setiap putaran",
+      "hanya jika nama fungsi berubah"
+    ],
+    "explanation": "Posisinya di luar kelompok sesudah pengulangan menentukan waktu pelaksanaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Skor awal 2. Ulangi dua kali [tambah 3, lalu kurangi 1]. Nilai akhir?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "7",
+      "8"
+    ],
+    "explanation": "Setiap putaran menambah bersih dua; dari dua menjadi empat lalu enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi langkah(n) maju n petak tanpa berbelok. Bidak mulai petak 1, panggil langkah(2), lalu langkah(3). Posisi akhir?",
+    "answer": "petak 6",
+    "wrong": [
+      "petak 5",
+      "petak 3",
+      "petak 7"
+    ],
+    "explanation": "Posisi bertambah lima petak dari satu, bukan dimulai lagi dari nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kondisi A: skor paling sedikit 5. Kondisi B: skor paling banyak 8. Nilai mana memenuhi A DAN B?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "9",
+      "0"
+    ],
+    "explanation": "Rentang bersama adalah lima sampai delapan, termasuk batasnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nilai awal 4. Jika nilai kurang dari 5, tambah 2; selain itu kurangi 1. Cabang hanya dipilih sekali. Hasil?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "3",
+      "7"
+    ],
+    "explanation": "Kondisi pada nilai empat benar, sehingga hanya cabang tambah dua dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua pemeriksaan terpisah: jika skor kurang dari 5 tambah 2; kemudian jika skor lebih dari 5 tambah 1. Skor mulai 4. Hasil?",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "5",
+      "4"
+    ],
+    "explanation": "Skor menjadi enam pada pemeriksaan pertama, lalu tujuh pada pemeriksaan kedua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi bingkai membuat satu kotak dan dua titik. Tiga panggilan menghasilkan apa?",
+    "answer": "3 kotak dan 6 titik",
+    "wrong": [
+      "1 kotak dan 2 titik",
+      "6 kotak dan 3 titik",
+      "3 kotak dan 2 titik"
+    ],
+    "explanation": "Kedua tindakan diulang pada setiap panggilan, bukan hanya kotaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lampu mulai padam dan setiap tekan membalik keadaannya. Setelah tiga tekan, bagaimana?",
+    "answer": "menyala",
+    "wrong": [
+      "padam",
+      "tidak pernah berubah",
+      "menyala hanya jika tekanan bersamaan"
+    ],
+    "explanation": "Urutan keadaan: menyala, padam, menyala.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan berjalan: selama sisa lebih dari 0, maju satu dan kurangi sisa satu. Sisa awal 2. Berapa gerak?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "0"
+    ],
+    "explanation": "Dua putaran mengubah sisa dua ke satu lalu nol; pemeriksaan berikutnya berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah fungsi dipanggil dari dua tempat. Ada kesalahan yang sama pada isi fungsi itu. Perbaikan yang menjaga penggunaan ulang dilakukan di mana?",
+    "answer": "pada definisi fungsi, lalu uji kedua panggilan",
+    "wrong": [
+      "perbaiki satu salinan panggilan dengan menyalin seluruh isi",
+      "hapus uji dari panggilan yang gagal",
+      "ubah masukan semua panggilan agar bug tidak terlihat"
+    ],
+    "explanation": "Perbaikan definisi dipakai semua panggilan, tetapi dampaknya tetap perlu diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program mengulang [cap, maju] tiga kali dari petak 1. Cap hanya pada posisi saat perintah cap terjadi. Petak yang dicap?",
+    "answer": "1, 2, dan 3",
+    "wrong": [
+      "2, 3, dan 4",
+      "1 dan 4 saja",
+      "petak 1 tiga kali"
+    ],
+    "explanation": "Setiap putaran mencap sebelum bergerak; posisi akhir empat tidak mendapat cap.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi tiket(n) menambah n ke penghitung tanpa mengosongkannya. Penghitung 5, panggil tiket(2) dan tiket(1). Hasil?",
+    "answer": "8",
+    "wrong": [
+      "3",
+      "7",
+      "1"
+    ],
+    "explanation": "Kedua penambahan memakai nilai terkini; lima ditambah dua ditambah satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Syarat masuk ialah punya kartu ATAU didampingi petugas. Nisa tidak punya kartu tetapi didampingi. Keputusannya?",
+    "answer": "boleh masuk menurut aturan",
+    "wrong": [
+      "ditolak karena harus keduanya",
+      "ditolak karena tidak punya kartu saja",
+      "belum dapat dinilai meski kedua status diketahui"
+    ],
+    "explanation": "ATAU cukup satu syarat, dan pendampingan telah memenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Nilai awal ditetapkan 0 satu kali sebelum pengulangan. Setelah itu, ulangi tiga kali: tambah nilai dengan 1, lalu tampilkan nilainya. Nilai tidak direset di antara putaran. Urutan tampilan ialah ....",
+    "answer": "1, 2, 3",
+    "wrong": [
+      "0, 1, 2",
+      "3 saja",
+      "1, 1, 1"
+    ],
+    "explanation": "Mulai dari 0, putaran pertama menambah lalu menampilkan 1. Putaran kedua melanjutkan nilai menjadi 2, dan putaran ketiga menjadi 3. Penetapan awal hanya sekali, sehingga hasil bukan 1, 1, 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 43,
+      "published_revision": {
+        "version": 2,
+        "record": "REVISION-QUALITY-20261127.json",
+        "original_authoring_retained": true
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi salam hanya menampilkan “halo”. Dua program memanggilnya, satu pada mulai dan satu saat klik. Apakah waktunya pasti sama?",
+    "answer": "tidak, pemicu panggilannya berbeda",
+    "wrong": [
+      "ya, nama fungsi menentukan jam",
+      "ya, isi yang sama selalu berarti pemicu sama",
+      "tidak, karena isi fungsi harus berubah"
+    ],
+    "explanation": "Isi fungsi dan waktu pemanggilan merupakan hal berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lampu penyeberangan tiruan mengabaikan tombol selama fase jalan berlangsung. Tombol ditekan saat fase itu aktif. Menurut aturan, apa akibat tekan tersebut?",
+    "answer": "tidak membuat permintaan baru",
+    "wrong": [
+      "selalu langsung memulai fase baru",
+      "selalu mematikan semua lampu",
+      "mengubah durasi fase secara otomatis"
+    ],
+    "explanation": "Respons mengikuti aturan pengabaian yang dinyatakan, bukan dugaan tentang alat nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi ulangKata(kata,n) menampilkan kata sebanyak n kali. Mana panggilan yang menghasilkan “air” dua kali?",
+    "answer": "ulangKata(\"air\",2)",
+    "wrong": [
+      "ulangKata(\"dua\",1)",
+      "ulangKata(\"air\",0)",
+      "ulangKata(\"dua\",2)"
+    ],
+    "explanation": "Masukan isi dan jumlah harus sama-sama sesuai sasaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada tiga putaran, program memeriksa kartu berikutnya: merah, biru, merah. Merah menambah skor 2, lainnya menambah 0. Skor awal 1. Hasil?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "7",
+      "3"
+    ],
+    "explanation": "Dua kartu merah menambah empat pada skor awal satu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perintah A menetapkan x menjadi 3. B menggandakan x. Mulai x=1, mengapa A–B berbeda dari B–A?",
+    "answer": "A–B berakhir 6, B–A berakhir 3",
+    "wrong": [
+      "keduanya selalu berakhir 6",
+      "A–B tidak dapat dijalankan",
+      "B–A selalu menambah satu saja"
+    ],
+    "explanation": "Penetapan dapat mengganti hasil langkah sebelumnya, sehingga urutan memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah pengulangan harus berhenti ketika hitungan mencapai 4. Hitungan mulai 0, tetapi tak pernah diperbarui. Apa yang perlu diperiksa?",
+    "answer": "langkah pembaruan hitungan",
+    "wrong": [
+      "hanya nilai batas tanpa pembaruan",
+      "hanya jumlah blok di luar putaran",
+      "hanya penamaan fungsi tanpa perubahan nilai"
+    ],
+    "explanation": "Tanpa pembaruan, kondisi berbasis hitungan tidak mendekati batas berhenti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi majuDua berisi dua kali maju satu. Menggantinya dengan satu kali maju dua sah dalam model jika apa?",
+    "answer": "kedua cara mempunyai akibat yang sama pada semua keadaan yang diizinkan",
+    "wrong": [
+      "nama bloknya lebih singkat saja",
+      "gambar tokohnya sama saja",
+      "pernah cocok pada satu posisi saja"
+    ],
+    "explanation": "Kesetaraan memerlukan perilaku sama pada cakupan keadaan yang menjadi tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program mengulang dua kali [panggil capTiga]. capTiga mencap tiga kali. Total cap?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "5",
+      "9"
+    ],
+    "explanation": "Pengulangan luar memanggil fungsi dua kali, masing-masing menghasilkan tiga cap.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kondisi skor kurang dari 4 ATAU skor lebih dari 7 digunakan untuk menolak. Nilai mana tidak ditolak?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "8",
+      "9"
+    ],
+    "explanation": "Lima berada di antara empat dan tujuh, sehingga kedua syarat penolakan salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah fungsi mencetak label untuk satu wadah. Agar dapat dipakai pada wadah berbeda, masukan yang tepat ialah apa?",
+    "answer": "kode wadah yang hendak dilabeli",
+    "wrong": [
+      "kode wadah tetap yang tak pernah berganti",
+      "hasil label lama untuk semua wadah",
+      "jumlah panggilan tanpa identitas wadah"
+    ],
+    "explanation": "Parameter yang relevan berubah mengikuti objek tugas, tanpa data tambahan yang tidak dibutuhkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Ada dua blok “ketika mulai”, tetapi aturan urutan antarblok tidak dijelaskan. Keduanya menulis variabel yang sama. Apa yang perlu ditentukan sebelum menghitung hasil akhir?",
+    "answer": "urutan atau aturan pelaksanaan kedua blok",
+    "wrong": [
+      "hanya jumlah blok tanpa urutannya",
+      "hanya nilai dari salah satu blok",
+      "hanya nama variabel tanpa aturan pembaruan"
+    ],
+    "explanation": "Tanpa aturan penjadwalan, pembaruan yang bersaing dapat memberi hasil berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Syarat tombol aktif ialah program siap DAN tidak sibuk. Status siap benar, sibuk benar. Tombol aktif?",
+    "answer": "tidak",
+    "wrong": [
+      "ya, karena siap sudah benar",
+      "ya, karena sibuk juga benar",
+      "selalu aktif tanpa membaca status"
+    ],
+    "explanation": "Syarat tidak sibuk salah, sehingga gabungan DAN tidak terpenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tokoh mulai menghadap utara. Ulangi dua kali [putar kanan, maju satu]. Jalur geraknya ke mana?",
+    "answer": "timur lalu selatan",
+    "wrong": [
+      "utara lalu utara",
+      "selatan lalu timur",
+      "barat lalu selatan"
+    ],
+    "explanation": "Hadap berubah sebelum gerak pada tiap putaran: timur kemudian selatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi reset menetapkan skor 0, bukan menguranginya satu. Jika skor 7 dan reset dipanggil dua kali, hasil?",
+    "answer": "0",
+    "wrong": [
+      "5",
+      "6",
+      "14"
+    ],
+    "explanation": "Penetapan nol berulang tetap nol, tidak menghitung banyak panggilan sebagai pengurangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi pilih memeriksa ukuran paling sedikit 3 dan paling banyak 6. Masukan tepat 6 seharusnya bagaimana?",
+    "answer": "diterima",
+    "wrong": [
+      "ditolak karena harus kurang dari 6",
+      "ditolak karena harus lebih dari 6",
+      "diterima hanya jika genap disebutkan"
+    ],
+    "explanation": "Paling banyak memasukkan nilai batas enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Program menunggu sampai tombol dilepas, lalu menambah hitungan satu. Mengapa ini membantu menghitung satu tekan yang lama sebagai satu kejadian?",
+    "answer": "pembaruan menunggu akhir tekan sebelum siap pada putaran berikutnya",
+    "wrong": [
+      "tekan lama pasti selalu rusak",
+      "tombol berhenti mengirim informasi",
+      "hitungan harus selalu berkurang"
+    ],
+    "explanation": "Aturan fase tekan/lepas mencegah satu tekan diperlakukan sebagai banyak tekan pada pemeriksaan berulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu fungsi dipakai untuk menggambar tanda yang sama di lima tempat. Kebutuhan baru mengubah bentuk tandanya. Cara terarah?",
+    "answer": "perbaiki fungsi dan uji hasil di kelima tempat",
+    "wrong": [
+      "ganti nama tempat tanpa memeriksa gambar",
+      "hapus semua masukan lokasi",
+      "anggap fungsi tak boleh direvisi"
+    ],
+    "explanation": "Fungsi bersama memusatkan perubahan bentuk, sedangkan panggilan tetap perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02-dasar.txt",
+      "authoring_file_sha256": "219ed46ac8cff5d9bf1d7e99fb17e5c68ee83a9ad6b0cd53cdb8f5c59e05a186",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nBerapa bintang dan lingkaran dihasilkan seluruhnya?\n[GAMBAR: fungsi-motif.png]",
+    "answer": "3 bintang, 2 lingkaran",
+    "wrong": [
+      "3 bintang, 3 lingkaran",
+      "2 bintang, 2 lingkaran",
+      "6 bintang, 1 lingkaran"
+    ],
+    "explanation": "Jumlah bintang mengikuti dua tambah satu putaran; lingkaran sekali per panggilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "fungsi-motif.png": "/www/wwwroot/study/scripts/sd5_stage13/images/fungsi-motif.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nDi petak mana lingkaran pertama dibuat?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Dua perpindahan dari petak satu membawa mesin ke petak tiga sebelum lingkaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nDi petak mana ada lingkaran sekaligus bintang?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Panggilan kedua mulai di petak tiga, mencap bintang di atas lingkaran yang sudah ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nPosisi akhir mesin?",
+    "answer": "petak 4",
+    "wrong": [
+      "petak 3",
+      "petak 5",
+      "petak 2"
+    ],
+    "explanation": "Total perpindahan tiga petak; titik awal satu sehingga akhir empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mesin cap memiliki fungsi motif(n): ulangi n kali [cap bintang, maju satu petak], lalu cap lingkaran sekali. Mulai petak 1; maju selalu ke petak bernomor berikutnya. Panggilan tidak mengembalikan posisi. Jalankan motif(2), kemudian motif(1). Semua cap tetap terlihat jika bertumpuk.\n\nJika lingkaran keliru dimasukkan ke dalam pengulangan, jumlah lingkaran menjadi berapa?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Lingkaran ikut setiap putaran, total dua tambah satu, bukan sekali per panggilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nDua tekan saat JALAN sebelum pemeriksaan membuat berapa permintaan tersimpan?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "2",
+      "3"
+    ],
+    "explanation": "Penyimpanan berbentuk satu penanda, bukan antrean jumlah tekan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nTekan baru saat TUNGGU berakibat apa?",
+    "answer": "diabaikan menurut aturan",
+    "wrong": [
+      "menambah satu fase lagi",
+      "langsung kembali JALAN",
+      "memulai dua penyeberangan"
+    ],
+    "explanation": "Tombol hanya diterima pada keadaan JALAN.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nSesudah memasuki MENYEBERANG, satu putaran berlalu. Keadaan sebelum putaran kedua selesai?",
+    "answer": "masih MENYEBERANG",
+    "wrong": [
+      "sudah JALAN",
+      "kembali TUNGGU",
+      "semua keadaan aktif"
+    ],
+    "explanation": "Durasi fase dua putaran belum selesai setelah satu putaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nMengapa status permintaan harus dihapus saat masuk TUNGGU?",
+    "answer": "agar permintaan yang sama tidak memicu siklus baru setelah kembali",
+    "wrong": [
+      "agar tombol tak pernah berfungsi lagi",
+      "agar durasi menjadi nol",
+      "agar semua catatan pengguna dikumpulkan"
+    ],
+    "explanation": "Penghapusan memisahkan satu permintaan yang sudah dilayani dari permintaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lampu penyeberangan tiruan mulai pada keadaan JALAN. Pada JALAN, tekan tombol membuat satu permintaan tersimpan. Pada akhir satu putaran pemeriksaan, jika permintaan ada, keadaan berganti TUNGGU dan permintaan dihapus. TUNGGU berlangsung satu putaran lalu menjadi MENYEBERANG selama dua putaran, kemudian kembali JALAN. Tekan saat bukan JALAN diabaikan. Tidak ada pengaturan lampu nyata dalam tugas ini.\n\nPerubahan menerima tekan pada semua fase memerlukan apa sebelum menghitung perilaku?",
+    "answer": "aturan apakah tekan disimpan, diabaikan, atau mengganti permintaan",
+    "wrong": [
+      "anggapan semua tekan langsung memulai penyeberangan",
+      "anggapan tekan selama fase selalu hilang tanpa aturan",
+      "hanya mengganti nama fase tanpa aturan peristiwa"
+    ],
+    "explanation": "Mengubah penerimaan peristiwa tanpa aturan penyimpanan membuat transisi belum lengkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nNilai setelah dua putaran?",
+    "answer": "7",
+    "wrong": [
+      "4",
+      "6",
+      "8"
+    ],
+    "explanation": "Putaran pertama menghasilkan empat, kedua tujuh; pembatasan tidak mengurangi nilai tujuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nNilai akhir setelah tiga putaran?",
+    "answer": "7",
+    "wrong": [
+      "10",
+      "9",
+      "4"
+    ],
+    "explanation": "Putaran ketiga naik menjadi sepuluh lalu dibatasi tujuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nJika batas diletakkan sebelum naik pada setiap putaran, nilai akhir?",
+    "answer": "10",
+    "wrong": [
+      "7",
+      "4",
+      "8"
+    ],
+    "explanation": "Jejaknya satu→empat→tujuh→sepuluh; pemeriksaan batas terakhir terjadi sebelum penambahan terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nApa fungsi parameter k pada naik(k)?",
+    "answer": "menentukan besar tambahan pada panggilan itu",
+    "wrong": [
+      "menentukan batas wajib selalu tujuh",
+      "menetapkan skor awal ulang",
+      "menghitung jumlah nama fungsi"
+    ],
+    "explanation": "Parameter memberi variasi besar perubahan, bukan penetapan nilai awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Skor awal 1. Fungsi naik(k) menambah k pada skor yang sekarang. Fungsi batas() menetapkan skor 7 hanya jika skor lebih dari 7; selain itu tetap. Program: ulangi tiga kali [naik(3), batas()]. Tidak ada pengisian ulang skor di dalam fungsi.\n\nUji mana paling langsung membedakan naik-lalu-batas dari batas-lalu-naik?",
+    "answer": "skor awal 6 dengan naik(3)",
+    "wrong": [
+      "skor awal 0 dengan naik(1)",
+      "skor awal 1 dengan naik(1)",
+      "skor awal 2 dengan naik(1)"
+    ],
+    "explanation": "Awal enam memberi tujuh pada urutan benar tetapi sembilan pada urutan terbalik.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot di (0,0) menghadap utara. Utara menambah y, timur menambah x. Fungsi sudut(): maju 2 petak, putar kanan seperempat putaran di tempat. Program memanggil sudut() empat kali. Tidak ada penghalang.\n\nPosisi sesudah dua panggilan?",
+    "answer": "(2,2)",
+    "wrong": [
+      "(0,4)",
+      "(2,0)",
+      "(4,0)"
+    ],
+    "explanation": "Dua gerak berturut-turut ke utara lalu timur, masing-masing dua petak.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot di (0,0) menghadap utara. Utara menambah y, timur menambah x. Fungsi sudut(): maju 2 petak, putar kanan seperempat putaran di tempat. Program memanggil sudut() empat kali. Tidak ada penghalang.\n\nArah hadap sesudah tiga panggilan?",
+    "answer": "barat",
+    "wrong": [
+      "utara",
+      "timur",
+      "selatan"
+    ],
+    "explanation": "Tiga putaran kanan mengubah utara menjadi timur, selatan, lalu barat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot di (0,0) menghadap utara. Utara menambah y, timur menambah x. Fungsi sudut(): maju 2 petak, putar kanan seperempat putaran di tempat. Program memanggil sudut() empat kali. Tidak ada penghalang.\n\nPosisi akhir sesudah empat panggilan?",
+    "answer": "(0,0)",
+    "wrong": [
+      "(2,2)",
+      "(0,2)",
+      "(2,0)"
+    ],
+    "explanation": "Gerak utara, timur, selatan, barat sama panjang menutup lintasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot di (0,0) menghadap utara. Utara menambah y, timur menambah x. Fungsi sudut(): maju 2 petak, putar kanan seperempat putaran di tempat. Program memanggil sudut() empat kali. Tidak ada penghalang.\n\nApakah empat panggilan membuat robot tak pernah bergerak karena akhirnya kembali?",
+    "answer": "tidak, lintasan tetap ditempuh walau posisi akhir sama",
+    "wrong": [
+      "ya, semua gerak saling menghapus kejadian",
+      "ya, fungsi tidak pernah dipanggil",
+      "tidak, karena posisi akhir pasti berbeda"
+    ],
+    "explanation": "Keadaan akhir yang sama tidak berarti proses atau jarak tempuh nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Robot di (0,0) menghadap utara. Utara menambah y, timur menambah x. Fungsi sudut(): maju 2 petak, putar kanan seperempat putaran di tempat. Program memanggil sudut() empat kali. Tidak ada penghalang.\n\nJika putar kanan dilakukan sebelum maju di dalam fungsi, bagaimana akhir empat panggilan?",
+    "answer": "tetap kembali awal, tetapi jalur dimulai ke timur",
+    "wrong": [
+      "tidak bergerak sama sekali",
+      "berakhir empat petak utara",
+      "selalu menghadap selatan"
+    ],
+    "explanation": "Empat sisi tetap tertutup, tetapi urutan arah lintasan berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nHasil P setelah semua kartu?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "4",
+      "3"
+    ],
+    "explanation": "Kontribusi tiap kartu pada P adalah tiga, satu, dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nHasil Q setelah semua kartu?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "2"
+    ],
+    "explanation": "Pada kartu merah-bulat, Q menjalankan cabang merah saja, sehingga kontribusinya dua,satu,dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nKartu mana menyebabkan perbedaan P dan Q?",
+    "answer": "merah-bulat",
+    "wrong": [
+      "biru-bulat",
+      "merah-kotak",
+      "semua kartu memberi selisih sama"
+    ],
+    "explanation": "Hanya kartu yang memenuhi kedua kondisi mendapat dua tindakan pada P.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nJika tujuan memberi bonus bentuk pada setiap kartu bulat, termasuk merah, aturan mana sesuai?",
+    "answer": "P",
+    "wrong": [
+      "Q",
+      "keduanya selalu",
+      "tidak keduanya untuk semua kartu"
+    ],
+    "explanation": "P memeriksa bentuk terpisah, sehingga merah-bulat tetap memperoleh bonus bentuk.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Program membaca tiga kartu berurutan: merah-bulat, biru-bulat, merah-kotak. Untuk setiap kartu, aturan P memakai dua pemeriksaan terpisah: jika merah tambah 2, lalu jika bulat tambah 1. Aturan Q memakai jika merah tambah 2; selain itu jika bulat tambah 1; selain itu tambah 0. Kedua skor mulai 0.\n\nMengganti urutan dua pemeriksaan P mengubah total pada model ini?",
+    "answer": "tidak, keduanya hanya menambah tanpa mengubah ciri kartu",
+    "wrong": [
+      "ya, semua skor menjadi nol",
+      "ya, merah tidak lagi ada",
+      "tidak, karena hanya satu pemeriksaan dijalankan"
+    ],
+    "explanation": "Kedua penambahan tetap terjadi; kondisi membaca kartu yang tidak berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi layani(n) mengulang n kali [jika stok lebih dari 0, kurangi stok 1 dan tambah terlayani 1; selain itu tambah gagal 1]. Awal stok 2, terlayani 0, gagal 0. Jalankan layani(4). Semua penghitung dipertahankan sampai panggilan selesai.\n\nPasangan terlayani dan gagal pada akhir?",
+    "answer": "2 dan 2",
+    "wrong": [
+      "4 dan 0",
+      "2 dan 0",
+      "0 dan 4"
+    ],
+    "explanation": "Dua putaran pertama memakai stok, dua berikutnya masuk cabang gagal.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi layani(n) mengulang n kali [jika stok lebih dari 0, kurangi stok 1 dan tambah terlayani 1; selain itu tambah gagal 1]. Awal stok 2, terlayani 0, gagal 0. Jalankan layani(4). Semua penghitung dipertahankan sampai panggilan selesai.\n\nNilai stok akhir?",
+    "answer": "0",
+    "wrong": [
+      "2",
+      "−2",
+      "4"
+    ],
+    "explanation": "Pengurangan hanya saat stok positif sehingga tidak menjadi negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi layani(n) mengulang n kali [jika stok lebih dari 0, kurangi stok 1 dan tambah terlayani 1; selain itu tambah gagal 1]. Awal stok 2, terlayani 0, gagal 0. Jalankan layani(4). Semua penghitung dipertahankan sampai panggilan selesai.\n\nJika sesudahnya layani(1) dipanggil tanpa menambah stok, nilai gagal menjadi berapa?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Panggilan baru menambah satu kegagalan pada dua kegagalan yang sudah tersimpan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi layani(n) mengulang n kali [jika stok lebih dari 0, kurangi stok 1 dan tambah terlayani 1; selain itu tambah gagal 1]. Awal stok 2, terlayani 0, gagal 0. Jalankan layani(4). Semua penghitung dipertahankan sampai panggilan selesai.\n\nJika gagal direset ke 0 pada awal setiap putaran, kekurangan apa terjadi?",
+    "answer": "jumlah gagal akhir tidak lagi mewakili semua putaran",
+    "wrong": [
+      "stok otomatis bertambah",
+      "semua layanan berhasil",
+      "fungsi menjadi tidak punya parameter"
+    ],
+    "explanation": "Reset berulang menghapus riwayat gagal sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi layani(n) mengulang n kali [jika stok lebih dari 0, kurangi stok 1 dan tambah terlayani 1; selain itu tambah gagal 1]. Awal stok 2, terlayani 0, gagal 0. Jalankan layani(4). Semua penghitung dipertahankan sampai panggilan selesai.\n\nUntuk memeriksa keadaan tanpa layanan, panggilan mana tepat?",
+    "answer": "layani(0) dengan semua nilai tetap",
+    "wrong": [
+      "layani(1) yang selalu mengurangi stok",
+      "layani(2) yang menghapus semua penghitung",
+      "layani(4) yang mengganti tujuan"
+    ],
+    "explanation": "Nol pengulangan tidak menjalankan isi sehingga tidak mengubah ketiga nilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi proses(angka) memakai nilai sementara t untuk setiap panggilan: t menjadi angka+2; jika t genap, tampilkan t; selain itu tampilkan t+1. Setiap panggilan dimulai dengan t baru, bukan sisa panggilan sebelumnya. Jalankan proses(3), proses(4), proses(3).\n\nUrutan hasil tampilan?",
+    "answer": "6,6,6",
+    "wrong": [
+      "5,6,5",
+      "6,8,10",
+      "3,4,3"
+    ],
+    "explanation": "T bernilai lima,enam,lima; nilai ganjil dinaikkan satu sehingga semua enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi proses(angka) memakai nilai sementara t untuk setiap panggilan: t menjadi angka+2; jika t genap, tampilkan t; selain itu tampilkan t+1. Setiap panggilan dimulai dengan t baru, bukan sisa panggilan sebelumnya. Jalankan proses(3), proses(4), proses(3).\n\nMengapa hasil sama tidak berarti masukan sama?",
+    "answer": "beberapa masukan dapat dipetakan ke keluaran yang sama",
+    "wrong": [
+      "setiap keluaran wajib punya satu masukan unik",
+      "angka 3 dan 4 sebenarnya sama",
+      "program tidak membaca masukan"
+    ],
+    "explanation": "Pemetaan ini menggabungkan hasil lima dan enam menjadi enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi proses(angka) memakai nilai sementara t untuk setiap panggilan: t menjadi angka+2; jika t genap, tampilkan t; selain itu tampilkan t+1. Setiap panggilan dimulai dengan t baru, bukan sisa panggilan sebelumnya. Jalankan proses(3), proses(4), proses(3).\n\nNilai sementara t saat proses(4) sebelum kondisi?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "5",
+      "8"
+    ],
+    "explanation": "Penetapan awal menghitung empat ditambah dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi proses(angka) memakai nilai sementara t untuk setiap panggilan: t menjadi angka+2; jika t genap, tampilkan t; selain itu tampilkan t+1. Setiap panggilan dimulai dengan t baru, bukan sisa panggilan sebelumnya. Jalankan proses(3), proses(4), proses(3).\n\nJika t tidak ditetapkan dari angka pada awal, informasi apa hilang?",
+    "answer": "hubungan jelas antara masukan panggilan dan prosesnya",
+    "wrong": [
+      "jaminan hasil bergantung hanya panggilan sebelumnya",
+      "anggapan setiap panggilan wajib menghasilkan angka berbeda",
+      "aturan bahwa semua nilai harus ditambah ke t lama"
+    ],
+    "explanation": "Sisa keadaan dapat mencampuri panggilan yang seharusnya dihitung dari masukan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi proses(angka) memakai nilai sementara t untuk setiap panggilan: t menjadi angka+2; jika t genap, tampilkan t; selain itu tampilkan t+1. Setiap panggilan dimulai dengan t baru, bukan sisa panggilan sebelumnya. Jalankan proses(3), proses(4), proses(3).\n\nSifat keluaran untuk semua bilangan bulat yang diizinkan ialah apa?",
+    "answer": "selalu genap",
+    "wrong": [
+      "selalu sama dengan masukan",
+      "selalu ganjil",
+      "selalu enam"
+    ],
+    "explanation": "T genap dibiarkan; t ganjil dinaikkan satu menjadi genap. Enam hanya hasil contoh tertentu.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model tombol mulai memakai keadaan SIAP atau SIBUK. Dalam SIAP, klik menjalankan tugas satu putaran dan mengganti keadaan SIBUK. Saat tugas selesai, keadaan kembali SIAP. Klik dalam SIBUK diabaikan dan tidak disimpan. Catatan peristiwa: klik A saat SIAP, klik B saat SIBUK, tugas selesai, klik C.\n\nBerapa tugas dimulai dari catatan itu?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "0"
+    ],
+    "explanation": "A diterima, B diabaikan, C diterima setelah keadaan siap kembali.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model tombol mulai memakai keadaan SIAP atau SIBUK. Dalam SIAP, klik menjalankan tugas satu putaran dan mengganti keadaan SIBUK. Saat tugas selesai, keadaan kembali SIAP. Klik dalam SIBUK diabaikan dan tidak disimpan. Catatan peristiwa: klik A saat SIAP, klik B saat SIBUK, tugas selesai, klik C.\n\nApa keadaan tepat setelah klik C sebelum tugasnya selesai?",
+    "answer": "SIBUK",
+    "wrong": [
+      "SIAP",
+      "kedua keadaan sekaligus",
+      "tanpa keadaan"
+    ],
+    "explanation": "Klik C diterima pada SIAP lalu memulai tugas dan mengubah keadaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model tombol mulai memakai keadaan SIAP atau SIBUK. Dalam SIAP, klik menjalankan tugas satu putaran dan mengganti keadaan SIBUK. Saat tugas selesai, keadaan kembali SIAP. Klik dalam SIBUK diabaikan dan tidak disimpan. Catatan peristiwa: klik A saat SIAP, klik B saat SIBUK, tugas selesai, klik C.\n\nMengapa menambah penghitung tugas pada setiap klik akan salah?",
+    "answer": "klik B tidak memulai tugas menurut aturan",
+    "wrong": [
+      "klik A tidak pernah terjadi",
+      "klik C selalu dilarang",
+      "tugas selesai dihitung sebagai klik"
+    ],
+    "explanation": "Jumlah klik dan jumlah tugas yang benar-benar dimulai adalah unit berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model tombol mulai memakai keadaan SIAP atau SIBUK. Dalam SIAP, klik menjalankan tugas satu putaran dan mengganti keadaan SIBUK. Saat tugas selesai, keadaan kembali SIAP. Klik dalam SIBUK diabaikan dan tidak disimpan. Catatan peristiwa: klik A saat SIAP, klik B saat SIBUK, tugas selesai, klik C.\n\nJika B ingin dilayani setelah selesai, perubahan apa diperlukan?",
+    "answer": "aturan antrean atau penyimpanan permintaan baru",
+    "wrong": [
+      "hanya memperbesar ikon",
+      "hanya mengganti nama SIBUK",
+      "menghapus waktu penyelesaian"
+    ],
+    "explanation": "Model semula membuang B, sehingga perilaku baru memerlukan penyimpanan yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model tombol mulai memakai keadaan SIAP atau SIBUK. Dalam SIAP, klik menjalankan tugas satu putaran dan mengganti keadaan SIBUK. Saat tugas selesai, keadaan kembali SIAP. Klik dalam SIBUK diabaikan dan tidak disimpan. Catatan peristiwa: klik A saat SIAP, klik B saat SIBUK, tugas selesai, klik C.\n\nApa perlu dicatat agar uji urutan ini dapat diulang?",
+    "answer": "keadaan awal dan urutan klik/selesai",
+    "wrong": [
+      "hanya jumlah klik total",
+      "hanya keadaan akhir tanpa urutan",
+      "hanya jumlah tugas tanpa waktu selesai"
+    ],
+    "explanation": "Urutan dan keadaan memengaruhi penerimaan peristiwa, bukan total klik saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_5",
+      "material": 2,
+      "authoring_file": "scripts/sd5_stage13/pradasar-02.txt",
+      "authoring_file_sha256": "1e22c091735094852a9a8d6546d9450d6f4dd325971a6296c495265a5b098c09",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

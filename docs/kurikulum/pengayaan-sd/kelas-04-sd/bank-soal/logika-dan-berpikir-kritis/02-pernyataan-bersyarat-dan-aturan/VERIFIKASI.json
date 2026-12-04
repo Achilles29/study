@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Klasifikasi sebagai model syarat, ditambah cukup/perlu, jika-maka, pembantah dan kombinasi aturan.",
+  "new_author_files": [
+    "logic-02.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "logic-02.txt",
+      "line": 19,
+      "question_sha256": "63efe153d3ad53ad0fe1277ed7bea8fb9bdce01fd4122936c90c39d39ebe0bf5",
+      "result": "passed"
+    },
+    {
+      "file": "logic-02.txt",
+      "line": 21,
+      "question_sha256": "8d306e3b710c155e7be7c3c1a1c049606bcdb73f61e20b8e274c859b43b938cc",
+      "result": "passed"
+    },
+    {
+      "file": "logic-02.txt",
+      "line": 22,
+      "question_sha256": "4aff070d1505764caf99aa246b250482e56482c164bbd4cff2c224f993a83116",
+      "result": "passed"
+    },
+    {
+      "file": "logic-02.txt",
+      "line": 24,
+      "question_sha256": "8650c10014b65b7258c0484c5452f0e762cce6df39ece9edb2ca9f0cacd429fb",
+      "result": "passed"
+    },
+    {
+      "file": "logic-02.txt",
+      "line": 27,
+      "question_sha256": "3eeb30d00eecbdd69611764af306c93bb939e4135e9cba575f9fd7bab3dcc74e",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/logika-dan-berpikir-kritis/02-klasifikasi-bertingkat",
+      "status": "passed",
+      "script_sha256": "3a31f8a799e70c5925f7f05dc747f68f5119da205ebc718ace9026c98a871d62",
+      "output": "40 independent finite models passed: 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100\nModels cover formal parts only; all source wording, diagrams, alternatives, scope and difficulty require manual reading."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

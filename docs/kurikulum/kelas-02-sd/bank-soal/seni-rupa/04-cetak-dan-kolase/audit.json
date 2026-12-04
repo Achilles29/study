@@ -1,0 +1,98 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "186f8b2b37f8511cf666aa2b2ed60be5d081fc1c98df257470e28dceea7a7996",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "D": 25,
+    "A": 25,
+    "C": 25,
+    "B": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    5,
+    24,
+    30,
+    40,
+    47,
+    59,
+    64,
+    65,
+    67,
+    68,
+    70,
+    71,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    84,
+    85,
+    86,
+    87,
+    89,
+    91,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "final_precision_reread": [
+    65,
+    75,
+    83,
+    93
+  ],
+  "image_references": {
+    "10": [
+      "04-susunan-kolase.png"
+    ],
+    "16": [
+      "04-bidang-cap.png"
+    ],
+    "26": [
+      "04-susunan-kolase.png"
+    ],
+    "33": [
+      "04-susunan-kolase.png"
+    ],
+    "36": [
+      "04-bidang-cap.png"
+    ],
+    "52": [
+      "04-susunan-kolase.png"
+    ],
+    "63": [
+      "04-bidang-cap.png"
+    ],
+    "83": [
+      "04-susunan-kolase.png"
+    ]
+  },
+  "sha256_images": {
+    "04-bidang-cap.png": "d2e5e0be4fac6ac9ea4d1b7b1bd227df534a19ff98487c1b6e4c202711cb3304",
+    "04-susunan-kolase.png": "0822663d6052cae1aebf56ee26fd757f0eb12079c5dd095cfea679399e4cbe5b"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 16
+  },
+  "meaning": "Audit struktur dan model tidak menggantikan kurasi semantik atau kalibrasi kesulitan."
+}

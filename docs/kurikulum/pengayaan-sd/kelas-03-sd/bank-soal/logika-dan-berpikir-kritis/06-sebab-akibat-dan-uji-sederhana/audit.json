@@ -1,0 +1,396 @@
+{
+  "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/logika-dan-berpikir-kritis/06-sebab-akibat-dan-uji-sederhana/impor.csv",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "errors": [],
+  "finite_model_checks": {
+    "checks": 40,
+    "scope": "Bounded aspects only; language/options require manual review",
+    "results": [
+      {
+        "question": 61,
+        "aspect": "Additive prediction differs from observed combination",
+        "result": 5
+      },
+      {
+        "question": 62,
+        "aspect": "Separate paths: force flag on without button",
+        "result": [
+          true,
+          false
+        ]
+      },
+      {
+        "question": 63,
+        "aspect": "Difference between the two gains",
+        "result": 1
+      },
+      {
+        "question": 64,
+        "aspect": "Old coverage empty; adding 001 covers all factors",
+        "result": [
+          0,
+          3
+        ]
+      },
+      {
+        "question": 65,
+        "aspect": "Maximum under total fold budget",
+        "result": [
+          7,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "question": 66,
+        "aspect": "Single stable blocker consistent with three tests",
+        "result": [
+          "K"
+        ]
+      },
+      {
+        "question": 67,
+        "aspect": "Shape/order/location predictions on reversed trial",
+        "result": [
+          "S"
+        ]
+      },
+      {
+        "question": 68,
+        "aspect": "No single code identifies all; codes 1 and 2 do",
+        "result": [
+          2,
+          3
+        ]
+      },
+      {
+        "question": 69,
+        "aspect": "Two scale steps, length correction and integer audit",
+        "result": [
+          2,
+          1,
+          6,
+          7,
+          1
+        ]
+      },
+      {
+        "question": 70,
+        "aspect": "Largest remaining hypothesis group per offered feature card",
+        "result": [
+          2,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "question": 71,
+        "aspect": "Delay model at turn 4 and first subsequent off turn",
+        "result": [
+          1,
+          6
+        ]
+      },
+      {
+        "question": 72,
+        "aspect": "Bundled adjustment beats separate fixes",
+        "result": [
+          2,
+          "C"
+        ]
+      },
+      {
+        "question": 73,
+        "aspect": "Counterexamples to necessity and sufficiency",
+        "result": [
+          [
+            "A"
+          ],
+          [
+            "D"
+          ]
+        ]
+      },
+      {
+        "question": 74,
+        "aspect": "Same prespecified start criterion in both arms",
+        "result": [
+          5,
+          5,
+          3,
+          4
+        ]
+      },
+      {
+        "question": 75,
+        "aspect": "Opposite directions in the two contexts",
+        "result": [
+          2,
+          -2
+        ]
+      },
+      {
+        "question": 76,
+        "aspect": "Feedback loop alternating after external pulse",
+        "result": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "question": 77,
+        "aspect": "Observed drop does not determine sole reminder contribution",
+        "result": [
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "question": 78,
+        "aspect": "Lexicographic guaranteed count then total lower bound",
+        "result": {
+          "P": [
+            6,
+            24
+          ],
+          "Q": [
+            6,
+            30
+          ],
+          "R": [
+            6,
+            24
+          ]
+        }
+      },
+      {
+        "question": 79,
+        "aspect": "Recorded loads proportional to tested contact area",
+        "result": [
+          2,
+          2
+        ]
+      },
+      {
+        "question": 80,
+        "aspect": "Power replacement restores P but not Q",
+        "result": [
+          1,
+          0
+        ]
+      },
+      {
+        "question": 81,
+        "aspect": "No-addition unbalanced; unique one-person completion",
+        "result": [
+          false,
+          [
+            [
+              "Q",
+              "P"
+            ]
+          ]
+        ]
+      },
+      {
+        "question": 82,
+        "aspect": "Score differs for unchanged photo A; stable B",
+        "result": [
+          3,
+          0
+        ]
+      },
+      {
+        "question": 83,
+        "aspect": "Same total practice, unequal observed output",
+        "result": [
+          true,
+          false
+        ]
+      },
+      {
+        "question": 84,
+        "aspect": "Outputs represented by three hypotheses",
+        "result": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      {
+        "question": 85,
+        "aspect": "Every completion noninferior, but tie possible",
+        "result": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "question": 86,
+        "aspect": "All prespecified days total",
+        "result": [
+          8,
+          11
+        ]
+      },
+      {
+        "question": 87,
+        "aspect": "Two possible correction locations and total",
+        "result": [
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "question": 88,
+        "aspect": "Unique two-rack maximum under cost",
+        "result": [
+          14,
+          "AB"
+        ]
+      },
+      {
+        "question": 89,
+        "aspect": "Counts of boxes, plants and repeated measures",
+        "result": [
+          4,
+          12,
+          72
+        ]
+      },
+      {
+        "question": 90,
+        "aspect": "Unique balanced Latin completion given second-row first Q",
+        "result": [
+          [
+            "QRP",
+            "RPQ"
+          ]
+        ]
+      },
+      {
+        "question": 91,
+        "aspect": "Duration correction then eligibility and fastest valid",
+        "result": [
+          3,
+          "B"
+        ]
+      },
+      {
+        "question": 92,
+        "aspect": "Blocked intermediate with direct rescue",
+        "result": [
+          false,
+          true
+        ]
+      },
+      {
+        "question": 93,
+        "aspect": "P-only differentiates two single-cause hypotheses",
+        "result": {
+          "P": true,
+          "A": false
+        }
+      },
+      {
+        "question": 94,
+        "aspect": "Three instruments normalized to K",
+        "result": [
+          7,
+          8,
+          7
+        ]
+      },
+      {
+        "question": 95,
+        "aspect": "Minimax adaptive distinguishing cost",
+        "result": 3
+      },
+      {
+        "question": 96,
+        "aspect": "Complete missing combinations and retain one coin",
+        "result": [
+          4,
+          "C"
+        ]
+      },
+      {
+        "question": 97,
+        "aspect": "Corrected start is before reminder",
+        "result": [
+          4,
+          true
+        ]
+      },
+      {
+        "question": 98,
+        "aspect": "Direct and mediated outcomes under flag intervention",
+        "result": [
+          true,
+          false
+        ]
+      },
+      {
+        "question": 99,
+        "aspect": "Verified A/B contain no counterexample; possible C does",
+        "result": [
+          true,
+          false
+        ]
+      },
+      {
+        "question": 100,
+        "aspect": "Diagnosis versus blind repair minimax cost",
+        "result": 7
+      }
+    ]
+  }
+}

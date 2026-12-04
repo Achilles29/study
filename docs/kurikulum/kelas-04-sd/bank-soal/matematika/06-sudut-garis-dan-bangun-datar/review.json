@@ -1,0 +1,33 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "b92ae347bb934a824822cb706ebc72838f298aad4e6b50e455374543a746fa66",
+  "sha256_images": {
+    "muka-jam.png": "837c619eb09df18d0548c95a5362c8f8cb95bc454e5e9ce459eb79a2161e960e",
+    "kisi-4x2.png": "1c7adf26b73d4e26d5de7621e1ff836db57313262a569cb8afb8c4464eb8df05",
+    "kisi-4x3.png": "256a8af4f11a1546f134be578e332b16bbc43ed8b9086c33d1079b5b1fad6a22",
+    "kisi-3x3.png": "48c751641458ab286e24a6df09c3478d61f3c4aca8d310b0a054b91010cb7e29",
+    "kisi-5x3.png": "eaaef04130110bdd320bfee87ea0afd8ae63bca576f2c6d288d76e27bac76e0e"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Dasar: jenis sudut, garis sejajar/tegak lurus, ciri bangun datar.",
+    "Pengayaan sesuai rancangan kelas 4: sudut dalam derajat, putaran, dan penghitungan bangun; aturan tambahan yang dibutuhkan disebut dalam soal.",
+    "Empat puluh desain; konteks dan bentuk pertanyaan bervariasi. Rumus hitungan pasangan diverifikasi sebagai pasangan tak berurutan."
+  ],
+  "new_items": 99,
+  "shared_phase_b_items": 1,
+  "semantic_review_completed": true,
+  "review_notes": [
+    "Cakupan dibaca terhadap rancangan kelas 4 dan CP Fase B. Butir bersama mengikuti versi aktif setelah kurasi sumber, bukan salinan draf lama.",
+    "249 butir baru ditinjau dari desain, batas, kunci, dan pembahasan. Pertanyaan berlabel sketsa/kartu nomor yang hanya mengulang isi diganti dengan kasus berbeda.",
+    "Pencarian independen menemukan maksimum penjumlahan dua prima dari kartu 1,3,7,9 adalah 128; kunci dan pembahasan telah diperbaiki sebelum impor.",
+    "33 pemeriksaan independen pada prima, optimasi ukuran, sudut, dan hitungan bangun lulus. Distribusi 30/30/40 serta kelengkapan opsi diperiksa pada CSV final.",
+    "Butir dasar segitiga ternyata identik dengan soal aktif #29842. Soal itu dipakai ulang beserta pembahasan terkini; 99 butir lain baru."
+  ]
+}

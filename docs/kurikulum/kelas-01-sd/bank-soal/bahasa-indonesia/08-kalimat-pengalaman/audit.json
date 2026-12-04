@@ -9,6 +9,15 @@
     "sulit": 40
   },
   "gambar": [
+    "08-020.png",
+    "08-080.png"
+  ],
+  "checks": {
+    "unique_prompt": true,
+    "four_distinct_options": true,
+    "valid_key": true
+  },
+  "original_image_references": [
     "08-010.png",
     "08-020.png",
     "08-030.png",
@@ -20,9 +29,6 @@
     "08-090.png",
     "08-100.png"
   ],
-  "checks": {
-    "unique_prompt": true,
-    "four_distinct_options": true,
-    "valid_key": true
-  }
+  "latest_revision": "REVISION-LANGUAGE-20261204-01.json",
+  "sha256_csv": "b8a677cf15e8f4946298209c2bf9f5d973e13571586fde48dbdf3c897984a9ae"
 }

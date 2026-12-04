@@ -1,0 +1,233 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "b26b4580f3898926dc7a6687aea94186dde4ae3f3085154ae17462a1074b469e",
+  "alignment": "Program visual sederhana: peristiwa, urutan, pengulangan, kondisi, gerak, variabel serta pengujian program dengan aturan eksplisit.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial/04-membuat-program-visual-sederhana/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "4e47fbbbbf3d45cad17216b514391fe22481fe9a838a3cb4d44d031198132165",
+      "expected_answer": "6 dan 2",
+      "reason": "Pengaturan nol hanya sekali pada P, tiap putaran pada Q.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "53fefad6261c73bff0bb913a26bbabd1f646931c42cb163d5693dd63b72ae940",
+      "expected_answer": "1 kali",
+      "reason": "Nilai pemeriksaan 1,2,3,4 hanya sekali sama dengan 2.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "d210d5a57b5ca7be4cf7bed18fc9c9da70298a8ef4bcbb7578286fb91f32cf6a",
+      "expected_answer": "tersembunyi dan sedang menunggu",
+      "reason": "Selang terbuka (2,3) berada sesudah sembunyikan dan sebelum tampilkan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "06ddf2d76009c04aa564a8bb7982739cd8ec54ac8bb50be171d20768e00279ad",
+      "expected_answer": "5 detik sejak awal Salam",
+      "reason": "Dua detik awal ditambah tiga detik penerima.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "81586eb60c11769c0213c472984329b9a9a8e7aaa7acf1de2fa4916d0d43f253",
+      "expected_answer": "3, 5, 7",
+      "reason": "Perubahan dua poin mendahului pemeriksaan pada tiap klik.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "88e11e229396d980449cf8efc11e4c041218692f6f6515767d824602374cd0ed",
+      "expected_answer": "2",
+      "reason": "Dua panah aktif, yang lain diabaikan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "3787fa7f38f8318cfe81eaf81ec612fdce2c9f5fdb02c402fd26a9c8872fe69d",
+      "expected_answer": "0 atau 1",
+      "reason": "Dua urutan rangkaian utuh menghasilkan dua nilai berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "18b5500b4aa1a59928ca0192b51b46575ce13036654c7288cf7c9cc4682eb585",
+      "expected_answer": "LARIRI!",
+      "reason": "Sambung RI dua kali kemudian satu tanda seru.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "df6c5e3b1f66825a501a8349bfdbb8545b46795b0b7e989e7f57441e8bcf7fdb",
+      "expected_answer": "0",
+      "reason": "Reset pada awal putaran ketiga Q menghapus nilai sebelumnya.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "134fcff507a99a0099759bc67832c94058202da2615bf42186a21716065dc4bf",
+      "expected_answer": "3",
+      "reason": "Pemeriksaan sebelum penambahan melihat0,1,2,3; nilai2 ada pada putaran3.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "7ef1e310666a302d9b273cd87aed1f0596c8e3ce28fe61263cb49a664442b0bd",
+      "expected_answer": "4",
+      "reason": "Empat penambahan satu dari nol.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 4,
+      "question_sha256": "c01789aec9d107493676fc62378f6dc801c1a0cab7c0d1ce7af2717604d45411",
+      "expected_answer": "3",
+      "reason": "Nilai2,3,4 memenuhi.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "5d5519871f34eb0924ae21e522fd1c8e481a76e20df5c2f9554277de934fc593",
+      "expected_answer": "3",
+      "reason": "Dua detik ucapan lalu satu detik tunggu.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 5,
+      "question_sha256": "b4a49cb99fa5e13b576606a05e34946e0989c5e9ef5a38febb123968a55aca39",
+      "expected_answer": "tetap tersembunyi",
+      "reason": "Berhenti sesudah tunggu terjadi sebelum tampilkan kedua.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "42a8e64bdc23f50d270bf75f95cb5cfdac11dfd347bfca0db40913e15f13e616",
+      "expected_answer": "detik 6",
+      "reason": "Satu detik tunggu ditambahkan pada rangkaian penerima.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "a5d6bc475e56dd10f737d61332ff6b21ab56a215f503172ad32a7afcb24b0a60",
+      "expected_answer": "3",
+      "reason": "Klik ketiga pertama kali mencapai batas paling sedikit6.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "0ea03f0f85d36bd47c99fb76c55e267b713b859dc21e51cd6ddcbcce888f31f5",
+      "expected_answer": "Menang belum tampil meskipun skor melewati enam",
+      "reason": "Tak ada anggota3,5,7 yang sama6.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 5,
+      "question_sha256": "9337c1226a0c21c17bab1b4804d419dc183086062b976a9bb3cd9cd1c9dc7217",
+      "expected_answer": "3",
+      "reason": "Panah pertama dihapus resetMulai; tiga panah berikutnya dihitung bila gerbang dihapus.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "34a66a03fc2618d70751c108efdbbeeaec5e97aaf03c9a4d78ed8d2d2c0c3d22",
+      "expected_answer": "satukan atur 0 lalu tambah 1 dalam satu rangkaian berurutan",
+      "reason": "Urutan ditetapkan, bukan mengandalkan penjadwalan dua rangkaian.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "b1aceb3d0780231e4bb1225521f122891c54c28244aa4bc4d7d02cd2e0298377",
+      "expected_answer": "LARI!RI!",
+      "reason": "Tanda seru di dalam putaran mengikuti setiap RI.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "3288f0eb66232bc5ff0764ef7b975dac0e7e17f4bf6dc536440b48f62a0ff907",
+      "expected_answer": "LARI!",
+      "reason": "Atur LA di setiap putaran menghapus sambungan sebelumnya.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai dekomposisi, algoritma, kondisi, program visual, data, KA, privasi serta pengembangan proyek sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; diagram hubungan, denah, blok, tabel uji, contoh klasifikasi, izin dan keadaan permainan dicocokkan dengan konteks.",
+    "Aturan, legenda serta keadaan awal disebut; urutan peristiwa, perubahan nilai, batas kondisi, kecukupan data dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dua dasar dengan salah ketik P ada diganti baru tanpa mengubah sumber.",
+    "Keadaan awal skor pada kasus Ulang dinyatakan eksplisit untuk soal perbandingan tanpa reset.",
+    "Kasus percabangan awal diganti stok dan antrean agar tidak mengulang soal dasar merah-bulat.",
+    "Karakter tak terlihat pada satu pengecoh dihapus.",
+    "Pengecoh gerak/putar yang dapat dibaca sebagai efek sah diganti agar satu jawaban tetap jelas.",
+    "Sebanyak 61 set pengecoh baru ditinjau agar tetap berkaitan dengan konsep yang diuji."
+  ],
+  "limits": [
+    "358 butir dasar digunakan bersama dari pengayaan pradasar kelas 4 yang relevan, isi tetap; bukan 800 butir baru.",
+    "Label sulit editorial belum kalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Pemrograman visual dan proyek mengikuti delapan topik aplikasi; bukan klaim pembagian bab nasional atau seluruh CP dua tahun Fase C tercakup.",
+    "Aturan blok/simulasi disebut di soal; model sederhana bukan cara semua KA bekerja.",
+    "Praktik membuat program, proyek nyata dan penilaian proses tetap diperlukan.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka."
+  ]
+}

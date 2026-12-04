@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "matematika",
+  "material": 6,
+  "questions": 100,
+  "new": 70,
+  "shared": 30,
+  "csv_sha256": "f06d4a6a971fe335cc9728757a51787e4aa006f72639c42399e2b3e0bdc0c70e",
+  "alignment": "Volume kubus, balok dan gabungan, kubus satuan, dimensi, pengisian serta kapasitas model.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/matematika/06-volume-kubus-dan-balok/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [],
+  "science_social_checks": [],
+  "math_verification": "../../VERIFIKASI-ISI-TAHAP-1.json",
+  "editorial_findings_fixed": [
+    "Batas ruas jalan diperjelas: hanya D terlarang; A dan B tetap dapat diinjak.",
+    "84 pembahasan numerik diperjelas;108 set opsi numerik dan58 set opsi kontekstual diperbaiki.",
+    "Kata yang menyatu dan pemisahan kata tak tepat diperbaiki pada naskah baru saja.",
+    "Rasio setara 4:6 bukan pengecoh sah sebelum tugas menyebut bentuk paling sederhana; syarat itu kini eksplisit.",
+    "Gambar rangkaian diberi titik kontak sakelar utama; seluruh gambar dibuka bersama konteks."
+  ],
+  "source_review_limits": "1.120 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Label sulit adalah editorial dan belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru memakai192konteks, lima pertanyaan menilai aspek berbeda setiap konteks.",
+    "Sebagian pendalaman seperti peluang berurutan, rata-rata dan volume mengikuti rancangan aplikasi, bukan daftar bab nasional baku kelas6.",
+    "Pilihan ganda tidak menggantikan praktik, menyimak, karya tulis, presentasi atau pemeriksaan kesehatan.",
+    "Pemeriksaan otomatis mendukung pembacaan, tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/06-volume-kubus-dan-balok/gambar/tangki-dan-balok.png",
+      "subject": "matematika",
+      "material": 6,
+      "name": "tangki-dan-balok.png",
+      "sha256": "ec2164cad60763371b438230f624ccc8b01623ada59fd50a9dcc0e24c9fbd8f3"
+    }
+  ]
+}

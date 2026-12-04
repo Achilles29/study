@@ -1,0 +1,9 @@
+# Catatan kurasi — menceritakan kembali bacaan secara runtut
+
+Status: **diimpor dan aktif setelah revisi lanjutan**. Catatan di bawah mempertahankan temuan dan status pada saat tiap pemeriksaan dilakukan.
+
+Draf mencakup 100 soal: 30 mudah, 30 sedang, dan 40 berlabel sulit. Audit struktur lulus dan seluruh hasil ekspor dicocokkan dengan soal, pilihan, kunci, serta pembahasan di sumber. Pemeriksaan teks tidak menemukan pasangan dengan skor minimal 70% dalam materi atau 90% terhadap 539 soal Bahasa Indonesia kelas 2 yang sudah ada pada waktu pemeriksaan. Skor teks tidak membuktikan tidak adanya kemiripan makna.
+
+Pembacaan awal menemukan sepuluh soal yang sempat terulang antara draf sedang dan sulit; bagian itu diganti dengan cerita baru. Cerita yang terlalu dekat dengan materi sebelumnya diganti, sejumlah soal sedang dan sulit ditingkatkan agar menguji gabungan urutan, tokoh, tindakan, atau rujukan, dan redaksi yang tidak wajar diperbaiki. Masih perlu membaca ulang setiap soal dan pengecohnya, memastikan satu jawaban terbaik, menguji kunci dan urutan, serta mengevaluasi variasi dan kesulitan sebelum impor. Pilihan ganda menguji pemilihan cerita kembali, bukan keterampilan bercerita lisan secara langsung.
+
+Pada pembacaan lanjutan, waktu percobaan layang-layang, penyelesaian penataan gelas, dan perbaikan topeng diperjelas agar pembahasan tidak mengandaikan kejadian yang belum dinyatakan. Satu cerita dengan pola pemindahan buku yang terlalu mirip diganti dengan cerita giliran bermain. Seluruh 100 hasil ekspor dicocokkan dengan sumber; sembilan soal yang melibatkan pelaku, tempat, dan urutan diperiksa dengan model terpisah. Audit struktur lulus dan tidak ada kemiripan teks ≥75% dalam draf atau ≥90% dengan 539 soal Bahasa Indonesia kelas 2 yang ada saat pengecekan. Seratus soal diimpor dan dicocokkan ulang dengan database dalam status aktif. Soal sulit berupa pengayaan dan bukan soal resmi lomba; kesulitannya belum diuji pada peserta lomba.

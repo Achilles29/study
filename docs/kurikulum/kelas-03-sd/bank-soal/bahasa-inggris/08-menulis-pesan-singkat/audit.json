@@ -1,0 +1,67 @@
+{
+  "title": "Menulis pesan singkat",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "C": 25,
+    "A": 25,
+    "D": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.6186,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "bd4a51b88d2a6a905a9b949632038143138086d9da638a995a1bc94ab3d5488f",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca100 stimulus–kunci–bahasan serta40 set opsi sulit terhadap topik menulis pesan Fase B semester 2. Memeriksa fungsi ajakan, izin, maaf, terima kasih, pemberitahuan, dan balasan. Membedakan penerima/pengirim serta my/your; membetulkan will pada komitmen pada soal 45/50, konteks pemilik pada soal 47, gender pada soal 56, dan lokasi lama pada soal 54."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: membaca ulang100 stimulus dengan kunci dan40 set opsi sulit. Mengganti tugas soal 83 yang terlalu dekat dengan soal 65 menjadi deskripsi pembeda tiga ciri; memperkuat soal 75 dengan hari dan dua kondisi tempat,soal 89 tentang pergantian sudut pandang tiga tokoh,soal 94 tentang dua koreksi barang/tindakan. Memperjelas soal 71 tindakan pengembalian sedang berlangsung,soal 80 satu pohon yang benar-benar membedakan, serta soal 95 kewajiban bertemu di dalam gedung dan larangan masuk sesudah tutup."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: membaca semua100 kunci sesudah shuffle serta40 opsi/bahasan sulit kembali; menyelaraskan88/99 yang masih memuat pengecoh lama dan memeriksa ulang dua butir akhir. Memvalidasi source–CSV 100/100, irisan waktu soal 61, minimum edit soal 64, urutan soal 65, unit kelompok pada soal 73, pembeda pada soal 83, tenggat pada soal 85/95, serta empat marker gambar. PNG tiga pesan dibuka dan dibandingkan dengan soal 14/41/68/95."
+    }
+  ],
+  "media": {
+    "question_numbers": [
+      14,
+      41,
+      68,
+      95
+    ],
+    "png_sha256": {
+      "08-three-notes.png": "6168bbc368082d8552c76037ddf15fbc674965c21cad0c09cd272ce56d77b2a6"
+    },
+    "dimensions": {
+      "08-three-notes.png": [
+        1000,
+        1080
+      ]
+    },
+    "svg_sha256": {
+      "08-three-notes.svg": "9d659f255140afd4c29bdba3b83dd2ed7f6e994101cf3020a2fde4cea565d8c5"
+    },
+    "visually_reviewed": true
+  },
+  "cross_review_revisions": {
+    "items": [
+      60,
+      65,
+      79,
+      86,
+      88,
+      90
+    ],
+    "notes": "60/65 tanda tangan eksplisit;79 topi cadangan menurut ukuran dan jumlah;86 dua klarifikasi serta perubahan my/your;88 alokasi alat dua tahap;90 tenggat balasan/pengembalian serta jam layanan."
+  }
+}

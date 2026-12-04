@@ -1,0 +1,1186 @@
+# Pertunjukan dan dokumentasi — kelas 5 SD
+
+## 1. Mudah
+
+Sebelum tampil, kelompok menyepakati satu tanda mulai. Manfaat utamanya ialah ....
+
+A. menjamin semua alat berwarna sama
+B. membantu pemain masuk bersama
+C. menentukan asal lagu
+D. membuat semua nada tinggi
+
+**Kunci: B.** Tanda mulai memberi acuan waktu bersama. Warna alat, asal lagu dan tinggi nada mempunyai petunjuk lain.
+
+## 2. Mudah
+
+Daftar lagu sesuai urutan tampil membantu pemain mengetahui ....
+
+A. ukuran sepatu penonton
+B. semua arti bahasa daerah tanpa belajar
+C. jumlah penduduk kota
+D. bagian yang akan disajikan berikutnya
+
+**Kunci: D.** Urutan program memandu perpindahan antarkarya, bukan menggantikan pemahaman isi atau informasi di luar acara.
+
+## 3. Mudah
+
+Saat teman menyanyikan melodi, pengiring mendengar bahwa bunyinya menutup kata-kata. Yang perlu dicoba ialah ....
+
+A. menata kuat iringan bersama penyanyi
+B. menambah kuat iringan lagi
+C. mengubah judul lagu
+D. mengabaikan suara penyanyi
+
+**Kunci: A.** Keseimbangan bunyi membantu melodi dan kata terdengar. Penyesuaian perlu diuji bersama, bukan hanya memainkan iringan sendiri.
+
+## 4. Mudah
+
+Gladi bersih memberikan kesempatan untuk ....
+
+A. menjamin tidak pernah ada perubahan keadaan
+B. menghapus kebutuhan aba-aba
+C. menentukan selera semua penonton
+D. mencoba rangkaian pentas beserta perpindahannya
+
+**Kunci: D.** Mencoba rangkaian membantu menemukan kebutuhan pada urutan dan peralihan. Itu bukan jaminan semua keadaan saat pentas sama.
+
+## 5. Mudah
+
+Pemain sebaiknya dapat melihat pemimpin karena ....
+
+A. busana pemimpin menentukan tempo otomatis
+B. isyarat mulai dan akhir perlu terbaca
+C. melihat dapat menggantikan semua pendengaran
+D. pemimpin selalu memainkan nada tertinggi
+
+**Kunci: B.** Jalur pandang mendukung komunikasi isyarat yang sudah disepakati, sambil pemain tetap mendengar musik bersama.
+
+## 6. Mudah
+
+Kabel melintang di jalur masuk pemain. Tindakan yang tepat sebelum pentas ialah ....
+
+A. menarik sambungan listrik sendiri
+B. membiarkan lalu berlari cepat
+C. minta petugas dewasa menata jalur dan kabel
+D. melompati kabel sambil membawa alat
+
+**Kunci: C.** Jalur perlu ditata aman dengan petugas yang berwenang. Anak tidak diminta menangani sambungan listrik atau melompati bahaya.
+
+## 7. Mudah
+
+Program mencantumkan judul lagu dan sumber belajarnya. Tujuannya ialah ....
+
+A. memberi informasi karya yang dapat ditelusuri
+B. mengganti latihan nada
+C. membuat volume semakin besar
+D. menjamin penonton menyukai semua lagu
+
+**Kunci: A.** Identitas dan sumber memberi konteks serta menghargai asal informasi. Keduanya tidak menjamin hasil bunyi atau selera penonton.
+
+## 8. Mudah
+
+Setelah tanda akhir, pemain tetap tenang sampai bunyi terakhir selesai. Hal itu membantu ....
+
+A. menjaga keutuhan penutup
+B. mengulang seluruh lagu otomatis
+C. mengubah pencipta karya
+D. mempercepat bagian yang sudah lewat
+
+**Kunci: A.** Penutup mencakup selesainya bunyi dan sikap kelompok yang disepakati, bukan hanya berhenti bergerak secepat mungkin.
+
+## 9. Mudah
+
+Uji bunyi dilakukan bersama orang yang membantu pengeras suara. Yang perlu diperiksa ialah ....
+
+A. apakah judul ditulis dengan huruf terbanyak
+B. apakah semua kursi sama warnanya
+C. siapa yang mempunyai sepatu paling baru
+D. apakah bagian musik terdengar seimbang dari tempat mendengar
+
+**Kunci: D.** Uji bunyi memeriksa hasil yang terdengar, termasuk keseimbangan antarbagiannya. Pemeriksaan visual program mempunyai tugas berbeda.
+
+## 10. Mudah
+
+Pemain membawa alat melalui pintu sempit. Cara yang mendukung kelancaran ialah ....
+
+A. menutup pandangan dengan alat
+B. berlari tanpa menunggu ruang kosong
+C. bergiliran melalui jalur yang disepakati
+D. masuk bersamaan sambil saling mendahului
+
+**Kunci: C.** Pergiliran dan jalur jelas membantu menjaga ruang gerak serta alat, sesuai arahan pendamping.
+
+## 11. Mudah
+
+Seorang penyanyi lupa satu kata. Rencana pemulihan yang sudah disepakati sebaiknya ....
+
+A. membantu kembali pada bagian berikut tanpa mengacaukan kelompok
+B. mempermalukan penyanyi di depan penonton
+C. mengganti tempo sendiri
+D. mewajibkan semua teman berhenti mendadak tanpa tanda
+
+**Kunci: A.** Kesepakatan masuk kembali memberi cara melanjutkan bersama. Tindakan mendadak tanpa tanda dapat mengacaukan bagian lain.
+
+## 12. Mudah
+
+Pengantar lagu dibuat singkat agar ....
+
+A. menjamin semua penonton hafal lirik
+B. memberi konteks tanpa mengambil waktu berlebihan
+C. menghapus seluruh informasi sumber
+D. menggantikan lagu yang belum dilatih
+
+**Kunci: B.** Pengantar singkat tetap membawa informasi penting sambil menjaga alokasi waktu program.
+
+## 13. Mudah
+
+Saat kelompok lain tampil, kelompok yang menunggu sebaiknya ....
+
+A. menjaga suara agar tidak mengganggu penampilan
+B. berjalan di depan penampil tanpa kebutuhan
+C. mencoba alat sekeras mungkin di samping panggung
+D. memanggil teman dari seberang ruangan
+
+**Kunci: A.** Menjaga suasana mendengar memberi kesempatan kelompok lain menyajikan karya dengan jelas.
+
+## 14. Mudah
+
+Satu lagu memerlukan tanda masuk berbeda untuk penyanyi dan alat. Informasi itu perlu ....
+
+A. ditentukan dari warna sepatu
+B. diganti setiap saat tanpa kabar
+C. dijelaskan serta dicoba sebelum tampil
+D. disimpan hanya oleh satu pemain tanpa isyarat
+
+**Kunci: C.** Tanda yang berbeda dapat dipakai bila diketahui dan dipahami oleh pemain yang perlu meresponsnya.
+
+## 15. Mudah
+
+Akhir lagu sudah serempak saat latihan. Menyimpan rekamannya berguna untuk ....
+
+A. menggantikan seluruh latihan berikut
+B. menentukan asal budaya semua lagu
+C. menjadi contoh hasil yang dapat dibandingkan
+D. membuktikan setiap pentas pasti serempak
+
+**Kunci: C.** Rekaman menjadi bukti satu penampilan. Ia membantu membandingkan hasil, tetapi tidak menjamin semua ulangan sama.
+
+## 16. Mudah
+
+Kelompok memilih alat sesuai kemampuan dan ruang yang tersedia. Pilihan itu menunjukkan ....
+
+A. larangan berkarya dengan alat sederhana
+B. kewajiban memakai alat termahal
+C. jaminan nilai sempurna
+D. penyesuaian rancangan dengan kondisi
+
+**Kunci: D.** Kondisi nyata menjadi pertimbangan rancangan. Alat sederhana dapat digunakan sesuai tujuan dan kemampuan.
+
+## 17. Mudah
+
+Sebelum mulai, semua pemain perlu mengetahui ....
+
+A. lagu, bagian tugas, dan aba-aba yang disepakati
+B. selera pribadi semua penonton
+C. jumlah pengikut media sosial panitia
+D. nilai kelompok lain
+
+**Kunci: A.** Pengetahuan tugas dan isyarat langsung mendukung kerja bersama pada karya yang akan disajikan.
+
+## 18. Mudah
+
+Teman tampak gugup sebelum tampil. Dukungan yang membantu ialah ....
+
+A. mengejek agar ia berhenti gugup
+B. menyuruh bernyanyi sekeras mungkin
+C. memberi tugas baru mendadak tanpa latihan
+D. mengingatkan rencana yang sudah dilatih dengan tenang
+
+**Kunci: D.** Dukungan tenang dan acuan yang familiar membantu kesiapan; tidak perlu memaksa perubahan yang belum dicoba.
+
+## 19. Mudah
+
+Pada pentas, satu anak bertugas memberi isyarat. Anak lain perlu ....
+
+A. mengubah semua bagian menjadi solo
+B. menafsirkan isyarat masing-masing tanpa kesepakatan
+C. selalu menunggu tepuk tangan untuk mulai
+D. memahami arti isyarat dan kapan merespons
+
+**Kunci: D.** Komunikasi isyarat bekerja jika makna serta tanggapannya dipahami bersama.
+
+## 20. Mudah
+
+Alat selesai dipakai dan akan dibawa turun. Yang tepat ialah ....
+
+A. ikuti giliran serta arahan pendamping
+B. tinggalkan alat di jalur berjalan
+C. berebut keluar lebih dahulu
+D. lemparkan alat kepada teman
+
+**Kunci: A.** Giliran dan pendampingan membantu pemindahan alat tanpa menghalangi jalur atau membahayakan orang.
+
+## 21. Mudah
+
+Pentas musik kelompok menampilkan beberapa peran berbeda. Peran yang berbeda itu sebaiknya ....
+
+A. semuanya memainkan melodi tanpa kesepakatan
+B. saling mendukung tujuan penyajian
+C. tidak perlu mendengar satu sama lain
+D. selalu bersaing paling keras
+
+**Kunci: B.** Kerja kelompok menghubungkan peran agar membentuk penyajian yang dirancang, bukan persaingan kuat bunyi.
+
+## 22. Mudah
+
+Pintu masuk dan keluar panggung berbeda. Sebelum tampil pemain perlu ....
+
+A. menentukan jalur saat berlari
+B. mengenali kedua jalur tersebut
+C. memindah papan petunjuk sendiri
+D. menganggap semua pintu sama
+
+**Kunci: B.** Mengenali jalur lebih dahulu membantu perpindahan sesuai rencana serta arahan panitia.
+
+## 23. Mudah
+
+Kelompok akan menampilkan karya buatan sendiri. Informasi yang jujur ialah ....
+
+A. menyebut pencipta terkenal agar lebih menarik
+B. mengaku lagu tradisi tanpa sumber
+C. menghapus peran semua teman
+D. sebut karya dan kontribusi pembuat sesuai kenyataan
+
+**Kunci: D.** Identitas karya serta sumbangan nyata perlu dihargai tanpa mengarang sumber atau pencipta.
+
+## 24. Mudah
+
+Satu kursi menghalangi pandangan pemain kepada pemimpin. Kebutuhan yang perlu dibenahi ialah ....
+
+A. bahasa lagu
+B. tinggi nada alat
+C. jumlah bait
+D. jalur pandang pemain
+
+**Kunci: D.** Masalah yang disebut ialah penghalang isyarat visual. Menata kursi sesuai pendampingan menanggapi kondisi tersebut.
+
+## 25. Mudah
+
+Ketika pengantar dibacakan, pemain lain menjaga alatnya tidak berbunyi. Tujuan yang paling terkait ialah ....
+
+A. jumlah pemain berkurang
+B. pengantar dapat didengar dengan jelas
+C. tempo lagu menjadi lebih tinggi
+D. nada dasar pasti berubah
+
+**Kunci: B.** Menjaga alat diam pada bagian pengantar mengurangi bunyi yang menutupi ucapan.
+
+## 26. Mudah
+
+Rekaman latihan diberi judul karya dan tanggal. Manfaatnya untuk evaluasi ialah ....
+
+A. mengenali penyajian yang akan dibandingkan
+B. menentukan tempo tanpa mendengar
+C. mengganti kebutuhan catatan revisi
+D. membuat seluruh nada otomatis tepat
+
+**Kunci: A.** Judul dan tanggal membantu identitas bukti. Hasil musikal tetap perlu didengar serta dijelaskan.
+
+## 27. Mudah
+
+Catatan dokumentasi menandai “bait kedua mulai 00:24”. Keterangan itu membantu ....
+
+A. menemukan bagian yang ingin didengar ulang
+B. mengubah tinggi nada bait kedua
+C. menambah durasi lagu
+D. menghapus kesalahan pada rekaman
+
+**Kunci: A.** Penanda waktu menunjukkan letak bagian dalam rekaman agar pembahasan dapat merujuk bukti yang sama.
+
+## 28. Mudah
+
+Satu video hanya merekam akhir lagu. Apa yang dapat dinilai langsung jika terdengar jelas?
+
+A. bunyi pada bagian akhir yang tersedia
+B. selera setiap penonton
+C. seluruh pembuka yang tidak terekam
+D. semua proses latihan sebelumnya
+
+**Kunci: A.** Cakupan penilaian mengikuti bagian yang benar-benar tersedia. Bagian yang tidak terekam memerlukan bukti lain.
+
+## 29. Mudah
+
+Dokumentasi menyebut “iringan dibuat lebih lembut pada uji kedua”. Itu merupakan catatan ....
+
+A. daerah asal semua lagu
+B. jumlah pemain yang pasti bertambah
+C. nama alat baru
+D. perubahan musikal yang dicoba
+
+**Kunci: D.** Kalimat menjelaskan tindakan revisi dinamika. Ia belum sendirinya menyatakan hasil revisi berhasil.
+
+## 30. Mudah
+
+Sebelum merekam untuk evaluasi, kelompok sebaiknya ....
+
+A. merekam tanpa mengetahui bagian yang dibutuhkan
+B. menganggap izin semua tujuan selalu sama
+C. langsung mengunggah semua proses ke ruang publik
+D. memastikan tujuan, kesepakatan penggunaan, dan kesiapan rekaman
+
+**Kunci: D.** Tujuan dan kesepakatan memperjelas penggunaan bukti, sementara kesiapan membantu bagian yang dibutuhkan benar-benar terekam.
+
+## 31. Sedang
+
+Pemain melodi dapat melihat tanda dari P dan Q, tetapi di P bunyinya tertutup drum. Jika hanya dua kondisi itu dipertimbangkan, tempat yang lebih layak diuji ialah ....
+
+A. P
+B. tempat tertutup tanda
+C. Q
+D. keduanya pasti identik
+
+**Kunci: C.** Q memenuhi pandangan dan tidak disebut mengalami masalah yang ada di P. Hasil tetap perlu diuji bunyi pada tempat yang dipilih.
+
+## 32. Sedang
+
+Kelompok mengubah urutan lagu setelah latihan. Yang perlu diperiksa lagi ialah ....
+
+A. nilai ulangan mapel lain
+B. warna undangan saja
+C. nama hari yang sudah lewat
+D. aba-aba serta perpindahan di batas lagu
+
+**Kunci: D.** Perubahan urutan memengaruhi lagu yang disiapkan dan sambungan antarbagian, sehingga isyarat serta perpindahannya perlu dicoba kembali.
+
+## 33. Sedang
+
+A dapat memainkan melodi, B iringan, C tanda masuk. Ketiganya sudah siap pada tugas tersebut. Pembagian paling sesuai data ialah ....
+
+A. semua mengambil melodi saja
+B. A melodi, B iringan, C tanda
+C. C mengisi semua tugas sekaligus
+D. A tanda, B melodi, C iringan tanpa latihan
+
+**Kunci: B.** Pembagian mengikuti kesiapan yang disebut dan mewakili tiga kebutuhan. Tidak ada bukti kesiapan pada tugas lain.
+
+## 34. Sedang
+
+Di rekaman, kata tidak jelas saat drum masuk, tetapi jelas ketika drum berhenti. Langkah awal yang relevan ialah ....
+
+A. ganti semua kata tanpa memeriksa keseimbangan
+B. uji drum lebih lembut pada bagian yang sama
+C. menyalahkan hafalan penyanyi saja
+D. tambah drum kedua lebih keras
+
+**Kunci: B.** Perbedaan muncul pada kehadiran drum. Uji keseimbangan pada bagian sama lebih langsung menanggapi bukti sebelum menyimpulkan masalah hafalan.
+
+## 35. Sedang
+
+Satu alat dipakai kelompok P lebih dahulu, lalu Q. Latihan P sampai menit 4, Q mulai menit 3. Jika alat tidak dapat dipakai bersamaan, benturan jadwalnya ialah ....
+
+A. alat pasti rusak
+B. Q mulai sebelum P selesai
+C. P harus mengubah nada
+D. tidak ada karena nama kelompok berbeda
+
+**Kunci: B.** Rentang pemakaian bertumpang tindih pada menit 3–4. Jadwal perlu diatur tanpa menyimpulkan kondisi alat.
+
+## 36. Sedang
+
+Pentas menghendaki penutup serempak dan melodi terdengar. Uji pertama akhir serempak tetapi melodi tertutup; uji kedua melodi jelas tetapi akhir berbeda. Rencana yang sesuai ialah ....
+
+A. pilih pertama dan abaikan melodi
+B. gabungkan acuan akhir uji pertama dan keseimbangan uji kedua, lalu uji ulang
+C. nyatakan keduanya sudah memenuhi
+D. pilih kedua dan abaikan akhir
+
+**Kunci: B.** Kedua uji memberi keberhasilan pada aspek berbeda. Kombinasi yang direncanakan tetap perlu dicoba pada satu penyajian utuh.
+
+## 37. Sedang
+
+Pengantar ditulis dari terjemahan buku, tetapi judul buku belum dicatat. Sebelum dicetak, kelompok sebaiknya ....
+
+A. melengkapi sumber yang benar
+B. mengarang judul buku
+C. menghapus semua makna yang sudah diperiksa
+D. menyebut internet saja tanpa menelusuri
+
+**Kunci: A.** Sumber yang tepat membantu informasi dapat diperiksa. Ketidaklengkapan sumber dibenahi dengan penelusuran, bukan karangan.
+
+## 38. Sedang
+
+Kelompok harus keluar setelah semua bunyi selesai, bukan hanya setelah pemimpin menurunkan tangan. Satu alat masih bergetar. Tindakan sesuai rencana ialah ....
+
+A. memukul alat agar segera selesai
+B. langsung berlari keluar
+C. memulai lagu lain
+D. menunggu bunyi selesai sesuai aba-aba akhir yang disepakati
+
+**Kunci: D.** Rencana mengaitkan keluar dengan selesainya seluruh bunyi. Perilaku terburu-buru atau pukulan tambahan tidak mengikuti kondisi tersebut.
+
+## 39. Sedang
+
+Gladi memperlihatkan pintu baru berada di sisi berbeda dari rencana. Hal yang paling perlu dicoba ulang ialah ....
+
+A. masuk, menempatkan alat, dan keluar melalui jalur baru
+B. mengganti pencipta lagu
+C. menghafal ulang semua judul tanpa berpindah
+D. mengubah semua warna notasi
+
+**Kunci: A.** Perubahan ruang terutama memengaruhi perpindahan serta penempatan. Bagian itu perlu diuji pada keadaan baru.
+
+## 40. Sedang
+
+Tugas memberi aba-aba akan berganti dari Rina ke Bayu. Agar tidak ada dua tanda mulai bersaing, perlu disepakati ....
+
+A. Bayu memilih waktu sendiri
+B. keduanya selalu memberi tanda berbeda bersamaan
+C. kapan Bayu mengambil tugas dan Rina berhenti memberi tanda
+D. Rina tetap memimpin tanpa memberi tahu Bayu
+
+**Kunci: C.** Serah tugas yang jelas mencegah dua acuan berbeda pada waktu sama.
+
+## 41. Sedang
+
+Pada latihan, semua melihat isyarat, tetapi saat pentas papan dekorasi menutup satu pemain. Prioritas penyesuaian ialah ....
+
+A. percepat semua lagu
+B. buka jalur pandang dengan bantuan pendamping lalu cek isyarat
+C. ganti lirik menjadi lebih keras
+D. minta pemain menebak terus
+
+**Kunci: B.** Perubahan dekorasi menimbulkan hambatan visual. Membuka pandangan dan mengujinya menanggapi sumber masalah.
+
+## 42. Sedang
+
+Pemain lupa bagian awal tetapi mengetahui titik masuk kembali pada frasa ketiga. Rencana pemulihan paling sesuai ialah ....
+
+A. menghentikan semua pemain dengan teriakan
+B. menambah frasa baru tanpa tanda
+C. memulai lagu sendiri dari awal sambil teman lanjut
+D. ikuti hitungan, lalu masuk pada titik yang disepakati
+
+**Kunci: D.** Titik masuk kembali yang dilatih menjaga posisi bersama, berbeda dari memulai ulang sendiri yang membuat bagian bertabrakan.
+
+## 43. Sedang
+
+Dua pengantar sama-sama benar. A tiga kalimat dan satu menit, B enam kalimat dan dua menit. Jatah pengantar satu menit. Pilihan yang langsung memenuhi ialah ....
+
+A. keduanya karena isinya benar
+B. B
+C. tidak satu pun karena kalimat harus satu
+D. A
+
+**Kunci: D.** Ketepatan isi perlu disertai batas waktu. A tepat satu menit, B melebihi jatah. Tidak ada batas satu kalimat dalam tugas.
+
+## 44. Sedang
+
+Suara rekaman lebih kecil saat mikrofon menjauh. Untuk menilai kuat permainan, perbandingan yang lebih adil ialah ....
+
+A. rekam ulang dengan posisi mikrofon sebanding
+B. anggap nada berubah rendah
+C. langsung beri nilai lebih rendah
+D. hitung jumlah huruf judul
+
+**Kunci: A.** Posisi mikrofon memengaruhi hasil yang terekam. Perbandingan sebanding membantu memisahkan pengaruh perekaman dari permainan.
+
+## 45. Sedang
+
+Kelompok menyiapkan alat sambil pembawa acara berbicara, tetapi suara pemindahan menutupi pengantar. Perbaikan yang menjaga keduanya ialah ....
+
+A. percepat pembawa acara tanpa uji
+B. hapus pengantar tanpa meninjau tujuan
+C. atur penyiapan sebelum pengantar atau pada jeda yang disepakati
+D. tambahkan suara percakapan
+
+**Kunci: C.** Penataan waktu memindahkan sumber gangguan ke bagian yang direncanakan, sambil tetap menyediakan alat dan konteks acara.
+
+## 46. Sedang
+
+Pemain perlu mengganti alat di antara dua lagu. Jeda belum dicoba. Informasi yang paling perlu diuji ialah ....
+
+A. judul paling panjang
+B. tinggi badan penonton saja
+C. waktu dan jalur pergantian pada kondisi nyata
+D. jumlah suka pada poster acara
+
+**Kunci: C.** Pergantian membutuhkan waktu serta ruang. Keduanya perlu diperiksa sebelum menyatakan jeda cukup.
+
+## 47. Sedang
+
+Sebuah pentas diubah menjadi ruang kelas kecil. Pilihan penyesuaian yang masuk akal ialah ....
+
+A. tata tempat dan dinamika sesuai ruang lalu uji bersama
+B. tambah alat hingga semua ruang penuh
+C. pakai volume panggung besar tanpa mendengar hasil
+D. abaikan jalur karena ruangan kecil
+
+**Kunci: A.** Ruang berbeda memerlukan pemeriksaan tempat, keterdengaran dan jalur. Penyesuaian diuji, bukan didasarkan anggapan satu pengaturan cocok untuk semua.
+
+## 48. Sedang
+
+Aba-aba awal diikuti nada pembuka empat ketukan, kemudian penyanyi masuk. Jika pembuka mulai ketukan 1, penyanyi masuk pada ....
+
+A. 6
+B. 4
+C. 3
+D. 5
+
+**Kunci: D.** Empat ketukan pembuka mengisi 1–4. Bagian berikut mulai pada 5, tanpa menumpuk ketukan terakhir pembuka.
+
+## 49. Sedang
+
+Seorang pemain sudah hafal nada tetapi belum tahu urutan dua lagu. Yang perlu dilatih berikut ialah ....
+
+A. mengubah semua nada yang sudah tepat
+B. menambah volume tanpa acuan
+C. membuat busana sebagai pengganti latihan
+D. urutan penyajian dan sambungannya
+
+**Kunci: D.** Kebutuhan yang belum dikuasai adalah urutan, bukan nada. Latihan terarah mempertahankan capaian sambil membenahi bagian yang belum siap.
+
+## 50. Sedang
+
+Kelompok menerima masukan “alat terlalu ramai pada bait kedua”. Saran tindak lanjut yang dapat diuji ialah ....
+
+A. coba kurangi beberapa bunyi pengiring bait kedua dan bandingkan kejelasan melodi
+B. tambah bunyi semua alat
+C. ganti judul saja
+D. ubah semua bait sekaligus tanpa catatan
+
+**Kunci: A.** Saran menyebut bagian serta tindakan yang berhubungan dengan kepadatan iringan. Hasilnya perlu dibandingkan pada bait sama.
+
+## 51. Sedang
+
+Satu daftar memuat urutan lagu, satu lagi nomor alat. Sebelum pentas, kedua daftar perlu dicocokkan agar ....
+
+A. semua pemain mendapat tugas identik
+B. semua lagu mempunyai nama alat sebagai judul
+C. jumlah nada selalu sama dengan alat
+D. alat untuk setiap bagian siap pada waktunya
+
+**Kunci: D.** Pencocokan menghubungkan kebutuhan alat dengan urutan waktu pemakaiannya, bukan menyamakan peran.
+
+## 52. Sedang
+
+Tanda mulai lampu dipakai, tetapi lampu tidak terlihat dari tempat B. Isyarat pengganti boleh digunakan setelah disepakati. Langkah yang tepat ialah ....
+
+A. membiarkan dua tanda mempunyai arti bertentangan
+B. ganti tanda tanpa memberi tahu siapa pun
+C. pilih isyarat yang dapat diterima B dan latih responsnya bersama
+D. meminta B menebak gerak penonton
+
+**Kunci: C.** Isyarat harus dapat diterima dan dipahami. Pergantian yang diberi tahu serta diuji menjaga kesamaan acuan.
+
+## 53. Sedang
+
+Pentas disusun pengantar–lagu A–jeda–lagu B–salam. Kelompok melatih A dan B sendiri tetapi belum sambungannya. Kekurangan latihan yang paling terkait ialah ....
+
+A. jumlah nada pada B pasti salah
+B. semua latihan sendiri sia-sia
+C. nama lagu A
+D. peralihan dari akhir A melalui jeda menuju awal B
+
+**Kunci: D.** Latihan bagian bermanfaat, tetapi belum menguji hubungan antarbagiannya. Sambungan perlu dicoba sebagai kebutuhan tambahan.
+
+## 54. Sedang
+
+Kelompok diminta menyebut satu kekuatan dan satu rencana perbaikan. Catatan yang memenuhi ialah ....
+
+A. ganti semua alat karena warnanya berbeda
+B. semuanya buruk tanpa bagian tertentu
+C. kami paling hebat tanpa bukti
+D. awal sudah serempak; uji iringan lebih lembut agar kata penutup jelas
+
+**Kunci: D.** Catatan kunci mengakui capaian teramati dan memberi tindakan yang relevan untuk masalah khusus.
+
+## 55. Sedang
+
+Rekaman hanya memperlihatkan bagian akhir pentas. Kesimpulan yang paling tepat ialah ....
+
+A. akhir dapat ditelaah, tetapi awal dan seluruh proses belum terwakili
+B. rekaman tidak mempunyai informasi sama sekali
+C. seluruh pentas pasti sama baik
+D. awal pasti salah
+
+**Kunci: A.** Bukti terbatas tetap berguna untuk bagian yang direkam. Ia belum mewakili bagian awal yang tidak terlihat atau terdengar.
+
+## 56. Sedang
+
+Rekaman A utuh tetapi akhir kurang jelas; B hanya akhir dan terdengar jelas. Cara memakai keduanya ialah ....
+
+A. A untuk memastikan semua kata akhir jelas
+B. B untuk membuktikan seluruh pembuka
+C. abaikan keduanya karena mempunyai batas berbeda
+D. A untuk urutan utuh, B untuk rincian bunyi akhir
+
+**Kunci: D.** Kegunaan bukti disesuaikan dengan cakupan dan keterdengarannya. Dua sumber dapat saling melengkapi jika batasnya dicatat.
+
+## 57. Sedang
+
+Dua rekaman ingin dibandingkan untuk keseimbangan vokal. Apa yang membantu perbandingan lebih adil?
+
+A. posisi perekam dan potongan lagu yang sebanding
+B. jumlah pukulan penutup tanpa membandingkan vokal
+C. jumlah tepuk tangan sesudah lagu
+D. jarak perekam sengaja diubah pada setiap versi
+
+**Kunci: A.** Posisi rekam dan potongan yang sebanding membantu menilai hubungan bunyi tanpa mencampurkan perbedaan pengambilan bukti.
+
+## 58. Sedang
+
+Sesudah melembutkan drum, kelompok menulis “sudah direvisi” tanpa mencatat hasil. Apa yang masih dibutuhkan?
+
+A. pengamatan apakah melodi menjadi lebih jelas
+B. pernyataan pasti berhasil sebelum diputar
+C. nama versi lebih singkat saja
+D. tambahan alat tanpa uji
+
+**Kunci: A.** Tindakan revisi berbeda dari hasilnya. Kejelasan melodi perlu diperiksa terhadap sasaran awal.
+
+## 59. Sedang
+
+Program memakai pola dari pelatih dan melodi buatan siswa. Keterangan kontribusi yang tepat ialah ....
+
+A. sebut kedua kontribusi sesuai bagiannya
+B. sebut semuanya buatan siswa saja
+C. hapus semua informasi sumber
+D. sebut semuanya buatan pelatih saja
+
+**Kunci: A.** Catatan kontribusi perlu sesuai kenyataan, dengan membedakan bahan yang dipelajari dan gagasan yang dibuat sendiri.
+
+## 60. Sedang
+
+Video memperlihatkan tangan pemimpin tetapi bunyinya tertutup kebisingan. Apa batas penggunaannya?
+
+A. gerak tanda dapat ditelaah, keseimbangan bunyi belum jelas
+B. semua proses latihan dapat diketahui
+C. semua nada pasti tepat karena tangan terlihat
+D. seluruh vokal pasti terlalu lembut
+
+**Kunci: A.** Bukti visual dapat membantu membaca tanda. Bunyi yang tertutup tidak cukup untuk menilai keseimbangan secara pasti.
+
+## 61. Sulit
+
+Gladi menargetkan melodi terdengar jelas dan semua pemain dapat melihat tanda akhir. Pada uji pertama, keduanya berhasil. Ketika dekorasi dipasang, satu pemain tidak lagi melihat pemimpin; bunyi dari tempat penonton belum diuji ulang.
+
+Prioritas sebelum pentas ialah ....
+
+A. tambahkan volume semua alat untuk mengganti tanda
+B. buka jalur pandang lalu periksa kembali tanda dan keseimbangan bunyi
+C. anggap hasil gladi lama otomatis berlaku
+D. minta pemain menebak akhir tanpa latihan
+
+**Kunci: B.** Kondisi berubah sesudah dekorasi. Hambatan tanda perlu ditangani dan keterdengaran perlu dicek pada penataan akhir.
+
+## 62. Sulit
+
+Gladi menargetkan melodi terdengar jelas dan semua pemain dapat melihat tanda akhir. Pada uji pertama, keduanya berhasil. Ketika dekorasi dipasang, satu pemain tidak lagi melihat pemimpin; bunyi dari tempat penonton belum diuji ulang.
+
+Apa yang sudah pasti dari data setelah dekorasi?
+
+A. semua alat menjadi lebih keras
+B. satu pemain kehilangan akses melihat tanda
+C. semua penonton tidak mendengar melodi
+D. seluruh nada berubah menjadi lebih rendah
+
+**Kunci: B.** Hanya hambatan pandangan yang telah diamati. Keadaan bunyi dari penonton belum diuji ulang sehingga tidak boleh ditebak.
+
+## 63. Sulit
+
+Gladi menargetkan melodi terdengar jelas dan semua pemain dapat melihat tanda akhir. Pada uji pertama, keduanya berhasil. Ketika dekorasi dipasang, satu pemain tidak lagi melihat pemimpin; bunyi dari tempat penonton belum diuji ulang.
+
+Mengapa uji akhir perlu dilakukan dari tempat pendengar?
+
+A. keseimbangan yang didengar pemain belum tentu sama dengan yang didengar penonton
+B. suara selalu sama di semua tempat
+C. tempat pendengar menentukan nama nada
+D. pemimpin tidak perlu mendengar permainan
+
+**Kunci: A.** Penilaian keterdengaran perlu memperhatikan lokasi yang menjadi sasaran. Hubungan bunyi dapat berbeda menurut penataan dan posisi.
+
+## 64. Sulit
+
+Gladi menargetkan melodi terdengar jelas dan semua pemain dapat melihat tanda akhir. Pada uji pertama, keduanya berhasil. Ketika dekorasi dipasang, satu pemain tidak lagi melihat pemimpin; bunyi dari tempat penonton belum diuji ulang.
+
+Dekorasi berhasil dipindahkan. Bukti bahwa masalah tanda selesai ialah ....
+
+A. dekorasi tampak lebih kecil di foto
+B. alat selesai diletakkan tanpa dimainkan
+C. pemain melihat dan merespons tanda akhir pada uji bersama
+D. program mempunyai judul lebih jelas
+
+**Kunci: C.** Melihat saja perlu dihubungkan dengan respons yang tepat dalam permainan. Uji bersama memeriksa fungsi tanda yang sebelumnya terhalang.
+
+## 65. Sulit
+
+Gladi menargetkan melodi terdengar jelas dan semua pemain dapat melihat tanda akhir. Pada uji pertama, keduanya berhasil. Ketika dekorasi dipasang, satu pemain tidak lagi melihat pemimpin; bunyi dari tempat penonton belum diuji ulang.
+
+Jika penutup masih berbeda waktu meski tanda terlihat, langkah berikutnya ialah ....
+
+A. minta setiap pemain membuat tanda sendiri
+B. latih pemahaman dan respons terhadap tanda, bukan hanya mengubah posisi
+C. hapus semua nada penutup tanpa diskusi
+D. simpulkan dekorasi tetap satu-satunya penyebab
+
+**Kunci: B.** Akses visual sudah diperbaiki, tetapi respons waktu masih perlu ditelaah. Penyebab tidak boleh dipaksakan tetap sama tanpa bukti.
+
+## 66. Sulit
+
+Petugas merekam lagu delapan frasa. Berkas A memuat seluruh lagu tetapi bunyi iringan menutupi vokal pada akhir. Berkas B hanya memuat dua frasa akhir dan vokalnya jelas. Kelompok ingin menilai keseluruhan penampilan serta masalah khusus penutup.
+
+Berkas yang memberi cakupan seluruh lagu ialah ....
+
+
+![Ilustrasi soal](gambar/cakupan-rekaman.png)
+
+
+
+A. tidak ada karena rekaman tidak dapat dipakai untuk belajar
+B. keduanya sama-sama lengkap
+C. A, dengan keterbatasan bunyi akhir yang perlu diperhatikan
+D. B karena vokalnya paling jelas
+
+**Kunci: C.** A mencakup seluruh lagu, sedangkan B hanya akhir. Cakupan lengkap tidak berarti setiap bagiannya terdengar cukup jelas.
+
+## 67. Sulit
+
+Petugas merekam lagu delapan frasa. Berkas A memuat seluruh lagu tetapi bunyi iringan menutupi vokal pada akhir. Berkas B hanya memuat dua frasa akhir dan vokalnya jelas. Kelompok ingin menilai keseluruhan penampilan serta masalah khusus penutup.
+
+Untuk membahas artikulasi dua frasa akhir, bukti yang langsung membantu ialah ....
+
+A. potongan pembuka yang tidak memuat vokal penutup
+B. hanya judul A
+C. B karena vokalnya jelas pada bagian itu
+D. bagian awal A yang tidak memuat penutup
+
+**Kunci: C.** B terbatas cakupannya tetapi berguna untuk bagian akhir yang terdengar jelas. Kegunaan bukti mengikuti sasaran penilaian.
+
+## 68. Sulit
+
+Petugas merekam lagu delapan frasa. Berkas A memuat seluruh lagu tetapi bunyi iringan menutupi vokal pada akhir. Berkas B hanya memuat dua frasa akhir dan vokalnya jelas. Kelompok ingin menilai keseluruhan penampilan serta masalah khusus penutup.
+
+Mengapa B belum cukup membuktikan awal lagu serempak?
+
+A. rekaman pendek tidak mempunyai nilai apa pun
+B. dua frasa tidak dapat mempunyai tempo
+C. vokal jelas selalu berarti awal terlambat
+D. awal lagu tidak terekam dalam B
+
+**Kunci: D.** Bagian yang tidak tersedia tidak dapat dinilai dari B. Keterbatasan itu tidak menghapus kegunaan B untuk penutup.
+
+## 69. Sulit
+
+Petugas merekam lagu delapan frasa. Berkas A memuat seluruh lagu tetapi bunyi iringan menutupi vokal pada akhir. Berkas B hanya memuat dua frasa akhir dan vokalnya jelas. Kelompok ingin menilai keseluruhan penampilan serta masalah khusus penutup.
+
+Rencana rekaman berikut yang paling sesuai ialah ....
+
+A. rekam utuh dengan uji keseimbangan vokal dan iringan sebelum mulai
+B. hapus akhir agar berkas lebih singkat
+C. rekam hanya salam sesudah lagu
+D. letakkan mikrofon lebih jauh tanpa uji bunyi
+
+**Kunci: A.** Sasaran memerlukan cakupan utuh serta keterdengaran bagian penting. Uji sebelum perekaman membantu memeriksa keduanya.
+
+## 70. Sulit
+
+Petugas merekam lagu delapan frasa. Berkas A memuat seluruh lagu tetapi bunyi iringan menutupi vokal pada akhir. Berkas B hanya memuat dua frasa akhir dan vokalnya jelas. Kelompok ingin menilai keseluruhan penampilan serta masalah khusus penutup.
+
+Catatan yang jujur untuk arsip ialah ....
+
+A. “A tidak mempunyai bagian awal.”
+B. “B membuktikan seluruh lagu sempurna.”
+C. “A utuh, akhir vokal tertutup; B jelas tetapi hanya dua frasa akhir.”
+D. “Keduanya merekam semua proses latihan.”
+
+**Kunci: C.** Catatan perlu memisahkan cakupan dan mutu bukti tiap berkas, tanpa menyatakan bagian yang tidak tersedia sebagai fakta.
+
+## 71. Sulit
+
+Kelompok menyimpan rekaman L1 sebelum revisi iringan dan L2 sesudahnya. Judul karya serta tanggal dicatat, juga perubahan bahwa rebana dilembutkan pada bait kedua. Posisi perekam dan tempo dibuat sebanding. Tujuan revisi ialah memperjelas kata pada bait kedua.
+
+Bagian yang paling tepat dibandingkan ialah ....
+
+A. bait kedua L1 dan L2
+B. pembuka L1 dan salam akhir L2
+C. judul berkas tanpa mendengar
+D. bagian yang tidak memakai rebana dari lagu lain
+
+**Kunci: A.** Perbandingan perlu memakai bagian sasaran yang sama pada dua versi. Itu menghubungkan perubahan iringan dengan masalah kejelasan kata.
+
+## 72. Sulit
+
+Kelompok menyimpan rekaman L1 sebelum revisi iringan dan L2 sesudahnya. Judul karya serta tanggal dicatat, juga perubahan bahwa rebana dilembutkan pada bait kedua. Posisi perekam dan tempo dibuat sebanding. Tujuan revisi ialah memperjelas kata pada bait kedua.
+
+Apa manfaat mencatat perubahan rebana?
+
+A. menjamin semua kata langsung benar
+B. membantu menghubungkan versi rekaman dengan tindakan musikal yang diuji
+C. membuktikan seluruh penonton menyukai revisi
+D. menggantikan kebutuhan mendengar L2
+
+**Kunci: B.** Catatan perubahan menjelaskan apa yang berbeda. Hasilnya tetap perlu didengar untuk menilai apakah tujuan tercapai.
+
+## 73. Sulit
+
+Kelompok menyimpan rekaman L1 sebelum revisi iringan dan L2 sesudahnya. Judul karya serta tanggal dicatat, juga perubahan bahwa rebana dilembutkan pada bait kedua. Posisi perekam dan tempo dibuat sebanding. Tujuan revisi ialah memperjelas kata pada bait kedua.
+
+Mengapa posisi perekam dibuat sebanding?
+
+A. agar tempo otomatis sama tanpa latihan
+B. agar semua hasil rekaman pasti sama keras
+C. agar semua alat berubah warna
+D. agar perbedaan jarak rekam tidak ikut mengaburkan perbandingan kuat bunyi
+
+**Kunci: D.** Posisi perekam memengaruhi hasil yang terdengar. Menjaganya sebanding membantu menelaah revisi iringan secara lebih terarah.
+
+## 74. Sulit
+
+Kelompok menyimpan rekaman L1 sebelum revisi iringan dan L2 sesudahnya. Judul karya serta tanggal dicatat, juga perubahan bahwa rebana dilembutkan pada bait kedua. Posisi perekam dan tempo dibuat sebanding. Tujuan revisi ialah memperjelas kata pada bait kedua.
+
+Jika kata bait kedua lebih jelas pada L2, laporan yang sesuai ialah ....
+
+A. seluruh aspek semua lagu pasti membaik
+B. semua nada L1 pasti salah
+C. revisi menjamin hasil sama di setiap tempat
+D. kejelasan bait kedua membaik pada perbandingan yang dicatat
+
+**Kunci: D.** Kesimpulan dibatasi pada sasaran dan uji yang dilakukan. Kejelasan kata tidak membuktikan seluruh nada atau keadaan tempat lain.
+
+## 75. Sulit
+
+Kelompok menyimpan rekaman L1 sebelum revisi iringan dan L2 sesudahnya. Judul karya serta tanggal dicatat, juga perubahan bahwa rebana dilembutkan pada bait kedua. Posisi perekam dan tempo dibuat sebanding. Tujuan revisi ialah memperjelas kata pada bait kedua.
+
+Informasi tambahan yang membantu orang lain menilai revisi ialah ....
+
+A. nama lagu yang tidak direkam
+B. penanda waktu bait kedua pada kedua rekaman
+C. jumlah alat yang tidak dimainkan
+D. daftar nada awal lagu yang berbeda
+
+**Kunci: B.** Penanda waktu mengarahkan pendengar ke bagian yang dibandingkan, sehingga bukti dan klaim perbaikan mudah diperiksa.
+
+## 76. Sulit
+
+Dokumentasi pentas memerlukan bunyi melodi, respons pada tanda akhir, serta urutan penyajian. Kamera P memperlihatkan pemimpin dan semua pemain tetapi bunyinya tertutup penonton. Perekam Q menangkap musik jelas tetapi tidak merekam gambar. Keduanya merekam pentas yang sama dari awal sampai akhir.
+
+Cara memakai kedua sumber yang paling tepat ialah ....
+
+A. anggap P paling baik untuk semua sasaran meski bunyinya tertutup
+B. anggap Q memperlihatkan semua gerak pemimpin
+C. hapus Q karena tidak mempunyai gambar
+D. gunakan P untuk isyarat visual dan Q untuk bunyi, dengan penanda waktu yang dicocokkan
+
+**Kunci: D.** Setiap sumber kuat pada aspek berbeda. Kecocokan waktu membantu menghubungkan pengamatan visual dengan peristiwa bunyi pentas yang sama.
+
+## 77. Sulit
+
+Dokumentasi pentas memerlukan bunyi melodi, respons pada tanda akhir, serta urutan penyajian. Kamera P memperlihatkan pemimpin dan semua pemain tetapi bunyinya tertutup penonton. Perekam Q menangkap musik jelas tetapi tidak merekam gambar. Keduanya merekam pentas yang sama dari awal sampai akhir.
+
+Apa yang belum dapat disimpulkan hanya dari Q?
+
+A. siapa yang terlambat melihat tanda tangan pemimpin
+B. kejelasan melodi dalam rekaman
+C. waktu terdengar bunyi penutup
+D. urutan bunyi yang terekam jelas
+
+**Kunci: A.** Q merekam audio tanpa gambar. Perilaku melihat tanda memerlukan bukti visual atau informasi lain, bukan bunyi saja.
+
+## 78. Sulit
+
+Dokumentasi pentas memerlukan bunyi melodi, respons pada tanda akhir, serta urutan penyajian. Kamera P memperlihatkan pemimpin dan semua pemain tetapi bunyinya tertutup penonton. Perekam Q menangkap musik jelas tetapi tidak merekam gambar. Keduanya merekam pentas yang sama dari awal sampai akhir.
+
+Jika waktu P dan Q tidak dicocokkan, apa risikonya?
+
+A. seluruh nada berpindah oktaf
+B. jumlah frasa dalam karya otomatis berubah
+C. isyarat satu bagian dipasangkan dengan bunyi bagian lain
+D. perekaman tidak lagi memuat bunyi
+
+**Kunci: C.** Tanpa kecocokan waktu, hubungan antara tanda dan respons dapat salah dibaca. Bukti perlu dipasangkan pada peristiwa yang sama.
+
+## 79. Sulit
+
+Dokumentasi pentas memerlukan bunyi melodi, respons pada tanda akhir, serta urutan penyajian. Kamera P memperlihatkan pemimpin dan semua pemain tetapi bunyinya tertutup penonton. Perekam Q menangkap musik jelas tetapi tidak merekam gambar. Keduanya merekam pentas yang sama dari awal sampai akhir.
+
+Untuk melihat ketepatan akhir, bagian visual dan audio yang dibutuhkan ialah ....
+
+A. hanya gambar pendengar saat pengantar
+B. tanda akhir dan selesainya bunyi pada bagian penutup yang sama
+C. hanya tepuk tangan sesudah semua selesai
+D. hanya persiapan alat sebelum mulai
+
+**Kunci: B.** Penilaian hubungan isyarat dan respons memerlukan keduanya pada penutup yang sama, bukan peristiwa sebelum atau sesudahnya saja.
+
+## 80. Sulit
+
+Dokumentasi pentas memerlukan bunyi melodi, respons pada tanda akhir, serta urutan penyajian. Kamera P memperlihatkan pemimpin dan semua pemain tetapi bunyinya tertutup penonton. Perekam Q menangkap musik jelas tetapi tidak merekam gambar. Keduanya merekam pentas yang sama dari awal sampai akhir.
+
+Catatan arsip yang tepat ialah ....
+
+A. hapus informasi asal rekaman
+B. sebut semua bukti pasti lengkap karena ada dua alat
+C. jelaskan kelebihan, batas, dan penggunaan masing-masing sumber
+D. ganti catatan waktu dengan perkiraan tanpa tanda
+
+**Kunci: C.** Dua sumber tidak otomatis sempurna. Catatan perlu menjelaskan apa yang dapat dan belum dapat diperiksa dari masing-masing.
+
+## 81. Sulit
+
+Sekolah menetapkan dokumentasi latihan hanya untuk evaluasi kelas. Kelompok sudah diizinkan merekam untuk tujuan itu. Seorang anggota ingin mengunggah cuplikan ke akun publik, sedangkan izin penggunaan publik belum dibahas. Aturan ini diberikan khusus untuk kasus.
+
+Keputusan yang sesuai aturan kasus ialah ....
+
+A. langsung unggah karena semua izin selalu sama
+B. anggap tidak menyebut nama selalu menggantikan izin
+C. ubah judul agar dianggap tidak perlu izin
+D. gunakan untuk evaluasi kelas dan bahas izin terpisah sebelum publikasi
+
+**Kunci: D.** Izin yang disebut dibatasi untuk evaluasi kelas. Penggunaan publik adalah tujuan berbeda yang perlu dibahas sesuai aturan yang diberikan.
+
+## 82. Sulit
+
+Sekolah menetapkan dokumentasi latihan hanya untuk evaluasi kelas. Kelompok sudah diizinkan merekam untuk tujuan itu. Seorang anggota ingin mengunggah cuplikan ke akun publik, sedangkan izin penggunaan publik belum dibahas. Aturan ini diberikan khusus untuk kasus.
+
+Apa yang tetap dapat dilakukan sesuai izin yang sudah ada?
+
+A. mengunggah semua latihan ke akun terbuka
+B. mengaku rekaman berasal dari kelompok lain
+C. menjual salinan rekaman kepada penonton
+D. mendengar ulang cuplikan bersama kelas untuk menilai permainan
+
+**Kunci: D.** Evaluasi kelas termasuk tujuan yang diizinkan. Pilihan lain memperluas penggunaan atau mengubah informasi asalnya.
+
+## 83. Sulit
+
+Sekolah menetapkan dokumentasi latihan hanya untuk evaluasi kelas. Kelompok sudah diizinkan merekam untuk tujuan itu. Seorang anggota ingin mengunggah cuplikan ke akun publik, sedangkan izin penggunaan publik belum dibahas. Aturan ini diberikan khusus untuk kasus.
+
+Mengapa memotong cuplikan tidak otomatis mengubah cakupan izin?
+
+A. izin hanya ditentukan jumlah detik
+B. berkas pendek tidak dapat didengar
+C. semua cuplikan tidak mempunyai pemain
+D. tujuan penggunaan publik tetap berbeda meski berkas lebih pendek
+
+**Kunci: D.** Panjang berkas tidak dengan sendirinya menyamakan tujuan pemakaian. Kasus membedakan evaluasi kelas dari publikasi.
+
+## 84. Sulit
+
+Sekolah menetapkan dokumentasi latihan hanya untuk evaluasi kelas. Kelompok sudah diizinkan merekam untuk tujuan itu. Seorang anggota ingin mengunggah cuplikan ke akun publik, sedangkan izin penggunaan publik belum dibahas. Aturan ini diberikan khusus untuk kasus.
+
+Sebelum berbagi kepada pihak lain, pertanyaan yang paling relevan ialah ....
+
+A. bagian mana paling keras tanpa melihat aturan
+B. untuk siapa, untuk tujuan apa, dan apakah penggunaan itu telah disetujui
+C. berapa nada do dalam seluruh lagu
+D. berapa alat dapat dimainkan bersamaan
+
+**Kunci: B.** Pertanyaan perlu mengikuti cakupan penggunaan rekaman yang sedang dipertimbangkan. Ini penerapan aturan kasus, bukan dugaan izin otomatis.
+
+## 85. Sulit
+
+Sekolah menetapkan dokumentasi latihan hanya untuk evaluasi kelas. Kelompok sudah diizinkan merekam untuk tujuan itu. Seorang anggota ingin mengunggah cuplikan ke akun publik, sedangkan izin penggunaan publik belum dibahas. Aturan ini diberikan khusus untuk kasus.
+
+Mengapa catatan ini tetap berkaitan dengan dokumentasi musik?
+
+A. evaluasi hanya dapat dilakukan melalui akun publik
+B. publikasi selalu menggantikan latihan
+C. izin penggunaan menentukan tinggi semua nada
+D. rekaman proses bermusik perlu dipakai sesuai tujuan dan kesepakatan
+
+**Kunci: D.** Dokumentasi bukan hanya menyimpan bunyi, tetapi mengelola penggunaan bukti proses dan hasil sesuai kesepakatan yang jelas.
+
+## 86. Sulit
+
+Pentas menyajikan karya siswa yang memakai motif buatan kelompok dan satu pola latihan dari pelatih. Program semula menulis “semua bagian ciptaan kelompok”. Kelompok ingin memperbaiki keterangan kontribusi tanpa menghapus karya mereka sendiri.
+
+Keterangan yang paling sesuai ialah ....
+
+A. tidak ada kontribusi kelompok karena ada pola dari luar
+B. semua bagian pasti anonim
+C. motif disusun kelompok, satu pola dipelajari dari pelatih
+D. seluruh karya pasti dibuat pelatih
+
+**Kunci: C.** Keterangan perlu mengakui kedua sumber sesuai sumbangannya. Penggunaan satu pola dari luar tidak menghapus motif yang benar-benar dibuat kelompok.
+
+## 87. Sulit
+
+Pentas menyajikan karya siswa yang memakai motif buatan kelompok dan satu pola latihan dari pelatih. Program semula menulis “semua bagian ciptaan kelompok”. Kelompok ingin memperbaiki keterangan kontribusi tanpa menghapus karya mereka sendiri.
+
+Dokumentasi apa yang membantu menelusuri prosesnya?
+
+A. hanya foto penonton
+B. hanya jumlah mikrofon
+C. hanya urutan alat di gudang
+D. catatan versi motif dan sumber pola yang digunakan
+
+**Kunci: D.** Versi menunjukkan perkembangan gagasan kelompok, sedangkan sumber pola menjelaskan bagian yang dipelajari dari luar.
+
+## 88. Sulit
+
+Pentas menyajikan karya siswa yang memakai motif buatan kelompok dan satu pola latihan dari pelatih. Program semula menulis “semua bagian ciptaan kelompok”. Kelompok ingin memperbaiki keterangan kontribusi tanpa menghapus karya mereka sendiri.
+
+Jika pola dari pelatih diubah pada akhir, bagaimana sebaiknya dicatat?
+
+A. nyatakan tidak pernah mempelajari pola itu
+B. ganti nama pelatih dengan nama penonton
+C. sebut sumber pola dan penyesuaian yang dibuat
+D. hapus sumber karena ada satu perubahan
+
+**Kunci: C.** Penyesuaian tidak menghapus riwayat belajar. Catatan yang terbuka menyebut asal serta perubahan musikalnya.
+
+## 89. Sulit
+
+Pentas menyajikan karya siswa yang memakai motif buatan kelompok dan satu pola latihan dari pelatih. Program semula menulis “semua bagian ciptaan kelompok”. Kelompok ingin memperbaiki keterangan kontribusi tanpa menghapus karya mereka sendiri.
+
+Apa yang perlu dihindari ketika menulis pengantar?
+
+A. mengarang pencipta hanya agar program tampak lengkap
+B. membedakan motif buatan sendiri dan pola belajar
+C. menandai bagian yang masih perlu dikonfirmasi
+D. menyebut kontribusi yang dapat ditelusuri
+
+**Kunci: A.** Informasi yang belum pasti harus ditelusuri atau ditandai, bukan diisi dengan klaim pencipta yang dibuat-buat.
+
+## 90. Sulit
+
+Pentas menyajikan karya siswa yang memakai motif buatan kelompok dan satu pola latihan dari pelatih. Program semula menulis “semua bagian ciptaan kelompok”. Kelompok ingin memperbaiki keterangan kontribusi tanpa menghapus karya mereka sendiri.
+
+Mengapa sumber musikal lebih berguna daripada sekadar nama berkas?
+
+A. nama berkas selalu menunjukkan seluruh pencipta
+B. sumber membuat semua nada otomatis tepat
+C. informasi asal menggantikan kebutuhan mendengar
+D. menjelaskan asal bahan dan keputusan aransemen
+
+**Kunci: D.** Nama berkas adalah identitas penyimpanan. Asal bahan serta kontribusi memerlukan catatan tentang proses musiknya.
+
+## 91. Sulit
+
+Waktu panggung mencakup pengantar, permainan, dan perpindahan alat. Kelompok mendapati perpindahan mengganggu pembuka karena alat masih dipindahkan saat melodi mulai. Mereka ingin menjaga pengantar terdengar dan melodi masuk pada tanda yang jelas.
+
+Rancangan yang paling langsung mengatasi gangguan ialah ....
+
+A. mulai melodi lebih keras saat alat dipindahkan
+B. selesaikan perpindahan pada jeda yang disepakati sebelum tanda melodi
+C. biarkan pemain menentukan waktu masuk sendiri
+D. hapus tanda mulai karena pengantar sudah selesai
+
+**Kunci: B.** Penataan waktu dapat memisahkan bunyi perpindahan dari melodi, sambil memberi acuan masuk yang jelas bagi semua pemain.
+
+## 92. Sulit
+
+Waktu panggung mencakup pengantar, permainan, dan perpindahan alat. Kelompok mendapati perpindahan mengganggu pembuka karena alat masih dipindahkan saat melodi mulai. Mereka ingin menjaga pengantar terdengar dan melodi masuk pada tanda yang jelas.
+
+Apa yang perlu diuji pada gladi berikutnya?
+
+A. hanya lagu tanpa perpindahan apa pun
+B. hanya posisi alat sesudah pentas
+C. hanya akhir lagu yang sudah lancar
+D. sambungan pengantar, perpindahan, dan pembuka musik
+
+**Kunci: D.** Gangguan berada pada sambungan kegiatan. Uji perlu mencakup urutan yang sebenarnya, bukan bagian musik terpisah saja.
+
+## 93. Sulit
+
+Waktu panggung mencakup pengantar, permainan, dan perpindahan alat. Kelompok mendapati perpindahan mengganggu pembuka karena alat masih dipindahkan saat melodi mulai. Mereka ingin menjaga pengantar terdengar dan melodi masuk pada tanda yang jelas.
+
+Mengapa memperkeras melodi belum menyelesaikan seluruh masalah?
+
+A. bunyi perpindahan dan ketidakjelasan kesiapan masih dapat terjadi
+B. melodi keras selalu lebih lambat
+C. semua pengantar harus dihapus
+D. alat yang dipindahkan pasti tidak berbunyi
+
+**Kunci: A.** Masalah melibatkan gangguan bunyi serta koordinasi siap dan mulai. Menambah volume tidak otomatis menata urutannya.
+
+## 94. Sulit
+
+Waktu panggung mencakup pengantar, permainan, dan perpindahan alat. Kelompok mendapati perpindahan mengganggu pembuka karena alat masih dipindahkan saat melodi mulai. Mereka ingin menjaga pengantar terdengar dan melodi masuk pada tanda yang jelas.
+
+Bila satu alat belum siap pada tanda persiapan, komunikasi yang sesuai ialah ....
+
+A. hapus pembuka sambil tetap mengaku sesuai rancangan
+B. beri tahu pemimpin melalui tanda kesiapan yang disepakati
+C. mulai bagian sendiri kapan pun alat siap
+D. beri tanda mulai baru tanpa memberi tahu kelompok
+
+**Kunci: B.** Tanda kesiapan memungkinkan koordinasi sebelum mulai. Tindakan sendiri dapat membuat awal kelompok tidak lagi sejalan.
+
+## 95. Sulit
+
+Waktu panggung mencakup pengantar, permainan, dan perpindahan alat. Kelompok mendapati perpindahan mengganggu pembuka karena alat masih dipindahkan saat melodi mulai. Mereka ingin menjaga pengantar terdengar dan melodi masuk pada tanda yang jelas.
+
+Bukti bahwa revisi membantu ialah ....
+
+A. lagu mempunyai judul baru
+B. program dicetak lebih cepat
+C. jumlah alat tetap sama saja
+D. pengantar terdengar dan pembuka masuk bersama setelah perpindahan selesai
+
+**Kunci: D.** Ukuran keberhasilan mengikuti dua sasaran: kejelasan pengantar dan koordinasi awal musik pada urutan yang diperbaiki.
+
+## 96. Sulit
+
+Sesudah pentas, kelompok memiliki rekaman, catatan pemain, dan tiga komentar penonton. Rekaman menunjukkan penutup serempak. Dua penonton menyukai versi lembut, satu menyukai versi kuat. Pemain menyebut perpindahan alat masih membuat mereka kehilangan hitungan pada bagian tengah.
+
+Ringkasan yang menjaga ketiga jenis informasi ialah ....
+
+A. penutup pasti tidak serempak karena pemain sempat bingung
+B. semua penonton sepakat versi lembut terbaik
+C. perpindahan alat tidak mungkin bermasalah karena akhir tepat
+D. akhir serempak; selera penonton berbeda; perpindahan tengah perlu ditelaah
+
+**Kunci: D.** Data berisi keberhasilan akhir, variasi selera, dan pengalaman proses tengah. Ketiganya dapat hadir bersama tanpa saling menghapus.
+
+## 97. Sulit
+
+Sesudah pentas, kelompok memiliki rekaman, catatan pemain, dan tiga komentar penonton. Rekaman menunjukkan penutup serempak. Dua penonton menyukai versi lembut, satu menyukai versi kuat. Pemain menyebut perpindahan alat masih membuat mereka kehilangan hitungan pada bagian tengah.
+
+Apa yang perlu diperiksa dalam rekaman untuk menanggapi catatan pemain?
+
+A. hanya judul yang dibacakan
+B. bagian perpindahan tengah dan hubungan masuk sesudahnya
+C. akhir yang sudah serempak saja
+D. hanya tepuk tangan sesudah lagu
+
+**Kunci: B.** Catatan pemain menunjuk lokasi proses tertentu. Rekaman dapat membantu mencari saat hitungan atau hubungan masuk mulai bergeser.
+
+## 98. Sulit
+
+Sesudah pentas, kelompok memiliki rekaman, catatan pemain, dan tiga komentar penonton. Rekaman menunjukkan penutup serempak. Dua penonton menyukai versi lembut, satu menyukai versi kuat. Pemain menyebut perpindahan alat masih membuat mereka kehilangan hitungan pada bagian tengah.
+
+Mengapa dua komentar penonton belum membuktikan seluruh penonton menyukai versi lembut?
+
+A. rekaman selalu menentukan selera semua orang
+B. komentar tidak boleh dicatat sama sekali
+C. versi lembut tidak pernah disukai siapa pun
+D. jumlah orang yang ditanya terbatas dan ada selera lain
+
+**Kunci: D.** Laporan perlu membatasi cakupan sesuai orang yang memberi tanggapan, bukan memperluasnya menjadi semua penonton.
+
+## 99. Sulit
+
+Sesudah pentas, kelompok memiliki rekaman, catatan pemain, dan tiga komentar penonton. Rekaman menunjukkan penutup serempak. Dua penonton menyukai versi lembut, satu menyukai versi kuat. Pemain menyebut perpindahan alat masih membuat mereka kehilangan hitungan pada bagian tengah.
+
+Rencana latihan berikut yang sesuai ialah ....
+
+A. abaikan pengalaman pemain selama akhir serempak
+B. pilih tempo baru hanya karena satu penonton suka keras
+C. hapus semua penutup yang sudah rapi
+D. pertahankan acuan akhir dan latih perpindahan tengah dalam hitungan
+
+**Kunci: D.** Keberhasilan akhir menjadi dasar yang dipertahankan, sedangkan masalah perpindahan mendapat latihan terfokus sesuai catatan.
+
+## 100. Sulit
+
+Sesudah pentas, kelompok memiliki rekaman, catatan pemain, dan tiga komentar penonton. Rekaman menunjukkan penutup serempak. Dua penonton menyukai versi lembut, satu menyukai versi kuat. Pemain menyebut perpindahan alat masih membuat mereka kehilangan hitungan pada bagian tengah.
+
+Apa manfaat menyimpan catatan bersama rekaman?
+
+A. satu komentar menggantikan seluruh rekaman
+B. semua pendapat otomatis menjadi fakta yang sama
+C. bukti bunyi dan pengalaman proses dapat dibaca sebagai bahan evaluasi
+D. kelompok tidak perlu mencoba perbaikan lagi
+
+**Kunci: C.** Rekaman dan catatan menjawab aspek berbeda. Menyimpannya bersama membantu penelusuran tanpa mencampurkan pengalaman dengan bukti bunyi.

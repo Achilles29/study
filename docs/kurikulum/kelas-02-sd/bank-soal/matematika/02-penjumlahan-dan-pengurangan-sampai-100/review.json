@@ -1,0 +1,20 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "1da2682883b4f9a03ec050a5a1286273edfc8215fe2e5e550999a0a1cb64e13d",
+  "review_date": "2026-11-09",
+  "review_rounds": 3,
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 18642,
+    "last_question_id": 18840
+  },
+  "checks": {
+    "structure_and_distribution": "100 soal; 30 mudah, 30 sedang, 40 sulit; empat pilihan unik; seluruh pembahasan terisi",
+    "answer_keys": "60 kunci mudah/sedang dibaca ulang dari pembahasan; 40 kunci sulit diverifikasi dengan perhitungan dan enumerasi independen",
+    "within_material_similarity": "Tidak ada pasangan redaksi dengan kemiripan karakter 80 persen atau lebih",
+    "existing_bank": "Dibandingkan dengan 910 soal Matematika kelas 2 yang sudah tersimpan; tidak ada teks identik atau kemiripan karakter 90 persen atau lebih",
+    "curriculum": "Peta lokal kelas 2 semester 1; rentang operasi sampai 100 dinyatakan sebagai pengayaan terhadap CP Fase A"
+  }
+}

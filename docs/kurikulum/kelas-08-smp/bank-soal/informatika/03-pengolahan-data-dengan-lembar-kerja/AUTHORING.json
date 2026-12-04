@@ -1,0 +1,3277 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=3, A2=5, A3=7. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =A1+A2?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "A1 dan A2 merujuk sel, bukan teks nama sel. Jumlahkan kedua isinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "jumlah-sel-0",
+      "variant": 1,
+      "case_family": "jumlah-sel",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 3,
+        "A2": 5,
+        "A3": 7,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=3, A2=5, A3=7. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Rentang A1:A3 memuat berapa sel?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Tanda titik dua menunjukkan rentang inklusif: A1,A2,A3, bukan hanya dua ujungnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rentang-0",
+      "variant": 1,
+      "case_family": "rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=3, A2=5, A3=7. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =SUM(A1:A3)?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "SUM menjumlahkan seluruh sel dalam rentang yang ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sum-0",
+      "variant": 1,
+      "case_family": "sum",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 3,
+        "A2": 5,
+        "A3": 7,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "SUM(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=3, A2=5, A3=7. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =AVERAGE(A1:A3)?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Jumlah tiga nilai dibagi tiga menghasilkan nilai tengah a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "average-0",
+      "variant": 1,
+      "case_family": "average",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 3,
+        "A2": 5,
+        "A3": 7,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "AVERAGE(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di lembar kerja, B1=3 dan C1=4. Tanda * berarti perkalian. Berapa hasil =B1*C1?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Rumus mengambil isi kedua sel lalu mengalikannya; bukan menggabungkan teks angka.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "perkalian-0",
+      "variant": 1,
+      "case_family": "perkalian",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "B1": 3,
+        "C1": 4
+      },
+      "formula": "B1*C1"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja berisi A1=3, A2=5, dan B1 mempunyai rumus =A1+A2. A1 diubah menjadi 5, perhitungan otomatis aktif. Berapa nilai B1 sekarang?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Rumus dihitung ulang dari nilai terbaru A1 dan A2; hasil lama bukan nilai tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pembaruan-0",
+      "variant": 1,
+      "case_family": "pembaruan",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 5,
+        "A2": 5
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=4, A2=6, A3=8. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =A1+A2?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "A1 dan A2 merujuk sel, bukan teks nama sel. Jumlahkan kedua isinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "jumlah-sel-1",
+      "variant": 2,
+      "case_family": "jumlah-sel",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 4,
+        "A2": 6,
+        "A3": 8,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=4, A2=6, A3=8. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Rentang A1:A3 memuat berapa sel?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Tanda titik dua menunjukkan rentang inklusif: A1,A2,A3, bukan hanya dua ujungnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rentang-1",
+      "variant": 2,
+      "case_family": "rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=4, A2=6, A3=8. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =SUM(A1:A3)?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "20",
+      "17"
+    ],
+    "explanation": "SUM menjumlahkan seluruh sel dalam rentang yang ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sum-1",
+      "variant": 2,
+      "case_family": "sum",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 4,
+        "A2": 6,
+        "A3": 8,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "SUM(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=4, A2=6, A3=8. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =AVERAGE(A1:A3)?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Jumlah tiga nilai dibagi tiga menghasilkan nilai tengah a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "average-1",
+      "variant": 2,
+      "case_family": "average",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 4,
+        "A2": 6,
+        "A3": 8,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "AVERAGE(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di lembar kerja, B1=4 dan C1=4. Tanda * berarti perkalian. Berapa hasil =B1*C1?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "18",
+      "15"
+    ],
+    "explanation": "Rumus mengambil isi kedua sel lalu mengalikannya; bukan menggabungkan teks angka.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "perkalian-1",
+      "variant": 2,
+      "case_family": "perkalian",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "B1": 4,
+        "C1": 4
+      },
+      "formula": "B1*C1"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja berisi A1=4, A2=5, dan B1 mempunyai rumus =A1+A2. A1 diubah menjadi 6, perhitungan otomatis aktif. Berapa nilai B1 sekarang?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Rumus dihitung ulang dari nilai terbaru A1 dan A2; hasil lama bukan nilai tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pembaruan-1",
+      "variant": 2,
+      "case_family": "pembaruan",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 6,
+        "A2": 5
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=5, A2=7, A3=9. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =A1+A2?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "A1 dan A2 merujuk sel, bukan teks nama sel. Jumlahkan kedua isinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "jumlah-sel-2",
+      "variant": 3,
+      "case_family": "jumlah-sel",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 5,
+        "A2": 7,
+        "A3": 9,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=5, A2=7, A3=9. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Rentang A1:A3 memuat berapa sel?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Tanda titik dua menunjukkan rentang inklusif: A1,A2,A3, bukan hanya dua ujungnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rentang-2",
+      "variant": 3,
+      "case_family": "rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=5, A2=7, A3=9. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =SUM(A1:A3)?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "23",
+      "20"
+    ],
+    "explanation": "SUM menjumlahkan seluruh sel dalam rentang yang ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sum-2",
+      "variant": 3,
+      "case_family": "sum",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 5,
+        "A2": 7,
+        "A3": 9,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "SUM(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=5, A2=7, A3=9. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =AVERAGE(A1:A3)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Jumlah tiga nilai dibagi tiga menghasilkan nilai tengah a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "average-2",
+      "variant": 3,
+      "case_family": "average",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 5,
+        "A2": 7,
+        "A3": 9,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "AVERAGE(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di lembar kerja, B1=5 dan C1=4. Tanda * berarti perkalian. Berapa hasil =B1*C1?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "22",
+      "19"
+    ],
+    "explanation": "Rumus mengambil isi kedua sel lalu mengalikannya; bukan menggabungkan teks angka.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "perkalian-2",
+      "variant": 3,
+      "case_family": "perkalian",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "B1": 5,
+        "C1": 4
+      },
+      "formula": "B1*C1"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja berisi A1=5, A2=5, dan B1 mempunyai rumus =A1+A2. A1 diubah menjadi 7, perhitungan otomatis aktif. Berapa nilai B1 sekarang?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Rumus dihitung ulang dari nilai terbaru A1 dan A2; hasil lama bukan nilai tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pembaruan-2",
+      "variant": 3,
+      "case_family": "pembaruan",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 7,
+        "A2": 5
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=6, A2=8, A3=10. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =A1+A2?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "A1 dan A2 merujuk sel, bukan teks nama sel. Jumlahkan kedua isinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "jumlah-sel-3",
+      "variant": 4,
+      "case_family": "jumlah-sel",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 6,
+        "A2": 8,
+        "A3": 10,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=6, A2=8, A3=10. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Rentang A1:A3 memuat berapa sel?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Tanda titik dua menunjukkan rentang inklusif: A1,A2,A3, bukan hanya dua ujungnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rentang-3",
+      "variant": 4,
+      "case_family": "rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=6, A2=8, A3=10. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =SUM(A1:A3)?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "26",
+      "23"
+    ],
+    "explanation": "SUM menjumlahkan seluruh sel dalam rentang yang ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sum-3",
+      "variant": 4,
+      "case_family": "sum",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 6,
+        "A2": 8,
+        "A3": 10,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "SUM(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=6, A2=8, A3=10. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =AVERAGE(A1:A3)?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Jumlah tiga nilai dibagi tiga menghasilkan nilai tengah a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "average-3",
+      "variant": 4,
+      "case_family": "average",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 6,
+        "A2": 8,
+        "A3": 10,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "AVERAGE(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di lembar kerja, B1=6 dan C1=4. Tanda * berarti perkalian. Berapa hasil =B1*C1?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "26",
+      "23"
+    ],
+    "explanation": "Rumus mengambil isi kedua sel lalu mengalikannya; bukan menggabungkan teks angka.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "perkalian-3",
+      "variant": 4,
+      "case_family": "perkalian",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "B1": 6,
+        "C1": 4
+      },
+      "formula": "B1*C1"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja berisi A1=6, A2=5, dan B1 mempunyai rumus =A1+A2. A1 diubah menjadi 8, perhitungan otomatis aktif. Berapa nilai B1 sekarang?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Rumus dihitung ulang dari nilai terbaru A1 dan A2; hasil lama bukan nilai tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pembaruan-3",
+      "variant": 4,
+      "case_family": "pembaruan",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 8,
+        "A2": 5
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=7, A2=9, A3=11. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =A1+A2?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "18",
+      "15"
+    ],
+    "explanation": "A1 dan A2 merujuk sel, bukan teks nama sel. Jumlahkan kedua isinya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "jumlah-sel-4",
+      "variant": 5,
+      "case_family": "jumlah-sel",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 7,
+        "A2": 9,
+        "A3": 11,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=7, A2=9, A3=11. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Rentang A1:A3 memuat berapa sel?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Tanda titik dua menunjukkan rentang inklusif: A1,A2,A3, bukan hanya dua ujungnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rentang-4",
+      "variant": 5,
+      "case_family": "rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=7, A2=9, A3=11. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =SUM(A1:A3)?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "29",
+      "26"
+    ],
+    "explanation": "SUM menjumlahkan seluruh sel dalam rentang yang ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sum-4",
+      "variant": 5,
+      "case_family": "sum",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 7,
+        "A2": 9,
+        "A3": 11,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "SUM(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja latihan mempunyai A1=7, A2=9, A3=11. Rumus memakai tanda = di awal; SUM berarti menjumlahkan isi rentang dan AVERAGE menghitung rerata sel numerik. Berapa nilai =AVERAGE(A1:A3)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Jumlah tiga nilai dibagi tiga menghasilkan nilai tengah a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "average-4",
+      "variant": 5,
+      "case_family": "average",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 7,
+        "A2": 9,
+        "A3": 11,
+        "B1": 2,
+        "B2": 3,
+        "B3": 4,
+        "C1": 5,
+        "C2": 6,
+        "C3": 7
+      },
+      "formula": "AVERAGE(A1:A3)"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di lembar kerja, B1=7 dan C1=4. Tanda * berarti perkalian. Berapa hasil =B1*C1?",
+    "answer": "28",
+    "wrong": [
+      "29",
+      "30",
+      "27"
+    ],
+    "explanation": "Rumus mengambil isi kedua sel lalu mengalikannya; bukan menggabungkan teks angka.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "perkalian-4",
+      "variant": 5,
+      "case_family": "perkalian",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "B1": 7,
+        "C1": 4
+      },
+      "formula": "B1*C1"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lembar kerja berisi A1=7, A2=5, dan B1 mempunyai rumus =A1+A2. A1 diubah menjadi 9, perhitungan otomatis aktif. Berapa nilai B1 sekarang?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "Rumus dihitung ulang dari nilai terbaru A1 dan A2; hasil lama bukan nilai tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pembaruan-4",
+      "variant": 5,
+      "case_family": "pembaruan",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A1": 9,
+        "A2": 5
+      },
+      "formula": "A1+A2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rentang A1:A4 berisi 3, kosong, 7, dan 11. Dalam model ini AVERAGE mengabaikan sel kosong. Berapa =AVERAGE(A1:A4)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Ada tiga sel numerik; jumlahnya dibagi tiga, bukan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-0",
+      "variant": 1,
+      "case_family": "kosong",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mean_nonempty",
+      "data": [
+        3,
+        null,
+        7,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A1=3, A2=4, A3=5, dan D1=5. B1 berisi =A1*$D$1. Rumus disalin dua baris ke bawah ke B3; tanda $ mengunci baris dan kolom. Berapa hasil B3?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "27",
+      "24"
+    ],
+    "explanation": "A1 relatif berubah menjadi A3, sedangkan $D$1 tetap D1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-0",
+      "variant": 1,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A3": 5,
+        "D1": 5
+      },
+      "formula": "A3*D1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "B1 berisi =A1+2. Rumus disalin satu baris turun ke B2. Jika A1=3 dan A2=9, berapa hasil B2?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Referensi relatif mengikuti perpindahan satu baris: A1 menjadi A2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "relatif-0",
+      "variant": 1,
+      "case_family": "relatif",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A2": 9
+      },
+      "formula": "A2+2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar data tiga baris mempunyai pasangan (jenis,jumlah): (A,3), (B,5), (A,7). Filter hanya menampilkan jenis A. Berapa jumlah angka pada baris yang ditampilkan?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Jumlahkan dua baris jenis A, bukan semua baris atau hanya baris terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "filter-jumlah-0",
+      "variant": 1,
+      "case_family": "filter-jumlah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "filtered_sum",
+      "rows": [
+        [
+          "A",
+          3
+        ],
+        [
+          "B",
+          5
+        ],
+        [
+          "A",
+          7
+        ]
+      ],
+      "key": "A"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rumus model IF(nilai≥5,1,0) memberi 1 jika syarat benar. Nilai pada tiga baris adalah 3, 5, 8. Berapa jumlah hasil IF ketiganya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Batas termasuk karena ≥; nilai kedua dan ketiga memenuhi syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kondisi-0",
+      "variant": 1,
+      "case_family": "kondisi",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "count_ge",
+      "data": [
+        3,
+        5,
+        8
+      ],
+      "limit": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar pembelian memuat 3 buku seharga 4 token dan 2 map seharga 3 token. Rumus biaya total harus mengalikan jumlah dan harga setiap baris lalu menjumlahkan. Berapa totalnya?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "20",
+      "17"
+    ],
+    "explanation": "Setiap baris mempunyai satuan jumlah dan harga; totalnya a×4+2×3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "biaya-baris-0",
+      "variant": 1,
+      "case_family": "biaya-baris",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_sum",
+      "quantities": [
+        3,
+        2
+      ],
+      "prices": [
+        4,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rentang A1:A4 berisi 4, kosong, 8, dan 12. Dalam model ini AVERAGE mengabaikan sel kosong. Berapa =AVERAGE(A1:A4)?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Ada tiga sel numerik; jumlahnya dibagi tiga, bukan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-1",
+      "variant": 2,
+      "case_family": "kosong",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mean_nonempty",
+      "data": [
+        4,
+        null,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A1=4, A2=5, A3=6, dan D1=5. B1 berisi =A1*$D$1. Rumus disalin dua baris ke bawah ke B3; tanda $ mengunci baris dan kolom. Berapa hasil B3?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "32",
+      "29"
+    ],
+    "explanation": "A1 relatif berubah menjadi A3, sedangkan $D$1 tetap D1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-1",
+      "variant": 2,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A3": 6,
+        "D1": 5
+      },
+      "formula": "A3*D1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "B1 berisi =A1+2. Rumus disalin satu baris turun ke B2. Jika A1=4 dan A2=10, berapa hasil B2?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Referensi relatif mengikuti perpindahan satu baris: A1 menjadi A2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "relatif-1",
+      "variant": 2,
+      "case_family": "relatif",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A2": 10
+      },
+      "formula": "A2+2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar data tiga baris mempunyai pasangan (jenis,jumlah): (A,4), (B,6), (A,8). Filter hanya menampilkan jenis A. Berapa jumlah angka pada baris yang ditampilkan?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Jumlahkan dua baris jenis A, bukan semua baris atau hanya baris terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "filter-jumlah-1",
+      "variant": 2,
+      "case_family": "filter-jumlah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "filtered_sum",
+      "rows": [
+        [
+          "A",
+          4
+        ],
+        [
+          "B",
+          6
+        ],
+        [
+          "A",
+          8
+        ]
+      ],
+      "key": "A"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rumus model IF(nilai≥6,1,0) memberi 1 jika syarat benar. Nilai pada tiga baris adalah 4, 6, 9. Berapa jumlah hasil IF ketiganya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Batas termasuk karena ≥; nilai kedua dan ketiga memenuhi syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kondisi-1",
+      "variant": 2,
+      "case_family": "kondisi",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "count_ge",
+      "data": [
+        4,
+        6,
+        9
+      ],
+      "limit": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar pembelian memuat 4 buku seharga 4 token dan 2 map seharga 3 token. Rumus biaya total harus mengalikan jumlah dan harga setiap baris lalu menjumlahkan. Berapa totalnya?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "24",
+      "21"
+    ],
+    "explanation": "Setiap baris mempunyai satuan jumlah dan harga; totalnya a×4+2×3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "biaya-baris-1",
+      "variant": 2,
+      "case_family": "biaya-baris",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_sum",
+      "quantities": [
+        4,
+        2
+      ],
+      "prices": [
+        4,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rentang A1:A4 berisi 5, kosong, 9, dan 13. Dalam model ini AVERAGE mengabaikan sel kosong. Berapa =AVERAGE(A1:A4)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Ada tiga sel numerik; jumlahnya dibagi tiga, bukan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-2",
+      "variant": 3,
+      "case_family": "kosong",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mean_nonempty",
+      "data": [
+        5,
+        null,
+        9,
+        13
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A1=5, A2=6, A3=7, dan D1=5. B1 berisi =A1*$D$1. Rumus disalin dua baris ke bawah ke B3; tanda $ mengunci baris dan kolom. Berapa hasil B3?",
+    "answer": "35",
+    "wrong": [
+      "36",
+      "37",
+      "34"
+    ],
+    "explanation": "A1 relatif berubah menjadi A3, sedangkan $D$1 tetap D1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-2",
+      "variant": 3,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A3": 7,
+        "D1": 5
+      },
+      "formula": "A3*D1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "B1 berisi =A1+2. Rumus disalin satu baris turun ke B2. Jika A1=5 dan A2=11, berapa hasil B2?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Referensi relatif mengikuti perpindahan satu baris: A1 menjadi A2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "relatif-2",
+      "variant": 3,
+      "case_family": "relatif",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A2": 11
+      },
+      "formula": "A2+2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar data tiga baris mempunyai pasangan (jenis,jumlah): (A,5), (B,7), (A,9). Filter hanya menampilkan jenis A. Berapa jumlah angka pada baris yang ditampilkan?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "Jumlahkan dua baris jenis A, bukan semua baris atau hanya baris terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "filter-jumlah-2",
+      "variant": 3,
+      "case_family": "filter-jumlah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "filtered_sum",
+      "rows": [
+        [
+          "A",
+          5
+        ],
+        [
+          "B",
+          7
+        ],
+        [
+          "A",
+          9
+        ]
+      ],
+      "key": "A"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rumus model IF(nilai≥7,1,0) memberi 1 jika syarat benar. Nilai pada tiga baris adalah 5, 7, 10. Berapa jumlah hasil IF ketiganya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Batas termasuk karena ≥; nilai kedua dan ketiga memenuhi syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kondisi-2",
+      "variant": 3,
+      "case_family": "kondisi",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "count_ge",
+      "data": [
+        5,
+        7,
+        10
+      ],
+      "limit": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar pembelian memuat 5 buku seharga 4 token dan 2 map seharga 3 token. Rumus biaya total harus mengalikan jumlah dan harga setiap baris lalu menjumlahkan. Berapa totalnya?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "28",
+      "25"
+    ],
+    "explanation": "Setiap baris mempunyai satuan jumlah dan harga; totalnya a×4+2×3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "biaya-baris-2",
+      "variant": 3,
+      "case_family": "biaya-baris",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_sum",
+      "quantities": [
+        5,
+        2
+      ],
+      "prices": [
+        4,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rentang A1:A4 berisi 6, kosong, 10, dan 14. Dalam model ini AVERAGE mengabaikan sel kosong. Berapa =AVERAGE(A1:A4)?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Ada tiga sel numerik; jumlahnya dibagi tiga, bukan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-3",
+      "variant": 4,
+      "case_family": "kosong",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mean_nonempty",
+      "data": [
+        6,
+        null,
+        10,
+        14
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A1=6, A2=7, A3=8, dan D1=5. B1 berisi =A1*$D$1. Rumus disalin dua baris ke bawah ke B3; tanda $ mengunci baris dan kolom. Berapa hasil B3?",
+    "answer": "40",
+    "wrong": [
+      "41",
+      "42",
+      "39"
+    ],
+    "explanation": "A1 relatif berubah menjadi A3, sedangkan $D$1 tetap D1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-3",
+      "variant": 4,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A3": 8,
+        "D1": 5
+      },
+      "formula": "A3*D1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "B1 berisi =A1+2. Rumus disalin satu baris turun ke B2. Jika A1=6 dan A2=12, berapa hasil B2?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "Referensi relatif mengikuti perpindahan satu baris: A1 menjadi A2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "relatif-3",
+      "variant": 4,
+      "case_family": "relatif",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A2": 12
+      },
+      "formula": "A2+2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar data tiga baris mempunyai pasangan (jenis,jumlah): (A,6), (B,8), (A,10). Filter hanya menampilkan jenis A. Berapa jumlah angka pada baris yang ditampilkan?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "18",
+      "15"
+    ],
+    "explanation": "Jumlahkan dua baris jenis A, bukan semua baris atau hanya baris terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "filter-jumlah-3",
+      "variant": 4,
+      "case_family": "filter-jumlah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "filtered_sum",
+      "rows": [
+        [
+          "A",
+          6
+        ],
+        [
+          "B",
+          8
+        ],
+        [
+          "A",
+          10
+        ]
+      ],
+      "key": "A"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rumus model IF(nilai≥8,1,0) memberi 1 jika syarat benar. Nilai pada tiga baris adalah 6, 8, 11. Berapa jumlah hasil IF ketiganya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Batas termasuk karena ≥; nilai kedua dan ketiga memenuhi syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kondisi-3",
+      "variant": 4,
+      "case_family": "kondisi",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "count_ge",
+      "data": [
+        6,
+        8,
+        11
+      ],
+      "limit": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar pembelian memuat 6 buku seharga 4 token dan 2 map seharga 3 token. Rumus biaya total harus mengalikan jumlah dan harga setiap baris lalu menjumlahkan. Berapa totalnya?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "32",
+      "29"
+    ],
+    "explanation": "Setiap baris mempunyai satuan jumlah dan harga; totalnya a×4+2×3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "biaya-baris-3",
+      "variant": 4,
+      "case_family": "biaya-baris",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_sum",
+      "quantities": [
+        6,
+        2
+      ],
+      "prices": [
+        4,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rentang A1:A4 berisi 7, kosong, 11, dan 15. Dalam model ini AVERAGE mengabaikan sel kosong. Berapa =AVERAGE(A1:A4)?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Ada tiga sel numerik; jumlahnya dibagi tiga, bukan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-4",
+      "variant": 5,
+      "case_family": "kosong",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mean_nonempty",
+      "data": [
+        7,
+        null,
+        11,
+        15
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A1=7, A2=8, A3=9, dan D1=5. B1 berisi =A1*$D$1. Rumus disalin dua baris ke bawah ke B3; tanda $ mengunci baris dan kolom. Berapa hasil B3?",
+    "answer": "45",
+    "wrong": [
+      "46",
+      "47",
+      "44"
+    ],
+    "explanation": "A1 relatif berubah menjadi A3, sedangkan $D$1 tetap D1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-4",
+      "variant": 5,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A3": 9,
+        "D1": 5
+      },
+      "formula": "A3*D1"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "B1 berisi =A1+2. Rumus disalin satu baris turun ke B2. Jika A1=7 dan A2=13, berapa hasil B2?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Referensi relatif mengikuti perpindahan satu baris: A1 menjadi A2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "relatif-4",
+      "variant": 5,
+      "case_family": "relatif",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A2": 13
+      },
+      "formula": "A2+2"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar data tiga baris mempunyai pasangan (jenis,jumlah): (A,7), (B,9), (A,11). Filter hanya menampilkan jenis A. Berapa jumlah angka pada baris yang ditampilkan?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "20",
+      "17"
+    ],
+    "explanation": "Jumlahkan dua baris jenis A, bukan semua baris atau hanya baris terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "filter-jumlah-4",
+      "variant": 5,
+      "case_family": "filter-jumlah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "filtered_sum",
+      "rows": [
+        [
+          "A",
+          7
+        ],
+        [
+          "B",
+          9
+        ],
+        [
+          "A",
+          11
+        ]
+      ],
+      "key": "A"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rumus model IF(nilai≥9,1,0) memberi 1 jika syarat benar. Nilai pada tiga baris adalah 7, 9, 12. Berapa jumlah hasil IF ketiganya?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Batas termasuk karena ≥; nilai kedua dan ketiga memenuhi syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kondisi-4",
+      "variant": 5,
+      "case_family": "kondisi",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "count_ge",
+      "data": [
+        7,
+        9,
+        12
+      ],
+      "limit": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lembar pembelian memuat 7 buku seharga 4 token dan 2 map seharga 3 token. Rumus biaya total harus mengalikan jumlah dan harga setiap baris lalu menjumlahkan. Berapa totalnya?",
+    "answer": "34",
+    "wrong": [
+      "35",
+      "36",
+      "33"
+    ],
+    "explanation": "Setiap baris mempunyai satuan jumlah dan harga; totalnya a×4+2×3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "biaya-baris-4",
+      "variant": 5,
+      "case_family": "biaya-baris",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_sum",
+      "quantities": [
+        7,
+        2
+      ],
+      "prices": [
+        4,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada C2 tertulis =$A2+B$1. Rumus disalin ke D4, bergeser 1 kolom dan 2 baris. Nilai A4=3, C1=8. Berapa hasil D4 setelah penyesuaian referensi? Tanda $ mengunci bagian sesudahnya.",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "$A2 menjaga kolom A dan baris menjadi 4; B$1 menjaga baris 1 dan kolom menjadi C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salin-dua-arah-0",
+      "variant": 1,
+      "case_family": "salin-dua-arah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A4": 3,
+        "C1": 8
+      },
+      "formula": "A4+C1"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok pada lembar ringkasan memiliki 3 data dengan rerata 4 dan 6 data dengan rerata 7. Tidak ada data yang tumpang tindih. Berapa rerata gabungan yang benar?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Ubah rerata tiap kelompok menjadi total, jumlahkan, lalu bagi banyak data. Merata-ratakan 4 dan 7 tanpa bobot memberi jawaban berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rerata-tertimbang-0",
+      "variant": 1,
+      "case_family": "rerata-tertimbang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_mean",
+      "counts": [
+        3,
+        6
+      ],
+      "means": [
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A1:A4 berisi 3, 4, 5, 6. Total seharusnya mencakup empat baris, tetapi rumus =SUM(A1:A3). Berapa besar kekurangan hasil rumus terhadap total yang diminta?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Baris A4 tidak masuk rentang; kekurangan sama dengan nilainya, bukan selisih antarnilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salah-rentang-0",
+      "variant": 1,
+      "case_family": "salah-rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pendaftaran lembar kerja memuat ID [3, 4, 3, 5, 4]. Setiap ID mewakili orang yang sama pada semua kemunculannya. Laporan meminta jumlah orang unik, bukan jumlah baris. Berapa hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga ID berbeda. Menghitung lima baris akan menghitung ulang dua orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "unik-0",
+      "variant": 1,
+      "case_family": "unik",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        3,
+        4,
+        3,
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar kerja memuat (nama,skor): (Lani,5), (Bima,3), (Citra,4). Pengguna mengurutkan hanya kolom skor menaik tanpa mengikutkan kolom nama. Berapa nama yang akhirnya dipasangkan dengan skor asli milik orang lain?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Skor baru berurutan a,a+1,a+2 sedangkan nama tetap. Ketiga pasangan berubah; pengurutan rekaman seharusnya membawa seluruh baris.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sort-rekaman-0",
+      "variant": 1,
+      "case_family": "sort-rekaman",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sort_column_mismatch",
+      "names": [
+        "Lani",
+        "Bima",
+        "Citra"
+      ],
+      "scores": [
+        5,
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada lembar model, jumlahkan nilai hanya jika jenis=A dan status=lunas. Empat baris (jenis,status,nilai) adalah (A,lunas,3), (A,belum,8), (B,lunas,5), (A,lunas,6). Berapa total yang memenuhi kedua syarat?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Hanya baris pertama dan keempat memenuhi kedua kondisi; menghitung satu kondisi saja memasukkan baris yang salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "duakriteria-0",
+      "variant": 1,
+      "case_family": "duakriteria",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "multi_filter_sum",
+      "rows": [
+        [
+          "A",
+          "lunas",
+          3
+        ],
+        [
+          "A",
+          "belum",
+          8
+        ],
+        [
+          "B",
+          "lunas",
+          5
+        ],
+        [
+          "A",
+          "lunas",
+          6
+        ]
+      ],
+      "criteria": [
+        "A",
+        "lunas"
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar anggaran memakai kolom nilai dalam ribu rupiah. A1=3, A2=7. Penulis menampilkan =SUM(A1:A2) lalu menamainya rupiah tanpa konversi. Berapa jumlah yang benar dalam rupiah?",
+    "answer": "10000",
+    "wrong": [
+      "10001",
+      "10002",
+      "9999"
+    ],
+    "explanation": "Jumlah lembar masih dalam ribu rupiah; kalikan 1000 sebelum memberi label rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "satuan-lembar-0",
+      "variant": 1,
+      "case_family": "satuan-lembar",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 10,
+      "b": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data lama A1:A3 adalah [3,0,7]. Dalam revisi, angka 0 diganti sel kosong. AVERAGE mengabaikan kosong tetapi memasukkan 0. Berapa kenaikan rerata setelah revisi?",
+    "answer": "5/3",
+    "wrong": [
+      "8/3",
+      "11/3",
+      "2/3"
+    ],
+    "explanation": "Rerata awal (2a+4)/3; rerata baru (2a+4)/2. Selisihnya (a+2)/3, sehingga kosong tidak sama dengan nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-nol-0",
+      "variant": 1,
+      "case_family": "kosong-nol",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "zero_to_blank_mean_change",
+      "data": [
+        3,
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada C2 tertulis =$A2+B$1. Rumus disalin ke D4, bergeser 1 kolom dan 2 baris. Nilai A4=4, C1=9. Berapa hasil D4 setelah penyesuaian referensi? Tanda $ mengunci bagian sesudahnya.",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "$A2 menjaga kolom A dan baris menjadi 4; B$1 menjaga baris 1 dan kolom menjadi C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salin-dua-arah-1",
+      "variant": 2,
+      "case_family": "salin-dua-arah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A4": 4,
+        "C1": 9
+      },
+      "formula": "A4+C1"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok pada lembar ringkasan memiliki 4 data dengan rerata 4 dan 8 data dengan rerata 7. Tidak ada data yang tumpang tindih. Berapa rerata gabungan yang benar?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Ubah rerata tiap kelompok menjadi total, jumlahkan, lalu bagi banyak data. Merata-ratakan 4 dan 7 tanpa bobot memberi jawaban berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rerata-tertimbang-1",
+      "variant": 2,
+      "case_family": "rerata-tertimbang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_mean",
+      "counts": [
+        4,
+        8
+      ],
+      "means": [
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A1:A4 berisi 4, 5, 6, 7. Total seharusnya mencakup empat baris, tetapi rumus =SUM(A1:A3). Berapa besar kekurangan hasil rumus terhadap total yang diminta?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Baris A4 tidak masuk rentang; kekurangan sama dengan nilainya, bukan selisih antarnilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salah-rentang-1",
+      "variant": 2,
+      "case_family": "salah-rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pendaftaran lembar kerja memuat ID [4, 5, 4, 6, 5]. Setiap ID mewakili orang yang sama pada semua kemunculannya. Laporan meminta jumlah orang unik, bukan jumlah baris. Berapa hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga ID berbeda. Menghitung lima baris akan menghitung ulang dua orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "unik-1",
+      "variant": 2,
+      "case_family": "unik",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        4,
+        5,
+        4,
+        6,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar kerja memuat (nama,skor): (Lani,6), (Bima,4), (Citra,5). Pengguna mengurutkan hanya kolom skor menaik tanpa mengikutkan kolom nama. Berapa nama yang akhirnya dipasangkan dengan skor asli milik orang lain?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Skor baru berurutan a,a+1,a+2 sedangkan nama tetap. Ketiga pasangan berubah; pengurutan rekaman seharusnya membawa seluruh baris.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sort-rekaman-1",
+      "variant": 2,
+      "case_family": "sort-rekaman",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sort_column_mismatch",
+      "names": [
+        "Lani",
+        "Bima",
+        "Citra"
+      ],
+      "scores": [
+        6,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada lembar model, jumlahkan nilai hanya jika jenis=A dan status=lunas. Empat baris (jenis,status,nilai) adalah (A,lunas,4), (A,belum,9), (B,lunas,6), (A,lunas,7). Berapa total yang memenuhi kedua syarat?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Hanya baris pertama dan keempat memenuhi kedua kondisi; menghitung satu kondisi saja memasukkan baris yang salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "duakriteria-1",
+      "variant": 2,
+      "case_family": "duakriteria",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "multi_filter_sum",
+      "rows": [
+        [
+          "A",
+          "lunas",
+          4
+        ],
+        [
+          "A",
+          "belum",
+          9
+        ],
+        [
+          "B",
+          "lunas",
+          6
+        ],
+        [
+          "A",
+          "lunas",
+          7
+        ]
+      ],
+      "criteria": [
+        "A",
+        "lunas"
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar anggaran memakai kolom nilai dalam ribu rupiah. A1=4, A2=8. Penulis menampilkan =SUM(A1:A2) lalu menamainya rupiah tanpa konversi. Berapa jumlah yang benar dalam rupiah?",
+    "answer": "12000",
+    "wrong": [
+      "12001",
+      "12002",
+      "11999"
+    ],
+    "explanation": "Jumlah lembar masih dalam ribu rupiah; kalikan 1000 sebelum memberi label rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "satuan-lembar-1",
+      "variant": 2,
+      "case_family": "satuan-lembar",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 12,
+      "b": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data lama A1:A3 adalah [4,0,8]. Dalam revisi, angka 0 diganti sel kosong. AVERAGE mengabaikan kosong tetapi memasukkan 0. Berapa kenaikan rerata setelah revisi?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Rerata awal (2a+4)/3; rerata baru (2a+4)/2. Selisihnya (a+2)/3, sehingga kosong tidak sama dengan nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-nol-1",
+      "variant": 2,
+      "case_family": "kosong-nol",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "zero_to_blank_mean_change",
+      "data": [
+        4,
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada C2 tertulis =$A2+B$1. Rumus disalin ke D4, bergeser 1 kolom dan 2 baris. Nilai A4=5, C1=10. Berapa hasil D4 setelah penyesuaian referensi? Tanda $ mengunci bagian sesudahnya.",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "$A2 menjaga kolom A dan baris menjadi 4; B$1 menjaga baris 1 dan kolom menjadi C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salin-dua-arah-2",
+      "variant": 3,
+      "case_family": "salin-dua-arah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A4": 5,
+        "C1": 10
+      },
+      "formula": "A4+C1"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok pada lembar ringkasan memiliki 5 data dengan rerata 4 dan 10 data dengan rerata 7. Tidak ada data yang tumpang tindih. Berapa rerata gabungan yang benar?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Ubah rerata tiap kelompok menjadi total, jumlahkan, lalu bagi banyak data. Merata-ratakan 4 dan 7 tanpa bobot memberi jawaban berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rerata-tertimbang-2",
+      "variant": 3,
+      "case_family": "rerata-tertimbang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_mean",
+      "counts": [
+        5,
+        10
+      ],
+      "means": [
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A1:A4 berisi 5, 6, 7, 8. Total seharusnya mencakup empat baris, tetapi rumus =SUM(A1:A3). Berapa besar kekurangan hasil rumus terhadap total yang diminta?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Baris A4 tidak masuk rentang; kekurangan sama dengan nilainya, bukan selisih antarnilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salah-rentang-2",
+      "variant": 3,
+      "case_family": "salah-rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pendaftaran lembar kerja memuat ID [5, 6, 5, 7, 6]. Setiap ID mewakili orang yang sama pada semua kemunculannya. Laporan meminta jumlah orang unik, bukan jumlah baris. Berapa hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga ID berbeda. Menghitung lima baris akan menghitung ulang dua orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "unik-2",
+      "variant": 3,
+      "case_family": "unik",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        5,
+        6,
+        5,
+        7,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar kerja memuat (nama,skor): (Lani,7), (Bima,5), (Citra,6). Pengguna mengurutkan hanya kolom skor menaik tanpa mengikutkan kolom nama. Berapa nama yang akhirnya dipasangkan dengan skor asli milik orang lain?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Skor baru berurutan a,a+1,a+2 sedangkan nama tetap. Ketiga pasangan berubah; pengurutan rekaman seharusnya membawa seluruh baris.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sort-rekaman-2",
+      "variant": 3,
+      "case_family": "sort-rekaman",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sort_column_mismatch",
+      "names": [
+        "Lani",
+        "Bima",
+        "Citra"
+      ],
+      "scores": [
+        7,
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada lembar model, jumlahkan nilai hanya jika jenis=A dan status=lunas. Empat baris (jenis,status,nilai) adalah (A,lunas,5), (A,belum,10), (B,lunas,7), (A,lunas,8). Berapa total yang memenuhi kedua syarat?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Hanya baris pertama dan keempat memenuhi kedua kondisi; menghitung satu kondisi saja memasukkan baris yang salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "duakriteria-2",
+      "variant": 3,
+      "case_family": "duakriteria",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "multi_filter_sum",
+      "rows": [
+        [
+          "A",
+          "lunas",
+          5
+        ],
+        [
+          "A",
+          "belum",
+          10
+        ],
+        [
+          "B",
+          "lunas",
+          7
+        ],
+        [
+          "A",
+          "lunas",
+          8
+        ]
+      ],
+      "criteria": [
+        "A",
+        "lunas"
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar anggaran memakai kolom nilai dalam ribu rupiah. A1=5, A2=9. Penulis menampilkan =SUM(A1:A2) lalu menamainya rupiah tanpa konversi. Berapa jumlah yang benar dalam rupiah?",
+    "answer": "14000",
+    "wrong": [
+      "14001",
+      "14002",
+      "13999"
+    ],
+    "explanation": "Jumlah lembar masih dalam ribu rupiah; kalikan 1000 sebelum memberi label rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "satuan-lembar-2",
+      "variant": 3,
+      "case_family": "satuan-lembar",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 14,
+      "b": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data lama A1:A3 adalah [5,0,9]. Dalam revisi, angka 0 diganti sel kosong. AVERAGE mengabaikan kosong tetapi memasukkan 0. Berapa kenaikan rerata setelah revisi?",
+    "answer": "7/3",
+    "wrong": [
+      "10/3",
+      "13/3",
+      "4/3"
+    ],
+    "explanation": "Rerata awal (2a+4)/3; rerata baru (2a+4)/2. Selisihnya (a+2)/3, sehingga kosong tidak sama dengan nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-nol-2",
+      "variant": 3,
+      "case_family": "kosong-nol",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "zero_to_blank_mean_change",
+      "data": [
+        5,
+        0,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada C2 tertulis =$A2+B$1. Rumus disalin ke D4, bergeser 1 kolom dan 2 baris. Nilai A4=6, C1=11. Berapa hasil D4 setelah penyesuaian referensi? Tanda $ mengunci bagian sesudahnya.",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "19",
+      "16"
+    ],
+    "explanation": "$A2 menjaga kolom A dan baris menjadi 4; B$1 menjaga baris 1 dan kolom menjadi C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salin-dua-arah-3",
+      "variant": 4,
+      "case_family": "salin-dua-arah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A4": 6,
+        "C1": 11
+      },
+      "formula": "A4+C1"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok pada lembar ringkasan memiliki 6 data dengan rerata 4 dan 12 data dengan rerata 7. Tidak ada data yang tumpang tindih. Berapa rerata gabungan yang benar?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Ubah rerata tiap kelompok menjadi total, jumlahkan, lalu bagi banyak data. Merata-ratakan 4 dan 7 tanpa bobot memberi jawaban berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rerata-tertimbang-3",
+      "variant": 4,
+      "case_family": "rerata-tertimbang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_mean",
+      "counts": [
+        6,
+        12
+      ],
+      "means": [
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A1:A4 berisi 6, 7, 8, 9. Total seharusnya mencakup empat baris, tetapi rumus =SUM(A1:A3). Berapa besar kekurangan hasil rumus terhadap total yang diminta?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Baris A4 tidak masuk rentang; kekurangan sama dengan nilainya, bukan selisih antarnilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salah-rentang-3",
+      "variant": 4,
+      "case_family": "salah-rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pendaftaran lembar kerja memuat ID [6, 7, 6, 8, 7]. Setiap ID mewakili orang yang sama pada semua kemunculannya. Laporan meminta jumlah orang unik, bukan jumlah baris. Berapa hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga ID berbeda. Menghitung lima baris akan menghitung ulang dua orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "unik-3",
+      "variant": 4,
+      "case_family": "unik",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        6,
+        7,
+        6,
+        8,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar kerja memuat (nama,skor): (Lani,8), (Bima,6), (Citra,7). Pengguna mengurutkan hanya kolom skor menaik tanpa mengikutkan kolom nama. Berapa nama yang akhirnya dipasangkan dengan skor asli milik orang lain?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Skor baru berurutan a,a+1,a+2 sedangkan nama tetap. Ketiga pasangan berubah; pengurutan rekaman seharusnya membawa seluruh baris.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sort-rekaman-3",
+      "variant": 4,
+      "case_family": "sort-rekaman",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sort_column_mismatch",
+      "names": [
+        "Lani",
+        "Bima",
+        "Citra"
+      ],
+      "scores": [
+        8,
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada lembar model, jumlahkan nilai hanya jika jenis=A dan status=lunas. Empat baris (jenis,status,nilai) adalah (A,lunas,6), (A,belum,11), (B,lunas,8), (A,lunas,9). Berapa total yang memenuhi kedua syarat?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Hanya baris pertama dan keempat memenuhi kedua kondisi; menghitung satu kondisi saja memasukkan baris yang salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "duakriteria-3",
+      "variant": 4,
+      "case_family": "duakriteria",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "multi_filter_sum",
+      "rows": [
+        [
+          "A",
+          "lunas",
+          6
+        ],
+        [
+          "A",
+          "belum",
+          11
+        ],
+        [
+          "B",
+          "lunas",
+          8
+        ],
+        [
+          "A",
+          "lunas",
+          9
+        ]
+      ],
+      "criteria": [
+        "A",
+        "lunas"
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar anggaran memakai kolom nilai dalam ribu rupiah. A1=6, A2=10. Penulis menampilkan =SUM(A1:A2) lalu menamainya rupiah tanpa konversi. Berapa jumlah yang benar dalam rupiah?",
+    "answer": "16000",
+    "wrong": [
+      "16001",
+      "16002",
+      "15999"
+    ],
+    "explanation": "Jumlah lembar masih dalam ribu rupiah; kalikan 1000 sebelum memberi label rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "satuan-lembar-3",
+      "variant": 4,
+      "case_family": "satuan-lembar",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 16,
+      "b": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data lama A1:A3 adalah [6,0,10]. Dalam revisi, angka 0 diganti sel kosong. AVERAGE mengabaikan kosong tetapi memasukkan 0. Berapa kenaikan rerata setelah revisi?",
+    "answer": "8/3",
+    "wrong": [
+      "11/3",
+      "14/3",
+      "5/3"
+    ],
+    "explanation": "Rerata awal (2a+4)/3; rerata baru (2a+4)/2. Selisihnya (a+2)/3, sehingga kosong tidak sama dengan nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-nol-3",
+      "variant": 4,
+      "case_family": "kosong-nol",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "zero_to_blank_mean_change",
+      "data": [
+        6,
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada C2 tertulis =$A2+B$1. Rumus disalin ke D4, bergeser 1 kolom dan 2 baris. Nilai A4=7, C1=12. Berapa hasil D4 setelah penyesuaian referensi? Tanda $ mengunci bagian sesudahnya.",
+    "answer": "19",
+    "wrong": [
+      "20",
+      "21",
+      "18"
+    ],
+    "explanation": "$A2 menjaga kolom A dan baris menjadi 4; B$1 menjaga baris 1 dan kolom menjadi C.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salin-dua-arah-4",
+      "variant": 5,
+      "case_family": "salin-dua-arah",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sheet_formula",
+      "grid": {
+        "A4": 7,
+        "C1": 12
+      },
+      "formula": "A4+C1"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelompok pada lembar ringkasan memiliki 7 data dengan rerata 4 dan 14 data dengan rerata 7. Tidak ada data yang tumpang tindih. Berapa rerata gabungan yang benar?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Ubah rerata tiap kelompok menjadi total, jumlahkan, lalu bagi banyak data. Merata-ratakan 4 dan 7 tanpa bobot memberi jawaban berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rerata-tertimbang-4",
+      "variant": 5,
+      "case_family": "rerata-tertimbang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "weighted_mean",
+      "counts": [
+        7,
+        14
+      ],
+      "means": [
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A1:A4 berisi 7, 8, 9, 10. Total seharusnya mencakup empat baris, tetapi rumus =SUM(A1:A3). Berapa besar kekurangan hasil rumus terhadap total yang diminta?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Baris A4 tidak masuk rentang; kekurangan sama dengan nilainya, bukan selisih antarnilai.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salah-rentang-4",
+      "variant": 5,
+      "case_family": "salah-rentang",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data pendaftaran lembar kerja memuat ID [7, 8, 7, 9, 8]. Setiap ID mewakili orang yang sama pada semua kemunculannya. Laporan meminta jumlah orang unik, bukan jumlah baris. Berapa hasilnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga ID berbeda. Menghitung lima baris akan menghitung ulang dua orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "unik-4",
+      "variant": 5,
+      "case_family": "unik",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        7,
+        8,
+        7,
+        9,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar kerja memuat (nama,skor): (Lani,9), (Bima,7), (Citra,8). Pengguna mengurutkan hanya kolom skor menaik tanpa mengikutkan kolom nama. Berapa nama yang akhirnya dipasangkan dengan skor asli milik orang lain?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Skor baru berurutan a,a+1,a+2 sedangkan nama tetap. Ketiga pasangan berubah; pengurutan rekaman seharusnya membawa seluruh baris.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "sort-rekaman-4",
+      "variant": 5,
+      "case_family": "sort-rekaman",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "sort_column_mismatch",
+      "names": [
+        "Lani",
+        "Bima",
+        "Citra"
+      ],
+      "scores": [
+        9,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada lembar model, jumlahkan nilai hanya jika jenis=A dan status=lunas. Empat baris (jenis,status,nilai) adalah (A,lunas,7), (A,belum,12), (B,lunas,9), (A,lunas,10). Berapa total yang memenuhi kedua syarat?",
+    "answer": "17",
+    "wrong": [
+      "18",
+      "19",
+      "16"
+    ],
+    "explanation": "Hanya baris pertama dan keempat memenuhi kedua kondisi; menghitung satu kondisi saja memasukkan baris yang salah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "duakriteria-4",
+      "variant": 5,
+      "case_family": "duakriteria",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "multi_filter_sum",
+      "rows": [
+        [
+          "A",
+          "lunas",
+          7
+        ],
+        [
+          "A",
+          "belum",
+          12
+        ],
+        [
+          "B",
+          "lunas",
+          9
+        ],
+        [
+          "A",
+          "lunas",
+          10
+        ]
+      ],
+      "criteria": [
+        "A",
+        "lunas"
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lembar anggaran memakai kolom nilai dalam ribu rupiah. A1=7, A2=11. Penulis menampilkan =SUM(A1:A2) lalu menamainya rupiah tanpa konversi. Berapa jumlah yang benar dalam rupiah?",
+    "answer": "18000",
+    "wrong": [
+      "18001",
+      "18002",
+      "17999"
+    ],
+    "explanation": "Jumlah lembar masih dalam ribu rupiah; kalikan 1000 sebelum memberi label rupiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "satuan-lembar-4",
+      "variant": 5,
+      "case_family": "satuan-lembar",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 18,
+      "b": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data lama A1:A3 adalah [7,0,11]. Dalam revisi, angka 0 diganti sel kosong. AVERAGE mengabaikan kosong tetapi memasukkan 0. Berapa kenaikan rerata setelah revisi?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Rerata awal (2a+4)/3; rerata baru (2a+4)/2. Selisihnya (a+2)/3, sehingga kosong tidak sama dengan nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kosong-nol-4",
+      "variant": 5,
+      "case_family": "kosong-nol",
+      "authoring_file": "scripts/smp8_remaining/alignment.py",
+      "authoring_file_sha256": "77e6dba0026f7ece16cb6650b69f3ae1294b16d0630d2d1c994fe62467311166"
+    },
+    "certificate": {
+      "kind": "zero_to_blank_mean_change",
+      "data": [
+        7,
+        0,
+        11
+      ]
+    }
+  }
+]

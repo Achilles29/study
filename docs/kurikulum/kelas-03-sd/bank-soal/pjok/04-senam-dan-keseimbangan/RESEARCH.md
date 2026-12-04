@@ -1,0 +1,9 @@
+# Riset — Senam dan keseimbangan, kelas 3 SD
+
+1. **Urutan.** Kurikulum lokal `docs/kurikulum/kelas-03-sd/pjok.md` menempatkan materi ini pada semester 1 nomor 4. Penamaan bab serta urutan semester adalah rancangan Project Pintar, bukan bab baku yang diwajibkan untuk setiap sekolah.
+2. **Dasar resmi.** [Panduan Mata Pelajaran PJOK 2025, BSKAP](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf), khususnya CP Fase B pada halaman tercetak 15–16 dan pemetaan materi halaman 21–22, dipakai untuk penyesuaian keterampilan fundamental serta konsep tubuh dan ruang dalam rangkaian. Kelas 3 berada pada awal Fase B.
+3. **Penerapan ke soal.** Posisi diam dibedakan dari mempertahankan keseimbangan saat berpindah. Anak membaca bagian tubuh yang menjadi tumpuan, urutan peralihan, arah hadap, tempat akhir, serta bukti kendali. Pengamatan dan penyesuaian strategi dipakai untuk menilai rangkaian, bukan hanya menyebut nama sikap.
+4. **Batas materi.** Paket tidak memakai rumus titik berat, biomekanika formal, standar waktu tahan nasional, atau klaim bahwa semua anak harus mencapai bentuk sama. Soal pada posisi tubuh rendah adalah pembacaan deskripsi, bukan tuntunan mencoba tanpa guru. Tidak ada latihan terbalik yang membebani kepala atau leher.
+5. **Pengayaan sulit.** Tantangan berasal dari beberapa syarat yang harus dipenuhi bersama, perubahan acuan arah, posisi serta urutan, ketersediaan ruang, data percobaan, dan batas simpulan dari pengamatan. Tidak diklaim sebagai standar resmi olimpiade PJOK.
+6. **Media.** Seluruh kartu dan model disajikan dengan kata-kata. Tidak diperlukan foto, gambar, video, atau rekaman lain untuk menentukan kunci.
+7. **Tanggal riset dan akses ulang:** 10 November 2026. Panduan resmi dibaca pada bagian CP dan pemetaan sebelum penyusunan paket ini.

@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "csv_sha256": "34dd741d3fc424dc93c13a5adf7658429d338dc4c0c3474bc7ccebf93a4a56c4",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/07-menulis-paragraf-pendek/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "question_sha256": "59e434a5d1250491a89e8a299038fcc54149004e061ce49415fa7b769b646296",
+      "expected_answer": "B has one more pocket than A.",
+      "reason": "Tiga kantong dikurangi dua = satu.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "question_sha256": "018cba92a8d60c720d3b8b1c4bbf46e4e9b77c693379232a7f34117293cea988",
+      "expected_answer": "It reverses who feeds whom.",
+      "reason": "Penggantian pronomina harus mempertahankan pelaku serta penerima tindakan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "question_sha256": "894da7a9b1cac89db94238c554bc7ebc4a5daf0e6809431e6164f8036412d1a9",
+      "expected_answer": "Replace the plan with “We finished and showed the poster yesterday.”",
+      "reason": "Kegiatan yang masih direncanakan tidak boleh dinyatakan selesai.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan soal ditulis dalam sepuluh konteks beragam per materi.",
+    "Pembacaan ulang mencakup rujukan pronomina, urutan, pengecualian, rencana/hasil, satu kunci dan pembahasan.",
+    "Pilihan diacak lalu kunci serta pembahasan dicocokkan ke sumber. Delapan gambar dibuka untuk pemeriksaan visual."
+  ],
+  "limits": [
+    "Pemeriksaan struktur dan jangkar terpilih tidak menjamin semua penafsiran semantik.",
+    "Label kesulitan editorial belum diuji empiris atau disamakan dengan kisi-kisi lomba tertentu.",
+    "Pilihan ganda menguji keputusan membaca/menulis serta respons dialog; praktik lisan, menyimak, dan tulisan bebas tetap diperlukan."
+  ]
+}

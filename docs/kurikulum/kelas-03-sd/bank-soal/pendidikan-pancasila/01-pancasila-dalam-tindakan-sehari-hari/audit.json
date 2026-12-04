@@ -1,0 +1,207 @@
+{
+  "title": "Pancasila dalam tindakan sehari-hari",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "B": 25,
+    "C": 25,
+    "D": 25,
+    "A": 25
+  },
+  "maximum_prompt_similarity": 0.6425,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "c3601b77bc0cfeb32a663825df1a0f59268001ef8aae2c66397b61ec84d36fbb",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca 100 stimulus, kunci, dan pembahasan serta seluruh 40 set opsi sulit; cocokkan Fase B dan semester 1. Memperbaiki jumlah awal 99 menjadi 100 dan menandai pengecoh terlalu jauh serta pola soal berulang."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: membaca ulang 40 set sulit setelah penulisan ulang substansial dan 60 set mudah/sedang. Memvariasikan bukti tandingan, pemutakhiran catatan, akses informasi, batas jadwal, dan pembagian peran; menyelaraskan pembahasan sesudah perubahan opsi."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: membaca ulang 100 pasangan kunci–pembahasan, memeriksa kondisi khusus dan opsi 24 butir, serta membaca ulang lengkap empat butir terakhir yang diperkuat (82,85,87,91). Mencocokkan seluruh 100 naskah ke CSV sesudah pengacakan; model terpisah memeriksa 19 persoalan numerik/logika yang dirinci dalam audit."
+    }
+  ],
+  "independent_models": {
+    "61": {
+      "result": 5,
+      "expected": 5
+    },
+    "62": {
+      "result": 10,
+      "expected": 10
+    },
+    "66": {
+      "result": 13,
+      "expected": 13
+    },
+    "68": {
+      "result": 8,
+      "expected": 8
+    },
+    "69": {
+      "result": 20,
+      "expected": 20
+    },
+    "70": {
+      "result": {
+        "received": 3,
+        "returned": 1,
+        "pending": 1
+      },
+      "expected": {
+        "received": 3,
+        "returned": 1,
+        "pending": 1
+      }
+    },
+    "71": {
+      "result": 2,
+      "expected": 2
+    },
+    "72": {
+      "result": 4,
+      "expected": 4
+    },
+    "77": {
+      "result": [
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "83": {
+      "result": [
+        40
+      ],
+      "expected": [
+        40
+      ]
+    },
+    "84": {
+      "result": [
+        [
+          "Rina",
+          "Nala",
+          "Beni",
+          "Tia"
+        ],
+        [
+          "Rina",
+          "Nala",
+          "Tia",
+          "Beni"
+        ]
+      ],
+      "expected": [
+        [
+          "Rina",
+          "Nala",
+          "Beni",
+          "Tia"
+        ],
+        [
+          "Rina",
+          "Nala",
+          "Tia",
+          "Beni"
+        ]
+      ]
+    },
+    "86": {
+      "result": [
+        4,
+        1,
+        1
+      ],
+      "expected": [
+        4,
+        1,
+        1
+      ]
+    },
+    "87": {
+      "result": 4,
+      "expected": 4
+    },
+    "89": {
+      "result": [
+        [
+          "label",
+          "wipe",
+          "water",
+          "sort"
+        ]
+      ],
+      "expected": [
+        [
+          "label",
+          "wipe",
+          "water",
+          "sort"
+        ]
+      ]
+    },
+    "90": {
+      "result": 2,
+      "expected": 2
+    },
+    "92": {
+      "result": [
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "method": "A: (4-1)-2=1; B: (5-2)-1=2; total3"
+    },
+    "93": {
+      "result": [
+        0
+      ],
+      "expected": [
+        0
+      ]
+    },
+    "97": {
+      "result": [
+        6,
+        7
+      ],
+      "expected": [
+        6,
+        7
+      ]
+    }
+  },
+  "source_csv_exact_matches": 100,
+  "model_checked_questions": 18,
+  "cross_audit_revisions": {
+    "75": "Batas tanggung jawab pengantar dan peninjauan syarat pemberi/penerima setelah kebutuhan baru muncul",
+    "79": "Bukti uji versi terbaru, dua kriteria yang bisa berubah setelah revisi",
+    "92": "Anak hadir, surat telah dipakai, persediaan kosong, dan kekurangan tiap kelompok",
+    "99": "Perubahan keadaan setelah penilaian; pengakuan unsur yang tetap baik dan pemeriksaan unsur yang berubah",
+    "76": "Yes diganti menjadi yang setuju"
+  }
+}

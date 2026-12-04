@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-25",
+  "status": "passed",
+  "subject": "logika-dan-berpikir-kritis",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "520c707005d3c2e6e8204d3482d970f2d134ec4f9e83b4f3af82adaf2af2e20c",
+  "alignment": "Struktur argumen, sanggahan pada alasan, representasi pendapat yang adil, dialog hormat dan revisi posisi sesuai bukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/07-etika-argumen-dan-dialog/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "mengubah usul",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "kesalahan lain",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "belum terbukti kurang",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "pilih Q",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "Q",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "jelaskan arti adil",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "belum; dua",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "P",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "expected": "P",
+      "reason": "P10/10 satisfies both minima and total20; Q15/5 fails discussion.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "case": 8,
+      "offset": 3,
+      "expected": "kini memenuhi seluruh syarat",
+      "reason": "Revised Q meets both constraints, unlike original.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "prompt_anchor": "keenam buku sudah berada di rak",
+      "expected": "belum",
+      "reason": "Diagram08:00 rackABC, tableDE, floorF.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "prompt_anchor": "Buku apa yang tampak di lantai",
+      "expected": "F",
+      "reason": "Same F on floor in both endpoint snapshots.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "prompt_anchor": "Bandingkan jumlah buku di rak",
+      "expected": "3 menjadi 4",
+      "reason": "RackABC becomesABDE, count+1.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "prompt_anchor": "SEMUA buku yang semula",
+      "expected": "C berpindah",
+      "reason": "CounterexampleC goes rack→table even though total rises3→4.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "prompt_anchor": "buku D/E",
+      "expected": "meja ke rak",
+      "reason": "Endpoints showDE relocation, not who or how many moves.",
+      "status": "passed"
+    },
+    {
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "prompt_anchor": "tidak pernah diangkat",
+      "expected": "belum",
+      "reason": "Endpoint equality forF cannot establish continuous immobility.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-6.json",
+  "editorial_findings_fixed": [
+    "Batas kedatangan hari paket diperjelas agar belum tiba sebelum tenggat tidak disamakan dengan terlambat.",
+    "Dua opsi pecahan setara dihindari pada hitungan responden: 8/14 menjadi satu-satunya pilihan nilai yang cocok.",
+    "Aturan ambilan merata pada dua soal dasar peluang dipertegas.",
+    "Dua pengecoh pecahan 1/2 dan2/4 yang senilai pada satu soal diganti agar tidak menjadi pilihan berulang.",
+    "Kasus tim dua orang diberi larangan pasangan C–D sehingga mengembangkan dasar pencacahan kelas5, bukan mengulang pertanyaan dasar enam pasangan.",
+    "Ringkasan pilihan klaim semua lengkap gugur diperjelas agar tidak terbaca seluruh bukti gugur.",
+    "117 pilihan benar baru diringkas; pilihan yang terlalu padat kemudian diperhalus kembali pada 38 butir. Dua salinan tambahan pada kasus jawaban unik diperjelas."
+  ],
+  "source_review_limits": "390 dasar dipilih dari paket logika kelas5 yang telah terkurasi. Pemilihan topik, prompt, opsi, kunci, penjelasan, ID dan versi diikat ke sumber; pembacaan ulang dilakukan terarah terutama pada pencacahan, statistik dan6butir bergambar. Tidak mengklaim kurasi manual penuh baru seluruh opsi390dasar.",
+  "limits": [
+    "Jalur pengayaan lintas mata pelajaran Project Pintar, bukan mapel Logika wajib nasional atau daftar bab pemerintah.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau seleksi olimpiade tertentu;320butir sulit baru berbagi64konteks.",
+    "Pencacahan, pecahan peluang, nilai tengah dan rentang memakai model kecil serta definisi yang dinyatakan, tanpa klaim semua merupakan bab wajib kelas6.",
+    "Hubungan, sebab, aturan dan algoritma rekomendasi dibatasi oleh kasus rekaan yang diberikan; bukan klaim faktual tentang semua layanan atau dampak kesehatan.",
+    "Sanggahan menilai alasan, versi dan bukti; penilaian moral atau pribadi tidak dijadikan pengganti kriteria soal.",
+    "Pilihan ganda melengkapi diskusi, eksperimen aman, benda konkret dan proyek; pemeriksaan tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/07-etika-argumen-dan-dialog/gambar/002-1.png",
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "name": "002-1.png",
+      "sha256": "aed387643e80f8b04c296e9925ee86ccd85cd098a2bf6f26e173c6a8dc72fd55"
+    },
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/07-etika-argumen-dan-dialog/gambar/isi-usul-dan-tanggapan.png",
+      "subject": "logika-dan-berpikir-kritis",
+      "material": 7,
+      "name": "isi-usul-dan-tanggapan.png",
+      "sha256": "d09f676f6ec8fa13f668d816b349b47bc32354f770bd11f1cecf9e7afa664406"
+    }
+  ]
+}

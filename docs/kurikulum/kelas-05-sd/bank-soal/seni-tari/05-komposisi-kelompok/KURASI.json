@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "c081ea4b173ec883d1015c2115a6794a2430f63da61ab5e8e7afcd30567e00c6",
+  "alignment": "Komposisi kelompok: desain kelompok, peran, pola, arah hadap/perjalanan, pergiliran motif, fokus dan penyesuaian ruang.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-tari/05-komposisi-kelompok/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "6ca051e64af6ebc091512ef564682dcbc0d73e21af8cd38d7f4d955c45838b0a",
+      "expected_answer": "dua tanda depan dan empat tanda pendukung",
+      "reason": "Enamanggota dibagi2+4, tiaporangsatu tempat.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "67396a1ad7413c0d3d0397992add3ee170bd5fdff5e1ca487c2422d4e0d5c118",
+      "expected_answer": "kanan pengamat",
+      "reason": "Berhadapan tanpa cermin, acuankiritubuh berlawanan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "8fdcfaea5e08b3af15656e739f1f1dea107b134a6ac4aa1d1692bc15a98ecde8",
+      "expected_answer": "4–9",
+      "reason": "Motif6hitungan; Qmulai3 sesudahP1 yaitu4, berakhir9.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "0fb5c88902258f5a1c2c8057ae05d9fe81f259ccac5beef2f5bd4c83176c4f66",
+      "expected_answer": "4–6",
+      "reason": "P1–6∩Q4–9=4–6.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "e7a2134d233b952228f9f1099fac91d63297cefde76adc871d13933bcc86274e",
+      "expected_answer": "A–B–A, empat belas hitungan",
+      "reason": "4+6+4=14.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "bd5e6fed9d48b1c07f1809907e14b254241e1bdfd39e8bec0190bd02c6294213",
+      "expected_answer": "A terakhir",
+      "reason": "Aawal1–4 B5–10 Akembali11.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "1d3fc35ba9bb50fbbb370caf9cb2458426dda6a999d9bb12a25df4801d3443ee",
+      "expected_answer": "A4",
+      "reason": "C2→A2→A4, belakang2baris kanan2kolom menurutpenonton.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai gerak/makna, tradisi, kendali, iringan, komposisi, properti/kostum, pentas serta ulasan tari sesuai materi.",
+    "Dua belas gambar berbeda dibuka; label, arah, jangkauan, rentang waktu, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan gerak, model ruang, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Teknik gerak aman dan properti/kostum ditulis baru seluruhnya agar cakupan sesuai.",
+    "Satu soal dasar properti yang semula menyebut model tadi dilengkapi seluruh datanya agar mandiri.",
+    "Rentang waktu, motif bergiliran, dan rute baru dibedakan dari model dasar sumber untuk menghindari pengulangan butir.",
+    "Acuan penonton, arah tubuh versus perjalanan, serta ruang pusat versus sapuan dijelaskan.",
+    "Model titik dan petak dibatasi sebagai skema penalaran, bukan jaminan keselamatan atau ukuran universal."
+  ],
+  "limits": [
+    "Paket bukan 800 butir baru: 360 dasar memakai ID bersama dengan isi tetap.",
+    "Model terpilih dan integritas tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar lomba tertentu.",
+    "Soal tertulis tidak menggantikan praktik menari, pendampingan, refleksi dan penilaian proses."
+  ]
+}

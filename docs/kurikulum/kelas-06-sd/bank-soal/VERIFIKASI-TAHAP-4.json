@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "date": "2026-11-24",
+  "materials": 8,
+  "questions": 800,
+  "new": 380,
+  "shared": 420,
+  "csv_review_curation_receipt_hashes_match": 8,
+  "readable_blocks_match": 800,
+  "local_markdown_links_valid": 1301,
+  "only_authorized_progress_rows_changed": 8,
+  "prior_progress_document_preserved": true,
+  "php_importer_and_snapshot_syntax_valid": true,
+  "prior_stage_reports_preserved": true,
+  "native_preflight_checks": 8,
+  "native_readback_exact_matches": 800,
+  "python_syntax_files": 11,
+  "errors": [],
+  "materials_verified": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "number": 1,
+      "csv_sha256": "c5a6023892a0c64cb87e4c69dbc60151e087ad2e7d98c15844fae481af71b825",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "number": 2,
+      "csv_sha256": "b315a9a4d92978f410b7e92f6d20b5e1363cb7c7bda847a7fcb703d972cc92d4",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "number": 3,
+      "csv_sha256": "2d098f3bc12c7c85e54531fb51e2e2217a17f7f5413a57b17648fe5e6ebf4050",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "number": 4,
+      "csv_sha256": "88c7e10c15074b785e39de233fa6073def4ecaea50cf7fd167f264cf99fb734d",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "number": 5,
+      "csv_sha256": "87b193e2eaf51b6a69199a0abef10a219ac2fa62b65e42c339b447243c408b5a",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "number": 6,
+      "csv_sha256": "ecd785bb9e451cb9e2fbd76cdf0e6b19cbc6a8f7f64e23c757a93bb32696b9d5",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "number": 7,
+      "csv_sha256": "ba5fd0196fcae106dd568710fdb93d3b709737c7676aef602d8a167f5bead62c",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "number": 8,
+      "csv_sha256": "84e9beecdfa3f417f7f1675a1944eb377539946a78f04c50ee6e41ba75143cb3",
+      "status": "passed"
+    }
+  ],
+  "limits": [
+    "File integrity and readback support curation; they are not an exhaustive interface or real-user calibration test."
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "f4447eae35521aff047948b73e797dd7902aadd939ac07d5c0d8724ae7d373a2",
+  "alignment": "Pengukuran, satuan, kondisi awal, variabel pembanding, ulangan, resolusi, bias alat dan batas ketidakpastian.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "26d232caef4cbd75ab3464c8509af0314a7e6a28374dc586583126c9bc7defa7",
+      "expected_answer": "P 8,5 cm; Q 8,2 cm",
+      "reason": "Hitung selisih ujung, bukan bacaan akhir.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "6e397322cff77c7970cbb18f75882a652b1c48243a88f59f2e0aff19d253c76f",
+      "expected_answer": "25 °C",
+      "reason": "Bacaan27 terlalu tinggi2 menurut dua acuan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "8da5a0e92947a074b8f755ac8ec7fe424edb872d152b82ff0d6c1fae44565aeb",
+      "expected_answer": "belum, rentang kemungkinan keduanya bertumpang tindih",
+      "reason": "P10,5 dan Q10,3 memberi urutan berlawanan dengan batas atas.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "ef99bdeaf1ac068c62b4093b9a66a63bf6bc3dc770301c3f8567401a162c2161",
+      "expected_answer": "40 detik",
+      "reason": "Mean40,42,38 adalah40 untuk20 tetes.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "f7c688fba5cd4d085ee82273051e5e2b5353279c4bb27f8702af1c231b0225b4",
+      "expected_answer": "suhu dan aliran udara juga berbeda",
+      "reason": "Tiga faktor berubah, belum khusus penutup.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "848f744d498bce2675ffa87033ae8ae630c8ba0d122ac3a2d1f2289c366e56ae",
+      "expected_answer": "lima daun A berasal dari satu tanaman saja",
+      "reason": "Unit daun dan tanaman dibedakan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "050d1c80c646b798b521ac30ea34673a4cd6944f774615ef0e430972a400668f",
+      "expected_answer": "Y membedakan langkah bacaan lebih kecil",
+      "reason": "Resolusi bukan jaminan akurasi.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "7a6571f11e2b00158052084df9716acc5824c3f9bd911bdd11338da7707e7608",
+      "expected_answer": "15 mL",
+      "reason": "Volume terpindah63−48 dengan semua kondisi batu dipenuhi.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "c3bc43189982fd8d2683ea7e5dbdaa92805c263c115640c6b0948016e9df4e0d",
+      "expected_answer": "P lebih panjang 0,3 cm",
+      "reason": "Selisih dua panjang hasil koreksi titik awal.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "220c51097521aae282340cda8e4109da45a18b895e2a43eb17964b706af75496",
+      "expected_answer": "9,5 cm",
+      "reason": "Titikawal1 ditambah panjang8,5.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "7bc496f3188e632bc089ee47034a83b522621a9f93adc8a0b214e87352e90404",
+      "expected_answer": "tetap 4 °C",
+      "reason": "Koreksi konstan sama tidak mengubah selisih.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "17bed08cf2158a5fa5e333af8ef4bfcbaec17f29e3727528cd74faf48d019d8a",
+      "expected_answer": "Q lebih panjang pada seluruh kemungkinan baru",
+      "reason": "MinimumQlebihbesar maksimumP.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "8612cd69ab9ee70514cb8359acb93a29d0a61cb886d851f5d0de53ebf595a733",
+      "expected_answer": "2 detik",
+      "reason": "Total120detikuntuk60tetes.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Kandidat dasar dipilih dari IPAS dan pengayaan sains kelas4 menurut kesesuaian materi;307 butir bersama dipertahankan tanpa perubahan.",
+    "493 butir baru ditinjau saat penulisan dan kurasi; syarat model, fungsi organ, bahan versus energi, lintasan, sifat bahan dan batas simpulan diperiksa.",
+    "Dua belas gambar berbeda dibuka dan dicocokkan dengan angka, label, arah serta kunci.",
+    "Seluruh800 butir ekspor diikat ke sumber;105 pemeriksaan terarah dan31 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Enam belas kandidat lama dengan salah ketik P ada pada soal atau pembahasan dikeluarkan dan diganti baru, tanpa mengubah butir bersama.",
+    "Unit fotosintesis serta cahaya/bunyi seluruhnya baru; dasar sistem organ dibatasi23 butir agar tidak didominasi pengenalan indra.",
+    "Satu dasar awan yang promptnya sudah ada pada bank kelas5 dikeluarkan dan diganti butir tentang alat ukur cuaca.",
+    "Spasi kata, angka dan satuan diperbaiki; pengecoh yang hanya menyinggung nama atau warna tak relevan diganti kekeliruan konsep yang berkaitan.",
+    "Satuan bunyi linear simulasi dibedakan dari desibel; lintasan gema pergi-pulang dibedakan dari jarak dinding.",
+    "Batas sistem massa/energi, kapasitas larut rekaan, syarat batu terendam dan model bayangan diberikan eksplisit."
+  ],
+  "limits": [
+    "307 dasar memakai ID bersama, bukan800 butir baru.",
+    "Pengayaan aplikasi melengkapi IPAS; sumber internasional tidak dianggap penetapan jenjang kurikulum Indonesia.",
+    "Kesulitan editorial belum dikalibrasi pada peserta atau kisi-kisi olimpiade tertentu.",
+    "Data rekaan, model sederhana dan gambar memiliki batas yang disebut; angka bukan diagnosis atau petunjuk menguji diri hingga tidak nyaman.",
+    "Praktik aman, investigasi dan penilaian proses tetap diperlukan.",
+    "Integritas ekspor serta model terpilih tidak membuktikan ketiadaan mutlak semua kesalahan semantik atau bahwa semua antarmuka telah diuji."
+  ]
+}

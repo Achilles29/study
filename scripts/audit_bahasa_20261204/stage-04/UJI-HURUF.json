@@ -1,0 +1,369 @@
+{
+  "status": "passed",
+  "selected_reference_checks": 60,
+  "all40_hard_questions_included": true,
+  "plan_sha256": "8b865478050f35a1c21c27b02ac48f1adf6f7fd5d6c67b270f0790aefe4b9296",
+  "checks": [
+    {
+      "number": 1,
+      "expected": "t",
+      "derivation": "Leftmost character",
+      "status": "passed"
+    },
+    {
+      "number": 2,
+      "expected": "n",
+      "derivation": "Last character",
+      "status": "passed"
+    },
+    {
+      "number": 4,
+      "expected": "p",
+      "derivation": "Repeated non-i letter",
+      "status": "passed"
+    },
+    {
+      "number": 8,
+      "expected": "o",
+      "derivation": "Character between r and t",
+      "status": "passed"
+    },
+    {
+      "number": 9,
+      "expected": "k",
+      "derivation": "Missing third character",
+      "status": "passed"
+    },
+    {
+      "number": 14,
+      "expected": "tiga",
+      "derivation": "Count letters",
+      "status": "passed"
+    },
+    {
+      "number": 20,
+      "expected": "u",
+      "derivation": "Second letter",
+      "status": "passed"
+    },
+    {
+      "number": 29,
+      "expected": "i lalu a",
+      "derivation": "Vowel extraction: ia",
+      "status": "passed"
+    },
+    {
+      "number": 32,
+      "expected": "pa",
+      "derivation": "pa = pa",
+      "status": "passed"
+    },
+    {
+      "number": 36,
+      "expected": "ketiga",
+      "derivation": "Mismatch indexes [3]",
+      "status": "passed"
+    },
+    {
+      "number": 38,
+      "expected": "tali",
+      "derivation": "Length relative to tas",
+      "status": "passed"
+    },
+    {
+      "number": 39,
+      "expected": "gula",
+      "derivation": "gula",
+      "status": "passed"
+    },
+    {
+      "number": 40,
+      "expected": "buku",
+      "derivation": "Both vowel positions",
+      "status": "passed"
+    },
+    {
+      "number": 41,
+      "expected": "tama",
+      "derivation": "Delete last letter",
+      "status": "passed"
+    },
+    {
+      "number": 50,
+      "expected": "tiga",
+      "derivation": "kelapa split into CV pairs: ['ke', 'la', 'pa']",
+      "status": "passed"
+    },
+    {
+      "number": 51,
+      "expected": "k",
+      "derivation": "kakak count: Counter({'k': 3, 'a': 2})",
+      "status": "passed"
+    },
+    {
+      "number": 53,
+      "expected": "u dan e",
+      "derivation": "u dan e",
+      "status": "passed"
+    },
+    {
+      "number": 54,
+      "expected": "biru",
+      "derivation": "All three positions",
+      "status": "passed"
+    },
+    {
+      "number": 58,
+      "expected": "atam",
+      "derivation": "Reverse characters",
+      "status": "passed"
+    },
+    {
+      "number": 60,
+      "expected": "dua",
+      "derivation": "buku split into CV pairs: ['bu', 'ku']",
+      "status": "passed"
+    },
+    {
+      "number": 61,
+      "expected": "palu",
+      "derivation": "Sequential letter substitutions",
+      "status": "passed"
+    },
+    {
+      "number": 62,
+      "expected": "kayu",
+      "derivation": "Initial syllable and last letter",
+      "status": "passed"
+    },
+    {
+      "number": 63,
+      "expected": "jari",
+      "derivation": "Two substitutions with intermediate tari",
+      "status": "passed"
+    },
+    {
+      "number": 64,
+      "expected": "lagu, gula",
+      "derivation": "la+gu and gu+la; semantic music/sweetener read separately",
+      "status": "passed"
+    },
+    {
+      "number": 65,
+      "expected": "kata",
+      "derivation": "Delete l, replace third p with t",
+      "status": "passed"
+    },
+    {
+      "number": 66,
+      "expected": "u dan u",
+      "derivation": "Missing letters ['u', 'u']",
+      "status": "passed"
+    },
+    {
+      "number": 67,
+      "expected": "bola",
+      "derivation": "Select only failing word",
+      "status": "passed"
+    },
+    {
+      "number": 68,
+      "expected": "paku dan kuku",
+      "derivation": "Different initial CV and same final CV",
+      "status": "passed"
+    },
+    {
+      "number": 69,
+      "expected": "a menjadi o dan u menjadi i",
+      "derivation": "ratu→roti differences: [('a', 'o'), ('u', 'i')]",
+      "status": "passed"
+    },
+    {
+      "number": 70,
+      "expected": "mengganti a menjadi i",
+      "derivation": "pita→kita changes only index0; preserve last a",
+      "status": "passed"
+    },
+    {
+      "number": 71,
+      "expected": "pa",
+      "derivation": "Common initial CV: paku[:2] == palu[:2]",
+      "status": "passed"
+    },
+    {
+      "number": 72,
+      "expected": "Tukar s dan a menjadi upas.",
+      "derivation": "Reverse sapu=upas; corrected original draft error",
+      "status": "passed"
+    },
+    {
+      "number": 73,
+      "expected": "paku → palu → malu",
+      "derivation": "Every adjacent step has Hamming distance1",
+      "status": "passed"
+    },
+    {
+      "number": 74,
+      "expected": "baka",
+      "derivation": "Change first k then remove last k",
+      "status": "passed"
+    },
+    {
+      "number": 75,
+      "expected": "mata",
+      "derivation": "Exact multiset of available letters",
+      "status": "passed"
+    },
+    {
+      "number": 76,
+      "expected": "turun",
+      "derivation": "Two u letters and final n",
+      "status": "passed"
+    },
+    {
+      "number": 77,
+      "expected": "lagu",
+      "derivation": "Swap CV syllables",
+      "status": "passed"
+    },
+    {
+      "number": 78,
+      "expected": "tali",
+      "derivation": "Last i but final syllable not pi",
+      "status": "passed"
+    },
+    {
+      "number": 79,
+      "expected": "paku dan kaki",
+      "derivation": "Two outside differences, middle letters same",
+      "status": "passed"
+    },
+    {
+      "number": 80,
+      "expected": "satu dan bata",
+      "derivation": "Apply each change to its own original copy",
+      "status": "passed"
+    },
+    {
+      "number": 81,
+      "expected": "malu",
+      "derivation": "Reverse initial-letter change",
+      "status": "passed"
+    },
+    {
+      "number": 82,
+      "expected": "apa",
+      "derivation": "Remove first and last characters",
+      "status": "passed"
+    },
+    {
+      "number": 83,
+      "expected": "bu lalu ku",
+      "derivation": "CV parts of buku",
+      "status": "passed"
+    },
+    {
+      "number": 84,
+      "expected": "kedua dan keempat",
+      "derivation": "Different indexes: [2, 4]",
+      "status": "passed"
+    },
+    {
+      "number": 85,
+      "expected": "k",
+      "derivation": "Multiset excess",
+      "status": "passed"
+    },
+    {
+      "number": 86,
+      "expected": "suku",
+      "derivation": "Sequential substitutions: paku→saku→suku",
+      "status": "passed"
+    },
+    {
+      "number": 87,
+      "expected": "Ri lalu ta",
+      "derivation": "Rita split Ri-ta; letter case preserved",
+      "status": "passed"
+    },
+    {
+      "number": 88,
+      "expected": "satu",
+      "derivation": "First/last same, third t",
+      "status": "passed"
+    },
+    {
+      "number": 89,
+      "expected": "sai",
+      "derivation": "Insert initial s then remove p",
+      "status": "passed"
+    },
+    {
+      "number": 90,
+      "expected": "diawali pa dan huruf ketiganya k",
+      "derivation": "Only paku in palu/paku/padi/pita passes initial pa and third k",
+      "status": "passed"
+    },
+    {
+      "number": 91,
+      "expected": "topi",
+      "derivation": "Two syllable constraints",
+      "status": "passed"
+    },
+    {
+      "number": 92,
+      "expected": "pa-ke-la",
+      "derivation": "Rotate last syllable of ke-la-pa to front",
+      "status": "passed"
+    },
+    {
+      "number": 93,
+      "expected": "Ia juga mengganti u terakhir menjadi a.",
+      "derivation": "Expected batu→satu; sata differs only at last character",
+      "status": "passed"
+    },
+    {
+      "number": 94,
+      "expected": "madu",
+      "derivation": "Reverse both substitutions, verify operands exist",
+      "status": "passed"
+    },
+    {
+      "number": 95,
+      "expected": "a lalu u",
+      "derivation": "sapu vowel extraction; cleaning-tool meaning read separately",
+      "status": "passed"
+    },
+    {
+      "number": 96,
+      "expected": "Rini menukar u dan a; Seno mengganti d dengan t.",
+      "derivation": "swap(kuda,1,3)=kadu; kuda.replace(d,t)=kuta",
+      "status": "passed"
+    },
+    {
+      "number": 97,
+      "expected": "paku",
+      "derivation": "Apply both elimination predicates",
+      "status": "passed"
+    },
+    {
+      "number": 98,
+      "expected": "upas dan pusa",
+      "derivation": "Reverse characters vs swap syllables",
+      "status": "passed"
+    },
+    {
+      "number": 99,
+      "expected": "huruf ketiga",
+      "derivation": "Changed indexes [[3], [3]]",
+      "status": "passed"
+    },
+    {
+      "number": 100,
+      "expected": "paku → palu → lupa",
+      "derivation": "Change k to l then swap CV syllables",
+      "status": "passed"
+    }
+  ],
+  "limits": "String/constraint solutions do not replace semantic, age, natural-language, or vocabulary review."
+}

@@ -1,0 +1,25 @@
+{
+  "topic": "Rangkaian gerak pendek",
+  "semester": "Semester 2",
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "susah": 40
+  },
+  "unique_prompts": 100,
+  "images_referenced": [
+    "07-kartu-urutan.png",
+    "07-pola-ulang.png"
+  ],
+  "csv_sha256": "9358b1888c050790dfb2d1343aeea20e4fcf763779fbfd5e4ac3c1068f8b613e",
+  "checks": {
+    "required_fields_complete": true,
+    "four_distinct_options": true,
+    "answer_key_matches_item_specific_correct_option": true,
+    "hard_answers_unique": true,
+    "hard_explanations_unique": true,
+    "hard_question_endings_unique": true,
+    "curriculum_slug_grade_tier": true
+  }
+}

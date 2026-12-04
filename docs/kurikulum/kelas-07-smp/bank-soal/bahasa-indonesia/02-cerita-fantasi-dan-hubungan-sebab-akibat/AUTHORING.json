@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nApa yang dipinjam Nara dari penjaga?",
+    "answer": "lentera.",
+    "wrong": [
+      "peta.",
+      "sepatu.",
+      "jembatan."
+    ],
+    "explanation": "Teks menyebut lentera milik penjaga yang belum dikembalikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 2,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nKapan jembatan kabut muncul menurut aturan cerita?",
+    "answer": "setiap senja ketika syarat janji terpenuhi.",
+    "wrong": [
+      "setiap pagi tanpa syarat.",
+      "ketika peta dibuka di sungai.",
+      "setelah penjaga meninggalkan tempat."
+    ],
+    "explanation": "Senja merupakan waktu munculnya, dengan syarat menyebut janji yang sudah ditepati.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 3,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nBenda apa yang dibawa Nara sejak datang?",
+    "answer": "peta.",
+    "wrong": [
+      "perahu.",
+      "tongkat.",
+      "buku penjaga."
+    ],
+    "explanation": "Nara datang membawa peta sebelum jembatan terlihat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 4,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nBerapa lama waktu yang dapat dipinjam warga?",
+    "answer": "lima menit.",
+    "wrong": [
+      "lima jam.",
+      "satu hari.",
+      "satu minggu."
+    ],
+    "explanation": "Aturan kota menyebut pinjaman lima menit dari hari esok.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 13,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nUntuk apa Bimo memakai pinjaman waktunya?",
+    "answer": "menolong teman menyelesaikan payung.",
+    "wrong": [
+      "memperbaiki jam lapangan.",
+      "mengecat semua rumah.",
+      "mendahului perlombaan kemarin."
+    ],
+    "explanation": "Tujuan pinjaman dinyatakan langsung dalam kalimat tentang payung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 14,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nTanda utang waktu jatuh tempo ialah …",
+    "answer": "telapak tangan berkilau.",
+    "wrong": [
+      "langit berubah hitam.",
+      "payung menghilang.",
+      "pasir berhenti jatuh."
+    ],
+    "explanation": "Kilau telapak tangan diberi arti sebagai tanda utang jatuh tempo.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 15,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nApa yang tumbuh pada pohon perpustakaan?",
+    "answer": "daun.",
+    "wrong": [
+      "batu.",
+      "jam.",
+      "perahu."
+    ],
+    "explanation": "Pohon menghasilkan daun menurut aturan cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 24,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nApa yang belum dibaca Sela?",
+    "answer": "halaman akhir.",
+    "wrong": [
+      "judul buku.",
+      "seluruh sampul.",
+      "catatan peminjaman."
+    ],
+    "explanation": "Sela mengaku belum membaca halaman akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 25,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nKapan Sela berniat membaca sisanya?",
+    "answer": "besok.",
+    "wrong": [
+      "kemarin.",
+      "tahun lalu.",
+      "sebelum buku dibuat."
+    ],
+    "explanation": "Ucapan terakhir Sela menyebut besok.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 26,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nDi mana kereta seharusnya berhenti?",
+    "answer": "peron.",
+    "wrong": [
+      "menara air.",
+      "kebun sekolah.",
+      "ruang bawah tanah."
+    ],
+    "explanation": "Aturan cerita menyebut peron dengan lampu yang dinyalakan bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 35,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nSiapa yang membantu Rumi?",
+    "answer": "penjaga.",
+    "wrong": [
+      "masinis tanpa nama.",
+      "anak penjaga.",
+      "penjual tiket."
+    ],
+    "explanation": "Rumi mengajak penjaga untuk menekan tombol bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 36,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nApa yang dititipkan penjaga?",
+    "answer": "pesan untuk anaknya.",
+    "wrong": [
+      "peta bawah laut.",
+      "kunci istana.",
+      "payung bintang."
+    ],
+    "explanation": "Penitipan pesan dinyatakan pada akhir cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 37,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nApa benda yang dibawa bayangan Lila?",
+    "answer": "pensil.",
+    "wrong": [
+      "jangkar.",
+      "dayung.",
+      "lentera."
+    ],
+    "explanation": "Pensil disebut saat bayangan melangkah keluar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 46,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nApa keinginan yang akhirnya diakui Lila?",
+    "answer": "menggambar peta.",
+    "wrong": [
+      "mengemudikan kapal.",
+      "menjaga pelabuhan.",
+      "menjual kaca."
+    ],
+    "explanation": "Pengakuan kedua membedakan menggambar peta dari menjadi pengemudi kapal.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 47,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nBagian wilayah yang mereka tandai ialah …",
+    "answer": "teluk tanpa nama.",
+    "wrong": [
+      "gunung berapi aktif.",
+      "sungai bawah tanah.",
+      "jalan menuju kota."
+    ],
+    "explanation": "Kalimat akhir menyebut teluk yang belum diberi nama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 48,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nBerapa kalimat yang dapat disampaikan sumur?",
+    "answer": "satu kalimat.",
+    "wrong": [
+      "dua paragraf.",
+      "tiga kalimat.",
+      "seluruh halaman."
+    ],
+    "explanation": "Aturan sumur membatasi pesan yang sampai menjadi satu kalimat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 57,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nKabar penting yang hendak dikirim Arga ialah …",
+    "answer": "jembatan utara putus.",
+    "wrong": [
+      "pasar dibuka lebih pagi.",
+      "bukit ditutup selamanya.",
+      "rombongan kehilangan peta."
+    ],
+    "explanation": "Kabar jembatan putus disebut dalam pesan awal dan pesan perbaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 58,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nJalur mana yang digunakan rombongan?",
+    "answer": "jalan bukit.",
+    "wrong": [
+      "jembatan utara.",
+      "dasar sumur.",
+      "jalan bawah laut."
+    ],
+    "explanation": "Akhir cerita menyebut mereka datang melalui bukit.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 59,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nDi mana kisah berlangsung?",
+    "answer": "bengkel awan.",
+    "wrong": [
+      "perpustakaan batu.",
+      "pasar malam.",
+      "kota bawah tanah."
+    ],
+    "explanation": "Latar tempat disebut pada awal cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 68,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nApa tindakan Juna setelah simpul dibuat teman-temannya?",
+    "answer": "membuka dan mengikat semuanya sendiri.",
+    "wrong": [
+      "menambah empat sayap.",
+      "mengecat langit.",
+      "mengembalikan kayu ke toko."
+    ],
+    "explanation": "Tindakan itu dinyatakan sebelum layang-layang jatuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 69,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nApa yang ditulis pada ekor layang-layang?",
+    "answer": "keempat nama.",
+    "wrong": [
+      "harga bahan.",
+      "jadwal hujan.",
+      "peta sungai."
+    ],
+    "explanation": "Akhir cerita menyebut penulisan empat nama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 70,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nTerbuat dari apa burung dalam cerita?",
+    "answer": "tembaga.",
+    "wrong": [
+      "kertas.",
+      "kaca.",
+      "kayu."
+    ],
+    "explanation": "Bahan burung disebut sebagai tembaga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 79,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nPertanyaan pertama Mira menanyakan …",
+    "answer": "lokasi penyimpanan kunci.",
+    "wrong": [
+      "nama penjaga menara.",
+      "warna taman.",
+      "waktu burung dibuat."
+    ],
+    "explanation": "Mira mula-mula bertanya di mana kunci disimpan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 80,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nTempat yang mendapat jawaban ya ialah …",
+    "answer": "rumah penjaga.",
+    "wrong": [
+      "menara.",
+      "pasar.",
+      "tepi sungai."
+    ],
+    "explanation": "Burung menjawab ya ketika ditanya tentang rumah penjaga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 81,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nBerapa lagu berbeda yang ditemukan Kira?",
+    "answer": "tiga.",
+    "wrong": [
+      "satu.",
+      "dua.",
+      "empat."
+    ],
+    "explanation": "Buku lama memuat tiga lagu berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 90,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nDari mana Kira mendapatkan lagu?",
+    "answer": "buku lama.",
+    "wrong": [
+      "pesan di pasir.",
+      "radio rusak.",
+      "peta gua."
+    ],
+    "explanation": "Teks menyebut buku lama sebagai sumber lagu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 91,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nKapan hujan mulai turun?",
+    "answer": "setelah lagu ketiga selesai.",
+    "wrong": [
+      "sebelum semua warga berkumpul.",
+      "ketika buku belum dibuka.",
+      "sebelum kelompok pertama bernyanyi."
+    ],
+    "explanation": "Waktu turunnya hujan dinyatakan pada akhir cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 92,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nBenda pertama yang diletakkan Tio ialah …",
+    "answer": "batu berkilau.",
+    "wrong": [
+      "payung.",
+      "bangku.",
+      "kunci."
+    ],
+    "explanation": "Batu diletakkan sebelum diganti dengan payung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 101,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nKeadaan cuaca saat Tio mengganti benda ialah …",
+    "answer": "gerimis.",
+    "wrong": [
+      "badai pasir.",
+      "panas terik.",
+      "salju lebat."
+    ],
+    "explanation": "Gerimis mulai turun ketika Tio meletakkan payung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 102,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nDi mana payung lain terlihat?",
+    "answer": "bangku di sebelah dalam.",
+    "wrong": [
+      "atap menara.",
+      "dasar sungai.",
+      "kantong Tio."
+    ],
+    "explanation": "Lokasi payung kedua disebut jelas pada akhir cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 103,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nBagian yang paling jelas merupakan unsur fantasi ialah …",
+    "answer": "kabut memadat menjadi jembatan karena janji ditepati.",
+    "wrong": [
+      "Nara meminjam sebuah lentera.",
+      "penjaga memiliki barang pribadi.",
+      "seseorang berjalan saat senja."
+    ],
+    "explanation": "Kabut yang bereaksi terhadap pemenuhan janji dan menjadi pijakan melampaui peristiwa biasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 5,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nMengapa usaha pertama Nara gagal?",
+    "answer": "Ada janji pengembalian lentera yang belum ditepati.",
+    "wrong": [
+      "Petanya robek menjadi dua.",
+      "Penjaga menutup gerbang batu.",
+      "Senja belum pernah terjadi."
+    ],
+    "explanation": "Kegagalan dihubungkan dengan ingatan Nara tentang janji yang belum ditunaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 6,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nUrutan yang tepat ialah …",
+    "answer": "datang, teringat janji, mengembalikan lentera, menyeberang.",
+    "wrong": [
+      "mengembalikan lentera, menyeberang, lalu pertama kali datang.",
+      "menyeberang, membuka peta, kemudian meminjam lentera.",
+      "menemukan jembatan, menghilangkan lentera, lalu pulang."
+    ],
+    "explanation": "Urutan mengikuti perubahan tindakan Nara dalam teks.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 7,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nKonflik utama pada hari kedua adalah …",
+    "answer": "keinginan segera berlomba berbenturan dengan kewajiban mengembalikan waktu.",
+    "wrong": [
+      "Bimo tidak menemukan teman yang meminjamkan payung.",
+      "warga kehilangan seluruh jam pasir.",
+      "barisan peserta tidak mempunyai garis akhir."
+    ],
+    "explanation": "Utang harus dibayar tepat ketika Bimo ingin mengikuti lomba.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 16,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nCara Bimo menyelesaikan konflik ialah …",
+    "answer": "berhenti sementara lalu kembali mengikuti barisan.",
+    "wrong": [
+      "meminjam waktu tanpa batas.",
+      "menyembunyikan payung temannya.",
+      "meminta peserta lain berhenti selamanya."
+    ],
+    "explanation": "Bimo memenuhi kewajiban jeda, lalu menerima posisi belakang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 17,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nSudut pandang cerita menggunakan …",
+    "answer": "orang ketiga dengan menyebut Bimo sebagai ia.",
+    "wrong": [
+      "orang pertama tokoh utama dengan kata aku.",
+      "orang kedua yang memerintah kamu.",
+      "catatan langsung semua warga dengan kata kami."
+    ],
+    "explanation": "Pencerita menyebut nama Bimo dan kata ia, bukan berbicara sebagai aku.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 18,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nTindakan yang memicu daun menggulung ialah …",
+    "answer": "menambah isi cerita agar tampak hebat.",
+    "wrong": [
+      "mengakui batas bacaan.",
+      "membaca kembali halaman akhir.",
+      "menunda jawaban yang belum diketahui."
+    ],
+    "explanation": "Aturan menyatakan tambahan yang tidak jujur membuat daun menggulung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 27,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nJawaban Sela menunjukkan sikap …",
+    "answer": "terbuka mengenai hal yang belum diketahuinya.",
+    "wrong": [
+      "menganggap menebak selalu sama dengan membaca.",
+      "marah karena temannya bertanya.",
+      "ingin menyembunyikan semua buku."
+    ],
+    "explanation": "Ia menyatakan keterbatasannya dan memilih membaca bagian yang belum selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 28,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nUnsur ajaib dikaitkan terutama dengan …",
+    "answer": "kejujuran penceritaan isi buku.",
+    "wrong": [
+      "warna sampul buku.",
+      "jumlah kursi perpustakaan.",
+      "kecepatan berjalan pembaca."
+    ],
+    "explanation": "Reaksi daun ditentukan oleh kejujuran isi cerita.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 29,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nMengapa usaha menekan tombol bergantian gagal?",
+    "answer": "Dua orang harus menekan pada saat yang sama.",
+    "wrong": [
+      "Tombol tidak terhubung dengan lampu.",
+      "Kereta tidak pernah melewati peron.",
+      "Rumi membawa pesan yang salah."
+    ],
+    "explanation": "Aturan menggabungkan jumlah pelaku dan waktu tindakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 38,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nPerubahan utama tindakan Rumi ialah …",
+    "answer": "dari mencoba sendiri menjadi mengajak bekerja sama.",
+    "wrong": [
+      "dari membaca menjadi menulis tiket.",
+      "dari menjaga peron menjadi meninggalkannya selamanya.",
+      "dari menolong penjaga menjadi mengusirnya."
+    ],
+    "explanation": "Penyelesaian terjadi ketika Rumi melibatkan orang lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 39,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nUngkapan “cahaya membentang seperti rel” menggunakan …",
+    "answer": "perbandingan yang membantu membayangkan bentuk cahaya.",
+    "wrong": [
+      "keterangan harga tiket.",
+      "penjelasan ilmiah lengkap tentang cahaya.",
+      "larangan menaiki kereta."
+    ],
+    "explanation": "Seperti menghubungkan cahaya dengan bentuk rel sebagai gambaran imajinatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 40,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nKonflik awal Lila terutama bersifat …",
+    "answer": "ketidakselarasan ucapan dengan keinginan dirinya.",
+    "wrong": [
+      "perebutan kapal antarwarga.",
+      "kerusakan semua pensil di pulau.",
+      "perselisihan nama pelabuhan."
+    ],
+    "explanation": "Bayangan tidak keluar sampai ucapan Lila sesuai dengan keinginan sebenarnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 49,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nBukti dunia fantasi paling kuat ialah …",
+    "answer": "bayangan keluar dari kaca membawa pensil.",
+    "wrong": [
+      "Lila ingin menggambar peta.",
+      "teluk belum diberi nama.",
+      "pelaut mengemudikan kapal."
+    ],
+    "explanation": "Bayangan yang berwujud dan bertindak di luar kaca merupakan peristiwa ajaib.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 50,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nPenyelesaian dimulai ketika Lila …",
+    "answer": "mengakui keinginannya dengan lebih jujur.",
+    "wrong": [
+      "memecahkan cermin.",
+      "membeli kapal baru.",
+      "menghapus semua teluk."
+    ],
+    "explanation": "Pengakuan keinginan sebenarnya memenuhi syarat keluarnya bayangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 51,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nMengapa kiriman pertama tidak menyampaikan bahaya?",
+    "answer": "Sapaan menempati kalimat pertama yang dibawa angin.",
+    "wrong": [
+      "Angin hanya membawa lelucon terakhir.",
+      "Arga tidak menulis kalimat apa pun.",
+      "Desa seberang belum mempunyai jalan."
+    ],
+    "explanation": "Batas satu kalimat membuat informasi penting pada kalimat berikutnya tidak ikut sampai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 60,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nPerbaikan Arga mengutamakan …",
+    "answer": "informasi penting dan arahan dalam satu kalimat.",
+    "wrong": [
+      "sapaan panjang dan tiga lelucon.",
+      "nama seluruh penduduk desa.",
+      "sejarah pembuatan sumur."
+    ],
+    "explanation": "Pesan baru menggabungkan bahaya dan jalur alternatif dalam batas yang tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 61,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nHubungan pesan kedua dan kedatangan lewat bukit ialah …",
+    "answer": "arahan pesan selaras dengan jalur yang kemudian digunakan.",
+    "wrong": [
+      "keduanya menjelaskan dua kejadian yang berlawanan.",
+      "pesan membuktikan bukit telah hilang.",
+      "rombongan membuat jembatan putus karena pesan."
+    ],
+    "explanation": "Jalur rombongan sesuai arahan; teks tidak menyatakan mereka menyebabkan kerusakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 62,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nPenyebab layang-layang jatuh menurut aturan ialah …",
+    "answer": "simpul tidak lagi dibuat oleh orang-orang yang berbeda.",
+    "wrong": [
+      "warna ekor terlalu pucat.",
+      "awan bergerak terlalu lambat.",
+      "semua teman meninggalkan kota."
+    ],
+    "explanation": "Pengikatan ulang oleh satu orang melanggar aturan keragaman pembuat simpul.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 71,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nKeinginan awal yang mendorong tindakan Juna ialah …",
+    "answer": "mendapat pujian sendiri.",
+    "wrong": [
+      "membantu teman menulis nama.",
+      "menghemat semua benang.",
+      "menghindari bengkel awan."
+    ],
+    "explanation": "Teks secara langsung menyebut keinginan dipuji sendirian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 72,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nPenulisan keempat nama menandai …",
+    "answer": "pengakuan atas sumbangan bersama.",
+    "wrong": [
+      "penolakan seluruh bantuan teman.",
+      "kepastian layang-layang dijual.",
+      "penggantian aturan angin."
+    ],
+    "explanation": "Nama-nama menunjukkan pengakuan peran orang lain setelah sikap awal ingin dipuji sendiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 73,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nMengapa burung diam pada pertanyaan pertama?",
+    "answer": "Pertanyaan lokasi tidak dapat dijawab ya atau tidak.",
+    "wrong": [
+      "Burung sudah kehilangan semua kuncinya.",
+      "Mira belum menyebut nama taman.",
+      "Rumah penjaga tidak mempunyai pintu."
+    ],
+    "explanation": "Pertanyaan di mana tidak sesuai batas bentuk jawaban yang dapat diberikan burung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 82,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nStrategi Mira berubah menjadi …",
+    "answer": "menguji satu kemungkinan lokasi setiap kali bertanya.",
+    "wrong": [
+      "meminta burung menggambar seluruh kota.",
+      "berhenti mencari setelah burung diam.",
+      "mengulang pertanyaan lokasi tanpa mengubah bentuk."
+    ],
+    "explanation": "Pertanyaan kedua dan ketiga menawarkan lokasi untuk dikonfirmasi atau ditolak.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 83,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nTindakan mengetuk pintu menunjukkan …",
+    "answer": "tetap menghormati pemilik rumah meski mendapat petunjuk.",
+    "wrong": [
+      "meragukan bahwa ada rumah sama sekali.",
+      "menganggap semua rumah kosong.",
+      "membatalkan pencarian kunci."
+    ],
+    "explanation": "Informasi tentang lokasi kunci tidak otomatis menjadi izin memasuki rumah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 84,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nDua syarat yang semula tidak dipenuhi warga ialah …",
+    "answer": "perbedaan lagu dan pergiliran sesuai aturan.",
+    "wrong": [
+      "jumlah kursi dan warna pakaian.",
+      "kerasnya suara dan ukuran buku.",
+      "arah angin dan tinggi rumah."
+    ],
+    "explanation": "Warga mengulang lagu sama; penyelesaian memperkenalkan lagu berbeda yang dinyanyikan bergiliran.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 93,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nPeran buku lama dalam alur ialah …",
+    "answer": "menyediakan pengetahuan untuk mengatasi hambatan.",
+    "wrong": [
+      "menyebabkan seluruh lembah menjadi kering.",
+      "membatalkan kewajiban bergiliran.",
+      "menjadi hadiah bagi kelompok pertama."
+    ],
+    "explanation": "Informasi lagu memungkinkan Kira menyesuaikan tindakan dengan aturan hujan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 94,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nBagian yang termasuk penyelesaian konflik ialah …",
+    "answer": "kelompok bernyanyi bergiliran dan hujan mulai turun.",
+    "wrong": [
+      "warga mengulang lagu sama.",
+      "awan tetap tipis.",
+      "Kira baru mencari buku."
+    ],
+    "explanation": "Hambatan kekeringan selesai setelah tindakan yang sesuai aturan dilakukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 95,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nMengapa payung lebih memenuhi syarat cerita daripada batu?",
+    "answer": "Payung berguna menghadapi gerimis bagi pengunjung berikutnya.",
+    "wrong": [
+      "Payung selalu lebih mahal daripada semua batu.",
+      "Batu tidak pernah boleh menjadi hiasan.",
+      "Tio dilarang membawa benda berkilau."
+    ],
+    "explanation": "Kegunaan sesuai kebutuhan saat itu, bukan harga atau larangan umum, menentukan pemenuhan syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 104,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nPeristiwa yang mengubah keadaan pintu ialah …",
+    "answer": "penggantian batu dengan payung.",
+    "wrong": [
+      "Tio memuji warna pintu.",
+      "bangku dipindahkan ke luar.",
+      "gerimis berhenti sama sekali."
+    ],
+    "explanation": "Pintu terbuka setelah benda yang berguna ditinggalkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 105,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nNilai yang paling menonjol ialah …",
+    "answer": "kepedulian kepada orang yang datang sesudahnya.",
+    "wrong": [
+      "keinginan menguasai semua benda.",
+      "persaingan harga barang.",
+      "penolakan berbagi ruang."
+    ],
+    "explanation": "Syarat dan tindakan penyelesaian berpusat pada manfaat bagi pengunjung berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 106,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nPenggantian akhir mana melanggar aturan dunia cerita?\n[GAMBAR: bahasa-indonesia-02.png]",
+    "answer": "Nara menyebut janji yang belum dilakukan, tetapi jembatan langsung muncul.",
+    "wrong": [
+      "Nara kembali setelah mengembalikan lentera.",
+      "Nara menyeberang dengan peta tetap terlipat.",
+      "Nara menunggu senja berikutnya setelah menepati janji."
+    ],
+    "explanation": "Jembatan hanya muncul untuk janji yang telah ditepati; menyebut janji yang masih belum dilakukan tidak memenuhi syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 8,
+      "case": 1
+    },
+    "new_images": {
+      "bahasa-indonesia-02.png": "/www/wwwroot/study/scripts/smp7_stage1/images/bahasa-indonesia-02.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nMengapa peta yang tidak dibuka penting bagi penyelesaian?",
+    "answer": "Hambatannya syarat janji, bukan arah perjalanan.",
+    "wrong": [
+      "Peta terbukti mengandung semua kekuatan jembatan.",
+      "Nara sebenarnya tidak pernah ingin menyeberang.",
+      "Penjaga sudah menggambar jembatan baru."
+    ],
+    "explanation": "Tindakan penentu ialah menepati janji; peta tidak dipakai untuk mengatasi penyebab kegagalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 9,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nWatak yang didukung perubahan tindakan Nara ialah …",
+    "answer": "mau memperbaiki kelalaian.",
+    "wrong": [
+      "selalu menolak tanggung jawab.",
+      "tidak pernah meminjam barang.",
+      "berhasil dengan menyalahkan penjaga."
+    ],
+    "explanation": "Nara kembali dan menyerahkan lentera setelah menyadari kelalaiannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 10,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setiap senja, jembatan kabut hanya muncul jika seseorang menyebutkan janji yang telah ditepatinya. Nara datang membawa peta, tetapi jalan tetap kosong. Ia teringat belum mengembalikan lentera milik penjaga. Setelah menyerahkan lentera itu, Nara menyebut janjinya sekali lagi. Kabut pun memadat menjadi pijakan. Ia menyeberang tanpa membuka peta.\n\nPesan paling dekat dengan hubungan sebab-akibat cerita ialah …",
+    "answer": "Tanggung jawab perlu diwujudkan melalui tindakan.",
+    "wrong": [
+      "Semua peta harus dibuang sebelum bepergian.",
+      "Barang pinjaman boleh disimpan tanpa batas.",
+      "Janji cukup diucapkan agar dianggap selesai."
+    ],
+    "explanation": "Tindakan menunaikan janji, bukan sekadar ucapan atau kepemilikan peta, membuka jalan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 11,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nKelanjutan yang paling konsisten dengan aturan ialah …",
+    "answer": "Bimo boleh beraktivitas lagi setelah jeda pengembalian selesai.",
+    "wrong": [
+      "Utang Bimo otomatis hilang karena lomba lebih menarik.",
+      "Pinjaman lima menit berubah menjadi lima hari tanpa sebab.",
+      "Semua orang lain harus membayar utang Bimo."
+    ],
+    "explanation": "Kewajiban dibayar dengan berhenti selama waktu yang ditetapkan, setelah itu kegiatan dapat dilanjutkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 19,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nMengapa posisi belakang bermakna bagi penokohan?",
+    "answer": "Bimo menerima akibat tanggung jawabnya meskipun merugikan keinginan pribadi.",
+    "wrong": [
+      "Bimo terbukti paling cepat di antara seluruh peserta.",
+      "Bimo sengaja merusak perlombaan.",
+      "Bimo tidak memahami aturan kota sama sekali."
+    ],
+    "explanation": "Ia memilih membayar utang daripada langsung mengambil keuntungan di perlombaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 20,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nJika penulis ingin memperkuat konflik tanpa mengubah aturan, tambahan yang tepat ialah …",
+    "answer": "Peluit awal hampir berbunyi ketika kilau pertama muncul.",
+    "wrong": [
+      "Utang selalu hilang bila peminjam menutup mata.",
+      "Lima menit boleh dibayar dengan uang tanpa syarat.",
+      "Hanya Bimo dapat meminjam seluruh hari esok."
+    ],
+    "explanation": "Peluit memperbesar tekanan waktu sambil tetap menjaga mekanisme pinjaman dan pengembalian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 21,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di kota jam pasir, warga dapat meminjam lima menit dari hari esok. Setiap pinjaman harus dikembalikan dengan berhenti bekerja selama lima menit keesokan harinya. Bimo meminjam waktu untuk menolong temannya menyelesaikan payung. Esoknya, saat ingin berlomba, telapak tangannya mulai berkilau: tanda utangnya jatuh tempo. Ia duduk di tepi lapangan sampai kilau itu hilang, lalu masuk ke barisan paling belakang.\n\nSimpulan mana terlalu jauh dari teks?",
+    "answer": "Bimo pasti memenangkan lomba setelah masuk barisan.",
+    "wrong": [
+      "Bimo pernah meminjam waktu.",
+      "Bimo duduk ketika utangnya jatuh tempo.",
+      "Bimo menolong temannya membuat payung."
+    ],
+    "explanation": "Cerita berakhir sebelum hasil lomba diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 22,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nMasalah konsistensi yang muncul pada jumlah daun adalah …",
+    "answer": "aturan satu daun tidak cocok dengan adegan dua daun baru.",
+    "wrong": [
+      "pohon tidak boleh berada dekat perpustakaan.",
+      "Sela tidak boleh membaca pada hari berbeda.",
+      "teman tidak mungkin bertanya tentang akhir cerita."
+    ],
+    "explanation": "Aturan jumlah dan respons adegan belum cocok. Perlu penjelasan alasan perubahan aturan jumlah atau perbaikan jumlah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 30,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nRevisi paling hemat untuk menghilangkan ketidakjelasan jumlah ialah …",
+    "answer": "ganti “Dua daun baru tumbuh” menjadi “Satu daun baru tumbuh”.",
+    "wrong": [
+      "ganti kejujuran dengan kemenangan lomba.",
+      "hapus pengakuan tentang halaman akhir.",
+      "tambahkan lima tokoh tanpa peran."
+    ],
+    "explanation": "Revisi menyamakan adegan dengan aturan satu daun baru untuk satu penceritaan jujur.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 31,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nMengapa tidak menebak akhir sesuai tema cerita?",
+    "answer": "Sela menjaga perbedaan antara isi yang telah dibaca dan dugaan.",
+    "wrong": [
+      "Akhir semua buku selalu sama.",
+      "Pohon melarang semua bentuk imajinasi.",
+      "Temannya sudah membaca akhir buku untuknya."
+    ],
+    "explanation": "Tema kejujuran menuntut pengakuan batas pengetahuan, bukan penghapusan imajinasi secara umum.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 32,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pohon perpustakaan menumbuhkan satu daun baru setiap kali pembaca menceritakan kembali isi buku dengan jujur. Jika isi ditambah agar terdengar hebat, daunnya menggulung. Sela bercerita tentang seekor penjelajah, lalu mengaku bahwa ia belum membaca halaman akhir. Dua daun baru tumbuh. Temannya heran karena Sela tidak menebak akhir kisah. “Aku bisa membaca sisanya besok,” jawab Sela.\n\nTafsiran akhir yang paling didukung ialah …",
+    "answer": "Sela akan melengkapi bacaan yang belum selesai.",
+    "wrong": [
+      "Sela memutuskan tidak akan membaca lagi.",
+      "Temannya membuktikan buku itu kosong.",
+      "Pohon akan berhenti berdaun selamanya."
+    ],
+    "explanation": "Rencana membaca besok menunjukkan upaya melengkapi pengetahuan, bukan menyerah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 33,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nKelanjutan yang menjaga sebab-akibat ialah …",
+    "answer": "Kereta melambat setelah kedua tombol ditekan bersamaan.",
+    "wrong": [
+      "Kereta berhenti sebelum lampu dinyalakan tanpa sebab baru.",
+      "Rumi naik karena menekan satu tombol sendirian.",
+      "Semua peron berhenti memerlukan lampu tanpa penjelasan."
+    ],
+    "explanation": "Tindakan bersama memenuhi syarat yang telah ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 41,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nFungsi pesan titipan bagi kemungkinan kelanjutan ialah …",
+    "answer": "membuka tugas baru setelah hambatan naik kereta selesai.",
+    "wrong": [
+      "membuktikan penjaga telah turun dari kereta sebelumnya.",
+      "menghapus aturan dua orang pada peron.",
+      "menjelaskan harga tombol lampu."
+    ],
+    "explanation": "Titipan memberi arah tindakan lanjutan tanpa mengubah penyelesaian konflik pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 42,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nTambahan penokohan yang paling didukung tindakan penjaga ialah …",
+    "answer": "meskipun mengantuk, ia bersedia membantu Rumi.",
+    "wrong": [
+      "ia membenci semua penumpang.",
+      "ia tidak mempunyai keluarga.",
+      "ia selalu menolak permintaan bantuan."
+    ],
+    "explanation": "Kesediaan menekan tombol dan menitipkan pesan mendukung sikap membantu serta hubungan keluarga.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 43,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kereta bintang hanya berhenti di peron yang lampunya dinyalakan bersama oleh dua orang. Rumi datang sendirian dan menekan dua tombol bergantian. Kereta terus melaju. Ia lalu mengajak penjaga yang mengantuk. Mereka menekan tombol pada saat yang sama; cahaya membentang seperti rel di udara. Penjaga menitipkan pesan untuk anaknya sebelum Rumi naik.\n\nPesan cerita yang paling dekat dengan penyelesaiannya ialah …",
+    "answer": "sebagian masalah membutuhkan kerja sama yang tepat.",
+    "wrong": [
+      "bekerja sendiri selalu merupakan kesalahan.",
+      "orang yang mengantuk tidak boleh membantu.",
+      "pesan keluarga harus selalu diabaikan."
+    ],
+    "explanation": "Aturan khusus cerita membuat bantuan orang lain diperlukan; pesan tidak perlu digeneralisasi menjadi larangan bekerja sendiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 44,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nJika Lila tetap menyatakan keinginan palsu, kelanjutan yang konsisten ialah …",
+    "answer": "bayangan tetap berada di kaca.",
+    "wrong": [
+      "bayangan pasti keluar karena ucapan diulang.",
+      "pensil langsung mengubah laut menjadi daratan.",
+      "semua cermin berhenti memantulkan cahaya."
+    ],
+    "explanation": "Aturan menuntut kejujuran keinginan, bukan banyaknya pengulangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 52,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nMakna simbolik bayangan yang paling didukung alur ialah …",
+    "answer": "pengakuan terhadap minat diri yang semula tidak diucapkan.",
+    "wrong": [
+      "kepastian bahwa semua pelaut tidak dapat menggambar.",
+      "larangan mempelajari keterampilan baru.",
+      "hukuman untuk orang yang tinggal di pulau."
+    ],
+    "explanation": "Bayangan bergerak setelah Lila mengakui minatnya; alur tidak melarang seseorang memiliki keterampilan lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 53,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nMengapa frasa “bukan mengemudikan kapal” relevan?",
+    "answer": "Frasa itu memperjelas perbedaan minat yang semula tercampur.",
+    "wrong": [
+      "Frasa itu membuktikan Lila membenci laut.",
+      "Frasa itu menjelaskan ukuran kapal.",
+      "Frasa itu menentukan nama semua teluk."
+    ],
+    "explanation": "Pembatas membantu memahami perubahan pernyataan dari menjadi pelaut ke menjadi pembuat peta.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 54,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di pulau cermin, bayangan dapat keluar dari kaca selama pemiliknya mengatakan hal yang sebenarnya ingin dilakukan. Lila berkata ingin menjadi pelaut, tetapi bayangannya diam. Ia lalu mengaku ingin menggambar peta, bukan mengemudikan kapal. Bayangannya melangkah keluar membawa pensil. Bersama-sama mereka menandai teluk yang belum diberi nama.\n\nAkhir yang paling sejalan dengan perkembangan tokoh ialah …",
+    "answer": "Lila mulai berkarya sesuai minat yang telah diakuinya.",
+    "wrong": [
+      "Lila mengusir bayangannya karena takut pada pensil.",
+      "Lila berhenti menyebut keinginan apa pun.",
+      "Lila mengaku sudah menguasai semua profesi."
+    ],
+    "explanation": "Kegiatan menandai teluk menunjukkan tindakan nyata yang sesuai minat menggambar peta.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 55,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nInformasi yang belum pasti dari akhir cerita ialah …",
+    "answer": "apakah rombongan memilih bukit semata-mata karena pesan Arga.",
+    "wrong": [
+      "rombongan datang melalui bukit.",
+      "Arga pernah mengirim pesan tiga kalimat.",
+      "sumur hanya menyampaikan satu kalimat."
+    ],
+    "explanation": "Keselarasan jalur mendukung kemungkinan pesan berguna, tetapi motivasi rombongan tidak dinyatakan langsung.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 63,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nJika penulis ingin memastikan pesan menjadi penyebab pilihan jalur, tambahan tepat ialah …",
+    "answer": "Pemimpin berkata mereka memilih bukit karena pesan Arga.",
+    "wrong": [
+      "Rombongan membawa tas berwarna cokelat.",
+      "Angin bertiup dari arah yang tidak disebutkan.",
+      "Arga memperbaiki pakaiannya sore itu."
+    ],
+    "explanation": "Pernyataan pemimpin secara langsung menghubungkan pesan dan keputusan rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 64,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nKelanjutan yang melanggar aturan sumur ialah …",
+    "answer": "Tiga kalimat baru sampai utuh sekaligus tanpa perubahan aturan.",
+    "wrong": [
+      "Arga merangkum dua kabar menjadi satu kalimat.",
+      "Arga memilih hanya kabar paling mendesak.",
+      "Arga menunda lelucon untuk percakapan langsung."
+    ],
+    "explanation": "Tiga kalimat utuh melebihi batas satu kalimat yang telah ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 65,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sumur angin dapat menyampaikan pesan ke desa seberang, tetapi hanya satu kalimat yang akan sampai. Arga menulis tiga kalimat berisi sapaan, kabar jembatan putus, dan lelucon. Angin hanya membawa sapaan pertama. Setelah menyadari aturannya, Arga mengirim ulang: “Jembatan utara putus, gunakan jalan bukit.” Sore itu, rombongan dari desa seberang datang melalui bukit.\n\nTema paling dekat dengan strategi tokoh ialah …",
+    "answer": "menyesuaikan pesan dengan batas saluran komunikasi.",
+    "wrong": [
+      "membuat semua pesan semakin panjang.",
+      "mengganti setiap kabar bahaya dengan lelucon.",
+      "menyembunyikan informasi jalur alternatif."
+    ],
+    "explanation": "Keberhasilan perbaikan bergantung pada pemilihan informasi penting dalam saluran terbatas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 66,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nKetidakjelasan yang perlu dilengkapi agar jumlah nama terhubung dengan simpul ialah …",
+    "answer": "jumlah seluruh simpul dan peran Juna pada salah satunya.",
+    "wrong": [
+      "warna pakaian ketiga teman.",
+      "jenis tinta untuk setiap nama.",
+      "tanggal lahir pemilik bengkel."
+    ],
+    "explanation": "Teks menyebut tiga simpul awal dan empat nama, tetapi belum memastikan jumlah simpul serta pekerjaan Juna.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 74,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nTambahan paling hemat untuk menjelaskan empat nama ialah …",
+    "answer": "Juna mengikat simpul keempat setelah tiga temannya.",
+    "wrong": [
+      "Juna membeli empat buku catatan.",
+      "Angin hanya mengenali satu warna tinta.",
+      "Keempat nama berasal dari daftar pelanggan lama."
+    ],
+    "explanation": "Tambahan menjelaskan bahwa empat orang masing-masing berkontribusi satu simpul, sesuai aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 75,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nPerbaikan tindakan yang menyelesaikan sumber konflik ialah …",
+    "answer": "mengembalikan pembagian pekerjaan dan mengakui peran teman.",
+    "wrong": [
+      "mengganti warna layang-layang tanpa memperbaiki simpul.",
+      "menyembunyikan nama teman tetapi meminta bantuan.",
+      "memindahkan bengkel tanpa mengubah tindakan."
+    ],
+    "explanation": "Masalah berakar pada pengambilalihan kerja bersama dan keinginan pujian pribadi.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 76,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di bengkel awan, layang-layang hanya terbang jika setiap simpulnya diikat oleh orang yang berbeda. Tiga simpul sudah dikerjakan tiga teman. Juna, yang ingin dipuji sendirian, membuka semuanya dan mengikatnya kembali sendiri. Layang-layang jatuh. Ia meminta teman-temannya mengikat simpul lagi dan menulis keempat nama pada ekornya.\n\nPesan yang paling tepat dibatasi oleh kisah ialah …",
+    "answer": "hargai kontribusi orang lain dalam hasil bersama.",
+    "wrong": [
+      "semua pekerjaan harus dilakukan tepat empat orang.",
+      "mengikat benang sendiri selalu salah.",
+      "pujian tidak boleh diberikan kepada siapa pun."
+    ],
+    "explanation": "Alur menyoroti pengakuan kerja bersama, bukan aturan universal tentang jumlah pekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 77,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nKelanjutan yang paling konsisten dengan aturan burung ialah …",
+    "answer": "Mira menanyakan apakah penjaga sedang berada di rumah.",
+    "wrong": [
+      "Burung memberi alamat panjang tanpa perubahan aturan.",
+      "Burung menyanyikan seluruh sejarah kunci sebagai jawaban lokasi.",
+      "Mira bertanya berapa dan burung menjawab dua belas tanpa sebab baru."
+    ],
+    "explanation": "Pertanyaan apakah dapat dijawab ya atau tidak; pilihan lain melampaui batas jawaban yang ditetapkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 85,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nApa perbedaan fungsi jawaban tidak dan ya dalam pencarian?",
+    "answer": "Tidak menyingkirkan satu lokasi; ya menguatkan lokasi yang ditanyakan.",
+    "wrong": [
+      "Tidak memastikan semua lokasi salah; ya menghapus semua aturan.",
+      "Keduanya memberi rincian waktu yang sama.",
+      "Keduanya memerintahkan Mira masuk tanpa izin."
+    ],
+    "explanation": "Jawaban dibatasi pada kemungkinan lokasi dalam pertanyaan masing-masing.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 86,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nJika narator menulis “Kunci pasti berada di semua rumah”, masalahnya ialah …",
+    "answer": "simpulan melampaui satu rumah yang dikonfirmasi.",
+    "wrong": [
+      "jumlah pertanyaan Mira terlalu sedikit untuk sebuah cerita.",
+      "burung tembaga tidak boleh berada di menara.",
+      "kata kunci tidak boleh diulang."
+    ],
+    "explanation": "Jawaban ya hanya mengonfirmasi rumah penjaga, bukan semua rumah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 87,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Burung tembaga di menara hanya menjawab pertanyaan yang dapat dijawab “ya” atau “tidak”. Mira bertanya di mana kunci taman disimpan. Burung diam. Mira lalu bertanya apakah kuncinya berada di menara; burung menjawab tidak. Ketika ditanya apakah kunci berada di rumah penjaga, burung menjawab ya. Mira berjalan ke rumah itu, tetapi tetap mengetuk pintu sebelum masuk.\n\nPasangan sifat Mira yang paling didukung tindakannya ialah …",
+    "answer": "adaptif dan sopan.",
+    "wrong": [
+      "ceroboh dan pemarah.",
+      "acuh dan tidak mau mencoba.",
+      "sombong dan menolak bantuan."
+    ],
+    "explanation": "Mira mengubah bentuk pertanyaan dan mengetuk sebelum masuk.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 88,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nRincian yang belum dinyatakan jelas dalam awal cerita ialah …",
+    "answer": "berapa banyak lagu berbeda yang diperlukan sebelum hujan.",
+    "wrong": [
+      "bahwa penduduk dapat bernyanyi.",
+      "bahwa ada lagu dalam buku.",
+      "bahwa lagu dinyanyikan bergiliran."
+    ],
+    "explanation": "Aturan menyebut perbedaan dan pergiliran, tetapi ambang tiga lagu baru tampak dari kejadian akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 96,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nJika penulis ingin aturan jumlah tegas, revisi terbaik ialah …",
+    "answer": "tegaskan syarat tiga lagu berbeda secara bergiliran.",
+    "wrong": [
+      "hapus semua keterangan pergiliran.",
+      "nyatakan semua lagu harus sama.",
+      "ubah buku menjadi benda yang tidak dapat dibaca."
+    ],
+    "explanation": "Revisi menambahkan ambang jumlah yang sesuai penyelesaian tanpa menghapus syarat lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 97,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nKelanjutan yang mengabaikan salah satu syarat ialah …",
+    "answer": "ketiga kelompok menyanyikan lagu berbeda serentak lalu hujan langsung turun.",
+    "wrong": [
+      "kelompok pertama berhenti sebelum kelompok kedua mulai.",
+      "Kira mencatat urutan lagu untuk hari lain.",
+      "warga menjaga buku agar dapat dipakai kembali."
+    ],
+    "explanation": "Bernyanyi serentak mengabaikan syarat bergiliran, meski lagunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 98,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Hujan di Lembah Nada turun hanya saat penduduk menyanyikan lagu yang berbeda secara bergiliran. Warga menyanyikan lagu yang sama berulang-ulang, dan awan tetap tipis. Kira membuka buku lama yang mencatat tiga lagu berbeda. Ia membagi warga menjadi tiga kelompok; setiap kelompok menunggu giliran. Setelah lagu ketiga selesai, hujan mulai turun.\n\nTema paling dekat dengan jalan keluar ialah …",
+    "answer": "memadukan pengetahuan dan koordinasi tindakan bersama.",
+    "wrong": [
+      "menolak semua sumber pengetahuan lama.",
+      "mengulang tindakan tanpa memeriksa hasil.",
+      "menyimpan lagu agar tak dapat dipelajari orang lain."
+    ],
+    "explanation": "Kira memakai informasi buku dan mengatur giliran untuk memenuhi aturan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 99,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nBagian aturan yang masih menyisakan ruang tafsir ialah …",
+    "answer": "apa kriteria benda berguna bagi orang berikutnya.",
+    "wrong": [
+      "apakah terdapat pintu di taman.",
+      "apakah Tio membawa batu.",
+      "apakah cuaca disebut dalam cerita."
+    ],
+    "explanation": "Kegunaan dapat bergantung pada kebutuhan; gerimis membantu menjelaskannya pada adegan ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 107,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nTambahan yang paling memperjelas fungsi payung ialah …",
+    "answer": "pengunjung berikutnya datang tanpa pelindung hujan.",
+    "wrong": [
+      "batu Tio mempunyai warna lebih cerah.",
+      "bangku taman dicat bulan lalu.",
+      "Tio pernah berjalan pada hari libur."
+    ],
+    "explanation": "Kebutuhan pengunjung menghubungkan benda yang ditinggalkan dengan manfaat nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 108,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nSimpulan mana terlalu luas?",
+    "answer": "Benda hias tidak pernah berguna dalam keadaan apa pun.",
+    "wrong": [
+      "Payung ditinggalkan ketika gerimis.",
+      "Pintu semula tidak bergerak.",
+      "Tio melihat payung lain di dalam."
+    ],
+    "explanation": "Kisah menilai kegunaan dalam kondisi khusus, bukan melarang semua fungsi hias di segala keadaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 109,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pintu taman malam terbuka jika pengunjung meninggalkan satu benda yang dapat berguna bagi orang berikutnya. Tio meletakkan batu berkilau yang tak mempunyai fungsi selain hiasan. Pintu tidak bergerak. Ia menggantinya dengan payung karena gerimis mulai turun. Pintu terbuka, dan ia melihat payung lain terlipat di bangku sebelah dalam. Ia tidak mengambil keduanya.\n\nAkhir “Ia tidak mengambil keduanya” paling masuk akal menunjukkan …",
+    "answer": "Tio tidak menghabiskan benda yang disediakan untuk orang lain.",
+    "wrong": [
+      "Tio pasti membenci semua payung.",
+      "pintu sebenarnya tidak pernah terbuka.",
+      "payung di bangku sudah rusak."
+    ],
+    "explanation": "Tindakan itu selaras dengan tema meninggalkan manfaat bersama tanpa memastikan keadaan atau perasaan yang tidak dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-indonesia",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "Kurikulum kelas7 bahasa-indonesia materi2",
+      "authoring_file": "scripts/smp7_stage1/bahasa-indonesia-02.txt",
+      "authoring_file_sha256": "be676794cbec41c04656a0ad35e792397d8db70e58e36c98123c3053be91edff",
+      "line": 110,
+      "case": 10
+    }
+  }
+]

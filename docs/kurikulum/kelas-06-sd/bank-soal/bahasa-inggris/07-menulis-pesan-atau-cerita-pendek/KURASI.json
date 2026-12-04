@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "bahasa-inggris",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "046335bfcde644b80480887c3635a61388e78663eff5081a60c165397372d44d",
+  "alignment": "Menulis pesan/cerita pendek: tujuan, pembaca, kelengkapan, hubungan kalimat dan revisi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/bahasa-inggris/07-menulis-pesan-atau-cerita-pendek/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "Could we meet",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "older copy",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "own bag",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "Touch only",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "pot was uneven",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "another copy",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "consistent name",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "voluntarily",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 4,
+      "offset": 4,
+      "expected": "Thursday, 10–11",
+      "reason": "Short wording must preserve confirmed interval, not any time.",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "case": 5,
+      "offset": 5,
+      "expected": "Shaping Clay",
+      "reason": "Notes mention shaping clay; no wheel is established.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/bahasa-inggris/07-menulis-pesan-atau-cerita-pendek/gambar/bahasa-inggris-07-diagram.png",
+      "subject": "bahasa-inggris",
+      "material": 7,
+      "name": "bahasa-inggris-07-diagram.png",
+      "sha256": "5f4a89853d0111f00b2fee915c4b1f2a5703c30036364ffd004aa8e07ab2f44c"
+    }
+  ]
+}

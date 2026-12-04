@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 50,
+  "shared": 50,
+  "csv_sha256": "159adb490808aa5f728f0315b92489dcec6867aea771a982ef69f444fd76b5ee",
+  "alignment": "Unsur musik dan ekspresi: tempo, dinamika, nada, pola waktu, aksen dan warna bunyi; membedakan unsur yang berubah dan tetap.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/01-unsur-musik-dan-ekspresi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "5a365e8c6809943235db2148b441d84984b2653f0e21086e5ca410c60752919a",
+      "expected_answer": "P mengubah dinamika, Q mengubah tempo",
+      "reason": "Kuat bunyi dibedakan dari laju ketukan; urutan nada tetap.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "c67fa04ea8b110d13a1e3cf25047722ce87c49c016d923efcb06de7af66ece5d",
+      "expected_answer": "sama empat ketukan, tetapi jumlah awal nada berbeda",
+      "reason": "A mempunyai 4 awal; B 3, dengan mi dua ketukan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "f0f3323e25be15c90cf6667820008a518bbcadb309ed13e32cdf17fd212efbb6",
+      "expected_answer": "bunyi pada 3 dihilangkan, bunyi pada 2 dan 4 ditambahkan",
+      "reason": "Selisih himpunan X={1,3},Y={1,2,4}; bukan menambah satu bunyi saja.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "b9ca9fad605c5891de29f3735ae9b443f31cf94cbd8781a8a01a178db02aab49",
+      "expected_answer": "1 dan 5",
+      "reason": "Pola empat ketukan; aksen awal dua putaran pada 1 dan 5.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai unsur, notasi, komposisi, penyajian serta evaluasi musik sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, pola, waktu dan cakupan bukti dicocokkan dengan konteks.",
+    "Legenda notasi dan aturan khusus kasus disebut; waktu, batas frasa dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Empat puluh dasar lama dikeluarkan untuk memberi ruang cakupan ekspresi, frasa, konteks alat daerah dan dokumentasi.",
+    "Butir dasar dengan pembahasan rujukan urutan opsi dikeluarkan dari paket baru; isi kelas sumber tidak diubah.",
+    "Sejumlah pengecoh baru yang terlalu jauh dari konteks diganti alternatif musikal.",
+    "Sumber nada tahan diperjelas menjadi pianika agar contoh tidak menggantung pada kemampuan alat kayu yang tidak ditentukan.",
+    "Legenda titik, diam, batas frasa dan birama serta aturan kasus penggunaan rekaman dijelaskan dalam konteks."
+  ],
+  "limits": [
+    "Bukan 800 butir baru: 440 dasar memakai ID bersama tanpa mengubah isi sumber.",
+    "Model terpilih serta pemeriksaan integritas tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau diklaim sebagai standar olimpiade tertentu.",
+    "Soal tertulis tidak menggantikan praktik mendengar, bernyanyi, memainkan, mencipta dan menilai musik."
+  ]
+}

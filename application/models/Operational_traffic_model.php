@@ -7,6 +7,11 @@ class Operational_traffic_model extends CI_Model
 	{
 		$q = $this->db->query($sql, $args); if ($q === FALSE) { throw new RuntimeException('Operational traffic unavailable.'); } return $q->result_array();
 	}
+	private function contains_pattern($value)
+	{
+		// Bind parameters handle SQL quoting; escape only LIKE's wildcard characters.
+		return '%'.str_replace(array('!','%','_'), array('!!','!%','!_'), $value).'%';
+	}
 	public function pages()
 	{
 		$this->load->model('Traffic_model');
@@ -49,7 +54,7 @@ class Operational_traffic_model extends CI_Model
 		}
 		finally { $this->db->db_debug = $debug; }
 	}
-	public function report($f, $tab, $page, $actor)
+	public function report($f, $tab, $page, $actor, $per_page = 20)
 	{
 		$debug = $this->db->db_debug; $this->db->db_debug = FALSE;
 		try
@@ -63,27 +68,40 @@ class Operational_traffic_model extends CI_Model
 				else{$where.=' AND e.ip_address=?';$args[]=$f['ip_address'];}
 			}
 			if ($f['bots'] !== 'all') { $where .= ' AND e.is_bot=?'; $args[] = $f['bots'] === 'only' ? 1 : 0; }
+			if (($f['referrer_kind'] ?? '') === 'legacy') { $where .= ' AND e.referrer_kind IS NULL'; }
+			elseif (($f['referrer_kind'] ?? '') !== '') { $where .= ' AND e.referrer_kind=?'; $args[] = $f['referrer_kind']; }
+			if (($f['referrer_host'] ?? '') !== '') { $where .= " AND e.referrer_host LIKE ? ESCAPE '!'"; $args[] = $this->contains_pattern($f['referrer_host']); }
+			if (($f['q'] ?? '') !== '') {
+				// Search the filtered event set before counting and limiting rows.
+				$where .= " AND CONVERT(CONCAT_WS(' ',e.ip_address,u.display_name,e.country,e.account_kind,e.device,e.browser,e.os,e.page_key,e.destination_path,e.referrer_kind,e.referrer_host,e.referrer_path) USING utf8mb4) COLLATE utf8mb4_general_ci LIKE CONVERT(? USING utf8mb4) COLLATE utf8mb4_general_ci ESCAPE '!'";
+				$args[] = $this->contains_pattern($f['q']);
+			}
 			$summary = $this->rows('SELECT COUNT(*) views,COUNT(DISTINCT e.ip_address) ips,COUNT(DISTINCT e.user_id) users,SUM(e.is_bot) bots'.$where, $args)[0];
 			$daily = $this->rows('SELECT DATE(e.created_at+INTERVAL 7 HOUR) day_wib,COUNT(*) views'.$where.' GROUP BY day_wib ORDER BY day_wib', $args);
-			$rows = array(); $total = 0; $offset = max(0, ((int) $page - 1) * 20);
+			$rows = array(); $total = 0;
+			$per_page = in_array((int) $per_page, array(20,50,100), TRUE) ? (int) $per_page : 20;
 			if(in_array($tab,array('log','pengguna'),TRUE)){
 				if(!$this->db->insert('st_audit_events',array('actor_user_id'=>$actor,'event_type'=>'traffic.operational_viewed','entity_type'=>'traffic','entity_id'=>NULL,'details_json'=>json_encode(array('tab'=>$tab,'page'=>(int)$page)),'created_at'=>gmdate('Y-m-d H:i:s')))){throw new RuntimeException('Operational access audit unavailable.');}
 			}
 			if ($tab === 'log')
 			{
 				$total = (int) $summary['views'];
+				$page = min(max(1,(int)$page),max(1,(int)ceil($total/$per_page)));
+				$offset = ($page-1)*$per_page;
 				// Audit before revealing IPs; never copy IPs or filters containing identity into audit metadata.
-				$rows = $this->rows('SELECT e.*,u.display_name'.$where.' ORDER BY e.created_at DESC,e.id DESC LIMIT 20 OFFSET '.$offset, $args);
+				$rows = $this->rows('SELECT e.*,u.display_name'.$where.' ORDER BY e.created_at DESC,e.id DESC LIMIT '.$per_page.' OFFSET '.$offset, $args);
 			}
 			elseif ($tab === 'halaman' || $tab === 'pengguna')
 			{
 				$select = $tab === 'halaman' ? 'e.page_key' : 'e.user_id,u.display_name,CASE WHEN e.user_id IS NULL THEN e.ip_address ELSE NULL END guest_ip';
 				$group = $tab === 'halaman'?' GROUP BY e.page_key':' GROUP BY e.user_id,u.display_name,CASE WHEN e.user_id IS NULL THEN e.ip_address ELSE NULL END';
 				$total = (int) $this->rows('SELECT COUNT(*) n FROM (SELECT '.$select.$where.$group.') q', $args)[0]['n'];
-				$rows = $this->rows('SELECT '.$select.',COUNT(*) views,SUM(e.is_bot) bots,COUNT(DISTINCT e.ip_address) networks,MAX(e.created_at) last_event'.$where.$group.' ORDER BY last_event DESC,'.($tab === 'halaman' ? 'e.page_key' : 'e.user_id,guest_ip').' LIMIT 20 OFFSET '.$offset, $args);
+				$page = min(max(1,(int)$page),max(1,(int)ceil($total/$per_page)));
+				$offset = ($page-1)*$per_page;
+				$rows = $this->rows('SELECT '.$select.',COUNT(*) views,SUM(e.is_bot) bots,COUNT(DISTINCT e.ip_address) networks,MAX(e.created_at) last_event'.$where.$group.' ORDER BY last_event DESC,'.($tab === 'halaman' ? 'e.page_key' : 'e.user_id,guest_ip').' LIMIT '.$per_page.' OFFSET '.$offset, $args);
 			}
 			$health = $this->rows('SELECT * FROM st_operational_state WHERE id=1')[0];
-			return compact('summary','daily','rows','total','health');
+			return compact('summary','daily','rows','total','health','page','per_page');
 		}
 		finally { $this->db->db_debug = $debug; }
 	}

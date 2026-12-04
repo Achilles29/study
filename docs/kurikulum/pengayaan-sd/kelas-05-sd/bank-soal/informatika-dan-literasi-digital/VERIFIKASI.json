@@ -1,0 +1,1512 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "scope": "Pengayaan Informatika dan Literasi Digital kelas 5, delapan materi",
+  "questions_bound_to_sources": 800,
+  "new_items": 383,
+  "shared_foundations_unchanged": 417,
+  "new_hard_cases": 64,
+  "materials": [
+    {
+      "number": 1,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/01-sistem-komputasi-dan-pemecahan-masalah",
+      "questions": 100,
+      "new": 40,
+      "shared": 60,
+      "alignment": "Sistem komputasi: hubungan perangkat, program, data, manusia, masukan/proses/keluaran, batas tugas dan solusi pencatatan.",
+      "csv_sha256": "be78ebd40c21a6c6519b4376059a67d65610e0fb51ad1eff6b2d89d24011557a",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/01-sistem-komputasi-dan-pemecahan-masalah/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 2,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/02-manajemen-berkas-dan-kolaborasi",
+      "questions": 100,
+      "new": 40,
+      "shared": 60,
+      "alignment": "Berkas dan kolaborasi: struktur folder, versi, komentar, penyerahan hasil, penyelesaian perubahan bersamaan dan pemulihan.",
+      "csv_sha256": "85bbc50035f67a40a0817a32d3b95d56c6180ed0bd360ab40468ed95066ed563",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/02-manajemen-berkas-dan-kolaborasi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 3,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/03-pencarian-evaluasi-dan-misinformasi",
+      "questions": 100,
+      "new": 40,
+      "shared": 60,
+      "alignment": "Pencarian dan misinformasi: kata kunci, sumber asal, bukti, tanggal, cakupan klaim, independensi sumber dan perbaikan informasi.",
+      "csv_sha256": "bb7cbb474afb2da0de5b4497af3c82e55e0d03bcedf42f3090a2e2fad8d55274",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/03-pencarian-evaluasi-dan-misinformasi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 4,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data",
+      "questions": 100,
+      "new": 40,
+      "shared": 60,
+      "alignment": "Representasi/kualitas data: data mentah, definisi kategori, unit hitung, penyajian, sampel, kelengkapan dan batas kesimpulan.",
+      "csv_sha256": "f4ff34fa7f00f29aee8342e067f68a940503f8212e9d98c7f477b10ec632e373",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/04-representasi-dan-kualitas-data/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 5,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/05-internet-layanan-dan-perlindungan-identitas",
+      "questions": 100,
+      "new": 40,
+      "shared": 60,
+      "alignment": "Internet dan identitas: pertukaran data, hubungan perangkat/layanan, salinan/akses, izin aplikasi, data minimum, autentikasi dan jejak.",
+      "csv_sha256": "972db9bb15247a7ca51ec9c4e424f823e137ee81df77124f8f2519e6bbcc5716",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/05-internet-layanan-dan-perlindungan-identitas/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 6,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-siber-pradasar",
+      "questions": 100,
+      "new": 43,
+      "shared": 57,
+      "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping.",
+      "csv_sha256": "dd63df66b091c3f6145033e7a94054e0485a6480ba95248f6cbf55b99ee2601e",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-siber-pradasar/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 7,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/07-desain-informasi-dan-atribusi",
+      "questions": 100,
+      "new": 40,
+      "shared": 60,
+      "alignment": "Desain informasi/atribusi: tujuan audiens, urutan informasi, keterbacaan, akses alternatif, representasi bukti, sumber serta izin latihan.",
+      "csv_sha256": "d735f17e8bc5b1d76bee8d3d1b78dee511a6a5b12e22fc52af33d1d7c8bec3c2",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/07-desain-informasi-dan-atribusi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 8,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/08-dampak-sosial-dan-penggunaan-sehat",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "alignment": "Dampak sosial/penggunaan sehat: keseimbangan kegiatan, rekomendasi sebagai pilihan sistem, inklusi, empati, kendali penggunaan dan evaluasi kebiasaan.",
+      "csv_sha256": "35b865bc1e5edff2c8386747a1edec3f160f445ef6120bf53e3b2439d77e6059",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/08-dampak-sosial-dan-penggunaan-sehat/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    }
+  ],
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "e4381d60c1f391cb971e799611bae6f153e86da1663512b5d7ed7695e217016c",
+      "expected_answer": "tampilkan judul dan ketersediaan, batasi catatan peminjam untuk petugas berizin",
+      "reason": "Kebutuhan umum tidak memerlukan riwayat pribadi.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "37027ba140b0823b7ad69487028ee7100292c0b070b5b31f805427dd5b8ef00f",
+      "expected_answer": "rekam dan simpan di P, lalu pindahkan salinan ke Q untuk didengar",
+      "reason": "Masukan dan simpan di P, keluaran suara di Q.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "970b5857234a20b25bbc31f6f96f67cd8ab068a715c32174f283e637912860e4",
+      "expected_answer": "angka masukan B sudah berbeda dari jumlah sebenarnya",
+      "reason": "4+8=12 benar terhadap masukan, tetapi B nyata6.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "3be23956ee70928dba1010ec9a1b5744b33040a07b55533d434a8a599af9c69f",
+      "expected_answer": "membaca salinan lokal dan menyiapkan koreksi yang disimpan di P",
+      "reason": "Kemampuan lokal tetap tersedia tanpa jaringan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "590a21dabbeb7278ead672d324fab9e3367de30e95ecf8290bc179c93f0c1e40",
+      "expected_answer": "aturan atau masukan pemilihan foto pada program",
+      "reason": "Foto benar tersimpan, layar menampilkan pilihan program dengan tepat.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "9fc8d5e1ab861dac75176f265a0d2b7471959e31a40f61dcbb5f61f5aa8bec85",
+      "expected_answer": "P",
+      "reason": "P menyimpan nilai dan waktu yang diperlukan untuk perbandingan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "5186f4a86763d8520b0574dec0602f6854b228b090315eb8763711b8e96b15f6",
+      "expected_answer": "C",
+      "reason": "C satu-satunya rancangan memuat tombol, layar dan speaker.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "39a059a2917cb53eb7a15e9369ff1f9d338d1b3d622c4840e65f2c3f5241f215",
+      "expected_answer": "belum mencocokkan angka masukan dengan catatan hitung",
+      "reason": "Pemeriksaan hitung tidak mencakup salah penyalinan7 menjadi1.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "b00ae957f066e6061fb434ce8ca3d5cb877f12e0b20bcc9313380827309de7cf",
+      "expected_answer": "memuat tabel Bima tetapi belum perbaikan judul Nara",
+      "reason": "Simpan B menggantikan seluruh N, bukan menggabungkan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "eeafe8ab86d1e9dc0552212d8d7252ca1dbc253631858f7429b435af2ec967ae",
+      "expected_answer": "Rilis/V1",
+      "reason": "Salinan yang disetujui ditetapkan eksplisit; DrafV2 belum diperiksa.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "7333026ddeee951a450f0366be946c6a9dbaa0fcde54cc2fb00222bbec020b5f",
+      "expected_answer": "D, dengan batas belum memuat perbaikan terakhir",
+      "reason": "P tak dapat diakses; D tersedia pada media lain.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "5ebbd88a16d9eb021cb8fc8d25a2d2237eaae58dc2aeec4a21accb311e47b4af",
+      "expected_answer": "perubahan angka pada tabel perlu dilakukan dan diverifikasi",
+      "reason": "Komentar bukan perubahan isi otomatis.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "914ccb1c72d6cee1e1119dc32a826148f30b2f2c59ab229c5576c17870e4be5e",
+      "expected_answer": "jalur rujukan masih menunjuk lokasi lama",
+      "reason": "Berkas utuh di Gambar tetapi poster masih mencari Foto.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "11307b23daa15477dd163b10d126f294b8ec8b296eded6b9bf2688038e299a6d",
+      "expected_answer": "nama Suka Jaya dan tanggal baru yang disetujui",
+      "reason": "Dua perubahan yang tidak bertentangan perlu masuk bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "19483e7abe4832a895bd0779b67cb6a549858d38847dc803ce23937f153659f4",
+      "expected_answer": "konfirmasi sumber tanggal kepada penanggung jawab sebelum menetapkan kalimat akhir",
+      "reason": "Fakta Senin/Selasa belum disetujui; waktu simpan bukan sumber fakta.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "7d7722c9d36a01268694733234a81c413755a079a3c64956acc4c3b8aa479ed7",
+      "expected_answer": "keadaan sumber saat 09.00",
+      "reason": "Ekspor beku pada09.00, edit09.10 tidak mengubahnya.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "2f0fd9399788778ee6f1d8a10cd4897ecc36c4ed08bea126fa3ac42ae5ac8147",
+      "expected_answer": "2",
+      "reason": "A dan D mengumpulkan data; B/C bergantung A.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "f95a53ea7141783729f29e3cdf7b33fba32172f05c34450c07a7fbce0aa4bdf4",
+      "expected_answer": "08.00 menurut P",
+      "reason": "Kunjungan8Juni sebelum awal berlakuQ10Juni.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "d2b47b3ec3c7409ebaba985debbedded84a3cc310f31c1631a25cbdbfb4687be",
+      "expected_answer": "menghilangkan pembatas sehingga cakupan dan makna berubah",
+      "reason": "Tidak semua diubah menjadi semua, bertentangan dengan sumber yang membatasi.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "b907c94f00dc13154d52bef71b9eaf6bd1b56af086f5d19c379dfcfd1cd07b50",
+      "expected_answer": "P saja",
+      "reason": "Hanya P punya ketiga tag pada katalog dengan aturan semua kata.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "49466b342de9a239cd7a557db3da4f8faa4efba1210b8aa502454022b262ec4f",
+      "expected_answer": "jumlah anak berbeda dan ketuntasan menonton",
+      "reason": "Tiga perangkat30penayangan tidak menyatakan orang unik/selesai.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "8f551dee4649249e844b9dbddf236f68ac0190409aa3a8e63788f6e391e318c7",
+      "expected_answer": "waktu dan keadaan pengambilan yang membatasi makna foto",
+      "reason": "FotoP dibatasi keadaan pagi sebelum penataan.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "2d6006fb865a54de1da59514b6285cb83d008ec74678261dc956c593e2471ec3",
+      "expected_answer": "tidak, kebutuhan 32 lembar melebihi 24",
+      "reason": "8kelompok×4lembar=32.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "ac00393f32c20bdc4a40280d9d76de9b3c52bfc11cca4046d34ef13f5d8e477a",
+      "expected_answer": "Ruang B",
+      "reason": "V2 koreksi panitia yang berlaku untuk kegiatan sama.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "b49d758350dd31633e4403734123423e47ad8f42cc1fdf74df7639510823820a",
+      "expected_answer": "teras 3, taman 2, belum memilih 1",
+      "reason": "T dan dua ejaan teras disatukan sesuai petunjuk.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "cdd6e1827322f0aca995e7609bced0cc2b2d8ac27547c632c1459d3fd9892cf5",
+      "expected_answer": "dua peserta berada pada masing-masing rentang",
+      "reason": "Frekuensi diketahui, nilai individu tidak dipulihkan dari ringkasan saja.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "de69ac401de4b996ececf0270ae0412a69bd80649c5dab6b68d406b9edae68e3",
+      "expected_answer": "10 dan 6",
+      "reason": "A2,5ikon×4=10; B1,5ikon×4=6.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "8745549fdb33c817bcf4d78fe21a6609d9ba843d965f2a96576839425228479d",
+      "expected_answer": "tidak sesuai perbandingan jumlah sumber 8 terhadap 6",
+      "reason": "Panjang tampak dari sumbu5 berbeda dari perbandingan nilai.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "d5fb1d063f189b89e236747d9f302ccddcb09bffa21eaa8eb9299de41221dc01",
+      "expected_answer": "10",
+      "reason": "5+4+1=10pilihan jelas, dua belum terkonfirmasi.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "56519fbea3ca916eb4d6e1185ef94f33ac19d55b86557e74b0797b868002dd08",
+      "expected_answer": "sama besar",
+      "reason": "6/10=12/20.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "2a6a12ce2be212d92e11e1b8d4634f370134456078044cefab9197eb557887bf",
+      "expected_answer": "Q",
+      "reason": "6 transaksi atas K,L,M yang hanya tiga buku berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "dbdf7834c24913575eea482d5f798967640e4b227b25687d93bd5f0a843c5f9a",
+      "expected_answer": "tidak, nilainya setara setelah satuan disamakan",
+      "reason": "Nilai mm dibagi10 setara daftar cm.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "5394c1ad197339db13021336d6a7ca6e322379745093c2a30e838aef40f2bb71",
+      "expected_answer": "A–H–J–S",
+      "reason": "Rute melaluiJ tetap utuh saatK-Sputus.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "7e32d11bdc6c75b28016ee2e692a88a0a5aa56996e476bb42861bd7e4302bf9b",
+      "expected_answer": "Nia masih boleh P lewat izin langsung; Rafi tidak mendapat akses P atau Q dari aturan yang disebut",
+      "reason": "Cabut kelompok tidak mencabut izin langsung dalam model.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "35a3638d3536571a58e78f7c61ffce4cd0bd3bec64f44d7590efd1fa3fa9cfa7",
+      "expected_answer": "jangan beri izin tambahan itu; minta pendamping meninjau layanan atau cara lain",
+      "reason": "Tugas jadwal tidak memakai mic,kontak,lokasi.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "986671b104e10e32a881a439a1884212935b2bbdec9b03b25818fefaf34cc529",
+      "expected_answer": "belum ada bukti diterima dari status serta tanda K6 yang tersedia",
+      "reason": "K7Antre berbeda dari tandaK6diterima.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "c02c947108b3edf2f68cb08877d5f750d542ce4cebc5386fc3227a728f4db132",
+      "expected_answer": "A saja",
+      "reason": "Hari6 hanya A punya kartu berlaku dan hakP.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "fb4012a094448bcbe331687e515f4f2417618b46fefeb8473c81b55c9981ad70",
+      "expected_answer": "pilihan tiap anak dapat dihubungkan kembali dengan nama",
+      "reason": "Daftar kode dan pemetaan nama digabung membuka hubungan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "264164a86a27afba93f9736fa5545cd792fc92661776efe8dbafceb5949d1bf3",
+      "expected_answer": "waktu membuka bukan waktu isi diperbarui",
+      "reason": "V1lokal tidak ikut pembaruanV2.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "90f2446eb66323e97808678b811e86e54afcc552a2af4c4fb4a6ce27b671a848",
+      "expected_answer": "ringkasan jumlah yang dibutuhkan tanpa rincian pengamat dan kontak",
+      "reason": "Kebutuhan timtataletak hanya ringkasan jumlah.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "944d0ce6e0f1b2b29fc76680037055dc8c065971d559921de2aaea61e83f10be",
+      "expected_answer": "hubungi sekolah lewat kontak yang sudah dikenal bersama pendamping",
+      "reason": "Pemeriksaan tidak bergantung nomor baru dari peminta.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "a29ba52ffb6b3c2dbdb3beb32895b444fe46d115db37143922b33bfeb3685f2c",
+      "expected_answer": "rahasia yang sama dapat memengaruhi akses lebih dari satu akun",
+      "reason": "Penggunaan ulang memperluas potensi dampak, belum membuktikan penyalahgunaanB.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "ac234b4433c250e6f525a108e084b97fdb5f0a5bbffa652c2934fdfe2f323e1f",
+      "expected_answer": "asal, jalur, dan kewenangan tindakan berbeda",
+      "reason": "Istilah pembaruan tidak menyamakan sumber.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "5ebb8eda8f6db79f583c792452c1b5fb9dd9035d2a3576c17b931f0bf9167f5e",
+      "expected_answer": "gunakan Q sebagai dasar lalu bangun ulang tambahan dari catatan yang diperiksa",
+      "reason": "CadanganQtersedia, dua paragrafakhir belumada.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "c3461cb46fbe305676b325944ec3db62fe0d09b072c010edc867b1dca515d22f",
+      "expected_answer": "tautan sempat dibuka, tindakan berikut belum dilakukan, pemeriksaan perlu bantuan",
+      "reason": "Hanya kejadian yang diketahui dilaporkan, akibat belumdidagnosis.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "1d9ebd9b414f9c21bf09a16a7281523658959240151a8361b725917578521e5e",
+      "expected_answer": "tujuan serta pemasangnya belum terkonfirmasi",
+      "reason": "QR hanyamedia, pengganti belumdikonfirmasi.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "07108c9975d1656f4c0e55d411e0a066443b521e56b033d0bb7093384b971404",
+      "expected_answer": "jangan setujui permintaan tak dikenal; laporkan dan amankan melalui pengelola",
+      "reason": "Konfirmasi tambahan tetaprahasia.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "172f54a9a52e8be02ebe05ba43d6f475e1fb788aec84e9149e187353d9fd3f2f",
+      "expected_answer": "A secukupnya setelah ditinjau bersama pendamping",
+      "reason": "A ringkasan relevan, B/C memuat rahasia atau keluarga yang tak diperlukan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "1262e04fce8840a0eb5ec504787dcd6a9919205ae6ca32fba839c6d43f1a9d36",
+      "expected_answer": "Q karena pembaca dapat menemukan informasi tindakan yang diperlukan",
+      "reason": "Qmemuat5unsur, Ptakhadirtempatjelas.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "7975bdcff5c001c26d23292443ff74deaa4cdc7eaffc4feabcc74e5a14996a7f",
+      "expected_answer": "nomor dan panah memberi dua urutan yang berbeda",
+      "reason": "NomorA1B2C3,panahA-C-B.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "2e9183f7966d8db5ac27c8eca4f588b9d9c73765f2100536b0f8f4ee1b7e671a",
+      "expected_answer": "beri nama atau pola yang jelas dan tampilkan musik bernilai 0",
+      "reason": "Dua kebutuhan: akses tanpa warna dan seluruh kategori termasuknol.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "28355d3bb0501f34a4e712ccf9dc92449569bda87d5365e17f89b6de8dad2f75",
+      "expected_answer": "A dengan kredit yang diwajibkan",
+      "reason": "Abolehpotongdanlaman, Btakbolehpotong, Chanyalatihantertutup.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "8174a10f106b015189de2830187e1a8e602453c4d44ffae0857d6caf40ce7a47",
+      "expected_answer": "pisahkan foto Rani, teks Nia, diagram koleksi beserta sumbernya, dan tata letak Raka",
+      "reason": "Pembuat bahan berbeda dari penyusun tata letak.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "06fc5a0a0612cf8154a54b616026c31b5278d5dcadc1e817263ae77cf779a1b1",
+      "expected_answer": "jumlah simbol bertunas dan cakupan klaim pada judul",
+      "reason": "Simbol6tidaksesuai4/6baki; judulsekolahmelampauisumber.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "31631ac462dad6337fe3eb092ad4a1fedc875cc90a8f6b091eafacc515f2b8f1",
+      "expected_answer": "tambahkan identitas sumber yang terbaca pada halaman cetak terkait",
+      "reason": "Tombolinteraktifsendiritidakmenyediakanasalpadakertas.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "77c8b1d2dc7179fed8992ffa96be7bc8e303a88369a45c65a9b138c65b250509",
+      "expected_answer": "hasil P lebih baik pada uji itu, tetapi pengaruh desain dan bantuan lisan belum dipisahkan",
+      "reason": "Desaindanbantuanberubahbersama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "fabbfd39d7e15462e174c3fe1594d09e7a8b6e44a8c48f2cb9e0fd9f8f7e4262",
+      "expected_answer": "46 menit dan melampaui alokasi kegiatan",
+      "reason": "36+5+5=46, bukanaturanmedis.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "e0c9ddb940560c09bf63e4f1bcd54193eba942675ea55867a5df7f6713c74418",
+      "expected_answer": "C–A–B",
+      "reason": "SkorC4A1B1;seriAsebelumB.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "d018c066ae04cf2b7316a486f77b1fae483bbdd533e1e0d3e786308447e598b3",
+      "expected_answer": "hasil Q berbeda, tetapi pengaruh notifikasi, panjang bahan, dan bantuan belum terpisah",
+      "reason": "Tigaaspekberubahbersama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "e819b15bf4b0ba603adfef165d3309117149e23b6f39b20f870e8b17e54c5100",
+      "expected_answer": "keuntungan akses malam bercampur dengan penilaian ketepatan laporan",
+      "reason": "Aksesberbedabukanukuranisi.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "3f2c9af275a7715389f0cf5b6dd7ea8abba9c7667ad7dc15cc97888992c341b2",
+      "expected_answer": "hentikan penerusan dan bantu mencari pendamping bila diperlukan",
+      "reason": "Permintaanberhentidandampakdihormati.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "f758f2de27eb73675da977a3961d76234a08c21cd6a2dcd4c42382f17af739f1",
+      "expected_answer": "hasil pembaca uji Q mengikuti langkah, dengan batas empat pembaca",
+      "reason": "Tujuanpemahamanmemerlukanbukti,tandasukabukanbuktisama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "b9914e5bd20ef057931992f64da21889dfeff038c9838c01a4093dc745c9649e",
+      "expected_answer": "nonaktifkan Putar Otomatis sesuai pengaturan model",
+      "reason": "Jeda satu pemutaran tidak mengubah kunjunganberikut pada model.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "40d6ec66a86b4d285533c4098f6260c7e7b8dd98d7cbb4807c458107f0a29c1a",
+      "expected_answer": "pencarian bahan terbantu, kebutuhan akses petunjuk masih perlu ditangani",
+      "reason": "Capaian dan hambatan akses tersisa dicatat bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "2100007ce9d5dcb252d43fe629a3897245e02145aaba131cabc8cb7046523a95",
+      "expected_answer": "masukkan 4 serta 6 yang sudah diperiksa, lalu cocokkan hasil dengan 10",
+      "reason": "Nilai sumber benar dijadikan masukan pembanding tahap penjumlahan.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "70cf15d9d9f108d711607393833ca089f77ab77defbcaeff724de675c04e1e1c",
+      "expected_answer": "menyimpan perubahan setelah koreksi",
+      "reason": "Simpan eksplisit diperlukan; layar10 tidak mengubah simpanan12 sendiri.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "75ab5bd01d5edde8d2985751b8a6d9fa847c34b516ec2a46166dc4ed6ae59d75",
+      "expected_answer": "A atau C",
+      "reason": "Tanpa bunyi wajib, dua rancangan berlatar layar mencukupi.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "2b50f92a1fb36a4c33f718a9d149693ac9f5ac640fb23ef9e96bb22eb8183de6",
+      "expected_answer": "bandingkan N dan B, masukkan perbaikan yang disetujui ke salinan gabungan, lalu periksa",
+      "reason": "Salinan lama tidak digabung otomatis oleh model.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "fae0808330471aa5929ca3c38693d302f8c771fd4873e2f5db1622b9214715f0",
+      "expected_answer": "jalur folder dan status pemeriksaannya",
+      "reason": "Jalur membedakan dua berkasV1 dan status tidak ditentukan nomor saja.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 4,
+      "question_sha256": "8be8f34f081a3d36e1378ca589e001306c652e44c9669712298b85053f51992c",
+      "expected_answer": "nama berkas, bukan keadaan isi ekspor",
+      "reason": "Ganti nama tidak menjalankan ekspor ulang.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "d206902738d3e9dcbda6b999a2a3ffa918e381fc1d73fe5eaf16ff47a95b620e",
+      "expected_answer": "samakan pertanyaan serta periksa definisi unit hitung",
+      "reason": "Kunjungan dan orang unik tidak selalu sama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "a28cfd316ba919daed9bddc08f164e10ed7426ad06a87563dddac031b9abf01f",
+      "expected_answer": "Q, mulai 09.00",
+      "reason": "Pada11Juni berlakuQsejak10Juni.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "7821ad29a7b81579fecdfab8c9e838ccb0135193a83c5eff11b67857ca83412d",
+      "expected_answer": "belum dapat dipastikan ditunda oleh syarat hujan",
+      "reason": "Syarat hujan belum diketahui; melukis tetap di aula.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "0ad7d8323fb899710b798caf772bd5bcd38cd7a6f09e20bddb4aee9da71119f0",
+      "expected_answer": "P dan R",
+      "reason": "Kedua kartu mempunyai burung dan kota tanpa pembatas tahun.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "b88073537e8dad62e5964fe1ff70d0974313b44f16990c3ca0f264fb236bf852",
+      "expected_answer": "R",
+      "reason": "Tugas2025memilihR, bukan sekadar tahun terbaru.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "df4059d74440272a140538508146a78b9188c17114d59b4fabbe2fabde7f7470",
+      "expected_answer": "3",
+      "reason": "Tiga kode perangkat berbeda; jumlah orang tidak dicatat.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 4,
+      "question_sha256": "3027501dcd920b2ad50b59ab7e2358e450e5836729c0afa9c99b19e5a7408721",
+      "expected_answer": "24 lembar cukup untuk 6 kelompok jika masing-masing memakai 4",
+      "reason": "6×4=24; batas contoh tetap disebut.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "8ce1f040ce56d9379b9ccfe070933521b0f495575d9495e13cb0ef0b1b645600",
+      "expected_answer": "1, 1, 3, 3",
+      "reason": "Dua nilai per rentang, meski jumlah tepat berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "8508658534d67822a636ee23443163cd0f7f4d36c0a1f5e2523f53a0e7ce1350",
+      "expected_answer": "4",
+      "reason": "10−6=4, bukan selisih banyak gambar tanpa legenda.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "27553e125aac9bf5be8fcf8d9277cc90c2e80c26d3ab0d48e2bd9ded0f966649",
+      "expected_answer": "B menjadi dua kotak penuh",
+      "reason": "NilaiB8setara2ikonpenuh×4.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "03643621fbfbb661288f16a9a9708c6d3e151d99bc029347b292e992593e6739",
+      "expected_answer": "B dua lebih banyak daripada A",
+      "reason": "Angka8dan6berselisih2, bukanrasio3dari batang terpotong.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "a8b9435df0aefbdfd126eea23a00b1c5fee39ee50fd17540ac53159c7bcc93ca",
+      "expected_answer": "belum, dua jawaban kain dapat membuat kain menjadi 6",
+      "reason": "Dua status belum jelas dapat mengubah peringkat akhir.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "363b8e4e7b0804926cdd46234ab55e8cc1d9d06238189a328cdf22fc26dc27b8",
+      "expected_answer": "3",
+      "reason": "KodeunikKLM, kejadian berulang tidak menambahidentitas.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "4fe49e8adee66019fdd415313dce8cbcdf9a8065620c7f7540c59fa029aa51d0",
+      "expected_answer": "transaksi sah menjadi 5, buku berbeda tetap 3",
+      "reason": "Kmasihmemiliki2transaksisah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "ab96919f961fef9ce13cc3c530b461d3ef42e8d9e6c11db404d16159caa0675f",
+      "expected_answer": "5, 8, 10",
+      "reason": "mmke cm dibagi10sesuaisatuanmodel.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "7678c67ea28bf437049f27c118230c54688af34bd053507b7f81b729b6912dff",
+      "expected_answer": "A tidak lagi mempunyai jalur ke S pada model",
+      "reason": "Dua cabang masing-masing terputus.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "4aac22a177807500eceb720521c52f657556ff7c13d459e5bd70c18f9837cf38",
+      "expected_answer": "A–H",
+      "reason": "Seluruh ruteAkeSmemakaiAH; cabanglainmasihadapengganti.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "929318835ffaf28fd645a69f0ad59a2107adff10d28804c6d81c9b5775a6082f",
+      "expected_answer": "izin langsung P juga perlu ditinjau dan dicabut oleh pengelola",
+      "reason": "Izinlangsungterpisahmenurutmodeltetapada.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "544f3eae81318017c1c9a9cfeb9f8f07f7a767300a56d535d7cf428c9a8c41c6",
+      "expected_answer": "masih memenuhi masa berlaku serta hak P",
+      "reason": "Batas7ikutditerima menurutkonteks.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "8e2872f6739831fdc9a9f65d288b700accdb9f375c1a22376ed46539379a642b",
+      "expected_answer": "belum cukup bila daftar penghubung tetap dibagikan bersamanya",
+      "reason": "Gabunganinformasi tetap membuka identitas.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "e751ad7137bbbfc867cd0ef416ab4f397b3b483f68df8b84db861bd7858e54cb",
+      "expected_answer": "kemampuan membuka lagi bergantung ketersediaan salinan luring yang belum disebut",
+      "reason": "Tidakadajanji cacheluringQ pada deskripsi.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "f82f513684624472509e705f4cb8e8d737cef89169f9535c7b220d8d29ba96ac",
+      "expected_answer": "kode masuk",
+      "reason": "Rahasia tetap rahasia selama konfirmasiidentitas.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "8da707eb8f7ae1419a58f0cd03c9ae499fd4c235c3ab2150458347476b4fcb55",
+      "expected_answer": "B pasti telah disalahgunakan",
+      "reason": "Potensidampak bukan bukti penyalahgunaanB.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 5,
+      "question_sha256": "00f284dfeb26cbf1b3a2ef23e0a19e88c31dc39b66e4f32cad6e2b54c3d67932",
+      "expected_answer": "baru klaim yang masih perlu dikonfirmasi",
+      "reason": "Tulisanresmitidakmenggantikanbukti sumber atauizinpengelola.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "6b11fa7ba2e0bced3548e67d909659c33dc201f4c22ee8de566eff9cd4ac9f5d",
+      "expected_answer": "akibat belum diperiksa dan dua kepastian itu melampaui informasi",
+      "reason": "Tidakmenjaminamanataurusaktanpapemeriksaan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "3031dc60591539f9ba4cd8791f20e3704f39f12390c0bd845ad188106eb2d351",
+      "expected_answer": "akun pasti sudah berhasil dimasuki",
+      "reason": "Tidakadacatatanmasukberhasildi konteks.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "2f6f0d66e0a20f7aea76ca732ce4b8e2e91237a5508c617516be6fd9adaf2532",
+      "expected_answer": "bahan perlu disiapkan ulang agar rahasia benar-benar tidak ikut terkirim",
+      "reason": "Menutupvisualberbedadenganmenghilangkanteksdalamberkas.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "74195c52333d4d5e1a94734abfac6454716d6edb7c0c70390d4f1fcafeae12bb",
+      "expected_answer": "A–B–C",
+      "reason": "Pilihgambar sebelumketeranganlalucek kecocokan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "59ebf2d88f5ae0e051dd496168d942b5f50b71d738a4efe8d0f9a488a866d72e",
+      "expected_answer": "tiga ikon dan dua ikon",
+      "reason": "Legenda2jawabanperikonmenyatakan6dan4.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "d74884528d1474bfd032d073e6426c7e888732f101fb5cab9ba925e06d6a6c0a",
+      "expected_answer": "bukti untuk A tidak mengizinkan penggunaan C",
+      "reason": "Kartu terkaitbahan, bukansemuagambar.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "52f6bd7fb216497e0363bc07ffb4416f169118dc38789a7a2456957a92770ff3",
+      "expected_answer": "Pada pengamatan ini, 4 dari 6 bibit di baki A bertunas.",
+      "reason": "Cakupanbaki danangka4/6dipertahankan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "3fdf578daca006e5ac6536ea9f3d189d3eb0f256b865e4e395f29206b5a50a3e",
+      "expected_answer": "angka ditetapkan untuk skenario kelas, bukan bukti kebutuhan universal",
+      "reason": "Tidakadaangkaanjuranmedisdari soalrekaan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "2af81749d74e4d257b05bf0a7da0737396d82389ea476c36d0ae7e0855df6f1c",
+      "expected_answer": "B–A–C",
+      "reason": "KeadaansebelumtindakanB2A1C0, berbedadariurutanakhir.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 4,
+      "question_sha256": "5a3b9f345647108ccf0a57118de20182d213107a355c73ef4171e00683ec3090",
+      "expected_answer": "C tetap pertama, A menjadi 3 dan B 1",
+      "reason": "Skorterbarumerunutpenambahan2padaA.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 4,
+      "question_sha256": "63b3523e8419fe23a49c1e3a1a7243d11e7206663f9ec2d71d25ef918e73faf8",
+      "expected_answer": "belum, penerima lain mungkin menyimpan atau meneruskannya",
+      "reason": "Hapussatusalinantidakmenjaminsemuapenerimaikutterhapus.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "f54e885ec8a46c0667f5ee233083aa260e6b71ef9fdba412b0ffc1ac88aaa4a7",
+      "expected_answer": "empat pembaca uji berhasil pada tugas yang dicoba",
+      "reason": "Batasempatpembaca bukanjaminansemuapengguna.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "32e18dbc627a336cd4d8075af3df67e861bd2805774aa417bb18d966ba36b908",
+      "expected_answer": "pengguna masih dapat memilih bahan secara manual",
+      "reason": "Mengubahautoplaytidakmenghapusopsimanualmenurutmodel.",
+      "status": "passed"
+    }
+  ],
+  "independent_models": [
+    {
+      "name": "entered-total",
+      "result": 12,
+      "status": "passed"
+    },
+    {
+      "name": "observed-total",
+      "result": 10,
+      "status": "passed"
+    },
+    {
+      "name": "all-output-devices",
+      "result": [
+        "C"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "visual-output-required",
+      "result": [
+        "A",
+        "C"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "replace-not-merge",
+      "result": {
+        "title": "old",
+        "table": "new"
+      },
+      "status": "passed"
+    },
+    {
+      "name": "combine-approved-parts",
+      "result": {
+        "title": "new",
+        "table": "new"
+      },
+      "status": "passed"
+    },
+    {
+      "name": "approved-release",
+      "result": [
+        "Rilis/V1"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "frozen-export",
+      "result": {
+        "text": "old"
+      },
+      "status": "passed"
+    },
+    {
+      "name": "independent-source-roots",
+      "result": [
+        "A",
+        "D"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "visit-day8",
+      "result": "08.00",
+      "status": "passed"
+    },
+    {
+      "name": "visit-day11",
+      "result": "09.00",
+      "status": "passed"
+    },
+    {
+      "name": "catalog-all-three",
+      "result": [
+        "P"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "catalog-two",
+      "result": [
+        "P",
+        "R"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "catalog-old-year",
+      "result": [
+        "R"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "catalog-empty",
+      "result": [],
+      "status": "passed"
+    },
+    {
+      "name": "play-count",
+      "result": 30,
+      "status": "passed"
+    },
+    {
+      "name": "device-count",
+      "result": 3,
+      "status": "passed"
+    },
+    {
+      "name": "paper-needed",
+      "result": 32,
+      "status": "passed"
+    },
+    {
+      "name": "paper-shortfall",
+      "result": 8,
+      "status": "passed"
+    },
+    {
+      "name": "normalization",
+      "result": {
+        "teras": 3,
+        "taman": 2,
+        "belum memilih": 1
+      },
+      "status": "passed"
+    },
+    {
+      "name": "original-bin-counts",
+      "result": [
+        2,
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "alternative-bin-counts",
+      "result": [
+        2,
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "grouped-sums-differ",
+      "result": true,
+      "status": "passed"
+    },
+    {
+      "name": "pictogram-values",
+      "result": [
+        10,
+        6
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "pictogram-difference",
+      "result": 4,
+      "status": "passed"
+    },
+    {
+      "name": "pictogram-new-B",
+      "result": 8,
+      "status": "passed"
+    },
+    {
+      "name": "truncated-bars",
+      "result": [
+        1,
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "source-difference",
+      "result": 2,
+      "status": "passed"
+    },
+    {
+      "name": "clear-and-pending",
+      "result": [
+        10,
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "possible-rank-change",
+      "result": true,
+      "status": "passed"
+    },
+    {
+      "name": "same-fraction",
+      "result": true,
+      "status": "passed"
+    },
+    {
+      "name": "books-vs-transactions",
+      "result": [
+        3,
+        6
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "cancel-one-transaction",
+      "result": [
+        3,
+        5
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "units-cm",
+      "result": [
+        5.0,
+        8.0,
+        10.0
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "route-one-break",
+      "result": [
+        "A",
+        "H",
+        "J",
+        "S"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "route-two-breaks",
+      "result": null,
+      "status": "passed"
+    },
+    {
+      "name": "single-cut-edges",
+      "result": [
+        [
+          "A",
+          "H"
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "rights-after-group-removal",
+      "result": {
+        "Nia": [
+          "P"
+        ],
+        "Rafi": []
+      },
+      "status": "passed"
+    },
+    {
+      "name": "P-day6",
+      "result": [
+        "A"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "P-day7-inclusive",
+      "result": [
+        "A"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Q-day6",
+      "result": [
+        "C"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "joined-identities",
+      "result": {
+        "Nara": "robotik",
+        "Bima": "melukis",
+        "Sita": "membaca"
+      },
+      "status": "passed"
+    },
+    {
+      "name": "reading-choice-icons",
+      "result": [
+        3.0,
+        2.0
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "license-compatible",
+      "result": [
+        "A"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "sprout-symbol-count",
+      "result": [
+        4,
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "activity-with-extras",
+      "result": 46,
+      "status": "passed"
+    },
+    {
+      "name": "ranking-scores",
+      "result": {
+        "A": 1,
+        "B": 1,
+        "C": 4
+      },
+      "status": "passed"
+    },
+    {
+      "name": "ranking-order",
+      "result": [
+        "C",
+        "A",
+        "B"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "ranking-after-A",
+      "result": {
+        "A": 3,
+        "B": 1,
+        "C": 4
+      },
+      "status": "passed"
+    },
+    {
+      "name": "access-groups-total",
+      "result": 12,
+      "status": "passed"
+    }
+  ],
+  "key_distribution": {
+    "A": 175,
+    "D": 205,
+    "B": 195,
+    "C": 225
+  },
+  "media": {
+    "distinct_images": 11,
+    "new_images": 8,
+    "question_references": 15
+  },
+  "errors": [],
+  "editorial_findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "review_process": [
+    "Prompt dan kunci kandidat dasar dibaca; tiga dikeluarkan. Opsi dan pembahasan kasus yang memerlukan perhatian diperiksa lebih lanjut.",
+    "Naskah baru ditinjau saat penulisan dan kurasi; perhitungan serta penelusuran terpilih dihitung terpisah.",
+    "Seluruh 800 soal, opsi, kunci dan pembahasan ekspor diikat ke sumber; sebelas gambar berbeda dibuka bersama konteks."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

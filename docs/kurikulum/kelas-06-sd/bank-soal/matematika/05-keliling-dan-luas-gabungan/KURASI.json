@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "matematika",
+  "material": 5,
+  "questions": 100,
+  "new": 55,
+  "shared": 45,
+  "csv_sha256": "45392bdf77d5949f05caa8916adb10ac320efeb543abdab5b4e5d98f20ad78f4",
+  "alignment": "Keliling dan luas bangun gabungan, penguraian, batas luar/dalam, tumpang tindih serta satuan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/matematika/05-keliling-dan-luas-gabungan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [],
+  "science_social_checks": [],
+  "math_verification": "../../VERIFIKASI-ISI-TAHAP-1.json",
+  "editorial_findings_fixed": [
+    "Batas ruas jalan diperjelas: hanya D terlarang; A dan B tetap dapat diinjak.",
+    "84 pembahasan numerik diperjelas;108 set opsi numerik dan58 set opsi kontekstual diperbaiki.",
+    "Kata yang menyatu dan pemisahan kata tak tepat diperbaiki pada naskah baru saja.",
+    "Rasio setara 4:6 bukan pengecoh sah sebelum tugas menyebut bentuk paling sederhana; syarat itu kini eksplisit.",
+    "Gambar rangkaian diberi titik kontak sakelar utama; seluruh gambar dibuka bersama konteks."
+  ],
+  "source_review_limits": "1.120 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Label sulit adalah editorial dan belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru memakai192konteks, lima pertanyaan menilai aspek berbeda setiap konteks.",
+    "Sebagian pendalaman seperti peluang berurutan, rata-rata dan volume mengikuti rancangan aplikasi, bukan daftar bab nasional baku kelas6.",
+    "Pilihan ganda tidak menggantikan praktik, menyimak, karya tulis, presentasi atau pemeriksaan kesehatan.",
+    "Pemeriksaan otomatis mendukung pembacaan, tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/matematika/05-keliling-dan-luas-gabungan/gambar/dua-persegi-panjang.png",
+      "subject": "matematika",
+      "material": 5,
+      "name": "dua-persegi-panjang.png",
+      "sha256": "00b4c3e5a1abdc60f2856b9f1e96a06e16c62e60138f7cee60b986965dfafb68"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "35b865bc1e5edff2c8386747a1edec3f160f445ef6120bf53e3b2439d77e6059",
+  "alignment": "Dampak sosial/penggunaan sehat: keseimbangan kegiatan, rekomendasi sebagai pilihan sistem, inklusi, empati, kendali penggunaan dan evaluasi kebiasaan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/08-dampak-sosial-dan-penggunaan-sehat/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "fabbfd39d7e15462e174c3fe1594d09e7a8b6e44a8c48f2cb9e0fd9f8f7e4262",
+      "expected_answer": "46 menit dan melampaui alokasi kegiatan",
+      "reason": "36+5+5=46, bukanaturanmedis.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "e0c9ddb940560c09bf63e4f1bcd54193eba942675ea55867a5df7f6713c74418",
+      "expected_answer": "C–A–B",
+      "reason": "SkorC4A1B1;seriAsebelumB.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "d018c066ae04cf2b7316a486f77b1fae483bbdd533e1e0d3e786308447e598b3",
+      "expected_answer": "hasil Q berbeda, tetapi pengaruh notifikasi, panjang bahan, dan bantuan belum terpisah",
+      "reason": "Tigaaspekberubahbersama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "e819b15bf4b0ba603adfef165d3309117149e23b6f39b20f870e8b17e54c5100",
+      "expected_answer": "keuntungan akses malam bercampur dengan penilaian ketepatan laporan",
+      "reason": "Aksesberbedabukanukuranisi.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "3f2c9af275a7715389f0cf5b6dd7ea8abba9c7667ad7dc15cc97888992c341b2",
+      "expected_answer": "hentikan penerusan dan bantu mencari pendamping bila diperlukan",
+      "reason": "Permintaanberhentidandampakdihormati.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "f758f2de27eb73675da977a3961d76234a08c21cd6a2dcd4c42382f17af739f1",
+      "expected_answer": "hasil pembaca uji Q mengikuti langkah, dengan batas empat pembaca",
+      "reason": "Tujuanpemahamanmemerlukanbukti,tandasukabukanbuktisama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "b9914e5bd20ef057931992f64da21889dfeff038c9838c01a4093dc745c9649e",
+      "expected_answer": "nonaktifkan Putar Otomatis sesuai pengaturan model",
+      "reason": "Jeda satu pemutaran tidak mengubah kunjunganberikut pada model.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "40d6ec66a86b4d285533c4098f6260c7e7b8dd98d7cbb4807c458107f0a29c1a",
+      "expected_answer": "pencarian bahan terbantu, kebutuhan akses petunjuk masih perlu ditangani",
+      "reason": "Capaian dan hambatan akses tersisa dicatat bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "3fdf578daca006e5ac6536ea9f3d189d3eb0f256b865e4e395f29206b5a50a3e",
+      "expected_answer": "angka ditetapkan untuk skenario kelas, bukan bukti kebutuhan universal",
+      "reason": "Tidakadaangkaanjuranmedisdari soalrekaan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "2af81749d74e4d257b05bf0a7da0737396d82389ea476c36d0ae7e0855df6f1c",
+      "expected_answer": "B–A–C",
+      "reason": "KeadaansebelumtindakanB2A1C0, berbedadariurutanakhir.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 4,
+      "question_sha256": "5a3b9f345647108ccf0a57118de20182d213107a355c73ef4171e00683ec3090",
+      "expected_answer": "C tetap pertama, A menjadi 3 dan B 1",
+      "reason": "Skorterbarumerunutpenambahan2padaA.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 4,
+      "question_sha256": "63b3523e8419fe23a49c1e3a1a7243d11e7206663f9ec2d71d25ef918e73faf8",
+      "expected_answer": "belum, penerima lain mungkin menyimpan atau meneruskannya",
+      "reason": "Hapussatusalinantidakmenjaminsemuapenerimaikutterhapus.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "f54e885ec8a46c0667f5ee233083aa260e6b71ef9fdba412b0ffc1ac88aaa4a7",
+      "expected_answer": "empat pembaca uji berhasil pada tugas yang dicoba",
+      "reason": "Batasempatpembaca bukanjaminansemuapengguna.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "32e18dbc627a336cd4d8075af3df67e861bd2805774aa417bb18d966ba36b908",
+      "expected_answer": "pengguna masih dapat memilih bahan secara manual",
+      "reason": "Mengubahautoplaytidakmenghapusopsimanualmenurutmodel.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai sistem, kolaborasi berkas, evaluasi sumber, representasi data, layanan/identitas, keamanan, desain serta dampak sosial sesuai materi.",
+    "Sebelas gambar berbeda dibuka; alur, cabang versi, asal informasi, piktogram, jaringan, jalur konfirmasi, urutan serta skor minat dicocokkan dengan konteks.",
+    "Aturan model dan legenda disebut; kebutuhan fungsi, penyerahan versi, cakupan bukti, satuan, hak/izin dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "kelas": "sd_3",
+  "mapel": "seni-musik",
+  "materi": "Unsur irama dan melodi",
+  "semester": 1,
+  "jumlah": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "sha256_csv": "945edbf10b31cb97da2699508de303bdf37580cab28dd977bd0f8922216d8b0d",
+  "keys": {
+    "C": 25,
+    "D": 25,
+    "B": 25,
+    "A": 25
+  },
+  "hard_max_character_similarity": 0.6194,
+  "independent_finite_models": 26,
+  "images": 0,
+  "manual_corrections": [
+    "Hard17: mengganti syarat mustahil menjadi tepat dua pasangan sama dengan dua nada tengah berbeda.",
+    "Hard18: menghitung ulang pertemuan dua pola; jawaban kedua pada ketukan9.",
+    "Hard19: memperjelas letak bunyi panjang.",
+    "Hard34: membedakan nilai durasi dalam ketukan dari waktu nyata saat tempo berbeda.",
+    "Audit root: #75 membandingkan dua transformasi urutan; #83 menyusun durasi dan jeda; #89 mencari koreksi minimum; #90 mendiagnosis dua jenis kesalahan berbeda.",
+    "Audit silang: spasi ketukan#19 dan istilah panjang#58 diperjelas; #68/79/80/86/94/96/97 diganti penalaran beberapa tahap."
+  ]
+}

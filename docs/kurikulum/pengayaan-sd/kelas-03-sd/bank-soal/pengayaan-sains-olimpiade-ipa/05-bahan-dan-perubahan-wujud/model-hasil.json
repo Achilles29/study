@@ -1,0 +1,435 @@
+{
+  "sha256_csv": "b8f101d5dd51535f6bafba4da42e1b6176a8ab7d3c28fa72b20345ab14d3ea1a",
+  "checks": 37,
+  "nomor": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "batas": "37 aspek pada37butir.73/81/93 manual. Model tidak membuktikan hukum bahan, relevansi seluruh bukti, mutu bahasa atau pengecoh; semua tetap memerlukan pembacaan semantik.",
+  "hasil": [
+    {
+      "nomor": 61,
+      "hasil": [
+        40,
+        1
+      ],
+      "lingkup": "Mass partition, not proof that all unseen water is vapor outside the given model."
+    },
+    {
+      "nomor": 62,
+      "hasil": [
+        24,
+        24,
+        1
+      ],
+      "lingkup": "Different weighed parts: removed dry base and added exterior dew."
+    },
+    {
+      "nomor": 63,
+      "hasil": [
+        true,
+        true
+      ],
+      "lingkup": "Absolute loss vs fraction."
+    },
+    {
+      "nomor": 64,
+      "hasil": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "lingkup": "Matched differences; empirical effects not proven."
+    },
+    {
+      "nomor": 65,
+      "hasil": [
+        3,
+        4
+      ],
+      "lingkup": "Known paths and one unknown gram."
+    },
+    {
+      "nomor": 66,
+      "hasil": [
+        [
+          [
+            0,
+            "shade"
+          ],
+          [
+            1,
+            "window"
+          ]
+        ],
+        2
+      ],
+      "lingkup": "All four controlled combinations; Q/R excluded because pieces/mass differ, two unique missing cells."
+    },
+    {
+      "nomor": 67,
+      "hasil": [
+        [
+          20,
+          10,
+          20,
+          5
+        ],
+        14,
+        11
+      ],
+      "lingkup": "Counterexample with integer rounding."
+    },
+    {
+      "nomor": 68,
+      "hasil": 12,
+      "lingkup": "Feasibility before each full round, with returns."
+    },
+    {
+      "nomor": 69,
+      "hasil": [
+        10,
+        20
+      ],
+      "lingkup": "Loss bounds for two separate vessels; no proportional evaporation law assumed."
+    },
+    {
+      "nomor": 70,
+      "hasil": 13,
+      "lingkup": "Finite scheduling; lower bound also last heating9+cooling4."
+    },
+    {
+      "nomor": 71,
+      "hasil": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "lingkup": "Mass per volume only; phase identity is a manual semantic limit."
+    },
+    {
+      "nomor": 72,
+      "hasil": [
+        8,
+        12,
+        true,
+        true
+      ],
+      "lingkup": "All possible initial ice allocations and final comparison."
+    },
+    {
+      "nomor": 74,
+      "hasil": [
+        3,
+        true,
+        false,
+        false,
+        false
+      ],
+      "lingkup": "Inclusive onset/exclusive end, integer starts."
+    },
+    {
+      "nomor": 75,
+      "hasil": [
+        10,
+        10
+      ],
+      "lingkup": "Constant offsets given explicitly; causation not numerically proven."
+    },
+    {
+      "nomor": 76,
+      "hasil": [
+        0,
+        6,
+        5
+      ],
+      "lingkup": "Instruction stages, not equal heat units."
+    },
+    {
+      "nomor": 77,
+      "hasil": [
+        [
+          [
+            6,
+            0,
+            6
+          ]
+        ],
+        10
+      ],
+      "lingkup": "Resource availability in each phase and total."
+    },
+    {
+      "nomor": 78,
+      "hasil": [
+        4,
+        2
+      ],
+      "lingkup": "Before/after inside mass excluding exterior dew and vessel; tracked transfers and final vapor remainder."
+    },
+    {
+      "nomor": 79,
+      "hasil": [
+        true,
+        true,
+        true
+      ],
+      "lingkup": "Matched and crossed comparisons, not viscosity law."
+    },
+    {
+      "nomor": 80,
+      "hasil": [
+        10,
+        10,
+        4,
+        6
+      ],
+      "lingkup": "Fixed offset changes levels but not differences."
+    },
+    {
+      "nomor": 82,
+      "hasil": [
+        14,
+        32,
+        20
+      ],
+      "lingkup": "Single-direction state change, addition and withdrawal."
+    },
+    {
+      "nomor": 83,
+      "hasil": [
+        [
+          4,
+          4
+        ],
+        7
+      ],
+      "lingkup": "Equal two-minute loss and one hidden addition."
+    },
+    {
+      "nomor": 84,
+      "hasil": [
+        1,
+        5,
+        0,
+        4
+      ],
+      "lingkup": "All possible overlaps, one fixed size6 set without loss of generality."
+    },
+    {
+      "nomor": 85,
+      "hasil": [
+        2,
+        [
+          2,
+          2,
+          3
+        ]
+      ],
+      "lingkup": "Adaptive binary-property identification, not physical tests of unknown unsafe samples."
+    },
+    {
+      "nomor": 86,
+      "hasil": [
+        [
+          [
+            "padat",
+            "cair",
+            "gas"
+          ],
+          [
+            [
+              "Y",
+              "X"
+            ]
+          ]
+        ]
+      ],
+      "lingkup": "All phase assignments and one erroneous process."
+    },
+    {
+      "nomor": 87,
+      "hasil": [
+        2,
+        3
+      ],
+      "lingkup": "Three origins including initial vapor, not merely constant net vapor mass."
+    },
+    {
+      "nomor": 88,
+      "hasil": [
+        [
+          8,
+          4
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "lingkup": "Half of current phase amount, both operation orders."
+    },
+    {
+      "nomor": 89,
+      "hasil": [
+        4,
+        4,
+        true
+      ],
+      "lingkup": "Dry salt vs residual water and initial recovery fraction."
+    },
+    {
+      "nomor": 90,
+      "hasil": [
+        6,
+        10
+      ],
+      "lingkup": "Two time mappings; logical endpoint bounds read manually."
+    },
+    {
+      "nomor": 91,
+      "hasil": [
+        11,
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "lingkup": "All subsets under two constraints."
+    },
+    {
+      "nomor": 92,
+      "hasil": [
+        6,
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "lingkup": "Optimization given evidence coverage; relevance and science manually read."
+    },
+    {
+      "nomor": 94,
+      "hasil": [
+        [
+          6
+        ],
+        true,
+        false
+      ],
+      "lingkup": "Explicit threshold model, not universal dew-point estimate."
+    },
+    {
+      "nomor": 95,
+      "hasil": [
+        [
+          20
+        ],
+        40
+      ],
+      "lingkup": "Given rounded volume rule, mass and volume separated."
+    },
+    {
+      "nomor": 96,
+      "hasil": [
+        [
+          12,
+          6,
+          6
+        ],
+        [
+          12,
+          6,
+          8
+        ],
+        [
+          12,
+          6,
+          24
+        ]
+      ],
+      "lingkup": "Three histories, same endpoint and different cumulative transfers."
+    },
+    {
+      "nomor": 97,
+      "hasil": [
+        5,
+        6,
+        8,
+        10
+      ],
+      "lingkup": "All positive integer ice/liquid partitions, exactly two of threshold/difference/parity reports true."
+    },
+    {
+      "nomor": 98,
+      "hasil": [
+        24,
+        6,
+        4
+      ],
+      "lingkup": "Geometry only; drying-time proportionality remains a manual semantic limit."
+    },
+    {
+      "nomor": 99,
+      "hasil": [
+        4,
+        3,
+        1,
+        3
+      ],
+      "lingkup": "Contents loss vs exterior addition and container tare."
+    },
+    {
+      "nomor": 100,
+      "hasil": [
+        20,
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "lingkup": "All method counts, at least6salt, at most4cups and7coupons."
+    }
+  ]
+}

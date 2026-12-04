@@ -1,0 +1,19 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "d6ed09d20f98375ebd11ba979286f80d33dc488105aea23a490c0a371fd1c336",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan berbeda dan pembahasan terisi",
+    "answers": "100 kunci diperiksa ulang dengan perhitungan, enumerasi rute, dan pembacaan konteks arah, ukuran, serta waktu",
+    "similarity": "Tidak ada pasangan draf dengan kemiripan teks 80 persen atau lebih; tidak ada kemiripan 90 persen atau lebih dengan 1.410 soal Matematika kelas 2 dalam bank",
+    "curriculum": "Semester 2 peta lokal; satuan baku, jam, dan tantangan keliling dinyatakan sebagai pengayaan Fase A"
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 27242,
+    "last_question_id": 27440
+  }
+}

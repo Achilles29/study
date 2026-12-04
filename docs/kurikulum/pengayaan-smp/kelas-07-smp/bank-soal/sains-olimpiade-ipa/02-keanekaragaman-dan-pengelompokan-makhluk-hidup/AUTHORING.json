@@ -1,0 +1,2875 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 3 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 3 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 3 sampel?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 3 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 4 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 4 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 4 sampel?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 4 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 5 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 5 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 5 sampel?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 5 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 6 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 6 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 6 sampel?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 6 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 7 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 7 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 7 sampel?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 7 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 8 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 8 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 8 sampel?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 8 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 9 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 9 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 9 sampel?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 9 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 10 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 10 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 10 sampel?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 10 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 11 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 11 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 11 sampel?",
+    "answer": "22",
+    "wrong": [
+      "23",
+      "21",
+      "24"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 11 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 12 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "P dan Q memiliki X; hitung jenis yang sesuai catatan, bukan jumlah semua sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-X",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "boolean_count",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "column": 0
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 12 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki Y bila setiap jenis diwakili tepat 12 sampel?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Q dan R memiliki Y dan tiap jenis mempunyai a sampel, sehingga jumlahnya 2a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "anggota-Y",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        2,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada pengamatan 12 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Status pengelompokan itu ialah …",
+    "answer": "kelompok menurut ciri yang dinyatakan.",
+    "wrong": [
+      "pohon evolusi yang sudah terbukti.",
+      "semua jenis pasti satu spesies.",
+      "semua jenis pasti satu habitat."
+    ],
+    "explanation": "Kunci buatan mengelompokkan ciri untuk tujuan latihan; tidak cukup untuk menyimpulkan spesies, habitat atau hubungan evolusi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kelompok-buatan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 3 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 3 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 3 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 4 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 4 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 4 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 5 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 5 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 5 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 6 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 6 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 6 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 7 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 7 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 7 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 8 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 8 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 8 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 9 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 9 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 9 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 10 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 10 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 10 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 11 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 11 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "33",
+    "wrong": [
+      "34",
+      "32",
+      "35"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 11 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 12 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa jenis memiliki X dan Y sekaligus?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "3"
+    ],
+    "explanation": "Hanya Q tercatat memiliki kedua ciri. DAN berarti irisan, bukan gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "irisan-ciri",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "and_flags",
+      "records": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 12 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Berapa sampel memiliki sedikitnya satu dari X atau Y?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "P,Q,R memenuhi sedikitnya satu ciri. Setiap jenis diwakili a sampel.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "gabungan-ciri",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada pengamatan 12 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Jenis T baru belum diperiksa ciri Y-nya. Isian yang tepat ialah …",
+    "answer": "belum diketahui, perlu diperiksa.",
+    "wrong": [
+      "pasti tidak memiliki Y.",
+      "pasti sama dengan Q.",
+      "pasti termasuk spesies P."
+    ],
+    "explanation": "Ciri yang belum diperiksa tidak sama dengan ciri yang dinyatakan tidak ada; gunakan penanda data hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "data-hilang",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 25 organisme dalam latihan, 15 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?\n\n[GAMBAR: smp7-tahap5-sains-olimpiade-ipa-02.png]",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 25,
+      "A": 15,
+      "B": 16
+    },
+    "new_images": {
+      "smp7-tahap5-sains-olimpiade-ipa-02.png": "/www/wwwroot/study/scripts/smp7_stage5/images/sains-olimpiade-ipa-02.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 2 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 3 sampel pengamatan awal.",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 3 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 3 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 26 organisme dalam latihan, 16 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 26,
+      "A": 16,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 3 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 4 sampel pengamatan awal.",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 4 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 4 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 27 organisme dalam latihan, 17 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 27,
+      "A": 17,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 4 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 5 sampel pengamatan awal.",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 5 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 5 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 28 organisme dalam latihan, 18 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 28,
+      "A": 18,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 5 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 6 sampel pengamatan awal.",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 6 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 6 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 29 organisme dalam latihan, 19 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 29,
+      "A": 19,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 2 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 7 sampel pengamatan awal.",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 7 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 7 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 30 organisme dalam latihan, 20 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 30,
+      "A": 20,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 3 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 8 sampel pengamatan awal.",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 8 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 8 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 31 organisme dalam latihan, 21 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 31,
+      "A": 21,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 4 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 9 sampel pengamatan awal.",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 9 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 9 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 32 organisme dalam latihan, 22 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 32,
+      "A": 22,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 5 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 10 sampel pengamatan awal.",
+    "answer": "32",
+    "wrong": [
+      "33",
+      "31",
+      "34"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 10 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 10 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 33 organisme dalam latihan, 23 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 33,
+      "A": 23,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 2 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 11 sampel pengamatan awal.",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 11 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 11 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 34 organisme dalam latihan, 24 mempunyai ciri X dan 16 mempunyai Y. Irisan belum diketahui. Berapa paling sedikit organisme yang pasti mempunyai kedua ciri?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlah gabungan tidak melebihi total organisme. Maka irisan minimal A+B−N, atau nol bila hasilnya negatif.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "batas-irisan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "intersection_min",
+      "N": 34,
+      "A": 24,
+      "B": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kunci buatan memakai 3 ciri, masing-masing hanya ada/tidak ada dan semua kombinasi diizinkan. Berapa pola ciri berbeda maksimum? Terdapat 12 sampel pengamatan awal.",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Setiap ciri menggandakan jumlah pola yang mungkin. Jumlah maksimum pola adalah 2 pangkat banyak ciri, bukan jumlah jenis yang telah ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "pola-ciri",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "bit_capacity",
+      "bits": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 12 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. P dan Q sama-sama mempunyai X. Mengapa belum dapat dipastikan keduanya satu spesies?",
+    "answer": "satu ciri bersama belum cukup menetapkan spesies.",
+    "wrong": [
+      "ciri X pasti tidak ada pada keduanya.",
+      "semua organisme yang serupa pasti satu spesies.",
+      "pengelompokan buatan menghapus kebutuhan bukti lain."
+    ],
+    "explanation": "Pengenalan spesies dan kekerabatan memerlukan bukti yang sesuai; satu karakter bersama tidak menjamin kesamaan spesies.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "kemiripan-tidak-cukup",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada pengamatan 12 sampel per jenis, kunci buatan kelas mencatat P dan Q memiliki ciri X; Q dan R memiliki ciri Y; S tidak keduanya. Ciri ini dipakai untuk pengelompokan latihan, bukan penetapan kekerabatan evolusi. Pada revisi, tiap jenis P,Q,R,S dipecah menurut satu ciri Z yang dapat ada/tidak ada. Bila seluruh pola benar-benar ditemukan, berapa kelompok akhir?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Empat kelompok awal masing-masing dapat terbagi menjadi dua; maksimum delapan kelompok pada syarat semua pola ditemukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 2,
+      "design": "cabang-kunci",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        4,
+        2
+      ]
+    }
+  }
+]

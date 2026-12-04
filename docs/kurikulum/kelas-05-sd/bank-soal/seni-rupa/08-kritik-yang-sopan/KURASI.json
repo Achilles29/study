@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "7d9db1cb3801fe1484b9f7bd38885d9491dcea9cef666969ff4d264a6d58b7db",
+  "alignment": "Kritik yang sopan: pengamatan, tafsir, niat, kriteria, alasan visual, saran dan hasil revisi yang dapat diperiksa.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-rupa/08-kritik-yang-sopan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "d43374f17343e0b81e460056ad5eecfebb2a2e62415bb1b376616dd986ecee2f",
+      "expected_answer": "perbandingan sesuai dan batas jelas pada versi yang sama",
+      "reason": "Dua capaian terpisah belum membuktikan kombinasi revisi.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "440f1b84d5f0875791070a73e759ee065d762ba22fafa544e918bbb7cce9ea14",
+      "expected_answer": "lima bentuk merah di kiri",
+      "reason": "Jumlahwarna letak teramati; buah dan ramai merupakan tafsir/kesan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "86cda40cf998cf2b6dff4226d0171172119d21d403df897966477a244297372c",
+      "expected_answer": "ada perbaikan sebagian, dua garis masih perlu ditinjau",
+      "reason": "Satu garis diperbaiki dari tiga tidak sama dengan selesai semua atau tak berubah.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "b9cee004042e3797d1baeb27884f83dade86cef9b087e6342620dd6fb30a99ca",
+      "expected_answer": "pengaruh latar saja sebagai penyebab",
+      "reason": "Huruf dan kondisi foto juga berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "33c403219686ca9d96c1d0346d1db7bd40089620d33dcdfd6b27734f28153937",
+      "expected_answer": "bandingkan kebutuhan ruang kosong dengan keterlihatan pada jarak pakai",
+      "reason": "Kritik mengikuti gagasan serta penggunaan, bukan memaksa selera.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai pengamatan, ruang, warna, tradisi, desain, konstruksi, pameran serta kritik rupa sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, batas, arah, ukuran tampak, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan bentuk, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Perspektif serta warna/kontras ditulis baru seluruhnya agar tidak dipenuhi materi lain.",
+    "Syarat benda sebanding dan objek buram/bening ditegaskan; aturan dekat besar tidak digeneralisasi ke semua ukuran asli.",
+    "Satu kalimat titik hilang pada horizon diperjelas dan istilah yang tidak sesuai kegiatan rupa disesuaikan.",
+    "Butir bayangan dasar diperjelas untuk menghindari pertanyaan negatif dengan cakupan terlalu luas.",
+    "Diagram tiga tiang dipisah menjadi panel pembanding agar tidak disalahbaca sebagai satu konstruksi lanskap.",
+    "Panah pada ilustrasi draf dibuat tunggal dan jelas bertentangan dengan teks sesuai kasus kesalahan yang diminta."
+  ],
+  "limits": [
+    "Paket bukan 800 soal baru: 360 dasar memakai ID bersama tanpa perubahan isi.",
+    "Pilihan ganda adalah latihan pemahaman pendamping; panduan resmi mengutamakan unjuk kerja dan portofolio untuk asesmen keterampilan seni rupa.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar olimpiade tertentu.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka aplikasi."
+  ]
+}

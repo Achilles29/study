@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "30 butir pengukuran/bukti dan 70 pelengkap grafik, penjelasan, hipotesis serta batas data.",
+  "new_author_files": [
+    "science-08.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "science-08.txt",
+      "line": 43,
+      "question_sha256": "30451ff3c0b816ec2fb308c6845e1b2d9087bdb9ff0f5969600b4936b05dd61c",
+      "result": "passed"
+    },
+    {
+      "file": "science-08.txt",
+      "line": 47,
+      "question_sha256": "b6ef98b208d361beda33698d63d951e117f1862f5bdf073ea06e92df18559054",
+      "result": "passed"
+    },
+    {
+      "file": "science-08.txt",
+      "line": 48,
+      "question_sha256": "3017836e8820b9a535b3be02afabfb26afbc5e82efea498cf8913cd27519fc24",
+      "result": "passed"
+    },
+    {
+      "file": "science-08.txt",
+      "line": 50,
+      "question_sha256": "5474dd592346152fb571efe25791234cc6a7a7efd8633d26f20bded725969403",
+      "result": "passed"
+    },
+    {
+      "file": "science-08.txt",
+      "line": 54,
+      "question_sha256": "0020927bd2072026af0d56fc1139d20e182932977ac54ceca6363f431e60c0f3",
+      "result": "passed"
+    },
+    {
+      "file": "science-08.txt",
+      "line": 60,
+      "question_sha256": "86a2b9e60efdc4dff5731ad56a011ff4f4697659e6080baa6d45eb1ef1defecb",
+      "result": "passed"
+    },
+    {
+      "file": "science-08.txt",
+      "line": 61,
+      "question_sha256": "597d6b8320aefdf916714b2ebc8986f1340d40347bea1888687596e13d20c7e6",
+      "result": "passed"
+    },
+    {
+      "file": "science-08.txt",
+      "line": 64,
+      "question_sha256": "b7925d6d54a275d58b916d419cd5b4bdbcf3be61f441b60218296cd71551c45a",
+      "result": "passed"
+    },
+    {
+      "file": "science-08.txt",
+      "line": 66,
+      "question_sha256": "16e6bbfeca588565c9ab96261c78a87d67902ff7176d8d3ba4a5b137d6eca0d6",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-pertanyaan-ilmiah-dan-pengukuran",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "4ecea937998b65380c80d46f1ae86534dd6e72670fc5dc7a3b5dddbcf7db8ff4",
+  "sha256_images": {
+    "02-ilustrasi-ditinjau.png": "6092670b5ae8ab7be9a9a08c53013e77aa06dd94c3ed0c51e11fc5cb26b2488b"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "review_notes": [
+    "100 pertanyaan ditulis ulang agar sesuai dengan keterampilan yang ditanyakan; kunci dan pembahasan dibandingkan dengan konteks baru.",
+    "Nama gerak putar/meliuk diperjelas mencakup bagian tubuh; soal yang sebelumnya menyebut teman dekat tetapi berkunci tumpuan diperbaiki.",
+    "Ilustrasi baru disusun khusus untuk butir 61 dan dibandingkan dengan informasi pada soal.",
+    "Revisi akhir: seluruh 40 butir sulit pada materi ini ditulis ulang satu per satu, menggantikan empat keluarga jawaban berulang.",
+    "Setiap butir mempunyai kunci dan penjelasan khusus. Seluruh opsi CSV teracak dibandingkan kembali dengan jawaban sumber; native bank memeriksa versi, fingerprint serta cakupan sebelum menyimpan."
+  ],
+  "checks": {
+    "structural_errors": [],
+    "reviewed_context_and_key_families": true,
+    "image_review": "Delapan ilustrasi diperiksa melalui montase; diagram jalur bola dan ragam makanan diperjelas."
+  },
+  "semantic_review_completed": true,
+  "hard_revision": {
+    "status": "complete",
+    "questions": 40,
+    "individually_authored": true,
+    "distinct_explanations": 40,
+    "source_sha256": "45990078963ecb30d0a605def1b72f651289d9bbadd8b90b4a74cc8a425a9dc0",
+    "new_csv_correct_options_match_source": 40,
+    "native_readback_exact_matches": 40
+  }
+}

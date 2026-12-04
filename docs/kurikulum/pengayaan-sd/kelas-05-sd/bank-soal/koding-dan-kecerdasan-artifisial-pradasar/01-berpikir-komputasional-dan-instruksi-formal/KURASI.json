@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 1,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "8d7d10aeab066cd9bc2b05b502da790121f9e06c91a9b0cfe964401777cce4d2",
+  "alignment": "Dekomposisi, pola, abstraksi, instruksi formal, masukan-keluaran, batas dan penelusuran algoritma sehari-hari.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "a22f66c86fefe3b61cfefc8375705a1469acbe30dd3c3e22735a9ebdc9f74928",
+      "expected_answer": "P–A–B–C–D",
+      "reason": "Ketergantungan A<B<C<D, P bebas.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "61b5cf2e212dd963ca0617bf0d188d6d929f2fa31372f31206f838ec7adc4318",
+      "expected_answer": "tunggu, periksa, data kurang",
+      "reason": "K1 aktif; K2 tetes; K3 belum punya informasi tetes.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "2b8f54f3487ebbd0a8ba99ba461d73e2cb8789418477b3307e0163ce65ef0bed",
+      "expected_answer": "A–D–C–E",
+      "reason": "Jalur B dilarang; D-C tersedia dan C wajib.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "cec6b45a052b8db33e1ae1d3b25af7d6e5665d79f5bdbb828282d4a5b35f7488",
+      "expected_answer": "R1, R3",
+      "reason": "Saring belum, pertahankan kemunculan pertama setiap identitas.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "db94d0d695d6f4720e7248b6b4b89bf8a07154df44722eca1ae6745b63e14b55",
+      "expected_answer": "B",
+      "reason": "Kapasitas 9 cukup untuk 8; seri B/C dipilih B.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "207e36e44b579b2a12d1f814816cc356d85396e4ea809dc371cb18c9b7b646be",
+      "expected_answer": "posisi 2",
+      "reason": "N pertama pada posisi dua, pencarian berhenti di sana.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "a694fde9bfe5162d84658ca9036e71b8cc29d606f09377abccfd95ef87107735",
+      "expected_answer": "jumlah pengguna pada setiap pengamatan",
+      "reason": "Volume per pengguna memerlukan pembagi pada setiap periode.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "28f2eb9d42bda8f2fe0196741b80b17aac3f31b7704a43235058895676422e94",
+      "expected_answer": "4",
+      "reason": "Empat tak memenuhi kurang atau lebih dari empat.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "61a79563040cd5c5c12f3df7d97656f2e71d9846a8165266b25472568d5a6266",
+      "expected_answer": "D",
+      "reason": "Kebutuhan10 hanya dipenuhi kapasitas12; kebutuhan13 tidak ada.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "c209cde6076df796f600d176c42bceddc46c86c005bc65686d96a956ef90bc2d",
+      "expected_answer": "3",
+      "reason": "M,N,P dibaca sebanyak tiga kartu.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "772a37a9d301cf334a0b8d2b01eb0d5ea20dcc5f048bd5113eafac93c06f1722",
+      "expected_answer": "total turun, volume per pengguna naik",
+      "reason": "3→4perorang,60→48total.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 0,
+      "basic_index": 34,
+      "question_sha256": "aa6cee628802c0710837ceba975eeb9e4d4ef3316d74089b0e337f51b4285b97",
+      "expected_answer": "Q",
+      "reason": "Kapasitas8terkecilcukup7.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 0,
+      "basic_index": 50,
+      "question_sha256": "4c2868b97b47f225c3e15c7e870d36eed357acf59d824c7e920e9d9c688bd714",
+      "expected_answer": "5",
+      "reason": "2+1+2ketukan.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "99 dasar relevan dipilih dari paket Koding/KA dan aksesibilitas kelas4 yang sudah terbit; ID serta seluruh isi sumber tetap.",
+    "701 butir baru dibaca saat penulisan dan kurasi; fungsi, keadaan, batas, data uji, makna sumber serta proyek bertanggung jawab diperiksa.",
+    "121 set pengecoh diperbaiki dan satu syarat perencanaan waktu diperjelas sebelum penerbitan.",
+    "Sembilan gambar berbeda dibuka bersama konteksnya; satu gambar sumber sengaja memuat draf salah untuk diaudit.",
+    "Seluruh800 ekspor diikat ke sumber setelah pengacakan;105 pemeriksaan terarah dan38 model/perhitungan terpisah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ]
+}

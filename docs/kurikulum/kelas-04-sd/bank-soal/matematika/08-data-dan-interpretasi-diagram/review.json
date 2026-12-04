@@ -1,0 +1,25 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-17",
+  "sha256_csv": "6c2c603f2b7840ce4bdf60ddd4d646bd38438ed1e9f6a3a99f8a00f482ed7f05",
+  "sha256_images": {},
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Tabel, turus, diagram batang, perubahan data, skala, jumlah yang belum diketahui, dan batas kesimpulan.",
+    "100 butir Fase B terkurasi; data soal dan gambar dipertahankan dari versi database yang aktif."
+  ],
+  "new_items": 0,
+  "shared_phase_b_items": 100,
+  "semantic_review_completed": true,
+  "review_notes": [
+    "Cakupan dibaca terhadap rancangan kelas 4 dan CP Fase B. Butir bersama mengikuti versi aktif setelah kurasi sumber, bukan salinan draf lama.",
+    "249 butir baru ditinjau dari desain, batas, kunci, dan pembahasan. Pertanyaan berlabel sketsa/kartu nomor yang hanya mengulang isi diganti dengan kasus berbeda.",
+    "Pencarian independen menemukan maksimum penjumlahan dua prima dari kartu 1,3,7,9 adalah 128; kunci dan pembahasan telah diperbaiki sebelum impor.",
+    "33 pemeriksaan independen pada prima, optimasi ukuran, sudut, dan hitungan bangun lulus. Distribusi 30/30/40 serta kelengkapan opsi diperiksa pada CSV final."
+  ]
+}

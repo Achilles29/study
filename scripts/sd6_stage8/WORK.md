@@ -1,0 +1,11 @@
+# Kelas 6 tahap 8 — selesai
+
+1. Tanggal 27 November 2026; Pengayaan Sosial Olimpiade IPS. Delapan materi/800 aktif, 500 baru/300 dasar terkurasi dengan ID bersama; masing-masing 30 mudah, 30 sedang dan 40 sulit. Seluruh 320 sulit baru memakai 64 konteks.
+2. Naskah, CSV, kunci, pembahasan, gambar, asal butir, catatan kurasi serta bukti impor tersimpan di `docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/`.
+3. Sebelum impor: 64 cek makna awal kasus, 93 cek perhitungan/model/dasar terarah, pengikatan 800 isi ke naskah/sumber, pemeriksaan struktur dan delapan preflight native. Sepuluh gambar berbeda dibuka, 16 referensi cocok dengan konteks.
+4. Semua paket diterapkan melalui importer resmi; baca balik 800 isi cocok, termasuk opsi, kunci, penjelasan, kelas, mapel, tingkat, status dan media. Hash serta piksel media cocok. ID/versi/isi dasar bersama dipertahankan.
+5. Snapshot awal berada di `/root/backups/sd6-stage8-20261127/` (privat). Seluruh 10.400 cakupan kelas 6 sebelumnya, 11.200 kelas 3, 11.200 kelas 4 dan 12.322 kelas 5 tetap utuh pada bidang yang diperiksa. Kelas 5 tetap 12.275 published/47 draft. Dua berkas importer tidak berubah.
+6. Hanya delapan baris progres CSV sosial kelas 6 berubah. Dokumen progres lama dipertahankan dengan tambahan berpenanda; tiga baris katalog inti diperbarui. Laporan tahap 1–7 tetap persis. Tautan lokal, 800 blok baca, checksum, bukti impor dan sintaks lolos verifikasi.
+7. Kumulatif kelas 6: 10 mapel inti/8.000 aktif + empat pengayaan/3.200 aktif = 112 materi/11.200 ID unik aktif; 5.790 baru/5.410 dasar bersama. Pengayaan saja 1.820 baru/1.380 dasar.
+8. Selanjutnya Koding dan Kecerdasan Artifisial pradasar kelas 6, delapan materi masih belum dibuat. Audit tumpang tindih dengan KKA pilihan serta Informatika/Literasi Digital sebelum penulisan. Agama/kepercayaan, muatan lokal dan teater tetap dilewati.
+9. Paket terbit dibekukan: jangan jalankan penulis naskah/build pada paket terbit. Riset dan batas pemeriksaan dicatat di RESEARCH-TAHAP-8.md, JSON sumber, verifikasi isi serta audit. Tidak mengklaim kalibrasi lomba, kurasi manual baru seluruh opsi 300 dasar, bebas kesalahan mutlak atau seluruh antarmuka teruji.

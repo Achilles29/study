@@ -7,6 +7,8 @@ class Lesson_image_store
 	const MAX_STORED_BYTES = 6291456;
 	const MAX_DIMENSION = 4096;
 	const MAX_PIXELS = 4000000;
+	const MAX_INPUT_DIMENSION = 8192;
+	const MAX_INPUT_PIXELS = 16000000;
 	private $root = '';
 
 	public function __construct()
@@ -103,22 +105,25 @@ class Lesson_image_store
 		catch (Throwable $error) { return FALSE; }
 	}
 
-	private function failure($status = 'invalid')
+	private function failure($status = 'invalid', $message = NULL)
 	{
-		return array('status' => $status, 'message' => $status === 'unavailable' ? 'Penyimpanan gambar belum tersedia. Coba lagi setelah pengelola memeriksa layanan.' : 'Gambar tidak dapat diterima. Gunakan PNG atau JPEG hingga 3 MiB, maksimal 4096 piksel per sisi dan 4 juta piksel, dengan nama berkas sederhana.');
+		return array('status' => $status, 'message' => $status === 'unavailable' ? 'Pemrosesan atau penyimpanan gambar belum tersedia. Coba lagi setelah pengelola memeriksa layanan.' : ($message ?? 'Gambar tidak dapat dibaca sebagai PNG atau JPEG. Pilih berkas gambar lain.'));
 	}
 
 	private function name_extension($name)
 	{
-		if ( ! is_string($name) || strlen($name) > 200 || $name !== trim($name) || ! preg_match('//u', $name) || ! preg_match('~\A[^./\\\\:\x00-\x1F\x7F<>?"|]{1,180}\.(png|jpe?g)\z~iD', $name, $matches)) { return FALSE; }
+		if ( ! is_string($name) || strlen($name) > 200 || $name !== trim($name) || ! preg_match('//u', $name) || preg_match('/\.(?:php|phtml|phar|cgi|asp|aspx|jsp|html?|svg)\./i', $name) || ! preg_match('~\A(?!\.)(?!.*\.\.)[^/\\\\:\x00-\x1F\x7F<>?"|]{1,180}\.(png|jpe?g)\z~iD', $name, $matches)) { return FALSE; }
 		return strtolower($matches[1]) === 'png' ? 'png' : 'jpg';
 	}
 
 	public function from_upload($file)
 	{
-		if ( ! is_array($file)) { return $this->failure(); }
-		foreach (array('name', 'type', 'tmp_name') as $field) { if ( ! isset($file[$field]) || ! is_string($file[$field])) { return $this->failure(); } }
-		if ( ! isset($file['error'], $file['size']) || ! is_int($file['error']) || $file['error'] !== UPLOAD_ERR_OK || ! is_int($file['size']) || $file['size'] < 1 || $file['size'] > self::MAX_UPLOAD_BYTES || $this->name_extension($file['name']) === FALSE || strpos($file['tmp_name'], "\0") !== FALSE || (array_key_exists('full_path', $file) && ( ! is_string($file['full_path']) || $file['full_path'] !== $file['name'])) || ! is_uploaded_file($file['tmp_name'])) { return $this->failure(); }
+		if ( ! is_array($file)) { return $this->failure('invalid', 'Pilih gambar PNG atau JPEG untuk diunggah.'); }
+		foreach (array('name', 'type', 'tmp_name') as $field) { if ( ! isset($file[$field]) || ! is_string($file[$field])) { return $this->failure('invalid', 'Unggahan gambar tidak lengkap. Pilih ulang berkasnya.'); } }
+		if ( ! isset($file['error'], $file['size']) || ! is_int($file['error']) || $file['error'] !== UPLOAD_ERR_OK) { return $this->failure('invalid', 'Unggahan gambar terputus atau ditolak oleh server. Pilih ulang berkasnya.'); }
+		if ( ! is_int($file['size']) || $file['size'] < 1 || $file['size'] > self::MAX_UPLOAD_BYTES) { return $this->failure('invalid', 'Ukuran satu gambar maksimal 3 MiB. Perkecil berkas lalu unggah kembali.'); }
+		if ($this->name_extension($file['name']) === FALSE || (array_key_exists('full_path', $file) && ( ! is_string($file['full_path']) || $file['full_path'] !== $file['name']))) { return $this->failure('invalid', 'Nama gambar harus berakhir dengan .png, .jpg, atau .jpeg, tanpa garis miring atau karakter khusus.'); }
+		if (strpos($file['tmp_name'], "\0") !== FALSE || ! is_uploaded_file($file['tmp_name'])) { return $this->failure('invalid', 'Unggahan gambar tidak dikenali. Pilih ulang berkasnya.'); }
 		return $this->convert_file($file['tmp_name'], $file['name'], $file['size']);
 	}
 
@@ -126,6 +131,16 @@ class Lesson_image_store
 	{
 		if (PHP_SAPI !== 'cli' || ! defined('ENVIRONMENT') || ENVIRONMENT !== 'development') { return $this->failure(); }
 		return $this->convert_file($path, $original_name, NULL);
+	}
+
+	/** Raster bytes produced by the private PDF renderer; apply the same media validation. */
+	public function from_generated_png($bytes, $name)
+	{
+		if (!is_string($bytes) || strlen($bytes)>self::MAX_UPLOAD_BYTES || substr($bytes,0,8)!=="\x89PNG\r\n\x1a\n") return $this->failure();
+		$path=tempnam(sys_get_temp_dir(),'question-pdf-');
+		if ($path===FALSE) return $this->failure('unavailable');
+		try { if(file_put_contents($path,$bytes)!==strlen($bytes))return $this->failure('unavailable'); return $this->convert_file($path,$name,strlen($bytes)); }
+		finally { unlink($path); }
 	}
 
 	private function positive_integer($value, $maximum)
@@ -149,36 +164,53 @@ class Lesson_image_store
 		finally { fclose($handle); }
 	}
 
-	private function enough_memory($pixels)
+	private function enough_memory($input_pixels, $output_pixels)
 	{
 		$limit = trim((string) ini_get('memory_limit'));
 		if ($limit === '-1') { return TRUE; }
 		if ( ! preg_match('/\A([1-9][0-9]*)([KMG]?)\z/i', $limit, $matches)) { return FALSE; }
 		$multiplier = array('' => 1, 'K' => 1024, 'M' => 1048576, 'G' => 1073741824);
 		$available = (int) $matches[1] * $multiplier[strtoupper($matches[2])] - memory_get_usage(TRUE);
-		return $available > $pixels * 16 + self::MAX_UPLOAD_BYTES + self::MAX_STORED_BYTES * 2 + 16777216;
+		return $available > ($input_pixels + $output_pixels) * 6 + self::MAX_UPLOAD_BYTES + self::MAX_STORED_BYTES * 2 + 16777216;
+	}
+
+	private function stored_dimensions($width, $height)
+	{
+		$ratio = min(1, self::MAX_DIMENSION / $width, self::MAX_DIMENSION / $height, sqrt(self::MAX_PIXELS / ($width * $height)));
+		return array(max(1, (int) floor($width * $ratio)), max(1, (int) floor($height * $ratio)));
 	}
 
 	private function convert_file($path, $name, $declared_size)
 	{
 		$extension = $this->name_extension($name);
-		if ($extension === FALSE || ! is_string($path)) { return $this->failure(); }
+		if ($extension === FALSE || ! is_string($path)) { return $this->failure('invalid', 'Nama gambar harus berakhir dengan .png, .jpg, atau .jpeg, tanpa garis miring atau karakter khusus.'); }
 		if ( ! $this->upload_available()) { return $this->failure('unavailable'); }
 		try
 		{
 			return $this->guarded(function () use ($path, $extension, $declared_size) {
 				$bytes = $this->bounded_bytes($path, self::MAX_UPLOAD_BYTES);
-				if ($bytes === FALSE || ($declared_size !== NULL && strlen($bytes) !== $declared_size)) { return $this->failure(); }
+				if ($bytes === FALSE || ($declared_size !== NULL && strlen($bytes) !== $declared_size)) { return $this->failure('invalid', 'Berkas gambar kosong, terpotong, atau melebihi 3 MiB. Pilih ulang berkasnya.'); }
 				$mime = $extension === 'png' ? 'image/png' : 'image/jpeg';
 				$magic_ok = $extension === 'png' ? substr($bytes, 0, 8) === "\x89PNG\r\n\x1a\n" : substr($bytes, 0, 3) === "\xff\xd8\xff";
-				if ( ! $magic_ok) { return $this->failure(); }
-				if (class_exists('finfo')) { $info = new finfo(FILEINFO_MIME_TYPE); if ($info->buffer($bytes) !== $mime) { return $this->failure(); } }
+				if ( ! $magic_ok) { return $this->failure('invalid', 'Isi berkas tidak cocok dengan ekstensi PNG/JPEG. Pilih gambar aslinya.'); }
+				if (class_exists('finfo')) { $info = new finfo(FILEINFO_MIME_TYPE); if ($info->buffer($bytes) !== $mime) { return $this->failure('invalid', 'Format gambar tidak cocok dengan nama berkasnya. Pilih gambar PNG/JPEG asli.'); } }
 				$dimensions = getimagesizefromstring($bytes);
-				if ($dimensions === FALSE || ! isset($dimensions[0], $dimensions[1], $dimensions['mime']) || $dimensions['mime'] !== $mime || $dimensions[0] < 1 || $dimensions[1] < 1 || $dimensions[0] > self::MAX_DIMENSION || $dimensions[1] > self::MAX_DIMENSION || $dimensions[0] * $dimensions[1] > self::MAX_PIXELS) { return $this->failure(); }
-				if ( ! $this->enough_memory($dimensions[0] * $dimensions[1])) { return $this->failure('unavailable'); }
+				if ($dimensions === FALSE || ! isset($dimensions[0], $dimensions[1], $dimensions['mime']) || $dimensions['mime'] !== $mime || $dimensions[0] < 1 || $dimensions[1] < 1) { return $this->failure('invalid', 'Gambar tidak dapat dibaca. Simpan ulang sebagai PNG atau JPEG lalu coba lagi.'); }
+				if ($dimensions[0] > self::MAX_INPUT_DIMENSION || $dimensions[1] > self::MAX_INPUT_DIMENSION || $dimensions[0] * $dimensions[1] > self::MAX_INPUT_PIXELS) { return $this->failure('invalid', 'Resolusi gambar melebihi 8192 piksel per sisi atau 16 juta piksel. Perkecil gambar lalu unggah kembali.'); }
+				list($stored_width, $stored_height) = $this->stored_dimensions($dimensions[0], $dimensions[1]);
+				if ( ! $this->enough_memory($dimensions[0] * $dimensions[1], $stored_width * $stored_height)) { return $this->failure('unavailable'); }
 				$decoded = $this->decode_pixels($bytes);
-				if ($decoded === FALSE || imagesx($decoded) !== $dimensions[0] || imagesy($decoded) !== $dimensions[1]) { return $this->failure(); }
+				if ($decoded === FALSE || imagesx($decoded) !== $dimensions[0] || imagesy($decoded) !== $dimensions[1]) { return $this->failure('invalid', 'Gambar tidak dapat dibaca dengan utuh. Simpan ulang sebagai PNG atau JPEG lalu coba lagi.'); }
 				unset($bytes);
+				if ($stored_width !== $dimensions[0] || $stored_height !== $dimensions[1])
+				{
+					$scaled = imagecreatetruecolor($stored_width, $stored_height);
+					if ($scaled === FALSE) { return $this->failure('unavailable'); }
+					if ($extension === 'png') { imagealphablending($scaled, FALSE); imagesavealpha($scaled, TRUE); }
+					if ( ! imagecopyresampled($scaled, $decoded, 0, 0, 0, 0, $stored_width, $stored_height, $dimensions[0], $dimensions[1])) { return $this->failure('invalid', 'Gambar tidak dapat diperkecil. Simpan ulang berkasnya lalu coba lagi.'); }
+					unset($decoded);
+					$decoded = $scaled;
+				}
 				if ($extension === 'png') { imagealphablending($decoded, FALSE); imagesavealpha($decoded, TRUE); }
 				ob_start();
 				try
@@ -188,8 +220,8 @@ class Lesson_image_store
 				}
 				finally { ob_end_clean(); }
 				unset($decoded);
-				if ( ! $encoded_ok || ! is_string($encoded) || strlen($encoded) < 1 || strlen($encoded) > self::MAX_STORED_BYTES) { return $this->failure(); }
-				return $this->store_encoded($encoded, $extension, $mime, $dimensions[0], $dimensions[1]);
+				if ( ! $encoded_ok || ! is_string($encoded) || strlen($encoded) < 1 || strlen($encoded) > self::MAX_STORED_BYTES) { return $this->failure('invalid', 'Gambar hasil pemrosesan terlalu besar. Simpan ulang sebagai JPEG atau perkecil gambarnya.'); }
+				return $this->store_encoded($encoded, $extension, $mime, $stored_width, $stored_height);
 			});
 		}
 		catch (Throwable $error) { return $this->failure(); }

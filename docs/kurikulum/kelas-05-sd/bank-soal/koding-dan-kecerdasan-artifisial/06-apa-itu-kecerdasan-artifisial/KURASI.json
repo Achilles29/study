@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "389c0e8d824817133891ac9c48d5f622627964b26c909aa8dded33d6d19da566",
+  "alignment": "Pengenalan KA: penginderaan, mesin cerdas/non-cerdas, klasifikasi, pengaruh masukan, manfaat dan batas prediksi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial/06-apa-itu-kecerdasan-artifisial/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "16bba0e60f26243df421095f3bbe7392bc147ba1a53b0b5a54e7c0e9ccefaa48",
+      "expected_answer": "Q memakai pola dari contoh, P mengikuti selang waktu tetap",
+      "reason": "Otomatis saja tidak mengidentifikasi sistem belajar.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "db7e22491d2c35ecd1e67cc11cb9441bef3cfb2ab578f4832cdb872a492607e7",
+      "expected_answer": "masukan komputer tidak mempunyai kelengkapan yang sama",
+      "reason": "Rekaman terpotong berbeda dari bunyi utuh.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "e7d00631578c18eb32db70e4ab0f6e7d4d6979171c163fd3f7db82b66f8f7170",
+      "expected_answer": "A",
+      "reason": "Tiga label A mengungguli dua B pada simulasi yang didefinisikan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "e4af480c1ef1032c4415e890915e2629513157fc7301786f293109fb6f9b3fdd",
+      "expected_answer": "ketiga dugaan menghasilkan label yang sama pada dua contoh itu",
+      "reason": "Contoh awal tidak memisahkan dugaan warna, bentuk dan gabungan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "ec5fa2930fa67c214b43aa0031e89078483d470292d8c61e06bac5fdf3d5b121",
+      "expected_answer": "salah terhadap benda asli meski tampak yakin",
+      "reason": "Saran pertama X kotak, acuan botol.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "48246e6003fbbf263f37f6bafe032c43196ec6f21fb3744e808bfcb6a0d7308b",
+      "expected_answer": "ilustrasi jembatan khayalan yang dibuat dengan bantuan KA",
+      "reason": "Gambar rekaan bukan dokumentasi pembangunan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "20c4ca1fc4380741af492a47408daeacdaafd7dc4d43a94e78ee2cb90967cd66",
+      "expected_answer": "3",
+      "reason": "Pengamatan foto dibedakan dari prediksi jumlah tersembunyi.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "b522bfbe0933f7bcb8faace52b8ce595b3e22f5e8ab32b6f1f24d181d4a78524",
+      "expected_answer": "membantu akses isi percakapan melalui teks",
+      "reason": "Manfaat akses tidak menjamin semua kata atau semua penutur tepat.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "ce89acc56beab1b9c303cb920b00bd09a1c13ac865fe9f62d63e24276ebba945",
+      "expected_answer": "B",
+      "reason": "Koreksi satu A ke B menghasilkan2A3B.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "fa139ed964eb6c7a4875ff697b9e708d8b864a3fa7a2ebe6848b2fcb709c92bf",
+      "expected_answer": "tinjau",
+      "reason": "Menghapus satu A dari3A2B menghasilkan seri2A2B.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "b96590694831d72ffd9b8957fabe8e79b7ea3e64160756e6c6a12e7007851e42",
+      "expected_answer": "P saja",
+      "reason": "Biru-lingkaran diterima dugaan warna saja.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "4721d4e8a136cd32fa82481a104da5320c7a89675e97ab998d8f19098964081b",
+      "expected_answer": "Q dan R",
+      "reason": "AcuanTIDAK menolak P saja.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 4,
+      "question_sha256": "8a40e60c9e17351b8f3d7152db57a9ae89c547cef8aa152a3d0efa9c2a20f261",
+      "expected_answer": "merah-segitiga",
+      "reason": "Q menerima, R menolak; tiga pilihan lain tidak membedakan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 5,
+      "question_sha256": "b87fe83afb1456fdf6ea7e4e8c21d678019de2838a780da22dc81cb443d3e3bc",
+      "expected_answer": "Q",
+      "reason": "Dua contoh tambahan menggugurkan P dan R.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "7c19d16ac88e9d051866eeb9934e28c8773cf84fc5ad08049655abf1a0c6cde5",
+      "expected_answer": "tetap satu",
+      "reason": "Label pertamaXkotak salah,Ybotol benar; batangkeyakinan bukanacuan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "7a9700b2ebaa1e3ae88301cb4414010727a4cb0f9fe02bf9ea11a70dae86b7b1",
+      "expected_answer": "masih mungkin, tetapi belum terverifikasi sebagai jumlah tepat",
+      "reason": "Empat berada dalam rentang3–5, belum menentukan hasil sebelum hitung.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 3,
+      "question_sha256": "eb579db9feb3bf9814646f9caf0d3732923740750213bd660419d5282085bdee",
+      "expected_answer": "cocok pada kasus ini",
+      "reason": "Acuan hitungan langsung4 sama taksiran4, tanpa generalisasi semua kotak.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai dekomposisi, algoritma, kondisi, program visual, data, KA, privasi serta pengembangan proyek sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; diagram hubungan, denah, blok, tabel uji, contoh klasifikasi, izin dan keadaan permainan dicocokkan dengan konteks.",
+    "Aturan, legenda serta keadaan awal disebut; urutan peristiwa, perubahan nilai, batas kondisi, kecukupan data dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dua dasar dengan salah ketik P ada diganti baru tanpa mengubah sumber.",
+    "Keadaan awal skor pada kasus Ulang dinyatakan eksplisit untuk soal perbandingan tanpa reset.",
+    "Kasus percabangan awal diganti stok dan antrean agar tidak mengulang soal dasar merah-bulat.",
+    "Karakter tak terlihat pada satu pengecoh dihapus.",
+    "Pengecoh gerak/putar yang dapat dibaca sebagai efek sah diganti agar satu jawaban tetap jelas.",
+    "Sebanyak 61 set pengecoh baru ditinjau agar tetap berkaitan dengan konsep yang diuji."
+  ],
+  "limits": [
+    "358 butir dasar digunakan bersama dari pengayaan pradasar kelas 4 yang relevan, isi tetap; bukan 800 butir baru.",
+    "Label sulit editorial belum kalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Pemrograman visual dan proyek mengikuti delapan topik aplikasi; bukan klaim pembagian bab nasional atau seluruh CP dua tahun Fase C tercakup.",
+    "Aturan blok/simulasi disebut di soal; model sederhana bukan cara semua KA bekerja.",
+    "Praktik membuat program, proyek nyata dan penilaian proses tetap diperlukan.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka."
+  ]
+}

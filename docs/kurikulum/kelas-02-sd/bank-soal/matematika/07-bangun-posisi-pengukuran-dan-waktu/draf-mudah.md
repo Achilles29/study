@@ -1,0 +1,34 @@
+# Draf mudah — bangun, posisi, pengukuran, dan waktu
+
+Status: draf penulisan; belum selesai dikurasi dan belum diimpor.
+
+1. Sebuah bangun datar memiliki tiga sisi lurus. Bangun itu adalah ... A. segitiga; B. persegi; C. lingkaran; D. persegi panjang. **Kunci A.** Segitiga memiliki tiga sisi lurus dan tiga sudut.
+2. Bangun datar memiliki empat sisi sama panjang dan empat sudut siku-siku. Bangun itu adalah ... A. segitiga; B. persegi; C. lingkaran; D. segitiga sama sisi. **Kunci B.** Persegi memiliki empat sisi sama panjang dan empat sudut siku-siku.
+3. Sebuah bangun memiliki empat sudut siku-siku. Dua sisi berhadapan panjangnya 8 cm dan dua sisi lainnya 5 cm. Bangun itu adalah ... A. persegi; B. persegi panjang; C. segitiga; D. lingkaran. **Kunci B.** Keempat sudutnya siku-siku dan sisi berhadapan sama panjang; panjang sisi yang berdekatan berbeda, sehingga bangunnya persegi panjang.
+4. Bangun datar manakah yang berbentuk bulat dan tidak mempunyai titik sudut? A. segitiga; B. persegi; C. lingkaran; D. persegi panjang. **Kunci C.** Lingkaran berbentuk bulat dan tidak mempunyai titik sudut.
+5. Sebuah bangun ruang memiliki enam sisi yang semuanya berupa persegi sama besar. Bangun itu adalah ... A. kubus; B. bola; C. kerucut; D. tabung. **Kunci A.** Keenam sisi kubus berbentuk persegi yang sama besar.
+6. Benda manakah yang bentuknya menyerupai bola? A. bola sepak; B. kotak sepatu; C. topi ulang tahun berbentuk kerucut; D. kaleng berbentuk tabung. **Kunci A.** Bola sepak menyerupai bangun ruang bola yang permukaannya melengkung.
+7. Sebuah bangun ruang mempunyai alas lingkaran, sisi melengkung, dan satu titik puncak. Bangun itu adalah ... A. kubus; B. bola; C. kerucut; D. tabung. **Kunci C.** Kerucut memiliki alas berbentuk lingkaran dan satu titik puncak.
+8. Kaleng berbentuk tabung memiliki bagian atas dan bawah berbentuk ... A. segitiga; B. lingkaran; C. persegi; D. persegi panjang. **Kunci B.** Kedua bidang datar pada tabung berbentuk lingkaran.
+9. Buku berada di kiri pensil. Jika dilihat dari arah yang sama, pensil berada di ... buku. A. kiri; B. kanan; C. atas; D. bawah. **Kunci B.** Hubungan kiri dan kanan berbalik: jika buku di kiri pensil, pensil di kanan buku.
+10. Bola diletakkan di bawah meja. Letak meja terhadap bola adalah ... A. di atas; B. di bawah; C. di dalam; D. di belakang. **Kunci A.** Jika bola berada di bawah meja, meja berada di atas bola.
+11. Pada sebuah rak, buku A berada di antara buku B di kiri dan buku C di kanan. Buku yang berada paling kanan adalah ... A. A; B. B; C. C; D. tidak dapat diketahui. **Kunci C.** Urutannya dari kiri ke kanan adalah B, A, C.
+12. Ujung kiri sebuah pensil diletakkan tepat pada angka 0 penggaris sentimeter. Ujung kanannya tepat pada angka 7. Panjang pensil itu ... A. 5 cm; B. 6 cm; C. 7 cm; D. 8 cm. **Kunci C.** Jarak dari angka 0 sampai angka 7 pada penggaris sentimeter adalah 7 cm.
+13. Pita merah panjangnya 9 cm, pita biru 6 cm. Pita yang lebih panjang adalah ... A. merah; B. biru; C. keduanya sama; D. tidak dapat diketahui. **Kunci A.** Sembilan sentimeter lebih panjang daripada enam sentimeter.
+14. Meja panjangnya 10 jengkal dan bangku 7 jengkal, diukur dengan jengkal yang sama. Berapa selisih panjangnya? A. 2 jengkal; B. 3 jengkal; C. 4 jengkal; D. 5 jengkal. **Kunci B.** Sepuluh dikurangi tujuh adalah tiga jengkal.
+15. Beni berjalan dari rumah ke taman selama 5 menit. Sari berjalan selama 8 menit. Siapa yang berjalan lebih lama? A. Beni; B. Sari; C. keduanya sama lama; D. tidak dapat diketahui. **Kunci B.** Delapan menit lebih lama daripada lima menit.
+16. Pada jam analog yang berjalan biasa, berapa kali jarum panjang berputar penuh selama satu jam? A. seperempat putaran; B. setengah putaran; C. satu putaran; D. dua putaran. **Kunci C.** Jarum panjang memerlukan satu jam untuk kembali ke posisi semula setelah satu putaran penuh.
+17. Pada jam analog yang berjalan biasa, jarum panjang bergerak dari angka 12 sampai angka 6 searah jarum jam. Berapa lama waktu yang berlalu? A. 15 menit; B. 30 menit; C. 1 jam; D. 2 jam. **Kunci B.** Gerakan dari 12 ke 6 adalah setengah putaran jarum panjang, yaitu 30 menit.
+18. Istirahat berlangsung 10 menit, lalu permainan berlangsung 15 menit. Berapa menit jumlah waktu keduanya? A. 20; B. 25; C. 30; D. 35. **Kunci B.** Waktunya dijumlahkan: 10 + 15 = 25 menit.
+19. Pada jam analog di pagi hari, jarum panjang tepat menunjuk 12 dan jarum pendek tepat menunjuk 9. Waktunya adalah ... A. 09.00; B. 09.30; C. 12.09; D. 03.00. **Kunci A.** Jarum panjang di 12 menunjukkan tepat jam; jarum pendek di 9 menunjukkan pukul 09.00.
+20. Manakah benda yang menyerupai balok? A. kotak sepatu; B. bola tenis; C. jeruk; D. kelereng. **Kunci A.** Kotak sepatu umumnya mempunyai enam bidang berbentuk persegi panjang seperti balok.
+21. Berapa titik sudut pada sebuah segitiga? A. 2; B. 3; C. 4; D. 5. **Kunci B.** Tiga sisi segitiga bertemu pada tiga titik sudut.
+22. Berapa sisi lurus pada persegi? A. 2; B. 3; C. 4; D. 5. **Kunci C.** Persegi dibatasi oleh empat sisi lurus.
+23. Sebuah buku lebih berat daripada sebuah pensil. Pernyataan yang benar adalah ... A. pensil lebih berat daripada buku; B. buku lebih berat daripada pensil; C. keduanya pasti sama berat; D. pensil lebih panjang daripada buku. **Kunci B.** Pernyataan pada soal langsung menyebut bahwa buku lebih berat.
+24. Hari ini hari Senin. Besok adalah hari ... A. Minggu; B. Senin; C. Selasa; D. Rabu. **Kunci C.** Hari setelah Senin adalah Selasa.
+25. Kegiatan A berlangsung 15 menit dan kegiatan B 20 menit. Selisih lama keduanya adalah ... A. 5 menit; B. 10 menit; C. 15 menit; D. 20 menit. **Kunci A.** Dua puluh dikurangi lima belas adalah lima menit.
+26. Ani berjalan ke utara, lalu berbelok seperempat putaran ke kanan. Ke arah mana ia berjalan setelah berbelok? A. utara; B. timur; C. selatan; D. barat. **Kunci B.** Dari arah utara, seperempat putaran ke kanan mengarah ke timur.
+27. Di peta, taman berada tepat di utara sekolah. Sekolah berada di arah mana dari taman? A. utara; B. timur; C. selatan; D. barat. **Kunci C.** Arah yang berlawanan dengan utara adalah selatan.
+28. Dua batang diukur dengan penggaris yang sama. Batang A panjangnya 12 cm dan batang B 12 cm. Pernyataan yang benar adalah ... A. A lebih panjang; B. B lebih panjang; C. keduanya sama panjang; D. selisihnya 12 cm. **Kunci C.** Kedua batang sama-sama diukur 12 cm, jadi panjangnya sama.
+29. Sebatang tali panjangnya 15 cm. Tali itu dipotong 5 cm. Berapa panjang bagian yang masih tersisa? A. 5 cm; B. 10 cm; C. 15 cm; D. 20 cm. **Kunci B.** Panjang yang tersisa adalah 15 − 5 = 10 cm.
+30. Dua ruas tali yang panjangnya 4 cm dan 6 cm disambung lurus tanpa saling bertumpuk. Berapa panjang seluruh sambungan? A. 8 cm; B. 9 cm; C. 10 cm; D. 12 cm. **Kunci C.** Tanpa tumpang tindih, panjang kedua ruas dijumlahkan: 4 + 6 = 10 cm.

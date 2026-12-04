@@ -1,0 +1,9 @@
+# Riset sebelum penulisan
+
+1. Kurikulum lokal Logika kelas 2 semester 2 unit5 dibaca: menggabungkan petunjuk, membatasi kemungkinan, menolak pilihan bertentangan, dan menjelaskan eliminasi. Pakai teka-teki benda/penugasan kecil, bukan hafalan rumus atau menebak orang bersalah.
+2. [NRICH — Name the Children](https://nrich.maths.org/problems/name-children), halaman utama68–143 dibaca11 November2026. Pedagogi usia5–7 menekankan mencatat calon, memakai petunjuk paling informatif dahulu dan mempersempit kemungkinan. Ilustrasi sumber dan lembar fotokopi tidak dibaca; contoh soal serta ilustrasi baru dibuat sendiri.
+3. [NRICH — Coloured Squares](https://nrich.maths.org/problems/coloured-squares), halaman utama68–141 dibaca. Memeriksa beberapa petunjuk dengan benda konkret serta menjelaskan langkah; latihan dapat dibuat bertahap satu syarat lalu gabungan. Interaktivitas dan PDF tidak dijalankan. Sumber pembanding pedagogi, bukan kurikulum nasional Indonesia.
+4. Keunikan kunci diuji terhadap lingkup yang dinyatakan. Jika tiga anak masing-masing memiliki tepat satu dari tiga benda berbeda, semua benda terpakai sekali; ini tidak diasumsikan pada soal lain yang tidak menjelaskannya.
+5. Bukan A tidak otomatis B kecuali pilihan memang hanya A atau B. Pernyataan jika A maka B tidak dibalik menjadi jika B maka A. Jumlah benar/salah, tepat satu dan boleh lebih dari satu dinyatakan bila menjadi dasar penalaran.
+6. Sulit menuntut gabungan beberapa petunjuk, pengecualian, pencarian pertanyaan minimum, atau analisis apakah simpulan benar pada semua penugasan sah. Ketidakcukupan dan pertentangan petunjuk dibedakan.
+7. Cerita kotak, koleksi dan pesan rekaan tidak melibatkan tuduhan terhadap orang nyata. Nama dan kesukaan tidak dipakai untuk stereotip gender atau kemampuan. Warna disertai label kata agar kunci tidak bergantung persepsi warna saja.

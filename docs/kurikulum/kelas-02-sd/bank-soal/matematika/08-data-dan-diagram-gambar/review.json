@@ -1,0 +1,19 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "6d2daec7de1e6673c23caf6327c8cdc77640b2c0690a7d0b5fad0579de1ea5b2",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan dan pembahasan terisi",
+    "answers": "Kunci diperiksa dengan perhitungan, enumerasi, dan pembacaan ulang soal serta pembahasan",
+    "similarity": "Tidak ada pasangan draf dengan kemiripan teks 80 persen atau lebih; tidak ada kemiripan 90 persen atau lebih dengan 1.510 soal Matematika kelas 2 dalam bank",
+    "curriculum": "Semester 2 peta lokal; skala piktogram dan penalaran berkendala sebagai pengayaan Fase A"
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 28242,
+    "last_question_id": 28440
+  }
+}

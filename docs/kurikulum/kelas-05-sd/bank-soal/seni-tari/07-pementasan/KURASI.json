@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "da12cd2fc4b9c2ae573e283f753bd8f6afa035c2d08472d74859798e13c6d43f",
+  "alignment": "Pementasan: kesiapan ruang, tanda, alur, pemulihan, serah tugas, sumber, dokumentasi dan tanggung jawab setelah penyajian.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-tari/07-pementasan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "c2693054d086c4f911e8ff497787789644032e56c9dd90dcf2072b62818be62c",
+      "expected_answer": "5",
+      "reason": "Persiapan1–4 awalbagian5.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "c4422247760cff7547f8253a623e3e6994d82e0ae3707d6e350e404ba3797b34",
+      "expected_answer": "tidak, kebutuhan menjadi tujuh menit",
+      "reason": "Awal1+4+1=6, tambahpengantar1 menjaditotal7.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 4,
+      "question_sha256": "21ca61b251a2fd90e2c72488a1bded85e4650944c73a3c1cc1963af76c6f6a09",
+      "expected_answer": "09.15",
+      "reason": "Tari4+keluar1=5menit.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "bc9c80f02a640048e33ef0f1145796b1730a520075cd95bcf1c28a6dd53ca1d0",
+      "expected_answer": "ikuti prosedur berhenti dan tunggu arahan",
+      "reason": "Tanda keselamatan berbeda dari pemulihanlupagerak.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "be925ba76d989050b8b5405a2db1a59ec106b752d8349421276276148761e94a",
+      "expected_answer": "dua hitungan pose",
+      "reason": "Pose3 sudah1, sisa2.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai gerak/makna, tradisi, kendali, iringan, komposisi, properti/kostum, pentas serta ulasan tari sesuai materi.",
+    "Dua belas gambar berbeda dibuka; label, arah, jangkauan, rentang waktu, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan gerak, model ruang, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Teknik gerak aman dan properti/kostum ditulis baru seluruhnya agar cakupan sesuai.",
+    "Satu soal dasar properti yang semula menyebut model tadi dilengkapi seluruh datanya agar mandiri.",
+    "Rentang waktu, motif bergiliran, dan rute baru dibedakan dari model dasar sumber untuk menghindari pengulangan butir.",
+    "Acuan penonton, arah tubuh versus perjalanan, serta ruang pusat versus sapuan dijelaskan.",
+    "Model titik dan petak dibatasi sebagai skema penalaran, bukan jaminan keselamatan atau ukuran universal."
+  ],
+  "limits": [
+    "Paket bukan 800 butir baru: 360 dasar memakai ID bersama dengan isi tetap.",
+    "Model terpilih dan integritas tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar lomba tertentu.",
+    "Soal tertulis tidak menggantikan praktik menari, pendampingan, refleksi dan penilaian proses."
+  ]
+}

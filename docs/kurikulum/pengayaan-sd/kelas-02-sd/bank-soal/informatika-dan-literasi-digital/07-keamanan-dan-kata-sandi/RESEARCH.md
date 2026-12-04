@@ -1,0 +1,8 @@
+# Riset sebelum penulisan
+
+1. Kurikulum internal Informatika kelas 2, semester 2, unit 7: fungsi kata sandi, menjaga rahasia, bantuan pendamping, perangkat bersama. Bagian ini sudah dibaca saat menyiapkan rangkaian unit 6–8.
+2. [eSafety: Under lock and key](https://www.esafety.gov.au/educators/classroom-resources/mighty-heroes/under-lock-and-key-a-mighty-heroes-resource), halaman utama 217–278, dibaca 11 November 2026. Kegiatan lower primary berbasis permainan, tentang informasi pribadi dan alasan melindunginya. PDF pendamping tidak dibaca.
+3. [DfE Cyber Security Hub: Strong passwords](https://cyber-security-hub.education.gov.uk/strong-passwords), halaman utama dibaca sebelum penulisan. Acuan pendidik tentang sandi panjang, tidak meniru data pribadi atau pola umum, dan pengelolaan dengan pendamping. Rekomendasi Inggris bukan aturan hukum/kurikulum wajib Indonesia; contoh sandi sumber tidak disalin sebagai soal.
+4. [eSafety: Privacy and your child](https://www.esafety.gov.au/parents/issues-and-advice/privacy-child), bagian keamanan dan bantuan, sudah dibaca pada unit 6. Tidak meminta sandi nyata anak atau memaksa anak mempunyai akun pribadi.
+5. Simulasi kode menggunakan kartu mainan, bukan contoh sandi yang aman. Tantangan sulit berupa penelusuran sesi, banyak kemungkinan kartu, batas informasi yang dapat disimpulkan, memilih tindakan yang menyelesaikan beberapa masalah. Semua aturan simulasi disebut eksplisit.
+6. Bantuan orang dewasa berarti meminta pendamping tepercaya menggunakan saluran resmi, bukan mengirim rahasia kepada orang yang sekadar mengaku guru. Kunci layar, keluar akun, dan menyimpan tugas mempunyai fungsi berbeda. Tidak mengklaim satu langkah menjamin aman mutlak.

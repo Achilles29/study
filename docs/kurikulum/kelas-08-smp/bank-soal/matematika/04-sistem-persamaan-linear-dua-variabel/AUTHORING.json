@@ -1,0 +1,3560 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=8 dan x−y=-2. Berapa x?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jumlahkan kedua persamaan untuk menghilangkan y, lalu bagi dua.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          8
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "jumlah-dua",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=8 dan x−y=-2. Berapa y?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama untuk memperoleh 2y.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          8
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "selisih-dua",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x+2 dan x+y=8. Berapa x?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Ganti y pada persamaan kedua dengan x+2, sehingga 2x=2a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          -1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          8
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "substitusi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=2 dan 3x+y=9. Berapa y?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Substitusi x=2 menghasilkan 6+y=a+6, jadi y=a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          9
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "cek-satu-komponen",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "2x+y=11 dan x+y=8. Berapa x?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama; koefisien y saling menghapus.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          11
+        ],
+        [
+          1,
+          1,
+          8
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "koefisien-sama",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku dan satu pensil berharga 5 token. Buku berharga 3 token. Berapa harga pensil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Kurangi harga buku dari total satu pasangan; harga pensil dua token.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          0,
+          3
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-paket",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=10 dan x−y=-2. Berapa x?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jumlahkan kedua persamaan untuk menghilangkan y, lalu bagi dua.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          10
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "jumlah-dua",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=10 dan x−y=-2. Berapa y?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama untuk memperoleh 2y.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          10
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "selisih-dua",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x+2 dan x+y=10. Berapa x?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Ganti y pada persamaan kedua dengan x+2, sehingga 2x=2a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          -1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          10
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "substitusi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=2 dan 3x+y=10. Berapa y?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Substitusi x=2 menghasilkan 6+y=a+6, jadi y=a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          10
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "cek-satu-komponen",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "2x+y=14 dan x+y=10. Berapa x?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama; koefisien y saling menghapus.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          14
+        ],
+        [
+          1,
+          1,
+          10
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "koefisien-sama",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku dan satu pensil berharga 6 token. Buku berharga 4 token. Berapa harga pensil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Kurangi harga buku dari total satu pasangan; harga pensil dua token.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-paket",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=12 dan x−y=-2. Berapa x?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Jumlahkan kedua persamaan untuk menghilangkan y, lalu bagi dua.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          12
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "jumlah-dua",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=12 dan x−y=-2. Berapa y?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama untuk memperoleh 2y.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          12
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "selisih-dua",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x+2 dan x+y=12. Berapa x?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Ganti y pada persamaan kedua dengan x+2, sehingga 2x=2a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          -1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          12
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "substitusi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=2 dan 3x+y=11. Berapa y?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Substitusi x=2 menghasilkan 6+y=a+6, jadi y=a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          11
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "cek-satu-komponen",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "2x+y=17 dan x+y=12. Berapa x?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama; koefisien y saling menghapus.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          17
+        ],
+        [
+          1,
+          1,
+          12
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "koefisien-sama",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku dan satu pensil berharga 7 token. Buku berharga 5 token. Berapa harga pensil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Kurangi harga buku dari total satu pasangan; harga pensil dua token.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          0,
+          5
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-paket",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=14 dan x−y=-2. Berapa x?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlahkan kedua persamaan untuk menghilangkan y, lalu bagi dua.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          14
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "jumlah-dua",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=14 dan x−y=-2. Berapa y?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama untuk memperoleh 2y.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          14
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "selisih-dua",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x+2 dan x+y=14. Berapa x?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Ganti y pada persamaan kedua dengan x+2, sehingga 2x=2a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          -1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          14
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "substitusi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=2 dan 3x+y=12. Berapa y?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Substitusi x=2 menghasilkan 6+y=a+6, jadi y=a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          12
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "cek-satu-komponen",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "2x+y=20 dan x+y=14. Berapa x?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama; koefisien y saling menghapus.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          20
+        ],
+        [
+          1,
+          1,
+          14
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "koefisien-sama",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku dan satu pensil berharga 8 token. Buku berharga 6 token. Berapa harga pensil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Kurangi harga buku dari total satu pasangan; harga pensil dua token.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          8
+        ],
+        [
+          1,
+          0,
+          6
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-paket",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=16 dan x−y=-2. Berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jumlahkan kedua persamaan untuk menghilangkan y, lalu bagi dua.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          16
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "jumlah-dua",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x+y=16 dan x−y=-2. Berapa y?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama untuk memperoleh 2y.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          16
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "selisih-dua",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "y=x+2 dan x+y=16. Berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Ganti y pada persamaan kedua dengan x+2, sehingga 2x=2a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          -1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          16
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "substitusi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "x=2 dan 3x+y=13. Berapa y?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Substitusi x=2 menghasilkan 6+y=a+6, jadi y=a.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          13
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "cek-satu-komponen",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "2x+y=23 dan x+y=16. Berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Kurangkan persamaan kedua dari pertama; koefisien y saling menghapus.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          23
+        ],
+        [
+          1,
+          1,
+          16
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "koefisien-sama",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu buku dan satu pensil berharga 9 token. Buku berharga 7 token. Berapa harga pensil?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Kurangi harga buku dari total satu pasangan; harga pensil dua token.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          9
+        ],
+        [
+          1,
+          0,
+          7
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-paket",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "2x+3y=21 dan x+2y=13. Berapa y?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Gandakan persamaan kedua lalu kurangi persamaan pertama untuk menghilangkan x.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          3,
+          21
+        ],
+        [
+          1,
+          2,
+          13
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dua-koefisien",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3x−y=4 dan x+y=8. Berapa x?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jumlahkan persamaan: 4x sama dengan jumlah ruas kanan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          -1,
+          4
+        ],
+        [
+          1,
+          1,
+          8
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tanda-negatif",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua buku dan satu pensil berharga 9 token; satu buku dan dua pensil 9. Harga barang sejenis sama. Berapa harga satu buku?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Dua persamaan linear mempunyai solusi harga buku a dan pensil tiga; substitusi kembali memeriksa keduanya.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          9
+        ],
+        [
+          1,
+          2,
+          9
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-dua-paket",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kandang model memuat 7 hewan, semuanya ayam berkaki dua atau kambing berkaki empat. Jumlah kaki 22. Berapa kambing?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jika semuanya ayam, kaki 2a+8. Selisih delapan berasal dari dua kaki tambahan per kambing, jadi ada empat.",
+    "certificate": {
+      "kind": "animals",
+      "heads": 7,
+      "legs": 22
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "ternak-model",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=3 dan 2x+2y=7. Banyak solusi realnya …",
+    "answer": "tidak ada.",
+    "wrong": [
+      "tepat satu.",
+      "tak terhingga.",
+      "tepat dua."
+    ],
+    "explanation": "Penggandaan persamaan pertama seharusnya memberi ruas kanan 2a, bukan 2a+1; syarat saling bertentangan.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          7
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tak-konsisten",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=3 dan 2x+2y=6. Banyak solusi realnya …",
+    "answer": "tak terhingga.",
+    "wrong": [
+      "tidak ada.",
+      "tepat satu.",
+      "tepat dua."
+    ],
+    "explanation": "Persamaan kedua hanya kelipatan pertama; setiap titik pada garis pertama memenuhi keduanya.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          6
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "bergantung",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "2x+3y=26 dan x+2y=16. Berapa y?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Gandakan persamaan kedua lalu kurangi persamaan pertama untuk menghilangkan x.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          3,
+          26
+        ],
+        [
+          1,
+          2,
+          16
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dua-koefisien",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3x−y=6 dan x+y=10. Berapa x?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jumlahkan persamaan: 4x sama dengan jumlah ruas kanan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          -1,
+          6
+        ],
+        [
+          1,
+          1,
+          10
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tanda-negatif",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua buku dan satu pensil berharga 11 token; satu buku dan dua pensil 10. Harga barang sejenis sama. Berapa harga satu buku?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Dua persamaan linear mempunyai solusi harga buku a dan pensil tiga; substitusi kembali memeriksa keduanya.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          11
+        ],
+        [
+          1,
+          2,
+          10
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-dua-paket",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kandang model memuat 8 hewan, semuanya ayam berkaki dua atau kambing berkaki empat. Jumlah kaki 24. Berapa kambing?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jika semuanya ayam, kaki 2a+8. Selisih delapan berasal dari dua kaki tambahan per kambing, jadi ada empat.",
+    "certificate": {
+      "kind": "animals",
+      "heads": 8,
+      "legs": 24
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "ternak-model",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=4 dan 2x+2y=9. Banyak solusi realnya …",
+    "answer": "tidak ada.",
+    "wrong": [
+      "tepat satu.",
+      "tak terhingga.",
+      "tepat dua."
+    ],
+    "explanation": "Penggandaan persamaan pertama seharusnya memberi ruas kanan 2a, bukan 2a+1; syarat saling bertentangan.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          9
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tak-konsisten",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=4 dan 2x+2y=8. Banyak solusi realnya …",
+    "answer": "tak terhingga.",
+    "wrong": [
+      "tidak ada.",
+      "tepat satu.",
+      "tepat dua."
+    ],
+    "explanation": "Persamaan kedua hanya kelipatan pertama; setiap titik pada garis pertama memenuhi keduanya.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          8
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "bergantung",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "2x+3y=31 dan x+2y=19. Berapa y?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Gandakan persamaan kedua lalu kurangi persamaan pertama untuk menghilangkan x.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          3,
+          31
+        ],
+        [
+          1,
+          2,
+          19
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dua-koefisien",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3x−y=8 dan x+y=12. Berapa x?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Jumlahkan persamaan: 4x sama dengan jumlah ruas kanan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          -1,
+          8
+        ],
+        [
+          1,
+          1,
+          12
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tanda-negatif",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua buku dan satu pensil berharga 13 token; satu buku dan dua pensil 11. Harga barang sejenis sama. Berapa harga satu buku?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Dua persamaan linear mempunyai solusi harga buku a dan pensil tiga; substitusi kembali memeriksa keduanya.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          13
+        ],
+        [
+          1,
+          2,
+          11
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-dua-paket",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kandang model memuat 9 hewan, semuanya ayam berkaki dua atau kambing berkaki empat. Jumlah kaki 26. Berapa kambing?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jika semuanya ayam, kaki 2a+8. Selisih delapan berasal dari dua kaki tambahan per kambing, jadi ada empat.",
+    "certificate": {
+      "kind": "animals",
+      "heads": 9,
+      "legs": 26
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "ternak-model",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=5 dan 2x+2y=11. Banyak solusi realnya …",
+    "answer": "tidak ada.",
+    "wrong": [
+      "tepat satu.",
+      "tak terhingga.",
+      "tepat dua."
+    ],
+    "explanation": "Penggandaan persamaan pertama seharusnya memberi ruas kanan 2a, bukan 2a+1; syarat saling bertentangan.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          2,
+          2,
+          11
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tak-konsisten",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=5 dan 2x+2y=10. Banyak solusi realnya …",
+    "answer": "tak terhingga.",
+    "wrong": [
+      "tidak ada.",
+      "tepat satu.",
+      "tepat dua."
+    ],
+    "explanation": "Persamaan kedua hanya kelipatan pertama; setiap titik pada garis pertama memenuhi keduanya.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          2,
+          2,
+          10
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "bergantung",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "2x+3y=36 dan x+2y=22. Berapa y?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gandakan persamaan kedua lalu kurangi persamaan pertama untuk menghilangkan x.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          3,
+          36
+        ],
+        [
+          1,
+          2,
+          22
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dua-koefisien",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3x−y=10 dan x+y=14. Berapa x?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jumlahkan persamaan: 4x sama dengan jumlah ruas kanan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          -1,
+          10
+        ],
+        [
+          1,
+          1,
+          14
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tanda-negatif",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua buku dan satu pensil berharga 15 token; satu buku dan dua pensil 12. Harga barang sejenis sama. Berapa harga satu buku?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Dua persamaan linear mempunyai solusi harga buku a dan pensil tiga; substitusi kembali memeriksa keduanya.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          15
+        ],
+        [
+          1,
+          2,
+          12
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-dua-paket",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kandang model memuat 10 hewan, semuanya ayam berkaki dua atau kambing berkaki empat. Jumlah kaki 28. Berapa kambing?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jika semuanya ayam, kaki 2a+8. Selisih delapan berasal dari dua kaki tambahan per kambing, jadi ada empat.",
+    "certificate": {
+      "kind": "animals",
+      "heads": 10,
+      "legs": 28
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "ternak-model",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=6 dan 2x+2y=13. Banyak solusi realnya …",
+    "answer": "tidak ada.",
+    "wrong": [
+      "tepat satu.",
+      "tak terhingga.",
+      "tepat dua."
+    ],
+    "explanation": "Penggandaan persamaan pertama seharusnya memberi ruas kanan 2a, bukan 2a+1; syarat saling bertentangan.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          2,
+          2,
+          13
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tak-konsisten",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=6 dan 2x+2y=12. Banyak solusi realnya …",
+    "answer": "tak terhingga.",
+    "wrong": [
+      "tidak ada.",
+      "tepat satu.",
+      "tepat dua."
+    ],
+    "explanation": "Persamaan kedua hanya kelipatan pertama; setiap titik pada garis pertama memenuhi keduanya.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          2,
+          2,
+          12
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "bergantung",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "2x+3y=41 dan x+2y=25. Berapa y?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Gandakan persamaan kedua lalu kurangi persamaan pertama untuk menghilangkan x.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          3,
+          41
+        ],
+        [
+          1,
+          2,
+          25
+        ]
+      ],
+      "target": "y"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "dua-koefisien",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3x−y=12 dan x+y=16. Berapa x?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jumlahkan persamaan: 4x sama dengan jumlah ruas kanan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          -1,
+          12
+        ],
+        [
+          1,
+          1,
+          16
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tanda-negatif",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua buku dan satu pensil berharga 17 token; satu buku dan dua pensil 13. Harga barang sejenis sama. Berapa harga satu buku?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Dua persamaan linear mempunyai solusi harga buku a dan pensil tiga; substitusi kembali memeriksa keduanya.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          2,
+          1,
+          17
+        ],
+        [
+          1,
+          2,
+          13
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "harga-dua-paket",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kandang model memuat 11 hewan, semuanya ayam berkaki dua atau kambing berkaki empat. Jumlah kaki 30. Berapa kambing?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jika semuanya ayam, kaki 2a+8. Selisih delapan berasal dari dua kaki tambahan per kambing, jadi ada empat.",
+    "certificate": {
+      "kind": "animals",
+      "heads": 11,
+      "legs": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "ternak-model",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=7 dan 2x+2y=15. Banyak solusi realnya …",
+    "answer": "tidak ada.",
+    "wrong": [
+      "tepat satu.",
+      "tak terhingga.",
+      "tepat dua."
+    ],
+    "explanation": "Penggandaan persamaan pertama seharusnya memberi ruas kanan 2a, bukan 2a+1; syarat saling bertentangan.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          7
+        ],
+        [
+          2,
+          2,
+          15
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "tak-konsisten",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "x+y=7 dan 2x+2y=14. Banyak solusi realnya …",
+    "answer": "tak terhingga.",
+    "wrong": [
+      "tidak ada.",
+      "tepat satu.",
+      "tepat dua."
+    ],
+    "explanation": "Persamaan kedua hanya kelipatan pertama; setiap titik pada garis pertama memenuhi keduanya.",
+    "certificate": {
+      "kind": "system_classify",
+      "rows": [
+        [
+          1,
+          1,
+          7
+        ],
+        [
+          2,
+          2,
+          14
+        ]
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "bergantung",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x dan y bilangan bulat tidak negatif dengan x+y=9 dan 2x+3y≤23. Ada berapa pasangan (x,y)?\n\n[GAMBAR: smp8-tahap1-matematika-04.png]",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Substitusi y=N−x membuat biaya 3N−x≤3N−4, sehingga x≥4. Nilai x dari empat sampai N memberi N−3 pasangan.",
+    "certificate": {
+      "kind": "integer_system_inequality",
+      "N": 9,
+      "prices": [
+        2,
+        3
+      ],
+      "budget": 23
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "kisi-bilangan-bulat",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    },
+    "new_images": {
+      "smp8-tahap1-matematika-04.png": "/www/wwwroot/study/scripts/smp8_batch1/images/matematika-04.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah dua bilangan adalah 12. Tiga kali bilangan pertama dikurangi dua kali bilangan kedua adalah -9. Berapa hasil kali kedua bilangan?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Sistem memberi bilangan pertama a dan kedua sembilan. Periksa kedua hubungan sebelum mengalikan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          12
+        ],
+        [
+          3,
+          -2,
+          -9
+        ]
+      ],
+      "target": "product"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "campuran-solusi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem x+y=10, 2x−y=-1 mempunyai solusi (x,y). Jika kedua ruas kanan dinaikkan 3, berapa perubahan x?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Perubahan memenuhi Δx+Δy=3 dan 2Δx−Δy=3; menjumlahkan memberi 3Δx=6.",
+    "certificate": {
+      "kind": "system_delta",
+      "rows": [
+        [
+          1,
+          1,
+          10
+        ],
+        [
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "delta": [
+        3,
+        3
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perubahan-ruas",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=7 dan 2x+ky=14. Untuk nilai k berapa sistem mempunyai tak terhingga solusi?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Agar dua persamaan sebanding, persamaan kedua harus dua kali yang pertama; maka k=2.",
+    "certificate": {
+      "kind": "dependent_parameter",
+      "first": [
+        1,
+        1,
+        7
+      ],
+      "second": [
+        2,
+        null,
+        14
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "parameter-tunggal",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Umur P dan Q sekarang berjumlah 13. Dua tahun lalu umur P dua kali umur Q. Berapa umur P sekarang?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Misalkan umur sekarang P,Q. Hubungan P−2=2(Q−2) memberi P−2Q=−2. Gabungkan dengan jumlah umur.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          13
+        ],
+        [
+          1,
+          -2,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "umur",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x/2+y/3=19/6 dan x−y=-2. Berapa x+y?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Kalikan persamaan pertama dengan enam untuk menghilangkan penyebut, kemudian selesaikan bersama persamaan selisih.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          2,
+          19
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "persamaan-pecahan",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=3 dan x−y=2. Berapa x²+y²?",
+    "answer": "13/2",
+    "wrong": [
+      "15/2",
+      "11/2",
+      "17/2"
+    ],
+    "explanation": "Gunakan identitas (x+y)²+(x−y)²=2(x²+y²), sehingga hasil (a²+4)/2.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          -1,
+          2
+        ]
+      ],
+      "target": "square_sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "solusi-satu-kuadran",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x,y bulat tidak negatif memenuhi 2x+3y=18. Berapa nilai x+y terbesar?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Untuk jumlah biaya tetap, jenis x lebih murah per unit. Nilai maksimum tercapai saat y=0 dan x=3a.",
+    "certificate": {
+      "kind": "integer_linear_max",
+      "A": 2,
+      "B": 3,
+      "C": 18
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "maksimum-kisi",
+      "variant": 1,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x dan y bilangan bulat tidak negatif dengan x+y=10 dan 2x+3y≤26. Ada berapa pasangan (x,y)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Substitusi y=N−x membuat biaya 3N−x≤3N−4, sehingga x≥4. Nilai x dari empat sampai N memberi N−3 pasangan.",
+    "certificate": {
+      "kind": "integer_system_inequality",
+      "N": 10,
+      "prices": [
+        2,
+        3
+      ],
+      "budget": 26
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "kisi-bilangan-bulat",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah dua bilangan adalah 13. Tiga kali bilangan pertama dikurangi dua kali bilangan kedua adalah -6. Berapa hasil kali kedua bilangan?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Sistem memberi bilangan pertama a dan kedua sembilan. Periksa kedua hubungan sebelum mengalikan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          13
+        ],
+        [
+          3,
+          -2,
+          -6
+        ]
+      ],
+      "target": "product"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "campuran-solusi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem x+y=11, 2x−y=1 mempunyai solusi (x,y). Jika kedua ruas kanan dinaikkan 3, berapa perubahan x?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Perubahan memenuhi Δx+Δy=3 dan 2Δx−Δy=3; menjumlahkan memberi 3Δx=6.",
+    "certificate": {
+      "kind": "system_delta",
+      "rows": [
+        [
+          1,
+          1,
+          11
+        ],
+        [
+          2,
+          -1,
+          1
+        ]
+      ],
+      "delta": [
+        3,
+        3
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perubahan-ruas",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=8 dan 2x+ky=16. Untuk nilai k berapa sistem mempunyai tak terhingga solusi?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Agar dua persamaan sebanding, persamaan kedua harus dua kali yang pertama; maka k=2.",
+    "certificate": {
+      "kind": "dependent_parameter",
+      "first": [
+        1,
+        1,
+        8
+      ],
+      "second": [
+        2,
+        null,
+        16
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "parameter-tunggal",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Umur P dan Q sekarang berjumlah 16. Dua tahun lalu umur P dua kali umur Q. Berapa umur P sekarang?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Misalkan umur sekarang P,Q. Hubungan P−2=2(Q−2) memberi P−2Q=−2. Gabungkan dengan jumlah umur.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          16
+        ],
+        [
+          1,
+          -2,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "umur",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x/2+y/3=4 dan x−y=-2. Berapa x+y?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Kalikan persamaan pertama dengan enam untuk menghilangkan penyebut, kemudian selesaikan bersama persamaan selisih.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          2,
+          24
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "persamaan-pecahan",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=4 dan x−y=2. Berapa x²+y²?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Gunakan identitas (x+y)²+(x−y)²=2(x²+y²), sehingga hasil (a²+4)/2.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          -1,
+          2
+        ]
+      ],
+      "target": "square_sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "solusi-satu-kuadran",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x,y bulat tidak negatif memenuhi 2x+3y=24. Berapa nilai x+y terbesar?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Untuk jumlah biaya tetap, jenis x lebih murah per unit. Nilai maksimum tercapai saat y=0 dan x=3a.",
+    "certificate": {
+      "kind": "integer_linear_max",
+      "A": 2,
+      "B": 3,
+      "C": 24
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "maksimum-kisi",
+      "variant": 2,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x dan y bilangan bulat tidak negatif dengan x+y=11 dan 2x+3y≤29. Ada berapa pasangan (x,y)?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Substitusi y=N−x membuat biaya 3N−x≤3N−4, sehingga x≥4. Nilai x dari empat sampai N memberi N−3 pasangan.",
+    "certificate": {
+      "kind": "integer_system_inequality",
+      "N": 11,
+      "prices": [
+        2,
+        3
+      ],
+      "budget": 29
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "kisi-bilangan-bulat",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah dua bilangan adalah 14. Tiga kali bilangan pertama dikurangi dua kali bilangan kedua adalah -3. Berapa hasil kali kedua bilangan?",
+    "answer": "45",
+    "wrong": [
+      "46",
+      "44",
+      "47"
+    ],
+    "explanation": "Sistem memberi bilangan pertama a dan kedua sembilan. Periksa kedua hubungan sebelum mengalikan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          14
+        ],
+        [
+          3,
+          -2,
+          -3
+        ]
+      ],
+      "target": "product"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "campuran-solusi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem x+y=12, 2x−y=3 mempunyai solusi (x,y). Jika kedua ruas kanan dinaikkan 3, berapa perubahan x?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Perubahan memenuhi Δx+Δy=3 dan 2Δx−Δy=3; menjumlahkan memberi 3Δx=6.",
+    "certificate": {
+      "kind": "system_delta",
+      "rows": [
+        [
+          1,
+          1,
+          12
+        ],
+        [
+          2,
+          -1,
+          3
+        ]
+      ],
+      "delta": [
+        3,
+        3
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perubahan-ruas",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=9 dan 2x+ky=18. Untuk nilai k berapa sistem mempunyai tak terhingga solusi?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Agar dua persamaan sebanding, persamaan kedua harus dua kali yang pertama; maka k=2.",
+    "certificate": {
+      "kind": "dependent_parameter",
+      "first": [
+        1,
+        1,
+        9
+      ],
+      "second": [
+        2,
+        null,
+        18
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "parameter-tunggal",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Umur P dan Q sekarang berjumlah 19. Dua tahun lalu umur P dua kali umur Q. Berapa umur P sekarang?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Misalkan umur sekarang P,Q. Hubungan P−2=2(Q−2) memberi P−2Q=−2. Gabungkan dengan jumlah umur.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          19
+        ],
+        [
+          1,
+          -2,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "umur",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x/2+y/3=29/6 dan x−y=-2. Berapa x+y?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Kalikan persamaan pertama dengan enam untuk menghilangkan penyebut, kemudian selesaikan bersama persamaan selisih.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          2,
+          29
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "persamaan-pecahan",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=5 dan x−y=2. Berapa x²+y²?",
+    "answer": "29/2",
+    "wrong": [
+      "31/2",
+      "27/2",
+      "33/2"
+    ],
+    "explanation": "Gunakan identitas (x+y)²+(x−y)²=2(x²+y²), sehingga hasil (a²+4)/2.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          -1,
+          2
+        ]
+      ],
+      "target": "square_sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "solusi-satu-kuadran",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x,y bulat tidak negatif memenuhi 2x+3y=30. Berapa nilai x+y terbesar?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Untuk jumlah biaya tetap, jenis x lebih murah per unit. Nilai maksimum tercapai saat y=0 dan x=3a.",
+    "certificate": {
+      "kind": "integer_linear_max",
+      "A": 2,
+      "B": 3,
+      "C": 30
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "maksimum-kisi",
+      "variant": 3,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x dan y bilangan bulat tidak negatif dengan x+y=12 dan 2x+3y≤32. Ada berapa pasangan (x,y)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Substitusi y=N−x membuat biaya 3N−x≤3N−4, sehingga x≥4. Nilai x dari empat sampai N memberi N−3 pasangan.",
+    "certificate": {
+      "kind": "integer_system_inequality",
+      "N": 12,
+      "prices": [
+        2,
+        3
+      ],
+      "budget": 32
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "kisi-bilangan-bulat",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah dua bilangan adalah 15. Tiga kali bilangan pertama dikurangi dua kali bilangan kedua adalah 0. Berapa hasil kali kedua bilangan?",
+    "answer": "54",
+    "wrong": [
+      "55",
+      "53",
+      "56"
+    ],
+    "explanation": "Sistem memberi bilangan pertama a dan kedua sembilan. Periksa kedua hubungan sebelum mengalikan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          15
+        ],
+        [
+          3,
+          -2,
+          0
+        ]
+      ],
+      "target": "product"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "campuran-solusi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem x+y=13, 2x−y=5 mempunyai solusi (x,y). Jika kedua ruas kanan dinaikkan 3, berapa perubahan x?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Perubahan memenuhi Δx+Δy=3 dan 2Δx−Δy=3; menjumlahkan memberi 3Δx=6.",
+    "certificate": {
+      "kind": "system_delta",
+      "rows": [
+        [
+          1,
+          1,
+          13
+        ],
+        [
+          2,
+          -1,
+          5
+        ]
+      ],
+      "delta": [
+        3,
+        3
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perubahan-ruas",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=10 dan 2x+ky=20. Untuk nilai k berapa sistem mempunyai tak terhingga solusi?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Agar dua persamaan sebanding, persamaan kedua harus dua kali yang pertama; maka k=2.",
+    "certificate": {
+      "kind": "dependent_parameter",
+      "first": [
+        1,
+        1,
+        10
+      ],
+      "second": [
+        2,
+        null,
+        20
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "parameter-tunggal",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Umur P dan Q sekarang berjumlah 22. Dua tahun lalu umur P dua kali umur Q. Berapa umur P sekarang?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Misalkan umur sekarang P,Q. Hubungan P−2=2(Q−2) memberi P−2Q=−2. Gabungkan dengan jumlah umur.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          22
+        ],
+        [
+          1,
+          -2,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "umur",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x/2+y/3=17/3 dan x−y=-2. Berapa x+y?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "13",
+      "16"
+    ],
+    "explanation": "Kalikan persamaan pertama dengan enam untuk menghilangkan penyebut, kemudian selesaikan bersama persamaan selisih.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          2,
+          34
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "persamaan-pecahan",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=6 dan x−y=2. Berapa x²+y²?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "19",
+      "22"
+    ],
+    "explanation": "Gunakan identitas (x+y)²+(x−y)²=2(x²+y²), sehingga hasil (a²+4)/2.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          -1,
+          2
+        ]
+      ],
+      "target": "square_sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "solusi-satu-kuadran",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x,y bulat tidak negatif memenuhi 2x+3y=36. Berapa nilai x+y terbesar?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Untuk jumlah biaya tetap, jenis x lebih murah per unit. Nilai maksimum tercapai saat y=0 dan x=3a.",
+    "certificate": {
+      "kind": "integer_linear_max",
+      "A": 2,
+      "B": 3,
+      "C": 36
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "maksimum-kisi",
+      "variant": 4,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x dan y bilangan bulat tidak negatif dengan x+y=13 dan 2x+3y≤35. Ada berapa pasangan (x,y)?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Substitusi y=N−x membuat biaya 3N−x≤3N−4, sehingga x≥4. Nilai x dari empat sampai N memberi N−3 pasangan.",
+    "certificate": {
+      "kind": "integer_system_inequality",
+      "N": 13,
+      "prices": [
+        2,
+        3
+      ],
+      "budget": 35
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "kisi-bilangan-bulat",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah dua bilangan adalah 16. Tiga kali bilangan pertama dikurangi dua kali bilangan kedua adalah 3. Berapa hasil kali kedua bilangan?",
+    "answer": "63",
+    "wrong": [
+      "64",
+      "62",
+      "65"
+    ],
+    "explanation": "Sistem memberi bilangan pertama a dan kedua sembilan. Periksa kedua hubungan sebelum mengalikan.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          16
+        ],
+        [
+          3,
+          -2,
+          3
+        ]
+      ],
+      "target": "product"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "campuran-solusi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem x+y=14, 2x−y=7 mempunyai solusi (x,y). Jika kedua ruas kanan dinaikkan 3, berapa perubahan x?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Perubahan memenuhi Δx+Δy=3 dan 2Δx−Δy=3; menjumlahkan memberi 3Δx=6.",
+    "certificate": {
+      "kind": "system_delta",
+      "rows": [
+        [
+          1,
+          1,
+          14
+        ],
+        [
+          2,
+          -1,
+          7
+        ]
+      ],
+      "delta": [
+        3,
+        3
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "perubahan-ruas",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=11 dan 2x+ky=22. Untuk nilai k berapa sistem mempunyai tak terhingga solusi?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Agar dua persamaan sebanding, persamaan kedua harus dua kali yang pertama; maka k=2.",
+    "certificate": {
+      "kind": "dependent_parameter",
+      "first": [
+        1,
+        1,
+        11
+      ],
+      "second": [
+        2,
+        null,
+        22
+      ]
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "parameter-tunggal",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Umur P dan Q sekarang berjumlah 25. Dua tahun lalu umur P dua kali umur Q. Berapa umur P sekarang?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Misalkan umur sekarang P,Q. Hubungan P−2=2(Q−2) memberi P−2Q=−2. Gabungkan dengan jumlah umur.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          25
+        ],
+        [
+          1,
+          -2,
+          -2
+        ]
+      ],
+      "target": "x"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "umur",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x/2+y/3=13/2 dan x−y=-2. Berapa x+y?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "15",
+      "18"
+    ],
+    "explanation": "Kalikan persamaan pertama dengan enam untuk menghilangkan penyebut, kemudian selesaikan bersama persamaan selisih.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          3,
+          2,
+          39
+        ],
+        [
+          1,
+          -1,
+          -2
+        ]
+      ],
+      "target": "sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "persamaan-pecahan",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x+y=7 dan x−y=2. Berapa x²+y²?",
+    "answer": "53/2",
+    "wrong": [
+      "55/2",
+      "51/2",
+      "57/2"
+    ],
+    "explanation": "Gunakan identitas (x+y)²+(x−y)²=2(x²+y²), sehingga hasil (a²+4)/2.",
+    "certificate": {
+      "kind": "system",
+      "rows": [
+        [
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          -1,
+          2
+        ]
+      ],
+      "target": "square_sum"
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "solusi-satu-kuadran",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "x,y bulat tidak negatif memenuhi 2x+3y=42. Berapa nilai x+y terbesar?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Untuk jumlah biaya tetap, jenis x lebih murah per unit. Nilai maksimum tercapai saat y=0 dan x=3a.",
+    "certificate": {
+      "kind": "integer_linear_max",
+      "A": 2,
+      "B": 3,
+      "C": 42
+    },
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_8",
+      "material": 4,
+      "design": "maksimum-kisi",
+      "variant": 5,
+      "authoring_file": "scripts/smp8_batch1/math_bank.py",
+      "authoring_file_sha256": "90447c1f216640cf06df320e493fcf741e028db67482cbd03460c378d145340a"
+    }
+  }
+]

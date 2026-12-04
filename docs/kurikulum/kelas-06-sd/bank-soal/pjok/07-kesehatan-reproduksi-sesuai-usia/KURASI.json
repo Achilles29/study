@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "pjok",
+  "material": 7,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "fdd0482faff6ba2c3a650dccac0bb43d89b33b1efec641be937dc2a2b2c49b01",
+  "alignment": "Kesehatan reproduksi sesuai usia: pubertas, kebersihan, fasilitas, batas tubuh, dukungan dan informasi tepat.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/pjok/07-kesehatan-reproduksi-sesuai-usia/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "satu ciri",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "fasilitas air",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "rahim dan vagina",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "menolak",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "kebersihan tubuh",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tanpa memaksa",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "tertutup",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "bertanggung jawab",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "pjok",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "expected": "rahim dan vagina",
+      "reason": "Menstruation is distinct from urinary bladder/urination; no UNICEF table typo reproduced.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/pjok/07-kesehatan-reproduksi-sesuai-usia/gambar/pjok-07-diagram.png",
+      "subject": "pjok",
+      "material": 7,
+      "name": "pjok-07-diagram.png",
+      "sha256": "ce60019af42e20c24680c841972dbc2739c3c8370dd1869adc141420a623fe81"
+    }
+  ]
+}

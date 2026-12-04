@@ -1,0 +1,1716 @@
+{
+  "status": "teks_siap_pembuatan_audio",
+  "grade": "sd_2",
+  "subject": "bahasa-indonesia",
+  "unit": "01-menyimak-cerita-dan-menemukan-tokoh",
+  "semester": 1,
+  "counts": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "audio_status": "Teks selesai dikurasi. Root menangani pembuatan/staging audio, transkripsi/QC, dan impor. Rekaman lama belum disahkan untuk teks final ini. Tidak ada klaim mendengarkan rekaman.",
+  "items": [
+    {
+      "number": 1,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Pagi itu Dira membawa payung merah ketika berangkat ke perpustakaan. Saat hujan turun, ia mengajak Wulan berjalan di bawah payungnya. Mereka tiba tanpa harus berlari.",
+      "story_word_count": 25,
+      "story_sha256": "8a5fbcc2345b28248c395739f26e713e5b8be5a1f089cdca04b7c05c53decfd5",
+      "prompt": "Siapa yang membawa payung merah?",
+      "options": {
+        "A": "Tidak disebutkan",
+        "B": "Dira",
+        "C": "Dira dan Wulan",
+        "D": "Wulan"
+      },
+      "key": "B",
+      "explanation": "Cerita menyebut Dira membawa payung; Wulan diajak berjalan bersamanya."
+    },
+    {
+      "number": 2,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Kucing kecil terjebak di halaman berpagar. Rafi memanggil Bu Sari, lalu Bu Sari membuka pagar agar kucing itu dapat keluar dengan leluasa.",
+      "story_word_count": 22,
+      "story_sha256": "add7e73de634d4e4a6e17d5f818aafa5800cc34a8178d6cb3aeef79d27f4909d",
+      "prompt": "Apa yang dibuka Bu Sari agar anak kucing itu bisa keluar?",
+      "options": {
+        "A": "Pintu kelas",
+        "B": "Kotak",
+        "C": "Pagar",
+        "D": "Jendela"
+      },
+      "key": "C",
+      "explanation": "Rafi memanggil Bu Sari, lalu Bu Sari membuka pagar untuk anak kucing."
+    },
+    {
+      "number": 3,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Nenek mengajari Nino menanam biji. “Tanam bijinya pelan-pelan, ya,” kata Nenek kepada Nino. Nino menggali lubang kecil lalu memasukkan biji kacang ke dalamnya.",
+      "story_word_count": 23,
+      "story_sha256": "ac5d6c96852ad43860cb05817422faf83be36ded841c0e524c3e6bb36fc6f251",
+      "prompt": "Siapa yang memberi nasihat kepada Nino?",
+      "options": {
+        "A": "Tetangga",
+        "B": "Nino",
+        "C": "Nenek",
+        "D": "Penjual kacang"
+      },
+      "key": "C",
+      "explanation": "Kalimat nasihat diucapkan oleh Nenek."
+    },
+    {
+      "number": 4,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Sasa mencari pita birunya sejak pagi. Di bawah meja, Tio melihat sesuatu yang biru. Ia mengangkatnya dan menyerahkannya kepada Sasa. Ternyata itulah pita yang dicari.",
+      "story_word_count": 25,
+      "story_sha256": "5d65799b06d6f2378708802f11867e8fe70b55a52a8f70a7f76805ce6e8619d0",
+      "prompt": "Siapa yang menemukan pita itu?",
+      "options": {
+        "A": "Penjaga kelas",
+        "B": "Tio",
+        "C": "Ibu Sasa",
+        "D": "Sasa"
+      },
+      "key": "B",
+      "explanation": "Tio melihat benda biru di bawah meja dan mengambilnya; benda itu adalah pita Sasa."
+    },
+    {
+      "number": 5,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Sebelum berangkat sekolah, Maya memberi makan ikannya di akuarium kecil. Kakaknya mengisi air minum untuk burung. Ayah membuka jendela agar ruang tamu mendapat udara segar.",
+      "story_word_count": 25,
+      "story_sha256": "c112627ae5de12f097fde7dcae9cde1a9325cb17d2f6a722f3e8247eaad0b992",
+      "prompt": "Hewan apa yang diberi makan oleh Maya?",
+      "options": {
+        "A": "Ikan",
+        "B": "Burung",
+        "C": "Kelinci",
+        "D": "Kucing"
+      },
+      "key": "A",
+      "explanation": "Maya memberi makan ikan, sementara kakaknya mengurus air minum burung."
+    },
+    {
+      "number": 6,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "“Buku ini milik siapa?” tanya petugas perpustakaan sambil menunjukkan buku yang tertinggal di meja. “Punyaku, Bu,” jawab Edo. Ia mengambil buku itu dan menyimpannya dalam tas.",
+      "story_word_count": 26,
+      "story_sha256": "6f0c6927b9792575fdb78279767015478185bdd925dd43d3ffac8aab3300f5a3",
+      "prompt": "Siapa pemilik buku itu?",
+      "options": {
+        "A": "Teman Edo",
+        "B": "Edo",
+        "C": "Petugas",
+        "D": "Guru Edo"
+      },
+      "key": "B",
+      "explanation": "Edo menjawab bahwa buku itu miliknya."
+    },
+    {
+      "number": 7,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Arin ingin menggambar taman dengan jalan berliku. Lio membuat gambar sungai, sedangkan Puti memilih menggambar gunung. Mereka memajang ketiga gambar itu berdekatan di dinding kelas.",
+      "story_word_count": 25,
+      "story_sha256": "aeff354b51bff7d988217ad0c47ae260777107a0bf4ad8a4bc13d3623037074d",
+      "prompt": "Gambar apa yang dibuat Lio?",
+      "options": {
+        "A": "Sungai",
+        "B": "Pantai",
+        "C": "Gunung",
+        "D": "Taman"
+      },
+      "key": "A",
+      "explanation": "Lio membuat gambar sungai, sedangkan Arin ingin menggambar taman dan Puti memilih gunung."
+    },
+    {
+      "number": 8,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Bola kain bergulir melewati kaki Bimo yang sedang mengikat tali sepatu. Lala mengejarnya sampai halaman, lalu mengembalikan bola itu kepada Bimo. Mereka meneruskan permainan bersama.",
+      "story_word_count": 25,
+      "story_sha256": "b6373957b949188e0058db06f33dd63403c0f500163e61a9a4c9e0231652ba5b",
+      "prompt": "Siapa yang mengejar bola?",
+      "options": {
+        "A": "Bimo",
+        "B": "Tidak ada yang mengejar",
+        "C": "Lala",
+        "D": "Bimo dan Lala"
+      },
+      "key": "C",
+      "explanation": "Bola melewati Bimo, kemudian Lala mengejar dan mengembalikannya."
+    },
+    {
+      "number": 9,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Ibu menyiapkan adonan kue di dapur. Setelah itu, Paman memasukkan loyang ke dalam oven. Nisa menunggu di meja sambil menyusun piring untuk menyajikan kue nanti.",
+      "story_word_count": 25,
+      "story_sha256": "e2b93e2c9228e33d431c60945a1bbea87af950ece03f0a6a2b156866b8955703",
+      "prompt": "Sambil menunggu, apa yang dilakukan Nisa?",
+      "options": {
+        "A": "Membeli kue",
+        "B": "Memasukkan loyang",
+        "C": "Menyiapkan adonan",
+        "D": "Menyusun piring"
+      },
+      "key": "D",
+      "explanation": "Ibu menyiapkan adonan, Paman memasukkan loyang, dan Nisa menyusun piring sambil menunggu."
+    },
+    {
+      "number": 10,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "“Sepatuku basah,” kata Aji kepada Rani saat tiba di teras. Rani menggeser keset agar Aji bisa mengelap sepatunya sebelum masuk. Aji berterima kasih atas bantuannya.",
+      "story_word_count": 25,
+      "story_sha256": "d143b27cac259566184923ffb04953f7935735dc7c2a97fa58f675eb94b1e263",
+      "prompt": "Apa yang Aji katakan kepada Rani?",
+      "options": {
+        "A": "Tasnya rusak",
+        "B": "Payungnya hilang",
+        "C": "Sepatunya basah",
+        "D": "Bukunya tertinggal"
+      },
+      "key": "C",
+      "explanation": "Aji mengatakan bahwa sepatunya basah. Rani lalu menggeser keset agar Aji dapat mengelap sepatu."
+    },
+    {
+      "number": 11,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Di kebun sekolah, guru membagikan penyiram tanaman. Dinda menyiram cabai. Udin menyiram bunga matahari. Setelah selesai, mereka meletakkan alat di rak.",
+      "story_word_count": 21,
+      "story_sha256": "b2c26993dac74b41336d95fb9419f7fd676f86acc8c7ea4d99456e0f1e40881a",
+      "prompt": "Tanaman apa yang disiram Udin?",
+      "options": {
+        "A": "Bunga matahari",
+        "B": "Cabai",
+        "C": "Bayam",
+        "D": "Tomat"
+      },
+      "key": "A",
+      "explanation": "Udin menyiram bunga matahari, sedangkan Dinda menyiram cabai."
+    },
+    {
+      "number": 12,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Lani lupa membawa pensil saat akan menulis nama pada kartu. “Pakai pensilku saja,” ujar Bagas sambil menyerahkan pensil cadangannya. Lani pun dapat melanjutkan tugasnya bersama teman-teman.",
+      "story_word_count": 26,
+      "story_sha256": "3a10ff8c9871854b351b27e7aff7eeb6080b2090747e937e9105e1019649b694",
+      "prompt": "Siapa yang meminjamkan pensil?",
+      "options": {
+        "A": "Bagas",
+        "B": "Penjual pensil",
+        "C": "Guru",
+        "D": "Lani"
+      },
+      "key": "A",
+      "explanation": "Bagas menyerahkan pensil cadangannya kepada Lani."
+    },
+    {
+      "number": 13,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Di halte, Rina duduk di samping neneknya. Bus datang tak lama kemudian. Nenek berdiri lebih dulu, dan Rina membantu membawa tas Nenek.",
+      "story_word_count": 22,
+      "story_sha256": "eea79a0426f1a275c93a0a96adc994ff98d24603524acd5cb47b843a55acdf51",
+      "prompt": "Siapa yang membantu membawa tas?",
+      "options": {
+        "A": "Rina",
+        "B": "Sopir bus",
+        "C": "Nenek",
+        "D": "Petugas halte"
+      },
+      "key": "A",
+      "explanation": "Rina membantu membawa tas neneknya."
+    },
+    {
+      "number": 14,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Kiki menempel gambar bintang pada kartu. Setelah itu, Tono menuliskan nama penerima di bagian depan kartu. Mereka membuat kartu untuk Pak Amir.",
+      "story_word_count": 22,
+      "story_sha256": "d41e05fbd5879b1cba9ee989592d6416b1ff25edec1cc7041a3c4c69b082c550",
+      "prompt": "Apa yang ditulis Tono pada bagian depan kartu?",
+      "options": {
+        "A": "Daftar belanja",
+        "B": "Judul cerita",
+        "C": "Nama jalan",
+        "D": "Nama penerima"
+      },
+      "key": "D",
+      "explanation": "Kiki menempel gambar bintang; Tono menulis nama penerima di depan kartu."
+    },
+    {
+      "number": 15,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "“Aku sudah selesai menyapu,” kata Sinta sambil mengumpulkan sisa kertas di dekat pintu. “Kalau begitu, aku akan membuang sampahnya,” jawab Reno. Mereka segera merapikan alat kebersihan.",
+      "story_word_count": 26,
+      "story_sha256": "2cdf82e1c5658d20ff4cbed8300c48c3bc228e7deef8a2e604b983b6d44ec3bd",
+      "prompt": "Apa yang akan dilakukan Reno setelah Sinta selesai menyapu?",
+      "options": {
+        "A": "Membuka pagar",
+        "B": "Mencuci piring",
+        "C": "Menanam bunga",
+        "D": "Membuang sampah"
+      },
+      "key": "D",
+      "explanation": "Sinta mengatakan ia sudah selesai menyapu. Reno menjawab bahwa ia akan membuang sampah."
+    },
+    {
+      "number": 16,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Di tepi kolam, seekor bebek mencari anaknya. Katak menunjuk ke balik rumpun rumput. Anak bebek itu ternyata sedang tidur di sana.",
+      "story_word_count": 21,
+      "story_sha256": "f4197bc68000904c90766fa5e531f089f8a913e9e0b22127a4e6816e2883cff7",
+      "prompt": "Tokoh mana yang menunjukkan tempat anak bebek?",
+      "options": {
+        "A": "Anak bebek",
+        "B": "Katak",
+        "C": "Ikan",
+        "D": "Bebek"
+      },
+      "key": "B",
+      "explanation": "Katak menunjuk ke balik rumput, tempat anak bebek tertidur."
+    },
+    {
+      "number": 17,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "“Rasanya terlalu asin,” kata Ayah setelah mencicipi sup. Ibu menambahkan sedikit air, lalu mengaduknya lagi. Sebelum disajikan, Ibu meminta Ayah mencicipi sup itu sekali lagi.",
+      "story_word_count": 25,
+      "story_sha256": "b39a70db84f0f8d66529e9e8f3e96981ef0ba9e4f7d2d6694e5fcc6ed60caec2",
+      "prompt": "Bagaimana rasa sup menurut Ayah ketika pertama kali mencicipinya?",
+      "options": {
+        "A": "Terlalu asam",
+        "B": "Sangat pedas",
+        "C": "Terlalu manis",
+        "D": "Terlalu asin"
+      },
+      "key": "D",
+      "explanation": "Ayah mengatakan sup terasa terlalu asin. Ibu kemudian menambahkan sedikit air dan mengaduknya."
+    },
+    {
+      "number": 18,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Sebelum latihan, Bela mengikat rambutnya. Joni memompa bola, sedangkan Sari mengambil botol minum untuk tim. Mereka siap bermain di halaman.",
+      "story_word_count": 20,
+      "story_sha256": "799311b6a3facaedc28279c08ac6859168068853b27498d014fcddbcca911759",
+      "prompt": "Joni melakukan apa sebelum latihan?",
+      "options": {
+        "A": "Mengambil botol minum",
+        "B": "Menutup gerbang",
+        "C": "Memompa bola",
+        "D": "Mengikat rambut"
+      },
+      "key": "C",
+      "explanation": "Joni memompa bola. Bela mengikat rambut dan Sari mengambil botol minum."
+    },
+    {
+      "number": 19,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Seekor semut kecil bernama Nuri ingin menyeberangi genangan. Kura-kura datang membawa daun lebar, lalu mendorong daun itu ke dekat Nuri. Nuri naik ke atas daun dan berhasil menyeberang.",
+      "story_word_count": 28,
+      "story_sha256": "91d7f7b015475ed4b9466df7e422b64ad84ee31e4baf1bc2bbec11456601b030",
+      "prompt": "Siapa yang membantu Nuri?",
+      "options": {
+        "A": "Kucing",
+        "B": "Kelinci",
+        "C": "Ikan",
+        "D": "Kura-kura"
+      },
+      "key": "D",
+      "explanation": "Kura-kura membawa daun lebar dan mendorongnya ke dekat Nuri."
+    },
+    {
+      "number": 20,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "“Aku membuat label untuk pot-pot ini,” ujar Nanda sambil menunjukkan lembar label kosong. Riko membawa spidol, lalu membantu menuliskan nama tanaman pada label sebelum dipasang.",
+      "story_word_count": 25,
+      "story_sha256": "1deceba64e2a9105d12a723067ac9062264c3349c1b809f0d925a49675f7b535",
+      "prompt": "Riko membantu Nanda melakukan apa pada label?",
+      "options": {
+        "A": "Menempel gambar hewan",
+        "B": "Menuliskan nama tanaman",
+        "C": "Memotong pita merah",
+        "D": "Menghapus nama jalan"
+      },
+      "key": "B",
+      "explanation": "Nanda membuat label, sedangkan Riko membawa spidol dan membantu menuliskan nama tanaman."
+    },
+    {
+      "number": 21,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Tas milik Soni tertinggal di kelas. Putri melihat tas itu setelah pelajaran usai. Ia memberi tahu Pak Rudi agar tas itu disimpan di ruang guru.",
+      "story_word_count": 25,
+      "story_sha256": "8cea48a5f298a5610cf0111a4581063188e450d80874ffccc607fd2bca22ceab",
+      "prompt": "Tas yang tertinggal itu milik siapa?",
+      "options": {
+        "A": "Pak Rudi",
+        "B": "Petugas kebersihan",
+        "C": "Soni",
+        "D": "Putri"
+      },
+      "key": "C",
+      "explanation": "Sejak awal cerita dijelaskan bahwa tas itu milik Soni."
+    },
+    {
+      "number": 22,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Pagi ini Awan membuat kapal dari kertas. Mika melipat pesawat kertas. Adik mereka mengamati kedua hasil lipatan itu di atas meja.",
+      "story_word_count": 21,
+      "story_sha256": "2060fbfb3c4b957626e0ca149025f03b2d16ba21b449dae232cc0f9e6d3b28d5",
+      "prompt": "Mika melipat kertas menjadi bentuk apa?",
+      "options": {
+        "A": "Kupu-kupu",
+        "B": "Pesawat",
+        "C": "Bunga",
+        "D": "Kapal"
+      },
+      "key": "B",
+      "explanation": "Mika melipat pesawat kertas. Awan membuat kapal dari kertas."
+    },
+    {
+      "number": 23,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "“Bolehkah aku duduk di sini?” tanya Caca kepada Nino di ruang tunggu. Nino menggeser tasnya dari kursi ke pangkuan. Caca pun duduk di sebelahnya sambil menunggu panggilan.",
+      "story_word_count": 27,
+      "story_sha256": "c56c56acc21cc33fc85ee23f98a7bf9cda37cc9134e44e529d500e07ee972fe7",
+      "prompt": "Apa yang dipindahkan Nino agar Caca dapat duduk?",
+      "options": {
+        "A": "Sepatu",
+        "B": "Botol",
+        "C": "Buku",
+        "D": "Tas"
+      },
+      "key": "D",
+      "explanation": "Nino menggeser tasnya dari kursi sehingga Caca bisa duduk."
+    },
+    {
+      "number": 24,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Ketika lampu padam, Bibi menyalakan senter dari laci. Faris memegang buku, sedangkan Lala mendekat agar dapat melihat gambar di dalamnya. Mereka melanjutkan cerita dengan tenang.",
+      "story_word_count": 25,
+      "story_sha256": "277e01cfcb030e7da68a4f7bc7218c208ba06a9e894de96079c9447ddfca6b76",
+      "prompt": "Ketika lampu padam, apa yang dinyalakan Bibi?",
+      "options": {
+        "A": "Televisi",
+        "B": "Kompor",
+        "C": "Kipas",
+        "D": "Senter"
+      },
+      "key": "D",
+      "explanation": "Bibi menyalakan senter. Faris memegang buku dan Lala mendekat untuk melihat gambar."
+    },
+    {
+      "number": 25,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Pak Tono memberi Mira benih bunga saat mereka bertemu di kebun. Sesampainya di rumah, Mira menanam benih itu dalam pot kecil. Ia menyiramnya setiap pagi.",
+      "story_word_count": 25,
+      "story_sha256": "4ea71f914862c5de72bfd2652f5ce390af7556cedff810c22d97188c8dc590e0",
+      "prompt": "Siapa yang menerima benih dari Pak Tono?",
+      "options": {
+        "A": "Teman Mira",
+        "B": "Pak Tono",
+        "C": "Mira",
+        "D": "Ibu Mira"
+      },
+      "key": "C",
+      "explanation": "Pak Tono memberikan benih kepada Mira, lalu Mira menanamnya."
+    },
+    {
+      "number": 26,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "“Hari ini giliranmu memilih lagu,” kata Salma kepada Dito. Dito memilih lagu tentang pelangi. Mereka menyanyikannya sambil bertepuk tangan, lalu bergantian memilih lagu untuk permainan berikutnya.",
+      "story_word_count": 26,
+      "story_sha256": "16223d0cf5dc24788447a10f3f459a0521d683431ed4fd8e044f4cb987f7eb18",
+      "prompt": "Dito memilih lagu tentang apa?",
+      "options": {
+        "A": "Pelangi",
+        "B": "Hujan",
+        "C": "Kereta",
+        "D": "Pantai"
+      },
+      "key": "A",
+      "explanation": "Salma memberi giliran memilih lagu kepada Dito, dan Dito memilih lagu tentang pelangi."
+    },
+    {
+      "number": 27,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Sepeda Dina berhenti karena rantainya lepas saat akan dipakai di halaman. Kak Niko membantunya memasang kembali rantai itu. Dina memegang sepeda agar tidak jatuh selama diperbaiki.",
+      "story_word_count": 26,
+      "story_sha256": "9ddebb8bc64bb4f9e86d70eb410a9bfc03057f8973b8931b5594619646d94c18",
+      "prompt": "Apa yang dilakukan Dina saat rantai dipasang?",
+      "options": {
+        "A": "Mencari helm",
+        "B": "Memegang sepeda",
+        "C": "Memompa ban",
+        "D": "Membawa sepeda pulang"
+      },
+      "key": "B",
+      "explanation": "Dina memegang sepeda supaya tidak jatuh ketika Kak Niko memasang rantai."
+    },
+    {
+      "number": 28,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Di perpustakaan, Umi menemukan buku tentang paus. Ia ingin menunjukkannya kepada Arga yang menyukai hewan laut. Arga membacanya bersama Umi.",
+      "story_word_count": 20,
+      "story_sha256": "a9ad0cf227673e5306f9081024c5918d222d2f52ac3e1d68cd765d2cae51de21",
+      "prompt": "Buku yang ditemukan Umi bercerita tentang hewan apa?",
+      "options": {
+        "A": "Burung",
+        "B": "Harimau",
+        "C": "Kelinci",
+        "D": "Paus"
+      },
+      "key": "D",
+      "explanation": "Umi menemukan buku tentang paus dan menunjukkannya kepada Arga yang menyukai hewan laut."
+    },
+    {
+      "number": 29,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Sore itu, Nala dan Jihan melihat hujan dari teras. Jihan membawa dua cangkir teh hangat. Nala mengambil piring kecil berisi biskuit.",
+      "story_word_count": 21,
+      "story_sha256": "461db8923ba8e051c6dc131f252a3f11b253645edac84f43cc65625091c066f7",
+      "prompt": "Apa yang dibawa Jihan?",
+      "options": {
+        "A": "Dua cangkir teh",
+        "B": "Dua payung",
+        "C": "Satu teko air",
+        "D": "Sepiring biskuit"
+      },
+      "key": "A",
+      "explanation": "Jihan membawa dua cangkir teh. Piring biskuit diambil oleh Nala."
+    },
+    {
+      "number": 30,
+      "difficulty": "mudah",
+      "tingkat": "basic",
+      "story": "Doni dan Rere bermain petak umpet. Doni menghitung di dekat pohon, sedangkan Rere bersembunyi di belakang bangku. Setelah menghitung, Doni mulai mencari.",
+      "story_word_count": 22,
+      "story_sha256": "e4f03e9f6103b610fc4f092f3af26644a613649acc4008e5cb278da4e55b18a4",
+      "prompt": "Di mana Rere bersembunyi?",
+      "options": {
+        "A": "Di bawah meja",
+        "B": "Di balik pintu",
+        "C": "Di dekat pohon",
+        "D": "Di belakang bangku"
+      },
+      "key": "D",
+      "explanation": "Rere bersembunyi di belakang bangku. Doni menghitung di dekat pohon."
+    },
+    {
+      "number": 31,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Di kebun, Rani menemukan sarung tangan merah di dekat pot. Ia menunjukkannya kepada Dito. “Itu milikku,” kata Dito. Rani lalu mengambil sarung tangan birunya sendiri dari bangku.",
+      "story_word_count": 27,
+      "story_sha256": "829fe0c2dcda995cc0d8505bd8da6366a9275419ed0c26b5d19ad72c53655364",
+      "prompt": "Pemilik sarung tangan merah dan pemilik sarung tangan biru perlu dibedakan. Catatan mana yang sesuai cerita?",
+      "options": {
+        "A": "Biru milik penjaga kebun; merah belum diketahui pemiliknya.",
+        "B": "Kedua sarung tangan milik Dito karena ia berkata itu milikku.",
+        "C": "Merah milik Rani karena ia menemukannya; biru milik Dito.",
+        "D": "Merah milik Dito ditemukan Rani; biru milik Rani diambil dari bangku."
+      },
+      "key": "D",
+      "explanation": "Dito mengaku memiliki sarung tangan merah yang ditunjukkan Rani. Rani kemudian mengambil sarung tangan birunya sendiri, sehingga penemu tidak otomatis menjadi pemilik benda temuan."
+    },
+    {
+      "number": 32,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Bima hendak mengembalikan buku milik Lia. Ia bertemu Mira di gerbang dan menitipkan buku itu. Setelah sampai di kelas, Mira menyerahkannya kepada Lia.",
+      "story_word_count": 23,
+      "story_sha256": "6604e9cce4a79bcbad6407bf8405ecc998b5b425606d742402f10243fd582c1b",
+      "prompt": "Apa peran Mira dalam perjalanan buku dari Bima sampai kepada Lia?",
+      "options": {
+        "A": "Mira menjadi perantara yang menerima titipan Bima lalu menyerahkannya kepada Lia.",
+        "B": "Mira penerima terakhir yang tetap menyimpan buku itu sendiri.",
+        "C": "Mira orang yang diminta Lia mencari buku di perpustakaan.",
+        "D": "Mira pemilik buku yang menyerahkannya kepada Bima."
+      },
+      "key": "A",
+      "explanation": "Bima menitipkan buku untuk Lia kepada Mira. Penyerahan di kelas menunjukkan Mira menghubungkan pemberi titipan dan penerima, bukan menjadi pemilik atau penerima terakhir."
+    },
+    {
+      "number": 33,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "“Terima kasih sudah mengambilkan sapuku, Nak,” kata Kakek kepada Seno. “Sama-sama, Kek. Nanti Dina akan membantuku menyapu halaman,” jawab Seno.",
+      "story_word_count": 20,
+      "story_sha256": "4d462a535aad3ca390d05eb0636bebc442df2a29d1d969925a2a7a8aeab267ab",
+      "prompt": "Tindakan apa yang sudah dilakukan Seno, dan bantuan apa yang baru direncanakan Dina?",
+      "options": {
+        "A": "Seno sudah mengambilkan sapu; Dina akan membantu menyapu.",
+        "B": "Dina sudah mengambil sapu; Seno akan mengantar Kakek.",
+        "C": "Seno sudah menyapu bersama Dina; sapu belum diambil.",
+        "D": "Kakek sudah membantu Dina; Seno belum melakukan apa pun."
+      },
+      "key": "A",
+      "explanation": "Ucapan terima kasih Kakek merujuk pengambilan sapu yang sudah terjadi. Seno menyebut bantuan Dina dengan kata nanti, sehingga belum menjadi laporan bahwa mereka sudah menyapu bersama."
+    },
+    {
+      "number": 34,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Di perpustakaan, Nisa memilih buku tentang burung, lalu meminjamkannya kepada Fina untuk dilihat sebentar. Fina menemukan gambar burung dengan ekor panjang dan menunjukkannya kepada Nisa.",
+      "story_word_count": 25,
+      "story_sha256": "161beec47e497c18b34cba4a5a1648b208f30e6b58d54031d38d15301245cc78",
+      "prompt": "Ringkasan mana menjaga peran Nisa dan Fina dalam cerita?",
+      "options": {
+        "A": "Fina memilih buku, lalu Nisa menunjukkan gambar ikan di dalamnya.",
+        "B": "Fina menemukan gambar burung di buku lain yang tidak pernah dilihat Nisa.",
+        "C": "Nisa meminjam buku pilihan Fina dan menutupnya tanpa melihat gambar.",
+        "D": "Nisa memilih buku, lalu Fina menunjukkan gambar burung berekor panjang di dalamnya."
+      },
+      "key": "D",
+      "explanation": "Pilihan buku berasal dari Nisa, sedangkan Fina menemukan dan menunjukkan gambar di buku tersebut. Dua peran berbeda perlu dipertahankan dalam ringkasan."
+    },
+    {
+      "number": 35,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Payung Riko tertinggal di kelas. Ketika hujan turun, Dela menawarkan payungnya agar Riko bisa pulang bersamanya. Riko menerima tawaran itu. Mereka pulang bersama sambil memegang payung Dela.",
+      "story_word_count": 27,
+      "story_sha256": "36999d326c3ce19ec1ccfb14cd15a01d639975423e79c46916ff35cfd619a277",
+      "prompt": "Apa perbedaan keadaan dua payung saat Riko dan Dela pulang?",
+      "options": {
+        "A": "Kedua payung dibawa pulang dan masing-masing memakai satu.",
+        "B": "Payung Dela tertinggal, sedangkan payung Riko digunakan bersama.",
+        "C": "Kedua payung tertinggal sehingga mereka tidak memakai payung apa pun.",
+        "D": "Payung Riko tertinggal, sedangkan payung Dela digunakan bersama."
+      },
+      "key": "D",
+      "explanation": "Cerita membedakan payung Riko yang tertinggal dari payung Dela yang ditawarkan. Menerima tawaran membuat mereka pulang bersama dengan payung Dela, bukan mengambil payung Riko."
+    },
+    {
+      "number": 36,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Lala menyiram tanaman sebelum berangkat. Sepulang sekolah, ia melihat daun yang jatuh di sekitar pot. Kakaknya, Budi, mengumpulkan daun-daun itu, dan Lala membawa keranjangnya.",
+      "story_word_count": 24,
+      "story_sha256": "04b8da20c7bb6ff340fbfefa6452ed5094e0e404591f0b1a083e737cdd2a5a9b",
+      "prompt": "Bagaimana bantuan Lala berubah antara sebelum dan sesudah sekolah?",
+      "options": {
+        "A": "Pada kedua waktu Lala hanya membawa keranjang tanpa menyiram.",
+        "B": "Sebelum berangkat ia menyiram; sesudah sekolah ia membawa keranjang ketika Budi mengumpulkan daun.",
+        "C": "Pagi Budi menyiram dan sesudah sekolah Lala mengumpulkan daun sendiri.",
+        "D": "Pagi ia mengumpulkan daun; sesudah sekolah ia menyiram bersama Budi."
+      },
+      "key": "B",
+      "explanation": "Dua waktu memuat tindakan berbeda. Lala menyiram sebelum berangkat, lalu membawa keranjang setelah sekolah, sedangkan pengumpul daun ialah Budi."
+    },
+    {
+      "number": 37,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Saat membuat kartu, Feri menggunting kertas. Tia menyiapkan lem. Setelah Feri selesai, ia meminta Tia menempelkan bentuk yang telah diguntingnya.",
+      "story_word_count": 20,
+      "story_sha256": "b3888bccfa69cb9e4d901b7b6bcf779eef121a82db838a4fd4e68a369ec6dd50",
+      "prompt": "Sesudah kertas digunting, siapa yang diminta mengerjakan tahap berikutnya dan bahan apa yang telah ia siapkan?",
+      "options": {
+        "A": "Feri, yang telah menyiapkan kain untuk menghapus gambar.",
+        "B": "Tia, yang telah menyiapkan lem untuk menempelkan bentuk.",
+        "C": "Feri, yang telah mengambil buku dari rak untuk menempel.",
+        "D": "Tia, yang telah membeli kertas lagi di toko."
+      },
+      "key": "B",
+      "explanation": "Feri menyelesaikan pengguntingan dan meminta Tia menempelkan bentuk. Persiapan lem oleh Tia sesuai dengan tugas lanjutan tersebut."
+    },
+    {
+      "number": 38,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "“Aku mendengar suara anak kucing di belakang rumahmu,” kata Sari kepada Vino. Mereka memeriksa tempat itu. Vino melihat anak kucing di bawah bangku dan menunjukkannya kepada Sari.",
+      "story_word_count": 27,
+      "story_sha256": "16fd1b4860cb786bc6e83c3679c6a3c6e131340903c30faf31e724d875a5c691",
+      "prompt": "Pencatat menulis “Vino mendengar suara, lalu Sari menunjukkan letak anak kucing kepadanya.” Bagian mana yang tertukar?",
+      "options": {
+        "A": "Sari lebih dahulu mendengar suara, sedangkan Vino yang melihat letaknya lalu menunjukkannya.",
+        "B": "anak kucing tidak pernah terlihat oleh siapa pun dalam cerita.",
+        "C": "Vino mendengar suara di dalam rumah Sari lalu memindahkan bangku.",
+        "D": "Sari mendengar suara dari rumahnya sendiri dan tidak pernah menemui Vino."
+      },
+      "key": "A",
+      "explanation": "Dalam kejadian yang diceritakan, Sari lebih dahulu mendengar suara. Vino kemudian melihat letak anak kucing dan menunjukkannya kepada Sari. Dua peran dalam catatan tertukar, bukan bukti bahwa Sari tidak pernah ikut melihat sesudah ditunjukkan."
+    },
+    {
+      "number": 39,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Adik ingin bermain congklak, tetapi papan congklaknya berada di rak atas. Kakak menurunkannya dan meletakkannya di meja. Setelah itu Adik mengambil biji-bijinya dari kotak.",
+      "story_word_count": 24,
+      "story_sha256": "eb762c83e01cb37a113f0ecee41faf37c9743b3ab00ab21257901c46d7bb9f8e",
+      "prompt": "Urutan persiapan permainan yang sesuai ialah ....",
+      "options": {
+        "A": "Kakak mengambil biji dahulu, lalu Adik menaruh papan di rak atas.",
+        "B": "Adik mengambil papan dari meja lalu mengembalikan biji sebelum permainan.",
+        "C": "Kakak menurunkan papan ke meja, lalu Adik mengambil biji dari kotak.",
+        "D": "Adik menurunkan papan ke lantai, lalu Kakak menyimpan biji."
+      },
+      "key": "C",
+      "explanation": "Papan awalnya berada di rak atas dan Kakak menurunkannya ke meja. Kata setelah itu menempatkan tindakan Adik mengambil biji pada tahap berikutnya."
+    },
+    {
+      "number": 40,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Raka dan Meli menyiapkan acara baca cerita. Raka mengatur kursi. Meli memilih buku yang akan dibacakan. Sebelum teman-teman datang, Raka meminjam selimut kecil milik Meli untuk diletakkan di atas kursi. Raka membentangkannya pada kursi yang telah diatur.",
+      "story_word_count": 37,
+      "story_sha256": "23c5d9f26d64f22403a93dc71d183f2bd2696bcfb84eb56b33eb90604f073c93",
+      "prompt": "Raka menata kursi dengan memakai selimut kecil. Informasi apa yang mencegah kita menganggap selimut itu pasti miliknya?",
+      "options": {
+        "A": "Acara yang disiapkan melibatkan Raka dan Meli.",
+        "B": "Ia mengatur kursi sebelum teman-teman datang.",
+        "C": "Meli memilih buku untuk acara baca cerita.",
+        "D": "Ia meminjam selimut tersebut dari Meli, meski Raka yang memakainya di kursi."
+      },
+      "key": "D",
+      "explanation": "Cerita secara khusus menyebut selimut milik Meli dan dipinjam Raka. Pemakaian oleh Raka tidak mengubah informasi kepemilikan; rincian acara lain tidak menjawab siapa pemiliknya."
+    },
+    {
+      "number": 41,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Bu Tini kehilangan kacamatanya. Tio melihat kacamata itu di samping buku resep, tetapi tangannya sedang penuh. Ia memberi tahu Nara. Nara mengambil kacamata itu dan menyerahkannya kepada Bu Tini.",
+      "story_word_count": 29,
+      "story_sha256": "a65901b8e32f8e06663281a0fc95e70c688dd0a9471f7416859cfe265efa4c86",
+      "prompt": "Mengapa Tio memberi tahu Nara setelah melihat kacamata Bu Tini?",
+      "options": {
+        "A": "Ia hendak meminjam kacamata untuk dirinya sendiri.",
+        "B": "Tangannya penuh sehingga Nara yang mengambil dan menyerahkan kacamata itu.",
+        "C": "Ia tidak melihat tempat kacamata dan hanya menebak letaknya.",
+        "D": "Ia ingin Nara mencari di warung meski kacamata ada di samping buku resep."
+      },
+      "key": "B",
+      "explanation": "Tio mengetahui letaknya tetapi tangannya penuh. Pemberitahuan membuat Nara dapat mengambil benda itu dan menyerahkannya kepada pemilik, sesuai rangkaian yang diceritakan."
+    },
+    {
+      "number": 42,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Pintu pagar berderit saat Nino membukanya. Ayah mengambil minyak untuk engsel, lalu meminta Nino menggerakkan pagar perlahan. Setelah engsel diberi minyak, bunyinya berkurang.",
+      "story_word_count": 23,
+      "story_sha256": "e49265008d7769e9967ac7086a283bccd6f69624028ad388af8e80f1624ceaf2",
+      "prompt": "Informasi mana yang belum dinyatakan langsung dalam cerita?",
+      "options": {
+        "A": "Siapa yang membuka pagar pada awal cerita.",
+        "B": "Siapa yang menuangkan minyak pada engsel.",
+        "C": "Siapa yang diminta menggerakkan pagar perlahan.",
+        "D": "Bagaimana perubahan bunyi setelah engsel diberi minyak."
+      },
+      "key": "B",
+      "explanation": "Ayah disebut mengambil minyak, tetapi kalimat engsel diberi minyak tidak menyebut pelakunya. Nino membuka dan diminta menggerakkan pagar; berkurangnya bunyi juga dinyatakan."
+    },
+    {
+      "number": 43,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Di meja ada jeruk milik Dini dan apel milik Kiki. Dini menyerahkan jeruknya kepada Kiki sebagai bekal. Kiki memasukkan apel dan jeruk itu ke dalam tasnya.",
+      "story_word_count": 26,
+      "story_sha256": "f15072ce8b2e29d206399082c12ad58a8c3c555f651cd5526afe2c8814ff05a4",
+      "prompt": "Ketika apel dan jeruk sudah berada dalam tas Kiki, asal kedua buah itu ialah ....",
+      "options": {
+        "A": "kedua buah diberikan Ayah Kiki di warung.",
+        "B": "apel Kiki sendiri dan jeruk pemberian Dini.",
+        "C": "kedua buah semula milik Kiki tanpa pemberian.",
+        "D": "apel pemberian Dini dan jeruk Kiki sendiri."
+      },
+      "key": "B",
+      "explanation": "Awal cerita membedakan apel milik Kiki dan jeruk milik Dini. Jeruk berpindah sebagai bekal dari Dini, sehingga berada dalam tas sama tidak berarti asalnya sama."
+    },
+    {
+      "number": 44,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "“Apakah tutupnya sudah rapat?” tanya Raka. “Sudah,” jawab Maya sambil mengangkat kotak bekal. Raka lalu memasukkan botol minum ke dalam tasnya sendiri.",
+      "story_word_count": 22,
+      "story_sha256": "3174ad5ecefd443752d63fd2ad181f6d3005310ae575a9a361d74831268a5d40",
+      "prompt": "Ucapan “Sudah” dari Maya menjawab keadaan benda yang mana?",
+      "options": {
+        "A": "Tutup botol Raka karena botol adalah satu-satunya benda yang disebut.",
+        "B": "Tutup kotak bekal, bukan botol minum yang dimasukkan Raka ke tas.",
+        "C": "Botol Maya yang diisi sebelum Raka bertanya.",
+        "D": "Kotak bekal yang tertinggal di rumah dan belum diangkat."
+      },
+      "key": "B",
+      "explanation": "Jawaban Maya disertai tindakan mengangkat kotak bekal. Botol baru disebut dalam tindakan Raka setelahnya, sehingga tidak menjadi benda yang tutupnya ditanyakan."
+    },
+    {
+      "number": 45,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Seekor semut membawa remah ke sarang. Di tengah jalan, remah itu tersangkut ranting. Belalang mengangkat ranting, sehingga semut dapat melanjutkan perjalanan.",
+      "story_word_count": 21,
+      "story_sha256": "e7ab048880a21c1184858ed4122c3e93c7f70f5b0746381e8c3d48f8eefad538",
+      "prompt": "Bantuan Belalang membuat perjalanan Semut dapat berlanjut dengan cara ....",
+      "options": {
+        "A": "mengangkat ranting yang menghalangi remah, bukan membawa remah menggantikan Semut.",
+        "B": "membawa remah ke sarang sementara Semut meninggalkannya.",
+        "C": "mengganti remah dengan makanan lain lalu mengantar Semut pulang.",
+        "D": "menyembunyikan remah di bawah ranting agar Semut berhenti."
+      },
+      "key": "A",
+      "explanation": "Hambatan yang diceritakan ialah remah tersangkut ranting. Belalang mengangkat ranting sehingga Semut tetap dapat membawa remahnya sendiri, bukan menyerahkan seluruh pekerjaan kepadanya."
+    },
+    {
+      "number": 46,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Maya ingin mengirim kartu kepada Nenek. Ia meminta Ayah menuliskan alamat. Ayah menuliskan alamat pada kartu. Maya lalu memberikan kartu itu kepada petugas pos. Petugas itu menempelkan cap pada kartu.",
+      "story_word_count": 30,
+      "story_sha256": "b50d08b52856fa464ceb12d67d273a318b759357a68ef0ad199fcd0105e2f4e7",
+      "prompt": "Urutan peran pada kartu untuk Nenek yang sesuai ialah ....",
+      "options": {
+        "A": "Ayah menyerahkan kepada Nenek, lalu Maya menulis alamat di kantor pos.",
+        "B": "Maya memberi cap, Nenek menulis alamat, Ayah menerima di kantor pos.",
+        "C": "Petugas menulis alamat, Ayah mengirim kepada Maya, Nenek memberi cap.",
+        "D": "Ayah menulis alamat, Maya menyerahkan kepada petugas, petugas memberi cap."
+      },
+      "key": "D",
+      "explanation": "Cerita menyebut tindakan nyata tiga pelaksana pada tahap berbeda. Permintaan Maya diikuti Ayah menulis, penyerahan oleh Maya, dan pemberian cap oleh petugas."
+    },
+    {
+      "number": 47,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "“Aku akan mencuci apel ini,” ujar Ibu. Dina mengambil pisau plastik dan menunggu. Ibu mencuci apel itu, lalu Dina memotongnya bersama Ibu.",
+      "story_word_count": 22,
+      "story_sha256": "30fdf6c067b02708d91bfb13a0c10e9045811123cd32fc42efd56df41fdaaf96",
+      "prompt": "Ucapan Ibu semula berupa rencana mencuci apel. Bagian mana menunjukkan rencana itu benar-benar dilaksanakan?",
+      "options": {
+        "A": "Ibu mencuci apel sebelum Dina memotongnya bersama Ibu.",
+        "B": "Dina mengambil pisau plastik ketika Ibu berbicara.",
+        "C": "Dina menunggu setelah mendengar ucapan Ibu.",
+        "D": "Ada apel yang akan dipotong dalam kegiatan tersebut."
+      },
+      "key": "A",
+      "explanation": "Ucapan akan saja belum menjadi pelaksanaan. Cerita kemudian menyebut Ibu benar-benar mencuci apel, sebelum pemotongan bersama Dina."
+    },
+    {
+      "number": 48,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Jaya menulis namanya pada kotak bekal. Arum menghias kotaknya sendiri dengan gambar bunga. Saat berkemas, Jaya sempat mengangkat kotak Arum, lalu mengembalikannya karena melihat gambar bunga itu.",
+      "story_word_count": 27,
+      "story_sha256": "69d1be00c1378a4825910c5e29dcc6a5a3e8f0c824eea8370b208afed13ba6cb",
+      "prompt": "Mengapa tindakan Jaya mengangkat kotak tidak cukup untuk menyebut kotak bunga miliknya?",
+      "options": {
+        "A": "Kotak bunga tidak pernah dipegang Jaya.",
+        "B": "Arum menghias kotaknya sendiri dengan bunga, dan Jaya mengembalikan kotak itu setelah melihat tandanya.",
+        "C": "Jaya menulis nama pada kotak Arum sehingga semua kotak menjadi miliknya.",
+        "D": "Gambar bunga selalu menjadi nama pemilik tanpa perlu cerita."
+      },
+      "key": "B",
+      "explanation": "Cerita menyatakan Arum menghias kotaknya sendiri, sedangkan Jaya hanya sempat mengangkat lalu mengembalikan. Perbuatan memegang tidak mengalahkan keterangan kepemilikan yang jelas."
+    },
+    {
+      "number": 49,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Nita dan Luki mencari buku resep. “Aku menemukan buku bersampul hijau,” kata Luki. Nita membuka buku itu dan melihat gambar kue pada halaman pertama.",
+      "story_word_count": 24,
+      "story_sha256": "1445d2603ef03e1a7783b7d3b3be2cce2b98b9807c4ac4d340e4b2eed84445ea",
+      "prompt": "Dua peran apa yang dibedakan dalam penemuan buku resep itu?",
+      "options": {
+        "A": "Luki membuat gambar kue, lalu Nita mengecat sampulnya hijau.",
+        "B": "Luki menemukan buku hijau, lalu Nita membukanya dan melihat gambar kue.",
+        "C": "Ibu Nita menemukan buku, lalu keduanya hanya mendengar cerita.",
+        "D": "Nita menemukan buku hijau, lalu Luki membukanya di toko."
+      },
+      "key": "B",
+      "explanation": "Ucapan Luki menjelaskan penemu buku. Tindakan berikutnya oleh Nita ialah membuka dan melihat isinya, bukan menemukan atau membuat gambar buku tersebut."
+    },
+    {
+      "number": 50,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Saat jalan-jalan, Riri dan Adi mendengar suara burung. Riri melihat ke atas pohon, sedangkan Adi mencari di semak. Seekor burung kecil ternyata hinggap di cabang yang ditunjuk Riri.",
+      "story_word_count": 28,
+      "story_sha256": "3c86808934f3d3b32068959ab3b718350aab7b2fcd8281888550923bb2a4856a",
+      "prompt": "Apa perbedaan arah pencarian Riri dan Adi sebelum burung ditemukan?",
+      "options": {
+        "A": "Riri mencari di semak, sedangkan Adi melihat ke pohon.",
+        "B": "Keduanya hanya mencari di semak tanpa melihat pohon.",
+        "C": "Riri melihat ke pohon, sedangkan Adi mencari di semak.",
+        "D": "Riri melihat cabang di tanah dan Adi mencari dalam rumah."
+      },
+      "key": "C",
+      "explanation": "Mereka mendengar suara yang sama tetapi mencari ke arah berbeda. Burung berada pada cabang yang ditunjuk Riri; itu sesuai arah pencariannya ke pohon."
+    },
+    {
+      "number": 51,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Edo menyiapkan adonan kue bersama Kak Sari. Saat tangan Edo berlumur tepung, Kak Sari membuka pintu untuk menerima paket. Ibu yang baru datang membantu Edo membilas tangannya.",
+      "story_word_count": 27,
+      "story_sha256": "cef6b001fdd3049229e61d40e27f3e71485f8ae4192300912c54bfe0b91a073e",
+      "prompt": "Ringkasan mana mempertahankan peran Kak Sari dan Ibu?",
+      "options": {
+        "A": "Kak Sari membuka pintu menerima paket; Ibu membantu membilas tangan Edo.",
+        "B": "Edo menerima paket, sedangkan Ibu dan Kak Sari sama-sama meninggalkan dapur.",
+        "C": "Ibu membuka pintu menerima paket; Kak Sari membilas tangan Edo.",
+        "D": "Kak Sari membilas tangan Edo sebelum Ibu datang membawa paket."
+      },
+      "key": "A",
+      "explanation": "Dua orang membantu pada hal berbeda. Kak Sari berurusan dengan pintu/paket, sementara Ibu yang baru datang membantu Edo membilas tangan."
+    },
+    {
+      "number": 52,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "“Aku akan mengembalikan guntingmu setelah pelajaran,” kata Beni kepada Lita. Pada waktu istirahat, Lita meminjam pensil Beni. Keduanya berjanji mengembalikan barang yang mereka pinjam.",
+      "story_word_count": 24,
+      "story_sha256": "a7fb22b22b5dd5fa51dd2c5cc7437155bf2226e5d1569d20440c9df4e3ca2640",
+      "prompt": "Jika janji keduanya dilaksanakan, rencana pengembalian yang sesuai ialah ....",
+      "options": {
+        "A": "Lita menyimpan kedua benda karena ia peminjam terakhir yang disebut.",
+        "B": "Beni mengembalikan gunting kepada Lita dan Lita mengembalikan pensil kepada Beni.",
+        "C": "Beni mengembalikan kedua benda kepada guru karena sama-sama dipinjam.",
+        "D": "Lita mengembalikan gunting kepada Beni dan Beni mengembalikan pensil kepada Lita."
+      },
+      "key": "B",
+      "explanation": "Kata guntingmu ditujukan Beni kepada Lita, sedangkan Lita meminjam pensil milik Beni. Masing-masing mengembalikan benda yang dipinjam kepada pemilik, bukan saling menukar kepemilikan."
+    },
+    {
+      "number": 53,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Di halaman rumah, seekor kelinci mencari wortelnya. Tupai melihatnya di dekat batu dan memberi tahu kelinci. Kelinci mengambil wortel itu sendiri lalu berterima kasih.",
+      "story_word_count": 24,
+      "story_sha256": "aecb215dec8ad6379b7ce583a8ed6a7ed2ce0489bf3b0596afc9665b9868697b",
+      "prompt": "Kelinci berterima kasih kepada Tupai terutama atas bantuan apa yang diceritakan?",
+      "options": {
+        "A": "Memberi tahu lokasi wortel sehingga Kelinci dapat mengambilnya sendiri.",
+        "B": "Memindahkan seluruh batu supaya halaman menjadi lapang.",
+        "C": "Membawa wortel ke sarang Kelinci ketika Kelinci pergi.",
+        "D": "Menanam wortel baru di dekat batu."
+      },
+      "key": "A",
+      "explanation": "Tupai melihat dan memberi tahu letaknya. Kelinci mengambil sendiri, sehingga bantuan yang didukung cerita ialah informasi tempat, bukan mengantar, menanam, atau memindahkan batu."
+    },
+    {
+      "number": 54,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Tami menaruh sepatunya di teras sebelum masuk. Rena menaruh sandalnya di samping sepatu Tami. Setelah bermain, Tami hampir memakai sandal itu, tetapi Rena mengingatkannya.",
+      "story_word_count": 24,
+      "story_sha256": "915729dda7e974a53c1fefeb6df6cf665df0e24104446384b2fbe5ae61554a99",
+      "prompt": "Keterangan mana paling langsung membuktikan sandal yang hampir dipakai Tami milik Rena?",
+      "options": {
+        "A": "Rena sebelumnya meletakkan sandalnya sendiri di samping sepatu Tami.",
+        "B": "Tami menaruh sepatu sebelum masuk.",
+        "C": "Teras menjadi tempat mereka menaruh alas kaki.",
+        "D": "Kedua anak selesai bermain sebelum memakai alas kaki."
+      },
+      "key": "A",
+      "explanation": "Keterangan sandalnya sendiri menghubungkan benda dengan Rena. Tempat yang sama dan orang yang hampir memakai tidak mengubah siapa pemilik yang disebut cerita."
+    },
+    {
+      "number": 55,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "“Bisakah kamu membawa buku ini ke ruang seni?” tanya Pak Bima kepada Wira. Wira mengangguk dan membawanya. Di ruang seni, ia menyerahkan buku itu kepada Bu Dian.",
+      "story_word_count": 27,
+      "story_sha256": "3cd583cd610774c7be3d88e9147e5889b23edfd45c14eb90322bf79b7a745b0b",
+      "prompt": "Peran Pak Bima dan Bu Dian dalam pengiriman buku ialah ....",
+      "options": {
+        "A": "Keduanya sama-sama menerima buku dari Wira di perpustakaan.",
+        "B": "Pak Bima membawa buku sendiri; Bu Dian hanya melihat dari halaman.",
+        "C": "Pak Bima memberi tugas kepada Wira; Bu Dian menerima buku di ruang seni.",
+        "D": "Bu Dian memberi tugas kepada Wira; Pak Bima menerima di ruang seni."
+      },
+      "key": "C",
+      "explanation": "Ucapan meminta berasal dari Pak Bima, sedangkan penyerahan Wira di ruang seni ditujukan kepada Bu Dian. Pengarah dan penerima merupakan dua peran berbeda."
+    },
+    {
+      "number": 56,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Pada pagi hari, Vina menanam biji kacang. Setelah itu Riko menyiram tanahnya. Sore hari, Vina kembali untuk melihat pot itu; tanahnya masih basah sehingga ia tidak menyiram lagi.",
+      "story_word_count": 28,
+      "story_sha256": "2f353479c5f701a5b3a3d4459f628935b710b8a27c6f846eff8b706a0f54bd1b",
+      "prompt": "Kalimat “Vina menyiram lagi pada sore hari” bertentangan dengan bagian cerita yang mana?",
+      "options": {
+        "A": "Ia menanam biji kacang pada pagi hari.",
+        "B": "Riko menyiram tanah sesudah penanaman pagi.",
+        "C": "Vina kembali melihat pot pada sore hari.",
+        "D": "Ia melihat tanah masih basah dan tidak menyiram lagi."
+      },
+      "key": "D",
+      "explanation": "Datang kembali tidak otomatis melakukan tindakan yang sama. Cerita secara jelas menghubungkan tanah masih basah dengan Vina tidak menyiram lagi sore itu."
+    },
+    {
+      "number": 57,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Saat bermain toko-tokoan, Rina menjadi pembeli dan Danu menjadi penjual. Rina memilih roti mainan. Danu membungkusnya, lalu Rina memasukkannya ke keranjang.",
+      "story_word_count": 21,
+      "story_sha256": "fbd8aaf67e47b6b72d085d6feba90c483dbd10167dd4bc076a5d6e74f5f8ae28",
+      "prompt": "Kalimat mana menjaga batas antara peran permainan dan pekerjaan yang sebenarnya?",
+      "options": {
+        "A": "Danu pasti bekerja sebagai penjual roti setiap hari karena membungkus roti mainan.",
+        "B": "Rina menjadi penjual karena ia memilih barang yang akan dibeli.",
+        "C": "Danu menjadi penjual dalam permainan toko-tokoan; cerita tidak menyebut itu pekerjaannya sehari-hari.",
+        "D": "Danu menjadi pembeli karena ia memegang roti sebelum diberikan."
+      },
+      "key": "C",
+      "explanation": "Pembuka cerita menentukan konteks bermain peran. Tindakan membungkus sesuai penjual pada permainan, tetapi belum bukti pekerjaan nyata sehari-hari atau perubahan peran Rina."
+    },
+    {
+      "number": 58,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Tasya bertanya kepada Irfan apakah ia telah melihat penggaris kuning. Irfan menunjuk kotak pensil Tasya. Di dalam kotak itu, Tasya menemukan penggaris yang dicarinya.",
+      "story_word_count": 24,
+      "story_sha256": "b52268cd66156140d19aef57a903d453c6da4e1869190fd2a19b671dbe7673dc",
+      "prompt": "Apa perbedaan tindakan Irfan dan Tasya saat penggaris dicari?",
+      "options": {
+        "A": "Irfan mengambil penggaris dari laci meja makan dan menyerahkannya.",
+        "B": "Irfan menunjukkan kotak pensil, kemudian Tasya menemukan penggaris di dalamnya.",
+        "C": "Tasya menunjukkan tas guru, kemudian Irfan menemukan penggaris.",
+        "D": "Tasya menemukan penggaris sebelum Irfan menunjukkan kotak."
+      },
+      "key": "B",
+      "explanation": "Irfan memberi petunjuk tempat melalui gerakan menunjuk. Tasya sendiri menemukan benda di dalam tempat yang ditunjuk, sesuai urutan cerita."
+    },
+    {
+      "number": 59,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Bibi akan membuat jus. Ia meminta Lani mencuci mangga dan Riko mengambil gelas. Sesudah gelas tersedia dan mangga bersih, Bibi mulai membuat jus.",
+      "story_word_count": 23,
+      "story_sha256": "45ee028313902ea384f30e7d9eda6ab3d89f80fd2d8de60b6dc952a225d5152d",
+      "prompt": "Dalam persiapan yang diminta Bibi, mengapa tersedianya gelas saja belum cukup untuk mulai membuat jus?",
+      "options": {
+        "A": "Mangga juga harus sudah dicuci, dan tugas mencucinya diberikan kepada Lani.",
+        "B": "Bibi harus membeli jeruk sebab mangga tidak pernah disebut.",
+        "C": "Lani harus mengambil gelas kedua karena gelas pertama milik Riko.",
+        "D": "Riko harus menanam mangga lebih dahulu meskipun tugasnya mengambil gelas."
+      },
+      "key": "A",
+      "explanation": "Bibi membagi dua persiapan dan mulai sesudah keduanya terpenuhi. Gelas berasal dari tugas Riko, sedangkan kebersihan mangga adalah persiapan lain yang diminta kepada Lani."
+    },
+    {
+      "number": 60,
+      "difficulty": "sedang",
+      "tingkat": "basic",
+      "story": "Setelah lomba lari, Tono memberikan botol berisi air kepada Adi yang kehausan. Adi menuangkan air ke gelasnya sendiri, lalu mengembalikan botol itu kepada Tono.",
+      "story_word_count": 24,
+      "story_sha256": "e5236d804fd2dbf1a691478d38f1b79cbec9344dc82c692632c5dcea12356cd0",
+      "prompt": "Alur peminjaman botol yang sesuai cerita ialah ....",
+      "options": {
+        "A": "Adi meminjam dari petugas lalu mengembalikan kepada pelatih.",
+        "B": "Adi memberikan kepada Tono untuk dipakai, kemudian Tono mengembalikan kepada Adi.",
+        "C": "Tono memberikan kepada pelatih, lalu Adi menerimanya dari petugas.",
+        "D": "Tono memberikan kepada Adi untuk dipakai, kemudian Adi mengembalikan kepada Tono."
+      },
+      "key": "D",
+      "explanation": "Arah awal dan pengembalian berlawanan karena peminjam mengembalikan benda kepada pemberi/pemilik. Tono memberi kepada Adi; setelah dipakai, Adi mengembalikan kepada Tono."
+    },
+    {
+      "number": 61,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Lila menitipkan kotak pensil kepada Beni, yang menaruhnya di meja. Lila kemudian pergi mengambil air. Nara memindahkan kotak ke rak agar meja dibersihkan. Beni melihat perpindahan itu, tetapi Lila tidak. Saat kembali, Lila berkata, “Aku akan mengambil kotakku di meja.” Beni segera menjelaskan tempat yang baru.",
+      "story_word_count": 46,
+      "story_sha256": "9eaed7ee19436730741a7f3fc40df0e69df203c9d96976ac1d53f4fcb1066d6a",
+      "prompt": "Mengapa Beni perlu memberi penjelasan sebelum Lila mencari kotaknya?",
+      "options": {
+        "A": "Nara mengubah pemilik kotak menjadi Beni ketika membersihkan meja.",
+        "B": "Beni tidak pernah melihat kotak sehingga perlu meminta Lila menunjukkan rak.",
+        "C": "Lila sudah memindahkan kotaknya ke rak sendiri, lalu Beni lupa tempatnya.",
+        "D": "Lila masih memakai informasi sebelum perpindahan, sedangkan Beni mengetahui kotak kini di rak."
+      },
+      "key": "D",
+      "explanation": "Ucapan Lila menunjukkan ia masih mencari di meja, tempat yang diketahuinya sebelum pergi. Beni melihat kotak dipindahkan Nara, sehingga penjelasannya menyambungkan informasi lama Lila dengan keadaan terbaru."
+    },
+    {
+      "number": 62,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "“Payungmu akan kukembalikan sore,” kata Seno kepada Rara. Siang itu Tia menawarkan payung cadangan kepada Rara. Rara menolak karena akan pulang sebelum hujan dan menunggu payungnya sendiri kembali. Sore hari Seno datang ke rumah Rara dan menyerahkan payung pinjaman itu kepadanya. Tia sudah pulang dengan payung cadangannya.",
+      "story_word_count": 47,
+      "story_sha256": "89c72f108df9244bbe2e6d18964931992a8a22663d8d9177e79c37a88255760e",
+      "prompt": "Catatan mana tidak mencampur tawaran Tia dengan peminjaman yang benar-benar terjadi?",
+      "options": {
+        "A": "Seno mengembalikan payung Tia karena Tia pernah menawarkan payung kepada Rara.",
+        "B": "Tia menerima payung Rara dari Seno ketika masih menunggu sore itu.",
+        "C": "Rara meminjam dua payung sekaligus, lalu Seno mengembalikan keduanya.",
+        "D": "Seno mengembalikan payung Rara; tawaran payung Tia tidak diterima Rara."
+      },
+      "key": "D",
+      "explanation": "Kata payungmu diucapkan Seno kepada Rara dan menunjukkan payung pinjaman milik Rara. Tawaran Tia ditolak, jadi tidak menjadi peminjaman kedua atau mengubah asal payung yang dibawa Seno."
+    },
+    {
+      "number": 63,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Adi menata buku, Sasa menggelar karpet, dan Luki memasang gambar di pojok baca. Guru lalu meminta penata buku mematikan lampu setelah semua keluar. Saat hendak pergi, Sasa melihat Luki masih membetulkan gambar. Ia memberi tahu Adi, yang kemudian menunggu di pintu sebelum menyentuh sakelar.",
+      "story_word_count": 44,
+      "story_sha256": "d3ea9ac3eb1e18a2557ee891281c5888be55bd5a7ac14d6676396ba78adb44a8",
+      "prompt": "Mengapa Adi menunggu setelah mendengar Sasa?",
+      "options": {
+        "A": "Ia menunggu Sasa mematikan lampu karena tugas penata buku sudah dipindahkan kepada Sasa.",
+        "B": "Ia harus memasang gambar menggantikan Luki sebelum karpet dapat digelar.",
+        "C": "Ia belum pernah mendengar permintaan guru dan sedang mencari buku di halaman.",
+        "D": "Ia bertugas mematikan lampu, tetapi syarat semua sudah keluar belum terpenuhi karena Luki masih di dalam."
+      },
+      "key": "D",
+      "explanation": "Adi ialah penata buku sehingga menerima tugas lampu. Tugas itu baru dilakukan setelah semua keluar; kabar Sasa tentang Luki menjelaskan alasan Adi belum melakukan tugas penutupan."
+    },
+    {
+      "number": 64,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Tami berkata kepada Dito, “Pakai sepedaku setelah aku pulang dari pasar, ya.” Dito menunggu. Ketika Tami pulang, rantai sepeda ternyata lepas. Dito membantu Tami mendorongnya kepada Ayah. Ayah memperbaiki rantai. Tami menyerahkan sepeda itu, lalu Dito memakainya mengelilingi halaman.",
+      "story_word_count": 39,
+      "story_sha256": "08a5b6b1b97ab724d18fe585874183d84c2b0da594402764201d2fa1d5625a94",
+      "prompt": "Ringkasan mana menunjukkan bahwa kepulangan Tami bukan satu-satunya kejadian sebelum Dito bersepeda?",
+      "options": {
+        "A": "Ayah meminjam sepeda Dito dan membawanya ke pasar sebelum memperbaiki.",
+        "B": "Tami pulang lalu Dito memakai sepeda tanpa ada perbaikan di antaranya.",
+        "C": "Dito langsung bersepeda sebelum Tami pulang karena ia sudah menunggu.",
+        "D": "Tami pulang, sepeda diperbaiki Ayah setelah didorong bersama, lalu Dito memakainya."
+      },
+      "key": "D",
+      "explanation": "Kepulangan memenuhi batas waktu yang disebut Tami, tetapi cerita menambahkan kendala rantai dan perbaikan Ayah. Urutan itu perlu dipertahankan agar menunggu tidak disamakan dengan sepeda langsung dipakai."
+    },
+    {
+      "number": 65,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Mila menunjukkan kartu kepada Riko. “Ini untuk ayahmu, tetapi jangan dibaca dulu,” bisiknya. Riko memasukkannya ke buku miliknya. Malam hari ia menyerahkan buku itu kepada ayahnya, Pak Danu, sambil menunjukkan halaman tempat kartu disimpan. Pak Danu mengambil dan membaca kartu, lalu mengembalikan buku kepada Riko.",
+      "story_word_count": 45,
+      "story_sha256": "b40c97bf81162f4a224ea2e11006382a31eb4e68f40a8f33f095d7d4ab42f439",
+      "prompt": "Siapa menerima kartu dan siapa tetap memiliki buku yang dipakai menyimpannya?",
+      "options": {
+        "A": "Pak Danu menerima kartu; buku tetap milik Riko.",
+        "B": "Pak Danu menerima kartu dan menjadi pemilik kedua benda karena memegangnya terakhir.",
+        "C": "Mila menerima kartu; buku tetap milik Pak Danu.",
+        "D": "Riko menerima kartu; buku menjadi milik Pak Danu karena sempat dibaca."
+      },
+      "key": "A",
+      "explanation": "Kata ayahmu ditujukan Mila kepada Riko, sehingga penerima kartu ialah Pak Danu. Buku sejak awal milik Riko dan dikembalikan kepadanya; tempat penyimpanan dan penerima kartu tidak mengubah pemilik buku."
+    },
+    {
+      "number": 66,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Tupai membawa apel, Kelinci membawa pir, dan Kura-kura membawa jambu. Kelinci menukar pirnya dengan jambu Kura-kura. Sesudah itu Kura-kura menukar buah yang baru diterimanya dengan apel Tupai. Kelinci menunggu di bawah pohon sambil menjaga buah hasil pertukaran pertamanya.",
+      "story_word_count": 38,
+      "story_sha256": "04387a052721c1d7570ef917f3f4ba532e268b23119d5419f279dcacfee6c33d",
+      "prompt": "Pada akhir cerita, buah apa yang dibawa Tupai dan Kelinci?",
+      "options": {
+        "A": "Tupai membawa pir, Kelinci membawa jambu.",
+        "B": "Tupai membawa pir, Kelinci membawa apel.",
+        "C": "Tupai membawa apel, Kelinci membawa pir.",
+        "D": "Tupai membawa jambu, Kelinci membawa apel."
+      },
+      "key": "A",
+      "explanation": "Pertukaran pertama memberi jambu kepada Kelinci dan pir kepada Kura-kura. Pir itu kemudian ditukar dengan apel Tupai. Kelinci tidak ikut pertukaran kedua sehingga tetap membawa jambu."
+    },
+    {
+      "number": 67,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Sari meminta Wawan memanggil petugas karena keran menetes. Wawan menemui Pak Hasan dan berkata keran sudah berhenti mengalir sama sekali. Pak Hasan membawa catatan untuk memeriksa aliran yang tersumbat. Ketika tiba, Sari menunjukkan tetesan air dan mengulangi keluhannya. Pak Hasan mengoreksi catatan sebelum bekerja.",
+      "story_word_count": 44,
+      "story_sha256": "2dfec9e0455c5bdfe0d4e12eb6f4bbde794d2a5e05d705acd5f7bdff81c9ef0b",
+      "prompt": "Bagian pesan mana yang perlu diperbaiki berdasarkan sumber keluhan dan pengamatan terakhir?",
+      "options": {
+        "A": "Wawan menemukan tetesan itu sendiri lalu meminta Sari menemui petugas.",
+        "B": "Keluhan Sari tentang air menetes berubah menjadi tidak mengalir saat disampaikan Wawan.",
+        "C": "Pak Hasan sudah menyelesaikan perbaikan sebelum Sari menunjukkan kerannya.",
+        "D": "Sari semula meminta memperbaiki lampu, tetapi Wawan justru memanggil petugas air."
+      },
+      "key": "B",
+      "explanation": "Sari mengeluhkan keran menetes, bukan aliran berhenti. Ucapan Wawan mengubah jenis masalah, dan tetesan yang ditunjukkan Sari mendukung koreksi ke pesan awal sebelum petugas bertindak."
+    },
+    {
+      "number": 68,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Buku gambar Bima bersampul hijau, milik Andin bersampul cokelat. Saat berkemas mereka tertukar. Andin melihat nama Bima di buku hijau lalu mengembalikannya. Bima menyerahkan buku cokelat kepada Andin. Setelah itu Andin meminjam buku hijau sebentar untuk mencontoh bentuk daun, dengan izin Bima.",
+      "story_word_count": 42,
+      "story_sha256": "39e8de8ae352deacd1bcaca217657db610e20885c26c591b2d5b28d2d790799b",
+      "prompt": "Mengapa buku hijau di tangan Andin pada akhir cerita tidak membuktikan pertukaran belum dibetulkan?",
+      "options": {
+        "A": "Buku cokelat tetap dibawa Bima karena hanya buku hijau yang berpindah.",
+        "B": "Bima tidak pernah menerima buku hijau dari Andin.",
+        "C": "Buku sudah dikembalikan kepada pemilik, lalu berpindah lagi sebagai pinjaman yang diizinkan.",
+        "D": "Andin mengubah nama pada sampul sehingga buku hijau menjadi miliknya."
+      },
+      "key": "C",
+      "explanation": "Ada dua tahap berbeda: pembetulan barang tertukar dan pinjaman baru. Andin sempat mengembalikan buku hijau, lalu meminjamnya lagi; keadaan akhir memegang buku tidak menghapus tahap pembetulan sebelumnya."
+    },
+    {
+      "number": 69,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Dara membuka tirai ketika kelas belum terang. Cahaya masuk, tetapi barisan belakang masih gelap. Guru meminta Fajar yang duduk dekat sakelar menyalakan lampu. Fajar melakukannya, lalu Rini berkata kini ia dapat membaca dari kursi belakang. Seorang pencatat hanya menulis Rini yang menerangi kelas.",
+      "story_word_count": 43,
+      "story_sha256": "c6f8e8746f8100bacc76edebd46d3678693c5f4deea19787d19bcc64cc30bfca",
+      "prompt": "Perbaikan catatan yang sesuai seluruh urutan ialah ....",
+      "options": {
+        "A": "Dara membuka tirai, Fajar menyalakan lampu, dan Rini melaporkan hasil dari belakang.",
+        "B": "Fajar membuka tirai, Dara melaporkan hasil, dan Rini menyalakan lampu.",
+        "C": "Rini membuka tirai dan menyalakan lampu karena ia yang terakhir berbicara.",
+        "D": "Dara sudah menerangi semua barisan sebelum Fajar melakukan apa pun."
+      },
+      "key": "A",
+      "explanation": "Ucapan Rini merupakan keterangan hasil, bukan tindakan menyalakan sumber cahaya. Dua bantuan sebelumnya dilakukan Dara dan Fajar, dan kebutuhan barisan belakang baru dinyatakan terpenuhi setelah lampu menyala."
+    },
+    {
+      "number": 70,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "“Guntingku masih dipakai kakakmu,” kata Nisa kepada Rudi. Kakak Rudi bernama Sela. Rudi menyampaikan pesan kepada Sela, lalu Sela menjawab, “Sore ini aku akan mengembalikannya.” Sebelum sore Sela menitipkan gunting kepada Rudi agar diserahkan kepada Nisa. Rudi baru berangkat menuju rumah Nisa sambil membawa gunting dalam tempatnya.",
+      "story_word_count": 47,
+      "story_sha256": "798ca8caf9736ed834f7d911c8e9a626b3731f8d6fc01081cf0a6e1831ab3d2d",
+      "prompt": "Pernyataan mana didukung sampai akhir cerita?",
+      "options": {
+        "A": "Sela belum melakukan tindakan apa pun sesudah memberi janji.",
+        "B": "Rudi menjadi pemilik gunting karena memegangnya pada akhir cerita.",
+        "C": "Nisa sudah menerima gunting karena Sela pernah berjanji mengembalikannya.",
+        "D": "Sela telah menitipkan gunting kepada Rudi, tetapi Nisa belum diceritakan menerimanya kembali."
+      },
+      "key": "D",
+      "explanation": "Janji disusul tindakan menitipkan, tetapi penyerahan terakhir kepada pemilik belum diceritakan. Keterangan akhir baru Rudi berangkat, sehingga tidak boleh melompati tahap penerimaan Nisa atau menghapus tindakan Sela."
+    },
+    {
+      "number": 71,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Layang-layang biru Farah putus talinya. Di toko, Ayah membelikan yang merah. Farah tersenyum menerimanya, tetapi tetap membawa layang-layang biru pulang. Ia mengumpulkan benang yang tercecer dan meminta Ayah mengajarinya menyambung tali esok hari. Yang merah disimpan baik-baik di kamar.",
+      "story_word_count": 39,
+      "story_sha256": "5a7107af6bf111888270e0088ac7c2264c2c764c130ded159f9f4f73e3ff13c5",
+      "prompt": "Simpulan mana paling sesuai dengan tindakan Farah terhadap kedua layang-layang?",
+      "options": {
+        "A": "Ia menganggap yang merah rusak sehingga hanya menyimpan yang biru.",
+        "B": "Ia menerima yang merah sambil tetap ingin memperbaiki yang biru.",
+        "C": "Ia sudah berhasil memperbaiki tali biru pada hari itu juga.",
+        "D": "Ia menolak pemberian merah karena masih membawa yang biru."
+      },
+      "key": "B",
+      "explanation": "Senyum dan penyimpanan menunjukkan pemberian merah diterima. Mengumpulkan benang serta meminta belajar menyambung menunjukkan keinginan memperbaiki biru, bukan bukti sudah selesai atau penolakan terhadap merah."
+    },
+    {
+      "number": 72,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Kertas Deni habis ketika ia membuat cap daun bersama Siska. Siska meminta beberapa lembar kepada Roni dan berjanji mengembalikan sisanya. Roni mencatat Siska sebagai peminjam pada daftar. Seusai kegiatan, Deni membawa sisa kertas dan menyerahkannya kepada Roni, sedangkan Siska membawa daun ke halaman.",
+      "story_word_count": 43,
+      "story_sha256": "d5293b50920069418a5d288ae4593598caa34e8799f29a93f03939ac294ad086",
+      "prompt": "Mengapa nama Siska pada daftar peminjam tidak berarti ia yang menyerahkan sisa kertas?",
+      "options": {
+        "A": "Daun yang dibawa Siska menggantikan semua lembar kertas pada daftar.",
+        "B": "Siska mengurus peminjaman, tetapi penyerahan akhir dilakukan Deni kepada Roni.",
+        "C": "Siska tidak pernah meminta kertas kepada Roni.",
+        "D": "Roni meminjam kertas dari Deni sehingga Siska tidak mempunyai peran."
+      },
+      "key": "B",
+      "explanation": "Peran awal dan akhir berbeda. Siska meminta kertas, sedangkan Deni membantu mengembalikan sisanya. Nama pada daftar pinjam tidak otomatis menjadi pelaksana setiap tindakan pengembalian."
+    },
+    {
+      "number": 73,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Ibu baru membersihkan dapur dan meminta sapu yang bersih. Dafa membawa sapu teras yang masih tersangkut daun kering. Rina menahannya di depan pintu, lalu melepaskan daun dari sapu di halaman. Sesudah itu ia mempersilakan Dafa masuk. Dafa sempat mengira Rina tidak mau ia membantu.",
+      "story_word_count": 44,
+      "story_sha256": "d7f27ddae7d467b6256f03a2c6bb13e25f02c7fb5cbb691b92e84fd3b2f7dc48",
+      "prompt": "Mengapa tindakan Rina bukan penolakan atas bantuan Dafa?",
+      "options": {
+        "A": "Ia membersihkan sapu sebelum dipakai, lalu Dafa tetap dipersilakan membantu di dapur.",
+        "B": "Ia meminta Dafa menunggu Ibu selesai membersihkan dapur, baru daun pada sapu dilepas.",
+        "C": "Ia ingin memakai sapu sendiri sehingga Dafa diminta meninggalkan pekerjaannya.",
+        "D": "Ia menunggu Dafa mengambil sapu lain di belakang pintu, bukan membersihkan sapu teras."
+      },
+      "key": "A",
+      "explanation": "Permintaan Ibu mencakup sapu bersih. Daun pada sapu teras menjelaskan tindakan Rina melepasnya di luar; ajakan masuk setelah itu menunjukkan bantuan Dafa tetap diterima. Tujuan persiapan berbeda dari menolak orang yang membantu."
+    },
+    {
+      "number": 74,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Wina menyerahkan boneka kelinci kepada Nala. “Ini punyamu, yang beruang punyaku,” katanya. Nala lalu meminjamkan kelinci kepada Rosa. “Nanti kukembalikan kepadamu,” kata Rosa kepada Nala. Wina menunggu sambil memegang beruang, sedangkan Rosa masih bermain dengan kelinci.",
+      "story_word_count": 36,
+      "story_sha256": "95e06c7cc7149b0a700798782db4de0c7d612a552a3c338fa8572d735f8d1a9e",
+      "prompt": "Mengapa janji Rosa bukan untuk mengembalikan boneka kepada Wina meski Wina menyerahkannya pada awal cerita?",
+      "options": {
+        "A": "Wina berjanji menerima kelinci dari Rosa sebagai ganti beruang miliknya.",
+        "B": "Nala berjanji mengembalikan beruang kepada Rosa, bukan menerima kelinci.",
+        "C": "Rosa berbicara kepada Nala, pemilik kelinci yang disebut Wina dengan punyamu.",
+        "D": "Rosa berbicara kepada Wina, yang memiliki kedua boneka karena menyerahkan lebih dahulu."
+      },
+      "key": "C",
+      "explanation": "Kata punyamu dari Wina ditujukan kepada Nala; kata kepadamu dari Rosa juga ditujukan kepada Nala. Dua lawan bicara itu menunjukkan kelinci milik Nala dan janji pengembaliannya kepada Nala, bukan kepada orang yang sempat memegang sebelumnya."
+    },
+    {
+      "number": 75,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Pak Arif meminta pembawa kain lap menghapus papan. Dini membawa penghapus, Seno kain lap, dan Bela kapur. Seno mulai menghapus, tetapi kainnya jatuh ke lantai. Bela mengambil kain dan menyerahkannya kembali. Seno melanjutkan sampai papan bersih, sementara Dini membuka buku.",
+      "story_word_count": 40,
+      "story_sha256": "2419687805a5e1f3956d116db260777ec26c069bf9805b1c0e275adaeebaf1a6",
+      "prompt": "Kalimat “Bela menghapus papan karena sempat memegang kain” perlu diperbaiki bagaimana?",
+      "options": {
+        "A": "Dini menghapus papan dengan kain karena ia membawa penghapus.",
+        "B": "Pak Arif menghapus papan sendiri sebelum Seno mulai.",
+        "C": "Bela menghapus seluruh papan dan Seno hanya membawa kapur.",
+        "D": "Seno menghapus papan; Bela membantu mengambil dan mengembalikan kain yang jatuh."
+      },
+      "key": "D",
+      "explanation": "Memegang alat bukan satu-satunya bukti melakukan tugas. Cerita menyebut Seno mulai dan melanjutkan penghapusan, sedangkan tindakan Bela terbatas mengambil lalu menyerahkan kain kembali."
+    },
+    {
+      "number": 76,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Cici meninggalkan topi di bangku. Rino melihatnya, lalu memberi tahu Lusi. Lusi membawa topi ke meja guru dan memberi tahu Rino tempat yang baru. Saat Cici kembali, Rino baru hendak menjelaskan, tetapi Cici langsung berlari ke bangku karena masih mengira topinya ada di sana.",
+      "story_word_count": 44,
+      "story_sha256": "0f40ff14f66a9206d6f549aaea8730674346317975c88bb8fa29179cc095822d",
+      "prompt": "Siapa yang mendapat kabar tempat baru dari pemindah topi, tetapi belum sempat meneruskannya kepada Cici?",
+      "options": {
+        "A": "Guru.",
+        "B": "Cici.",
+        "C": "Rino.",
+        "D": "Lusi."
+      },
+      "key": "C",
+      "explanation": "Lusi memberi tahu Rino setelah memindahkan topi. Cici belum menerima penjelasan itu dan masih menuju bangku; Rino sudah mengetahui perubahan, tetapi penjelasannya kepada Cici belum selesai."
+    },
+    {
+      "number": 77,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Ibu akan mengajak Kinan ke perpustakaan setelah Dira selesai menari. Kinan menunggu sambil membaca. Dira keluar ruang latihan untuk mengambil minum, lalu masuk lagi berlatih. Kinan mulai membereskan buku, tetapi Ibu menggeleng dan menunjuk Dira yang kembali menari.",
+      "story_word_count": 38,
+      "story_sha256": "78ac812381cb91705be5ca412096c46277465971f58cf6c13d3b0d6e03b46472",
+      "prompt": "Mengapa keluarnya Dira sebentar belum menjadi tanda mereka dapat berangkat?",
+      "options": {
+        "A": "Dira telah pergi ke perpustakaan sendiri ketika keluar mengambil minum.",
+        "B": "Dira hanya mengambil minum dan masih melanjutkan latihan, sedangkan keberangkatan menunggu latihannya selesai.",
+        "C": "Ibu memindahkan kunjungan ke hari lain setelah Dira keluar mengambil minum.",
+        "D": "Kinan harus selesai membaca sebelum Ibu boleh berangkat, walaupun latihan Dira belum selesai."
+      },
+      "key": "B",
+      "explanation": "Tindakan keluar mempunyai tujuan sementara yang dijelaskan, bukan akhir latihan. Ibu menahan persiapan berangkat karena syarat rencananya belum tercapai; itu berbeda dari memindahkan kunjungan ke hari lain atau menunggu bacaan Kinan."
+    },
+    {
+      "number": 78,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Bimo membawa mangga, Sinta membawa jeruk untuk membuat jus. Bimo meminta Sinta menunggu sementara ia mengambil wadah. Sinta kemudian mencuci jeruk. Ketika Bimo kembali, ia mencuci mangga dan menyangka jeruk belum dicuci. Sinta menunjukkan wadah tirisan yang berisi jeruk basah sambil menjelaskan tindakannya tadi.",
+      "story_word_count": 44,
+      "story_sha256": "f869c7174192bcac06e3c67d953f4e39eaeed2746f22692abfda3d20e5c2998a",
+      "prompt": "Mengapa catatan “Bimo mencuci semua buah karena ia menyiapkan wadah” tidak sesuai cerita?",
+      "options": {
+        "A": "Kedua buah pasti belum dicuci karena Bimo sempat menyangka jeruk belum dicuci.",
+        "B": "Bimo mencuci jeruk sebelum meninggalkan tempat untuk mengambil wadah.",
+        "C": "Sinta hanya membawa mangga dan tidak pernah menyentuh jeruk.",
+        "D": "Jeruk dicuci Sinta ketika Bimo pergi, sedangkan Bimo mencuci mangga setelah kembali."
+      },
+      "key": "D",
+      "explanation": "Persiapan wadah dan pencucian bukan peran yang sama. Tindakan Sinta terjadi ketika Bimo tidak melihatnya; dugaan Bimo tidak menghapus penjelasan Sinta tentang jeruk, sementara Bimo memang mencuci mangga."
+    },
+    {
+      "number": 79,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "“Besok aku menunggumu di rumah Riko,” kata Nala kepada Jihan pada Senin. Selasa pagi Nala datang lebih dahulu. Riko pergi sebentar membeli roti, lalu kembali sebelum Jihan tiba. Saat Jihan mengetuk pintu, Riko membukakan pintu dan menyambutnya. Nala melambai dari ruang tamu.",
+      "story_word_count": 42,
+      "story_sha256": "e7bdfee4f3e2f2ed95df0740007b8adb11d06f8c60956e35c090b4114c1eed71",
+      "prompt": "Selasa sore Jihan menceritakan kunjungan itu kepada Ibu. Kalimat mana sesuai dari sudut pandang Jihan?",
+      "options": {
+        "A": "“Tadi Nala mengundangku untuk besok, tetapi aku sudah datang sehari sebelum janjinya.”",
+        "B": "“Kemarin Riko berkata akan menungguku di rumah Nala; tadi Nala membukakan pintu untukku.”",
+        "C": "“Kemarin Nala berkata akan menungguku di rumah Riko; tadi Riko membukakan pintu untukku.”",
+        "D": "“Kemarin Nala menungguku di perpustakaan; tadi Riko masih membeli roti ketika aku datang.”"
+      },
+      "key": "C",
+      "explanation": "Nala berbicara Senin tentang besok, yaitu Selasa. Saat Jihan bercerita Selasa sore, ucapan itu terjadi kemarin dan kedatangannya tadi; rumah tujuan tetap Riko, yang sudah kembali lalu membukakan pintu. Pergantian sudut pandang tidak menukar pengundang dengan penyambut."
+    },
+    {
+      "number": 80,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Udin menyerahkan pita kepada Nuri untuk kotak hadiah bagi Bu Rani. Nuri mengikat pita, lalu menitipkan kotak kepada Fina karena ia harus membantu guru lain. Fina membawa kotak itu ke meja Bu Rani dan kembali mengucapkan terima kasih kepada Nuri atas ikatannya yang rapi.",
+      "story_word_count": 44,
+      "story_sha256": "4ad678b2c17235fbb39736ffbfd4a6d9ac6c4cf6c48ff6e0881ef8064bb89b66",
+      "prompt": "Apa yang keliru jika orang menyebut Fina pembuat ikatan hanya karena ia mengantar hadiah?",
+      "options": {
+        "A": "Nuri hanya menerima ucapan terima kasih tanpa melakukan bagian pekerjaan apa pun.",
+        "B": "Udin menerima kotak dari Bu Rani sebelum Nuri mengikatnya.",
+        "C": "Pengantar terakhir berbeda dari pengikat: Fina mengantar, sedangkan Nuri mengikat pita dari Udin.",
+        "D": "Fina tidak pernah membawa hadiah ke meja Bu Rani."
+      },
+      "key": "C",
+      "explanation": "Rangkaian memisahkan penyedia pita, pengikat, dan pengantar. Ucapan Fina juga mengakui hasil Nuri, sehingga tindakan membawa hadiah tidak cukup untuk memindahkan peran pengikat kepadanya."
+    },
+    {
+      "number": 81,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Mira berlatih memperkenalkan gambar di depan kelas. Adit duduk dekatnya sambil memegang kartu urutan cerita. Ketika Mira terdiam, Adit menunjuk gambar berikutnya tanpa berbicara. Mira meneruskan penjelasan. Saat guru menawarkan giliran kepada Adit, ia meminta menunggu sampai Mira selesai, lalu mengembalikan kartu kepadanya.",
+      "story_word_count": 43,
+      "story_sha256": "d26fd645d8636e1f20b88b26172c2bc664f290d606ddf68af4136dbffa665a28",
+      "prompt": "Apa tujuan tindakan Adit yang paling didukung rangkaian cerita?",
+      "options": {
+        "A": "Membantu Mira melanjutkan penjelasan tanpa mengambil alih gilirannya.",
+        "B": "Mengganti Mira sebagai pembicara segera setelah Mira terdiam.",
+        "C": "Meminta Mira berhenti agar ia dapat membawa pulang gambar.",
+        "D": "Menguji apakah guru mengetahui siapa pemilik semua gambar."
+      },
+      "key": "A",
+      "explanation": "Gerakan menunjuk membantu Mira meneruskan urutan, sedangkan permintaan menunggu menjaga giliran Mira. Kedua bukti bersama lebih mendukung bantuan yang tidak mengambil alih daripada perebutan giliran atau urusan kepemilikan."
+    },
+    {
+      "number": 82,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Arga ingin menunjukkan gambar kepada Nenek. Kak Rani bersedia mengantar setelah Ayah pulang. Mereka menunggu di rumah. Sebelum Ayah tiba, Nenek datang membawa buah. Arga segera membuka buku gambarnya di meja, dan Nenek duduk melihatnya. Kak Rani berhenti menyiapkan tas untuk kunjungan itu.",
+      "story_word_count": 43,
+      "story_sha256": "40fb5bac3fcfcdfbc32c717c017238adcfe9887c53bc5d4f7f7140fdfb9ced8e",
+      "prompt": "Mengapa tujuan awal Arga dapat tercapai sebelum rencana perjalanan dilaksanakan?",
+      "options": {
+        "A": "Ayah sudah mengantar Arga lebih dahulu sehingga Kak Rani tidak perlu ikut.",
+        "B": "Nenek sudah melihat gambar itu sebelum Arga membuatnya.",
+        "C": "Nenek sudah datang dan melihat gambar di rumah Arga, sehingga perjalanan untuk menunjukkan gambar tidak diperlukan lagi.",
+        "D": "Arga membatalkan keinginan memperlihatkan gambar ketika menerima buah."
+      },
+      "key": "C",
+      "explanation": "Tujuan Arga ialah memperlihatkan gambar kepada Nenek, bukan sekadar bepergian. Kedatangan Nenek dan tindakan melihat buku memenuhi tujuan itu di tempat berbeda, tanpa menunggu perjalanan bersama Kak Rani."
+    },
+    {
+      "number": 83,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Bebek dan Kelinci menata piknik di padang. Ketika awan menghitam, Kambing menggulung alas mereka dan berjalan menjauh. Kelinci mengira piknik dibatalkan. Kambing justru membuka pintu pondok, menggelar alas di dalam, lalu memanggil kedua temannya sambil menunjukkan bekal yang tetap disiapkan.",
+      "story_word_count": 40,
+      "story_sha256": "1f3ecdc149a03b0890ab1135d86ad035579a2ce437abb6f3065fd22f9acd7ae6",
+      "prompt": "Tindakan mana paling kuat menunjukkan Kambing mengubah tempat, bukan membatalkan piknik?",
+      "options": {
+        "A": "Ia menggelar alas di pondok dan memanggil teman dengan bekal tetap disiapkan.",
+        "B": "Kelinci sempat mengira piknik dibatalkan ketika melihatnya pergi.",
+        "C": "Ia berjalan menjauh dari padang setelah menggulung alas.",
+        "D": "Awan menghitam sebelum Kambing memegang alas."
+      },
+      "key": "A",
+      "explanation": "Bagian awal dapat disalahpahami, tetapi tindakan selanjutnya menyediakan tempat dan mengajak melanjutkan dengan bekal. Bukti akhir menjelaskan tujuan perpindahan; dugaan Kelinci bukan fakta bahwa piknik dibatalkan."
+    },
+    {
+      "number": 84,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Rina menggambar dengan pensil, Wira dengan krayon, Sasa dengan cat air. Rina pulang sebelum kegiatan mencuci alat dimulai. Hanya Wira dan Sasa masih di ruang ketika kuas dicuci dan diletakkan di rak. Wira kemudian mengunci pintu bersama Sasa.",
+      "story_word_count": 38,
+      "story_sha256": "c988ad40ad2a411cc0aa480cc97664a5d0d7a8455d6216c1a93c6e6bbfd0896d",
+      "prompt": "Apa batas simpulan tentang pencuci kuas?",
+      "options": {
+        "A": "Sasa pasti mencuci sendiri karena ia menggunakan cat air.",
+        "B": "Wira pasti mencuci sendiri karena ia yang mengunci pintu.",
+        "C": "Rina sudah pulang; cerita belum memastikan apakah Wira, Sasa, atau keduanya yang mencuci.",
+        "D": "Rina pasti mencuci setelah pulang karena kuas sudah bersih."
+      },
+      "key": "C",
+      "explanation": "Kepulangan Rina sebelum pencucian dan dua orang yang masih berada di ruang membatasi kemungkinan. Memakai cat air atau mengunci pintu belum menunjukkan pencuci: dapat salah satunya atau keduanya. Jadi tidak ada dasar memilih satu nama secara pasti."
+    },
+    {
+      "number": 85,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Kiki membacakan cerita Bebek menolong Kelinci menyeberangi genangan. Tono memilih menjadi penolong, Rara menjadi yang ditolong. Mereka berlatih sekali, lalu Tono dan Rara bertukar peran untuk latihan kedua. Kiki tetap membacakan cerita dari tempatnya, sementara kedua teman mengikuti bagian masing-masing.",
+      "story_word_count": 40,
+      "story_sha256": "efe357d10ac4a76182f2b1e2bf122b9abbd3465a641f4245c26b9875d3d8ec5c",
+      "prompt": "Pada latihan kedua, siapa memerankan Bebek dan siapa membacakan cerita?",
+      "options": {
+        "A": "Rara memerankan Kelinci; Tono membacakan cerita.",
+        "B": "Kiki memerankan Bebek; Tono membacakan cerita.",
+        "C": "Rara memerankan Bebek; Kiki membacakan cerita.",
+        "D": "Tono memerankan Bebek; Rara membacakan cerita."
+      },
+      "key": "C",
+      "explanation": "Penolong dalam cerita ialah Bebek sehingga awalnya dimainkan Tono. Pertukaran membuat Rara memerankan Bebek pada latihan kedua, sedangkan peran pembaca Kiki tidak ikut ditukar."
+    },
+    {
+      "number": 86,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Beni menulis tiga petunjuk permainan di papan. Mira belum membaca papan. Rudi membacakan hanya petunjuk pertama kepadanya, lalu mengajaknya mulai. Mira mengikuti yang didengarnya, tetapi melewatkan giliran wajib pada petunjuk kedua. Beni menghentikan permainan. Rudi baru menyadari ia belum membacakan dua petunjuk lainnya dan meminta waktu menjelaskan.",
+      "story_word_count": 47,
+      "story_sha256": "a90b0e479aa42ba32163e6de98f065e805d96038eb8beaec5103f13164e42fc6",
+      "prompt": "Mengapa menyebut Mira sengaja mengabaikan petunjuk kedua belum didukung cerita?",
+      "options": {
+        "A": "Ia sudah membaca seluruh papan sendiri lalu menolak menjelaskan kepada Beni.",
+        "B": "Rudi sudah membacakan semua bagian dan Mira mengaku tidak mau mendengar.",
+        "C": "Ia belum menerima bagian itu dari Rudi; mengikuti satu petunjuk yang didengar belum berarti mengetahui dua lainnya.",
+        "D": "Beni belum pernah menulis petunjuk kedua sebelum permainan dimulai."
+      },
+      "key": "C",
+      "explanation": "Informasi dari bacaan Rudi baru bagian pertama; Mira belum membaca papan yang memuat dua bagian lain. Pengakuan Rudi menunjukkan kekurangan penyampaian, bukan bukti Mira sudah mengetahui lalu sengaja mengabaikan petunjuk kedua."
+    },
+    {
+      "number": 87,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Sebelum ditanya guru, Nisa menunduk sambil menggerakkan bibir pelan dan menunjuk urutan pada kartu ceritanya. Riko mengira ia belum siap. Ketika namanya dipanggil, Nisa menjelaskan urutan dengan kata sendiri tanpa membaca kartu. Seusai itu ia memasukkan kartunya ke tas.",
+      "story_word_count": 39,
+      "story_sha256": "14e69456f915ae2cc42b4662f0bc11e5c31377827ae52be7897d78a6da01c7e6",
+      "prompt": "Dua bukti apa yang paling langsung melemahkan dugaan Riko?",
+      "options": {
+        "A": "Riko melihat Nisa, lalu Nisa tetap mempunyai kartu.",
+        "B": "Guru memanggil nama dan kartu akhirnya disimpan.",
+        "C": "Nisa mengikuti urutan kartu dengan gerak bibir, lalu menjelaskan tanpa membaca kartu.",
+        "D": "Nisa menunduk dan Riko mempunyai dugaan tentangnya."
+      },
+      "key": "C",
+      "explanation": "Menunduk atau suara pelan saja tidak menentukan kesiapan. Gerak mengikuti urutan kartu dan penjelasan mandiri sesudah dipanggil merupakan dua bukti yang lebih relevan daripada kehadiran kartu atau dugaan Riko."
+    },
+    {
+      "number": 88,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Pada Selasa Maya berjanji mengembalikan buku Danu esok hari. Rabu pagi ia meminta Sari menyampaikan bahwa pengembalian ditunda sampai Kamis. Sari menemui Danu, tetapi hanya mengulang rencana yang dibuat Selasa tanpa menyebut penundaan. Sampai Rabu sore Danu masih menunggu buku datang hari itu.",
+      "story_word_count": 43,
+      "story_sha256": "89dee0b4ef44761927eda97dec79d60077a3e3028fb872f90cf33e185c05338f",
+      "prompt": "Mengapa Danu menunggu pada hari yang berbeda dari rencana terbaru Maya?",
+      "options": {
+        "A": "Ia menerima rencana Selasa yang menunjuk Rabu, tetapi belum mendapat perubahan ke Kamis.",
+        "B": "Ia sudah menyetujui Kamis, lalu Maya menggantinya kembali ke Selasa.",
+        "C": "Sari mengaku menjadi pemilik buku sehingga Danu tidak boleh menerimanya.",
+        "D": "Maya sudah menyerahkan buku kepada Danu pada Rabu pagi."
+      },
+      "key": "A",
+      "explanation": "Kata esok pada Selasa merujuk Rabu. Maya kemudian mengubahnya menjadi Kamis, tetapi perubahan tidak tersampaikan. Harapan Danu mengikuti pesan lama, bukan bukti buku sudah diserahkan atau pemilik berganti."
+    },
+    {
+      "number": 89,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Awan berkata kepada Riko, “Aku menunggumu di perpustakaan setelah makan siang.” Sinta mendengar dari dekat pintu dan mengira dirinya yang ditunggu. Saat makan siang Riko mengingatkan Awan tentang janji itu. Awan mengangguk, sedangkan Sinta baru bertanya apakah ia juga boleh ikut.",
+      "story_word_count": 41,
+      "story_sha256": "7aef29a4180ebdb8c54acf8d1a25fee1c97e473378e013f46a733a296d9a336d",
+      "prompt": "Apa yang menunjukkan bahwa Sinta belum termasuk dalam janji awal?",
+      "options": {
+        "A": "Ucapan Awan ditujukan kepada Riko, dan Sinta kemudian baru meminta ikut.",
+        "B": "Riko dan Sinta sama-sama mengenal Awan di sekolah.",
+        "C": "Awan akan datang ke perpustakaan sesudah makan siang.",
+        "D": "Sinta berada dekat pintu ketika mendengar suara Awan."
+      },
+      "key": "A",
+      "explanation": "Lawan bicara menentukan rujukan mu pada menunggumu. Permintaan Sinta untuk ikut merupakan langkah baru, bukan bukti ia sudah menjadi orang yang dituju dalam janji Awan kepada Riko."
+    },
+    {
+      "number": 90,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Lala menyampaikan petunjuk Nenek kepada Dito: air ditambah sedikit demi sedikit sampai adonan cukup lembut. Dito menulis semua air harus dituang sekaligus. Saat mencoba bersama Nenek, adonan sudah lembut meski air masih tersisa. Lala menunjuk sisa itu dan mengingatkan batas penambahan. Dito mengambil penghapus.",
+      "story_word_count": 44,
+      "story_sha256": "42d1d41b30cf14c10f8c5ebcd3729c2536da77aca85680088195a026188833d0",
+      "prompt": "Bagian catatan Dito mana yang mengubah maksud petunjuk?",
+      "options": {
+        "A": "Menyebut air membuat petunjuk berubah menjadi larangan menggunakan air.",
+        "B": "Menuang semua sekaligus menghapus cara bertahap dan batas berhenti saat adonan sudah cukup.",
+        "C": "Mengambil penghapus membuktikan Dito sudah memasak adonan sendiri.",
+        "D": "Petunjuk Nenek meminta air tidak pernah ditambah meski adonan belum lembut."
+      },
+      "key": "B",
+      "explanation": "Petunjuk mempunyai cara dan batas: bertahap, berhenti ketika cukup. Tulisan Dito menghilangkan keduanya. Penjelasan Lala tentang sisa air menegaskan bahwa tidak semua air harus masuk untuk mengikuti maksud Nenek."
+    },
+    {
+      "number": 91,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Kinan menemukan kunci di taman dan menunjukkannya kepada Rafi. Kinan menyerahkan kunci itu kepada Rafi, lalu berlari memanggil Pak Budi. Rafi tetap menunggu di tempat teduh sambil memegang kunci. Ketika Pak Budi datang bersama Kinan, ia semula mengira Rafi penemunya karena melihat kunci di tangan Rafi.",
+      "story_word_count": 46,
+      "story_sha256": "61055de0b158c5ca40d11f4e964d02e68d1374cddc48a761212c80b2ae6a5dd2",
+      "prompt": "Penjelasan apa yang membetulkan dugaan Pak Budi tanpa menghapus bantuan Rafi?",
+      "options": {
+        "A": "Rafi menemukan dan Kinan hanya lewat karena kunci terakhir dipegang Rafi.",
+        "B": "Pak Budi menemukan kunci sebelum kedua anak datang ke taman.",
+        "C": "Kinan menjaga kunci sepanjang waktu sehingga Rafi tidak pernah membantu.",
+        "D": "Kinan menemukan, sedangkan Rafi menjaga selama Kinan pergi memanggil Pak Budi."
+      },
+      "key": "D",
+      "explanation": "Pemegang saat petugas datang tidak otomatis penemu. Urutan menunjukkan penemuan oleh Kinan lalu pembagian peran: Kinan mencari bantuan, Rafi menjaga benda. Keduanya membantu dengan cara berbeda."
+    },
+    {
+      "number": 92,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "“Kemarin aku mengembalikan bukumu kepada kakakmu,” kata Maya kepada Tia. Kakak Tia bernama Danu. Hari ini Danu menyerahkan buku itu kepada Tia. Tia kemudian menemui Ibu untuk menceritakannya.",
+      "story_word_count": 28,
+      "story_sha256": "c034eae714a7167ef500aa4f212a1fe312fcd536418d1017b1bb9aa59a07d1e7",
+      "prompt": "Saat bercerita kepada Ibu, Tia menyebut dirinya aku. Kalimat mana tetap sesuai kejadian kemarin?",
+      "options": {
+        "A": "“Kemarin Danu mengembalikan buku Maya kepada kakakku.”",
+        "B": "“Kemarin kakakku Maya mengembalikan buku Danu kepadaku.”",
+        "C": "“Kemarin aku mengembalikan buku Maya kepada Danu.”",
+        "D": "“Kemarin Maya mengembalikan bukuku kepada kakakku, Danu.”"
+      },
+      "key": "D",
+      "explanation": "Maya semula berbicara kepada Tia, sehingga bukumu dan kakakmu merujuk milik serta kakak Tia. Saat Tia yang bercerita, rujukan berubah menjadi bukuku/kakakku, sedangkan pelaku Maya dan penerima kemarin Danu tetap."
+    },
+    {
+      "number": 93,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Seno dan Vina berlatih percakapan berdua. Sari menunggu untuk membacakan puisi penutup. “Aku mulai setelah kalian selesai,” kata Sari kepada kedua temannya. Seno berhenti sebentar untuk mengingat kalimat, tetapi Vina masih menunggu jawabannya. Sari tetap memegang naskah dan belum maju.",
+      "story_word_count": 40,
+      "story_sha256": "fbb90469c474168775557c2e549628a1cc26712fd6c7362362a54384a172eea5",
+      "prompt": "Mengapa berhentinya Seno sebentar belum menjadi saat Sari mulai?",
+      "options": {
+        "A": "Kalian hanya merujuk Seno, sehingga Vina tidak perlu menyelesaikan percakapannya.",
+        "B": "Kalian merujuk Seno dan Vina; percakapan keduanya belum selesai karena Vina masih menunggu jawaban.",
+        "C": "Kalian merujuk Seno dan Vina, tetapi setiap berhenti sebentar berarti seluruh percakapan selesai.",
+        "D": "Sari menolak membacakan puisi penutup karena tidak segera maju."
+      },
+      "key": "B",
+      "explanation": "Sari memberi batas sesudah dua temannya selesai, bukan sekadar setelah ada jeda suara. Vina masih menunggu jawaban menunjukkan percakapan belum berakhir; menunggu sesuai batas itu bukan penolakan tampil."
+    },
+    {
+      "number": 94,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Semut meninggalkan remah di atas batu untuk memanggil temannya. Kupu-kupu melihat remah itu, tetapi terus terbang tanpa menyentuhnya. Ketika Semut kembali, remah sudah dekat sarang. Ia berterima kasih kepada Kupu-kupu karena mengira dialah pemindahnya, sementara Kupu-kupu menjelaskan ia hanya melihat dari atas.",
+      "story_word_count": 42,
+      "story_sha256": "95b67ef4668759fc5dd1ef4a18682db91c95c999f742600a2868aab066b7fc01",
+      "prompt": "Kesimpulan mana menjaga apa yang diketahui dan apa yang masih belum jelas?",
+      "options": {
+        "A": "Remah tidak pernah berpindah karena Kupu-kupu tidak menyentuhnya.",
+        "B": "Kupu-kupu bukan pemindah menurut cerita; siapa yang memindahkan belum diceritakan, meski remah sudah berpindah.",
+        "C": "Semut pasti memindahkan ketika sedang pergi memanggil teman.",
+        "D": "Kupu-kupu pasti memindahkan karena Semut mengucapkan terima kasih kepadanya."
+      },
+      "key": "B",
+      "explanation": "Perpindahan benda terbukti dari dua tempat, tetapi ucapan terima kasih Semut berangkat dari dugaan. Kupu-kupu tidak menyentuh remah dan tidak ada pelaku lain disebut, sehingga identitas pemindah belum dapat ditetapkan tanpa menghapus peristiwa perpindahannya."
+    },
+    {
+      "number": 95,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Nuri meminjam buku Arum sampai Jumat. Kamis ia sempat meninggalkannya di bangku dan panik ketika buku tak terlihat. Ia segera memberi tahu Arum, lalu mencarinya bersama petugas hingga ditemukan. Jumat pagi Nuri mengembalikan buku itu dalam keadaan utuh. Arum mencatat kesalahan meninggalkan dan usaha Nuri memperbaikinya.",
+      "story_word_count": 46,
+      "story_sha256": "86f525b184c45e818543d0549b45f2b22aa7ae8b22cf0f2f01877ba4dc4211ef",
+      "prompt": "Mengapa penilaian “Nuri sama sekali tidak peduli pada buku” terlalu jauh dari seluruh cerita?",
+      "options": {
+        "A": "Selain melakukan kesalahan, Nuri melapor, ikut mencari, dan mengembalikan utuh sesuai waktu.",
+        "B": "Karena buku milik Arum, semua tindakan Nuri tidak berkaitan dengan tanggung jawab pinjaman.",
+        "C": "Karena buku akhirnya ditemukan, kejadian meninggalkannya pasti tidak pernah terjadi.",
+        "D": "Karena petugas membantu, Nuri tidak melakukan bagian pencarian apa pun."
+      },
+      "key": "A",
+      "explanation": "Penilaian menyeluruh mengabaikan beberapa tindakan setelah kesalahan: melapor, mencari, dan mengembalikan. Mengakui upaya itu tidak menghapus kesalahan, tetapi membuat klaim sama sekali tidak peduli tidak sesuai seluruh bukti."
+    },
+    {
+      "number": 96,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Maya meminjam buku kereta milik Tono, sedangkan Tono meminjam buku kapal milik Maya. “Besok kukembalikan buku keretamu,” kata Maya. “Aku juga akan mengembalikan yang kupinjam darimu,” jawab Tono sambil menunjukkan gambar kapal. Mereka lalu menyimpan buku pinjaman masing-masing di tas berbeda.",
+      "story_word_count": 41,
+      "story_sha256": "6cb44e563ef6c1f0ebdb273a9c3e2e01b103e7b11ffa687cbcbc119703cff834",
+      "prompt": "Saat Tono menyebut yang kupinjam darimu, buku dan tujuan pengembalian yang dimaksud ialah ....",
+      "options": {
+        "A": "buku kapal, dikembalikan kepada Tono sendiri.",
+        "B": "buku kereta, dikembalikan kepada Maya.",
+        "C": "buku kapal, dikembalikan kepada Maya.",
+        "D": "buku kereta, dikembalikan kepada Tono sendiri."
+      },
+      "key": "C",
+      "explanation": "Tono berbicara kepada Maya, sehingga darimu menunjuk Maya. Buku yang dipinjam Tono dari Maya ialah buku kapal, sesuai gambar yang ditunjukkan; buku kereta justru dipinjam Maya dari Tono."
+    },
+    {
+      "number": 97,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Jodi menyampaikan ajakan Sela agar Rika ikut menggambar bersama Lala. Rika masih menyelesaikan latihan musik. “Sampaikan aku datang setelah latihan, dan minta Lala menyisakan kertas,” kata Rika kepada Jodi. Jodi semula mengira Rika menolak karena belum bergerak menuju ruang gambar.",
+      "story_word_count": 40,
+      "story_sha256": "363227328b828b6b448d218785245c908ba061b006e60f37fc96a01250c70915",
+      "prompt": "Apa yang paling kuat menunjukkan Rika menunda kedatangan, bukan menolak ajakan?",
+      "options": {
+        "A": "Sela meminta Jodi menjadi pembawa pesan kepada Rika.",
+        "B": "Ia menentukan waktu sesudah latihan dan meminta kertas disisakan untuk dipakai nanti.",
+        "C": "Ia berada di ruang musik ketika Jodi menyampaikan ajakan.",
+        "D": "Jodi sempat menduga ia menolak karena belum pergi."
+      },
+      "key": "B",
+      "explanation": "Dua tindakan Rika merujuk keterlibatan mendatang: menyebut waktu datang dan menyiapkan bagian bahan. Tempatnya sekarang atau dugaan Jodi tidak cukup menentukan penolakan; keterlambatan bergerak mempunyai alasan yang dijelaskan."
+    },
+    {
+      "number": 98,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Topi merah Dini tertiup angin ketika ia memegang buku. Bima, yang memakai topi hijau, berkata kepadanya, “Biar kuambilkan topimu.” Ia mengejar topi merah sampai dekat bangku. Arum menjaga buku Dini sambil tetap memakai topi birunya. Sesudah Bima kembali, Dini menerima topi dan buku dari dua teman itu.",
+      "story_word_count": 47,
+      "story_sha256": "f3a04474fa055d678e9a071e711af4fdb16fce00aaf9900b1a79b46430121a14",
+      "prompt": "Siapa membantu mengambil topi dan siapa menjaga buku, tanpa menukar warna topi mereka sendiri?",
+      "options": {
+        "A": "Arum mengambil topi merah; Bima menjaga buku sambil memakai topi biru.",
+        "B": "Bima mengambil topi hijau miliknya; Dini menjaga buku Arum.",
+        "C": "Bima mengambil topi merah Dini; Arum menjaga buku sambil memakai topi biru.",
+        "D": "Dini mengambil topi biru; Arum memakai topi merah Bima."
+      },
+      "key": "C",
+      "explanation": "Ucapan topimu oleh Bima ditujukan kepada Dini dan diikuti pengejaran topi merah. Bima tetap pemakai hijau, sedangkan Arum berperan menjaga buku dengan topi biru; penolong tidak harus menjadi pemilik benda yang diambilkan."
+    },
+    {
+      "number": 99,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Ratna membuat undangan untuk Kakek, Ari membuat kartu untuk Nenek. Ibu menulis alamat pada keduanya. Ayah membawa undangan Kakek ke kantor pos. Ibu membawa kartu Ari saat mengunjungi Nenek, yang langsung membacanya. Ratna menyimpan bukti pengiriman, sementara Ari bertanya bagian kartu mana yang disukai Nenek.",
+      "story_word_count": 45,
+      "story_sha256": "bf1afdd19ae6793cda251e8a89a216998bb666339e1106b1c9be395ed297bdfd",
+      "prompt": "Penerimaan mana sudah dipastikan, dan penerimaan mana belum?",
+      "options": {
+        "A": "Nenek belum menerima apa pun karena hanya petugas pos yang dapat menyerahkan kartu.",
+        "B": "Kakek sudah menerima kartu Ari; Nenek belum menerima undangan Ratna.",
+        "C": "Nenek sudah menerima kartu Ari; penerimaan undangan Ratna oleh Kakek belum diketahui.",
+        "D": "Kakek dan Nenek pasti sudah menerima karena dua benda telah dibawa keluar rumah."
+      },
+      "key": "C",
+      "explanation": "Nenek langsung membaca kartu yang dibawa Ibu, sehingga penerimaannya nyata. Membawa undangan ke kantor pos baru tahap pengiriman dan belum membuktikan Kakek sudah menerimanya; pembuat kedua benda juga perlu tetap dibedakan."
+    },
+    {
+      "number": 100,
+      "difficulty": "sulit",
+      "tingkat": "advanced",
+      "story": "Ani lupa urutan cerita saat latihan tampil. Beni menggambar tiga adegan lalu menaruhnya agar terlihat Ani. Caca memperlambat musik ketika Ani mengambil napas. Ani melihat gambar, lalu meneruskan cerita dengan suaranya sendiri. Guru memuji cara ketiganya bekerja, bukan hanya siapa yang mengucapkan kalimat.",
+      "story_word_count": 43,
+      "story_sha256": "e86d1f504c901274b0dc80d34b1897d8be33a83d13285ebe520b7ba462fc9902",
+      "prompt": "Mengapa menyebut Ani menyelesaikan penampilan tanpa bantuan kurang tepat?",
+      "options": {
+        "A": "Caca menjadi pembaca cerita utama setelah musik diperlambat.",
+        "B": "Beni mengucapkan semua kalimat Ani sehingga Ani tidak pernah berbicara.",
+        "C": "Beni memberi pengingat melalui gambar dan Caca menyesuaikan musik, meski Ani tetap yang bercerita.",
+        "D": "Guru menggambar adegan dan memainkan musik menggantikan ketiga anak."
+      },
+      "key": "C",
+      "explanation": "Tindakan dua teman membantu Ani mengingat dan mendapat waktu melanjutkan. Bantuan tidak harus berupa mengucapkan kalimat menggantikannya; cerita mempertahankan peran Ani sebagai pembicara sekaligus kontribusi Beni/Caca."
+    }
+  ],
+  "student_delivery": "Sampaikan story melalui audio atau pembacaan yang sesuai. Jangan tampilkan story pada prompt siswa; prompt/options tetap terpisah."
+}

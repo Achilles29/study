@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+  "material": 3,
+  "questions": 100,
+  "new": 70,
+  "shared": 30,
+  "csv_sha256": "28ba12649a102d0a44caf6f48462493d799e7b5042a173b5c9559df9dec3549b",
+  "alignment": "Perbandingan langkah informal, pencarian pada daftar, kasus tepi, rancangan uji, perbaikan dan regresi fungsi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "7 dan 3",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "P, Q dan R",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "7 dan 15",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "2",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "1 dan 2",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "2",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "R pulih",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "calon berkurang",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "expected_meaning": "7 dan 3",
+      "independent_reason": "Lchecks7positions; binary exact floor-middle trace8,12,14.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "1 dan 3",
+      "independent_reason": "Lfirst position2; binary trace8,4,2.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 1,
+      "offset": 4,
+      "expected_meaning": "8, 12, 14, 16",
+      "independent_reason": "Unsuccessful binary search exhausts candidate interval after16.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "P dan T",
+      "independent_reason": "Set-cover enumeration:PaloneemptybugA,TcoversB/C; min2tests.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 2,
+      "offset": 4,
+      "expected_meaning": "mengisolasi",
+      "independent_reason": "Combined Ttriggers cannot identify which bug causes failure; Q/Rseparate.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "28 dan 24",
+      "independent_reason": "Count one prep12and four search costs3forS.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 3,
+      "offset": 3,
+      "expected_meaning": "4",
+      "independent_reason": "At3both21;first strict saving at4.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 3,
+      "offset": 4,
+      "expected_meaning": "lebih mahal",
+      "independent_reason": "Prep every search costs15versusL7.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "2",
+      "independent_reason": "First occurrence differs from any matching middle.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 4,
+      "offset": 3,
+      "expected_meaning": "B di kiri",
+      "independent_reason": "Retain possibility of earlier equal values.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "expected_meaning": "1 dan 2",
+      "independent_reason": "Stricti<nmisses3atn3.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "i≤n",
+      "independent_reason": "Inclusive final bound with initial1also preserves zero-length input.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 5,
+      "offset": 4,
+      "expected_meaning": "tak pernah berhenti",
+      "independent_reason": "Without update, a true guard need not become false.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "expected_meaning": "2",
+      "independent_reason": "Stop-before-count excludes sentinel and following9.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 6,
+      "offset": 2,
+      "expected_meaning": "3",
+      "independent_reason": "Count-before-check adds sentinel erroneously once.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "expected_meaning": "R pulih",
+      "independent_reason": "Compare P/Q/Routcomes per version:Qregression andRimprovement.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 7,
+      "offset": 4,
+      "expected_meaning": "tiga masukan",
+      "independent_reason": "Three tests do not quantify all possible inputs.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 8,
+      "offset": 2,
+      "expected_meaning": "6",
+      "independent_reason": "Six candidates, at least one removed per unsuccessful iteration, no additions.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "case": 8,
+      "offset": 4,
+      "expected_meaning": "target yang sah",
+      "independent_reason": "Termination guarantee does not prove safe elimination.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-9.json",
+  "editorial_findings_fixed": [
+    "Pemeriksaan ulang sesudah peringkasan opsi menemukan tiga pemetaan revisi pada materi5yang meleset dari soal, satu pada dasar6serta satu frasa yang membalik dampak pada dasar5. Semua diperbaiki sebelum ekspor/impor.",
+    "Beberapa peringkasan lainnya diperjelas agar tidak mengubah syarat hasil, makna pengawasan atau kontribusi AI.",
+    "Spasi antara angka/satuan dan label kelompok dirapikan pada naskah baru saja.",
+    "Kasus tinjauan proyek membedakan kesalahan yang diketahui sesudah uji dari status yang tersedia saat penerapan.",
+    "Satu dasar loop yang ambigu dikeluarkan setelah pembacaan ulang, diganti satu medium baru; komposisi final471baru/329dasar.",
+    "Pembahasan satu soal ragu diperluas agar menjelaskan penyebut dan batas hasil, bukan hanya persamaan.",
+    "Pilihan pecahan setara pada satu soal hasil gabungan diganti agar tidak memberi dua bentuk yang dapat dibaca bermakna sama."
+  ],
+  "source_review_limits": "329dasar kelas5terkurasi dipertahankan utuh. Pemetaan, ID/versi/isi diikat; pembacaan ulang terarah terutama keadaan program, batas, unit identitas, akses, ringkasan serta satu soal bergambar. Satu dasar ambigu dikeluarkan, bukan diubah. Tidak mengklaim audit manual baru seluruh opsi329dasar.",
+  "limits": [
+    "Delapan unit merupakan pengayaan tahunan ProjectPintar pendukung KKA pilihan FaseC, bukan mapel wajib terpisah atau kisi-kisi seleksi tertentu.",
+    "Label sulit merupakan pengayaan penalaran editorial; belum dikalibrasi pada peserta/lomba.320sulit baru memakai64konteks, lima pertanyaan per konteks.",
+    "Aturan program, biaya langkah, kapasitas, batas dan matriks hasil adalah simulasi eksplisit, bukan jaminan kinerja alat nyata.",
+    "Skor yakin tidak diperlakukan sebagai peluang terkalibrasi; kesepakatan izin serta aturan akses sesuai kasus, bukan kesimpulan hukum universal.",
+    "Kegiatan tidak meminta akun AI pribadi anak, informasi rahasia atau keputusan penting tentang orang dari prediksi model.",
+    "Pemeriksaan sumber, naskah, model, ekspor dan baca balik melengkapi kurasi; bukan jaminan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-efisiensi-dan-strategi-pengujian/gambar/daftar-terurut.png",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 3,
+      "name": "daftar-terurut.png",
+      "sha256": "b1cab8c8d4d144fffcc043401315db44a2f8ce5ee00c171757bd92c386ea5cd2"
+    }
+  ]
+}

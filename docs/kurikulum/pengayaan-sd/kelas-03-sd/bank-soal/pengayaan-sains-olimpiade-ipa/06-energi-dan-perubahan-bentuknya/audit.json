@@ -1,0 +1,93 @@
+{
+  "kelas": "sd_3",
+  "mapel": "pengayaan-sains-olimpiade-ipa",
+  "materi": "Energi dan perubahan bentuknya",
+  "semester": 2,
+  "jumlah_soal": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "checksum_csv": "85288371a020b3b1449ebfdadf5f5d02f2598158584ee685e0657f8c14a40c30",
+  "opsi": "empat opsi berbeda; tepat satu kunci per butir",
+  "sebaran_kunci": {
+    "D": 25,
+    "B": 25,
+    "C": 25,
+    "A": 25
+  },
+  "gambar": {
+    "jumlah_aset_png": 1,
+    "butir": [
+      18,
+      80
+    ],
+    "sumber": "Satu diagram alur SVG baru dirender menjadi PNG; pemeriksaan visual dicatat setelah benar-benar dilakukan."
+  },
+  "review_status": "Kurasi penulis selesai; menunggu tinjauan silang pengelola utama.",
+  "sha256_csv": "85288371a020b3b1449ebfdadf5f5d02f2598158584ee685e0657f8c14a40c30",
+  "manual_review": {
+    "rounds": [
+      {
+        "round": 1,
+        "scope": "100 set stimulus, seluruh 400 opsi, kunci dan pembahasan dibaca dari CSV dalam bagian 1–25/26–50/51–70/71–85/86–100.",
+        "changes": "Pengecoh mudah/sedang yang tidak relevan diganti salah konsep energi. 23 menjadi pengamatan getaran. 73 menelusuri panas dua pipa. 79 membedakan jumlah bagian serta suhu. 84 pasangan bukti pengaruh cahaya versus kebutuhan hangat. 85 optimasi enam video. 95 catatan empat menit tidak lengkap. 98 jaminan dua urutan siang."
+      },
+      {
+        "round": 2,
+        "scope": "100 stimulus, kunci dan pembahasan dibaca ulang dalam empat bagian 1–25/26–50/51–75/76–100.",
+        "changes": "Pembahasan 3/4/8 disesuaikan pengecoh akhir; 62 memperjelas intensitas/lama. 100 diubah menjadi optimasi tiga rencana layak dan satu tidak layak, bukan hanya satu jawaban lolos batas. Satuan dan spasi diperbaiki."
+      },
+      {
+        "round": 3,
+        "scope": "100 stimulus dan 400 opsi beserta kunci dibaca kembali dalam bagian 1–30/31–60/61–80/81–100; bahasan revisi terkait dibaca, PNG dibuka ulang, 36/73 revisi terakhir dibaca penuh.",
+        "changes": "36 rujukan sumber motor mengganti lampu yang tidak disebut cerita. 73 pengecoh menjadi rencana pembagian panas yang dekat. 37 model terbatas dijalankan ulang. Putaran ini tidak mengklaim membaca seluruh 100 pembahasan untuk ketiga kalinya."
+      }
+    ],
+    "limitation": "Tidak mengklaim tiga pembacaan penuh seluruh pembahasan, kesempurnaan, sulit empiris, atau kesesuaian silabus OSN yang belum terbaca."
+  },
+  "model": {
+    "checks": 37,
+    "questions": 37,
+    "manual_only_hard": [
+      68,
+      84,
+      94
+    ],
+    "file": "model-hasil.json"
+  },
+  "sha256_images": {
+    "06-alur-energi.png": "7623cbff26314e8dd6ceb3ac44a70ce91b9f7cb6f4e7facc9f8e9fd7e516c292"
+  },
+  "images_manifest": [
+    {
+      "file": "gambar/06-alur-energi.png",
+      "sha256": "7623cbff26314e8dd6ceb3ac44a70ce91b9f7cb6f4e7facc9f8e9fd7e516c292",
+      "bytes": 54493,
+      "dimensions": [
+        1200,
+        740
+      ],
+      "butir": [
+        18,
+        80
+      ]
+    }
+  ],
+  "cross_review_followup": {
+    "reviewer": "g3_arts",
+    "initial_sha": "fb10f588f97fd2eebdb470818f92c13ab360acea5d39b3e5faf5d38d4b52faef",
+    "scope": "100 set lengkap/400 opsi, PNG, 37 model terbatas; sumber EIA dibuka ulang oleh reviewer",
+    "findings": "63 menyerupai IPA05#63, 71 menyerupai IPA05#86, 99 dekat77, 65/87 satu neraca terlalu langsung, 74 dekat bobot81.",
+    "response": "Lima set63/65/71/74/99 diganti substantif dan dibaca ulang penuh dari CSV. Model terkait diperbarui dan seluruh37 dijalankan ulang.",
+    "changed_questions": [
+      63,
+      65,
+      71,
+      74,
+      99
+    ],
+    "status": "menunggu pembacaan ulang terbatas reviewer"
+  }
+}

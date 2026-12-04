@@ -1,0 +1,2380 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Perbandingan pita merah dan biru adalah 2 : 5. Jika pita merah 6 cm, berapa panjang pita biru?",
+    "answer": "15 cm",
+    "wrong": [
+      "13 cm",
+      "14 cm",
+      "16 cm"
+    ],
+    "explanation": "Satu bagian panjangnya 6÷2=3 cm; pita biru 5×3=15 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio diketahui satu bagian",
+      "design": "rasio diketahui satu bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua rak memuat buku dengan perbandingan 2 : 5. Jumlahnya 28 buku. Berapa buku di rak pertama?",
+    "answer": "8 buku",
+    "wrong": [
+      "6 buku",
+      "7 buku",
+      "9 buku"
+    ],
+    "explanation": "Total 7 bagian. Satu bagian 4 buku, sehingga rak pertama 2×4=8 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio dari total",
+      "design": "rasio dari total",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada denah berskala 1 : 500, panjang pagar 4 cm. Berapa panjang pagar sebenarnya dalam meter?",
+    "answer": "20 m",
+    "wrong": [
+      "18 m",
+      "19 m",
+      "21 m"
+    ],
+    "explanation": "Panjang sebenarnya 4×500 cm, lalu dibagi 100 untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "skala panjang",
+      "design": "skala panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "3 buku sejenis berharga Rp12000. Berapa harga 6 buku tanpa diskon?",
+    "answer": "24000 rupiah",
+    "wrong": [
+      "16000 rupiah",
+      "20000 rupiah",
+      "28000 rupiah"
+    ],
+    "explanation": "Harga satu buku Rp4000. Banyak buku dikalikan harga satuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "harga senilai",
+      "design": "harga senilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sepeda menempuh 24 km dalam 2 jam dengan laju tetap. Berapa lajunya?",
+    "answer": "12 km/jam",
+    "wrong": [
+      "10 km/jam",
+      "11 km/jam",
+      "13 km/jam"
+    ],
+    "explanation": "Laju = jarak ÷ waktu = 24 ÷ 2 = 12 km/jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju satuan",
+      "design": "laju satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk 2 gelas sari buah diperlukan 4 sendok sirup. Dengan resep sama, berapa sendok untuk 5 gelas?",
+    "answer": "10 sendok",
+    "wrong": [
+      "8 sendok",
+      "9 sendok",
+      "11 sendok"
+    ],
+    "explanation": "Setiap gelas memakai dua sendok sirup, sehingga banyak gelas dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "resep sederhana",
+      "design": "resep sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perbandingan pita merah dan biru adalah 3 : 6. Jika pita merah 12 cm, berapa panjang pita biru?",
+    "answer": "24 cm",
+    "wrong": [
+      "22 cm",
+      "23 cm",
+      "25 cm"
+    ],
+    "explanation": "Satu bagian panjangnya 12÷3=4 cm; pita biru 6×4=24 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio diketahui satu bagian",
+      "design": "rasio diketahui satu bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua rak memuat buku dengan perbandingan 3 : 6. Jumlahnya 36 buku. Berapa buku di rak pertama?",
+    "answer": "12 buku",
+    "wrong": [
+      "10 buku",
+      "11 buku",
+      "13 buku"
+    ],
+    "explanation": "Total 9 bagian. Satu bagian 4 buku, sehingga rak pertama 3×4=12 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio dari total",
+      "design": "rasio dari total",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada denah berskala 1 : 600, panjang pagar 4 cm. Berapa panjang pagar sebenarnya dalam meter?",
+    "answer": "24 m",
+    "wrong": [
+      "22 m",
+      "23 m",
+      "25 m"
+    ],
+    "explanation": "Panjang sebenarnya 4×600 cm, lalu dibagi 100 untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "skala panjang",
+      "design": "skala panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "4 buku sejenis berharga Rp16000. Berapa harga 7 buku tanpa diskon?",
+    "answer": "28000 rupiah",
+    "wrong": [
+      "20000 rupiah",
+      "24000 rupiah",
+      "32000 rupiah"
+    ],
+    "explanation": "Harga satu buku Rp4000. Banyak buku dikalikan harga satuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "harga senilai",
+      "design": "harga senilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sepeda menempuh 36 km dalam 3 jam dengan laju tetap. Berapa lajunya?",
+    "answer": "12 km/jam",
+    "wrong": [
+      "10 km/jam",
+      "11 km/jam",
+      "13 km/jam"
+    ],
+    "explanation": "Laju = jarak ÷ waktu = 36 ÷ 3 = 12 km/jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju satuan",
+      "design": "laju satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk 3 gelas sari buah diperlukan 6 sendok sirup. Dengan resep sama, berapa sendok untuk 6 gelas?",
+    "answer": "12 sendok",
+    "wrong": [
+      "10 sendok",
+      "11 sendok",
+      "13 sendok"
+    ],
+    "explanation": "Setiap gelas memakai dua sendok sirup, sehingga banyak gelas dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "resep sederhana",
+      "design": "resep sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perbandingan pita merah dan biru adalah 4 : 7. Jika pita merah 20 cm, berapa panjang pita biru?",
+    "answer": "35 cm",
+    "wrong": [
+      "33 cm",
+      "34 cm",
+      "36 cm"
+    ],
+    "explanation": "Satu bagian panjangnya 20÷4=5 cm; pita biru 7×5=35 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio diketahui satu bagian",
+      "design": "rasio diketahui satu bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua rak memuat buku dengan perbandingan 4 : 7. Jumlahnya 44 buku. Berapa buku di rak pertama?",
+    "answer": "16 buku",
+    "wrong": [
+      "14 buku",
+      "15 buku",
+      "17 buku"
+    ],
+    "explanation": "Total 11 bagian. Satu bagian 4 buku, sehingga rak pertama 4×4=16 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio dari total",
+      "design": "rasio dari total",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada denah berskala 1 : 700, panjang pagar 4 cm. Berapa panjang pagar sebenarnya dalam meter?",
+    "answer": "28 m",
+    "wrong": [
+      "26 m",
+      "27 m",
+      "29 m"
+    ],
+    "explanation": "Panjang sebenarnya 4×700 cm, lalu dibagi 100 untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "skala panjang",
+      "design": "skala panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "5 buku sejenis berharga Rp20000. Berapa harga 8 buku tanpa diskon?",
+    "answer": "32000 rupiah",
+    "wrong": [
+      "24000 rupiah",
+      "28000 rupiah",
+      "36000 rupiah"
+    ],
+    "explanation": "Harga satu buku Rp4000. Banyak buku dikalikan harga satuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "harga senilai",
+      "design": "harga senilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sepeda menempuh 48 km dalam 4 jam dengan laju tetap. Berapa lajunya?",
+    "answer": "12 km/jam",
+    "wrong": [
+      "10 km/jam",
+      "11 km/jam",
+      "13 km/jam"
+    ],
+    "explanation": "Laju = jarak ÷ waktu = 48 ÷ 4 = 12 km/jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju satuan",
+      "design": "laju satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk 4 gelas sari buah diperlukan 8 sendok sirup. Dengan resep sama, berapa sendok untuk 7 gelas?",
+    "answer": "14 sendok",
+    "wrong": [
+      "12 sendok",
+      "13 sendok",
+      "15 sendok"
+    ],
+    "explanation": "Setiap gelas memakai dua sendok sirup, sehingga banyak gelas dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "resep sederhana",
+      "design": "resep sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perbandingan pita merah dan biru adalah 5 : 8. Jika pita merah 30 cm, berapa panjang pita biru?",
+    "answer": "48 cm",
+    "wrong": [
+      "46 cm",
+      "47 cm",
+      "49 cm"
+    ],
+    "explanation": "Satu bagian panjangnya 30÷5=6 cm; pita biru 8×6=48 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio diketahui satu bagian",
+      "design": "rasio diketahui satu bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua rak memuat buku dengan perbandingan 5 : 8. Jumlahnya 52 buku. Berapa buku di rak pertama?",
+    "answer": "20 buku",
+    "wrong": [
+      "18 buku",
+      "19 buku",
+      "21 buku"
+    ],
+    "explanation": "Total 13 bagian. Satu bagian 4 buku, sehingga rak pertama 5×4=20 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio dari total",
+      "design": "rasio dari total",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada denah berskala 1 : 800, panjang pagar 4 cm. Berapa panjang pagar sebenarnya dalam meter?",
+    "answer": "32 m",
+    "wrong": [
+      "30 m",
+      "31 m",
+      "33 m"
+    ],
+    "explanation": "Panjang sebenarnya 4×800 cm, lalu dibagi 100 untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "skala panjang",
+      "design": "skala panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "6 buku sejenis berharga Rp24000. Berapa harga 9 buku tanpa diskon?",
+    "answer": "36000 rupiah",
+    "wrong": [
+      "28000 rupiah",
+      "32000 rupiah",
+      "40000 rupiah"
+    ],
+    "explanation": "Harga satu buku Rp4000. Banyak buku dikalikan harga satuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "harga senilai",
+      "design": "harga senilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sepeda menempuh 60 km dalam 5 jam dengan laju tetap. Berapa lajunya?",
+    "answer": "12 km/jam",
+    "wrong": [
+      "10 km/jam",
+      "11 km/jam",
+      "13 km/jam"
+    ],
+    "explanation": "Laju = jarak ÷ waktu = 60 ÷ 5 = 12 km/jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju satuan",
+      "design": "laju satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk 5 gelas sari buah diperlukan 10 sendok sirup. Dengan resep sama, berapa sendok untuk 8 gelas?",
+    "answer": "16 sendok",
+    "wrong": [
+      "14 sendok",
+      "15 sendok",
+      "17 sendok"
+    ],
+    "explanation": "Setiap gelas memakai dua sendok sirup, sehingga banyak gelas dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "resep sederhana",
+      "design": "resep sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Perbandingan pita merah dan biru adalah 6 : 9. Jika pita merah 42 cm, berapa panjang pita biru?",
+    "answer": "63 cm",
+    "wrong": [
+      "61 cm",
+      "62 cm",
+      "64 cm"
+    ],
+    "explanation": "Satu bagian panjangnya 42÷6=7 cm; pita biru 9×7=63 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio diketahui satu bagian",
+      "design": "rasio diketahui satu bagian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua rak memuat buku dengan perbandingan 6 : 9. Jumlahnya 60 buku. Berapa buku di rak pertama?",
+    "answer": "24 buku",
+    "wrong": [
+      "22 buku",
+      "23 buku",
+      "25 buku"
+    ],
+    "explanation": "Total 15 bagian. Satu bagian 4 buku, sehingga rak pertama 6×4=24 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio dari total",
+      "design": "rasio dari total",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada denah berskala 1 : 900, panjang pagar 4 cm. Berapa panjang pagar sebenarnya dalam meter?",
+    "answer": "36 m",
+    "wrong": [
+      "34 m",
+      "35 m",
+      "37 m"
+    ],
+    "explanation": "Panjang sebenarnya 4×900 cm, lalu dibagi 100 untuk menjadi meter.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "skala panjang",
+      "design": "skala panjang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "7 buku sejenis berharga Rp28000. Berapa harga 10 buku tanpa diskon?",
+    "answer": "40000 rupiah",
+    "wrong": [
+      "32000 rupiah",
+      "36000 rupiah",
+      "44000 rupiah"
+    ],
+    "explanation": "Harga satu buku Rp4000. Banyak buku dikalikan harga satuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "harga senilai",
+      "design": "harga senilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sepeda menempuh 72 km dalam 6 jam dengan laju tetap. Berapa lajunya?",
+    "answer": "12 km/jam",
+    "wrong": [
+      "10 km/jam",
+      "11 km/jam",
+      "13 km/jam"
+    ],
+    "explanation": "Laju = jarak ÷ waktu = 72 ÷ 6 = 12 km/jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju satuan",
+      "design": "laju satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk 6 gelas sari buah diperlukan 12 sendok sirup. Dengan resep sama, berapa sendok untuk 9 gelas?",
+    "answer": "18 sendok",
+    "wrong": [
+      "16 sendok",
+      "17 sendok",
+      "19 sendok"
+    ],
+    "explanation": "Setiap gelas memakai dua sendok sirup, sehingga banyak gelas dikalikan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "resep sederhana",
+      "design": "resep sederhana",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3 pekerja menyelesaikan pekerjaan dalam 12 hari. Bila kemampuan setiap pekerja sama dan pekerjaan dapat dibagi merata, berapa hari yang dibutuhkan 6 pekerja?",
+    "answer": "6 hari",
+    "wrong": [
+      "4 hari",
+      "5 hari",
+      "7 hari"
+    ],
+    "explanation": "Pekerja menjadi dua kali lipat, sehingga waktu menjadi setengah: 12÷2=6 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "berbalik nilai pekerja",
+      "design": "berbalik nilai pekerja",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Campuran mengandung tepung dan gula dengan rasio 2 : 5. Jika tepung 40 g, berapa massa seluruh campuran?",
+    "answer": "140 g",
+    "wrong": [
+      "100 g",
+      "120 g",
+      "160 g"
+    ],
+    "explanation": "Satu bagian 20 g. Massa total (2+5)×20=140 g.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "campuran dua bahan",
+      "design": "campuran dua bahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1 : 20000 adalah 2 cm. Berapa jarak yang sama pada peta 1 : 5000?",
+    "answer": "8 cm",
+    "wrong": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "explanation": "Penyebut skala diperkecil empat kali, sehingga jarak pada peta menjadi empat kali lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "denah dua skala",
+      "design": "denah dua skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uang Ari dan Beni berbanding 2 : 5. Selisih uang mereka Rp21000. Berapa uang Ari?",
+    "answer": "14000 rupiah",
+    "wrong": [
+      "0 rupiah",
+      "7000 rupiah",
+      "21000 rupiah"
+    ],
+    "explanation": "Selisih 3 bagian bernilai Rp21000; satu bagian Rp7000. Uang Ari 2×7000.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio selisih",
+      "design": "rasio selisih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah mesin mencetak 24 kartu per menit. Pesanan 120 kartu harus selesai. Setelah mesin bekerja 2 menit, berapa menit lagi diperlukan pada laju yang sama?",
+    "answer": "3 menit",
+    "wrong": [
+      "1 menit",
+      "2 menit",
+      "4 menit"
+    ],
+    "explanation": "Waktu total 5 menit; yang telah berlalu 2 menit. Sisa waktunya 3 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju dan sisa waktu",
+      "design": "laju dan sisa waktu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 2 dari setiap 10 tiket berwarna hijau. Jika pola itu berlaku pada 250 tiket, berapa tiket hijau?",
+    "answer": "50 tiket",
+    "wrong": [
+      "0 tiket",
+      "25 tiket",
+      "75 tiket"
+    ],
+    "explanation": "250 terdiri atas 25 kelompok sepuluh; tiket hijau 2×25=50.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "persen sebagai proporsi",
+      "design": "persen sebagai proporsi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "4 pekerja menyelesaikan pekerjaan dalam 12 hari. Bila kemampuan setiap pekerja sama dan pekerjaan dapat dibagi merata, berapa hari yang dibutuhkan 8 pekerja?",
+    "answer": "6 hari",
+    "wrong": [
+      "4 hari",
+      "5 hari",
+      "7 hari"
+    ],
+    "explanation": "Pekerja menjadi dua kali lipat, sehingga waktu menjadi setengah: 12÷2=6 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "berbalik nilai pekerja",
+      "design": "berbalik nilai pekerja",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Campuran mengandung tepung dan gula dengan rasio 3 : 6. Jika tepung 60 g, berapa massa seluruh campuran?",
+    "answer": "180 g",
+    "wrong": [
+      "140 g",
+      "160 g",
+      "200 g"
+    ],
+    "explanation": "Satu bagian 20 g. Massa total (3+6)×20=180 g.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "campuran dua bahan",
+      "design": "campuran dua bahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1 : 20000 adalah 3 cm. Berapa jarak yang sama pada peta 1 : 5000?",
+    "answer": "12 cm",
+    "wrong": [
+      "10 cm",
+      "11 cm",
+      "13 cm"
+    ],
+    "explanation": "Penyebut skala diperkecil empat kali, sehingga jarak pada peta menjadi empat kali lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "denah dua skala",
+      "design": "denah dua skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uang Ari dan Beni berbanding 3 : 6. Selisih uang mereka Rp21000. Berapa uang Ari?",
+    "answer": "21000 rupiah",
+    "wrong": [
+      "7000 rupiah",
+      "14000 rupiah",
+      "28000 rupiah"
+    ],
+    "explanation": "Selisih 3 bagian bernilai Rp21000; satu bagian Rp7000. Uang Ari 3×7000.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio selisih",
+      "design": "rasio selisih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah mesin mencetak 24 kartu per menit. Pesanan 144 kartu harus selesai. Setelah mesin bekerja 3 menit, berapa menit lagi diperlukan pada laju yang sama?",
+    "answer": "3 menit",
+    "wrong": [
+      "1 menit",
+      "2 menit",
+      "4 menit"
+    ],
+    "explanation": "Waktu total 6 menit; yang telah berlalu 3 menit. Sisa waktunya 3 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju dan sisa waktu",
+      "design": "laju dan sisa waktu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 3 dari setiap 10 tiket berwarna hijau. Jika pola itu berlaku pada 250 tiket, berapa tiket hijau?",
+    "answer": "75 tiket",
+    "wrong": [
+      "25 tiket",
+      "50 tiket",
+      "100 tiket"
+    ],
+    "explanation": "250 terdiri atas 25 kelompok sepuluh; tiket hijau 3×25=75.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "persen sebagai proporsi",
+      "design": "persen sebagai proporsi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "5 pekerja menyelesaikan pekerjaan dalam 12 hari. Bila kemampuan setiap pekerja sama dan pekerjaan dapat dibagi merata, berapa hari yang dibutuhkan 10 pekerja?",
+    "answer": "6 hari",
+    "wrong": [
+      "4 hari",
+      "5 hari",
+      "7 hari"
+    ],
+    "explanation": "Pekerja menjadi dua kali lipat, sehingga waktu menjadi setengah: 12÷2=6 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "berbalik nilai pekerja",
+      "design": "berbalik nilai pekerja",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Campuran mengandung tepung dan gula dengan rasio 4 : 7. Jika tepung 80 g, berapa massa seluruh campuran?",
+    "answer": "220 g",
+    "wrong": [
+      "180 g",
+      "200 g",
+      "240 g"
+    ],
+    "explanation": "Satu bagian 20 g. Massa total (4+7)×20=220 g.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "campuran dua bahan",
+      "design": "campuran dua bahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1 : 20000 adalah 4 cm. Berapa jarak yang sama pada peta 1 : 5000?",
+    "answer": "16 cm",
+    "wrong": [
+      "14 cm",
+      "15 cm",
+      "17 cm"
+    ],
+    "explanation": "Penyebut skala diperkecil empat kali, sehingga jarak pada peta menjadi empat kali lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "denah dua skala",
+      "design": "denah dua skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uang Ari dan Beni berbanding 4 : 7. Selisih uang mereka Rp21000. Berapa uang Ari?",
+    "answer": "28000 rupiah",
+    "wrong": [
+      "14000 rupiah",
+      "21000 rupiah",
+      "35000 rupiah"
+    ],
+    "explanation": "Selisih 3 bagian bernilai Rp21000; satu bagian Rp7000. Uang Ari 4×7000.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio selisih",
+      "design": "rasio selisih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah mesin mencetak 24 kartu per menit. Pesanan 168 kartu harus selesai. Setelah mesin bekerja 4 menit, berapa menit lagi diperlukan pada laju yang sama?",
+    "answer": "3 menit",
+    "wrong": [
+      "1 menit",
+      "2 menit",
+      "4 menit"
+    ],
+    "explanation": "Waktu total 7 menit; yang telah berlalu 4 menit. Sisa waktunya 3 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju dan sisa waktu",
+      "design": "laju dan sisa waktu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 4 dari setiap 10 tiket berwarna hijau. Jika pola itu berlaku pada 250 tiket, berapa tiket hijau?",
+    "answer": "100 tiket",
+    "wrong": [
+      "50 tiket",
+      "75 tiket",
+      "125 tiket"
+    ],
+    "explanation": "250 terdiri atas 25 kelompok sepuluh; tiket hijau 4×25=100.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "persen sebagai proporsi",
+      "design": "persen sebagai proporsi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "6 pekerja menyelesaikan pekerjaan dalam 12 hari. Bila kemampuan setiap pekerja sama dan pekerjaan dapat dibagi merata, berapa hari yang dibutuhkan 12 pekerja?",
+    "answer": "6 hari",
+    "wrong": [
+      "4 hari",
+      "5 hari",
+      "7 hari"
+    ],
+    "explanation": "Pekerja menjadi dua kali lipat, sehingga waktu menjadi setengah: 12÷2=6 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "berbalik nilai pekerja",
+      "design": "berbalik nilai pekerja",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Campuran mengandung tepung dan gula dengan rasio 5 : 8. Jika tepung 100 g, berapa massa seluruh campuran?",
+    "answer": "260 g",
+    "wrong": [
+      "220 g",
+      "240 g",
+      "280 g"
+    ],
+    "explanation": "Satu bagian 20 g. Massa total (5+8)×20=260 g.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "campuran dua bahan",
+      "design": "campuran dua bahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1 : 20000 adalah 5 cm. Berapa jarak yang sama pada peta 1 : 5000?",
+    "answer": "20 cm",
+    "wrong": [
+      "18 cm",
+      "19 cm",
+      "21 cm"
+    ],
+    "explanation": "Penyebut skala diperkecil empat kali, sehingga jarak pada peta menjadi empat kali lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "denah dua skala",
+      "design": "denah dua skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uang Ari dan Beni berbanding 5 : 8. Selisih uang mereka Rp21000. Berapa uang Ari?",
+    "answer": "35000 rupiah",
+    "wrong": [
+      "21000 rupiah",
+      "28000 rupiah",
+      "42000 rupiah"
+    ],
+    "explanation": "Selisih 3 bagian bernilai Rp21000; satu bagian Rp7000. Uang Ari 5×7000.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio selisih",
+      "design": "rasio selisih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah mesin mencetak 24 kartu per menit. Pesanan 192 kartu harus selesai. Setelah mesin bekerja 5 menit, berapa menit lagi diperlukan pada laju yang sama?",
+    "answer": "3 menit",
+    "wrong": [
+      "1 menit",
+      "2 menit",
+      "4 menit"
+    ],
+    "explanation": "Waktu total 8 menit; yang telah berlalu 5 menit. Sisa waktunya 3 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju dan sisa waktu",
+      "design": "laju dan sisa waktu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 5 dari setiap 10 tiket berwarna hijau. Jika pola itu berlaku pada 250 tiket, berapa tiket hijau?",
+    "answer": "125 tiket",
+    "wrong": [
+      "75 tiket",
+      "100 tiket",
+      "150 tiket"
+    ],
+    "explanation": "250 terdiri atas 25 kelompok sepuluh; tiket hijau 5×25=125.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "persen sebagai proporsi",
+      "design": "persen sebagai proporsi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "7 pekerja menyelesaikan pekerjaan dalam 12 hari. Bila kemampuan setiap pekerja sama dan pekerjaan dapat dibagi merata, berapa hari yang dibutuhkan 14 pekerja?",
+    "answer": "6 hari",
+    "wrong": [
+      "4 hari",
+      "5 hari",
+      "7 hari"
+    ],
+    "explanation": "Pekerja menjadi dua kali lipat, sehingga waktu menjadi setengah: 12÷2=6 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "berbalik nilai pekerja",
+      "design": "berbalik nilai pekerja",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Campuran mengandung tepung dan gula dengan rasio 6 : 9. Jika tepung 120 g, berapa massa seluruh campuran?",
+    "answer": "300 g",
+    "wrong": [
+      "260 g",
+      "280 g",
+      "320 g"
+    ],
+    "explanation": "Satu bagian 20 g. Massa total (6+9)×20=300 g.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "campuran dua bahan",
+      "design": "campuran dua bahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jarak pada peta 1 : 20000 adalah 6 cm. Berapa jarak yang sama pada peta 1 : 5000?",
+    "answer": "24 cm",
+    "wrong": [
+      "22 cm",
+      "23 cm",
+      "25 cm"
+    ],
+    "explanation": "Penyebut skala diperkecil empat kali, sehingga jarak pada peta menjadi empat kali lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "denah dua skala",
+      "design": "denah dua skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uang Ari dan Beni berbanding 6 : 9. Selisih uang mereka Rp21000. Berapa uang Ari?",
+    "answer": "42000 rupiah",
+    "wrong": [
+      "28000 rupiah",
+      "35000 rupiah",
+      "49000 rupiah"
+    ],
+    "explanation": "Selisih 3 bagian bernilai Rp21000; satu bagian Rp7000. Uang Ari 6×7000.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio selisih",
+      "design": "rasio selisih",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah mesin mencetak 24 kartu per menit. Pesanan 216 kartu harus selesai. Setelah mesin bekerja 6 menit, berapa menit lagi diperlukan pada laju yang sama?",
+    "answer": "3 menit",
+    "wrong": [
+      "1 menit",
+      "2 menit",
+      "4 menit"
+    ],
+    "explanation": "Waktu total 9 menit; yang telah berlalu 6 menit. Sisa waktunya 3 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "laju dan sisa waktu",
+      "design": "laju dan sisa waktu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 6 dari setiap 10 tiket berwarna hijau. Jika pola itu berlaku pada 250 tiket, berapa tiket hijau?",
+    "answer": "150 tiket",
+    "wrong": [
+      "100 tiket",
+      "125 tiket",
+      "175 tiket"
+    ],
+    "explanation": "250 terdiri atas 25 kelompok sepuluh; tiket hijau 6×25=150.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "persen sebagai proporsi",
+      "design": "persen sebagai proporsi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kelereng merah dan biru mula-mula berbanding 2 : 5. Setelah masing-masing ditambah 12, perbandingannya menjadi 4 : 7. Berapa jumlah kelereng mula-mula?\n[GAMBAR: matematika-02.png]",
+    "answer": "42 kelereng",
+    "wrong": [
+      "40 kelereng",
+      "41 kelereng",
+      "43 kelereng"
+    ],
+    "explanation": "Misalkan satu bagian k. Persamaan 7(2k+12)=4(5k+12) memberi k=6. Jumlah awal (2+5)×6=42.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio setelah penambahan sama",
+      "design": "rasio setelah penambahan sama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "ratio",
+      "initial": [
+        12,
+        30
+      ],
+      "added": 12,
+      "target": "4/7",
+      "answer": 42
+    },
+    "new_images": {
+      "matematika-02.png": "/www/wwwroot/study/scripts/smp7_stage1/images/matematika-02.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "3 pekerja direncanakan menuntaskan pekerjaan dalam 12 hari. Sesudah 4 hari, jumlah pekerja menjadi 6. Dengan produktivitas sama, berapa hari total sejak mulai sampai selesai?",
+    "answer": "8 hari",
+    "wrong": [
+      "6 hari",
+      "7 hari",
+      "9 hari"
+    ],
+    "explanation": "Pekerjaan tersisa setara 24 hari-orang. Dengan 6 pekerja perlu 4 hari lagi. Total 4+4=8 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "pekerja berganti di tengah",
+      "design": "pekerja berganti di tengah",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "work",
+      "total": 36,
+      "done": 12,
+      "workers": 6,
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi digambar dengan sisi 3 cm pada denah 1 : 200. Berapa luas lahan sebenarnya?",
+    "answer": "36 m²",
+    "wrong": [
+      "34 m²",
+      "35 m²",
+      "37 m²"
+    ],
+    "explanation": "Sisi sebenarnya 6 m. Luasnya (6)²=36 m²; faktor luas adalah kuadrat faktor panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "luas pada skala",
+      "design": "luas pada skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pesepeda menempuh rute 96 km dengan laju tetap 12 km/jam dan 8 km/jam. Berapa selisih lama perjalanan mereka?",
+    "answer": "4 jam",
+    "wrong": [
+      "2 jam",
+      "3 jam",
+      "5 jam"
+    ],
+    "explanation": "Waktu pertama 96÷12=8 jam; kedua 96÷8=12 jam. Selisihnya 4 jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "selisih waktu perjalanan",
+      "design": "selisih waktu perjalanan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat paket berisi berturut-turut 3 pulpen seharga Rp18000, 4 pulpen seharga Rp28000, 5 pulpen seharga Rp40000, 6 pulpen seharga Rp54000. Jika kualitas sama dan seluruh isi dipakai, paket mana yang harga per pulpennya paling rendah?",
+    "answer": "3 pulpen seharga Rp18000",
+    "wrong": [
+      "4 pulpen seharga Rp28000",
+      "5 pulpen seharga Rp40000",
+      "6 pulpen seharga Rp54000"
+    ],
+    "explanation": "Harga per pulpen berturut-turut Rp6000, Rp7000, Rp8000, dan Rp9000. Yang paling rendah paket pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "membandingkan paket satuan",
+      "design": "membandingkan paket satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Banyak buku A : B = 2 : 2, sedangkan B : C = 4 : 5. Jika jumlah ketiganya 13 × 6 buku, berapa buku C?",
+    "answer": "30 buku",
+    "wrong": [
+      "18 buku",
+      "24 buku",
+      "36 buku"
+    ],
+    "explanation": "Samakan bagian B: A:B:C=4:4:5. Total 13 bagian, satu bagian 6 buku; C=30 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio rantai tiga kelompok",
+      "design": "rasio rantai tiga kelompok",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Keran A mengisi bak dalam 18 menit dan keran B dalam 9 menit. Keduanya mengalir tetap ke bak kosong tanpa kebocoran. Berapa menit hingga bak penuh jika dibuka bersama?",
+    "answer": "6 menit",
+    "wrong": [
+      "4 menit",
+      "5 menit",
+      "7 menit"
+    ],
+    "explanation": "Debit gabungan 1/18+1/9=1/6 bak per menit, sehingga perlu 6 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "debit dua keran",
+      "design": "debit dua keran",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Larutan mengandung sari buah : air = 2 : 3 dengan volume 20 L. Sebanyak 5 L larutan homogen dikeluarkan lalu diganti 5 L air. Berapa liter sari buah tersisa?",
+    "answer": "6 L",
+    "wrong": [
+      "4 L",
+      "5 L",
+      "7 L"
+    ],
+    "explanation": "Sari mula-mula 8 L. Lima liter yang dikeluarkan mengandung 2 L sari; sisa 6 L. Air tambahan tidak menambah sari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "bagian campuran yang dibuang",
+      "design": "bagian campuran yang dibuang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kelereng merah dan biru mula-mula berbanding 3 : 6. Setelah masing-masing ditambah 12, perbandingannya menjadi 5 : 8. Berapa jumlah kelereng mula-mula?",
+    "answer": "54 kelereng",
+    "wrong": [
+      "52 kelereng",
+      "53 kelereng",
+      "55 kelereng"
+    ],
+    "explanation": "Misalkan satu bagian k. Persamaan 8(3k+12)=5(6k+12) memberi k=6. Jumlah awal (3+6)×6=54.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio setelah penambahan sama",
+      "design": "rasio setelah penambahan sama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "ratio",
+      "initial": [
+        18,
+        36
+      ],
+      "added": 12,
+      "target": "5/8",
+      "answer": 54
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "4 pekerja direncanakan menuntaskan pekerjaan dalam 12 hari. Sesudah 4 hari, jumlah pekerja menjadi 8. Dengan produktivitas sama, berapa hari total sejak mulai sampai selesai?",
+    "answer": "8 hari",
+    "wrong": [
+      "6 hari",
+      "7 hari",
+      "9 hari"
+    ],
+    "explanation": "Pekerjaan tersisa setara 32 hari-orang. Dengan 8 pekerja perlu 4 hari lagi. Total 4+4=8 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "pekerja berganti di tengah",
+      "design": "pekerja berganti di tengah",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "work",
+      "total": 48,
+      "done": 16,
+      "workers": 8,
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi digambar dengan sisi 4 cm pada denah 1 : 200. Berapa luas lahan sebenarnya?",
+    "answer": "64 m²",
+    "wrong": [
+      "62 m²",
+      "63 m²",
+      "65 m²"
+    ],
+    "explanation": "Sisi sebenarnya 8 m. Luasnya (8)²=64 m²; faktor luas adalah kuadrat faktor panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "luas pada skala",
+      "design": "luas pada skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pesepeda menempuh rute 140 km dengan laju tetap 14 km/jam dan 10 km/jam. Berapa selisih lama perjalanan mereka?",
+    "answer": "4 jam",
+    "wrong": [
+      "2 jam",
+      "3 jam",
+      "5 jam"
+    ],
+    "explanation": "Waktu pertama 140÷14=10 jam; kedua 140÷10=14 jam. Selisihnya 4 jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "selisih waktu perjalanan",
+      "design": "selisih waktu perjalanan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat paket berisi berturut-turut 4 pulpen seharga Rp24000, 5 pulpen seharga Rp35000, 6 pulpen seharga Rp48000, 7 pulpen seharga Rp63000. Jika kualitas sama dan seluruh isi dipakai, paket mana yang harga per pulpennya paling rendah?",
+    "answer": "4 pulpen seharga Rp24000",
+    "wrong": [
+      "5 pulpen seharga Rp35000",
+      "6 pulpen seharga Rp48000",
+      "7 pulpen seharga Rp63000"
+    ],
+    "explanation": "Harga per pulpen berturut-turut Rp6000, Rp7000, Rp8000, dan Rp9000. Yang paling rendah paket pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "membandingkan paket satuan",
+      "design": "membandingkan paket satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Banyak buku A : B = 2 : 3, sedangkan B : C = 6 : 5. Jika jumlah ketiganya 15 × 6 buku, berapa buku C?",
+    "answer": "30 buku",
+    "wrong": [
+      "18 buku",
+      "24 buku",
+      "36 buku"
+    ],
+    "explanation": "Samakan bagian B: A:B:C=4:6:5. Total 15 bagian, satu bagian 6 buku; C=30 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio rantai tiga kelompok",
+      "design": "rasio rantai tiga kelompok",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Keran A mengisi bak dalam 24 menit dan keran B dalam 12 menit. Keduanya mengalir tetap ke bak kosong tanpa kebocoran. Berapa menit hingga bak penuh jika dibuka bersama?",
+    "answer": "8 menit",
+    "wrong": [
+      "6 menit",
+      "7 menit",
+      "9 menit"
+    ],
+    "explanation": "Debit gabungan 1/24+1/12=1/8 bak per menit, sehingga perlu 8 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "debit dua keran",
+      "design": "debit dua keran",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Larutan mengandung sari buah : air = 2 : 3 dengan volume 25 L. Sebanyak 5 L larutan homogen dikeluarkan lalu diganti 5 L air. Berapa liter sari buah tersisa?",
+    "answer": "8 L",
+    "wrong": [
+      "6 L",
+      "7 L",
+      "9 L"
+    ],
+    "explanation": "Sari mula-mula 10 L. Lima liter yang dikeluarkan mengandung 2 L sari; sisa 8 L. Air tambahan tidak menambah sari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "bagian campuran yang dibuang",
+      "design": "bagian campuran yang dibuang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kelereng merah dan biru mula-mula berbanding 4 : 7. Setelah masing-masing ditambah 12, perbandingannya menjadi 2 : 3. Berapa jumlah kelereng mula-mula?",
+    "answer": "66 kelereng",
+    "wrong": [
+      "64 kelereng",
+      "65 kelereng",
+      "67 kelereng"
+    ],
+    "explanation": "Misalkan satu bagian k. Persamaan 3(4k+12)=2(7k+12) memberi k=6. Jumlah awal (4+7)×6=66.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio setelah penambahan sama",
+      "design": "rasio setelah penambahan sama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "ratio",
+      "initial": [
+        24,
+        42
+      ],
+      "added": 12,
+      "target": "2/3",
+      "answer": 66
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "5 pekerja direncanakan menuntaskan pekerjaan dalam 12 hari. Sesudah 4 hari, jumlah pekerja menjadi 10. Dengan produktivitas sama, berapa hari total sejak mulai sampai selesai?",
+    "answer": "8 hari",
+    "wrong": [
+      "6 hari",
+      "7 hari",
+      "9 hari"
+    ],
+    "explanation": "Pekerjaan tersisa setara 40 hari-orang. Dengan 10 pekerja perlu 4 hari lagi. Total 4+4=8 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "pekerja berganti di tengah",
+      "design": "pekerja berganti di tengah",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "work",
+      "total": 60,
+      "done": 20,
+      "workers": 10,
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi digambar dengan sisi 5 cm pada denah 1 : 200. Berapa luas lahan sebenarnya?",
+    "answer": "100 m²",
+    "wrong": [
+      "98 m²",
+      "99 m²",
+      "101 m²"
+    ],
+    "explanation": "Sisi sebenarnya 10 m. Luasnya (10)²=100 m²; faktor luas adalah kuadrat faktor panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "luas pada skala",
+      "design": "luas pada skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pesepeda menempuh rute 192 km dengan laju tetap 16 km/jam dan 12 km/jam. Berapa selisih lama perjalanan mereka?",
+    "answer": "4 jam",
+    "wrong": [
+      "2 jam",
+      "3 jam",
+      "5 jam"
+    ],
+    "explanation": "Waktu pertama 192÷16=12 jam; kedua 192÷12=16 jam. Selisihnya 4 jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "selisih waktu perjalanan",
+      "design": "selisih waktu perjalanan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat paket berisi berturut-turut 5 pulpen seharga Rp30000, 6 pulpen seharga Rp42000, 7 pulpen seharga Rp56000, 8 pulpen seharga Rp72000. Jika kualitas sama dan seluruh isi dipakai, paket mana yang harga per pulpennya paling rendah?",
+    "answer": "5 pulpen seharga Rp30000",
+    "wrong": [
+      "6 pulpen seharga Rp42000",
+      "7 pulpen seharga Rp56000",
+      "8 pulpen seharga Rp72000"
+    ],
+    "explanation": "Harga per pulpen berturut-turut Rp6000, Rp7000, Rp8000, dan Rp9000. Yang paling rendah paket pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "membandingkan paket satuan",
+      "design": "membandingkan paket satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Banyak buku A : B = 2 : 4, sedangkan B : C = 8 : 5. Jika jumlah ketiganya 17 × 6 buku, berapa buku C?",
+    "answer": "30 buku",
+    "wrong": [
+      "18 buku",
+      "24 buku",
+      "36 buku"
+    ],
+    "explanation": "Samakan bagian B: A:B:C=4:8:5. Total 17 bagian, satu bagian 6 buku; C=30 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio rantai tiga kelompok",
+      "design": "rasio rantai tiga kelompok",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Keran A mengisi bak dalam 30 menit dan keran B dalam 15 menit. Keduanya mengalir tetap ke bak kosong tanpa kebocoran. Berapa menit hingga bak penuh jika dibuka bersama?",
+    "answer": "10 menit",
+    "wrong": [
+      "8 menit",
+      "9 menit",
+      "11 menit"
+    ],
+    "explanation": "Debit gabungan 1/30+1/15=1/10 bak per menit, sehingga perlu 10 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "debit dua keran",
+      "design": "debit dua keran",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Larutan mengandung sari buah : air = 2 : 3 dengan volume 30 L. Sebanyak 5 L larutan homogen dikeluarkan lalu diganti 5 L air. Berapa liter sari buah tersisa?",
+    "answer": "10 L",
+    "wrong": [
+      "8 L",
+      "9 L",
+      "11 L"
+    ],
+    "explanation": "Sari mula-mula 12 L. Lima liter yang dikeluarkan mengandung 2 L sari; sisa 10 L. Air tambahan tidak menambah sari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "bagian campuran yang dibuang",
+      "design": "bagian campuran yang dibuang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kelereng merah dan biru mula-mula berbanding 5 : 8. Setelah masing-masing ditambah 12, perbandingannya menjadi 7 : 10. Berapa jumlah kelereng mula-mula?",
+    "answer": "78 kelereng",
+    "wrong": [
+      "76 kelereng",
+      "77 kelereng",
+      "79 kelereng"
+    ],
+    "explanation": "Misalkan satu bagian k. Persamaan 10(5k+12)=7(8k+12) memberi k=6. Jumlah awal (5+8)×6=78.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio setelah penambahan sama",
+      "design": "rasio setelah penambahan sama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "ratio",
+      "initial": [
+        30,
+        48
+      ],
+      "added": 12,
+      "target": "7/10",
+      "answer": 78
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "6 pekerja direncanakan menuntaskan pekerjaan dalam 12 hari. Sesudah 4 hari, jumlah pekerja menjadi 12. Dengan produktivitas sama, berapa hari total sejak mulai sampai selesai?",
+    "answer": "8 hari",
+    "wrong": [
+      "6 hari",
+      "7 hari",
+      "9 hari"
+    ],
+    "explanation": "Pekerjaan tersisa setara 48 hari-orang. Dengan 12 pekerja perlu 4 hari lagi. Total 4+4=8 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "pekerja berganti di tengah",
+      "design": "pekerja berganti di tengah",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "work",
+      "total": 72,
+      "done": 24,
+      "workers": 12,
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi digambar dengan sisi 6 cm pada denah 1 : 200. Berapa luas lahan sebenarnya?",
+    "answer": "144 m²",
+    "wrong": [
+      "142 m²",
+      "143 m²",
+      "145 m²"
+    ],
+    "explanation": "Sisi sebenarnya 12 m. Luasnya (12)²=144 m²; faktor luas adalah kuadrat faktor panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "luas pada skala",
+      "design": "luas pada skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pesepeda menempuh rute 252 km dengan laju tetap 18 km/jam dan 14 km/jam. Berapa selisih lama perjalanan mereka?",
+    "answer": "4 jam",
+    "wrong": [
+      "2 jam",
+      "3 jam",
+      "5 jam"
+    ],
+    "explanation": "Waktu pertama 252÷18=14 jam; kedua 252÷14=18 jam. Selisihnya 4 jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "selisih waktu perjalanan",
+      "design": "selisih waktu perjalanan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat paket berisi berturut-turut 6 pulpen seharga Rp36000, 7 pulpen seharga Rp49000, 8 pulpen seharga Rp64000, 9 pulpen seharga Rp81000. Jika kualitas sama dan seluruh isi dipakai, paket mana yang harga per pulpennya paling rendah?",
+    "answer": "6 pulpen seharga Rp36000",
+    "wrong": [
+      "7 pulpen seharga Rp49000",
+      "8 pulpen seharga Rp64000",
+      "9 pulpen seharga Rp81000"
+    ],
+    "explanation": "Harga per pulpen berturut-turut Rp6000, Rp7000, Rp8000, dan Rp9000. Yang paling rendah paket pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "membandingkan paket satuan",
+      "design": "membandingkan paket satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Banyak buku A : B = 2 : 5, sedangkan B : C = 10 : 5. Jika jumlah ketiganya 19 × 6 buku, berapa buku C?",
+    "answer": "30 buku",
+    "wrong": [
+      "18 buku",
+      "24 buku",
+      "36 buku"
+    ],
+    "explanation": "Samakan bagian B: A:B:C=4:10:5. Total 19 bagian, satu bagian 6 buku; C=30 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio rantai tiga kelompok",
+      "design": "rasio rantai tiga kelompok",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Keran A mengisi bak dalam 36 menit dan keran B dalam 18 menit. Keduanya mengalir tetap ke bak kosong tanpa kebocoran. Berapa menit hingga bak penuh jika dibuka bersama?",
+    "answer": "12 menit",
+    "wrong": [
+      "10 menit",
+      "11 menit",
+      "13 menit"
+    ],
+    "explanation": "Debit gabungan 1/36+1/18=1/12 bak per menit, sehingga perlu 12 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "debit dua keran",
+      "design": "debit dua keran",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Larutan mengandung sari buah : air = 2 : 3 dengan volume 35 L. Sebanyak 5 L larutan homogen dikeluarkan lalu diganti 5 L air. Berapa liter sari buah tersisa?",
+    "answer": "12 L",
+    "wrong": [
+      "10 L",
+      "11 L",
+      "13 L"
+    ],
+    "explanation": "Sari mula-mula 14 L. Lima liter yang dikeluarkan mengandung 2 L sari; sisa 12 L. Air tambahan tidak menambah sari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "bagian campuran yang dibuang",
+      "design": "bagian campuran yang dibuang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jumlah kelereng merah dan biru mula-mula berbanding 6 : 9. Setelah masing-masing ditambah 12, perbandingannya menjadi 8 : 11. Berapa jumlah kelereng mula-mula?",
+    "answer": "90 kelereng",
+    "wrong": [
+      "88 kelereng",
+      "89 kelereng",
+      "91 kelereng"
+    ],
+    "explanation": "Misalkan satu bagian k. Persamaan 11(6k+12)=8(9k+12) memberi k=6. Jumlah awal (6+9)×6=90.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio setelah penambahan sama",
+      "design": "rasio setelah penambahan sama",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "ratio",
+      "initial": [
+        36,
+        54
+      ],
+      "added": 12,
+      "target": "8/11",
+      "answer": 90
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "7 pekerja direncanakan menuntaskan pekerjaan dalam 12 hari. Sesudah 4 hari, jumlah pekerja menjadi 14. Dengan produktivitas sama, berapa hari total sejak mulai sampai selesai?",
+    "answer": "8 hari",
+    "wrong": [
+      "6 hari",
+      "7 hari",
+      "9 hari"
+    ],
+    "explanation": "Pekerjaan tersisa setara 56 hari-orang. Dengan 14 pekerja perlu 4 hari lagi. Total 4+4=8 hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "pekerja berganti di tengah",
+      "design": "pekerja berganti di tengah",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "work",
+      "total": 84,
+      "done": 28,
+      "workers": 14,
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lahan persegi digambar dengan sisi 7 cm pada denah 1 : 200. Berapa luas lahan sebenarnya?",
+    "answer": "196 m²",
+    "wrong": [
+      "194 m²",
+      "195 m²",
+      "197 m²"
+    ],
+    "explanation": "Sisi sebenarnya 14 m. Luasnya (14)²=196 m²; faktor luas adalah kuadrat faktor panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "luas pada skala",
+      "design": "luas pada skala",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua pesepeda menempuh rute 320 km dengan laju tetap 20 km/jam dan 16 km/jam. Berapa selisih lama perjalanan mereka?",
+    "answer": "4 jam",
+    "wrong": [
+      "2 jam",
+      "3 jam",
+      "5 jam"
+    ],
+    "explanation": "Waktu pertama 320÷20=16 jam; kedua 320÷16=20 jam. Selisihnya 4 jam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "selisih waktu perjalanan",
+      "design": "selisih waktu perjalanan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat paket berisi berturut-turut 7 pulpen seharga Rp42000, 8 pulpen seharga Rp56000, 9 pulpen seharga Rp72000, 10 pulpen seharga Rp90000. Jika kualitas sama dan seluruh isi dipakai, paket mana yang harga per pulpennya paling rendah?",
+    "answer": "7 pulpen seharga Rp42000",
+    "wrong": [
+      "8 pulpen seharga Rp56000",
+      "9 pulpen seharga Rp72000",
+      "10 pulpen seharga Rp90000"
+    ],
+    "explanation": "Harga per pulpen berturut-turut Rp6000, Rp7000, Rp8000, dan Rp9000. Yang paling rendah paket pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "membandingkan paket satuan",
+      "design": "membandingkan paket satuan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Banyak buku A : B = 2 : 6, sedangkan B : C = 12 : 5. Jika jumlah ketiganya 21 × 6 buku, berapa buku C?",
+    "answer": "30 buku",
+    "wrong": [
+      "18 buku",
+      "24 buku",
+      "36 buku"
+    ],
+    "explanation": "Samakan bagian B: A:B:C=4:12:5. Total 21 bagian, satu bagian 6 buku; C=30 buku.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "rasio rantai tiga kelompok",
+      "design": "rasio rantai tiga kelompok",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Keran A mengisi bak dalam 42 menit dan keran B dalam 21 menit. Keduanya mengalir tetap ke bak kosong tanpa kebocoran. Berapa menit hingga bak penuh jika dibuka bersama?",
+    "answer": "14 menit",
+    "wrong": [
+      "12 menit",
+      "13 menit",
+      "15 menit"
+    ],
+    "explanation": "Debit gabungan 1/42+1/21=1/14 bak per menit, sehingga perlu 14 menit.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "debit dua keran",
+      "design": "debit dua keran",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Larutan mengandung sari buah : air = 2 : 3 dengan volume 40 L. Sebanyak 5 L larutan homogen dikeluarkan lalu diganti 5 L air. Berapa liter sari buah tersisa?",
+    "answer": "14 L",
+    "wrong": [
+      "12 L",
+      "13 L",
+      "15 L"
+    ],
+    "explanation": "Sari mula-mula 16 L. Lima liter yang dikeluarkan mengandung 2 L sari; sisa 14 L. Air tambahan tidak menambah sari.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 2,
+      "skill": "bagian campuran yang dibuang",
+      "design": "bagian campuran yang dibuang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  }
+]

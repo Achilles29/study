@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWho offers to draw?",
+    "answer": "Nita.",
+    "wrong": [
+      "Omar.",
+      "Pia.",
+      "The teacher."
+    ],
+    "explanation": "Nita menawarkan menggambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 2,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWho will write captions?",
+    "answer": "Omar.",
+    "wrong": [
+      "Nita.",
+      "Pia.",
+      "A visitor."
+    ],
+    "explanation": "Omar bertugas menulis keterangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 3,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWhat has not been chosen?",
+    "answer": "The title.",
+    "wrong": [
+      "The caption writer.",
+      "The picture artist.",
+      "The spelling checker."
+    ],
+    "explanation": "Judul masih belum ditentukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 4,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWhen can Pia check spelling?",
+    "answer": "After the captions are ready.",
+    "wrong": [
+      "Before any words are written.",
+      "Only before the group exists.",
+      "After the poster is lost."
+    ],
+    "explanation": "Pemeriksaan bergantung pada kesiapan teks.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 5,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWhat does “I'll” mean?",
+    "answer": "I will.",
+    "wrong": [
+      "I did.",
+      "I was.",
+      "I have no plan."
+    ],
+    "explanation": "I'll merupakan bentuk singkat I will.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 6,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWhich question helps the group choose what is missing?",
+    "answer": "“What title shall we use?”",
+    "wrong": [
+      "“Who offered to draw?”",
+      "“What does spelling mean?”",
+      "“Where did every visitor go?”"
+    ],
+    "explanation": "Pertanyaan harus menangani judul yang belum dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 7,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWhich plan keeps both roles and order?\n[GAMBAR: poster-plan.png]",
+    "answer": "Nita draws, Omar writes, Pia checks the written captions.",
+    "wrong": [
+      "Pia checks blank paper, then Omar decides never to write.",
+      "Omar draws while Nita checks every visitor.",
+      "Nita writes every caption and Pia chooses an unstated title."
+    ],
+    "explanation": "Pembagian tugas serta ketergantungan pemeriksaan harus sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 8,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    },
+    "new_images": {
+      "poster-plan.png": "/www/wwwroot/study/scripts/sd5_stage2/images/poster-plan.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nIs “The poster is ready to show” already supported?",
+    "answer": "No, the dialogue gives plans and an undecided title.",
+    "wrong": [
+      "Yes, offers prove completed work.",
+      "Yes, checking has already finished.",
+      "No, nobody has offered to help."
+    ],
+    "explanation": "Penawaran dan rencana tidak menunjukkan hasil sudah selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 9,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWhich reply best confirms Omar's responsibility?",
+    "answer": "“So you'll write the captions, Omar?”",
+    "wrong": [
+      "“You have refused every job, Omar.”",
+      "“Pia will draw, won't she?”",
+      "“Nita has already written every caption.”"
+    ],
+    "explanation": "Pertanyaan konfirmasi mengulang peran Omar secara tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 10,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A group is planning a poster. Nita says, “I can draw the pictures.” Omar says, “I'll write the captions.” Pia says, “I can check spelling after the captions are ready.” They have not chosen a title yet.\n\nWhich detail would be useful next but is not yet given?",
+    "answer": "When the poster must be finished.",
+    "wrong": [
+      "Who will draw.",
+      "Who offered to check spelling.",
+      "Whether a title is chosen."
+    ],
+    "explanation": "Tenggat diperlukan untuk penjadwalan, tetapi belum disebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 11,
+      "case": 1,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWhat does Raka ask to borrow?",
+    "answer": "A ruler.",
+    "wrong": [
+      "A camera.",
+      "A bicycle.",
+      "A drum."
+    ],
+    "explanation": "Raka meminta meminjam ruler, yaitu penggaris, dengan ungkapan yang sopan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 13,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWho lends the item?",
+    "answer": "Sari.",
+    "wrong": [
+      "Raka's teacher.",
+      "A visitor.",
+      "Omar."
+    ],
+    "explanation": "Sari memberi jawaban persetujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 14,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWhich phrase expresses thanks?",
+    "answer": "“Thank you.”",
+    "wrong": [
+      "“Give it back.”",
+      "“After art.”",
+      "“A ruler.”"
+    ],
+    "explanation": "Thank you merupakan ungkapan terima kasih.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 15,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWhen does Sari ask for it back?",
+    "answer": "After art.",
+    "wrong": [
+      "Next year.",
+      "Before Raka borrows it.",
+      "At midnight only."
+    ],
+    "explanation": "Syarat pengembalian ialah setelah pelajaran seni.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 16,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWhat does “it” refer to?",
+    "answer": "The ruler.",
+    "wrong": [
+      "The classroom.",
+      "The art teacher.",
+      "The request."
+    ],
+    "explanation": "It menggantikan benda pinjaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 17,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWhich form makes the request polite?",
+    "answer": "“Could you lend me a ruler, please?”",
+    "wrong": [
+      "“Give me yours now!”",
+      "“Your ruler is mine forever.”",
+      "“You must leave the room.”"
+    ],
+    "explanation": "Could dan please membentuk permintaan sopan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 18,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWhich action keeps Raka's stated promise?",
+    "answer": "Return the ruler after art and before leaving the classroom.",
+    "wrong": [
+      "Take the ruler home without asking.",
+      "Return it before borrowing it.",
+      "Keep it until the following year."
+    ],
+    "explanation": "Dua batas waktu dari percakapan dapat dipenuhi bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 19,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWhich reply would contradict Sari's loan condition?",
+    "answer": "“I will keep it forever.”",
+    "wrong": [
+      "“I'll give it back after art.”",
+      "“Thank you for lending it.”",
+      "“I'll return it before we leave.”"
+    ],
+    "explanation": "Meminjam tidak berarti memiliki selamanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 20,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nDoes this dialogue say Sari gave away the ruler permanently?",
+    "answer": "No, she asked for it back.",
+    "wrong": [
+      "Yes, every loan is a gift.",
+      "Yes, Raka thanked her.",
+      "No, she refused all help."
+    ],
+    "explanation": "Kewajiban mengembalikan membedakan pinjaman dari hadiah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 21,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Raka asks, “Could you lend me a ruler, please?” Sari replies, “Yes. Please give it back after art.” Raka says, “Thank you. I'll return it before we leave the classroom.”\n\nWhich short report is accurate?",
+    "answer": "Sari lends a ruler, and Raka promises to return it.",
+    "wrong": [
+      "Raka sells Sari a camera.",
+      "Sari refuses to lend anything.",
+      "Raka has already taken the ruler home forever."
+    ],
+    "explanation": "Laporan perlu mempertahankan benda, pelaku, dan sifat pinjaman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 22,
+      "case": 2,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhich day can Lani attend?",
+    "answer": "Monday.",
+    "wrong": [
+      "Tuesday.",
+      "Neither day.",
+      "Only Friday."
+    ],
+    "explanation": "Lani secara eksplisit bebas Senin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 24,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhich days can Bimo attend?",
+    "answer": "Both Monday and Tuesday.",
+    "wrong": [
+      "Only Monday.",
+      "Only Tuesday.",
+      "Neither day."
+    ],
+    "explanation": "Either day is fine berarti kedua pilihan memungkinkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 25,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhich day does Cika confirm?",
+    "answer": "Monday.",
+    "wrong": [
+      "Sunday.",
+      "Friday.",
+      "Saturday."
+    ],
+    "explanation": "Cika mengonfirmasi Senin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 26,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhat does “too” show in Cika's reply?",
+    "answer": "She also agrees with Monday.",
+    "wrong": [
+      "She rejects Monday.",
+      "She changes Monday to Friday.",
+      "She asks for two weeks."
+    ],
+    "explanation": "Too menambahkan persetujuan yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 27,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhich day suits all three based on their replies?",
+    "answer": "Monday.",
+    "wrong": [
+      "Tuesday.",
+      "Wednesday.",
+      "Sunday."
+    ],
+    "explanation": "Irisan ketersediaan ketiganya ialah Senin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 28,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhich question asks about availability?",
+    "answer": "“Are you free on Monday?”",
+    "wrong": [
+      "“What colour is Monday?”",
+      "“How tall is your pen?”",
+      "“Whose lunch is red?”"
+    ],
+    "explanation": "Free dalam konteks jadwal berarti tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 29,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhich summary preserves Bimo's flexibility?",
+    "answer": "All three can meet Monday; Bimo can also do Tuesday.",
+    "wrong": [
+      "All three can only do Tuesday.",
+      "Bimo cannot attend either day.",
+      "Cika has confirmed both days explicitly."
+    ],
+    "explanation": "Kesimpulan hari bersama tidak menghapus pilihan tambahan Bimo.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 30,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhy would choosing Tuesday exclude a stated member?",
+    "answer": "Lani says she is not free then.",
+    "wrong": [
+      "Bimo rejects Tuesday.",
+      "Cika says no to Monday.",
+      "Everyone rejects Tuesday."
+    ],
+    "explanation": "Benturan yang pasti dinyatakan berasal dari Lani.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 31,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nCan we conclude Cika is unavailable on Tuesday?",
+    "answer": "No, she only confirms Monday.",
+    "wrong": [
+      "Yes, confirming one day always rejects every other.",
+      "Yes, Bimo says so.",
+      "No, she has confirmed Sunday."
+    ],
+    "explanation": "Konfirmasi satu hari bukan pernyataan penolakan hari lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 32,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The group can meet on Monday or Tuesday. Lani says, “I am free on Monday, but not Tuesday.” Bimo says, “Either day is fine for me.” Cika says, “Monday works for me too.”\n\nWhich message accurately confirms the shared option?",
+    "answer": "“Monday suits all three of us. Shall we meet then?”",
+    "wrong": [
+      "“Tuesday suits everyone, including Lani.”",
+      "“No day is possible because Bimo has two options.”",
+      "“Cika refused Monday, so let's cancel.”"
+    ],
+    "explanation": "Pesan memakai hari yang didukung seluruh balasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 33,
+      "case": 3,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWhat problem does Bayu report?",
+    "answer": "The roof keeps falling.",
+    "wrong": [
+      "The paint is missing.",
+      "The train is late.",
+      "The camera is lost."
+    ],
+    "explanation": "Masalah yang dilaporkan ialah atap roboh berulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 35,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWhat does Eka suggest checking?",
+    "answer": "Whether the base is level.",
+    "wrong": [
+      "The lunch price.",
+      "The bus number.",
+      "Every pupil's age."
+    ],
+    "explanation": "Pemeriksaan menyasar dasar model.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 36,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWho offers to hold the model?",
+    "answer": "Fani.",
+    "wrong": [
+      "Bayu's uncle.",
+      "A teacher.",
+      "A visitor."
+    ],
+    "explanation": "Fani menawarkan memegang model.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 37,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWhat should happen before adding more pieces?",
+    "answer": "Check the base.",
+    "wrong": [
+      "Hide the model.",
+      "Call it finished.",
+      "Remove every label."
+    ],
+    "explanation": "Before menetapkan urutan pemeriksaan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 38,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWhich phrase introduces a suggestion?",
+    "answer": "“Let's check.”",
+    "wrong": [
+      "“The roof.”",
+      "“While you.”",
+      "“More pieces.”"
+    ],
+    "explanation": "Let's mengajak melakukan tindakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 39,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWhat does “while” show here?",
+    "answer": "Holding and checking happen together.",
+    "wrong": [
+      "Holding must wait a year.",
+      "Checking happens before the model exists.",
+      "The task is cancelled."
+    ],
+    "explanation": "Dua peran dilakukan pada waktu yang bersamaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 40,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWhich response combines help with the proposed check?",
+    "answer": "Hold the model steady while the base is checked.",
+    "wrong": [
+      "Add pieces immediately without checking.",
+      "Claim the roof is fixed without trying anything.",
+      "Change the subject to lunch."
+    ],
+    "explanation": "Tindakan sesuai tawaran Fani dan usul Eka.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 41,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nDoes Eka's suggestion prove the base is uneven?",
+    "answer": "No, it proposes checking a possible cause.",
+    "wrong": [
+      "Yes, every suggestion proves its cause.",
+      "Yes, Fani has measured it.",
+      "No, the roof never falls."
+    ],
+    "explanation": "Hipotesis yang diperiksa belum merupakan hasil pengukuran.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 42,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWhich report avoids claiming success too soon?",
+    "answer": "They plan to check the base while Fani holds the model.",
+    "wrong": [
+      "They have definitely fixed the roof permanently.",
+      "Every model in the class has an uneven base.",
+      "Bayu has finished building a real house."
+    ],
+    "explanation": "Percakapan baru memuat rencana perbaikan, bukan hasil akhirnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 43,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "During a model-building task, Bayu says, “The roof keeps falling.” Eka replies, “Let's check whether the base is level before adding more pieces.” Fani says, “I'll hold the model while you check.”\n\nWhich question would be useful after the check?",
+    "answer": "“Is the base level, and does the roof stay on now?”",
+    "wrong": [
+      "“How many trains are in the town?”",
+      "“What is everyone's favourite cake?”",
+      "“Can we ignore the model forever?”"
+    ],
+    "explanation": "Pertanyaan menindaklanjuti dugaan penyebab dan hasil tindakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 44,
+      "case": 4,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nWhat does Mira want the large table for?",
+    "answer": "A map.",
+    "wrong": [
+      "Cooking.",
+      "A train engine.",
+      "A swimming lesson."
+    ],
+    "explanation": "Map merupakan pekerjaan yang membutuhkan meja.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 46,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nWho is using the table now?",
+    "answer": "Another group.",
+    "wrong": [
+      "Nobody.",
+      "Mira alone.",
+      "Only Tio's father."
+    ],
+    "explanation": "Tio memberi informasi pemakai saat ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 47,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nUntil when is the table in use?",
+    "answer": "Ten.",
+    "wrong": [
+      "Nine.",
+      "Noon.",
+      "Midnight."
+    ],
+    "explanation": "Until ten menetapkan batas pemakaian kelompok lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 48,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nWhat can Mira's group prepare first?",
+    "answer": "Labels.",
+    "wrong": [
+      "A real railway.",
+      "The other group's lunch.",
+      "A new building."
+    ],
+    "explanation": "Mira mengusulkan menyiapkan label sambil menunggu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 49,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nWhen may they move the map according to the plan?",
+    "answer": "After ten, if the table is free.",
+    "wrong": [
+      "At once, without asking.",
+      "Before the other group finishes.",
+      "Only next year."
+    ],
+    "explanation": "Waktu dan ketersediaan menjadi dua syarat.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 50,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nWhich phrase checks a condition?",
+    "answer": "“If the table is free.”",
+    "wrong": [
+      "“Our map.”",
+      "“Large table.”",
+      "“Labels here.”"
+    ],
+    "explanation": "If memperkenalkan syarat yang belum dipastikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 51,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nDoes “until ten” mean Mira should take over while the other group still uses it?",
+    "answer": "No, her plan waits and checks availability.",
+    "wrong": [
+      "Yes, she may remove their work now.",
+      "Yes, large tables belong only to maps.",
+      "No, no group can ever use it again."
+    ],
+    "explanation": "Hak penggunaan saat ini dihargai; kondisi bebas tetap diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 52,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nWhich plan uses waiting time without breaking the condition?",
+    "answer": "Prepare labels first, then check the table after ten.",
+    "wrong": [
+      "Stand on the occupied table and move their work.",
+      "Announce the table is free before checking.",
+      "Cancel every map project in the school."
+    ],
+    "explanation": "Ada pekerjaan lain yang bisa dilakukan sambil menunggu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 53,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nWhich update is too certain?",
+    "answer": "“We are guaranteed to have the table at exactly ten.”",
+    "wrong": [
+      "“We will check whether it is free after ten.”",
+      "“Another group is using it now.”",
+      "“We can prepare labels here first.”"
+    ],
+    "explanation": "Rencana bersyarat tidak menjamin penguasaan tepat pukul sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 54,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Mira says, “Could we use the large table for our map?” Tio replies, “Another group is using it until ten.” Mira says, “Then let's prepare our labels here and move the map after ten, if the table is free.”\n\nWhich information remains unknown?",
+    "answer": "Whether the table will actually be free after ten.",
+    "wrong": [
+      "What object needs space.",
+      "What labels can be prepared.",
+      "Who is using the table now."
+    ],
+    "explanation": "Kondisi masa depan masih perlu dicek.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 55,
+      "case": 5,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhat does the model show?",
+    "answer": "A route from school to park.",
+    "wrong": [
+      "A recipe.",
+      "A football score.",
+      "A train price list."
+    ],
+    "explanation": "Uli menjelaskan rute sekolah–taman.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 57,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhat does the visitor ask about next?",
+    "answer": "A red symbol.",
+    "wrong": [
+      "A blue shoe.",
+      "A lunch box.",
+      "A white cap."
+    ],
+    "explanation": "Pertanyaan lanjutan menyangkut simbol merah.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 58,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWho drew that symbol?",
+    "answer": "Uli's partner.",
+    "wrong": [
+      "The visitor.",
+      "The librarian.",
+      "Uli's father."
+    ],
+    "explanation": "Uli menyebut rekannya yang menggambar.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 59,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhat will Uli do about the uncertain detail?",
+    "answer": "Ask her partner.",
+    "wrong": [
+      "Invent an answer.",
+      "Remove the visitor.",
+      "Claim every symbol is the same."
+    ],
+    "explanation": "Uli berniat mencari informasi dari pembuatnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 60,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhich phrase admits uncertainty?",
+    "answer": "“I'm not sure.”",
+    "wrong": [
+      "“It shows a route.”",
+      "“Our school.”",
+      "“A red symbol.”"
+    ],
+    "explanation": "Ungkapan tersebut jujur menyatakan belum yakin.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 61,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhich response answers the visitor's first question?",
+    "answer": "“It shows the route from our school to the park.”",
+    "wrong": [
+      "“I'm holding a pencil.”",
+      "“My lunch is at home.”",
+      "“The table is large.”"
+    ],
+    "explanation": "Jawaban perlu menyebut apa yang ditampilkan model.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 62,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhich report keeps certainty and uncertainty separate?",
+    "answer": "Uli knows the route's purpose but needs help identifying one symbol.",
+    "wrong": [
+      "Uli knows every symbol already.",
+      "Uli has no idea what the whole model shows.",
+      "The visitor drew the complete route."
+    ],
+    "explanation": "Pengetahuan tujuan umum berbeda dari satu detail yang belum diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 63,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhy is asking the partner a useful next step?",
+    "answer": "The partner drew the symbol in question.",
+    "wrong": [
+      "The partner owns every park.",
+      "The visitor dislikes red.",
+      "Every red symbol means a train universally."
+    ],
+    "explanation": "Pembuat simbol merupakan sumber yang relevan untuk maknanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 64,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhich answer would invent meaning not supplied in the dialogue?",
+    "answer": "“The red symbol definitely means a hospital.”",
+    "wrong": [
+      "“My partner drew it.”",
+      "“I'll ask her.”",
+      "“I'm not sure about that symbol.”"
+    ],
+    "explanation": "Makna rumah sakit tidak diberikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 65,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "A visitor asks, “What is your model showing?” Uli replies, “It shows the route from our school to the park.” The visitor asks about a red symbol. Uli says, “I'm not sure. My partner drew it; I'll ask her.”\n\nWhich follow-up would resolve the actual question?",
+    "answer": "“What does this red symbol mean?”",
+    "wrong": [
+      "“How old is every tree in town?”",
+      "“Where does the visitor buy lunch?”",
+      "“What colour are all classrooms?”"
+    ],
+    "explanation": "Pertanyaan harus menyasar simbol tertentu yang belum jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 66,
+      "case": 6,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nWhat does Odi praise?",
+    "answer": "The clear pictures.",
+    "wrong": [
+      "The speed alone.",
+      "The missing title.",
+      "The loud door."
+    ],
+    "explanation": "Pujian diberikan pada gambar yang jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 68,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nWhich part did Odi miss?",
+    "answer": "The last step.",
+    "wrong": [
+      "Every picture.",
+      "The first name only.",
+      "The rehearsal date."
+    ],
+    "explanation": "Bagian terakhir belum tertangkap.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 69,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nWhat change does Odi request?",
+    "answer": "A slower explanation of that part.",
+    "wrong": [
+      "A faster reading of everything.",
+      "No pictures ever again.",
+      "A different classroom forever."
+    ],
+    "explanation": "Permintaan menyasar tempo penjelasan bagian tertentu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 70,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nHow does Nala respond?",
+    "answer": "She agrees to explain it again.",
+    "wrong": [
+      "She refuses all feedback.",
+      "She hides the pictures.",
+      "She leaves without speaking."
+    ],
+    "explanation": "Of course diikuti rencana menjelaskan ulang menunjukkan persetujuan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 71,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nWhich phrase makes the feedback specific?",
+    "answer": "“I missed the last step.”",
+    "wrong": [
+      "“Everything is terrible.”",
+      "“You are always wrong.”",
+      "“Never speak again.”"
+    ],
+    "explanation": "Umpan balik spesifik menunjuk bagian yang perlu dibantu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 72,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nWhat does “that part” refer to?",
+    "answer": "The last step.",
+    "wrong": [
+      "The pictures' colour.",
+      "The door.",
+      "All future lessons."
+    ],
+    "explanation": "Rujukannya langkah akhir yang baru disebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 73,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nWhich summary accurately combines praise and request?",
+    "answer": "Odi likes the pictures and asks for the last step more slowly.",
+    "wrong": [
+      "Odi dislikes all pictures and asks Nala to stop forever.",
+      "Odi understands every step and asks for faster speech.",
+      "Nala refuses because every picture is wrong."
+    ],
+    "explanation": "Pujian dan permintaan perbaikan tidak saling membatalkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 74,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nDoes the request imply Nala must redraw every picture?",
+    "answer": "No, it concerns speaking pace for one part.",
+    "wrong": [
+      "Yes, all feedback means redraw everything.",
+      "Yes, Odi said every picture is missing.",
+      "No, Nala has no pictures."
+    ],
+    "explanation": "Lingkup umpan balik hanya tempo bagian akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 75,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nWhich action directly addresses the stated problem?",
+    "answer": "Repeat the last step at a slower pace.",
+    "wrong": [
+      "Add unrelated jokes without repeating it.",
+      "Remove every picture.",
+      "Read the same part even faster."
+    ],
+    "explanation": "Tindakan harus sesuai sebab kesulitan yang dilaporkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 76,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "In rehearsal, Nala reads her explanation very quickly. Odi says, “I like your clear pictures, but I missed the last step. Could you say that part more slowly?” Nala replies, “Of course. I'll explain the last step again.”\n\nWhich outcome is not yet established?",
+    "answer": "Odi understands the repeated step after it is explained.",
+    "wrong": [
+      "Nala agrees to try again.",
+      "Odi praises the pictures.",
+      "The last step was missed initially."
+    ],
+    "explanation": "Persetujuan mengulang belum membuktikan hasil pemahaman sesudahnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 77,
+      "case": 7,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhat does Seno comment on?",
+    "answer": "The title's length.",
+    "wrong": [
+      "The table's height.",
+      "The picture's price.",
+      "The room's temperature."
+    ],
+    "explanation": "Komentarnya mengenai judul terlalu panjang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 79,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhat does he suggest removing?",
+    "answer": "A repeated phrase.",
+    "wrong": [
+      "Every word.",
+      "Every picture.",
+      "The whole project."
+    ],
+    "explanation": "Usulnya menghapus frasa berulang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 80,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhat does Tika suggest before choosing?",
+    "answer": "Compare both versions.",
+    "wrong": [
+      "Submit immediately without reading.",
+      "Destroy both versions.",
+      "Ask a bus driver to count windows."
+    ],
+    "explanation": "Kedua versi akan dibandingkan dulu.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 81,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhich question asks for a reasoned edit?",
+    "answer": "“Which words could we remove without changing the meaning?”",
+    "wrong": [
+      "“Who is the worst pupil?”",
+      "“Can we delete every idea?”",
+      "“Why not guess without reading?”"
+    ],
+    "explanation": "Pertanyaan menilai pengurangan kata dan pemeliharaan makna.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 82,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhat does “both versions” refer to?",
+    "answer": "The original and the suggested shorter title.",
+    "wrong": [
+      "Two unrelated lunch menus.",
+      "Every title in the library.",
+      "Only the final submitted poster."
+    ],
+    "explanation": "Ada judul awal dan versi usulan setelah penghapusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 83,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhat is the purpose of comparing them?",
+    "answer": "To choose after checking the meaning.",
+    "wrong": [
+      "To avoid reading anything.",
+      "To prove every short title is best.",
+      "To delete all project work."
+    ],
+    "explanation": "Perbandingan diperlukan sebelum keputusan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 84,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhich statement wrongly treats an opinion as a settled group decision?",
+    "answer": "“The group has definitely accepted the shorter title.”",
+    "wrong": [
+      "“Seno thinks the title is too long.”",
+      "“Tika wants to compare versions.”",
+      "“A repeated phrase may be removed.”"
+    ],
+    "explanation": "Belum ada pemilihan akhir pada percakapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 85,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhich response preserves the group's stated method?",
+    "answer": "Read both titles and check whether the shorter one keeps the meaning.",
+    "wrong": [
+      "Pick the shorter one without reading.",
+      "Keep both unread because comparison is impossible.",
+      "Choose whichever pupil shouts loudest."
+    ],
+    "explanation": "Metode yang disepakati ialah pembandingan isi sebelum memilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 86,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nDoes removing repeated words always guarantee a better title here?",
+    "answer": "No, the group still needs to check meaning.",
+    "wrong": [
+      "Yes, no checking is necessary.",
+      "Yes, every removed word adds information.",
+      "No, titles can never change."
+    ],
+    "explanation": "Usulan perlu dinilai, bukan diterima sebagai jaminan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 87,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seno says, “I think our title is too long.” Tika asks, “Which words could we remove without changing the meaning?” Seno suggests removing a repeated phrase. Tika says, “Let's compare both versions before choosing.”\n\nWhich follow-up best supports their decision?",
+    "answer": "“Do these two titles still tell readers the same main idea?”",
+    "wrong": [
+      "“Which bus leaves at ten?”",
+      "“How tall is the library shelf?”",
+      "“Can we stop listening to each other?”"
+    ],
+    "explanation": "Pertanyaan terkait kriteria makna judul.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 88,
+      "case": 8,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWhich half will Fina explain?",
+    "answer": "The first.",
+    "wrong": [
+      "The second.",
+      "Both without anyone else.",
+      "Neither."
+    ],
+    "explanation": "Fina menawarkan bagian pertama.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 90,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWhich half will Gani explain?",
+    "answer": "The second.",
+    "wrong": [
+      "The first.",
+      "Every other group's work.",
+      "Neither."
+    ],
+    "explanation": "Gani menangani bagian kedua.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 91,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWho offers feedback?",
+    "answer": "Hani.",
+    "wrong": [
+      "A visitor.",
+      "The librarian.",
+      "Fina's cousin."
+    ],
+    "explanation": "Hani menawarkan mendengarkan dan memberi masukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 92,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWhat does Gani ask for before presenting?",
+    "answer": "One more practice.",
+    "wrong": [
+      "A new project with no speaking.",
+      "A year without rehearsal.",
+      "The removal of Fina."
+    ],
+    "explanation": "Gani meminta satu latihan tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 93,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWhat does Hani's role involve?",
+    "answer": "Listening and giving feedback.",
+    "wrong": [
+      "Replacing both speakers automatically.",
+      "Writing every word alone.",
+      "Ignoring the rehearsal."
+    ],
+    "explanation": "Peran mendukung latihan, bukan mengambil alih semua tugas.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 94,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWhich reply acknowledges Gani's request?",
+    "answer": "“Let's practise once more before presenting.”",
+    "wrong": [
+      "“You have already refused to speak.”",
+      "“No one asked for practice.”",
+      "“Fina must explain both halves alone.”"
+    ],
+    "explanation": "Permintaan latihan bukan penolakan peran.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 95,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWhich report keeps roles and support accurate?",
+    "answer": "Fina takes the first half, Gani the second, and Hani helps with rehearsal feedback.",
+    "wrong": [
+      "Hani must present everything because Gani asked to practise.",
+      "Fina refuses all speaking and Gani leaves.",
+      "Gani agrees only to the first half."
+    ],
+    "explanation": "Tiga peran saling melengkapi sesuai tawaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 96,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nDoes Gani's request mean he has refused the second half?",
+    "answer": "No, he accepts it but wants practice.",
+    "wrong": [
+      "Yes, any request means refusal.",
+      "Yes, Fina said he cannot speak.",
+      "No, he asked for no help."
+    ],
+    "explanation": "But menambahkan kebutuhan, bukan membatalkan penawaran.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 97,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWhich action supports both speakers without changing assignments?",
+    "answer": "Listen to both halves in rehearsal and give useful feedback.",
+    "wrong": [
+      "Make Hani present both halves without discussion.",
+      "Give all parts to Fina because she spoke first.",
+      "Cancel practice and claim everyone is ready."
+    ],
+    "explanation": "Tugas Hani dapat membantu persiapan tanpa menggeser pembagian.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 98,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "The team needs a speaker for the first half and another for the second half. Fina says, “I can explain the first half.” Gani says, “I can do the second, but I'd like one more practice.” Hani offers to listen and give feedback.\n\nWhat cannot yet be concluded?",
+    "answer": "That the final presentation has gone well.",
+    "wrong": [
+      "Who offered the first half.",
+      "Who wants another practice.",
+      "Who offered feedback."
+    ],
+    "explanation": "Percakapan perencanaan belum menunjukkan hasil penampilan akhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 99,
+      "case": 9,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhat is already finished?",
+    "answer": "The model.",
+    "wrong": [
+      "All labels.",
+      "Every spelling check.",
+      "The final submission."
+    ],
+    "explanation": "Umi menyatakan model selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 101,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhat is missing?",
+    "answer": "The labels.",
+    "wrong": [
+      "The model itself.",
+      "The group members.",
+      "The whole classroom."
+    ],
+    "explanation": "Our labels are still missing berarti model selesai, tetapi label belum tersedia.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 102,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhen is the deadline?",
+    "answer": "After lunch.",
+    "wrong": [
+      "Before breakfast.",
+      "Next year.",
+      "At midnight yesterday."
+    ],
+    "explanation": "Batas penyerahan setelah makan siang.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 103,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWho will write the missing part?",
+    "answer": "Vino.",
+    "wrong": [
+      "Umi alone.",
+      "The teacher.",
+      "A visitor."
+    ],
+    "explanation": "Vino menawarkan menulis label.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 104,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhat will Wati do?",
+    "answer": "Check the labels.",
+    "wrong": [
+      "Build a new school.",
+      "Remove every model.",
+      "Change lunch to breakfast."
+    ],
+    "explanation": "Wati menawarkan pemeriksaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 105,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhat must happen before handing in the work?",
+    "answer": "The labels must be written and checked.",
+    "wrong": [
+      "The model must be hidden.",
+      "The group must leave labels missing.",
+      "Lunch must be cancelled."
+    ],
+    "explanation": "Rencana Vino–Wati perlu selesai sebelum penyerahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 106,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhich progress report is accurate now?",
+    "answer": "The model is complete, but labels and their check remain.",
+    "wrong": [
+      "Everything has already been submitted.",
+      "Nothing has been built.",
+      "Every label has been checked twice."
+    ],
+    "explanation": "Pisahkan bagian selesai dari tugas yang belum dilakukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 107,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhich sequence respects the promised work?",
+    "answer": "Write labels, check them, hand in the work.",
+    "wrong": [
+      "Hand in missing labels, check before writing, hide model.",
+      "Check blank labels, submit, then write next year.",
+      "Submit first and claim missing labels were present."
+    ],
+    "explanation": "Pemeriksaan dilakukan atas tulisan sebelum penyerahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 108,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhy would “Our whole project is complete” be premature?",
+    "answer": "The labels are still missing at the time of speaking.",
+    "wrong": [
+      "The model has not been started.",
+      "No deadline exists.",
+      "Wati refused to help."
+    ],
+    "explanation": "Selesai satu komponen tidak berarti seluruh proyek selesai.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 109,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "At the end of a group task, Umi says, “We finished the model, but our labels are still missing.” Vino says, “I'll write them now.” Wati says, “I'll check them before we hand in the work.” The deadline is after lunch.\n\nWhich question helps check readiness near the deadline?",
+    "answer": "“Are the labels written and checked before we hand this in?”",
+    "wrong": [
+      "“What colour is every bus in town?”",
+      "“Can we ignore the missing labels forever?”",
+      "“Did the model turn into lunch?”"
+    ],
+    "explanation": "Pertanyaan menyasar dua pekerjaan yang masih perlu dituntaskan.",
+    "source": {
+      "kind": "baru",
+      "subject": "bahasa-inggris",
+      "grade": "sd_5",
+      "material": 8,
+      "authoring_file": "scripts/sd5_stage2/english-08.txt",
+      "line": 110,
+      "case": 10,
+      "authoring_file_sha256": "4cb84c9cc235b85f466569f419d71b673d27ad3b82f05d280b1b6b54f6ce0074"
+    }
+  }
+]

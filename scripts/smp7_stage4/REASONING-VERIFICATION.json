@@ -1,0 +1,286 @@
+{
+  "status": "passed",
+  "checks": 27,
+  "limitations": "Selected calculations only; not a proof of qualitative judgments or olympiad calibration.",
+  "results": [
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "number": 66,
+      "computed": 8,
+      "answer": "delapan ketukan.",
+      "rule": "Two sequential four-beat patterns",
+      "prompt": "Pola P berisi bunyi pada ketukan 1 dan 3. Pola Q berbunyi pada 1, 2, dan 4. Tiap pola berlangsung empat ketukan dengan tempo tetap; ketukan tanpa bunyi tetap dihitung. Keduanya dimainkan bergantian P–Q.\n\nPanjang seluruh susunan P–Q ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "number": 67,
+      "computed": 5,
+      "answer": "lima.",
+      "rule": "Count onsets, including neither rests nor held continuations",
+      "prompt": "Pola P berisi bunyi pada ketukan 1 dan 3. Pola Q berbunyi pada 1, 2, dan 4. Tiap pola berlangsung empat ketukan dengan tempo tetap; ketukan tanpa bunyi tetap dihitung. Keduanya dimainkan bergantian P–Q.\n\nBanyak awal bunyi pada P–Q ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "number": 76,
+      "computed": 8,
+      "answer": "delapan ketukan.",
+      "rule": "Each token consumes one beat under the declared rule",
+      "prompt": "Dalam notasi latihan, setiap angka bernilai satu ketukan, titik memperpanjang nada sebelumnya satu ketukan, dan 0 berarti diam satu ketukan. Tertulis [1 . 2 0] lalu [3 2 . 0]. Aturan ini hanya untuk membaca contoh tersebut.\n\nDurasi kedua kelompok seluruhnya ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "number": 77,
+      "computed": 4,
+      "answer": "empat.",
+      "rule": "Only nonzero numeral tokens start notes",
+      "prompt": "Dalam notasi latihan, setiap angka bernilai satu ketukan, titik memperpanjang nada sebelumnya satu ketukan, dan 0 berarti diam satu ketukan. Tertulis [1 . 2 0] lalu [3 2 . 0]. Aturan ini hanya untuk membaca contoh tersebut.\n\nBerapa awal nada baru dalam dua kelompok?",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "number": 78,
+      "computed": "2",
+      "answer": "2.",
+      "rule": "Second group 3 2 . 0: dot extends preceding numeral 2",
+      "prompt": "Dalam notasi latihan, setiap angka bernilai satu ketukan, titik memperpanjang nada sebelumnya satu ketukan, dan 0 berarti diam satu ketukan. Tertulis [1 . 2 0] lalu [3 2 . 0]. Aturan ini hanya untuk membaca contoh tersebut.\n\nNada yang ditahan pada kelompok kedua ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "number": 82,
+      "computed": [
+        4,
+        3
+      ],
+      "answer": "empat kelompok tiga dan tiga kelompok empat.",
+      "rule": "Complete groups of 3 and 4 within twelve beats",
+      "prompt": "Rekaman pertama memakai ketukan teratur dan aksen setiap tiga ketukan. Rekaman kedua tetap teratur tetapi aksennya setiap empat. Selang waktu antarketukan sama pada keduanya.\n\nJika diamati 12 ketukan mulai aksen pertama, jumlah kelompok lengkap ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "number": 11,
+      "computed": 200,
+      "answer": "200 getaran per detik.",
+      "rule": "Direct frequency with unchanged time unit",
+      "prompt": "Dalam data bunyi rekaan, P berfrekuensi 200 getaran per detik dan Q 400. Pada contoh ini frekuensi berkaitan tinggi nada; keras bunyi dicatat terpisah. Volume dengar dijaga wajar.\n\nFrekuensi P pada data ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "number": 37,
+      "computed": 5,
+      "answer": "5.",
+      "rule": "Entry after four preparation beats",
+      "prompt": "Guru memberi empat ketukan persiapan sebelum nyanyian dimulai. Semua menyanyikan motif sama. Tanda mulai berada pada ketukan pertama setelah persiapan.\n\nJika persiapan bernomor 1–4, awal nyanyian ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "number": 56,
+      "computed": 5,
+      "answer": "5.",
+      "rule": "Four-beat question followed immediately by answer",
+      "prompt": "Kelompok berlatih bagian tanya-jawab vokal. P menyanyi empat ketukan, Q menjawab empat ketukan berikut. Q hafal melodi tetapi sering ikut menyanyi sebelum P selesai.\n\nJika P mulai 1, Q seharusnya mulai …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "number": 73,
+      "computed": 6,
+      "answer": "enam.",
+      "rule": "Two sound onsets per pattern, repeated three times",
+      "prompt": "Pemain alat ritmis mempunyai pola empat ketukan: bunyi di 1, diam 2, bunyi 3, diam 4. Pada latihan ia mengisi semua diam. Tempo tetap. Pola seharusnya memberi ruang untuk melodi teman.\n\nJika pola diulang tiga kali, awal bunyi berjumlah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "number": 74,
+      "computed": 12,
+      "answer": "12 ketukan.",
+      "rule": "Four-beat pattern repeated three times",
+      "prompt": "Pemain alat ritmis mempunyai pola empat ketukan: bunyi di 1, diam 2, bunyi 3, diam 4. Pada latihan ia mengisi semua diam. Tempo tetap. Pola seharusnya memberi ruang untuk melodi teman.\n\nDurasi tiga ulangan ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "number": 91,
+      "computed": 3,
+      "answer": "tiga.",
+      "rule": "Reserve two silent beats, fill six with two-beat motifs",
+      "prompt": "Motif dua ketukan hendak menempati frasa delapan ketukan. Kelompok dapat mengulangnya, tetapi harus menyisakan dua ketukan diam pada akhir. Tidak ada bunyi yang bertumpang tindih.\n\nBanyak ulangan motif yang muat ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "number": 92,
+      "computed": 7,
+      "answer": "7.",
+      "rule": "Closing silence starts after six motif beats",
+      "prompt": "Motif dua ketukan hendak menempati frasa delapan ketukan. Kelompok dapat mengulangnya, tetapi harus menyisakan dua ketukan diam pada akhir. Tidak ada bunyi yang bertumpang tindih.\n\nAwal diam penutup berada pada ketukan …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "number": 86,
+      "computed": 9,
+      "answer": "9.",
+      "rule": "Q enters after four beats starting at 5",
+      "prompt": "Pemimpin memberi empat ketukan persiapan. P mulai pada 5, Q diminta menunggu empat ketukan musik P lalu mulai. Q justru masuk bersamaan dengan P. Semua mengerti motif masing-masing.\n\nAwal Q yang dirancang berada pada ketukan …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "number": 92,
+      "computed": 6,
+      "answer": "enam ketukan.",
+      "rule": "Inclusive union of intervals 1–4 and 3–6",
+      "prompt": "Kelompok merancang sahut-jawab. A berbunyi empat ketukan lalu B menjawab empat. Pada revisi baru, dua ketukan terakhir A sengaja bertumpang dengan awal B. Semua pemain diberi notasi versi baru.\n\nJika B mulai pada ketukan 3 saat A dimulai 1, rentang gabungan ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "number": 91,
+      "computed": 3,
+      "answer": "tiga.",
+      "rule": "Whole A–B pairs in ten units",
+      "prompt": "Dalam desain bingkai, unit motif A panjangnya dua petak. Unit B satu petak. Jalur sepuluh petak harus diisi pola A–B berulang tanpa tumpang tindih, lalu sisa diberi bidang polos. Ukuran adalah model rancangan, bukan ukuran karya tradisi.\n\nBanyak pasangan A–B lengkap yang muat ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "number": 92,
+      "computed": 1,
+      "answer": "satu petak.",
+      "rule": "Remainder after three pairs",
+      "prompt": "Dalam desain bingkai, unit motif A panjangnya dua petak. Unit B satu petak. Jalur sepuluh petak harus diisi pola A–B berulang tanpa tumpang tindih, lalu sisa diberi bidang polos. Ukuran adalah model rancangan, bukan ukuran karya tradisi.\n\nSisa bidang polos ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "number": 93,
+      "computed": 12,
+      "answer": "Membutuhkan dua belas petak.",
+      "rule": "Four pairs exceed ten units",
+      "prompt": "Dalam desain bingkai, unit motif A panjangnya dua petak. Unit B satu petak. Jalur sepuluh petak harus diisi pola A–B berulang tanpa tumpang tindih, lalu sisa diberi bidang polos. Ukuran adalah model rancangan, bukan ukuran karya tradisi.\n\nMengapa empat pasangan tidak sesuai?",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "number": 97,
+      "computed": 5,
+      "answer": "5.",
+      "rule": "Second four-beat section starts after first",
+      "prompt": "Rangkaian memakai empat hitungan motif kecil di tempat, kemudian empat hitungan meluas dengan perpindahan. Pada latihan, perpindahan dimulai dua hitungan lebih awal sehingga bagian pertama memendek.\n\nJika mulai pada 1, bagian kedua semestinya mulai …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "number": 92,
+      "computed": 8,
+      "answer": "8.",
+      "rule": "Two consecutive four-count phrases",
+      "prompt": "Rangkaian delapan hitungan memakai dua frasa musik masing-masing empat ketukan. Penari berhenti setelah frasa pertama, mengira satu frasa sudah delapan. Tanda akhir sebenarnya setelah frasa kedua.\n\nJika mulai 1, akhir rangkaian sesudah hitungan …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "number": 40,
+      "computed": 8,
+      "answer": "delapan hitungan.",
+      "rule": "Two consecutive motifs of four counts",
+      "prompt": "Motif kecil di tempat berlangsung empat hitungan. Motif berikutnya meluas dan berpindah selama empat hitungan. Kelompok ingin transisi dapat diikuti dan area tetap sesuai pengaturan guru.\n\nTotal durasi kedua motif ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "number": 43,
+      "computed": [
+        1,
+        8
+      ],
+      "answer": "1–8.",
+      "rule": "Inclusive interval for A",
+      "prompt": "Tiga penari memakai motif delapan hitungan sama. Rancangan gelombang membuat A mulai 1, B mulai 3, dan C mulai 5. Hitungan global dimulai saat A masuk; tiap motif selesai setelah delapan hitungannya sendiri.\n\nA mengisi rentang …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "number": 44,
+      "computed": [
+        5,
+        12
+      ],
+      "answer": "5–12.",
+      "rule": "Inclusive interval for C",
+      "prompt": "Tiga penari memakai motif delapan hitungan sama. Rancangan gelombang membuat A mulai 1, B mulai 3, dan C mulai 5. Hitungan global dimulai saat A masuk; tiap motif selesai setelah delapan hitungannya sendiri.\n\nC mengisi rentang …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "number": 45,
+      "computed": 12,
+      "answer": "12 hitungan.",
+      "rule": "Union of three overlapping eight-count intervals",
+      "prompt": "Tiga penari memakai motif delapan hitungan sama. Rancangan gelombang membuat A mulai 1, B mulai 3, dan C mulai 5. Hitungan global dimulai saat A masuk; tiap motif selesai setelah delapan hitungannya sendiri.\n\nPanjang gabungan seluruh susunan ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "number": 46,
+      "computed": 16,
+      "answer": "16 hitungan.",
+      "rule": "Three repetitions plus four-count close",
+      "prompt": "Karya memakai motif empat hitungan yang diulang tiga kali, lalu penutup empat hitungan. Penutup berbeda kualitas tenaga tetapi mempunyai acuan masuk yang sama bagi kelompok.\n\nDurasi seluruhnya ialah …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "number": 47,
+      "computed": 13,
+      "answer": "13.",
+      "rule": "Closing motif begins after twelve counts",
+      "prompt": "Karya memakai motif empat hitungan yang diulang tiga kali, lalu penutup empat hitungan. Penutup berbeda kualitas tenaga tetapi mempunyai acuan masuk yang sama bagi kelompok.\n\nJika hitungan dimulai 1, penutup mulai …",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "number": 82,
+      "computed": 4,
+      "answer": "empat hitungan.",
+      "rule": "Difference between onset P and R",
+      "prompt": "Rancangan gelombang meminta P mulai pada 1, Q pada 3, R pada 5. Semua memakai motif sama dan selisihnya telah tercapai. Pengamat mengkritik mereka salah karena tidak serentak.\n\nSelisih awal P dan R ialah …",
+      "status": "passed"
+    }
+  ]
+}

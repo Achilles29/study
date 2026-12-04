@@ -1,0 +1,21 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "31acf346d4c4bc4aab181488e45abb5c2d6c4242566590273d9807e59c739624",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan dan pembahasan terisi.",
+    "answers": "Seluruh soal, pilihan, kunci dan pembahasan ditelaah ulang dan dicocokkan antara naskah dan ekspor; tujuh kasus penalaran ditelusuri terpisah.",
+    "similarity": "Tidak ada kemiripan teks ≥75% dalam materi atau ≥90% terhadap 639 soal Bahasa Indonesia kelas 2 yang ada saat pemeriksaan; ini tidak membuktikan ketiadaan semua kemiripan makna.",
+    "curriculum": "Semester 1; soal melatih keterampilan pendukung, beberapa mengajak membaca nyaring. Pilihan ganda tidak menilai kelancaran lisan. Soal sulit pengayaan, bukan soal resmi lomba dan belum diuji pada peserta lomba.",
+    "revisions": "Memperbaiki redaksi, soal yang berulang, kepemilikan yang semula tidak tegas, serta memperkuat penalaran dan perbandingan bacaan pada soal sulit."
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 48042,
+    "last_question_id": 48240,
+    "verification": "100 soal, pilihan, kunci, pembahasan, status, dan distribusi dicocokkan dengan database"
+  }
+}

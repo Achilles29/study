@@ -1,0 +1,35 @@
+{
+  "title": "Bertanya serta melaporkan hasil wawancara sederhana",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "C": 25,
+    "A": 25,
+    "D": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.6243,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "c7229c498258a50b916c336199c6b3976ca854c11498ba249f07c1699f6248a7",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1: pemetaan Fase B dan materi wawancara semester1; tulis100 situasi berbeda tentang pertanyaan, penggalian jawaban, dan laporan."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2: baca ulang100 relasi soal–opsi–kunci; semua40 set pengecoh hard diperketat pada batas waktu/jumlah/syarat, tujuan yang belum lengkap, atau satu hubungan informasi yang berubah. Semua40 bahasan disinkronkan sekaligus."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3: audit opsi unik, kunci25/25/25/25, kemiripan dan kelengkapan; sumber soal61 diubah menjadi frekuensi peminjaman eksplisit agar tidak tertukar jumlah buku; soal89 memakai tiga pasangan alat–fungsi untuk memeriksa kesetiaan laporan;30 opsi benar sedang dipadatkan dan dicek ulang tanpa mengubah maksud."
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "subject": "pengayaan-sosial-olimpiade-ips",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "0f5b929d29b938eacdad6ee71f6ce0415a6fe16f5735e38d620e53c0aaa39b0c",
+  "alignment": "Skala, orientasi, legenda serta tema peta; hubungan ruang, jaringan akses, perbandingan cakupan dan batas klaim sebab.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "P gelap",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "2 km",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "ACD dan ABCD",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "dua wilayah",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "berpasir menurut",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "400 orang",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "P tetap",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "1.000 m",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 1,
+      "offset": 3,
+      "expected_meaning": "187,5",
+      "independent_reason": "Pooled density uses total people1500/total area8, not mean of rates.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "expected_meaning": "1:25.000",
+      "independent_reason": "4cm×50000=2km; doubled map length requires halved scale denominator.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "expected_meaning": "ACD dan ABCD",
+      "independent_reason": "All simple paths yield ABD7, ABCD5, ACD5, ACBD9; exactly two minima.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "A–C–D,5",
+      "independent_reason": "Remove BC in both directions and enumerate remaining routes.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "4",
+      "independent_reason": "Two sets of3with intersection2give4unique areas.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 5,
+      "offset": 3,
+      "expected_meaning": "≤1.000",
+      "independent_reason": "Blue B gives inclusive upper bound, not exact population.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "expected_meaning": "400 orang;200",
+      "independent_reason": "Subtract transferred population and area; homes did not move.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 6,
+      "offset": 4,
+      "expected_meaning": "800",
+      "independent_reason": "Administrative split preserves total people400+400.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "expected_meaning": "Q 2 ke 1",
+      "independent_reason": "Inclusive10belongs to class1;18belongs to class2.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 7,
+      "offset": 2,
+      "expected_meaning": "R,7",
+      "independent_reason": "Travel reduction25−18=7exceeds15−10=5; P increases1.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 8,
+      "offset": 2,
+      "expected_meaning": "10",
+      "independent_reason": "Choose the two northbound steps among five ordered steps.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "1.400",
+      "independent_reason": "Seven intervals of200m, no diagonal allowed.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "prompt_anchor": "taman di E2",
+      "expected_meaning": "timur",
+      "independent_reason": "Eis three columns east of Bat equal row2in the supplied diagram.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "prompt_anchor": "Kode petaknya",
+      "expected_meaning": "E4",
+      "independent_reason": "Terminal is at columnErow4on the map.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "prompt_anchor": "jalur B2–B4",
+      "expected_meaning": "100 meter",
+      "independent_reason": "Two row intervals each50m, south from row2to4.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-8.json",
+  "editorial_findings_fixed": [
+    "Dasar budaya kelas5yang sudah seluruhnya dipakai pada kelas6dikeluarkan; kependudukan/budaya/data sosial ditulis penuh baru.",
+    "Dua rute sama-sama minimum5km dinyatakan dalam satu opsi benar, bukan memaksa satu rute unik.",
+    "Tidak memilih kedua diubah menjadi tidak memilih air maupun transportasi untuk menghindari tafsir bukan keduanya sekaligus.",
+    "Koreksi salah salin suara dijelaskan sebagai kesalahan yang telah ada pada rekap, bukan transaksi baru.",
+    "Kasus lokasi perpustakaan dibedakan data serta prioritasnya dari kasus balai; kini dua calon lolos, biaya menentukan pilihan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan; riwayat dokumen, peristiwa serta unggahan dipisahkan.",
+    "Lima stem ditulis ulang untuk menutup jawaban ganda, membedakan sampel/populasi dan memperjelas pengurangan irisan.",
+    "Rencana X dipakai konsisten pada kasus perpustakaan; satuan harga pada gambar dikoreksi menjadi kupon, sama dengan soal.",
+    "Pilihan benar diringkas secara eksplisit dan label kelompok yang menempel diperbaiki sebelum ekspor."
+  ],
+  "source_review_limits": "300 dasar dari paket sosial kelas5terkurasi dipertahankan utuh. Semua ID/versi/isi diikat; pembacaan ulang terarah terutama unit hitung, peta, kronologi, ekonomi serta8butir bergambar. Tidak mengklaim audit manual baru seluruh opsi300dasar.",
+  "limits": [
+    "Pengayaan Project Pintar melengkapi IPAS, bukan mapel wajib nasional tersendiri.",
+    "Silabus OSN SD2026dibaca untuk cakupan;8unit bukan seluruh silabus, kesulitan belum dikalibrasi peserta/seleksi.",
+    "320sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data sosial, ambang, kriteria pembagian dan biaya adalah rekaan eksplisit; sejarah Indonesia yang nyata dibedakan dari kasus rekaan.",
+    "Aturan izin rekaman berlaku pada kesepakatan kasus, bukan ringkasan hukum universal. Anggaran tidak meminta pendapatan keluarga dan tidak memberi rekomendasi produk keuangan.",
+    "Pembacaan, perhitungan dan baca balik melengkapi kurasi; bukan jaminan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang/gambar/001-1.png",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "name": "001-1.png",
+      "sha256": "b1f65726b7995bccd03f14869bbb4782ecd8fbc7ccec5ce64b2c648f16164a45"
+    },
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/01-analisis-peta-tematik-dan-hubungan-ruang/gambar/jumlah-dan-luas.png",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 1,
+      "name": "jumlah-dan-luas.png",
+      "sha256": "96036d82a18b671cf03155c82284618a707a16be380c9b4cf01f729663a0ac8d"
+    }
+  ]
+}

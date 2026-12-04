@@ -1,0 +1,2105 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada dua pita, merah dan biru, serta tiga bentuk label: bulat, kotak, segitiga. Satu paket memakai satu pita dan satu label. Semua gabungan boleh. Berapa jenis paket yang dapat dibuat?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "3",
+      "2"
+    ],
+    "explanation": "Setiap dua warna dapat dipasangkan dengan tiga bentuk, sehingga ada dua kali tiga jenis.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagaimana mencatat semua pasangan warna dan bentuk tanpa terlewat?",
+    "answer": "tetapkan satu warna lalu daftarkan semua bentuk, kemudian warna berikut",
+    "wrong": [
+      "ambil satu contoh lalu anggap sisanya sama",
+      "urutkan nama pembuat saja",
+      "ganti warna setiap kali lupa pasangan"
+    ],
+    "explanation": "Pengelompokan menurut satu pilihan tetap membuat cakupan dapat diperiksa sistematis.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tokoh A dan B harus tampil masing-masing sekali sebagai pembaca pertama dan kedua. Apa saja urutan tampil yang mungkin?",
+    "answer": "A–B dan B–A",
+    "wrong": [
+      "A–A dan B–B",
+      "A–B saja",
+      "empat susunan yang semuanya sama"
+    ],
+    "explanation": "Urutan peran berbeda, sehingga A dahulu dan B dahulu merupakan dua susunan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari A, B, C dipilih satu penjaga meja. Berapa pilihan yang mungkin?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "6",
+      "9"
+    ],
+    "explanation": "Satu peran dapat diisi salah satu dari tiga anak, tanpa memilih dua sekaligus.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Menu memakai satu minuman air atau susu dan satu buah apel atau pisang. Semua gabungan boleh. Daftar sementara memuat air-apel, air-pisang, susu-apel. Menu mana belum tercatat?",
+    "answer": "susu-pisang",
+    "wrong": [
+      "apel-air",
+      "air-apel lagi",
+      "susu-susu"
+    ],
+    "explanation": "Dua minuman masing-masing mempunyai dua pasangan buah; hanya susu-pisang yang belum tercatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua anak dipilih sebagai pasangan tanpa peran berbeda. Apakah A–B dan B–A dihitung berbeda?",
+    "answer": "dihitung satu pasangan yang sama",
+    "wrong": [
+      "selalu dihitung dua karena tulisannya berbeda",
+      "tidak boleh dipilih sama sekali",
+      "menjadi pasangan tiga anak"
+    ],
+    "explanation": "Jika urutan tidak mempunyai arti, pertukaran nama tidak membuat kelompok baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu kode memakai satu huruf dari A, B, C dan satu angka dari 1, 2. Huruf selalu lebih dahulu. Berapa kode yang mungkin?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "3",
+      "2"
+    ],
+    "explanation": "Tiga pilihan huruf masing-masing diikuti dua angka, sehingga ada enam kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada empat kartu berbeda dan tidak ada larangan. Berapa pilihan jika hanya satu kartu dipilih?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "8",
+      "16"
+    ],
+    "explanation": "Setiap kartu merupakan satu kemungkinan pemilihan tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lencana memakai satu warna dari merah atau hijau serta satu lambang dari bintang atau bulan. Berapa lencana berbeda yang dapat dibuat?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Dua warna dikombinasikan dengan dua lambang, sehingga empat gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "A–C tertulis dua kali dalam daftar pasangan yang tidak memperhitungkan urutan. Bagaimana memperbaiki hitungannya?",
+    "answer": "hitung pasangan A dan C sekali sambil menjaga pasangan lain",
+    "wrong": [
+      "hitung sebagai dua pasangan baru",
+      "hapus semua pasangan yang memuat A",
+      "anggap C berubah menjadi anak lain"
+    ],
+    "explanation": "Tulisan berulang tidak menambah kemungkinan yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tiga buku berbeda disusun satu baris, tetapi A wajib paling kiri. Berapa pilihan untuk buku paling kiri?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Syarat menetapkan A, sehingga tempat pertama tidak lagi bebas dipilih.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua jalan dari P ke Q dan satu jalan dari Q ke R tersedia. Rute harus melewati Q. Berapa rute melalui Q yang mungkin?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "1"
+    ],
+    "explanation": "Setiap jalan P–Q dipasangkan dengan satu jalan Q–R, sehingga dua rute.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kotak dapat diberi tepat satu stiker, dipilih dari tiga stiker berbeda. Memilih tanpa stiker tidak diizinkan. Berapa pilihan stiker yang diizinkan?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "6"
+    ],
+    "explanation": "Pilihan kosong tidak termasuk karena harus tepat satu stiker.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum menghitung pilihan ketua dan wakil dari tiga anak, syarat apa yang perlu dijelaskan?",
+    "answer": "apakah satu anak boleh merangkap dua peran",
+    "wrong": [
+      "warna tulisan nama saja",
+      "jumlah huruf pada kata ketua",
+      "nama folder daftar"
+    ],
+    "explanation": "Izin merangkap mengubah kemungkinan. Syarat berbeda orang perlu diketahui agar hitungan jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu pakaian boneka memerlukan satu kaus dari dua pilihan dan satu celana dari tiga pilihan. Semua cocok. Berapa pasangan pakaian boneka yang mungkin?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "8",
+      "3"
+    ],
+    "explanation": "Untuk tiap kaus ada tiga celana, sehingga dua kelompok masing-masing tiga pasangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari tiga pilihan P, Q, R, pilihan P dilarang. Berapa pilihan tunggal yang masih diizinkan?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Q dan R tetap tersedia, sehingga dua pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu susunan memakai kartu A dan B pada dua tempat kiri-kanan. A tidak boleh di kanan. Susunan mana yang diizinkan?",
+    "answer": "A–B",
+    "wrong": [
+      "B–A",
+      "A–A",
+      "B–B"
+    ],
+    "explanation": "A harus kiri dan tiap kartu dipakai sekali, sehingga B berada di kanan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa kegunaan diagram cabang yang menuliskan setiap pilihan awal dan pilihan lanjutannya?",
+    "answer": "menemukan serta memeriksa semua gabungan yang diizinkan",
+    "wrong": [
+      "menjamin semua aturan boleh diabaikan",
+      "mengubah pilihan terlarang menjadi sah",
+      "menghapus arti urutan"
+    ],
+    "explanation": "Cabang mewakili keputusan bertahap; syarat tetap perlu diterapkan pada hasilnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tiga peserta berbeda berjabat tangan sekali untuk setiap pasangan. Berapa jabat tangan yang terjadi?",
+    "answer": "3",
+    "wrong": [
+      "6",
+      "9",
+      "2"
+    ],
+    "explanation": "Pasangannya A–B, A–C, dan B–C. Pertukaran penulisan bukan jabat tangan lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kata sandi rekaan pada kartu latihan hanya satu simbol dari lingkaran atau bintang. Ini bukan sandi akun nyata. Berapa pilihan simbol untuk kartu latihan itu?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Satu tempat diisi salah satu dari dua lambang yang diizinkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu bilangan dipilih dari 1, 2, 3, 4 dengan syarat genap. Bilangan mana yang sah?",
+    "answer": "2 dan 4",
+    "wrong": [
+      "1 dan 3",
+      "2 saja",
+      "semua empat"
+    ],
+    "explanation": "Dua dan empat genap, sedangkan satu dan tiga ganjil.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah peta mempunyai satu jalur tetap dari awal ke akhir tanpa percabangan. Berapa rute yang ditunjukkan?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "2",
+      "sebanyak nama titiknya"
+    ],
+    "explanation": "Rute berbeda ditentukan pilihan jalur, bukan jumlah nama titik yang dilewati.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Daftar lengkap pilihan tunggal A, B, C ditulis ulang menjadi C, A, B. Apakah banyak pilihannya berubah?",
+    "answer": "tetap tiga",
+    "wrong": [
+      "menjadi enam",
+      "menjadi satu",
+      "hilang karena urutan berubah"
+    ],
+    "explanation": "Urutan daftar tidak menambah atau mengurangi anggota pilihan tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua kotak bernama Kiri dan Kanan. Satu bola diletakkan pada tepat satu kotak. Berapa penempatan bola yang mungkin?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Kotak berbeda nama adalah dua tujuan berbeda bagi satu bola.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu pilihan buku dibedakan menurut judul dari tiga judul yang tersedia. Mengapa keterangan judul berbeda diperlukan?",
+    "answer": "dua salinan judul yang sama tidak otomatis dianggap pilihan isi baru",
+    "wrong": [
+      "jumlah huruf selalu dihitung sebagai pilihan",
+      "semua judul harus dibaca sekaligus",
+      "pilihan menjadi tak terbatas"
+    ],
+    "explanation": "Unit pilihan harus jelas: judul berbeda tidak sama dengan banyak salinan fisik.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua tempat warna dibedakan kiri dan kanan. Tiap tempat merah atau biru, warna boleh sama. Berapa susunan yang mungkin?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Kemungkinan kiri-kanan ialah MM, MB, BM, BB, sehingga empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Untuk memilih satu kegiatan, tersedia menggambar, membaca, atau menyanyi. Apa arti batas tepat satu?",
+    "answer": "setiap pilihan memuat satu kegiatan, bukan gabungan beberapa",
+    "wrong": [
+      "ketiganya wajib dipilih bersama",
+      "tidak ada kegiatan yang boleh dipilih",
+      "setiap kegiatan dihitung dua kali"
+    ],
+    "explanation": "Batas jumlah pilihan menentukan bentuk kemungkinan yang dihitung.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua daftar pasangan ditulis dalam urutan berbeda. Apa yang perlu dicocokkan untuk memeriksa hitung ganda?",
+    "answer": "cocokkan identitas anggota dan arti urutan tiap pasangan",
+    "wrong": [
+      "lihat warna kertas saja",
+      "pilih daftar lebih panjang otomatis benar",
+      "hapus daftar yang disusun belakangan"
+    ],
+    "explanation": "Pemeriksaan perlu memahami apa yang membuat pasangan dianggap berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ada dua jenis roti dan dua minuman. Salah satu roti hanya boleh dengan satu minuman menurut aturan. Bagaimana memperhitungkan larangan ini?",
+    "answer": "gabungan terlarang perlu dikeluarkan dari daftar semua pasangan",
+    "wrong": [
+      "semua empat gabungan otomatis tetap sah",
+      "nama roti menggantikan aturan",
+      "jumlah pilihan tidak pernah dapat berubah"
+    ],
+    "explanation": "Perkalian awal menghitung semua gabungan; syarat dapat membatasi sebagian hasilnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang anak menganggap daftarnya lengkap karena “sudah kelihatan banyak”. Bagaimana membuat kelengkapannya dapat diperiksa?",
+    "answer": "cara daftar yang jelas dan pencocokan dengan seluruh syarat",
+    "wrong": [
+      "menambah pilihan sama berulang kali",
+      "menghapus syarat yang sulit",
+      "mengganti judul daftar menjadi lengkap"
+    ],
+    "explanation": "Kelengkapan membutuhkan alasan cakupan, bukan kesan banyaknya tulisan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari A, B, C, D dipilih dua anak tanpa peran berbeda. Berapa pasangan yang mungkin?",
+    "answer": "6",
+    "wrong": [
+      "8",
+      "12",
+      "4"
+    ],
+    "explanation": "Pasangan dapat didaftar AB, AC, AD, BC, BD, CD; setiap pasangan hanya sekali.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat anak bersedia menjadi ketua dan wakil; dua peran harus diisi orang berbeda. Berapa pembagian peran yang mungkin?",
+    "answer": "12",
+    "wrong": [
+      "6",
+      "16",
+      "8"
+    ],
+    "explanation": "Ketua mempunyai empat pilihan, masing-masing menyisakan tiga untuk wakil. Peran membuat urutan penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu kode memakai dua huruf dari A, B, C tanpa pengulangan; urutan penting. Berapa kode tanpa pengulangan yang mungkin?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "9",
+      "2"
+    ],
+    "explanation": "Posisi pertama dapat diisi tiga huruf. Setelah satu dipakai, posisi kedua mempunyai dua pilihan, sehingga ada enam kode.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode dua tempat memakai A, B, C dan pengulangan diperbolehkan. Berapa kode yang mungkin?",
+    "answer": "9",
+    "wrong": [
+      "6",
+      "3",
+      "12"
+    ],
+    "explanation": "Setiap tempat mempunyai tiga pilihan, termasuk huruf yang sama, sehingga tiga kali tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat kartu A, B, C, D disusun pada empat tempat. A harus pertama dan B harus terakhir. Berapa susunan dengan A pertama dan B terakhir?",
+    "answer": "2",
+    "wrong": [
+      "4",
+      "6",
+      "8"
+    ],
+    "explanation": "Dua tempat tengah diisi C dan D dalam urutan CD atau DC.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga jenis roti masing-masing dapat dipasangkan dengan dua minuman. Tepat satu pasangan dilarang. Berapa menu yang sah?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "3"
+    ],
+    "explanation": "Ada enam gabungan awal dan satu dikeluarkan, sehingga lima.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari A, B, C dipilih dua buku berbeda tanpa menghiraukan urutan. Bagaimana daftar AB, AC, BA, BC, CA, CB menghitung pasangan yang sama?",
+    "answer": "setiap pasangan dua kali",
+    "wrong": [
+      "hanya satu pasangan berulang",
+      "semua enam sebagai pasangan berbeda",
+      "satu buku tiga kali sebagai pasangan"
+    ],
+    "explanation": "AB sama dengan BA, AC sama CA, BC sama CB ketika urutan tidak penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat anak berbaris; dua tempat awal sudah terisi A lalu B. Berapa cara mengisi dua tempat sisanya dengan C dan D?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "4",
+      "6"
+    ],
+    "explanation": "Sisa dua anak dapat diurut CD atau DC pada dua tempat yang kosong.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada peta, dari S ke T ada dua jalur dan dari T ke U ada tiga jalur. Rute melewati T. Berapa gabungan jalur S–T–U yang mungkin?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "3",
+      "9"
+    ],
+    "explanation": "Tiap pilihan bagian pertama mempunyai tiga lanjutan, sehingga dua kelompok masing-masing tiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga bola identik dimasukkan ke kotak A atau B, kedua kotak boleh kosong. Yang dianggap berbeda hanya jumlah per kotak. Berapa penempatan menurut jumlah bola pada tiap kotak?",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "6",
+      "3"
+    ],
+    "explanation": "Jumlah A dapat 0,1,2,3; jumlah B otomatis 3,2,1,0. Bola identik tidak dibedakan urutan masuknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua bola berbeda X dan Y masing-masing masuk kotak A atau B. Berapa penempatan kedua bola berbeda itu?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "2",
+      "6"
+    ],
+    "explanation": "Pilihan ialah keduanya A, X-A/Y-B, X-B/Y-A, dan keduanya B. Identitas bola membuat dua pembagian campuran berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga buku berbeda disusun satu baris dan masing-masing dipakai sekali. Berapa susunan seluruhnya?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "9",
+      "8"
+    ],
+    "explanation": "Tempat pertama mempunyai tiga pilihan buku, tempat kedua dua, dan tempat terakhir satu. Jadi ada enam susunan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua pita dan tiga label memberi enam gabungan awal. Jika merah-segitiga dilarang, berapa gabungan tersisa?",
+    "answer": "tersisa lima gabungan",
+    "wrong": [
+      "tersisa tiga gabungan",
+      "semua enam tetap sah",
+      "seluruh merah dilarang"
+    ],
+    "explanation": "Hanya satu gabungan merah-segitiga dikeluarkan; merah dengan label lain masih boleh.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Angka dua tempat dibentuk dari 1, 2, 3 tanpa pengulangan. Bilangan mana yang lebih dari 20?",
+    "answer": "21, 23, 31, 32",
+    "wrong": [
+      "12, 13, 21",
+      "21 dan 23 saja",
+      "11, 22, 33"
+    ],
+    "explanation": "Tempat puluhan dua atau tiga; satuan dipilih berbeda dari angka puluhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari empat anak dipilih satu ketua. A tidak bersedia, ketiga anak lain tetap bersedia. Berapa calon yang tersedia?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "6"
+    ],
+    "explanation": "Hanya A dikeluarkan dari empat kandidat. B serta dua lainnya tetap menjadi tiga pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga warna tersedia untuk dua tempat yang dibedakan kiri-kanan. Kedua tempat harus berlainan warna. Berapa susunan yang mungkin?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "9",
+      "12"
+    ],
+    "explanation": "Tiga pilihan kiri menyisakan dua warna kanan, sehingga enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Menu memakai satu minuman air atau susu dan satu buah apel, pisang, atau jeruk. Susu tidak boleh dengan jeruk. Berapa menu sah?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "3"
+    ],
+    "explanation": "Air mempunyai tiga buah dan susu dua, total lima. Pengelompokan per minuman membantu tidak menghitung larangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima kartu berbeda memuat dua kartu merah. Satu dipilih dengan syarat bukan merah. Berapa pilihan yang tersedia?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "5",
+      "10"
+    ],
+    "explanation": "Tiga dari lima kartu tidak merah setelah dua merah dikeluarkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kode dua tempat memakai lingkaran atau bintang, pengulangan boleh. Berapa kode memuat setidaknya satu bintang?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "Dari empat susunan, hanya lingkaran-lingkaran yang tidak memuat bintang, sehingga tiga sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pasangan dua anak dipilih dari A, B, C, D tanpa membedakan peran. A dan B tidak boleh berpasangan. Berapa pasangan sah?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "10"
+    ],
+    "explanation": "Enam pasangan awal dikurangi satu pasangan AB menghasilkan lima.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "A, B, C berbaris masing-masing sekali. C harus di ujung kiri atau ujung kanan. Berapa susunan yang memenuhi?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "6",
+      "3"
+    ],
+    "explanation": "Untuk C kiri, A/B dua urutan. Untuk C kanan juga dua. Dua kelompok itu tidak beririsan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kartu 1, 2, 3 mengisi dua tempat tanpa pengulangan. Tempat pertama wajib 2. Berapa susunan yang mungkin?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "6"
+    ],
+    "explanation": "Tempat kedua boleh satu atau tiga. Angka dua tidak boleh dipakai lagi.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar semua pasangan dari P, Q, R seharusnya PQ, PR, QR. Penulis menambah QP. Apa akibat menambahkan QP pada daftar pasangan tanpa urutan?",
+    "answer": "satu pasangan dihitung ulang jika urutan tidak penting",
+    "wrong": [
+      "ada anggota baru bernama QP",
+      "jumlah pasangan sah menjadi empat",
+      "pasangan PR harus dihapus"
+    ],
+    "explanation": "QP memuat dua anggota yang sama dengan PQ, sehingga bukan pilihan kelompok baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat kartu huruf berbeda disusun tanpa pengulangan. Bagaimana mengelompokkan daftarnya agar kelengkapan dapat diperiksa?",
+    "answer": "huruf pertama, lalu seluruh susunan sisa pada tiap kelompok",
+    "wrong": [
+      "hanya huruf terakhir dari satu contoh",
+      "warna kertas yang tidak terkait urutan",
+      "nama penulis daftar"
+    ],
+    "explanation": "Setiap susunan mempunyai tepat satu huruf pertama; di tiap kelompok sisa dapat didaftar sistematis.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua rute berbeda pada lintasan awal, lalu bertemu dan memakai jalan akhir yang sama. Apakah keduanya tetap berbeda bila identitas rute mencakup lintasan awal?",
+    "answer": "tetap berbeda jika pilihan lintasan awal menjadi bagian identitas rute",
+    "wrong": [
+      "selalu satu karena tujuan akhirnya sama",
+      "selalu empat karena ada dua bagian",
+      "tidak boleh dihitung sama sekali"
+    ],
+    "explanation": "Apa yang dianggap berbeda harus ditetapkan. Rute berbeda dapat mempunyai bagian serta tujuan yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua posisi diisi dari A, B, C tanpa pengulangan dan urutan penting. Tepat satu posisi harus A. Berapa susunan yang mungkin?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "6",
+      "3"
+    ],
+    "explanation": "Dengan A kiri ada AB/AC; dengan A kanan BA/CA. Tiap susunan mempunyai tepat satu A.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kotak diberi nama A dan B. Empat bola identik dibagi dengan syarat masing-masing kotak mendapat setidaknya satu. Berapa pembagian bola yang memberi kedua kotak setidaknya satu?",
+    "answer": "3",
+    "wrong": [
+      "5",
+      "4",
+      "8"
+    ],
+    "explanation": "Pasangan jumlahnya 1–3,2–2,3–1. Nama kotak membedakan dua pasangan yang tertukar.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Roti P hanya boleh dengan minuman A. Roti Q boleh dengan A, B, atau C. Berapa menu roti-minuman yang sah?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ],
+    "explanation": "P memberikan satu pilihan dan Q tiga; kelompok berdasarkan roti tidak tumpang tindih.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat calon bersedia menjadi wakil, tetapi dua tidak dapat hadir pada hari tugas. Berapa calon yang memenuhi ketersediaan?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "4",
+      "6"
+    ],
+    "explanation": "Empat calon dikurangi dua yang tidak memenuhi ketersediaan menyisakan dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kapan perkalian sederhana atas banyak pilihan tiap tahap perlu ditinjau karena dapat memasukkan gabungan terlarang?",
+    "answer": "pilihan lanjutan yang diizinkan bergantung pada pilihan sebelumnya",
+    "wrong": [
+      "setiap tahap benar-benar bebas dan semua gabungan sah",
+      "nama setiap pilihan sudah berbeda",
+      "urutan tahap sudah dijelaskan"
+    ],
+    "explanation": "Perkalian sederhana atas pilihan bebas perlu disesuaikan jika cabang tertentu mempunyai larangan atau jumlah lanjutan berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03-dasar.txt",
+      "authoring_file_sha256": "10e6bbc1bd502ff757683e6e0e1971b0ce51d031c52a1081bb895a79db4c290a",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu menu terdiri atas satu minuman dari air, teh, susu, dan satu makanan dari buah, roti, kacang. Teh tidak boleh dipasangkan dengan roti, susu tidak boleh dengan kacang. Semua gabungan lain boleh; urutan penyebutan minuman/makanan tidak membuat menu baru.\n\nBerapa menu yang diizinkan?",
+    "answer": "7",
+    "wrong": [
+      "9",
+      "6",
+      "5"
+    ],
+    "explanation": "Air memberi tiga menu, teh dua, susu dua: 3+2+2=7. Dua larangan mengenai pasangan berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 1,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu menu terdiri atas satu minuman dari air, teh, susu, dan satu makanan dari buah, roti, kacang. Teh tidak boleh dipasangkan dengan roti, susu tidak boleh dengan kacang. Semua gabungan lain boleh; urutan penyebutan minuman/makanan tidak membuat menu baru.\n\nBerapa menu yang memakai teh?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Teh dapat dipasangkan buah atau kacang, sedangkan teh-roti dilarang.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu menu terdiri atas satu minuman dari air, teh, susu, dan satu makanan dari buah, roti, kacang. Teh tidak boleh dipasangkan dengan roti, susu tidak boleh dengan kacang. Semua gabungan lain boleh; urutan penyebutan minuman/makanan tidak membuat menu baru.\n\nDitambahkan syarat air hanya boleh dengan buah. Berapa menu yang masih sah?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Pilihan air turun dari tiga menjadi satu, teh serta susu tetap masing-masing dua. Total 1+2+2=5.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu menu terdiri atas satu minuman dari air, teh, susu, dan satu makanan dari buah, roti, kacang. Teh tidak boleh dipasangkan dengan roti, susu tidak boleh dengan kacang. Semua gabungan lain boleh; urutan penyebutan minuman/makanan tidak membuat menu baru.\n\nMengapa 3×3 belum menjadi jawaban akhir untuk aturan awal?",
+    "answer": "perkalian itu masih memasukkan dua pasangan yang dilarang",
+    "wrong": [
+      "karena tiap menu harus memuat tiga makanan",
+      "karena nama minuman boleh diabaikan",
+      "karena semua pilihan lanjutan selalu berjumlah satu"
+    ],
+    "explanation": "Perkalian sembilan mencakup seluruh gabungan bebas, lalu syarat mengeluarkan teh-roti serta susu-kacang.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu menu terdiri atas satu minuman dari air, teh, susu, dan satu makanan dari buah, roti, kacang. Teh tidak boleh dipasangkan dengan roti, susu tidak boleh dengan kacang. Semua gabungan lain boleh; urutan penyebutan minuman/makanan tidak membuat menu baru.\n\nBagaimana menyusun daftar yang kelengkapannya dapat diperiksa?",
+    "answer": "kelompokkan menurut minuman dan daftarkan semua makanan yang boleh pada tiap kelompok",
+    "wrong": [
+      "hitung menu buah saja lalu gandakan tanpa alasan",
+      "tulis pasangan sama dalam dua urutan sebagai menu baru",
+      "hapus seluruh minuman yang mempunyai satu larangan"
+    ],
+    "explanation": "Setiap menu mempunyai tepat satu minuman, sehingga tiga kelompok itu menutup semua kemungkinan tanpa tumpang tindih.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu A, B, C, D disusun sekali masing-masing pada empat posisi kiri ke kanan. A harus berada di sebelah kiri B, tidak harus berdampingan. C tidak boleh pada posisi pertama. Tidak ada syarat lain.\n\nBerapa susunan yang memenuhi seluruh syarat?",
+    "answer": "9",
+    "wrong": [
+      "12",
+      "6",
+      "8"
+    ],
+    "explanation": "Dari 24 susunan, 12 mempunyai A sebelum B. Di antaranya tiga diawali C, sehingga tersisa sembilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu A, B, C, D disusun sekali masing-masing pada empat posisi kiri ke kanan. A harus berada di sebelah kiri B, tidak harus berdampingan. C tidak boleh pada posisi pertama. Tidak ada syarat lain.\n\nJika A ditetapkan pertama, berapa susunan sah yang tersisa?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "2",
+      "9"
+    ],
+    "explanation": "Syarat A sebelum B dan C bukan pertama sudah terpenuhi. Tiga kartu lain mempunyai enam urutan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu A, B, C, D disusun sekali masing-masing pada empat posisi kiri ke kanan. A harus berada di sebelah kiri B, tidak harus berdampingan. C tidak boleh pada posisi pertama. Tidak ada syarat lain.\n\nA dan B kini juga harus berdampingan dalam urutan A–B. Berapa susunan sah?",
+    "answer": "4",
+    "wrong": [
+      "6",
+      "3",
+      "2"
+    ],
+    "explanation": "Anggap AB satu blok bersama C dan D: enam urutan. Dua diawali C, sehingga empat sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu A, B, C, D disusun sekali masing-masing pada empat posisi kiri ke kanan. A harus berada di sebelah kiri B, tidak harus berdampingan. C tidak boleh pada posisi pertama. Tidak ada syarat lain.\n\nJika D ditetapkan terakhir, berapa susunan sah yang tersisa?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "Tiga kartu awal dengan A sebelum B ialah ABC, ACB, CAB. CAB dilarang karena C pertama, menyisakan ABCD dan ACBD.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat kartu A, B, C, D disusun sekali masing-masing pada empat posisi kiri ke kanan. A harus berada di sebelah kiri B, tidak harus berdampingan. C tidak boleh pada posisi pertama. Tidak ada syarat lain.\n\nMengapa menghitung setengah dari 24 lalu langsung menjawab 12 belum cukup?",
+    "answer": "syarat C tidak pertama belum diterapkan",
+    "wrong": [
+      "karena A dan B boleh berulang",
+      "karena urutan tidak penting pada soal ini",
+      "karena D harus selalu pertama"
+    ],
+    "explanation": "Pembagian dua menangani urutan A/B, tetapi tidak menghapus tiga kasus lain yang melanggar letak C.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat anak A, B, C, D bersedia menjadi ketua dan pencatat. Dua peran wajib diisi orang berbeda. Jika ketua A, pencatat wajib B. Bila ketua bukan A, pencatat boleh siapa pun selain ketua. Tidak ada larangan lain.\n\nBerapa pembagian peran yang sah?",
+    "answer": "10",
+    "wrong": [
+      "12",
+      "8",
+      "6"
+    ],
+    "explanation": "Ketua A memberi satu pilihan pencatat. Ketua B, C, D masing-masing tiga, sehingga 1+3+3+3=10.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat anak A, B, C, D bersedia menjadi ketua dan pencatat. Dua peran wajib diisi orang berbeda. Jika ketua A, pencatat wajib B. Bila ketua bukan A, pencatat boleh siapa pun selain ketua. Tidak ada larangan lain.\n\nJika B tidak boleh menjadi ketua, berapa pembagian sah yang tersisa?",
+    "answer": "7",
+    "wrong": [
+      "9",
+      "6",
+      "4"
+    ],
+    "explanation": "Tiga pembagian yang diawali ketua B dikeluarkan dari sepuluh. B tetap boleh menjadi pencatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat anak A, B, C, D bersedia menjadi ketua dan pencatat. Dua peran wajib diisi orang berbeda. Jika ketua A, pencatat wajib B. Bila ketua bukan A, pencatat boleh siapa pun selain ketua. Tidak ada larangan lain.\n\nBerapa pembagian sah yang melibatkan D pada salah satu peran?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "3"
+    ],
+    "explanation": "Ketua D memberi tiga pembagian. D sebagai pencatat boleh dengan ketua B atau C, tetapi bukan A. Total lima.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat anak A, B, C, D bersedia menjadi ketua dan pencatat. Dua peran wajib diisi orang berbeda. Jika ketua A, pencatat wajib B. Bila ketua bukan A, pencatat boleh siapa pun selain ketua. Tidak ada larangan lain.\n\nJika ketua A sudah dipilih, pembagian lanjut apa yang mungkin?",
+    "answer": "hanya A sebagai ketua dan B pencatat",
+    "wrong": [
+      "A ketua dengan B, C, atau D pencatat",
+      "B ketua dan A pencatat",
+      "A mengisi kedua peran"
+    ],
+    "explanation": "Syarat khusus A menentukan pencatat B dan larangan merangkap tetap berlaku.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat anak A, B, C, D bersedia menjadi ketua dan pencatat. Dua peran wajib diisi orang berbeda. Jika ketua A, pencatat wajib B. Bila ketua bukan A, pencatat boleh siapa pun selain ketua. Tidak ada larangan lain.\n\nMengapa A-ketua/B-pencatat berbeda dari B-ketua/A-pencatat?",
+    "answer": "peran yang ditugaskan kepada tiap orang berbeda",
+    "wrong": [
+      "nama mereka berubah menjadi orang baru",
+      "keduanya melanggar karena orangnya sama",
+      "urutan penulisan selalu tidak berarti"
+    ],
+    "explanation": "Dalam pembagian peran, siapa menjalankan tugas tertentu merupakan bagian identitas hasil, bukan sekadar kelompok dua orang.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada petak kertas, mulai di (0,0) dan tujuan (3,2). Satu langkah hanya boleh satu petak ke kanan atau satu petak ke atas. Seluruh rute memakai tepat tiga langkah kanan dan dua atas. Tidak ada langkah mundur. Larangan titik berlaku hanya bila disebut pada pertanyaan.\n\nBerapa rute yang mungkin tanpa titik terlarang?\n[GAMBAR: petak-rute.png]",
+    "answer": "10",
+    "wrong": [
+      "6",
+      "12",
+      "5"
+    ],
+    "explanation": "Rute ditentukan oleh dua posisi langkah atas di antara lima langkah. Pasangannya 1-2,1-3,1-4,1-5,2-3,2-4,2-5,3-4,3-5,4-5: sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 4,
+      "line": 20
+    },
+    "new_images": {
+      "petak-rute.png": "/www/wwwroot/study/scripts/sd5_stage10/images/petak-rute.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada petak kertas, mulai di (0,0) dan tujuan (3,2). Satu langkah hanya boleh satu petak ke kanan atau satu petak ke atas. Seluruh rute memakai tepat tiga langkah kanan dan dua atas. Tidak ada langkah mundur. Larangan titik berlaku hanya bila disebut pada pertanyaan.\n\nBerapa rute melewati titik (1,1)?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "5",
+      "8"
+    ],
+    "explanation": "Ke (1,1) ada dua urutan, kanan-atas atau atas-kanan. Dari sana tersisa dua kanan dan satu atas dengan tiga urutan, total enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada petak kertas, mulai di (0,0) dan tujuan (3,2). Satu langkah hanya boleh satu petak ke kanan atau satu petak ke atas. Seluruh rute memakai tepat tiga langkah kanan dan dua atas. Tidak ada langkah mundur. Larangan titik berlaku hanya bila disebut pada pertanyaan.\n\nJika titik (1,1) dilarang, berapa rute yang masih boleh?",
+    "answer": "4",
+    "wrong": [
+      "6",
+      "8",
+      "9"
+    ],
+    "explanation": "Dari sepuluh rute tanpa larangan, enam melewati titik tersebut. Sepuluh dikurangi enam menyisakan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada petak kertas, mulai di (0,0) dan tujuan (3,2). Satu langkah hanya boleh satu petak ke kanan atau satu petak ke atas. Seluruh rute memakai tepat tiga langkah kanan dan dua atas. Tidak ada langkah mundur. Larangan titik berlaku hanya bila disebut pada pertanyaan.\n\nTanpa larangan titik, berapa rute wajib melewati (2,1)?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "4",
+      "8"
+    ],
+    "explanation": "Ke (2,1) ada tiga urutan untuk dua kanan dan satu atas. Sisanya satu kanan dan satu atas, dua urutan. Total enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada petak kertas, mulai di (0,0) dan tujuan (3,2). Satu langkah hanya boleh satu petak ke kanan atau satu petak ke atas. Seluruh rute memakai tepat tiga langkah kanan dan dua atas. Tidak ada langkah mundur. Larangan titik berlaku hanya bila disebut pada pertanyaan.\n\nTanpa larangan, berapa rute melewati (1,1) lalu (2,1)?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "6",
+      "8"
+    ],
+    "explanation": "Ke (1,1) dua cara; sesudahnya satu kanan wajib ke (2,1); bagian akhir satu kanan dan satu atas dua cara. Total empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat tempat gelang dibedakan posisi 1–4 dari kiri ke kanan. Dipakai tepat dua manik merah dan dua biru, semua manik sewarna dianggap identik. Gelang tidak diputar atau dibalik untuk menyamakan susunan; posisi tetap dibedakan.\n\nBerapa susunan manik tanpa larangan tambahan?",
+    "answer": "6",
+    "wrong": [
+      "24",
+      "4",
+      "12"
+    ],
+    "explanation": "Pilih dua posisi merah: 12,13,14,23,24,34. Dua posisi lain otomatis biru, sehingga enam susunan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat tempat gelang dibedakan posisi 1–4 dari kiri ke kanan. Dipakai tepat dua manik merah dan dua biru, semua manik sewarna dianggap identik. Gelang tidak diputar atau dibalik untuk menyamakan susunan; posisi tetap dibedakan.\n\nJika dua merah tidak boleh berdampingan, berapa susunan yang mungkin?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "6"
+    ],
+    "explanation": "Posisi merah yang sah 1-3,1-4,2-4. Tiga pasangan lain memuat merah yang berdampingan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat tempat gelang dibedakan posisi 1–4 dari kiri ke kanan. Dipakai tepat dua manik merah dan dua biru, semua manik sewarna dianggap identik. Gelang tidak diputar atau dibalik untuk menyamakan susunan; posisi tetap dibedakan.\n\nDua merah tidak boleh berdampingan dan posisi pertama harus merah. Berapa susunan sah?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Posisi merah dapat 1-3 atau 1-4, yaitu MBMB atau MBBM.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat tempat gelang dibedakan posisi 1–4 dari kiri ke kanan. Dipakai tepat dua manik merah dan dua biru, semua manik sewarna dianggap identik. Gelang tidak diputar atau dibalik untuk menyamakan susunan; posisi tetap dibedakan.\n\nTanpa larangan berdampingan, berapa susunan memiliki warna berbeda pada kedua ujung?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Ujung merah-biru menyisakan satu merah dan satu biru di tengah, dua cara. Ujung biru-merah juga dua, total empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat tempat gelang dibedakan posisi 1–4 dari kiri ke kanan. Dipakai tepat dua manik merah dan dua biru, semua manik sewarna dianggap identik. Gelang tidak diputar atau dibalik untuk menyamakan susunan; posisi tetap dibedakan.\n\nMengapa hitungan 4×3×2×1 terlalu besar untuk aturan awal?",
+    "answer": "hitungan itu membedakan pertukaran manik sewarna yang dinyatakan identik",
+    "wrong": [
+      "karena gelang hanya mempunyai dua tempat",
+      "karena manik biru tidak dipakai",
+      "karena urutan posisi tidak pernah penting"
+    ],
+    "explanation": "Posisi memang penting, tetapi identitas masing-masing manik sewarna tidak membentuk susunan baru.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kancing identik dibagi ke tiga kotak berlabel A, B, C. Masing-masing kotak wajib menerima setidaknya satu. Yang dianggap berbeda hanya banyak kancing pada tiap kotak, bukan urutan memasukkan atau identitas kancing.\n\nBerapa pembagian kancing yang mungkin?",
+    "answer": "6",
+    "wrong": [
+      "10",
+      "5",
+      "3"
+    ],
+    "explanation": "Tiga pembagian bertipe 3,1,1 dan tiga bertipe 2,2,1 memberi enam, dengan label kotak tetap dibedakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kancing identik dibagi ke tiga kotak berlabel A, B, C. Masing-masing kotak wajib menerima setidaknya satu. Yang dianggap berbeda hanya banyak kancing pada tiap kotak, bukan urutan memasukkan atau identitas kancing.\n\nJika B paling banyak dua kancing, berapa pembagian yang sah?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "3",
+      "6"
+    ],
+    "explanation": "Dari enam pembagian, hanya A1-B3-C1 yang melanggar. Lima lainnya tetap sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kancing identik dibagi ke tiga kotak berlabel A, B, C. Masing-masing kotak wajib menerima setidaknya satu. Yang dianggap berbeda hanya banyak kancing pada tiap kotak, bukan urutan memasukkan atau identitas kancing.\n\nTanpa syarat tambahan pada B, berapa pembagian membuat jumlah A sama dengan C?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "A=C=1 memberi B3; A=C=2 memberi B1. Nilai tiga untuk A dan C sudah melebihi jumlah lima.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kancing identik dibagi ke tiga kotak berlabel A, B, C. Masing-masing kotak wajib menerima setidaknya satu. Yang dianggap berbeda hanya banyak kancing pada tiap kotak, bukan urutan memasukkan atau identitas kancing.\n\nJika A sama dengan C dan B paling banyak dua, pembagian mana yang memenuhi?",
+    "answer": "A2-B1-C2",
+    "wrong": [
+      "A1-B3-C1",
+      "A1-B2-C2",
+      "A3-B1-C1"
+    ],
+    "explanation": "Dua kandidat dengan A=C ialah 1-3-1 dan 2-1-2. Batas B menolak yang pertama, menyisakan 2-1-2.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima kancing identik dibagi ke tiga kotak berlabel A, B, C. Masing-masing kotak wajib menerima setidaknya satu. Yang dianggap berbeda hanya banyak kancing pada tiap kotak, bukan urutan memasukkan atau identitas kancing.\n\nMengapa A3-B1-C1 berbeda dari A1-B3-C1?",
+    "answer": "kotak berlabel yang menerima tiga kancing berbeda",
+    "wrong": [
+      "kancing menjadi benda berbeda warna",
+      "urutan memasukkan selalu dihitung",
+      "jumlah seluruh kancing berubah"
+    ],
+    "explanation": "Kotak A dan B mempunyai identitas tetap, sehingga banyak yang diterimanya merupakan bagian hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jadwal mempunyai dua sesi berurutan: pagi dan siang, satu kegiatan per sesi. Kegiatan harus berbeda. P hanya bisa pagi, R hanya siang, Q dan S bisa kedua sesi. Jadwal berbeda ditentukan oleh kegiatan yang mengisi pagi dan siang.\n\nBerapa jadwal yang diizinkan?",
+    "answer": "7",
+    "wrong": [
+      "9",
+      "6",
+      "8"
+    ],
+    "explanation": "Pagi dapat P,Q,S dan siang Q,R,S, memberi sembilan pasangan. Q-Q dan S-S dilarang karena kegiatan harus berbeda, sehingga tujuh.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jadwal mempunyai dua sesi berurutan: pagi dan siang, satu kegiatan per sesi. Kegiatan harus berbeda. P hanya bisa pagi, R hanya siang, Q dan S bisa kedua sesi. Jadwal berbeda ditentukan oleh kegiatan yang mengisi pagi dan siang.\n\nJika R wajib mengisi siang, berapa jadwal yang mungkin?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "Pagi dapat P, Q, atau S, semuanya berbeda dari R dan sesuai ketersediaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jadwal mempunyai dua sesi berurutan: pagi dan siang, satu kegiatan per sesi. Kegiatan harus berbeda. P hanya bisa pagi, R hanya siang, Q dan S bisa kedua sesi. Jadwal berbeda ditentukan oleh kegiatan yang mengisi pagi dan siang.\n\nJika Q wajib mengisi salah satu sesi, berapa jadwal yang mungkin?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "2",
+      "5"
+    ],
+    "explanation": "Q pagi dapat diikuti R atau S. Q siang dapat didahului P atau S. Dua kelompok itu empat jadwal berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jadwal mempunyai dua sesi berurutan: pagi dan siang, satu kegiatan per sesi. Kegiatan harus berbeda. P hanya bisa pagi, R hanya siang, Q dan S bisa kedua sesi. Jadwal berbeda ditentukan oleh kegiatan yang mengisi pagi dan siang.\n\nJika P dan S tidak boleh sama-sama dipilih, berapa jadwal sah dari aturan awal?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "4",
+      "7"
+    ],
+    "explanation": "Hanya pasangan P pagi-S siang yang memakai keduanya; susunan kebalikannya tidak mungkin karena P hanya pagi. Tujuh dikurangi satu menjadi enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Jadwal mempunyai dua sesi berurutan: pagi dan siang, satu kegiatan per sesi. Kegiatan harus berbeda. P hanya bisa pagi, R hanya siang, Q dan S bisa kedua sesi. Jadwal berbeda ditentukan oleh kegiatan yang mengisi pagi dan siang.\n\nMengapa pasangan kegiatan tidak boleh sekadar dipertukarkan urutannya?",
+    "answer": "ketersediaan pagi/siang dapat berbeda sehingga pertukaran bisa melanggar",
+    "wrong": [
+      "karena semua kegiatan harus berada di pagi",
+      "karena Q dan S sama sekali tak dapat dipilih",
+      "karena nama sesi tidak mempunyai arti"
+    ],
+    "explanation": "P dan R menunjukkan bahwa pilihan dan letak waktunya saling terikat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan tiga digit dibentuk dari angka 0,1,2,3 tanpa pengulangan. Angka pertama tidak boleh 0. Setiap pertanyaan memakai syarat awal ini kecuali menyatakan perubahan secara tegas.\n\nBerapa bilangan yang dapat dibentuk?",
+    "answer": "18",
+    "wrong": [
+      "24",
+      "12",
+      "16"
+    ],
+    "explanation": "Angka pertama tiga pilihan, kedua tiga pilihan tersisa termasuk nol, ketiga dua. Total 3×3×2=18.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan tiga digit dibentuk dari angka 0,1,2,3 tanpa pengulangan. Angka pertama tidak boleh 0. Setiap pertanyaan memakai syarat awal ini kecuali menyatakan perubahan secara tegas.\n\nBerapa bilangan genap yang dapat dibentuk?",
+    "answer": "10",
+    "wrong": [
+      "9",
+      "6",
+      "12"
+    ],
+    "explanation": "Akhir nol: tiga pilihan awal dan dua tengah, enam. Akhir dua: awal satu atau tiga, masing-masing dua pilihan tengah, empat. Total sepuluh.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan tiga digit dibentuk dari angka 0,1,2,3 tanpa pengulangan. Angka pertama tidak boleh 0. Setiap pertanyaan memakai syarat awal ini kecuali menyatakan perubahan secara tegas.\n\nBerapa bilangan yang lebih dari 200?",
+    "answer": "12",
+    "wrong": [
+      "6",
+      "10",
+      "18"
+    ],
+    "explanation": "Angka awal dua atau tiga. Masing-masing memberi tiga pilihan tengah dan dua akhir, sehingga dua kali enam. Bilangan awal dua yang sah semuanya melebihi 200.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan tiga digit dibentuk dari angka 0,1,2,3 tanpa pengulangan. Angka pertama tidak boleh 0. Setiap pertanyaan memakai syarat awal ini kecuali menyatakan perubahan secara tegas.\n\nBerapa bilangan memiliki jumlah ketiga digit tepat 3?",
+    "answer": "4",
+    "wrong": [
+      "6",
+      "3",
+      "2"
+    ],
+    "explanation": "Digit berbeda yang mungkin hanya 0,1,2. Enam urutannya dikurangi dua yang diawali nol menyisakan empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bilangan tiga digit dibentuk dari angka 0,1,2,3 tanpa pengulangan. Angka pertama tidak boleh 0. Setiap pertanyaan memakai syarat awal ini kecuali menyatakan perubahan secara tegas.\n\nKhusus untuk kode tiga simbol, angka awal 0 kini dibolehkan. Berapa kode tanpa pengulangan yang mungkin?",
+    "answer": "24",
+    "wrong": [
+      "18",
+      "12",
+      "27"
+    ],
+    "explanation": "Posisi pertama mempunyai empat pilihan angka, posisi kedua tiga, dan posisi ketiga dua, sehingga ada 24 kode. Perubahan syarat awal menambahkan enam kode yang dimulai nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_5",
+      "material": 3,
+      "authoring_file": "scripts/sd5_stage10/logic-03.txt",
+      "authoring_file_sha256": "37315589ab476f31c525794399eb321efe9a7a10905725874202e62bc3e9cd2d",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

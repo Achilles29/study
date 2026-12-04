@@ -1,0 +1,12 @@
+# Kelas 6 tahap 8 — pengayaan Sosial Olimpiade IPS
+
+1. Selesai 27 November 2026: delapan materi/800 soal diimpor dan aktif. Tiap materi berisi 30 mudah, 30 sedang, 40 sulit, lengkap kunci serta pembahasan.
+2. Komposisi 500 baru/300 dasar terkurasi bersama. Kependudukan, budaya dan data sosial seluruhnya baru; lima materi lain masing-masing 40 baru/60 dasar. Seluruh 320 sulit baru memakai 64 konteks, lima pertanyaan per konteks.
+3. Dasar budaya kelas 5 yang sudah dipakai dalam IPAS kelas 6 dikeluarkan sebelum penyusunan. Kurasi memperbaiki rute minimum ganda, frasa irisan, sampel/populasi, koreksi suara, kasus penempatan layanan, pilihan yang bertele-tele dan spasi label. Ada 64 cek makna serta 93 cek perhitungan/model/dasar terarah.
+4. Sepuluh gambar berbeda pada 16 soal dibuka: delapan baru dan dua dasar. Satuan harga pada gambar disamakan dengan soal. Hash serta piksel sumber/tersimpan cocok sesudah impor.
+5. Delapan paket lolos preflight sebelum apply. Baca balik 800 isi cocok termasuk empat opsi berurutan, kunci, penjelasan, mapel, kelas, tingkat, status, media dan ID/versi dasar. Dua berkas importer tetap persis seperti keadaan awal.
+6. Isi 10.400 cakupan kelas 6 sebelumnya, 11.200 kelas 3, 11.200 kelas 4 dan 12.322 kelas 5 dipertahankan pada bidang yang diperiksa; 47 draft kelas 5 tetap draft. Hanya delapan baris progres sosial diaktifkan, laporan tahap 1–7 dipertahankan.
+7. Kumulatif kelas 6: 10 mapel inti aplikasi/80 materi/8.000 soal ditambah empat pengayaan/32 materi/3.200 soal. Total 112 materi/11.200 ID unik aktif; 5.790 baru/5.410 dasar bersama. Pengayaan saja 1.820 baru/1.380 dasar bersama.
+8. [Katalog mapel](pengayaan-sosial-olimpiade-ips/README.md), [katalog pengayaan](README.md), [katalog inti](../../../kelas-06-sd/bank-soal/README.md), [riset](RESEARCH-TAHAP-8.md), [audit](AUDIT-TAHAP-8.json), [verifikasi isi](VERIFIKASI-ISI-TAHAP-8.json), [verifikasi berkas](VERIFIKASI-TAHAP-8.json), [preflight](PREFLIGHT-TAHAP-8.json).
+9. Berikutnya Koding dan Kecerdasan Artifisial pradasar kelas 6; satu pengayaan/delapan materi belum dibuat. Periksa tumpang tindih dengan KKA pilihan serta Informatika/Literasi Digital sebelum menulis. Agama/kepercayaan, muatan lokal dan teater tetap dilewati.
+10. Pengayaan melengkapi IPAS. Bagian IPS silabus OSN SD 2026 dibaca untuk cakupan, bukan bukti seluruh silabus tercakup atau kesulitan terkalibrasi. Angka sosial merupakan rekaan; sejarah nyata diberi rujukan. Kurasi tidak menjadi jaminan bebas kesalahan mutlak atau pengujian seluruh antarmuka.

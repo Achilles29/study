@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Model benar pada sebagian besar contoh, tetapi sering gagal pada suara pelan. Laporan sebaiknya ....",
+    "answer": "sertakan hasil suara pelan",
+    "wrong": [
+      "hanya menyebut total terbesar",
+      "menghapus contoh suara pelan",
+      "menganggap semua suara sama"
+    ],
+    "explanation": "Rincian kondisi dapat mengungkap kelemahan yang tertutup gabungan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Keluaran model yang belum pasti sebaiknya ....",
+    "answer": "ditandai dan diarahkan untuk pemeriksaan",
+    "wrong": [
+      "dianggap pasti benar",
+      "disembunyikan dari laporan",
+      "menggantikan bukti manusia"
+    ],
+    "explanation": "Ketidakpastian perlu terlihat agar pengguna tahu tindak lanjutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bias cakupan dapat muncul ketika ....",
+    "answer": "kelompok relevan tidak ikut terwakili",
+    "wrong": [
+      "semua contoh diberi tanggal",
+      "tabel punya judul",
+      "hasil diperiksa pendamping"
+    ],
+    "explanation": "Cara memilih data dapat membuat pengalaman sebagian pengguna terlewat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Banyak contoh dari satu orang tidak sama dengan ....",
+    "answer": "banyak orang berbeda",
+    "wrong": [
+      "banyak berkas",
+      "banyak kejadian klik",
+      "banyak catatan waktu"
+    ],
+    "explanation": "Jumlah kejadian dan keragaman identitas merupakan ukuran berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Skor yakin tinggi dari model ....",
+    "answer": "masih dapat disertai kesalahan",
+    "wrong": [
+      "menjamin setiap hasil benar",
+      "selalu label rujukan",
+      "menghapus kebutuhan tujuan"
+    ],
+    "explanation": "Skor perlu ditafsirkan sesuai bukti dan tidak menjadi kepastian otomatis.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kesalahan model dapat berdampak berbeda karena ....",
+    "answer": "jenis tugas dan pengguna berbeda",
+    "wrong": [
+      "semua kesalahan selalu setara",
+      "angka salah tak dapat dihitung",
+      "nama aplikasi menentukan dampak"
+    ],
+    "explanation": "Konsekuensi perlu dinilai menurut konteks, bukan jumlah saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengawasan manusia membantu bila ....",
+    "answer": "meninjau hasil berdasarkan bukti",
+    "wrong": [
+      "hanya menekan setuju tanpa membaca",
+      "mengikuti skor selalu",
+      "menolak semua masukan pengguna"
+    ],
+    "explanation": "Kehadiran orang saja tidak cukup tanpa proses yang benar-benar menilai hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rekomendasi permainan bukan bukti ....",
+    "answer": "kemampuan setiap penerima",
+    "wrong": [
+      "jenis saran yang tampil",
+      "ada keluaran sistem",
+      "preferensi dapat ditanyakan"
+    ],
+    "explanation": "Minat dan kemampuan memerlukan jenis bukti berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Saat kondisi penggunaan berubah, hasil uji lama ....",
+    "answer": "perlu ditinjau cakupannya",
+    "wrong": [
+      "pasti menjamin hasil baru",
+      "harus dianggap palsu semua",
+      "menghapus kebutuhan uji"
+    ],
+    "explanation": "Bukti lama tetap berlaku terbatas pada keadaan yang dicakup.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem menolak satu jawaban benar. Kesempatan koreksi berguna untuk ....",
+    "answer": "memperbaiki keputusan salah",
+    "wrong": [
+      "membuat semua pengguna selalu benar",
+      "menghapus aturan penilaian",
+      "menyembunyikan sebab"
+    ],
+    "explanation": "Mekanisme koreksi perlu membuka ruang bukti yang relevan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Melaporkan “100% benar” setelah membuang kasus ragu tanpa penjelasan ....",
+    "answer": "cakupan jawaban tersamarkan",
+    "wrong": [
+      "selalu membuat hasil lebih jujur",
+      "menambah contoh baru",
+      "menjamin tanpa bias"
+    ],
+    "explanation": "Penyebut serta kasus yang tidak dijawab perlu tetap terlihat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data mayoritas yang banyak belum menjamin ....",
+    "answer": "kelompok kecil terlayani baik",
+    "wrong": [
+      "ada contoh mayoritas",
+      "jumlah dapat dihitung",
+      "tabel memiliki isi"
+    ],
+    "explanation": "Kinerja gabungan dapat tinggi sambil gagal pada sebagian kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Menilai dampak penggunaan AI perlu mendengar ....",
+    "answer": "pihak yang berpotensi terdampak",
+    "wrong": [
+      "pembuat sistem saja",
+      "pengguna yang selalu memuji saja",
+      "hanya pemilik logo"
+    ],
+    "explanation": "Kebutuhan dan hambatan dapat berbeda menurut peran pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika sistem memberi dua kemungkinan sama kuat, tindakan sesuai model ragu ialah ....",
+    "answer": "meminta pemeriksaan tambahan",
+    "wrong": [
+      "memilih asal tanpa catatan",
+      "menyebut keduanya pasti benar",
+      "menghapus masukan"
+    ],
+    "explanation": "Hasil belum terpisah perlu alur tindak lanjut, bukan kepastian yang dibuat-buat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Label salah dari pencatat manusia ....",
+    "answer": "juga perlu diperiksa dan diperbaiki",
+    "wrong": [
+      "selalu mustahil terjadi",
+      "harus diikuti tanpa bukti",
+      "membuktikan semua data tak berguna"
+    ],
+    "explanation": "Pengawasan berarti memeriksa bukti, termasuk sumber rujukan, bukan menganggap satu pihak tak mungkin keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Menggunakan AI untuk tugas yang belum pernah diuji ....",
+    "answer": "memerlukan penilaian baru",
+    "wrong": [
+      "pasti aman karena namanya AI",
+      "selalu memberi hasil sama",
+      "menghapus tujuan semula"
+    ],
+    "explanation": "Kecocokan satu tugas tidak otomatis berpindah ke tugas lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bagian pengguna yang sulit mengakses sistem perlu ....",
+    "answer": "ikut dinilai kebutuhannya",
+    "wrong": [
+      "dianggap tak membutuhkan",
+      "dihapus dari sasaran tanpa bahasan",
+      "dipaksa punya perangkat baru"
+    ],
+    "explanation": "Keterbatasan akses bagian dari dampak, bukan alasan mengabaikan pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan kesalahan yang sah berguna untuk ....",
+    "answer": "menemukan pola dan perbaikan",
+    "wrong": [
+      "menyalahkan pengguna otomatis",
+      "menjamin versi berikut sempurna",
+      "mengganti semua tujuan"
+    ],
+    "explanation": "Rincian kesalahan membantu keputusan pengembangan dan pembatasan penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Jika keluaran digunakan sebagai bantuan, keputusan akhir tetap memerlukan ....",
+    "answer": "pertimbangan sesuai bukti dan kewenangan",
+    "wrong": [
+      "kepercayaan pada judul model saja",
+      "penghapusan semua penjelasan",
+      "skor paling besar tanpa konteks"
+    ],
+    "explanation": "Tanggung jawab penggunaan tidak hilang karena sistem memberi saran.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lebih banyak data dengan sumber sempit dapat ....",
+    "answer": "mempertahankan kekurangan keterwakilan",
+    "wrong": [
+      "menjadi semua pendapat otomatis",
+      "menghapus semua ketidakpastian",
+      "membuktikan tak ada kelompok lain"
+    ],
+    "explanation": "Jumlah dan cakupan perlu dinilai terpisah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Membandingkan model hanya dari total benar dapat melewatkan ....",
+    "answer": "jenis dan sebaran salah",
+    "wrong": [
+      "jumlah seluruh contoh yang dinyatakan",
+      "nama model di tabel",
+      "adanya keluaran"
+    ],
+    "explanation": "Total sama tidak berarti pengalaman pengguna atau dampak sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Angka skor model tidak seharusnya menjadi ....",
+    "answer": "nilai moral seseorang",
+    "wrong": [
+      "keluaran yang perlu ditafsirkan",
+      "bagian catatan uji",
+      "pemicu tinjauan sesuai aturan"
+    ],
+    "explanation": "Prediksi tugas tertentu bukan penilaian martabat atau sifat menyeluruh manusia.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengguna ingin memilih selain rekomendasi. Sistem bantu sebaiknya ....",
+    "answer": "menyediakan kendali yang sesuai tujuan",
+    "wrong": [
+      "mengunci satu pilihan selamanya",
+      "menyebut penolakan sebagai kesalahan",
+      "menghapus alasan saran"
+    ],
+    "explanation": "Pilihan dan koreksi membantu pengguna tetap berperan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rencana memakai model perlu menilai kemampuan pendamping karena ....",
+    "answer": "kasus ragu perlu bantuan",
+    "wrong": [
+      "pendamping menjamin semua benar",
+      "semua masukan selalu ragu",
+      "tinjauan tidak butuh waktu"
+    ],
+    "explanation": "Alur bantuan harus mempunyai kapasitas nyata, bukan hanya tertulis.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua kelompok menerima hasil berbeda. Sebelum menyimpulkan sebab, perlu ....",
+    "answer": "periksa bukti dan prosesnya",
+    "wrong": [
+      "menetapkan asal kelompok sebagai penyebab",
+      "memilih penjelasan paling populer",
+      "menghapus semua perbedaan"
+    ],
+    "explanation": "Perbedaan hasil merupakan petunjuk untuk penelitian, bukan bukti satu sebab tanpa pembanding.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Menampilkan alasan dan batas sistem membantu ....",
+    "answer": "pengguna menilai serta mengajukan koreksi",
+    "wrong": [
+      "menjamin semua keputusan benar",
+      "menghapus kebutuhan bukti",
+      "mengubah kesalahan menjadi keberhasilan"
+    ],
+    "explanation": "Transparansi mendukung peninjauan tetapi tidak menggantikan ketepatan hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kesalahan yang jarang tetapi berdampak besar ....",
+    "answer": "tetap perlu diperhatikan",
+    "wrong": [
+      "boleh selalu diabaikan",
+      "pasti tak akan terjadi lagi",
+      "lebih baik disembunyikan"
+    ],
+    "explanation": "Dampak dan peluang perlu dipertimbangkan bersama dalam konteks penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem berubah setelah pembaruan. Hasil versi lama ....",
+    "answer": "belum membuktikan versi baru setara",
+    "wrong": [
+      "pasti sama pada semua masukan",
+      "harus dihapus tanpa jejak",
+      "menjamin pembaruan aman"
+    ],
+    "explanation": "Perubahan perlu diuji dan diberi identitas versi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Ragu dan salah perlu dibedakan karena ....",
+    "answer": "status dan tindak lanjut berbeda",
+    "wrong": [
+      "ragu selalu benar",
+      "salah tidak boleh dicatat",
+      "semua label sama arti"
+    ],
+    "explanation": "Pelaporan yang terpisah membantu memahami apa yang diputus dan apa yang belum.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Simulasi bias di kelas sebaiknya memakai ....",
+    "answer": "data rekaan dan pendamping",
+    "wrong": [
+      "penghakiman kemampuan teman dari asal",
+      "rahasia akun peserta",
+      "putusan penting tanpa tinjauan"
+    ],
+    "explanation": "Penalaran dapat dilatih tanpa menilai martabat teman atau mengumpulkan data sensitif.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model benar 9 dari 10 pada terang dan 1 dari 5 pada redup. Benar total ialah ....",
+    "answer": "10 dari 15",
+    "wrong": [
+      "10 dari 10",
+      "8 dari 15",
+      "14 dari 15"
+    ],
+    "explanation": "Jumlahkan benar dan seluruh contoh pada kedua kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada uji yang sama, A/B sama-sama benar 8 dari 10. A salah pada seluruh dua kartu jenis langka, B tidak. Total sama ....",
+    "answer": "sebaran salah masih dapat berbeda",
+    "wrong": [
+      "membuktikan kedua model identik",
+      "menghapus kebutuhan kategori",
+      "membuat semua kartu langka salah"
+    ],
+    "explanation": "Kinerja gabungan tidak mempertahankan rincian kategori.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 20 masukan,5 ragu. Bagian ragu ialah ....",
+    "answer": "25%",
+    "wrong": [
+      "5%",
+      "20%",
+      "75%"
+    ],
+    "explanation": "Lima masukan ragu dari seluruh dua puluh memberi 5/20=1/4=25%. Sisanya bukan otomatis semuanya benar; perlu hasil penilaian lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model menjawab 8 dari 10, tujuh jawabannya benar. Laporan ketepatan pada yang dijawab ialah ....",
+    "answer": "7 dari 8",
+    "wrong": [
+      "7 dari 10",
+      "8 dari 10",
+      "10 dari 10"
+    ],
+    "explanation": "Penyebut sesuai pertanyaan adalah delapan jawaban yang diberikan; cakupan tetap dilaporkan terpisah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan tinjau skor di bawah 70. Nilai tepat 70 pada kondisi biasa ....",
+    "answer": "tidak memicu batas itu",
+    "wrong": [
+      "pasti di bawah batas",
+      "pasti benar",
+      "pasti salah"
+    ],
+    "explanation": "Syarat ketat tidak mencakup nilai yang sama; ini tidak menjamin kebenaran prediksi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kesalahan A 2 dengan beban 3, kesalahan B 3 dengan beban 1. Beban total masing-masing ....",
+    "answer": "A 6 dan B 3",
+    "wrong": [
+      "A 2 dan B 3",
+      "A 5 dan B 4",
+      "A 3 dan B 6"
+    ],
+    "explanation": "Kalikan jumlah kejadian dengan bobot konteks sebelum membandingkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seratus uji berisi 95 kategori X. Menjawab X terus memberi 95 benar, tetapi ....",
+    "answer": "lima kategori lain tidak dikenali",
+    "wrong": [
+      "seluruh kategori sudah terlayani",
+      "semua hasil pasti palsu",
+      "angka 95 tak bisa dihitung"
+    ],
+    "explanation": "Komposisi dominan dapat menghasilkan total tinggi untuk aturan yang tidak mengenali variasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Saran model dinilai salah setelah bukti baru muncul. Tindak lanjut yang tepat ialah ....",
+    "answer": "koreksi dan tinjau dampaknya",
+    "wrong": [
+      "hapus bukti baru",
+      "pertahankan karena skor tinggi",
+      "salahkan pengguna tanpa pemeriksaan"
+    ],
+    "explanation": "Pengawasan perlu memungkinkan perubahan berbukti, termasuk akibat keputusan sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sampel hanya pengguna pagi, sasaran termasuk sore. Menambah banyak pengguna pagi ....",
+    "answer": "belum menjangkau pengguna sore",
+    "wrong": [
+      "pasti menghilangkan bias cakupan",
+      "menjadi seluruh pengguna",
+      "membuktikan sore tak membutuhkan"
+    ],
+    "explanation": "Tambahan jumlah pada kelompok lama tidak otomatis memperluas cakupan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga dari enam masukan baru salah, padahal sembilan dari sepuluh masukan lama benar. Perlu ....",
+    "answer": "tinjau kondisi baru",
+    "wrong": [
+      "melaporkan hanya hasil lama",
+      "anggap semua data baru salah label",
+      "menyebut model sempurna"
+    ],
+    "explanation": "Perubahan hasil menurut kondisi merupakan bukti yang relevan untuk penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem salah menandai 2 kartu yang sebenarnya selesai, dan melewatkan 1 yang perlu tinjau. Alarm keliru ialah ....",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "0"
+    ],
+    "explanation": "Alarm keliru berarti memberi tanda pada yang tidak memerlukannya; kelalaian adalah jenis berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan menerima hanya bila dua syarat terpenuhi. Model lolos mutu tetapi gagal akses. Keputusan menurut aturan ....",
+    "answer": "belum memenuhi seluruh syarat",
+    "wrong": [
+      "sudah layak karena satu lolos",
+      "akses tidak dihitung",
+      "syarat mutu otomatis menghapus akses"
+    ],
+    "explanation": "Gabungan syarat wajib perlu semuanya, bukan memilih satu yang menguntungkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Menghapus kelompok sulit dari laporan dapat ....",
+    "answer": "membuat kemampuan tampak lebih baik daripada cakupan sebenarnya",
+    "wrong": [
+      "memperbaiki model secara langsung",
+      "menambah contoh baru",
+      "menghapus semua bias"
+    ],
+    "explanation": "Laporan berubah tanpa bukti model berubah; cakupan harus tetap jujur.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat kasus ragu memerlukan pendamping, kapasitas hanya dua. Kekurangan kapasitas ....",
+    "answer": "dua kasus",
+    "wrong": [
+      "4 kasus",
+      "6 kasus",
+      "0 kasus"
+    ],
+    "explanation": "Empat kebutuhan dikurangi dua kemampuan meninggalkan dua yang belum tertangani.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda sama diuji pada cahaya berbeda. Hasil berubah. Ini mendukung pemeriksaan ....",
+    "answer": "pengaruh kondisi masukan",
+    "wrong": [
+      "asal keluarga pemotret",
+      "semua kemampuan manusia",
+      "tanggal lahir model"
+    ],
+    "explanation": "Pembanding terarah menyoroti faktor yang memang berubah, tanpa menilai orang dari label sosial.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tiga pemakai puas, dua kesulitan membaca tombol. Laporan yang sesuai ....",
+    "answer": "catat keberhasilan dan hambatan",
+    "wrong": [
+      "hanya memuat mayoritas",
+      "menghapus tiga yang puas",
+      "menyebut semua gagal"
+    ],
+    "explanation": "Hasil yang berbeda dapat sama-sama sah dan berguna untuk perbaikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika skor 90 belum diuji sebagai peluang, pernyataan “pasti 90% benar” ....",
+    "answer": "melampaui makna skor yang diketahui",
+    "wrong": [
+      "sudah terbukti dari angka",
+      "sama dengan label rujukan",
+      "menjamin setiap sepuluh tepat sembilan"
+    ],
+    "explanation": "Angka model belum otomatis mempunyai interpretasi peluang yang terkalibrasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tinjauan manusia yang hanya menyalin saran model tanpa memeriksa bukti ....",
+    "answer": "belum meninjau secara bermakna",
+    "wrong": [
+      "menjamin koreksi semua salah",
+      "menghapus bias otomatis",
+      "membuat keputusan mandiri"
+    ],
+    "explanation": "Proses tinjauan perlu dapat menolak atau memperbaiki hasil dengan alasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model A benar 4 dari 5 dan B 8 dari 10 pada uji berbeda. Persentasenya sama, tetapi ....",
+    "answer": "cakupan uji tetap perlu dibandingkan",
+    "wrong": [
+      "model pasti identik",
+      "jumlah salah selalu sama",
+      "A pasti lebih adil"
+    ],
+    "explanation": "Sama-sama 80% tidak mengendalikan perbedaan data, ukuran dan kondisi uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Aturan tinjau bila skor rendah ATAU masukan baru. Skor tinggi tetapi masukan baru ....",
+    "answer": "tetap perlu ditinjau",
+    "wrong": [
+      "bebas tinjauan pasti",
+      "selalu salah",
+      "mengubah aturan menjadi DAN"
+    ],
+    "explanation": "Satu pemicu cukup pada operator ATAU, tanpa perlu keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Keputusan otomatis berdampak pada akses belajar. Pemeriksaan yang relevan mencakup ....",
+    "answer": "salah, dampak dan cara koreksi",
+    "wrong": [
+      "jumlah logo aplikasi saja",
+      "asal pengembang sebagai jaminan",
+      "warna layar paling menarik"
+    ],
+    "explanation": "Tujuan penting memerlukan proses dan bukti yang memadai, bukan daya tarik tampilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelompok sama besar memiliki 8/10 dan 4/10 benar. Benar gabungan ....",
+    "answer": "12 dari 20",
+    "wrong": [
+      "6 dari 10 sebagai jumlah orang nyata",
+      "8 dari 20",
+      "4 dari 20"
+    ],
+    "explanation": "Jumlah benar 12 pada dua puluh uji; rata-rata angka perlu dibedakan dari hitungan aktual.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kinerja turun dari 80% ke 60%. Selisihnya ....",
+    "answer": "20 poin persentase",
+    "wrong": [
+      "20 orang selalu",
+      "60 poin persentase",
+      "140 poin persentase"
+    ],
+    "explanation": "Poin mengukur selisih persentase. Banyak orang memerlukan ukuran kelompok.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Jika tiap contoh salah berulang berasal dari satu alat yang sama, menilai sebaran sumber membantu ....",
+    "answer": "cakupan asal dapat diperiksa",
+    "wrong": [
+      "membuktikan semua alat rusak",
+      "menghapus semua kesalahan",
+      "menjamin alat lain sempurna"
+    ],
+    "explanation": "Pengelompokan asal memperjelas cakupan masalah yang diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim ingin memastikan model tidak memakai warna latar. Uji yang relevan ....",
+    "answer": "ubah latar, bentuk tetap",
+    "wrong": [
+      "ganti semua ciri sekaligus tanpa catatan",
+      "hitung nama berkas",
+      "salin keluaran lama"
+    ],
+    "explanation": "Perubahan terarah dapat menguji dugaan ketergantungan pada ciri pengiring.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah kelompok tak mempunyai data uji. Status hasil kelompok itu ialah ....",
+    "answer": "belum ada hasil kelompok itu",
+    "wrong": [
+      "pasti sama mayoritas",
+      "pasti selalu salah",
+      "pasti tidak butuh sistem"
+    ],
+    "explanation": "Tidak terukur berbeda dari nol salah maupun nol benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem baru membantu sebagian orang tetapi menambah beban petugas. Penilaian perlu ....",
+    "answer": "nilai manfaat dan beban tiap pihak",
+    "wrong": [
+      "menganggap beban petugas tidak relevan",
+      "menolak semua manfaat yang ada",
+      "menilai hanya jumlah unduhan"
+    ],
+    "explanation": "Dampak dapat berpindah di antara pihak; evaluasi harus sesuai proses keseluruhan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu kategori punya 3 salah dari 6, kategori lain 3 salah dari 30. Yang benar ialah ....",
+    "answer": "jumlah salah sama, bagiannya berbeda",
+    "wrong": [
+      "bagian salah selalu sama",
+      "kategori kedua lebih tinggi persentase salah",
+      "keduanya tepat 3%"
+    ],
+    "explanation": "3/6=50%,3/30=10%; jumlah sama tidak berarti tingkat sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Perbaikan membuat total benar naik tetapi kelompok redup makin buruk. Menyebut semua aspek membaik ....",
+    "answer": "tidak sesuai rincian hasil",
+    "wrong": [
+      "dibuktikan total saja",
+      "wajib karena versi baru",
+      "sama dengan laporan per kelompok"
+    ],
+    "explanation": "Klaim menyeluruh harus mempertahankan perubahan yang berbeda pada rincian.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sesudah uji kelas terbatas, pernyataan paling tepat ialah ....",
+    "answer": "berlaku terbatas pada uji tersebut",
+    "wrong": [
+      "aman untuk semua tugas selamanya",
+      "tak perlu tindak lanjut",
+      "semua pengguna pasti sama"
+    ],
+    "explanation": "Batas bukti perlu menyertai rencana penerapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06-dasar.txt",
+      "authoring_file_sha256": "3ac09c7e901351c3aa6f85b9c48379f9cf23661b494d455b5ee474c0c7d712b1",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model pembaca kartu diuji pada sepuluh kartu yang sama: lima bercahaya terang dan lima redup. A benar pada semua lima terang dan tiga redup. B benar empat pada masing-masing kondisi. Syarat penggunaan ialah sedikitnya empat benar dari lima pada setiap kondisi, bukan hanya jumlah benar keseluruhan.\n\nModel yang memenuhi syarat ialah ....",
+    "answer": "B saja",
+    "wrong": [
+      "A saja",
+      "keduanya",
+      "tidak ada"
+    ],
+    "explanation": "A gagal kondisi redup karena 3<4. B mencapai empat benar pada kedua kondisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 1,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model pembaca kartu diuji pada sepuluh kartu yang sama: lima bercahaya terang dan lima redup. A benar pada semua lima terang dan tiga redup. B benar empat pada masing-masing kondisi. Syarat penggunaan ialah sedikitnya empat benar dari lima pada setiap kondisi, bukan hanya jumlah benar keseluruhan.\n\nJumlah benar keseluruhan A dan B ialah ....",
+    "answer": "sama-sama 8 dari 10",
+    "wrong": [
+      "A 10, B 8",
+      "A 8, B 10",
+      "sama-sama 4 dari 10"
+    ],
+    "explanation": "A 5+3=8, B 4+4=8. Jumlah gabungan sama dapat menyembunyikan sebaran kesalahan berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model pembaca kartu diuji pada sepuluh kartu yang sama: lima bercahaya terang dan lima redup. A benar pada semua lima terang dan tiga redup. B benar empat pada masing-masing kondisi. Syarat penggunaan ialah sedikitnya empat benar dari lima pada setiap kondisi, bukan hanya jumlah benar keseluruhan.\n\nBagian benar A pada kondisi redup ialah ....",
+    "answer": "60%",
+    "wrong": [
+      "30%",
+      "80%",
+      "100%"
+    ],
+    "explanation": "Tiga dari lima redup benar, yaitu 60%. Penyebut sepuluh akan menjawab bagian lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model pembaca kartu diuji pada sepuluh kartu yang sama: lima bercahaya terang dan lima redup. A benar pada semua lima terang dan tiga redup. B benar empat pada masing-masing kondisi. Syarat penggunaan ialah sedikitnya empat benar dari lima pada setiap kondisi, bukan hanya jumlah benar keseluruhan.\n\nMengapa laporan total 80% saja belum cukup untuk keputusan ini?",
+    "answer": "syarat berlaku per kondisi",
+    "wrong": [
+      "semua persentase salah",
+      "terang tidak perlu diuji",
+      "redup selalu lebih mudah"
+    ],
+    "explanation": "Aturan penggunaan menuntut hasil tiap kondisi. Ukuran gabungan tidak menggantikan syarat tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model pembaca kartu diuji pada sepuluh kartu yang sama: lima bercahaya terang dan lima redup. A benar pada semua lima terang dan tiga redup. B benar empat pada masing-masing kondisi. Syarat penggunaan ialah sedikitnya empat benar dari lima pada setiap kondisi, bukan hanya jumlah benar keseluruhan.\n\nApakah hasil B membuktikan semua kartu redup selalu terbaca benar?",
+    "answer": "tidak; satu redup masih salah",
+    "wrong": [
+      "ya; memenuhi batas berarti sempurna",
+      "ya; total sama dengan A",
+      "tidak; semua hasil B tidak berguna"
+    ],
+    "explanation": "Lolos batas penerimaan berbeda dari tanpa kesalahan. Uji ini sendiri masih memuat satu salah pada kondisi redup.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seratus gambar uji berisi 90 kartu kategori A dan 10 kategori B. Model malas selalu menjawab A, apa pun gambarnya. Setiap gambar memiliki satu label rujukan yang terverifikasi. Kedua kategori penting untuk tujuan proyek.\n\nBanyak prediksi benar keseluruhan ialah ....",
+    "answer": "90 dari 100",
+    "wrong": [
+      "100 dari 100",
+      "10 dari 100",
+      "0 dari 100"
+    ],
+    "explanation": "Jawaban selalu A cocok pada 90 kartu A, tetapi gagal pada semua sepuluh B.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seratus gambar uji berisi 90 kartu kategori A dan 10 kategori B. Model malas selalu menjawab A, apa pun gambarnya. Setiap gambar memiliki satu label rujukan yang terverifikasi. Kedua kategori penting untuk tujuan proyek.\n\nBagian benar khusus kategori B ialah ....",
+    "answer": "0%",
+    "wrong": [
+      "10%",
+      "90%",
+      "100%"
+    ],
+    "explanation": "Tidak satu pun dari sepuluh B diprediksi B. Angka 90% gabungan tidak menggambarkan kemampuan kategori ini.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seratus gambar uji berisi 90 kartu kategori A dan 10 kategori B. Model malas selalu menjawab A, apa pun gambarnya. Setiap gambar memiliki satu label rujukan yang terverifikasi. Kedua kategori penting untuk tujuan proyek.\n\nMengapa hasil 90% dapat menyesatkan bila berdiri sendiri?",
+    "answer": "kategori B gagal seluruhnya",
+    "wrong": [
+      "model sudah mengenali ciri semua kartu",
+      "jumlah B tidak boleh dihitung",
+      "semua A salah label"
+    ],
+    "explanation": "Komposisi tidak seimbang memungkinkan jawaban tetap tampak tinggi pada total, walau gagal satu kategori penting.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seratus gambar uji berisi 90 kartu kategori A dan 10 kategori B. Model malas selalu menjawab A, apa pun gambarnya. Setiap gambar memiliki satu label rujukan yang terverifikasi. Kedua kategori penting untuk tujuan proyek.\n\nPemeriksaan tambahan yang paling langsung ialah ....",
+    "answer": "tinjau hasil per kategori",
+    "wrong": [
+      "salin 90 kartu A lebih banyak",
+      "hapus semua B dari uji",
+      "ganti nama model menjadi adil"
+    ],
+    "explanation": "Rincian mengungkap kelompok kesalahan yang tertutup agregat. Aturan penerimaan perlu sesuai tujuan kedua kategori.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seratus gambar uji berisi 90 kartu kategori A dan 10 kategori B. Model malas selalu menjawab A, apa pun gambarnya. Setiap gambar memiliki satu label rujukan yang terverifikasi. Kedua kategori penting untuk tujuan proyek.\n\nMenambah contoh B pada latihan otomatis menjamin seluruh masalah selesai?",
+    "answer": "belum; latih dan uji ulang",
+    "wrong": [
+      "ya; jumlah saja selalu cukup",
+      "tidak; contoh B tak pernah berguna",
+      "ya; uji B tidak diperlukan lagi"
+    ],
+    "explanation": "Perubahan data dapat membantu, tetapi kualitas, keragaman dan hasil model tetap perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam simulasi, angka yakin model hanyalah skor 0–100, belum dibuktikan sebagai peluang benar. Aturan proyek: tinjau manusia jika skor di bawah 80 ATAU kondisi masukan belum pernah diuji. Kartu P skor 95 kondisi lama, Q 70 kondisi lama, R 85 kondisi baru, S 60 kondisi baru. Tinjauan dilakukan pendamping, bukan keputusan anak tentang orang lain.\n\nKartu yang wajib ditinjau menurut aturan ialah ....",
+    "answer": "Q, R dan S",
+    "wrong": [
+      "Q dan S saja",
+      "P dan R saja",
+      "P, Q, R dan S"
+    ],
+    "explanation": "Q/S memenuhi syarat skor rendah. R tetap perlu tinjauan karena kondisi baru walau skornya 85.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam simulasi, angka yakin model hanyalah skor 0–100, belum dibuktikan sebagai peluang benar. Aturan proyek: tinjau manusia jika skor di bawah 80 ATAU kondisi masukan belum pernah diuji. Kartu P skor 95 kondisi lama, Q 70 kondisi lama, R 85 kondisi baru, S 60 kondisi baru. Tinjauan dilakukan pendamping, bukan keputusan anak tentang orang lain.\n\nMengapa R tidak boleh dilepas hanya karena skor tinggi?",
+    "answer": "kondisi baru juga pemicu",
+    "wrong": [
+      "85 lebih kecil dari 80",
+      "R pasti salah",
+      "skor selalu label rujukan"
+    ],
+    "explanation": "Operator ATAU cukup dipenuhi satu syarat. Kondisi baru merupakan alasan peninjauan tersendiri.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam simulasi, angka yakin model hanyalah skor 0–100, belum dibuktikan sebagai peluang benar. Aturan proyek: tinjau manusia jika skor di bawah 80 ATAU kondisi masukan belum pernah diuji. Kartu P skor 95 kondisi lama, Q 70 kondisi lama, R 85 kondisi baru, S 60 kondisi baru. Tinjauan dilakukan pendamping, bukan keputusan anak tentang orang lain.\n\nP kemudian terbukti salah pada pemeriksaan tambahan. Artinya ....",
+    "answer": "skor tinggi belum menjamin benar",
+    "wrong": [
+      "semua skor harus nol",
+      "P pasti belum diproses",
+      "aturan lama membuktikan tak ada kesalahan"
+    ],
+    "explanation": "Skor bukan kepastian, terlebih belum dikalibrasi sebagai peluang. Temuan perlu dicatat dan aturan penggunaan ditinjau.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam simulasi, angka yakin model hanyalah skor 0–100, belum dibuktikan sebagai peluang benar. Aturan proyek: tinjau manusia jika skor di bawah 80 ATAU kondisi masukan belum pernah diuji. Kartu P skor 95 kondisi lama, Q 70 kondisi lama, R 85 kondisi baru, S 60 kondisi baru. Tinjauan dilakukan pendamping, bukan keputusan anak tentang orang lain.\n\nKartu baru berskor tepat 80 pada kondisi lama, menurut aturan semula ....",
+    "answer": "tidak memicu aturan itu",
+    "wrong": [
+      "wajib karena skor di bawah 80",
+      "pasti benar selamanya",
+      "pasti salah selamanya"
+    ],
+    "explanation": "Tepat 80 tidak memenuhi di bawah 80, dan kondisi lama tidak memicu syarat kedua. Ini keputusan aturan, bukan jaminan benar.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam simulasi, angka yakin model hanyalah skor 0–100, belum dibuktikan sebagai peluang benar. Aturan proyek: tinjau manusia jika skor di bawah 80 ATAU kondisi masukan belum pernah diuji. Kartu P skor 95 kondisi lama, Q 70 kondisi lama, R 85 kondisi baru, S 60 kondisi baru. Tinjauan dilakukan pendamping, bukan keputusan anak tentang orang lain.\n\nCara melaporkan skor yang bertanggung jawab ialah ....",
+    "answer": "jelaskan makna dan batas skor",
+    "wrong": [
+      "sebut 95 pasti benar 95 kali tanpa bukti",
+      "hapus semua kesalahan berskor tinggi",
+      "anggap skor sama dengan nilai moral"
+    ],
+    "explanation": "Penafsiran skor perlu sesuai bukti. Keluaran model bukan penilaian mutu pribadi atau kepastian matematis tanpa kalibrasi.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengingat alat dapat memberi alarm keliru atau melewatkan alat yang benar-benar belum kembali. Dalam latihan, satu alarm keliru diberi beban 1, satu kelalaian beban 4. Pada uji sama, A memiliki 3 alarm keliru dan 2 kelalaian; B 5 alarm keliru dan 1 kelalaian. Beban total dijumlah; ini bobot proyek rekaan, bukan nilai universal.\n\nBeban total A dan B ialah ....\n[GAMBAR: dua-jenis-kesalahan.png]",
+    "answer": "11 dan 9",
+    "wrong": [
+      "5 dan 6",
+      "8 dan 4",
+      "3 dan 5"
+    ],
+    "explanation": "A 3×1+2×4=11. B 5×1+1×4=9. Banyak kesalahan saja berbeda dari bobot dampaknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 4,
+      "line": 20
+    },
+    "new_images": {
+      "dua-jenis-kesalahan.png": "/www/wwwroot/study/scripts/sd6_stage9/images/dua-jenis-kesalahan.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengingat alat dapat memberi alarm keliru atau melewatkan alat yang benar-benar belum kembali. Dalam latihan, satu alarm keliru diberi beban 1, satu kelalaian beban 4. Pada uji sama, A memiliki 3 alarm keliru dan 2 kelalaian; B 5 alarm keliru dan 1 kelalaian. Beban total dijumlah; ini bobot proyek rekaan, bukan nilai universal.\n\nTanpa syarat tambahan, pilihan beban terendah ialah ....",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "keduanya sama",
+      "tidak dapat dihitung"
+    ],
+    "explanation": "Menurut bobot yang ditetapkan, B bernilai 9 lebih kecil dari A 11, meski alarm kelirunya lebih banyak.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengingat alat dapat memberi alarm keliru atau melewatkan alat yang benar-benar belum kembali. Dalam latihan, satu alarm keliru diberi beban 1, satu kelalaian beban 4. Pada uji sama, A memiliki 3 alarm keliru dan 2 kelalaian; B 5 alarm keliru dan 1 kelalaian. Beban total dijumlah; ini bobot proyek rekaan, bukan nilai universal.\n\nDitambahkan batas wajib alarm keliru paling banyak 4. Model yang lolos kini ialah ....",
+    "answer": "A saja",
+    "wrong": [
+      "B saja",
+      "keduanya",
+      "tidak ada"
+    ],
+    "explanation": "A memiliki tiga, sedangkan B lima melebihi batas. Syarat wajib diperiksa sebelum pemilihan beban minimum.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengingat alat dapat memberi alarm keliru atau melewatkan alat yang benar-benar belum kembali. Dalam latihan, satu alarm keliru diberi beban 1, satu kelalaian beban 4. Pada uji sama, A memiliki 3 alarm keliru dan 2 kelalaian; B 5 alarm keliru dan 1 kelalaian. Beban total dijumlah; ini bobot proyek rekaan, bukan nilai universal.\n\nMengapa bobot kelalaian perlu dibahas dengan pengguna?",
+    "answer": "mewakili prioritas dampak pada proyek",
+    "wrong": [
+      "bobot selalu ditentukan nama model",
+      "semua kesalahan selalu berdampak identik",
+      "angka 4 merupakan hukum semua aplikasi"
+    ],
+    "explanation": "Pilihan bobot mencerminkan tujuan dan konsekuensi, bukan fakta universal yang berlaku pada semua penggunaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengingat alat dapat memberi alarm keliru atau melewatkan alat yang benar-benar belum kembali. Dalam latihan, satu alarm keliru diberi beban 1, satu kelalaian beban 4. Pada uji sama, A memiliki 3 alarm keliru dan 2 kelalaian; B 5 alarm keliru dan 1 kelalaian. Beban total dijumlah; ini bobot proyek rekaan, bukan nilai universal.\n\nLaporan perbandingan sebaiknya mencantumkan ....",
+    "answer": "jenis, jumlah, bobot dan batas",
+    "wrong": [
+      "hanya nama pemenang",
+      "hanya jumlah benar tertinggi",
+      "menghapus model yang kalah"
+    ],
+    "explanation": "Pembaca perlu mengetahui dasar pilihan serta trade-off yang ditimbulkan aturan tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model P menjawab enam dari sepuluh kartu, semuanya benar, dan menandai empat lainnya ragu. Model Q menjawab semua sepuluh, delapan benar dan dua salah. Tidak ada kartu yang dihapus dari laporan. Tujuan awal melaporkan ketepatan jawaban yang diberikan serta banyak kartu yang masih perlu bantuan.\n\nLaporan lengkap untuk P ialah ....",
+    "answer": "6 benar dari 6 jawaban; 4 dari 10 ragu",
+    "wrong": [
+      "100% semua sepuluh selesai benar",
+      "6 salah dan 4 benar",
+      "4 jawaban dihapus dari total"
+    ],
+    "explanation": "Ketepatan pada yang dijawab dan cakupan jawaban perlu dipisahkan. Ragu tetap bagian sepuluh masukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model P menjawab enam dari sepuluh kartu, semuanya benar, dan menandai empat lainnya ragu. Model Q menjawab semua sepuluh, delapan benar dan dua salah. Tidak ada kartu yang dihapus dari laporan. Tujuan awal melaporkan ketepatan jawaban yang diberikan serta banyak kartu yang masih perlu bantuan.\n\nBagian seluruh masukan yang dijawab P ialah ....",
+    "answer": "60%",
+    "wrong": [
+      "100%",
+      "40%",
+      "6%"
+    ],
+    "explanation": "Enam dari sepuluh mendapat jawaban, yaitu 60%. Seratus persen berlaku pada ketepatan enam jawaban itu, bukan cakupan semua masukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model P menjawab enam dari sepuluh kartu, semuanya benar, dan menandai empat lainnya ragu. Model Q menjawab semua sepuluh, delapan benar dan dua salah. Tidak ada kartu yang dihapus dari laporan. Tujuan awal melaporkan ketepatan jawaban yang diberikan serta banyak kartu yang masih perlu bantuan.\n\nJika proyek menuntut minimal tujuh kartu dijawab, yang memenuhi ialah ....",
+    "answer": "Q saja",
+    "wrong": [
+      "P saja",
+      "keduanya",
+      "tidak ada"
+    ],
+    "explanation": "P hanya menjawab enam, Q sepuluh. Syarat jumlah jawaban tidak sama dengan tanpa kesalahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model P menjawab enam dari sepuluh kartu, semuanya benar, dan menandai empat lainnya ragu. Model Q menjawab semua sepuluh, delapan benar dan dua salah. Tidak ada kartu yang dihapus dari laporan. Tujuan awal melaporkan ketepatan jawaban yang diberikan serta banyak kartu yang masih perlu bantuan.\n\nPendamping hanya mampu meninjau tiga kartu ragu. Untuk P perlu ....",
+    "answer": "tambah dukungan atau sesuaikan rencana",
+    "wrong": [
+      "anggap satu ragu otomatis benar",
+      "hapus satu dari masukan",
+      "sebut semua sudah ditinjau"
+    ],
+    "explanation": "Kebutuhan empat melebihi kapasitas tiga. Kekurangan bantuan perlu diatasi nyata, bukan mengubah catatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model P menjawab enam dari sepuluh kartu, semuanya benar, dan menandai empat lainnya ragu. Model Q menjawab semua sepuluh, delapan benar dan dua salah. Tidak ada kartu yang dihapus dari laporan. Tujuan awal melaporkan ketepatan jawaban yang diberikan serta banyak kartu yang masih perlu bantuan.\n\nMengapa menyebut P pasti lebih baik hanya dari “100%” belum tepat?",
+    "answer": "cakupan dan bantuan berbeda",
+    "wrong": [
+      "angka 100 tidak dapat dihitung",
+      "Q tidak punya hasil benar",
+      "ragu selalu lebih buruk dari salah"
+    ],
+    "explanation": "Pilihan bergantung tujuan, dampak salah dan kapasitas tinjauan. Satu persentase bersyarat tidak menutup seluruh pertimbangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rekomendasi permainan dibuat dari catatan klik. Data hanya mencakup anggota klub yang memakai tablet sekolah siang hari. Murid yang belajar sore atau tidak memakai tablet itu tidak tercatat. Sistem kemudian diminta menyarankan permainan bagi seluruh kelas. Tidak ada bukti pilihan semua murid identik.\n\nRisiko data yang paling jelas ialah ....",
+    "answer": "ada kelompok tak terwakili",
+    "wrong": [
+      "semua klik pasti palsu",
+      "setiap murid memilih sama",
+      "tablet tidak dapat mencatat"
+    ],
+    "explanation": "Cakupan pengumpulan berbeda dari cakupan penggunaan. Kelompok yang tidak tercatat mungkin mempunyai pengalaman atau kebutuhan lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rekomendasi permainan dibuat dari catatan klik. Data hanya mencakup anggota klub yang memakai tablet sekolah siang hari. Murid yang belajar sore atau tidak memakai tablet itu tidak tercatat. Sistem kemudian diminta menyarankan permainan bagi seluruh kelas. Tidak ada bukti pilihan semua murid identik.\n\nMenambah seribu klik dari anggota klub sama ....",
+    "answer": "belum menutup kelompok yang terlewat",
+    "wrong": [
+      "pasti menjadi sensus seluruh kelas",
+      "membuktikan murid sore tak berminat",
+      "mengubah pengguna menjadi lebih beragam otomatis"
+    ],
+    "explanation": "Banyak kejadian dari sumber yang sama tidak otomatis memperluas keterwakilan pengguna.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rekomendasi permainan dibuat dari catatan klik. Data hanya mencakup anggota klub yang memakai tablet sekolah siang hari. Murid yang belajar sore atau tidak memakai tablet itu tidak tercatat. Sistem kemudian diminta menyarankan permainan bagi seluruh kelas. Tidak ada bukti pilihan semua murid identik.\n\nLangkah pengayaan data yang relevan ialah ....",
+    "answer": "jangkau kelompok yang terlewat",
+    "wrong": [
+      "mengisi pilihan mereka dari tebakan",
+      "menghapus waktu pengumpulan",
+      "mengganti nama klub"
+    ],
+    "explanation": "Kesenjangan cakupan perlu ditangani melalui akses serta pengumpulan yang tepat, bukan asumsi pilihan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rekomendasi permainan dibuat dari catatan klik. Data hanya mencakup anggota klub yang memakai tablet sekolah siang hari. Murid yang belajar sore atau tidak memakai tablet itu tidak tercatat. Sistem kemudian diminta menyarankan permainan bagi seluruh kelas. Tidak ada bukti pilihan semua murid identik.\n\nJika sistem menyarankan permainan gambar, apakah itu membuktikan setiap penerima berbakat menggambar?",
+    "answer": "tidak; minat bukan kemampuan",
+    "wrong": [
+      "ya; klik mengukur seluruh bakat",
+      "ya; semua penerima identik",
+      "tidak; semua rekomendasi selalu acak"
+    ],
+    "explanation": "Jenis data dan keluaran tidak mendukung klaim kemampuan individu tanpa pemeriksaan yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rekomendasi permainan dibuat dari catatan klik. Data hanya mencakup anggota klub yang memakai tablet sekolah siang hari. Murid yang belajar sore atau tidak memakai tablet itu tidak tercatat. Sistem kemudian diminta menyarankan permainan bagi seluruh kelas. Tidak ada bukti pilihan semua murid identik.\n\nCara memberi kendali kepada pengguna ialah ....",
+    "answer": "pilihan lain serta koreksi minat",
+    "wrong": [
+      "kunci satu rekomendasi selamanya",
+      "anggap penolakan sebagai kesalahan murid",
+      "hapus penjelasan sumber rekomendasi"
+    ],
+    "explanation": "Pengguna tetap dapat mempunyai tujuan berbeda atau berubah. Sistem bantu tidak seharusnya menutup pilihan yang sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem penilaian tiruan memberi kartu bertanda perlu tinjau atau selesai. Pendamping memeriksa label rujukan sesudah simulasi, bukan sebagai hukuman murid. Pada 8 kartu, ada 3 yang memang perlu tinjau. Model menandai 2 dari ketiganya, melewatkan 1; dari 5 kartu selesai, model keliru menandai 2 dan benar melepas 3.\n\nBanyak kartu yang ditandai model ialah ....",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "2",
+      "5"
+    ],
+    "explanation": "Dua tanda benar dari kelompok perlu tinjau ditambah dua alarm keliru dari kelompok selesai menjadi empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem penilaian tiruan memberi kartu bertanda perlu tinjau atau selesai. Pendamping memeriksa label rujukan sesudah simulasi, bukan sebagai hukuman murid. Pada 8 kartu, ada 3 yang memang perlu tinjau. Model menandai 2 dari ketiganya, melewatkan 1; dari 5 kartu selesai, model keliru menandai 2 dan benar melepas 3.\n\nBanyak yang seharusnya ditinjau tetapi terlewat ialah ....",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "3",
+      "4"
+    ],
+    "explanation": "Tiga perlu tinjau, hanya dua terdeteksi. Satu sisanya merupakan kelalaian, bukan alarm keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem penilaian tiruan memberi kartu bertanda perlu tinjau atau selesai. Pendamping memeriksa label rujukan sesudah simulasi, bukan sebagai hukuman murid. Pada 8 kartu, ada 3 yang memang perlu tinjau. Model menandai 2 dari ketiganya, melewatkan 1; dari 5 kartu selesai, model keliru menandai 2 dan benar melepas 3.\n\nDari empat yang ditandai, banyak tanda benar ialah ....",
+    "answer": "2 dari 4",
+    "wrong": [
+      "3 dari 4",
+      "4 dari 4",
+      "2 dari 8"
+    ],
+    "explanation": "Penyebutnya seluruh keluaran ditandai. Dua benar dan dua keliru memberi dua dari empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem penilaian tiruan memberi kartu bertanda perlu tinjau atau selesai. Pendamping memeriksa label rujukan sesudah simulasi, bukan sebagai hukuman murid. Pada 8 kartu, ada 3 yang memang perlu tinjau. Model menandai 2 dari ketiganya, melewatkan 1; dari 5 kartu selesai, model keliru menandai 2 dan benar melepas 3.\n\nMengapa keluaran perlu tinjau tidak layak langsung dianggap bukti kesalahan seseorang?",
+    "answer": "alarm keliru memang muncul pada uji",
+    "wrong": [
+      "semua tanda pasti bohong",
+      "kartu selesai tidak pernah diperiksa",
+      "manusia tak boleh memberi bukti tambahan"
+    ],
+    "explanation": "Dua dari lima kartu selesai keliru ditandai. Keluaran adalah alasan pemeriksaan, bukan putusan tanpa bukti.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem penilaian tiruan memberi kartu bertanda perlu tinjau atau selesai. Pendamping memeriksa label rujukan sesudah simulasi, bukan sebagai hukuman murid. Pada 8 kartu, ada 3 yang memang perlu tinjau. Model menandai 2 dari ketiganya, melewatkan 1; dari 5 kartu selesai, model keliru menandai 2 dan benar melepas 3.\n\nPerbaikan proses yang melindungi pengguna ialah ....",
+    "answer": "tinjauan dan koreksi berbukti",
+    "wrong": [
+      "otomatis menghukum setiap tanda",
+      "sembunyikan alasan keputusan",
+      "tolak semua bukti baru"
+    ],
+    "explanation": "Pengawasan perlu dapat memperbaiki hasil salah dan menjelaskan dasar keputusan sesuai konteks.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengenal kartu diuji sebelum dan sesudah kamera diganti. Pada kamera lama benar 9 dari 10; kamera baru 6 dari 10. Benda serta aturan label sama, tetapi pencahayaan dan ukuran gambar juga berubah. Tidak tersedia uji yang memisahkan ketiga perubahan itu.\n\nKesimpulan sebab yang tepat ialah ....",
+    "answer": "penyebab belum terisolasi",
+    "wrong": [
+      "merek kamera pasti satu-satunya sebab",
+      "semua label lama pasti salah",
+      "ukuran gambar pasti tak berpengaruh"
+    ],
+    "explanation": "Beberapa faktor berubah bersama sehingga penurunan belum mengisolasi satu penyebab.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengenal kartu diuji sebelum dan sesudah kamera diganti. Pada kamera lama benar 9 dari 10; kamera baru 6 dari 10. Benda serta aturan label sama, tetapi pencahayaan dan ukuran gambar juga berubah. Tidak tersedia uji yang memisahkan ketiga perubahan itu.\n\nPenurunan bagian benar yang teramati ialah ....",
+    "answer": "30 poin persentase",
+    "wrong": [
+      "3 poin persentase",
+      "60 poin persentase",
+      "90 poin persentase"
+    ],
+    "explanation": "9/10=90%,6/10=60%, selisihnya 30 poin persentase.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengenal kartu diuji sebelum dan sesudah kamera diganti. Pada kamera lama benar 9 dari 10; kamera baru 6 dari 10. Benda serta aturan label sama, tetapi pencahayaan dan ukuran gambar juga berubah. Tidak tersedia uji yang memisahkan ketiga perubahan itu.\n\nUji lanjutan untuk menelaah pencahayaan ialah ....",
+    "answer": "ubah cahaya, faktor lain tetap",
+    "wrong": [
+      "ubah ketiga faktor bersama lagi",
+      "ganti label sesuai prediksi",
+      "pilih hanya foto yang cocok"
+    ],
+    "explanation": "Perubahan satu faktor dengan pembanding yang sebanding membantu memisahkan dugaan pengaruh cahaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengenal kartu diuji sebelum dan sesudah kamera diganti. Pada kamera lama benar 9 dari 10; kamera baru 6 dari 10. Benda serta aturan label sama, tetapi pencahayaan dan ukuran gambar juga berubah. Tidak tersedia uji yang memisahkan ketiga perubahan itu.\n\nJika hasil baru terlalu lemah menurut batas proyek, tindakan yang tepat ialah ....",
+    "answer": "batasi dan perbaiki penggunaan",
+    "wrong": [
+      "tetap klaim hasil lama berlaku",
+      "hapus foto yang gagal tanpa alasan",
+      "anggap kamera baru selalu aman"
+    ],
+    "explanation": "Bukti kondisi baru perlu memengaruhi keputusan penggunaan. Riwayat baik tidak menghapus kegagalan yang teramati.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model pengenal kartu diuji sebelum dan sesudah kamera diganti. Pada kamera lama benar 9 dari 10; kamera baru 6 dari 10. Benda serta aturan label sama, tetapi pencahayaan dan ukuran gambar juga berubah. Tidak tersedia uji yang memisahkan ketiga perubahan itu.\n\nPemantauan sesudah penerapan diperlukan karena ....",
+    "answer": "masukan dapat berubah",
+    "wrong": [
+      "uji awal selalu tak berguna",
+      "semua model membaik sendiri",
+      "pengguna tak pernah berubah"
+    ],
+    "explanation": "Keandalan mempunyai cakupan waktu dan kondisi. Data baru dapat menunjukkan kebutuhan revisi atau pembatasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_6",
+      "material": 6,
+      "skill": "Kesalahan menurut kategori dan kelompok, ketidakpastian, bias, dampak berbeda, ambang tinjauan manusia dan batas keputusan otomatis.",
+      "authoring_file": "scripts/sd6_stage9/koding-dan-kecerdasan-artifisial-pradasar-06.txt",
+      "authoring_file_sha256": "c95a7619bcedc75123295b54ff1d687c4a91ad4ef54a93fc138895dd25c8eccb",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

@@ -1,0 +1,2505 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Tali pertama panjangnya 1,25 m, tali kedua 0,35 m. Berapa meter panjang kedua tali jika disambung?",
+    "answer": "1,6 m",
+    "wrong": [
+      "1,7 m",
+      "1,61 m",
+      "1,5 m"
+    ],
+    "explanation": "Sejajarkan nilai tempat: 1,25 + 0,35 = 1,6 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "jumlah desimal",
+      "proof": {
+        "expression": "F(5,4)+F(7,20)",
+        "expected": "8/5",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 3,5 kg beras, digunakan 0,75 kg. Berapa kilogram beras yang tersisa?",
+    "answer": "2,75 kg",
+    "wrong": [
+      "2,85 kg",
+      "2,76 kg",
+      "2,65 kg"
+    ],
+    "explanation": "Kurangkan menurut nilai tempat: 3,5 − 0,75 = 2,75 kg.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "selisih desimal",
+      "proof": {
+        "expression": "F(7,2)-F(3,4)",
+        "expected": "11/4",
+        "unit": " kg",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bentuk desimal dari pecahan 1/20 adalah ....",
+    "answer": "0,05",
+    "wrong": [
+      "0,06",
+      "0,15",
+      "1,05"
+    ],
+    "explanation": "Ubah ke penyebut 100, kemudian baca sebagai perseratus. Hasilnya 0,05.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi desimal",
+      "proof": {
+        "expression": "F(1,20)",
+        "expected": "1/20",
+        "unit": "",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 15% bagian sebuah petak diarsir. Pecahan paling sederhana yang menyatakan bagian itu adalah ....",
+    "answer": "3/20",
+    "wrong": [
+      "4/25",
+      "1/4",
+      "23/20"
+    ],
+    "explanation": "Persen berarti per seratus: 15% = 15/100 = 3/20.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen menjadi pecahan",
+      "proof": {
+        "expression": "F(15,100)",
+        "expected": "3/20",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapakah 1/5 jika dinyatakan dalam persen?",
+    "answer": "20%",
+    "wrong": [
+      "25%",
+      "15%",
+      "30%"
+    ],
+    "explanation": "Kalikan pembilang dan penyebut dengan 20: 1/5 = 20/100 = 20%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi persen",
+      "proof": {
+        "expression": "F(1,5)*100",
+        "expected": "20",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 80 bibit, 25% ditanam di halaman depan. Berapa bibit yang ditanam di sana?",
+    "answer": "20 bibit",
+    "wrong": [
+      "21 bibit",
+      "25 bibit",
+      "19 bibit"
+    ],
+    "explanation": "25% = 1/4, sehingga jumlah bibit 80 ÷ 4 = 20.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dari jumlah",
+      "proof": {
+        "expression": "F(25,100)*80",
+        "expected": "20",
+        "unit": " bibit",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tali pertama panjangnya 1,4 m, tali kedua 0,4 m. Berapa meter panjang kedua tali jika disambung?",
+    "answer": "1,8 m",
+    "wrong": [
+      "1,9 m",
+      "1,81 m",
+      "1,7 m"
+    ],
+    "explanation": "Sejajarkan nilai tempat: 1,4 + 0,4 = 1,8 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "jumlah desimal",
+      "proof": {
+        "expression": "F(7,5)+F(2,5)",
+        "expected": "9/5",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 3,7 kg beras, digunakan 0,8 kg. Berapa kilogram beras yang tersisa?",
+    "answer": "2,9 kg",
+    "wrong": [
+      "3 kg",
+      "2,91 kg",
+      "2,8 kg"
+    ],
+    "explanation": "Kurangkan menurut nilai tempat: 3,7 − 0,8 = 2,9 kg.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "selisih desimal",
+      "proof": {
+        "expression": "F(37,10)-F(4,5)",
+        "expected": "29/10",
+        "unit": " kg",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bentuk desimal dari pecahan 1/10 adalah ....",
+    "answer": "0,1",
+    "wrong": [
+      "0,11",
+      "0,2",
+      "1,1"
+    ],
+    "explanation": "Ubah ke penyebut 100, kemudian baca sebagai perseratus. Hasilnya 0,1.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi desimal",
+      "proof": {
+        "expression": "F(1,10)",
+        "expected": "1/10",
+        "unit": "",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 20% bagian sebuah petak diarsir. Pecahan paling sederhana yang menyatakan bagian itu adalah ....",
+    "answer": "1/5",
+    "wrong": [
+      "21/100",
+      "3/10",
+      "6/5"
+    ],
+    "explanation": "Persen berarti per seratus: 20% = 20/100 = 1/5.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen menjadi pecahan",
+      "proof": {
+        "expression": "F(20,100)",
+        "expected": "1/5",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapakah 2/5 jika dinyatakan dalam persen?",
+    "answer": "40%",
+    "wrong": [
+      "45%",
+      "35%",
+      "50%"
+    ],
+    "explanation": "Kalikan pembilang dan penyebut dengan 20: 2/5 = 40/100 = 40%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi persen",
+      "proof": {
+        "expression": "F(2,5)*100",
+        "expected": "40",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 100 bibit, 25% ditanam di halaman depan. Berapa bibit yang ditanam di sana?",
+    "answer": "25 bibit",
+    "wrong": [
+      "26 bibit",
+      "30 bibit",
+      "24 bibit"
+    ],
+    "explanation": "25% = 1/4, sehingga jumlah bibit 100 ÷ 4 = 25.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dari jumlah",
+      "proof": {
+        "expression": "F(25,100)*100",
+        "expected": "25",
+        "unit": " bibit",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tali pertama panjangnya 1,55 m, tali kedua 0,45 m. Berapa meter panjang kedua tali jika disambung?",
+    "answer": "2 m",
+    "wrong": [
+      "2,1 m",
+      "2,01 m",
+      "1,9 m"
+    ],
+    "explanation": "Sejajarkan nilai tempat: 1,55 + 0,45 = 2 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "jumlah desimal",
+      "proof": {
+        "expression": "F(31,20)+F(9,20)",
+        "expected": "2",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 3,9 kg beras, digunakan 0,85 kg. Berapa kilogram beras yang tersisa?",
+    "answer": "3,05 kg",
+    "wrong": [
+      "3,15 kg",
+      "3,06 kg",
+      "2,95 kg"
+    ],
+    "explanation": "Kurangkan menurut nilai tempat: 3,9 − 0,85 = 3,05 kg.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "selisih desimal",
+      "proof": {
+        "expression": "F(39,10)-F(17,20)",
+        "expected": "61/20",
+        "unit": " kg",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bentuk desimal dari pecahan 3/20 adalah ....",
+    "answer": "0,15",
+    "wrong": [
+      "0,16",
+      "0,25",
+      "1,15"
+    ],
+    "explanation": "Ubah ke penyebut 100, kemudian baca sebagai perseratus. Hasilnya 0,15.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi desimal",
+      "proof": {
+        "expression": "F(3,20)",
+        "expected": "3/20",
+        "unit": "",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 25% bagian sebuah petak diarsir. Pecahan paling sederhana yang menyatakan bagian itu adalah ....",
+    "answer": "1/4",
+    "wrong": [
+      "13/50",
+      "7/20",
+      "5/4"
+    ],
+    "explanation": "Persen berarti per seratus: 25% = 25/100 = 1/4.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen menjadi pecahan",
+      "proof": {
+        "expression": "F(25,100)",
+        "expected": "1/4",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapakah 3/5 jika dinyatakan dalam persen?",
+    "answer": "60%",
+    "wrong": [
+      "65%",
+      "55%",
+      "70%"
+    ],
+    "explanation": "Kalikan pembilang dan penyebut dengan 20: 3/5 = 60/100 = 60%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi persen",
+      "proof": {
+        "expression": "F(3,5)*100",
+        "expected": "60",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 120 bibit, 25% ditanam di halaman depan. Berapa bibit yang ditanam di sana?",
+    "answer": "30 bibit",
+    "wrong": [
+      "31 bibit",
+      "35 bibit",
+      "29 bibit"
+    ],
+    "explanation": "25% = 1/4, sehingga jumlah bibit 120 ÷ 4 = 30.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dari jumlah",
+      "proof": {
+        "expression": "F(25,100)*120",
+        "expected": "30",
+        "unit": " bibit",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tali pertama panjangnya 1,7 m, tali kedua 0,5 m. Berapa meter panjang kedua tali jika disambung?",
+    "answer": "2,2 m",
+    "wrong": [
+      "2,3 m",
+      "2,21 m",
+      "2,1 m"
+    ],
+    "explanation": "Sejajarkan nilai tempat: 1,7 + 0,5 = 2,2 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "jumlah desimal",
+      "proof": {
+        "expression": "F(17,10)+F(1,2)",
+        "expected": "11/5",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 4,1 kg beras, digunakan 0,9 kg. Berapa kilogram beras yang tersisa?",
+    "answer": "3,2 kg",
+    "wrong": [
+      "3,3 kg",
+      "3,21 kg",
+      "3,1 kg"
+    ],
+    "explanation": "Kurangkan menurut nilai tempat: 4,1 − 0,9 = 3,2 kg.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "selisih desimal",
+      "proof": {
+        "expression": "F(41,10)-F(9,10)",
+        "expected": "16/5",
+        "unit": " kg",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bentuk desimal dari pecahan 1/5 adalah ....",
+    "answer": "0,2",
+    "wrong": [
+      "0,21",
+      "0,3",
+      "1,2"
+    ],
+    "explanation": "Ubah ke penyebut 100, kemudian baca sebagai perseratus. Hasilnya 0,2.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi desimal",
+      "proof": {
+        "expression": "F(1,5)",
+        "expected": "1/5",
+        "unit": "",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 30% bagian sebuah petak diarsir. Pecahan paling sederhana yang menyatakan bagian itu adalah ....",
+    "answer": "3/10",
+    "wrong": [
+      "31/100",
+      "2/5",
+      "13/10"
+    ],
+    "explanation": "Persen berarti per seratus: 30% = 30/100 = 3/10.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen menjadi pecahan",
+      "proof": {
+        "expression": "F(30,100)",
+        "expected": "3/10",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapakah 4/5 jika dinyatakan dalam persen?",
+    "answer": "80%",
+    "wrong": [
+      "85%",
+      "75%",
+      "90%"
+    ],
+    "explanation": "Kalikan pembilang dan penyebut dengan 20: 4/5 = 80/100 = 80%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi persen",
+      "proof": {
+        "expression": "F(4,5)*100",
+        "expected": "80",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 140 bibit, 25% ditanam di halaman depan. Berapa bibit yang ditanam di sana?",
+    "answer": "35 bibit",
+    "wrong": [
+      "36 bibit",
+      "40 bibit",
+      "34 bibit"
+    ],
+    "explanation": "25% = 1/4, sehingga jumlah bibit 140 ÷ 4 = 35.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dari jumlah",
+      "proof": {
+        "expression": "F(25,100)*140",
+        "expected": "35",
+        "unit": " bibit",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tali pertama panjangnya 1,85 m, tali kedua 0,55 m. Berapa meter panjang kedua tali jika disambung?",
+    "answer": "2,4 m",
+    "wrong": [
+      "2,5 m",
+      "2,41 m",
+      "2,3 m"
+    ],
+    "explanation": "Sejajarkan nilai tempat: 1,85 + 0,55 = 2,4 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "jumlah desimal",
+      "proof": {
+        "expression": "F(37,20)+F(11,20)",
+        "expected": "12/5",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 4,3 kg beras, digunakan 0,95 kg. Berapa kilogram beras yang tersisa?",
+    "answer": "3,35 kg",
+    "wrong": [
+      "3,45 kg",
+      "3,36 kg",
+      "3,25 kg"
+    ],
+    "explanation": "Kurangkan menurut nilai tempat: 4,3 − 0,95 = 3,35 kg.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "selisih desimal",
+      "proof": {
+        "expression": "F(43,10)-F(19,20)",
+        "expected": "67/20",
+        "unit": " kg",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bentuk desimal dari pecahan 1/4 adalah ....",
+    "answer": "0,25",
+    "wrong": [
+      "0,26",
+      "0,35",
+      "1,25"
+    ],
+    "explanation": "Ubah ke penyebut 100, kemudian baca sebagai perseratus. Hasilnya 0,25.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi desimal",
+      "proof": {
+        "expression": "F(1,4)",
+        "expected": "1/4",
+        "unit": "",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebanyak 35% bagian sebuah petak diarsir. Pecahan paling sederhana yang menyatakan bagian itu adalah ....",
+    "answer": "7/20",
+    "wrong": [
+      "9/25",
+      "9/20",
+      "27/20"
+    ],
+    "explanation": "Persen berarti per seratus: 35% = 35/100 = 7/20.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen menjadi pecahan",
+      "proof": {
+        "expression": "F(35,100)",
+        "expected": "7/20",
+        "unit": "",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Berapakah 5/5 jika dinyatakan dalam persen?",
+    "answer": "100%",
+    "wrong": [
+      "105%",
+      "95%",
+      "110%"
+    ],
+    "explanation": "Kalikan pembilang dan penyebut dengan 20: 5/5 = 100/100 = 100%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "pecahan menjadi persen",
+      "proof": {
+        "expression": "F(5,5)*100",
+        "expected": "100",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dari 160 bibit, 25% ditanam di halaman depan. Berapa bibit yang ditanam di sana?",
+    "answer": "40 bibit",
+    "wrong": [
+      "41 bibit",
+      "45 bibit",
+      "39 bibit"
+    ],
+    "explanation": "25% = 1/4, sehingga jumlah bibit 160 ÷ 4 = 40.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dari jumlah",
+      "proof": {
+        "expression": "F(25,100)*160",
+        "expected": "40",
+        "unit": " bibit",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Harga sebuah tas Rp40.000 mendapat diskon 15%. Berapa harga yang dibayar?\n[GAMBAR: diskon-tas.png]",
+    "answer": "34.000 rupiah",
+    "wrong": [
+      "35.000 rupiah",
+      "33.000 rupiah",
+      "40.000 rupiah"
+    ],
+    "explanation": "Pembeli membayar 85% harga awal: 85/100 × 40000 = Rp34.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "diskon",
+      "proof": {
+        "expression": "F(85,100)*40000",
+        "expected": "34000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    },
+    "new_images": {
+      "diskon-tas.png": "/www/wwwroot/study/scripts/sd5_stage1/images/diskon-tas.png"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kegiatan membaca, 24 dari 40 peserta memilih cerita petualangan. Berapa persentase peserta yang memilihnya?",
+    "answer": "60%",
+    "wrong": [
+      "70%",
+      "50%",
+      "80%"
+    ],
+    "explanation": "Bagian itu 24/40 = 3/5. Dalam persen, 3/5 × 100% = 60%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase bagian",
+      "proof": {
+        "expression": "F(24,40)*100",
+        "expected": "60",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu gulung pita panjangnya 1,2 m. Berapa meter pita dalam 4 gulung yang sama?",
+    "answer": "4,8 m",
+    "wrong": [
+      "4,9 m",
+      "4,81 m",
+      "5,8 m"
+    ],
+    "explanation": "Kalikan panjang tiap gulung dengan jumlahnya: 1,2 × 4 = 4,8 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "kelipatan desimal",
+      "proof": {
+        "expression": "F(6,5)*4",
+        "expected": "24/5",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "2,4 liter jus dibagi rata ke empat botol. Berapa liter isi tiap botol?",
+    "answer": "0,6 liter",
+    "wrong": [
+      "0,7 liter",
+      "0,61 liter",
+      "1,6 liter"
+    ],
+    "explanation": "Isi per botol 2,4 ÷ 4 = 0,6 liter.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membagi desimal",
+      "proof": {
+        "expression": "F(12,5)/4",
+        "expected": "3/5",
+        "unit": " liter",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah barang dijual Rp20.000. Toko memberi potongan 25% dari harga tersebut. Berapa rupiah besar potongannya?",
+    "answer": "5.000 rupiah",
+    "wrong": [
+      "6.000 rupiah",
+      "4.000 rupiah",
+      "15.000 rupiah"
+    ],
+    "explanation": "Potongan 25% sama dengan seperempat harga: 20000 ÷ 4 = 5.000 rupiah. Yang ditanya potongan, bukan harga akhir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "besar potongan harga",
+      "proof": {
+        "expression": "F(20000,4)",
+        "expected": "5000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 20% dari 200 tiket telah terjual. Berapa tiket yang belum terjual?",
+    "answer": "160 tiket",
+    "wrong": [
+      "170 tiket",
+      "150 tiket",
+      "180 tiket"
+    ],
+    "explanation": "Bagian belum terjual 80%. Jadi 80/100 × 200 = 160 tiket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "sisa persen",
+      "proof": {
+        "expression": "F(80,100)*200",
+        "expected": "160",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Harga sebuah tas Rp50.000 mendapat diskon 20%. Berapa harga yang dibayar?",
+    "answer": "40.000 rupiah",
+    "wrong": [
+      "41.000 rupiah",
+      "39.000 rupiah",
+      "50.000 rupiah"
+    ],
+    "explanation": "Pembeli membayar 80% harga awal: 80/100 × 50000 = Rp40.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "diskon",
+      "proof": {
+        "expression": "F(80,100)*50000",
+        "expected": "40000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kegiatan membaca, 30 dari 50 peserta memilih cerita petualangan. Berapa persentase peserta yang memilihnya?",
+    "answer": "60%",
+    "wrong": [
+      "70%",
+      "50%",
+      "80%"
+    ],
+    "explanation": "Bagian itu 30/50 = 3/5. Dalam persen, 3/5 × 100% = 60%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase bagian",
+      "proof": {
+        "expression": "F(30,50)*100",
+        "expected": "60",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu gulung pita panjangnya 1,3 m. Berapa meter pita dalam 5 gulung yang sama?",
+    "answer": "6,5 m",
+    "wrong": [
+      "6,6 m",
+      "6,51 m",
+      "7,5 m"
+    ],
+    "explanation": "Kalikan panjang tiap gulung dengan jumlahnya: 1,3 × 5 = 6,5 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "kelipatan desimal",
+      "proof": {
+        "expression": "F(13,10)*5",
+        "expected": "13/2",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "2,8 liter jus dibagi rata ke empat botol. Berapa liter isi tiap botol?",
+    "answer": "0,7 liter",
+    "wrong": [
+      "0,8 liter",
+      "0,71 liter",
+      "1,7 liter"
+    ],
+    "explanation": "Isi per botol 2,8 ÷ 4 = 0,7 liter.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membagi desimal",
+      "proof": {
+        "expression": "F(14,5)/4",
+        "expected": "7/10",
+        "unit": " liter",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah barang dijual Rp24.000. Toko memberi potongan 25% dari harga tersebut. Berapa rupiah besar potongannya?",
+    "answer": "6.000 rupiah",
+    "wrong": [
+      "7.000 rupiah",
+      "5.000 rupiah",
+      "18.000 rupiah"
+    ],
+    "explanation": "Potongan 25% sama dengan seperempat harga: 24000 ÷ 4 = 6.000 rupiah. Yang ditanya potongan, bukan harga akhir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "besar potongan harga",
+      "proof": {
+        "expression": "F(24000,4)",
+        "expected": "6000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 25% dari 200 tiket telah terjual. Berapa tiket yang belum terjual?",
+    "answer": "150 tiket",
+    "wrong": [
+      "160 tiket",
+      "140 tiket",
+      "170 tiket"
+    ],
+    "explanation": "Bagian belum terjual 75%. Jadi 75/100 × 200 = 150 tiket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "sisa persen",
+      "proof": {
+        "expression": "F(75,100)*200",
+        "expected": "150",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Harga sebuah tas Rp60.000 mendapat diskon 25%. Berapa harga yang dibayar?",
+    "answer": "45.000 rupiah",
+    "wrong": [
+      "46.000 rupiah",
+      "44.000 rupiah",
+      "60.000 rupiah"
+    ],
+    "explanation": "Pembeli membayar 75% harga awal: 75/100 × 60000 = Rp45.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "diskon",
+      "proof": {
+        "expression": "F(75,100)*60000",
+        "expected": "45000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kegiatan membaca, 36 dari 60 peserta memilih cerita petualangan. Berapa persentase peserta yang memilihnya?",
+    "answer": "60%",
+    "wrong": [
+      "70%",
+      "50%",
+      "80%"
+    ],
+    "explanation": "Bagian itu 36/60 = 3/5. Dalam persen, 3/5 × 100% = 60%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase bagian",
+      "proof": {
+        "expression": "F(36,60)*100",
+        "expected": "60",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu gulung pita panjangnya 1,4 m. Berapa meter pita dalam 6 gulung yang sama?",
+    "answer": "8,4 m",
+    "wrong": [
+      "8,5 m",
+      "8,41 m",
+      "9,4 m"
+    ],
+    "explanation": "Kalikan panjang tiap gulung dengan jumlahnya: 1,4 × 6 = 8,4 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "kelipatan desimal",
+      "proof": {
+        "expression": "F(7,5)*6",
+        "expected": "42/5",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3,2 liter jus dibagi rata ke empat botol. Berapa liter isi tiap botol?",
+    "answer": "0,8 liter",
+    "wrong": [
+      "0,9 liter",
+      "0,81 liter",
+      "1,8 liter"
+    ],
+    "explanation": "Isi per botol 3,2 ÷ 4 = 0,8 liter.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membagi desimal",
+      "proof": {
+        "expression": "F(16,5)/4",
+        "expected": "4/5",
+        "unit": " liter",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah barang dijual Rp28.000. Toko memberi potongan 25% dari harga tersebut. Berapa rupiah besar potongannya?",
+    "answer": "7.000 rupiah",
+    "wrong": [
+      "8.000 rupiah",
+      "6.000 rupiah",
+      "21.000 rupiah"
+    ],
+    "explanation": "Potongan 25% sama dengan seperempat harga: 28000 ÷ 4 = 7.000 rupiah. Yang ditanya potongan, bukan harga akhir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "besar potongan harga",
+      "proof": {
+        "expression": "F(28000,4)",
+        "expected": "7000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 30% dari 200 tiket telah terjual. Berapa tiket yang belum terjual?",
+    "answer": "140 tiket",
+    "wrong": [
+      "150 tiket",
+      "130 tiket",
+      "160 tiket"
+    ],
+    "explanation": "Bagian belum terjual 70%. Jadi 70/100 × 200 = 140 tiket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "sisa persen",
+      "proof": {
+        "expression": "F(70,100)*200",
+        "expected": "140",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Harga sebuah tas Rp70.000 mendapat diskon 30%. Berapa harga yang dibayar?",
+    "answer": "49.000 rupiah",
+    "wrong": [
+      "50.000 rupiah",
+      "48.000 rupiah",
+      "70.000 rupiah"
+    ],
+    "explanation": "Pembeli membayar 70% harga awal: 70/100 × 70000 = Rp49.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "diskon",
+      "proof": {
+        "expression": "F(70,100)*70000",
+        "expected": "49000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kegiatan membaca, 42 dari 70 peserta memilih cerita petualangan. Berapa persentase peserta yang memilihnya?",
+    "answer": "60%",
+    "wrong": [
+      "70%",
+      "50%",
+      "80%"
+    ],
+    "explanation": "Bagian itu 42/70 = 3/5. Dalam persen, 3/5 × 100% = 60%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase bagian",
+      "proof": {
+        "expression": "F(42,70)*100",
+        "expected": "60",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu gulung pita panjangnya 1,5 m. Berapa meter pita dalam 7 gulung yang sama?",
+    "answer": "10,5 m",
+    "wrong": [
+      "10,6 m",
+      "10,51 m",
+      "11,5 m"
+    ],
+    "explanation": "Kalikan panjang tiap gulung dengan jumlahnya: 1,5 × 7 = 10,5 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "kelipatan desimal",
+      "proof": {
+        "expression": "F(3,2)*7",
+        "expected": "21/2",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "3,6 liter jus dibagi rata ke empat botol. Berapa liter isi tiap botol?",
+    "answer": "0,9 liter",
+    "wrong": [
+      "1 liter",
+      "0,91 liter",
+      "1,9 liter"
+    ],
+    "explanation": "Isi per botol 3,6 ÷ 4 = 0,9 liter.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membagi desimal",
+      "proof": {
+        "expression": "F(18,5)/4",
+        "expected": "9/10",
+        "unit": " liter",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah barang dijual Rp32.000. Toko memberi potongan 25% dari harga tersebut. Berapa rupiah besar potongannya?",
+    "answer": "8.000 rupiah",
+    "wrong": [
+      "9.000 rupiah",
+      "7.000 rupiah",
+      "24.000 rupiah"
+    ],
+    "explanation": "Potongan 25% sama dengan seperempat harga: 32000 ÷ 4 = 8.000 rupiah. Yang ditanya potongan, bukan harga akhir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "besar potongan harga",
+      "proof": {
+        "expression": "F(32000,4)",
+        "expected": "8000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 35% dari 200 tiket telah terjual. Berapa tiket yang belum terjual?",
+    "answer": "130 tiket",
+    "wrong": [
+      "140 tiket",
+      "120 tiket",
+      "150 tiket"
+    ],
+    "explanation": "Bagian belum terjual 65%. Jadi 65/100 × 200 = 130 tiket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "sisa persen",
+      "proof": {
+        "expression": "F(65,100)*200",
+        "expected": "130",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Harga sebuah tas Rp80.000 mendapat diskon 35%. Berapa harga yang dibayar?",
+    "answer": "52.000 rupiah",
+    "wrong": [
+      "53.000 rupiah",
+      "51.000 rupiah",
+      "80.000 rupiah"
+    ],
+    "explanation": "Pembeli membayar 65% harga awal: 65/100 × 80000 = Rp52.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "diskon",
+      "proof": {
+        "expression": "F(65,100)*80000",
+        "expected": "52000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kegiatan membaca, 48 dari 80 peserta memilih cerita petualangan. Berapa persentase peserta yang memilihnya?",
+    "answer": "60%",
+    "wrong": [
+      "70%",
+      "50%",
+      "80%"
+    ],
+    "explanation": "Bagian itu 48/80 = 3/5. Dalam persen, 3/5 × 100% = 60%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase bagian",
+      "proof": {
+        "expression": "F(48,80)*100",
+        "expected": "60",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu gulung pita panjangnya 1,6 m. Berapa meter pita dalam 8 gulung yang sama?",
+    "answer": "12,8 m",
+    "wrong": [
+      "12,9 m",
+      "12,81 m",
+      "13,8 m"
+    ],
+    "explanation": "Kalikan panjang tiap gulung dengan jumlahnya: 1,6 × 8 = 12,8 m.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "kelipatan desimal",
+      "proof": {
+        "expression": "F(8,5)*8",
+        "expected": "64/5",
+        "unit": " m",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "4 liter jus dibagi rata ke empat botol. Berapa liter isi tiap botol?",
+    "answer": "1 liter",
+    "wrong": [
+      "1,1 liter",
+      "1,01 liter",
+      "2 liter"
+    ],
+    "explanation": "Isi per botol 4 ÷ 4 = 1 liter.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membagi desimal",
+      "proof": {
+        "expression": "F(4,1)/4",
+        "expected": "1",
+        "unit": " liter",
+        "format": "decimal"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah barang dijual Rp36.000. Toko memberi potongan 25% dari harga tersebut. Berapa rupiah besar potongannya?",
+    "answer": "9.000 rupiah",
+    "wrong": [
+      "10.000 rupiah",
+      "8.000 rupiah",
+      "27.000 rupiah"
+    ],
+    "explanation": "Potongan 25% sama dengan seperempat harga: 36000 ÷ 4 = 9.000 rupiah. Yang ditanya potongan, bukan harga akhir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "besar potongan harga",
+      "proof": {
+        "expression": "F(36000,4)",
+        "expected": "9000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebanyak 40% dari 200 tiket telah terjual. Berapa tiket yang belum terjual?",
+    "answer": "120 tiket",
+    "wrong": [
+      "130 tiket",
+      "110 tiket",
+      "140 tiket"
+    ],
+    "explanation": "Bagian belum terjual 60%. Jadi 60/100 × 200 = 120 tiket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "sisa persen",
+      "proof": {
+        "expression": "F(60,100)*200",
+        "expected": "120",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp20.000 dipotong 20%, lalu diberi potongan lagi 25% dari harga setelah potongan pertama. Berapa harga akhirnya?",
+    "answer": "12.000 rupiah",
+    "wrong": [
+      "13.000 rupiah",
+      "11.000 rupiah",
+      "14.000 rupiah"
+    ],
+    "explanation": "Harga tersisa 80% × 75% = 60% dari awal, bukan 55%. Jadi harga akhir Rp12.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "dua diskon berurutan",
+      "proof": {
+        "expression": "20000*F(80,100)*F(75,100)",
+        "expected": "12000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp50.000 naik 20%, lalu harga baru turun 20%. Berapa selisih harga akhir terhadap harga semula? Pilih besar penurunannya.",
+    "answer": "2.000 rupiah",
+    "wrong": [
+      "2.500 rupiah",
+      "1.500 rupiah",
+      "4.000 rupiah"
+    ],
+    "explanation": "Harga akhir 120% × 80% = 96% harga awal. Artinya turun 4% × Rp50.000 = Rp2.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dengan acuan berubah",
+      "proof": {
+        "expression": "50000-50000*F(120,100)*F(80,100)",
+        "expected": "2000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setelah 40% tiket terjual, masih tersisa 45 tiket. Berapa jumlah tiket sebelum penjualan?",
+    "answer": "75 tiket",
+    "wrong": [
+      "80 tiket",
+      "70 tiket",
+      "85 tiket"
+    ],
+    "explanation": "Sisa adalah 60% = 3/5 dari awal. Jumlah semula 45 ÷ 3 × 5 = 75.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "menentukan total dari persen sisa",
+      "proof": {
+        "expression": "F(45,1)/F(60,100)",
+        "expected": "75",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah dari 40 buku di rak adalah buku cerita. Kemudian ditambahkan 20 buku pengetahuan tanpa menambah buku cerita. Berapa persen buku di rak yang kini merupakan buku cerita?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "36 2/3%",
+      "30%",
+      "43 1/3%"
+    ],
+    "explanation": "Buku cerita tetap 20, total baru 60. Persentasenya 20/60 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase setelah penambahan",
+      "proof": {
+        "expression": "F(20,60)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kotak ada 50 bola; 40% berwarna biru. Sebanyak 10 bola merah ditambahkan. Berapa persen bola biru setelah penambahan?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "35%",
+      "31 2/3%",
+      "43 1/3%"
+    ],
+    "explanation": "Bola biru tetap 20; total bertambah menjadi 60. Bagian baru 20/60 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian tetap dan total berubah",
+      "proof": {
+        "expression": "F(20,60)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu paket pita berisi satu potong 1,25 m dan satu potong 1,5 m. Dari pita sepanjang 11 m dibuat paket-paket tersebut tanpa sisa. Ada berapa paket?",
+    "answer": "4 paket",
+    "wrong": [
+      "5 paket",
+      "6 paket",
+      "3 paket"
+    ],
+    "explanation": "Panjang per paket 1,25 + 1,5 = 2,75 m. Maka 11 ÷ 2,75 = 4 paket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "paket dua ukuran",
+      "proof": {
+        "expression": "F(11,1)/(F(5,4)+F(3,2))",
+        "expected": "4",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu mengerjakan tugas yang sama, masing-masing 80 butir. Regu A selesai 3/8 bagiannya, regu B selesai 35%. Berapa butir lebih banyak yang diselesaikan A?",
+    "answer": "2 butir",
+    "wrong": [
+      "3 butir",
+      "4 butir",
+      "1 butir"
+    ],
+    "explanation": "3/8 = 37,5%, selisih dari 35% adalah 2,5% = 1/40. Jadi selisihnya 80 ÷ 40 = 2 butir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membandingkan bentuk berbeda",
+      "proof": {
+        "expression": "80*(F(3,8)-F(35,100))",
+        "expected": "2",
+        "unit": " butir",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 25% dari 100 kartu disisihkan. Dari kartu yang tersisa, 20% diberikan kepada regu A. Berapa kartu yang diterima regu A?",
+    "answer": "15 kartu",
+    "wrong": [
+      "20 kartu",
+      "10 kartu",
+      "25 kartu"
+    ],
+    "explanation": "Sisa setelah penyisihan 75% dari awal. Regu A menerima 20% × 75% = 15% dari 100, yaitu 15 kartu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian berurutan",
+      "proof": {
+        "expression": "100*(1-F(25,100))*F(20,100)",
+        "expected": "15",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp25.000 dipotong 20%, lalu diberi potongan lagi 25% dari harga setelah potongan pertama. Berapa harga akhirnya?",
+    "answer": "15.000 rupiah",
+    "wrong": [
+      "16.250 rupiah",
+      "13.750 rupiah",
+      "17.500 rupiah"
+    ],
+    "explanation": "Harga tersisa 80% × 75% = 60% dari awal, bukan 55%. Jadi harga akhir Rp15.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "dua diskon berurutan",
+      "proof": {
+        "expression": "25000*F(80,100)*F(75,100)",
+        "expected": "15000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp60.000 naik 20%, lalu harga baru turun 20%. Berapa selisih harga akhir terhadap harga semula? Pilih besar penurunannya.",
+    "answer": "2.400 rupiah",
+    "wrong": [
+      "3.000 rupiah",
+      "1.800 rupiah",
+      "4.800 rupiah"
+    ],
+    "explanation": "Harga akhir 120% × 80% = 96% harga awal. Artinya turun 4% × Rp60.000 = Rp2.400.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dengan acuan berubah",
+      "proof": {
+        "expression": "60000-60000*F(120,100)*F(80,100)",
+        "expected": "2400",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setelah 40% tiket terjual, masih tersisa 60 tiket. Berapa jumlah tiket sebelum penjualan?",
+    "answer": "100 tiket",
+    "wrong": [
+      "105 tiket",
+      "95 tiket",
+      "110 tiket"
+    ],
+    "explanation": "Sisa adalah 60% = 3/5 dari awal. Jumlah semula 60 ÷ 3 × 5 = 100.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "menentukan total dari persen sisa",
+      "proof": {
+        "expression": "F(60,1)/F(60,100)",
+        "expected": "100",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah dari 50 buku di rak adalah buku cerita. Kemudian ditambahkan 25 buku pengetahuan tanpa menambah buku cerita. Berapa persen buku di rak yang kini merupakan buku cerita?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "36 2/3%",
+      "30%",
+      "43 1/3%"
+    ],
+    "explanation": "Buku cerita tetap 25, total baru 75. Persentasenya 25/75 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase setelah penambahan",
+      "proof": {
+        "expression": "F(25,75)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kotak ada 60 bola; 40% berwarna biru. Sebanyak 12 bola merah ditambahkan. Berapa persen bola biru setelah penambahan?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "35%",
+      "31 2/3%",
+      "43 1/3%"
+    ],
+    "explanation": "Bola biru tetap 24; total bertambah menjadi 72. Bagian baru 24/72 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian tetap dan total berubah",
+      "proof": {
+        "expression": "F(24,72)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu paket pita berisi satu potong 1,5 m dan satu potong 1,7 m. Dari pita sepanjang 16 m dibuat paket-paket tersebut tanpa sisa. Ada berapa paket?",
+    "answer": "5 paket",
+    "wrong": [
+      "6 paket",
+      "7 paket",
+      "4 paket"
+    ],
+    "explanation": "Panjang per paket 1,5 + 1,7 = 3,2 m. Maka 16 ÷ 3,2 = 5 paket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "paket dua ukuran",
+      "proof": {
+        "expression": "F(16,1)/(F(3,2)+F(17,10))",
+        "expected": "5",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu mengerjakan tugas yang sama, masing-masing 120 butir. Regu A selesai 3/8 bagiannya, regu B selesai 35%. Berapa butir lebih banyak yang diselesaikan A?",
+    "answer": "3 butir",
+    "wrong": [
+      "4 butir",
+      "5 butir",
+      "2 butir"
+    ],
+    "explanation": "3/8 = 37,5%, selisih dari 35% adalah 2,5% = 1/40. Jadi selisihnya 120 ÷ 40 = 3 butir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membandingkan bentuk berbeda",
+      "proof": {
+        "expression": "120*(F(3,8)-F(35,100))",
+        "expected": "3",
+        "unit": " butir",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 25% dari 120 kartu disisihkan. Dari kartu yang tersisa, 20% diberikan kepada regu A. Berapa kartu yang diterima regu A?",
+    "answer": "18 kartu",
+    "wrong": [
+      "23 kartu",
+      "13 kartu",
+      "28 kartu"
+    ],
+    "explanation": "Sisa setelah penyisihan 75% dari awal. Regu A menerima 20% × 75% = 15% dari 120, yaitu 18 kartu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian berurutan",
+      "proof": {
+        "expression": "120*(1-F(25,100))*F(20,100)",
+        "expected": "18",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp30.000 dipotong 20%, lalu diberi potongan lagi 25% dari harga setelah potongan pertama. Berapa harga akhirnya?",
+    "answer": "18.000 rupiah",
+    "wrong": [
+      "19.500 rupiah",
+      "16.500 rupiah",
+      "21.000 rupiah"
+    ],
+    "explanation": "Harga tersisa 80% × 75% = 60% dari awal, bukan 55%. Jadi harga akhir Rp18.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "dua diskon berurutan",
+      "proof": {
+        "expression": "30000*F(80,100)*F(75,100)",
+        "expected": "18000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp70.000 naik 20%, lalu harga baru turun 20%. Berapa selisih harga akhir terhadap harga semula? Pilih besar penurunannya.",
+    "answer": "2.800 rupiah",
+    "wrong": [
+      "3.500 rupiah",
+      "2.100 rupiah",
+      "5.600 rupiah"
+    ],
+    "explanation": "Harga akhir 120% × 80% = 96% harga awal. Artinya turun 4% × Rp70.000 = Rp2.800.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dengan acuan berubah",
+      "proof": {
+        "expression": "70000-70000*F(120,100)*F(80,100)",
+        "expected": "2800",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setelah 40% tiket terjual, masih tersisa 75 tiket. Berapa jumlah tiket sebelum penjualan?",
+    "answer": "125 tiket",
+    "wrong": [
+      "130 tiket",
+      "120 tiket",
+      "135 tiket"
+    ],
+    "explanation": "Sisa adalah 60% = 3/5 dari awal. Jumlah semula 75 ÷ 3 × 5 = 125.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "menentukan total dari persen sisa",
+      "proof": {
+        "expression": "F(75,1)/F(60,100)",
+        "expected": "125",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah dari 60 buku di rak adalah buku cerita. Kemudian ditambahkan 30 buku pengetahuan tanpa menambah buku cerita. Berapa persen buku di rak yang kini merupakan buku cerita?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "36 2/3%",
+      "30%",
+      "43 1/3%"
+    ],
+    "explanation": "Buku cerita tetap 30, total baru 90. Persentasenya 30/90 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase setelah penambahan",
+      "proof": {
+        "expression": "F(30,90)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kotak ada 70 bola; 40% berwarna biru. Sebanyak 14 bola merah ditambahkan. Berapa persen bola biru setelah penambahan?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "35%",
+      "31 2/3%",
+      "43 1/3%"
+    ],
+    "explanation": "Bola biru tetap 28; total bertambah menjadi 84. Bagian baru 28/84 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian tetap dan total berubah",
+      "proof": {
+        "expression": "F(28,84)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu paket pita berisi satu potong 1,75 m dan satu potong 1,9 m. Dari pita sepanjang 21,9 m dibuat paket-paket tersebut tanpa sisa. Ada berapa paket?",
+    "answer": "6 paket",
+    "wrong": [
+      "7 paket",
+      "8 paket",
+      "5 paket"
+    ],
+    "explanation": "Panjang per paket 1,75 + 1,9 = 3,65 m. Maka 21,9 ÷ 3,65 = 6 paket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "paket dua ukuran",
+      "proof": {
+        "expression": "F(219,10)/(F(7,4)+F(19,10))",
+        "expected": "6",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu mengerjakan tugas yang sama, masing-masing 160 butir. Regu A selesai 3/8 bagiannya, regu B selesai 35%. Berapa butir lebih banyak yang diselesaikan A?",
+    "answer": "4 butir",
+    "wrong": [
+      "5 butir",
+      "6 butir",
+      "3 butir"
+    ],
+    "explanation": "3/8 = 37,5%, selisih dari 35% adalah 2,5% = 1/40. Jadi selisihnya 160 ÷ 40 = 4 butir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membandingkan bentuk berbeda",
+      "proof": {
+        "expression": "160*(F(3,8)-F(35,100))",
+        "expected": "4",
+        "unit": " butir",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 25% dari 140 kartu disisihkan. Dari kartu yang tersisa, 20% diberikan kepada regu A. Berapa kartu yang diterima regu A?",
+    "answer": "21 kartu",
+    "wrong": [
+      "26 kartu",
+      "16 kartu",
+      "31 kartu"
+    ],
+    "explanation": "Sisa setelah penyisihan 75% dari awal. Regu A menerima 20% × 75% = 15% dari 140, yaitu 21 kartu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian berurutan",
+      "proof": {
+        "expression": "140*(1-F(25,100))*F(20,100)",
+        "expected": "21",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp35.000 dipotong 20%, lalu diberi potongan lagi 25% dari harga setelah potongan pertama. Berapa harga akhirnya?",
+    "answer": "21.000 rupiah",
+    "wrong": [
+      "22.750 rupiah",
+      "19.250 rupiah",
+      "24.500 rupiah"
+    ],
+    "explanation": "Harga tersisa 80% × 75% = 60% dari awal, bukan 55%. Jadi harga akhir Rp21.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "dua diskon berurutan",
+      "proof": {
+        "expression": "35000*F(80,100)*F(75,100)",
+        "expected": "21000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp80.000 naik 20%, lalu harga baru turun 20%. Berapa selisih harga akhir terhadap harga semula? Pilih besar penurunannya.",
+    "answer": "3.200 rupiah",
+    "wrong": [
+      "4.000 rupiah",
+      "2.400 rupiah",
+      "6.400 rupiah"
+    ],
+    "explanation": "Harga akhir 120% × 80% = 96% harga awal. Artinya turun 4% × Rp80.000 = Rp3.200.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dengan acuan berubah",
+      "proof": {
+        "expression": "80000-80000*F(120,100)*F(80,100)",
+        "expected": "3200",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setelah 40% tiket terjual, masih tersisa 90 tiket. Berapa jumlah tiket sebelum penjualan?",
+    "answer": "150 tiket",
+    "wrong": [
+      "155 tiket",
+      "145 tiket",
+      "160 tiket"
+    ],
+    "explanation": "Sisa adalah 60% = 3/5 dari awal. Jumlah semula 90 ÷ 3 × 5 = 150.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "menentukan total dari persen sisa",
+      "proof": {
+        "expression": "F(90,1)/F(60,100)",
+        "expected": "150",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah dari 70 buku di rak adalah buku cerita. Kemudian ditambahkan 35 buku pengetahuan tanpa menambah buku cerita. Berapa persen buku di rak yang kini merupakan buku cerita?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "36 2/3%",
+      "30%",
+      "43 1/3%"
+    ],
+    "explanation": "Buku cerita tetap 35, total baru 105. Persentasenya 35/105 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase setelah penambahan",
+      "proof": {
+        "expression": "F(35,105)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kotak ada 80 bola; 40% berwarna biru. Sebanyak 16 bola merah ditambahkan. Berapa persen bola biru setelah penambahan?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "35%",
+      "31 2/3%",
+      "43 1/3%"
+    ],
+    "explanation": "Bola biru tetap 32; total bertambah menjadi 96. Bagian baru 32/96 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian tetap dan total berubah",
+      "proof": {
+        "expression": "F(32,96)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu paket pita berisi satu potong 2 m dan satu potong 2,1 m. Dari pita sepanjang 28,7 m dibuat paket-paket tersebut tanpa sisa. Ada berapa paket?",
+    "answer": "7 paket",
+    "wrong": [
+      "8 paket",
+      "9 paket",
+      "6 paket"
+    ],
+    "explanation": "Panjang per paket 2 + 2,1 = 4,1 m. Maka 28,7 ÷ 4,1 = 7 paket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "paket dua ukuran",
+      "proof": {
+        "expression": "F(287,10)/(F(2,1)+F(21,10))",
+        "expected": "7",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu mengerjakan tugas yang sama, masing-masing 200 butir. Regu A selesai 3/8 bagiannya, regu B selesai 35%. Berapa butir lebih banyak yang diselesaikan A?",
+    "answer": "5 butir",
+    "wrong": [
+      "6 butir",
+      "7 butir",
+      "4 butir"
+    ],
+    "explanation": "3/8 = 37,5%, selisih dari 35% adalah 2,5% = 1/40. Jadi selisihnya 200 ÷ 40 = 5 butir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membandingkan bentuk berbeda",
+      "proof": {
+        "expression": "200*(F(3,8)-F(35,100))",
+        "expected": "5",
+        "unit": " butir",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 25% dari 160 kartu disisihkan. Dari kartu yang tersisa, 20% diberikan kepada regu A. Berapa kartu yang diterima regu A?",
+    "answer": "24 kartu",
+    "wrong": [
+      "29 kartu",
+      "19 kartu",
+      "34 kartu"
+    ],
+    "explanation": "Sisa setelah penyisihan 75% dari awal. Regu A menerima 20% × 75% = 15% dari 160, yaitu 24 kartu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian berurutan",
+      "proof": {
+        "expression": "160*(1-F(25,100))*F(20,100)",
+        "expected": "24",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp40.000 dipotong 20%, lalu diberi potongan lagi 25% dari harga setelah potongan pertama. Berapa harga akhirnya?",
+    "answer": "24.000 rupiah",
+    "wrong": [
+      "26.000 rupiah",
+      "22.000 rupiah",
+      "28.000 rupiah"
+    ],
+    "explanation": "Harga tersisa 80% × 75% = 60% dari awal, bukan 55%. Jadi harga akhir Rp24.000.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "dua diskon berurutan",
+      "proof": {
+        "expression": "40000*F(80,100)*F(75,100)",
+        "expected": "24000",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Harga Rp90.000 naik 20%, lalu harga baru turun 20%. Berapa selisih harga akhir terhadap harga semula? Pilih besar penurunannya.",
+    "answer": "3.600 rupiah",
+    "wrong": [
+      "4.500 rupiah",
+      "2.700 rupiah",
+      "7.200 rupiah"
+    ],
+    "explanation": "Harga akhir 120% × 80% = 96% harga awal. Artinya turun 4% × Rp90.000 = Rp3.600.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persen dengan acuan berubah",
+      "proof": {
+        "expression": "90000-90000*F(120,100)*F(80,100)",
+        "expected": "3600",
+        "unit": " rupiah",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setelah 40% tiket terjual, masih tersisa 105 tiket. Berapa jumlah tiket sebelum penjualan?",
+    "answer": "175 tiket",
+    "wrong": [
+      "180 tiket",
+      "170 tiket",
+      "185 tiket"
+    ],
+    "explanation": "Sisa adalah 60% = 3/5 dari awal. Jumlah semula 105 ÷ 3 × 5 = 175.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "menentukan total dari persen sisa",
+      "proof": {
+        "expression": "F(105,1)/F(60,100)",
+        "expected": "175",
+        "unit": " tiket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Setengah dari 80 buku di rak adalah buku cerita. Kemudian ditambahkan 40 buku pengetahuan tanpa menambah buku cerita. Berapa persen buku di rak yang kini merupakan buku cerita?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "36 2/3%",
+      "30%",
+      "43 1/3%"
+    ],
+    "explanation": "Buku cerita tetap 40, total baru 120. Persentasenya 40/120 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "persentase setelah penambahan",
+      "proof": {
+        "expression": "F(40,120)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kotak ada 90 bola; 40% berwarna biru. Sebanyak 18 bola merah ditambahkan. Berapa persen bola biru setelah penambahan?",
+    "answer": "33 1/3%",
+    "wrong": [
+      "35%",
+      "31 2/3%",
+      "43 1/3%"
+    ],
+    "explanation": "Bola biru tetap 36; total bertambah menjadi 108. Bagian baru 36/108 × 100% = 33 1/3%.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian tetap dan total berubah",
+      "proof": {
+        "expression": "F(36,108)*100",
+        "expected": "100/3",
+        "unit": "%",
+        "format": "percent"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu paket pita berisi satu potong 2,25 m dan satu potong 2,3 m. Dari pita sepanjang 36,4 m dibuat paket-paket tersebut tanpa sisa. Ada berapa paket?",
+    "answer": "8 paket",
+    "wrong": [
+      "9 paket",
+      "10 paket",
+      "7 paket"
+    ],
+    "explanation": "Panjang per paket 2,25 + 2,3 = 4,55 m. Maka 36,4 ÷ 4,55 = 8 paket.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "paket dua ukuran",
+      "proof": {
+        "expression": "F(182,5)/(F(9,4)+F(23,10))",
+        "expected": "8",
+        "unit": " paket",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua regu mengerjakan tugas yang sama, masing-masing 240 butir. Regu A selesai 3/8 bagiannya, regu B selesai 35%. Berapa butir lebih banyak yang diselesaikan A?",
+    "answer": "6 butir",
+    "wrong": [
+      "7 butir",
+      "8 butir",
+      "5 butir"
+    ],
+    "explanation": "3/8 = 37,5%, selisih dari 35% adalah 2,5% = 1/40. Jadi selisihnya 240 ÷ 40 = 6 butir.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "membandingkan bentuk berbeda",
+      "proof": {
+        "expression": "240*(F(3,8)-F(35,100))",
+        "expected": "6",
+        "unit": " butir",
+        "format": "default"
+      }
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 25% dari 180 kartu disisihkan. Dari kartu yang tersisa, 20% diberikan kepada regu A. Berapa kartu yang diterima regu A?",
+    "answer": "27 kartu",
+    "wrong": [
+      "32 kartu",
+      "22 kartu",
+      "37 kartu"
+    ],
+    "explanation": "Sisa setelah penyisihan 75% dari awal. Regu A menerima 20% × 75% = 15% dari 180, yaitu 27 kartu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/math05.py",
+      "subject": "matematika",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "bagian berurutan",
+      "proof": {
+        "expression": "180*(1-F(25,100))*F(20,100)",
+        "expected": "27",
+        "unit": " kartu",
+        "format": "default"
+      }
+    }
+  }
+]

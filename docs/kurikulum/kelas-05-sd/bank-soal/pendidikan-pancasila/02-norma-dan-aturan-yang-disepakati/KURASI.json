@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "23f05d2212e587da431b6dd14a75d7769cd7c89c889542b2159e1a24e5683b85",
+  "alignment": "Fungsi, lingkup, dan penerapan norma sebagai dasar peninjauan aturan yang disepakati.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/02-norma-dan-aturan-yang-disepakati/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "07bbaca92478e2cecb45e462e7209b09a436d0c01a75300f731d5e879b39cb87",
+      "expected_answer": "situasi berlakunya berbeda dan dijelaskan",
+      "reason": "Aturan berbeda konteks dapat mempunyai tujuan konsisten.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "f265df3436ac2aafc0e5c1e851046cb51298fffb785784c1e815616df965e547",
+      "expected_answer": "meminta persetujuan penggunaan di papan umum",
+      "reason": "Izin memotret tidak otomatis meliputi pemasangan umum.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "39f468afcb3c05935b228a69aaff6ed92fcc8687cb7e212ef6ad76092f5db6f4",
+      "expected_answer": "lingkup aturan berbeda; kesepakatan lemari tidak membatalkan seluruh tata tertib",
+      "reason": "Kesepakatan fasilitas tidak membatalkan seluruh tata tertib sekolah.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Soal dasar, kunci dan kaitan dengan materi ditinjau dari isi bank terkini; gambar sumber dibuka.",
+    "Kasus sulit ditulis khusus kelas 5, ditinjau kembali untuk batas simpulan, hak, tanggung jawab, kesetaraan dan satu kunci.",
+    "Semua sebelas gambar berbeda paket diperiksa; tiga gambar dasar tetap memakai sumber yang sama.",
+    "Draf status papan informasi diperjelas agar jawaban kemajuan tidak menambahkan fakta yang belum disebut."
+  ],
+  "limits": [
+    "Dasar bersama dipakai untuk penguatan prasyarat; bukan 800 butir baru.",
+    "Pemeriksaan otomatis tidak menjamin semua penafsiran semantik; kurasi membaca tetap diperlukan.",
+    "Label sulit belum dikalibrasi empiris atau dipastikan sebagai kisi-kisi lomba tertentu.",
+    "Paket mengikuti delapan topik rancangan kelas 5; bukan klaim seluruh CP dua tahun Fase C telah tercakup."
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "bahasa-indonesia",
+  "material": 3,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "3310a1e0e589961a6ab50fd9ffe81f8be02b5371318b97c1a15fae15ae2b89b5",
+  "alignment": "Eksplanasi, sebab-akibat, urutan proses, penghubung serta batas penjelasan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/bahasa-indonesia/03-menulis-eksplanasi-sebab-akibat/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "tanah jenuh",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "belum dipisahkan",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "gudang baru",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "disebut rotasi",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "label sulit dibaca",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "kondisi uji",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "kebersihan lain",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "kebocoran",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [],
+  "math_verification": "../../VERIFIKASI-ISI-TAHAP-1.json",
+  "editorial_findings_fixed": [
+    "Batas ruas jalan diperjelas: hanya D terlarang; A dan B tetap dapat diinjak.",
+    "84 pembahasan numerik diperjelas;108 set opsi numerik dan58 set opsi kontekstual diperbaiki.",
+    "Kata yang menyatu dan pemisahan kata tak tepat diperbaiki pada naskah baru saja.",
+    "Rasio setara 4:6 bukan pengecoh sah sebelum tugas menyebut bentuk paling sederhana; syarat itu kini eksplisit.",
+    "Gambar rangkaian diberi titik kontak sakelar utama; seluruh gambar dibuka bersama konteks."
+  ],
+  "source_review_limits": "1.120 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Label sulit adalah editorial dan belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru memakai192konteks, lima pertanyaan menilai aspek berbeda setiap konteks.",
+    "Sebagian pendalaman seperti peluang berurutan, rata-rata dan volume mengikuti rancangan aplikasi, bukan daftar bab nasional baku kelas6.",
+    "Pilihan ganda tidak menggantikan praktik, menyimak, karya tulis, presentasi atau pemeriksaan kesehatan.",
+    "Pemeriksaan otomatis mendukung pembacaan, tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/bahasa-indonesia/03-menulis-eksplanasi-sebab-akibat/gambar/aliran-dan-butiran.png",
+      "subject": "bahasa-indonesia",
+      "material": 3,
+      "name": "aliran-dan-butiran.png",
+      "sha256": "a0bf93830927e78daf4a112f71a6222a45476f30cfaecd85fa5081f23f0fbf50"
+    }
+  ]
+}

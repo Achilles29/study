@@ -1,0 +1,1186 @@
+# Proyek akhir komputasi dan tanggung jawab — kelas 6 SD
+
+## 1. Mudah
+
+Tombol hanya bertuliskan “di sini” tanpa konteks. Label yang lebih jelas untuk membuka daftar buku ialah ....
+
+A. Tombol bagus
+B. Di sini lagi
+C. Nomor tanpa arti
+D. Buka daftar buku
+
+**Kunci: D.** Label menyebut tujuan tindakan sehingga dapat dipahami tanpa menebak dari posisi atau hiasan.
+
+## 2. Mudah
+
+Grafik dikirim sebagai gambar. Catatan singkat yang menjelaskan data penting membantu ....
+
+A. mengganti semua sumber dengan tebakan
+B. menghapus kebutuhan judul
+C. menjamin semua angka benar
+D. pembaca yang tidak dapat melihat gambar atau saat gambar tidak termuat
+
+**Kunci: D.** Alternatif teks memberi akses informasi yang berguna. Kebenaran data dan sumber tetap diperiksa secara terpisah.
+
+## 3. Mudah
+
+Dua kategori hanya dibedakan merah dan hijau. Agar makna tidak bergantung warna saja, dapat ditambah ....
+
+A. nama warna sebagai hiasan di tempat lain tanpa hubungan
+B. warna lebih banyak tanpa legenda
+C. label atau pola yang dapat dibedakan
+D. gambar dekoratif menutup angka
+
+**Kunci: C.** Label atau pola memberi saluran pembeda tambahan. Penambahan warna saja belum menjelaskan kategori kepada semua pembaca.
+
+## 4. Mudah
+
+Video petunjuk mempunyai ucapan penting tetapi tanpa teks. Tambahan yang relevan ialah ....
+
+A. judul tanpa isi ucapan
+B. teks ucapan yang tepat dan waktunya sesuai
+C. musik makin keras
+D. gambar acak
+
+**Kunci: B.** Teks membantu mengakses ucapan ketika bunyi tidak terdengar atau tidak dapat digunakan. Isinya harus cocok, bukan sekadar ada tulisan.
+
+## 5. Mudah
+
+Tulisan sangat kecil sulit dibaca dari jarak penggunaan. Langkah yang sesuai ialah ....
+
+A. menyalahkan pembaca
+B. menambah pola di belakang huruf
+C. menghapus semua informasi
+D. uji ukuran lebih terbaca pada kondisi penggunaan
+
+**Kunci: D.** Keterbacaan diuji dari kebutuhan pembaca serta kondisi penggunaan, bukan selera pembuat saja.
+
+## 6. Mudah
+
+Urutan baca dokumen dimulai kesimpulan, lalu judul, baru penjelasan tanpa alasan rancangan. Yang perlu diperiksa ialah ....
+
+A. hubungan urutan informasi dengan tujuan pemahaman
+B. jumlah stiker
+C. nama file paling panjang
+D. harga perangkat pembaca
+
+**Kunci: A.** Struktur membantu pembaca mengikuti isi. Urutan diperiksa berdasarkan tujuan, bukan dianggap benar hanya karena semua bagian tersedia.
+
+## 7. Mudah
+
+Satu gambar hanya hiasan bunga dan tidak membawa informasi tugas. Catatan akses yang tepat tidak perlu ....
+
+A. membedakan hiasan dari informasi
+B. menjaga teks tugas tetap jelas
+C. meninjau tujuan gambar
+D. mengarang data penting dari hiasan itu
+
+**Kunci: D.** Informasi alternatif tidak menambahkan makna atau data yang tidak ada. Hiasan dibedakan dari gambar yang membawa informasi penting.
+
+## 8. Mudah
+
+Petunjuk hanya berbunyi “tekan tombol bulat di kanan”. Jika tampilan berubah, informasi tambahan yang membantu ialah ....
+
+A. judul lagu
+B. warna sepatu pengguna
+C. nama atau fungsi tombol yang dimaksud
+D. nomor meja lain
+
+**Kunci: C.** Fungsi/nama membantu mengenali tindakan tanpa bergantung hanya bentuk serta posisi yang dapat berubah.
+
+## 9. Mudah
+
+Seorang pembaca meminta versi teks karena gambar kabur di perangkatnya. Tanggapan yang mendukung ialah ....
+
+A. berikan informasi setara dalam bentuk yang dapat diakses
+B. anggap semua perangkat sama
+C. hapus datanya dari tugas
+D. minta ia menebak angka
+
+**Kunci: A.** Kebutuhan akses dapat muncul karena kondisi perangkat atau pengguna. Informasi setara menjaga kesempatan memahami isi.
+
+## 10. Mudah
+
+Sebelum membuat aplikasi peminjaman alat, tim perlu mengetahui apa?
+
+A. jumlah layar sebanyak mungkin
+B. keinginan pembuat tanpa calon pengguna
+C. daftar fitur sebelum memahami masalah
+D. masalah dan kebutuhan pengguna
+
+**Kunci: D.** Kebutuhan menjadi dasar memilih fungsi yang bermanfaat.
+
+## 11. Mudah
+
+Contoh awal tampilan yang dibuat di kertas disebut apa?
+
+A. prototipe
+B. server
+C. data pribadi
+D. kata sandi
+
+**Kunci: A.** Prototipe dapat berupa model awal tanpa perangkat digital.
+
+## 12. Mudah
+
+Kriteria berhasil “pengguna dapat menemukan tombol kembali” dapat diuji dengan apa?
+
+A. menghitung banyak tombol saja
+B. mengamati pengguna mencoba tugas itu
+C. menganggap tombol yang ada pasti ditemukan
+D. hanya menanyakan apakah warna disukai
+
+**Kunci: B.** Kriteria diuji lewat perilaku yang berkaitan dengan tujuan.
+
+## 13. Mudah
+
+Wawancara pengguna sebaiknya dilakukan bagaimana?
+
+A. dengan memaksa jawaban
+B. dengan izin dan pertanyaan yang relevan
+C. dengan merekam rahasia tanpa izin
+D. dengan meminta semua kata sandi
+
+**Kunci: B.** Pengumpulan umpan balik menjaga persetujuan dan kebutuhan informasi.
+
+## 14. Mudah
+
+Jika proyek tidak memerlukan nama murid, data yang lebih sesuai ialah apa?
+
+A. alamat rumah lengkap
+B. kata sandi akun
+C. kode uji sementara
+D. nomor keluarga
+
+**Kunci: C.** Kode dapat membedakan hasil tanpa identitas pribadi yang tidak perlu.
+
+## 15. Mudah
+
+Tim menulis masalah yang belum selesai dalam presentasi. Sikap ini menunjukkan apa?
+
+A. larangan memperbaiki proyek
+B. penghapusan seluruh hasil
+C. refleksi yang jujur
+D. jaminan proyek gagal total
+
+**Kunci: C.** Keterbatasan yang tercatat membantu perbaikan dan penggunaan yang tepat.
+
+## 16. Mudah
+
+Umpan balik “tombol sulit ditemukan” sebaiknya ditanggapi dengan apa?
+
+A. hapus tombol tanpa melihat tujuan
+B. tinjau letak dan label lalu uji ulang
+C. salahkan pengguna
+D. abaikan karena gambar sudah indah
+
+**Kunci: B.** Temuan diarahkan ke perubahan yang dapat diuji.
+
+## 17. Mudah
+
+Satu pengguna berhasil memakai prototipe. Apa yang dapat dilaporkan?
+
+A. tidak ada masalah akses
+B. proyek tidak perlu diuji lagi
+C. berhasil pada percobaan pengguna itu
+D. semua pengguna pasti berhasil
+
+**Kunci: C.** Bukti dibatasi pengguna dan tugas yang benar-benar dicoba.
+
+## 18. Mudah
+
+Proyek merekam hasil uji dalam tabel. Kolom yang relevan ialah apa?
+
+A. rahasia akun peserta
+B. alamat setiap keluarga
+C. tugas, hasil, dan kendala
+D. riwayat kesehatan tanpa tujuan
+
+**Kunci: C.** Tabel perlu memuat informasi evaluasi yang diperlukan.
+
+## 19. Mudah
+
+Tim membagi peran pembuat tampilan dan penguji. Apa yang tetap diperlukan?
+
+A. penghapusan tujuan bersama
+B. larangan saling membaca catatan
+C. anggapan dua tugas tak berhubungan
+D. komunikasi hasil dan perubahan
+
+**Kunci: D.** Pembagian pekerjaan tetap memerlukan koordinasi terhadap tujuan proyek.
+
+## 20. Mudah
+
+Persetujuan memakai gambar untuk kelas belum otomatis membolehkan apa?
+
+A. pencatatan batas izin
+B. publikasi umum gambar itu
+C. pemeriksaan isi di kelas sesuai izin
+D. peninjauan kebutuhan gambar
+
+**Kunci: B.** Izin terikat tujuan dan cakupan yang disepakati.
+
+## 21. Mudah
+
+Prototipe tombol dibuat lebih besar setelah uji keterbacaan. Langkah berikutnya?
+
+A. hapus hasil uji lama
+B. coba lagi pada tugas yang sama
+C. ubah tujuan tanpa catatan
+D. anggap semua masalah selesai
+
+**Kunci: B.** Perubahan adalah dugaan perbaikan yang perlu dibuktikan.
+
+## 22. Mudah
+
+Fitur baru diminta tetapi tidak berhubungan dengan tujuan utama. Tim perlu apa?
+
+A. meminta data pribadi sebagai pengganti
+B. menilai manfaat dan bebannya sebelum menambah
+C. selalu menambah agar banyak
+D. selalu menghapus semua fitur
+
+**Kunci: B.** Jumlah fitur bukan ukuran tunggal kebermanfaatan.
+
+## 23. Mudah
+
+Daftar risiko proyek mencatat kemungkinan data tersebar. Hal itu membantu apa?
+
+A. merencanakan pencegahan dan respons
+B. menghapus kebutuhan izin
+C. membuktikan kebocoran sudah terjadi
+D. menjamin risiko hilang sendiri
+
+**Kunci: A.** Risiko adalah kemungkinan yang perlu dikelola, bukan kejadian yang pasti sudah terjadi.
+
+## 24. Mudah
+
+Aturan uji membolehkan peserta berhenti kapan saja. Saat peserta ingin berhenti, apa yang dilakukan?
+
+A. hentikan sesuai kesepakatan
+B. sebut hasilnya pasti gagal
+C. meminta tetap lanjut agar semua data lengkap
+D. abaikan keinginan berhenti jika tugas singkat
+
+**Kunci: A.** Partisipasi dan hak berhenti dihormati.
+
+## 25. Mudah
+
+Tujuan proyek membantu memilih tempat sampah yang sesuai. Fungsi mana paling langsung mendukung?
+
+A. daftar nama pembuat tanpa jenis sampah
+B. jumlah unduhan tanpa petunjuk kategori
+C. petunjuk kategori sampah yang jelas
+D. animasi pembuka tanpa informasi pemilahan
+
+**Kunci: C.** Fungsi dipilih menurut masalah yang hendak dibantu.
+
+## 26. Mudah
+
+Sebelum membagikan prototipe, petunjuk penggunaan perlu bagaimana?
+
+A. sesuai fungsi dan batas versi itu
+B. memuat semua data peserta
+C. menjanjikan semua masalah selesai
+D. menyembunyikan cara meminta bantuan
+
+**Kunci: A.** Petunjuk membantu penggunaan yang sesuai dan jujur terhadap batas.
+
+## 27. Mudah
+
+Jika salah menekan tombol dapat menghapus pekerjaan, fitur yang patut dipertimbangkan?
+
+A. konfirmasi atau pemulihan yang sesuai
+B. tombol lebih sulit dibaca
+C. penghapusan tanpa pesan
+D. publikasi isi otomatis
+
+**Kunci: A.** Rancangan dapat mengurangi dampak tindakan keliru.
+
+## 28. Mudah
+
+Proyek selesai dipresentasikan, tetapi akan dipakai minggu depan. Apa yang perlu direncanakan?
+
+A. siapa merawat dan menerima laporan masalah
+B. penghapusan seluruh petunjuk
+C. larangan melaporkan kendala baru
+D. hanya jadwal presentasi yang sudah selesai
+
+**Kunci: A.** Pemakaian berlanjut memerlukan penanggung jawab dan cara menangani kendala.
+
+## 29. Mudah
+
+Laporan menyebut perubahan dari versi awal ke versi baru. Informasi tambahan yang berguna?
+
+A. hanya pujian pembuat
+B. jumlah hiasan slide
+C. nama rahasia akun
+D. alasan perubahan dan hasil uji
+
+**Kunci: D.** Alasan dan bukti memperjelas hubungan masalah, perubahan dan hasil.
+
+## 30. Mudah
+
+Tim memakai bahan gambar dari pihak lain. Apa yang perlu ditinjau?
+
+A. hanya apakah warna cocok dengan poster
+B. hanya apakah gambar dapat diunduh
+C. sumber, izin, dan atribusi
+D. hanya apakah nama file dapat diganti
+
+**Kunci: C.** Ketersediaan gambar tidak otomatis berarti boleh digunakan dengan semua cara.
+
+## 31. Sedang
+
+Dalam diskusi daring latihan, Bayu lebih mudah memahami catatan tertulis daripada ucapan cepat. Kelompok dapat membantu dengan ....
+
+A. menilai Bayu tidak mau belajar karena kebutuhannya berbeda
+B. mempercepat ucapan supaya ia terpaksa mengikuti
+C. menyediakan ringkasan tertulis yang sesuai isi dan memberi kesempatan bertanya
+D. menghapus seluruh kesempatan Bayu berpendapat agar diskusi lebih singkat
+
+**Kunci: C.** Penyesuaian cara informasi dapat membantu partisipasi. Kebutuhan individu tidak menetapkan niat atau kemampuan seluruh kelompok orang tertentu.
+
+## 32. Sedang
+
+Grafik menampilkan A 4/B 7. Teks alternatif menyebut “A lebih banyak daripada B”. Perbaikan yang tepat ialah ....
+
+A. perbesar huruf tetapi biarkan isi salah
+B. hapus angka grafik agar cocok teks
+C. betulkan teks menjadi A 4/B 7, B lebih banyak tiga
+D. ganti nama pembuat
+
+**Kunci: C.** Ketersediaan teks saja belum cukup; maknanya harus setara dengan data. Isi salah perlu dibetulkan, bukan hanya tampilannya.
+
+## 33. Sedang
+
+Pesan kesalahan diberi warna merah saja tanpa kata. Dalam model, warna berarti berkas belum tersimpan. Perbaikan yang membantu ialah ....
+
+A. tambahkan keterangan belum tersimpan beserta langkah yang diizinkan
+B. anggap semua pembaca memahami warna
+C. ganti menjadi warna lain tanpa penjelasan
+D. tambahkan hiasan
+
+**Kunci: A.** Makna status perlu tersedia melalui keterangan, bukan warna saja. Langkah tindak lanjut juga harus sesuai sistem yang dijelaskan.
+
+## 34. Sedang
+
+Dokumen memiliki tabel yang benar, tetapi gambar hasil tabel memakai kategori tertukar. Untuk akses informasi yang setara, perlu ....
+
+A. pilih bentuk paling berwarna tanpa koreksi
+B. hapus tabel yang benar
+C. selaraskan kategori di semua bentuk penyajian
+D. anggap perbedaan media membolehkan angka beda
+
+**Kunci: C.** Media berbeda seharusnya mewakili data sama bila tujuannya setara. Kecocokan label dan angka diperiksa antar bentuk.
+
+## 35. Sedang
+
+Video berdurasi satu menit, teks ucapan baru muncul setelah video selesai. Masalah yang perlu diuji ialah ....
+
+A. warna bingkai saja
+B. nama penyimpan file
+C. jumlah huruf judul saja
+D. kesesuaian waktu teks dengan informasi yang sedang disampaikan
+
+**Kunci: D.** Teks yang cocok isi tetapi tidak waktunya dapat menyulitkan mengikuti hubungan ucapan/adegan. Waktu termasuk kebutuhan akses.
+
+## 36. Sedang
+
+Satu tombol bergambar disertai label “Kirim tugas”, tetapi catatan pembacanya menyebut “Hapus tugas”. Yang perlu diselaraskan ialah ....
+
+A. warna semua layar
+B. jumlah gambar dekorasi
+C. urutan nama pembuat
+D. nama tindakan di semua keterangan dengan fungsi yang benar
+
+**Kunci: D.** Keterangan yang bertentangan dapat mengarahkan tindakan salah. Fungsi asli diperiksa lalu label serta catatan dibuat sesuai.
+
+## 37. Sedang
+
+Untuk menilai keterbacaan saja, versi P huruf besar/latar polos dan Q kecil/latar ramai belum memisahkan pengaruh ukuran. Uji tambahan yang tepat ialah ....
+
+A. huruf kecil pada latar polos dengan isi serta kondisi lain sama P
+B. huruf kecil pada ruangan dan isi lain
+C. ganti semua gambar
+D. hanya tanya warna favorit
+
+**Kunci: A.** Pembanding tambahan mempertahankan latar dan kondisi sambil mengubah ukuran. Perubahan dua unsur sekaligus belum mengisolasi ukuran.
+
+## 38. Sedang
+
+Keterangan gambar peta hanya menyebut “gambar bagus”. Padahal tugas mencari lokasi P terhadap Q. Teks yang lebih berguna ialah ....
+
+A. puji warna lebih panjang
+B. jelaskan hubungan posisi P/Q sesuai legenda peta
+C. tulis nama aplikasi saja
+D. sebut harga kertas
+
+**Kunci: B.** Alternatif informasi mengutamakan makna yang diperlukan tugas, bukan penilaian estetika yang tidak menjelaskan lokasi.
+
+## 39. Sedang
+
+Kelompok menambah teks alternatif, tetapi mengambilnya dari draf data lama. Langkah sebelum membagikan ialah ....
+
+A. cocokkan teks dengan grafik serta data terbaru
+B. hapus sumber terbaru
+C. ganti tanggal tanpa membaca angka
+D. anggap ada teks sudah cukup
+
+**Kunci: A.** Versi informasi perlu sama. Pembaruan visual tidak otomatis memperbarui penjelasan yang disalin dari versi lama.
+
+## 40. Sedang
+
+Aturan tugas meminta label kategori dan pembeda selain warna. P punya label saja, Q pola tanpa label, R label serta pola. Yang langsung memenuhi ialah ....
+
+A. P dan Q masing-masing
+B. R
+C. Q
+D. P
+
+**Kunci: B.** Dua syarat harus terpenuhi pada satu penyajian. Kelebihan pada versi terpisah tidak membuat tiap versi lengkap.
+
+## 41. Sedang
+
+Kriteria: selesai dalam paling banyak 4 langkah dan tidak meminta nama. P tiga langkah meminta nama, Q empat langkah tanpa nama. Mana memenuhi keduanya?
+
+A. tidak keduanya
+B. P
+C. Q
+D. keduanya
+
+**Kunci: C.** P gagal syarat data, sedangkan Q memenuhi kedua kriteria.
+
+## 42. Sedang
+
+Tiga pengguna mencoba tugas. Dua berhasil, satu tidak menemukan tombol. Laporan tepat?
+
+A. satu hasil boleh dihapus
+B. dua berhasil, satu terkendala tombol
+C. proyek pasti tak berguna
+D. semua berhasil karena mayoritas
+
+**Kunci: B.** Ringkasan mempertahankan semua hasil dan jenis kendala.
+
+## 43. Sedang
+
+Tim mengubah ukuran huruf sekaligus warna dan tata letak. Hasil membaik. Apa belum dapat dipastikan?
+
+A. bahwa beberapa unsur berubah
+B. bahwa versi baru pernah diuji
+C. pengaruh ukuran huruf sendirian
+D. bahwa hasil uji berbeda
+
+**Kunci: C.** Perubahan gabungan tidak memisahkan sebab peningkatan tiap unsur.
+
+## 44. Sedang
+
+Fitur ramalan model salah pada benda buram. Untuk prototipe kelas, respons yang lebih bertanggung jawab?
+
+A. nyatakan prediksi selalu benar
+B. tampilkan ragu dan sediakan pemeriksaan manusia
+C. sembunyikan semua kesalahan
+D. otomatis menolak semua pengguna
+
+**Kunci: B.** Batas prediksi perlu ditangani dengan opsi tindak lanjut.
+
+## 45. Sedang
+
+Tim hanya meminta pendapat pembuat aplikasi. Apa kelemahan evaluasinya?
+
+A. uji pengguna tidak mungkin dilakukan
+B. pengalaman calon pengguna belum terwakili
+C. semua pendapat pasti sama
+D. pembuat tidak pernah punya ide baik
+
+**Kunci: B.** Perspektif pembuat belum menggantikan percobaan pengguna sasaran.
+
+## 46. Sedang
+
+Tujuan menghemat air. Proyek melaporkan banyak unduhan, tanpa data pemakaian air. Apa yang belum diketahui?
+
+A. keberadaan aplikasi
+B. jumlah unduhan yang tercatat
+C. bahwa ada laporan
+D. dampak terhadap penggunaan air
+
+**Kunci: D.** Indikator aktivitas tidak sama dengan indikator dampak tujuan.
+
+## 47. Sedang
+
+Peserta memakai kode U1, tetapi foto uji memperlihatkan nama lengkap. Apa masalahnya?
+
+A. semua data pasti anonim
+B. foto tak mungkin menyimpan teks
+C. identitas masih dapat terbuka lewat foto
+D. kode sudah menghapus semua rincian
+
+**Kunci: C.** Minimisasi data perlu meninjau seluruh media, bukan hanya kolom nama.
+
+## 48. Sedang
+
+Fitur baru mengurangi satu langkah tetapi meminta lokasi rumah. Bagaimana menilainya?
+
+A. tinjau manfaat, kebutuhan data, dan risiko bersama
+B. pilih otomatis karena lebih cepat
+C. anggap cepat pasti lebih aman
+D. anggap lokasi selalu wajib
+
+**Kunci: A.** Peningkatan kemudahan tidak otomatis membenarkan pengumpulan data tambahan.
+
+## 49. Sedang
+
+Satu uji dilakukan dengan pembuat memberi semua jawaban. Mengapa belum menilai kemudahan mandiri?
+
+A. pengguna pasti tidak mampu
+B. semua tombol pasti rusak
+C. bantuan selalu dilarang dalam semua pembelajaran
+D. bantuan dapat menutupi bagian yang sulit dipahami
+
+**Kunci: D.** Tujuan uji mandiri perlu membedakan keberhasilan dengan dan tanpa petunjuk.
+
+## 50. Sedang
+
+Versi baru memperbaiki tombol kembali, tetapi tombol simpan tak diperiksa. Apa yang perlu dilakukan?
+
+A. hapus tombol simpan
+B. ubah laporan lama menjadi versi baru
+C. uji regresi fungsi simpan
+D. anggap simpan pasti tetap benar
+
+**Kunci: C.** Perubahan dapat berdampak pada fungsi terkait yang sebelumnya benar.
+
+## 51. Sedang
+
+Tim mengumpulkan masukan tanpa mencatat versi prototipe. Mengapa menyulitkan?
+
+A. kendala tidak mudah dihubungkan ke rancangan tertentu
+B. semua masukan menjadi salah
+C. versi tidak pernah berubah
+D. pengguna tidak punya kebutuhan
+
+**Kunci: A.** Jejak versi diperlukan untuk menafsirkan umpan balik dengan tepat.
+
+## 52. Sedang
+
+Rencana menyimpan data uji hanya sampai tugas selesai. Apa yang perlu disepakati juga?
+
+A. cara menambah data keluarga
+B. cara penghapusan dan pihak yang bertanggung jawab
+C. cara memaksa semua peserta ikut
+D. cara menyembunyikan tujuan
+
+**Kunci: B.** Batas masa simpan memerlukan tindakan dan penanggung jawab yang jelas.
+
+## 53. Sedang
+
+Prototipe berhasil pada komputer besar, tetapi akan dipakai pada layar kecil. Langkah berikutnya?
+
+A. hapus petunjuk agar muat
+B. nyatakan semua ukuran pasti sama
+C. tambahkan animasi saja
+D. uji tugas pada ukuran layar sasaran
+
+**Kunci: D.** Kondisi penggunaan sasaran perlu masuk evaluasi.
+
+## 54. Sedang
+
+Pengguna meminta audio, tetapi tempat uji harus hening. Pilihan rancangan yang layak ditinjau?
+
+A. alternatif teks serta audio yang dapat dikendalikan
+B. anggap semua pengguna kebutuhannya sama
+C. hapus seluruh informasi
+D. audio otomatis keras tanpa kendali
+
+**Kunci: A.** Alternatif dan kendali membantu kebutuhan berbeda tanpa memaksakan satu bentuk.
+
+## 55. Sedang
+
+Tim mencatat satu kegagalan, lalu memperbaiki dan menguji ulang dengan hasil berhasil. Laporan yang jujur?
+
+A. jelaskan kegagalan awal, perubahan, dan hasil ulang
+B. hapus semua catatan awal
+C. klaim tidak pernah ada kegagalan
+D. anggap semua kondisi sudah tuntas
+
+**Kunci: A.** Jejak perbaikan menunjukkan proses dan batas bukti secara jujur.
+
+## 56. Sedang
+
+Dua ide sama-sama memenuhi fungsi. P lebih cepat dibuat, Q lebih sedikit data pribadi. Apa diperlukan untuk memilih?
+
+A. pilih data paling banyak tanpa tujuan
+B. anggap keduanya sama tanpa prioritas
+C. kriteria prioritas dan pertimbangan risiko
+D. pilih yang tercepat tanpa meninjau data
+
+**Kunci: C.** Pilihan bergantung pada tujuan dan batas yang disepakati, bukan satu ciri tanpa konteks.
+
+## 57. Sedang
+
+Berkas uji disalin ke perangkat lain untuk demonstrasi. Apa perlu diperiksa?
+
+A. izin, isi, dan pengelolaan salinan tambahan
+B. hanya nama file tanpa isinya
+C. hanya keberhasilan menyalin berkas
+D. hanya lokasi salinan awal
+
+**Kunci: A.** Salinan baru dapat memperluas akses serta kebutuhan penghapusan.
+
+## 58. Sedang
+
+Proyek memakai AI hanya untuk ide judul, tetapi laporan menyebut semua kode dibuat AI. Perbaikan?
+
+A. catat bantuan sesuai kontribusi sebenarnya
+B. hapus nama semua pembuat
+C. anggap semua atribusi setara
+D. klaim tak ada bantuan sama sekali
+
+**Kunci: A.** Atribusi harus akurat, tidak dilebihkan maupun dihilangkan.
+
+## 59. Sedang
+
+Kriteria tugas menyebut keberhasilan dan privasi wajib. Hasil fungsi bagus, tetapi data peserta terbuka. Status proyek?
+
+A. tidak perlu diperbaiki
+B. lulus karena fungsi bagus
+C. lulus jika tampilannya menarik
+D. belum memenuhi seluruh kriteria
+
+**Kunci: D.** Syarat wajib berlaku bersama, bukan saling menggantikan tanpa kesepakatan.
+
+## 60. Sedang
+
+Sesudah uji terbatas, tim menulis “siap dicoba dengan pendamping, belum diuji semua kondisi”. Mengapa tepat?
+
+A. batas penggunaan sesuai bukti yang tersedia
+B. menghapus tanggung jawab pembuat
+C. menjamin tak perlu pemantauan
+D. membuktikan semua kondisi gagal
+
+**Kunci: A.** Pernyataan membatasi kesiapan pada cakupan uji dan pendampingan yang dinyatakan.
+
+## 61. Sulit
+
+Kelas membutuhkan prototipe pencatatan alat: bekerja tanpa internet, menghitung sisa dari angka masuk/keluar, dan cukup menyimpan kode alat tanpa nama anak. P memakai layanan AI daring dan meminta nama lengkap; Q memakai lembar hitung lokal dengan kode alat; R hanya poster gambar tanpa pencatatan angka. Semua biaya masih dalam anggaran.
+
+Rancangan yang memenuhi kebutuhan ialah ....
+
+A. Q
+B. P dan R
+C. P
+D. R
+
+**Kunci: A.** Q mendukung hitungan lokal dengan data minimum. P gagal luring dan meminta data berlebih; R belum menjalankan pencatatan yang diperlukan.
+
+## 62. Sulit
+
+Kelas membutuhkan prototipe pencatatan alat: bekerja tanpa internet, menghitung sisa dari angka masuk/keluar, dan cukup menyimpan kode alat tanpa nama anak. P memakai layanan AI daring dan meminta nama lengkap; Q memakai lembar hitung lokal dengan kode alat; R hanya poster gambar tanpa pencatatan angka. Semua biaya masih dalam anggaran.
+
+Mengapa AI tidak wajib pada masalah ini?
+
+A. proyek komputasi harus tanpa data
+B. semua AI selalu dilarang
+C. jumlah alat tidak dapat dihitung
+D. cukup aturan hitung langsung
+
+**Kunci: D.** Alat dipilih menurut kebutuhan. Operasi masuk/keluar yang pasti tidak otomatis membutuhkan model belajar pola.
+
+## 63. Sulit
+
+Kelas membutuhkan prototipe pencatatan alat: bekerja tanpa internet, menghitung sisa dari angka masuk/keluar, dan cukup menyimpan kode alat tanpa nama anak. P memakai layanan AI daring dan meminta nama lengkap; Q memakai lembar hitung lokal dengan kode alat; R hanya poster gambar tanpa pencatatan angka. Semua biaya masih dalam anggaran.
+
+Stok awal 12, masuk 3, keluar 5. Uji hasil harapan ialah ....
+
+A. 14
+B. 10
+C. 4
+D. 20
+
+**Kunci: B.** 12+3−5=10. Nilai harapan perlu dihitung terpisah sebelum mencocokkan hasil prototipe.
+
+## 64. Sulit
+
+Kelas membutuhkan prototipe pencatatan alat: bekerja tanpa internet, menghitung sisa dari angka masuk/keluar, dan cukup menyimpan kode alat tanpa nama anak. P memakai layanan AI daring dan meminta nama lengkap; Q memakai lembar hitung lokal dengan kode alat; R hanya poster gambar tanpa pencatatan angka. Semua biaya masih dalam anggaran.
+
+Bila kolom keluar boleh diisi huruf, rancangan perlu ....
+
+A. menghapus seluruh stok
+B. membiarkan hasil salah tanpa pesan
+C. validasi angka dan pesan koreksi
+D. menganggap semua huruf bernilai satu
+
+**Kunci: C.** Data tidak sesuai tipe kebutuhan harus ditangani jelas, bukan diam-diam diubah menjadi angka tanpa aturan.
+
+## 65. Sulit
+
+Kelas membutuhkan prototipe pencatatan alat: bekerja tanpa internet, menghitung sisa dari angka masuk/keluar, dan cukup menyimpan kode alat tanpa nama anak. P memakai layanan AI daring dan meminta nama lengkap; Q memakai lembar hitung lokal dengan kode alat; R hanya poster gambar tanpa pencatatan angka. Semua biaya masih dalam anggaran.
+
+Bukti awal bahwa Q bekerja sesuai tujuan ialah ....
+
+A. hanya foto layar pembuka
+B. jumlah unduhan
+C. nama perangkat paling baru
+D. uji luring, hitungan dan data
+
+**Kunci: D.** Kriteria keberhasilan perlu dipasangkan dengan pemeriksaan yang benar-benar menyentuh fungsinya.
+
+## 66. Sulit
+
+Enam peserta sasaran mencoba mencari dan meminjam alat pada prototipe. Empat selesai mandiri, satu selesai setelah bantuan, satu berhenti karena label membingungkan. Tujuan uji membedakan keberhasilan mandiri dari bantuan; tidak ada peserta dikeluarkan dari laporan.
+
+Hasil keberhasilan mandiri ialah ....
+
+A. 3 dari 6
+B. 6 dari 6
+C. 4 dari 6
+D. 5 dari 6
+
+**Kunci: C.** Peserta dibantu bukan selesai mandiri, sedangkan yang berhenti tetap termasuk enam sasaran uji.
+
+## 67. Sulit
+
+Enam peserta sasaran mencoba mencari dan meminjam alat pada prototipe. Empat selesai mandiri, satu selesai setelah bantuan, satu berhenti karena label membingungkan. Tujuan uji membedakan keberhasilan mandiri dari bantuan; tidak ada peserta dikeluarkan dari laporan.
+
+Jika tujuan tambahan menghitung semua yang akhirnya selesai, hasilnya ....
+
+A. 4 dari 6
+B. 6 dari 6
+C. 1 dari 6
+D. 5 dari 6
+
+**Kunci: D.** Empat mandiri ditambah satu dibantu menjadi lima. Ini ukuran berbeda dan perlu diberi nama yang jelas.
+
+## 68. Sulit
+
+Enam peserta sasaran mencoba mencari dan meminjam alat pada prototipe. Empat selesai mandiri, satu selesai setelah bantuan, satu berhenti karena label membingungkan. Tujuan uji membedakan keberhasilan mandiri dari bantuan; tidak ada peserta dikeluarkan dari laporan.
+
+Masalah label pada satu peserta sebaiknya ....
+
+A. dihapus karena minoritas
+B. diganti angka sukses
+C. telaah hambatan label
+D. dianggap membuktikan semua gagal
+
+**Kunci: C.** Keberhasilan mayoritas tidak menghapus hambatan nyata. Catatan membantu menentukan revisi yang sesuai.
+
+## 69. Sulit
+
+Enam peserta sasaran mencoba mencari dan meminjam alat pada prototipe. Empat selesai mandiri, satu selesai setelah bantuan, satu berhenti karena label membingungkan. Tujuan uji membedakan keberhasilan mandiri dari bantuan; tidak ada peserta dikeluarkan dari laporan.
+
+Uji ulang setelah label diperbaiki sebaiknya memeriksa ....
+
+A. hanya persetujuan pembuat
+B. pemahaman sasaran dan fungsi terkait
+C. warna judul saja
+D. jumlah poster promosi
+
+**Kunci: B.** Perbaikan perlu dinilai dari pemahaman pengguna serta kemungkinan efek samping pada alur.
+
+## 70. Sulit
+
+Enam peserta sasaran mencoba mencari dan meminjam alat pada prototipe. Empat selesai mandiri, satu selesai setelah bantuan, satu berhenti karena label membingungkan. Tujuan uji membedakan keberhasilan mandiri dari bantuan; tidak ada peserta dikeluarkan dari laporan.
+
+Mengapa enam peserta ini belum mewakili semua kondisi?
+
+A. cakupan uji terbatas
+B. semua hasil mereka palsu
+C. uji pengguna tak pernah berguna
+D. empat sama dengan semua
+
+**Kunci: A.** Hasil terbatas tetap berguna, tetapi cakupan peserta dan kondisi perlu menyertai kesimpulan.
+
+## 71. Sulit
+
+Tim mempunyai 8 kupon waktu. Fitur wajib pencatatan perlu 4, pembatasan akses 2, dan uji pemulihan 1. Pilihan tambahan: petunjuk bantuan 1 atau animasi pembuka 3. Seluruh fitur wajib harus selesai, lalu pilih tambahan yang masih muat. Kupon adalah satuan model, bukan estimasi proyek nyata.
+
+Tambahan yang dapat dikerjakan tanpa melanggar batas ialah ....
+
+
+![Ilustrasi soal](gambar/anggaran-fitur-proyek.png)
+
+
+
+A. keduanya sekaligus
+B. animasi pembuka
+C. petunjuk bantuan
+D. tidak satu pun
+
+**Kunci: C.** Kebutuhan wajib 4+2+1=7, sisa satu. Bantuan berbiaya satu muat, animasi tiga tidak.
+
+## 72. Sulit
+
+Tim mempunyai 8 kupon waktu. Fitur wajib pencatatan perlu 4, pembatasan akses 2, dan uji pemulihan 1. Pilihan tambahan: petunjuk bantuan 1 atau animasi pembuka 3. Seluruh fitur wajib harus selesai, lalu pilih tambahan yang masih muat. Kupon adalah satuan model, bukan estimasi proyek nyata.
+
+Jika uji pemulihan dihapus agar animasi muat, rencana ....
+
+A. mengubah anggaran menjadi sepuluh
+B. otomatis lebih baik
+C. melanggar syarat wajib
+D. tetap menyelesaikan semua wajib
+
+**Kunci: C.** Tujuan menetapkan pemulihan sebagai wajib. Menghilangkannya bukan penghematan yang masih memenuhi spesifikasi.
+
+## 73. Sulit
+
+Tim mempunyai 8 kupon waktu. Fitur wajib pencatatan perlu 4, pembatasan akses 2, dan uji pemulihan 1. Pilihan tambahan: petunjuk bantuan 1 atau animasi pembuka 3. Seluruh fitur wajib harus selesai, lalu pilih tambahan yang masih muat. Kupon adalah satuan model, bukan estimasi proyek nyata.
+
+Tambahan anggaran menjadi 10 membuat rencana wajib plus animasi ....
+
+A. menghapus kebutuhan akses
+B. memerlukan 11
+C. muat tepat 10
+D. masih kurang 1
+
+**Kunci: C.** Wajib tujuh ditambah animasi tiga menjadi sepuluh. Bantuan tidak ikut kecuali dinyatakan ditambahkan.
+
+## 74. Sulit
+
+Tim mempunyai 8 kupon waktu. Fitur wajib pencatatan perlu 4, pembatasan akses 2, dan uji pemulihan 1. Pilihan tambahan: petunjuk bantuan 1 atau animasi pembuka 3. Seluruh fitur wajib harus selesai, lalu pilih tambahan yang masih muat. Kupon adalah satuan model, bukan estimasi proyek nyata.
+
+Jika waktu total turun menjadi 6, laporan yang tepat ialah ....
+
+A. seluruh wajib selesai
+B. wajib belum seluruhnya muat
+C. semua data boleh dibuka
+D. uji pemulihan tak lagi wajib otomatis
+
+**Kunci: B.** Syarat wajib total tujuh melebihi enam. Perlu penyesuaian lingkup yang disepakati atau sumber tambahan nyata.
+
+## 75. Sulit
+
+Tim mempunyai 8 kupon waktu. Fitur wajib pencatatan perlu 4, pembatasan akses 2, dan uji pemulihan 1. Pilihan tambahan: petunjuk bantuan 1 atau animasi pembuka 3. Seluruh fitur wajib harus selesai, lalu pilih tambahan yang masih muat. Kupon adalah satuan model, bukan estimasi proyek nyata.
+
+Mengapa angka sumber daya perlu dicantumkan pada usulan?
+
+A. menjamin proyek nyata selalu selesai
+B. membuktikan animasi tidak berguna
+C. menilai kelayakan rencana
+D. menggantikan semua uji
+
+**Kunci: C.** Keterbatasan sumber daya membantu menilai prioritas, tanpa mengubah model menjadi jaminan jadwal dunia nyata.
+
+## 76. Sulit
+
+Versi P memakai tombol “Lanjut”, huruf kecil dan latar ramai. Versi Q memakai tombol “Lihat hasil”, huruf besar dan latar polos. Peserta lebih cepat pada Q, tetapi tim ingin mengetahui pengaruh label tombol saja. Rancangan uji lanjutan harus menjaga faktor lain sama dan menggunakan peserta sasaran.
+
+Pasangan paling terarah untuk menguji label ialah ....
+
+A. P dan Q apa adanya
+B. ubah label; ukuran/latar tetap
+C. tiga tampilan dengan semua unsur berbeda
+D. ulang Q tanpa pembanding
+
+**Kunci: B.** Perbedaan label diisolasi ketika ukuran dan latar tetap. P/Q semula mengubah tiga faktor sekaligus.
+
+## 77. Sulit
+
+Versi P memakai tombol “Lanjut”, huruf kecil dan latar ramai. Versi Q memakai tombol “Lihat hasil”, huruf besar dan latar polos. Peserta lebih cepat pada Q, tetapi tim ingin mengetahui pengaruh label tombol saja. Rancangan uji lanjutan harus menjaga faktor lain sama dan menggunakan peserta sasaran.
+
+Apa yang belum dapat dipastikan dari uji awal?
+
+A. kecepatan tercatat pada uji itu
+B. peserta diuji pada dua versi
+C. sebab tunggal label
+D. Q berbeda pada beberapa unsur
+
+**Kunci: C.** Perubahan bersama membuka penjelasan alternatif; data awal tetap menunjukkan hasil yang teramati.
+
+## 78. Sulit
+
+Versi P memakai tombol “Lanjut”, huruf kecil dan latar ramai. Versi Q memakai tombol “Lihat hasil”, huruf besar dan latar polos. Peserta lebih cepat pada Q, tetapi tim ingin mengetahui pengaruh label tombol saja. Rancangan uji lanjutan harus menjaga faktor lain sama dan menggunakan peserta sasaran.
+
+Semua peserta mencoba P dahulu, lalu Q. Faktor tambahan yang perlu diperhatikan ialah ....
+
+A. jumlah huruf nama peserta
+B. efek latihan dari uji pertama
+C. warna sampul catatan
+D. merek meja
+
+**Kunci: B.** Peserta dapat belajar alur dari uji pertama. Urutan perlu dipertimbangkan agar perubahan tampilan tidak tercampur efek latihan.
+
+## 79. Sulit
+
+Versi P memakai tombol “Lanjut”, huruf kecil dan latar ramai. Versi Q memakai tombol “Lihat hasil”, huruf besar dan latar polos. Peserta lebih cepat pada Q, tetapi tim ingin mengetahui pengaruh label tombol saja. Rancangan uji lanjutan harus menjaga faktor lain sama dan menggunakan peserta sasaran.
+
+Untuk mengurangi pengaruh urutan, rancangan dapat ....
+
+A. menambah animasi berbeda
+B. variasikan urutan secara terencana
+C. selalu menaruh Q kedua
+D. menghapus hasil P
+
+**Kunci: B.** Urutan yang tidak selalu sama membantu menelaah apakah keuntungan terkait tampilan atau pengalaman sebelumnya.
+
+## 80. Sulit
+
+Versi P memakai tombol “Lanjut”, huruf kecil dan latar ramai. Versi Q memakai tombol “Lihat hasil”, huruf besar dan latar polos. Peserta lebih cepat pada Q, tetapi tim ingin mengetahui pengaruh label tombol saja. Rancangan uji lanjutan harus menjaga faktor lain sama dan menggunakan peserta sasaran.
+
+Hasil akhir uji sebaiknya dilaporkan bersama ....
+
+A. peserta, tugas dan kondisi uji
+B. hanya versi pemenang
+C. nama aplikasi saja
+D. pujian pembuat
+
+**Kunci: A.** Rincian rancangan memungkinkan pembaca menilai kekuatan serta batas penjelasan.
+
+## 81. Sulit
+
+Prototipe katalog model memakai tabel berkode unik. Aturan: data alat hanya boleh diganti jika pembaruan menyebut kode yang ada; kode tidak dikenal harus masuk daftar perlu periksa, tanpa membuat alat baru. Stok awal A=4 dan B=2. Pembaruan datang A=3, C=5, B=1. Tidak ada perubahan lain.
+
+Keadaan yang sesuai sesudah pemrosesan ialah ....
+
+A. A=4, B=2; semua ditolak
+B. A=3, B=1, C=5 sebagai alat sah
+C. A=3, B=1; C perlu periksa
+D. A=8, B=3
+
+**Kunci: C.** A/B dikenal sehingga nilainya diganti, bukan dijumlah. C belum dikenal dan tidak boleh ditambah diam-diam.
+
+## 82. Sulit
+
+Prototipe katalog model memakai tabel berkode unik. Aturan: data alat hanya boleh diganti jika pembaruan menyebut kode yang ada; kode tidak dikenal harus masuk daftar perlu periksa, tanpa membuat alat baru. Stok awal A=4 dan B=2. Pembaruan datang A=3, C=5, B=1. Tidak ada perubahan lain.
+
+Banyak alat sah pada katalog tetap ....
+
+A. 3
+B. 0
+C. 1
+D. 2
+
+**Kunci: D.** Pembaruan tidak menambah identitas baru menurut aturan. Hanya A/B yang sah sebelum dan sesudah.
+
+## 83. Sulit
+
+Prototipe katalog model memakai tabel berkode unik. Aturan: data alat hanya boleh diganti jika pembaruan menyebut kode yang ada; kode tidak dikenal harus masuk daftar perlu periksa, tanpa membuat alat baru. Stok awal A=4 dan B=2. Pembaruan datang A=3, C=5, B=1. Tidak ada perubahan lain.
+
+Mengapa memasukkan C otomatis berisiko pada tujuan ini?
+
+A. A dan B harus dihapus dahulu
+B. angka 5 selalu tidak mungkin
+C. kode belum sah ikut diterima
+D. semua huruf C dilarang
+
+**Kunci: C.** Batas pengesahan data bagian spesifikasi. Masukan baru belum sama dengan alat yang sudah diverifikasi.
+
+## 84. Sulit
+
+Prototipe katalog model memakai tabel berkode unik. Aturan: data alat hanya boleh diganti jika pembaruan menyebut kode yang ada; kode tidak dikenal harus masuk daftar perlu periksa, tanpa membuat alat baru. Stok awal A=4 dan B=2. Pembaruan datang A=3, C=5, B=1. Tidak ada perubahan lain.
+
+Uji regresi setelah menambah penanganan C perlu mencakup ....
+
+A. kode sah dan tak dikenal
+B. jumlah warna tabel
+C. hanya judul katalog
+D. C saja tanpa A/B
+
+**Kunci: A.** Perbaikan cabang gagal tidak boleh merusak pembaruan yang sebelumnya bekerja pada kode sah.
+
+## 85. Sulit
+
+Prototipe katalog model memakai tabel berkode unik. Aturan: data alat hanya boleh diganti jika pembaruan menyebut kode yang ada; kode tidak dikenal harus masuk daftar perlu periksa, tanpa membuat alat baru. Stok awal A=4 dan B=2. Pembaruan datang A=3, C=5, B=1. Tidak ada perubahan lain.
+
+Bukti kesiapan yang sesuai ialah ....
+
+A. hasil uji dan masalah tersisa
+B. semua kode diterima demi kemudahan
+C. tabel terlihat penuh
+D. tidak ada pesan karena disembunyikan
+
+**Kunci: A.** Kelengkapan tampilan tidak sama dengan keabsahan data. Status masalah perlu terlihat dalam laporan.
+
+## 86. Sulit
+
+Proyek memeriksa jawaban kartu latihan, bukan menilai anak. Uji 10 kartu: model memberi 6 benar pasti, 2 salah, 2 ragu berdasarkan label pendamping yang baru dibuka sesudah uji. Untuk penerapan, aturan mewajibkan tinjauan semua keluaran ragu dan pemeriksaan sampel keluaran lain; kemampuan pendamping 3 kartu per sesi. Label nyata belum diketahui saat model dipakai.
+
+Rencana yang sesuai aturan awal ialah ....
+
+A. anggap 6 berskor pasti tak perlu sampel
+B. hapus dua ragu
+C. tinjau hanya 2 salah yang belum diketahui saat itu
+D. tinjau 2 ragu dan 1 sampel keluaran lain
+
+**Kunci: D.** Pada penerapan, dua ragu dapat dikenali dari keluaran. Satu slot tersisa memenuhi pemeriksaan sampel, tanpa menganggap tahu label kesalahan sebelum ditinjau.
+
+## 87. Sulit
+
+Proyek memeriksa jawaban kartu latihan, bukan menilai anak. Uji 10 kartu: model memberi 6 benar pasti, 2 salah, 2 ragu berdasarkan label pendamping yang baru dibuka sesudah uji. Untuk penerapan, aturan mewajibkan tinjauan semua keluaran ragu dan pemeriksaan sampel keluaran lain; kemampuan pendamping 3 kartu per sesi. Label nyata belum diketahui saat model dipakai.
+
+Mengapa rencana “langsung tinjau tepat dua yang salah” belum dapat dijalankan dari keluaran saja?
+
+A. semua keluaran pasti salah
+B. tinjauan tidak boleh melihat bukti
+C. dua kesalahan tidak ada di uji
+D. salah belum dikenali sebelum tinjauan
+
+**Kunci: D.** Hasil uji dengan rujukan sesudahnya tidak otomatis menjadi penanda kesalahan yang tersedia di lapangan.
+
+## 88. Sulit
+
+Proyek memeriksa jawaban kartu latihan, bukan menilai anak. Uji 10 kartu: model memberi 6 benar pasti, 2 salah, 2 ragu berdasarkan label pendamping yang baru dibuka sesudah uji. Untuk penerapan, aturan mewajibkan tinjauan semua keluaran ragu dan pemeriksaan sampel keluaran lain; kemampuan pendamping 3 kartu per sesi. Label nyata belum diketahui saat model dipakai.
+
+Jika ragu bertambah menjadi 4 pada sesi berikut, aturan dan kapasitas ....
+
+A. kapasitas belum mencukupi
+B. membuat semua ragu benar
+C. boleh menghapus satu ragu
+D. tetap cukup karena ada 3 slot
+
+**Kunci: A.** Empat wajib tinjau melebihi tiga slot, bahkan sebelum sampel. Dukungan atau penggunaan perlu disesuaikan.
+
+## 89. Sulit
+
+Proyek memeriksa jawaban kartu latihan, bukan menilai anak. Uji 10 kartu: model memberi 6 benar pasti, 2 salah, 2 ragu berdasarkan label pendamping yang baru dibuka sesudah uji. Untuk penerapan, aturan mewajibkan tinjauan semua keluaran ragu dan pemeriksaan sampel keluaran lain; kemampuan pendamping 3 kartu per sesi. Label nyata belum diketahui saat model dipakai.
+
+Untuk laporan uji 10 kartu, yang tidak boleh disembunyikan ialah ....
+
+A. 2 salah dan 2 ragu
+B. hanya nama model
+C. sampul tabel
+D. warna kartu
+
+**Kunci: A.** Rincian itu menggambarkan batas hasil serta kebutuhan bantuan. Enam benar tidak mewakili semua masukan.
+
+## 90. Sulit
+
+Proyek memeriksa jawaban kartu latihan, bukan menilai anak. Uji 10 kartu: model memberi 6 benar pasti, 2 salah, 2 ragu berdasarkan label pendamping yang baru dibuka sesudah uji. Untuk penerapan, aturan mewajibkan tinjauan semua keluaran ragu dan pemeriksaan sampel keluaran lain; kemampuan pendamping 3 kartu per sesi. Label nyata belum diketahui saat model dipakai.
+
+Pilihan bila dukungan tidak tersedia ialah ....
+
+A. batasi atau tunda penggunaan
+B. anggap semua label benar
+C. hapus aturan keselamatan diam-diam
+D. lanjut otomatis tanpa penjelasan
+
+**Kunci: A.** Proses bantuan perlu kapasitas nyata. Tugas serta aturan yang ditetapkan membatasi kelayakan penggunaan.
+
+## 91. Sulit
+
+Uji prototipe menemukan dua masalah: pengguna dapat mengirim laporan ke kelompok yang salah karena tujuan tak terlihat, dan laporan terhapus tak dapat dipulihkan. Usul A menambah pratinjau tujuan serta pemulihan berversi; B mengganti warna logo; C memperbesar angka statistik tanpa mengubah alur. Tujuan revisi menarget kedua masalah.
+
+Usul yang paling langsung menjawab keduanya ialah ....
+
+A. B
+B. B dan C
+C. A
+D. C
+
+**Kunci: C.** Pratinjau membantu memeriksa penerima sebelum kirim, pemulihan menanggapi kehilangan. Usul lain belum mengubah penyebab yang diketahui.
+
+## 92. Sulit
+
+Uji prototipe menemukan dua masalah: pengguna dapat mengirim laporan ke kelompok yang salah karena tujuan tak terlihat, dan laporan terhapus tak dapat dipulihkan. Usul A menambah pratinjau tujuan serta pemulihan berversi; B mengganti warna logo; C memperbesar angka statistik tanpa mengubah alur. Tujuan revisi menarget kedua masalah.
+
+Setelah pratinjau dibuat, uji yang relevan ialah ....
+
+A. uji pemeriksaan tujuan kirim
+B. hanya melihat logo baru
+C. menghapus semua pilihan penerima
+D. meminta pembuat berkata mudah
+
+**Kunci: A.** Alur perlu diuji terhadap risiko salah tujuan, bukan hanya keberadaan tampilan baru.
+
+## 93. Sulit
+
+Uji prototipe menemukan dua masalah: pengguna dapat mengirim laporan ke kelompok yang salah karena tujuan tak terlihat, dan laporan terhapus tak dapat dipulihkan. Usul A menambah pratinjau tujuan serta pemulihan berversi; B mengganti warna logo; C memperbesar angka statistik tanpa mengubah alur. Tujuan revisi menarget kedua masalah.
+
+Pemulihan dinyatakan berhasil bila ....
+
+A. folder kosong berhasil dibuka
+B. isi dan versi yang perlu pulih
+C. nama berkas muncul tanpa isi
+D. tombol pulih terlihat
+
+**Kunci: B.** Tujuan mencakup data yang dapat digunakan kembali, bukan sekadar indikator atau nama.
+
+## 94. Sulit
+
+Uji prototipe menemukan dua masalah: pengguna dapat mengirim laporan ke kelompok yang salah karena tujuan tak terlihat, dan laporan terhapus tak dapat dipulihkan. Usul A menambah pratinjau tujuan serta pemulihan berversi; B mengganti warna logo; C memperbesar angka statistik tanpa mengubah alur. Tujuan revisi menarget kedua masalah.
+
+Jika pratinjau membantu tetapi pemulihan masih gagal, laporan sebaiknya ....
+
+A. hapus keberhasilan pratinjau
+B. mengklaim pengguna penyebab semua
+C. sebut seluruh revisi selesai
+D. catat hasil serta sisa masalah
+
+**Kunci: D.** Sebagian fungsi dapat membaik sementara masalah lain tetap terbuka. Pelaporan perlu mempertahankan keduanya.
+
+## 95. Sulit
+
+Uji prototipe menemukan dua masalah: pengguna dapat mengirim laporan ke kelompok yang salah karena tujuan tak terlihat, dan laporan terhapus tak dapat dipulihkan. Usul A menambah pratinjau tujuan serta pemulihan berversi; B mengganti warna logo; C memperbesar angka statistik tanpa mengubah alur. Tujuan revisi menarget kedua masalah.
+
+Sebelum dipakai lebih luas, kebutuhan perawatan yang relevan ialah ....
+
+A. nama proyek paling panjang
+B. penanggung jawab dan pemeliharaan
+C. hapus semua versi uji
+D. jumlah slogan baru
+
+**Kunci: B.** Kesiapan juga mencakup siapa menangani gangguan sesudah prototipe dibuat.
+
+## 96. Sulit
+
+Tim menilai kesiapan proyek. Tiga syarat wajib: hitungan benar, akses informasi terbaca bagi pengguna sasaran, dan data hanya terlihat oleh peran yang berhak. Uji menunjukkan hitungan lolos, dua pembaca gagal membaca teks kecil, dan akun pengunjung masih dapat membuka rincian pribadi. Rilis terbatas pun harus mengikuti tiga syarat yang sama.
+
+Status kesiapan menurut aturan ialah ....
+
+A. semua fungsi sudah gagal
+B. layak karena hitungan benar
+C. belum lolos dua syarat wajib
+D. layak jika namanya rilis terbatas
+
+**Kunci: C.** Dua syarat wajib belum terpenuhi. Mengganti nama rilis tidak menurunkan batas yang telah ditetapkan.
+
+## 97. Sulit
+
+Tim menilai kesiapan proyek. Tiga syarat wajib: hitungan benar, akses informasi terbaca bagi pengguna sasaran, dan data hanya terlihat oleh peran yang berhak. Uji menunjukkan hitungan lolos, dua pembaca gagal membaca teks kecil, dan akun pengunjung masih dapat membuka rincian pribadi. Rilis terbatas pun harus mengikuti tiga syarat yang sama.
+
+Urutan kerja berikut yang sesuai ialah ....
+
+A. hapus dua pembaca dari sasaran
+B. perbaiki hak akses dan keterbacaan, lalu uji
+C. ganti data pribadi menjadi lebih rinci
+D. unggah dahulu lalu sembunyikan masalah
+
+**Kunci: B.** Revisi perlu menarget kegagalan nyata dan dibuktikan melalui uji yang relevan.
+
+## 98. Sulit
+
+Tim menilai kesiapan proyek. Tiga syarat wajib: hitungan benar, akses informasi terbaca bagi pengguna sasaran, dan data hanya terlihat oleh peran yang berhak. Uji menunjukkan hitungan lolos, dua pembaca gagal membaca teks kecil, dan akun pengunjung masih dapat membuka rincian pribadi. Rilis terbatas pun harus mengikuti tiga syarat yang sama.
+
+Apakah kegagalan akses berarti hitungan yang lolos harus disebut salah?
+
+A. tidak; pisahkan hasil kriteria
+B. ya; semua angka perlu diganti
+C. ya; semua kriteria selalu identik
+D. tidak; akses boleh diabaikan
+
+**Kunci: A.** Bukti keberhasilan fungsi hitung tetap sah. Namun keberhasilan satu fungsi belum memenuhi semua kriteria rilis.
+
+## 99. Sulit
+
+Tim menilai kesiapan proyek. Tiga syarat wajib: hitungan benar, akses informasi terbaca bagi pengguna sasaran, dan data hanya terlihat oleh peran yang berhak. Uji menunjukkan hitungan lolos, dua pembaca gagal membaca teks kecil, dan akun pengunjung masih dapat membuka rincian pribadi. Rilis terbatas pun harus mengikuti tiga syarat yang sama.
+
+Presentasi yang jujur memuat ....
+
+A. hasil, dampak dan rencana revisi
+B. hanya angka hitungan benar
+C. pujian tanpa data
+D. semua masalah dianggap selesai
+
+**Kunci: A.** Pelaporan membantu pengguna dan pendamping menilai apa yang siap dan apa yang masih perlu ditangani.
+
+## 100. Sulit
+
+Tim menilai kesiapan proyek. Tiga syarat wajib: hitungan benar, akses informasi terbaca bagi pengguna sasaran, dan data hanya terlihat oleh peran yang berhak. Uji menunjukkan hitungan lolos, dua pembaca gagal membaca teks kecil, dan akun pengunjung masih dapat membuka rincian pribadi. Rilis terbatas pun harus mengikuti tiga syarat yang sama.
+
+Sesudah revisi lolos pada uji terbatas, langkah lanjutan ialah ....
+
+A. hapus dokumentasi lama
+B. menutup laporan pengguna
+C. pantau dan buka saluran koreksi
+D. menganggap semua kondisi selamanya aman
+
+**Kunci: C.** Bukti awal tidak mencakup semua kondisi mendatang. Tanggung jawab berlanjut setelah perbaikan diterapkan.

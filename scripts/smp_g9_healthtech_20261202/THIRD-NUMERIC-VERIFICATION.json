@@ -1,0 +1,955 @@
+{
+  "status": "passed",
+  "checks": 105,
+  "records": [
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 31,
+      "answer": "Lebih singkat 0,4 detik",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 32,
+      "method": "Decimal difference without floating-point rounding"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 32,
+      "answer": "5 meter per detik",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 33,
+      "method": "Distance divided by elapsed time"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 38,
+      "answer": "15 cm",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 39,
+      "method": "Convert measured distance difference to centimetres"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 39,
+      "answer": "75 persen",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 40,
+      "method": "Success rate includes all attempts"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 41,
+      "answer": "Bagian kedua ditempuh lebih lambat daripada bagian pertama",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 42,
+      "method": "Compare speeds over equal distances"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 44,
+      "answer": "12,8 detik",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 45,
+      "method": "Minimum time over same test distance"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 51,
+      "answer": "Jarak yang sama dalam satuan berbeda",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 52,
+      "method": "Unit equivalence"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 59,
+      "answer": "400 meter",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 60,
+      "method": "Sum explicitly defined school-lap distances"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 61,
+      "answer": "Laju rata-rata bagian kedua lebih rendah, tetapi penyebab penurunannya belum pasti",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 63,
+      "method": "Compare split speeds; causal interpretation reviewed separately"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 63,
+      "answer": "Pembagian laju lebih merata dan total satu detik lebih singkat pada uji baru",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 65,
+      "method": "Evaluate total change and split-time dispersion"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 73,
+      "answer": "8,0 meter",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 78,
+      "method": "Filter invalid sector attempt before maximizing"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 76,
+      "answer": "Konsistensi keabsahan membaik, sedangkan hasil jarak terbaik sedikit lebih pendek",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 81,
+      "method": "Separate validity rate from best distance"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 79,
+      "answer": "Waktu tercatat lebih singkat 0,1 detik, tetapi kepastian perubahan kemampuan memerlukan konteks ketelitian dan pengulangan",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 85,
+      "method": "Recorded difference; not proof of measurement precision"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 81,
+      "answer": "Hasil terbaik terakhir lebih singkat daripada awal, tetapi perubahan tidak selalu membaik pada setiap pertemuan",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 88,
+      "method": "Distinguish net improvement and strict monotonic change"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "number": 93,
+      "answer": "Jumlah keberhasilan naik, tetapi proporsi turun dan pengaruh petunjuk belum terpisah dari kondisi lain",
+      "source_sha256": "22fdb5b03a63376f5d9119248ea571b6d91146cfea89b29f1c9abd1b9dccd832",
+      "source_line": 103,
+      "method": "Absolute count and success proportion change differently"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 31,
+      "answer": "8",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 31,
+      "method": "Execute accumulating state"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 32,
+      "answer": "2",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 32,
+      "method": "Reference parity count"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 33,
+      "answer": "6",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 33,
+      "method": "Equivalent capped scalar expression"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 34,
+      "answer": "a=5 dan b=5",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 34,
+      "method": "Execute sequential assignments, not simultaneous swap"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 35,
+      "answer": "Simpan a ke variabel sementara, isi a dengan b, lalu b dengan nilai sementara",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 35,
+      "method": "Execute swap with saved original"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 36,
+      "answer": "6,2,9",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 36,
+      "method": "Inclusive one-based loop covers all input positions"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 37,
+      "answer": "4 dan 5",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 37,
+      "method": "Upper boundary changes validity"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 38,
+      "answer": "[B,C,D]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 38,
+      "method": "Execute FIFO remove and append"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 39,
+      "answer": "8",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 39,
+      "method": "Compose operations in specified order"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 41,
+      "answer": "7",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 41,
+      "method": "Filter before sum"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 42,
+      "answer": "12",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 42,
+      "method": "Enumerate fixed work per input"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 44,
+      "answer": "8",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 44,
+      "method": "Execute repeated multiplication"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 46,
+      "answer": "3",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 46,
+      "method": "Last one-based matching index"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 47,
+      "answer": "7",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 47,
+      "method": "Execute resetting accumulator defect"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 49,
+      "answer": "[3,3,5]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 49,
+      "method": "Filter preserves duplicates and order"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 51,
+      "answer": "Belum lulus menurut syarat itu",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 51,
+      "method": "Conjunction requires completed task too"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 53,
+      "answer": "n",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 53,
+      "method": "Bounded check of one-read-per-item count, explanation states definition"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 54,
+      "answer": "[1,2,3]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 54,
+      "method": "Trace increment before record"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 58,
+      "answer": "[1,9]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 58,
+      "method": "Conditional mapping"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 60,
+      "answer": "5 langkah pengurangan hingga tidak ada tugas",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 60,
+      "method": "Count progress to zero"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 61,
+      "answer": "2 dengan 9, serta 4 dengan 7",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 62,
+      "method": "Enumerate all unordered distinct-position pairs"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 62,
+      "answer": "4",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 63,
+      "method": "Enumerate ordered pairs including same-position candidates"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 63,
+      "answer": "2",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 64,
+      "method": "Count duplicate-valued positions separately"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 65,
+      "answer": "(6,2)",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 67,
+      "method": "Convert then compute sum/count contract"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 66,
+      "answer": "Tandai tidak ada data untuk rata-rata karena ringkas menghasilkan (0,0)",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 68,
+      "method": "Empty valid list, guard zero denominator"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 69,
+      "answer": "A,B,C,D,E,F",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 72,
+      "method": "Execute defined queue traversal, mark on enqueue"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 70,
+      "answer": "[D,E]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 73,
+      "method": "Capture intermediate queue state"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 72,
+      "answer": "3",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 75,
+      "method": "Unit-edge shortest distance from breadth-first queue"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 73,
+      "answer": "(5,8)",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 77,
+      "method": "Execute saved-old-state recurrence"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 74,
+      "answer": "(2,4)",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 78,
+      "method": "Trace no-temporary variant"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 76,
+      "answer": "Kedua versi tetap menghasilkan nol sehingga kesalahan penggunaan nilai lama tidak terlihat pada kasus tersebut",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 80,
+      "method": "Degenerate input hides variant difference"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 77,
+      "answer": "[(A,2),(B,3),(A,1)]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 82,
+      "method": "Independent adjacent-group reference, not total frequency"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 78,
+      "answer": "[(A,2),(B,3)]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 83,
+      "method": "Compare omitted final-flush output"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 79,
+      "answer": "C,C,C",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 84,
+      "method": "Only provided nonempty single-run input loses all groups with missing flush"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 80,
+      "answer": "Frekuensi total tidak menyimpan urutan dan batas kelompok yang dipisahkan huruf lain",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 85,
+      "method": "Construct distinct sequences sharing same frequency summary"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 81,
+      "answer": "[1,2,4,4,4,5]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 87,
+      "method": "Execute stable merge preserving every occurrence"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 82,
+      "answer": "L lalu L",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 88,
+      "method": "Trace origin under equal-front tie rule"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 85,
+      "answer": "[C,A]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 92,
+      "method": "Execute queue task-state transformations"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 86,
+      "answer": "6",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 93,
+      "method": "Process to exhaustion"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 87,
+      "answer": "Jumlah bobot tugas dengan A=1,B=2,C=3 turun satu setiap putaran hingga nol",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 94,
+      "method": "Check decreasing measure on entire supplied execution"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 89,
+      "answer": "10 dan 12",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 97,
+      "method": "Compare compositions in both orders"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 90,
+      "answer": "−5",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 98,
+      "method": "Check every provided candidate at lower boundary"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 91,
+      "answer": "Rencana awal karena pembatasan dilakukan terakhir",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 99,
+      "method": "Bounded range check plus counterexample; explanation uses final clamp definition"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 93,
+      "answer": "A–C dan B–C",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 102,
+      "method": "Explicit minute-set intersections for half-open schedules"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 94,
+      "answer": "s1<e2 dan s2<e1",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 103,
+      "method": "Exhaust all 441 pairs of bounded positive-duration integer intervals"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 95,
+      "answer": "Dua jadwal dengan akhir pertama tepat sama dengan awal kedua",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 104,
+      "method": "Meeting endpoint has no shared minute"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 97,
+      "answer": "[A,B]",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 107,
+      "method": "Rank by score descending then code ascending"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "number": 99,
+      "answer": "Mengembalikan daftar kosong tanpa mengubah masukan",
+      "source_sha256": "52503874612c0a0b9d6164de5b688f1cf62e02d554841c4d3674b4023bbeed04",
+      "source_line": 109,
+      "method": "Allowed zero-selection boundary"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 3,
+      "answer": "Periksa",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 4,
+      "method": "Inclusive label boundary"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 4,
+      "answer": "W4",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 5,
+      "method": "Compare declared labels with explicit rule"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 6,
+      "answer": "2",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 7,
+      "method": "Recount after correcting label"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 9,
+      "answer": "W2 saja",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 10,
+      "method": "Compare old and new threshold classifications"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 11,
+      "answer": "100",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 13,
+      "method": "Independent photo count"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 13,
+      "answer": "Daun sehat di dalam ruang",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 15,
+      "method": "Verify 2 by 2 coverage including explicit zero cell"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 14,
+      "answer": "40",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 16,
+      "method": "Pool damaged category across environments"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 15,
+      "answer": "80 persen",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 17,
+      "method": "Environment proportion"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 22,
+      "answer": "14",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 25,
+      "method": "Convert source metres to target centimetres"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 23,
+      "answer": "16",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 26,
+      "method": "Convert second source measurement"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 24,
+      "answer": "[12,15,14,16]",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 27,
+      "method": "Do not reconvert values already in target units"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 25,
+      "answer": "14,25",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 28,
+      "method": "Mean after unit harmonization"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 28,
+      "answer": "Menjadi 1400 cm, seratus kali nilai sentimeter yang benar",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 31,
+      "method": "Execute erroneous double conversion"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 30,
+      "answer": "Perhitungan mencampur nilai bersatuan berbeda sehingga satuan hasil yang diklaim tidak sah",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 33,
+      "method": "Verify stated mixed-unit arithmetic, while rejecting claimed unit meaning"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 31,
+      "answer": "3",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 35,
+      "method": "Exclude unavailable reading, include valid zero"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 34,
+      "answer": "8",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 38,
+      "method": "Observed-only mean"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 35,
+      "answer": "6",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 39,
+      "method": "Recompute zero-filled variant"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 36,
+      "answer": "12",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 40,
+      "method": "Recompute wrong zero-removal variant"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 37,
+      "answer": "Aturan menangani hilang dan nol dapat mengubah hasil meskipun sebagian besar angka sumber sama",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 41,
+      "method": "Compare the three explicitly defined summaries"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 41,
+      "answer": "12",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 46,
+      "method": "Distinct source-object cardinality"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 42,
+      "answer": "24",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 47,
+      "method": "One original and one crop per source"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 44,
+      "answer": "16 belajar dan 8 evaluasi",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 49,
+      "method": "Group source objects before counting image files"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 54,
+      "answer": "10 persen",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 60,
+      "method": "Minority category proportion"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 55,
+      "answer": "25 persen",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 61,
+      "method": "Update numerator and denominator after adding new objects"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 56,
+      "answer": "80",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 62,
+      "method": "Equalize category counts by adding only plastic"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 72,
+      "answer": "30",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 80,
+      "method": "Total trials P across two groups"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 73,
+      "answer": "11",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 81,
+      "method": "Total acceptable photos Q"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 74,
+      "answer": "90 persen",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 82,
+      "method": "Within-group quality proportion"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 75,
+      "answer": "15 persen",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 83,
+      "method": "Q dark-object denominator"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 76,
+      "answer": "P, yaitu 20 persen dibanding Q 15 persen",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 84,
+      "method": "Compare proportions despite opposite count ordering"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 77,
+      "answer": "P 55 persen, Q 47,5 persen",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 85,
+      "method": "Equal-group weighted rates, exact rational arithmetic"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 78,
+      "answer": "20/30, sekitar 66,7 persen",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 86,
+      "method": "Pool photo counts instead of averaging group rates"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 80,
+      "answer": "P pasti unggul pada seluruh jenis benda, kamera, dan lingkungan yang belum diuji",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 88,
+      "method": "Confirm limited observed ordering; universal extension reviewed editorially"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 83,
+      "answer": "6",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 92,
+      "method": "One plotted point per paired observation"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 84,
+      "answer": "2 jam dan 3 jam",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 93,
+      "method": "Equal height does not mean equal exposure"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 88,
+      "answer": "Data tidak semuanya berada pada satu garis lurus; pendekatan garis tidak boleh menghapus penyimpangan yang nyata",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 97,
+      "method": "Cross-product collinearity check without fitting a model"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 89,
+      "answer": "Dua belas jam berada di luar rentang pengamatan sehingga pola yang sama belum terjamin",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 98,
+      "method": "Identify extrapolation outside observed range"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 91,
+      "answer": "50",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 101,
+      "method": "Original version count"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 94,
+      "answer": "26 dan 24",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 104,
+      "method": "Label corrections transfer category membership without changing rows"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 95,
+      "answer": "47",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 105,
+      "method": "Delete only additional duplicate records"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 96,
+      "answer": "26 dan 21",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 106,
+      "method": "Apply two nonoverlapping transformations"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "number": 97,
+      "answer": "Empat koreksi label mengubah komposisi tanpa mengubah banyak baris",
+      "source_sha256": "cf1f5f75af4d28c0298185822fa512fa8be596f126b69ddc7613486cbb582d83",
+      "source_line": 107,
+      "method": "Show why total count misses relabeling"
+    }
+  ],
+  "limits": [
+    "Selected computations and traces, not automatic proof of all semantic content.",
+    "Bounded exhaustive tests are identified as bounded; general reasoning is supplied in explanations."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "2dfa211a2c6823a8fbe1d0d5421d6e1dde338d5aa3d7cc9f0609958edf748c19",
+  "alignment": "Teknik gerak aman: kesiapan, kendali, peralihan, penyesuaian individual, jangkauan, jalur dan uji bertahap dalam tari.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-tari/03-teknik-gerak-aman/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "48a52bd1558fa309f7778ba7dda2ded86f0c50a9ded7c17803c283e571f00d5f",
+      "expected_answer": "Q dengan versi gerak kecil yang disetujui",
+      "reason": "Qkering sesuai versi kecil, Pluas tetapi basah.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "385ca03f564609ee387418300586a6a14e5f90531034472c0f71bb6d4fd9b7f9",
+      "expected_answer": "B melintas pada 5, A tetap pada 3",
+      "reason": "Waktu penggunaanT terpisah menurutmodel, bukan jaminanseluruhruang.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "61cff509d4c1324d17b437c2cead08a1a60f812992fb662361175fd73f84729c",
+      "expected_answer": "T tetap ditempati B ketika A melintas pada 3",
+      "reason": "Rentang tunggu2–5 mencakup3.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "728c5a6bb328628a3e755a7aee6f9c83359a8b544396b2000206abeddd28f0a8",
+      "expected_answer": "satu petak",
+      "reason": "3−(1+1)=1; model rekaan bukan norma jarakaman.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "451f5c7edfee460382d7bafc356c99317f7a9378cb3de183535a1ccd6d93e75b",
+      "expected_answer": "tepat pada batas",
+      "reason": "Jangkauan1+2=3 sama jarakpusat3.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "876f45604486ba8b1f01fc5a482433a651e34af373a52a843cc3aba2f8ebb197",
+      "expected_answer": "ujung melewati batas satu petak",
+      "reason": "Jarakpusatbaru1, jangkauan2, lewat1.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "f1a44740dca0b4d2f92985f8890d8195838e686ffddefebc21ab3f93ead8891d",
+      "expected_answer": "A memakai P, B memakai Q, lalu uji hubungan levelnya",
+      "reason": "Penyesuaian individual tidak menghapus peran.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai gerak/makna, tradisi, kendali, iringan, komposisi, properti/kostum, pentas serta ulasan tari sesuai materi.",
+    "Dua belas gambar berbeda dibuka; label, arah, jangkauan, rentang waktu, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan gerak, model ruang, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Teknik gerak aman dan properti/kostum ditulis baru seluruhnya agar cakupan sesuai.",
+    "Satu soal dasar properti yang semula menyebut model tadi dilengkapi seluruh datanya agar mandiri.",
+    "Rentang waktu, motif bergiliran, dan rute baru dibedakan dari model dasar sumber untuk menghindari pengulangan butir.",
+    "Acuan penonton, arah tubuh versus perjalanan, serta ruang pusat versus sapuan dijelaskan.",
+    "Model titik dan petak dibatasi sebagai skema penalaran, bukan jaminan keselamatan atau ukuran universal."
+  ],
+  "limits": [
+    "Paket bukan 800 butir baru: 360 dasar memakai ID bersama dengan isi tetap.",
+    "Model terpilih dan integritas tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar lomba tertentu.",
+    "Soal tertulis tidak menggantikan praktik menari, pendampingan, refleksi dan penilaian proses."
+  ]
+}

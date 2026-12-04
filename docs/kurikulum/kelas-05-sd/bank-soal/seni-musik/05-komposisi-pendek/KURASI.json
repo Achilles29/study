@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "2426432b0dafab59ae1e5192639c7f7ce28d32e7209503499635d2d9778c8bc4",
+  "alignment": "Komposisi pendek: motif, variasi, bentuk, bahan nada, pola tubuh, lirik asli pendek, ruang bunyi dan proses pemilihan gagasan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-musik/05-komposisi-pendek/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "83d2114fd4e44fc292d86eea7b1731d3ae5dbdce52b5aa5a01b769b5240608ce",
+      "expected_answer": "dua belas",
+      "reason": "Bentuk ABA:4+4+4 tanpa jeda.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "ae61601c7cdf7bfb68781ecb4f67c125e203af2aef14d491b17c7044f7c8f4a4",
+      "expected_answer": "belum, diam juga dapat ditempatkan pada ketukan 3",
+      "reason": "Awal do akhir mi; diam tunggal dapat posisi 2 atau 3.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "44e088759f59767502e4e798286757987c6d46baae9a1f7b82f05f9efb0e9c19",
+      "expected_answer": "enam",
+      "reason": "Ki-ta-sa-yang-bu-mi adalah 6 suku kata asli; tiap suku kata satu awal.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "780498b730f6fc2e8d1da73dffd28881adf63fa6e4b022cb7a7c11e450a694c0",
+      "expected_answer": "tujuh ketukan",
+      "reason": "Lima awal singkat dan satu nada terakhir dua ketukan:5+2=7.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "e78f11325315b878928efb5d932b84ff6c89096a4821c1bf30fe3a9daf003455",
+      "expected_answer": "hasilnya memerlukan la yang tidak tersedia",
+      "reason": "Do-mi-sol-mi naik satu tempat pada urutan menjadi re-fa-la-fa.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "b34229621d34a5cddfd95e4d4da53d2e2af679f17dee2f49525744ace7b2ac63",
+      "expected_answer": "berbunyi pada 1–2 dan 5–6, diam pada 3–4 dan 7–8",
+      "reason": "Waktu tetap; diam hanya pada H, bukan menghapus ketukan M.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai unsur, notasi, komposisi, penyajian serta evaluasi musik sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, pola, waktu dan cakupan bukti dicocokkan dengan konteks.",
+    "Legenda notasi dan aturan khusus kasus disebut; waktu, batas frasa dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Empat puluh dasar lama dikeluarkan untuk memberi ruang cakupan ekspresi, frasa, konteks alat daerah dan dokumentasi.",
+    "Butir dasar dengan pembahasan rujukan urutan opsi dikeluarkan dari paket baru; isi kelas sumber tidak diubah.",
+    "Sejumlah pengecoh baru yang terlalu jauh dari konteks diganti alternatif musikal.",
+    "Sumber nada tahan diperjelas menjadi pianika agar contoh tidak menggantung pada kemampuan alat kayu yang tidak ditentukan.",
+    "Legenda titik, diam, batas frasa dan birama serta aturan kasus penggunaan rekaman dijelaskan dalam konteks."
+  ],
+  "limits": [
+    "Bukan 800 butir baru: 440 dasar memakai ID bersama tanpa mengubah isi sumber.",
+    "Model terpilih serta pemeriksaan integritas tidak menjamin semua penafsiran semantik.",
+    "Kesulitan editorial belum dikalibrasi peserta atau diklaim sebagai standar olimpiade tertentu.",
+    "Soal tertulis tidak menggantikan praktik mendengar, bernyanyi, memainkan, mencipta dan menilai musik."
+  ]
+}

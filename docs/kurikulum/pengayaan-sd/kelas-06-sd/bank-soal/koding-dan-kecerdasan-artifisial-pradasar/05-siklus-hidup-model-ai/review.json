@@ -1,0 +1,28 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-27",
+  "sha256_csv": "803e069cb39c4450dc1ac5a939a422154fdf820c08c2b272e96a8125a96218b4",
+  "sha256_images": {
+    "hasil-uji-dua-label.png": "074505b418c185a84b65ea07d2d81f30c74e811bfee9ce86d7c1bac158230d5a"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Tujuan model, ciri/label, pengumpulan, pelatihan, validasi, uji terpisah, prediksi dan evaluasi dalam siklus yang dapat diperiksa.",
+    "100 baru dan 0 dasar terkurasi dengan ID bersama; isi dan versi sumber tetap.",
+    "40 sulit baru dalam delapan kasus; kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Pengayaan Project Pintar mendukung KKA pilihan Fase C; urutan tahunan bukan daftar bab wajib pemerintah. Simulasi/data dengan pendamping melengkapi proyek."
+  ],
+  "new_items": 100,
+  "shared_items": 0,
+  "semantic_review_completed": true,
+  "subject_alignment_verified": true,
+  "natural_language_review_completed": true,
+  "review_record": "KURASI.json",
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

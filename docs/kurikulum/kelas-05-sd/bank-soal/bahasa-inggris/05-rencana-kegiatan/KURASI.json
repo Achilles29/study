@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "csv_sha256": "d41ce8655f7e24c6033d25e482df9dbc7a6953314f6f6d2367405398afd44be9",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/05-rencana-kegiatan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "question_sha256": "f865ce3ef5dc474e35e68f657e8ccdd1d5c7e46121c4603bdf52c841a8d4c973",
+      "expected_answer": "No, Cici's availability is still unknown.",
+      "reason": "Syarat semua hadir belum dipenuhi informasi ketersediaan Cici.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "question_sha256": "08e624253bdc5f1759e6099c980bc15280a105978879f6aa8c37040780bfaccf",
+      "expected_answer": "No, Fira still needs to ask.",
+      "reason": "Rencana meminta waktu baru belum sama dengan persetujuan sepupu.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "question_sha256": "ab0949308fd2e7f452f0217a0c4526bcb027bdf2049491c7f8dd6b1da5f6d84e",
+      "expected_answer": "“The park is definitely closed because a backup message is mentioned.”",
+      "reason": "Rencana cadangan tidak membuktikan kondisi penutupan sudah terjadi.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan soal ditulis dalam sepuluh konteks beragam per materi.",
+    "Pembacaan ulang mencakup rujukan pronomina, urutan, pengecualian, rencana/hasil, satu kunci dan pembahasan.",
+    "Pilihan diacak lalu kunci serta pembahasan dicocokkan ke sumber. Delapan gambar dibuka untuk pemeriksaan visual."
+  ],
+  "limits": [
+    "Pemeriksaan struktur dan jangkar terpilih tidak menjamin semua penafsiran semantik.",
+    "Label kesulitan editorial belum diuji empiris atau disamakan dengan kisi-kisi lomba tertentu.",
+    "Pilihan ganda menguji keputusan membaca/menulis serta respons dialog; praktik lisan, menyimak, dan tulisan bebas tetap diperlukan."
+  ]
+}

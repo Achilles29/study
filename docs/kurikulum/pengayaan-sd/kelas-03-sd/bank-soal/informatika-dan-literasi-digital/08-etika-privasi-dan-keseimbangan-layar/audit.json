@@ -1,0 +1,81 @@
+{
+  "title": "Etika, privasi, dan keseimbangan layar",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "D": 25,
+    "C": 25,
+    "B": 25
+  },
+  "sha256_csv": "4b63a79885d4b9d00e1510fa9d2197641d932d32c6bca34adfab70f9b6dd4ef6",
+  "exact_duplicate_prompts": 0,
+  "author_review_rounds": 3,
+  "rounds": [
+    "Riset kurikulum lokal, CP Fase B, dan primer eSafety/UNICEF; telaah 100 draf untuk menjaga batas izin, privasi, bantuan pendamping, serta waktu rekaan yang bukan diagnosis atau standar durasi universal. Mengganti hard 69/72/77/91/94 dari soal terlalu langsung menjadi irisan informasi, dua implikasi, perbaikan rujukan, keluaran berkas, dan batas pemeriksa kata.",
+    "Membaca seluruh 100 set CSV teracak, 400 opsi, kunci, dan bahasan. Membedakan foto karya vs persetujuan terakhir, salinan terpisah setelah penghapusan, rencana sesi vs sejarah nyata, foto P/Q/R vs orang A/B/C, serta target penerima lama. Memperkuat 87 dengan kiriman gagal dan 96 dengan minimum dua pemindahan kartu. Tiga PNG dibuka visual dan dicocokkan dengan 61/68/95.",
+    "Membaca lagi seluruh 100 stimulus/kunci/bahasan dan seluruh 40 set sulit beserta 160 opsi. Membaca ulang set mudah/sedang yang diubah dan semua revisi akhir secara lengkap. Menegaskan jalur otomatis pada 81 bukan penerima orang, aturan tanda iff pada 94, urutan tanpa tumpang tindih pada 90, dan satu kabar yang sama pada 99. Menghapus acuan posisi opsi pada 66 dan merapikan pengecoh; 31 aspek model terbatas dijalankan lulus."
+  ],
+  "sha256_images": {
+    "08-masker-poster.png": "d6f594ca88b5c625d6d36c5144c21f09c56243f5bcdf7ea528508467361e3abf",
+    "08-gabungan-bidang.png": "6c39042b390400d68e68c084f517a95c764619ba2468e760b8ec238523bed991",
+    "08-layar-dan-audio.png": "e8319fe3d31af5e61350c56474eda68e6bb1dbdfc29fa1528b5d1a6c7d45a61b"
+  },
+  "bounded_models": {
+    "file": "verify_models.py",
+    "passed": 35,
+    "questions": [
+      61,
+      62,
+      63,
+      65,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      100
+    ],
+    "manual_only_hard": [
+      64,
+      66,
+      82,
+      89,
+      99
+    ],
+    "limits": "Aspek terbatas pada aturan rekaan; bukan pembuktian seluruh semantik, tingkat kesulitan, keselamatan setiap aplikasi, diagnosis, atau ambang kesehatan."
+  },
+  "cross_review_followup": "Science membaca seluruh100set/400opsi/kunci/bahasan,3PNG,31model awal dan primer eSafety tanpa menemukan salahkunci/ganda atau konflikgambar. Menemukan13soal yang perlu diperkuat atau dibedakan. Penulis mengganti65/66/73/74/78/79/84/85/88/89/92/95/97 secara substantif dan membaca ulang seluruh13set teracak lengkap52opsi/kunci/bahasan. Memperjelas89 bahwaR benar-benar memberi balasan;92 hanya menilai keadaan akhir sehingga suara boleh dimatikan sementara, semua urutanminimum harus dicakup;65universe lima peserta.34aspek model dibaca/dijalankan lulus. TigaPNG identik;95 memakai sejarah sama dengan keputusan lanjutan. Science menyetujui ulang13set/52opsi dan34model, membuka lagiPNG95 tanpa temuan lanjutan. Root kemudian membaca36set/144opsi/3PNG/34model dan meminta penguatan tambahan71/76:71minimum pemanjangan dua jeda (2+1),76ringkasan dua versi jadwal dan dua jalur penerima dengan ketersediaan belum pasti. Penulis memeriksa dua set baru serta35model; PNG tetap identik.",
+  "status": "menunggu_pembacaan_ulang_silang"
+}

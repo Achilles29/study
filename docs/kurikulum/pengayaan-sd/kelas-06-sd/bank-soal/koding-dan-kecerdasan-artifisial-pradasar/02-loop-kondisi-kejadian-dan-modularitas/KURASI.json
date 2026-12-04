@@ -1,0 +1,337 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+  "material": 2,
+  "questions": 100,
+  "new": 41,
+  "shared": 59,
+  "csv_sha256": "645ab148d1d2871be3b1222fb39a5d2be6c389f0bf5be76d6eb247a56fc4132d",
+  "alignment": "Urutan, loop, kondisi, kejadian, variabel serta modul; telusuri keadaan dan batas pada program visual dengan aturan eksplisit.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "3, 4, 5",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "2 bintang dan 2 titik",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "3 dan 2",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "2",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "8",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "A, B, X, X",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "2, 3 atau 4",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "3 dan tidak",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "expected_meaning": "3, 4, 5",
+      "independent_reason": "Independent loop applies condition after each addition.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "2",
+      "independent_reason": "Exactly temporary5and6trigger subtraction.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 1,
+      "offset": 3,
+      "expected_meaning": "6",
+      "independent_reason": "Post-loop-only check gives initial1+3*2−1=6.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "expected_meaning": "2 bintang dan 2 titik",
+      "independent_reason": "Star outside loop executes per call; dots2+0.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "4",
+      "independent_reason": "Four calls each parameter1draw four dots.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "expected_meaning": "3 dan 2",
+      "independent_reason": "Clamp before level test, no rule to lower level.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 3,
+      "offset": 3,
+      "expected_meaning": "2",
+      "independent_reason": "Without clamp raw path−1,1,3,2.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "2",
+      "independent_reason": "Accept0thenbusyuntil2;ignore1;accept3.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "satu proses",
+      "independent_reason": "Busy click does not enqueue or start another process.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "expected_meaning": "8",
+      "independent_reason": "Sequential shared-state operations:0→3→6→8.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "10",
+      "independent_reason": "Reordered additions3+2before doubling give10.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 5,
+      "offset": 5,
+      "expected_meaning": "8",
+      "independent_reason": "Adding zero to8does not reset.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "expected_meaning": "2",
+      "independent_reason": "Fixed copy has2elements despite original list growth.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "0",
+      "independent_reason": "Empty copy gives no loop iterations.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 6,
+      "offset": 5,
+      "expected_meaning": "6",
+      "independent_reason": "Initial3plus3appended items equals6.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "expected_meaning": "2, 3 atau 4",
+      "independent_reason": "Enumerate all6within-script-order-preserving interleavings.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 7,
+      "offset": 2,
+      "expected_meaning": "3",
+      "independent_reason": "Both read1; Awrite2thenBwrite3.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 7,
+      "offset": 4,
+      "expected_meaning": "berurutan",
+      "independent_reason": "Either complete sequential order yields4.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 8,
+      "offset": 2,
+      "expected_meaning": "4",
+      "independent_reason": "Wrong second answer delays third success to fourth input.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "terkunci",
+      "independent_reason": "Active guard precedes update to prevent events after completion.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "prompt_anchor": "Skor awal 2. Ulangi",
+      "expected_meaning": "6",
+      "independent_reason": "Initial2+2*(3−1)=6.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "prompt_anchor": "kemudian jika skor lebih",
+      "expected_meaning": "7",
+      "independent_reason": "Separatebranches4→6then6→7;notif/else.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "prompt_anchor": "B–A",
+      "expected_meaning": "berakhir 3",
+      "independent_reason": "Set3thendoublegives6;double1thenset3gives3.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "prompt_anchor": "reset dipanggil dua kali",
+      "expected_meaning": "0",
+      "independent_reason": "Resetsetszero,idempotentnotdecrement.",
+      "status": "passed"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "prompt_anchor": "penghitung 10 sekali",
+      "expected_meaning": "14",
+      "independent_reason": "Newreplacementmedium10+3+1=14,initializationexplicitonce.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-9.json",
+  "editorial_findings_fixed": [
+    "Pemeriksaan ulang sesudah peringkasan opsi menemukan tiga pemetaan revisi pada materi5yang meleset dari soal, satu pada dasar6serta satu frasa yang membalik dampak pada dasar5. Semua diperbaiki sebelum ekspor/impor.",
+    "Beberapa peringkasan lainnya diperjelas agar tidak mengubah syarat hasil, makna pengawasan atau kontribusi AI.",
+    "Spasi antara angka/satuan dan label kelompok dirapikan pada naskah baru saja.",
+    "Kasus tinjauan proyek membedakan kesalahan yang diketahui sesudah uji dari status yang tersedia saat penerapan.",
+    "Satu dasar loop yang ambigu dikeluarkan setelah pembacaan ulang, diganti satu medium baru; komposisi final471baru/329dasar.",
+    "Pembahasan satu soal ragu diperluas agar menjelaskan penyebut dan batas hasil, bukan hanya persamaan.",
+    "Pilihan pecahan setara pada satu soal hasil gabungan diganti agar tidak memberi dua bentuk yang dapat dibaca bermakna sama."
+  ],
+  "source_review_limits": "329dasar kelas5terkurasi dipertahankan utuh. Pemetaan, ID/versi/isi diikat; pembacaan ulang terarah terutama keadaan program, batas, unit identitas, akses, ringkasan serta satu soal bergambar. Satu dasar ambigu dikeluarkan, bukan diubah. Tidak mengklaim audit manual baru seluruh opsi329dasar.",
+  "limits": [
+    "Delapan unit merupakan pengayaan tahunan ProjectPintar pendukung KKA pilihan FaseC, bukan mapel wajib terpisah atau kisi-kisi seleksi tertentu.",
+    "Label sulit merupakan pengayaan penalaran editorial; belum dikalibrasi pada peserta/lomba.320sulit baru memakai64konteks, lima pertanyaan per konteks.",
+    "Aturan program, biaya langkah, kapasitas, batas dan matriks hasil adalah simulasi eksplisit, bukan jaminan kinerja alat nyata.",
+    "Skor yakin tidak diperlakukan sebagai peluang terkalibrasi; kesepakatan izin serta aturan akses sesuai kasus, bukan kesimpulan hukum universal.",
+    "Kegiatan tidak meminta akun AI pribadi anak, informasi rahasia atau keputusan penting tentang orang dari prediksi model.",
+    "Pemeriksaan sumber, naskah, model, ekspor dan baca balik melengkapi kurasi; bukan jaminan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-loop-kondisi-kejadian-dan-modularitas/gambar/program-loop-dan-kondisi.png",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "material": 2,
+      "name": "program-loop-dan-kondisi.png",
+      "sha256": "b65d5e4a134288acc1ea84f03ee7b329f55c620849ad45432d7310fe91744aab"
+    }
+  ]
+}

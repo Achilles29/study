@@ -1,0 +1,77 @@
+{
+  "status": "lulus_struktur_dan_kurasi_penulis",
+  "sha256_csv": "a93e886390d1dda91e1320865ed6587c18d3a010b248477fcfdb8d2554e729a1",
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "keys": {
+    "B": 25,
+    "C": 25,
+    "D": 25,
+    "A": 25
+  },
+  "errors": [],
+  "actual_full_read": {
+    "items": 100,
+    "choices": 400,
+    "keys": 100,
+    "explanations": 100
+  },
+  "changed_sets_reread": [
+    10,
+    23,
+    25,
+    29,
+    68,
+    78,
+    89,
+    93,
+    94,
+    95
+  ],
+  "image_references": {
+    "3": [
+      "05-model-bentuk.png"
+    ],
+    "6": [
+      "05-menara-kubus.png"
+    ],
+    "11": [
+      "05-model-bentuk.png"
+    ],
+    "17": [
+      "05-menara-kubus.png"
+    ],
+    "20": [
+      "05-model-bentuk.png"
+    ],
+    "31": [
+      "05-model-bentuk.png"
+    ],
+    "36": [
+      "05-menara-kubus.png"
+    ],
+    "44": [
+      "05-model-bentuk.png"
+    ],
+    "51": [
+      "05-menara-kubus.png"
+    ],
+    "71": [
+      "05-pola-kotak.png"
+    ]
+  },
+  "sha256_images": {
+    "05-menara-kubus.png": "506638b7a938b22de3ce1a5ff5638881fd41f09f892e452f9a371c7558bdee2e",
+    "05-model-bentuk.png": "d2d2a5ca2bdc54ec0898bba8381890d452d86a96c8ded2c6a8a99085dc52323f",
+    "05-pola-kotak.png": "18cfcc903d6765c57b2babead01c3d8a7bebe6e7655ee840ab81f81de80758af"
+  },
+  "finite_checks": {
+    "script": "verify.py",
+    "passed": 16
+  },
+  "meaning": "Struktur dan model terbatas tidak menjamin mutu bahasa atau kalibrasi kesulitan."
+}

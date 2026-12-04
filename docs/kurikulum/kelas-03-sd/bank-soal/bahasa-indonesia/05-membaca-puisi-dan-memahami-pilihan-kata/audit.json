@@ -1,0 +1,43 @@
+{
+  "title": "Membaca puisi dan memahami pilihan kata",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "C": 25,
+    "A": 25,
+    "D": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.6131,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "c16ee470a894aff18a1deda88c3a94b24b93dadc50fcc4ec115933106a314f25",
+  "author_review_rounds": 5,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1: menulis100 stimulus puisi orisinal sesuai materi05 semester2,30mudah tersurat/kosakata,30sedang makna kontekstual,40sulit relasi beberapa larik dan pembatasan tafsir."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2: semua40hard ditinjau dan pengecoh diganti dari literal absurd menjadi rincian parsial benar atau satu hubungan tafsir yang berubah. Stem diperjelas meminta hubungan lengkap; semua40bahasan disinkronkan sekaligus."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3: membaca ulang100soal dan kunci; perbaiki frasa yang mengaburkan tindakan pada25,66,71,85,91,97; padatkan40opsibenar untuk mengurangi pola jawaban terpanjang; audit kunci25/25/25/25,opsiunik,metadata dan kemiripan."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 menindaklanjuti auditor root:15butirhard diubah jenis tugas substantif menjadi revisi larik bersyarat,dampak substitusi diksi,penyusunan larik berdasar rujukan,dan pengujian tafsir lewat bukti. Butir97 diganti puisi baru agar tidak mengulang stimulus96. Semua15dibaca ulang beserta opsi dan alasan; pengecoh dipersempit menjadi perubahan satu hubungan/cakupan atau bukti parsial relevan. Dua soal urutan diuji pada seluruh empat alternatif; ejaan dan kelancaran larik89 dibenahi."
+    },
+    {
+      "round": 5,
+      "scope": "Putaran5 audit pascapengacakan: seluruh100bahasan dipindai dan dibaca pada rujukan posisi; pada94dan96 rujukan pilihan kedua/pertama diganti isi opsi agar tetap benar sesudah pengacakan. Pengecoh69 diperjelas menghimpit tunas, bukan hanya menyentuh. Larik pertama/kedua dan pasangan dua bukti tetap dipertahankan karena merujuk stimulus, bukan posisi jawaban. Audit silang100butir kemudian memperjelas stem47 mengutip simpul kesal mulai teruraikan secara lengkap sehingga kunci merujuk seluruh ungkapan, bukan simpul kesal saja."
+    }
+  ]
+}

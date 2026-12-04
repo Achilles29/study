@@ -9,12 +9,13 @@
  const grade = form.querySelector('[name="grade_id"]');
  const subject = form.querySelector('[name="subject_id"]');
  const difficulty = form.querySelector('[name="question_difficulty"]');
+ const kind=form.querySelector('[name=question_kind]');
  const count = form.querySelector('[name="count"]');
  const countHelp = document.getElementById('count-help');
  const labels = { easy: 'Mudah', medium: 'Sedang', hard: 'Susah' };
  if (!grade || !subject || !difficulty || !count) return;
 
- const findScope = () => scopes.find(scope => String(scope.grade_id) === grade.value && String(scope.subject_id) === subject.value);
+ const findScope = () => {const source=scopes.find(scope => String(scope.grade_id) === grade.value && String(scope.subject_id) === subject.value);if(!source)return null;const result={...source};if(kind&&kind.value!=='mixed'){['total','easy_total','medium_total','hard_total'].forEach(key=>result[key]=source[kind.value+'_'+key]||0);}return result;};
  function updateDifficulty(preserve) {
   const previous = preserve ? difficulty.value : '';
   const scope = findScope();
@@ -34,10 +35,10 @@
   const filtered = scope && labels[difficulty.value] ? Number(scope[`${difficulty.value}_total`]) : Number(scope?.total || 0);
   const maximum = scope ? Math.min(50, filtered) : 50;
   count.max = String(Math.max(1, maximum));
-  count.disabled = !scope;
+  count.disabled = !scope;const submit=form.querySelector('[type=submit]');if(submit)submit.disabled=!!scope&&maximum===0;
   if (scope && Number(count.value) > maximum) count.value = String(maximum);
   if (countHelp) countHelp.textContent = scope
-   ? 'Jumlah soal dibatasi sesuai pilihanmu.'
+   ? (maximum ? `${filtered} soal tersedia sesuai jenis dan kesulitan pilihanmu.` : 'Belum ada soal untuk pilihan ini. Ganti jenis atau kesulitan.')
    : 'Pilih kelas dan mata pelajaran terlebih dahulu.';
  }
  function updateSubjects(preserve) {
@@ -52,6 +53,6 @@
 
  grade.addEventListener('change', () => updateSubjects(false));
  subject.addEventListener('change', () => updateDifficulty(false));
- difficulty.addEventListener('change', updateCount);
+ difficulty.addEventListener('change', updateCount);if(kind)kind.addEventListener('change',()=>updateDifficulty(true));
  updateSubjects(true);
 })();

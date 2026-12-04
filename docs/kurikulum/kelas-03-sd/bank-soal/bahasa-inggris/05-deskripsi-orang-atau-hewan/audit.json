@@ -1,0 +1,45 @@
+{
+  "title": "Deskripsi orang atau hewan",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "D": 25,
+    "B": 25,
+    "C": 25,
+    "A": 25
+  },
+  "maximum_prompt_similarity": 0.7544,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "67532d083fcdb8a86fd75a5a659610250bd00fbff9a8d221b78611c1a1727c30",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca 100 stimulus, opsi, kunci, dan pembahasan setelah serialisasi; mencocokkan deskripsi orang/hewan Fase B semester 2. Memeriksa ciri bagian tubuh, warna, pakaian, dan bukti perilaku. Mengganti rujukan picture/clip yang tidak memiliki lampiran; menegaskan gender Mira sebelum her; memperbaiki pengecoh 19/20/51/57/58."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: membaca kembali seluruh 100 pasangan stimulus–kunci–bahasan dan 40 set opsi sulit sesudah revisi. Memperkuat 64/67/69/70/71/73/74/79/81/83/87/90/93/94/95 agar menuntut pembandingan bukti, perubahan terbatas, dua tahap penyaringan, kecocokan pelaku-waktu, serta perbedaan pengamatan dan dugaan; pembahasan disinkronkan."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: memeriksa kembali seluruh 100 kunci hasil pengacakan dan bagian yang direvisi, termasuk dua koreksi pada 70/72 serta bukti pelaku pada 71. Memvalidasi source–CSV 100/100 untuk soal, opsi, kunci, dan bahasan. Enumerasi independen kalung 65, tanduk 84, penyaringan 81, urutan tinggi 90, pembaruan warna 89, jumlah hewan 94, dan irisan topi/kacamata 98. Tidak ada duplikasi prompt atau rujukan posisi opsi dalam bahasan."
+    }
+  ],
+  "cross_review_revisions": {
+    "items": [
+      42,
+      72,
+      80,
+      95,
+      98
+    ],
+    "notes": "42 keadaan pemakaian saat ini;72 penggabungan foto parsial memerlukan identitas sama;80 pembaruan dua tahap warna/penghapusan;95 waktu keadaan sama08.00;98 neither diperjelas."
+  }
+}

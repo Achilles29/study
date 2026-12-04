@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "seni-tari",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "d26ab854dad4042efdd6064dfd2977c910125abc21916043a0fbb8810383f8ff",
+  "alignment": "Perancangan koreografi: motif, pengembangan, urutan, pola lantai, formasi, transisi dan tujuan artistik.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "posisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "setelah A",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "buka-tutup",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "jalur alternatif",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "pecah terencana",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "transisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "gagasan, alur",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "jalur kipas",
+      "status": "passed"
+    }
+  ],
+  "art_structure_checks": [
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "expected": "dua hitungan",
+      "reason": "A counts1–4, B3–6: equal motif length, two-count finish offset.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "number": 38,
+      "expected": "C4",
+      "reason": "D2: one row backstage D->C, two columns right2->4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "number": 54,
+      "expected": "tiga perpindahan",
+      "reason": "D2->B3 requires2 row steps+1 column, either order yields same endpoint.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-3.json",
+  "editorial_findings_fixed": [
+    "Pilihan benar diringkas setelah ditemukan dominasi jawaban terpanjang; makna dan pembahasan dibaca ulang.",
+    "40 pertanyaan penutup diganti dengan tugas yang menyebut konteksnya, mengurangi pembuka refleksi yang seragam.",
+    "Pada kanon musik dinyatakan eksplisit bahwa B juga mengulang pola dua kali.",
+    "Tiang sama tinggi diberi acuan permukaan datar dan jalan perspektif dijelaskan berlebar tetap.",
+    "Kalimat umpan balik letak dinamika diperjelas; istilah serta angka diberi spasi terbatas tanpa memecah kata Indonesia.",
+    "Ilustrasi hitungan tari dibuat1–8 tanpa nomor lokal ganda; tumpuan akhir dipersempit secara konsisten serta label panggung dijauhkan dari titik."
+  ],
+  "source_review_limits": "1.290 dasar dipilih dari paket terkurasi menurut prasyarat; mapel, ID, versi, opsi, kunci, pembahasan serta ekspor diperiksa. Seluruh8gambar dasar dibuka bersama14butir yang memakainya. Tidak mengklaim pembacaan manual baru seluruh1.290dasar.",
+  "limits": [
+    "Label sulit editorial menuntut analisis kasus dengan prasyarat FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit memakai192konteks, lima pertanyaan per konteks; bukan960cerita terpisah.",
+    "Urutan kelas/semester aplikasi mengembangkan FaseC kelas5–6, bukan bab nasional baku.",
+    "Pilihan ganda tidak menggantikan mendengar musik nyata, praktik vokal/instrumen, penciptaan rupa atau peragaan tari.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi/gambar/003-1.png",
+      "subject": "seni-tari",
+      "material": 4,
+      "name": "003-1.png",
+      "sha256": "0f0e803c81bd0d254c50df92ffd2e3e13006582cc993fc750d29bd34ce1345f6"
+    },
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi/gambar/038-1.png",
+      "subject": "seni-tari",
+      "material": 4,
+      "name": "038-1.png",
+      "sha256": "0b219679652a49d89e8ccd1e9df87d351ef9a1b74b05724a5b8fabcda6aed84b"
+    },
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi/gambar/seni-tari-04-diagram.png",
+      "subject": "seni-tari",
+      "material": 4,
+      "name": "seni-tari-04-diagram.png",
+      "sha256": "37f55a7d6526ac4f818221ab9496f72910e66b6601fd831b384c020196501d2f"
+    }
+  ]
+}

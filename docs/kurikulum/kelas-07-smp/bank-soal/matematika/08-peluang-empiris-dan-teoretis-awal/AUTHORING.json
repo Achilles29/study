@@ -1,0 +1,10941 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 2 bola merah dan 4 bola biru yang sama ukuran. Satu bola diambil acak dengan peluang sama untuk setiap bola. Berapa peluang merah?",
+    "answer": "1/3",
+    "wrong": [
+      "1/2",
+      "1/6",
+      "0"
+    ],
+    "explanation": "Peluang merah sama dengan banyak bola merah dibagi seluruh bola.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang warna",
+      "design": "peluang warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dadu adil bernomor 1–6 dilempar. Berapa peluang muncul angka 1?",
+    "answer": "1/6",
+    "wrong": [
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "explanation": "Ada satu hasil yang diminta dari enam hasil sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu kejadian tunggal",
+      "design": "dadu kejadian tunggal",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1 sampai 8 diacak. Satu kartu dipilih dengan peluang sama. Berapa peluang mendapat nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "5/8",
+      "3/8",
+      "3/4"
+    ],
+    "explanation": "Ada 4 nomor genap dari 8 kartu; peluangnya 1/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kartu genap",
+      "design": "kartu genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kotak hanya memuat 2 kelereng merah dan 4 kelereng putih. Satu kelereng diambil. Berapa peluang mendapat kelereng hijau?",
+    "answer": "0",
+    "wrong": [
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Tidak ada kelereng hijau, sehingga kejadian itu mustahil dan peluangnya nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kejadian mustahil",
+      "design": "kejadian mustahil",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 40 lemparan koin, sisi angka muncul 16 kali. Berapa frekuensi relatif sisi angka?",
+    "answer": "2/5",
+    "wrong": [
+      "1/2",
+      "3/10",
+      "3/5"
+    ],
+    "explanation": "Frekuensi relatif = jumlah kemunculan dibagi banyak percobaan; hasilnya 8/20=2/5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "frekuensi relatif",
+      "design": "frekuensi relatif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Roda putar mempunyai 4 sektor sama besar, seluruhnya berwarna biru. Berapa peluang penunjuk berhenti pada biru?",
+    "answer": "1",
+    "wrong": [
+      "3/4",
+      "1/2",
+      "0"
+    ],
+    "explanation": "Semua hasil yang mungkin berwarna biru. Kejadian pasti mempunyai peluang 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang kejadian pasti",
+      "design": "peluang kejadian pasti",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 3 bola merah dan 5 bola biru yang sama ukuran. Satu bola diambil acak dengan peluang sama untuk setiap bola. Berapa peluang merah?",
+    "answer": "3/8",
+    "wrong": [
+      "1/2",
+      "1/4",
+      "0"
+    ],
+    "explanation": "Peluang merah sama dengan banyak bola merah dibagi seluruh bola.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang warna",
+      "design": "peluang warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dadu adil bernomor 1–6 dilempar. Berapa peluang muncul angka 2?",
+    "answer": "1/6",
+    "wrong": [
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "explanation": "Ada satu hasil yang diminta dari enam hasil sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu kejadian tunggal",
+      "design": "dadu kejadian tunggal",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1 sampai 10 diacak. Satu kartu dipilih dengan peluang sama. Berapa peluang mendapat nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "3/5",
+      "2/5",
+      "3/4"
+    ],
+    "explanation": "Ada 5 nomor genap dari 10 kartu; peluangnya 1/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kartu genap",
+      "design": "kartu genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kotak hanya memuat 3 kelereng merah dan 5 kelereng putih. Satu kelereng diambil. Berapa peluang mendapat kelereng hijau?",
+    "answer": "0",
+    "wrong": [
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Tidak ada kelereng hijau, sehingga kejadian itu mustahil dan peluangnya nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kejadian mustahil",
+      "design": "kejadian mustahil",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 60 lemparan koin, sisi angka muncul 24 kali. Berapa frekuensi relatif sisi angka?",
+    "answer": "2/5",
+    "wrong": [
+      "1/2",
+      "3/10",
+      "3/5"
+    ],
+    "explanation": "Frekuensi relatif = jumlah kemunculan dibagi banyak percobaan; hasilnya 8/20=2/5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "frekuensi relatif",
+      "design": "frekuensi relatif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Roda putar mempunyai 5 sektor sama besar, seluruhnya berwarna biru. Berapa peluang penunjuk berhenti pada biru?",
+    "answer": "1",
+    "wrong": [
+      "3/4",
+      "1/2",
+      "0"
+    ],
+    "explanation": "Semua hasil yang mungkin berwarna biru. Kejadian pasti mempunyai peluang 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang kejadian pasti",
+      "design": "peluang kejadian pasti",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 4 bola merah dan 6 bola biru yang sama ukuran. Satu bola diambil acak dengan peluang sama untuk setiap bola. Berapa peluang merah?",
+    "answer": "2/5",
+    "wrong": [
+      "1/2",
+      "3/10",
+      "0"
+    ],
+    "explanation": "Peluang merah sama dengan banyak bola merah dibagi seluruh bola.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang warna",
+      "design": "peluang warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dadu adil bernomor 1–6 dilempar. Berapa peluang muncul angka 3?",
+    "answer": "1/6",
+    "wrong": [
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "explanation": "Ada satu hasil yang diminta dari enam hasil sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu kejadian tunggal",
+      "design": "dadu kejadian tunggal",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1 sampai 12 diacak. Satu kartu dipilih dengan peluang sama. Berapa peluang mendapat nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "7/12",
+      "5/12",
+      "3/4"
+    ],
+    "explanation": "Ada 6 nomor genap dari 12 kartu; peluangnya 1/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kartu genap",
+      "design": "kartu genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kotak hanya memuat 4 kelereng merah dan 6 kelereng putih. Satu kelereng diambil. Berapa peluang mendapat kelereng hijau?",
+    "answer": "0",
+    "wrong": [
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Tidak ada kelereng hijau, sehingga kejadian itu mustahil dan peluangnya nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kejadian mustahil",
+      "design": "kejadian mustahil",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 80 lemparan koin, sisi angka muncul 32 kali. Berapa frekuensi relatif sisi angka?",
+    "answer": "2/5",
+    "wrong": [
+      "1/2",
+      "3/10",
+      "3/5"
+    ],
+    "explanation": "Frekuensi relatif = jumlah kemunculan dibagi banyak percobaan; hasilnya 8/20=2/5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "frekuensi relatif",
+      "design": "frekuensi relatif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Roda putar mempunyai 6 sektor sama besar, seluruhnya berwarna biru. Berapa peluang penunjuk berhenti pada biru?",
+    "answer": "1",
+    "wrong": [
+      "3/4",
+      "1/2",
+      "0"
+    ],
+    "explanation": "Semua hasil yang mungkin berwarna biru. Kejadian pasti mempunyai peluang 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang kejadian pasti",
+      "design": "peluang kejadian pasti",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 5 bola merah dan 7 bola biru yang sama ukuran. Satu bola diambil acak dengan peluang sama untuk setiap bola. Berapa peluang merah?",
+    "answer": "5/12",
+    "wrong": [
+      "1/2",
+      "1/3",
+      "0"
+    ],
+    "explanation": "Peluang merah sama dengan banyak bola merah dibagi seluruh bola.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang warna",
+      "design": "peluang warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dadu adil bernomor 1–6 dilempar. Berapa peluang muncul angka 4?",
+    "answer": "1/6",
+    "wrong": [
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "explanation": "Ada satu hasil yang diminta dari enam hasil sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu kejadian tunggal",
+      "design": "dadu kejadian tunggal",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1 sampai 14 diacak. Satu kartu dipilih dengan peluang sama. Berapa peluang mendapat nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "4/7",
+      "3/7",
+      "3/4"
+    ],
+    "explanation": "Ada 7 nomor genap dari 14 kartu; peluangnya 1/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kartu genap",
+      "design": "kartu genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kotak hanya memuat 5 kelereng merah dan 7 kelereng putih. Satu kelereng diambil. Berapa peluang mendapat kelereng hijau?",
+    "answer": "0",
+    "wrong": [
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Tidak ada kelereng hijau, sehingga kejadian itu mustahil dan peluangnya nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kejadian mustahil",
+      "design": "kejadian mustahil",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 100 lemparan koin, sisi angka muncul 40 kali. Berapa frekuensi relatif sisi angka?",
+    "answer": "2/5",
+    "wrong": [
+      "1/2",
+      "3/10",
+      "3/5"
+    ],
+    "explanation": "Frekuensi relatif = jumlah kemunculan dibagi banyak percobaan; hasilnya 8/20=2/5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "frekuensi relatif",
+      "design": "frekuensi relatif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Roda putar mempunyai 7 sektor sama besar, seluruhnya berwarna biru. Berapa peluang penunjuk berhenti pada biru?",
+    "answer": "1",
+    "wrong": [
+      "3/4",
+      "1/2",
+      "0"
+    ],
+    "explanation": "Semua hasil yang mungkin berwarna biru. Kejadian pasti mempunyai peluang 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang kejadian pasti",
+      "design": "peluang kejadian pasti",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kantong berisi 6 bola merah dan 8 bola biru yang sama ukuran. Satu bola diambil acak dengan peluang sama untuk setiap bola. Berapa peluang merah?",
+    "answer": "3/7",
+    "wrong": [
+      "1/2",
+      "5/14",
+      "0"
+    ],
+    "explanation": "Peluang merah sama dengan banyak bola merah dibagi seluruh bola.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang warna",
+      "design": "peluang warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dadu adil bernomor 1–6 dilempar. Berapa peluang muncul angka 5?",
+    "answer": "1/6",
+    "wrong": [
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "explanation": "Ada satu hasil yang diminta dari enam hasil sama mungkin.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu kejadian tunggal",
+      "design": "dadu kejadian tunggal",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kartu bernomor 1 sampai 16 diacak. Satu kartu dipilih dengan peluang sama. Berapa peluang mendapat nomor genap?",
+    "answer": "1/2",
+    "wrong": [
+      "9/16",
+      "7/16",
+      "3/4"
+    ],
+    "explanation": "Ada 8 nomor genap dari 16 kartu; peluangnya 1/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kartu genap",
+      "design": "kartu genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah kotak hanya memuat 6 kelereng merah dan 8 kelereng putih. Satu kelereng diambil. Berapa peluang mendapat kelereng hijau?",
+    "answer": "0",
+    "wrong": [
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Tidak ada kelereng hijau, sehingga kejadian itu mustahil dan peluangnya nol.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kejadian mustahil",
+      "design": "kejadian mustahil",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam 120 lemparan koin, sisi angka muncul 48 kali. Berapa frekuensi relatif sisi angka?",
+    "answer": "2/5",
+    "wrong": [
+      "1/2",
+      "3/10",
+      "3/5"
+    ],
+    "explanation": "Frekuensi relatif = jumlah kemunculan dibagi banyak percobaan; hasilnya 8/20=2/5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "frekuensi relatif",
+      "design": "frekuensi relatif",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Roda putar mempunyai 8 sektor sama besar, seluruhnya berwarna biru. Berapa peluang penunjuk berhenti pada biru?",
+    "answer": "1",
+    "wrong": [
+      "3/4",
+      "1/2",
+      "0"
+    ],
+    "explanation": "Semua hasil yang mungkin berwarna biru. Kejadian pasti mempunyai peluang 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang kejadian pasti",
+      "design": "peluang kejadian pasti",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kantong berisi 2 bola merah, 4 biru, dan 3 hijau, sama ukuran. Satu bola dipilih acak secara merata. Berapa peluang bola itu bukan biru?",
+    "answer": "5/9",
+    "wrong": [
+      "2/3",
+      "4/9",
+      "7/9"
+    ],
+    "explanation": "Bukan biru mencakup merah dan hijau. Jumlahkan keduanya dan bagi total.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "komplemen warna",
+      "design": "komplemen warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dadu adil 1–6 dilempar sekali. Berapa peluang hasilnya lebih besar daripada 1?",
+    "answer": "5/6",
+    "wrong": [
+      "1",
+      "2/3",
+      "1/2"
+    ],
+    "explanation": "Hasil yang memenuhi ada 5 dari enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu batas angka",
+      "design": "dadu batas angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam 80 percobaan, lampu indikator model menyala 20 kali. Jika frekuensi relatif itu dipakai untuk memperkirakan hasil 200 percobaan serupa berikutnya, berapa perkiraan banyak lampu menyala?",
+    "answer": "50 kali",
+    "wrong": [
+      "48 kali",
+      "49 kali",
+      "51 kali"
+    ],
+    "explanation": "Frekuensi relatif 1/4. Perkiraan 200×1/4=50, bukan jaminan jumlah tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "prediksi berdasarkan empiris",
+      "design": "prediksi berdasarkan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Roda putar mempunyai 10 sektor sama besar, 3 berlabel hadiah. Dalam 120 putaran, berapa frekuensi harapan mendapat hadiah?",
+    "answer": "36 kali",
+    "wrong": [
+      "34 kali",
+      "35 kali",
+      "37 kali"
+    ],
+    "explanation": "Frekuensi harapan = banyak percobaan × peluang teoretis. Nilainya boleh berupa pecahan karena merupakan rata-rata harapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "sektor sama besar",
+      "design": "sektor sama besar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–12. Berapa peluang nomornya kelipatan 3?",
+    "answer": "1/3",
+    "wrong": [
+      "5/12",
+      "1/4",
+      "1/2"
+    ],
+    "explanation": "Nomor yang memenuhi 3, 6, 9, 12; peluang 4/12.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kelipatan dalam kartu",
+      "design": "kelipatan dalam kartu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Percobaan pertama menghasilkan 4 sukses dari 20 percobaan. Percobaan kedua 6 sukses dari 30 percobaan. Berapa frekuensi relatif sukses gabungan?",
+    "answer": "1/5",
+    "wrong": [
+      "11/50",
+      "9/50",
+      "13/50"
+    ],
+    "explanation": "Jumlahkan kemunculan sukses, lalu bagi jumlah percobaan; jangan merata-ratakan dua frekuensi relatif tanpa bobot.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan percobaan empiris",
+      "design": "gabungan percobaan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kantong berisi 3 bola merah, 5 biru, dan 4 hijau, sama ukuran. Satu bola dipilih acak secara merata. Berapa peluang bola itu bukan biru?",
+    "answer": "7/12",
+    "wrong": [
+      "2/3",
+      "1/2",
+      "3/4"
+    ],
+    "explanation": "Bukan biru mencakup merah dan hijau. Jumlahkan keduanya dan bagi total.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "komplemen warna",
+      "design": "komplemen warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dadu adil 1–6 dilempar sekali. Berapa peluang hasilnya lebih besar daripada 2?",
+    "answer": "2/3",
+    "wrong": [
+      "5/6",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Hasil yang memenuhi ada 4 dari enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu batas angka",
+      "design": "dadu batas angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam 120 percobaan, lampu indikator model menyala 30 kali. Jika frekuensi relatif itu dipakai untuk memperkirakan hasil 200 percobaan serupa berikutnya, berapa perkiraan banyak lampu menyala?",
+    "answer": "50 kali",
+    "wrong": [
+      "48 kali",
+      "49 kali",
+      "51 kali"
+    ],
+    "explanation": "Frekuensi relatif 1/4. Perkiraan 200×1/4=50, bukan jaminan jumlah tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "prediksi berdasarkan empiris",
+      "design": "prediksi berdasarkan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Roda putar mempunyai 12 sektor sama besar, 4 berlabel hadiah. Dalam 120 putaran, berapa frekuensi harapan mendapat hadiah?",
+    "answer": "40 kali",
+    "wrong": [
+      "38 kali",
+      "39 kali",
+      "41 kali"
+    ],
+    "explanation": "Frekuensi harapan = banyak percobaan × peluang teoretis. Nilainya boleh berupa pecahan karena merupakan rata-rata harapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "sektor sama besar",
+      "design": "sektor sama besar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–13. Berapa peluang nomornya kelipatan 3?",
+    "answer": "4/13",
+    "wrong": [
+      "5/13",
+      "3/13",
+      "6/13"
+    ],
+    "explanation": "Nomor yang memenuhi 3, 6, 9, 12; peluang 4/13.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kelipatan dalam kartu",
+      "design": "kelipatan dalam kartu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Percobaan pertama menghasilkan 5 sukses dari 20 percobaan. Percobaan kedua 7 sukses dari 30 percobaan. Berapa frekuensi relatif sukses gabungan?",
+    "answer": "6/25",
+    "wrong": [
+      "13/50",
+      "11/50",
+      "3/10"
+    ],
+    "explanation": "Jumlahkan kemunculan sukses, lalu bagi jumlah percobaan; jangan merata-ratakan dua frekuensi relatif tanpa bobot.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan percobaan empiris",
+      "design": "gabungan percobaan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kantong berisi 4 bola merah, 6 biru, dan 5 hijau, sama ukuran. Satu bola dipilih acak secara merata. Berapa peluang bola itu bukan biru?",
+    "answer": "3/5",
+    "wrong": [
+      "2/3",
+      "8/15",
+      "11/15"
+    ],
+    "explanation": "Bukan biru mencakup merah dan hijau. Jumlahkan keduanya dan bagi total.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "komplemen warna",
+      "design": "komplemen warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dadu adil 1–6 dilempar sekali. Berapa peluang hasilnya lebih besar daripada 3?",
+    "answer": "1/2",
+    "wrong": [
+      "2/3",
+      "1/3",
+      "5/6"
+    ],
+    "explanation": "Hasil yang memenuhi ada 3 dari enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu batas angka",
+      "design": "dadu batas angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam 160 percobaan, lampu indikator model menyala 40 kali. Jika frekuensi relatif itu dipakai untuk memperkirakan hasil 200 percobaan serupa berikutnya, berapa perkiraan banyak lampu menyala?",
+    "answer": "50 kali",
+    "wrong": [
+      "48 kali",
+      "49 kali",
+      "51 kali"
+    ],
+    "explanation": "Frekuensi relatif 1/4. Perkiraan 200×1/4=50, bukan jaminan jumlah tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "prediksi berdasarkan empiris",
+      "design": "prediksi berdasarkan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Roda putar mempunyai 14 sektor sama besar, 5 berlabel hadiah. Dalam 120 putaran, berapa frekuensi harapan mendapat hadiah?",
+    "answer": "300/7 kali",
+    "wrong": [
+      "286/7 kali",
+      "293/7 kali",
+      "307/7 kali"
+    ],
+    "explanation": "Frekuensi harapan = banyak percobaan × peluang teoretis. Nilainya boleh berupa pecahan karena merupakan rata-rata harapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "sektor sama besar",
+      "design": "sektor sama besar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–14. Berapa peluang nomornya kelipatan 3?",
+    "answer": "2/7",
+    "wrong": [
+      "5/14",
+      "3/14",
+      "3/7"
+    ],
+    "explanation": "Nomor yang memenuhi 3, 6, 9, 12; peluang 4/14.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kelipatan dalam kartu",
+      "design": "kelipatan dalam kartu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Percobaan pertama menghasilkan 6 sukses dari 20 percobaan. Percobaan kedua 8 sukses dari 30 percobaan. Berapa frekuensi relatif sukses gabungan?",
+    "answer": "7/25",
+    "wrong": [
+      "3/10",
+      "13/50",
+      "17/50"
+    ],
+    "explanation": "Jumlahkan kemunculan sukses, lalu bagi jumlah percobaan; jangan merata-ratakan dua frekuensi relatif tanpa bobot.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan percobaan empiris",
+      "design": "gabungan percobaan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kantong berisi 5 bola merah, 7 biru, dan 6 hijau, sama ukuran. Satu bola dipilih acak secara merata. Berapa peluang bola itu bukan biru?",
+    "answer": "11/18",
+    "wrong": [
+      "2/3",
+      "5/9",
+      "13/18"
+    ],
+    "explanation": "Bukan biru mencakup merah dan hijau. Jumlahkan keduanya dan bagi total.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "komplemen warna",
+      "design": "komplemen warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dadu adil 1–6 dilempar sekali. Berapa peluang hasilnya lebih besar daripada 4?",
+    "answer": "1/3",
+    "wrong": [
+      "1/2",
+      "1/6",
+      "2/3"
+    ],
+    "explanation": "Hasil yang memenuhi ada 2 dari enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu batas angka",
+      "design": "dadu batas angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam 200 percobaan, lampu indikator model menyala 50 kali. Jika frekuensi relatif itu dipakai untuk memperkirakan hasil 200 percobaan serupa berikutnya, berapa perkiraan banyak lampu menyala?",
+    "answer": "50 kali",
+    "wrong": [
+      "48 kali",
+      "49 kali",
+      "51 kali"
+    ],
+    "explanation": "Frekuensi relatif 1/4. Perkiraan 200×1/4=50, bukan jaminan jumlah tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "prediksi berdasarkan empiris",
+      "design": "prediksi berdasarkan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Roda putar mempunyai 16 sektor sama besar, 6 berlabel hadiah. Dalam 120 putaran, berapa frekuensi harapan mendapat hadiah?",
+    "answer": "45 kali",
+    "wrong": [
+      "43 kali",
+      "44 kali",
+      "46 kali"
+    ],
+    "explanation": "Frekuensi harapan = banyak percobaan × peluang teoretis. Nilainya boleh berupa pecahan karena merupakan rata-rata harapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "sektor sama besar",
+      "design": "sektor sama besar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–15. Berapa peluang nomornya kelipatan 3?",
+    "answer": "1/3",
+    "wrong": [
+      "2/5",
+      "4/15",
+      "7/15"
+    ],
+    "explanation": "Nomor yang memenuhi 3, 6, 9, 12, 15; peluang 5/15.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kelipatan dalam kartu",
+      "design": "kelipatan dalam kartu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Percobaan pertama menghasilkan 7 sukses dari 20 percobaan. Percobaan kedua 9 sukses dari 30 percobaan. Berapa frekuensi relatif sukses gabungan?",
+    "answer": "8/25",
+    "wrong": [
+      "17/50",
+      "3/10",
+      "19/50"
+    ],
+    "explanation": "Jumlahkan kemunculan sukses, lalu bagi jumlah percobaan; jangan merata-ratakan dua frekuensi relatif tanpa bobot.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan percobaan empiris",
+      "design": "gabungan percobaan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kantong berisi 6 bola merah, 8 biru, dan 7 hijau, sama ukuran. Satu bola dipilih acak secara merata. Berapa peluang bola itu bukan biru?",
+    "answer": "13/21",
+    "wrong": [
+      "2/3",
+      "4/7",
+      "5/7"
+    ],
+    "explanation": "Bukan biru mencakup merah dan hijau. Jumlahkan keduanya dan bagi total.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "komplemen warna",
+      "design": "komplemen warna",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dadu adil 1–6 dilempar sekali. Berapa peluang hasilnya lebih besar daripada 5?",
+    "answer": "1/6",
+    "wrong": [
+      "1/3",
+      "0",
+      "1/2"
+    ],
+    "explanation": "Hasil yang memenuhi ada 1 dari enam.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dadu batas angka",
+      "design": "dadu batas angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam 240 percobaan, lampu indikator model menyala 60 kali. Jika frekuensi relatif itu dipakai untuk memperkirakan hasil 200 percobaan serupa berikutnya, berapa perkiraan banyak lampu menyala?",
+    "answer": "50 kali",
+    "wrong": [
+      "48 kali",
+      "49 kali",
+      "51 kali"
+    ],
+    "explanation": "Frekuensi relatif 1/4. Perkiraan 200×1/4=50, bukan jaminan jumlah tepat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "prediksi berdasarkan empiris",
+      "design": "prediksi berdasarkan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Roda putar mempunyai 18 sektor sama besar, 7 berlabel hadiah. Dalam 120 putaran, berapa frekuensi harapan mendapat hadiah?",
+    "answer": "140/3 kali",
+    "wrong": [
+      "134/3 kali",
+      "137/3 kali",
+      "143/3 kali"
+    ],
+    "explanation": "Frekuensi harapan = banyak percobaan × peluang teoretis. Nilainya boleh berupa pecahan karena merupakan rata-rata harapan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "sektor sama besar",
+      "design": "sektor sama besar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–16. Berapa peluang nomornya kelipatan 3?",
+    "answer": "5/16",
+    "wrong": [
+      "3/8",
+      "1/4",
+      "7/16"
+    ],
+    "explanation": "Nomor yang memenuhi 3, 6, 9, 12, 15; peluang 5/16.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "kelipatan dalam kartu",
+      "design": "kelipatan dalam kartu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Percobaan pertama menghasilkan 8 sukses dari 20 percobaan. Percobaan kedua 10 sukses dari 30 percobaan. Berapa frekuensi relatif sukses gabungan?",
+    "answer": "9/25",
+    "wrong": [
+      "19/50",
+      "17/50",
+      "21/50"
+    ],
+    "explanation": "Jumlahkan kemunculan sukses, lalu bagi jumlah percobaan; jangan merata-ratakan dua frekuensi relatif tanpa bobot.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan percobaan empiris",
+      "design": "gabungan percobaan empiris",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu bernomor 1–8. Dua kartu berbeda diambil berturut-turut tanpa pengembalian, setiap pilihan tersisa sama mungkin. Berapa peluang jumlah kedua nomor genap?",
+    "answer": "3/7",
+    "wrong": [
+      "25/56",
+      "23/56",
+      "13/28"
+    ],
+    "explanation": "Jumlah genap terjadi bila kedua nomor sama-sama ganjil atau sama-sama genap. Dengan 4 ganjil dan 4 genap, pasangan terurut yang memenuhi 24 dari 56.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua kartu tanpa pengembalian",
+      "design": "dua kartu tanpa pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "answer": "3/7"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar secara independen. Berapa peluang jumlah mata dadunya 4?\n[GAMBAR: matematika-08.png]",
+    "answer": "1/12",
+    "wrong": [
+      "1/9",
+      "1/18",
+      "5/36"
+    ],
+    "explanation": "Ada 36 pasangan terurut sama mungkin. Pasangan yang berjumlah 4: (1, 3), (2, 2), (3, 1); peluangnya 3/36.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "jumlah dua dadu",
+      "design": "jumlah dua dadu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "answer": "1/12"
+    },
+    "new_images": {
+      "matematika-08.png": "/www/wwwroot/study/scripts/smp7_stage1/images/matematika-08.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 2 bola merah dan beberapa bola biru, semua sama ukuran. Peluang merah pada satu pengambilan merata adalah 1/3. Berapa bola biru di dalamnya?",
+    "answer": "4 bola",
+    "wrong": [
+      "2 bola",
+      "3 bola",
+      "5 bola"
+    ],
+    "explanation": "2/(2+b)=1/3, sehingga total 6 dan bola biru 4.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menentukan isi dari peluang",
+      "design": "menentukan isi dari peluang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 2 tiket merah dan 5 tiket putih. Ditambahkan 3 tiket merah. Satu tiket kemudian dipilih merata. Berapa peluang mendapat merah?",
+    "answer": "1/2",
+    "wrong": [
+      "3/5",
+      "2/5",
+      "7/10"
+    ],
+    "explanation": "Banyak tiket merah dan total tiket sama-sama bertambah tiga. Gunakan jumlah setelah penambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang setelah penambahan",
+      "design": "peluang setelah penambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–12. Berapa peluang nomornya habis dibagi 2 atau 3, termasuk yang habis dibagi keduanya?",
+    "answer": "2/3",
+    "wrong": [
+      "3/4",
+      "7/12",
+      "5/6"
+    ],
+    "explanation": "Nomor yang memenuhi: 2, 3, 4, 6, 8, 9, 10, 12. Kelipatan 6 dihitung sekali; peluang 8/12.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan kejadian beririsan",
+      "design": "gabungan kejadian beririsan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "wins": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        12
+      ],
+      "answer": "2/3"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 40 percobaan diperoleh 14 sukses. Dilakukan 10 percobaan lagi. Agar frekuensi relatif gabungan tepat 19/50, berapa sukses yang diperlukan dalam 10 percobaan tambahan?",
+    "answer": "5 sukses",
+    "wrong": [
+      "3 sukses",
+      "4 sukses",
+      "6 sukses"
+    ],
+    "explanation": "Total sukses yang ditargetkan (40+10)×19/50=19. Kurangi sukses semula 14; diperlukan 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menggabung frekuensi target",
+      "design": "menggabung frekuensi target",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tas berisi 3 bola merah dan 2 bola biru sama ukuran. Dua kali pengambilan acak dilakukan; bola pertama dikembalikan dan tas diaduk sebelum pengambilan kedua. Berapa peluang mendapat dua warna berbeda?",
+    "answer": "12/25",
+    "wrong": [
+      "13/25",
+      "11/25",
+      "14/25"
+    ],
+    "explanation": "Ada dua urutan: merah-biru dan biru-merah. Peluangnya 2×3/5×2/5=12/25.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua warna dengan pengembalian",
+      "design": "dua warna dengan pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "answer": "12/25"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 3 kali secara independen. Berapa peluang sisi angka muncul tepat satu kali?",
+    "answer": "3/8",
+    "wrong": [
+      "1/2",
+      "1/4",
+      "5/8"
+    ],
+    "explanation": "Ada 2^3=8 urutan sama mungkin. Tepat satu angka dapat menempati salah satu dari 3 posisi, sehingga peluang 3/8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "koin tepat satu angka",
+      "design": "koin tepat satu angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "answer": "3/8"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu bernomor 1–9. Dua kartu berbeda diambil berturut-turut tanpa pengembalian, setiap pilihan tersisa sama mungkin. Berapa peluang jumlah kedua nomor genap?",
+    "answer": "4/9",
+    "wrong": [
+      "11/24",
+      "31/72",
+      "17/36"
+    ],
+    "explanation": "Jumlah genap terjadi bila kedua nomor sama-sama ganjil atau sama-sama genap. Dengan 5 ganjil dan 4 genap, pasangan terurut yang memenuhi 32 dari 72.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua kartu tanpa pengembalian",
+      "design": "dua kartu tanpa pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "answer": "4/9"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar secara independen. Berapa peluang jumlah mata dadunya 5?",
+    "answer": "1/9",
+    "wrong": [
+      "5/36",
+      "1/12",
+      "1/6"
+    ],
+    "explanation": "Ada 36 pasangan terurut sama mungkin. Pasangan yang berjumlah 5: (1, 4), (2, 3), (3, 2), (4, 1); peluangnya 4/36.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "jumlah dua dadu",
+      "design": "jumlah dua dadu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "answer": "1/9"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 3 bola merah dan beberapa bola biru, semua sama ukuran. Peluang merah pada satu pengambilan merata adalah 1/3. Berapa bola biru di dalamnya?",
+    "answer": "6 bola",
+    "wrong": [
+      "4 bola",
+      "5 bola",
+      "7 bola"
+    ],
+    "explanation": "3/(3+b)=1/3, sehingga total 9 dan bola biru 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menentukan isi dari peluang",
+      "design": "menentukan isi dari peluang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 3 tiket merah dan 6 tiket putih. Ditambahkan 3 tiket merah. Satu tiket kemudian dipilih merata. Berapa peluang mendapat merah?",
+    "answer": "1/2",
+    "wrong": [
+      "7/12",
+      "5/12",
+      "2/3"
+    ],
+    "explanation": "Banyak tiket merah dan total tiket sama-sama bertambah tiga. Gunakan jumlah setelah penambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang setelah penambahan",
+      "design": "peluang setelah penambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–13. Berapa peluang nomornya habis dibagi 2 atau 3, termasuk yang habis dibagi keduanya?",
+    "answer": "8/13",
+    "wrong": [
+      "9/13",
+      "7/13",
+      "10/13"
+    ],
+    "explanation": "Nomor yang memenuhi: 2, 3, 4, 6, 8, 9, 10, 12. Kelipatan 6 dihitung sekali; peluang 8/13.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan kejadian beririsan",
+      "design": "gabungan kejadian beririsan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "wins": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        12
+      ],
+      "answer": "8/13"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 50 percobaan diperoleh 17 sukses. Dilakukan 10 percobaan lagi. Agar frekuensi relatif gabungan tepat 11/30, berapa sukses yang diperlukan dalam 10 percobaan tambahan?",
+    "answer": "5 sukses",
+    "wrong": [
+      "3 sukses",
+      "4 sukses",
+      "6 sukses"
+    ],
+    "explanation": "Total sukses yang ditargetkan (50+10)×11/30=22. Kurangi sukses semula 17; diperlukan 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menggabung frekuensi target",
+      "design": "menggabung frekuensi target",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tas berisi 4 bola merah dan 3 bola biru sama ukuran. Dua kali pengambilan acak dilakukan; bola pertama dikembalikan dan tas diaduk sebelum pengambilan kedua. Berapa peluang mendapat dua warna berbeda?",
+    "answer": "24/49",
+    "wrong": [
+      "25/49",
+      "23/49",
+      "26/49"
+    ],
+    "explanation": "Ada dua urutan: merah-biru dan biru-merah. Peluangnya 2×4/7×3/7=24/49.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua warna dengan pengembalian",
+      "design": "dua warna dengan pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "answer": "24/49"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 4 kali secara independen. Berapa peluang sisi angka muncul tepat satu kali?",
+    "answer": "1/4",
+    "wrong": [
+      "5/16",
+      "3/16",
+      "3/8"
+    ],
+    "explanation": "Ada 2^4=16 urutan sama mungkin. Tepat satu angka dapat menempati salah satu dari 4 posisi, sehingga peluang 4/16.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "koin tepat satu angka",
+      "design": "koin tepat satu angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "answer": "1/4"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu bernomor 1–10. Dua kartu berbeda diambil berturut-turut tanpa pengembalian, setiap pilihan tersisa sama mungkin. Berapa peluang jumlah kedua nomor genap?",
+    "answer": "4/9",
+    "wrong": [
+      "41/90",
+      "13/30",
+      "7/15"
+    ],
+    "explanation": "Jumlah genap terjadi bila kedua nomor sama-sama ganjil atau sama-sama genap. Dengan 5 ganjil dan 5 genap, pasangan terurut yang memenuhi 40 dari 90.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua kartu tanpa pengembalian",
+      "design": "dua kartu tanpa pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "answer": "4/9"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar secara independen. Berapa peluang jumlah mata dadunya 6?",
+    "answer": "5/36",
+    "wrong": [
+      "1/6",
+      "1/9",
+      "7/36"
+    ],
+    "explanation": "Ada 36 pasangan terurut sama mungkin. Pasangan yang berjumlah 6: (1, 5), (2, 4), (3, 3), (4, 2), (5, 1); peluangnya 5/36.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "jumlah dua dadu",
+      "design": "jumlah dua dadu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "answer": "5/36"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 4 bola merah dan beberapa bola biru, semua sama ukuran. Peluang merah pada satu pengambilan merata adalah 1/3. Berapa bola biru di dalamnya?",
+    "answer": "8 bola",
+    "wrong": [
+      "6 bola",
+      "7 bola",
+      "9 bola"
+    ],
+    "explanation": "4/(4+b)=1/3, sehingga total 12 dan bola biru 8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menentukan isi dari peluang",
+      "design": "menentukan isi dari peluang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 4 tiket merah dan 7 tiket putih. Ditambahkan 3 tiket merah. Satu tiket kemudian dipilih merata. Berapa peluang mendapat merah?",
+    "answer": "1/2",
+    "wrong": [
+      "4/7",
+      "3/7",
+      "9/14"
+    ],
+    "explanation": "Banyak tiket merah dan total tiket sama-sama bertambah tiga. Gunakan jumlah setelah penambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang setelah penambahan",
+      "design": "peluang setelah penambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–14. Berapa peluang nomornya habis dibagi 2 atau 3, termasuk yang habis dibagi keduanya?",
+    "answer": "9/14",
+    "wrong": [
+      "5/7",
+      "4/7",
+      "11/14"
+    ],
+    "explanation": "Nomor yang memenuhi: 2, 3, 4, 6, 8, 9, 10, 12, 14. Kelipatan 6 dihitung sekali; peluang 9/14.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan kejadian beririsan",
+      "design": "gabungan kejadian beririsan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "wins": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "answer": "9/14"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 60 percobaan diperoleh 20 sukses. Dilakukan 10 percobaan lagi. Agar frekuensi relatif gabungan tepat 5/14, berapa sukses yang diperlukan dalam 10 percobaan tambahan?",
+    "answer": "5 sukses",
+    "wrong": [
+      "3 sukses",
+      "4 sukses",
+      "6 sukses"
+    ],
+    "explanation": "Total sukses yang ditargetkan (60+10)×5/14=25. Kurangi sukses semula 20; diperlukan 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menggabung frekuensi target",
+      "design": "menggabung frekuensi target",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tas berisi 5 bola merah dan 4 bola biru sama ukuran. Dua kali pengambilan acak dilakukan; bola pertama dikembalikan dan tas diaduk sebelum pengambilan kedua. Berapa peluang mendapat dua warna berbeda?",
+    "answer": "40/81",
+    "wrong": [
+      "41/81",
+      "13/27",
+      "14/27"
+    ],
+    "explanation": "Ada dua urutan: merah-biru dan biru-merah. Peluangnya 2×5/9×4/9=40/81.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua warna dengan pengembalian",
+      "design": "dua warna dengan pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "answer": "40/81"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 5 kali secara independen. Berapa peluang sisi angka muncul tepat satu kali?",
+    "answer": "5/32",
+    "wrong": [
+      "3/16",
+      "1/8",
+      "7/32"
+    ],
+    "explanation": "Ada 2^5=32 urutan sama mungkin. Tepat satu angka dapat menempati salah satu dari 5 posisi, sehingga peluang 5/32.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "koin tepat satu angka",
+      "design": "koin tepat satu angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "answer": "5/32"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu bernomor 1–11. Dua kartu berbeda diambil berturut-turut tanpa pengembalian, setiap pilihan tersisa sama mungkin. Berapa peluang jumlah kedua nomor genap?",
+    "answer": "5/11",
+    "wrong": [
+      "51/110",
+      "49/110",
+      "26/55"
+    ],
+    "explanation": "Jumlah genap terjadi bila kedua nomor sama-sama ganjil atau sama-sama genap. Dengan 6 ganjil dan 5 genap, pasangan terurut yang memenuhi 50 dari 110.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua kartu tanpa pengembalian",
+      "design": "dua kartu tanpa pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "answer": "5/11"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar secara independen. Berapa peluang jumlah mata dadunya 7?",
+    "answer": "1/6",
+    "wrong": [
+      "7/36",
+      "5/36",
+      "2/9"
+    ],
+    "explanation": "Ada 36 pasangan terurut sama mungkin. Pasangan yang berjumlah 7: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1); peluangnya 6/36.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "jumlah dua dadu",
+      "design": "jumlah dua dadu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "answer": "1/6"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 5 bola merah dan beberapa bola biru, semua sama ukuran. Peluang merah pada satu pengambilan merata adalah 1/3. Berapa bola biru di dalamnya?",
+    "answer": "10 bola",
+    "wrong": [
+      "8 bola",
+      "9 bola",
+      "11 bola"
+    ],
+    "explanation": "5/(5+b)=1/3, sehingga total 15 dan bola biru 10.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menentukan isi dari peluang",
+      "design": "menentukan isi dari peluang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 5 tiket merah dan 8 tiket putih. Ditambahkan 3 tiket merah. Satu tiket kemudian dipilih merata. Berapa peluang mendapat merah?",
+    "answer": "1/2",
+    "wrong": [
+      "9/16",
+      "7/16",
+      "5/8"
+    ],
+    "explanation": "Banyak tiket merah dan total tiket sama-sama bertambah tiga. Gunakan jumlah setelah penambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang setelah penambahan",
+      "design": "peluang setelah penambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–15. Berapa peluang nomornya habis dibagi 2 atau 3, termasuk yang habis dibagi keduanya?",
+    "answer": "2/3",
+    "wrong": [
+      "11/15",
+      "3/5",
+      "4/5"
+    ],
+    "explanation": "Nomor yang memenuhi: 2, 3, 4, 6, 8, 9, 10, 12, 14, 15. Kelipatan 6 dihitung sekali; peluang 10/15.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan kejadian beririsan",
+      "design": "gabungan kejadian beririsan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "wins": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15
+      ],
+      "answer": "2/3"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 70 percobaan diperoleh 23 sukses. Dilakukan 10 percobaan lagi. Agar frekuensi relatif gabungan tepat 7/20, berapa sukses yang diperlukan dalam 10 percobaan tambahan?",
+    "answer": "5 sukses",
+    "wrong": [
+      "3 sukses",
+      "4 sukses",
+      "6 sukses"
+    ],
+    "explanation": "Total sukses yang ditargetkan (70+10)×7/20=28. Kurangi sukses semula 23; diperlukan 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menggabung frekuensi target",
+      "design": "menggabung frekuensi target",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tas berisi 6 bola merah dan 5 bola biru sama ukuran. Dua kali pengambilan acak dilakukan; bola pertama dikembalikan dan tas diaduk sebelum pengambilan kedua. Berapa peluang mendapat dua warna berbeda?",
+    "answer": "60/121",
+    "wrong": [
+      "61/121",
+      "59/121",
+      "62/121"
+    ],
+    "explanation": "Ada dua urutan: merah-biru dan biru-merah. Peluangnya 2×6/11×5/11=60/121.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua warna dengan pengembalian",
+      "design": "dua warna dengan pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "answer": "60/121"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 6 kali secara independen. Berapa peluang sisi angka muncul tepat satu kali?",
+    "answer": "3/32",
+    "wrong": [
+      "7/64",
+      "5/64",
+      "1/8"
+    ],
+    "explanation": "Ada 2^6=64 urutan sama mungkin. Tepat satu angka dapat menempati salah satu dari 6 posisi, sehingga peluang 6/64.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "koin tepat satu angka",
+      "design": "koin tepat satu angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "answer": "3/32"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kartu bernomor 1–12. Dua kartu berbeda diambil berturut-turut tanpa pengembalian, setiap pilihan tersisa sama mungkin. Berapa peluang jumlah kedua nomor genap?",
+    "answer": "5/11",
+    "wrong": [
+      "61/132",
+      "59/132",
+      "31/66"
+    ],
+    "explanation": "Jumlah genap terjadi bila kedua nomor sama-sama ganjil atau sama-sama genap. Dengan 6 ganjil dan 6 genap, pasangan terurut yang memenuhi 60 dari 132.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua kartu tanpa pengembalian",
+      "design": "dua kartu tanpa pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "wins": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          10
+        ]
+      ],
+      "answer": "5/11"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua dadu adil 1–6 dilempar secara independen. Berapa peluang jumlah mata dadunya 8?",
+    "answer": "5/36",
+    "wrong": [
+      "1/6",
+      "1/9",
+      "7/36"
+    ],
+    "explanation": "Ada 36 pasangan terurut sama mungkin. Pasangan yang berjumlah 8: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2); peluangnya 5/36.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "jumlah dua dadu",
+      "design": "jumlah dua dadu",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "wins": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "answer": "5/36"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kantong berisi 6 bola merah dan beberapa bola biru, semua sama ukuran. Peluang merah pada satu pengambilan merata adalah 1/3. Berapa bola biru di dalamnya?",
+    "answer": "12 bola",
+    "wrong": [
+      "10 bola",
+      "11 bola",
+      "13 bola"
+    ],
+    "explanation": "6/(6+b)=1/3, sehingga total 18 dan bola biru 12.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menentukan isi dari peluang",
+      "design": "menentukan isi dari peluang",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kotak berisi 6 tiket merah dan 9 tiket putih. Ditambahkan 3 tiket merah. Satu tiket kemudian dipilih merata. Berapa peluang mendapat merah?",
+    "answer": "1/2",
+    "wrong": [
+      "5/9",
+      "4/9",
+      "11/18"
+    ],
+    "explanation": "Banyak tiket merah dan total tiket sama-sama bertambah tiga. Gunakan jumlah setelah penambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "peluang setelah penambahan",
+      "design": "peluang setelah penambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Satu kartu dipilih merata dari nomor 1–16. Berapa peluang nomornya habis dibagi 2 atau 3, termasuk yang habis dibagi keduanya?",
+    "answer": "11/16",
+    "wrong": [
+      "3/4",
+      "5/8",
+      "13/16"
+    ],
+    "explanation": "Nomor yang memenuhi: 2, 3, 4, 6, 8, 9, 10, 12, 14, 15, 16. Kelipatan 6 dihitung sekali; peluang 11/16.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "gabungan kejadian beririsan",
+      "design": "gabungan kejadian beririsan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "wins": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16
+      ],
+      "answer": "11/16"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dari 80 percobaan diperoleh 26 sukses. Dilakukan 10 percobaan lagi. Agar frekuensi relatif gabungan tepat 31/90, berapa sukses yang diperlukan dalam 10 percobaan tambahan?",
+    "answer": "5 sukses",
+    "wrong": [
+      "3 sukses",
+      "4 sukses",
+      "6 sukses"
+    ],
+    "explanation": "Total sukses yang ditargetkan (80+10)×31/90=31. Kurangi sukses semula 26; diperlukan 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "menggabung frekuensi target",
+      "design": "menggabung frekuensi target",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tas berisi 7 bola merah dan 6 bola biru sama ukuran. Dua kali pengambilan acak dilakukan; bola pertama dikembalikan dan tas diaduk sebelum pengambilan kedua. Berapa peluang mendapat dua warna berbeda?",
+    "answer": "84/169",
+    "wrong": [
+      "85/169",
+      "83/169",
+      "86/169"
+    ],
+    "explanation": "Ada dua urutan: merah-biru dan biru-merah. Peluangnya 2×7/13×6/13=84/169.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "dua warna dengan pengembalian",
+      "design": "dua warna dengan pengembalian",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "answer": "84/169"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Koin adil dilempar 7 kali secara independen. Berapa peluang sisi angka muncul tepat satu kali?",
+    "answer": "7/128",
+    "wrong": [
+      "1/16",
+      "3/64",
+      "9/128"
+    ],
+    "explanation": "Ada 2^7=128 urutan sama mungkin. Tepat satu angka dapat menempati salah satu dari 7 posisi, sehingga peluang 7/128.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 8,
+      "skill": "koin tepat satu angka",
+      "design": "koin tepat satu angka",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "sample_space",
+      "space": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "wins": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "answer": "7/128"
+    }
+  }
+]

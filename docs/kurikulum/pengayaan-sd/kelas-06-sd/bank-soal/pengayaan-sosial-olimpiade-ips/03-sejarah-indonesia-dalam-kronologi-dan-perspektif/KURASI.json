@@ -1,0 +1,213 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "subject": "pengayaan-sosial-olimpiade-ips",
+  "material": 3,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "c78737fd3362b40ba76cd10e60c6395c4005f22afd857946a02b8904a0389f9c",
+  "alignment": "Kronologi sejarah Indonesia, jenis dan asal sumber, waktu peristiwa/dokumen, perspektif, perubahan serta batas bukti sebab-akibat.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/03-sejarah-indonesia-dalam-kronologi-dan-perspektif/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "rapat 1",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "proklamasi mendahului",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "tujuan serta batas",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "persiapan lebih dahulu",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "2016",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "peran dan waktu",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "A sebelum B",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "P–R–Q",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "4 tahun",
+      "independent_reason": "Same day/month17August gives four completed years at1949.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "bahan lama",
+      "independent_reason": "Change of archive custodian does not reset creation dates.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "rencana kegiatan",
+      "independent_reason": "Invitation alone attests planning, not complete execution.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "expected_meaning": "2016",
+      "independent_reason": "Project completion reported2016, not upload2024 or start2015.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "tetap satu",
+      "independent_reason": "Three copies of one merchant testimony remain one origin of that experience.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 7,
+      "offset": 2,
+      "expected_meaning": "sudah ditemukan pada 1975",
+      "independent_reason": "An object cannot be made after its verified discovery; exact earlier year is unknown.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "case": 8,
+      "offset": 5,
+      "expected_meaning": "P sebelum R sebelum Q",
+      "independent_reason": "School already used2005, bridge2007, expansion2010.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "prompt_anchor": "sumur di kiri balai",
+      "expected_meaning": "kedua gambar",
+      "independent_reason": "Well appears at same left position in both2014and2019schematics.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "prompt_anchor": "papan nama balai",
+      "expected_meaning": "fungsi bangunan",
+      "independent_reason": "Label changes to library while recognisable building persists.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "prompt_anchor": "2019/2024",
+      "expected_meaning": "tahun pengerjaan tepat belum",
+      "independent_reason": "Surface differs between2014and2019observations; exact work date not known.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-8.json",
+  "editorial_findings_fixed": [
+    "Dasar budaya kelas5yang sudah seluruhnya dipakai pada kelas6dikeluarkan; kependudukan/budaya/data sosial ditulis penuh baru.",
+    "Dua rute sama-sama minimum5km dinyatakan dalam satu opsi benar, bukan memaksa satu rute unik.",
+    "Tidak memilih kedua diubah menjadi tidak memilih air maupun transportasi untuk menghindari tafsir bukan keduanya sekaligus.",
+    "Koreksi salah salin suara dijelaskan sebagai kesalahan yang telah ada pada rekap, bukan transaksi baru.",
+    "Kasus lokasi perpustakaan dibedakan data serta prioritasnya dari kasus balai; kini dua calon lolos, biaya menentukan pilihan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan; riwayat dokumen, peristiwa serta unggahan dipisahkan.",
+    "Lima stem ditulis ulang untuk menutup jawaban ganda, membedakan sampel/populasi dan memperjelas pengurangan irisan.",
+    "Rencana X dipakai konsisten pada kasus perpustakaan; satuan harga pada gambar dikoreksi menjadi kupon, sama dengan soal.",
+    "Pilihan benar diringkas secara eksplisit dan label kelompok yang menempel diperbaiki sebelum ekspor."
+  ],
+  "source_review_limits": "300 dasar dari paket sosial kelas5terkurasi dipertahankan utuh. Semua ID/versi/isi diikat; pembacaan ulang terarah terutama unit hitung, peta, kronologi, ekonomi serta8butir bergambar. Tidak mengklaim audit manual baru seluruh opsi300dasar.",
+  "limits": [
+    "Pengayaan Project Pintar melengkapi IPAS, bukan mapel wajib nasional tersendiri.",
+    "Silabus OSN SD2026dibaca untuk cakupan;8unit bukan seluruh silabus, kesulitan belum dikalibrasi peserta/seleksi.",
+    "320sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data sosial, ambang, kriteria pembagian dan biaya adalah rekaan eksplisit; sejarah Indonesia yang nyata dibedakan dari kasus rekaan.",
+    "Aturan izin rekaman berlaku pada kesepakatan kasus, bukan ringkasan hukum universal. Anggaran tidak meminta pendapatan keluarga dan tidak memberi rekomendasi produk keuangan.",
+    "Pembacaan, perhitungan dan baca balik melengkapi kurasi; bukan jaminan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/03-sejarah-indonesia-dalam-kronologi-dan-perspektif/gambar/004-1.png",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "name": "004-1.png",
+      "sha256": "1cc3330ff7b988402776657a6de43c4bbbb61da810ac5e5a847d9f1fac361039"
+    },
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/03-sejarah-indonesia-dalam-kronologi-dan-perspektif/gambar/jadwal-kongres-pemuda.png",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 3,
+      "name": "jadwal-kongres-pemuda.png",
+      "sha256": "26c722ba4d89247c49bdffc46596ac42422a57311aabf90430531f7b1246c537"
+    }
+  ]
+}

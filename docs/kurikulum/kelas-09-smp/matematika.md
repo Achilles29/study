@@ -6,6 +6,12 @@
 4. **Alokasi:** 128 JP intrakurikuler + 32 JP kokurikuler per tahun; JP adalah alokasi kelompok mapel/pilihan terkait.
 5. **Urutan:** Rancangan Project Pintar; CP nasional tidak menentukan bab baku per kelas atau semester.
 
+## Klarifikasi cakupan 2026-12-01
+
+1. CP 046/H/KR/2025 Fase D mencakup bilangan berpangkat/akar, relasi dan fungsi, pembedaan grafik linear/nonlinear, persamaan linear, SPLDV, geometri, data, dan peluang.
+2. Materi 2 dan 3 tentang persamaan serta fungsi kuadrat dipertahankan sebagai **pengayaan transisi menuju Fase E**, bukan diklaim sebagai tuntutan wajib CP Fase D. Rumus dan prasyarat harus dijelaskan dalam materi; hasilnya tidak dipakai sebagai satu-satunya ukuran penguasaan inti kelas 9.
+3. Soal gabungan transformasi serta peluang bersyarat juga merupakan pendalaman rancangan aplikasi. Cakupan inti dan pendalaman dibedakan dalam metadata paket.
+
 ## Semester 1
 
 1. **Eksponen dan bentuk akar.** Menyederhanakan bentuk serta menilai besaran dalam konteks.

@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "bahasa-inggris",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "ca58294860d8021cfdb139f153b76805fd42b03a9e9298778047d67e403a92a7",
+  "alignment": "Membandingkan dua teks: persamaan, perbedaan, pembaruan, lingkup dan dukungan informasi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/bahasa-inggris/06-membandingkan-informasi-dua-teks/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "special closing",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "longer river",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "separate groups",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "conditional and optional",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "different reported difficulties",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "earlier arrival",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "response to the delivery",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "imagined event",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "expected": "special closing",
+      "reason": "Arrival 10:30 > exceptional closing 10:00, despite usual closing 12:00.",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "case": 6,
+      "offset": 2,
+      "expected": "setup arrival deadline",
+      "reason": "09:00 arrival exceeds 08:30 model deadline but equals public start.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/bahasa-inggris/06-membandingkan-informasi-dua-teks/gambar/bahasa-inggris-06-diagram.png",
+      "subject": "bahasa-inggris",
+      "material": 6,
+      "name": "bahasa-inggris-06-diagram.png",
+      "sha256": "8d70995935f2d16ef8ae31c1386e2ef9da6eac87277b9fbbeed8132436254788"
+    }
+  ]
+}

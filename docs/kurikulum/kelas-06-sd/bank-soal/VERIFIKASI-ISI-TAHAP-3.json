@@ -1,0 +1,2983 @@
+{
+  "status": "passed",
+  "date": "2026-11-23",
+  "questions_bound_to_sources": 2400,
+  "new_questions": 1110,
+  "shared_questions": 1290,
+  "unique_normalized_prompts": 2400,
+  "advanced_cases_read": 192,
+  "targeted_semantic_checks": [
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "pola durasi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "kelima dan keenam",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "titik awal",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "do–mi–re–do",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "diam tambahan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "bergiliran",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "A dan B",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "nada kedua",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "kekuatan bunyi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "pulihkan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "A bertahap",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "tepat pada batas",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "keseimbangan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "Q dan R",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "persiapan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "lembutkan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "Sari–Bima–Raka–Bima",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "penyetelan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "tanda akhir",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "variasi pembuka",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "bertumpuk",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "sumber getar",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "jangkauan tinggi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "keragaman",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "re–sol",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "kata utuh",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "setiap ulangan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "pelafalan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "posisi serta pembagian",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "satu sasaran",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "tidak terekam",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "teknik",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "P, dengan iringan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "pola pengiring",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "kontras",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "awal pianika",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "P, mengisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "motif kembali",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "ditahan dua",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "asal melodi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "empat ketukan awal",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "batas B",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "R menahan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "simbol",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "awal pola",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "posisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "jaga ketukan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "suara",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "tanda musikal",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "ruang, pelafalan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "akhir A",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "jarak dan dinamika",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "frasa bertanda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "ruang aman",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "cakupan izin",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "fokus",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "tugas dan tempo",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "nada tepat",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "tujuan kejelasan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "setelah jeda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "terpisah",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "sebelum-sesudah",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "kejelasan lirik",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "kontras",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "pesaing merah",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "bidang kecil",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "karakter garis",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "tekstur nyata",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "urutan pergantian",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "ruang terang",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "kontras nilai",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "arah daun",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "tumpang tindih",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "garis kedalaman",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "sudut pandang",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "tersembunyi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "bayangan jatuh",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "saling melengkapi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "objek tetap",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "kontras sesuai",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "perintang",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "dua lapisan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "sumber disebut",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "saling silang",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "kartu datar",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "konteks belum sama",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "bagian khas",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "ditelusuri",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "hierarki",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "bidang tenang",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "jarak baca",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "ikon berbeda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tanpa pesaing",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "keputusan baru",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "jaga hierarki",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "ilustrasi dan data",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "P untuk kabut",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "garis krayon",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "posisi kertas",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "tipis Q",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "waktu dan penanganan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tembus",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "dukungan bentuk",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "susunan nyata",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "alas",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "penguat",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "pandangan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "lidah",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "relief",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tata hiasan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "konstruksi berbeda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "siapkan sisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "A/B",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "nilai bertahap",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "ciri tahap",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "dua perubahan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tiap pembuat",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "foto berulang",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "penekanan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "jenis masukan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "tahap",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "arah cahaya",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "bentuk karya",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "medium",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tanda serta posisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tema",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "label kanan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "komunikasikan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "belum memastikan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "variasi pembuka",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "karya kelompok",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "disederhanakan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "bunyi bertambah",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "konteks acara",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "contoh bersumber",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "bedakan latar",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "A lambat-kuat",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "lintasan berubah",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "motif kedua",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "jangkauan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "orientasi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "kiri",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "pandang dan tangan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "aliran",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "dua frasa",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "aksen pertama",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "kesiapan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "saat bunyi diam",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "lebih singkat",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "versi baru",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "waktu tanda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "kontras terencana",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "posisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "setelah A",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "buka-tutup",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "jalur alternatif",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "pecah terencana",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "transisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "gagasan, alur",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "jalur kipas",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "arti tanda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "properti nyata",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "selisih",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "akhir A",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "waktu, motif",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "bukti sesuai kriteria",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "versi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "perpindahan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "tumpuan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "jangkauan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "tenaga ringan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "awal B",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "jalur kipas",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "wajah",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "level terbaca",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "jarak secara terpisah",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "tiga sisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "giliran",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "arti tanda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "motif penghubung",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "hiasan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "cek tempat",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "tahan pose",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "nilai yang tampak",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "bukti level",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "pengamatan, kesan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "konflik turun",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "kebutuhan",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "peran",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "panggung tetap",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "transisi",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "motif tengah",
+      "status": "passed"
+    }
+  ],
+  "independent_science_social_checks": [
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 1,
+      "offset": 2,
+      "expected": "mi ke do",
+      "reason": "Durations: A=(1,1,2), B=(2,1,1); move one beat from mi to do.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "expected": "kelima dan keenam",
+      "reason": "Only adjacent onset cells5/6 are both new do; cell2 continues.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 2,
+      "offset": 3,
+      "expected": "empat",
+      "reason": "8 cells x half beat =4, including silence.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "expected": "pola naik-turun sama",
+      "reason": "Same directional contour, distinct notes; no claim of identical semitone intervals.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "expected": "do–mi–re–do",
+      "reason": "Retain three-note opening, add one beat and end do.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "expected": "bergiliran",
+      "reason": "P on odd beats, Q on even beats; union fills all8.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 6,
+      "offset": 2,
+      "expected": "bertumpuk",
+      "reason": "Delay Q one beat:3/5/7 overlap P; former even gaps remain.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 7,
+      "offset": 3,
+      "expected": "empat",
+      "reason": "All three duration patterns total4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "expected": "kedua pada frasa kedua",
+      "reason": "Mismatch index4 is position2 of second three-note phrase.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "expected": "Q dan R",
+      "reason": "Only Q/R differ tempo while holding soft dynamics.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "expected": "dinamika",
+      "reason": "P/R hold slow tempo and differ dynamics.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 7,
+      "offset": 2,
+      "expected": "masih lembut",
+      "reason": "New strong instruction starts bar3, so bar2 still soft.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "expected": "dua ketukan",
+      "reason": "Melody holds beats1–4; accompaniment silence3–4 is not release.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "expected": "setelah persiapan",
+      "reason": "Four accompaniment-rest beats begin with melody, not preparatory count.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 5,
+      "offset": 4,
+      "expected": "selesaikan B",
+      "reason": "Both repeat4-beat motif twice; B begins and ends2 beats after A.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "expected": "nyata",
+      "reason": "Equal real heights can have unequal apparent sizes; no real-height conclusion.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "expected": "tersembunyi",
+      "reason": "Opaque foreground book occludes only overlapping parts of bowl.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "expected": "dua lapisan",
+      "reason": "Cut away from fold intersects both paper layers; unfolding yields paired areas.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 1,
+      "offset": 3,
+      "expected": "kertas, campuran",
+      "reason": "Hold paper, paint mix and stroke stable to compare wetness.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "expected": "lintasan",
+      "reason": "Position change versus orientation change, independently specified.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "expected": "kedua",
+      "reason": "Level criterion is body centre: bent-knee lowering vs raised arms alone.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "expected": "kiri",
+      "reason": "Mirror exercise explicitly pairs A-right with B-left when facing one another.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "expected": "dua frasa",
+      "reason": "Two four-beat phrases accommodate eight counts.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "expected": "lebih singkat",
+      "reason": "Same8 counts with double beat rate require half the time.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "expected": "kontras terencana",
+      "reason": "Intentional contrast retains phrase endpoints; not every sound requires same-speed movement.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "expected": "dua hitungan",
+      "reason": "A counts1–4, B3–6: equal motif length, two-count finish offset.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "expected": "sambungan",
+      "reason": "End-A support state influences start-B; isolated motif success is insufficient.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 7,
+      "offset": 4,
+      "expected": "tidak melakukan",
+      "reason": "Occluded front view does not prove the hidden dancer omitted a level change.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "expected": "panggung tetap",
+      "reason": "Movement span and formation spread change, not physical stage size.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "number": 44,
+      "expected": "crescendo",
+      "reason": "Five bars increase strength per explicit legend, not pitch.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "number": 31,
+      "expected": "do–mi–mi–re",
+      "reason": "Contour up, same, down within stated register.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "number": 53,
+      "expected": "tepat muat",
+      "reason": "Poster height:3+1+5+1+2=12.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "number": 38,
+      "expected": "tepat muat",
+      "reason": "Panel width:1+4+2+4+1=12.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "number": 33,
+      "expected": "3–4",
+      "reason": "Overlap of movements1–4 and3–6.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "number": 38,
+      "expected": "C4",
+      "reason": "D2: one row backstage D->C, two columns right2->4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "number": 54,
+      "expected": "tiga perpindahan",
+      "reason": "D2->B3 requires2 row steps+1 column, either order yields same endpoint.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 2,
+      "expected": "2 dari 4",
+      "reason": "Diagram facing row A=2/4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 11,
+      "expected": "4 kesempatan",
+      "reason": "Diagram level row C=4/4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 24,
+      "expected": "A",
+      "reason": "Transfer row A=1/2, B/C=2/2.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 32,
+      "expected": "bertambah 2",
+      "reason": "Facing increases2->4; only this aspect is compared.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 46,
+      "expected": "arah hadap turun 1",
+      "reason": "B/C totals9 both, but facing-1, level+1, transfer constant.",
+      "status": "passed"
+    }
+  ],
+  "independent_art_checks": [
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 1,
+      "offset": 2,
+      "expected": "mi ke do",
+      "reason": "Durations: A=(1,1,2), B=(2,1,1); move one beat from mi to do.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "expected": "kelima dan keenam",
+      "reason": "Only adjacent onset cells5/6 are both new do; cell2 continues.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 2,
+      "offset": 3,
+      "expected": "empat",
+      "reason": "8 cells x half beat =4, including silence.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "expected": "pola naik-turun sama",
+      "reason": "Same directional contour, distinct notes; no claim of identical semitone intervals.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "expected": "do–mi–re–do",
+      "reason": "Retain three-note opening, add one beat and end do.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "expected": "bergiliran",
+      "reason": "P on odd beats, Q on even beats; union fills all8.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 6,
+      "offset": 2,
+      "expected": "bertumpuk",
+      "reason": "Delay Q one beat:3/5/7 overlap P; former even gaps remain.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 7,
+      "offset": 3,
+      "expected": "empat",
+      "reason": "All three duration patterns total4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "expected": "kedua pada frasa kedua",
+      "reason": "Mismatch index4 is position2 of second three-note phrase.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "expected": "Q dan R",
+      "reason": "Only Q/R differ tempo while holding soft dynamics.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "expected": "dinamika",
+      "reason": "P/R hold slow tempo and differ dynamics.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "case": 7,
+      "offset": 2,
+      "expected": "masih lembut",
+      "reason": "New strong instruction starts bar3, so bar2 still soft.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "expected": "dua ketukan",
+      "reason": "Melody holds beats1–4; accompaniment silence3–4 is not release.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "expected": "setelah persiapan",
+      "reason": "Four accompaniment-rest beats begin with melody, not preparatory count.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 6,
+      "case": 5,
+      "offset": 4,
+      "expected": "selesaikan B",
+      "reason": "Both repeat4-beat motif twice; B begins and ends2 beats after A.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "expected": "nyata",
+      "reason": "Equal real heights can have unequal apparent sizes; no real-height conclusion.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "expected": "tersembunyi",
+      "reason": "Opaque foreground book occludes only overlapping parts of bowl.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "expected": "dua lapisan",
+      "reason": "Cut away from fold intersects both paper layers; unfolding yields paired areas.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 5,
+      "case": 1,
+      "offset": 3,
+      "expected": "kertas, campuran",
+      "reason": "Hold paper, paint mix and stroke stable to compare wetness.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "expected": "lintasan",
+      "reason": "Position change versus orientation change, independently specified.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "expected": "kedua",
+      "reason": "Level criterion is body centre: bent-knee lowering vs raised arms alone.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "expected": "kiri",
+      "reason": "Mirror exercise explicitly pairs A-right with B-left when facing one another.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "expected": "dua frasa",
+      "reason": "Two four-beat phrases accommodate eight counts.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "expected": "lebih singkat",
+      "reason": "Same8 counts with double beat rate require half the time.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "expected": "kontras terencana",
+      "reason": "Intentional contrast retains phrase endpoints; not every sound requires same-speed movement.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "expected": "dua hitungan",
+      "reason": "A counts1–4, B3–6: equal motif length, two-count finish offset.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "expected": "sambungan",
+      "reason": "End-A support state influences start-B; isolated motif success is insufficient.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 6,
+      "case": 7,
+      "offset": 4,
+      "expected": "tidak melakukan",
+      "reason": "Occluded front view does not prove the hidden dancer omitted a level change.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "expected": "panggung tetap",
+      "reason": "Movement span and formation spread change, not physical stage size.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 2,
+      "number": 44,
+      "expected": "crescendo",
+      "reason": "Five bars increase strength per explicit legend, not pitch.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-musik",
+      "material": 5,
+      "number": 31,
+      "expected": "do–mi–mi–re",
+      "reason": "Contour up, same, down within stated register.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "number": 53,
+      "expected": "tepat muat",
+      "reason": "Poster height:3+1+5+1+2=12.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 8,
+      "number": 38,
+      "expected": "tepat muat",
+      "reason": "Panel width:1+4+2+4+1=12.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 3,
+      "number": 33,
+      "expected": "3–4",
+      "reason": "Overlap of movements1–4 and3–6.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "number": 38,
+      "expected": "C4",
+      "reason": "D2: one row backstage D->C, two columns right2->4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 4,
+      "number": 54,
+      "expected": "tiga perpindahan",
+      "reason": "D2->B3 requires2 row steps+1 column, either order yields same endpoint.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 2,
+      "expected": "2 dari 4",
+      "reason": "Diagram facing row A=2/4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 11,
+      "expected": "4 kesempatan",
+      "reason": "Diagram level row C=4/4.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 24,
+      "expected": "A",
+      "reason": "Transfer row A=1/2, B/C=2/2.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 32,
+      "expected": "bertambah 2",
+      "reason": "Facing increases2->4; only this aspect is compared.",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-tari",
+      "material": 8,
+      "number": 46,
+      "expected": "arah hadap turun 1",
+      "reason": "B/C totals9 both, but facing-1, level+1, transfer constant.",
+      "status": "passed"
+    }
+  ],
+  "images_opened_and_context_matched": [
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/01-analisis-irama-dan-melodi/gambar/seni-musik-01-diagram.png",
+      "subject": "seni-musik",
+      "material": 1,
+      "name": "seni-musik-01-diagram.png",
+      "sha256": "63d76988619702bb6618dc677f10fc0c8bd0c03d68d895ded30532c28a996203"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/02-variasi-tempo-serta-dinamika/gambar/044-1.png",
+      "subject": "seni-musik",
+      "material": 2,
+      "name": "044-1.png",
+      "sha256": "ab8dfad17b2ff2fb27c69ac1546b1699a9324c6d30f8a5f3a527889066944207"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/02-variasi-tempo-serta-dinamika/gambar/seni-musik-02-diagram.png",
+      "subject": "seni-musik",
+      "material": 2,
+      "name": "seni-musik-02-diagram.png",
+      "sha256": "b81154541be138a6de16db124611a42b6e9066562ef01f307d497e512d4df562"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/03-keragaman-musik-nusantara/gambar/seni-musik-03-diagram.png",
+      "subject": "seni-musik",
+      "material": 3,
+      "name": "seni-musik-03-diagram.png",
+      "sha256": "029366d9ad4c19ea9589e05d5a7cfe67d69d5ae6af6287c6ddd56ae9b3588d54"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/04-teknik-latihan-mandiri/gambar/seni-musik-04-diagram.png",
+      "subject": "seni-musik",
+      "material": 4,
+      "name": "seni-musik-04-diagram.png",
+      "sha256": "0ccc66549371cd1439b2bdad66d9c295ccb280ac138648a27ff080df98525296"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana/gambar/031-1.png",
+      "subject": "seni-musik",
+      "material": 5,
+      "name": "031-1.png",
+      "sha256": "ad004d6642969b5ebcf03ce90f68c98e6afd9086ce59fea508f2cf08c9e8fb15"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana/gambar/seni-musik-05-diagram.png",
+      "subject": "seni-musik",
+      "material": 5,
+      "name": "seni-musik-05-diagram.png",
+      "sha256": "04963a732b8569e2f7cadac0a55a08ed0e22bda655ccbf82e5368bdb50e13f7b"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/06-kolaborasi-ansambel/gambar/seni-musik-06-diagram.png",
+      "subject": "seni-musik",
+      "material": 6,
+      "name": "seni-musik-06-diagram.png",
+      "sha256": "4ad9b647d1dfc62cddd07362dc60645c753f7f377eaa35ffbe972dea1f6d7c26"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/07-pentas-akhir/gambar/seni-musik-07-diagram.png",
+      "subject": "seni-musik",
+      "material": 7,
+      "name": "seni-musik-07-diagram.png",
+      "sha256": "18efc63e2dc69de3612d639df483d6446f63b55fb7a1b44daa57d0d129ce4fc7"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/08-evaluasi-proses-artistik/gambar/seni-musik-08-diagram.png",
+      "subject": "seni-musik",
+      "material": 8,
+      "name": "seni-musik-08-diagram.png",
+      "sha256": "547482b3466efcfabb8037ae92e7dff8d4012bd37c5400b56f785f297bc23f4f"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/01-analisis-unsur-dan-prinsip-rupa/gambar/seni-rupa-01-diagram.png",
+      "subject": "seni-rupa",
+      "material": 1,
+      "name": "seni-rupa-01-diagram.png",
+      "sha256": "7197dba5ebf00d708c46f9a123ddac4380eb85d1ada2a922202f8fece8ae513b"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/02-gambar-ruang/gambar/seni-rupa-02-diagram.png",
+      "subject": "seni-rupa",
+      "material": 2,
+      "name": "seni-rupa-02-diagram.png",
+      "sha256": "73ee0c1b99f861857a95c0242d872ccb4b7a1458a9789b326fd962f12a70fde8"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/03-seni-rupa-lintas-budaya/gambar/seni-rupa-03-diagram.png",
+      "subject": "seni-rupa",
+      "material": 3,
+      "name": "seni-rupa-03-diagram.png",
+      "sha256": "1180851ed85cef095a228d5a0041c09a8f877700b8c575515bbfc1b9446d2ab2"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/04-desain-poster-informatif/gambar/053-1.png",
+      "subject": "seni-rupa",
+      "material": 4,
+      "name": "053-1.png",
+      "sha256": "50a30c41a50819520494677823cfb62d8d8012a4b8df3b2c4e8c871ad866bc95"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/04-desain-poster-informatif/gambar/seni-rupa-04-diagram.png",
+      "subject": "seni-rupa",
+      "material": 4,
+      "name": "seni-rupa-04-diagram.png",
+      "sha256": "7cadf00abc6e3e757caa3661bfb782810f97e9c416708c81c9543620805462e5"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/05-eksperimen-media/gambar/seni-rupa-05-diagram.png",
+      "subject": "seni-rupa",
+      "material": 5,
+      "name": "seni-rupa-05-diagram.png",
+      "sha256": "8d81eb999b38671b57dc0857edaaa05c57a33c830e1c97dc45b9e585a1bf46cd"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/06-karya-tiga-dimensi/gambar/seni-rupa-06-diagram.png",
+      "subject": "seni-rupa",
+      "material": 6,
+      "name": "seni-rupa-06-diagram.png",
+      "sha256": "d26dd397275129ba62e675202fefa0ca2d12d9ef04f4f9721f3fd19d81234d4e"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/07-portofolio-proses/gambar/seni-rupa-07-diagram.png",
+      "subject": "seni-rupa",
+      "material": 7,
+      "name": "seni-rupa-07-diagram.png",
+      "sha256": "add1c07c2d5bd47d379dcbd2fc957f6dc084e3dda5e39e580707974b60efe1d6"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/08-pameran-akhir/gambar/038-1.png",
+      "subject": "seni-rupa",
+      "material": 8,
+      "name": "038-1.png",
+      "sha256": "9f41d5af4cc2319b1a80dff97eee24bcebbf56a677fc68930dc7d2cd251baca9"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/08-pameran-akhir/gambar/seni-rupa-08-diagram.png",
+      "subject": "seni-rupa",
+      "material": 8,
+      "name": "seni-rupa-08-diagram.png",
+      "sha256": "72eba249f6227b2cae86f53b55262af68f773b793dcc78f1af7e2470b0d8c111"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/01-kajian-tari-daerah/gambar/seni-tari-01-diagram.png",
+      "subject": "seni-tari",
+      "material": 1,
+      "name": "seni-tari-01-diagram.png",
+      "sha256": "8965bc858dce06c2affbbcac8605caf5844718486b2c1fdbe7e3fda52bcab680"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/02-unsur-gerak-serta-ekspresi/gambar/seni-tari-02-diagram.png",
+      "subject": "seni-tari",
+      "material": 2,
+      "name": "seni-tari-02-diagram.png",
+      "sha256": "85073c5580f5a79e620053c26e488299efa8093fb24f70f35d6e481e20a331c3"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/03-eksplorasi-musik-pengiring/gambar/033-1.png",
+      "subject": "seni-tari",
+      "material": 3,
+      "name": "033-1.png",
+      "sha256": "2577a8e0cc83d97220d503949d0e6c06f9e0ddf6c1f88e6c17fe8b01815e37c3"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/03-eksplorasi-musik-pengiring/gambar/seni-tari-03-diagram.png",
+      "subject": "seni-tari",
+      "material": 3,
+      "name": "seni-tari-03-diagram.png",
+      "sha256": "89e1bc3f7b9b6dd120efefe910f21d1fb699b5d971154c6f67bf3626e098fbc7"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi/gambar/003-1.png",
+      "subject": "seni-tari",
+      "material": 4,
+      "name": "003-1.png",
+      "sha256": "0f0e803c81bd0d254c50df92ffd2e3e13006582cc993fc750d29bd34ce1345f6"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi/gambar/038-1.png",
+      "subject": "seni-tari",
+      "material": 4,
+      "name": "038-1.png",
+      "sha256": "0b219679652a49d89e8ccd1e9df87d351ef9a1b74b05724a5b8fabcda6aed84b"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi/gambar/seni-tari-04-diagram.png",
+      "subject": "seni-tari",
+      "material": 4,
+      "name": "seni-tari-04-diagram.png",
+      "sha256": "37f55a7d6526ac4f818221ab9496f72910e66b6601fd831b384c020196501d2f"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/05-kolaborasi-latihan/gambar/seni-tari-05-diagram.png",
+      "subject": "seni-tari",
+      "material": 5,
+      "name": "seni-tari-05-diagram.png",
+      "sha256": "687ea064204183200d12f07079265fbda86a6e840e6f0713cc26a0d90ce0b851"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/06-revisi-gerak/gambar/seni-tari-06-diagram.png",
+      "subject": "seni-tari",
+      "material": 6,
+      "name": "seni-tari-06-diagram.png",
+      "sha256": "5f8f125079cc47a815966260e994ce2f7f89e0cb7b0c65fbfc29057788b7fc5b"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/07-pementasan-akhir/gambar/seni-tari-07-diagram.png",
+      "subject": "seni-tari",
+      "material": 7,
+      "name": "seni-tari-07-diagram.png",
+      "sha256": "445e53171e1463b363db2838361d843051fedcf7be32a321c9fb4768e86cba91"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/08-refleksi-proses/gambar/002-1.png",
+      "subject": "seni-tari",
+      "material": 8,
+      "name": "002-1.png",
+      "sha256": "1bfb5b60d255d6f3320b2935ee87532da020adebe6e61c3a44bcbe48cd2fde82"
+    },
+    {
+      "file": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/08-refleksi-proses/gambar/seni-tari-08-diagram.png",
+      "subject": "seni-tari",
+      "material": 8,
+      "name": "seni-tari-08-diagram.png",
+      "sha256": "c5e116ba35caa53e419d65e7a93eb4e2457b03226c80775536d30a6d16c4563b"
+    }
+  ],
+  "editorial_findings_fixed": [
+    "Pilihan benar diringkas setelah ditemukan dominasi jawaban terpanjang; makna dan pembahasan dibaca ulang.",
+    "40 pertanyaan penutup diganti dengan tugas yang menyebut konteksnya, mengurangi pembuka refleksi yang seragam.",
+    "Pada kanon musik dinyatakan eksplisit bahwa B juga mengulang pola dua kali.",
+    "Tiang sama tinggi diberi acuan permukaan datar dan jalan perspektif dijelaskan berlebar tetap.",
+    "Kalimat umpan balik letak dinamika diperjelas; istilah serta angka diberi spasi terbatas tanpa memecah kata Indonesia.",
+    "Ilustrasi hitungan tari dibuat1–8 tanpa nomor lokal ganda; tumpuan akhir dipersempit secara konsisten serta label panggung dijauhkan dari titik."
+  ],
+  "answer_length_review": {
+    "initial_new_hard_correct_strictly_longest": 903,
+    "final_correct_length_rank_counts_shortest_to_longest": {
+      "0": 317,
+      "1": 272,
+      "2": 217,
+      "3": 154
+    },
+    "new_hard_questions": 960,
+    "scope": "Editorial cue check, not a statistical calibration of difficulty."
+  },
+  "exported_answer_letters": {
+    "C": 573,
+    "B": 628,
+    "A": 591,
+    "D": 608
+  },
+  "source_review_limits": "1.290 dasar dipilih dari paket terkurasi menurut prasyarat; mapel, ID, versi, opsi, kunci, pembahasan serta ekspor diperiksa. Seluruh8gambar dasar dibuka bersama14butir yang memakainya. Tidak mengklaim pembacaan manual baru seluruh1.290dasar.",
+  "limits": [
+    "Label sulit editorial menuntut analisis kasus dengan prasyarat FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit memakai192konteks, lima pertanyaan per konteks; bukan960cerita terpisah.",
+    "Urutan kelas/semester aplikasi mengembangkan FaseC kelas5–6, bukan bab nasional baku.",
+    "Pilihan ganda tidak menggantikan mendengar musik nyata, praktik vokal/instrumen, penciptaan rupa atau peragaan tari.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "materials": [
+    {
+      "subject": "seni-musik",
+      "number": 1,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/01-analisis-irama-dan-melodi",
+      "csv_sha256": "20cd2300af734bc4347a40db415e051e505ba5942d270ddf38ae3c5f68d4dc74",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Analisis irama dan melodi: ketukan, durasi, jeda, kontur serta hubungan frasa dengan notasi yang dijelaskan.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/01-analisis-irama-dan-melodi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-musik",
+      "number": 2,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/02-variasi-tempo-serta-dinamika",
+      "csv_sha256": "c39900c493474af87600d74d5705a6ac84f88a2ab8f19b91633c06c93f4f2a6f",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Tempo dan dinamika: variasi bertahap/mendadak, aksen, karakter serta kendali antarperubahan.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/02-variasi-tempo-serta-dinamika/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-musik",
+      "number": 3,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/03-keragaman-musik-nusantara",
+      "csv_sha256": "487526d42c0e0466788dc1e31ce6bd074693b58b7c71f7c3a56874c6a359c0f0",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Keragaman musik Nusantara: bunyi, cara memainkan, peran, konteks dan batas generalisasi budaya.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/03-keragaman-musik-nusantara/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-musik",
+      "number": 4,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/04-teknik-latihan-mandiri",
+      "csv_sha256": "387684690e5a06f2b07d390cd35b25620f7721bb9dfe12cd8cf8c1e34f305174",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Latihan mandiri: tujuan teknik, pemecahan bagian, ketepatan, pemantauan dan kebiasaan aman.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/04-teknik-latihan-mandiri/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-musik",
+      "number": 5,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana",
+      "csv_sha256": "01acc2682ba649ab676d89d6a54bb251befbc9fd302fee491ad47b45903ee23a",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Aransemen sederhana: mempertahankan identitas melodi sambil mengubah iringan, peran, tekstur dan bentuk.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/05-aransemen-sederhana/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-musik",
+      "number": 6,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/06-kolaborasi-ansambel",
+      "csv_sha256": "ab0999b13537cd8d353d7e3408a6924303f4fafafc740a4217d46af9a4a1f4c7",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Kolaborasi ansambel: masuk/akhir, keseimbangan bunyi, ketukan, respons dan koordinasi peran.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/06-kolaborasi-ansambel/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-musik",
+      "number": 7,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/07-pentas-akhir",
+      "csv_sha256": "c70b103049a65313eaaaf8924912dbf1814e640c6ea42505299430dc981077b1",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Pentas akhir: interpretasi, urutan artistik, penataan suara, kesiapan dan pemulihan yang direncanakan.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/07-pentas-akhir/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-musik",
+      "number": 8,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/08-evaluasi-proses-artistik",
+      "csv_sha256": "ca7dc401c29e4735acaddbd2a70f2e632ed6c8efab7105de3417c682e5afb305",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Evaluasi proses artistik: tujuan, bukti musikal, perbandingan versi, umpan balik serta revisi.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-musik/08-evaluasi-proses-artistik/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-rupa",
+      "number": 1,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/01-analisis-unsur-dan-prinsip-rupa",
+      "csv_sha256": "125f59bee3ff731323e8d63033466b837ce74e2389491c05d3fb09880daa2de1",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Analisis unsur/prinsip rupa: garis, bentuk, warna, gelap-terang, tekstur, ruang, penekanan dan keseimbangan.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/01-analisis-unsur-dan-prinsip-rupa/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-rupa",
+      "number": 2,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/02-gambar-ruang",
+      "csv_sha256": "1c357e2a12046a62c76cf1a2aeaae23a7843f48c4735fb1c6da02b6aada48f9b",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Gambar ruang: tumpang tindih, ukuran relatif, pandangan, kedalaman dan perspektif sederhana.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/02-gambar-ruang/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-rupa",
+      "number": 3,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/03-seni-rupa-lintas-budaya",
+      "csv_sha256": "cf2ede927a36ef4301e3c7a7157727c78961876b40cd0184d7f8f55209bb5c78",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Seni rupa lintas budaya: teknik, konteks, motif, pengamatan, atribusi dan karya adaptasi yang tepat.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/03-seni-rupa-lintas-budaya/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-rupa",
+      "number": 4,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/04-desain-poster-informatif",
+      "csv_sha256": "1a36108f9ab7ae783b74dd6ba2f8ff3822df99af4da0972ff64c7922f2701276",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Poster informatif: hierarki, kontras, ruang, hubungan gambar-teks, pembaca serta uji keterbacaan.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/04-desain-poster-informatif/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-rupa",
+      "number": 5,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/05-eksperimen-media",
+      "csv_sha256": "280001bb7b37bee29771945204c60f4de8a232c67f3083d565b75a7f26f730d5",
+      "new": 100,
+      "shared": 0,
+      "alignment": "Eksperimen media: sifat bahan, teknik, uji terarah, transparansi, tekstur, daya rekat dan pilihan sesuai tujuan.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/05-eksperimen-media/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-rupa",
+      "number": 6,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/06-karya-tiga-dimensi",
+      "csv_sha256": "4b102d8f3356aadf2679d26fe6670f1e63a5ab614eb19f093552ea31bd86366e",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Karya tiga dimensi: volume, sisi, konstruksi, tumpuan, sambungan, bahan serta kesesuaian rancangan.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/06-karya-tiga-dimensi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-rupa",
+      "number": 7,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/07-portofolio-proses",
+      "csv_sha256": "69c01c811cfb367ae5b1e99906c7b000549daa6103c6d14b2a056738924ef914",
+      "new": 70,
+      "shared": 30,
+      "alignment": "Portofolio proses: sketsa, uji, versi, keputusan, bukti perkembangan dan refleksi artistik.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/07-portofolio-proses/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-rupa",
+      "number": 8,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/08-pameran-akhir",
+      "csv_sha256": "a5e0280fee3c3e1d6f5aef3555ca13e774bbcc62b959cb03fbf921077e36b3b0",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Pameran akhir: kurasi, hubungan karya, ruang display, pencahayaan, label dan tanggapan pengunjung.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/08-pameran-akhir/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-tari",
+      "number": 1,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/01-kajian-tari-daerah",
+      "csv_sha256": "ed9e22d311ba3bfe0d63ab70508510804a3acd87190376e8f5526ccbd8aa4b7b",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Kajian tari daerah: gerak, bentuk penyajian, konteks budaya, sumber serta adaptasi yang diakui.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/01-kajian-tari-daerah/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-tari",
+      "number": 2,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/02-unsur-gerak-serta-ekspresi",
+      "csv_sha256": "a57dea1de07d02ead977932345105a5b2c4ea396c1ba01ae3d7778bfef8a94fc",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Gerak dan ekspresi: ruang, waktu, tenaga, arah, level, fokus dan hubungan dengan gagasan.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/02-unsur-gerak-serta-ekspresi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-tari",
+      "number": 3,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/03-eksplorasi-musik-pengiring",
+      "csv_sha256": "fec771d841eff08515a495625e65f75e10d8903fa66eefb506b5efb90e4ed0e0",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Eksplorasi iringan: bunyi internal/eksternal, ketukan, aksen, frasa, diam serta hubungan gerak-bunyi.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/03-eksplorasi-musik-pengiring/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-tari",
+      "number": 4,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi",
+      "csv_sha256": "d26ab854dad4042efdd6064dfd2977c910125abc21916043a0fbb8810383f8ff",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Perancangan koreografi: motif, pengembangan, urutan, pola lantai, formasi, transisi dan tujuan artistik.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/04-perancangan-koreografi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-tari",
+      "number": 5,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/05-kolaborasi-latihan",
+      "csv_sha256": "e240039a1c6a7148591d8e3a4e26d745a703a0e573e021750834486f2292558d",
+      "new": 100,
+      "shared": 0,
+      "alignment": "Kolaborasi latihan: aba-aba, peran, pengamatan pasangan, koordinasi ruang/waktu dan inklusi.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/05-kolaborasi-latihan/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-tari",
+      "number": 6,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/06-revisi-gerak",
+      "csv_sha256": "9c895b7379fb6e1766c4a16d895376f331766af4ef55a8abaa7b316d563b7952",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Revisi gerak: mengenali kendala, mempertahankan gagasan, menyesuaikan teknik, ruang, transisi dan pengujian.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/06-revisi-gerak/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-tari",
+      "number": 7,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/07-pementasan-akhir",
+      "csv_sha256": "f6cfdca3fd6eda6198d17f9d72c9cea336d97569a3d388962d45ea4ffb590171",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Pementasan akhir: kualitas gerak, jalur, orientasi penonton, kesiapan artistik dan pemulihan terencana.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/07-pementasan-akhir/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "subject": "seni-tari",
+      "number": 8,
+      "folder": "docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/08-refleksi-proses",
+      "csv_sha256": "f7cb49300e8f9be0cd7956aea2f83af0f618e3844b796b30f1507829bb8bf8c5",
+      "new": 40,
+      "shared": 60,
+      "alignment": "Refleksi proses: pengamatan gerak, versi, bukti perubahan, alasan artistik serta sasaran lanjut.",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-tari/08-refleksi-proses/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,323 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "subject": "pengayaan-sains-olimpiade-ipa",
+  "material": 1,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "c9a59ae4499ad839251a306bd43aa5b73d3f8a2d4e8a2a915c71fe4ed0626d67",
+  "alignment": "Pertanyaan ilmiah, pengukuran dan ketelitian, kontrol faktor, ulangan nyata, sampel, hubungan dan batas bukti.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-metode-penyelidikan-dan-evaluasi-bukti/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "hangat tanpa",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "P 15",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "A rata-rata",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "P dua kali",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "A: 4",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "tidak; 16",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "tiap cahaya",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "air dan beban",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "2 gram di sejuk, 4 gram di hangat",
+      "independent_reason": "Within-temperature subtraction6−4 and 12−8; no crossing of temperature factor.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 1,
+      "offset": 4,
+      "expected_meaning": "36",
+      "independent_reason": "Enumerate all four remaining masses from common initial40.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "expected_meaning": "15",
+      "independent_reason": "X correction subtracts2; Q15±1 overlaps15.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "ketiga hubungan",
+      "independent_reason": "Q14,15,16 respectively shorter/equal/longer than corrected P15.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "konsisten",
+      "independent_reason": "X22−2=20 although all repeated raw readings22.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 2,
+      "offset": 4,
+      "expected_meaning": "pasti lebih panjang",
+      "independent_reason": "R17–19 entirely above P15; uncertainty can still permit ordering.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "expected_meaning": "8 detik",
+      "independent_reason": "Recompute all three values per rotor; meanA8,B7.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "A 7 dan B 8",
+      "independent_reason": "Second matched trial disproves universal A>B even while mean is greater.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "12 dibanding 6",
+      "independent_reason": "Normalize counts by area, not counts alone.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "7,5",
+      "independent_reason": "Pooled total30 across4m², not unweighted mean of densities9.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "expected_meaning": "A: 4",
+      "independent_reason": "Remove dry masses before normalizing absorbed water.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "12 gram",
+      "independent_reason": "B absorbs12 versus A8; whole-sheet goal reverses per-gram ranking.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "expected_meaning": "16 detik",
+      "independent_reason": "Correct delayed start by adding missing2; do not average18/16.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "lebih dari 20",
+      "independent_reason": "Observation ends with Q still moving, gives lower bound already above P18.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 6,
+      "offset": 4,
+      "expected_meaning": "pisahkan",
+      "independent_reason": "Definition changes from no rotation to first tilt, hence different measured event.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "expected_meaning": "4 besar dan 4 kecil",
+      "independent_reason": "Stratify16seeds by size then randomize equal subsets to each light condition.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 7,
+      "offset": 4,
+      "expected_meaning": "bukan nol",
+      "independent_reason": "Missing due spill is not observed biological zero.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 8,
+      "offset": 2,
+      "expected_meaning": "H 2",
+      "independent_reason": "Equal dry mass fails load-only prediction, whereas water changed material interaction.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "belum",
+      "independent_reason": "Rejecting one proposed cause does not directly measure softness or exhaust alternatives.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "prompt_anchor": "Q berakhir",
+      "expected_meaning": "P 8 cm dan Q 7 cm",
+      "independent_reason": "Ruler image P5→13,Q8→15; compare differences, not endpoints.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "prompt_anchor": "gelas beserta isinya 65",
+      "expected_meaning": "45",
+      "independent_reason": "Subtract container20from gross65.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "prompt_anchor": "B 7 detik",
+      "expected_meaning": "sama-sama 18",
+      "independent_reason": "ElapsedA18−0,B25−7.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-7.json",
+  "editorial_findings_fixed": [
+    "30 dasar energi yang sudah masuk kelas6 dikeluarkan sebelum ekspor; diganti30dasar sumberdaya/efisiensi baru.",
+    "Kata antarpetak dan poros sebagai garis khayal diperbaiki.",
+    "Satu soal rotasi tidak lagi merujuk gambar yang tidak disertakan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan pada seluruh naskah baru.",
+    "Neraca energi panel membedakan surplus tak tertampung, isi awal dan kapasitas.",
+    "Pemisahan kode P/Q/Z dari kata kerja dirapikan setelah penyederhanaan opsi.",
+    "Gambar rangkaian diberi jarak antara kotak baterai dan sakelar B agar tidak terlihat bertumpuk.",
+    "Dua bahan sama-sama menghantar tidak disamakan nilai konduktivitasnya.",
+    "Ungkapan kemiringan belahan selatan diperjelas sebagai condong, bukan perubahan jarak.",
+    "Satuan per jam/per menit dan tanda baca perbandingan pasokan dirapikan.",
+    "210 pilihan benar yang bertele-tele diringkas secara eksplisit; syarat jawaban dipertahankan dan dibaca kembali bersama konteks."
+  ],
+  "source_review_limits": "270 dasar dipilih dari paket sains kelas5terkurasi. Pemetaan, ID/versi dan seluruh isi sumber diikat; pembacaan ulang sumber terarah terutama ukuran, fisiologi, jejaring, massa serta6butir bergambar. Tidak mengklaim audit manual baru seluruh opsi270dasar.",
+  "limits": [
+    "Pengayaan ProjectPintar melengkapi IPAS, bukan mapel wajib nasional terpisah.",
+    "Silabus OSNSD2026dibaca untuk cakupan;8unit bukan seluruh silabus dan label sulit belum dikalibrasi peserta/seleksi.",
+    "320soal sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data tubuh, cuaca, kadar, batas kebutuhan dan energi merupakan rekaan/aturan model yang dinyatakan, bukan diagnosis, target aktivitas atau ambang nyata universal.",
+    "Kegiatan memakai model, data atau demonstrasi pendamping; tidak mengarahkan peserta menatap Matahari, memakai stopkontak, mencicipi sampel, memanaskan sendiri atau membebani tubuh.",
+    "Pemeriksaan sumber, model, ekspor serta baca balik melengkapi kurasi; tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-metode-penyelidikan-dan-evaluasi-bukti/gambar/018-1.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "name": "018-1.png",
+      "sha256": "8fcfe76a80980e390011fe4b351196a9e87fb6849099b143f9924023134e3b03"
+    },
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-metode-penyelidikan-dan-evaluasi-bukti/gambar/empat-kondisi-penguapan.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 1,
+      "name": "empat-kondisi-penguapan.png",
+      "sha256": "b821e2da665d9126e03dcadbdfd5da3ecc5149b236bfa9b97fb07f2d0e1826a2"
+    }
+  ]
+}

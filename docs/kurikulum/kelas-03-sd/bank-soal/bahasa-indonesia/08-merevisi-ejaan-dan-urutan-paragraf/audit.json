@@ -1,0 +1,42 @@
+{
+  "title": "Merevisi ejaan dan urutan paragraf",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "maximum_prompt_similarity": 0.8352,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "f9929704cbe0eec9beb7331980066c4259b13db91db09564e7c84836213048cb",
+  "author_review_rounds": 4,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1 penulisan100butir berdasarkan FaseB dan pemeriksaan ulang sumber EYD V resmi10November.30mudah aturan dasar,30sedang membedakan fungsi dan rujukan,40sulit revisi beberapa batas serta susunan paragraf bersyarat. Kapital seluruhhuruf yang berpotensi hanya gaya diganti kapital acak spesifik agar pengecoh bukan penilaian gaya."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2 membaca40hard beserta opsi dan bahasan; perbaiki67 agar halaman itu mendapat pengantar eksplisit,81 agar rak kosong diperkenalkan sebelum dirujuk,85 agar saran muncul sesudah latihan pertama.86 ditelaah ulang: pelaku tertukar tetapi relasi pengembalian sebelum pengambilan tetap,dan bahasan diperbaiki.92–98 diperkuat dengan2objek,2versiwaktu,beberapa peran,atau2kalimat petikan;50 dibuat evaluasi usulan penyuntingan agar tidak mengulang46."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3 membaca100pasangan soal–kunci dan memverifikasi CSV terhadap naskah seluruh opsi serta bahasan. Sembilan soal susunan61/67/70/76/78/81/85/89/100 diuji seluruh alternatif dengan aturanrujukan;61 ditambah pemeriksaan kapital sehingga dua opsi berurutan sama tetap terbedakan sah. Tidak ada rujukanposisiopsi pascapengacakan; metadata30/30/40 dan25kuncitiaphuruf diperiksa. Khusus ejaan,keunikan opsi dinilai peka huruf karena kapitalisasi merupakan isi yang sedang diuji. Pemeriksaanformatakhir memperbaiki spasi sebelum petik tutup setelah koma pada66/75/84/94; pada75 stem kini mengikuti penulisan petikan sela dengan tepat."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 audit silangArts100soal:67frasa C sekarang Di sana agar pengantar tempat wajibD; percobaan perbaikan sebelumnya belum mengganti teks dan kini dikoreksi dengan pencocokaneksplisit.54memakai membaca teks berbahasa Indonesia.52catatan penulis memastikan penggunaan pensil sesudah membuka tas agar posisi kegiatan tidak diasumsikan. Empatpilihan,kunci,dan bahasan ketiganya dibaca ulang."
+    }
+  ],
+  "option_uniqueness": "case_sensitive_for_orthographic_contrasts",
+  "questions_with_case_only_option_contrasts": 32,
+  "exact_duplicate_options": 0
+}

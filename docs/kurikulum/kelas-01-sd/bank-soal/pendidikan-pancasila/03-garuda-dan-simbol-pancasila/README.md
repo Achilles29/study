@@ -18,3 +18,9 @@ Materi diambil dari capaian Fase A dengan bahasa, situasi, dan penalaran yang di
 2. [Panduan Mata Pelajaran Pendidikan Pancasila Fase A–F, BSKAP 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf).
 3. [Pendidikan Pancasila untuk SD/MI Kelas I, Buku Siswa 2023](https://buku.kemendikdasmen.go.id/katalog/pendidikan-pancasila-untuk-sdmi-kelas-i).
 4. [Panduan Guru Pendidikan Pancasila untuk SD/MI Kelas I, Buku Guru 2023](https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Pendidikan-Pancasila-BG-KLS-I.pdf).
+
+## Rekonsiliasi 17 November 2026
+
+1. [Baca soal dan pembahasan terkini](SOAL-DAN-PEMBAHASAN.md).
+2. `review.json` dan `import-receipt.json` mencatat checksum serta ID soal aktif yang sudah dicocokkan dengan database.
+3. Berkas `audit.json` lama merupakan catatan penyusunan awal; hasil rekonsiliasi terkini tersedia pada [laporan kelas 1](../../AUDIT-REKONSILIASI-20261117.json).

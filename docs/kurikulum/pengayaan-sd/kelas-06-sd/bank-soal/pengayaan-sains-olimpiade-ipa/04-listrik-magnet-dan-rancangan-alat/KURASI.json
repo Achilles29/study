@@ -1,0 +1,283 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "subject": "pengayaan-sains-olimpiade-ipa",
+  "material": 4,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "702067f921c67d8bb022f20b193a403b1d5f049584d7c2a14c327be912d2033e",
+  "alignment": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/04-listrik-magnet-dan-rancangan-alat/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "M dan A",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "W,",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "Q dan S",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "X utara",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "20 lilitan",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "paralel",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "nyalakan",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "Y",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 1,
+      "offset": 4,
+      "expected_meaning": "2",
+      "independent_reason": "Enumerate8switch states; QneedsM=B=closed, Ais free.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "kedua lampu padam",
+      "independent_reason": "Breaking shared return removes every source-load-return path.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 1,
+      "offset": 3,
+      "expected_meaning": "Q tetap menyala",
+      "independent_reason": "Breaking Pbranch leaves Qpath intact under adequate-source assumption.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "penyebab belum terpisah",
+      "independent_reason": "Replacing two uncertain components jointly does not isolate which caused change.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "kawat dan kontak",
+      "independent_reason": "Violated fixed-contact assumption reopens contact as alternative cause.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 3,
+      "offset": 2,
+      "expected_meaning": "R tertarik",
+      "independent_reason": "Rbelongs to magnetic set but not conducting set, counterexample to stated implication.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 3,
+      "offset": 5,
+      "expected_meaning": "P",
+      "independent_reason": "Unique intersection of conducting/magnetically attracted under test.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "expected_meaning": "X utara",
+      "independent_reason": "Repulsion to known north identifies north; opposite bar end south.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 4,
+      "offset": 3,
+      "expected_meaning": "menolak",
+      "independent_reason": "Repulsion to reference distinguishes magnet pole from attraction of ordinary iron in model.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 4,
+      "offset": 4,
+      "expected_meaning": "menolak",
+      "independent_reason": "Ysouth and reference south are like poles.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "expected_meaning": "20",
+      "independent_reason": "Enumerate turn-count options under≤25 and lift≥6constraints.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "belum terbukti",
+      "independent_reason": "Observed increments4 and 1do not support linear extrapolation40turns→12clips.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 5,
+      "offset": 4,
+      "expected_meaning": "semua memenuhi",
+      "independent_reason": "Each6,7,6passes≥6but observed variation remains relevant.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "expected_meaning": "8",
+      "independent_reason": "Parallel2hours draws8≤10 and alone meets brightness; series fails function.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 6,
+      "offset": 2,
+      "expected_meaning": "2",
+      "independent_reason": "Three hours needs12, deficit2from capacity10.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "6",
+      "independent_reason": "One hour both4then one hour one2gives6.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 7,
+      "offset": 2,
+      "expected_meaning": "terlepas",
+      "independent_reason": "Given reversible core loses holding force before transfer completes.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "bersama",
+      "independent_reason": "Parallel branch robustness does not eliminate common return/source failures.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-7.json",
+  "editorial_findings_fixed": [
+    "30 dasar energi yang sudah masuk kelas6 dikeluarkan sebelum ekspor; diganti30dasar sumberdaya/efisiensi baru.",
+    "Kata antarpetak dan poros sebagai garis khayal diperbaiki.",
+    "Satu soal rotasi tidak lagi merujuk gambar yang tidak disertakan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan pada seluruh naskah baru.",
+    "Neraca energi panel membedakan surplus tak tertampung, isi awal dan kapasitas.",
+    "Pemisahan kode P/Q/Z dari kata kerja dirapikan setelah penyederhanaan opsi.",
+    "Gambar rangkaian diberi jarak antara kotak baterai dan sakelar B agar tidak terlihat bertumpuk.",
+    "Dua bahan sama-sama menghantar tidak disamakan nilai konduktivitasnya.",
+    "Ungkapan kemiringan belahan selatan diperjelas sebagai condong, bukan perubahan jarak.",
+    "Satuan per jam/per menit dan tanda baca perbandingan pasokan dirapikan.",
+    "210 pilihan benar yang bertele-tele diringkas secara eksplisit; syarat jawaban dipertahankan dan dibaca kembali bersama konteks."
+  ],
+  "source_review_limits": "270 dasar dipilih dari paket sains kelas5terkurasi. Pemetaan, ID/versi dan seluruh isi sumber diikat; pembacaan ulang sumber terarah terutama ukuran, fisiologi, jejaring, massa serta6butir bergambar. Tidak mengklaim audit manual baru seluruh opsi270dasar.",
+  "limits": [
+    "Pengayaan ProjectPintar melengkapi IPAS, bukan mapel wajib nasional terpisah.",
+    "Silabus OSNSD2026dibaca untuk cakupan;8unit bukan seluruh silabus dan label sulit belum dikalibrasi peserta/seleksi.",
+    "320soal sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data tubuh, cuaca, kadar, batas kebutuhan dan energi merupakan rekaan/aturan model yang dinyatakan, bukan diagnosis, target aktivitas atau ambang nyata universal.",
+    "Kegiatan memakai model, data atau demonstrasi pendamping; tidak mengarahkan peserta menatap Matahari, memakai stopkontak, mencicipi sampel, memanaskan sendiri atau membebani tubuh.",
+    "Pemeriksaan sumber, model, ekspor serta baca balik melengkapi kurasi; tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/04-listrik-magnet-dan-rancangan-alat/gambar/dua-cabang-dan-sakelar.png",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "material": 4,
+      "name": "dua-cabang-dan-sakelar.png",
+      "sha256": "f1255e71ddc9118f17f647c25e18c62dd2e686a2d2cd18f58c654f70c991c392"
+    }
+  ]
+}

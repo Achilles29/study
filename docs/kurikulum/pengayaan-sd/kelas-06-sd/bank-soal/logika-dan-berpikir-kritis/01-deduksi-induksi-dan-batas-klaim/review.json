@@ -1,0 +1,28 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-25",
+  "sha256_csv": "5edb24217a521eb09127eeb4ecbfc0b29399f7bf307aeda125dc23215644d563",
+  "sha256_images": {
+    "rantai-aturan.png": "af18ca0ad885b5b065e85f2b471c4aec7dce83dd4c6b768751cf3c7ab0c20a7c"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Deduksi dari aturan eksplisit, induksi dari contoh terbatas, syarat perlu/cukup, kontra contoh dan batas klaim.",
+    "40 baru dan 60 dasar terkurasi dengan ID bersama; isi dan versi sumber tetap.",
+    "40 sulit baru dalam delapan kasus; kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Pengayaan Project Pintar; urutan tahunan bukan mapel Logika wajib nasional di SD. Pilihan ganda melengkapi praktik."
+  ],
+  "new_items": 40,
+  "shared_items": 60,
+  "semantic_review_completed": true,
+  "subject_alignment_verified": true,
+  "natural_language_review_completed": true,
+  "review_record": "KURASI.json",
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

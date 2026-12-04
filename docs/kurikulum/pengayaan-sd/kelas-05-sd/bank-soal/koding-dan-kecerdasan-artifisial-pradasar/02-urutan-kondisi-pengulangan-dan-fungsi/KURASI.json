@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "new": 100,
+  "shared": 0,
+  "csv_sha256": "137a759bf0b229a5e9eac5b74f39d59dd372fe2a4dcedb3b2f5c161935fb87de",
+  "alignment": "Urutan, kondisi, pengulangan, fungsi berparameter sederhana serta penelusuran keadaan dan peristiwa dengan aturan eksplisit.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "6d9fe01286a002f7b3960a19caa220081ce82a515fc8941b6fa9859058bd2099",
+      "expected_answer": "3 bintang, 2 lingkaran",
+      "reason": "Tiga putaran total, dua panggilan fungsi.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "e98a2989d50148cf4577f793a36e89cf20e7c50cc28bdfc0ca578c0ced1f6ae0",
+      "expected_answer": "1",
+      "reason": "Penanda permintaan menyimpan status, bukan hitungan tekan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "5aacb3453d5d9fb2e8692748a19a52d913de8a0673c0d987e10972d385acfd99",
+      "expected_answer": "7",
+      "reason": "Jejak setelah dua putaran:1→4→7.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "a580b8127bf093cee9953e3f64e4e633e8da7dba1db887afb2909b3476b1163e",
+      "expected_answer": "(2,2)",
+      "reason": "Dua gerak utara lalu timur, masing-masing dua.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "2d4586bf7b24840834a9df6271a89078ca19f35c2d81804fe015e4770b70791f",
+      "expected_answer": "6",
+      "reason": "Merah-bulat memberi3, biru-bulat1, merah-kotak2.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "108d02194db87a2a8906893c82f8515245ce2e5159b981405c511e69d6bbbd51",
+      "expected_answer": "2 dan 2",
+      "reason": "Empat layanan dengan stok dua:dua berhasil, dua gagal.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "94f67f0820aebc0ce1efff5e8ff9f1f9c866591157c7724d1b00ddc92c4ab624",
+      "expected_answer": "6,6,6",
+      "reason": "Masukan3/4/3 memberi t5/6/5, dibulatkan ke genap atas.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "de25130a98e0ca0ac3c07154e03181fecf73e9347aaf84ae82525c95bdaf5484",
+      "expected_answer": "2",
+      "reason": "A dan C diterima, B diabaikan saat sibuk.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "9b45d0e592fd425f86452defce55c15b6779b77fdb45e0cbbd6ad0d197457004",
+      "expected_answer": "3",
+      "reason": "Dua perpindahan mendahului lingkaran pertama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "45bc89f4e01b9d38a44ca12f77fc3b6921af1ea0c5e007899cc9f3e922327b8b",
+      "expected_answer": "3",
+      "reason": "Panggilan kedua mulai pada lingkaran pertama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "2ff7aa11cd2ce9b3c9e99fa0705bdf78b8b6cd7761ded7534ac6c1fb14c1f291",
+      "expected_answer": "petak 4",
+      "reason": "Awal1+3perpindahan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "1500f58204fb480ebb7a34eee18c7168758c43dc8504d872477a96de0230d403",
+      "expected_answer": "7",
+      "reason": "Akhir jejak dibatasi7.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "f638a3d524ef5bf5cb1eb1942bce65ce587c614eb3234260f1cc85aa67d1ba39",
+      "expected_answer": "10",
+      "reason": "Urutan terbalik meninggalkan10 setelah tambah terakhir.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "39d84cb747cb365850727a1fd5cc766916f89b537f4b931f2b542b210ae37dd6",
+      "expected_answer": "barat",
+      "reason": "Hadap setelah tiga putar kanan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "c39ba17ac646f11ca4ffa7fcf8858caffd5294fe06b576904fb697a116628443",
+      "expected_answer": "(0,0)",
+      "reason": "Empat sisi menutup lintasan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "595c5b3abb5434d47ac2745694e134e96fadace93bed6b5b19b5e54f769ae2a4",
+      "expected_answer": "5",
+      "reason": "Q tidak menambah bonus bulat saat merah.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "099f5667d8d6084c88170656895d3de17e5e1f723c80915c2160d0ee3925156f",
+      "expected_answer": "0",
+      "reason": "Pengurangan terlindungi kondisi positif.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "794cb36afbc10a52b1be8551a635e2c8f6caeb8f9ffd3d74655e6d4d9108c39d",
+      "expected_answer": "3",
+      "reason": "Panggilan kelima gagal setelah2gagal.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 31,
+      "question_sha256": "3a33d22c09c0b0d8917404ac2ce0dc22cb35a3658d284e9f6a10ff045b83fb27",
+      "expected_answer": "6",
+      "reason": "2+2×(3−1).",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 32,
+      "question_sha256": "26bf34d7c4a38069e0dfdcc4a35a7601f715c082d275d07a7fb39e6f8ac89d6d",
+      "expected_answer": "petak 6",
+      "reason": "Awal1+2+3.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 35,
+      "question_sha256": "5ab0d0e656bbb574ab9a73ea2f98bbb4a9451f62bb06c5829e4dff67389db5a8",
+      "expected_answer": "7",
+      "reason": "4→6→7pada dua pemeriksaan terpisah.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 40,
+      "question_sha256": "f72b1c45612cb01fb80e078265e9f26a18b589f52d2cdbce03e2b72a5dc59f12",
+      "expected_answer": "1, 2, dan 3",
+      "reason": "Cap sebelum maju.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 45,
+      "question_sha256": "8f422dba35d471d1599e3c1b3ed63ef608f9caff3da7a3bb31352a4c5cb075a3",
+      "expected_answer": "tidak membuat permintaan baru",
+      "reason": "Aturan mengabaikan tombol saat fase aktif.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "99 dasar relevan dipilih dari paket Koding/KA dan aksesibilitas kelas4 yang sudah terbit; ID serta seluruh isi sumber tetap.",
+    "701 butir baru dibaca saat penulisan dan kurasi; fungsi, keadaan, batas, data uji, makna sumber serta proyek bertanggung jawab diperiksa.",
+    "121 set pengecoh diperbaiki dan satu syarat perencanaan waktu diperjelas sebelum penerbitan.",
+    "Sembilan gambar berbeda dibuka bersama konteksnya; satu gambar sumber sengaja memuat draf salah untuk diaudit.",
+    "Seluruh800 ekspor diikat ke sumber setelah pengacakan;105 pemeriksaan terarah dan38 model/perhitungan terpisah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ],
+  "initial_csv_sha256": "f461a16534c90bedb79358f9190602a56fa64932fd36074073267c85ef103c27",
+  "latest_revision": "REVISION-QUALITY-20261127.json",
+  "revision_date": "2026-11-27",
+  "revision_note": "Original reading/model-check records are historical; latest published edit and exact readback are linked separately."
+}

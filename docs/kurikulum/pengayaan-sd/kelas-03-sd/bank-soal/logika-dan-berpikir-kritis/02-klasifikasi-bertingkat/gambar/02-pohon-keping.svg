@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690">
+<style>text{font-family:Arial,sans-serif;fill:#173048}.title{font-size:30px;font-weight:bold}.sub{font-size:22px}.label{font-size:24px;font-weight:bold}.note{font-size:20px}</style>
+<rect width="1200" height="690" fill="#f4f8fc"/>
+<text x="38" y="48" class="title">Pohon pengelompokan keping</text>
+<text x="38" y="84" class="sub">Semua keping: merah atau biru; berlubang atau tanpa lubang.</text>
+<path d="M600,166 L315,245" stroke="#718ca2" stroke-width="3"/>
+<path d="M600,166 L885,245" stroke="#718ca2" stroke-width="3"/>
+<path d="M315,320 L168,415" stroke="#718ca2" stroke-width="3"/>
+<path d="M315,320 L452,415" stroke="#718ca2" stroke-width="3"/>
+<path d="M885,320 L748,415" stroke="#718ca2" stroke-width="3"/>
+<path d="M885,320 L1032,415" stroke="#718ca2" stroke-width="3"/>
+<rect x="420" y="112" width="360" height="63" rx="15" fill="#e2edf7" stroke="#9ebace" stroke-width="2"/>
+<text x="600.0" y="146" text-anchor="middle" class="label">Semua keping</text>
+<rect x="145" y="245" width="340" height="85" rx="15" fill="#e2f1e8" stroke="#9ebace" stroke-width="2"/>
+<text x="315.0" y="279" text-anchor="middle" class="label">Berlubang</text>
+<rect x="715" y="245" width="340" height="85" rx="15" fill="#e8eafa" stroke="#9ebace" stroke-width="2"/>
+<text x="885.0" y="279" text-anchor="middle" class="label">Tanpa lubang</text>
+<rect x="38" y="415" width="260" height="120" rx="15" fill="#fff" stroke="#9ebace" stroke-width="2"/>
+<text x="168.0" y="449" text-anchor="middle" class="label">L</text>
+<text x="168" y="492" text-anchor="middle" class="note">Merah + berlubang</text>
+<rect x="322" y="415" width="260" height="120" rx="15" fill="#fff" stroke="#9ebace" stroke-width="2"/>
+<text x="452.0" y="449" text-anchor="middle" class="label">M</text>
+<text x="452" y="492" text-anchor="middle" class="note">Biru + berlubang</text>
+<rect x="618" y="415" width="260" height="120" rx="15" fill="#fff" stroke="#9ebace" stroke-width="2"/>
+<text x="748.0" y="449" text-anchor="middle" class="label">N</text>
+<text x="748" y="492" text-anchor="middle" class="note">Merah + tanpa lubang</text>
+<rect x="902" y="415" width="260" height="120" rx="15" fill="#fff" stroke="#9ebace" stroke-width="2"/>
+<text x="1032.0" y="449" text-anchor="middle" class="label">O</text>
+<text x="1032" y="492" text-anchor="middle" class="note">Biru + tanpa lubang</text>
+<text x="38" y="589" class="note">Setiap keping turun melalui tepat satu cabang pada tiap tingkat.</text>
+<text x="38" y="624" class="note">Kotak L/M/N/O adalah kategori; adanya kotak belum berarti sudah ada isinya.</text>
+<text x="38" y="659" class="note">Pohon ini menetapkan aturan masuk, bukan menghitung jumlah keping.</text>
+</svg>

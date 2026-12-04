@@ -1,0 +1,81 @@
+{
+  "status": "lulus",
+  "date": "2026-11-11",
+  "sha256_csv": "7283dfc77320083a1a476dcfed4d03060263b161c16747de71664fd995077397",
+  "sha256_images": {
+    "tiga-jejak.png": "49e9cbb953b743a465c0395b5d7920c11b81ed433a715bed8cc45192060c975a",
+    "dua-rekaman.png": "343d82da06d63695f326e0edf22876bb44f557a3277e06819ae5b38a34378512"
+  },
+  "checks": {
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "keys": {
+      "A": 25,
+      "C": 25,
+      "D": 25,
+      "B": 25
+    },
+    "source_key_explanation_match": 100,
+    "distinct_options": 100,
+    "exact_prompt_duplicates": 0,
+    "semantic_full_reads": 1,
+    "targeted_model_aspects": 15,
+    "model_scope": [
+      61,
+      64,
+      65,
+      67,
+      70,
+      73,
+      77,
+      79,
+      81,
+      82,
+      83,
+      88,
+      93,
+      95,
+      98
+    ],
+    "image_refs": [
+      4,
+      9,
+      15,
+      21,
+      25,
+      33,
+      39,
+      45,
+      51,
+      55,
+      64,
+      89,
+      100
+    ],
+    "images": {
+      "tiga-jejak.png": [
+        4,
+        15,
+        25,
+        33,
+        45,
+        55,
+        100
+      ],
+      "dua-rekaman.png": [
+        9,
+        21,
+        39,
+        51,
+        64,
+        89
+      ]
+    },
+    "image_review": "KeduaPNG asli dibuka1120×900/1120×860. Tiga-jejak:AcatatanSenin3Meibelumterpasang,BfotoRabu5terpasang,CsuratJumat7menyebutpemasanganSelasa4. Dua-rekaman:Senin2pot,Kamis3pot,bingkaicakupansama,identitaspotbelumditandai. Seluruhrujukan dicocokkan; tambahan data hanya berlaku di masing-masing soal."
+  },
+  "semantic": "Satuactualfullread100set/400opsi,24setreread96opsi+6presisi24opsi;96ketersediaanbenda diperjelas,98sesudahserahdanpulangtakreturn diperjelas. Preflightstruktur terpisah."
+}

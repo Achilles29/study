@@ -1,0 +1,462 @@
+{
+  "title": "Mengenal wilayah tempat tinggal",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "B": 25,
+    "C": 25,
+    "A": 25,
+    "D": 25
+  },
+  "maximum_prompt_similarity": 0.7714,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "e9d92047f719e32cb54c3c06e874c80023b3e07f3b267e2d0250cb70e436d195",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1: membaca naskah100 dan seluruh pilihan, memeriksa cakupan Fase B serta sumber primer untukRT/RW, desa/kelurahan, camat/lurah. Menandai hitungan taman awal yang tidak konsisten lalu menggantinya dengan tugas84 lain, membatasi status penomoran serta kunjungan, dan menjaga konteks model rekaan."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2: membaca100 stimulus/kunci/bahasan hasil ekspor serta40 set opsi sulit. Mengganti atau memperkuat72/75/76/79/84/86/87/92/95/99, serta mendekatkan pengecoh66/70/78/85/88/90/94/98. Memeriksa cakupan sumber, satuan rumah/orang, dan gambar; semua tujuh rujukan PNG sesuai bagan awal."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3: membaca ulang100 pasangan kunci–bahasan, delapan belas set revisi lengkap dengan opsi, serta memperbaiki bukti64 agar warga berpenghuni, alamat surat lama79, dan jumlah dua papan98. Membandingkan sumber naskah dengan CSV, menjalankan model terbatas, dan mencocokkan hashPNG. Bagian semantik tetap ditelaah manusia dan tidak dinyatakan dibuktikan model."
+    }
+  ],
+  "source_csv_exact_matches": 100,
+  "independent_models": {
+    "33": {
+      "result": [
+        4,
+        3
+      ],
+      "expected": [
+        4,
+        3
+      ],
+      "method": "Hitung objek RT menurut cabang area/RW, bukan nomor RT yang sama sebagai satu objek."
+    },
+    "49": {
+      "result": 3,
+      "expected": 3,
+      "method": "Pemetaan label satu-ke-satu mempertahankan tiga unit."
+    },
+    "55": {
+      "result": "Mekar",
+      "expected": "Mekar",
+      "method": "Temukan leluhur bersama pertama dari dua RT pada duaRW Mekar."
+    },
+    "61": {
+      "result": [
+        3,
+        4,
+        7
+      ],
+      "expected": [
+        3,
+        4,
+        7
+      ],
+      "method": "Simulasi penambahanRT, penggabungan duaRT, dan ganti labelRW yang tidak mengubah unit."
+    },
+    "62": {
+      "result": [
+        "P",
+        "Q"
+      ],
+      "expected": [
+        "P",
+        "Q"
+      ],
+      "method": "Penyaringan bagian alamat yang sudah diketahui menyisakan dua kecamatan; tidak memilih urutan pertama."
+    },
+    "65": {
+      "result": [
+        18,
+        15
+      ],
+      "expected": [
+        18,
+        15
+      ],
+      "method": "Pisahkan bangunan dan rumah berpenghuni; jumlah orang per rumah belum diberikan."
+    },
+    "67": {
+      "result": [
+        7,
+        "PQ"
+      ],
+      "expected": [
+        7,
+        "PQ"
+      ],
+      "method": "Rute utuh serta status terbuka dinilai bersama, bukan memilih waktu terpendek yang ditutup."
+    },
+    "68": {
+      "result": [
+        6,
+        4
+      ],
+      "expected": [
+        6,
+        4
+      ],
+      "method": "Gabungkan identitas rumah, hilangkan satu pencatatanC ganda, tambahF baru."
+    },
+    "69": {
+      "result": [
+        "A",
+        "B"
+      ],
+      "expected": [
+        "A",
+        "B"
+      ],
+      "method": "Tiga syarat: desa AND RW AND (salah satuRT)."
+    },
+    "72": {
+      "result": [
+        5,
+        3,
+        6
+      ],
+      "expected": [
+        5,
+        3,
+        6
+      ],
+      "method": "Sasaran berdasarkan cabang, dua tepat sasaran telah terkirim, satu salah tujuan tetap masuk jumlah pengiriman nyata."
+    },
+    "73": {
+      "result": [
+        "Q",
+        "R"
+      ],
+      "expected": [
+        "Q",
+        "R"
+      ],
+      "method": "Penutupan relasi satu desa dari dua jenis petunjuk wilayah; S eksplisit desa lain."
+    },
+    "74": {
+      "result": [
+        "D"
+      ],
+      "expected": [
+        "D"
+      ],
+      "method": "Terapkan dua syarat positif dan satu laranganRT."
+    },
+    "77": {
+      "result": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "expected": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "method": "Enumerasi empatRT dalam duaRW;A/B satuRT,C satuRW denganB,D bedaRW;C bisa satu atau bedaRT denganA."
+    },
+    "79": {
+      "result": [
+        "B"
+      ],
+      "expected": [
+        "B"
+      ],
+      "method": "Cocokkan pembetulanRW sertaRT yang tetap untuk memilih fasilitas dan jalan baru."
+    },
+    "80": {
+      "result": [
+        5,
+        13
+      ],
+      "expected": [
+        5,
+        13
+      ],
+      "method": "Bedakan jumlahRW dari jumlahRT pada dua struktur cabang yang berbeda."
+    },
+    "82": {
+      "result": [
+        2,
+        3,
+        5
+      ],
+      "expected": [
+        2,
+        3,
+        5
+      ],
+      "method": "Perubahan cakupan mencatat A di wadah baru tanpa menciptakan/menghilangkan rumah."
+    },
+    "83": {
+      "result": {
+        "minimum_total": 17,
+        "possible_orders": [
+          true,
+          false
+        ]
+      },
+      "expected": {
+        "minimum_total": 17,
+        "possible_orders": [
+          true,
+          false
+        ]
+      },
+      "method": "Hitung batas minimum dari tujuhRT dan tunjukkan dua data rumah sah dengan perbandingan Mekar/Damar berbeda; tidak mengubah minimum menjadi sensus."
+    },
+    "84": {
+      "result": [
+        [
+          "P",
+          "Q",
+          "S"
+        ]
+      ],
+      "expected": [
+        [
+          "P",
+          "Q",
+          "S"
+        ]
+      ],
+      "method": "Enumerasi24 penempatan tiga rumah ke empat lokasi; satuRW+bedaRT dan bedaDesa diterapkan bersamaan."
+    },
+    "87": {
+      "result": [
+        [
+          7,
+          18
+        ],
+        [
+          6,
+          18
+        ]
+      ],
+      "expected": [
+        [
+          7,
+          18
+        ],
+        [
+          6,
+          18
+        ]
+      ],
+      "method": "Hitung rumah serta orang menurut dua kelompok isi yang berbeda, tidak dari nilai labelRW."
+    },
+    "89": {
+      "result": [
+        15,
+        15
+      ],
+      "expected": [
+        15,
+        15
+      ],
+      "method": "Tiga bangunan tidak menjadi sasaran; mengganti kertas tidak mengubah rumah sasaran."
+    },
+    "91": {
+      "result": [
+        4,
+        [
+          "S",
+          "X",
+          "Z"
+        ]
+      ],
+      "expected": [
+        4,
+        [
+          "S",
+          "X",
+          "Z"
+        ]
+      ],
+      "method": "Dijkstra keadaan lokasi+cakupan duaRW; rute terdekat ke satu taman tidak dianggap mencakup keduanya."
+    },
+    "93": {
+      "result": [
+        3,
+        [
+          [
+            "Damar",
+            "03"
+          ]
+        ]
+      ],
+      "expected": [
+        3,
+        [
+          [
+            "Damar",
+            "03"
+          ]
+        ]
+      ],
+      "method": "Cakupan kelompokRW berbeda dari total empat pilihan; dua pilihan pada satuRW tidak mewakiliRW yang hilang."
+    },
+    "95": {
+      "result": [
+        "01",
+        "02"
+      ],
+      "expected": [
+        "01",
+        "02"
+      ],
+      "method": "Pemetaan kanan/kiri tubuh saat menghadap selatan ke barat/timur, lalu labelRW pada sisi batas."
+    },
+    "96": {
+      "result": [
+        [
+          false,
+          false
+        ]
+      ],
+      "expected": [
+        [
+          false,
+          false
+        ]
+      ],
+      "method": "Enumerasi RT→RW satu-ke-satu pada duaRW: kesamaanRT A/B dan bedaRW B/C memaksa A/C bedaRW serta bedaRT."
+    },
+    "97": {
+      "result": [
+        7,
+        9
+      ],
+      "expected": [
+        7,
+        9
+      ],
+      "method": "Dua urutan mengunjungi seluruh tujuan; jalur ke satu tujuan saja tidak memenuhi cakupan."
+    },
+    "99": {
+      "result": [
+        [
+          "P",
+          "Q"
+        ],
+        [
+          "Q",
+          "T"
+        ]
+      ],
+      "expected": [
+        [
+          "P",
+          "Q"
+        ],
+        [
+          "Q",
+          "T"
+        ]
+      ],
+      "method": "Enumerasi sepuluh pasangan dari lima lokasi, desa/kelurahan sama DAN RW berbeda."
+    },
+    "66": {
+      "result": [
+        [
+          5,
+          [
+            "B",
+            "E"
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          5,
+          [
+            "B",
+            "E"
+          ]
+        ]
+      ],
+      "method": "Enumerasi seluruh subset maksimum dua penahan; tiap tiga jalur sumber→C perlu tersentuh sebelum C."
+    },
+    "92": {
+      "result": [
+        "QR"
+      ],
+      "expected": [
+        "QR"
+      ],
+      "method": "Bandingkan sisi jalan publik sumber dengan sisi yang masih terlihat; pulihkan hanyaRQ, bukan jalan baruPQ atau dataH."
+    },
+    "98": {
+      "result": [
+        false,
+        true,
+        false
+      ],
+      "expected": [
+        false,
+        true,
+        false
+      ],
+      "method": "Perbarui indukRW untuk seluruhRT02; bandingkan relasi A/B dan B/C pada keadaan baru yang sama, dengan labelRT tetap."
+    }
+  },
+  "model_checked_questions": 29,
+  "image_checks": {
+    "07-bagan-wilayah.png": {
+      "sha256": "e605256a53c1497bd026c9bda333315d91a2efeb8faa16020e617af174c29c2b",
+      "used_in_questions": [
+        4,
+        33,
+        55,
+        61,
+        72,
+        83,
+        93
+      ],
+      "visual_review": "Dibuka utuh; Mekar2RW/4RT, Damar2RW/3RT, tujuhRT unik menurut konteks; arah/jarak tidak diklaim oleh susunan gambar."
+    },
+    "07-perbaikan-peta-publik.png": {
+      "sha256": "d957ca401ab7b632ed0c87f85fd6475396e4099185483c366ff3d6f0d9af4b30",
+      "used_in_questions": [
+        92
+      ],
+      "visual_review": "Dibuka utuh: sumberP–R–Q, catatanH terpisah; penutup menutupiH dan sebagianRQ, PR sertaP/R/Q tetap ditampilkan."
+    }
+  },
+  "cross_review_followup": [
+    {
+      "questions": [
+        66,
+        83,
+        91,
+        92,
+        98
+      ],
+      "note": "Lima penggantian substantif sesuai Arts; opsi/bahasan ekspor dibaca ulang, empat model baru/satu diganti, gambar kedua dilihat. Bagan pertama tidak diubah."
+    }
+  ]
+}

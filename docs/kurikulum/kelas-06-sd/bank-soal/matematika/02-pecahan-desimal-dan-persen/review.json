@@ -1,0 +1,30 @@
+{
+  "status": "siap_impor",
+  "date": "2026-11-23",
+  "sha256_csv": "5225b1c920c9f50ad95ff133fd681c56049282ec9c8886899dec335783a665dc",
+  "sha256_images": {
+    "001-1.png": "060023e09d0d0b251b1800d251f0e64292cfc003998d941d5eef8fe91ea10bf5",
+    "046-1.png": "91b7334e1b9659971946382255b54561906be2eada4ca6be11169dee63d588ee",
+    "tangki-pecahan.png": "dbea183fd9a1ceae014c1769a3609bd1a854f2d5737e8a2293ca6102bac339f9"
+  },
+  "rows": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "coverage_notes": [
+    "Pecahan, desimal, persen, bagian dari keseluruhan dan perubahan dengan dasar yang jelas.",
+    "40 baru dan 60 dasar dengan ID bersama, tidak mengubah isi sumber.",
+    "40 sulit baru dalam delapan kasus; kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Mengikuti rancangan satu tahun kelas6 aplikasi. Soal pilihan ganda tidak menggantikan praktik, karya, diskusi atau penilaian proses."
+  ],
+  "new_items": 40,
+  "shared_items": 60,
+  "semantic_review_completed": true,
+  "subject_alignment_verified": true,
+  "natural_language_review_completed": true,
+  "review_record": "KURASI.json",
+  "import_status": "published",
+  "readback_exact_matches": 100
+}

@@ -1,0 +1,856 @@
+{
+  "status": "passed",
+  "checks": 94,
+  "records": [
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 31,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 31,
+      "answer": "4",
+      "method": "Index target in explicit input"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 32,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 32,
+      "answer": "9",
+      "method": "Exhaust all nine absent-target records"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 33,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 33,
+      "answer": "2",
+      "method": "Explicit selection at strict boundary"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 35,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 35,
+      "answer": "S–A–T dengan biaya 7",
+      "method": "Compare both complete available paths"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 36,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 36,
+      "answer": "3 perbandingan",
+      "method": "Count difference"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 37,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 37,
+      "answer": "3",
+      "method": "Search feasible capacity bound"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 38,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 38,
+      "answer": "3 perangkat",
+      "method": "Distinct identifiers"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 39,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 39,
+      "answer": "Tidak memenuhi karena syarat kehadiran gagal",
+      "method": "Evaluate both conjunctive conditions"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 40,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 40,
+      "answer": "20 detik",
+      "method": "Sum per-file model cost"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 44,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 44,
+      "answer": "B dan C",
+      "method": "Enumerate all package pairs"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 46,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 46,
+      "answer": "A1",
+      "method": "Lexicographic tie-break after primary maximum"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 47,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 47,
+      "answer": "7 menit",
+      "method": "Evaluate dependency completion times"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 49,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 49,
+      "answer": "5.000 rupiah",
+      "method": "Fixed plus variable cost"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 50,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 50,
+      "answer": "A saja",
+      "method": "Strict completion deadline in minutes"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 55,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 55,
+      "answer": "12",
+      "method": "Enumerate cross-list comparisons"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 57,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 57,
+      "answer": "Paling banyak dua orang boleh masuk sebelum ada yang keluar",
+      "method": "Remaining capacity"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 58,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 58,
+      "answer": "2",
+      "method": "Position of sentinel excluding sentinel"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 61,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 62,
+      "answer": "S–B–A–T, biaya 6",
+      "method": "Enumerate all simple paths with positive edges"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 63,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 64,
+      "answer": "7",
+      "method": "Enumerate paths after closure AB"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 64,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 65,
+      "answer": "S–B–T, biaya 10",
+      "method": "Exclude inaccessible edge before optimizing"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 65,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 67,
+      "answer": "2; A+D+E dan B+C+F",
+      "method": "Enumerate all two-bin assignments plus lower bound"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 66,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 68,
+      "answer": "A, C",
+      "method": "Execute stated local packing rule"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 67,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 69,
+      "answer": "3",
+      "method": "Continue local rule to exhaustion"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 69,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 72,
+      "answer": "P dan Q sama-sama 36",
+      "method": "Count preparation once"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 70,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 73,
+      "answer": "4",
+      "method": "Enumerate first integer beyond break-even"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 71,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 74,
+      "answer": "128",
+      "method": "Repeated preparation on changed data"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 73,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 77,
+      "answer": "9 menit",
+      "method": "Evaluate dependency completion; independent from chosen options"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 74,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 78,
+      "answer": "Tetap 9 menit karena A–B masih selesai pada menit 7",
+      "method": "Evaluate dependency completion; independent from chosen options"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 75,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 79,
+      "answer": "7 menit",
+      "method": "Evaluate dependency completion; independent from chosen options"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 76,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 80,
+      "answer": "14 menit",
+      "method": "Single worker total with valid topological order"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 77,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 82,
+      "answer": "4",
+      "method": "Project identifiers then count distinct"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 78,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 83,
+      "answer": "Satu siswa dapat meminjam buku berbeda dan masih dihitung lebih dari sekali",
+      "method": "Compare pair deduplication against entity deduplication"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 81,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 87,
+      "answer": "2",
+      "method": "Enumerate all feasible interval subsets"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 82,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 88,
+      "answer": "A dan C",
+      "method": "Check all provided interval pairs"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 83,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 89,
+      "answer": "A dan D",
+      "method": "Enumerate interval pairs with required setup gap"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 85,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 92,
+      "answer": "−7, −3, −5",
+      "method": "Execute faulty initialization and compare true maximum"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 89,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 97,
+      "answer": "B dan C, biaya 9 dan manfaat 15",
+      "method": "Exhaust all eight purchase subsets"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 90,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 98,
+      "answer": "Memilih A lalu tidak dapat menambah B atau C, sehingga manfaatnya hanya 9",
+      "method": "Check remaining budget after locally maximal benefit"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 91,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 99,
+      "answer": "A dan C, manfaat 16",
+      "method": "Exhaust subsets after budget change"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 92,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 100,
+      "answer": "Memeriksa seluruh delapan himpunan pilihan, menolak yang melampaui anggaran, lalu membandingkan manfaat",
+      "method": "Enumerate full three-item powerset"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 93,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 102,
+      "answer": "P dan R",
+      "method": "Exhaust all pairs of coverage sets"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 94,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 103,
+      "answer": "Tidak ada paket tunggal yang mencakup seluruh lima rak",
+      "method": "Check one-set lower bound"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 95,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 104,
+      "answer": "3, yaitu P, Q, S",
+      "method": "Check all remaining pairs and full triple"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 96,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 105,
+      "answer": "R, karena menambah rak 4 dan 5",
+      "method": "Compare marginal uncovered sets"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 97,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 107,
+      "answer": "P, yaitu 16 dibanding Q 32",
+      "method": "Evaluate exact cost model n4"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 98,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 108,
+      "answer": "Q 50, lebih kecil daripada P 100",
+      "method": "Evaluate exact cost model n10"
+    },
+    {
+      "subject": "informatika",
+      "material": 1,
+      "number": 99,
+      "source_sha256": "2dd29448f57c746448ca6620b117934d43e8f7506e6648d02f6fda6ca7f17b97",
+      "source_line": 109,
+      "answer": "Belum, karena Q 38 dan P 36",
+      "method": "Evaluate exact cost model n6"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 8,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 9,
+      "answer": "Benar",
+      "method": "Evaluate parity condition"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 19,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 20,
+      "answer": "Habis",
+      "method": "Strict positive stock condition"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 20,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 21,
+      "answer": "11",
+      "method": "Simple parameter evaluation"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 31,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 32,
+      "answer": "11",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 32,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 33,
+      "answer": "0",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 33,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 34,
+      "answer": "8000",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 35,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 36,
+      "answer": "6",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 36,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 37,
+      "answer": "2",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 37,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 38,
+      "answer": "150 sentimeter",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 40,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 41,
+      "answer": "8500",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 46,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 47,
+      "answer": "5",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 48,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 49,
+      "answer": "7",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 49,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 50,
+      "answer": "7",
+      "method": "Independent evaluation of specified small trace"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 43,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 44,
+      "answer": "K3",
+      "method": "Read first rather than sorted minimum"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 47,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 48,
+      "answer": "69 dan 70",
+      "method": "Evaluate both sides of inclusive boundary"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 54,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 55,
+      "answer": "Gagal",
+      "method": "Guard zero denominator before arithmetic"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 56,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 57,
+      "answer": "5, 3",
+      "method": "Explicit filter preserving input order"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 57,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 58,
+      "answer": "5 dan 5",
+      "method": "Independent calls without state"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 58,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 59,
+      "answer": "17 dan 18",
+      "method": "Upper validity bound"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 61,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 63,
+      "answer": "10",
+      "method": "Execute composed reference functions"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 62,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 64,
+      "answer": "Selalu 2 lebih kecil",
+      "method": "Bounded 201-point trace plus algebra in explanation; not claimed exhaustive universal proof"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 63,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 65,
+      "answer": "7",
+      "method": "Enumerate integer candidates and substitute"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 64,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 66,
+      "answer": "Kembalikan 2×x+4",
+      "method": "Bounded equivalence trace backed by distributive identity in explanation"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 65,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 68,
+      "answer": "[7,9,7]",
+      "method": "Reference filter preserving duplicates"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 66,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 69,
+      "answer": "[9]",
+      "method": "Execute nested filters"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 67,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 70,
+      "answer": "Satu penyaringan dengan batas terbesar dari a dan b",
+      "method": "Check 121 boundary combinations on supplied data; explanation states conjunction identity"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 69,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 73,
+      "answer": "1",
+      "method": "Execute deliberately faulty resetting counter"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 70,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 74,
+      "answer": "Letakkan n=0 sekali sebelum pengulangan",
+      "method": "Reference count differs from resetting version"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 71,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 75,
+      "answer": "[3,5,8]",
+      "method": "Verify accidental passing input"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 73,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 78,
+      "answer": "19",
+      "method": "Piecewise reference fee"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 74,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 79,
+      "answer": "0, 1, 2, 3, 5, 6",
+      "method": "Evaluate all six boundary inputs"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 75,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 80,
+      "answer": "Mendeteksi status tidak didukung dari berat enam sebelum melakukan penjumlahan biaya",
+      "method": "Unsupported-input status is not numeric fee"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 77,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 83,
+      "answer": "8",
+      "method": "Sum positive contributions only"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 78,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 84,
+      "answer": "Ya, karena setiap nilai positif berkontribusi sekali tanpa bergantung posisi bagian",
+      "method": "Exhaust all splits of 625 bounded lists; explanation provides additive argument"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 79,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 85,
+      "answer": "6 dan 5",
+      "method": "Execute state-dependent bounded accumulator"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 85,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 93,
+      "answer": "Jika n=0, kembalikan 0; selain itu kembalikan 100×n+50",
+      "method": "Trace empty and positive order fee"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 86,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 94,
+      "answer": "0 dan 2",
+      "method": "Test discriminating pair against faulty per-item fee"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 87,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 95,
+      "answer": "50",
+      "method": "Compare new module against stale copy"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 89,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 98,
+      "answer": "12",
+      "method": "Execute ignored return then assigned return"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 90,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 99,
+      "answer": "Ganti panggilan pertama menjadi saldo=tambah(saldo,3)",
+      "method": "Execute corrected assignment preserving both additions"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 93,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 103,
+      "answer": "1 dan 0",
+      "method": "First-match index with noncollision sentinel"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 94,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 104,
+      "answer": "3, sehingga melanggar janji kecocokan pertama",
+      "method": "Last-match faulty implementation"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 96,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 106,
+      "answer": "0",
+      "method": "Empty valid input branch"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 97,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 108,
+      "answer": "[2,1,3]",
+      "method": "Stable first-occurrence deduplication reference"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "number": 98,
+      "source_sha256": "fa8b3c4c9c98793fa1d2872ad8cc83dc7f62900364eb9f9b8647b161072ea6a4",
+      "source_line": 109,
+      "answer": "A=[3,1], B=[]",
+      "method": "Discriminate stable output from sorted set"
+    },
+    {
+      "subject": "pjok",
+      "material": 1,
+      "number": 50,
+      "source_sha256": "6dda3dc4024512bffa0ed05ef6f322fe10f8b6ec1c7d746b457b2703e30445d0",
+      "source_line": 51,
+      "answer": "X, yaitu 25 persen",
+      "method": "Compare turnover rates with explicit denominators"
+    },
+    {
+      "subject": "pjok",
+      "material": 1,
+      "number": 73,
+      "source_sha256": "6dda3dc4024512bffa0ed05ef6f322fe10f8b6ec1c7d746b457b2703e30445d0",
+      "source_line": 78,
+      "answer": "Proporsi peluang Y lebih tinggi pada uji ini, tetapi pengaruh pola belum terpisah dari perbedaan lawan dan pemain",
+      "method": "Check observed proportions; causal limits reviewed editorially"
+    }
+  ],
+  "limits": [
+    "Selected numeric/trace checks only; do not prove semantic correctness of all 300 questions.",
+    "Bounded enumeration is identified separately from universal algebraic reasoning."
+  ]
+}

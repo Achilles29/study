@@ -36,6 +36,7 @@
     }
   }
   function selected(card) {
+    const essay=card.querySelector('[data-essay-answer]');if(essay)return essay.value.trim()!=='';
     const radio = card.querySelector('input[type=radio]:checked');
     return radio ? radio.value !== '' : links[cards.indexOf(card)].classList.contains('is-answered');
   }
@@ -138,7 +139,7 @@
     });
   }
   function lockAnswers(lock) {
-    cards.forEach(card => card.querySelectorAll('input').forEach(el => { el.disabled = lock; }));
+    cards.forEach(card => card.querySelectorAll('input,textarea').forEach(el => { el.disabled = lock; }));
   }
   function updateFocus() {
     const total = focusCount + Object.keys(pending).length;
@@ -158,7 +159,7 @@
     form.querySelectorAll('input[type=hidden]').forEach(el => { if (el.name) data.set(el.name, el.value); });
     const answers = {};
     cards.forEach(card => {
-      const answer = card.querySelector('input[type=radio]:checked');
+      const answer = card.querySelector('[data-essay-answer],input[type=radio]:checked');
       if (answer) answers[answer.name.match(/^answers\[([0-9]+)\]$/)[1]] = answer.value;
     });
     // A single field avoids PHP max_input_vars truncation on large exams.
@@ -212,7 +213,7 @@
       const data = await response.json();
       syncCsrf(data);
       if (response.status === 409 || data.conflict) {
-        if (data.status !== 'graded') { stopConflict(); return; }
+        if (!['graded','submitted'].includes(data.status)) { stopConflict(); return; }
       }
       if (!response.ok || !data.ok) {
         if ([400, 403, 404].includes(response.status)) {
@@ -232,7 +233,7 @@
       remember();
       savedVersion = sentVersion;
       updateFocus();
-      if (data.status === 'graded') {
+      if (['graded','submitted'].includes(data.status)) {
         finished = true;
         lockAnswers(true);
         status.textContent = 'Latihan selesai. Membuka hasil…';
@@ -254,8 +255,8 @@
     clearTimeout(changeTimer);
     changeTimer = setTimeout(pump, 250);
   }
-  form.addEventListener('change', event => {
-    if (!event.target.matches('input[type=radio]') || finished || fatal) return;
+  form.addEventListener('input', event => {
+    if (!event.target.matches('input[type=radio],[data-essay-answer]') || finished || fatal) return;
     version++;
     status.textContent = 'Pilihan berubah, menunggu disimpan…';
     const index = cards.indexOf(event.target.closest('.practice-question'));
@@ -263,7 +264,7 @@
     refresh();
     scheduleSave();
     clearTimeout(scrollTimer);
-    if (!single && event.target.value && index < cards.length - 1) {
+    if (!event.target.matches('[data-essay-answer]') && !single && event.target.value && index < cards.length - 1) {
       scrollTimer = setTimeout(() => go(index + 1), reduced ? 0 : 450);
     }
   });

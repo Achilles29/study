@@ -1,0 +1,17 @@
+# Riset — Eksplorasi gerak alam, kelas 3 SD
+
+1. **Posisi kurikulum.** Topik kedua semester 1 pada [rancangan Seni Tari kelas 3](../../../seni-tari.md). Urutan topik adalah rancangan Project Pintar untuk CP Fase B, bukan judul bab nasional yang diwajibkan sama untuk seluruh sekolah.
+
+2. **Sumber utama yang dibaca.** [Panduan Mata Pelajaran Seni Tari, Pusat Kurikulum dan Pembelajaran, 2025](https://repositori.kemendikdasmen.go.id/33632/1/21.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Tari_12_09_2025_Revisi%203.pdf). CP Fase B pada halaman cetak 13 memuat pengamatan, eksplorasi unsur utama, pengembangan gerak, kerja sama, dan refleksi. Halaman cetak 27–28 membahas unsur utama, level, perubahan arah, konteks alam, pengamatan serta pengembangan dengan variasi tempo/ritme. Halaman cetak 121–122 menjelaskan rangsang alam dan binatang: ciri yang diamati dapat diolah menjadi pilihan gerak sesuai tema. Bagian 121–122 merupakan penjelasan umum lintas contoh fase dalam panduan; tidak diperlakukan sebagai bab wajib kelas 3.
+
+3. **Rujukan pendukung Fase B.** [Panduan Guru Seni Tari untuk SD/MI Kelas IV, edisi revisi 2023](https://repositori.kemendikdasmen.go.id/35931/1/Seni_Tari_BG_KLS_IV_Rev.pdf), Trianti Nugraheni dan Dyan Indah Purnama Sari. Bagian eksplorasi fabel, halaman cetak 181–191, dipakai untuk memeriksa pendekatan mengamati ciri, mencoba, memilih, dan mengembangkan. Ini buku kelas IV dalam fase yang sama; bukan klaim bahwa naskah kelas III resmi telah dibaca atau harus memakai urutan persis buku tersebut.
+
+4. **Keputusan penulisan.** Satu sumber dapat menghasilkan berbagai pengolahan tubuh. Jawaban tunggal ditentukan oleh tujuan, data, serta batas rancangan yang disebutkan. Tidak ada kewajiban semua pohon, hewan, air, atau angin digambarkan dengan satu gerak baku. Gerak metaforis, animasi, dan pemadatan waktu dipisahkan dari laporan ilmiah kejadian alam.
+
+5. **Cakupan satu materi.** Pengamatan visual/bunyi, pemilihan ciri sumber, hubungan sumber dan tubuh, percobaan serta penyesuaian ruang/waktu, penyusunan hasil eksplorasi, sumber gagasan dan riwayat perubahan, serta batas kesimpulan dari rekaman. Materi sulit menggunakan skenario pengayaan yang memerlukan penggabungan petunjuk, pemeriksaan beberapa syarat, penelusuran perubahan, atau perhitungan rancangan. Soal bukan pengganti asesmen praktik tari.
+
+6. **Batas fakta dan model.** Pengamatan hewan/tumbuhan dibatasi pada cuplikan yang disebut; tidak menyatakan seluruh jenis selalu bergerak sama. Angka petak, waktu, pasangan, serta aturan peralihan adalah model perencanaan karya. Tidak ada ukuran rentangan tubuh yang diwajibkan atau klaim gerak anak otomatis aman hanya dari gambar petak. Pembalikan urutan bagian berbeda dari membalik arah gerak di dalam bagian. Tempo, durasi, tenaga, keras bunyi, ukuran pada layar, dan ukuran sumber dibedakan.
+
+7. **Gambar.** Tiga diagram vektor asli dibuat khusus lalu dirender menjadi PNG: posisi ranting pada acuan tetap (61), sketsa ranting yang diputar atau diubah (77), dan garis waktu empat tetes (79). Ketiganya telah dibuka dan diperiksa terhadap angka pada soal. Tidak ada gambar sumber luar atau gambar yang harus ditebak tanpa aset.
+
+8. **Tanggal pemeriksaan.** 10 November 2026. Tidak ada kutipan panjang dari buku/panduan; soal dan ilustrasi disusun baru. Model komputer hanya memeriksa bagian skenario yang dinyatakan secara eksplisit, bukan mengukur kesulitan melalui uji peserta didik.

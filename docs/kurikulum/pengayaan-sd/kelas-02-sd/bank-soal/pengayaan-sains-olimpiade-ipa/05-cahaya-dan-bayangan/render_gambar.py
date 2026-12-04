@@ -1,0 +1,10 @@
+from pathlib import Path
+import subprocess
+p=Path(__file__).resolve().parent;g=p/'gambar'
+s=['<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="820" viewBox="0 0 1120 820"><rect width="1120" height="820" fill="#f3f7fc"/><style>text{font-family:Arial,sans-serif;fill:#18334e}.h{font-size:29px;font-weight:bold}.t{font-size:23px}.s{font-size:20px}</style><text x="50" y="55" class="h">Satu lampu kecil, satu penghalang, satu layar</text><text x="50" y="91" class="s">Dua percobaan terpisah; ukuran penghalang dan tempat lampu/layar tetap.</text>']
+for cy,label,ox,half,shade in [(270,'P',380,120,'#745dc7'),(590,'Q',660,60,'#087f8c')]:
+ lamp=100;screen=920;oh=half*(ox-lamp)/(screen-lamp)
+ s.append(f'<rect x="45" y="{cy-145}" width="1020" height="280" rx="18" fill="white"/><text x="65" y="{cy-111}" class="t">Uji {label}</text><polygon points="100,{cy} 920,{cy-half} 920,{cy+half}" fill="#fff4bf"/><polygon points="{ox},{cy-oh} 920,{cy-half} 920,{cy+half} {ox},{cy+oh}" fill="{shade}" opacity=".18"/><path d="M100 {cy}L920 {cy-half} M100 {cy}L920 {cy+half}" stroke="#d89d12" stroke-width="3" fill="none"/><circle cx="100" cy="{cy}" r="16" fill="#ffd44c" stroke="#bb7b00" stroke-width="3"/><path d="M{ox} {cy-oh}V{cy+oh}" stroke="{shade}" stroke-width="12"/><path d="M920 {cy-half}V{cy+half}" stroke="#263249" stroke-width="15"/><path d="M920 {cy-160}V{cy+160}" stroke="#7598b3" stroke-width="3"/><text x="65" y="{cy+80}" class="s">lampu</text><text x="{ox-73}" y="{cy+85}" class="s">penghalang</text><text x="952" y="{cy+8}" class="s">layar</text>')
+s.append('<text x="50" y="785" class="s">Skema tampak atas. Garis kuning menunjukkan batas arah cahaya; garis gelap ialah bayangan.</text></svg>')
+(g/'jarak-bayangan.svg').write_text(''.join(s));(g/'jarak-bayangan.html').write_text('<html><body style="margin:0">'+''.join(s)+'</body></html>')
+subprocess.run(['/opt/google/chrome/chrome','--headless','--no-sandbox','--disable-gpu','--hide-scrollbars','--force-device-scale-factor=1','--window-size=1120,820','--screenshot='+str(g/'jarak-bayangan.png'),(g/'jarak-bayangan.html').as_uri()],check=True,capture_output=True)

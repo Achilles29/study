@@ -1,0 +1,319 @@
+{
+  "title": "Hak, kewajiban, serta tanggung jawab",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "C": 25,
+    "B": 25,
+    "A": 25,
+    "D": 25
+  },
+  "maximum_prompt_similarity": 0.6749,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "0432f4d645189d8b58e1ec11c0a8718274a2b67002f52406699d028a15e7917e",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: membaca 100 stimulus, kunci, dan bahasan, seluruh 40 set opsi sulit, serta 60 set opsi mudah/sedang. Menemukan dan memperbaiki butir 14 yang berpotensi memiliki lebih dari satu jawaban serta butir 19 yang belum menyebut pemilik barang secara eksplisit. Menandai soal sulit yang terlalu langsung atau berulang."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: menulis ulang substansial lebih dari 20 butir sulit dan sejumlah pengecoh mudah/sedang, kemudian membaca ulang seluruh 40 set opsi sulit dari CSV. Mengganti butir 69 yang menyerupai materi 1 dan butir 79 yang terlalu dekat dengan jadwal berurutan menjadi pemakaian meja berselang; memperbaiki salah ketik dan menyelaraskan bahasan."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: membaca ulang 100 pasangan kunci dan bahasan, memeriksa khusus versi akhir 14/19/68/79/84/95, mencocokkan 100 baris sumber dengan CSV, menjalankan 22 model terpisah, serta membuka dan memeriksa PNG. Model angka/logika beserta batasnya dicatat pada audit; solver tidak diklaim memeriksa seluruh semantik 40 soal sulit."
+    }
+  ],
+  "source_csv_exact_matches": 100,
+  "independent_models": {
+    "62": {
+      "result": 5,
+      "expected": 5,
+      "method": "A needs one print, C audio; enumerate print B yes/no and audio capacities two per session; print2/audio3"
+    },
+    "63": {
+      "result": [
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          1
+        ]
+      ],
+      "method": "Pilih dua penerima cetakanbesar dari6; dua anak bergantung pada jenisitu"
+    },
+    "66": {
+      "result": [
+        0
+      ],
+      "expected": [
+        0
+      ],
+      "method": "Evaluasi3anak×2peran sekali, satuanak tidakdua peranpadasoreyangsama"
+    },
+    "68": {
+      "result": [
+        12,
+        1
+      ],
+      "expected": [
+        12,
+        1
+      ],
+      "method": "Kas pembelian, pengembalian barang, uang yang telah disetor dan spidolyangdipertahankan"
+    },
+    "71": {
+      "result": 3,
+      "expected": 3,
+      "method": "Kapasitas satu pensil dua sesi2menit dalam4menit"
+    },
+    "73": {
+      "result": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false
+      ],
+      "method": "Catatanjumlahkembali5benar, klaim5siappakaikeliru ketikasiap4retak1"
+    },
+    "75": {
+      "result": 4,
+      "expected": 4,
+      "method": "Dua pertanyaan biner independen memisahkan4keadaan; satupertanyaan maksimal2jawaban"
+    },
+    "76": {
+      "result": [
+        8,
+        10,
+        18
+      ],
+      "expected": [
+        8,
+        10,
+        18
+      ],
+      "method": "A8menit, pemeriksaan2, B8; total18≤20"
+    },
+    "78": {
+      "result": [
+        "A",
+        "C"
+      ],
+      "expected": [
+        "A",
+        "C"
+      ],
+      "method": "Pembaruan C diperiksa, B berubahsesudahpemeriksaan, A tetap"
+    },
+    "79": {
+      "result": 25,
+      "expected": 25,
+      "method": "Enumerasi tiga pekerjaan meja, jeda10menit setelah gambar, Miko15utuh; semua mulai≥0"
+    },
+    "82": {
+      "result": [
+        "A",
+        "C"
+      ],
+      "expected": [
+        "A",
+        "C"
+      ],
+      "method": "Waktucukup dan bahan dapatdipakai diperiksabersama"
+    },
+    "83": {
+      "result": [
+        "A",
+        "B"
+      ],
+      "expected": [
+        "A",
+        "B"
+      ],
+      "method": "Duatambahanmenutupkekuranganberbeda; Ctidakperlutambahan"
+    },
+    "84": {
+      "result": 2,
+      "expected": 2,
+      "method": "BandingkanstatusK–Nfaktualdengancatatan, satubahanperbaris"
+    },
+    "86": {
+      "result": [
+        "D"
+      ],
+      "expected": [
+        "D"
+      ],
+      "method": "Dedup6baris, keluarkan1absen, kurangi3penerima"
+    },
+    "87": {
+      "result": [
+        0
+      ],
+      "expected": [
+        0
+      ],
+      "method": "SesiLani5+5, Bima8utuh, ketersediaan0–10/12–20, Bimahadir5"
+    },
+    "89": {
+      "result": 2,
+      "expected": 2,
+      "method": "Sumber foto/saksiterhadapbagian1didedup, bagian2dari pemeriksaantambahan"
+    },
+    "90": {
+      "result": 11,
+      "expected": 11,
+      "method": "Enumerasi4menitutuh tanpaoverlapcontoh0–10, mulai≥−2, selesai≤15"
+    },
+    "93": {
+      "result": [
+        [
+          "arrange",
+          "inspect",
+          "report"
+        ]
+      ],
+      "expected": [
+        [
+          "arrange",
+          "inspect",
+          "report"
+        ]
+      ],
+      "method": "Enumerate three distinct responsibilities within stated willingness; locking Arga to inspect gives zero complete assignments"
+    },
+    "95": {
+      "result": [
+        5,
+        8
+      ],
+      "expected": [
+        5,
+        8
+      ],
+      "method": "Enumerasi semuapasangkelompok5dan3dalam8"
+    },
+    "96": {
+      "result": {
+        "minimum_stages": 4,
+        "valid_sequences": [
+          [
+            "T1",
+            "A",
+            "B",
+            "T2"
+          ],
+          [
+            "T1",
+            "B",
+            "A",
+            "T2"
+          ]
+        ]
+      },
+      "expected": {
+        "minimum_stages": 4,
+        "valid_sequences": [
+          [
+            "T1",
+            "A",
+            "B",
+            "T2"
+          ],
+          [
+            "T1",
+            "B",
+            "A",
+            "T2"
+          ]
+        ]
+      },
+      "method": "Enumerate four active jobs; T2 at least three stage positions after T1. Only T1,A,B,T2 or T1,B,A,T2 achieve four."
+    },
+    "99": {
+      "result": [
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "expected": [
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "method": "Rani hadir−5, pasanganharusmencakupbacaanBdanbantuantugas, rentangtidaktumpangtindih"
+    },
+    "100": {
+      "result": [
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "expected": [
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "method": "Mulai status Nala(kesempatanYa,tugasBelum) dan Beni(kesempatanBelum,tugasYa). Terapkan Nala merapikan dan Beni memperoleh rencana kesempatan. Rencana tidak mengubah status kesempatan yang sudah diterima."
+    },
+    "77": {
+      "result": [
+        0
+      ],
+      "expected": [
+        0
+      ],
+      "method": "Match bookP AND actorRaka AND returntime≤09.30 on four candidate records"
+    }
+  },
+  "model_checked_questions": 23,
+  "media": {
+    "png_count": 1,
+    "source_svg_count": 1,
+    "questions": [
+      6,
+      7,
+      35,
+      60,
+      61,
+      77
+    ],
+    "sha256_images": {
+      "03-giliran-buku.png": "eabce962df9bf388ad608bed5dddabf9e1add1afd9689d4a03d8dd937ec18404"
+    },
+    "visual_review": "PNG 900 × 670 dibuka dan diperiksa: panah A → B → C → D, teks utuh, bagian A/D menunjukkan kesempatan, B/C menunjukkan tanggung jawab."
+  },
+  "cross_audit_revisions": {
+    "62": "Minimum biaya akses dengan cetakan individual dan sesi suara berkapasitas dua",
+    "77": "Bukti pengembalian harus cocok identitasbuku,pelaku,dan waktu; bukan ulang soal60",
+    "92": "Konteks keluarga memakai kategori alatbersama, bukan alatkelas",
+    "93": "Peninjauan keputusan awal agar pembagian tanggungjawab dapat dilengkapi; bukan versi lama/salinan",
+    "96": "Dua tahap jeda wajib di antara T1/T2 diisi perbaikan A/B untuk minimum4tahap"
+  }
+}

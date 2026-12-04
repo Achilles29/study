@@ -1,6 +1,6 @@
 # Bahasa Inggris — Kelas 6 SD
 
-1. **Status:** Wajib
+1. **Status:** Pilihan sesuai kesiapan satuan pendidikan sampai tahun ajaran 2026/2027; wajib mulai tahun ajaran 2027/2028.
 2. **Acuan:** CP Fase C; rancangan satu tahun ajaran.
 3. **Rentang:** dua semester; acuan struktur 32 minggu pembelajaran per tahun.
 4. **Alokasi:** 64 JP intrakurikuler per tahun; JP adalah alokasi kelompok mapel/pilihan terkait.
@@ -30,3 +30,5 @@
 
 1. [Struktur kurikulum, Permendikdasmen 13/2025](https://kurikulum.kemendikdasmen.go.id/file/1752637369_manage_file.pdf).
 2. [Capaian Pembelajaran, Keputusan BSKAP 046/H/KR/2025 Lampiran II](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf).
+
+3. [Penjelasan transisi Bahasa Inggris SD, Rumah Pendidikan Kemendikdasmen](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/55607998287001-Apa-itu-Program-Program-Pengembangan-Kompetensi-Guru-Sekolah-Dasar-Mengajar-Bahasa-Inggris-PKGSD-MBI), diakses 23 November 2026.

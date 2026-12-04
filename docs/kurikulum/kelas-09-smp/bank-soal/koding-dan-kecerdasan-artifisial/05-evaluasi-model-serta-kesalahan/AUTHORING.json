@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nBanyak TP ialah ...",
+    "answer": "18",
+    "wrong": [
+      "2",
+      "6",
+      "74"
+    ],
+    "explanation": "Delapan belas contoh positif ditandai positif dengan benar, sesuai definisi TP.",
+    "source_line": 2,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nBanyak FN ialah ...",
+    "answer": "2",
+    "wrong": [
+      "18",
+      "6",
+      "74"
+    ],
+    "explanation": "Dua contoh sebenarnya positif tetapi terlewat, sehingga masuk FN, bukan FP.",
+    "source_line": 3,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nBanyak FP ialah ...",
+    "answer": "6",
+    "wrong": [
+      "2",
+      "18",
+      "80"
+    ],
+    "explanation": "Enam contoh negatif keliru ditandai positif, sesuai definisi FP.",
+    "source_line": 4,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nBanyak TN ialah ...",
+    "answer": "74",
+    "wrong": [
+      "80",
+      "18",
+      "6"
+    ],
+    "explanation": "Tujuh puluh empat merupakan contoh negatif yang diputuskan negatif dengan benar, bukan seluruh negatif yang berjumlah delapan puluh.",
+    "source_line": 5,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nAkurasi model pada uji ini ialah ...",
+    "answer": "92 persen",
+    "wrong": [
+      "90 persen",
+      "75 persen",
+      "80 persen"
+    ],
+    "explanation": "Hasil benar 18+74=92 dari seratus contoh menghasilkan sembilan puluh dua persen.",
+    "source_line": 6,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nRecall kategori positif ialah ...",
+    "answer": "90 persen",
+    "wrong": [
+      "92 persen",
+      "75 persen",
+      "18 persen"
+    ],
+    "explanation": "Delapan belas positif ditemukan dari dua puluh positif acuan, sehingga 18/20=90 persen.",
+    "source_line": 7,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nPresisi kategori positif ialah ...",
+    "answer": "75 persen",
+    "wrong": [
+      "90 persen",
+      "92 persen",
+      "60 persen"
+    ],
+    "explanation": "Dari semua tanda positif ada 18 benar dan 6 keliru, sehingga 18/24=75 persen. Penyebutnya bukan semua positif acuan.",
+    "source_line": 8,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nUntuk latihan ini F1=2TP/(2TP+FP+FN). Nilainya ialah ...",
+    "answer": "9/11, sekitar 81,8 persen",
+    "wrong": [
+      "82,5 persen tepat",
+      "90 persen tepat",
+      "18/100, yaitu 18 persen"
+    ],
+    "explanation": "Pembilang 36 dan penyebut 36+6+2=44, jadi 36/44=9/11. Ini bukan rata-rata aritmetika presisi dan recall.",
+    "source_line": 9,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nPengamat menghitung recall sebagai 18/24. Kesalahannya ialah ...",
+    "answer": "Memakai banyak prediksi positif sebagai penyebut, sehingga yang dihitung presisi",
+    "wrong": [
+      "Menjumlahkan semua hasil benar",
+      "Menggunakan seluruh contoh sebagai penyebut akurasi",
+      "Menghitung negatif benar sebagai positif"
+    ],
+    "explanation": "Definisi recall memakai semua positif acuan, yaitu TP+FN=20, bukan TP+FP=24.",
+    "source_line": 10,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem menandai perangkat “perlu diperiksa” sebagai positif dan “tidak perlu” sebagai negatif. Pada 100 contoh terpisah, acuan menyatakan 20 positif dan 80 negatif. Model benar menandai 18 positif, melewatkan 2 positif, salah menandai 6 negatif sebagai positif, dan benar menandai 74 negatif. TP=positif benar, FN=positif terlewat, FP=tanda positif keliru, TN=negatif benar. Akurasi=(TP+TN)/total; presisi=TP/(TP+FP); recall=TP/(TP+FN).\n[GAMBAR: hasil-klasifikasi-100.png]\n\nJika kategori negatif lama kini disebut positif untuk pelaporan, prediksi dan acuan sama-sama ditukar. Apa yang tetap dan berubah?",
+    "answer": "Akurasi tetap 92 persen; recall positif baru 74/80=92,5 persen",
+    "wrong": [
+      "Semua metrik pasti tetap karena total sama",
+      "Akurasi menjadi 8 persen",
+      "Recall baru selalu sama dengan presisi lama"
+    ],
+    "explanation": "Penamaan positif menentukan kelompok yang diringkas recall. Akurasi tetap menghitung semua prediksi yang cocok dengan acuan.",
+    "source_line": 11,
+    "testlet": "matriks"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nJumlah positif acuan ialah ...",
+    "answer": "20",
+    "wrong": [
+      "980",
+      "1.000",
+      "15"
+    ],
+    "explanation": "Dua puluh merupakan seluruh contoh positif, terlepas dari keputusan tiap model.",
+    "source_line": 13,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nKeluaran A untuk setiap contoh ialah ...",
+    "answer": "Negatif",
+    "wrong": [
+      "Positif",
+      "Bergantian tanpa aturan",
+      "Tinjauan manusia"
+    ],
+    "explanation": "A secara eksplisit merupakan pembanding yang selalu memilih negatif.",
+    "source_line": 14,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nBanyak positif yang ditemukan A ialah ...",
+    "answer": "0",
+    "wrong": [
+      "20",
+      "980",
+      "1.000"
+    ],
+    "explanation": "Karena tidak pernah menandai positif, A tidak menemukan satu pun dari dua puluh positif.",
+    "source_line": 15,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nAkurasi A ialah ...",
+    "answer": "98 persen",
+    "wrong": [
+      "2 persen",
+      "0 persen",
+      "100 persen"
+    ],
+    "explanation": "A benar pada 980 negatif dari seribu, meskipun melewatkan semua dua puluh positif.",
+    "source_line": 16,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nRecall B ialah ...",
+    "answer": "75 persen",
+    "wrong": [
+      "95 persen",
+      "98 persen",
+      "50 persen"
+    ],
+    "explanation": "B menemukan lima belas dari dua puluh positif, sehingga tiga per empat atau tujuh puluh lima persen.",
+    "source_line": 17,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nAkurasi B ialah ...",
+    "answer": "96,5 persen",
+    "wrong": [
+      "98 persen",
+      "75 persen",
+      "95 persen"
+    ],
+    "explanation": "Hasil benar B=15+950=965 dari seribu contoh.",
+    "source_line": 18,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nJika tujuan menekan biaya yang ditetapkan, model mana lebih baik pada data ini?",
+    "answer": "B, biaya 55 dibanding A 100",
+    "wrong": [
+      "A, karena akurasinya lebih tinggi",
+      "B, biaya 30 dibanding A 20",
+      "Keduanya berbiaya 100"
+    ],
+    "explanation": "A memiliki 20 FN dan 0 FP, biaya 100. B memiliki 5 FN dan 30 FP, biaya 25+30=55.",
+    "source_line": 19,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nMengapa akurasi A yang tinggi tidak cukup menunjukkan tugas positif ditangani baik?",
+    "answer": "Kelompok negatif yang besar mendominasi total sementara semua positif terlewat",
+    "wrong": [
+      "Akurasi tidak dapat dihitung pada seribu contoh",
+      "A sebenarnya menemukan dua puluh positif",
+      "Kelompok kecil selalu harus dihapus dari uji"
+    ],
+    "explanation": "Ringkasan keseluruhan dapat menutupi kegagalan kategori yang penting. Metrik perlu mengikuti tujuan, bukan hanya memilih angka terbesar.",
+    "source_line": 20,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nDengan presisi=TP/(TP+FP), presisi A menurut formula tanpa aturan tambahan ialah ...",
+    "answer": "Tidak terdefinisi karena penyebut nol",
+    "wrong": [
+      "100 persen karena tidak ada FP",
+      "0,98 karena akurasinya 98 persen",
+      "20 persen karena ada dua puluh positif"
+    ],
+    "explanation": "A tidak memberi tanda positif sehingga TP dan FP sama-sama nol. Pelaporan kasus penyebut nol perlu aturan yang jelas, bukan nilai sempurna otomatis.",
+    "source_line": 21,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Uji berisi 1.000 contoh, hanya 20 positif dan 980 negatif. Model A selalu memutuskan negatif. Model B memberi TP=15, FN=5, FP=30, TN=950. Akurasi menghitung semua benar dibagi total; recall menghitung positif ditemukan dibagi seluruh positif acuan. Pada skenario biaya, satu FN bernilai 5 unit dan satu FP 1 unit; biaya lain tidak dihitung.\n\nJika lingkungan baru memiliki proporsi positif berbeda, apa yang perlu ditinjau?",
+    "answer": "Keterwakilan uji dan perilaku per kategori pada lingkungan baru",
+    "wrong": [
+      "Anggap akurasi 98 persen A pasti tetap",
+      "Ubah semua label mengikuti proporsi lama",
+      "Abaikan positif karena sebelumnya jarang"
+    ],
+    "explanation": "Komposisi data dan kondisi penggunaan memengaruhi makna ringkasan. Hasil pada satu campuran tidak menjamin seluruh lingkungan.",
+    "source_line": 22,
+    "testlet": "jarang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nBanyak positif acuan ialah ...",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "6"
+    ],
+    "explanation": "B, C, dan E berlabel positif, sehingga ada tiga.",
+    "source_line": 24,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nPada t=60, contoh E diprediksi ...",
+    "answer": "Negatif",
+    "wrong": [
+      "Positif",
+      "Tidak memiliki keluaran",
+      "Selalu benar tanpa acuan"
+    ],
+    "explanation": "Skor E lima puluh lima di bawah enam puluh, sehingga kebijakan memberi negatif, walaupun acuannya positif.",
+    "source_line": 25,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nContoh dengan skor tertinggi ialah ...",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "E",
+      "F"
+    ],
+    "explanation": "A memiliki skor sembilan puluh lima, tetapi acuan A tetap negatif; besar skor tidak mengubah data acuan.",
+    "source_line": 26,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nPada t=60, contoh yang diprediksi positif ialah ...",
+    "answer": "A,B,C,D",
+    "wrong": [
+      "B,C,E",
+      "A,B",
+      "A saja"
+    ],
+    "explanation": "Keempat skor pertama minimal enam puluh. E dan F di bawah batas.",
+    "source_line": 27,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nPada t=60, TP dan FP berturut-turut ialah ...",
+    "answer": "2 dan 2",
+    "wrong": [
+      "3 dan 1",
+      "1 dan 3",
+      "2 dan 1"
+    ],
+    "explanation": "B serta C positif benar, sedangkan A serta D merupakan tanda positif keliru.",
+    "source_line": 28,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nPada t=80, recall ialah ...",
+    "answer": "1/3",
+    "wrong": [
+      "2/3",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Hanya B dari tiga positif acuan ditemukan; C dan E di bawah ambang baru.",
+    "source_line": 29,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nPresisi pada t=90 dibanding t=80 menjadi ...",
+    "answer": "Turun dari 1/2 ke 0",
+    "wrong": [
+      "Naik dari 1/2 ke 1",
+      "Tetap 1/2",
+      "Tidak terdefinisi karena tidak ada prediksi positif"
+    ],
+    "explanation": "Pada delapan puluh, A dan B dipilih dengan satu benar. Pada sembilan puluh hanya A dipilih dan acuannya negatif, sehingga presisi nol dengan penyebut satu.",
+    "source_line": 30,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nApa yang dibuktikan contoh itu tentang menaikkan ambang?",
+    "answer": "Presisi tidak dijamin selalu meningkat pada setiap kumpulan data",
+    "wrong": [
+      "Recall pasti selalu meningkat",
+      "Semua skor menjadi salah jika ambang berubah",
+      "Ambang tidak pernah memengaruhi keputusan"
+    ],
+    "explanation": "Calon sembilan puluh memberi presisi lebih rendah daripada delapan puluh, sehingga membantah klaim peningkatan presisi yang mutlak.",
+    "source_line": 31,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nBiaya FP=1 dan FN=4, tanpa biaya lain. Calon berbiaya minimum ialah ...",
+    "answer": "t=60, biaya 6",
+    "wrong": [
+      "t=80, biaya 5",
+      "t=90, biaya 1",
+      "Ketiganya biaya 6"
+    ],
+    "explanation": "t60 memiliki 2 FP+1 FN, biaya 6; t80 1 FP+2 FN, biaya 9; t90 1 FP+3 FN, biaya 13.",
+    "source_line": 32,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Enam contoh memiliki pasangan (skor,acuan): A=(95,negatif), B=(85,positif), C=(75,positif), D=(65,negatif), E=(55,positif), F=(20,negatif). Kebijakan memprediksi positif jika skor minimal t, selain itu negatif. Calon t adalah 60,80,90. Skor lebih besar tidak dijamin selalu benar. TP,FP,FN,TN mengikuti definisi kecocokan prediksi dengan acuan.\n\nAkurasi t60 dan t80 sama-sama 3/6. Mengapa keputusan pemakaian tetap dapat berbeda?",
+    "answer": "Kedua calon memiliki jenis dan jumlah kesalahan positif yang berbeda",
+    "wrong": [
+      "Akurasi sama berarti semua keluaran identik",
+      "Total enam membuat biaya tidak dapat dihitung",
+      "Semua metrik harus sama bila akurasi sama"
+    ],
+    "explanation": "Ringkasan akurasi sama tidak menghilangkan perbedaan FN, FP, recall, dan konsekuensi yang relevan bagi tujuan.",
+    "source_line": 33,
+    "testlet": "skor"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nBanyak contoh uji ialah ...",
+    "answer": "20",
+    "wrong": [
+      "14",
+      "19",
+      "21"
+    ],
+    "explanation": "Empat kelompok yang saling terpisah berjumlah 14+2+3+1=20.",
+    "source_line": 35,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nBanyak contoh ketika keduanya benar ialah ...",
+    "answer": "14",
+    "wrong": [
+      "2",
+      "3",
+      "1"
+    ],
+    "explanation": "Empat belas merupakan irisan keberhasilan, bukan total benar masing-masing model.",
+    "source_line": 36,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nBanyak contoh ketika keduanya salah ialah ...",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ],
+    "explanation": "Satu contoh tidak dijawab benar oleh salah satu model menurut acuan yang tersedia.",
+    "source_line": 37,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nBanyak hasil benar A ialah ...",
+    "answer": "16",
+    "wrong": [
+      "14",
+      "17",
+      "19"
+    ],
+    "explanation": "A benar pada empat belas bersama ditambah dua yang hanya A benar, total enam belas.",
+    "source_line": 38,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nAkurasi B ialah ...",
+    "answer": "85 persen",
+    "wrong": [
+      "80 persen",
+      "70 persen",
+      "95 persen"
+    ],
+    "explanation": "B benar pada 14+3=17 dari dua puluh, sehingga delapan puluh lima persen.",
+    "source_line": 39,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nSelisih akurasi B dan A ialah ...",
+    "answer": "5 poin persentase",
+    "wrong": [
+      "5 kali lipat",
+      "25 poin persentase",
+      "1 poin persentase"
+    ],
+    "explanation": "A delapan puluh persen dan B delapan puluh lima persen, selisih lima poin persentase; ini berbeda dari pertambahan relatif.",
+    "source_line": 40,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nJika pemilih sempurna secara hipotetis selalu mengambil jawaban benar bila salah satu model benar, maksimum benar ialah ...",
+    "answer": "19 dari 20",
+    "wrong": [
+      "20 dari 20",
+      "17 dari 20",
+      "16 dari 20"
+    ],
+    "explanation": "Gabungan keberhasilan 14+2+3=19. Satu contoh keduanya salah tidak dapat diperbaiki hanya dengan memilih salah satu jawaban yang ada.",
+    "source_line": 41,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nMengapa angka hipotetis 19 tidak boleh langsung dilaporkan sebagai hasil sistem gabungan yang siap digunakan?",
+    "answer": "Mekanisme pemilih benar belum tersedia atau diuji",
+    "wrong": [
+      "Semua gabungan model pasti tidak dapat dibuat",
+      "Label acuan tidak boleh digunakan untuk analisis",
+      "Dua model selalu memberi jawaban sama"
+    ],
+    "explanation": "Batas kemungkinan dengan pengetahuan acuan tidak sama dengan kinerja aturan pemilihan yang dapat dijalankan pada contoh baru.",
+    "source_line": 42,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nB lebih akurat keseluruhan. Apakah B benar pada semua contoh yang A jawab benar?",
+    "answer": "Tidak, ada 2 contoh hanya A benar",
+    "wrong": [
+      "Ya, karena 17 lebih besar dari 16",
+      "Ya, karena data ujinya sama",
+      "Tidak, karena B tidak benar pada satu pun contoh"
+    ],
+    "explanation": "Rincian berpasangan menunjukkan model yang lebih baik secara total masih dapat kehilangan keberhasilan model lain pada contoh tertentu.",
+    "source_line": 43,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model diuji pada 20 contoh yang sama. Keduanya benar pada 14 contoh; hanya A benar pada 2; hanya B benar pada 3; keduanya salah pada 1. Setiap contoh masuk tepat satu kelompok. Label acuan sudah diperiksa. Tidak tersedia mekanisme yang dapat mengetahui sebelumnya model mana benar untuk satu contoh baru.\n\nApa yang belum dibuktikan oleh hasil ini?",
+    "answer": "B pasti lebih baik pada seluruh lingkungan di luar uji",
+    "wrong": [
+      "B lebih banyak benar pada dua puluh contoh ini",
+      "Ada contoh yang keduanya salah",
+      "Ada contoh yang hanya A benar"
+    ],
+    "explanation": "Cakupan terbatas tidak menjamin keunggulan universal. Hasil tetap berguna sebagai bukti untuk konteks yang diamati.",
+    "source_line": 44,
+    "testlet": "berpasangan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nGalat bertanda P pada contoh pertama ialah ...",
+    "answer": "2",
+    "wrong": [
+      "−2",
+      "10",
+      "12"
+    ],
+    "explanation": "Dua belas dikurangi sepuluh menghasilkan dua. Tanda menunjukkan arah penyimpangan menurut definisi.",
+    "source_line": 46,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nGalat Q pada contoh terakhir ialah ...",
+    "answer": "6",
+    "wrong": [
+      "−6",
+      "40",
+      "46"
+    ],
+    "explanation": "Empat puluh enam dikurangi empat puluh adalah enam, bukan besar nilai acuannya.",
+    "source_line": 47,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nBanyak contoh untuk pembagi rata-rata ialah ...",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "10",
+      "40"
+    ],
+    "explanation": "Ada empat pasangan acuan dan perkiraan yang harus dibandingkan pada masing-masing model.",
+    "source_line": 48,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nGalat bertanda P berturut-turut ialah ...",
+    "answer": "[2,−2,1,−1]",
+    "wrong": [
+      "[2,2,1,1]",
+      "[−2,2,−1,1]",
+      "[12,18,31,39]"
+    ],
+    "explanation": "Definisi perkiraan dikurangi acuan memberi dua,minus dua,satu,minus satu. Nilai mutlak baru dipakai pada MAE.",
+    "source_line": 49,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nMAE P ialah ...",
+    "answer": "1,5",
+    "wrong": [
+      "0",
+      "2,5",
+      "6"
+    ],
+    "explanation": "Jumlah galat mutlak 2+2+1+1=6 dibagi empat menghasilkan satu koma lima.",
+    "source_line": 50,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nMAE Q ialah ...",
+    "answer": "1,5",
+    "wrong": [
+      "0",
+      "6",
+      "9"
+    ],
+    "explanation": "Galat Q nol,nol,nol,enam. Jumlah mutlak enam dibagi empat sama dengan satu koma lima.",
+    "source_line": 51,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nRata-rata galat bertanda P ialah 0. Mengapa itu bukan bukti semua perkiraan tepat?",
+    "answer": "Galat positif dan negatif saling meniadakan dalam jumlah",
+    "wrong": [
+      "Nol tidak dapat muncul dari penjumlahan",
+      "P sama persis dengan seluruh acuan",
+      "MAE harus selalu sama dengan galat bertanda rata-rata"
+    ],
+    "explanation": "Ukuran bertanda dapat menyembunyikan besar kesalahan. P memiliki empat penyimpangan meskipun jumlah bertandanya nol.",
+    "source_line": 52,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nMSE P dan Q berturut-turut ialah ...",
+    "answer": "2,5 dan 9",
+    "wrong": [
+      "1,5 dan 1,5",
+      "0 dan 6",
+      "10 dan 36"
+    ],
+    "explanation": "P memiliki kuadrat 4+4+1+1=10, dibagi empat 2,5. Q berjumlah kuadrat 36, dibagi empat 9. MSE memakai satuan kuadrat besaran asal.",
+    "source_line": 53,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nJika syarat tambahan galat mutlak tiap contoh paling banyak 3, model yang memenuhi ialah ...",
+    "answer": "P saja",
+    "wrong": [
+      "Q saja",
+      "Keduanya",
+      "Tidak ada"
+    ],
+    "explanation": "P memiliki galat maksimum dua, Q enam. Kesamaan MAE belum menunjukkan pemenuhan batas setiap kasus.",
+    "source_line": 54,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat nilai acuan adalah [10,20,30,40]. Perkiraan P=[12,18,31,39], Q=[10,20,30,46]. Galat bertanda=perkiraan−acuan. MAE adalah rata-rata nilai mutlak galat; MSE adalah rata-rata kuadrat galat. Nilai acuan dan perkiraan menggunakan satuan besaran yang sama, dan tidak ada nilai hilang.\n\nApa pelajaran perbandingan P dan Q?",
+    "answer": "Ukuran ringkasan sama dapat menyembunyikan pola dan galat terbesar yang berbeda",
+    "wrong": [
+      "MAE sama menjamin semua galat identik",
+      "MSE tidak bergantung besar galat",
+      "Hasil nol pada tiga contoh menjamin seluruh tujuan terpenuhi"
+    ],
+    "explanation": "Pemilihan ukuran perlu sesuai tujuan. Rata-rata, sebaran, dan batas kasus tidak dapat dipertukarkan tanpa alasan.",
+    "source_line": 55,
+    "testlet": "numerik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nBanyak contoh seluruhnya ialah ...",
+    "answer": "100",
+    "wrong": [
+      "80",
+      "20",
+      "120"
+    ],
+    "explanation": "Dua kelompok berisi delapan puluh dan dua puluh contoh, total seratus.",
+    "source_line": 57,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nBanyak hasil benar A pada Y ialah ...",
+    "answer": "8",
+    "wrong": [
+      "72",
+      "16",
+      "20"
+    ],
+    "explanation": "Delapan merupakan keberhasilan A di kelompok Y, bukan seluruh kelompok atau hasil model B.",
+    "source_line": 58,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nSyarat kebijakan diterapkan pada ...",
+    "answer": "Setiap jenis perangkat",
+    "wrong": [
+      "Total saja tanpa rincian",
+      "Perangkat dengan contoh terbanyak saja",
+      "Model yang namanya pertama"
+    ],
+    "explanation": "Syarat minimal dinyatakan perkelompok sehingga hasil gabungan belum cukup menentukan kelayakan.",
+    "source_line": 59,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nProporsi benar A pada X dan Y ialah ...",
+    "answer": "90 persen dan 40 persen",
+    "wrong": [
+      "72 persen dan 8 persen",
+      "80 persen dan 80 persen",
+      "70 persen dan 70 persen"
+    ],
+    "explanation": "72/80=90 persen, 8/20=40 persen. Jumlah berhasil harus dibandingkan dengan penyebut kelompoknya.",
+    "source_line": 60,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nProporsi benar B pada X dan Y ialah ...",
+    "answer": "80 persen dan 80 persen",
+    "wrong": [
+      "64 persen dan 16 persen",
+      "90 persen dan 40 persen",
+      "70 persen dan 90 persen"
+    ],
+    "explanation": "64/80 dan 16/20 sama-sama delapan puluh persen.",
+    "source_line": 61,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nAkurasi gabungan A dan B ialah ...",
+    "answer": "Keduanya 80 persen",
+    "wrong": [
+      "A 90 persen, B 80 persen",
+      "A 40 persen, B 80 persen",
+      "A 72 persen, B 64 persen"
+    ],
+    "explanation": "A benar 72+8=80, B 64+16=80, masing-masing dari seratus contoh.",
+    "source_line": 62,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nModel yang memenuhi kebijakan pada data ini ialah ...",
+    "answer": "B saja",
+    "wrong": [
+      "A saja",
+      "Keduanya",
+      "Tidak ada"
+    ],
+    "explanation": "A gagal batas tujuh puluh persen pada Y, sedangkan kedua kelompok B delapan puluh persen.",
+    "source_line": 63,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nMengapa memilih hanya berdasarkan akurasi gabungan dapat melewatkan masalah A?",
+    "answer": "Kelompok X yang besar menutupi hasil Y yang jauh lebih rendah",
+    "wrong": [
+      "Akurasi gabungan A salah hitung",
+      "Semua kelompok harus memiliki jumlah identik",
+      "Hasil Y otomatis tidak sah karena lebih sedikit"
+    ],
+    "explanation": "Ringkasan keseluruhan berbobot jumlah contoh dapat menyamarkan kekurangan kelompok tertentu yang tetap penting menurut tujuan.",
+    "source_line": 64,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nDengan 20 contoh Y tetap, berapa tambahan kasus A yang semula salah harus menjadi benar agar mencapai 70 persen pada Y?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "8",
+      "14"
+    ],
+    "explanation": "Tujuh puluh persen dari dua puluh ialah empat belas benar. Saat ini delapan, perlu enam perbaikan kasus tanpa mengubah penyebut.",
+    "source_line": 65,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua jenis perangkat diuji: X sebanyak 80 contoh, Y 20. Model A benar 72 pada X dan 8 pada Y. Model B benar 64 pada X dan 16 pada Y. Semua contoh memiliki satu acuan yang diperiksa. Kebijakan penggunaan pada soal mensyaratkan proporsi benar minimal 70 persen pada setiap jenis perangkat.\n\nJika tujuan berubah menjadi rata-rata dua proporsi kelompok berbobot sama, nilai A dan B ialah ...",
+    "answer": "65 persen dan 80 persen",
+    "wrong": [
+      "80 persen dan 80 persen",
+      "90 persen dan 80 persen",
+      "40 persen dan 80 persen"
+    ],
+    "explanation": "A=(90+40)/2=65 persen; B=(80+80)/2=80 persen. Ini ukuran berbeda dari menggabung seratus contoh.",
+    "source_line": 66,
+    "testlet": "perangkat"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nBanyak kejadian dalam kelompok perkiraan 0,2 ialah ...",
+    "answer": "5",
+    "wrong": [
+      "1",
+      "2",
+      "10"
+    ],
+    "explanation": "Setiap kelompok memuat lima kejadian; satu adalah banyak positif yang benar-benar terjadi pada kelompok rendah.",
+    "source_line": 68,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nKelompok perkiraan 0,8 diputuskan ...",
+    "answer": "Positif",
+    "wrong": [
+      "Negatif",
+      "Tidak memiliki kategori",
+      "Selalu acuan salah"
+    ],
+    "explanation": "Nol koma delapan mencapai batas nol koma lima, sehingga kebijakan memberi positif.",
+    "source_line": 69,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nKelompok perkiraan 0,2 diputuskan ...",
+    "answer": "Negatif",
+    "wrong": [
+      "Positif",
+      "Tinjauan wajib yang tidak dinyatakan",
+      "Selalu pasti benar"
+    ],
+    "explanation": "Nol koma dua berada di bawah batas. Keputusan negatif tidak berarti setiap contoh di dalamnya benar-benar negatif.",
+    "source_line": 70,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nBanyak keputusan benar seluruhnya ialah ...",
+    "answer": "8",
+    "wrong": [
+      "5",
+      "6",
+      "10"
+    ],
+    "explanation": "Kelompok rendah memiliki empat negatif benar; kelompok tinggi empat positif benar. Total delapan.",
+    "source_line": 71,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nAkurasi keputusan pada contoh ialah ...",
+    "answer": "80 persen",
+    "wrong": [
+      "20 persen",
+      "50 persen",
+      "100 persen"
+    ],
+    "explanation": "Delapan dari sepuluh keputusan cocok dengan acuan, menghasilkan delapan puluh persen.",
+    "source_line": 72,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nFrekuensi positif teramati pada kelompok 0,8 ialah ...",
+    "answer": "4/5=0,8",
+    "wrong": [
+      "1/5=0,2",
+      "4/10=0,4",
+      "5/5=1"
+    ],
+    "explanation": "Empat dari lima anggota kelompok tinggi positif; penyebutnya kelompok yang sedang dinilai.",
+    "source_line": 73,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nSemua perkiraan rendah diganti 0,49 dan tinggi 0,51, batas tetap 0,5. Apa yang terjadi pada keputusan kelas?",
+    "answer": "Tetap sama walaupun angka perkiraan peluang berubah",
+    "wrong": [
+      "Seluruh keputusan otomatis berbalik",
+      "Akurasi pasti menjadi seratus persen",
+      "Tidak ada keputusan dapat dihitung"
+    ],
+    "explanation": "Kedua kelompok tetap di sisi batas yang sama. Kecocokan kelas dan makna angka peluang merupakan dua aspek berbeda.",
+    "source_line": 74,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nMengapa akurasi yang sama tidak menjamin kecocokan angka peluang yang sama?",
+    "answer": "Nilai 0,49 dan 0,51 dapat memberi kelas sama dengan 0,2 dan 0,8 meski berbeda dari frekuensi kelompok",
+    "wrong": [
+      "Akurasi memuat seluruh nilai peluang secara lengkap",
+      "Semua angka di atas 0,5 selalu setara untuk setiap tujuan",
+      "Frekuensi kelompok harus diubah mengikuti model"
+    ],
+    "explanation": "Keputusan memakai batas, sedangkan penilaian peluang memperhatikan besar angka. Informasi yang diperlukan tidak identik.",
+    "source_line": 75,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nApakah dua kelompok yang cocok pada sepuluh kejadian membuktikan peluang model selalu tepat?",
+    "answer": "Tidak, jumlah kecil dan cakupan terbatas masih membatasi kesimpulan",
+    "wrong": [
+      "Ya, karena semua perkiraan memiliki satu desimal",
+      "Ya, karena akurasi sudah delapan puluh persen",
+      "Tidak, karena kecocokan kelompok tidak pernah berguna"
+    ],
+    "explanation": "Pengamatan memberi bukti pada kelompok yang diuji, tetapi belum menjamin seluruh konteks serta variasi di luar sampel kecil.",
+    "source_line": 76,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sepuluh kejadian diuji. Lima diberi perkiraan peluang positif 0,2; dari kelimanya satu benar-benar positif. Lima lainnya diberi 0,8; empat benar-benar positif. Keputusan positif jika perkiraan minimal 0,5. Untuk pembahasan ini, kecocokan peluang kelompok membandingkan angka perkiraan dengan frekuensi positif di kelompok yang sama; contoh kecil tidak menjamin perilaku semua kejadian masa depan.\n\nMengapa perkiraan 0,8 tidak berarti setiap satu kejadian pasti positif?",
+    "answer": "Peluang kelompok bukan kepastian hasil individu",
+    "wrong": [
+      "Nol koma delapan sama dengan nol",
+      "Semua hasil individu selalu negatif",
+      "Angka peluang menentukan acuan secara paksa"
+    ],
+    "explanation": "Bahkan kelompok yang frekuensinya cocok dapat memuat hasil negatif. Perkiraan tidak menghapus ketidakpastian kejadian tertentu.",
+    "source_line": 77,
+    "testlet": "peluang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nPeran 20 contoh yang dipakai memilih versi ialah ...",
+    "answer": "Validasi atau pemilihan rancangan",
+    "wrong": [
+      "Uji akhir yang tidak pernah disentuh",
+      "Data tanpa label",
+      "Seluruh lingkungan penggunaan"
+    ],
+    "explanation": "Kumpulan digunakan untuk menilai pilihan selama pengembangan, sehingga tidak boleh dianggap masih terpisah dari pemilihan.",
+    "source_line": 79,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nBanyak benar versi awal ialah ...",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "20",
+      "1"
+    ],
+    "explanation": "Delapan belas merupakan capaian awal pada kumpulan validasi yang disebut.",
+    "source_line": 80,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nBanyak benar versi baru pada validasi ialah ...",
+    "answer": "19",
+    "wrong": [
+      "18",
+      "20",
+      "2"
+    ],
+    "explanation": "Sembilan belas dari dua puluh benar pada pengukuran versi yang baru dipilih.",
+    "source_line": 81,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nAkurasi validasi awal dan baru ialah ...",
+    "answer": "90 persen dan 95 persen",
+    "wrong": [
+      "18 persen dan 19 persen",
+      "80 persen dan 90 persen",
+      "95 persen dan 100 persen"
+    ],
+    "explanation": "18/20=90 persen, 19/20=95 persen. Penyebut sama perlu dipertahankan.",
+    "source_line": 82,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nKenaikan jumlah benar bersih ialah ...",
+    "answer": "1 contoh",
+    "wrong": [
+      "2 contoh",
+      "5 contoh",
+      "19 contoh"
+    ],
+    "explanation": "Sembilan belas dikurangi delapan belas sama dengan satu, tetapi ini belum menunjukkan semua peralihan kasus secara rinci.",
+    "source_line": 83,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nBukti yang perlu digunakan untuk evaluasi akhir sesuai rancangan ialah ...",
+    "answer": "Contoh relevan yang terpisah dari pemilihan versi",
+    "wrong": [
+      "Salinan validasi yang hanya diganti nama",
+      "Hanya versi yang paling sering diuji",
+      "Hanya banyak parameter model"
+    ],
+    "explanation": "Pemisahan peran membantu menilai kinerja pada data yang tidak dipakai berulang untuk memilih perbaikan.",
+    "source_line": 84,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nApakah kenaikan bersih satu membuktikan tidak ada contoh yang memburuk?",
+    "answer": "Tidak, dua bisa membaik dan satu memburuk sehingga bersihnya satu",
+    "wrong": [
+      "Ya, karena jumlah benar meningkat",
+      "Ya, semua perubahan kasus pasti positif",
+      "Tidak, karena seluruh dua puluh pasti berubah salah"
+    ],
+    "explanation": "Jumlah total tidak menentukan irisan hasil. Pola dua perbaikan dan satu penurunan konsisten dengan 18 menjadi 19 benar.",
+    "source_line": 85,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nDengan banyak benar awal 18 dan baru 19 pada 20 contoh, maksimum contoh yang berubah status benar/salah ialah ...",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "19",
+      "20"
+    ],
+    "explanation": "Kesalahan awal dua dan baru satu dapat berada pada contoh berbeda, menghasilkan dua membaik serta satu memburuk, total tiga perubahan status.",
+    "source_line": 86,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nMengapa mengulang pemilihan pada validasi yang sama dapat membuat hasilnya terlalu optimistis?",
+    "answer": "Rancangan dapat makin menyesuaikan kekhasan kumpulan yang dipakai memilih",
+    "wrong": [
+      "Setiap pengulangan otomatis menghapus label",
+      "Semua validasi selalu harus tidak berlabel",
+      "Kenaikan angka selalu membuktikan kinerja dunia nyata sama"
+    ],
+    "explanation": "Data pemilihan bukan penilaian akhir yang sepenuhnya terpisah dari keputusan pengembangan.",
+    "source_line": 87,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim memilih model dengan memakai 20 contoh validasi berlabel. Versi awal benar 18; versi baru yang dipilih setelah beberapa percobaan benar 19 pada kumpulan yang sama. Keputusan benar/salah dihitung terhadap acuan yang tidak berubah. Contoh uji akhir yang terpisah belum dipakai. Angka ini tidak menyatakan contoh mana yang berubah benar atau salah.\n\nLaporan yang paling jujur setelah memilih versi baru menyatakan ...",
+    "answer": "95 persen pada validasi yang dipakai memilih; hasil uji akhir belum tersedia",
+    "wrong": [
+      "95 persen pasti berlaku pada seluruh pengguna",
+      "Seratus persen karena hanya satu yang salah",
+      "Seluruh data akhir sudah teruji meskipun belum digunakan"
+    ],
+    "explanation": "Pernyataan perlu menyebut peran data dan cakupan bukti, tanpa mengubah hasil pemilihan menjadi jaminan penggunaan umum.",
+    "source_line": 88,
+    "testlet": "pilihulang"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nJumlah contoh uji ialah ...",
+    "answer": "50",
+    "wrong": [
+      "42",
+      "8",
+      "6"
+    ],
+    "explanation": "Lima puluh merupakan seluruh kesempatan penilaian, bukan jumlah benar atau jumlah label yang diperbaiki.",
+    "source_line": 90,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nJumlah cocok pada pemeriksaan awal ialah ...",
+    "answer": "42",
+    "wrong": [
+      "8",
+      "47",
+      "46"
+    ],
+    "explanation": "Catatan awal menunjukkan empat puluh dua kecocokan terhadap label sementara, yang kemudian diaudit.",
+    "source_line": 91,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nYang berubah selama audit dalam kasus ini ialah ...",
+    "answer": "Acuan label tertentu",
+    "wrong": [
+      "Seluruh prediksi model",
+      "Jumlah contoh menjadi lima puluh enam",
+      "Semua label tanpa pengecualian"
+    ],
+    "explanation": "Stimulus menegaskan prediksi tetap dan hanya sejumlah label dikoreksi berdasarkan sumber final.",
+    "source_line": 92,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nAkurasi awal terhadap label sementara ialah ...",
+    "answer": "84 persen",
+    "wrong": [
+      "42 persen",
+      "92 persen",
+      "16 persen"
+    ],
+    "explanation": "Empat puluh dua dari lima puluh adalah delapan puluh empat persen.",
+    "source_line": 93,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nJumlah benar terhadap acuan final ialah ...",
+    "answer": "46",
+    "wrong": [
+      "47",
+      "48",
+      "41"
+    ],
+    "explanation": "Empat puluh dua ditambah lima kecocokan baru lalu dikurangi satu yang berubah salah menghasilkan empat puluh enam.",
+    "source_line": 94,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nAkurasi terhadap acuan final ialah ...",
+    "answer": "92 persen",
+    "wrong": [
+      "94 persen",
+      "84 persen",
+      "96 persen"
+    ],
+    "explanation": "Empat puluh enam dibagi lima puluh menghasilkan sembilan puluh dua persen.",
+    "source_line": 95,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nMengapa perubahan skor tidak membuktikan model telah dilatih ulang lebih baik?",
+    "answer": "Prediksi tetap; perubahan berasal dari acuan penilaian yang dikoreksi",
+    "wrong": [
+      "Setiap kenaikan skor pasti mengubah parameter",
+      "Label final tidak boleh memengaruhi penilaian",
+      "Jumlah contoh bertambah sehingga hasil otomatis naik"
+    ],
+    "explanation": "Kinerja terukur bergantung kecocokan prediksi dan acuan. Perubahan satu sisi perlu dibedakan dari perubahan model.",
+    "source_line": 96,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nBerapa ketidakcocokan akhir terhadap acuan final?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "8"
+    ],
+    "explanation": "Dari delapan awal, lima menjadi benar sehingga tersisa tiga; satu dari kelompok awal benar menjadi salah, total empat.",
+    "source_line": 97,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nMengapa menyetel model agar selalu cocok dengan label sementara tanpa audit dapat keliru?",
+    "answer": "Model dapat dipaksa mengikuti sebagian acuan yang salah",
+    "wrong": [
+      "Setiap label sementara pasti salah seluruhnya",
+      "Model harus selalu dianggap benar tanpa sumber",
+      "Kesamaan label tidak pernah dapat dipakai evaluasi"
+    ],
+    "explanation": "Penelusuran kualitas acuan penting sebelum menganggap setiap ketidakcocokan sebagai kesalahan model.",
+    "source_line": 98,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Model dinilai pada 50 contoh terhadap label sementara. Awalnya 42 cocok dan 8 tidak cocok. Audit sumber kemudian menemukan: pada 5 dari 8 ketidakcocokan, label sementara salah dan prediksi model sesuai acuan final; pada 1 dari 42 kecocokan, label sementara salah sehingga prediksi menjadi salah terhadap acuan final. Label lain tetap, prediksi model tidak berubah.\n\nCatatan evaluasi perlu menyimpan ...",
+    "answer": "Versi acuan, alasan koreksi, dan hubungan hasil lama dengan hasil final",
+    "wrong": [
+      "Hanya skor akhir tanpa versi label",
+      "Hanya banyak berkas foto",
+      "Penghapusan seluruh hasil awal tanpa jejak"
+    ],
+    "explanation": "Riwayat memungkinkan perubahan skor dipahami dan diperiksa, tanpa menyamarkan sumber serta waktu koreksi.",
+    "source_line": 99,
+    "testlet": "acuan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nBanyak keputusan otomatis ialah ...",
+    "answer": "8",
+    "wrong": [
+      "7",
+      "2",
+      "10"
+    ],
+    "explanation": "Delapan adalah jumlah kasus yang diputuskan tanpa tahap tinjauan, bukan semua hasil yang benar.",
+    "source_line": 101,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nBanyak kasus yang ditinjau petugas ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "7",
+      "8"
+    ],
+    "explanation": "Dua kasus menggunakan jalur tinjauan sesuai rancangan yang dinyatakan.",
+    "source_line": 102,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nBanyak benar pada bagian otomatis ialah ...",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "10"
+    ],
+    "explanation": "Dari delapan keputusan otomatis, tujuh benar dan satu salah.",
+    "source_line": 103,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nCakupan otomatis ialah ...",
+    "answer": "80 persen",
+    "wrong": [
+      "70 persen",
+      "87,5 persen",
+      "90 persen"
+    ],
+    "explanation": "Delapan dibagi seluruh sepuluh contoh memberi delapan puluh persen; ini bukan ketepatan keputusan otomatis.",
+    "source_line": 104,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nAkurasi otomatis ialah ...",
+    "answer": "87,5 persen",
+    "wrong": [
+      "80 persen",
+      "70 persen",
+      "90 persen"
+    ],
+    "explanation": "Tujuh benar dari delapan otomatis menghasilkan tujuh per delapan atau delapan puluh tujuh koma lima persen.",
+    "source_line": 105,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nAkurasi akhir seluruh alur ialah ...",
+    "answer": "90 persen",
+    "wrong": [
+      "87,5 persen",
+      "80 persen",
+      "100 persen"
+    ],
+    "explanation": "Tujuh benar otomatis ditambah dua benar setelah tinjauan menjadi sembilan dari sepuluh.",
+    "source_line": 106,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nJika satu dari dua tinjauan ternyata salah, sementara hasil otomatis tetap, akurasi akhir menjadi ...",
+    "answer": "80 persen",
+    "wrong": [
+      "87,5 persen",
+      "90 persen",
+      "70 persen"
+    ],
+    "explanation": "Benar akhir tujuh otomatis ditambah satu tinjauan sama dengan delapan dari sepuluh.",
+    "source_line": 107,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nMengapa akurasi otomatis 87,5 persen tidak boleh disebut hasil untuk seluruh sepuluh tanpa penjelasan?",
+    "answer": "Penyebutnya hanya delapan kasus yang dipilih otomatis",
+    "wrong": [
+      "Angka persen tidak dapat dipakai dua kali",
+      "Dua kasus tinjauan wajib selalu dihitung salah",
+      "Tujuh hasil benar tidak dapat dibandingkan dengan delapan"
+    ],
+    "explanation": "Seleksi kasus memengaruhi cakupan laporan. Bagian otomatis dan seluruh alur harus dibedakan dengan penyebut yang tepat.",
+    "source_line": 108,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nPetugas hanya sanggup meninjau satu kasus per periode, tetapi kebijakan mengirim dua. Apa yang perlu diperiksa?",
+    "answer": "Kelayakan kapasitas dan rancangan alur sebelum menjanjikan semua keputusan selesai",
+    "wrong": [
+      "Anggap satu kasus sisa pasti benar otomatis",
+      "Hapus kasus yang tidak tertangani dari total tanpa catatan",
+      "Sebut akurasi seratus persen karena beban kecil"
+    ],
+    "explanation": "Kinerja sistem mencakup kemampuan menyelesaikan alur, bukan hanya ketepatan pada kasus yang telah ditangani.",
+    "source_line": 109,
+    "testlet": "tinjauan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sistem menangani 10 contoh. Delapan diputuskan otomatis; tujuh dari delapan benar dan satu salah terhadap acuan. Dua dikirim ke petugas dan setelah tinjauan keduanya benar. Cakupan otomatis=jumlah diputuskan otomatis/total. Akurasi otomatis=benar otomatis/jumlah otomatis. Akurasi akhir menghitung seluruh keputusan setelah tinjauan selesai.\n\nLaporan yang paling lengkap memisahkan ...",
+    "answer": "Cakupan otomatis, ketepatan otomatis, beban tinjauan, dan hasil akhir",
+    "wrong": [
+      "Hanya satu persen tertinggi yang tersedia",
+      "Hanya banyak prediksi positif",
+      "Hanya kecepatan perangkat tanpa hasil"
+    ],
+    "explanation": "Beberapa ukuran menjawab aspek berbeda. Pelaporan terpisah membantu pembaca memahami manfaat dan keterbatasan alur penggunaan.",
+    "source_line": 110,
+    "testlet": "tinjauan"
+  }
+]

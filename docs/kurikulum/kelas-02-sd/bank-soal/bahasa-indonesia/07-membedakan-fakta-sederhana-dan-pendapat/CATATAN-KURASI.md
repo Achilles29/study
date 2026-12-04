@@ -1,0 +1,9 @@
+# Catatan kurasi — membedakan fakta sederhana dan pendapat
+
+Status: **diimpor dan aktif setelah revisi lanjutan**. Catatan berikut mempertahankan temuan dan status pada saat pemeriksaan dilakukan.
+
+Draf awal mencakup 100 soal, terdiri atas 30 mudah, 30 sedang dan 40 berlabel sulit, dengan kunci dan pembahasan. Audit struktur lulus. Pemeriksaan kemiripan teks tidak menemukan pasangan dengan skor minimal 70% di dalam materi atau 90% terhadap 439 soal Bahasa Indonesia kelas 2 yang sudah ada. Skor kemiripan bukan bukti bahwa semua pernyataan bebas pengulangan makna.
+
+Pembacaan awal memperbaiki soal yang semula menyimpulkan pilihan berdasarkan sekadar kesukaan, keterangan posisi gelas yang belum disebut, serta mengganti beberapa konteks yang terlalu dekat dengan soal lain. Materi ini perlu sangat berhati-hati: keterangan dapat diperiksa belum tentu benar, laporan ucapan berbeda dari isi pendapat, dan ketidakcukupan bukti bukan otomatis pendapat. Setiap butir dan pilihan masih harus dibaca ulang untuk memastikan sumber, bukti, satu jawaban terbaik, kealamian, ragam konteks, dan tingkat sulit; jangan impor hanya berdasarkan jumlah dan format.
+
+Pada kurasi berikutnya diperbaiki simpulan tentang kesukaan dan pilihan, jumlah yang mungkin berubah karena kegiatan lain, kesan pribadi dibanding angka hasil ukur, serta laporan sumber. Konteks yang terlalu mirip diganti; soal sulit mencakup irisan kelompok, batas pengamatan, serta pengaruh lebih dari satu faktor. Seluruh 100 hasil ekspor dicocokkan dengan soal, pilihan, kunci, dan pembahasan sumber; sepuluh contoh hitungan dan kemungkinan diuji dengan model terpisah. Audit struktur lulus dan tidak ditemukan kemiripan teks ≥75% di dalam draf maupun ≥90% dengan 439 soal Bahasa Indonesia kelas 2 yang ada pada saat pengecekan. Seratus soal telah diimpor dan dicocokkan dengan database dalam status aktif. Soal sulit merupakan pengayaan; bukan soal resmi lomba dan belum diuji pada peserta lomba.

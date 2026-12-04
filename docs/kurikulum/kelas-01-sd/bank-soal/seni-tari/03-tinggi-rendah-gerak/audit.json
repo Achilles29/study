@@ -1,0 +1,24 @@
+{
+  "topic": "Tinggi-rendah gerak",
+  "semester": "Semester 1",
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "susah": 40
+  },
+  "unique_prompts": 100,
+  "images_referenced": [
+    "03-level-tinggi-rendah.png"
+  ],
+  "csv_sha256": "5d57166d30c62cf3b4bb56613da981814bf67e456c61bfbf11801757c5624c4d",
+  "checks": {
+    "required_fields_complete": true,
+    "four_distinct_options": true,
+    "answer_key_matches_item_specific_correct_option": true,
+    "hard_answers_unique": true,
+    "hard_explanations_unique": true,
+    "hard_question_endings_unique": true,
+    "curriculum_slug_grade_tier": true
+  }
+}

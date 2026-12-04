@@ -56,6 +56,7 @@ $route['latihan-soal'] = 'public_learning/index';
 $route['latihan-soal/umum'] = 'public_learning/general';
 $route['latihan-soal/kelas-([1-9]|1[0-2])'] = 'public_learning/index/$1';
 $route['latihan-soal/kelas-([1-9]|1[0-2])/(:any)'] = 'public_learning/index/$1/$2';
+$route['soal/suara/(:any)'] = 'question_audio/play/$1';
 $route['coba-latihan'] = 'guest_practice/index';
 $route['coba-latihan/sesi/(:num)/gambar/(:num)/(:num)'] = 'guest_practice/image/$2/$3/$1';
 $route['coba-latihan/sesi/(:num)/laporkan'] = 'guest_practice/report/$1';
@@ -242,3 +243,7 @@ $route['kelola/paket/(:num)'] = 'commerce/package/$1';
 $route['kelola/produk/(:num)'] = 'commerce/offer/$1';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
+
+$route['kelola/penilaian-uraian'] = 'essay_reviews/index';
+$route['kelola/penilaian-uraian/(:num)'] = 'essay_reviews/detail/$1';
+$route['kelola/penilaian-uraian/(:num)/gambar/(:num)/(:num)'] = 'essay_reviews/image/$1/$2/$3';

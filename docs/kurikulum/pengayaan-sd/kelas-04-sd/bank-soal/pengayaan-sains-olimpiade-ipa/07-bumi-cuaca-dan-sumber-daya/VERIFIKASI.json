@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "Daur air, cuaca, tanah, ketersediaan air dan pembacaan catatan sumber daya.",
+  "new_author_files": [
+    "science-07.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "science-07.txt",
+      "line": 61,
+      "question_sha256": "616bc43d6971f88d804a04476b456db62db4fe5a2cc8cc408a55fdea4bed14df",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 62,
+      "question_sha256": "cb3fe495344f2dd59980572b92244c33375bb9685eba8006877b672d1011497d",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 64,
+      "question_sha256": "c2d72a4c77b37bc7125f9571883577738b3c6588144a12c719a2af384272cc2e",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 66,
+      "question_sha256": "1a90b63ba9db84746ba310b3645af157ab4781cbf7b71a1eee6fbf387c892a1f",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 69,
+      "question_sha256": "1a525562972bfb638e6a9a84d1abe11666d906694e39033453fa4c3c2b6bcc8d",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 70,
+      "question_sha256": "13fd2d1c1a76ca0d893ca58f52ea8a6bebc8164e2fb8db634b6170dfa59c4bfc",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 71,
+      "question_sha256": "fe5b33111c6f54e4596916ef5fbf047a584db9a60c4900df8a94fb61e5c99cb6",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 73,
+      "question_sha256": "3beb30126f8b6b6135d984045c634cb6c6a2b81ae40e364e12d2816e517c70c1",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 75,
+      "question_sha256": "404f10ba5706ef30c9b31c998dac5757204e7a62da742da4ffd3533aa428cf3c",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 78,
+      "question_sha256": "70bf0f31bbcc00727476490db30bb6731938895cb0e16416b564246bd9e0d455",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 80,
+      "question_sha256": "ad48378117a76e0d543cc1a9def7b4fddc55f5dcb2f9eb60b9912ca4d23cdbfc",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 84,
+      "question_sha256": "29e73b65fc7cd25219e513b797ba0ea7ae558f738aaa362681ce60c530f884af",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 88,
+      "question_sha256": "e23c910afd498c9d34515158a5fcf9e2b6abb27557f2987ae30996a82cbb3e6f",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 91,
+      "question_sha256": "eba655243e42529272e0c99c61dd15ee682cc521c3f2f5edba8f6dc9c8fb10cb",
+      "result": "passed"
+    },
+    {
+      "file": "science-07.txt",
+      "line": 92,
+      "question_sha256": "2ed40911df21cce78b4647918d984e81e815ad695671a855d9744450bcbc8405",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

@@ -1,0 +1,2365 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan banyak pengunjung lima hari berturut-turut adalah 2, 5, 5, 7, 11. Berapa jumlah pengunjung kelima hari itu?\n[GAMBAR: matematika-07.png]",
+    "answer": "30 orang",
+    "wrong": [
+      "28 orang",
+      "29 orang",
+      "31 orang"
+    ],
+    "explanation": "Jumlahkan semua frekuensi yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca jumlah data",
+      "design": "membaca jumlah data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null,
+    "new_images": {
+      "matematika-07.png": "/www/wwwroot/study/scripts/smp7_stage1/images/matematika-07.png"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data nilai 2, 5, 5, 7, 11. Berapa modusnya?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "Modus adalah nilai yang paling sering muncul; nilai tengah yang berulang dua kali menjadi modus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca modus",
+      "design": "membaca modus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lima tinggi bibit dalam cm, setelah diurutkan, adalah 2, 5, 5, 7, 11. Berapa mediannya?",
+    "answer": "5 cm",
+    "wrong": [
+      "3 cm",
+      "4 cm",
+      "6 cm"
+    ],
+    "explanation": "Untuk lima data terurut, median adalah data ketiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median lima nilai",
+      "design": "median lima nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data lama membaca dalam menit adalah 2, 5, 5, 7, 11. Berapa jangkauannya?",
+    "answer": "9 menit",
+    "wrong": [
+      "7 menit",
+      "8 menit",
+      "10 menit"
+    ],
+    "explanation": "Jangkauan=nilai terbesar−terkecil=11−2=9.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan data",
+      "design": "jangkauan data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Banyak buku yang dipinjam empat kelas: 3, 5, 7, 9. Berapa rata-ratanya?",
+    "answer": "6 buku",
+    "wrong": [
+      "4 buku",
+      "5 buku",
+      "7 buku"
+    ],
+    "explanation": "Jumlah keempat data dibagi empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata empat data",
+      "design": "rata-rata empat data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data ukuran sepatu: 30, 31, 30, 32, 30, 31. Berapa frekuensi ukuran 30?",
+    "answer": "3 siswa",
+    "wrong": [
+      "1 siswa",
+      "2 siswa",
+      "4 siswa"
+    ],
+    "explanation": "Hitung berapa kali ukuran yang ditanyakan muncul dalam daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi dari daftar",
+      "design": "frekuensi dari daftar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan banyak pengunjung lima hari berturut-turut adalah 3, 6, 6, 8, 12. Berapa jumlah pengunjung kelima hari itu?",
+    "answer": "35 orang",
+    "wrong": [
+      "33 orang",
+      "34 orang",
+      "36 orang"
+    ],
+    "explanation": "Jumlahkan semua frekuensi yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca jumlah data",
+      "design": "membaca jumlah data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data nilai 3, 6, 6, 8, 12. Berapa modusnya?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "5",
+      "7"
+    ],
+    "explanation": "Modus adalah nilai yang paling sering muncul; nilai tengah yang berulang dua kali menjadi modus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca modus",
+      "design": "membaca modus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lima tinggi bibit dalam cm, setelah diurutkan, adalah 3, 6, 6, 8, 12. Berapa mediannya?",
+    "answer": "6 cm",
+    "wrong": [
+      "4 cm",
+      "5 cm",
+      "7 cm"
+    ],
+    "explanation": "Untuk lima data terurut, median adalah data ketiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median lima nilai",
+      "design": "median lima nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data lama membaca dalam menit adalah 3, 6, 6, 8, 12. Berapa jangkauannya?",
+    "answer": "9 menit",
+    "wrong": [
+      "7 menit",
+      "8 menit",
+      "10 menit"
+    ],
+    "explanation": "Jangkauan=nilai terbesar−terkecil=12−3=9.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan data",
+      "design": "jangkauan data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Banyak buku yang dipinjam empat kelas: 4, 6, 8, 10. Berapa rata-ratanya?",
+    "answer": "7 buku",
+    "wrong": [
+      "5 buku",
+      "6 buku",
+      "8 buku"
+    ],
+    "explanation": "Jumlah keempat data dibagi empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata empat data",
+      "design": "rata-rata empat data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data ukuran sepatu: 31, 32, 31, 33, 31, 32. Berapa frekuensi ukuran 31?",
+    "answer": "3 siswa",
+    "wrong": [
+      "1 siswa",
+      "2 siswa",
+      "4 siswa"
+    ],
+    "explanation": "Hitung berapa kali ukuran yang ditanyakan muncul dalam daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi dari daftar",
+      "design": "frekuensi dari daftar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan banyak pengunjung lima hari berturut-turut adalah 4, 7, 7, 9, 13. Berapa jumlah pengunjung kelima hari itu?",
+    "answer": "40 orang",
+    "wrong": [
+      "38 orang",
+      "39 orang",
+      "41 orang"
+    ],
+    "explanation": "Jumlahkan semua frekuensi yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca jumlah data",
+      "design": "membaca jumlah data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data nilai 4, 7, 7, 9, 13. Berapa modusnya?",
+    "answer": "7",
+    "wrong": [
+      "5",
+      "6",
+      "8"
+    ],
+    "explanation": "Modus adalah nilai yang paling sering muncul; nilai tengah yang berulang dua kali menjadi modus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca modus",
+      "design": "membaca modus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lima tinggi bibit dalam cm, setelah diurutkan, adalah 4, 7, 7, 9, 13. Berapa mediannya?",
+    "answer": "7 cm",
+    "wrong": [
+      "5 cm",
+      "6 cm",
+      "8 cm"
+    ],
+    "explanation": "Untuk lima data terurut, median adalah data ketiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median lima nilai",
+      "design": "median lima nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data lama membaca dalam menit adalah 4, 7, 7, 9, 13. Berapa jangkauannya?",
+    "answer": "9 menit",
+    "wrong": [
+      "7 menit",
+      "8 menit",
+      "10 menit"
+    ],
+    "explanation": "Jangkauan=nilai terbesar−terkecil=13−4=9.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan data",
+      "design": "jangkauan data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Banyak buku yang dipinjam empat kelas: 5, 7, 9, 11. Berapa rata-ratanya?",
+    "answer": "8 buku",
+    "wrong": [
+      "6 buku",
+      "7 buku",
+      "9 buku"
+    ],
+    "explanation": "Jumlah keempat data dibagi empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata empat data",
+      "design": "rata-rata empat data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data ukuran sepatu: 32, 33, 32, 34, 32, 33. Berapa frekuensi ukuran 32?",
+    "answer": "3 siswa",
+    "wrong": [
+      "1 siswa",
+      "2 siswa",
+      "4 siswa"
+    ],
+    "explanation": "Hitung berapa kali ukuran yang ditanyakan muncul dalam daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi dari daftar",
+      "design": "frekuensi dari daftar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan banyak pengunjung lima hari berturut-turut adalah 5, 8, 8, 10, 14. Berapa jumlah pengunjung kelima hari itu?",
+    "answer": "45 orang",
+    "wrong": [
+      "43 orang",
+      "44 orang",
+      "46 orang"
+    ],
+    "explanation": "Jumlahkan semua frekuensi yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca jumlah data",
+      "design": "membaca jumlah data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data nilai 5, 8, 8, 10, 14. Berapa modusnya?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Modus adalah nilai yang paling sering muncul; nilai tengah yang berulang dua kali menjadi modus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca modus",
+      "design": "membaca modus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lima tinggi bibit dalam cm, setelah diurutkan, adalah 5, 8, 8, 10, 14. Berapa mediannya?",
+    "answer": "8 cm",
+    "wrong": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "explanation": "Untuk lima data terurut, median adalah data ketiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median lima nilai",
+      "design": "median lima nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data lama membaca dalam menit adalah 5, 8, 8, 10, 14. Berapa jangkauannya?",
+    "answer": "9 menit",
+    "wrong": [
+      "7 menit",
+      "8 menit",
+      "10 menit"
+    ],
+    "explanation": "Jangkauan=nilai terbesar−terkecil=14−5=9.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan data",
+      "design": "jangkauan data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Banyak buku yang dipinjam empat kelas: 6, 8, 10, 12. Berapa rata-ratanya?",
+    "answer": "9 buku",
+    "wrong": [
+      "7 buku",
+      "8 buku",
+      "10 buku"
+    ],
+    "explanation": "Jumlah keempat data dibagi empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata empat data",
+      "design": "rata-rata empat data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data ukuran sepatu: 33, 34, 33, 35, 33, 34. Berapa frekuensi ukuran 33?",
+    "answer": "3 siswa",
+    "wrong": [
+      "1 siswa",
+      "2 siswa",
+      "4 siswa"
+    ],
+    "explanation": "Hitung berapa kali ukuran yang ditanyakan muncul dalam daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi dari daftar",
+      "design": "frekuensi dari daftar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Catatan banyak pengunjung lima hari berturut-turut adalah 6, 9, 9, 11, 15. Berapa jumlah pengunjung kelima hari itu?",
+    "answer": "50 orang",
+    "wrong": [
+      "48 orang",
+      "49 orang",
+      "51 orang"
+    ],
+    "explanation": "Jumlahkan semua frekuensi yang dicatat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca jumlah data",
+      "design": "membaca jumlah data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data nilai 6, 9, 9, 11, 15. Berapa modusnya?",
+    "answer": "9",
+    "wrong": [
+      "7",
+      "8",
+      "10"
+    ],
+    "explanation": "Modus adalah nilai yang paling sering muncul; nilai tengah yang berulang dua kali menjadi modus.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "membaca modus",
+      "design": "membaca modus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Lima tinggi bibit dalam cm, setelah diurutkan, adalah 6, 9, 9, 11, 15. Berapa mediannya?",
+    "answer": "9 cm",
+    "wrong": [
+      "7 cm",
+      "8 cm",
+      "10 cm"
+    ],
+    "explanation": "Untuk lima data terurut, median adalah data ketiga.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median lima nilai",
+      "design": "median lima nilai",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data lama membaca dalam menit adalah 6, 9, 9, 11, 15. Berapa jangkauannya?",
+    "answer": "9 menit",
+    "wrong": [
+      "7 menit",
+      "8 menit",
+      "10 menit"
+    ],
+    "explanation": "Jangkauan=nilai terbesar−terkecil=15−6=9.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan data",
+      "design": "jangkauan data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Banyak buku yang dipinjam empat kelas: 7, 9, 11, 13. Berapa rata-ratanya?",
+    "answer": "10 buku",
+    "wrong": [
+      "8 buku",
+      "9 buku",
+      "11 buku"
+    ],
+    "explanation": "Jumlah keempat data dibagi empat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata empat data",
+      "design": "rata-rata empat data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data ukuran sepatu: 34, 35, 34, 36, 34, 35. Berapa frekuensi ukuran 34?",
+    "answer": "3 siswa",
+    "wrong": [
+      "1 siswa",
+      "2 siswa",
+      "4 siswa"
+    ],
+    "explanation": "Hitung berapa kali ukuran yang ditanyakan muncul dalam daftar.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi dari daftar",
+      "design": "frekuensi dari daftar",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata empat nilai adalah 10. Tiga nilai yang diketahui 8, 10, dan 11. Berapa nilai keempat?",
+    "answer": "11",
+    "wrong": [
+      "9",
+      "10",
+      "12"
+    ],
+    "explanation": "Total yang diperlukan 4×10=40. Kurangi jumlah tiga nilai yang diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari rata-rata",
+      "design": "nilai hilang dari rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data terurut adalah 2, 4, 7, 8, 12, 16. Berapa mediannya?",
+    "answer": "15/2",
+    "wrong": [
+      "11/2",
+      "13/2",
+      "17/2"
+    ],
+    "explanation": "Untuk enam data, median merupakan rata-rata data ketiga dan keempat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median genap",
+      "design": "median genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Skor 4 muncul dua kali, skor 6 tiga kali, dan skor 10 sekali. Berapa rata-rata keenam skor itu?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "5",
+      "7"
+    ],
+    "explanation": "Jumlahkan hasil kali setiap nilai dengan frekuensinya, lalu bagi jumlah frekuensi, yaitu 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata frekuensi",
+      "design": "rata-rata frekuensi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima data mempunyai rata-rata 12. Setiap data ditambah 2. Berapa rata-rata barunya?",
+    "answer": "14",
+    "wrong": [
+      "12",
+      "13",
+      "15"
+    ],
+    "explanation": "Jika setiap data ditambah bilangan yang sama, rata-ratanya bertambah sebesar bilangan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "perubahan rata-rata",
+      "design": "perubahan rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 40 peminjam buku, 8 meminjam buku sains. Berapa persen peminjam buku sains?",
+    "answer": "20 %",
+    "wrong": [
+      "18 %",
+      "19 %",
+      "21 %"
+    ],
+    "explanation": "Persentase = 8/40×100% = 20%.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "persentase bagian data",
+      "design": "persentase bagian data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Survei menunjukkan 14 siswa memilih jalan kaki, 8 bersepeda, dan 5 naik bus. Berapa lebihnya pemilih jalan kaki dibanding bersepeda?",
+    "answer": "6 siswa",
+    "wrong": [
+      "4 siswa",
+      "5 siswa",
+      "7 siswa"
+    ],
+    "explanation": "Kurangi frekuensi kedua kategori yang dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "selisih frekuensi dua kategori",
+      "design": "selisih frekuensi dua kategori",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata empat nilai adalah 11. Tiga nilai yang diketahui 9, 11, dan 12. Berapa nilai keempat?",
+    "answer": "12",
+    "wrong": [
+      "10",
+      "11",
+      "13"
+    ],
+    "explanation": "Total yang diperlukan 4×11=44. Kurangi jumlah tiga nilai yang diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari rata-rata",
+      "design": "nilai hilang dari rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data terurut adalah 3, 5, 8, 9, 13, 17. Berapa mediannya?",
+    "answer": "17/2",
+    "wrong": [
+      "13/2",
+      "15/2",
+      "19/2"
+    ],
+    "explanation": "Untuk enam data, median merupakan rata-rata data ketiga dan keempat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median genap",
+      "design": "median genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Skor 5 muncul dua kali, skor 7 tiga kali, dan skor 11 sekali. Berapa rata-rata keenam skor itu?",
+    "answer": "7",
+    "wrong": [
+      "5",
+      "6",
+      "8"
+    ],
+    "explanation": "Jumlahkan hasil kali setiap nilai dengan frekuensinya, lalu bagi jumlah frekuensi, yaitu 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata frekuensi",
+      "design": "rata-rata frekuensi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima data mempunyai rata-rata 13. Setiap data ditambah 3. Berapa rata-rata barunya?",
+    "answer": "16",
+    "wrong": [
+      "14",
+      "15",
+      "17"
+    ],
+    "explanation": "Jika setiap data ditambah bilangan yang sama, rata-ratanya bertambah sebesar bilangan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "perubahan rata-rata",
+      "design": "perubahan rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 40 peminjam buku, 12 meminjam buku sains. Berapa persen peminjam buku sains?",
+    "answer": "30 %",
+    "wrong": [
+      "28 %",
+      "29 %",
+      "31 %"
+    ],
+    "explanation": "Persentase = 12/40×100% = 30%.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "persentase bagian data",
+      "design": "persentase bagian data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Survei menunjukkan 15 siswa memilih jalan kaki, 9 bersepeda, dan 6 naik bus. Berapa lebihnya pemilih jalan kaki dibanding bersepeda?",
+    "answer": "6 siswa",
+    "wrong": [
+      "4 siswa",
+      "5 siswa",
+      "7 siswa"
+    ],
+    "explanation": "Kurangi frekuensi kedua kategori yang dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "selisih frekuensi dua kategori",
+      "design": "selisih frekuensi dua kategori",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata empat nilai adalah 12. Tiga nilai yang diketahui 10, 12, dan 13. Berapa nilai keempat?",
+    "answer": "13",
+    "wrong": [
+      "11",
+      "12",
+      "14"
+    ],
+    "explanation": "Total yang diperlukan 4×12=48. Kurangi jumlah tiga nilai yang diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari rata-rata",
+      "design": "nilai hilang dari rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data terurut adalah 4, 6, 9, 10, 14, 18. Berapa mediannya?",
+    "answer": "19/2",
+    "wrong": [
+      "15/2",
+      "17/2",
+      "21/2"
+    ],
+    "explanation": "Untuk enam data, median merupakan rata-rata data ketiga dan keempat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median genap",
+      "design": "median genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Skor 6 muncul dua kali, skor 8 tiga kali, dan skor 12 sekali. Berapa rata-rata keenam skor itu?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Jumlahkan hasil kali setiap nilai dengan frekuensinya, lalu bagi jumlah frekuensi, yaitu 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata frekuensi",
+      "design": "rata-rata frekuensi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima data mempunyai rata-rata 14. Setiap data ditambah 4. Berapa rata-rata barunya?",
+    "answer": "18",
+    "wrong": [
+      "16",
+      "17",
+      "19"
+    ],
+    "explanation": "Jika setiap data ditambah bilangan yang sama, rata-ratanya bertambah sebesar bilangan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "perubahan rata-rata",
+      "design": "perubahan rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 40 peminjam buku, 16 meminjam buku sains. Berapa persen peminjam buku sains?",
+    "answer": "40 %",
+    "wrong": [
+      "38 %",
+      "39 %",
+      "41 %"
+    ],
+    "explanation": "Persentase = 16/40×100% = 40%.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "persentase bagian data",
+      "design": "persentase bagian data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Survei menunjukkan 16 siswa memilih jalan kaki, 10 bersepeda, dan 7 naik bus. Berapa lebihnya pemilih jalan kaki dibanding bersepeda?",
+    "answer": "6 siswa",
+    "wrong": [
+      "4 siswa",
+      "5 siswa",
+      "7 siswa"
+    ],
+    "explanation": "Kurangi frekuensi kedua kategori yang dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "selisih frekuensi dua kategori",
+      "design": "selisih frekuensi dua kategori",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata empat nilai adalah 13. Tiga nilai yang diketahui 11, 13, dan 14. Berapa nilai keempat?",
+    "answer": "14",
+    "wrong": [
+      "12",
+      "13",
+      "15"
+    ],
+    "explanation": "Total yang diperlukan 4×13=52. Kurangi jumlah tiga nilai yang diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari rata-rata",
+      "design": "nilai hilang dari rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data terurut adalah 5, 7, 10, 11, 15, 19. Berapa mediannya?",
+    "answer": "21/2",
+    "wrong": [
+      "17/2",
+      "19/2",
+      "23/2"
+    ],
+    "explanation": "Untuk enam data, median merupakan rata-rata data ketiga dan keempat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median genap",
+      "design": "median genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Skor 7 muncul dua kali, skor 9 tiga kali, dan skor 13 sekali. Berapa rata-rata keenam skor itu?",
+    "answer": "9",
+    "wrong": [
+      "7",
+      "8",
+      "10"
+    ],
+    "explanation": "Jumlahkan hasil kali setiap nilai dengan frekuensinya, lalu bagi jumlah frekuensi, yaitu 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata frekuensi",
+      "design": "rata-rata frekuensi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima data mempunyai rata-rata 15. Setiap data ditambah 5. Berapa rata-rata barunya?",
+    "answer": "20",
+    "wrong": [
+      "18",
+      "19",
+      "21"
+    ],
+    "explanation": "Jika setiap data ditambah bilangan yang sama, rata-ratanya bertambah sebesar bilangan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "perubahan rata-rata",
+      "design": "perubahan rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 40 peminjam buku, 20 meminjam buku sains. Berapa persen peminjam buku sains?",
+    "answer": "50 %",
+    "wrong": [
+      "48 %",
+      "49 %",
+      "51 %"
+    ],
+    "explanation": "Persentase = 20/40×100% = 50%.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "persentase bagian data",
+      "design": "persentase bagian data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Survei menunjukkan 17 siswa memilih jalan kaki, 11 bersepeda, dan 8 naik bus. Berapa lebihnya pemilih jalan kaki dibanding bersepeda?",
+    "answer": "6 siswa",
+    "wrong": [
+      "4 siswa",
+      "5 siswa",
+      "7 siswa"
+    ],
+    "explanation": "Kurangi frekuensi kedua kategori yang dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "selisih frekuensi dua kategori",
+      "design": "selisih frekuensi dua kategori",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rata-rata empat nilai adalah 14. Tiga nilai yang diketahui 12, 14, dan 15. Berapa nilai keempat?",
+    "answer": "15",
+    "wrong": [
+      "13",
+      "14",
+      "16"
+    ],
+    "explanation": "Total yang diperlukan 4×14=56. Kurangi jumlah tiga nilai yang diketahui.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari rata-rata",
+      "design": "nilai hilang dari rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data terurut adalah 6, 8, 11, 12, 16, 20. Berapa mediannya?",
+    "answer": "23/2",
+    "wrong": [
+      "19/2",
+      "21/2",
+      "25/2"
+    ],
+    "explanation": "Untuk enam data, median merupakan rata-rata data ketiga dan keempat.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "median genap",
+      "design": "median genap",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Skor 8 muncul dua kali, skor 10 tiga kali, dan skor 14 sekali. Berapa rata-rata keenam skor itu?",
+    "answer": "10",
+    "wrong": [
+      "8",
+      "9",
+      "11"
+    ],
+    "explanation": "Jumlahkan hasil kali setiap nilai dengan frekuensinya, lalu bagi jumlah frekuensi, yaitu 6.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata frekuensi",
+      "design": "rata-rata frekuensi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lima data mempunyai rata-rata 16. Setiap data ditambah 6. Berapa rata-rata barunya?",
+    "answer": "22",
+    "wrong": [
+      "20",
+      "21",
+      "23"
+    ],
+    "explanation": "Jika setiap data ditambah bilangan yang sama, rata-ratanya bertambah sebesar bilangan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "perubahan rata-rata",
+      "design": "perubahan rata-rata",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dari 40 peminjam buku, 24 meminjam buku sains. Berapa persen peminjam buku sains?",
+    "answer": "60 %",
+    "wrong": [
+      "58 %",
+      "59 %",
+      "61 %"
+    ],
+    "explanation": "Persentase = 24/40×100% = 60%.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "persentase bagian data",
+      "design": "persentase bagian data",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Survei menunjukkan 18 siswa memilih jalan kaki, 12 bersepeda, dan 9 naik bus. Berapa lebihnya pemilih jalan kaki dibanding bersepeda?",
+    "answer": "6 siswa",
+    "wrong": [
+      "4 siswa",
+      "5 siswa",
+      "7 siswa"
+    ],
+    "explanation": "Kurangi frekuensi kedua kategori yang dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "selisih frekuensi dua kategori",
+      "design": "selisih frekuensi dua kategori",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rata-rata 4 data adalah 12. Satu data baru ditambahkan sehingga rata-rata menjadi 14. Berapa nilai data tambahan?",
+    "answer": "22",
+    "wrong": [
+      "20",
+      "21",
+      "23"
+    ],
+    "explanation": "Total baru 70; total lama 48. Selisihnya 22 adalah data tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "data tambahan mengubah mean",
+      "design": "data tambahan mengubah mean",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A terdiri atas 4 siswa dengan rata-rata 10; kelompok B 6 siswa dengan rata-rata 15. Berapa rata-rata gabungannya?",
+    "answer": "13",
+    "wrong": [
+      "11",
+      "12",
+      "14"
+    ],
+    "explanation": "Total nilai 4×10+6×15=130; bagi 10, sehingga 13.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata dua kelompok berbobot",
+      "design": "rata-rata dua kelompok berbobot",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data adalah 3, 5, x, 11, dan 15. Nilai x bilangan bulat dari 3 hingga 15. Median kelima data 9. Berapa x?",
+    "answer": "9",
+    "wrong": [
+      "7",
+      "8",
+      "10"
+    ],
+    "explanation": "Dua data diketahui berada di bawah median dan dua di atasnya. Agar data tengah sama dengan median yang diminta, x harus tepat bernilai median.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari median",
+      "design": "nilai hilang dari median",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        9
+      ],
+      "answer": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat hasil ukur semestinya 2, 4, 6, 8, tetapi hasil kedua salah dicatat menjadi 16. Berapa penurunan rata-rata setelah kesalahan diperbaiki?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Satu data terlalu besar 12. Menguranginya 12 menurunkan total 12, sehingga rata-rata empat data turun 12/4=3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "koreksi pencatatan",
+      "design": "koreksi pencatatan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data awal 1, 3, 3, 5, 8. Setiap nilai dikalikan 3, lalu ditambah 7. Berapa jangkauan data baru?",
+    "answer": "21",
+    "wrong": [
+      "19",
+      "20",
+      "22"
+    ],
+    "explanation": "Penambahan yang sama tidak mengubah selisih terbesar-terkecil. Perkalian positif mengalikan jangkauan awal 7 dengan faktor pengali.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan transformasi",
+      "design": "jangkauan transformasi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "4 data mempunyai rata-rata 10. Satu data bernilai 4 dihapus. Berapa rata-rata sisanya?",
+    "answer": "12",
+    "wrong": [
+      "10",
+      "11",
+      "13"
+    ],
+    "explanation": "Total semula adalah banyak data dikalikan rata-rata. Kurangi data yang dihapus, lalu bagi dengan banyak data yang tersisa.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata setelah satu data dihapus",
+      "design": "rata-rata setelah satu data dihapus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat data 2, 4, 5, 9. Ditambahkan bilangan bulat x agar rata-rata lima data 6. Berapa jangkauan kelima data setelah penambahan?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Total lima data harus 30; maka x=10. Setelah diurutkan, jangkauan 10−2=8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rerata dan jangkauan tambahan",
+      "design": "rerata dan jangkauan tambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        10
+      ],
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 6 data hanya bernilai 3 atau 8. Jumlah seluruhnya 33. Ada berapa data yang bernilai 8?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Jika semua bernilai 3, total 18. Kelebihan 15 berasal dari kenaikan 5 per data tinggi, jadi ada 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi tak diketahui",
+      "design": "frekuensi tak diketahui",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 1
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rata-rata 5 data adalah 13. Satu data baru ditambahkan sehingga rata-rata menjadi 15. Berapa nilai data tambahan?",
+    "answer": "25",
+    "wrong": [
+      "23",
+      "24",
+      "26"
+    ],
+    "explanation": "Total baru 90; total lama 65. Selisihnya 25 adalah data tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "data tambahan mengubah mean",
+      "design": "data tambahan mengubah mean",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A terdiri atas 5 siswa dengan rata-rata 11; kelompok B 7 siswa dengan rata-rata 16. Berapa rata-rata gabungannya?",
+    "answer": "167/12",
+    "wrong": [
+      "143/12",
+      "155/12",
+      "179/12"
+    ],
+    "explanation": "Total nilai 5×11+7×16=167; bagi 12, sehingga 167/12.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata dua kelompok berbobot",
+      "design": "rata-rata dua kelompok berbobot",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data adalah 4, 6, x, 12, dan 16. Nilai x bilangan bulat dari 4 hingga 16. Median kelima data 10. Berapa x?",
+    "answer": "10",
+    "wrong": [
+      "8",
+      "9",
+      "11"
+    ],
+    "explanation": "Dua data diketahui berada di bawah median dan dua di atasnya. Agar data tengah sama dengan median yang diminta, x harus tepat bernilai median.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari median",
+      "design": "nilai hilang dari median",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        10
+      ],
+      "answer": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat hasil ukur semestinya 3, 5, 7, 9, tetapi hasil kedua salah dicatat menjadi 17. Berapa penurunan rata-rata setelah kesalahan diperbaiki?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Satu data terlalu besar 12. Menguranginya 12 menurunkan total 12, sehingga rata-rata empat data turun 12/4=3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "koreksi pencatatan",
+      "design": "koreksi pencatatan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data awal 2, 4, 4, 6, 9. Setiap nilai dikalikan 4, lalu ditambah 7. Berapa jangkauan data baru?",
+    "answer": "28",
+    "wrong": [
+      "26",
+      "27",
+      "29"
+    ],
+    "explanation": "Penambahan yang sama tidak mengubah selisih terbesar-terkecil. Perkalian positif mengalikan jangkauan awal 7 dengan faktor pengali.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan transformasi",
+      "design": "jangkauan transformasi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "5 data mempunyai rata-rata 11. Satu data bernilai 5 dihapus. Berapa rata-rata sisanya?",
+    "answer": "25/2",
+    "wrong": [
+      "21/2",
+      "23/2",
+      "27/2"
+    ],
+    "explanation": "Total semula adalah banyak data dikalikan rata-rata. Kurangi data yang dihapus, lalu bagi dengan banyak data yang tersisa.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata setelah satu data dihapus",
+      "design": "rata-rata setelah satu data dihapus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat data 3, 5, 6, 10. Ditambahkan bilangan bulat x agar rata-rata lima data 7. Berapa jangkauan kelima data setelah penambahan?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Total lima data harus 35; maka x=11. Setelah diurutkan, jangkauan 11−3=8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rerata dan jangkauan tambahan",
+      "design": "rerata dan jangkauan tambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        11
+      ],
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 7 data hanya bernilai 4 atau 9. Jumlah seluruhnya 43. Ada berapa data yang bernilai 9?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Jika semua bernilai 4, total 28. Kelebihan 15 berasal dari kenaikan 5 per data tinggi, jadi ada 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi tak diketahui",
+      "design": "frekuensi tak diketahui",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 2
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rata-rata 6 data adalah 14. Satu data baru ditambahkan sehingga rata-rata menjadi 16. Berapa nilai data tambahan?",
+    "answer": "28",
+    "wrong": [
+      "26",
+      "27",
+      "29"
+    ],
+    "explanation": "Total baru 112; total lama 84. Selisihnya 28 adalah data tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "data tambahan mengubah mean",
+      "design": "data tambahan mengubah mean",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A terdiri atas 6 siswa dengan rata-rata 12; kelompok B 8 siswa dengan rata-rata 17. Berapa rata-rata gabungannya?",
+    "answer": "104/7",
+    "wrong": [
+      "90/7",
+      "97/7",
+      "111/7"
+    ],
+    "explanation": "Total nilai 6×12+8×17=208; bagi 14, sehingga 104/7.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata dua kelompok berbobot",
+      "design": "rata-rata dua kelompok berbobot",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data adalah 5, 7, x, 13, dan 17. Nilai x bilangan bulat dari 5 hingga 17. Median kelima data 11. Berapa x?",
+    "answer": "11",
+    "wrong": [
+      "9",
+      "10",
+      "12"
+    ],
+    "explanation": "Dua data diketahui berada di bawah median dan dua di atasnya. Agar data tengah sama dengan median yang diminta, x harus tepat bernilai median.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari median",
+      "design": "nilai hilang dari median",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        11
+      ],
+      "answer": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat hasil ukur semestinya 4, 6, 8, 10, tetapi hasil kedua salah dicatat menjadi 18. Berapa penurunan rata-rata setelah kesalahan diperbaiki?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Satu data terlalu besar 12. Menguranginya 12 menurunkan total 12, sehingga rata-rata empat data turun 12/4=3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "koreksi pencatatan",
+      "design": "koreksi pencatatan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data awal 3, 5, 5, 7, 10. Setiap nilai dikalikan 5, lalu ditambah 7. Berapa jangkauan data baru?",
+    "answer": "35",
+    "wrong": [
+      "33",
+      "34",
+      "36"
+    ],
+    "explanation": "Penambahan yang sama tidak mengubah selisih terbesar-terkecil. Perkalian positif mengalikan jangkauan awal 7 dengan faktor pengali.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan transformasi",
+      "design": "jangkauan transformasi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "6 data mempunyai rata-rata 12. Satu data bernilai 6 dihapus. Berapa rata-rata sisanya?",
+    "answer": "66/5",
+    "wrong": [
+      "56/5",
+      "61/5",
+      "71/5"
+    ],
+    "explanation": "Total semula adalah banyak data dikalikan rata-rata. Kurangi data yang dihapus, lalu bagi dengan banyak data yang tersisa.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata setelah satu data dihapus",
+      "design": "rata-rata setelah satu data dihapus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat data 4, 6, 7, 11. Ditambahkan bilangan bulat x agar rata-rata lima data 8. Berapa jangkauan kelima data setelah penambahan?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Total lima data harus 40; maka x=12. Setelah diurutkan, jangkauan 12−4=8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rerata dan jangkauan tambahan",
+      "design": "rerata dan jangkauan tambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        12
+      ],
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 8 data hanya bernilai 5 atau 10. Jumlah seluruhnya 55. Ada berapa data yang bernilai 10?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Jika semua bernilai 5, total 40. Kelebihan 15 berasal dari kenaikan 5 per data tinggi, jadi ada 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi tak diketahui",
+      "design": "frekuensi tak diketahui",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 3
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rata-rata 7 data adalah 15. Satu data baru ditambahkan sehingga rata-rata menjadi 17. Berapa nilai data tambahan?",
+    "answer": "31",
+    "wrong": [
+      "29",
+      "30",
+      "32"
+    ],
+    "explanation": "Total baru 136; total lama 105. Selisihnya 31 adalah data tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "data tambahan mengubah mean",
+      "design": "data tambahan mengubah mean",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A terdiri atas 7 siswa dengan rata-rata 13; kelompok B 9 siswa dengan rata-rata 18. Berapa rata-rata gabungannya?",
+    "answer": "253/16",
+    "wrong": [
+      "221/16",
+      "237/16",
+      "269/16"
+    ],
+    "explanation": "Total nilai 7×13+9×18=253; bagi 16, sehingga 253/16.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata dua kelompok berbobot",
+      "design": "rata-rata dua kelompok berbobot",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data adalah 6, 8, x, 14, dan 18. Nilai x bilangan bulat dari 6 hingga 18. Median kelima data 12. Berapa x?",
+    "answer": "12",
+    "wrong": [
+      "10",
+      "11",
+      "13"
+    ],
+    "explanation": "Dua data diketahui berada di bawah median dan dua di atasnya. Agar data tengah sama dengan median yang diminta, x harus tepat bernilai median.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari median",
+      "design": "nilai hilang dari median",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        12
+      ],
+      "answer": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat hasil ukur semestinya 5, 7, 9, 11, tetapi hasil kedua salah dicatat menjadi 19. Berapa penurunan rata-rata setelah kesalahan diperbaiki?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Satu data terlalu besar 12. Menguranginya 12 menurunkan total 12, sehingga rata-rata empat data turun 12/4=3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "koreksi pencatatan",
+      "design": "koreksi pencatatan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data awal 4, 6, 6, 8, 11. Setiap nilai dikalikan 6, lalu ditambah 7. Berapa jangkauan data baru?",
+    "answer": "42",
+    "wrong": [
+      "40",
+      "41",
+      "43"
+    ],
+    "explanation": "Penambahan yang sama tidak mengubah selisih terbesar-terkecil. Perkalian positif mengalikan jangkauan awal 7 dengan faktor pengali.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan transformasi",
+      "design": "jangkauan transformasi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "7 data mempunyai rata-rata 13. Satu data bernilai 7 dihapus. Berapa rata-rata sisanya?",
+    "answer": "14",
+    "wrong": [
+      "12",
+      "13",
+      "15"
+    ],
+    "explanation": "Total semula adalah banyak data dikalikan rata-rata. Kurangi data yang dihapus, lalu bagi dengan banyak data yang tersisa.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata setelah satu data dihapus",
+      "design": "rata-rata setelah satu data dihapus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat data 5, 7, 8, 12. Ditambahkan bilangan bulat x agar rata-rata lima data 9. Berapa jangkauan kelima data setelah penambahan?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Total lima data harus 45; maka x=13. Setelah diurutkan, jangkauan 13−5=8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rerata dan jangkauan tambahan",
+      "design": "rerata dan jangkauan tambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        13
+      ],
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 9 data hanya bernilai 6 atau 11. Jumlah seluruhnya 69. Ada berapa data yang bernilai 11?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Jika semua bernilai 6, total 54. Kelebihan 15 berasal dari kenaikan 5 per data tinggi, jadi ada 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi tak diketahui",
+      "design": "frekuensi tak diketahui",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 4
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rata-rata 8 data adalah 16. Satu data baru ditambahkan sehingga rata-rata menjadi 18. Berapa nilai data tambahan?",
+    "answer": "34",
+    "wrong": [
+      "32",
+      "33",
+      "35"
+    ],
+    "explanation": "Total baru 162; total lama 128. Selisihnya 34 adalah data tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "data tambahan mengubah mean",
+      "design": "data tambahan mengubah mean",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok A terdiri atas 8 siswa dengan rata-rata 14; kelompok B 10 siswa dengan rata-rata 19. Berapa rata-rata gabungannya?",
+    "answer": "151/9",
+    "wrong": [
+      "133/9",
+      "142/9",
+      "160/9"
+    ],
+    "explanation": "Total nilai 8×14+10×19=302; bagi 18, sehingga 151/9.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata dua kelompok berbobot",
+      "design": "rata-rata dua kelompok berbobot",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Lima data adalah 7, 9, x, 15, dan 19. Nilai x bilangan bulat dari 7 hingga 19. Median kelima data 13. Berapa x?",
+    "answer": "13",
+    "wrong": [
+      "11",
+      "12",
+      "14"
+    ],
+    "explanation": "Dua data diketahui berada di bawah median dan dua di atasnya. Agar data tengah sama dengan median yang diminta, x harus tepat bernilai median.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "nilai hilang dari median",
+      "design": "nilai hilang dari median",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        13
+      ],
+      "answer": 13
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat hasil ukur semestinya 6, 8, 10, 12, tetapi hasil kedua salah dicatat menjadi 20. Berapa penurunan rata-rata setelah kesalahan diperbaiki?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Satu data terlalu besar 12. Menguranginya 12 menurunkan total 12, sehingga rata-rata empat data turun 12/4=3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "koreksi pencatatan",
+      "design": "koreksi pencatatan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data awal 5, 7, 7, 9, 12. Setiap nilai dikalikan 7, lalu ditambah 7. Berapa jangkauan data baru?",
+    "answer": "49",
+    "wrong": [
+      "47",
+      "48",
+      "50"
+    ],
+    "explanation": "Penambahan yang sama tidak mengubah selisih terbesar-terkecil. Perkalian positif mengalikan jangkauan awal 7 dengan faktor pengali.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "jangkauan transformasi",
+      "design": "jangkauan transformasi",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "8 data mempunyai rata-rata 14. Satu data bernilai 8 dihapus. Berapa rata-rata sisanya?",
+    "answer": "104/7",
+    "wrong": [
+      "90/7",
+      "97/7",
+      "111/7"
+    ],
+    "explanation": "Total semula adalah banyak data dikalikan rata-rata. Kurangi data yang dihapus, lalu bagi dengan banyak data yang tersisa.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rata-rata setelah satu data dihapus",
+      "design": "rata-rata setelah satu data dihapus",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat data 6, 8, 9, 13. Ditambahkan bilangan bulat x agar rata-rata lima data 10. Berapa jangkauan kelima data setelah penambahan?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Total lima data harus 50; maka x=14. Setelah diurutkan, jangkauan 14−6=8.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "rerata dan jangkauan tambahan",
+      "design": "rerata dan jangkauan tambahan",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": {
+      "kind": "enumeration",
+      "values": [
+        14
+      ],
+      "answer": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebanyak 10 data hanya bernilai 7 atau 12. Jumlah seluruhnya 85. Ada berapa data yang bernilai 12?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Jika semua bernilai 7, total 70. Kelebihan 15 berasal dari kenaikan 5 per data tinggi, jadi ada 3.",
+    "source": {
+      "kind": "baru",
+      "subject": "matematika",
+      "grade": "smp_7",
+      "material": 7,
+      "skill": "frekuensi tak diketahui",
+      "design": "frekuensi tak diketahui",
+      "authoring_file": "scripts/smp7_stage1/math_bank.py",
+      "authoring_file_sha256": "1289cca0bf3166fe4468d08388d0f1f4dd3c051d106a4777ffbe1d3b09246725",
+      "design_variant": 5
+    },
+    "certificate": null
+  }
+]

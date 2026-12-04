@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "b589dc50fda8cd6fd45a9eb2cce2d155cf5b991c5a8d6e94cfc6a8324d1c64c9",
+  "alignment": "Data dan kualitasnya: tujuan, ciri, kelengkapan, label, satuan, keterwakilan, kebocoran uji dan batas kesimpulan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial/05-mengenal-data-dan-kualitasnya/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "6fcac096c87d0594cdd93e96b8099485790e6e9e658bb4999b55ba7a23c00dbe",
+      "expected_answer": "3",
+      "reason": "Identitas unik K1,K2,K3.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "0de6d4e00494da32382a5615f4014442fab2980bbfeed2417d602b75ee90c6b5",
+      "expected_answer": "P dan R",
+      "reason": "Ukuran setara 12,9,10,8 cm; hanya 12 dan 10 lebih dari 9.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "fd600fcb9aa27e48ed5e5e3f94bcb783a5d5b98715afec0b43d297aac0471e26",
+      "expected_answer": "Q",
+      "reason": "Hanya nilai tepat 8 berubah oleh definisi inklusif.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "bcc1c9fbfdc3186b0e04a4509f302004ff5baf8c4c7a8fd20e785b12d402eb8f",
+      "expected_answer": "9 dan 10",
+      "reason": "Jumlah benar dua kelompok: 9+0 dan 8+2.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "194486e698de6d997efd482b5f66ad244e01b0d3da3cac0f5cbd6f9c8c808cba",
+      "expected_answer": "2",
+      "reason": "D-baru merupakan isi A yang sudah dipakai latihan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "455253be854699f8dd38272c4061c7ee21dc13bfa35bb2e31b0606e20e25f05e",
+      "expected_answer": "10",
+      "reason": "Hari tercatat bernilai 4,0,6; hari belum dicatat tidak dianggap nol.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "8bf84550af0d76e9b3807530900e4e2ad1f1ba4de8f5005e8f22a20a57bee631",
+      "expected_answer": "delapan pengisi memilih catur",
+      "reason": "Pilihan enam belas peserta belum tercatat.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "126f1b7be0fa6e169d9a6d3c0fcea319c6987c9f08f5fb10e7c184e900716e7d",
+      "expected_answer": "V2 cocok pada 9 dari 10 di U, V1 pada 7 dari 10 di T",
+      "reason": "Set uji berbeda; hasil per set dicatat, belum membuktikan unggul pada set sama.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "07daf5c3f2d616960b90d1b10345d8b145639f9ec1eb9f244300b94f8484b0f2",
+      "expected_answer": "PENDEK karena 9 tidak lebih dari 9",
+      "reason": "Batas ketat tidak memasukkan9.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "59f55dc9af9655dca1e54bfb6228cf52aaa844e0fbc50598b0b531be8355b42c",
+      "expected_answer": "Q lebih banyak benar total, tetapi P lebih banyak benar pada foto terang",
+      "reason": "Total Q10>P9, terang P9>Q8.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "f48b5f6b5e5d850cb7f4cc021771f7680298b7c06663c5642ad62796f1a542eb",
+      "expected_answer": "3",
+      "reason": "Nol tetap data teramati; Rabu belum mempunyai angka.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai dekomposisi, algoritma, kondisi, program visual, data, KA, privasi serta pengembangan proyek sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; diagram hubungan, denah, blok, tabel uji, contoh klasifikasi, izin dan keadaan permainan dicocokkan dengan konteks.",
+    "Aturan, legenda serta keadaan awal disebut; urutan peristiwa, perubahan nilai, batas kondisi, kecukupan data dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Dua dasar dengan salah ketik P ada diganti baru tanpa mengubah sumber.",
+    "Keadaan awal skor pada kasus Ulang dinyatakan eksplisit untuk soal perbandingan tanpa reset.",
+    "Kasus percabangan awal diganti stok dan antrean agar tidak mengulang soal dasar merah-bulat.",
+    "Karakter tak terlihat pada satu pengecoh dihapus.",
+    "Pengecoh gerak/putar yang dapat dibaca sebagai efek sah diganti agar satu jawaban tetap jelas.",
+    "Sebanyak 61 set pengecoh baru ditinjau agar tetap berkaitan dengan konsep yang diuji."
+  ],
+  "limits": [
+    "358 butir dasar digunakan bersama dari pengayaan pradasar kelas 4 yang relevan, isi tetap; bukan 800 butir baru.",
+    "Label sulit editorial belum kalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Pemrograman visual dan proyek mengikuti delapan topik aplikasi; bukan klaim pembagian bab nasional atau seluruh CP dua tahun Fase C tercakup.",
+    "Aturan blok/simulasi disebut di soal; model sederhana bukan cara semua KA bekerja.",
+    "Praktik membuat program, proyek nyata dan penilaian proses tetap diperlukan.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka."
+  ]
+}

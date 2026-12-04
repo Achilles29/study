@@ -1,0 +1,2205 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Lampu kecil sesuai baterainya dipasang pada jalur kabel yang terputus. Agar menyala, perbaikan yang diperlukan ialah ....",
+    "answer": "menutup lintasan melalui lampu kembali ke baterai",
+    "wrong": [
+      "menambah hiasan pada satu kabel",
+      "menempelkan lampu pada badan baterai tanpa sambungan",
+      "memutus sambungan yang masih baik"
+    ],
+    "explanation": "Lampu memerlukan lintasan lengkap antara dua terminal baterai melalui bebannya. Rangkaian yang terbuka tidak menyediakan jalur itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sakelar pada rangkaian baterai dibuka. Kata “dibuka” di sini berarti ....",
+    "answer": "hubungan penghantar diputus",
+    "wrong": [
+      "tutup lampu dilepas",
+      "baterai diisi kembali",
+      "magnet diperbesar"
+    ],
+    "explanation": "Sakelar membuka lintasan listrik, bukan membuka penutup fisik lampu. Keadaan jalur menentukan hubungan rangkaian.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua terminal baterai mempunyai tanda+ dan−. Fungsi terminal dalam rangkaian ialah ....",
+    "answer": "tempat dua ujung jalur listrik dihubungkan",
+    "wrong": [
+      "tempat menaruh air percobaan",
+      "hiasan yang tidak terkait sambungan",
+      "dua nama untuk satu titik yang sama"
+    ],
+    "explanation": "Rangkaian dihubungkan melalui kedua terminal dan komponen yang sesuai. Tanda terminal membantu penyambungan menurut petunjuk alat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kawat dilapisi bahan plastik pada bagian yang dipegang. Lapisan itu terutama berguna sebagai ....",
+    "answer": "isolasi yang membatasi sentuhan penghantar",
+    "wrong": [
+      "sumber energi tambahan",
+      "kutub magnet baru",
+      "pengganti lampu"
+    ],
+    "explanation": "Plastik pelapis menghambat penghantaran pada bagian luar kabel. Sumber energi tetap berasal dari baterai, bukan lapisan itu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Bahan yang meloloskan arus pada uji rangkaian sesuai kondisi uji disebut ....",
+    "answer": "konduktor",
+    "wrong": [
+      "isolator pada uji itu",
+      "sumber cahaya",
+      "pengukur massa"
+    ],
+    "explanation": "Konduktor dapat menjadi bagian jalur penghantar. Istilahnya berkaitan sifat listrik, bukan bentuk atau massa benda.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Klip besi mendekati magnet lalu tertarik. Apa yang boleh langsung dicatat?",
+    "answer": "klip tertarik pada kondisi itu",
+    "wrong": [
+      "semua logam pasti tertarik sama kuat",
+      "klip pasti merupakan baterai",
+      "magnet membuat massa klip hilang"
+    ],
+    "explanation": "Hasil langsung merujuk klip serta kondisi uji. Satu benda belum mewakili seluruh jenis logam.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua kutub utara magnet didekatkan. Respons yang diharapkan ialah ....",
+    "answer": "saling menolak",
+    "wrong": [
+      "saling menarik seperti kutub berbeda",
+      "selalu melebur menjadi satu",
+      "berubah menjadi kutub selatan seketika"
+    ],
+    "explanation": "Kutub senama menolak, sedangkan kutub tidak senama menarik. Gerak nyata juga bergantung kebebasan benda bergerak.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kutub utara dan kutub selatan dua magnet didekatkan. Keduanya cenderung ....",
+    "answer": "saling menarik",
+    "wrong": [
+      "saling menolak sebagai kutub senama",
+      "kehilangan semua sifat magnet",
+      "berubah menjadi plastik"
+    ],
+    "explanation": "Kutub yang berlainan saling menarik. Ini berbeda dari pasangan utara–utara atau selatan–selatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rangkaian memakai baterai kecil sesuai petunjuk guru. Sumber listrik yang tidak boleh diganti sendiri oleh murid ialah ....",
+    "answer": "stopkontak rumah",
+    "wrong": [
+      "baterai pengganti yang memang sesuai petunjuk",
+      "simulasi pada gambar",
+      "paket alat kelas yang diperiksa guru"
+    ],
+    "explanation": "Sumber rumah mempunyai risiko berbeda dari alat baterai kelas. Anak tidak boleh menghubungkan percobaan ke stopkontak.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua lampu dipasang pada satu lintasan tanpa cabang. Susunan itu disebut ....",
+    "answer": "seri",
+    "wrong": [
+      "paralel bercabang",
+      "dua sumber terpisah",
+      "magnet permanen"
+    ],
+    "explanation": "Pada susunan seri komponen berada berurutan pada jalur yang sama. Putus pada jalur bersama dapat menghentikan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua lampu masing-masing mempunyai cabang sendiri antara dua titik sambungan yang sama. Susunannya ....",
+    "answer": "paralel",
+    "wrong": [
+      "seri tanpa cabang",
+      "satu lampu tanpa jalur balik",
+      "dua kutub magnet"
+    ],
+    "explanation": "Cabang paralel memberikan jalur berbeda dengan kedua ujung terhubung ke titik yang sama. Bentuk gambar di kertas bukan penentu tunggal susunannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Satu-satunya kabel balik pada rangkaian lampu dilepas. Apa akibat paling langsung pada model?",
+    "answer": "lintasan menjadi terbuka",
+    "wrong": [
+      "baterai pasti penuh kembali",
+      "lampu pasti makin terang",
+      "arus berpindah melalui udara kering tanpa syarat"
+    ],
+    "explanation": "Jalur balik diperlukan untuk rangkaian lengkap. Melepasnya membuka jalur pada model kabel dan baterai sederhana.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Motor kecil yang diberi energi listrik sesuai petunjuk terutama menghasilkan ....",
+    "answer": "gerak putaran",
+    "wrong": [
+      "cadangan air",
+      "massa kawat baru",
+      "kutub bumi baru"
+    ],
+    "explanation": "Motor mengubah sebagian energi listrik menjadi gerak; keluaran lain seperti panas dan bunyi juga dapat ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 13
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kumparan kawat pada inti besi yang dialiri arus dapat berfungsi sebagai ....",
+    "answer": "elektromagnet",
+    "wrong": [
+      "saringan pasir",
+      "gelas ukur",
+      "cermin datar"
+    ],
+    "explanation": "Arus pada kumparan menghasilkan efek magnet yang dapat diperkuat inti yang sesuai. Rangkaian harus memakai alat kelas yang aman.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada elektromagnet yang dirancang untuk melepas klip ketika arus diputus, sakelar berguna untuk ....",
+    "answer": "mengendalikan waktu menarik dan melepas",
+    "wrong": [
+      "mengubah klip menjadi tembaga",
+      "menghilangkan berat seluruh benda",
+      "menambah energi tanpa sumber"
+    ],
+    "explanation": "Mengatur arus dapat mengatur efek magnet pada perangkat itu. Inti tertentu dapat menyisakan kemagnetan sehingga sifat pelepasan perlu diperiksa.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Baterai pada model merupakan sumber, lampu merupakan beban. Kata “beban” berarti ....",
+    "answer": "komponen pemakai energi listrik",
+    "wrong": [
+      "benda yang pasti paling berat",
+      "lapisan pelindung kabel",
+      "nama terminal positif"
+    ],
+    "explanation": "Beban listrik menjalankan fungsi seperti menghasilkan cahaya atau gerak. Istilah itu tidak sama dengan massa benda sehari-hari.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Mengapa kedua ujung lampu perlu terhubung menurut rancangan, bukan hanya satu?",
+    "answer": "dibutuhkan lintasan melalui lampu yang lengkap",
+    "wrong": [
+      "satu kabel selalu menghasilkan dua arus terpisah",
+      "badan lampu menyimpan listrik tanpa batas",
+      "kaca lampu harus menjadi kabel balik"
+    ],
+    "explanation": "Satu hubungan saja belum membentuk jalur lengkap melewati komponen dan kembali ke sumber.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda logam yang tidak tertarik magnet pada uji tertentu ....",
+    "answer": "belum tentu isolator listrik",
+    "wrong": [
+      "pasti tidak menghantarkan listrik",
+      "pasti bukan bahan logam",
+      "pasti merupakan magnet berkutub utara saja"
+    ],
+    "explanation": "Sifat magnet dan sifat hantaran listrik berbeda. Banyak logam penghantar tidak menunjukkan tarikan kuat oleh magnet biasa.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Paku ditarik magnet meskipun dipisahkan selembar kertas tipis. Hasil ini menunjukkan ....",
+    "answer": "gaya magnet tanpa kontak langsung",
+    "wrong": [
+      "kertas berubah menjadi sumber listrik",
+      "paku tidak lagi memiliki massa",
+      "gaya hanya dapat bekerja saat benda menempel"
+    ],
+    "explanation": "Pada jarak tersebut magnet masih memengaruhi paku melalui celah/kertas. Tidak menyentuh bukan berarti tidak ada gaya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 19
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebelum merangkai alat, langkah yang membantu keselamatan ialah ....",
+    "answer": "cek sumber dan batas alat bersama guru",
+    "wrong": [
+      "mencoba sumber paling besar tanpa petunjuk",
+      "menghubungkan dua terminal langsung tanpa beban",
+      "menyentuh kabel yang panas untuk menguji arus"
+    ],
+    "explanation": "Sumber dan komponen harus sesuai rancangan. Rangkaian singkat dan pemanasan bukan cara aman untuk menemukan batasnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kabel tampak tersambung tetapi ujung penghantarnya tertutup isolasi pada titik kontak. Hal yang perlu diperiksa ialah ....",
+    "answer": "apakah kontak listrik benar-benar terbentuk",
+    "wrong": [
+      "apakah warna isolasinya sama dengan meja",
+      "apakah lampu mempunyai nama panjang",
+      "apakah baterai diletakkan di utara"
+    ],
+    "explanation": "Kontak fisik di atas isolasi belum tentu menjadi kontak penghantar. Pemeriksaan dilakukan dengan sumber dilepas menurut petunjuk guru.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rangkaian lampu sesuai rancangan tidak menyala. Sikap ilmiah awal ialah ....",
+    "answer": "periksa sambungan dan komponen secara terarah",
+    "wrong": [
+      "langsung menyebut semua baterai rusak",
+      "mengganti semua catatan agar tampak menyala",
+      "menganggap lampu tidak pernah memerlukan sumber"
+    ],
+    "explanation": "Tidak menyala dapat mempunyai beberapa penyebab. Pemeriksaan bertahap membantu menentukan sumber masalah tanpa menebak satu komponen.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada model, magnet didekatkan ke kompas dan arah jarum berubah. Yang berubah langsung ialah ....",
+    "answer": "arah jarum yang teramati",
+    "wrong": [
+      "massa seluruh kompas",
+      "jumlah baterai di meja",
+      "panjang semua kabel"
+    ],
+    "explanation": "Jarum kompas merupakan magnet kecil yang dapat merespons medan di sekitarnya. Pengamatan ini belum mengukur kuat medan secara angka.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Baterai yang bocor atau komponen panas ditemukan sebelum uji. Murid sebaiknya ....",
+    "answer": "berhenti memakai alat dan beri tahu guru",
+    "wrong": [
+      "menyentuh cairannya untuk mengenali rasa",
+      "mendinginkannya dengan merendam rangkaian aktif",
+      "tetap merangkai agar percobaan cepat selesai"
+    ],
+    "explanation": "Alat bermasalah perlu ditangani pendamping. Tujuan belajar dapat dilanjutkan dengan simulasi atau alat pengganti yang aman.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pada gambar rangkaian, dua garis bersilangan belum tentu tersambung. Yang harus diperiksa ialah ....",
+    "answer": "tanda titik sambungan dan legenda",
+    "wrong": [
+      "garis mana yang warnanya paling cerah",
+      "arah kertas pada meja",
+      "nama pembuat diagram"
+    ],
+    "explanation": "Diagram memerlukan aturan pembacaan. Silang tanpa titik dapat berarti kabel lewat tanpa hubungan listrik menurut legenda yang dipakai.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 25
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Magnet batang diputar sehingga ujung lainnya menghadap magnet acuan. Sifat ujung itu perlu ditentukan dari ....",
+    "answer": "kutub dan respons tarik/tolak yang teruji",
+    "wrong": [
+      "warna cat saja tanpa legenda",
+      "massa kertas pembungkusnya",
+      "nama pemilik magnet"
+    ],
+    "explanation": "Cat tidak selalu menjadi kode kutub yang dapat diandalkan. Kutub acuan dan respons membantu menguji penandaan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Cahaya lampu serta panas pada rangkaian menunjukkan energi listrik ....",
+    "answer": "dapat berubah menjadi beberapa bentuk",
+    "wrong": [
+      "seluruhnya hilang tanpa keluaran",
+      "hanya menjadi bentuk lampu",
+      "membuat baterai selalu penuh"
+    ],
+    "explanation": "Perubahan energi dapat mencakup cahaya dan panas. Kekekalan energi tidak berarti seluruhnya menjadi keluaran yang diinginkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Generator berbeda dari motor dalam arah perubahan utama karena generator ....",
+    "answer": "mengubah gerak menjadi energi listrik",
+    "wrong": [
+      "mengubah semua listrik menjadi air",
+      "hanya menyimpan energi tanpa masukan",
+      "membuat energi dari ketiadaan"
+    ],
+    "explanation": "Generator memerlukan masukan, misalnya gerak. Motor terutama memakai listrik untuk menghasilkan gerak; keduanya tidak menciptakan energi.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua batang tertarik satu sama lain. Apakah tarik-menarik saja membuktikan keduanya magnet permanen?",
+    "answer": "belum; besi biasa juga dapat tertarik",
+    "wrong": [
+      "ya; besi tidak pernah dapat tertarik",
+      "belum; semua tarikan berarti tidak ada magnet",
+      "ya; semua benda yang bertemu pasti magnet"
+    ],
+    "explanation": "Bahan seperti besi dapat tertarik magnet tanpa harus menjadi magnet permanen. Tarikan saja belum membedakan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Apa informasi penting ketika menulis hasil uji magnet menarik klip?",
+    "answer": "jenis benda, jarak dan cara uji",
+    "wrong": [
+      "warna baju pengamat saja",
+      "jumlah huruf kata magnet",
+      "nama aplikasi pengetik saja"
+    ],
+    "explanation": "Hasil dapat bergantung benda serta kondisi. Keterangan itu membantu pembanding memahami cakupan uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam seri dua lampu, satu sambungan terbuka. Keduanya padam. Mengapa?",
+    "answer": "jalur bersama keduanya terputus",
+    "wrong": [
+      "lampu kedua menghabiskan seluruh bahan lampu pertama",
+      "baterai harus selalu rusak saat satu lampu dilepas",
+      "kedua lampu kehilangan massanya"
+    ],
+    "explanation": "Pada seri sederhana hanya ada satu lintasan melalui kedua lampu. Putus pada satu bagian menghentikan lintasan bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 31
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua cabang lampu terhubung paralel pada sumber yang memadai. Sakelar cabang P dibuka, cabang Q tetap lengkap. Hasil model ialah ....",
+    "answer": "P padam, Q tetap menyala",
+    "wrong": [
+      "keduanya padam karena semua sakelar sama fungsi",
+      "P menyala, Q padam",
+      "Q menyala hanya bila kabel P dilepas seluruhnya"
+    ],
+    "explanation": "Sakelar cabang hanya memutus jalur P. Q masih mempunyai jalur lengkap selama jalur bersama dan sumber tetap baik.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sakelar utama berada sebelum dua cabang paralel. Ketika sakelar utama dibuka, akibatnya ....",
+    "answer": "kedua lampu padam",
+    "wrong": [
+      "hanya cabang dengan kabel paling panjang padam",
+      "kedua lampu pasti lebih terang",
+      "lampu bergantian menyala sendiri"
+    ],
+    "explanation": "Sakelar utama memutus bagian yang dipakai semua cabang. Letak hubungan listrik menentukan fungsi sakelar.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rangkaian berbentuk segitiga di kertas tetapi tidak bercabang dan memuat dua lampu berurutan. Jenisnya ialah ....",
+    "answer": "seri, karena hubungan jalurnya satu",
+    "wrong": [
+      "paralel, karena bentuknya bukan garis lurus",
+      "paralel, karena ada tiga sudut",
+      "tidak dapat disebut rangkaian"
+    ],
+    "explanation": "Susunan listrik ditentukan sambungan, bukan bentuk bangun pada gambar. Satu jalur berurutan tetap seri.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Besi dan tembaga sama-sama menyalakan lampu pada uji sambungan, tetapi hanya besi tertarik kuat magnet. Kesimpulan yang tepat ialah ....",
+    "answer": "keduanya menghantar, respons magnet berbeda",
+    "wrong": [
+      "tembaga pasti isolator karena tidak tertarik",
+      "besi tidak dapat menghantar karena tertarik",
+      "semua sifat keduanya identik"
+    ],
+    "explanation": "Uji listrik dan magnet menjawab sifat berbeda. Respons satu sifat tidak otomatis menentukan sifat lainnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Guru menukar lampu yang dicurigai dengan lampu pembanding teruji, tanpa mengubah sambungan lain. Rangkaian lalu menyala. Bukti itu terutama menunjuk ....",
+    "answer": "lampu semula perlu diperiksa",
+    "wrong": [
+      "seluruh kabel pasti rusak",
+      "baterai selalu kosong pada uji pertama",
+      "semua lampu jenis itu tidak dapat dipakai"
+    ],
+    "explanation": "Pergantian satu komponen memberi bukti terarah. Sambungan tetap perlu dipastikan tidak ikut berubah agar kesimpulan pergantian sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lampu teruji tetap tidak menyala pada rangkaian P, tetapi menyala pada rangkaian acuan. Apa yang belum boleh langsung diputuskan?",
+    "answer": "baterai P pasti satu-satunya kerusakan",
+    "wrong": [
+      "lampu mampu menyala pada acuan",
+      "rangkaian P perlu pemeriksaan lain",
+      "ada perbedaan hasil kedua susunan"
+    ],
+    "explanation": "Kegagalan P juga dapat berasal dari sambungan atau komponen lain. Lampu teruji membantu mempersempit masalah, bukan menunjuk satu penyebab tanpa data.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 37
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kutub utara acuan menolak ujung X dari magnet batang. Ujung lain batang itu ialah ....",
+    "answer": "selatan",
+    "wrong": [
+      "utara juga",
+      "bukan kutub karena tidak disentuh",
+      "positif listrik"
+    ],
+    "explanation": "Penolakan menunjukkan X berkutub sama dengan acuan, yaitu utara. Ujung lain magnet batang merupakan kutub selatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kutub utara menarik ujung batang yang belum diketahui bahannya. Mengapa belum pasti ujung itu selatan magnet permanen?",
+    "answer": "besi biasa juga dapat tertarik",
+    "wrong": [
+      "kutub berbeda selalu menolak",
+      "tarikan hanya terjadi pada plastik",
+      "utara tidak pernah menarik selatan"
+    ],
+    "explanation": "Penarikan dapat terjadi pada bahan magnetik seperti besi. Perlu pengujian tambahan sebelum menentukan jenis serta kutub batang.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kumparan dibuat 10 dan 20 lilitan dengan inti serta arus uji sama. Mengapa arus perlu dijaga sama saat menelaah lilitan?",
+    "answer": "arus juga dapat memengaruhi efek magnet",
+    "wrong": [
+      "arus hanya menentukan warna kawat",
+      "arus sama membuat semua hasil wajib sama",
+      "jumlah lilitan tidak dapat diubah"
+    ],
+    "explanation": "Jika arus ikut berubah, hasil tidak memisahkan pengaruh lilitan. Rancangan memakai alat guru yang membatasi pemanasan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Elektromagnet dalam alat pemilah dapat menarik klip, lalu kehilangan tarikan yang cukup ketika arus diputus. Keuntungan untuk pemilahan ialah ....",
+    "answer": "tarik dan lepas dapat dikendalikan",
+    "wrong": [
+      "semua benda berubah menjadi besi",
+      "tidak memerlukan energi selama digunakan",
+      "dapat dipasang ke stopkontak oleh murid"
+    ],
+    "explanation": "Kemampuan mengendalikan tarikan membantu memindahkan bahan dan melepasnya di tempat tertentu. Sumber serta keselamatan tetap diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua magnet berbeda ukuran menarik jumlah klip berbeda. Mengapa hasil belum menelaah pengaruh jarak saja?",
+    "answer": "kekuatan atau sifat magnet juga dapat berbeda",
+    "wrong": [
+      "klip tidak pernah dapat dihitung",
+      "jarak tidak berkaitan tarikan",
+      "jumlah klip pasti salah semua"
+    ],
+    "explanation": "Menguji jarak perlu memakai magnet dan benda sebanding. Mengganti magnet menambah faktor pembeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data uji satu magnet pada jarak 1 cm mengangkat 6 klip,3 cm mengangkat 2. Kesimpulan terbatas ialah ....",
+    "answer": "hasil tarikan lebih besar pada 1 cm",
+    "wrong": [
+      "semua magnet selalu tepat tiga kali kuat pada 1 cm",
+      "pada 3 cm tidak ada gaya magnet sama sekali",
+      "jarak tidak memengaruhi hasil karena magnet sama"
+    ],
+    "explanation": "Jumlah klip memberi ukuran hasil pada prosedur itu, bukan hukum perbandingan universal atau bukti gaya tepat nol di jarak lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 43
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rangkaian ditutup melalui batang plastik kering dan lampu padam; diganti tembaga teruji lalu menyala. Apa yang didukung?",
+    "answer": "plastik tidak menghantar pada uji itu",
+    "wrong": [
+      "semua benda kering adalah isolator",
+      "tembaga pasti magnet permanen",
+      "plastik membuat energi baterai hilang seluruhnya"
+    ],
+    "explanation": "Pembanding penghantar membantu menilai bahan. Hasil perlu dibatasi jenis serta kondisi, bukan semua benda kering atau sifat magnetnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seseorang memasang kawat langsung menghubungkan kedua terminal baterai tanpa beban untuk “membuat lebih terang”. Penilaiannya ialah ....",
+    "answer": "berisiko rangkaian singkat dan panas",
+    "wrong": [
+      "rancangan lampu paling hemat yang wajib dicoba",
+      "cara mengisi baterai tanpa sumber",
+      "pengganti aman untuk sakelar terbuka"
+    ],
+    "explanation": "Jalur sangat rendah hambatan tanpa beban yang sesuai dapat menimbulkan arus besar dan panas. Murid memakai rancangan aman yang diperiksa guru.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua lampu diuji terang-redupnya, tetapi baterai A baru dan B sudah lama dipakai. Perbandingan jenis lampu memerlukan ....",
+    "answer": "sumber dan kondisi ukur yang sebanding",
+    "wrong": [
+      "warna kabel berbeda untuk masing-masing",
+      "hasil awal dipilih yang paling terang",
+      "menghapus keterangan baterai"
+    ],
+    "explanation": "Keadaan sumber dapat memengaruhi hasil. Menyamakan faktor relevan lain membantu menelaah perbedaan lampu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model lampu bercabang membutuhkan sumber lebih kuat ketika semua lampu menyala. Apa yang perlu ditinjau?",
+    "answer": "kemampuan sumber serta batas komponen",
+    "wrong": [
+      "hanya bentuk cabang di atas kertas",
+      "nama rangkaian yang paling pendek",
+      "jumlah warna lampu tanpa datanya"
+    ],
+    "explanation": "Penambahan beban dapat meningkatkan kebutuhan sumber. Susunan paralel tidak menjamin sumber nyata mampu memasok semua beban tanpa batas.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Garis P dan Q bersilangan tanpa titik pada legenda “silang bukan sambungan”. Pembaca ingin arus beralih dari P ke Q di persilangan. Apa masalahnya?",
+    "answer": "tidak ada sambungan menurut legenda itu",
+    "wrong": [
+      "semua garis silang selalu menyambung",
+      "persilangan mengisi kembali baterai",
+      "warna yang sama cukup menjamin hubungan"
+    ],
+    "explanation": "Ikuti aturan diagram. Beralih kabel memerlukan sambungan yang memang dinyatakan, bukan sekadar bertemu secara visual.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 48
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah motor mainan berputar terbalik setelah terminal baterai dibalik oleh guru, sementara rangkaian tetap lengkap. Temuan itu menunjukkan ....",
+    "answer": "arah sambungan memengaruhi putaran",
+    "wrong": [
+      "semua lampu selalu berputar saat kutub dibalik",
+      "baterai tidak mempunyai energi pada kedua susunan",
+      "semua motor nyata pasti memberi kecepatan sama"
+    ],
+    "explanation": "Pada motor model tersebut arah arus terkait arah putaran. Hasil tidak otomatis berlaku identik untuk semua komponen listrik.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 49
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua elektromagnet sama lilitan tetapi intinya berbeda. Satu menarik lebih banyak klip. Kesimpulan yang paling tepat ialah ....",
+    "answer": "inti juga merupakan faktor pembeda",
+    "wrong": [
+      "jumlah lilitan pasti berbeda meski sudah sama",
+      "semua inti mempunyai efek identik",
+      "klip yang tertarik pasti berubah bahan"
+    ],
+    "explanation": "Inti dapat memengaruhi efek magnet kumparan. Perubahan hasil ketika lilitan sama tidak membuktikan pengaruh jumlah lilitan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 50
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Alat bel memakai baterai, sakelar dan komponen bunyi. Mengapa menguji lampu saja belum membuktikan bel berfungsi?",
+    "answer": "keluaran serta komponen bunyi belum diuji",
+    "wrong": [
+      "lampu tidak pernah memakai energi",
+      "sakelar hanya berlaku untuk cahaya",
+      "baterai hanya dapat dipakai sekali"
+    ],
+    "explanation": "Pemeriksaan sumber atau lintasan dengan lampu membantu sebagian, tetapi fungsi akhir bunyi memerlukan komponen dan pengujian yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 51
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rencana alat magnet mengangkat klip, sedangkan alat listrik menyalakan lampu. Apa yang perlu dipisahkan dalam laporan?",
+    "answer": "jenis uji dan ukuran hasilnya",
+    "wrong": [
+      "hanya nama penulis kedua laporan",
+      "warna kertas saja",
+      "semua angka harus memakai satuan klip"
+    ],
+    "explanation": "Jumlah klip dan nyala lampu merupakan hasil berbeda. Menyatakan metode serta ukuran mencegah penyamaan sifat listrik dan magnet secara keliru.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 52
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pada uji tarik magnet, satu kelompok menumpuk klip, yang lain menyusunnya berjajar. Agar hitungan kekuatan sebanding perlu ....",
+    "answer": "peletakan dan kriteria angkat sama",
+    "wrong": [
+      "jumlah pengamat selalu nol",
+      "menggunakan klip dengan bahan tak diketahui",
+      "memilih cara yang memberi angka paling tinggi"
+    ],
+    "explanation": "Tata klip dapat mengubah hasil. Cara ukur dan batas keberhasilan perlu sama sebelum membandingkan jumlahnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 53
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Lampu model tetap menyala ketika satu sakelar cabang lain dibuka. Apa yang dapat diduga dari hubungan jalurnya?",
+    "answer": "jalurnya tetap lengkap",
+    "wrong": [
+      "semua sakelar tidak mempunyai fungsi",
+      "baterai tidak terhubung ke lampu",
+      "lampu pasti menyimpan energi tanpa batas"
+    ],
+    "explanation": "Pada model yang tidak menyimpan energi terpisah, nyala menunjukkan masih ada jalur sumber-beban yang sesuai. Posisi sambungan perlu ditinjau untuk memastikan susunannya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 54
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kawat panjang dan pendek dipakai pada dua uji, sekaligus jenis lampu berbeda. Mengapa belum dapat menilai panjang kawat saja?",
+    "answer": "jenis beban juga berubah",
+    "wrong": [
+      "kawat panjang selalu bukan logam",
+      "lampu tidak berkaitan rangkaian",
+      "panjang tidak pernah dapat diukur"
+    ],
+    "explanation": "Lebih dari satu faktor berubah. Pembanding untuk panjang kawat perlu mempertahankan jenis dan keadaan beban serta sumber.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 55
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua alat diuji memakai energi sama. A menghasilkan lebih banyak cahaya, B lebih banyak panas. Untuk tugas penerangan, ukuran yang relevan ialah ....",
+    "answer": "cahaya berguna pada masukan yang sebanding",
+    "wrong": [
+      "hanya panas terbesar tanpa mempertimbangkan tujuan",
+      "massa kabel terberat saja",
+      "jumlah huruf nama alat"
+    ],
+    "explanation": "Efisiensi bergantung keluaran yang diinginkan. Energi yang menjadi panas tetap ada, tetapi bukan tujuan utama penerangan pada soal.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 56
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kumparan pada demonstrasi menjadi hangat. Apa tindakan yang sesuai?",
+    "answer": "hentikan dan minta guru memeriksa",
+    "wrong": [
+      "tambah sumber sampai lebih panas",
+      "genggam terus untuk mengukur arus",
+      "rendam sambil rangkaian tetap terhubung"
+    ],
+    "explanation": "Pemanasan menuntut pemeriksaan, bukan penambahan beban tanpa petunjuk. Murid dapat mempelajari data atau simulasi sambil alat ditangani.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 57
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rangkaian disimpan bersama label “baterai 1,5 V, lampu sesuai kit”. Mengapa label sumber tetap perlu dibaca sebelum mengulang?",
+    "answer": "agar sumber pengganti sesuai batas rancangan",
+    "wrong": [
+      "agar semua baterai dianggap dapat ditukar tanpa batas",
+      "karena warna label menentukan arus",
+      "karena angka volt sama dengan massa lampu"
+    ],
+    "explanation": "Kecocokan komponen perlu dipertahankan. Label bukan izin menaikkan sumber sesuka hati atau menyamakan volt dengan massa.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 58
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tarikan magnet pada klip melemah ketika dipisahkan karton lebih tebal. Kesimpulan “karton pasti menghapus semua medan magnet” ....",
+    "answer": "terlalu jauh; jarak juga bertambah",
+    "wrong": [
+      "pasti benar karena klip berkurang",
+      "membuktikan karton merupakan baterai",
+      "mengharuskan magnet dibuang tanpa uji"
+    ],
+    "explanation": "Ketebalan menambah jarak serta dapat mengubah cara uji. Efek lebih kecil tidak sama dengan bukti medan sama sekali hilang.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 59
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rancangan meminta dua lampu dapat dimatikan sendiri-sendiri tanpa memadamkan yang lain. Susunan yang paling sesuai pada sumber memadai ialah ....",
+    "answer": "paralel, tiap cabang bersakelar",
+    "wrong": [
+      "satu sakelar bersama dan dua lampu seri",
+      "dua lampu seri tanpa sakelar",
+      "satu kabel putus yang dipakai keduanya"
+    ],
+    "explanation": "Cabang terpisah memungkinkan jalur satu lampu dibuka tanpa memutus yang lain. Sakelar utama bersama mempunyai fungsi berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04-dasar.txt",
+      "authoring_file_sha256": "9e655b7bdaa6db332cf7f7544b647a3950423867583d496ef152c6bdbf573048",
+      "case": 0,
+      "line": 60
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi memakai baterai yang cukup untuk dua lampu identik. Dari terminal+ melewati sakelar utama M, lalu bercabang: jalur P melalui sakelar A dan lampu P, jalur Q melalui sakelar B dan lampu Q; kedua cabang kembali ke terminal−. Sakelar tertutup menghantar, terbuka memutus. Tidak ada sambungan lain, penyimpan energi lain, atau kerusakan kecuali yang disebut.\n\nUntuk menyalakan P saja, keadaan yang tepat ialah ....\n[GAMBAR: dua-cabang-dan-sakelar.png]",
+    "answer": "M dan A tertutup, B terbuka",
+    "wrong": [
+      "M terbuka, A dan B tertutup",
+      "M dan B tertutup, A terbuka",
+      "M tertutup, A dan B terbuka"
+    ],
+    "explanation": "P memerlukan bagian bersama M serta cabang A lengkap. Membuka B memadamkan Q tanpa memutus jalur P.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 1,
+      "line": 2
+    },
+    "new_images": {
+      "dua-cabang-dan-sakelar.png": "/www/wwwroot/study/scripts/sd6_stage7/images/dua-cabang-dan-sakelar.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi memakai baterai yang cukup untuk dua lampu identik. Dari terminal+ melewati sakelar utama M, lalu bercabang: jalur P melalui sakelar A dan lampu P, jalur Q melalui sakelar B dan lampu Q; kedua cabang kembali ke terminal−. Sakelar tertutup menghantar, terbuka memutus. Tidak ada sambungan lain, penyimpan energi lain, atau kerusakan kecuali yang disebut.\n\nSaat M,A,B tertutup, kabel balik yang dipakai bersama kedua cabang putus. Hasilnya ....",
+    "answer": "kedua lampu padam",
+    "wrong": [
+      "hanya P padam",
+      "hanya Q padam",
+      "kedua lampu lebih terang"
+    ],
+    "explanation": "Kabel balik bersama merupakan bagian kedua lintasan. Putus di sana berbeda dari putus satu cabang saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 1,
+      "line": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi memakai baterai yang cukup untuk dua lampu identik. Dari terminal+ melewati sakelar utama M, lalu bercabang: jalur P melalui sakelar A dan lampu P, jalur Q melalui sakelar B dan lampu Q; kedua cabang kembali ke terminal−. Sakelar tertutup menghantar, terbuka memutus. Tidak ada sambungan lain, penyimpan energi lain, atau kerusakan kecuali yang disebut.\n\nJika hanya sambungan di cabang P yang putus, keadaan lain tetap baik dan semua sakelar tertutup, maka ....",
+    "answer": "P padam, Q tetap menyala",
+    "wrong": [
+      "keduanya wajib padam",
+      "P tetap menyala, Q padam",
+      "keduanya terputus dari terminal+"
+    ],
+    "explanation": "Q masih mempunyai jalur sumber-beban-kembali yang lengkap. Pada asumsi sumber memadai, kerusakan cabang P tidak membuka Q.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 1,
+      "line": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi memakai baterai yang cukup untuk dua lampu identik. Dari terminal+ melewati sakelar utama M, lalu bercabang: jalur P melalui sakelar A dan lampu P, jalur Q melalui sakelar B dan lampu Q; kedua cabang kembali ke terminal−. Sakelar tertutup menghantar, terbuka memutus. Tidak ada sambungan lain, penyimpan energi lain, atau kerusakan kecuali yang disebut.\n\nBerapa keadaan sakelar dari seluruh kombinasi buka/tutup yang membuat Q menyala?",
+    "answer": "2 keadaan",
+    "wrong": [
+      "1 keadaan",
+      "3 keadaan",
+      "4 keadaan"
+    ],
+    "explanation": "Q memerlukan M dan B tertutup; A bebas terbuka atau tertutup. Jadi ada dua dari delapan kombinasi tiga sakelar.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 1,
+      "line": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulasi memakai baterai yang cukup untuk dua lampu identik. Dari terminal+ melewati sakelar utama M, lalu bercabang: jalur P melalui sakelar A dan lampu P, jalur Q melalui sakelar B dan lampu Q; kedua cabang kembali ke terminal−. Sakelar tertutup menghantar, terbuka memutus. Tidak ada sambungan lain, penyimpan energi lain, atau kerusakan kecuali yang disebut.\n\nMengapa satu sakelar hanya pada kabel utama tidak memenuhi tujuan kendali terpisah?",
+    "answer": "mengendalikan kedua cabang sekaligus",
+    "wrong": [
+      "ia hanya dapat menyalakan P tanpa Q",
+      "ia mengganti fungsi kedua lampu menjadi satu",
+      "ia membuat semua kabel menjadi isolator"
+    ],
+    "explanation": "Jalur bersama dipakai keduanya. Kendali sendiri-sendiri memerlukan sakelar pada masing-masing cabang, bukan hanya pengatur bersama.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 1,
+      "line": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada uji gangguan, baterai E dan kabel W diragukan. Dudukan serta lampu acuan sudah teruji baik dan kontak dipastikan tetap. E bersama kabel acuan menyalakan lampu. Baterai acuan bersama W tidak menyalakan lampu. Dalam model ini, komponen yang gagal pada uji tersebut tidak menghantar; tidak ada gangguan lain.\n\nKomponen mana ditunjuk kedua hasil sebagai masalah?",
+    "answer": "W, sedangkan E dapat bekerja pada uji acuan",
+    "wrong": [
+      "E, sedangkan W pasti baik",
+      "E dan W sama-sama pasti gagal",
+      "dudukan lampu karena dipakai dua kali"
+    ],
+    "explanation": "E berhasil dengan kabel teruji, sedangkan W gagal dengan sumber teruji. Pertukaran terarah mengisolasi masalah pada W di bawah asumsi kontak dan komponen lain baik.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 2,
+      "line": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada uji gangguan, baterai E dan kabel W diragukan. Dudukan serta lampu acuan sudah teruji baik dan kontak dipastikan tetap. E bersama kabel acuan menyalakan lampu. Baterai acuan bersama W tidak menyalakan lampu. Dalam model ini, komponen yang gagal pada uji tersebut tidak menghantar; tidak ada gangguan lain.\n\nApakah menukar E dan W sekaligus pada uji pertama saja cukup menentukan yang rusak?",
+    "answer": "tidak; penyebab belum terpisah",
+    "wrong": [
+      "ya; komponen yang lebih berat pasti rusak",
+      "tidak; lampu acuan tidak boleh dipakai",
+      "ya; semua perubahan selalu menunjuk baterai"
+    ],
+    "explanation": "Jika kedua komponen diganti sekaligus dan hasil berubah, belum jelas perubahan mana yang berperan. Uji silang memberi informasi tambahan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 2,
+      "line": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada uji gangguan, baterai E dan kabel W diragukan. Dudukan serta lampu acuan sudah teruji baik dan kontak dipastikan tetap. E bersama kabel acuan menyalakan lampu. Baterai acuan bersama W tidak menyalakan lampu. Dalam model ini, komponen yang gagal pada uji tersebut tidak menghantar; tidak ada gangguan lain.\n\nJika kontak W ternyata ikut longgar hanya saat diuji, kesimpulan perlu ....",
+    "answer": "pisahkan masalah kawat dan kontak",
+    "wrong": [
+      "tetap menyebut isi kawat pasti putus",
+      "menghapus keberhasilan E tanpa alasan",
+      "menganggap semua rangkaian selalu gagal"
+    ],
+    "explanation": "Asumsi kontak tetap merupakan bagian penalaran. Bila berubah, hasil dapat berasal dari sambungan, sehingga pemeriksaan perlu diperluas.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 2,
+      "line": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada uji gangguan, baterai E dan kabel W diragukan. Dudukan serta lampu acuan sudah teruji baik dan kontak dipastikan tetap. E bersama kabel acuan menyalakan lampu. Baterai acuan bersama W tidak menyalakan lampu. Dalam model ini, komponen yang gagal pada uji tersebut tidak menghantar; tidak ada gangguan lain.\n\nPerbaikan mana paling langsung menguji pemulihan rangkaian semula?",
+    "answer": "ganti W teruji baik, pertahankan E dan dudukan",
+    "wrong": [
+      "ganti semua komponen lalu hilangkan label",
+      "tambah kabel langsung menghubungkan terminal baterai",
+      "pilih baterai sembarang yang lebih besar"
+    ],
+    "explanation": "Mengganti bagian yang ditunjuk bermasalah dan mempertahankan bagian lain menilai apakah fungsi pulih. Perubahan sumber tanpa batas atau rangkaian singkat tidak diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 2,
+      "line": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pada uji gangguan, baterai E dan kabel W diragukan. Dudukan serta lampu acuan sudah teruji baik dan kontak dipastikan tetap. E bersama kabel acuan menyalakan lampu. Baterai acuan bersama W tidak menyalakan lampu. Dalam model ini, komponen yang gagal pada uji tersebut tidak menghantar; tidak ada gangguan lain.\n\nJika setelah penggantian rangkaian menyala, laporan yang sesuai ialah ....",
+    "answer": "fungsi pulih sesudah W diganti",
+    "wrong": [
+      "semua kabel sejenis W pasti rusak",
+      "E tidak pernah bisa gagal di masa depan",
+      "lampu menghasilkan energi tanpa baterai"
+    ],
+    "explanation": "Temuan mengikat tindakan perbaikan serta keadaan uji, tanpa menggeneralisasi semua kabel atau menjamin kondisi komponen selamanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 2,
+      "line": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat bahan kering diuji sebagai penghubung celah pada kit baterai aman. Hasil lampu: P nyala, Q nyala, R padam, S nyala. Pada uji magnet yang sama, hanya P dan R tertarik kuat. Kontak serta lampu acuan diperiksa. Tabel ini menyatakan hasil pada kondisi uji, tidak memberi nama bahan.\n\nBahan yang menghantar pada kit tetapi tidak tertarik kuat magnet ialah ....",
+    "answer": "Q dan S",
+    "wrong": [
+      "P dan R",
+      "P dan Q",
+      "hanya R"
+    ],
+    "explanation": "Nyala menunjukkan penghubung yang menghantar pada kit. Irisan nyala dengan tidak tertarik kuat adalah Q/S, bukan semua benda yang respons magnetnya sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 3,
+      "line": 14
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat bahan kering diuji sebagai penghubung celah pada kit baterai aman. Hasil lampu: P nyala, Q nyala, R padam, S nyala. Pada uji magnet yang sama, hanya P dan R tertarik kuat. Kontak serta lampu acuan diperiksa. Tabel ini menyatakan hasil pada kondisi uji, tidak memberi nama bahan.\n\nApa yang dibantah hasil R terhadap klaim “setiap benda tertarik magnet pasti menyalakan kit”?",
+    "answer": "R tertarik, tetapi lampu padam",
+    "wrong": [
+      "R tertarik dan lampu nyala",
+      "Q tidak tertarik dan lampu nyala",
+      "S tidak tertarik dan lampu nyala"
+    ],
+    "explanation": "R memenuhi bagian awal klaim namun tidak memenuhi akibatnya pada uji. Hasil Q/S tidak membantah arah implikasi tersebut.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 3,
+      "line": 15
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat bahan kering diuji sebagai penghubung celah pada kit baterai aman. Hasil lampu: P nyala, Q nyala, R padam, S nyala. Pada uji magnet yang sama, hanya P dan R tertarik kuat. Kontak serta lampu acuan diperiksa. Tabel ini menyatakan hasil pada kondisi uji, tidak memberi nama bahan.\n\nJika ingin menyelidiki apakah permukaan R dilapisi isolasi, langkah yang paling tepat ialah ....",
+    "answer": "periksa bahan/kontak bersama guru lalu ulangi",
+    "wrong": [
+      "langsung menyebut semua bahan tertarik adalah isolator",
+      "menukar magnet dengan baterai tegangan rumah",
+      "membuang catatan R karena tidak cocok dugaan"
+    ],
+    "explanation": "Bahan inti dan lapisan permukaan dapat memberi sifat kontak berbeda. Pemeriksaan aman membantu membedakan penjelasan, bukan menolak hasil yang sah.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 3,
+      "line": 16
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat bahan kering diuji sebagai penghubung celah pada kit baterai aman. Hasil lampu: P nyala, Q nyala, R padam, S nyala. Pada uji magnet yang sama, hanya P dan R tertarik kuat. Kontak serta lampu acuan diperiksa. Tabel ini menyatakan hasil pada kondisi uji, tidak memberi nama bahan.\n\nApakah tabel cukup menyebut Q pasti tembaga?",
+    "answer": "belum; beberapa bahan cocok hasil itu",
+    "wrong": [
+      "ya; semua penghantar tak tertarik adalah tembaga",
+      "tidak; Q pasti bukan logam apa pun",
+      "ya; nyala lampu mengukur nama unsur"
+    ],
+    "explanation": "Dua sifat teramati tidak menentukan satu identitas unik. Nama bahan memerlukan informasi atau pengujian lain yang sesuai.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 3,
+      "line": 17
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Empat bahan kering diuji sebagai penghubung celah pada kit baterai aman. Hasil lampu: P nyala, Q nyala, R padam, S nyala. Pada uji magnet yang sama, hanya P dan R tertarik kuat. Kontak serta lampu acuan diperiksa. Tabel ini menyatakan hasil pada kondisi uji, tidak memberi nama bahan.\n\nUntuk memilih penghubung yang menyala sekaligus dapat diambil magnet menurut data, pilih ....",
+    "answer": "P",
+    "wrong": [
+      "Q",
+      "R",
+      "S"
+    ],
+    "explanation": "P memenuhi kedua hasil sekaligus. R tertarik tetapi tidak menyalakan kit, sedangkan Q/S menyalakan kit tetapi tidak tertarik kuat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 3,
+      "line": 18
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Magnet batang acuan mempunyai ujung utara N dan selatan S yang terverifikasi. Ujung X dari batang A menolak N; ujung Y adalah ujung lain A. Batang A dipastikan magnet batang biasa. Ujung Z dari batang B hanya diketahui tertarik N; B mungkin magnet atau besi yang belum dimagnetkan. Semua benda bebas bergerak dan tidak ada gaya penahan lain.\n\nPasangan kutub A yang dapat ditentukan ialah ....",
+    "answer": "X utara, Y selatan",
+    "wrong": [
+      "X selatan, Y utara",
+      "X dan Y utara",
+      "X dan Y selatan"
+    ],
+    "explanation": "Penolakan terhadap N menunjukkan kutub senama, jadi X utara. Magnet batang mempunyai ujung lain selatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 4,
+      "line": 20
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Magnet batang acuan mempunyai ujung utara N dan selatan S yang terverifikasi. Ujung X dari batang A menolak N; ujung Y adalah ujung lain A. Batang A dipastikan magnet batang biasa. Ujung Z dari batang B hanya diketahui tertarik N; B mungkin magnet atau besi yang belum dimagnetkan. Semua benda bebas bergerak dan tidak ada gaya penahan lain.\n\nKesimpulan tentang Z yang masih belum pasti ialah ....",
+    "answer": "Z pasti selatan magnet permanen",
+    "wrong": [
+      "Z tertarik oleh ujung N pada uji",
+      "B dapat mengandung bahan yang tertarik magnet",
+      "diperlukan informasi tambahan tentang B"
+    ],
+    "explanation": "Tarikan N juga dapat terjadi pada besi yang belum merupakan magnet permanen. Karena itu tidak cukup menentukan Z sebagai selatan magnet permanen.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 4,
+      "line": 21
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Magnet batang acuan mempunyai ujung utara N dan selatan S yang terverifikasi. Ujung X dari batang A menolak N; ujung Y adalah ujung lain A. Batang A dipastikan magnet batang biasa. Ujung Z dari batang B hanya diketahui tertarik N; B mungkin magnet atau besi yang belum dimagnetkan. Semua benda bebas bergerak dan tidak ada gaya penahan lain.\n\nHasil tambahan mana paling kuat membedakan B sebagai magnet dalam model ini?",
+    "answer": "ujung B menolak kutub acuan",
+    "wrong": [
+      "kedua ujung B tampak berwarna gelap",
+      "B mempunyai massa sama dengan A",
+      "B menempel pada kertas bergambar magnet"
+    ],
+    "explanation": "Penolakan terhadap kutub acuan merupakan bukti kutub magnet sejenis, sedangkan tarikan saja dapat dialami besi biasa. Warna dan massa tidak menentukan kutub.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 4,
+      "line": 22
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Magnet batang acuan mempunyai ujung utara N dan selatan S yang terverifikasi. Ujung X dari batang A menolak N; ujung Y adalah ujung lain A. Batang A dipastikan magnet batang biasa. Ujung Z dari batang B hanya diketahui tertarik N; B mungkin magnet atau besi yang belum dimagnetkan. Semua benda bebas bergerak dan tidak ada gaya penahan lain.\n\nJika Y didekatkan ke S acuan, respons yang sesuai ialah ....",
+    "answer": "menolak",
+    "wrong": [
+      "menarik sebagai kutub berbeda",
+      "tidak pernah ada gaya",
+      "berubah menjadi utara karena didekatkan"
+    ],
+    "explanation": "Y adalah selatan, sama dengan S. Kutub senama menolak, dengan asumsi benda dapat bergerak dan kondisi seperti pada soal.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 4,
+      "line": 23
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Magnet batang acuan mempunyai ujung utara N dan selatan S yang terverifikasi. Ujung X dari batang A menolak N; ujung Y adalah ujung lain A. Batang A dipastikan magnet batang biasa. Ujung Z dari batang B hanya diketahui tertarik N; B mungkin magnet atau besi yang belum dimagnetkan. Semua benda bebas bergerak dan tidak ada gaya penahan lain.\n\nMengapa penandaan warna saja kurang kuat daripada uji respons?",
+    "answer": "kode bisa keliru; respons menguji sifat",
+    "wrong": [
+      "semua magnet wajib mempunyai warna identik",
+      "cat selalu menghapus seluruh sifat magnet",
+      "warna mengukur jumlah arus dengan tepat"
+    ],
+    "explanation": "Legenda warna membantu bila diketahui, tetapi pengujian dengan acuan memberi bukti tentang kutub, bukan mengandalkan kebiasaan cat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 4,
+      "line": 24
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Elektromagnet guru diuji dengan inti dan arus yang dijaga sama. Hasil pengangkatan pada cara uji tetap:10 lilitan mengangkat 3 klip,20 lilitan 7 klip,30 lilitan 8 klip. Untuk rancangan alat, dibutuhkan sedikitnya 6 klip dan batas kawat setara paling banyak 25 lilitan. Ketiga data merupakan pengujian, bukan rumus universal.\n\nPilihan yang memenuhi kebutuhan serta batas kawat ialah ....",
+    "answer": "20 lilitan",
+    "wrong": [
+      "10 lilitan",
+      "30 lilitan",
+      "semua pilihan"
+    ],
+    "explanation": "Sepuluh gagal kebutuhan enam klip, tiga puluh melampaui batas 25. Dua puluh memenuhi keduanya dengan hasil tujuh klip pada uji.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 5,
+      "line": 26
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Elektromagnet guru diuji dengan inti dan arus yang dijaga sama. Hasil pengangkatan pada cara uji tetap:10 lilitan mengangkat 3 klip,20 lilitan 7 klip,30 lilitan 8 klip. Untuk rancangan alat, dibutuhkan sedikitnya 6 klip dan batas kawat setara paling banyak 25 lilitan. Ketiga data merupakan pengujian, bukan rumus universal.\n\nApakah hasil menjamin 40 lilitan mengangkat tepat 12 klip?",
+    "answer": "tidak; pola linear belum terbukti",
+    "wrong": [
+      "ya; setiap tambahan 10 selalu menambah 3",
+      "tidak;40 lilitan pasti tidak menarik sama sekali",
+      "ya;40 dibagi 10 selalu sama dengan jumlah klip"
+    ],
+    "explanation": "Kenaikan hasil dari 10 ke 20 adalah 4, dari 20 ke 30 hanya 1. Tabel tidak menetapkan pola linear atau hasil di luar titik yang diuji.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 5,
+      "line": 27
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Elektromagnet guru diuji dengan inti dan arus yang dijaga sama. Hasil pengangkatan pada cara uji tetap:10 lilitan mengangkat 3 klip,20 lilitan 7 klip,30 lilitan 8 klip. Untuk rancangan alat, dibutuhkan sedikitnya 6 klip dan batas kawat setara paling banyak 25 lilitan. Ketiga data merupakan pengujian, bukan rumus universal.\n\nMengapa menjaga arus tetap penting ketika membandingkan lilitan?",
+    "answer": "arus juga memengaruhi efek magnet",
+    "wrong": [
+      "agar inti berubah menjadi bahan yang sama",
+      "agar semua jumlah lilitan menghasilkan hasil identik",
+      "agar kawat tidak lagi memerlukan sumber"
+    ],
+    "explanation": "Arus memengaruhi efek magnet kumparan. Mengubah lilitan sekaligus arus tidak menilai pengaruh lilitan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 5,
+      "line": 28
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Elektromagnet guru diuji dengan inti dan arus yang dijaga sama. Hasil pengangkatan pada cara uji tetap:10 lilitan mengangkat 3 klip,20 lilitan 7 klip,30 lilitan 8 klip. Untuk rancangan alat, dibutuhkan sedikitnya 6 klip dan batas kawat setara paling banyak 25 lilitan. Ketiga data merupakan pengujian, bukan rumus universal.\n\nPada 20 lilitan, uji ulang memberi 6,7,6 klip. Pernyataan yang sesuai kebutuhan enam ialah ....",
+    "answer": "semua memenuhi; variasi tetap dicatat",
+    "wrong": [
+      "semua ulangan tepat 7 seperti hasil awal",
+      "dua hasil 6 harus dihapus agar konsisten",
+      "hasil 7 membuktikan batas minimal pasti selamanya"
+    ],
+    "explanation": "Semua ulangan memenuhi≥6 pada uji ini. Variasi memberi informasi keandalan terbatas, bukan jaminan semua keadaan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 5,
+      "line": 29
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Elektromagnet guru diuji dengan inti dan arus yang dijaga sama. Hasil pengangkatan pada cara uji tetap:10 lilitan mengangkat 3 klip,20 lilitan 7 klip,30 lilitan 8 klip. Untuk rancangan alat, dibutuhkan sedikitnya 6 klip dan batas kawat setara paling banyak 25 lilitan. Ketiga data merupakan pengujian, bukan rumus universal.\n\nJika kumparan mulai panas, keputusan percobaan ialah ....",
+    "answer": "hentikan dan minta guru meninjau batas alat",
+    "wrong": [
+      "tambah arus agar hasil klip makin besar",
+      "genggam kawat lebih lama untuk mengukur suhu",
+      "lanjutkan sampai semua data sesuai dugaan"
+    ],
+    "explanation": "Pemanasan perlu ditangani sebagai batas alat. Kebutuhan hasil tidak membenarkan melampaui kondisi aman atau memaksa data.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 5,
+      "line": 30
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulator dua lampu memberi dua rancangan dengan baterai menyimpan 10 satuan energi. Seri: total pemakaian 1 satuan/jam, tiap lampu terlalu redup untuk tujuan baca. Paralel: total 4 satuan/jam, kedua lampu memenuhi tingkat penerangan yang ditentukan. Sumber mencukupi dan keluaran tetap pada pemakaian yang dinyatakan. Tujuan awal: dua lampu memenuhi penerangan selama 2 jam.\n\nRancangan yang memenuhi tujuan awal ialah ....",
+    "answer": "paralel, memakai 8 dari 10 satuan",
+    "wrong": [
+      "seri, karena selalu paling kecil pemakaiannya",
+      "keduanya, karena sama-sama memakai dua lampu",
+      "tidak ada, karena 10 kurang dari 4"
+    ],
+    "explanation": "Paralel memenuhi kebutuhan cahaya dan memakai 4×2=8≤10. Seri hemat pemakaian tetapi gagal syarat penerangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 6,
+      "line": 32
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulator dua lampu memberi dua rancangan dengan baterai menyimpan 10 satuan energi. Seri: total pemakaian 1 satuan/jam, tiap lampu terlalu redup untuk tujuan baca. Paralel: total 4 satuan/jam, kedua lampu memenuhi tingkat penerangan yang ditentukan. Sumber mencukupi dan keluaran tetap pada pemakaian yang dinyatakan. Tujuan awal: dua lampu memenuhi penerangan selama 2 jam.\n\nJika durasi tujuan menjadi 3 jam tanpa perubahan, kekurangan energi paralel ialah ....",
+    "answer": "2 satuan",
+    "wrong": [
+      "4 satuan",
+      "6 satuan",
+      "8 satuan"
+    ],
+    "explanation": "Kebutuhan 4×3=12, persediaan 10, sehingga kurang 2. Angka ini mengikuti simulator, bukan rumus semua lampu nyata.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 6,
+      "line": 33
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulator dua lampu memberi dua rancangan dengan baterai menyimpan 10 satuan energi. Seri: total pemakaian 1 satuan/jam, tiap lampu terlalu redup untuk tujuan baca. Paralel: total 4 satuan/jam, kedua lampu memenuhi tingkat penerangan yang ditentukan. Sumber mencukupi dan keluaran tetap pada pemakaian yang dinyatakan. Tujuan awal: dua lampu memenuhi penerangan selama 2 jam.\n\nData tambahan menyatakan satu cabang paralel saja memakai 2 satuan/jam dan tetap memenuhi cahaya untuk satu meja. Kedua lampu dipakai 1 jam, lalu hanya satu 1 jam. Pemakaian total ialah ....",
+    "answer": "6 satuan",
+    "wrong": [
+      "4 satuan",
+      "8 satuan",
+      "10 satuan"
+    ],
+    "explanation": "Jam pertama 4, jam kedua 2, total 6. Penghematan sesuai kebutuhan dapat dilakukan dengan mematikan beban yang tidak diperlukan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 6,
+      "line": 34
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulator dua lampu memberi dua rancangan dengan baterai menyimpan 10 satuan energi. Seri: total pemakaian 1 satuan/jam, tiap lampu terlalu redup untuk tujuan baca. Paralel: total 4 satuan/jam, kedua lampu memenuhi tingkat penerangan yang ditentukan. Sumber mencukupi dan keluaran tetap pada pemakaian yang dinyatakan. Tujuan awal: dua lampu memenuhi penerangan selama 2 jam.\n\nMengapa klaim “paralel selalu lebih hemat daripada seri” tidak mengikuti data?",
+    "answer": "paralel memakai lebih banyak, cahayanya berbeda",
+    "wrong": [
+      "karena semua lampu seri tidak memakai energi",
+      "karena 10 satuan adalah jumlah lampu",
+      "karena susunan tidak pernah memengaruhi hasil"
+    ],
+    "explanation": "Data menyatakan 4 dibanding 1 per jam, tetapi penerangannya berbeda. Kelayakan dan pemakaian harus dibaca sesuai tujuan, bukan slogan susunan selalu hemat.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 6,
+      "line": 35
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Simulator dua lampu memberi dua rancangan dengan baterai menyimpan 10 satuan energi. Seri: total pemakaian 1 satuan/jam, tiap lampu terlalu redup untuk tujuan baca. Paralel: total 4 satuan/jam, kedua lampu memenuhi tingkat penerangan yang ditentukan. Sumber mencukupi dan keluaran tetap pada pemakaian yang dinyatakan. Tujuan awal: dua lampu memenuhi penerangan selama 2 jam.\n\nSebelum hasil simulator diterapkan pada kit nyata, apa yang perlu diperiksa?",
+    "answer": "rating, kemampuan sumber dan uji nyata",
+    "wrong": [
+      "warna diagram dibuat persis sama",
+      "jumlah huruf kata paralel",
+      "bentuk garis di kertas harus persegi"
+    ],
+    "explanation": "Asumsi sumber mencukupi dan keluaran tetap belum menjamin semua perangkat nyata sama. Komponen harus sesuai dan diuji aman bersama pendamping.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 6,
+      "line": 36
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemilah pada simulasi memindahkan klip besi dari kotak A ke B. Inti elektromagnet yang dipakai hanya menahan klip ketika arus menyala, lalu melepasnya saat arus diputus. Empat tahap:dekati klip, angkat, pindahkan ke atas B, lepaskan. Penyangga digerakkan mekanis oleh guru; sambungan listrik tidak menjadi pegangan.\n\nUrutan kendali arus yang sesuai ialah ....",
+    "answer": "nyalakan saat mengangkat, matikan di B",
+    "wrong": [
+      "matikan sebelum mengangkat, nyalakan saat melepas",
+      "biarkan mati sepanjang semua tahap",
+      "nyalakan hanya setelah klip jatuh kembali ke A"
+    ],
+    "explanation": "Klip perlu tertahan ketika diangkat dan dipindahkan. Memutus arus di atas sasaran memakai sifat pelepasan inti yang dinyatakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 7,
+      "line": 38
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemilah pada simulasi memindahkan klip besi dari kotak A ke B. Inti elektromagnet yang dipakai hanya menahan klip ketika arus menyala, lalu melepasnya saat arus diputus. Empat tahap:dekati klip, angkat, pindahkan ke atas B, lepaskan. Penyangga digerakkan mekanis oleh guru; sambungan listrik tidak menjadi pegangan.\n\nJika arus diputus saat klip masih di atas A, hasil yang mungkin mengganggu tujuan ialah ....",
+    "answer": "klip terlepas sebelum mencapai B",
+    "wrong": [
+      "klip otomatis melayang sendiri ke B",
+      "semua klip berubah menjadi magnet permanen",
+      "kotak B langsung menghasilkan energi"
+    ],
+    "explanation": "Pada asumsi tarikan hilang, klip dapat jatuh kembali sebelum lokasi sasaran. Kendali waktu harus dikaitkan tahap mekanis.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 7,
+      "line": 39
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemilah pada simulasi memindahkan klip besi dari kotak A ke B. Inti elektromagnet yang dipakai hanya menahan klip ketika arus menyala, lalu melepasnya saat arus diputus. Empat tahap:dekati klip, angkat, pindahkan ke atas B, lepaskan. Penyangga digerakkan mekanis oleh guru; sambungan listrik tidak menjadi pegangan.\n\nMengapa inti dipilih yang melepas klip saat arus mati?",
+    "answer": "agar klip dapat dilepas di tujuan",
+    "wrong": [
+      "agar semua bahan dalam kotak menjadi konduktor",
+      "agar sumber energi tidak pernah diperlukan",
+      "agar klip kehilangan beratnya ketika dipindah"
+    ],
+    "explanation": "Untuk alat ini, pelepasan sama penting dengan pengangkatan. Inti yang tetap menahan kuat saat arus mati tidak memenuhi cara kendali yang direncanakan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 7,
+      "line": 40
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemilah pada simulasi memindahkan klip besi dari kotak A ke B. Inti elektromagnet yang dipakai hanya menahan klip ketika arus menyala, lalu melepasnya saat arus diputus. Empat tahap:dekati klip, angkat, pindahkan ke atas B, lepaskan. Penyangga digerakkan mekanis oleh guru; sambungan listrik tidak menjadi pegangan.\n\nJika benda campuran aluminium tidak terangkat oleh magnet, simpulan yang tepat ialah ....",
+    "answer": "tidak semua logam dipilah sama",
+    "wrong": [
+      "aluminium pasti bukan logam",
+      "aluminium tidak mungkin menghantarkan listrik",
+      "semua benda dalam campuran pasti rusak"
+    ],
+    "explanation": "Sifat magnet tidak identik dengan sifat logam atau konduktivitas. Pemilah magnet perlu batas bahan sasaran yang jelas.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 7,
+      "line": 41
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pemilah pada simulasi memindahkan klip besi dari kotak A ke B. Inti elektromagnet yang dipakai hanya menahan klip ketika arus menyala, lalu melepasnya saat arus diputus. Empat tahap:dekati klip, angkat, pindahkan ke atas B, lepaskan. Penyangga digerakkan mekanis oleh guru; sambungan listrik tidak menjadi pegangan.\n\nUkuran keberhasilan yang paling sesuai ialah ....",
+    "answer": "klip sampai dan terlepas aman di B",
+    "wrong": [
+      "elektromagnet tampak paling besar",
+      "warna kotak B paling cerah",
+      "semua kabel dibuat lebih panjang"
+    ],
+    "explanation": "Tujuan alat adalah pemindahan terkendali, bukan sekadar kemampuan menarik atau tampilan. Uji perlu mencakup seluruh urutan serta keselamatan.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 7,
+      "line": 42
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian lampu ditawarkan untuk papan petunjuk. X memakai baterai → lampu P → lampu Q → kembali ke baterai, tanpa cabang. Y memberi P dan Q cabang terpisah dengan sakelar masing-masing. Pada model, lampu yang dilepas membuat jalurnya terbuka; sumber memadai, tidak ada sambungan singkat. Syarat utama: bila satu lampu dilepas, lampu lain tetap dapat bekerja.\n\nRancangan yang memenuhi syarat ketahanan satu lampu ialah ....",
+    "answer": "Y",
+    "wrong": [
+      "X",
+      "keduanya",
+      "tidak ada"
+    ],
+    "explanation": "Y mempertahankan jalur cabang lampu lain saat satu terbuka. X kehilangan satu-satunya jalur lengkap ketika satu lampu dilepas.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 8,
+      "line": 44
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian lampu ditawarkan untuk papan petunjuk. X memakai baterai → lampu P → lampu Q → kembali ke baterai, tanpa cabang. Y memberi P dan Q cabang terpisah dengan sakelar masing-masing. Pada model, lampu yang dilepas membuat jalurnya terbuka; sumber memadai, tidak ada sambungan singkat. Syarat utama: bila satu lampu dilepas, lampu lain tetap dapat bekerja.\n\nUji mana paling langsung memeriksa syarat itu?",
+    "answer": "lepas P lalu uji Q, dan lepas Q lalu uji P",
+    "wrong": [
+      "nyalakan keduanya tanpa pernah mengubah apa pun",
+      "bandingkan warna rumah lampu saja",
+      "hitung jumlah gambar baterai pada brosur"
+    ],
+    "explanation": "Syarat memuat dua kemungkinan kegagalan, sehingga keduanya perlu diuji. Nyala awal belum membuktikan kerja saat satu jalur terbuka.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 8,
+      "line": 45
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian lampu ditawarkan untuk papan petunjuk. X memakai baterai → lampu P → lampu Q → kembali ke baterai, tanpa cabang. Y memberi P dan Q cabang terpisah dengan sakelar masing-masing. Pada model, lampu yang dilepas membuat jalurnya terbuka; sumber memadai, tidak ada sambungan singkat. Syarat utama: bila satu lampu dilepas, lampu lain tetap dapat bekerja.\n\nJika Y memakai satu kabel balik bersama yang dapat terputus, apa batas keunggulannya?",
+    "answer": "bagian bersama tetap dapat gagal",
+    "wrong": [
+      "Y kebal terhadap semua gangguan sumber",
+      "Y tidak lagi mempunyai hubungan dengan baterai",
+      "bagian bersama selalu menjadi sumber energi kedua"
+    ],
+    "explanation": "Jalur terpisah melindungi dari beberapa gangguan cabang, bukan dari semua kerusakan. Kabel bersama dan sumber tetap titik yang dipakai kedua lampu.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 8,
+      "line": 46
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian lampu ditawarkan untuk papan petunjuk. X memakai baterai → lampu P → lampu Q → kembali ke baterai, tanpa cabang. Y memberi P dan Q cabang terpisah dengan sakelar masing-masing. Pada model, lampu yang dilepas membuat jalurnya terbuka; sumber memadai, tidak ada sambungan singkat. Syarat utama: bila satu lampu dilepas, lampu lain tetap dapat bekerja.\n\nApakah keberhasilan uji satu lampu lepas membuktikan Y paling hemat energi?",
+    "answer": "belum; pemakaian energi belum dibandingkan",
+    "wrong": [
+      "ya; semua rangkaian bercabang selalu tanpa energi",
+      "tidak; Y pasti paling boros untuk semua alat",
+      "ya; ketahanan dan efisiensi adalah ukuran identik"
+    ],
+    "explanation": "Ketahanan fungsi dan efisiensi merupakan kriteria berbeda. Bukti satu kriteria tidak otomatis menetapkan yang lain.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 8,
+      "line": 47
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua rangkaian lampu ditawarkan untuk papan petunjuk. X memakai baterai → lampu P → lampu Q → kembali ke baterai, tanpa cabang. Y memberi P dan Q cabang terpisah dengan sakelar masing-masing. Pada model, lampu yang dilepas membuat jalurnya terbuka; sumber memadai, tidak ada sambungan singkat. Syarat utama: bila satu lampu dilepas, lampu lain tetap dapat bekerja.\n\nJika tujuan juga membatasi energi, rancangan perlu dinilai dengan ....",
+    "answer": "uji ketahanan dan energi pada cahaya cukup",
+    "wrong": [
+      "jumlah kabel paling sedikit tanpa mengukur cahaya",
+      "nama susunan saja tanpa data",
+      "besar baterai pada gambar tanpa spesifikasi"
+    ],
+    "explanation": "Beberapa syarat perlu diperiksa bersama. Membandingkan pemakaian bermakna bila fungsi penerangan yang dituju tetap terpenuhi.",
+    "source": {
+      "kind": "baru",
+      "subject": "pengayaan-sains-olimpiade-ipa",
+      "grade": "sd_6",
+      "material": 4,
+      "skill": "Lintasan rangkaian tertutup, seri/paralel, sakelar, konduktor, kutub dan elektromagnet serta rancangan alat baterai aman.",
+      "authoring_file": "scripts/sd6_stage7/pengayaan-sains-olimpiade-ipa-04.txt",
+      "authoring_file_sha256": "aa56155258c3b32c1dbc92c2798f8b409b0981f24136947600ae9ce5720db2ac",
+      "case": 8,
+      "line": 48
+    }
+  }
+]

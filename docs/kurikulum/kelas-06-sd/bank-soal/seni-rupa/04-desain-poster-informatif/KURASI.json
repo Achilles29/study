@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "seni-rupa",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "1a36108f9ab7ae783b74dd6ba2f8ff3822df99af4da0972ff64c7922f2701276",
+  "alignment": "Poster informatif: hierarki, kontras, ruang, hubungan gambar-teks, pembaca serta uji keterbacaan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/04-desain-poster-informatif/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "hierarki",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "bidang tenang",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "jarak baca",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "ikon berbeda",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "tanpa pesaing",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "keputusan baru",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "jaga hierarki",
+      "status": "passed"
+    },
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "ilustrasi dan data",
+      "status": "passed"
+    }
+  ],
+  "art_structure_checks": [
+    {
+      "subject": "seni-rupa",
+      "material": 4,
+      "number": 53,
+      "expected": "tepat muat",
+      "reason": "Poster height:3+1+5+1+2=12.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-3.json",
+  "editorial_findings_fixed": [
+    "Pilihan benar diringkas setelah ditemukan dominasi jawaban terpanjang; makna dan pembahasan dibaca ulang.",
+    "40 pertanyaan penutup diganti dengan tugas yang menyebut konteksnya, mengurangi pembuka refleksi yang seragam.",
+    "Pada kanon musik dinyatakan eksplisit bahwa B juga mengulang pola dua kali.",
+    "Tiang sama tinggi diberi acuan permukaan datar dan jalan perspektif dijelaskan berlebar tetap.",
+    "Kalimat umpan balik letak dinamika diperjelas; istilah serta angka diberi spasi terbatas tanpa memecah kata Indonesia.",
+    "Ilustrasi hitungan tari dibuat1–8 tanpa nomor lokal ganda; tumpuan akhir dipersempit secara konsisten serta label panggung dijauhkan dari titik."
+  ],
+  "source_review_limits": "1.290 dasar dipilih dari paket terkurasi menurut prasyarat; mapel, ID, versi, opsi, kunci, pembahasan serta ekspor diperiksa. Seluruh8gambar dasar dibuka bersama14butir yang memakainya. Tidak mengklaim pembacaan manual baru seluruh1.290dasar.",
+  "limits": [
+    "Label sulit editorial menuntut analisis kasus dengan prasyarat FaseC, belum dikalibrasi pada peserta atau seleksi olimpiade tertentu.",
+    "960 sulit memakai192konteks, lima pertanyaan per konteks; bukan960cerita terpisah.",
+    "Urutan kelas/semester aplikasi mengembangkan FaseC kelas5–6, bukan bab nasional baku.",
+    "Pilihan ganda tidak menggantikan mendengar musik nyata, praktik vokal/instrumen, penciptaan rupa atau peragaan tari.",
+    "Pemeriksaan otomatis melengkapi pembacaan dan tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/04-desain-poster-informatif/gambar/053-1.png",
+      "subject": "seni-rupa",
+      "material": 4,
+      "name": "053-1.png",
+      "sha256": "50a30c41a50819520494677823cfb62d8d8012a4b8df3b2c4e8c871ad866bc95"
+    },
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/seni-rupa/04-desain-poster-informatif/gambar/seni-rupa-04-diagram.png",
+      "subject": "seni-rupa",
+      "material": 4,
+      "name": "seni-rupa-04-diagram.png",
+      "sha256": "7cadf00abc6e3e757caa3661bfb782810f97e9c416708c81c9543620805462e5"
+    }
+  ]
+}

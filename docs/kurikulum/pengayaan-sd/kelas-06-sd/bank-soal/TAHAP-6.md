@@ -1,0 +1,12 @@
+# Kelas 6 tahap 6 — Logika dan Berpikir Kritis
+
+1. Selesai 25 November 2026: delapan materi pengayaan/800 soal diimpor dan aktif. Tiap materi 100 soal: 30 mudah, 30 sedang, 40 sulit, lengkap dengan kunci serta pembahasan.
+2. Komposisi 410 baru dan 390 dasar terkurasi dengan ID bersama. Unit peluang 70 baru/30 dasar; unit proyek seluruh 100 baru; enam unit lain masing-masing 40 baru/60 dasar. Semua 320 sulit baru memakai 64 konteks, lima pertanyaan per konteks.
+3. Kurasi memperjelas tenggat paket, aturan ambilan merata, pecahan setara, larangan pasangan dan salinan tambahan. Pilihan benar dipadatkan pada 117 butir, lalu diperhalus kembali pada 38 butir. Ada 64 cek makna kasus serta 127 cek perhitungan, aturan dan dasar terarah.
+4. Sembilan gambar berbeda pada 14 soal diperiksa: delapan baru dan satu dasar. Seluruh hash serta piksel sumber/tersimpan cocok.
+5. Delapan paket lolos preflight sebelum apply. Seluruh 800 isi cocok sesudah impor: prompt, empat opsi berurutan, kunci, penjelasan, mapel, kelas, tingkat, status, media serta ID/versi dasar. Dua berkas importer tetap persis seperti keadaan awal tahap ini.
+6. Isi 8.800 cakupan kelas 6 sebelumnya, 11.200 kelas 3, 11.200 kelas 4 serta 12.322 kelas 5 tetap utuh pada bidang yang diperiksa. Sebanyak 47 draft kelas 5 tetap draft. Hanya delapan baris progres materi ini diaktifkan; laporan tahap 1–5 dipertahankan.
+7. Kelas 6 kini sepuluh mapel inti aplikasi/80 materi/8.000 soal, ditambah dua pengayaan/16 materi/1.600 soal. Total 96 materi/9.600 ID unik aktif; kumulatif 4.760 baru dan 4.840 dasar bersama.
+8. [Katalog mapel](logika-dan-berpikir-kritis/README.md), [katalog pengayaan](README.md), [katalog inti](../../../kelas-06-sd/bank-soal/README.md), [riset](RESEARCH-TAHAP-6.md), [audit](AUDIT-TAHAP-6.json), [verifikasi isi](VERIFIKASI-ISI-TAHAP-6.json), [verifikasi berkas](VERIFIKASI-TAHAP-6.json), [preflight](PREFLIGHT-TAHAP-6.json).
+9. Berikutnya Sains Olimpiade IPA kelas 6; kemudian Sosial Olimpiade IPS serta Koding/KA pradasar dengan pemeriksaan tumpang tindih. Tiga pengayaan/24 materi belum dibuat. Agama/kepercayaan, muatan lokal dan teater tetap dilewati.
+10. Jalur ini pengayaan editorial, bukan mapel Logika wajib nasional tersendiri. Kesulitan belum dikalibrasi pada peserta atau seleksi tertentu. Soal tertulis melengkapi praktik, diskusi, proyek serta penilaian guru; pemeriksaan bukan jaminan bebas kesalahan mutlak atau uji seluruh antarmuka.

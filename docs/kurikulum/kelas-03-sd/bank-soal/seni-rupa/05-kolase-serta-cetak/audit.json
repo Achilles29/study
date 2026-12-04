@@ -1,0 +1,33 @@
+{
+  "kelas": "sd_3",
+  "mapel": "seni-rupa",
+  "materi": "Kolase serta cetak",
+  "semester": 2,
+  "jumlah": 100,
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "sha256_csv": "8efca8e0bcdee7b2e60d4d62677dd60ff2011d9d4643b2525a191d0474514cf4",
+  "key_distribution": {
+    "D": 25,
+    "C": 25,
+    "B": 25,
+    "A": 25
+  },
+  "finite_models": 24,
+  "hard_max_character_similarity": 0.1331,
+  "images": 3,
+  "image_questions": [
+    80,
+    85,
+    93
+  ],
+  "manual_checks": [
+    "Putaran1:lingkup FaseB/materi5semester2 diperiksa dengan panduan2025 dan buku pemerintahkelasIII2025; istilah kolase,cetak penutup,bukaan,gosokan,dan jejak daun dibedakan.",
+    "Putaran2:100stem-kunci-bahasan dibaca ulang;24model terbatas lulus. Pembukaan lipatan tidak lagi diberi hitungan hasilnya dalam stem. Model bahan dan masa tunggu diberi pembatas skenario.",
+    "Putaran3:40setopsi sulit dibaca sesudah shuffle. Duplikasi gagasan dua sisi/himpunan/bunga-sela diganti; diagnosis alat,alokasi bahan,pertukaran,batas kapasitas,laporan parsial,dan pemilihan lokasi lem diperkuat.TigaPNG dilihat dan cocok dengan kunci;tidak ada rujukan posisi opsi atau marker gambar pada bahasan.",
+    "Audit silang Bahasa membaca100+40opsi sulit dan3PNG.72direvisi:potonganA/B boleh diperkecil serta dipindah ke ruang kosong yang cukup;opsi+kunci+bahasan mengikuti kedua tindakan.24model dan struktur100 lulus ulang;3PNG tetap identik."
+  ]
+}

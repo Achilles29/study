@@ -1,0 +1,13 @@
+# Kelas 6 tahap 5 — Informatika dan Literasi Digital
+
+1. Selesai 24 November 2026: delapan materi pengayaan/800 soal diimpor dan aktif. Tiap materi 100 soal dengan 30 mudah, 30 sedang, 40 sulit, kunci dan pembahasan.
+2. Komposisi 380 baru dan 420 dasar terkurasi dengan ID bersama. Unit kualitas data 67 baru/33 dasar; visualisasi 73 baru/27 dasar; enam unit lain masing-masing 40 baru/60 dasar. Semua 320 sulit baru memakai 64 konteks.
+3. Kurasi meringkas 188 pilihan benar, memperjelas alternatif akses video dan memindahkan 27 dasar grafik ke unit yang tepat. Ada 64 cek makna kasus dan 68 cek penalaran/perhitungan/aturan terarah. Tidak mengklaim semua 800 soal baru atau kalibrasi olimpiade formal.
+4. Sebelas gambar berbeda pada 15 butir diperiksa bersama konteks: delapan baru dan tiga dasar. Hash serta piksel sumber/tersimpan cocok.
+5. Seluruh delapan paket lolos preflight sebelum apply. Baca balik 800 isi cocok: prompt, empat opsi berurutan, kunci, pembahasan, mapel, kelas, tingkat, status, media serta ID/versi dasar.
+6. Importer diperluas secara terbatas untuk jalur pengayaan kelas 6. Dua pola menerima/menolak 29 variasi kelas dengan hasil sesuai; lima jalur tidak sah ditolak. Pemeriksaan native satu paket inti kelas 6 dan satu pengayaan kelas 5 tetap siap dengan 100 butir bersama, tanpa impor ulang keduanya.
+7. Isi 8.000 soal kelas 6 sebelumnya, 11.200 cakupan kelas 3, 11.200 kelas 4 serta 12.322 kelas 5 tetap utuh pada bidang yang diperiksa. Hanya delapan baris progres materi ini diaktifkan; seluruh laporan kelas 6 tahap 1–4 dipertahankan.
+8. Kelas 6 kini 10 mapel inti aplikasi/80 materi/8.000 soal, ditambah satu pengayaan/8 materi/800 soal. Total 88 materi/8.800 ID unik aktif; 4.350 baru dan 4.450 dasar bersama secara kumulatif.
+9. [Katalog mapel](informatika-dan-literasi-digital/README.md), [katalog pengayaan](README.md), [katalog inti](../../../kelas-06-sd/bank-soal/README.md), [riset](RESEARCH-TAHAP-5.md), [audit](AUDIT-TAHAP-5.json), [verifikasi isi](VERIFIKASI-ISI-TAHAP-5.json), [verifikasi berkas](VERIFIKASI-TAHAP-5.json), [preflight](PREFLIGHT-TAHAP-5.json).
+10. Berikutnya Logika dan Berpikir Kritis kelas 6; kemudian Sains Olimpiade IPA, Sosial Olimpiade IPS, serta Koding/KA pradasar dengan pemeriksaan tumpang tindih. Empat pengayaan/32 materi belum dibuat. Agama/kepercayaan, muatan lokal dan teater tetap dilewati.
+11. Informatika SD ini pengayaan editorial, bukan mata pelajaran wajib nasional tersendiri. Kesulitan belum dikalibrasi peserta atau seleksi tertentu. Latihan tertulis melengkapi praktik, diskusi, proyek dan penilaian guru; hasil pemeriksaan bukan jaminan bebas kesalahan mutlak atau uji seluruh antarmuka.

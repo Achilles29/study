@@ -1,0 +1,2735 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 18 m dalam 3 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 18,
+      "time": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 3 detik. Berapa jarak yang ditempuh?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 11 N ke kanan dan 3 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 11,
+      "left": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 24 m dalam 4 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 24,
+      "time": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 4 detik. Berapa jarak yang ditempuh?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 12 N ke kanan dan 4 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 12,
+      "left": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 30 m dalam 5 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 30,
+      "time": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 5 detik. Berapa jarak yang ditempuh?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "14",
+      "17"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 13 N ke kanan dan 5 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 13,
+      "left": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 36 m dalam 6 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 36,
+      "time": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 6 detik. Berapa jarak yang ditempuh?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "17",
+      "20"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 14 N ke kanan dan 6 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 14,
+      "left": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 42 m dalam 7 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 42,
+      "time": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 7 detik. Berapa jarak yang ditempuh?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "20",
+      "23"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 15 N ke kanan dan 7 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 15,
+      "left": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 48 m dalam 8 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 48,
+      "time": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 8 detik. Berapa jarak yang ditempuh?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "23",
+      "26"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 16 N ke kanan dan 8 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 16,
+      "left": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 54 m dalam 9 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 54,
+      "time": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 9 detik. Berapa jarak yang ditempuh?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "26",
+      "29"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 17 N ke kanan dan 9 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 17,
+      "left": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 60 m dalam 10 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 60,
+      "time": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 10 detik. Berapa jarak yang ditempuh?",
+    "answer": "30",
+    "wrong": [
+      "31",
+      "29",
+      "32"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 18 N ke kanan dan 10 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 18,
+      "left": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 66 m dalam 11 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 66,
+      "time": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 11 detik. Berapa jarak yang ditempuh?",
+    "answer": "33",
+    "wrong": [
+      "34",
+      "32",
+      "35"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 19 N ke kanan dan 11 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 19,
+      "left": 11
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Model kereta menempuh 72 m dalam 12 detik dengan laju tetap. Berapa kelajuannya dalam m/s?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Kelajuan adalah jarak dibagi waktu, dengan satuan yang konsisten.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "kelajuan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "speed",
+      "distance": 72,
+      "time": 12
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Benda bergerak tetap 3 m/s selama 12 detik. Berapa jarak yang ditempuh?",
+    "answer": "36",
+    "wrong": [
+      "37",
+      "35",
+      "38"
+    ],
+    "explanation": "Pada kelajuan tetap, jarak sama dengan kelajuan dikali waktu.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "product",
+      "factors": [
+        3,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua gaya segaris bekerja pada model: 20 N ke kanan dan 12 N ke kiri. Berapa besar resultannya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Gaya berlawanan arah dikurangkan; arah resultan ke kanan karena gaya kanan lebih besar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-resultan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "force_difference",
+      "right": 20,
+      "left": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 8 m ke kanan lalu 3 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        8,
+        -3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 6 m dalam 2 detik, lalu 9 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        6,
+        9
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 3 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 9 m ke kanan lalu 4 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        9,
+        -4
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 8 m dalam 2 detik, lalu 12 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        8,
+        12
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 4 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 10 m ke kanan lalu 5 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        10,
+        -5
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 10 m dalam 2 detik, lalu 15 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        10,
+        15
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 5 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 11 m ke kanan lalu 6 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        11,
+        -6
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 12 m dalam 2 detik, lalu 18 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        12,
+        18
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 6 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 12 m ke kanan lalu 7 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        12,
+        -7
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 14 m dalam 2 detik, lalu 21 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        14,
+        21
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 7 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 13 m ke kanan lalu 8 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        13,
+        -8
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 16 m dalam 2 detik, lalu 24 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        16,
+        24
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 8 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 14 m ke kanan lalu 9 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        14,
+        -9
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 18 m dalam 2 detik, lalu 27 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        18,
+        27
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 9 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 15 m ke kanan lalu 10 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        15,
+        -10
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 20 m dalam 2 detik, lalu 30 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        20,
+        30
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 10 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 16 m ke kanan lalu 11 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        16,
+        -11
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 22 m dalam 2 detik, lalu 33 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        22,
+        33
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 11 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Robot bergerak 17 m ke kanan lalu 12 m ke kiri. Berapa besar perpindahannya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Perpindahan memakai posisi akhir dikurangi awal; gerak kembali mengurangi perubahan posisi.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "jarak-perpindahan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "displacement",
+      "steps": [
+        17,
+        -12
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kereta model menempuh 24 m dalam 2 detik, lalu 36 m dalam 3 detik. Berapa kelajuan rata-rata seluruhnya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Total jarak 5a dan total waktu lima detik. Gunakan total, bukan rata-rata tanpa bobot bila waktunya berbeda.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "rerata-perjalanan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        24,
+        36
+      ],
+      "times": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model diam pada meja. Dua gaya horizontal yang tercatat besarnya sama 12 N dan berlawanan arah. Apa yang dapat disimpulkan dari kedua gaya itu?",
+    "answer": "resultan horizontal keduanya nol.",
+    "wrong": [
+      "tidak ada gaya apa pun pada model.",
+      "massa model menjadi nol.",
+      "gaya vertikal pasti hilang."
+    ],
+    "explanation": "Gaya dapat saling menyeimbangkan pada satu arah. Resultan nol tidak berarti semua gaya tidak ada.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "diam-resultan",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 12 m dalam 4 detik, berhenti 2 detik, lalu 6 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?\n\n[GAMBAR: smp7-tahap5-sains-olimpiade-ipa-06.png]",
+    "answer": "9/4",
+    "wrong": [
+      "13/4",
+      "5/4",
+      "17/4"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        12,
+        0,
+        6
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    },
+    "new_images": {
+      "smp7-tahap5-sains-olimpiade-ipa-06.png": "/www/wwwroot/study/scripts/smp7_stage5/images/sains-olimpiade-ipa-06.png"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 15 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 15,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 9 N bekerja pada massa 3 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 9,
+      "mass": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 3 satuan dan Q 5 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 1,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 16 m dalam 4 detik, berhenti 2 detik, lalu 8 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        16,
+        0,
+        8
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 20 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "6"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 20,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 12 N bekerja pada massa 4 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 12,
+      "mass": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 4 satuan dan Q 6 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 2,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 20 m dalam 4 detik, berhenti 2 detik, lalu 10 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "15/4",
+    "wrong": [
+      "19/4",
+      "11/4",
+      "23/4"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        20,
+        0,
+        10
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 25 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "7"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 25,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 15 N bekerja pada massa 5 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 15,
+      "mass": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 5 satuan dan Q 7 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 3,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 24 m dalam 4 detik, berhenti 2 detik, lalu 12 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "9/2",
+    "wrong": [
+      "11/2",
+      "7/2",
+      "13/2"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        24,
+        0,
+        12
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 30 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 30,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 18 N bekerja pada massa 6 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 18,
+      "mass": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 6 satuan dan Q 8 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 4,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 28 m dalam 4 detik, berhenti 2 detik, lalu 14 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "21/4",
+    "wrong": [
+      "25/4",
+      "17/4",
+      "29/4"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        28,
+        0,
+        14
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 35 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 35,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 21 N bekerja pada massa 7 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 21,
+      "mass": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 7 satuan dan Q 9 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 5,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 32 m dalam 4 detik, berhenti 2 detik, lalu 16 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        32,
+        0,
+        16
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 40 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 40,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 24 N bekerja pada massa 8 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 24,
+      "mass": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 8 satuan dan Q 10 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 6,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 36 m dalam 4 detik, berhenti 2 detik, lalu 18 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "27/4",
+    "wrong": [
+      "31/4",
+      "23/4",
+      "35/4"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        36,
+        0,
+        18
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 45 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 45,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 27 N bekerja pada massa 9 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 27,
+      "mass": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 9 satuan dan Q 11 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 7,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 40 m dalam 4 detik, berhenti 2 detik, lalu 20 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "15/2",
+    "wrong": [
+      "17/2",
+      "13/2",
+      "19/2"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        40,
+        0,
+        20
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 50 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "9",
+      "12"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 50,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 30 N bekerja pada massa 10 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 30,
+      "mass": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 10 satuan dan Q 12 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 8,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 44 m dalam 4 detik, berhenti 2 detik, lalu 22 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "33/4",
+    "wrong": [
+      "37/4",
+      "29/4",
+      "41/4"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        44,
+        0,
+        22
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 55 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "10",
+      "13"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 55,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 33 N bekerja pada massa 11 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 33,
+      "mass": 11
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 11 satuan dan Q 13 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 9,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda menempuh 48 m dalam 4 detik, berhenti 2 detik, lalu 24 m dalam 2 detik. Berapa kelajuan rata-rata sejak awal sampai akhir?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "11"
+    ],
+    "explanation": "Total jarak 6a, total waktu delapan detik termasuk berhenti. Hasilnya 3a/4 m/s.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "waktu-berhenti",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "average_speed",
+      "distances": [
+        48,
+        0,
+        24
+      ],
+      "times": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua model mulai bersamaan dari dua ujung lintasan lurus 60 m, saling mendekat dengan laju tetap 2 dan 3 m/s. Berapa detik sampai bertemu?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "Jarak di antara model berkurang dengan laju gabungan 5 m/s; waktu 5a/5=a.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gerak-bertemu",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "meeting",
+      "distance": 60,
+      "speeds": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model tanpa gaya lain yang belum dicatat, resultan gaya 36 N bekerja pada massa 12 kg. Dengan F=ma, berapa percepatannya dalam m/s²?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Bagi resultan gaya dengan massa. Persamaan memakai resultan seluruh gaya yang bekerja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gaya-massa",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": {
+      "kind": "acceleration",
+      "force": 36,
+      "mass": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua mobil model diuji pada permukaan berbeda. Mobil P bermassa 12 satuan dan Q 14 satuan, bentuknya juga berbeda. Mengapa beda jarak berhenti belum mengisolasi pengaruh permukaan?",
+    "answer": "massa dan bentuk juga berubah.",
+    "wrong": [
+      "permukaan pasti tidak berpengaruh.",
+      "jarak berhenti tidak dapat dicatat.",
+      "semua gaya pasti sama pada kedua mobil."
+    ],
+    "explanation": "Beberapa faktor berbeda sekaligus; rancangan pembanding perlu mengendalikan faktor relevan sebelum memberi klaim sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_7",
+      "material": 6,
+      "design": "gesekan-pembanding",
+      "variant": 10,
+      "authoring_file": "scripts/smp7_stage5/science_new.py",
+      "authoring_file_sha256": "8ed5c2b4e6db8ad50410ce50e5f0a8b20f5392131f1c5c392563aa1942ed8f39"
+    },
+    "certificate": null
+  }
+]

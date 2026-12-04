@@ -1,0 +1,58 @@
+{
+  "kelas": "sd_2",
+  "mapel": "penjaskes",
+  "folder_mapel": "pjok",
+  "materi": "Keseimbangan serta kelincahan",
+  "semester": 1,
+  "jumlah_soal": 100,
+  "sha256_csv": "1faed850dfdbb5532c5f8abe789d1f518293d612404af3f8c4a75eb34f5b1a0f",
+  "checksum_csv": "1faed850dfdbb5532c5f8abe789d1f518293d612404af3f8c4a75eb34f5b1a0f",
+  "sha256_images": {
+    "jejak-tumpuan.png": "4e827127bdd8e98b0fe82a78417525d3cc20bb7996d3bfc5435241d5f72dfdcf",
+    "kartu-tumpuan.png": "ea541e4f1cad68f9a085965c79c912f7969d5e33955c8485778d11626ac31144"
+  },
+  "kesulitan": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "checks": {
+    "jumlah": 100,
+    "kesulitan": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "sebaran_kunci": {
+      "B": 25,
+      "C": 25,
+      "A": 25,
+      "D": 25
+    },
+    "source_key_explanation_match": 100,
+    "four_distinct_options": 100,
+    "exact_prompt_duplicates": 0,
+    "semantic_review_completed": true,
+    "full_read_count": 1,
+    "targeted_models": 31,
+    "manual_hard": [
+      62,
+      65,
+      66,
+      67,
+      68,
+      80,
+      85,
+      90,
+      97
+    ],
+    "model_scope": "31aspek berhingga terarah; bukan bukti seluruh semantik. Seluruh40hard dibaca. Model98 dibatasi angka0..5, sedangkan batas minimum5juga dijelaskan manual tanpa bergantung batasangka itu.",
+    "gambar_refs": [
+      47,
+      66,
+      91
+    ],
+    "image_inspection": "DuaPNG asli1120×650 dan1140×570 dibuka;labelutuh. Jejak47/66dua kaki tiapmodel dengan jarakbeda; kartu91Adua simbolB tiga simbol. Cocokteks."
+  },
+  "review_status": "Satu fullread100/400 selesai;37set revisi dan5presisi akhir dibaca ulang. Siap impor."
+}

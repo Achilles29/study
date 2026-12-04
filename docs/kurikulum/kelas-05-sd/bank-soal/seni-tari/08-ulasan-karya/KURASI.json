@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 8,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "75b43f831aef4d043661c70f60c3be9088649973b3fcee1fa0610a61ac1f7ad6",
+  "alignment": "Ulasan karya: sasaran, bukti gerak, konteks, tanggapan, kontribusi, revisi, versi dan langkah perbaikan yang dapat diuji.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-tari/08-ulasan-karya/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "43e587a518052a00b9260785e77f79ccbc143b0d71e9e9eb201389e3bd02db33",
+      "expected_answer": "jumlah keberhasilan sama, tetapi aspek yang berubah berbeda",
+      "reason": "P4+2=6,Q3+3=6; hadapturun1,perpindahannaik1.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "6232054faa744551b7ef93576acbdf92fa5d020999ecee13cfb446e7f86556b2",
+      "expected_answer": "arah hadap yang belum sesuai sambil menjaga kendali perpindahan",
+      "reason": "Qhad3/4 transisi3/3 sasaranlangsunghadap.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "2a7e0a52b57d29b7bef37c6db57f2b5c40ceeee229b22715d9f0848841d8cc94",
+      "expected_answer": "pose itu sesuai rancangan yang diperiksa",
+      "reason": "Pose5–6 dan masuk7 sesuai bukti, bukan lupagerak.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "d61cfb88abff89e6c15a928c0f3591dcc7dcbdc9159c29f6f229a21b4612a82f",
+      "expected_answer": "cocokkan saran dengan versi dan lihat pelaksanaan versi 2",
+      "reason": "Saranversi1 tidakotomatis untukversi2.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "ac3a4c414de893462bea0616f00d72e27da2eb6d665b001fe7bf58f0db985625",
+      "expected_answer": "jangkauan tetap, bandingkan dua waktu respons pada bagian sama",
+      "reason": "Jagaunsurlain untukmengujiwaktu secara terarah.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai gerak/makna, tradisi, kendali, iringan, komposisi, properti/kostum, pentas serta ulasan tari sesuai materi.",
+    "Dua belas gambar berbeda dibuka; label, arah, jangkauan, rentang waktu, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan gerak, model ruang, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Teknik gerak aman dan properti/kostum ditulis baru seluruhnya agar cakupan sesuai.",
+    "Satu soal dasar properti yang semula menyebut model tadi dilengkapi seluruh datanya agar mandiri.",
+    "Rentang waktu, motif bergiliran, dan rute baru dibedakan dari model dasar sumber untuk menghindari pengulangan butir.",
+    "Acuan penonton, arah tubuh versus perjalanan, serta ruang pusat versus sapuan dijelaskan.",
+    "Model titik dan petak dibatasi sebagai skema penalaran, bukan jaminan keselamatan atau ukuran universal."
+  ],
+  "limits": [
+    "Paket bukan 800 butir baru: 360 dasar memakai ID bersama dengan isi tetap.",
+    "Model terpilih dan integritas tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar lomba tertentu.",
+    "Soal tertulis tidak menggantikan praktik menari, pendampingan, refleksi dan penilaian proses."
+  ]
+}

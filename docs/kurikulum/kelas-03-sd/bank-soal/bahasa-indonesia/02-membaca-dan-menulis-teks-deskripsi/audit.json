@@ -1,0 +1,43 @@
+{
+  "title": "Membaca dan menulis teks deskripsi",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "maximum_prompt_similarity": 0.6667,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "be7c36c93309da9695ec3ac5e0933d9ef5247ac108fca291c81eeac4d9f3dc71",
+  "author_review_rounds": 5,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: pemetaan materi deskripsi pada Fase B dan penyusunan 100 stimulus berbeda dengan fokus ciri, indra, bagian, ruang, dan ketepatan pengamatan."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: pembacaan seluruh soal dan perbaikan seluruh40 pengecoh sulit; satu inferensi tidak sah tentang bangku yang mengelilingi kolam dihapus."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: baca ulang100 pasangan soal–jawaban–bahasan; perjelas ruang tengah yang belum disebut, hapus klaim ruangan rapi tanpa data, ganti tangkai kendi menjadi cerat, variasikan satu stem sangat mirip; audit metadata, opsi, kunci dan duplikasi."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 atas audit root:40 pengecoh hard diganti menjadi deskripsi realistis dengan satu hubungan/rujukan/cakupan berbeda atau rincian benar yang belum lengkap. Stem yang berpotensi mempunyai lebih dari satu jawaban diperjelas kriterianya; seluruh40 bahasan disinkronkan sekaligus."
+    },
+    {
+      "round": 5,
+      "scope": "Pemeriksaan ejaan: bentuk resleting diganti ritsleting sesuai KBBI VI Daring; perubahan konsisten pada stem, opsi, dan bahasan. Tidak ada perubahan makna kunci."
+    }
+  ]
+}

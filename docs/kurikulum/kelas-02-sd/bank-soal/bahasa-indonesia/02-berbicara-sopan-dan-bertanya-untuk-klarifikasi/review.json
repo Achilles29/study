@@ -1,0 +1,21 @@
+{
+  "status": "siap_impor",
+  "sha256_csv": "b6574d99b3234a80d2bd765fcaf6e76c0a90b5ec308f5bd8c5089ff32aac0630",
+  "review_date": "2026-11-10",
+  "review_rounds": 3,
+  "checks": {
+    "structure": "100 soal: 30 mudah, 30 sedang, 40 sulit; empat pilihan dan pembahasan terisi.",
+    "answers": "Kunci, pengecoh, konteks dan pembahasan dibaca ulang. Seluruh hasil ekspor dicocokkan dengan sumber, empat contoh penalaran kotak dan jadwal dihitung terpisah.",
+    "similarity": "Tidak ada kemiripan teks ≥75% di dalam materi atau dengan materi 04–06 dan tidak ada kemiripan ≥90% terhadap 339 soal Bahasa Indonesia kelas 2 yang sudah ada. Ini tidak membuktikan tidak adanya kesamaan makna.",
+    "curriculum": "Semester 1 peta lokal; pilihan ganda mengukur pemilihan tanggapan, pesan atau pertanyaan tertulis, bukan pelafalan, intonasi atau keterampilan berbicara langsung. Soal sulit merupakan pengayaan beberapa petunjuk, bukan soal resmi lomba dan belum diuji pada peserta lomba.",
+    "revisions": "Memperjelas informasi yang tidak diketahui, siapa yang menawarkan bantuan, kebutuhan Sela melihat wajah, tujuan makan buah sekarang, waktu sebelum dan sesudah istirahat, tanda baca dan rujukan pesan; sejumlah pengecoh disusun ulang agar lebih dekat dengan konteks."
+  },
+  "import": {
+    "status": "published",
+    "database": "db_study",
+    "count": 100,
+    "first_question_id": 46642,
+    "last_question_id": 46840,
+    "verification": "100 soal, pilihan, kunci, pembahasan, status, dan distribusi dicocokkan dengan database"
+  }
+}

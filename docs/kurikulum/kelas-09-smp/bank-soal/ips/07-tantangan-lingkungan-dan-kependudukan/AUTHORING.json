@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nJumlah penduduk awal ialah ....",
+    "answer": "1.000 orang",
+    "wrong": [
+      "30 orang",
+      "40 orang",
+      "1.025 orang"
+    ],
+    "explanation": "Angka awal adalah dasar sebelum kelahiran, kematian, dan perpindahan dihitung.",
+    "source_line": 2,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nKejadian yang menambah penduduk secara alami ialah ....",
+    "answer": "Kelahiran",
+    "wrong": [
+      "Kematian",
+      "Pindah keluar",
+      "Perubahan nama desa"
+    ],
+    "explanation": "Kelahiran menambah jumlah penduduk melalui pertumbuhan alami, bukan perpindahan.",
+    "source_line": 3,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nPindah masuk tergolong ....",
+    "answer": "Migrasi masuk",
+    "wrong": [
+      "Kematian",
+      "Kelahiran",
+      "Perubahan luas wilayah"
+    ],
+    "explanation": "Migrasi berkaitan dengan perpindahan penduduk antarwilayah.",
+    "source_line": 4,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nPertambahan alami desa ialah ....",
+    "answer": "20 orang",
+    "wrong": [
+      "30 orang",
+      "40 orang",
+      "45 orang"
+    ],
+    "explanation": "Pertambahan alami adalah 30 kelahiran dikurangi 10 kematian.",
+    "source_line": 5,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nMigrasi neto desa ialah ....",
+    "answer": "15 orang",
+    "wrong": [
+      "65 orang",
+      "25 orang",
+      "5 orang"
+    ],
+    "explanation": "Migrasi neto adalah 40 masuk dikurangi 25 keluar.",
+    "source_line": 6,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nJumlah penduduk akhir tahun ialah ....",
+    "answer": "1.035 orang",
+    "wrong": [
+      "1.105 orang",
+      "1.000 orang",
+      "965 orang"
+    ],
+    "explanation": "Jumlah akhir 1.000+30−10+40−25=1.035 orang.",
+    "source_line": 7,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nLaporan hanya memakai kelahiran−kematian dan menyebutnya seluruh pertumbuhan. Apa yang terlewat?",
+    "answer": "Tambahan neto 15 orang dari migrasi",
+    "wrong": [
+      "Seluruh kelahiran 30 orang",
+      "Seluruh penduduk awal",
+      "Perubahan luas yang tidak disebut"
+    ],
+    "explanation": "Pertumbuhan total mencakup komponen alami dan migrasi pada cakupan serta periode yang sama.",
+    "source_line": 8,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nJika 10 pendatang ternyata salah tercatat sebagai warga baru padahal sudah masuk data awal, koreksi penduduk akhir menjadi ....",
+    "answer": "1.025 orang",
+    "wrong": [
+      "1.045 orang",
+      "1.035 orang",
+      "1.010 orang"
+    ],
+    "explanation": "Sepuluh pencatatan tambahan harus dikurangi dari hasil semula 1.035.",
+    "source_line": 9,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nKenaikan penduduk total relatif terhadap awal ialah ....",
+    "answer": "3,5%",
+    "wrong": [
+      "35%",
+      "2%",
+      "1,5%"
+    ],
+    "explanation": "Kenaikan 35 dibagi 1.000 dikalikan 100 menghasilkan 3,5%.",
+    "source_line": 10,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data latihan Desa Sela mencatat 1.000 penduduk pada awal tahun. Selama tahun yang sama ada 30 kelahiran, 10 kematian, 40 orang pindah masuk, dan 25 pindah keluar. Semua kejadian dicatat lengkap dan tidak tumpang tindih.\n\nUntuk merencanakan layanan sekolah, tambahan data yang paling langsung diperlukan ialah ....",
+    "answer": "Jumlah anak menurut usia sekolah dan kapasitas layanan",
+    "wrong": [
+      "Jumlah kelahiran saja sebagai seluruh siswa",
+      "Warna rumah pendatang",
+      "Nama desa tetangga saja"
+    ],
+    "explanation": "Jumlah penduduk total tidak menunjukkan komposisi usia dan kebutuhan layanan pendidikan.",
+    "source_line": 11,
+    "testlet": "penduduk"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nKepadatan menghubungkan jumlah penduduk dengan ....",
+    "answer": "Luas wilayah",
+    "wrong": [
+      "Jumlah warna peta",
+      "Usia kepala desa",
+      "Panjang nama jalan"
+    ],
+    "explanation": "Kepadatan rata-rata dihitung sebagai penduduk per satuan luas.",
+    "source_line": 13,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nDesa yang penduduk totalnya lebih banyak ialah ....",
+    "answer": "P",
+    "wrong": [
+      "Q",
+      "Keduanya sama",
+      "Tidak ada penduduk"
+    ],
+    "explanation": "P memiliki 1.200 orang, lebih banyak daripada Q yang berpenduduk 1.000.",
+    "source_line": 14,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nSatuan kepadatan yang sesuai ialah ....",
+    "answer": "Orang per km²",
+    "wrong": [
+      "Km² per tahun",
+      "Orang kali jam",
+      "Rupiah per orang"
+    ],
+    "explanation": "Pembilangnya penduduk dan penyebutnya luas sehingga satuannya orang per km².",
+    "source_line": 15,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nKepadatan rata-rata P ialah ....",
+    "answer": "300 orang/km²",
+    "wrong": [
+      "4.800 orang/km²",
+      "1.200 orang/km²",
+      "30 orang/km²"
+    ],
+    "explanation": "Perhitungan 1.200/4=300 orang per km².",
+    "source_line": 16,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nKepadatan rata-rata Q ialah ....",
+    "answer": "500 orang/km²",
+    "wrong": [
+      "2.000 orang/km²",
+      "250 orang/km²",
+      "100 orang/km²"
+    ],
+    "explanation": "Perhitungan 1.000/2=500 orang per km².",
+    "source_line": 17,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nPerbandingan yang tepat ialah ....",
+    "answer": "Q lebih padat meskipun penduduk totalnya lebih sedikit",
+    "wrong": [
+      "P lebih padat karena penduduknya lebih banyak",
+      "Keduanya sama padat",
+      "Q tidak memiliki permukiman"
+    ],
+    "explanation": "Luas yang lebih kecil membuat rasio penduduk Q lebih tinggi.",
+    "source_line": 18,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nJika kedua desa digabung tanpa perubahan penduduk dan luas, kepadatan gabungannya sekitar ....",
+    "answer": "366,67 orang/km²",
+    "wrong": [
+      "400 orang/km²",
+      "800 orang/km²",
+      "2.200 orang/km²"
+    ],
+    "explanation": "Penduduk total 2.200 dibagi luas total 6; bukan rata-rata sederhana dua kepadatan.",
+    "source_line": 19,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nMengapa kepadatan rata-rata tidak membuktikan setiap bagian Q sama sesaknya?",
+    "answer": "Distribusi permukiman di dalam desa tidak merata",
+    "wrong": [
+      "Kepadatan tidak memakai luas",
+      "Semua penduduk tinggal sendiri",
+      "Luas Q selalu berubah"
+    ],
+    "explanation": "Rasio wilayah merangkum keseluruhan dan dapat menutupi variasi tempat tinggal di dalamnya.",
+    "source_line": 20,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nSatu klinik dibangun per desa. Untuk menilai kecukupan, selain kepadatan perlu ....",
+    "answer": "Kapasitas, jarak, dan kebutuhan penduduk yang dilayani",
+    "wrong": [
+      "Warna pagar klinik saja",
+      "Nama desa sebagai ukuran tunggal",
+      "Jumlah foto pembukaan"
+    ],
+    "explanation": "Kepadatan bukan satu-satunya penentu akses dan beban layanan.",
+    "source_line": 21,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model wilayah, Desa P berpenduduk 1.200 orang seluas 4 km², sedangkan Q 1.000 orang seluas 2 km². Permukiman di setiap desa tidak tersebar merata. Luas keduanya tidak berubah selama pencatatan.\n\n[GAMBAR: kepadatan.png]\n\nBatas Q berubah sehingga sebagian lahan kosong dikeluarkan, penduduknya tetap. Kepadatan terhitung naik karena ....",
+    "answer": "Penyebut luas mengecil, bukan otomatis karena penduduk bertambah",
+    "wrong": [
+      "Kelahiran pasti naik",
+      "Semua warga pindah masuk",
+      "Jumlah penduduk menjadi dua kali"
+    ],
+    "explanation": "Perubahan unit wilayah dapat mengubah rasio tanpa pertumbuhan penduduk.",
+    "source_line": 22,
+    "testlet": "kepadatan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nRani melakukan mobilitas ....",
+    "answer": "Ulang-alik harian",
+    "wrong": [
+      "Menetap lintas negara",
+      "Kelahiran alami",
+      "Pindah permanen setiap pagi"
+    ],
+    "explanation": "Rani kembali ke tempat tinggalnya setiap hari sehingga tidak disebut pindah menetap.",
+    "source_line": 24,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nDamar dalam kisah mengalami ....",
+    "answer": "Perpindahan tempat tinggal menetap",
+    "wrong": [
+      "Kunjungan harian saja",
+      "Kenaikan kelahiran",
+      "Perubahan luas desa"
+    ],
+    "explanation": "Damar berpindah untuk menetap, berbeda dari perjalanan ulang-alik Rani.",
+    "source_line": 25,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nKesempatan kerja kota berperan sebagai faktor ....",
+    "answer": "Penarik",
+    "wrong": [
+      "Kematian",
+      "Perubahan iklim otomatis",
+      "Pembatas kelahiran"
+    ],
+    "explanation": "Peluang di tujuan dapat menarik orang melakukan perpindahan.",
+    "source_line": 26,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nMengapa berkurangnya kerja desa disebut pendorong?",
+    "answer": "Kondisi daerah asal mendorong orang mencari alternatif",
+    "wrong": [
+      "Kota menentukan semua keputusan",
+      "Semua warga desa pasti pergi",
+      "Pekerjaan desa tidak pernah berubah"
+    ],
+    "explanation": "Pendorong merujuk keadaan asal yang memengaruhi keinginan atau kebutuhan berpindah.",
+    "source_line": 27,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nUntuk merencanakan transportasi Rani, data relevan ialah ....",
+    "answer": "Pola rute, waktu, dan biaya perjalanan harian",
+    "wrong": [
+      "Jumlah pindah menetap saja",
+      "Warna rumah",
+      "Tanggal lahir semua penumpang"
+    ],
+    "explanation": "Kebutuhan komuter berkaitan dengan perjalanan berulang, bukan hanya perubahan daftar penduduk.",
+    "source_line": 28,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nPerpindahan Damar belum membuktikan ....",
+    "answer": "Semua pendatang memperoleh pekerjaan yang sama",
+    "wrong": [
+      "Ada perpindahan menetap pada kisah",
+      "Pekerjaan dapat menjadi alasan migrasi",
+      "Kondisi asal dan tujuan dapat berperan"
+    ],
+    "explanation": "Satu pengalaman tidak mewakili seluruh pelaku migrasi dan hasilnya.",
+    "source_line": 29,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nKota menghitung semua komuter sebagai penduduk menetap tambahan. Kekeliruannya ialah ....",
+    "answer": "Mencampurkan pengguna ruang harian dengan penduduk menurut tempat tinggal",
+    "wrong": [
+      "Komuter tidak memakai layanan",
+      "Jumlah pekerja selalu sama dengan penduduk",
+      "Semua mobilitas harus diabaikan"
+    ],
+    "explanation": "Kebutuhan layanan siang dan jumlah penduduk menetap sama-sama penting tetapi merupakan ukuran berbeda.",
+    "source_line": 30,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nMigrasi meningkat setelah pabrik baru dibuka, tetapi akses jalan juga diperbaiki. Kesimpulan yang tepat ialah ....",
+    "answer": "Kedua perubahan dapat berperan dan perlu ditelusuri",
+    "wrong": [
+      "Pabrik pasti satu-satunya sebab",
+      "Jalan tidak pernah memengaruhi mobilitas",
+      "Migrasi tidak berkaitan peluang"
+    ],
+    "explanation": "Beberapa faktor berubah bersamaan sehingga kontribusi masing-masing perlu diuji.",
+    "source_line": 31,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nLayanan kota hanya memakai data penduduk malam, padahal banyak komuter datang siang. Risiko perencanaannya ialah ....",
+    "answer": "Kebutuhan layanan pada siang hari dapat diremehkan",
+    "wrong": [
+      "Penduduk malam otomatis salah semua",
+      "Komuter tidak membutuhkan transportasi",
+      "Semua layanan cukup dengan satu angka"
+    ],
+    "explanation": "Pengguna layanan dapat bertambah menurut waktu tanpa tercatat sebagai penduduk menetap.",
+    "source_line": 32,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rani bekerja di kota dan pulang ke desa setiap hari. Damar pindah menetap ke kota karena mendapat pekerjaan. Di desa, berkurangnya kesempatan kerja menjadi pendorong; di kota, peluang kerja dan pendidikan menjadi penarik. Kisah ini digunakan untuk membedakan bentuk serta alasan mobilitas.\n\nUsul melarang semua pendatang muncul akibat antrean layanan. Respons berbasis bukti lebih dahulu perlu ....",
+    "answer": "Menilai kapasitas, pola penggunaan, dan penyebab antrean tanpa menyalahkan identitas",
+    "wrong": [
+      "Menganggap asal daerah membuktikan penyebab tunggal",
+      "Menghapus data antrean",
+      "Menyamakan semua pendatang sebagai pelanggar"
+    ],
+    "explanation": "Masalah layanan perlu dijelaskan melalui kebutuhan serta kapasitas, bukan stereotip asal warga.",
+    "source_line": 33,
+    "testlet": "mobilitas"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nAdaptasi terutama berarti ....",
+    "answer": "Menyesuaikan kehidupan terhadap dampak dan risiko iklim",
+    "wrong": [
+      "Mengubah semua cuaca harian",
+      "Menghapus seluruh musim",
+      "Mengabaikan daerah rawan"
+    ],
+    "explanation": "Adaptasi mengurangi dampak melalui penyesuaian kondisi dan cara hidup.",
+    "source_line": 35,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nMitigasi perubahan iklim menekankan ....",
+    "answer": "Pengurangan emisi atau penguatan penyerapannya",
+    "wrong": [
+      "Pemindahan semua penduduk otomatis",
+      "Penambahan seluruh bahan bakar",
+      "Pengabaian penggunaan energi"
+    ],
+    "explanation": "Mitigasi iklim menanggapi penyebab pemanasan melalui emisi dan penyerapannya.",
+    "source_line": 36,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nOrang dan aset yang berada di lokasi bahaya disebut unsur ....",
+    "answer": "Paparan",
+    "wrong": [
+      "Nama wilayah",
+      "Kurs",
+      "Laba bersih"
+    ],
+    "explanation": "Paparan berkaitan dengan keberadaan pihak atau aset di tempat yang dapat terdampak.",
+    "source_line": 37,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nPerbaikan rencana lokasi bangunan dapat membantu karena ....",
+    "answer": "Mengurangi penempatan orang dan aset pada area berisiko",
+    "wrong": [
+      "Menghentikan semua hujan",
+      "Menghapus kebutuhan informasi",
+      "Menjamin tidak ada kerusakan dalam keadaan apa pun"
+    ],
+    "explanation": "Tata ruang dapat mengelola paparan, meskipun risiko tetap perlu dipantau.",
+    "source_line": 38,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nMengapa satu hari hujan tidak cukup membuktikan tren iklim?",
+    "answer": "Iklim membutuhkan pola pengamatan jangka panjang",
+    "wrong": [
+      "Cuaca tidak pernah dapat dicatat",
+      "Hujan selalu disebabkan satu kegiatan",
+      "Satu kejadian mewakili seluruh dunia"
+    ],
+    "explanation": "Peristiwa cuaca singkat berbeda dari perubahan pola dalam rentang lebih panjang.",
+    "source_line": 39,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nProgram peringatan perlu menjangkau warga beragam agar ....",
+    "answer": "Informasi dapat diterima dan dipahami oleh kelompok yang memerlukannya",
+    "wrong": [
+      "Semua orang wajib memakai satu perangkat",
+      "Jumlah pesan dianggap sama dengan pemahaman",
+      "Tidak perlu latihan atau tindak lanjut"
+    ],
+    "explanation": "Penyampaian perlu memperhatikan bahasa, sarana, dan kemampuan mengakses informasi.",
+    "source_line": 40,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nSatu wilayah menerima pesan peringatan hanya lewat aplikasi, sementara warga tua memakai telepon sederhana. Perbaikannya ialah ....",
+    "answer": "Menambah saluran sesuai pengguna dengan informasi yang konsisten",
+    "wrong": [
+      "Menambah ikon aplikasi saja",
+      "Menyatakan warga tidak memerlukan informasi",
+      "Menghapus saluran nonaplikasi"
+    ],
+    "explanation": "Keberhasilan sistem ditentukan jangkauan nyata, bukan hanya keberadaan pesan pada satu media.",
+    "source_line": 41,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nBanjir meningkat setelah pembangunan, tetapi curah hujan juga berubah. Penelitian sebab perlu ....",
+    "answer": "Data hujan, penggunaan lahan, drainase, dan kejadian yang sebanding",
+    "wrong": [
+      "Foto satu gedung saja",
+      "Jumlah slogan lingkungan",
+      "Nama pengembang sebagai bukti tunggal"
+    ],
+    "explanation": "Perubahan risiko dapat terkait beberapa faktor sehingga penjelasan satu sebab memerlukan pembuktian tambahan.",
+    "source_line": 42,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nDua desa memiliki bahaya pasang serupa, tetapi rumah, akses informasi, dan kemampuan pemulihannya berbeda. Risiko tidak wajib sama karena ....",
+    "answer": "Kerentanan dan paparan dapat berbeda",
+    "wrong": [
+      "Bahaya selalu menentukan seluruh akibat",
+      "Jumlah desa menentukan tinggi pasang",
+      "Semua warga memiliki sumber daya identik"
+    ],
+    "explanation": "Bahaya merupakan satu unsur; kondisi sosial dan aset memengaruhi dampak serta pemulihan.",
+    "source_line": 43,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Wilayah pesisir mengalami gangguan pasang dan banjir. Rencana warga mencakup perbaikan tata ruang, perlindungan ekosistem pesisir yang sesuai lokasi, peringatan dini dari pihak berwenang, serta pengurangan emisi dari kegiatan setempat. Risiko dipengaruhi bahaya, orang dan aset yang terpapar, serta kerentanannya.\n\nPenanaman pesisir dipilih tanpa memeriksa jenis ekosistem dan lokasi. Mengapa rencana perlu kajian setempat?",
+    "answer": "Intervensi harus sesuai kondisi agar tidak menimbulkan dampak baru",
+    "wrong": [
+      "Semua jenis tanaman cocok di semua pantai",
+      "Jumlah bibit menjamin hasil",
+      "Ekosistem tidak berkaitan adaptasi"
+    ],
+    "explanation": "Tindakan lingkungan perlu menimbang kesesuaian ekologis, kebutuhan warga, serta pemeliharaan.",
+    "source_line": 44,
+    "testlet": "iklim"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nPersoalan distribusi yang disebut ialah ....",
+    "answer": "Akses aliran berbeda menurut lokasi",
+    "wrong": [
+      "Semua rumah tidak mendapat air",
+      "Air selalu berlimpah",
+      "Tidak ada pipa"
+    ],
+    "explanation": "Bagian dekat dan ujung jaringan mengalami keteraturan aliran yang berbeda.",
+    "source_line": 46,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nData kebutuhan sebaiknya memakai ....",
+    "answer": "Volume, waktu, dan jumlah pengguna",
+    "wrong": [
+      "Warna ember saja",
+      "Nama jalan saja",
+      "Jumlah slogan"
+    ],
+    "explanation": "Kebutuhan air perlu ukuran yang terkait pemakaian dan kelompok yang dilayani.",
+    "source_line": 47,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nKebocoran jaringan dapat menyebabkan ....",
+    "answer": "Air hilang sebelum sampai ke pengguna",
+    "wrong": [
+      "Semua harga pangan turun",
+      "Jumlah penduduk otomatis berkurang",
+      "Musim kering berakhir"
+    ],
+    "explanation": "Kebocoran mengurangi bagian air yang dapat dimanfaatkan dalam jaringan.",
+    "source_line": 48,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nMengapa rata-rata pasokan tidak cukup?",
+    "answer": "Pasokan dapat timpang di bagian jaringan berbeda",
+    "wrong": [
+      "Semua rumah memakai jumlah sama",
+      "Rata-rata selalu tidak dapat dihitung",
+      "Lokasi tidak berpengaruh"
+    ],
+    "explanation": "Angka keseluruhan dapat menutupi kelompok yang mengalami kekurangan.",
+    "source_line": 49,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nPerbaikan yang sesuai bukti awal ialah ....",
+    "answer": "Memeriksa jaringan dan pembagian aliran sebelum menambah kapasitas",
+    "wrong": [
+      "Menambah slogan hemat tanpa memeriksa pipa",
+      "Menyalahkan warga ujung",
+      "Menghapus pencatatan"
+    ],
+    "explanation": "Kapasitas dan distribusi perlu dipisahkan agar penyebab kekurangan tidak salah ditangani.",
+    "source_line": 50,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nBiaya mengambil air perlu dinilai bersama ....",
+    "answer": "Waktu dan kemampuan rumah tangga membayar",
+    "wrong": [
+      "Warna kendaraan",
+      "Nama sumber",
+      "Jumlah foto kunjungan"
+    ],
+    "explanation": "Akses nyata dapat dibatasi ongkos uang dan waktu, tidak hanya keberadaan sumber.",
+    "source_line": 51,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nPasokan total bertambah tetapi kehilangan akibat bocor ikut naik. Ukuran manfaat yang lebih tepat ialah ....",
+    "answer": "Air layak yang benar-benar sampai pada pengguna",
+    "wrong": [
+      "Jumlah air masuk jaringan saja",
+      "Banyaknya pipa dibeli",
+      "Panjang berita peresmian"
+    ],
+    "explanation": "Tambahan masukan belum sama dengan tambahan layanan jika sebagian hilang sebelum diterima.",
+    "source_line": 52,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nAturan membagi jumlah sama per rumah, padahal jumlah penghuni berbeda. Evaluasi keadilan perlu ....",
+    "answer": "Menilai kebutuhan per penghuni dan kondisi rumah tangga",
+    "wrong": [
+      "Menganggap jumlah rumah selalu sama dengan orang",
+      "Mengabaikan kebutuhan dasar",
+      "Menyimpulkan semua rumah harus berbeda"
+    ],
+    "explanation": "Unit pembagian perlu terkait kebutuhan agar angka sama tidak menyembunyikan perbedaan kecukupan.",
+    "source_line": 53,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nWarga ujung jarang hadir rapat karena tempatnya jauh. Agar rencana tidak bias, perlu ....",
+    "answer": "Menjangkau mereka melalui pertemuan atau saluran yang lebih terakses",
+    "wrong": [
+      "Menyimpulkan mereka setuju tanpa bertanya",
+      "Menghitung warga dekat sebagai wakil otomatis",
+      "Menghapus wilayah ujung dari peta"
+    ],
+    "explanation": "Pihak yang paling terdampak perlu memiliki kesempatan memberi informasi serta usul.",
+    "source_line": 54,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kampung Loka memiliki sumber air yang terbatas pada musim kering. Warga dekat pipa utama menerima aliran lebih teratur, sedangkan bagian ujung sering terlambat. Kelompok warga ingin menilai kebutuhan, kebocoran, jadwal distribusi, dan biaya akses sebelum memilih perbaikan.\n\nDistribusi membaik satu minggu saat hujan, lalu diklaim menyelesaikan kekurangan musim kering. Batasnya ialah ....",
+    "answer": "Kondisi pengujian belum mewakili musim yang menjadi masalah",
+    "wrong": [
+      "Satu minggu pasti menggambarkan semua musim",
+      "Hujan tidak berkaitan pasokan",
+      "Tidak boleh mengamati air"
+    ],
+    "explanation": "Keberhasilan perlu diuji pada kondisi yang relevan dengan tujuan dan risiko layanan.",
+    "source_line": 55,
+    "testlet": "air"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nSatuan sampah yang dicatat ialah ....",
+    "answer": "Kilogram",
+    "wrong": [
+      "Orang",
+      "Kilometer",
+      "Liter per detik"
+    ],
+    "explanation": "Data menimbang massa sampah sehingga satuan yang dipakai adalah kilogram.",
+    "source_line": 57,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nSampah A sesudah program ialah ....",
+    "answer": "70 kg",
+    "wrong": [
+      "100 kg",
+      "40 kg",
+      "65 kg"
+    ],
+    "explanation": "Angka 70 merupakan catatan A setelah program, bukan catatan awal atau gedung lain.",
+    "source_line": 58,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nPerubahan kegiatan yang perlu diperhatikan ialah ....",
+    "answer": "Sebagian kegiatan berpindah dari A ke B",
+    "wrong": [
+      "Semua kegiatan berhenti",
+      "B tidak lagi dipakai",
+      "Tidak ada perubahan lokasi"
+    ],
+    "explanation": "Perpindahan kegiatan dapat memindahkan sebagian timbulan sampah antargedung.",
+    "source_line": 59,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nPenurunan sampah A ialah ....",
+    "answer": "30 kg",
+    "wrong": [
+      "70 kg",
+      "170 kg",
+      "5 kg"
+    ],
+    "explanation": "Selisih A 100−70=30 kg pada dua periode yang dibandingkan.",
+    "source_line": 60,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nKenaikan sampah B ialah ....",
+    "answer": "25 kg",
+    "wrong": [
+      "105 kg",
+      "5 kg",
+      "40 kg"
+    ],
+    "explanation": "Selisih B 65−40=25 kg, berbeda dari penurunan A.",
+    "source_line": 61,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nTotal sampah kedua gedung sesudah program ialah ....",
+    "answer": "135 kg",
+    "wrong": [
+      "140 kg",
+      "70 kg",
+      "165 kg"
+    ],
+    "explanation": "Total akhir 70+65=135 kg.",
+    "source_line": 62,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nPenurunan total gabungan ialah ....",
+    "answer": "5 kg",
+    "wrong": [
+      "30 kg",
+      "25 kg",
+      "55 kg"
+    ],
+    "explanation": "Total awal 140 dan akhir 135, sehingga penurunan gabungan hanya 5 kg.",
+    "source_line": 63,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nMengapa menyebut pengurangan keseluruhan 30 kg menyesatkan?",
+    "answer": "Hanya penurunan A dihitung, sementara kenaikan B diabaikan",
+    "wrong": [
+      "Data A pasti salah",
+      "Tidak ada sampah di B",
+      "Sampah tidak dapat ditimbang"
+    ],
+    "explanation": "Batas pengukuran perlu mencakup lokasi tujuan perpindahan kegiatan agar pengalihan tidak dianggap pengurangan.",
+    "source_line": 64,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nJika jumlah pengguna meningkat, ukuran tambahan untuk menilai efisiensi ialah ....",
+    "answer": "Sampah per pengguna atau kegiatan yang didefinisikan jelas",
+    "wrong": [
+      "Jumlah spanduk",
+      "Warna kantong",
+      "Nama petugas"
+    ],
+    "explanation": "Ukuran intensitas dapat membantu membandingkan skala kegiatan, sambil tetap melaporkan jumlah total.",
+    "source_line": 65,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Data latihan satu pekan: Gedung A menghasilkan 100 kg sampah sebelum program dan 70 kg sesudahnya. Gedung B berubah dari 40 menjadi 65 kg. Sebagian kegiatan A pindah ke B. Semua angka memakai cara timbang yang sama.\n\nAgar hasil sesudah program dapat dikaitkan dengan intervensi, informasi tambahan yang relevan ialah ....",
+    "answer": "Jenis kegiatan, jumlah pengguna, dan perubahan pengangkutan sampah",
+    "wrong": [
+      "Ukuran logo program",
+      "Nama sponsor saja",
+      "Jumlah foto pemilahan"
+    ],
+    "explanation": "Perubahan aktivitas dan cara pencatatan dapat memengaruhi massa sehingga perlu diperiksa sebelum klaim sebab.",
+    "source_line": 66,
+    "testlet": "sampah"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nKelompok usia 15–64 berjumlah ....",
+    "answer": "600 orang",
+    "wrong": [
+      "200 orang",
+      "100 orang",
+      "900 orang"
+    ],
+    "explanation": "Data menyebut 600 orang pada kelompok umur yang menjadi penyebut rasio model.",
+    "source_line": 68,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nJumlah penduduk model ialah ....",
+    "answer": "900 orang",
+    "wrong": [
+      "600 orang",
+      "800 orang",
+      "300 orang"
+    ],
+    "explanation": "Total 200+600+100=900 orang.",
+    "source_line": 69,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nKelompok usia 65 tahun ke atas berjumlah ....",
+    "answer": "100 orang",
+    "wrong": [
+      "200 orang",
+      "600 orang",
+      "700 orang"
+    ],
+    "explanation": "Angka kelompok usia lanjut disebut 100 orang dalam data latihan.",
+    "source_line": 70,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nJumlah usia di luar 15–64 ialah ....",
+    "answer": "300 orang",
+    "wrong": [
+      "700 orang",
+      "800 orang",
+      "900 orang"
+    ],
+    "explanation": "Gabungan 200 usia 0–14 dan 100 usia 65 ke atas berjumlah 300.",
+    "source_line": 71,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nRasio ketergantungan model per 100 penduduk usia 15–64 ialah ....",
+    "answer": "50",
+    "wrong": [
+      "30",
+      "150",
+      "200"
+    ],
+    "explanation": "Perhitungan 300/600×100=50, bukan persentase seluruh penduduk.",
+    "source_line": 72,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nMengapa 600 orang itu tidak boleh langsung disebut 600 pekerja?",
+    "answer": "Kategori umur bukan status pekerjaan",
+    "wrong": [
+      "Semua orang usia itu pasti menganggur",
+      "Tidak ada orang yang bekerja",
+      "Pekerjaan hanya ditentukan usia"
+    ],
+    "explanation": "Status bekerja memerlukan data kegiatan ekonomi, bukan hanya rentang umur.",
+    "source_line": 73,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nKlaim “bonus demografi menjamin kesejahteraan” perlu dibatasi karena ....",
+    "answer": "Peluang bergantung juga pada pendidikan, kesehatan, dan kesempatan kerja",
+    "wrong": [
+      "Jumlah usia produktif tidak pernah relevan",
+      "Semua orang dewasa berpendapatan sama",
+      "Tidak ada kebutuhan layanan"
+    ],
+    "explanation": "Komposisi usia membuka peluang, tetapi hasilnya ditentukan kemampuan dan kesempatan menggunakan potensi tersebut.",
+    "source_line": 74,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nJika kelompok 15–64 naik menjadi 750 sementara kelompok lain tetap 300, rasio model menjadi ....",
+    "answer": "40 per 100",
+    "wrong": [
+      "50 per 100",
+      "250 per 100",
+      "75 per 100"
+    ],
+    "explanation": "Perhitungan 300/750×100=40; perubahan penyebut mengubah rasionya.",
+    "source_line": 75,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nMengapa rasio tidak berarti setiap dua orang dewasa nyata menanggung satu orang tertentu?",
+    "answer": "Rasio adalah ringkasan populasi, bukan pembagian kewajiban tiap keluarga",
+    "wrong": [
+      "Rasio tidak memakai penduduk",
+      "Semua keluarga susunannya sama",
+      "Angka tidak dapat dibandingkan"
+    ],
+    "explanation": "Ukuran demografis tidak mengungkap hubungan penghasilan dan tanggungan aktual tiap rumah tangga.",
+    "source_line": 76,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model Desa R, terdapat 200 penduduk usia 0–14, 600 usia 15–64, dan 100 usia 65 tahun ke atas. Kelompok umur digunakan untuk menghitung rasio ketergantungan demografis, bukan untuk memastikan siapa yang bekerja atau tidak bekerja.\n\nUntuk merencanakan pekerjaan, data pelengkap yang paling sesuai ialah ....",
+    "answer": "Keterampilan, partisipasi kerja, dan kebutuhan tenaga kerja",
+    "wrong": [
+      "Warna kartu penduduk",
+      "Jumlah foto desa",
+      "Nama kelompok umur saja"
+    ],
+    "explanation": "Potensi usia perlu dihubungkan dengan kemampuan serta kesempatan nyata dalam ekonomi.",
+    "source_line": 77,
+    "testlet": "usia"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nPerubahan penggunaan lahan yang disebut ialah ....",
+    "answer": "Lahan resapan menjadi bangunan",
+    "wrong": [
+      "Laut menjadi gunung",
+      "Semua bangunan menjadi hutan",
+      "Seluruh kota kosong"
+    ],
+    "explanation": "Bacaan menyebut peralihan fungsi lahan pada sebagian wilayah kota.",
+    "source_line": 79,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nData ruang dapat disajikan melalui ....",
+    "answer": "Peta penggunaan lahan",
+    "wrong": [
+      "Daftar lagu",
+      "Jadwal ujian saja",
+      "Iklan produk"
+    ],
+    "explanation": "Peta membantu menempatkan jenis penggunaan lahan dan hubungannya dengan lokasi genangan.",
+    "source_line": 80,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nKelompok yang penting dimintai pengalaman ialah ....",
+    "answer": "Warga yang tinggal di lokasi terdampak",
+    "wrong": [
+      "Hanya pemilik iklan",
+      "Hanya pembuat logo",
+      "Hanya orang yang tidak mengenal wilayah"
+    ],
+    "explanation": "Pengalaman warga memberi informasi tentang kejadian dan dampak yang perlu ditelaah bersama data lain.",
+    "source_line": 81,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nMengapa saluran dan hujan perlu dicatat?",
+    "answer": "Keduanya dapat memengaruhi kejadian genangan",
+    "wrong": [
+      "Bangunan pasti satu-satunya penyebab",
+      "Hujan selalu sama setiap tahun",
+      "Saluran tidak berkaitan aliran air"
+    ],
+    "explanation": "Penjelasan risiko perlu mempertimbangkan beberapa faktor yang dapat berubah bersamaan.",
+    "source_line": 82,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nPeta awal dan akhir perlu memakai ....",
+    "answer": "Cakupan dan kategori yang sebanding",
+    "wrong": [
+      "Warna bebas tanpa legenda",
+      "Wilayah berbeda tanpa penjelasan",
+      "Tanggal yang dihapus"
+    ],
+    "explanation": "Perubahan klasifikasi atau wilayah dapat menimbulkan selisih semu jika tidak dijelaskan.",
+    "source_line": 83,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nRencana penanganan tidak cukup hanya berupa pembangunan karena ....",
+    "answer": "Pemeliharaan, pengelolaan ruang, dan kebutuhan warga juga penting",
+    "wrong": [
+      "Bangunan tidak pernah berguna",
+      "Semua warga harus pindah",
+      "Data tidak perlu dikumpulkan"
+    ],
+    "explanation": "Masalah perkotaan mencakup penggunaan serta perawatan prasarana dan kondisi sosial.",
+    "source_line": 84,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nGenangan turun setelah perbaikan saluran pada musim lebih kering. Kesimpulan yang paling hati-hati ialah ....",
+    "answer": "Hasil membaik, tetapi pengaruh saluran belum terpisah dari perubahan hujan",
+    "wrong": [
+      "Saluran pasti menjelaskan seluruh penurunan",
+      "Musim tidak pernah berpengaruh",
+      "Tidak ada perubahan apa pun"
+    ],
+    "explanation": "Kondisi pembanding perlu diperhatikan sebelum perubahan dinyatakan sebagai akibat satu tindakan.",
+    "source_line": 85,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nRencana memindahkan genangan ke wilayah hilir agar pusat kota kering. Evaluasi yang diperlukan ialah ....",
+    "answer": "Dampak seluruh aliran dan kelompok penerima risiko",
+    "wrong": [
+      "Keadaan pusat kota saja",
+      "Jumlah gedung tinggi",
+      "Nama saluran baru"
+    ],
+    "explanation": "Mengalihkan risiko tidak sama dengan mengurangi risiko keseluruhan dan dapat membebani kelompok lain.",
+    "source_line": 86,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nWarga miskin paling sulit memperbaiki rumah setelah banjir. Aspek yang tampak ialah ....",
+    "answer": "Perbedaan kemampuan pemulihan sebagai bagian kerentanan",
+    "wrong": [
+      "Kepastian hujan hanya mengenai orang miskin",
+      "Jumlah rumah selalu sama",
+      "Bahaya sama berarti akibat sama"
+    ],
+    "explanation": "Sumber daya pemulihan dapat membuat dampak sosial berbeda meskipun menghadapi bahaya serupa.",
+    "source_line": 87,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Di Kota Nusa, sebagian lahan resapan berubah menjadi bangunan. Genangan bertambah pada beberapa lokasi, tetapi kondisi saluran dan intensitas hujan juga berubah. Rencana penanganan harus memadukan data ruang, kegiatan warga, serta dampak pada kelompok yang tinggal di lokasi rawan.\n\nData kota hanya memasukkan jalan utama, padahal genangan permukiman belum dicatat. Klaim “seluruh wilayah aman” bermasalah karena ....",
+    "answer": "Cakupan pengamatan lebih sempit daripada kesimpulan",
+    "wrong": [
+      "Jalan utama tidak dapat diamati",
+      "Genangan pasti tidak ada",
+      "Semua permukiman identik"
+    ],
+    "explanation": "Klaim luas membutuhkan bukti yang mencakup atau mewakili wilayah dan kelompok yang disebut.",
+    "source_line": 88,
+    "testlet": "lahan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nMasalah yang diteliti ialah ....",
+    "answer": "Kebutuhan angkutan warga",
+    "wrong": [
+      "Harga semua komoditas dunia",
+      "Isi seluruh percakapan keluarga",
+      "Batas negara"
+    ],
+    "explanation": "Fokus penelitian menentukan informasi yang relevan dan batas pertanyaan.",
+    "source_line": 90,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nKelompok yang dominan dalam data awal ialah ....",
+    "answer": "Pengguna muda di pusat kota",
+    "wrong": [
+      "Seluruh penduduk setara",
+      "Hanya warga lanjut usia",
+      "Semua penduduk pedesaan"
+    ],
+    "explanation": "Bacaan menjelaskan keterbatasan komposisi responden yang perlu diperbaiki.",
+    "source_line": 91,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nPrivasi dapat dijaga dengan ....",
+    "answer": "Mengumpulkan hanya data yang diperlukan dan membatasi aksesnya",
+    "wrong": [
+      "Mengunggah alamat lengkap semua responden",
+      "Menyebarkan nomor telepon",
+      "Menyatukan jawaban dengan ejekan identitas"
+    ],
+    "explanation": "Kebutuhan informasi harus diseimbangkan dengan perlindungan data pribadi narasumber.",
+    "source_line": 92,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nPerbaikan sampel yang tepat ialah ....",
+    "answer": "Menjangkau wilayah dan kelompok pengguna yang belum terwakili",
+    "wrong": [
+      "Meminta responden sama mengisi berkali-kali",
+      "Menghapus semua jawaban awal",
+      "Memilih hanya teman terdekat"
+    ],
+    "explanation": "Keterwakilan perlu diperluas sesuai populasi yang hendak diberi rekomendasi.",
+    "source_line": 93,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nPengamatan dan dugaan perlu dibedakan agar ....",
+    "answer": "Pembaca dapat menilai dasar tiap pernyataan",
+    "wrong": [
+      "Semua dugaan menjadi fakta",
+      "Tidak perlu memeriksa sumber",
+      "Hasil selalu mendukung usul awal"
+    ],
+    "explanation": "Status informasi yang jelas mencegah kesimpulan melebihi bukti yang dikumpulkan.",
+    "source_line": 94,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nIndikator rute yang relevan ialah ....",
+    "answer": "Tujuan perjalanan, waktu, biaya, dan kelompok pengguna",
+    "wrong": [
+      "Warna kendaraan saja",
+      "Nama pengusul saja",
+      "Jumlah suka unggahan"
+    ],
+    "explanation": "Kebutuhan transportasi perlu dihubungkan dengan pola perjalanan nyata.",
+    "source_line": 95,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nSebanyak 80% responden mendukung rute P, tetapi sampel hanya dekat P. Kesimpulan yang tepat ialah ....",
+    "answer": "Dukungan sampel belum mewakili seluruh warga sasaran",
+    "wrong": [
+      "Seluruh kota pasti mendukung 80%",
+      "Rute lain tidak dibutuhkan siapa pun",
+      "Data tidak boleh dipakai untuk memahami kelompok dekat P"
+    ],
+    "explanation": "Hasil berguna untuk kelompok yang diamati, tetapi jangkauan generalisasi dibatasi pemilihan responden.",
+    "source_line": 96,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nSurvei mencatat pilihan rute tanpa waktu kerja. Risiko rekomendasinya ialah ....",
+    "answer": "Rute dapat tersedia pada waktu yang tidak sesuai kebutuhan",
+    "wrong": [
+      "Semua warga pasti bekerja sama waktu",
+      "Pilihan rute menjadi tidak pernah berguna",
+      "Waktu selalu tidak terkait angkutan"
+    ],
+    "explanation": "Lokasi dan waktu merupakan kebutuhan yang perlu dibaca bersama dalam penyediaan layanan.",
+    "source_line": 97,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nUsul baru memotong rute agar cepat, tetapi melewati fasilitas yang dibutuhkan pengguna disabilitas. Evaluasi perlu ....",
+    "answer": "Menimbang kecepatan bersama keterjangkauan tujuan penting",
+    "wrong": [
+      "Memakai kecepatan sebagai satu-satunya ukuran",
+      "Menghapus kebutuhan pengguna tersebut",
+      "Menyamakan semua perjalanan"
+    ],
+    "explanation": "Perbaikan agregat dapat merugikan sebagian pengguna sehingga dampak menurut kelompok perlu ditelusuri.",
+    "source_line": 98,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok siswa meneliti kebutuhan angkutan warga. Survei awal dibuka lewat media sosial dan didominasi pengguna muda di pusat kota. Mereka ingin memperbaiki metode sebelum mengusulkan rute, dengan menjaga privasi serta memisahkan data pengamatan dari dugaan.\n\nData belum mewakili seluruh wilayah, tetapi tenggat tugas tiba. Penyajian paling bertanggung jawab ialah ....",
+    "answer": "Menyampaikan temuan terbatas dan kebutuhan data lanjutan",
+    "wrong": [
+      "Mengisi jawaban wilayah lain secara rekaan",
+      "Mengaku survei sebagai sensus",
+      "Menghapus batas metode"
+    ],
+    "explanation": "Ketidaklengkapan harus dinyatakan agar rekomendasi tidak tampak lebih pasti atau luas daripada bukti.",
+    "source_line": 99,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nTujuan utama uji ialah ....",
+    "answer": "Mengurangi sampah",
+    "wrong": [
+      "Menghapus semua penggunaan air",
+      "Menambah barang sekali pakai",
+      "Mengukur jumlah negara"
+    ],
+    "explanation": "Kegiatan dinilai terhadap tujuan pengurangan sampah yang ditetapkan.",
+    "source_line": 101,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nBiaya yang tetap perlu dicatat ialah ....",
+    "answer": "Perawatan dan penggunaan sarana",
+    "wrong": [
+      "Jumlah huruf nama proyek",
+      "Warna papan",
+      "Jumlah pujian saja"
+    ],
+    "explanation": "Sistem pakai ulang memerlukan pengelolaan agar tetap berfungsi dan bermanfaat.",
+    "source_line": 102,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nLama pengujian yang disebut ialah ....",
+    "answer": "Dua pekan",
+    "wrong": [
+      "Dua tahun",
+      "Sepuluh tahun",
+      "Satu abad"
+    ],
+    "explanation": "Batas waktu uji penting untuk menilai cakupan hasil dan keterbatasannya.",
+    "source_line": 103,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nMengapa air pencucian dicatat?",
+    "answer": "Ada penggunaan sumber daya lain yang perlu diperhitungkan",
+    "wrong": [
+      "Semua pencucian pasti memboroskan air",
+      "Sampah tidak dapat berkurang",
+      "Air sama dengan massa sampah"
+    ],
+    "explanation": "Pengurangan satu dampak perlu dibaca bersama potensi perubahan dampak pada tahap lain.",
+    "source_line": 104,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nPengalaman pengguna membantu menilai ....",
+    "answer": "Kemudahan dan hambatan pemakaian nyata",
+    "wrong": [
+      "Hanya warna yang disukai",
+      "Semua kondisi lingkungan dunia",
+      "Jumlah penduduk nasional"
+    ],
+    "explanation": "Desain yang terlihat baik belum tentu mudah digunakan oleh seluruh kelompok pengguna.",
+    "source_line": 105,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nUkuran yang paling terkait tujuan ialah ....",
+    "answer": "Perubahan jumlah sampah pada kegiatan yang sebanding",
+    "wrong": [
+      "Jumlah foto titik isi ulang",
+      "Banyaknya spanduk",
+      "Nama sponsor"
+    ],
+    "explanation": "Perbandingan hasil memerlukan ukuran dan skala kegiatan yang jelas.",
+    "source_line": 106,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nSampah turun saat jumlah siswa hadir juga turun. Agar tidak salah atribusi, perlu ....",
+    "answer": "Membandingkan skala kegiatan dan sampah per pengguna bersama total",
+    "wrong": [
+      "Menganggap semua penurunan karena proyek",
+      "Menghapus data kehadiran",
+      "Menghitung wadah yang dibeli saja"
+    ],
+    "explanation": "Perubahan pengguna dapat menjelaskan perubahan total sehingga kedua ukuran perlu dibaca bersama.",
+    "source_line": 107,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nWadah baru cepat rusak dan sering diganti. Aspek keberlanjutan yang perlu ditinjau ialah ....",
+    "answer": "Umur pakai serta dampak penggantian dan perawatan",
+    "wrong": [
+      "Warna wadah saja",
+      "Jumlah ucapan selamat",
+      "Nama bahan tanpa penggunaan"
+    ],
+    "explanation": "Label pakai ulang tidak cukup tanpa melihat penggunaan nyata dan kebutuhan penggantian sepanjang waktu.",
+    "source_line": 108,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nPengguna kursi roda sulit mencapai keran. Perbaikan paling sesuai ialah ....",
+    "answer": "Menyesuaikan titik layanan dan menguji akses bersama pengguna",
+    "wrong": [
+      "Meminta pengguna berhenti ikut program",
+      "Menyebut program tetap setara karena semua boleh datang",
+      "Menambah iklan tanpa mengubah sarana"
+    ],
+    "explanation": "Kesempatan formal perlu didukung desain fisik yang dapat dipakai.",
+    "source_line": 109,
+    "testlet": "proyeklingkungan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sekolah menguji pengurangan sampah dengan titik isi ulang dan wadah pakai ulang. Mereka mencatat timbulan, air untuk pencucian, biaya perawatan, serta pengalaman pengguna. Uji dilakukan dua pekan, sehingga klaim jangka panjang masih memerlukan pengamatan lanjut.\n\nSesudah dua pekan, laporan yang paling kuat ialah ....",
+    "answer": "Menyebut hasil uji, biaya terkait, kendala akses, dan batas jangka waktu",
+    "wrong": [
+      "Menyatakan seluruh masalah sampah selamanya selesai",
+      "Melaporkan hanya angka paling menguntungkan",
+      "Mengabaikan biaya karena tujuan lingkungan"
+    ],
+    "explanation": "Penilaian berbasis bukti menjaga manfaat sekaligus keterbatasan dan dampak lain yang relevan.",
+    "source_line": 110,
+    "testlet": "proyeklingkungan"
+  }
+]

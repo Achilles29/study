@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 7,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "bdb78ab159295fd7258a85252201b05b8ed32c2b77679439a64140e545d406b3",
+  "alignment": "Pameran dan label karya: hubungan tema, penataan, identitas, teknik/bahan, proses, penanganan dan bukti evaluasi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/seni-rupa/07-pameran-dan-label-karya/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "1b9ba76a6ece57e22d515ceff45e4e597d2c6dd44a983af8c9d1524867328b96",
+      "expected_answer": "pasangkan kembali label dengan nomor serta pembuat yang sesuai",
+      "reason": "Daftar dan posisi benar; yang salah label, bukan karya.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "057c3b11201e95fc9fc2ac061af0f7de153a09dd2f74993d959a9ffe4af203e5",
+      "expected_answer": "bahan karya Lani",
+      "reason": "Lani kolasekertas; judul dan nama sudah sesuai.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "7cbb7e85ee80c036b9dd04b2359cdb7f940cf64d2eccc4aa0ec0104027799fa8",
+      "expected_answer": "perubahan tepi yang terpotong belum dapat diperiksa",
+      "reason": "Foto terpotong tidak membuktikan tepi tidak ada.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "c4d7b443973c333352380da752189c01d27f2e99c7404b1326607474af3c601e",
+      "expected_answer": "tepat muat",
+      "reason": "4+2+4+1+1=12; label di bawah tidak menambah lebar.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "a0aac36572e981a968b4336c725d1875e517d4ef3c5803083f0921e36241f18b",
+      "expected_answer": "kebutuhan menjadi 13 petak",
+      "reason": "Sela bertambah1 sehingga total12 menjadi13.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai pengamatan, ruang, warna, tradisi, desain, konstruksi, pameran serta kritik rupa sesuai materi.",
+    "Sepuluh gambar berbeda dibuka; label, batas, arah, ukuran tampak, susunan dan cakupan bukti dicocokkan dengan konteks.",
+    "Acuan, legenda dan aturan khusus disebut; hubungan bentuk, batas informasi dan simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Perspektif serta warna/kontras ditulis baru seluruhnya agar tidak dipenuhi materi lain.",
+    "Syarat benda sebanding dan objek buram/bening ditegaskan; aturan dekat besar tidak digeneralisasi ke semua ukuran asli.",
+    "Satu kalimat titik hilang pada horizon diperjelas dan istilah yang tidak sesuai kegiatan rupa disesuaikan.",
+    "Butir bayangan dasar diperjelas untuk menghindari pertanyaan negatif dengan cakupan terlalu luas.",
+    "Diagram tiga tiang dipisah menjadi panel pembanding agar tidak disalahbaca sebagai satu konstruksi lanskap.",
+    "Panah pada ilustrasi draf dibuat tunggal dan jelas bertentangan dengan teks sesuai kasus kesalahan yang diminta."
+  ],
+  "limits": [
+    "Paket bukan 800 soal baru: 360 dasar memakai ID bersama tanpa perubahan isi.",
+    "Pilihan ganda adalah latihan pemahaman pendamping; panduan resmi mengutamakan unjuk kerja dan portofolio untuk asesmen keterampilan seni rupa.",
+    "Kesulitan editorial belum dikalibrasi peserta atau disamakan dengan standar olimpiade tertentu.",
+    "Integritas dan model terpilih tidak menjamin semua penafsiran semantik atau pengujian seluruh antarmuka aplikasi."
+  ]
+}

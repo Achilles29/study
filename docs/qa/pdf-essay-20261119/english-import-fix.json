@@ -1,0 +1,29 @@
+{
+  "cause": "Parser did not recognize English section headings; key page was parsed as additional questions.",
+  "fix": [
+    "Recognize Answer Key, Multiple Choice, Written Response, Sample Answers",
+    "Preserve adjacent numeric figure labels within image crop"
+  ],
+  "files": {
+    "MTK.pdf": {
+      "sha256": "3500ccf5b01dc1021c13a9f82c1a108eafdcdce908d1840660f4e239c49648af",
+      "questions": 32,
+      "multiple_choice": 30,
+      "essay": 2,
+      "illustrations": 5,
+      "bank_validation_ready": true
+    },
+    "Inggris.pdf": {
+      "sha256": "00fb95cd68aed966f9b8809bfd34cb21013ddd0fc7d1b87a2a8829379d17ce6b",
+      "questions": 32,
+      "multiple_choice": 30,
+      "essay": 2,
+      "illustrations": 5,
+      "bank_validation_ready": true
+    }
+  },
+  "parser_tests_passed": 7,
+  "legacy_import_checks_passed": 44,
+  "service_validation": "Read-only live Unix worker + real Bank_model normalization for both PDFs; catalog stub only",
+  "database_writes": false
+}

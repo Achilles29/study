@@ -1,0 +1,39 @@
+{
+  "title": "Rutinitas harian",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "D": 25,
+    "B": 25,
+    "A": 25,
+    "C": 25
+  },
+  "maximum_prompt_similarity": 0.6723,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "3991eb02247b6591804a613760ec5f5f28275d47f0d43dd5ea6e4ab961249786",
+  "author_review_rounds": 4,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1 penulisan100stimulus orisinal30mudah/30sedang/40sulit setelah riset CP FaseB dan sumber BritishCouncil tentang daily routines/present simple. Stimulus meliputi rumah,sekolah,bantuan keluarga,dan hobi tanpa menyalin contoh sumber."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2 membaca ulang100pasangan stimulus–kunci dan semua40setopsihard.37 istilah school nights diganti hari eksplisit;35pengecoh objek mustahil diganti kegiatan nyata;48reason diganti penandaperalihan agar urutan tidak dianggap sebab. GenderNino/Rara/Rina ditegaskan,sister95 tidak ditafsir kakak.75it terakhir diperjelas lunchbox;100tanpajeda dibatasi dua kegiatan inti dan jeda menunggu keberangkatan dibolehkan."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3 pembacaan pasca revisi serta pemeriksaan100kunci,opsi,dan bahasan CSV terhadap naskah. Solver empat alternatif memeriksa urutan61/63/93,3pasangtanyajawab81,dan durasi–urutan–keberangkatan100.65perbandinganjam duaorang dihitung terpisah dari before/after makanmasing-masing.89/100waktu satu sore ditegaskan. Audit30/30/40,25kuncitiaphuruf,opsiunik,duplikatprompt0,rujukanopsiposisional0,dan placeholderkurasi0."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 auditArts100soal:29bahasan Pertanyaanpertama diganti teks What time do you go home? agar benar sesudah pengacakan.96catatan Reading:notyet diganti notstartedyet dengan glos belumdimulai,agar tidak ambigu belumselesai.48pertanyaan disederhanakan menjadi What does the child finish before tidying the desk? Pemindaian100bahasan menambah kata pertanyaan/jawaban sebelum rujukan posisi; tidak ada sisaruju kanposisional. Pemeriksaanroot48kemudian mengganti opsi finishingdrawing menjadi drawing dan semua pengecoh menjadi kegiatan berbeda,dengan bahasan sesuai pertanyaan What does the child finish."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "material": 4,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "a9303fd2607f6a6ae49b7067af42a53ef77111589b23a004ed9ceebdcaec7698",
+  "alignment": "Identitas serta variasi kebiasaan sebagai dasar penghargaan keragaman; kasus baru menambahkan pencegahan perundungan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/pendidikan-pancasila/04-keragaman-dan-anti-perundungan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "e0af31e4976cb8f5991fa5fe3a45c92df480465e8168ba7d43270bead74c575a",
+      "expected_answer": "tidak mendukung ejekan dan mencari bantuan orang dewasa tepercaya",
+      "reason": "Dukungan aman dan bantuan orang dewasa tepercaya; bukan penghinaan balasan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "261051528d6fa988710a2b5c8c58d6df9a800730bcc4280d22fbff2c4f7cfabd",
+      "expected_answer": "menunjukkan bukti secukupnya kepada pendamping tepercaya tanpa menyebarluaskan",
+      "reason": "Bukti untuk pendamping dibedakan dari penyebaran yang memperbesar dampak.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "7f32ba26969cb76e872ba45cf741e955afe75ed1c1160a537ac4482a44e85ddb",
+      "expected_answer": "perubahan perilaku dan rasa aman juga perlu diperiksa",
+      "reason": "Keamanan dan tindak lanjut diperiksa, bukan ucapan saja.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Soal dasar, kunci dan kaitan dengan materi ditinjau dari isi bank terkini; gambar sumber dibuka.",
+    "Kasus sulit ditulis khusus kelas 5, ditinjau kembali untuk batas simpulan, hak, tanggung jawab, kesetaraan dan satu kunci.",
+    "Semua sebelas gambar berbeda paket diperiksa; tiga gambar dasar tetap memakai sumber yang sama.",
+    "Draf status papan informasi diperjelas agar jawaban kemajuan tidak menambahkan fakta yang belum disebut."
+  ],
+  "limits": [
+    "Dasar bersama dipakai untuk penguatan prasyarat; bukan 800 butir baru.",
+    "Pemeriksaan otomatis tidak menjamin semua penafsiran semantik; kurasi membaca tetap diperlukan.",
+    "Label sulit belum dikalibrasi empiris atau dipastikan sebagai kisi-kisi lomba tertentu.",
+    "Paket mengikuti delapan topik rancangan kelas 5; bukan klaim seluruh CP dua tahun Fase C telah tercakup."
+  ]
+}

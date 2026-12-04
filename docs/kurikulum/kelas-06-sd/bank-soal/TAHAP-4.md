@@ -1,0 +1,12 @@
+# Kelas 6 tahap 4 — Koding dan Kecerdasan Artifisial
+
+1. Selesai 24 November 2026: **delapan materi/800 soal diimpor dan aktif** untuk mapel pilihan Koding dan Kecerdasan Artifisial. Setiap materi 100 butir: 30 mudah, 30 sedang, 40 sulit.
+2. **380 baru dan 420 dasar terkurasi dengan ID bersama.** Semua 320 sulit baru dalam 64 konteks, lima pertanyaan per konteks. Materi Mengevaluasi keluaran AI berisi 100 soal baru. Isi dan versi dasar tetap.
+3. Riset memakai panduan resmi Fase C serta sumber primer tentang berpikir komputasional, model klasifikasi, privasi anak dan atribusi. Kurasi memperjelas keadaan program, masukan–keputusan pada uji logika, batas petugas dan sejumlah pengecoh. Ada 64 cek makna kasus dan 70 cek algoritma/hitungan/aturan terarah.
+4. Sepuluh gambar berbeda pada sepuluh butir diperiksa: delapan baru dan dua dasar. Nomor kartu diperbaiki setelah bertumpuk pada pratinjau. Hash dan piksel sumber/tersimpan cocok setelah impor.
+5. Delapan paket lolos format dan preflight sebelum publikasi. Seluruh 800 isi cocok pada baca balik: prompt, empat opsi berurutan, kunci, pembahasan, mapel, kelas, tingkat, status dan media; ID serta versi dasar dipertahankan.
+6. Isi 7.200 soal kelas 6 sebelumnya dan 11.200 cakupan kelas 3, 11.200 kelas 4 serta 12.322 kelas 5 tetap utuh pada bidang yang diperiksa. Kelas 6 kini 10 mapel/80 materi/8.000 ID unik aktif pada jalur inti aplikasi.
+7. Komposisi kumulatif kelas 6: 3.970 baru dan 4.030 dasar bersama. Hanya delapan baris progres tahap ini diaktifkan; tidak memerlukan perubahan aplikasi atau importer. Seluruh laporan tahap 1–3 dipertahankan.
+8. [Katalog mapel](koding-dan-kecerdasan-artifisial/README.md), [katalog kelas](README.md), [riset](RESEARCH-TAHAP-4.md), [audit](AUDIT-TAHAP-4.json), [verifikasi isi](VERIFIKASI-ISI-TAHAP-4.json), [verifikasi berkas](VERIFIKASI-TAHAP-4.json), [preflight](PREFLIGHT-TAHAP-4.json).
+9. Berikutnya lima jalur pengayaan kelas 6. Disarankan mulai Informatika dan Literasi Digital, lalu Logika dan Berpikir Kritis, Sains Olimpiade IPA, Sosial Olimpiade IPS, serta Koding/KA pradasar dengan pemeriksaan tumpang tindih. Agama/kepercayaan, muatan lokal dan teater tetap dilewati.
+10. Tingkat sulit belum dikalibrasi pada peserta atau seleksi tertentu. Daftar aplikasi bukan klaim semua mapel nasional atau seluruh CP Fase C sudah tercakup. Pemeriksaan tidak membuktikan bebas kesalahan mutlak atau seluruh antarmuka sudah diuji.

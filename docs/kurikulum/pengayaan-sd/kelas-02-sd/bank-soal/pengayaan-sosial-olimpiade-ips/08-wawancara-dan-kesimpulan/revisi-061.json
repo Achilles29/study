@@ -1,0 +1,86 @@
+{
+  "status": "published_revision",
+  "number": 61,
+  "question_id": 66362,
+  "old_csv_sha256": "6d7dceacb81fdbf3772b9080d1b29cf98df2ca7afc4092e29a25421e2ccf26d9",
+  "new_csv_sha256": "73808217e9de4ff48aafd95478b19125c713f3b2e99e5924415840aabfdded39",
+  "old_fingerprint": "630ad4b25f72836d532007d23980d8149e45952415b1d5e46d2b1cbb574b7427",
+  "new_fingerprint": "51d8658b3726ffcc3afcf215fed6c76a3d6d1eab47a2747674dd5916b72d55f8",
+  "old_content_version": 1,
+  "new_content_version": 2,
+  "reason": "Batas eksklusif tempat Rani/Sari tidak ada pada gambar atau stem lama. Pernyataan pernah membaca di satu tempat tidak meniadakan membaca di tempat lain pada hari sama. Karena itu, tepat dua sama tempat belum terjamin pada stem lama.",
+  "old_counterexample": "Rani membaca di perpustakaan dan juga rumah kemarin; Sari membaca di rumah; Bima tepat di rumah. Semua pernyataan lama benar, tetapi ketiganya memiliki tempat rumah yang sama, sehingga kunci tepat dua tidak pasti.",
+  "reason_old_model_missed": "Model61 sebelumnya memasukkan satu lokasi tetap untuk Rani/Sari sebagai asumsi. Asumsi itu belum dinyatakan secara eksklusif pada narasi. Ini kekurangan cakupan semantik model, bukan kegagalan enumerasi dua cabang Bima.",
+  "old_row": {
+    "mapel": "pengayaan-sosial-olimpiade-ips",
+    "kelas": "sd_2",
+    "tingkat": "advanced",
+    "soal": "[GAMBAR: 08-tiga-jawaban.png] Bima kemudian menjelaskan bahwa kemarin ia membaca tepat di salah satu tempat: rumah atau perpustakaan, tetapi belum memastikan yang mana kepada penanya. Dengan tempat Rani dan Sari pada kartu, apa yang pasti tentang ketiga anak kemarin?",
+    "a": "Tidak ada dua anak yang memiliki tempat membaca sama.",
+    "b": "Ketiganya membaca di perpustakaan.",
+    "c": "Rani dan Bima pasti membaca di perpustakaan, Sari di rumah.",
+    "d": "Tepat dua memiliki tempat membaca yang sama; Bima bisa sama tempatnya dengan Rani atau dengan Sari.",
+    "kunci": "D",
+    "bahasan": "Rani di perpustakaan dan Sari di rumah. Jika Bima di perpustakaan, ia memiliki tempat sama dengan Rani; jika di rumah, sama dengan Sari. Kedua kemungkinan memberi tepat dua di satu tempat dan satu di tempat lain, tetapi pasangannya belum pasti. Tempat sama juga tidak membuktikan mereka duduk atau membaca bersama.",
+    "gambar": "08-tiga-jawaban.png",
+    "kesulitan": "sulit"
+  },
+  "new_row": {
+    "mapel": "pengayaan-sosial-olimpiade-ips",
+    "kelas": "sd_2",
+    "tingkat": "advanced",
+    "soal": "[GAMBAR: 08-tiga-jawaban.png] Dalam soal ini, Rani dan Sari kemarin masing-masing hanya membaca di tempat yang disebut pada kartu. Bima kemudian menjelaskan bahwa kemarin ia membaca tepat di salah satu tempat: rumah atau perpustakaan, tetapi belum memastikan yang mana kepada penanya. Dengan tempat Rani dan Sari pada kartu, apa yang pasti tentang ketiga anak kemarin?",
+    "a": "Tidak ada dua anak yang memiliki tempat membaca sama.",
+    "b": "Ketiganya membaca di perpustakaan.",
+    "c": "Rani dan Bima pasti membaca di perpustakaan, Sari di rumah.",
+    "d": "Tepat dua memiliki tempat membaca yang sama; Bima bisa sama tempatnya dengan Rani atau dengan Sari.",
+    "kunci": "D",
+    "bahasan": "Dalam batas soal ini, Rani hanya membaca di perpustakaan dan Sari hanya di rumah. Jika Bima di perpustakaan, tempatnya sama dengan Rani; jika di rumah, sama dengan Sari. Kedua kemungkinan memberi tepat dua anak di satu tempat dan satu di tempat lain, tetapi pasangannya belum pasti. Tempat sama tidak membuktikan mereka duduk atau membaca bersama.",
+    "gambar": "08-tiga-jawaban.png",
+    "kesulitan": "sulit"
+  },
+  "manual_review": {
+    "complete_set_reread": true,
+    "options": 4,
+    "key": "D",
+    "reason": "Batas satu lokasi untuk dua anak kini eksplisit. Bima tepat satu dari dua pilihan; kedua cabang menghasilkan satu pasangan sama tempat, dengan pasangan berbeda, sehingga tepat dua terjamin dan identitas pasangan belum pasti. Semua pengecoh tetap tidak terjamin."
+  },
+  "finite_proof": [
+    {
+      "bima": "rumah",
+      "same_place_pairs": [
+        [
+          "Sari",
+          "Bima"
+        ]
+      ],
+      "all_three_same_place": false
+    },
+    {
+      "bima": "perpustakaan",
+      "same_place_pairs": [
+        [
+          "Rani",
+          "Bima"
+        ]
+      ],
+      "all_three_same_place": false
+    }
+  ],
+  "related_image_questions_checked": [
+    6,
+    12,
+    25,
+    36,
+    51,
+    84,
+    95
+  ],
+  "related_image_questions_findings": [],
+  "options_key_image_scope_unchanged": true,
+  "changed_csv_rows": [
+    61
+  ],
+  "native_save_readback_exact_match": true,
+  "original_package_archive": "riwayat-revisi/061-v1"
+}

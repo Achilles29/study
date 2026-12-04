@@ -1,0 +1,82 @@
+{
+  "title": "Kebutuhan, uang, dan pilihan ekonomi",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "D": 25,
+    "C": 25,
+    "B": 25,
+    "A": 25
+  },
+  "sha256_csv": "c0dfe1564673133238baa0ce2e490e2e882416fb981e6cd8372aa8d0b252a9d4",
+  "exact_duplicate_prompts": 0,
+  "author_review_rounds": 3,
+  "rounds": [
+    "Riset peta lokal semester 2, Panduan IPAS 2025 bagian uang dan pengelolaan keuangan Fase B, serta isi utama primer Bank Indonesia. Menulis dan menelaah 100 kasus satu per satu dengan kunci dan bahasan, membedakan kebutuhan kontekstual, dana bertujuan, nilai uang, harga rekaan, dan perencanaan. Memperbaiki opsi kupon 83 agar hitungannya konsisten dan penyerahan serentak 93 agar tidak menuntut setiap orang menerima sebelum semua menyerahkan. Empat diagram asli dibuka; pemisah jumlah 74 dan skala petak 96 dirapikan, dirender ulang, dan dibuka lagi. Sebanyak 38 aspek model disusun dan dijalankan lulus.",
+    "Membaca seluruh 100 set CSV teracak, 400 opsi, kunci, dan bahasan. Menemukan 20 merujuk gambar tanpa lampiran dan 63 menyebut keping Rp2.000; mengubah 20 menjadi dua kartu uang mainan dan 63 menjadi kartu nominal. Mengganti pengecoh yang terlalu jauh menjadi kekeliruan belanja relevan; memperkuat 40/47/54/59 dengan perhitungan kontekstual, memperjelas 70 sebagai klaim tentang jumlah uang keluarga yang belum diketahui, urutan kas/cadangan 69 serta alternatif pembayaran 71 yang sah namun tidak minimum. Sebanyak 38 model dijalankan ulang lulus.",
+    "Membaca ulang seluruh 100 set CSV teracak, 400 opsi, kunci, dan bahasan, termasuk semua 40 sulit secara utuh. Menyelaraskan bahasan 2 dengan opsi terbaru, menghapus kata karena ganda pada 14, melengkapi urutan bayar-pakai-kembali 69 sebelum pengembalian jaminan, memperdekat pengecoh 85, memperjelas jumlah jenis kartu 88, membatasi hitungan 95 pada pekerjaan cap, dan mengganti bahasan 96 menjadi bukti petak tengah yang mudah dibaca. Tujuh set akhir 2/14/69/85/88/95/96 dibaca utuh lagi setelah ekspor. Seluruh 100 sumber/kunci/bahasan/opsi cocok; 38 aspek model lulus; empat PNG tetap sesuai data soal."
+  ],
+  "sha256_images": {
+    "05-kertas-dan-hasil.png": "985e39baebc67fc3e8eb7c03a92ff4457414bb39871af4104d77a71572c7d1e1",
+    "05-anggaran-lapak.png": "8a25f16505f5c97c45c93461f6afbf6b8ae2c374bbd431e1712e09b7c6ae2841",
+    "05-rencana-tukar.png": "8884aceb2f2e921ae7b927f7f761fad7b3891c57f76060faba7ad274fab1a982",
+    "05-dana-bertujuan.png": "d349c5f32bcb47c756d771d6ef6795b55332c01a7c9aadf2dd5bdc7c8bb1e9a7"
+  },
+  "bounded_models": {
+    "file": "verify_models.py",
+    "passed": 38,
+    "questions": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "manual_only_hard": [
+      70,
+      86
+    ],
+    "limits": "Model berhingga atas harga/aturan rekaan; tidak membuktikan seluruh bahasa, keunikan makna, tingkat kesulitan empiris, hukum atau harga nyata. Semantik semua butir, termasuk yang bermodel, dibaca manual."
+  },
+  "cross_review_followup": "Science membaca penuh 100 set dengan 400 opsi, kunci/bahasan, empat PNG asli, dan seluruh sumber 38 model lalu menjalankannya lulus; primer BI serta bagian uang Fase B dibaca ulang. Tidak menemukan kunci salah/ganda, hitungan, atau gambar keliru. Meminta penggantian substantif 65/75/79 serta pengecoh 86 lebih dekat; 75 lama dekat Tari08 nomor77, dan 79 lama dekat IPS01 nomor70. Penulis mengganti 65 dengan tiga kemungkinan bantuan berupa kupon bertujuan/tunai, 75 dengan dana kembalian minimum yang tahan semua urutan pembeli, 79 dengan pertanyaan harga minimum untuk keputusan termurah tanpa mengidentifikasi seluruh keadaan, serta 86 dengan empat opsi yang seluruhnya merujuk empat catatan. Penulis membaca empat set final lengkap 16 opsi/kunci/bahasan dan 75 lagi sesudah memperjelas pembeli P/Q/R; tiga blok model baru dibaca dan seluruh 38 aspek dijalankan lulus. Empat PNG identik. Menunggu pembacaan ulang terbatas auditor dan root.",
+  "status": "menunggu_pembacaan_ulang_silang"
+}

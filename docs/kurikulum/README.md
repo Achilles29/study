@@ -19,6 +19,10 @@ Nama folder memakai nomor kelas nasional: `kelas-07-smp` berarti kelas 1 SMP, da
 11. Berkas ini adalah **peta isi**, belum menjadi modul ajar lengkap, soal, atau pembahasan. Pemeriksaan sumber dan kelayakan pedagogis tetap diperlukan sebelum publikasi materi.
 12. Peta ini dihasilkan dari `scripts/generate_curriculum_docs.py`; perubahan urutan dan topik sebaiknya dilakukan di sumber tersebut lalu digenerasi ulang agar seluruh kelas tetap konsisten.
 
+## Jalur pengayaan
+
+Peta tambahan disimpan terpisah agar tidak tertukar dengan mata pelajaran inti: [pengayaan SD](pengayaan-sd/README.md), [pengayaan SMP](pengayaan-smp/README.md), dan [pengayaan SMA](pengayaan-sma/README.md). Daftar materi bank soal untuk kelas 2–12, termasuk pengayaan, tercatat di [progres bank soal](bank-soal-progres.md).
+
 ## Kelas dan berkas
 
 ### Kelas 1 SD
@@ -377,3 +381,73 @@ Nama folder memakai nomor kelas nasional: `kelas-07-smp` berarti kelas 1 SMP, da
 1. [Permendikdasmen Nomor 13 Tahun 2025](https://kurikulum.kemendikdasmen.go.id/file/1752637369_manage_file.pdf).
 2. [Keputusan BSKAP Nomor 046/H/KR/2025 Lampiran II](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf).
 3. [Panduan mata pelajaran resmi Kemendikdasmen](https://kurikulum.kemendikdasmen.go.id/panduan-mapel).
+
+<!-- smp7-stage1-20261129 -->
+
+Bank soal tiga mapel prioritas kelas 7 selesai: [24 materi/2.400 aktif](kelas-07-smp/bank-soal/README.md), terdiri atas 1.860 baru dan 540 dasar dengan ID bersama. Ini belum seluruh mapel kelas 7.
+
+<!-- /smp7-stage1-20261129 -->
+
+<!-- smp7-stage2-20261129 -->
+
+Bank soal kelas 7 tahap 2 selesai: Bahasa Inggris, Pendidikan Pancasila, IPS, tambahan 24 materi/2.400 aktif. Kumulatif kini [enam mapel/48 materi/4.800 aktif](kelas-07-smp/bank-soal/README.md). Soal prasyarat bersama ditandai terbuka dan isi lama tetap utuh.
+<!-- /smp7-stage2-20261129 -->
+
+<!-- smp7-stage3-20261130 -->
+
+Bank soal kelas 7 tahap 3 selesai: PJOK, Informatika, Koding dan Kecerdasan Artifisial, tambahan 24 materi/2.400 aktif. Kumulatif [sembilan mapel/72 materi/7.200 aktif](kelas-07-smp/bank-soal/README.md); belum seluruh kelas 7 selesai. Asal prasyarat bersama dan batas kesulitan dicatat terbuka.
+<!-- /smp7-stage3-20261130 -->
+
+<!-- smp7-stage4-20261130 -->
+
+Bank soal kelas 7 tahap 4 selesai: Seni Musik, Seni Rupa, dan Seni Tari, tambahan 24 materi/2.400 aktif. Kumulatif [12 mapel/96 materi/9.600 aktif](kelas-07-smp/bank-soal/README.md). Komposisi ID baru, prasyarat bersama, adaptasi kasus, dan batas kesulitan dicatat. Selanjutnya empat cabang Prakarya; belum seluruh kelas 7 selesai.
+<!-- /smp7-stage4-20261130 -->
+
+<!-- smp7-stage5-20261130 -->
+
+Bank soal kelas 7 tahap 5 selesai: empat cabang Prakarya dan lima pengayaan, tambahan 72 materi/7.200 aktif. Kumulatif [168 materi/16.800 aktif](kelas-07-smp/bank-soal/README.md), dengan [katalog lima pengayaan](pengayaan-smp/kelas-07-smp/bank-soal/README.md). Cakupan kelas 7 yang disetujui selesai; teater tetap dilewati. Asal prasyarat, desain/varian dan batas kalibrasi kesulitan dicatat.
+<!-- /smp7-stage5-20261130 -->
+
+<!-- smp8-batch1-20261130 -->
+
+Kelas 8 batchpertama selesai: [Matematika dan IPA,16materi/1.600aktif](kelas-08-smp/bank-soal/README.md). Lingkup keseluruhan 21 mapel/program belum selesai;19 mapel/program atau 152 materi masih menunggu. Asal IDbersama,desain/varian dan batas kesulitan dicatat.
+<!-- /smp8-batch1-20261130 -->
+
+
+<!-- smp8-remaining-20261201 -->
+
+## Kelas 8 SMP selesai — 1 Desember 2026
+
+1. Lingkup disetujui 21 mapel/program: 168 materi, 16.800 soal aktif; seluruh materi berkomposisi 30 mudah, 30 sedang, 40 sulit.
+2. Tahap lanjutan menyelesaikan 19 program / 152 materi / 15.200 soal: 2.717 baru dan 12.483 ID prasyarat bersama. Bukan seluruhnya soal atau ide baru; varian dan asal dicatat.
+3. Seluruh 15.200 isi cocok saat baca balik; 64.041 soal lama tetap utuh. Sebanyak 687 pemeriksaan hitungan baru lulus.
+4. Label sulit belum dikalibrasi peserta olimpiade. Praktik dan proses kreatif tetap membutuhkan asesmen pelengkap.
+5. [Katalog lengkap kelas 8](kelas-08-smp/bank-soal/README.md); [audit database](kelas-08-smp/bank-soal/AUDIT-SISA-19.json). CSV progres diperbarui hanya untuk 152 materi tahap ini.
+6. Saran berikut: audit mutu dan tingkat kesulitan dengan sampel pengguna/guru sebelum melanjutkan kelas 9. Teater, agama/kepercayaan, dan muatan lokal tetap dilewati.
+<!-- /smp8-remaining-20261201 -->
+
+
+<!-- smp-quality-g9-20261201 -->
+
+## Audit mutu kelas 8 dan awal kelas 9 — 1 Desember 2026
+
+1. Kelas 8: audit struktur 16.800 soal; pendalaman tiga prioritas mengganti 770 soal. Total aktif tetap 16.800. Teks serta opsi lama disimpan, versi dan tindakan dicatat.
+2. Kelas 9: tiga mapel / 24 materi / 2.400 aktif; 2.052 baru dan 348 prasyarat pakai ulang. Tiap materi 30 mudah, 30 sedang, 40 sulit.
+3. Sebanyak 1.258 pemeriksaan hitungan terpilih lulus; 4.800 isi paket cocok pada baca balik. Label sulit belum dikalibrasi olimpiade.
+4. [Audit dan bukti revisi](kelas-08-smp/audit-mutu-20261201/README.md); [katalog kelas 9](kelas-09-smp/bank-soal/README.md).
+5. Berikutnya kelas 9 IPS, Bahasa Inggris, dan Pendidikan Pancasila; mapel lain kelas 9 belum diselesaikan tahap ini.
+<!-- /smp-quality-g9-20261201 -->
+
+
+<!-- smp-g9-social-20261201 -->
+
+## Pembaruan 1 Desember 2026 — tiga mapel kelas 9
+
+1. IPS, Bahasa Inggris, Pendidikan Pancasila selesai: masing-masing 8 materi / 800 soal baru aktif; total 24 materi / 2.400.
+2. Setiap materi 30 mudah, 30 sedang, 40 sulit. Baca balik seluruh 2.400 cocok; 93 pemeriksaan angka terpilih lulus.
+3. Kelas 9 kini enam mapel / 48 materi / 4.800 soal aktif. Mapel/program lain belum seluruhnya selesai.
+4. [Katalog kelas 9](kelas-09-smp/bank-soal/README.md); [audit dan catatan revisi](kelas-09-smp/audit-tiga-mapel-20261201/README.md).
+5. Satu redaksi pilihan Bahasa Inggris diperjelas melalui versi aplikasi; berkas awal disimpan dan progres menunjuk paket revisi aktif.
+6. Berikutnya: PJOK, Informatika, Koding dan Kecerdasan Artifisial kelas 9. Label sulit tetap editorial, belum dikalibrasi peserta olimpiade.
+
+<!-- /smp-g9-social-20261201 -->

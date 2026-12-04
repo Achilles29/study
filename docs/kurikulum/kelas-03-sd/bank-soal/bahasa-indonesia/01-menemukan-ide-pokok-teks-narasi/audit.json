@@ -1,0 +1,43 @@
+{
+  "title": "Menemukan ide pokok teks narasi",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "D": 25,
+    "C": 25,
+    "B": 25
+  },
+  "maximum_prompt_similarity": 0.5685,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "31a3358db52c97230bbb276741d332a4464301024c57dc9b59e4e4ef9117ce0c",
+  "author_review_rounds": 5,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran 1: peta Fase B dan penulisan100 narasi orisinal, sesuai materi01 semester1."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran 2: baca ulang seluruh relasi narasi–kunci–bahasan; perbaiki40 set pengecoh hard yang semula terlalu jauh dari cerita."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran 3: audit100 baris, variasi konteks, opsi unik, panjang opsi, kunci seimbang; 60 jawaban mudah/sedang dipadatkan."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran 4 setelah audit root:40 set hard diubah lagi menjadi rincian parsial yang benar atau ulasan yang belum mencakup inti; kunci dipadatkan agar tidak selalu terpanjang; stem67 dan81 diperjelas meminta hubungan atau alasan paling lengkap. Semua pasangan ditinjau kembali."
+    },
+    {
+      "round": 5,
+      "scope": "Putaran 5 setelah audit root: seluruh40 bahasan disinkronkan dengan pilihan parsial terbaru; dibaca kembali agar tidak menyebut alternatif yang telah dihapus. Setiap bahasan kini membedakan hubungan inti dari rincian yang tetap benar."
+    }
+  ]
+}

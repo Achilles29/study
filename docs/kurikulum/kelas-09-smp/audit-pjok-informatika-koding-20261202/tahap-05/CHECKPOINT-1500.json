@@ -1,0 +1,385 @@
+{
+  "status": "in_progress",
+  "checkpoint": "fifteen published materials",
+  "date": "2026-12-04",
+  "target_materials": 24,
+  "target_questions": 2400,
+  "completed_materials": 15,
+  "pending_materials": 9,
+  "questions_new": 1500,
+  "questions_reused": 0,
+  "exact_readback_matches": 1500,
+  "difficulty": {
+    "mudah": 450,
+    "sedang": 450,
+    "sulit": 600
+  },
+  "independent_selected_checks": 486,
+  "old_rows_preserved": 71980,
+  "old_versions_changed": 0,
+  "ids_deleted": 0,
+  "scoped_bank_rows_before": 71980,
+  "scoped_bank_rows_after": 73480,
+  "grade9_active_questions": 6300,
+  "grade8_active_questions": 16800,
+  "grade9_subject_counts": {
+    "ipa": 800,
+    "bahasa-indonesia": 800,
+    "matematika": 800,
+    "ips": 800,
+    "bahasa-inggris": 800,
+    "ppkn": 800,
+    "penjaskes": 500,
+    "tik": 500,
+    "koding-ka": 500
+  },
+  "published": [
+    {
+      "subject": "informatika",
+      "material": 1,
+      "topic": "Pemodelan masalah dan efisiensi",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/informatika/01-pemodelan-masalah-dan-efisiensi",
+      "questions": 100,
+      "sha256_csv": "c24f7a4c9f8607e589caf818850ecdb04de27c7421a3b369a36ef7fe26071db3"
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "topic": "Data serta visualisasi",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/informatika/02-data-serta-visualisasi",
+      "questions": 100,
+      "sha256_csv": "bd44233829f53f150aac662bf60a9bc31d146d4e202aa897e9bee49db3a1e645"
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "topic": "Algoritma dan modularitas",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/informatika/03-algoritma-dan-modularitas",
+      "questions": 100,
+      "sha256_csv": "844c18c73e81f496825ac8cf44c13be24b791a1fc87794436d9f841b0d250517"
+    },
+    {
+      "subject": "informatika",
+      "material": 4,
+      "topic": "Pemrograman serta debugging",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/informatika/04-pemrograman-serta-debugging",
+      "questions": 100,
+      "sha256_csv": "1de52ce41a8a0fed0b7bb2cadcc0c5d2b4bbb95c0fcb01c964d23c854a69ab25"
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "topic": "Sistem komputer dan jaringan",
+      "semester": "2",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/informatika/05-sistem-komputer-dan-jaringan",
+      "questions": 100,
+      "sha256_csv": "e13aa7ef7b66b861b851f5efd4f6e16576840bfb3c02d45f4ff21bd91484c570"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "topic": "Algoritma dan modularitas",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/01-algoritma-dan-modularitas",
+      "questions": 100,
+      "sha256_csv": "59ef2a20e6f3f1f9032750c0a9548ad63d644d593f2991594b58e1d4b94e62c7"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 2,
+      "topic": "Pemrograman berbasis data",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/02-pemrograman-berbasis-data",
+      "questions": 100,
+      "sha256_csv": "877ecdf7804ed2d4150248a452342b6bb2b2fbfc3a9a791fee6d9cdf86bec1b7"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "topic": "Dataset dan visualisasi",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/03-dataset-dan-visualisasi",
+      "questions": 100,
+      "sha256_csv": "1310b0b74314d34fd4a60bc56dfd31407259f61e307c249e86f550ea967f2579"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 4,
+      "topic": "Pembelajaran mesin konseptual",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/04-pembelajaran-mesin-konseptual",
+      "questions": 100,
+      "sha256_csv": "f482c86d0b2fdcdaaa77ed356fa248e2d0db0cf1f0ed48aedfcf0159f9b7f1be"
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "topic": "Evaluasi model serta kesalahan",
+      "semester": "2",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/05-evaluasi-model-serta-kesalahan",
+      "questions": 100,
+      "sha256_csv": "041594c2e2d10f0f9a6a53ff5a95e530e2a042ea5c0ca04de002019667cd97fe"
+    },
+    {
+      "subject": "pjok",
+      "material": 1,
+      "topic": "Taktik permainan beregu",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/pjok/01-taktik-permainan-beregu",
+      "questions": 100,
+      "sha256_csv": "c95f632bf072a6931f65ca9ff9300fe78876d0aed1e26054d9fb30967e90588b"
+    },
+    {
+      "subject": "pjok",
+      "material": 2,
+      "topic": "Variasi permainan bola kecil",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/pjok/02-variasi-permainan-bola-kecil",
+      "questions": 100,
+      "sha256_csv": "d9ff9a5e7264de41e1a2a430210e98aa7e9b708382043c193cc343937f43aeac"
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "topic": "Atletik dan performa diri",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/pjok/03-atletik-dan-performa-diri",
+      "questions": 100,
+      "sha256_csv": "fb1487fddc8ac88dfa60b67bf9f696718f38224e250317bede04230f2cf5d45f"
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "topic": "Bela diri atau aktivitas alternatif",
+      "semester": "1",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/pjok/04-bela-diri-atau-aktivitas-alternatif",
+      "questions": 100,
+      "sha256_csv": "c868143c117ce2b2086571a297e68450cb2acc427e8e034fc848e0b46ab312d7"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "topic": "Rangkaian senam",
+      "semester": "2",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/pjok/05-rangkaian-senam",
+      "questions": 100,
+      "sha256_csv": "753a9aae7fbf867a79cac5d25ed0c1eeac9137d57e8f1746c5ecf85e40af3250"
+    }
+  ],
+  "pending": [
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "informatika",
+      "semester": "2",
+      "nomor_materi": "6",
+      "materi": "Keamanan informasi",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/informatika/06-keamanan-informasi"
+    },
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "informatika",
+      "semester": "2",
+      "nomor_materi": "7",
+      "materi": "Dampak sosial otomasi",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/informatika/07-dampak-sosial-otomasi"
+    },
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "informatika",
+      "semester": "2",
+      "nomor_materi": "8",
+      "materi": "Proyek solusi digital yang diuji pengguna",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/informatika/08-proyek-solusi-digital-yang-diuji-pengguna"
+    },
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "koding-dan-kecerdasan-artifisial",
+      "semester": "2",
+      "nomor_materi": "6",
+      "materi": "Privasi dan kepemilikan data",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/06-privasi-dan-kepemilikan-data"
+    },
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "koding-dan-kecerdasan-artifisial",
+      "semester": "2",
+      "nomor_materi": "7",
+      "materi": "AI generatif dan pemeriksaan fakta",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/07-ai-generatif-dan-pemeriksaan-fakta"
+    },
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "koding-dan-kecerdasan-artifisial",
+      "semester": "2",
+      "nomor_materi": "8",
+      "materi": "Proyek solusi serta refleksi etika",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/08-proyek-solusi-serta-refleksi-etika"
+    },
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "pjok",
+      "semester": "2",
+      "nomor_materi": "6",
+      "materi": "Aktivitas ritmik",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/pjok/06-aktivitas-ritmik"
+    },
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "pjok",
+      "semester": "2",
+      "nomor_materi": "7",
+      "materi": "Program kebugaran mandiri",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/pjok/07-program-kebugaran-mandiri"
+    },
+    {
+      "jalur": "inti",
+      "kelas": "kelas-09-smp",
+      "mapel": "pjok",
+      "semester": "2",
+      "nomor_materi": "8",
+      "materi": "Pencegahan cedera serta kesehatan remaja",
+      "status": "belum_dibuat",
+      "folder": "docs/kurikulum/kelas-09-smp/bank-soal/pjok/08-pencegahan-cedera-serta-kesehatan-remaja"
+    }
+  ],
+  "images": {
+    "distinct": 14,
+    "references": 110,
+    "source_and_native_hashes_verified": true,
+    "native_pixels_match": true,
+    "visual_review": "Fourteen original diagrams inspected across five stages; the three stage05 diagrams inspected at full size"
+  },
+  "progress_rows_changed": [
+    "docs/kurikulum/kelas-09-smp/bank-soal/informatika/01-pemodelan-masalah-dan-efisiensi",
+    "docs/kurikulum/kelas-09-smp/bank-soal/informatika/02-data-serta-visualisasi",
+    "docs/kurikulum/kelas-09-smp/bank-soal/informatika/03-algoritma-dan-modularitas",
+    "docs/kurikulum/kelas-09-smp/bank-soal/informatika/04-pemrograman-serta-debugging",
+    "docs/kurikulum/kelas-09-smp/bank-soal/informatika/05-sistem-komputer-dan-jaringan",
+    "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/01-algoritma-dan-modularitas",
+    "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/02-pemrograman-berbasis-data",
+    "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/03-dataset-dan-visualisasi",
+    "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/04-pembelajaran-mesin-konseptual",
+    "docs/kurikulum/kelas-09-smp/bank-soal/koding-dan-kecerdasan-artifisial/05-evaluasi-model-serta-kesalahan",
+    "docs/kurikulum/kelas-09-smp/bank-soal/pjok/01-taktik-permainan-beregu",
+    "docs/kurikulum/kelas-09-smp/bank-soal/pjok/02-variasi-permainan-bola-kecil",
+    "docs/kurikulum/kelas-09-smp/bank-soal/pjok/03-atletik-dan-performa-diri",
+    "docs/kurikulum/kelas-09-smp/bank-soal/pjok/04-bela-diri-atau-aktivitas-alternatif",
+    "docs/kurikulum/kelas-09-smp/bank-soal/pjok/05-rangkaian-senam"
+  ],
+  "python_syntax_files": 28,
+  "php_lint_files": 3,
+  "freeze_guards": [
+    {
+      "subject": "informatika",
+      "material": 1,
+      "rejected": true
+    },
+    {
+      "subject": "informatika",
+      "material": 2,
+      "rejected": true
+    },
+    {
+      "subject": "informatika",
+      "material": 3,
+      "rejected": true
+    },
+    {
+      "subject": "informatika",
+      "material": 4,
+      "rejected": true
+    },
+    {
+      "subject": "informatika",
+      "material": 5,
+      "rejected": true
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 1,
+      "rejected": true
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 2,
+      "rejected": true
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 3,
+      "rejected": true
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 4,
+      "rejected": true
+    },
+    {
+      "subject": "koding-dan-kecerdasan-artifisial",
+      "material": 5,
+      "rejected": true
+    },
+    {
+      "subject": "pjok",
+      "material": 1,
+      "rejected": true
+    },
+    {
+      "subject": "pjok",
+      "material": 2,
+      "rejected": true
+    },
+    {
+      "subject": "pjok",
+      "material": 3,
+      "rejected": true
+    },
+    {
+      "subject": "pjok",
+      "material": 4,
+      "rejected": true
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "rejected": true
+    }
+  ],
+  "limits": [
+    "Urutan bab dan semester mengikuti rancangan repository; CP Fase D mencakup kelas 7–9, bukan daftar bab nasional per kelas.",
+    "Label sulit merupakan penilaian editorial, belum kalibrasi peserta atau standar olimpiade. PJOK menggunakan tantangan taktis sesuai mapel, bukan penghitungan olimpiade matematika berkedok olahraga.",
+    "Asesmen pilihan ganda mendampingi praktik dan proyek, tidak menggantikannya.",
+    "Sebagian soal memakai stimulus bersama; setiap CSV menyertakan stimulus lengkap.",
+    "Verifikasi hitungan dan trace hanya pada butir terpilih; uji otomatis bukan bukti semantik semua soal."
+  ],
+  "ui_browser_test": false,
+  "stage05": {
+    "new_questions": 300,
+    "preexisting_rows_preserved": 73180,
+    "selected_checks": 90,
+    "material_numbers": [
+      5
+    ],
+    "old_packet_files_frozen": true
+  }
+}

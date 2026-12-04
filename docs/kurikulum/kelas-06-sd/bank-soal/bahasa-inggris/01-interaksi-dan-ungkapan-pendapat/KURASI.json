@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "bahasa-inggris",
+  "material": 1,
+  "questions": 100,
+  "new": 70,
+  "shared": 30,
+  "csv_sha256": "8176378270a37ead72c675e254272cba6f949ed5355d4973f63a1b793c13a49d",
+  "alignment": "Interaksi, pendapat, alasan, persetujuan/keberatan santun dan klarifikasi dalam bahasa sederhana.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/bahasa-inggris/01-interaksi-dan-ungkapan-pendapat/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "without moving",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "addition",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "opening after lunch",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "shorter",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "different needs",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "Fira's",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "share the controller",
+      "status": "passed"
+    },
+    {
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "spelling check",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/bahasa-inggris/01-interaksi-dan-ungkapan-pendapat/gambar/bahasa-inggris-01-diagram.png",
+      "subject": "bahasa-inggris",
+      "material": 1,
+      "name": "bahasa-inggris-01-diagram.png",
+      "sha256": "a8bcbae6b2cc590f202ddc4d4b7b1a7c7a4df464c315e1663793951577b615ea"
+    }
+  ]
+}

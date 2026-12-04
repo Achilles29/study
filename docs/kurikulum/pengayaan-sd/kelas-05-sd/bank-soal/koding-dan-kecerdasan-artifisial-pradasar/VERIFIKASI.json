@@ -1,0 +1,1530 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "scope": "Koding dan Kecerdasan Artifisial pradasar kelas5; delapan unit pengayaan",
+  "questions_bound_to_sources": 800,
+  "new_items": 701,
+  "shared_foundations_unchanged": 99,
+  "new_hard_cases": 64,
+  "materials": [
+    {
+      "number": 1,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "alignment": "Dekomposisi, pola, abstraksi, instruksi formal, masukan-keluaran, batas dan penelusuran algoritma sehari-hari.",
+      "csv_sha256": "8d7d10aeab066cd9bc2b05b502da790121f9e06c91a9b0cfe964401777cce4d2",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/01-berpikir-komputasional-dan-instruksi-formal/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 2,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "alignment": "Urutan, kondisi, pengulangan, fungsi berparameter sederhana serta penelusuran keadaan dan peristiwa dengan aturan eksplisit.",
+      "csv_sha256": "f461a16534c90bedb79358f9190602a56fa64932fd36074073267c85ef103c27",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/02-urutan-kondisi-pengulangan-dan-fungsi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 3,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi",
+      "questions": 100,
+      "new": 76,
+      "shared": 24,
+      "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi.",
+      "csv_sha256": "8168cfe7f9c6a0cc787a35023dfe88211ef9f4430509b68c40da7b585812d949",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 4,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-sistem-komputer-dan-internet-dasar",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "alignment": "Perangkat keras/lunak, alur data lokal/internet, layanan, salinan, gangguan dan data minimum yang boleh dikirim.",
+      "csv_sha256": "5a92d5e61f110831ac63206eff9ad5a2f6462092253a21b18cb6898c463fd410",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/04-sistem-komputer-dan-internet-dasar/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 5,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/05-data-label-dan-model-sederhana",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "alignment": "Tujuan klasifikasi, ciri, label konsisten, data latihan dan uji terpisah, contoh berimbang, keraguan dan dokumentasi data.",
+      "csv_sha256": "7c2f60094aab769376fdf2c342e8b434775028e032a56f6d38072a3f842393aa",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/05-data-label-dan-model-sederhana/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 6,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/06-ai-pola-prediksi-dan-keterbatasan",
+      "questions": 100,
+      "new": 100,
+      "shared": 0,
+      "alignment": "Pola dan prediksi model, generalisasi, hafalan contoh, perubahan masukan, kesalahan per kategori dan batas keputusan otomatis.",
+      "csv_sha256": "e340f4680d8c3e1e9868c52cd5852839f67dadd6dd5a47868a1836aecf2e4d76",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/06-ai-pola-prediksi-dan-keterbatasan/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 7,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/07-ai-generatif-verifikasi-dan-atribusi",
+      "questions": 100,
+      "new": 44,
+      "shared": 56,
+      "alignment": "Keluaran generatif, audit klaim-sumber, ketepatan ringkasan, bias, atribusi serta penggunaan dengan pendamping tanpa akun anak.",
+      "csv_sha256": "7c26299a3314f21e61973ada9bbc370e1e2850915faad6838e3be4bdccc1e33c",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/07-ai-generatif-verifikasi-dan-atribusi/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    },
+    {
+      "number": 8,
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/08-proyek-teknologi-yang-bertanggung-jawab",
+      "questions": 100,
+      "new": 81,
+      "shared": 19,
+      "alignment": "Kebutuhan pengguna, kriteria keberhasilan, prototipe, pengujian akses, privasi, risiko, perbaikan, refleksi dan rencana perawatan.",
+      "csv_sha256": "70a102cdeeb81310562eaba732d06e78e4eaa1ac51cf6e39c19b9a0cdd8102ff",
+      "structure": {
+        "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/08-proyek-teknologi-yang-bertanggung-jawab/impor.csv",
+        "rows": 100,
+        "difficulty": {
+          "mudah": 30,
+          "sedang": 30,
+          "sulit": 40
+        },
+        "errors": []
+      }
+    }
+  ],
+  "targeted_checks": [
+    {
+      "material": 1,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "a22f66c86fefe3b61cfefc8375705a1469acbe30dd3c3e22735a9ebdc9f74928",
+      "expected_answer": "P–A–B–C–D",
+      "reason": "Ketergantungan A<B<C<D, P bebas.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "61b5cf2e212dd963ca0617bf0d188d6d929f2fa31372f31206f838ec7adc4318",
+      "expected_answer": "tunggu, periksa, data kurang",
+      "reason": "K1 aktif; K2 tetes; K3 belum punya informasi tetes.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "2b8f54f3487ebbd0a8ba99ba461d73e2cb8789418477b3307e0163ce65ef0bed",
+      "expected_answer": "A–D–C–E",
+      "reason": "Jalur B dilarang; D-C tersedia dan C wajib.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "cec6b45a052b8db33e1ae1d3b25af7d6e5665d79f5bdbb828282d4a5b35f7488",
+      "expected_answer": "R1, R3",
+      "reason": "Saring belum, pertahankan kemunculan pertama setiap identitas.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "db94d0d695d6f4720e7248b6b4b89bf8a07154df44722eca1ae6745b63e14b55",
+      "expected_answer": "B",
+      "reason": "Kapasitas 9 cukup untuk 8; seri B/C dipilih B.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "207e36e44b579b2a12d1f814816cc356d85396e4ea809dc371cb18c9b7b646be",
+      "expected_answer": "posisi 2",
+      "reason": "N pertama pada posisi dua, pencarian berhenti di sana.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "a694fde9bfe5162d84658ca9036e71b8cc29d606f09377abccfd95ef87107735",
+      "expected_answer": "jumlah pengguna pada setiap pengamatan",
+      "reason": "Volume per pengguna memerlukan pembagi pada setiap periode.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "28f2eb9d42bda8f2fe0196741b80b17aac3f31b7704a43235058895676422e94",
+      "expected_answer": "4",
+      "reason": "Empat tak memenuhi kurang atau lebih dari empat.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "6d9fe01286a002f7b3960a19caa220081ce82a515fc8941b6fa9859058bd2099",
+      "expected_answer": "3 bintang, 2 lingkaran",
+      "reason": "Tiga putaran total, dua panggilan fungsi.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "e98a2989d50148cf4577f793a36e89cf20e7c50cc28bdfc0ca578c0ced1f6ae0",
+      "expected_answer": "1",
+      "reason": "Penanda permintaan menyimpan status, bukan hitungan tekan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "5aacb3453d5d9fb2e8692748a19a52d913de8a0673c0d987e10972d385acfd99",
+      "expected_answer": "7",
+      "reason": "Jejak setelah dua putaran:1→4→7.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "a580b8127bf093cee9953e3f64e4e633e8da7dba1db887afb2909b3476b1163e",
+      "expected_answer": "(2,2)",
+      "reason": "Dua gerak utara lalu timur, masing-masing dua.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "2d4586bf7b24840834a9df6271a89078ca19f35c2d81804fe015e4770b70791f",
+      "expected_answer": "6",
+      "reason": "Merah-bulat memberi3, biru-bulat1, merah-kotak2.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "108d02194db87a2a8906893c82f8515245ce2e5159b981405c511e69d6bbbd51",
+      "expected_answer": "2 dan 2",
+      "reason": "Empat layanan dengan stok dua:dua berhasil, dua gagal.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "94f67f0820aebc0ce1efff5e8ff9f1f9c866591157c7724d1b00ddc92c4ab624",
+      "expected_answer": "6,6,6",
+      "reason": "Masukan3/4/3 memberi t5/6/5, dibulatkan ke genap atas.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "de25130a98e0ca0ac3c07154e03181fecf73e9347aaf84ae82525c95bdaf5484",
+      "expected_answer": "2",
+      "reason": "A dan C diterima, B diabaikan saat sibuk.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "78dadbdafd267df327cfb27686c4c50d503c713af271abbaa65dcfe412ed5176",
+      "expected_answer": "3,4,8",
+      "reason": "Tiga bug punya pemicu tunggal berbeda, semua perlu dicakup.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "ec4d45ccf005a12e38f4dc7728fe8512b8f19df8a50039ea7695533990aa0a35",
+      "expected_answer": "2,2,3",
+      "reason": "Tanpa reset antar-panggilan, kosong mempertahankan2.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "03337d3225a690441360f0a36b9fe5fa7de941d70c4df78c505da2f11a657d5e",
+      "expected_answer": "tambahan merah menjadi 2",
+      "reason": "Cabang biru sudah satu; besar tambahan merah yang salah.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "0ffa27e6b72f23e70bdfd820eda940ded0c70b1cc7a6dd24fbaef50cd7d6dc12",
+      "expected_answer": "total benar, sebaran tidak diperiksa",
+      "reason": "P membuat tiga titik, tetapi ketiganya di tempat sama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "b4ad2db974ceede97c94af15a7642c42f8f9cadc921d5571fcbf454eb8661336",
+      "expected_answer": "0 dan 5",
+      "reason": "Dua kasus pernah gagal pada versi berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "ff6d93751b7fd443fc05c40812c524c0eb1d8bb9f976321b682563c5078bb50f",
+      "expected_answer": "3",
+      "reason": "A menetapkan0+1, B menambah2.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "b2e96472e912b8c0be1137f076839e1ba4966e1ebc412d78a24e69a058bd795c",
+      "expected_answer": "daftar kosong",
+      "reason": "Akses anggota pertama dilakukan sebelum pemeriksaan kosong.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "7aa78c7e7699914563cade43b5157309e2b047398011c94f230998c32fc553d0",
+      "expected_answer": "belum dapat memisahkan pengaruh label saja",
+      "reason": "Label, ukuran dan latar berubah bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "c6ac0b1857800cc0d882d8eaf0192498b8cf1c18aee3224fc0306146a4f87578",
+      "expected_answer": "T dan S",
+      "reason": "Gambar lokal dan unggah selesai; G belum unduh.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "e62b87e68d8248bb10ced65f8c6564bab0abb16e290f3b108d96613495b26992",
+      "expected_answer": "A mengirim D ke printer P melalui jaringan lokal",
+      "reason": "Putus W hanya jalur luar; jalur lokal tetap bekerja.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "3b25a8d3f0c294601d2db8909502d53257c9983835c66f749ad8e84bd2dce43b",
+      "expected_answer": "2",
+      "reason": "Kedatangan3,1,1 belum memuat nomor2.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "96388b0e0cb36886d67618396b98a1d04f7dcd4dde5c6d2e036a9b297f4d52fe",
+      "expected_answer": "hapus rincian pribadi yang tidak diperlukan dan tinjau penggunaan bersama pendamping",
+      "reason": "Identitas anak tak diperlukan; izin pengiriman belum ada.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "95608c62458d5c1c27231da8cbf255c2a97b4ef41183002feb0a9ee0189585f5",
+      "expected_answer": "penulis ubah, guru komentar, pengunjung tanpa akses",
+      "reason": "Hak sesuai tugas minimum yang diberikan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "df7f2835cbd631086c226fbaad73ef8fc041dd25d4e895137da66e5175edba22",
+      "expected_answer": "Q",
+      "reason": "Q sudah versi3, P lokal versi2.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "3cfb3b1790e43acb72dd1747de709d9bf3d45bbe040a9fc8567aeeb8693a1f2c",
+      "expected_answer": "suara dapat masuk meski kamera mati",
+      "reason": "Mikrofon aktif merupakan masukan terpisah.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "5cbe4cd03c59f063914294858d58f06ae488c26c4da3e98c23a7607f3ad3ba3f",
+      "expected_answer": "persediaan kertas melalui petugas",
+      "reason": "Bukti pengiriman, antrean dan daya sudah baik; keluaran fisik kehabisan kertas.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "4efe92da690fea0f6787ffcf0f056b6b467864bf1da7c52b9926cee28b650e60",
+      "expected_answer": "A dan D",
+      "reason": "Satu bundar dan satu bersudut; foto per benda tetap bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "645b91294daa9765dfb3152cb05fcc50bd7c86b5a96a772a9f929db36ee0114c",
+      "expected_answer": "tunggal, campuran, tunggal",
+      "reason": "Warna bukan banyak bahan; Q memiliki dua bahan.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "977aa6971d082911967252c087baf6a72c0411707efd15cb62e87647ffcaeb38",
+      "expected_answer": "X",
+      "reason": "Enam benda bersudut berbeda menyeimbangkan10 dan4.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "a0451d6f52b45e41ac3d4540b4409e83794eb6a02071b543a7892c8168d23484",
+      "expected_answer": "7 benar, 2 salah, 1 ragu",
+      "reason": "Semua lima A benar ditambah dua B benar.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "7fda83cc946c394d3c27baa7fef2a06de6e02e1f7cc167cbdb279981a4669886",
+      "expected_answer": "rata di alas hitam, bergerigi di alas putih",
+      "reason": "Uji silang mengubah hubungan latar-label.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "bf1e54961426fd293b2848183801a5ac49a1d400930fac5a0d35f690fa14a47e",
+      "expected_answer": "6,5,7 cm",
+      "reason": "Konversi60/70mm menjadi6/7cm.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "c6f61925acac5fad4cddb56b3fb30485bff38885cd2c0968da7440974cc77964",
+      "expected_answer": "nama berkas sudah memberi jawaban label",
+      "reason": "Bukan pengenalan piksel sesuai tugas, melainkan petunjuk bocor.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "2d1ca12eb288c358a7466d296b0d1596aed23217859782a32635dcd535156bf6",
+      "expected_answer": "ragu",
+      "reason": "Ciri penentu tertutup; aturan menyediakan status ragu.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "703cfc5ef172117aa79d700baa8def3ac593abe18c22ec77a330af338609dee3",
+      "expected_answer": "Q pada enam uji tersebut",
+      "reason": "5/6 lebih baik daripada2/6 pada set baru yang sama, tanpa klaim universal.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "85caee536347ea590fb69aa128a36fe1fb062aee7f4a7438c3323b70c0518309",
+      "expected_answer": "bundar, ragu, bersudut",
+      "reason": "Bandingkan8:3,4:4,2:7 dengan aturan seri.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "c8eb0520239794e4d939931b44d860271eb05e7666dbac8556536bbec8b72e55",
+      "expected_answer": "9 benar dari 12",
+      "reason": "Delapan terang dan satu redup benar dari dua belas.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "b12ba1ca7714556cd5330c798f82b7e8e1be34a099f39142630a1d9be3dae990",
+      "expected_answer": "pensil tanpa stiker dan cangkir dengan stiker",
+      "reason": "Dua uji silang mematahkan petunjuk stiker.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "91cb4a67680d6649eadf025199596e4030c88c4b2d0a2a2ffb3f747e38167e70",
+      "expected_answer": "masing-masing 6",
+      "reason": "Set benar masing-masing beranggota enam meski anggotanya berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "149a0eee3491f1a287d84f08f7a453f0d75502f90e1e393b7a8baf8cab137d90",
+      "expected_answer": "V",
+      "reason": "V baru terpisah; U sudah berkali-kali memandu perubahan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "8c12fbd78b4fb95ac5497875442606405a6bf25f0944523d3215eac658517cfe",
+      "expected_answer": "ada pola pilihan kelompok pada data yang dipakai",
+      "reason": "Agregat tidak menetapkan semua individu atau sebab.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "b6be3d281f6a64feaa0cca0aca5e391f82dbccc600e942493dd885ebec48aa9d",
+      "expected_answer": "mainan dan keamanan obat merupakan tugas berbeda",
+      "reason": "Data model mainan tidak memberi bukti keputusan kesehatan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "7cbe2d83bb7b6ae7c385fcbf0047354c9d42701158845ff4f23c9bea823e786e",
+      "expected_answer": "18 dari 30 peserta memilih kebun secara sukarela",
+      "reason": "Jumlah, cakupan dan modalitas dipertahankan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "521d0a308b290a4f29eaaeef3e2453e1df523130145cfb915226e73cfa25a2c2",
+      "expected_answer": "tidak didukung oleh rujukan P yang diperiksa",
+      "reason": "P nyata tetapi memuat hari4, bukan2.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "210658efaf7b6337cbd2a613c2cbd944dc2d98f21f7cf91e36910b6c068cd87d",
+      "expected_answer": "Senin hanya jika hujan Jumat pagi; jika tidak tetap Jumat",
+      "reason": "Kondisi belum diketahui; tidak boleh dipastikan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "2733dd52ef305e0899d95b8fd377719d9f860cd09552e641b31d8b02b57e7035",
+      "expected_answer": "alat memberi calon judul; tim memilih dan menyusun laporan sendiri",
+      "reason": "Kontribusi bantuan dan manusia sesuai proses yang diberikan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "404135115c60d92b9894a03e1bd4370de85e5bfe1aeb8e5c5aa9f6b79e35bc64",
+      "expected_answer": "C",
+      "reason": "Irisan ketiga kriteria wajib hanya C.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "b20efb651bbe6416f52c5201ed0284143c1fae3864eab184885ec3bf20f1a17a",
+      "expected_answer": "sesuaikan menjadi empat, betulkan label, tandai ilustrasi",
+      "reason": "Ketiga tuntutan dipenuhi; rupa foto bukan asal pemotretan.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "fda98d91364a1e5ec6c2a44a990e27fb95f770000001ea6fcebd39df1b71a4e2",
+      "expected_answer": "menyamaratakan kemampuan dari minat tanpa bukti",
+      "reason": "Minat tidak membuktikan semua kemampuan individu.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "ddacc5a94d4bb2e8f10e704e45416cc9fd21d1a9ffcd2f9c6cb5ea5e8e6ecaf4",
+      "expected_answer": "bibit lebih 2 dari target",
+      "reason": "6×4=24,24−22=2lebih.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "adb31f44af149b10cb119e75197fce2a9c538fb7a83b2e85c0d6de0345ecc79e",
+      "expected_answer": "Q",
+      "reason": "Q empat langkah, kode kelompok dan label teks memenuhi semua.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "80a2bf51f4f4ad8738d3f7a58ec8e2b19f91201ace0930d568d9ed764e9c0c86",
+      "expected_answer": "4 dari 6 peserta",
+      "reason": "Empat mandiri; satu dibantu; satu berhenti; semua tercatat.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "b7f98d06f6e56b555fac1837b7b31a3bbcf1e6b4b470b3b1037807351932ee53",
+      "expected_answer": "B",
+      "reason": "Kode-alat-tenggat cukup; identitas berlebih tidak dibutuhkan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "2ec8787034625b4616879c76c0b4acc5f7d9816d99ffb953ebd69e3580484629",
+      "expected_answer": "“Lanjut”, huruf besar, latar polos",
+      "reason": "Hanya label diganti terhadap P.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "38602576decd79b18b0aa971e980b3e483fcbd0bdec7f76fa372795e49de7f37",
+      "expected_answer": "tahan keluaran untuk peninjauan sesuai kebutuhan sebelum laporan",
+      "reason": "Aturan mewajibkan tinjauan salah/ragu.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "3825bc3d447f6b21c7d8aefe2e4fdd4749cfc0b4ee3ae9932b7151234ee8fa65",
+      "expected_answer": "petunjuk bantuan",
+      "reason": "Wajib4+2+1=7 dari8, sisa1.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "630303a6b46938af23baef9a3f0cb14836dbd8f95ce4723a02c13c9909365bc4",
+      "expected_answer": "pratinjau tujuan kirim dan pemulihan hasil terhapus",
+      "reason": "Dua perubahan menyasar salah penerima serta kehilangan hasil.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "86f58d4e43b44bc31e88b057882a6924c0be1ac6c353c06e533c5c7af2228a97",
+      "expected_answer": "uji terbatas dengan pendamping, bug kode kosong masih dicatat",
+      "reason": "Pernyataan kesiapan tidak melampaui uji dan masalah yang diketahui.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "61a79563040cd5c5c12f3df7d97656f2e71d9846a8165266b25472568d5a6266",
+      "expected_answer": "D",
+      "reason": "Kebutuhan10 hanya dipenuhi kapasitas12; kebutuhan13 tidak ada.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "c209cde6076df796f600d176c42bceddc46c86c005bc65686d96a956ef90bc2d",
+      "expected_answer": "3",
+      "reason": "M,N,P dibaca sebanyak tiga kartu.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "772a37a9d301cf334a0b8d2b01eb0d5ea20dcc5f048bd5113eafac93c06f1722",
+      "expected_answer": "total turun, volume per pengguna naik",
+      "reason": "3→4perorang,60→48total.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "9b45d0e592fd425f86452defce55c15b6779b77fdb45e0cbbd6ad0d197457004",
+      "expected_answer": "3",
+      "reason": "Dua perpindahan mendahului lingkaran pertama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "45bc89f4e01b9d38a44ca12f77fc3b6921af1ea0c5e007899cc9f3e922327b8b",
+      "expected_answer": "3",
+      "reason": "Panggilan kedua mulai pada lingkaran pertama.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 1,
+      "offset": 4,
+      "question_sha256": "2ff7aa11cd2ce9b3c9e99fa0705bdf78b8b6cd7761ded7534ac6c1fb14c1f291",
+      "expected_answer": "petak 4",
+      "reason": "Awal1+3perpindahan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "1500f58204fb480ebb7a34eee18c7168758c43dc8504d872477a96de0230d403",
+      "expected_answer": "7",
+      "reason": "Akhir jejak dibatasi7.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "f638a3d524ef5bf5cb1eb1942bce65ce587c614eb3234260f1cc85aa67d1ba39",
+      "expected_answer": "10",
+      "reason": "Urutan terbalik meninggalkan10 setelah tambah terakhir.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "39d84cb747cb365850727a1fd5cc766916f89b537f4b931f2b542b210ae37dd6",
+      "expected_answer": "barat",
+      "reason": "Hadap setelah tiga putar kanan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 4,
+      "offset": 3,
+      "question_sha256": "c39ba17ac646f11ca4ffa7fcf8858caffd5294fe06b576904fb697a116628443",
+      "expected_answer": "(0,0)",
+      "reason": "Empat sisi menutup lintasan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "595c5b3abb5434d47ac2745694e134e96fadace93bed6b5b19b5e54f769ae2a4",
+      "expected_answer": "5",
+      "reason": "Q tidak menambah bonus bulat saat merah.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "099f5667d8d6084c88170656895d3de17e5e1f723c80915c2160d0ee3925156f",
+      "expected_answer": "0",
+      "reason": "Pengurangan terlindungi kondisi positif.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 6,
+      "offset": 3,
+      "question_sha256": "794cb36afbc10a52b1be8551a635e2c8f6caeb8f9ffd3d74655e6d4d9108c39d",
+      "expected_answer": "3",
+      "reason": "Panggilan kelima gagal setelah2gagal.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "83d6099ff230a67edbb8d091468a505126bd3bba9f4edc579e88cadf8b25b904",
+      "expected_answer": "2,0,1",
+      "reason": "Pengisian ulang terpisah setiap daftar.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "4cb3753530d1ebe8d5937aa544fcdcdd02797ad7fa448fa968bfbceb9ec675dd",
+      "expected_answer": "5",
+      "reason": "Dua merah@2danbiru@1.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "efddc42e8b517b99c468ccebe89350370a853c8438f8a7218e61a6bd2aa5a203",
+      "expected_answer": "1",
+      "reason": "Penetapan A menghapus tambahan B jika B lebih dahulu.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "3fefda6266b469f32aeeac4c675d1ca4ee9e128f5ed94883eafe3c9b5904f265",
+      "expected_answer": "2",
+      "reason": "Dua identitas paket walau tiga kedatangan.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "6c0f4cd25af4780d2d3b1f87c3c6ecb5f0a27b2d67acbd3b17fa31c398fd17c9",
+      "expected_answer": "AIR",
+      "reason": "Isi disusun nomor1,2,3.",
+      "status": "passed"
+    },
+    {
+      "material": 4,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "088322ff01358598164fe83177327e8c20eb98d07eb94816ba6b609138c982ea",
+      "expected_answer": "3",
+      "reason": "Tiap klik menambah pekerjaan, tak digabung.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "d36e99582801864a5921b1baf2f72e4751eda48e692ae0a8246114b82f6460c5",
+      "expected_answer": "4",
+      "reason": "Dua benda@dua foto.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "45c2f24690266ae9a710d990ba82091c370ce7697a3449fae65b3ed52a5d277f",
+      "expected_answer": "4",
+      "reason": "Enam asal dikurangi dua asal.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 3,
+      "offset": 3,
+      "question_sha256": "a2f5706346e8bd366399db09b10f22eb4a8a7566234d683ca69fd6af1224bb11",
+      "expected_answer": "20",
+      "reason": "Setelah penambahan10+10benda.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "d5d5c70c227e301ee44b5f46f1198e53f072322e9a6486045ba7d558b5fc9b21",
+      "expected_answer": "panjang, pendek, panjang",
+      "reason": "6/5/7mengikuti batas6inklusif.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 5,
+      "question_sha256": "c02959ddb28100736672e8cb7f88d0eece3e38f070154bcc09e6543854bf988b",
+      "expected_answer": "3",
+      "reason": "Lima benar dikurangi dua pada set sama.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "7775013b5bd9aca1644544ada87df87665e5a2a821c3b12e818ad0ed2cf43a57",
+      "expected_answer": "bundar",
+      "reason": "5lebihbesar4setelahperubahan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 2,
+      "question_sha256": "fd9845910e11ea7ae3335cee7a0efbc48ce85da873dffd6b8714bfddcb4d8a56",
+      "expected_answer": "G dan H",
+      "reason": "Baru benar, lama salah.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "4437c17a89a05aa02a291d0344f05bfebb28f7db767fcea41fdc35d54d6a25a0",
+      "expected_answer": "E dan F",
+      "reason": "Lama benar, baru salah.",
+      "status": "passed"
+    },
+    {
+      "material": 7,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "0cab8cf31710ba7280011ee7148159ae294ac0cfcbfe5173604200a65aaa5266",
+      "expected_answer": "12",
+      "reason": "Selisih jumlah, bukan alasan pilihan.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 6,
+      "offset": 4,
+      "question_sha256": "e5b883633581db3543207748c6dd4ea886e10cf57f94c515acef5f586c85c63a",
+      "expected_answer": "tidak, sisa tambahan baru satu jam",
+      "reason": "Petunjuk tetap dikerjakan, sesudah tambahan waktu hanya1tersisa untuk animasi2.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 0,
+      "basic_index": 34,
+      "question_sha256": "aa6cee628802c0710837ceba975eeb9e4d4ef3316d74089b0e337f51b4285b97",
+      "expected_answer": "Q",
+      "reason": "Kapasitas8terkecilcukup7.",
+      "status": "passed"
+    },
+    {
+      "material": 1,
+      "case": 0,
+      "basic_index": 50,
+      "question_sha256": "4c2868b97b47f225c3e15c7e870d36eed357acf59d824c7e920e9d9c688bd714",
+      "expected_answer": "5",
+      "reason": "2+1+2ketukan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 31,
+      "question_sha256": "3a33d22c09c0b0d8917404ac2ce0dc22cb35a3658d284e9f6a10ff045b83fb27",
+      "expected_answer": "6",
+      "reason": "2+2×(3−1).",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 32,
+      "question_sha256": "26bf34d7c4a38069e0dfdcc4a35a7601f715c082d275d07a7fb39e6f8ac89d6d",
+      "expected_answer": "petak 6",
+      "reason": "Awal1+2+3.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 35,
+      "question_sha256": "5ab0d0e656bbb574ab9a73ea2f98bbb4a9451f62bb06c5829e4dff67389db5a8",
+      "expected_answer": "7",
+      "reason": "4→6→7pada dua pemeriksaan terpisah.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 40,
+      "question_sha256": "f72b1c45612cb01fb80e078265e9f26a18b589f52d2cdbce03e2b72a5dc59f12",
+      "expected_answer": "1, 2, dan 3",
+      "reason": "Cap sebelum maju.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "case": 0,
+      "basic_index": 45,
+      "question_sha256": "8f422dba35d471d1599e3c1b3ed63ef608f9caff3da7a3bb31352a4c5cb075a3",
+      "expected_answer": "tidak membuat permintaan baru",
+      "reason": "Aturan mengabaikan tombol saat fase aktif.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 24,
+      "question_sha256": "2ebf78730f0e767c65d61b7dd0a3daab7eafbf37b9a7e3c7fb2317d2258fdab7",
+      "expected_answer": "8",
+      "reason": "Batas maksimum8 setelah7+3.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 0,
+      "basic_index": 31,
+      "question_sha256": "c3db82fda2e6db1db522ff4f41c31aa751f5b60f0ffe84c7923110162ae5def2",
+      "expected_answer": "6 persegi",
+      "reason": "8−2.",
+      "status": "passed"
+    },
+    {
+      "material": 5,
+      "case": 0,
+      "basic_index": 52,
+      "question_sha256": "fd8c03e4fa7d1d7fd886d1986dcc36f22f8669d84959ecc47a6a621e27ccd143",
+      "expected_answer": "12 benda",
+      "reason": "Unit benda asal bukan24foto.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 0,
+      "basic_index": 44,
+      "question_sha256": "7f31adf188a23bbcd085206912119bcd74bcddbf01f543d21435ed43284691bf",
+      "expected_answer": "komposisi uji didominasi A",
+      "reason": "SelaluA benar18/20bukanbuktiB.",
+      "status": "passed"
+    },
+    {
+      "material": 8,
+      "case": 0,
+      "basic_index": 22,
+      "question_sha256": "36e3a97b78ec207753d80175e7f8ce9c8e863c07d21aaa90b80195e5baeb32ae",
+      "expected_answer": "Q",
+      "reason": "P gagalprivasi,Qmemenuhikeduanya.",
+      "status": "passed"
+    }
+  ],
+  "independent_models": [
+    {
+      "name": "dependency-valid-orders",
+      "result": 5,
+      "status": "passed"
+    },
+    {
+      "name": "closed-route-shortest",
+      "result": [
+        "A",
+        "D",
+        "C",
+        "E"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "unique-unchecked",
+      "result": [
+        "R1",
+        "R3"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "capacity-and-tie",
+      "result": [
+        "B",
+        "D",
+        null
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "search-first-and-checks",
+      "result": [
+        2,
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "volume-per-user",
+      "result": [
+        "3",
+        "4",
+        true
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "decision-partition",
+      "result": [
+        [
+          1,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          false
+        ],
+        [
+          3,
+          true,
+          false
+        ],
+        [
+          4,
+          false,
+          true
+        ],
+        [
+          5,
+          false,
+          true
+        ],
+        [
+          6,
+          false,
+          true
+        ],
+        [
+          7,
+          false,
+          true
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "function-motif-trace",
+      "result": [
+        [
+          "bintang",
+          1
+        ],
+        [
+          "bintang",
+          2
+        ],
+        [
+          "lingkaran",
+          3
+        ],
+        [
+          "bintang",
+          3
+        ],
+        [
+          "lingkaran",
+          4
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "function-motif-position",
+      "result": 4,
+      "status": "passed"
+    },
+    {
+      "name": "function-cap-order",
+      "result": [
+        [
+          4,
+          7,
+          7
+        ],
+        10
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "robot-square-trace",
+      "result": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "independent-if-versus-else",
+      "result": [
+        6,
+        5
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "stock-service-bounds",
+      "result": [
+        0,
+        2,
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "per-call-local-value",
+      "result": [
+        6,
+        6,
+        6
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "event-accept-ignore",
+      "result": [
+        2,
+        "SIBUK"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "boundary-smallest-cover",
+      "result": [
+        3,
+        4,
+        8
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "missing-reset-multi-call",
+      "result": [
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "red-branch-fixed-score",
+      "result": 5,
+      "status": "passed"
+    },
+    {
+      "name": "point-coverage",
+      "result": [
+        false,
+        false,
+        true
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "shared-write-order",
+      "result": [
+        3,
+        1
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "empty-max-contract",
+      "result": [
+        null,
+        7
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "packet-received-ids",
+      "result": [
+        1,
+        3
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "packet-missing",
+      "result": [
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "printer-queued-jobs",
+      "result": 3,
+      "status": "passed"
+    },
+    {
+      "name": "object-wise-data-split",
+      "result": [
+        4,
+        4
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "balance-distinct-classes",
+      "result": [
+        10,
+        10,
+        20
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "labelled-evaluation-count",
+      "result": [
+        7,
+        2,
+        1,
+        10
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "unit-conversion-boundary",
+      "result": [
+        "6",
+        "7",
+        true,
+        true
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "heldout-model-count-difference",
+      "result": 3,
+      "status": "passed"
+    },
+    {
+      "name": "classifier-compare-and-tie",
+      "result": [
+        "bundar",
+        "ragu",
+        "bersudut"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "conditions-results-total",
+      "result": [
+        9,
+        12
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "same-total-different-failures",
+      "result": [
+        6,
+        6,
+        [
+          "G",
+          "H"
+        ],
+        [
+          "E",
+          "F"
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "audit-survey-coverage",
+      "result": 12,
+      "status": "passed"
+    },
+    {
+      "name": "draft-readiness",
+      "result": [
+        "C"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "audit-dependent-conclusion",
+      "result": [
+        24,
+        2
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "prototype-required-criteria",
+      "result": [
+        "Q"
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "user-test-status-total",
+      "result": 6,
+      "status": "passed"
+    },
+    {
+      "name": "project-required-budget",
+      "result": [
+        7,
+        1,
+        1
+      ],
+      "status": "passed"
+    }
+  ],
+  "key_distribution": {
+    "C": 201,
+    "A": 189,
+    "B": 212,
+    "D": 198
+  },
+  "media": {
+    "distinct_images": 9,
+    "new_images": 8,
+    "question_references": 9
+  },
+  "errors": [],
+  "editorial_findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "review_process": [
+    "Kurikulum dan progres dipetakan, sumber pendidikan ditelusuri, snapshot isi diambil sebelum penulisan.",
+    "Naskah baru dibaca saat penulisan dan kurasi; pengecoh serta syarat kasus direvisi sebelum penerbitan.",
+    "Kandidat dasar yang dipilih ditinjau dan semua bidangnya dibandingkan dengan sumber terbit.",
+    "Semua sembilan gambar dibuka bersama kasus, termasuk satu gambar draf sumber yang sengaja memuat hitungan salah untuk diaudit.",
+    "Penelusuran, batas, hitungan dan himpunan terpilih dihitung terpisah serta diikat ke jawaban ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ]
+}

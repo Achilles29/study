@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "bca8b4e34391c387ba38d25526591da0be2affed569f9fc7aa31b43b31cdd993",
+  "alignment": "Produksi, distribusi, konsumsi, pekerja/pasar, nilai tambah, pendapatan/biaya dan batas penilaian rantai nilai.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-kegiatan-ekonomi-dan-rantai-nilai/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "4a1cd0c28723aeb8b6661797fb46ded4f3049546c2285ee6a2e284c2903ea145",
+      "expected_answer": "60 ribu",
+      "reason": "Selisihjual120danbahan60 sebelumbiayalain.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "bd7f74275ee8effef08c8a5c3906aa6c33906768ad93be0de9b0e3575f9bf75a",
+      "expected_answer": "8",
+      "reason": "Minimum kemampuanbahan14,tenaga10,kemasan8.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "c6929971f297a318f5c5837982fb49d2d462fc05e06caaa56f7bc620af741a37",
+      "expected_answer": "B,55 ribu",
+      "reason": "TotalA60,QB55setelahongkos.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "f906d2b29966e6c78c205577e020ddad27d38c361d36ec1991075998e802dab7",
+      "expected_answer": "12 unit",
+      "reason": "Stok4+kirimanQ8;Pbelumtiba.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "35f750ac3c4e1eacc352b545ccffaf6431ae41f2fd7d37872797cb12e9ec4195",
+      "expected_answer": "A 18 ribu, B 20 ribu",
+      "reason": "72/4dan100/5.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "613658c81c51d077a568c704245a200438f81b7b39272c8ab3b6c471d3b5ba09",
+      "expected_answer": "2",
+      "reason": "Kebutuhan10dikurang8yangkembalilayak.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "73c8240d7e4b395645c5fb05708567d39ec633e9a913ad2177da245a41fde674",
+      "expected_answer": "satu orang dapat terlibat produksi dan distribusi, serta menjadi bagian rumah tangga konsumen",
+      "reason": "Peran mengikuti kegiatan, bukan identitas tunggal.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "ff8bb6625dcd55b9e9e48d27fc4b12e8847a3115204657497f28f494ec848f53",
+      "expected_answer": "9",
+      "reason": "Pesananbaru mengganti12menjadi9,bukanmenambah.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "68dc4f0a7bcef3d810a9e54d1858920877ed544f8738192418d53532c7f4d474",
+      "expected_answer": "20 ribu",
+      "reason": "Sisa120−60−40.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 3,
+      "question_sha256": "12d9fc9a8b8262446b5ecc3417dbe6914b46129248a5770584212ebb6c1702ac",
+      "expected_answer": "pengolah 20 ribu, pedagang 10 ribu",
+      "reason": "Penjualantertinggi180belumhasilbersihtertinggi.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "82d755f8c1877b6da8819b523236cb54065e9599e8daf5c8cd5734bcad31bec5",
+      "expected_answer": "10",
+      "reason": "Kapasitastenaga10menjadipembatassetelahkemasanbertambah.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 2,
+      "question_sha256": "7d3be0f8880f4787c8a8a2c3b9b07fd8cb887b65bd39476da5a4ff9f36cf7883",
+      "expected_answer": "8 unit",
+      "reason": "Kekurangan20−12bukanjumlahtertunda10.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 5,
+      "question_sha256": "12546712c4205e759a199c464758f9ca611cbdf94df20db21dd0d2e4aeaf2973",
+      "expected_answer": "1 kotak lagi",
+      "reason": "Setelahsatuperbaikantersedia9,diperlukan10.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "6d76485ba7a7b82fbc1ceedc757a0be23087fd9f8e59845a7867fb8196f4447e",
+      "expected_answer": "2",
+      "reason": "10dibuat,6dikirim,2dimakanmenyisakan2.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 2,
+      "question_sha256": "3d014207c7727dec8272bf57271319a6f1c863ebaee940074c38823d4b005273",
+      "expected_answer": "1",
+      "reason": "Sepuluhjadi−sembilandikirim.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "417 dasar yang relevan dipilih dari paket sosial terbit dan dipertahankan dengan ID serta isi sumber; asal lebih awal tetap tercatat.",
+    "383 butir baru ditelaah saat penulisan dan kurasi; bukti praaksara, fakta sejarah versus ilustrasi, migrasi, peran ekonomi dan batas simpulan diperiksa.",
+    "Sebelas gambar berbeda dibuka dan dicocokkan dengan teks, angka, label dan kunci.",
+    "Seluruh 800 butir ekspor diikat ke sumber; 96 pemeriksaan terarah dan 42 model/perhitungan tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat lama dengan P ada dikeluarkan dan diganti baru, tanpa mengubah sumber bersama.",
+    "Masyarakat praaksara seluruhnya baru; fakta sejarah Indonesia dibedakan dari kartu atau kasus rekaan.",
+    "Kasus migrasi diperbaiki: tiga perpindahan dari dua orang tidak disamakan dengan dua kedatangan yang memang dapat berasal dari dua orang berbeda.",
+    "Pertanyaan kotak sesudah perbaikan diperjelas agar menanyakan kekurangan kini, bukan seluruh tambahan dari keadaan awal.",
+    "Pengertian praaksara diperjelas menjadi sebelum penggunaan tulisan, bukan meninggalkan penggunaan tulisan.",
+    "Pengecoh tak relevan, spasi angka serta rujukan urutan kesukaan diperbaiki; rujukan itu tidak diarahkan ke posisi opsi.",
+    "Kotak peristiwa1945 yang mendekati tepi gambar digeser agar seluruh bingkai dan label terlihat."
+  ],
+  "limits": [
+    "417 dasar dipakai bersama tanpa perubahan, bukan800 butir baru.",
+    "Pengayaan melengkapi dimensi sosial IPAS, bukan penetapan mata pelajaran wajib baru.",
+    "Label sulit editorial belum dikalibrasi pada peserta atau kisi-kisi seleksi olimpiade tertentu.",
+    "Kasus rekaan, skema letak serta urutan sumber tidak menjadi arsip sejarah nyata atau peta navigasi.",
+    "Kegiatan investigasi, wawancara dengan persetujuan, penalaran terbuka dan penilaian proses tetap diperlukan.",
+    "Integritas data dan model terpilih tidak menjamin ketiadaan mutlak kekeliruan semantik atau bahwa semua antarmuka sudah diuji."
+  ]
+}

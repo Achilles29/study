@@ -1,0 +1,8 @@
+# Riset: Notasi sederhana — kelas 3, semester 1
+
+1. Topik kedua mengikuti [peta Seni Musik kelas 3](../../../seni-musik.md). Pembagian kelas dan semester adalah rancangan Project Pintar, sedangkan CP Fase B mencakup kelas 3 dan 4.
+2. [Panduan Seni Musik resmi 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf), bagian Fase B pada halaman cetak 25–26 dan contoh ATP, mendukung pembelajaran nada, perbedaan panjang-pendek, pembacaan pola irama/melodi sederhana, serta penalaran ritme yang dapat berhubungan dengan matematika. Representasi not angka pada paket ini merupakan pilihan pembelajaran topik lokal, bukan klaim bahwa CP menetapkan satu sistem lambang wajib.
+3. [CP 046/H/KR/2025](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf) menjadi acuan fase. Pengembangan tidak menyalin soal, melodi lagu berhak cipta, atau lirik sumber.
+4. Batas konsep: angka 1–7 sebagai do–si dalam satu oktaf, 0 sebagai diam, durasi satu ketukan, dan titik terpisah yang menahan nada sebelumnya satu ketukan sesuai legenda eksplisit soal. Tanda oktaf, tanda titik pada not balok, tanda kromatis, dan pembacaan paranada tidak dicampurkan ke dalam sistem ini.
+5. Soal sulit menuntut penggabungan urutan nada, durasi, jumlah awal bunyi, letak diam, transformasi motif, atau syarat penempatan beberapa simbol. Istilah olimpiade dimaknai sebagai tantangan penalaran sesuai usia; tidak ada klaim cabang lomba nasional Seni Musik.
+6. Tidak ada soal yang bergantung pada audio atau ilustrasi lain. Semua legenda yang diperlukan disampaikan dalam teks; notasi ditulis sebagai rangkaian simbol yang dapat dibaca langsung.

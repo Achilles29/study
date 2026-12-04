@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 3,
+  "questions": 100,
+  "new": 76,
+  "shared": 24,
+  "csv_sha256": "8168cfe7f9c6a0cc787a35023dfe88211ef9f4430509b68c40da7b585812d949",
+  "alignment": "Kasus uji, hasil harapan, penelusuran, nilai batas, perbaikan satu sebab, regresi, versi dan dokumentasi.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/03-pengujian-debugging-dan-dokumentasi/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 3,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "78dadbdafd267df327cfb27686c4c50d503c713af271abbaa65dcfe412ed5176",
+      "expected_answer": "3,4,8",
+      "reason": "Tiga bug punya pemicu tunggal berbeda, semua perlu dicakup.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "ec4d45ccf005a12e38f4dc7728fe8512b8f19df8a50039ea7695533990aa0a35",
+      "expected_answer": "2,2,3",
+      "reason": "Tanpa reset antar-panggilan, kosong mempertahankan2.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "03337d3225a690441360f0a36b9fe5fa7de941d70c4df78c505da2f11a657d5e",
+      "expected_answer": "tambahan merah menjadi 2",
+      "reason": "Cabang biru sudah satu; besar tambahan merah yang salah.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "0ffa27e6b72f23e70bdfd820eda940ded0c70b1cc7a6dd24fbaef50cd7d6dc12",
+      "expected_answer": "total benar, sebaran tidak diperiksa",
+      "reason": "P membuat tiga titik, tetapi ketiganya di tempat sama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "b4ad2db974ceede97c94af15a7642c42f8f9cadc921d5571fcbf454eb8661336",
+      "expected_answer": "0 dan 5",
+      "reason": "Dua kasus pernah gagal pada versi berbeda.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "ff6d93751b7fd443fc05c40812c524c0eb1d8bb9f976321b682563c5078bb50f",
+      "expected_answer": "3",
+      "reason": "A menetapkan0+1, B menambah2.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "b2e96472e912b8c0be1137f076839e1ba4966e1ebc412d78a24e69a058bd795c",
+      "expected_answer": "daftar kosong",
+      "reason": "Akses anggota pertama dilakukan sebelum pemeriksaan kosong.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "7aa78c7e7699914563cade43b5157309e2b047398011c94f230998c32fc553d0",
+      "expected_answer": "belum dapat memisahkan pengaruh label saja",
+      "reason": "Label, ukuran dan latar berubah bersama.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 2,
+      "offset": 2,
+      "question_sha256": "83d6099ff230a67edbb8d091468a505126bd3bba9f4edc579e88cadf8b25b904",
+      "expected_answer": "2,0,1",
+      "reason": "Pengisian ulang terpisah setiap daftar.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 3,
+      "offset": 2,
+      "question_sha256": "4cb3753530d1ebe8d5937aa544fcdcdd02797ad7fa448fa968bfbceb9ec675dd",
+      "expected_answer": "5",
+      "reason": "Dua merah@2danbiru@1.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 6,
+      "offset": 2,
+      "question_sha256": "efddc42e8b517b99c468ccebe89350370a853c8438f8a7218e61a6bd2aa5a203",
+      "expected_answer": "1",
+      "reason": "Penetapan A menghapus tambahan B jika B lebih dahulu.",
+      "status": "passed"
+    },
+    {
+      "material": 3,
+      "case": 0,
+      "basic_index": 24,
+      "question_sha256": "2ebf78730f0e767c65d61b7dd0a3daab7eafbf37b9a7e3c7fb2317d2258fdab7",
+      "expected_answer": "8",
+      "reason": "Batas maksimum8 setelah7+3.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "99 dasar relevan dipilih dari paket Koding/KA dan aksesibilitas kelas4 yang sudah terbit; ID serta seluruh isi sumber tetap.",
+    "701 butir baru dibaca saat penulisan dan kurasi; fungsi, keadaan, batas, data uji, makna sumber serta proyek bertanggung jawab diperiksa.",
+    "121 set pengecoh diperbaiki dan satu syarat perencanaan waktu diperjelas sebelum penerbitan.",
+    "Sembilan gambar berbeda dibuka bersama konteksnya; satu gambar sumber sengaja memuat draf salah untuk diaudit.",
+    "Seluruh800 ekspor diikat ke sumber setelah pengacakan;105 pemeriksaan terarah dan38 model/perhitungan terpisah tercatat pada VERIFIKASI.json."
+  ],
+  "findings_fixed": [
+    "Dasar yang sudah ada pada kelas5 tidak ditambahkan ulang ke jalur ini.",
+    "Empat kandidat generatif dikeluarkan karena salah ketik atau konteks kelas4 yang ingin diganti: nomor20,23,42,48. Sumber bersama tetap.",
+    "Sebanyak121 set pengecoh baru diperbaiki agar terkait kesalahan konsep, bukan warna atau nama tak relevan.",
+    "Soal tambahan waktu diperjelas: fitur bantuan tetap dikerjakan sehingga tak ada tafsir menggantinya dengan animasi.",
+    "Spasi awal opsi koordinat dibersihkan sebelum ekspor."
+  ],
+  "limits": [
+    "701 baru dan99 dasar bersama, bukan800baru.",
+    "Fungsi berparameter, kasus batas dan generalisasi merupakan pendalaman pada jalur tahunan aplikasi; tidak dinyatakan semuanya tuntutan wajib kelas5 nasional.",
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi lomba tertentu.",
+    "Program visual, jaringan, skor model, izin karya dan pengumuman adalah model latihan dengan aturan eksplisit, bukan uraian semua layanan nyata atau ketentuan hukum umum.",
+    "Anak tidak diminta membuat akun atau mengirim data pribadi ke layanan AI; praktik dilakukan dengan pendamping.",
+    "Pemeriksaan sumber, struktur dan model terpilih tidak menjamin ketiadaan mutlak semua kesalahan semantik atau pengujian seluruh antarmuka."
+  ]
+}

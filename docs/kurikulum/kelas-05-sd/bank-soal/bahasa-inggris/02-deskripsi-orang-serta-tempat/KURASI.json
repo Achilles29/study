@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "material": 2,
+  "questions": 100,
+  "csv_sha256": "39007a94821bd8047a18a06184d76d4d27819eb2cbb90f6d0c7b851497cb2b6d",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/bahasa-inggris/02-deskripsi-orang-serta-tempat/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 2,
+      "question_sha256": "d04195adecfa2d10b3c37f6278c0c7460b874c7f58b1f9c10b99ad702f9b6323",
+      "expected_answer": "Tono, Rafi, Jaya.",
+      "reason": "Relasi Tono < Rafi < Jaya bersifat transitif.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "question_sha256": "8d76ef7b30f5ac98309b4393f6cd990e1ade930b3e6f79b774d3225a25a314eb",
+      "expected_answer": "C.",
+      "reason": "Irisan ukuran kecil serta atap cokelat hanya C pada tiga pondok yang dideskripsikan.",
+      "status": "passed"
+    },
+    {
+      "material": 2,
+      "question_sha256": "ccf0a67b02ed24c55e91ca2212c90dffb5cd1fa803b0a0ebe541d086dc5d2188",
+      "expected_answer": "Two listed objects are red.",
+      "reason": "Kotak makan dan botol sama-sama merah; satu ciri warna belum unik.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah dan soal ditulis dalam sepuluh konteks beragam per materi.",
+    "Pembacaan ulang mencakup rujukan pronomina, urutan, pengecualian, rencana/hasil, satu kunci dan pembahasan.",
+    "Pilihan diacak lalu kunci serta pembahasan dicocokkan ke sumber. Delapan gambar dibuka untuk pemeriksaan visual."
+  ],
+  "limits": [
+    "Pemeriksaan struktur dan jangkar terpilih tidak menjamin semua penafsiran semantik.",
+    "Label kesulitan editorial belum diuji empiris atau disamakan dengan kisi-kisi lomba tertentu.",
+    "Pilihan ganda menguji keputusan membaca/menulis serta respons dialog; praktik lisan, menyimak, dan tulisan bebas tetap diperlukan."
+  ]
+}

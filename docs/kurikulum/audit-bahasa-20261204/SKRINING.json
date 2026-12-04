@@ -1,0 +1,29 @@
+{
+  "status": "screening_complete_editorial_review_pending",
+  "snapshot_at": "2026-12-04T03:30:57+00:00",
+  "snapshot_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "unique_bank_questions": 73480,
+  "published_unique_questions": 72265,
+  "published_unique_questions_with_import_match": 70180,
+  "import_files_scanned_including_historical_versions": 1097,
+  "import_rows_including_reuse_and_historical_versions": 109700,
+  "flag_counts": {
+    "akhiran_ialah_adalah": 16560,
+    "pilihan_paling_tepat": 2101,
+    "dua_pengecoh_absolut_atau_hanya": 16046,
+    "kunci_jauh_lebih_panjang": 7882,
+    "pembuka_dengarkan": 30,
+    "pembuka_tokoh_bercerita": 35,
+    "meta_model_kontrak": 64
+  },
+  "published_unique_candidates": 70587,
+  "repeated_eight_word_prefix_groups": 1204,
+  "long_shared_context_groups": 3590,
+  "limits": [
+    "Flags identify candidates, not confirmed defects. Common phrasing and intentional shared passages can be appropriate.",
+    "Import file totals include historical revisions; use exact matches and grade/subject scopes to identify live content.",
+    "Counts per grade or packet overlap because live question IDs may be reused.",
+    "This is not a manual reading or curriculum/key validation of every question.",
+    "No database or question-source changes are performed by this scanner."
+  ]
+}

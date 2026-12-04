@@ -1,0 +1,2847 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 40 N menekan bidang seluas 0,02 m². Berapa tekanannya?",
+    "answer": "2000 Pa",
+    "wrong": [
+      "2001 Pa",
+      "2002 Pa",
+      "1999 Pa"
+    ],
+    "explanation": "Tekanan adalah gaya tegak lurus dibagi luas bidang kontak; luas sudah dalam m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "permukaan-0",
+      "variant": 1,
+      "case_family": "permukaan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure",
+      "force": 40,
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Cairan diam bermassa jenis 800 kg/m³. Pada kedalaman 1/5 m dari permukaan, berapa tekanan akibat cairan saja? Gunakan g=10 m/s².",
+    "answer": "1600 Pa",
+    "wrong": [
+      "1601 Pa",
+      "1602 Pa",
+      "1599 Pa"
+    ],
+    "explanation": "Tekanan ukur akibat kolom cairan adalah ρgh; tekanan udara tidak ditambahkan karena yang ditanya cairan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "hidrostatik-0",
+      "variant": 1,
+      "case_family": "hidrostatik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 800,
+      "g": 10,
+      "h": "1/5"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 400 Pa bekerja tegak lurus pada permukaan 0,03 m². Berapa besar gayanya?",
+    "answer": "12 N",
+    "wrong": [
+      "13 N",
+      "14 N",
+      "11 N"
+    ],
+    "explanation": "Dari P=F/A diperoleh F=P×A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "gaya-0",
+      "variant": 1,
+      "case_family": "gaya",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 400,
+      "area": "3/100"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 60 N menghasilkan tekanan 2000 Pa. Berapa luas bidang tekan?",
+    "answer": "3/100 m²",
+    "wrong": [
+      "103/100 m²",
+      "203/100 m²",
+      "0 m²"
+    ],
+    "explanation": "Luas diperoleh dari F/P; faktor a saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "luas-0",
+      "variant": 1,
+      "case_family": "luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_area",
+      "force": 60,
+      "pressure": 2000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Air bermassa jenis 1000 kg/m³, g=10 m/s². Tekanan ukur pada sensor 2000 Pa. Berapa kedalaman sensor dari permukaan air?",
+    "answer": "1/5 m",
+    "wrong": [
+      "6/5 m",
+      "11/5 m",
+      "0 m"
+    ],
+    "explanation": "Susun ulang P=ρgh menjadi h=P/(ρg); tekanan yang diberikan adalah tekanan ukur.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-0",
+      "variant": 1,
+      "case_family": "kedalaman",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth",
+      "pressure": 2000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua titik di air diam selisih kedalamannya 2 m. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih tekanan kedua titik?",
+    "answer": "20000 Pa",
+    "wrong": [
+      "20001 Pa",
+      "20002 Pa",
+      "19999 Pa"
+    ],
+    "explanation": "Selisih tekanan hanya dipengaruhi beda kedalaman dalam fluida yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "beda-tekanan-0",
+      "variant": 1,
+      "case_family": "beda-tekanan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 1000,
+      "g": 10,
+      "h": "2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 60 N menekan bidang seluas 0,02 m². Berapa tekanannya?",
+    "answer": "3000 Pa",
+    "wrong": [
+      "3001 Pa",
+      "3002 Pa",
+      "2999 Pa"
+    ],
+    "explanation": "Tekanan adalah gaya tegak lurus dibagi luas bidang kontak; luas sudah dalam m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "permukaan-1",
+      "variant": 2,
+      "case_family": "permukaan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure",
+      "force": 60,
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Cairan diam bermassa jenis 850 kg/m³. Pada kedalaman 3/10 m dari permukaan, berapa tekanan akibat cairan saja? Gunakan g=10 m/s².",
+    "answer": "2550 Pa",
+    "wrong": [
+      "2551 Pa",
+      "2552 Pa",
+      "2549 Pa"
+    ],
+    "explanation": "Tekanan ukur akibat kolom cairan adalah ρgh; tekanan udara tidak ditambahkan karena yang ditanya cairan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "hidrostatik-1",
+      "variant": 2,
+      "case_family": "hidrostatik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 850,
+      "g": 10,
+      "h": "3/10"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 600 Pa bekerja tegak lurus pada permukaan 0,03 m². Berapa besar gayanya?",
+    "answer": "18 N",
+    "wrong": [
+      "19 N",
+      "20 N",
+      "17 N"
+    ],
+    "explanation": "Dari P=F/A diperoleh F=P×A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "gaya-1",
+      "variant": 2,
+      "case_family": "gaya",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 600,
+      "area": "3/100"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 90 N menghasilkan tekanan 3000 Pa. Berapa luas bidang tekan?",
+    "answer": "3/100 m²",
+    "wrong": [
+      "103/100 m²",
+      "203/100 m²",
+      "0 m²"
+    ],
+    "explanation": "Luas diperoleh dari F/P; faktor a saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "luas-1",
+      "variant": 2,
+      "case_family": "luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_area",
+      "force": 90,
+      "pressure": 3000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Air bermassa jenis 1000 kg/m³, g=10 m/s². Tekanan ukur pada sensor 3000 Pa. Berapa kedalaman sensor dari permukaan air?",
+    "answer": "3/10 m",
+    "wrong": [
+      "13/10 m",
+      "23/10 m",
+      "0 m"
+    ],
+    "explanation": "Susun ulang P=ρgh menjadi h=P/(ρg); tekanan yang diberikan adalah tekanan ukur.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-1",
+      "variant": 2,
+      "case_family": "kedalaman",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth",
+      "pressure": 3000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua titik di air diam selisih kedalamannya 3 m. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih tekanan kedua titik?",
+    "answer": "30000 Pa",
+    "wrong": [
+      "30001 Pa",
+      "30002 Pa",
+      "29999 Pa"
+    ],
+    "explanation": "Selisih tekanan hanya dipengaruhi beda kedalaman dalam fluida yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "beda-tekanan-1",
+      "variant": 2,
+      "case_family": "beda-tekanan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 1000,
+      "g": 10,
+      "h": "3"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 80 N menekan bidang seluas 0,02 m². Berapa tekanannya?",
+    "answer": "4000 Pa",
+    "wrong": [
+      "4001 Pa",
+      "4002 Pa",
+      "3999 Pa"
+    ],
+    "explanation": "Tekanan adalah gaya tegak lurus dibagi luas bidang kontak; luas sudah dalam m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "permukaan-2",
+      "variant": 3,
+      "case_family": "permukaan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure",
+      "force": 80,
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Cairan diam bermassa jenis 900 kg/m³. Pada kedalaman 2/5 m dari permukaan, berapa tekanan akibat cairan saja? Gunakan g=10 m/s².",
+    "answer": "3600 Pa",
+    "wrong": [
+      "3601 Pa",
+      "3602 Pa",
+      "3599 Pa"
+    ],
+    "explanation": "Tekanan ukur akibat kolom cairan adalah ρgh; tekanan udara tidak ditambahkan karena yang ditanya cairan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "hidrostatik-2",
+      "variant": 3,
+      "case_family": "hidrostatik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 900,
+      "g": 10,
+      "h": "2/5"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 800 Pa bekerja tegak lurus pada permukaan 0,03 m². Berapa besar gayanya?",
+    "answer": "24 N",
+    "wrong": [
+      "25 N",
+      "26 N",
+      "23 N"
+    ],
+    "explanation": "Dari P=F/A diperoleh F=P×A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "gaya-2",
+      "variant": 3,
+      "case_family": "gaya",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 800,
+      "area": "3/100"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 120 N menghasilkan tekanan 4000 Pa. Berapa luas bidang tekan?",
+    "answer": "3/100 m²",
+    "wrong": [
+      "103/100 m²",
+      "203/100 m²",
+      "0 m²"
+    ],
+    "explanation": "Luas diperoleh dari F/P; faktor a saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "luas-2",
+      "variant": 3,
+      "case_family": "luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_area",
+      "force": 120,
+      "pressure": 4000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Air bermassa jenis 1000 kg/m³, g=10 m/s². Tekanan ukur pada sensor 4000 Pa. Berapa kedalaman sensor dari permukaan air?",
+    "answer": "2/5 m",
+    "wrong": [
+      "7/5 m",
+      "12/5 m",
+      "0 m"
+    ],
+    "explanation": "Susun ulang P=ρgh menjadi h=P/(ρg); tekanan yang diberikan adalah tekanan ukur.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-2",
+      "variant": 3,
+      "case_family": "kedalaman",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth",
+      "pressure": 4000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua titik di air diam selisih kedalamannya 4 m. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih tekanan kedua titik?",
+    "answer": "40000 Pa",
+    "wrong": [
+      "40001 Pa",
+      "40002 Pa",
+      "39999 Pa"
+    ],
+    "explanation": "Selisih tekanan hanya dipengaruhi beda kedalaman dalam fluida yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "beda-tekanan-2",
+      "variant": 3,
+      "case_family": "beda-tekanan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 1000,
+      "g": 10,
+      "h": "4"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 100 N menekan bidang seluas 0,02 m². Berapa tekanannya?",
+    "answer": "5000 Pa",
+    "wrong": [
+      "5001 Pa",
+      "5002 Pa",
+      "4999 Pa"
+    ],
+    "explanation": "Tekanan adalah gaya tegak lurus dibagi luas bidang kontak; luas sudah dalam m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "permukaan-3",
+      "variant": 4,
+      "case_family": "permukaan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure",
+      "force": 100,
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Cairan diam bermassa jenis 950 kg/m³. Pada kedalaman 1/2 m dari permukaan, berapa tekanan akibat cairan saja? Gunakan g=10 m/s².",
+    "answer": "4750 Pa",
+    "wrong": [
+      "4751 Pa",
+      "4752 Pa",
+      "4749 Pa"
+    ],
+    "explanation": "Tekanan ukur akibat kolom cairan adalah ρgh; tekanan udara tidak ditambahkan karena yang ditanya cairan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "hidrostatik-3",
+      "variant": 4,
+      "case_family": "hidrostatik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 950,
+      "g": 10,
+      "h": "1/2"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 1000 Pa bekerja tegak lurus pada permukaan 0,03 m². Berapa besar gayanya?",
+    "answer": "30 N",
+    "wrong": [
+      "31 N",
+      "32 N",
+      "29 N"
+    ],
+    "explanation": "Dari P=F/A diperoleh F=P×A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "gaya-3",
+      "variant": 4,
+      "case_family": "gaya",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 1000,
+      "area": "3/100"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 150 N menghasilkan tekanan 5000 Pa. Berapa luas bidang tekan?",
+    "answer": "3/100 m²",
+    "wrong": [
+      "103/100 m²",
+      "203/100 m²",
+      "0 m²"
+    ],
+    "explanation": "Luas diperoleh dari F/P; faktor a saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "luas-3",
+      "variant": 4,
+      "case_family": "luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_area",
+      "force": 150,
+      "pressure": 5000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Air bermassa jenis 1000 kg/m³, g=10 m/s². Tekanan ukur pada sensor 5000 Pa. Berapa kedalaman sensor dari permukaan air?",
+    "answer": "1/2 m",
+    "wrong": [
+      "3/2 m",
+      "5/2 m",
+      "0 m"
+    ],
+    "explanation": "Susun ulang P=ρgh menjadi h=P/(ρg); tekanan yang diberikan adalah tekanan ukur.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-3",
+      "variant": 4,
+      "case_family": "kedalaman",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth",
+      "pressure": 5000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua titik di air diam selisih kedalamannya 5 m. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih tekanan kedua titik?",
+    "answer": "50000 Pa",
+    "wrong": [
+      "50001 Pa",
+      "50002 Pa",
+      "49999 Pa"
+    ],
+    "explanation": "Selisih tekanan hanya dipengaruhi beda kedalaman dalam fluida yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "beda-tekanan-3",
+      "variant": 4,
+      "case_family": "beda-tekanan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 1000,
+      "g": 10,
+      "h": "5"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya tegak lurus 120 N menekan bidang seluas 0,02 m². Berapa tekanannya?",
+    "answer": "6000 Pa",
+    "wrong": [
+      "6001 Pa",
+      "6002 Pa",
+      "5999 Pa"
+    ],
+    "explanation": "Tekanan adalah gaya tegak lurus dibagi luas bidang kontak; luas sudah dalam m².",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "permukaan-4",
+      "variant": 5,
+      "case_family": "permukaan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure",
+      "force": 120,
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Cairan diam bermassa jenis 1000 kg/m³. Pada kedalaman 3/5 m dari permukaan, berapa tekanan akibat cairan saja? Gunakan g=10 m/s².",
+    "answer": "6000 Pa",
+    "wrong": [
+      "6001 Pa",
+      "6002 Pa",
+      "5999 Pa"
+    ],
+    "explanation": "Tekanan ukur akibat kolom cairan adalah ρgh; tekanan udara tidak ditambahkan karena yang ditanya cairan saja.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "hidrostatik-4",
+      "variant": 5,
+      "case_family": "hidrostatik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 1000,
+      "g": 10,
+      "h": "3/5"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tekanan merata 1200 Pa bekerja tegak lurus pada permukaan 0,03 m². Berapa besar gayanya?",
+    "answer": "36 N",
+    "wrong": [
+      "37 N",
+      "38 N",
+      "35 N"
+    ],
+    "explanation": "Dari P=F/A diperoleh F=P×A.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "gaya-4",
+      "variant": 5,
+      "case_family": "gaya",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_force",
+      "pressure": 1200,
+      "area": "3/100"
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Gaya 180 N menghasilkan tekanan 6000 Pa. Berapa luas bidang tekan?",
+    "answer": "3/100 m²",
+    "wrong": [
+      "103/100 m²",
+      "203/100 m²",
+      "0 m²"
+    ],
+    "explanation": "Luas diperoleh dari F/P; faktor a saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "luas-4",
+      "variant": 5,
+      "case_family": "luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_area",
+      "force": 180,
+      "pressure": 6000
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Air bermassa jenis 1000 kg/m³, g=10 m/s². Tekanan ukur pada sensor 6000 Pa. Berapa kedalaman sensor dari permukaan air?",
+    "answer": "3/5 m",
+    "wrong": [
+      "8/5 m",
+      "13/5 m",
+      "0 m"
+    ],
+    "explanation": "Susun ulang P=ρgh menjadi h=P/(ρg); tekanan yang diberikan adalah tekanan ukur.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-4",
+      "variant": 5,
+      "case_family": "kedalaman",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth",
+      "pressure": 6000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua titik di air diam selisih kedalamannya 6 m. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih tekanan kedua titik?",
+    "answer": "60000 Pa",
+    "wrong": [
+      "60001 Pa",
+      "60002 Pa",
+      "59999 Pa"
+    ],
+    "explanation": "Selisih tekanan hanya dipengaruhi beda kedalaman dalam fluida yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "beda-tekanan-4",
+      "variant": 5,
+      "case_family": "beda-tekanan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydrostatic",
+      "rho": 1000,
+      "g": 10,
+      "h": "6"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model hidraulik ideal mempunyai luas piston kecil 2 cm² dan besar 10 cm². Gaya masuk 12 N. Abaikan beda ketinggian dan gesekan. Berapa gaya keluar?",
+    "answer": "60 N",
+    "wrong": [
+      "61 N",
+      "62 N",
+      "59 N"
+    ],
+    "explanation": "Tekanan yang diteruskan sama, sehingga gaya keluar berbanding lurus dengan luas piston.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pascal-0",
+      "variant": 1,
+      "case_family": "pascal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic",
+      "force": 12,
+      "small": 2,
+      "large": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda tercelup seluruhnya dalam cairan bermassa jenis 800 kg/m³ dan memindahkan volume 0,002 m³. Gunakan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "16 N",
+    "wrong": [
+      "17 N",
+      "18 N",
+      "15 N"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, yaitu ρgV.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-0",
+      "variant": 1,
+      "case_family": "apung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "buoyancy",
+      "rho": 800,
+      "g": 10,
+      "volume": "1/500"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tekanan udara di permukaan cairan 100000 Pa. Cairan bermassa jenis 800 kg/m³; sensor berada 2 m di bawah permukaan. Berapa tekanan absolutnya jika g=10 m/s²?",
+    "answer": "116000 Pa",
+    "wrong": [
+      "116001 Pa",
+      "116002 Pa",
+      "115999 Pa"
+    ],
+    "explanation": "Tekanan absolut menjumlahkan tekanan permukaan dan tekanan hidrostatik.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-0",
+      "variant": 1,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "absolute_pressure",
+      "surface": 100000,
+      "rho": 800,
+      "g": 10,
+      "h": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok menekan meja dengan gaya tetap 80 N. Bidang kontak diubah dari 0,04 m² menjadi 0,01 m². Berapa kenaikan tekanan pada meja?",
+    "answer": "6000 Pa",
+    "wrong": [
+      "6001 Pa",
+      "6002 Pa",
+      "5999 Pa"
+    ],
+    "explanation": "Hitung F/A untuk tiap posisi lalu kurangkan tekanan akhir dengan tekanan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "ubah-luas-0",
+      "variant": 1,
+      "case_family": "ubah-luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_difference",
+      "force": 80,
+      "area1": "1/25",
+      "area2": "1/100"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berat benda di udara 30 N. Saat seluruhnya tercelup air, gaya apung 6 N. Dalam model setimbang, berapa bacaan neraca pegas?",
+    "answer": "24 N",
+    "wrong": [
+      "25 N",
+      "26 N",
+      "23 N"
+    ],
+    "explanation": "Neraca menahan bagian berat yang tidak ditopang gaya apung: T=W−F_apung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "timbang-dalam-air-0",
+      "variant": 1,
+      "case_family": "timbang-dalam-air",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 30,
+      "b": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kolom cairan X bermassa jenis 800 kg/m³ setinggi 2 m memberi tekanan ukur yang sama dengan kolom air 1000 kg/m³. Berapa tinggi kolom air? Kedua permukaan mendapat tekanan udara sama.",
+    "answer": "8/5 m",
+    "wrong": [
+      "13/5 m",
+      "18/5 m",
+      "3/5 m"
+    ],
+    "explanation": "Samakan ρ₁gh₁ dan ρ₂gh₂. Faktor g dan tekanan udara permukaan saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "dua-cairan-0",
+      "variant": 1,
+      "case_family": "dua-cairan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "equal_columns",
+      "rho1": 800,
+      "h1": 2,
+      "rho2": 1000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model hidraulik ideal mempunyai luas piston kecil 3 cm² dan besar 15 cm². Gaya masuk 12 N. Abaikan beda ketinggian dan gesekan. Berapa gaya keluar?",
+    "answer": "60 N",
+    "wrong": [
+      "61 N",
+      "62 N",
+      "59 N"
+    ],
+    "explanation": "Tekanan yang diteruskan sama, sehingga gaya keluar berbanding lurus dengan luas piston.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pascal-1",
+      "variant": 2,
+      "case_family": "pascal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic",
+      "force": 12,
+      "small": 3,
+      "large": 15
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda tercelup seluruhnya dalam cairan bermassa jenis 850 kg/m³ dan memindahkan volume 0,002 m³. Gunakan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "17 N",
+    "wrong": [
+      "18 N",
+      "19 N",
+      "16 N"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, yaitu ρgV.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-1",
+      "variant": 2,
+      "case_family": "apung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "buoyancy",
+      "rho": 850,
+      "g": 10,
+      "volume": "1/500"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tekanan udara di permukaan cairan 100000 Pa. Cairan bermassa jenis 850 kg/m³; sensor berada 3 m di bawah permukaan. Berapa tekanan absolutnya jika g=10 m/s²?",
+    "answer": "125500 Pa",
+    "wrong": [
+      "125501 Pa",
+      "125502 Pa",
+      "125499 Pa"
+    ],
+    "explanation": "Tekanan absolut menjumlahkan tekanan permukaan dan tekanan hidrostatik.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-1",
+      "variant": 2,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "absolute_pressure",
+      "surface": 100000,
+      "rho": 850,
+      "g": 10,
+      "h": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok menekan meja dengan gaya tetap 120 N. Bidang kontak diubah dari 0,04 m² menjadi 0,01 m². Berapa kenaikan tekanan pada meja?",
+    "answer": "9000 Pa",
+    "wrong": [
+      "9001 Pa",
+      "9002 Pa",
+      "8999 Pa"
+    ],
+    "explanation": "Hitung F/A untuk tiap posisi lalu kurangkan tekanan akhir dengan tekanan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "ubah-luas-1",
+      "variant": 2,
+      "case_family": "ubah-luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_difference",
+      "force": 120,
+      "area1": "1/25",
+      "area2": "1/100"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berat benda di udara 45 N. Saat seluruhnya tercelup air, gaya apung 9 N. Dalam model setimbang, berapa bacaan neraca pegas?",
+    "answer": "36 N",
+    "wrong": [
+      "37 N",
+      "38 N",
+      "35 N"
+    ],
+    "explanation": "Neraca menahan bagian berat yang tidak ditopang gaya apung: T=W−F_apung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "timbang-dalam-air-1",
+      "variant": 2,
+      "case_family": "timbang-dalam-air",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 45,
+      "b": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kolom cairan X bermassa jenis 800 kg/m³ setinggi 3 m memberi tekanan ukur yang sama dengan kolom air 1000 kg/m³. Berapa tinggi kolom air? Kedua permukaan mendapat tekanan udara sama.",
+    "answer": "12/5 m",
+    "wrong": [
+      "17/5 m",
+      "22/5 m",
+      "7/5 m"
+    ],
+    "explanation": "Samakan ρ₁gh₁ dan ρ₂gh₂. Faktor g dan tekanan udara permukaan saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "dua-cairan-1",
+      "variant": 2,
+      "case_family": "dua-cairan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "equal_columns",
+      "rho1": 800,
+      "h1": 3,
+      "rho2": 1000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model hidraulik ideal mempunyai luas piston kecil 4 cm² dan besar 20 cm². Gaya masuk 12 N. Abaikan beda ketinggian dan gesekan. Berapa gaya keluar?",
+    "answer": "60 N",
+    "wrong": [
+      "61 N",
+      "62 N",
+      "59 N"
+    ],
+    "explanation": "Tekanan yang diteruskan sama, sehingga gaya keluar berbanding lurus dengan luas piston.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pascal-2",
+      "variant": 3,
+      "case_family": "pascal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic",
+      "force": 12,
+      "small": 4,
+      "large": 20
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda tercelup seluruhnya dalam cairan bermassa jenis 900 kg/m³ dan memindahkan volume 0,002 m³. Gunakan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "18 N",
+    "wrong": [
+      "19 N",
+      "20 N",
+      "17 N"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, yaitu ρgV.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-2",
+      "variant": 3,
+      "case_family": "apung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "buoyancy",
+      "rho": 900,
+      "g": 10,
+      "volume": "1/500"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tekanan udara di permukaan cairan 100000 Pa. Cairan bermassa jenis 900 kg/m³; sensor berada 4 m di bawah permukaan. Berapa tekanan absolutnya jika g=10 m/s²?",
+    "answer": "136000 Pa",
+    "wrong": [
+      "136001 Pa",
+      "136002 Pa",
+      "135999 Pa"
+    ],
+    "explanation": "Tekanan absolut menjumlahkan tekanan permukaan dan tekanan hidrostatik.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-2",
+      "variant": 3,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "absolute_pressure",
+      "surface": 100000,
+      "rho": 900,
+      "g": 10,
+      "h": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok menekan meja dengan gaya tetap 160 N. Bidang kontak diubah dari 0,04 m² menjadi 0,01 m². Berapa kenaikan tekanan pada meja?",
+    "answer": "12000 Pa",
+    "wrong": [
+      "12001 Pa",
+      "12002 Pa",
+      "11999 Pa"
+    ],
+    "explanation": "Hitung F/A untuk tiap posisi lalu kurangkan tekanan akhir dengan tekanan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "ubah-luas-2",
+      "variant": 3,
+      "case_family": "ubah-luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_difference",
+      "force": 160,
+      "area1": "1/25",
+      "area2": "1/100"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berat benda di udara 60 N. Saat seluruhnya tercelup air, gaya apung 12 N. Dalam model setimbang, berapa bacaan neraca pegas?",
+    "answer": "48 N",
+    "wrong": [
+      "49 N",
+      "50 N",
+      "47 N"
+    ],
+    "explanation": "Neraca menahan bagian berat yang tidak ditopang gaya apung: T=W−F_apung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "timbang-dalam-air-2",
+      "variant": 3,
+      "case_family": "timbang-dalam-air",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 60,
+      "b": 12
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kolom cairan X bermassa jenis 800 kg/m³ setinggi 4 m memberi tekanan ukur yang sama dengan kolom air 1000 kg/m³. Berapa tinggi kolom air? Kedua permukaan mendapat tekanan udara sama.",
+    "answer": "16/5 m",
+    "wrong": [
+      "21/5 m",
+      "26/5 m",
+      "11/5 m"
+    ],
+    "explanation": "Samakan ρ₁gh₁ dan ρ₂gh₂. Faktor g dan tekanan udara permukaan saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "dua-cairan-2",
+      "variant": 3,
+      "case_family": "dua-cairan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "equal_columns",
+      "rho1": 800,
+      "h1": 4,
+      "rho2": 1000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model hidraulik ideal mempunyai luas piston kecil 5 cm² dan besar 25 cm². Gaya masuk 12 N. Abaikan beda ketinggian dan gesekan. Berapa gaya keluar?",
+    "answer": "60 N",
+    "wrong": [
+      "61 N",
+      "62 N",
+      "59 N"
+    ],
+    "explanation": "Tekanan yang diteruskan sama, sehingga gaya keluar berbanding lurus dengan luas piston.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pascal-3",
+      "variant": 4,
+      "case_family": "pascal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic",
+      "force": 12,
+      "small": 5,
+      "large": 25
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda tercelup seluruhnya dalam cairan bermassa jenis 950 kg/m³ dan memindahkan volume 0,002 m³. Gunakan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "19 N",
+    "wrong": [
+      "20 N",
+      "21 N",
+      "18 N"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, yaitu ρgV.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-3",
+      "variant": 4,
+      "case_family": "apung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "buoyancy",
+      "rho": 950,
+      "g": 10,
+      "volume": "1/500"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tekanan udara di permukaan cairan 100000 Pa. Cairan bermassa jenis 950 kg/m³; sensor berada 5 m di bawah permukaan. Berapa tekanan absolutnya jika g=10 m/s²?",
+    "answer": "147500 Pa",
+    "wrong": [
+      "147501 Pa",
+      "147502 Pa",
+      "147499 Pa"
+    ],
+    "explanation": "Tekanan absolut menjumlahkan tekanan permukaan dan tekanan hidrostatik.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-3",
+      "variant": 4,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "absolute_pressure",
+      "surface": 100000,
+      "rho": 950,
+      "g": 10,
+      "h": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok menekan meja dengan gaya tetap 200 N. Bidang kontak diubah dari 0,04 m² menjadi 0,01 m². Berapa kenaikan tekanan pada meja?",
+    "answer": "15000 Pa",
+    "wrong": [
+      "15001 Pa",
+      "15002 Pa",
+      "14999 Pa"
+    ],
+    "explanation": "Hitung F/A untuk tiap posisi lalu kurangkan tekanan akhir dengan tekanan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "ubah-luas-3",
+      "variant": 4,
+      "case_family": "ubah-luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_difference",
+      "force": 200,
+      "area1": "1/25",
+      "area2": "1/100"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berat benda di udara 75 N. Saat seluruhnya tercelup air, gaya apung 15 N. Dalam model setimbang, berapa bacaan neraca pegas?",
+    "answer": "60 N",
+    "wrong": [
+      "61 N",
+      "62 N",
+      "59 N"
+    ],
+    "explanation": "Neraca menahan bagian berat yang tidak ditopang gaya apung: T=W−F_apung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "timbang-dalam-air-3",
+      "variant": 4,
+      "case_family": "timbang-dalam-air",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 75,
+      "b": 15
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kolom cairan X bermassa jenis 800 kg/m³ setinggi 5 m memberi tekanan ukur yang sama dengan kolom air 1000 kg/m³. Berapa tinggi kolom air? Kedua permukaan mendapat tekanan udara sama.",
+    "answer": "4 m",
+    "wrong": [
+      "5 m",
+      "6 m",
+      "3 m"
+    ],
+    "explanation": "Samakan ρ₁gh₁ dan ρ₂gh₂. Faktor g dan tekanan udara permukaan saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "dua-cairan-3",
+      "variant": 4,
+      "case_family": "dua-cairan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "equal_columns",
+      "rho1": 800,
+      "h1": 5,
+      "rho2": 1000
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Model hidraulik ideal mempunyai luas piston kecil 6 cm² dan besar 30 cm². Gaya masuk 12 N. Abaikan beda ketinggian dan gesekan. Berapa gaya keluar?",
+    "answer": "60 N",
+    "wrong": [
+      "61 N",
+      "62 N",
+      "59 N"
+    ],
+    "explanation": "Tekanan yang diteruskan sama, sehingga gaya keluar berbanding lurus dengan luas piston.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pascal-4",
+      "variant": 5,
+      "case_family": "pascal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic",
+      "force": 12,
+      "small": 6,
+      "large": 30
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Benda tercelup seluruhnya dalam cairan bermassa jenis 1000 kg/m³ dan memindahkan volume 0,002 m³. Gunakan g=10 m/s². Berapa gaya apungnya?",
+    "answer": "20 N",
+    "wrong": [
+      "21 N",
+      "22 N",
+      "19 N"
+    ],
+    "explanation": "Gaya apung sama dengan berat cairan yang dipindahkan, yaitu ρgV.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-4",
+      "variant": 5,
+      "case_family": "apung",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "buoyancy",
+      "rho": 1000,
+      "g": 10,
+      "volume": "1/500"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tekanan udara di permukaan cairan 100000 Pa. Cairan bermassa jenis 1000 kg/m³; sensor berada 6 m di bawah permukaan. Berapa tekanan absolutnya jika g=10 m/s²?",
+    "answer": "160000 Pa",
+    "wrong": [
+      "160001 Pa",
+      "160002 Pa",
+      "159999 Pa"
+    ],
+    "explanation": "Tekanan absolut menjumlahkan tekanan permukaan dan tekanan hidrostatik.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "absolut-4",
+      "variant": 5,
+      "case_family": "absolut",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "absolute_pressure",
+      "surface": 100000,
+      "rho": 1000,
+      "g": 10,
+      "h": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Balok menekan meja dengan gaya tetap 240 N. Bidang kontak diubah dari 0,04 m² menjadi 0,01 m². Berapa kenaikan tekanan pada meja?",
+    "answer": "18000 Pa",
+    "wrong": [
+      "18001 Pa",
+      "18002 Pa",
+      "17999 Pa"
+    ],
+    "explanation": "Hitung F/A untuk tiap posisi lalu kurangkan tekanan akhir dengan tekanan awal.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "ubah-luas-4",
+      "variant": 5,
+      "case_family": "ubah-luas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "pressure_difference",
+      "force": 240,
+      "area1": "1/25",
+      "area2": "1/100"
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Berat benda di udara 90 N. Saat seluruhnya tercelup air, gaya apung 18 N. Dalam model setimbang, berapa bacaan neraca pegas?",
+    "answer": "72 N",
+    "wrong": [
+      "73 N",
+      "74 N",
+      "71 N"
+    ],
+    "explanation": "Neraca menahan bagian berat yang tidak ditopang gaya apung: T=W−F_apung.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "timbang-dalam-air-4",
+      "variant": 5,
+      "case_family": "timbang-dalam-air",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 90,
+      "b": 18
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kolom cairan X bermassa jenis 800 kg/m³ setinggi 6 m memberi tekanan ukur yang sama dengan kolom air 1000 kg/m³. Berapa tinggi kolom air? Kedua permukaan mendapat tekanan udara sama.",
+    "answer": "24/5 m",
+    "wrong": [
+      "29/5 m",
+      "34/5 m",
+      "19/5 m"
+    ],
+    "explanation": "Samakan ρ₁gh₁ dan ρ₂gh₂. Faktor g dan tekanan udara permukaan saling menghilangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "dua-cairan-4",
+      "variant": 5,
+      "case_family": "dua-cairan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "equal_columns",
+      "rho1": 800,
+      "h1": 6,
+      "rho2": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bejana terbuka memuat minyak 800 kg/m³ setebal 1/5 m di atas air 1000 kg/m³ setebal 0,3 m. Sensor berada di dasar. Dengan g=10 m/s², berapa tekanan ukur dasar?",
+    "answer": "4600 Pa",
+    "wrong": [
+      "4601 Pa",
+      "4602 Pa",
+      "4599 Pa"
+    ],
+    "explanation": "Tekanan dari tiap lapisan dijumlahkan: ρ_minyak gh_minyak + ρ_air gh_air. Yang ditanya tekanan ukur, tanpa tekanan atmosfer.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "berlapis-0",
+      "variant": 1,
+      "case_family": "berlapis",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "layer_pressure",
+      "layers": [
+        [
+          800,
+          "1/5"
+        ],
+        [
+          1000,
+          "3/10"
+        ]
+      ],
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model fluida hidraulik diam, piston kecil berada 1/5 m lebih tinggi daripada piston besar. Tekanan tepat di bawah piston kecil 2000 Pa, massa jenis fluida 1000 kg/m³, g=10 m/s². Luas piston besar 0,02 m². Berapa gaya fluida pada piston besar relatif terhadap tekanan udara luar yang sama?",
+    "answer": "80 N",
+    "wrong": [
+      "81 N",
+      "82 N",
+      "79 N"
+    ],
+    "explanation": "Piston yang lebih rendah menerima tekanan ukur 2000+ρgh. Kalikan dengan luas piston besar untuk gaya bersih relatif udara luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "piston-beda-tinggi-0",
+      "variant": 1,
+      "case_family": "piston-beda-tinggi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "lower_piston_force",
+      "pressure": 2000,
+      "rho": 1000,
+      "g": 10,
+      "h": "1/5",
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok homogen bermassa jenis 400 kg/m³ terapung setimbang di air 1000 kg/m³. Volume balok 0,02 m³. Berapa volume bagian yang tercelup?",
+    "answer": "1/125 m³",
+    "wrong": [
+      "126/125 m³",
+      "251/125 m³",
+      "0 m³"
+    ],
+    "explanation": "Saat terapung, berat balok sama dengan berat air yang dipindahkan; V_celup=ρ_balok V_balok/ρ_air.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-pecahan-0",
+      "variant": 1,
+      "case_family": "apung-pecahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "floating_volume",
+      "bodyrho": 400,
+      "fluidrho": 1000,
+      "volume": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda bervolume 0,003 m³ bermassa 2 kg ditahan seluruhnya dalam air 1000 kg/m³. Gunakan g=10 m/s². Berapa besar gaya penahan yang diperlukan agar setimbang? Nyatakan besar gaya, tanpa arah.",
+    "answer": "10 N",
+    "wrong": [
+      "11 N",
+      "12 N",
+      "9 N"
+    ],
+    "explanation": "Gaya apung 30 N. Besar gaya penahan adalah selisih mutlak berat dan gaya apung; arahnya mengikuti gaya yang perlu diseimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "benda-ditahan-0",
+      "variant": 1,
+      "case_family": "benda-ditahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "held_submerged",
+      "mass": 2,
+      "volume": "3/1000",
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston kecil ideal berluas 2 cm² bergerak turun 12 cm. Piston besar berluas 8 cm². Fluida tak termampatkan, tanpa kebocoran. Berapa perpindahan naik piston besar?",
+    "answer": "3 cm",
+    "wrong": [
+      "4 cm",
+      "5 cm",
+      "2 cm"
+    ],
+    "explanation": "Volume perpindahan sama: A_kecil×12=A_besar×s. Rasio luas 1:4 membuat perpindahan 3 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "volume-hidraulik-0",
+      "variant": 1,
+      "case_family": "volume-hidraulik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic_distance",
+      "small": 2,
+      "large": 8,
+      "distance": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rakit model bervolume maksimum terendam 0,02 m³ bermassa 2 kg. Rakit mengapung di air 1000 kg/m³. Berapa massa tambahan maksimum sebelum seluruh volume tepat tercelup? Abaikan volume muatan.",
+    "answer": "18 kg",
+    "wrong": [
+      "19 kg",
+      "20 kg",
+      "17 kg"
+    ],
+    "explanation": "Batas massa total adalah ρ_air×V=20 kg. Kurangi massa rakit; g hilang dari keseimbangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-tambahan-0",
+      "variant": 1,
+      "case_family": "massa-tambahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "raft_load",
+      "rho": 1000,
+      "volume": "1/50",
+      "mass": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tekanan absolut sensor P adalah 112000 Pa dan Q 100000 Pa dalam air diam yang sama. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih kedalaman P dan Q?",
+    "answer": "6/5 m",
+    "wrong": [
+      "11/5 m",
+      "16/5 m",
+      "1/5 m"
+    ],
+    "explanation": "Tekanan permukaan yang sama hilang saat dua tekanan dikurangkan; beda kedalaman adalah ΔP/(ρg).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-0",
+      "variant": 1,
+      "case_family": "kedalaman-dari-selisih",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth_difference",
+      "p1": 112000,
+      "p2": 100000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda beratnya 20 N di udara dan 10 N saat tercelup penuh dalam cairan 1000 kg/m³. Abaikan gaya apung udara. Berapa massa jenis benda?",
+    "answer": "2000 kg/m³",
+    "wrong": [
+      "2001 kg/m³",
+      "2002 kg/m³",
+      "1999 kg/m³"
+    ],
+    "explanation": "Volume diperoleh dari selisih berat (gaya apung). Karena massa=W/g, ρ_benda=ρ_cairan×W/(W−W_tercelup).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-0",
+      "variant": 1,
+      "case_family": "massa-jenis-pengukuran",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "density_from_weights",
+      "airweight": 20,
+      "subweight": 10,
+      "fluidrho": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bejana terbuka memuat minyak 800 kg/m³ setebal 3/10 m di atas air 1000 kg/m³ setebal 0,3 m. Sensor berada di dasar. Dengan g=10 m/s², berapa tekanan ukur dasar?",
+    "answer": "5400 Pa",
+    "wrong": [
+      "5401 Pa",
+      "5402 Pa",
+      "5399 Pa"
+    ],
+    "explanation": "Tekanan dari tiap lapisan dijumlahkan: ρ_minyak gh_minyak + ρ_air gh_air. Yang ditanya tekanan ukur, tanpa tekanan atmosfer.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "berlapis-1",
+      "variant": 2,
+      "case_family": "berlapis",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "layer_pressure",
+      "layers": [
+        [
+          800,
+          "3/10"
+        ],
+        [
+          1000,
+          "3/10"
+        ]
+      ],
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model fluida hidraulik diam, piston kecil berada 3/10 m lebih tinggi daripada piston besar. Tekanan tepat di bawah piston kecil 2000 Pa, massa jenis fluida 1000 kg/m³, g=10 m/s². Luas piston besar 0,02 m². Berapa gaya fluida pada piston besar relatif terhadap tekanan udara luar yang sama?",
+    "answer": "100 N",
+    "wrong": [
+      "101 N",
+      "102 N",
+      "99 N"
+    ],
+    "explanation": "Piston yang lebih rendah menerima tekanan ukur 2000+ρgh. Kalikan dengan luas piston besar untuk gaya bersih relatif udara luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "piston-beda-tinggi-1",
+      "variant": 2,
+      "case_family": "piston-beda-tinggi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "lower_piston_force",
+      "pressure": 2000,
+      "rho": 1000,
+      "g": 10,
+      "h": "3/10",
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok homogen bermassa jenis 450 kg/m³ terapung setimbang di air 1000 kg/m³. Volume balok 0,02 m³. Berapa volume bagian yang tercelup?",
+    "answer": "9/1000 m³",
+    "wrong": [
+      "1009/1000 m³",
+      "2009/1000 m³",
+      "0 m³"
+    ],
+    "explanation": "Saat terapung, berat balok sama dengan berat air yang dipindahkan; V_celup=ρ_balok V_balok/ρ_air.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-pecahan-1",
+      "variant": 2,
+      "case_family": "apung-pecahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "floating_volume",
+      "bodyrho": 450,
+      "fluidrho": 1000,
+      "volume": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda bervolume 0,003 m³ bermassa 3 kg ditahan seluruhnya dalam air 1000 kg/m³. Gunakan g=10 m/s². Berapa besar gaya penahan yang diperlukan agar setimbang? Nyatakan besar gaya, tanpa arah.",
+    "answer": "0 N",
+    "wrong": [
+      "1 N",
+      "2 N",
+      "3 N"
+    ],
+    "explanation": "Gaya apung 30 N. Besar gaya penahan adalah selisih mutlak berat dan gaya apung; arahnya mengikuti gaya yang perlu diseimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "benda-ditahan-1",
+      "variant": 2,
+      "case_family": "benda-ditahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "held_submerged",
+      "mass": 3,
+      "volume": "3/1000",
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston kecil ideal berluas 3 cm² bergerak turun 12 cm. Piston besar berluas 12 cm². Fluida tak termampatkan, tanpa kebocoran. Berapa perpindahan naik piston besar?",
+    "answer": "3 cm",
+    "wrong": [
+      "4 cm",
+      "5 cm",
+      "2 cm"
+    ],
+    "explanation": "Volume perpindahan sama: A_kecil×12=A_besar×s. Rasio luas 1:4 membuat perpindahan 3 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "volume-hidraulik-1",
+      "variant": 2,
+      "case_family": "volume-hidraulik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic_distance",
+      "small": 3,
+      "large": 12,
+      "distance": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rakit model bervolume maksimum terendam 0,02 m³ bermassa 3 kg. Rakit mengapung di air 1000 kg/m³. Berapa massa tambahan maksimum sebelum seluruh volume tepat tercelup? Abaikan volume muatan.",
+    "answer": "17 kg",
+    "wrong": [
+      "18 kg",
+      "19 kg",
+      "16 kg"
+    ],
+    "explanation": "Batas massa total adalah ρ_air×V=20 kg. Kurangi massa rakit; g hilang dari keseimbangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-tambahan-1",
+      "variant": 2,
+      "case_family": "massa-tambahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "raft_load",
+      "rho": 1000,
+      "volume": "1/50",
+      "mass": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tekanan absolut sensor P adalah 113000 Pa dan Q 100000 Pa dalam air diam yang sama. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih kedalaman P dan Q?",
+    "answer": "13/10 m",
+    "wrong": [
+      "23/10 m",
+      "33/10 m",
+      "3/10 m"
+    ],
+    "explanation": "Tekanan permukaan yang sama hilang saat dua tekanan dikurangkan; beda kedalaman adalah ΔP/(ρg).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-1",
+      "variant": 2,
+      "case_family": "kedalaman-dari-selisih",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth_difference",
+      "p1": 113000,
+      "p2": 100000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda beratnya 20 N di udara dan 11 N saat tercelup penuh dalam cairan 1000 kg/m³. Abaikan gaya apung udara. Berapa massa jenis benda?",
+    "answer": "20000/9 kg/m³",
+    "wrong": [
+      "20009/9 kg/m³",
+      "20018/9 kg/m³",
+      "19991/9 kg/m³"
+    ],
+    "explanation": "Volume diperoleh dari selisih berat (gaya apung). Karena massa=W/g, ρ_benda=ρ_cairan×W/(W−W_tercelup).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-1",
+      "variant": 2,
+      "case_family": "massa-jenis-pengukuran",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "density_from_weights",
+      "airweight": 20,
+      "subweight": 11,
+      "fluidrho": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bejana terbuka memuat minyak 800 kg/m³ setebal 2/5 m di atas air 1000 kg/m³ setebal 0,3 m. Sensor berada di dasar. Dengan g=10 m/s², berapa tekanan ukur dasar?",
+    "answer": "6200 Pa",
+    "wrong": [
+      "6201 Pa",
+      "6202 Pa",
+      "6199 Pa"
+    ],
+    "explanation": "Tekanan dari tiap lapisan dijumlahkan: ρ_minyak gh_minyak + ρ_air gh_air. Yang ditanya tekanan ukur, tanpa tekanan atmosfer.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "berlapis-2",
+      "variant": 3,
+      "case_family": "berlapis",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "layer_pressure",
+      "layers": [
+        [
+          800,
+          "2/5"
+        ],
+        [
+          1000,
+          "3/10"
+        ]
+      ],
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model fluida hidraulik diam, piston kecil berada 2/5 m lebih tinggi daripada piston besar. Tekanan tepat di bawah piston kecil 2000 Pa, massa jenis fluida 1000 kg/m³, g=10 m/s². Luas piston besar 0,02 m². Berapa gaya fluida pada piston besar relatif terhadap tekanan udara luar yang sama?",
+    "answer": "120 N",
+    "wrong": [
+      "121 N",
+      "122 N",
+      "119 N"
+    ],
+    "explanation": "Piston yang lebih rendah menerima tekanan ukur 2000+ρgh. Kalikan dengan luas piston besar untuk gaya bersih relatif udara luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "piston-beda-tinggi-2",
+      "variant": 3,
+      "case_family": "piston-beda-tinggi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "lower_piston_force",
+      "pressure": 2000,
+      "rho": 1000,
+      "g": 10,
+      "h": "2/5",
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok homogen bermassa jenis 500 kg/m³ terapung setimbang di air 1000 kg/m³. Volume balok 0,02 m³. Berapa volume bagian yang tercelup?",
+    "answer": "1/100 m³",
+    "wrong": [
+      "101/100 m³",
+      "201/100 m³",
+      "0 m³"
+    ],
+    "explanation": "Saat terapung, berat balok sama dengan berat air yang dipindahkan; V_celup=ρ_balok V_balok/ρ_air.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-pecahan-2",
+      "variant": 3,
+      "case_family": "apung-pecahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "floating_volume",
+      "bodyrho": 500,
+      "fluidrho": 1000,
+      "volume": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda bervolume 0,003 m³ bermassa 4 kg ditahan seluruhnya dalam air 1000 kg/m³. Gunakan g=10 m/s². Berapa besar gaya penahan yang diperlukan agar setimbang? Nyatakan besar gaya, tanpa arah.",
+    "answer": "10 N",
+    "wrong": [
+      "11 N",
+      "12 N",
+      "9 N"
+    ],
+    "explanation": "Gaya apung 30 N. Besar gaya penahan adalah selisih mutlak berat dan gaya apung; arahnya mengikuti gaya yang perlu diseimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "benda-ditahan-2",
+      "variant": 3,
+      "case_family": "benda-ditahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "held_submerged",
+      "mass": 4,
+      "volume": "3/1000",
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston kecil ideal berluas 4 cm² bergerak turun 12 cm. Piston besar berluas 16 cm². Fluida tak termampatkan, tanpa kebocoran. Berapa perpindahan naik piston besar?",
+    "answer": "3 cm",
+    "wrong": [
+      "4 cm",
+      "5 cm",
+      "2 cm"
+    ],
+    "explanation": "Volume perpindahan sama: A_kecil×12=A_besar×s. Rasio luas 1:4 membuat perpindahan 3 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "volume-hidraulik-2",
+      "variant": 3,
+      "case_family": "volume-hidraulik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic_distance",
+      "small": 4,
+      "large": 16,
+      "distance": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rakit model bervolume maksimum terendam 0,02 m³ bermassa 4 kg. Rakit mengapung di air 1000 kg/m³. Berapa massa tambahan maksimum sebelum seluruh volume tepat tercelup? Abaikan volume muatan.",
+    "answer": "16 kg",
+    "wrong": [
+      "17 kg",
+      "18 kg",
+      "15 kg"
+    ],
+    "explanation": "Batas massa total adalah ρ_air×V=20 kg. Kurangi massa rakit; g hilang dari keseimbangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-tambahan-2",
+      "variant": 3,
+      "case_family": "massa-tambahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "raft_load",
+      "rho": 1000,
+      "volume": "1/50",
+      "mass": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tekanan absolut sensor P adalah 114000 Pa dan Q 100000 Pa dalam air diam yang sama. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih kedalaman P dan Q?",
+    "answer": "7/5 m",
+    "wrong": [
+      "12/5 m",
+      "17/5 m",
+      "2/5 m"
+    ],
+    "explanation": "Tekanan permukaan yang sama hilang saat dua tekanan dikurangkan; beda kedalaman adalah ΔP/(ρg).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-2",
+      "variant": 3,
+      "case_family": "kedalaman-dari-selisih",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth_difference",
+      "p1": 114000,
+      "p2": 100000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda beratnya 20 N di udara dan 12 N saat tercelup penuh dalam cairan 1000 kg/m³. Abaikan gaya apung udara. Berapa massa jenis benda?",
+    "answer": "2500 kg/m³",
+    "wrong": [
+      "2501 kg/m³",
+      "2502 kg/m³",
+      "2499 kg/m³"
+    ],
+    "explanation": "Volume diperoleh dari selisih berat (gaya apung). Karena massa=W/g, ρ_benda=ρ_cairan×W/(W−W_tercelup).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-2",
+      "variant": 3,
+      "case_family": "massa-jenis-pengukuran",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "density_from_weights",
+      "airweight": 20,
+      "subweight": 12,
+      "fluidrho": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bejana terbuka memuat minyak 800 kg/m³ setebal 1/2 m di atas air 1000 kg/m³ setebal 0,3 m. Sensor berada di dasar. Dengan g=10 m/s², berapa tekanan ukur dasar?",
+    "answer": "7000 Pa",
+    "wrong": [
+      "7001 Pa",
+      "7002 Pa",
+      "6999 Pa"
+    ],
+    "explanation": "Tekanan dari tiap lapisan dijumlahkan: ρ_minyak gh_minyak + ρ_air gh_air. Yang ditanya tekanan ukur, tanpa tekanan atmosfer.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "berlapis-3",
+      "variant": 4,
+      "case_family": "berlapis",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "layer_pressure",
+      "layers": [
+        [
+          800,
+          "1/2"
+        ],
+        [
+          1000,
+          "3/10"
+        ]
+      ],
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model fluida hidraulik diam, piston kecil berada 1/2 m lebih tinggi daripada piston besar. Tekanan tepat di bawah piston kecil 2000 Pa, massa jenis fluida 1000 kg/m³, g=10 m/s². Luas piston besar 0,02 m². Berapa gaya fluida pada piston besar relatif terhadap tekanan udara luar yang sama?",
+    "answer": "140 N",
+    "wrong": [
+      "141 N",
+      "142 N",
+      "139 N"
+    ],
+    "explanation": "Piston yang lebih rendah menerima tekanan ukur 2000+ρgh. Kalikan dengan luas piston besar untuk gaya bersih relatif udara luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "piston-beda-tinggi-3",
+      "variant": 4,
+      "case_family": "piston-beda-tinggi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "lower_piston_force",
+      "pressure": 2000,
+      "rho": 1000,
+      "g": 10,
+      "h": "1/2",
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok homogen bermassa jenis 550 kg/m³ terapung setimbang di air 1000 kg/m³. Volume balok 0,02 m³. Berapa volume bagian yang tercelup?",
+    "answer": "11/1000 m³",
+    "wrong": [
+      "1011/1000 m³",
+      "2011/1000 m³",
+      "0 m³"
+    ],
+    "explanation": "Saat terapung, berat balok sama dengan berat air yang dipindahkan; V_celup=ρ_balok V_balok/ρ_air.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-pecahan-3",
+      "variant": 4,
+      "case_family": "apung-pecahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "floating_volume",
+      "bodyrho": 550,
+      "fluidrho": 1000,
+      "volume": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda bervolume 0,003 m³ bermassa 5 kg ditahan seluruhnya dalam air 1000 kg/m³. Gunakan g=10 m/s². Berapa besar gaya penahan yang diperlukan agar setimbang? Nyatakan besar gaya, tanpa arah.",
+    "answer": "20 N",
+    "wrong": [
+      "21 N",
+      "22 N",
+      "19 N"
+    ],
+    "explanation": "Gaya apung 30 N. Besar gaya penahan adalah selisih mutlak berat dan gaya apung; arahnya mengikuti gaya yang perlu diseimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "benda-ditahan-3",
+      "variant": 4,
+      "case_family": "benda-ditahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "held_submerged",
+      "mass": 5,
+      "volume": "3/1000",
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston kecil ideal berluas 5 cm² bergerak turun 12 cm. Piston besar berluas 20 cm². Fluida tak termampatkan, tanpa kebocoran. Berapa perpindahan naik piston besar?",
+    "answer": "3 cm",
+    "wrong": [
+      "4 cm",
+      "5 cm",
+      "2 cm"
+    ],
+    "explanation": "Volume perpindahan sama: A_kecil×12=A_besar×s. Rasio luas 1:4 membuat perpindahan 3 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "volume-hidraulik-3",
+      "variant": 4,
+      "case_family": "volume-hidraulik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic_distance",
+      "small": 5,
+      "large": 20,
+      "distance": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rakit model bervolume maksimum terendam 0,02 m³ bermassa 5 kg. Rakit mengapung di air 1000 kg/m³. Berapa massa tambahan maksimum sebelum seluruh volume tepat tercelup? Abaikan volume muatan.",
+    "answer": "15 kg",
+    "wrong": [
+      "16 kg",
+      "17 kg",
+      "14 kg"
+    ],
+    "explanation": "Batas massa total adalah ρ_air×V=20 kg. Kurangi massa rakit; g hilang dari keseimbangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-tambahan-3",
+      "variant": 4,
+      "case_family": "massa-tambahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "raft_load",
+      "rho": 1000,
+      "volume": "1/50",
+      "mass": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tekanan absolut sensor P adalah 115000 Pa dan Q 100000 Pa dalam air diam yang sama. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih kedalaman P dan Q?",
+    "answer": "3/2 m",
+    "wrong": [
+      "5/2 m",
+      "7/2 m",
+      "1/2 m"
+    ],
+    "explanation": "Tekanan permukaan yang sama hilang saat dua tekanan dikurangkan; beda kedalaman adalah ΔP/(ρg).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-3",
+      "variant": 4,
+      "case_family": "kedalaman-dari-selisih",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth_difference",
+      "p1": 115000,
+      "p2": 100000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda beratnya 20 N di udara dan 13 N saat tercelup penuh dalam cairan 1000 kg/m³. Abaikan gaya apung udara. Berapa massa jenis benda?",
+    "answer": "20000/7 kg/m³",
+    "wrong": [
+      "20007/7 kg/m³",
+      "20014/7 kg/m³",
+      "19993/7 kg/m³"
+    ],
+    "explanation": "Volume diperoleh dari selisih berat (gaya apung). Karena massa=W/g, ρ_benda=ρ_cairan×W/(W−W_tercelup).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-3",
+      "variant": 4,
+      "case_family": "massa-jenis-pengukuran",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "density_from_weights",
+      "airweight": 20,
+      "subweight": 13,
+      "fluidrho": 1000
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Bejana terbuka memuat minyak 800 kg/m³ setebal 3/5 m di atas air 1000 kg/m³ setebal 0,3 m. Sensor berada di dasar. Dengan g=10 m/s², berapa tekanan ukur dasar?",
+    "answer": "7800 Pa",
+    "wrong": [
+      "7801 Pa",
+      "7802 Pa",
+      "7799 Pa"
+    ],
+    "explanation": "Tekanan dari tiap lapisan dijumlahkan: ρ_minyak gh_minyak + ρ_air gh_air. Yang ditanya tekanan ukur, tanpa tekanan atmosfer.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "berlapis-4",
+      "variant": 5,
+      "case_family": "berlapis",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "layer_pressure",
+      "layers": [
+        [
+          800,
+          "3/5"
+        ],
+        [
+          1000,
+          "3/10"
+        ]
+      ],
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam model fluida hidraulik diam, piston kecil berada 3/5 m lebih tinggi daripada piston besar. Tekanan tepat di bawah piston kecil 2000 Pa, massa jenis fluida 1000 kg/m³, g=10 m/s². Luas piston besar 0,02 m². Berapa gaya fluida pada piston besar relatif terhadap tekanan udara luar yang sama?",
+    "answer": "160 N",
+    "wrong": [
+      "161 N",
+      "162 N",
+      "159 N"
+    ],
+    "explanation": "Piston yang lebih rendah menerima tekanan ukur 2000+ρgh. Kalikan dengan luas piston besar untuk gaya bersih relatif udara luar.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "piston-beda-tinggi-4",
+      "variant": 5,
+      "case_family": "piston-beda-tinggi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "lower_piston_force",
+      "pressure": 2000,
+      "rho": 1000,
+      "g": 10,
+      "h": "3/5",
+      "area": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Balok homogen bermassa jenis 600 kg/m³ terapung setimbang di air 1000 kg/m³. Volume balok 0,02 m³. Berapa volume bagian yang tercelup?",
+    "answer": "3/250 m³",
+    "wrong": [
+      "253/250 m³",
+      "503/250 m³",
+      "0 m³"
+    ],
+    "explanation": "Saat terapung, berat balok sama dengan berat air yang dipindahkan; V_celup=ρ_balok V_balok/ρ_air.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "apung-pecahan-4",
+      "variant": 5,
+      "case_family": "apung-pecahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "floating_volume",
+      "bodyrho": 600,
+      "fluidrho": 1000,
+      "volume": "1/50"
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda bervolume 0,003 m³ bermassa 6 kg ditahan seluruhnya dalam air 1000 kg/m³. Gunakan g=10 m/s². Berapa besar gaya penahan yang diperlukan agar setimbang? Nyatakan besar gaya, tanpa arah.",
+    "answer": "30 N",
+    "wrong": [
+      "31 N",
+      "32 N",
+      "29 N"
+    ],
+    "explanation": "Gaya apung 30 N. Besar gaya penahan adalah selisih mutlak berat dan gaya apung; arahnya mengikuti gaya yang perlu diseimbangkan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "benda-ditahan-4",
+      "variant": 5,
+      "case_family": "benda-ditahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "held_submerged",
+      "mass": 6,
+      "volume": "3/1000",
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Piston kecil ideal berluas 6 cm² bergerak turun 12 cm. Piston besar berluas 24 cm². Fluida tak termampatkan, tanpa kebocoran. Berapa perpindahan naik piston besar?",
+    "answer": "3 cm",
+    "wrong": [
+      "4 cm",
+      "5 cm",
+      "2 cm"
+    ],
+    "explanation": "Volume perpindahan sama: A_kecil×12=A_besar×s. Rasio luas 1:4 membuat perpindahan 3 cm.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "volume-hidraulik-4",
+      "variant": 5,
+      "case_family": "volume-hidraulik",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "hydraulic_distance",
+      "small": 6,
+      "large": 24,
+      "distance": 12
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Rakit model bervolume maksimum terendam 0,02 m³ bermassa 6 kg. Rakit mengapung di air 1000 kg/m³. Berapa massa tambahan maksimum sebelum seluruh volume tepat tercelup? Abaikan volume muatan.",
+    "answer": "14 kg",
+    "wrong": [
+      "15 kg",
+      "16 kg",
+      "13 kg"
+    ],
+    "explanation": "Batas massa total adalah ρ_air×V=20 kg. Kurangi massa rakit; g hilang dari keseimbangan.",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-tambahan-4",
+      "variant": 5,
+      "case_family": "massa-tambahan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "raft_load",
+      "rho": 1000,
+      "volume": "1/50",
+      "mass": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tekanan absolut sensor P adalah 116000 Pa dan Q 100000 Pa dalam air diam yang sama. Dengan ρ=1000 kg/m³ dan g=10 m/s², berapa selisih kedalaman P dan Q?",
+    "answer": "8/5 m",
+    "wrong": [
+      "13/5 m",
+      "18/5 m",
+      "3/5 m"
+    ],
+    "explanation": "Tekanan permukaan yang sama hilang saat dua tekanan dikurangkan; beda kedalaman adalah ΔP/(ρg).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kedalaman-dari-selisih-4",
+      "variant": 5,
+      "case_family": "kedalaman-dari-selisih",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "depth_difference",
+      "p1": 116000,
+      "p2": 100000,
+      "rho": 1000,
+      "g": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Benda beratnya 20 N di udara dan 14 N saat tercelup penuh dalam cairan 1000 kg/m³. Abaikan gaya apung udara. Berapa massa jenis benda?",
+    "answer": "10000/3 kg/m³",
+    "wrong": [
+      "10003/3 kg/m³",
+      "10006/3 kg/m³",
+      "9997/3 kg/m³"
+    ],
+    "explanation": "Volume diperoleh dari selisih berat (gaya apung). Karena massa=W/g, ρ_benda=ρ_cairan×W/(W−W_tercelup).",
+    "source": {
+      "kind": "baru",
+      "subject": "sains-olimpiade-ipa",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "massa-jenis-pengukuran-4",
+      "variant": 5,
+      "case_family": "massa-jenis-pengukuran",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "density_from_weights",
+      "airweight": 20,
+      "subweight": 14,
+      "fluidrho": 1000
+    }
+  }
+]

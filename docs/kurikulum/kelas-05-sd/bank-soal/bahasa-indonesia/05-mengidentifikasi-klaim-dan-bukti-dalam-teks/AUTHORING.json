@@ -1,0 +1,2202 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nApa klaim utama pada poster?",
+    "answer": "kotak pakai ulang mengurangi sampah kelas",
+    "wrong": [
+      "semua kertas harus dibeli baru",
+      "latihan hanya boleh dilakukan Senin",
+      "kelas tidak menghasilkan kertas bekas"
+    ],
+    "explanation": "Kalimat pada poster menyatakan manfaat kotak terhadap sampah kelas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 2,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nBukti langsung yang tercatat adalah ....",
+    "answer": "15 lembar dipakai kembali untuk latihan",
+    "wrong": [
+      "sampah turun sepanjang tahun",
+      "semua kertas telah digunakan dua kali",
+      "jumlah sampah sebelum kotak ada"
+    ],
+    "explanation": "Catatan menyebut jumlah lembar yang dipakai ulang, bukan perubahan tahunan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 3,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nInformasi apa yang belum dicatat?",
+    "answer": "sampah kertas sebelum kotak tersedia",
+    "wrong": [
+      "jumlah kertas bekas Senin",
+      "bagian kertas yang masih kosong",
+      "pemakaian ulang untuk latihan"
+    ],
+    "explanation": "Ketiadaan data sebelum kotak dijelaskan pada teks.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 4,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nApa yang dapat didukung oleh catatan 15 lembar?",
+    "answer": "terjadi pemanfaatan kembali sebagian kertas",
+    "wrong": [
+      "seluruh sampah kelas sudah hilang",
+      "jumlah sampah selalu turun setiap hari",
+      "kotak selalu lebih berguna daripada semua kegiatan lain"
+    ],
+    "explanation": "Pemakaian kembali tercatat, sedangkan simpulan yang lebih luas memerlukan data lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 5,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nMengapa klaim pengurangan dari waktu ke waktu belum kuat?",
+    "answer": "tidak ada data pembanding sebelum kotak tersedia",
+    "wrong": [
+      "tidak ada judul poster",
+      "jumlah 40 tidak boleh dicatat",
+      "kertas mempunyai dua sisi"
+    ],
+    "explanation": "Perubahan jumlah memerlukan pembanding yang sesuai, bukan satu catatan setelah kegiatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 6,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nPeran penjelasan petugas pada akhir teks ialah ....",
+    "answer": "membedakan hasil yang terlihat dari klaim perubahan",
+    "wrong": [
+      "menyatakan semua catatan salah",
+      "mengganti jumlah 15 menjadi 40",
+      "melarang penggunaan kertas bekas"
+    ],
+    "explanation": "Petugas mempertahankan data pemanfaatan ulang sambil menjelaskan batasnya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 7,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nRevisi klaim yang paling sesuai dengan bukti saat ini ialah ....",
+    "answer": "Kotak membantu 15 lembar kertas dipakai ulang untuk latihan pada Senin.",
+    "wrong": [
+      "Kotak menghapus semua sampah kertas sepanjang tahun.",
+      "Setiap lembar dalam kotak pasti dapat dipakai ulang.",
+      "Kelas lain pasti menghasilkan sampah lebih banyak."
+    ],
+    "explanation": "Revisi pertama menyebut hasil dan waktu yang benar-benar tercatat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 8,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nBukti tambahan paling relevan untuk menilai perubahan sampah ialah ....",
+    "answer": "catatan jumlah sampah pada beberapa hari sebelum dan sesudah dengan kondisi yang dijelaskan",
+    "wrong": [
+      "warna kotak setiap hari",
+      "nama pembuat seluruh lembar kertas",
+      "panjang judul poster"
+    ],
+    "explanation": "Pengukuran sebelum-sesudah yang sebanding lebih berkaitan dengan klaim perubahan jumlah.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 9,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nTanggapan yang menilai gagasan tanpa menyerang pembuat poster ialah ....",
+    "answer": "Pemanfaatan ulang sudah tercatat; adakah data pembanding untuk klaim pengurangan sampah?",
+    "wrong": [
+      "Pembuat poster pasti tidak pernah belajar.",
+      "Kotaknya jelek, jadi semua angka pasti salah.",
+      "Tidak perlu catatan karena saya menyukai posternya."
+    ],
+    "explanation": "Tanggapan pertama mengakui bukti yang ada lalu meminta dasar untuk bagian klaim yang belum teruji.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 10,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Poster klub berbunyi, “Kotak kertas pakai ulang mengurangi sampah kelas.” Di bawahnya tertulis catatan: pada Senin terkumpul 40 lembar kertas bekas; 15 lembar yang salah satu sisinya kosong dipakai lagi untuk latihan. Petugas belum mencatat sampah kertas pada hari sebelum kotak tersedia. Ia menjelaskan bahwa catatan itu menunjukkan pemanfaatan ulang, belum perubahan jumlah sampah dari waktu ke waktu.\n\nJika ditulis “40 lembar semuanya berhasil dipakai ulang”, kesalahannya adalah ....",
+    "answer": "menyamakan seluruh kertas terkumpul dengan bagian yang dipakai kembali",
+    "wrong": [
+      "menggunakan hari Senin sebagai waktu",
+      "mempertahankan tujuan latihan",
+      "membedakan jumlah total dan bagian"
+    ],
+    "explanation": "Catatan memisahkan 40 terkumpul dari 15 yang digunakan lagi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 11,
+      "case": 1
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nApa usulan utama Faris?",
+    "answer": "memisahkan sudut diskusi dan membaca tenang",
+    "wrong": [
+      "menghapus seluruh kegiatan membaca",
+      "membuat semua murid berdiskusi bersamaan",
+      "menutup kelas setiap hari"
+    ],
+    "explanation": "Usulan itu disebut pada awal kutipan rapat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 13,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nBukti yang dikemukakan Faris berupa ....",
+    "answer": "pengalaman dua pembaca pada kegiatan kemarin",
+    "wrong": [
+      "hasil seluruh sekolah sepanjang tahun",
+      "ukuran resmi luas kelas",
+      "jumlah semua buku di rak"
+    ],
+    "explanation": "Faris memberi contoh terbatas tentang dua pembaca saat diskusi di dekat mereka.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 14,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nAlternatif apa yang ditawarkan Rani?",
+    "answer": "jadwal bergantian",
+    "wrong": [
+      "membuang seluruh buku",
+      "melarang semua suara",
+      "mengganti kedua pembaca"
+    ],
+    "explanation": "Rani menawarkan pengaturan waktu bila ruang belum memungkinkan pemisahan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 15,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nApa pertimbangan Rani terhadap usulan Faris?",
+    "answer": "keterbatasan ruang",
+    "wrong": [
+      "warna buku yang sama",
+      "keharusan memakai seluruh kursi",
+      "nama sudut diskusi"
+    ],
+    "explanation": "Tanggapan Rani mempertimbangkan kondisi pelaksanaan, bukan menolak kebutuhan pembaca.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 16,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nApakah Rani sepenuhnya menolak persoalan yang diajukan Faris?",
+    "answer": "tidak, ia mengakui kebutuhan suara tetapi menawarkan cara lain",
+    "wrong": [
+      "ya, ia menyatakan dua pembaca tidak pernah ada",
+      "ya, ia melarang membaca",
+      "tidak, karena ia menjamin kelas menjadi lebih luas"
+    ],
+    "explanation": "Rani menyetujui pokok kebutuhan sambil meninjau keterbatasan ruang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 17,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nKalimat yang termasuk alasan pendukung usulan ialah ....",
+    "answer": "pembaca kesulitan mengikuti bacaan saat diskusi berada tepat di sebelahnya",
+    "wrong": [
+      "nama pengusul adalah Faris",
+      "rapat disebut sebagai rapat kelas",
+      "sudut adalah bagian ruangan"
+    ],
+    "explanation": "Kesulitan pembaca berkaitan langsung dengan kebutuhan memisahkan kegiatan yang berbeda suaranya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 18,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nSimpulan yang paling sesuai dengan cakupan bukti ialah ....",
+    "answer": "Ada laporan kesulitan dua pembaca; pengaturan tempat atau waktu patut dipertimbangkan.",
+    "wrong": [
+      "Semua pembaca di semua kelas selalu terganggu.",
+      "Dua pengalaman itu membuktikan satu-satunya solusi adalah membangun kelas baru.",
+      "Rani menolak semua diskusi tanpa alasan."
+    ],
+    "explanation": "Simpulan pertama menjaga batas bukti dan tetap membuka lebih dari satu cara penanganan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 19,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nData tambahan apa paling membantu memilih antara pemisahan tempat dan waktu?",
+    "answer": "ketersediaan ruang serta kebutuhan jadwal kedua kegiatan",
+    "wrong": [
+      "warna pakaian peserta rapat",
+      "jumlah huruf nama Faris",
+      "urutan nama di daftar hadir"
+    ],
+    "explanation": "Pilihan cara perlu disesuaikan dengan sumber daya ruang dan waktu yang menjadi pertimbangan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 20,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nTanggapan mana menyerang pribadi, bukan menilai gagasan?",
+    "answer": "Usulanmu tidak layak didengar karena kamu selalu cerewet.",
+    "wrong": [
+      "Jika ruang sempit, bisakah waktunya dibagi?",
+      "Bagaimana memastikan pembaca tetap mendapat waktu tenang?",
+      "Apa dasar memilih pemisahan tempat daripada jadwal?"
+    ],
+    "explanation": "Pilihan tersebut menilai orang dengan label pribadi, tanpa membahas isi usulan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 21,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam rapat kelas, Faris mengusulkan sudut diskusi dipisah dari sudut membaca tenang. Ia berkata, “Dua pembaca kemarin sulit mengikuti bacaan ketika diskusi berlangsung tepat di sebelah mereka.” Rani setuju bahwa kebutuhan suara berbeda, tetapi mengingatkan ruang kelas terbatas. Ia mengusulkan jadwal bergantian jika pemisahan tempat belum dapat dilakukan.\n\nRingkasan perbedaan sikap yang tepat ialah ....",
+    "answer": "Faris menekankan pemisahan tempat; Rani menawarkan pengaturan waktu jika ruang terbatas.",
+    "wrong": [
+      "Faris melarang membaca, sedangkan Rani melarang diskusi.",
+      "Keduanya menyatakan tidak ada masalah suara.",
+      "Rani membuktikan ruang selalu cukup untuk semua kegiatan."
+    ],
+    "explanation": "Ringkasan tersebut mempertahankan usulan dan syarat alternatif tanpa mengubah posisi kedua pihak.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 22,
+      "case": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nKlaim mana yang sedang dinilai?",
+    "answer": "setiap peserta pasti langsung mahir",
+    "wrong": [
+      "satu peserta membuat gambar",
+      "peserta mencoba warna",
+      "brosur menampilkan karya"
+    ],
+    "explanation": "Klaim pada kalimat promosi memiliki cakupan semua peserta dan waktu seketika.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 24,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nApa bukti yang ditampilkan?",
+    "answer": "satu karya dan satu komentar peserta",
+    "wrong": [
+      "hasil semua peserta sebelum dan sesudah",
+      "catatan latihan selama setahun",
+      "daftar kemampuan awal seluruh peserta"
+    ],
+    "explanation": "Brosur hanya menyertakan satu contoh karya serta satu pengalaman peserta.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 25,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nIsi komentar peserta menekankan ....",
+    "answer": "keberanian mencoba warna",
+    "wrong": [
+      "jaminan semua peserta mahir",
+      "lama latihan setiap orang",
+      "peringkat seluruh kelas"
+    ],
+    "explanation": "Komentar membahas keberanian pribadi, bukan penilaian mahir bagi semua peserta.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 26,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nMengapa kata “setiap” perlu diperiksa?",
+    "answer": "contoh satu peserta belum mewakili hasil semua peserta",
+    "wrong": [
+      "kata itu berarti satu orang saja",
+      "semua brosur dilarang memakainya",
+      "gambar tidak pernah memberi informasi"
+    ],
+    "explanation": "Kata setiap memperluas klaim ke seluruh peserta, sementara bukti yang ditampilkan terbatas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 27,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nMengapa kata “langsung” belum didukung?",
+    "answer": "tidak ada keterangan waktu atau proses latihan",
+    "wrong": [
+      "komentar tidak memakai tanda seru",
+      "nama kursus tidak disebut",
+      "warna gambar terlalu beragam"
+    ],
+    "explanation": "Waktu mencapai hasil perlu dicatat untuk menilai klaim seketika.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 28,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nApa hubungan komentar dengan klaim mahir?",
+    "answer": "komentar memberi pengalaman berani mencoba, tetapi tidak otomatis membuktikan kemahiran",
+    "wrong": [
+      "komentar membuktikan semua kemampuan peserta",
+      "berani mencoba berarti pasti menjadi juara",
+      "komentar menggantikan semua hasil penilaian"
+    ],
+    "explanation": "Keberanian dan tingkat kemahiran merupakan hal berbeda yang tidak boleh disamakan tanpa dasar.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 29,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nRevisi paling sesuai dengan bukti yang ditampilkan ialah ....",
+    "answer": "Seorang peserta melaporkan lebih berani mencoba warna setelah mengikuti kegiatan.",
+    "wrong": [
+      "Semua peserta langsung menguasai semua teknik.",
+      "Karya satu peserta membuktikan semua kursus terbaik.",
+      "Setiap orang yang melihat brosur pasti dapat menggambar."
+    ],
+    "explanation": "Revisi pertama membatasi cakupan pada pengalaman yang benar-benar ditampilkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 30,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nBukti tambahan paling relevan untuk klaim peningkatan kemampuan ialah ....",
+    "answer": "hasil peserta sebelum dan sesudah, dengan kriteria penilaian serta lama latihan",
+    "wrong": [
+      "jumlah halaman brosur",
+      "warna judul promosi",
+      "banyak kursi di ruang tunggu saja"
+    ],
+    "explanation": "Peningkatan memerlukan pembanding kemampuan dan penjelasan bagaimana hasil dinilai.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 31,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nPertanyaan yang paling tepat diajukan Naya ialah ....",
+    "answer": "Apa arti mahir yang digunakan, dan bagaimana hasil seluruh peserta dinilai?",
+    "wrong": [
+      "Mengapa nama peserta tidak selalu sama?",
+      "Apakah warna kertas brosur harus lebih gelap?",
+      "Siapa yang paling cepat membaca judul?"
+    ],
+    "explanation": "Pertanyaan pertama menguji makna ukuran serta dasar klaim yang sebenarnya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 32,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Brosur kursus menggambar menampilkan kalimat, “Setiap peserta pasti langsung mahir.” Brosur itu menyertakan satu gambar karya peserta dan komentar, “Saya sekarang lebih berani mencoba warna.” Tidak ada catatan kemampuan awal, lama latihan, atau hasil seluruh peserta. Naya ingin menilai apakah contoh tersebut cukup untuk mendukung kata setiap dan langsung.\n\nSikap membaca yang sesuai adalah ....",
+    "answer": "mengakui pengalaman peserta sambil memeriksa apakah klaim luas memiliki bukti cukup",
+    "wrong": [
+      "menganggap pengalaman peserta pasti palsu karena belum lengkap",
+      "menerima semua jaminan karena gambarnya menarik",
+      "menolak seluruh gambar tanpa melihat isinya"
+    ],
+    "explanation": "Keterbatasan bukti tidak membuat pengalaman pasti palsu, tetapi juga tidak membenarkan klaim menyeluruh.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 33,
+      "case": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nApa klaim panitia?",
+    "answer": "pengumuman menjangkau semua peserta",
+    "wrong": [
+      "peserta semuanya berada di lapangan",
+      "ruang kerajinan tidak digunakan",
+      "pengumuman hanya boleh tertulis"
+    ],
+    "explanation": "Klaim yang dikutip berkaitan dengan cakupan penerimaan pesan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 35,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nApa dasar yang sudah diketahui?",
+    "answer": "pengumuman disampaikan dua kali di lapangan",
+    "wrong": [
+      "semua peserta telah mengulangi isinya",
+      "suara telah diperiksa di setiap ruang",
+      "semua pintu terbuka"
+    ],
+    "explanation": "Teks memberi bukti penyampaian, bukan penerimaan jelas di seluruh tempat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 36,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nApa usulan Dita?",
+    "answer": "menambah pemberitahuan tertulis dan memastikan tiap kelompok menerima isi sama",
+    "wrong": [
+      "membatalkan semua kegiatan",
+      "menghapus isi pengumuman",
+      "membatasi pesan hanya untuk lapangan"
+    ],
+    "explanation": "Dita menawarkan saluran tambahan serta pemeriksaan penerimaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 37,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nPerbedaan utama antara menyampaikan dan menjangkau adalah ....",
+    "answer": "pesan dapat disampaikan tanpa pasti diterima jelas oleh semua sasaran",
+    "wrong": [
+      "dua kata itu selalu bermakna sama",
+      "menjangkau hanya berarti membaca judul",
+      "menyampaikan harus tanpa pendengar"
+    ],
+    "explanation": "Keberhasilan penyampaian di satu tempat tidak otomatis membuktikan penerimaan seluruh peserta.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 38,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nBagian mana memberi alasan untuk meninjau klaim semua?",
+    "answer": "sebagian peserta berada di ruang tertutup dan keterdengaran belum diperiksa",
+    "wrong": [
+      "pengumuman diulang dua kali",
+      "panitia menulis kalimat",
+      "Dita hadir sebagai peserta"
+    ],
+    "explanation": "Keadaan lokasi peserta dan belum adanya pemeriksaan membuat cakupan penerimaan belum terjamin.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 39,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nApa fungsi usulan Dita terhadap masalah bukti?",
+    "answer": "menambah cara penyampaian sekaligus memeriksa penerimaan",
+    "wrong": [
+      "membuktikan pesan awal pasti tidak ada",
+      "menghapus kebutuhan isi yang sama",
+      "mengganti semua peserta"
+    ],
+    "explanation": "Usulan itu menanggapi celah antara pesan disampaikan dan pesan diterima oleh kelompok.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 40,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nKlaim pengganti yang sesuai dengan bukti saat ini ialah ....",
+    "answer": "Pengumuman telah disampaikan dua kali di lapangan; penerimaan di ruang lain perlu dipastikan.",
+    "wrong": [
+      "Semua peserta pasti mendengar jelas karena ada dua pengulangan.",
+      "Tidak seorang pun mendengar pengumuman di lapangan.",
+      "Pemberitahuan tertulis selalu dibaca setiap peserta tanpa pemeriksaan."
+    ],
+    "explanation": "Pilihan tersebut mempertahankan bukti penyampaian dan menandai batas cakupan penerimaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 41,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nBukti paling relevan untuk memperkuat klaim semua peserta menerima isi ialah ....",
+    "answer": "konfirmasi tiap kelompok mengenai isi pesan yang diterima",
+    "wrong": [
+      "foto pengeras suara dari dekat",
+      "jumlah huruf pesan",
+      "warna pintu ruang kerajinan"
+    ],
+    "explanation": "Konfirmasi isi dari sasaran berkaitan langsung dengan penerimaan pesan, bukan hanya keberadaan alat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 42,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nMengapa “diulang dua kali” belum cukup membuktikan semua terjangkau?",
+    "answer": "pengulangan di tempat sama belum memeriksa kondisi pendengar di ruang lain",
+    "wrong": [
+      "pengulangan selalu membuat pesan salah",
+      "semua peserta pasti berada di ruang kerajinan",
+      "kata dua tidak pernah dapat dijadikan data"
+    ],
+    "explanation": "Jumlah pengulangan tidak otomatis mengatasi perbedaan lokasi dan keterdengaran.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 43,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Panitia menulis, “Pengumuman melalui pengeras suara sudah menjangkau semua peserta.” Dasarnya, pengumuman disampaikan dua kali di lapangan. Namun, beberapa peserta sedang berada di ruang kerajinan yang pintunya tertutup. Panitia belum memeriksa apakah pesan terdengar jelas di sana. Dita mengusulkan menambahkan pemberitahuan tertulis dan memastikan tiap kelompok menerima isi yang sama.\n\nTanggapan paling tepat terhadap panitia ialah ....",
+    "answer": "Pesan sudah disampaikan; mari periksa kelompok di ruang tertutup sebelum menyebut semua terjangkau.",
+    "wrong": [
+      "Panitia pasti sengaja menyembunyikan pesan.",
+      "Peserta yang belum mendengar pasti tidak peduli.",
+      "Tidak perlu memastikan isi asal alatnya berbunyi."
+    ],
+    "explanation": "Tanggapan pertama membahas bukti dan tindak lanjut tanpa menuduh niat atau sifat orang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 44,
+      "case": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nSiapa yang pengalamannya dikutip?",
+    "answer": "Awan",
+    "wrong": [
+      "seluruh kelas",
+      "semua guru",
+      "petugas kebun kota"
+    ],
+    "explanation": "Bukti pengalaman yang ditampilkan hanya berkaitan dengan Awan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 46,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nApa keinginan Awan menurut cerita?",
+    "answer": "datang lebih awal agar sempat menyiram",
+    "wrong": [
+      "berhenti datang ke sekolah",
+      "menutup perpustakaan pagi",
+      "menghapus kebun"
+    ],
+    "explanation": "Keinginan itu disebut sebagai komentar yang dipakai penulis.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 47,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nTugas lain apa yang baru diterima Awan?",
+    "answer": "membuka perpustakaan pagi",
+    "wrong": [
+      "menjaga kantin malam",
+      "mencatat seluruh hujan",
+      "memimpin semua sekolah"
+    ],
+    "explanation": "Tugas lain ini merupakan konteks tambahan pada pengalaman Awan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 48,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nMengapa klaim mengenai semua murid belum didukung?",
+    "answer": "pengalaman satu murid tidak menunjukkan perubahan seluruh kelas",
+    "wrong": [
+      "semua murid pasti tidak menyukai kebun",
+      "nama kebun belum disebut",
+      "kehadiran tidak dapat dicatat"
+    ],
+    "explanation": "Bukti pribadi tidak cukup untuk cakupan kelas secara menyeluruh.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 49,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nApa yang diperlukan untuk menilai perubahan kehadiran kelas?",
+    "answer": "catatan kehadiran pada waktu pembanding yang sesuai",
+    "wrong": [
+      "hanya komentar Awan",
+      "jumlah daun di kebun",
+      "warna kunci perpustakaan"
+    ],
+    "explanation": "Perubahan kehadiran harus dinilai dengan data kehadiran yang dapat dibandingkan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 50,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nMengapa tugas perpustakaan Awan penting disebut?",
+    "answer": "ada kemungkinan lain yang berkaitan dengan keinginannya datang pagi",
+    "wrong": [
+      "tugas itu membuktikan kebun tidak ada",
+      "perpustakaan selalu lebih menarik daripada kebun",
+      "semua murid mempunyai tugas yang sama"
+    ],
+    "explanation": "Konteks lain mencegah penulis langsung mengaitkan seluruh perubahan dengan satu sebab.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 51,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nKalimat yang paling sesuai dengan bukti ialah ....",
+    "answer": "Awan ingin datang lebih awal untuk menyiram; perubahan kehadiran seluruh kelas belum dibandingkan.",
+    "wrong": [
+      "Kebun pasti meningkatkan kehadiran semua murid.",
+      "Tugas perpustakaan membuktikan Awan tidak pernah menyiram.",
+      "Semua murid datang pagi hanya untuk membaca."
+    ],
+    "explanation": "Pilihan tersebut mempertahankan pengalaman yang disebut dan membatasi klaim kelas.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 52,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nApa kelemahan kata “pasti” pada klaim awal?",
+    "answer": "menyatakan sebab dan hasil yang belum dibuktikan dengan data cukup",
+    "wrong": [
+      "selalu salah dalam setiap jenis kalimat",
+      "membuat cerita lebih pendek",
+      "tidak dapat digabung dengan nama orang"
+    ],
+    "explanation": "Masalahnya terletak pada kepastian hubungan yang belum didukung, bukan larangan mutlak memakai kata pasti.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 53,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nTanggapan yang memisahkan tiga hal sesuai permintaan guru ialah ....",
+    "answer": "Pengalaman Awan sudah diceritakan; perubahan kehadiran dan penyebabnya masih perlu diperiksa.",
+    "wrong": [
+      "Jika Awan suka kebun, semua data lain tidak diperlukan.",
+      "Kehadiran kelas pasti sama karena belum dibandingkan.",
+      "Karena ada tugas perpustakaan, seluruh cerita Awan pasti palsu."
+    ],
+    "explanation": "Pilihan tersebut membedakan pengalaman pribadi, perubahan kelompok, dan penjelasan sebab.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 54,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Seorang penulis menyatakan kebun kelas “pasti membuat semua murid lebih rajin hadir”. Ia mengutip cerita Awan yang kini ingin datang lebih awal agar sempat menyiram. Catatan kehadiran kelas selama bulan itu belum dibandingkan dengan bulan sebelumnya. Awan juga baru mendapat tugas sebagai pembuka perpustakaan pagi. Guru meminta penulis membedakan pengalaman Awan, perubahan kehadiran kelas, dan penyebab perubahan tersebut.\n\nBukti yang dapat menyanggah kata semua ialah ....",
+    "answer": "satu murid yang kehadirannya tidak meningkat pada periode yang dimaksud",
+    "wrong": [
+      "warna kebun yang berbeda",
+      "nama bulan yang singkat",
+      "komentar bahwa Awan menyukai daun"
+    ],
+    "explanation": "Klaim semua tidak cocok jika ada anggota yang memenuhi cakupan tetapi tidak mengalami peningkatan; sebab kasus itu tetap perlu dibaca sesuai datanya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 55,
+      "case": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nCiri cerita apa yang didukung dengan contoh adegan?",
+    "answer": "petunjuk awal berkaitan dengan akhir",
+    "wrong": [
+      "semua tokoh mempunyai nama sama",
+      "cerita tidak memiliki akhir",
+      "seluruh pembaca memberi nilai sempurna"
+    ],
+    "explanation": "Contoh adegan digunakan untuk menerangkan hubungan petunjuk dengan penyelesaian.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 57,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nSasaran pembaca pada pendapat awal adalah ....",
+    "answer": "pembaca yang menyukai teka-teki",
+    "wrong": [
+      "semua orang tanpa melihat kesukaan",
+      "hanya penulis buku itu",
+      "orang yang tidak pernah membaca"
+    ],
+    "explanation": "Pendapat awal mempunyai sasaran tertentu berdasarkan minat bacaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 58,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nBagian mana memperluas penilaian ke semua orang?",
+    "answer": "semua orang pasti menganggapnya buku terbaik",
+    "wrong": [
+      "dua adegan sebagai contoh",
+      "petunjuk di awal",
+      "pembaca yang menyukai teka-teki"
+    ],
+    "explanation": "Kata semua dan pasti pada kalimat tambahan memperbesar cakupan penilaian.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 59,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nMengapa dua contoh adegan relevan dengan pendapat awal?",
+    "answer": "contoh menunjukkan sifat alur yang disukai pembaca teka-teki",
+    "wrong": [
+      "contoh membuktikan selera seluruh dunia",
+      "jumlah dua selalu berarti terbaik",
+      "adegan menggantikan kebutuhan membaca"
+    ],
+    "explanation": "Bukti adegan berhubungan dengan ciri cerita, bukan otomatis dengan penilaian semua orang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 60,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nApa perbedaan dua klaim Lila?",
+    "answer": "yang pertama membahas kecocokan berdasar ciri, yang kedua menjamin penilaian semua orang",
+    "wrong": [
+      "keduanya sama-sama hanya menyebut jumlah halaman",
+      "yang pertama berupa data seluruh pembaca",
+      "yang kedua tidak memberi penilaian apa pun"
+    ],
+    "explanation": "Cakupan serta tingkat kepastian dua pernyataan berbeda.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 61,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nApa yang diminta redaksi?",
+    "answer": "memisahkan dukungan ciri cerita dari klaim penilaian semua pembaca",
+    "wrong": [
+      "menghapus seluruh pengalaman membaca",
+      "mengganti dua adegan dengan harga buku",
+      "menjadikan semua buku sama"
+    ],
+    "explanation": "Permintaan redaksi menjaga hubungan klaim dan jenis bukti.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 62,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nRevisi penutup paling tepat adalah ....",
+    "answer": "Ciri itu membuatnya layak dipertimbangkan oleh pembaca yang menyukai teka-teki.",
+    "wrong": [
+      "Dua adegan membuktikan tak seorang pun akan kecewa.",
+      "Semua buku lain pasti lebih buruk.",
+      "Pembaca yang tidak menyukainya pasti salah membaca."
+    ],
+    "explanation": "Revisi pertama tetap memberi penilaian beralasan tanpa memaksakan selera semua orang.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 63,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nBukti apa yang lebih relevan jika penulis ingin membahas tanggapan pembaca berbeda?",
+    "answer": "ulasan dari pembaca dengan minat beragam yang dijelaskan asalnya",
+    "wrong": [
+      "hanya warna sampul",
+      "jumlah huruf nama Lila",
+      "harga kertas cetak saja"
+    ],
+    "explanation": "Tanggapan kelompok pembaca yang beragam berkaitan dengan variasi penilaian, meskipun tidak menjamin semua orang sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 64,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nTanggapan yang paling berfokus pada isi argumen ialah ....",
+    "answer": "Dua adegan mendukung ciri teka-tekinya, tetapi belum menunjukkan selera setiap pembaca.",
+    "wrong": [
+      "Lila tidak boleh menulis karena masih murid.",
+      "Saya tidak suka sampulnya, jadi semua contohnya palsu.",
+      "Buku yang saya sukai pasti harus disukai semua orang."
+    ],
+    "explanation": "Tanggapan pertama menilai kecocokan bukti tanpa menyerang penulis atau memaksakan selera.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 65,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam ulasan buku, Lila menulis, “Cerita ini cocok untuk pembaca yang menyukai teka-teki karena petunjuk kecil di awal baru bermakna pada akhir.” Ia menunjuk dua adegan sebagai contoh. Setelah itu ia menambahkan, “Maka semua orang pasti akan menganggapnya buku terbaik.” Redaksi meminta Lila membedakan dukungan untuk ciri cerita dari penilaian semua pembaca.\n\nMengapa pembaca lain yang tidak menyukai buku itu tidak otomatis membatalkan contoh adegan Lila?",
+    "answer": "selera berbeda tidak menghapus keberadaan ciri yang ditunjukkan pada teks",
+    "wrong": [
+      "contoh adegan selalu lebih penting daripada isi buku",
+      "setiap ulasan pasti salah",
+      "pembaca tidak boleh berbeda pendapat"
+    ],
+    "explanation": "Fakta mengenai adegan dan penilaian selera merupakan dua hal yang perlu dibedakan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 66,
+      "case": 6
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nApa hasil uji yang dicatat?",
+    "answer": "empat dari lima penguji lebih cepat menemukan tanggal pada B",
+    "wrong": [
+      "semua pembaca menyukai semua warna",
+      "versi A tidak memiliki tanggal",
+      "versi B hanya berisi judul"
+    ],
+    "explanation": "Hasil yang disebut berkaitan dengan kecepatan menemukan tanggal pada lima penguji.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 68,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nApa yang diklaim sebagai satu-satunya penyebab?",
+    "answer": "penggunaan dua warna",
+    "wrong": [
+      "nama penguji",
+      "hari pembuatan kertas",
+      "jumlah anggota kelas"
+    ],
+    "explanation": "Ketua mengaitkan hasil hanya dengan dua warna.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 69,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nPerubahan lain apa yang disebut Sasa?",
+    "answer": "ukuran judul dan susunan teks",
+    "wrong": [
+      "bahasa semua pengumuman menjadi berbeda",
+      "nama sekolah dan seluruh jadwal",
+      "cara mencetak uang"
+    ],
+    "explanation": "Dua aspek itu disebut sebagai perubahan bersamaan selain warna.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 70,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nMengapa klaim sebab tunggal perlu ditinjau?",
+    "answer": "lebih dari satu unsur berubah bersamaan",
+    "wrong": [
+      "tidak ada uji yang dilakukan",
+      "semua penguji pasti membaca versi sama",
+      "dua warna tidak mungkin dipakai"
+    ],
+    "explanation": "Data awal tidak memisahkan kontribusi warna, ukuran judul, dan susunan teks.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 71,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nApa yang tetap boleh dilaporkan dari hasil awal?",
+    "answer": "B lebih cepat bagi empat dari lima penguji pada uji itu",
+    "wrong": [
+      "dua warna pasti bekerja bagi semua orang",
+      "ukuran huruf tidak mempunyai pengaruh",
+      "semua susunan teks sama"
+    ],
+    "explanation": "Hasil terbatas yang benar-benar dicatat dapat dipertahankan tanpa menebak sebab tunggal.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 72,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nFungsi tanggapan Sasa ialah ....",
+    "answer": "menawarkan penjelasan lain yang perlu diperiksa",
+    "wrong": [
+      "menyatakan hasil lima penguji tidak pernah ada",
+      "menolak semua pengumuman",
+      "mengganti pertanyaan menjadi lomba warna"
+    ],
+    "explanation": "Sasa tidak menghapus hasil, melainkan menunjukkan beberapa faktor berubah bersamaan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 73,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nRevisi klaim yang paling teliti adalah ....",
+    "answer": "B membantu empat penguji menemukan tanggal lebih cepat; pengaruh tiap perubahan belum dipisahkan.",
+    "wrong": [
+      "Dua warna pasti satu-satunya penyebab bagi seluruh pembaca.",
+      "Enam warna selalu membuat setiap pembaca gagal.",
+      "Tidak ada hasil karena lebih dari satu hal berubah."
+    ],
+    "explanation": "Pilihan tersebut membedakan keberhasilan pada uji dari penjelasan penyebab.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 74,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nUji lanjut yang paling relevan terhadap pengaruh warna adalah ....",
+    "answer": "bandingkan dua versi dengan ukuran dan susunan sama, tetapi warna berbeda",
+    "wrong": [
+      "ubah warna, ukuran, jadwal, dan isi sekaligus lagi",
+      "tanyakan warna favorit tanpa tugas membaca tanggal",
+      "hitung jumlah lembar kertas saja"
+    ],
+    "explanation": "Mengubah satu unsur sambil menjaga unsur lain membantu menilai kontribusi warna terhadap tugas yang sama.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 75,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nApa yang keliru jika ditulis “semua penguji lebih cepat pada B”?",
+    "answer": "mengubah empat dari lima menjadi seluruh lima",
+    "wrong": [
+      "menggunakan istilah penguji",
+      "menyebut dua versi",
+      "mempertahankan ukuran judul"
+    ],
+    "explanation": "Satu penguji tidak termasuk hasil yang dinyatakan lebih cepat pada B.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 76,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Kelompok membuat dua rancangan pengumuman. Versi A memuat enam warna, sedangkan versi B menggunakan dua warna dengan judul lebih besar. Empat dari lima penguji menemukan tanggal pada versi B lebih cepat. Ketua kelompok menyatakan, “Dua warna pasti menjadi satu-satunya penyebab.” Sasa mengingatkan bahwa ukuran judul dan susunan teks juga berubah.\n\nPertanyaan yang paling menguji dasar klaim ketua ialah ....",
+    "answer": "Bagaimana kita tahu pengaruh warna terpisah dari judul dan susunan yang ikut berubah?",
+    "wrong": [
+      "Warna apa yang paling disukai ketua sejak kecil?",
+      "Mengapa setiap warna harus punya nama?",
+      "Siapa yang lebih dahulu tiba di ruang?"
+    ],
+    "explanation": "Pertanyaan pertama langsung menilai hubungan antara perubahan dan penyebab yang diklaim.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 77,
+      "case": 7
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nApa usulan dalam surat pembaca?",
+    "answer": "membuka taman baca lebih pagi",
+    "wrong": [
+      "menutup seluruh taman baca",
+      "menghapus pemeriksaan ruangan",
+      "membatasi buku hanya untuk petugas"
+    ],
+    "explanation": "Usulan waktu buka disebut pada pembuka.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 79,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nApa bukti kebutuhan yang disampaikan penulis?",
+    "answer": "tiga pengunjung pernah menunggu sebelum jam buka",
+    "wrong": [
+      "semua warga selalu datang dini hari",
+      "petugas tidak pernah bekerja",
+      "buku selesai ditata sendiri"
+    ],
+    "explanation": "Penulis memberi contoh tiga pengunjung yang menunggu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 80,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nApa alasan pengelola tidak langsung mengubah semua hari?",
+    "answer": "persiapan buku dan ruangan tetap diperlukan",
+    "wrong": [
+      "tidak ada pengunjung yang datang",
+      "semua buku telah dibuang",
+      "jam buka tidak pernah dapat berubah"
+    ],
+    "explanation": "Pengelola menekankan pekerjaan persiapan sebelum layanan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 81,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nApa titik persamaan kedua pihak?",
+    "answer": "akses pengunjung dan kesiapan layanan penting",
+    "wrong": [
+      "semua hari harus langsung berubah",
+      "pengunjung dilarang memberi usul",
+      "persiapan tidak perlu dicatat"
+    ],
+    "explanation": "Kesepakatan itu dinyatakan pada penutup.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 82,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nSikap pengelola terhadap usulan ialah ....",
+    "answer": "membuka kemungkinan uji dengan syarat persiapan tetap berjalan",
+    "wrong": [
+      "menolak semua percobaan",
+      "langsung menjamin seluruh tahun buka dini hari",
+      "menyalahkan tiga pengunjung"
+    ],
+    "explanation": "Jawaban pengelola menawarkan percobaan terbatas, bukan penolakan atau jaminan menyeluruh.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 83,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nApa batas bukti tiga pengunjung menunggu?",
+    "answer": "menunjukkan adanya kebutuhan pada beberapa kejadian, bukan seluruh warga setiap hari",
+    "wrong": [
+      "membuktikan tidak ada kebutuhan",
+      "menetapkan semua jadwal petugas",
+      "menyatakan semua buku selesai ditata"
+    ],
+    "explanation": "Contoh itu relevan tetapi cakupannya terbatas pada yang disebut.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 84,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nTanggapan lanjutan yang paling membangun ialah ....",
+    "answer": "Mari catat kebutuhan pengunjung dan kesiapan petugas pada hari uji sebelum memutuskan jadwal tetap.",
+    "wrong": [
+      "Jika ada yang menunggu, petugas pasti malas.",
+      "Tiga pengunjung harus menentukan semua jadwal tanpa persiapan.",
+      "Tidak perlu percobaan karena semua hari pasti sama."
+    ],
+    "explanation": "Pilihan tersebut menanggapi kedua kepentingan dan mengusulkan bukti untuk keputusan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 85,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nData paling relevan untuk menilai uji buka lebih awal ialah ....",
+    "answer": "jumlah pengguna pada waktu tambahan dan kesiapan layanan saat dibuka",
+    "wrong": [
+      "warna sampul paling populer saja",
+      "nama lengkap semua keluarga petugas",
+      "jumlah kata surat pembaca"
+    ],
+    "explanation": "Data itu berhubungan langsung dengan akses dan persiapan yang menjadi pokok pertimbangan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 86,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nRingkasan argumen yang adil ialah ....",
+    "answer": "Penulis menunjukkan kebutuhan beberapa pengunjung; pengelola mempertimbangkan uji sambil menjaga persiapan.",
+    "wrong": [
+      "Penulis ingin semua petugas tidak menata buku.",
+      "Pengelola menyatakan tak seorang pun pernah menunggu.",
+      "Kedua pihak menolak adanya taman baca."
+    ],
+    "explanation": "Pilihan tersebut mempertahankan bukti, pertimbangan, dan ruang kesepakatan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 87,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Surat pembaca mengusulkan taman baca buka lebih pagi. Penulis menyebut tiga pengunjung pernah menunggu di luar sebelum jam buka. Pengelola menjawab bahwa petugas harus menata buku dan memeriksa ruangan sebelum menerima pengunjung. Ia bersedia menguji satu hari buka lebih awal jika persiapan tetap dapat dilakukan. Kedua pihak sepakat bahwa akses dan kesiapan layanan sama-sama penting.\n\nKalimat “pengelola menolak akses bagi semua pengunjung” tidak sesuai karena ....",
+    "answer": "jawabannya justru membuka uji waktu tambahan dengan syarat",
+    "wrong": [
+      "pengelola tidak pernah memberi jawaban",
+      "semua pengunjung sudah mendapat jadwal baru",
+      "surat pembaca tidak membahas waktu"
+    ],
+    "explanation": "Penolakan menyeluruh bertentangan dengan tawaran percobaan bersyarat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 88,
+      "case": 8
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nApa klaim pada pesan berantai?",
+    "answer": "seluruh taman ditutup selamanya mulai besok",
+    "wrong": [
+      "satu jalur dirawat dua hari",
+      "bagian lain tetap dibuka",
+      "pengelola membuka jalur baru hari ini"
+    ],
+    "explanation": "Klaim pesan memperluas penutupan ke seluruh taman dan tanpa batas waktu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 90,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nSumber mana mempunyai tanggal yang jelas?",
+    "answer": "pengumuman pengelola",
+    "wrong": [
+      "pesan berantai",
+      "kedua teks tanpa perbedaan",
+      "tidak satu pun"
+    ],
+    "explanation": "Pengumuman bertanggal hari ini, sedangkan pesan tidak mencantumkan tanggal penulisan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 91,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nMenurut pengumuman, apa yang ditutup?",
+    "answer": "salah satu jalur selama dua hari",
+    "wrong": [
+      "seluruh taman selamanya",
+      "semua taman di kota",
+      "seluruh jalur selama setahun"
+    ],
+    "explanation": "Cakupan dan lama penutupan dinyatakan khusus pada pengumuman.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 92,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nApa masalah frasa “mulai besok” pada pesan tanpa tanggal?",
+    "answer": "waktu rujukannya tidak jelas bagi penerima berikutnya",
+    "wrong": [
+      "frasa itu selalu berarti hari yang sama sepanjang tahun",
+      "semua pesan pasti ditulis hari ini",
+      "kata besok tidak pernah boleh dipakai"
+    ],
+    "explanation": "Tanpa tanggal asal, pembaca tidak mengetahui besok merujuk pada hari apa.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 93,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nDua bagian klaim yang bertentangan dengan pengumuman adalah ....",
+    "answer": "cakupan seluruh taman dan lama selamanya",
+    "wrong": [
+      "nama taman dan warna jalur",
+      "nama Ilham dan tanggal sekolah",
+      "cara menulis kata pengelola"
+    ],
+    "explanation": "Pengumuman membatasi penutupan pada satu jalur dan dua hari.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 94,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nMengapa sumber pengelola relevan untuk klarifikasi?",
+    "answer": "pihak itu memberi keterangan langsung mengenai pengaturan taman",
+    "wrong": [
+      "setiap teks resmi pasti tidak perlu dibaca",
+      "pengumuman selalu lebih pendek",
+      "pesan berantai tidak mempunyai huruf"
+    ],
+    "explanation": "Keterkaitan sumber dengan pengaturan taman, tanggal, dan rincian mendukung relevansinya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 95,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nKlarifikasi yang paling tepat ialah ....",
+    "answer": "Pengumuman pengelola hari ini menyebut satu jalur ditutup dua hari; bagian taman lain tetap buka.",
+    "wrong": [
+      "Taman pasti tidak pernah ditutup pada waktu apa pun.",
+      "Semua pengirim pesan sengaja berbohong.",
+      "Seluruh taman ditutup karena kata besok ada pada pesan."
+    ],
+    "explanation": "Pilihan tersebut mengoreksi cakupan dan durasi dengan mengutip asal informasi tanpa menebak niat pengirim.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 96,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nApa yang sebaiknya dicantumkan agar klarifikasi tidak kehilangan konteks saat diteruskan?",
+    "answer": "tanggal pengumuman dan asal keterangannya",
+    "wrong": [
+      "hanya kata besok",
+      "nama semua penerima pesan",
+      "jumlah tanda seru"
+    ],
+    "explanation": "Tanggal dan sumber menjaga rujukan waktu serta dasar klarifikasi.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 97,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nMengapa klarifikasi tidak perlu menyebut niat pengirim pesan?",
+    "answer": "isi yang keliru dapat diperbaiki tanpa mengetahui apakah pengirim sengaja atau tidak",
+    "wrong": [
+      "niat semua pengirim sudah pasti sama",
+      "kesalahan isi selalu membuktikan penipuan",
+      "pengumuman tidak berisi keterangan"
+    ],
+    "explanation": "Teks memberi dasar menilai klaim, tetapi tidak menyediakan bukti tentang niat setiap pengirim.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 98,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah pesan berantai berbunyi, “Taman kota akan ditutup selamanya mulai besok.” Pesan itu tidak mencantumkan tanggal penulisan atau sumber. Pengumuman pengelola yang bertanggal hari ini menyebut penutupan salah satu jalur selama dua hari untuk perawatan, sedangkan bagian lain tetap dibuka. Ilham hendak menulis klarifikasi singkat berdasarkan kedua teks.\n\nJudul yang tepat untuk klarifikasi ialah ....",
+    "answer": "Satu Jalur Taman Ditutup Dua Hari, Bagian Lain Tetap Buka",
+    "wrong": [
+      "Taman Ditutup Selamanya untuk Semua Orang",
+      "Tidak Ada Perawatan di Taman pada Waktu Apa Pun",
+      "Semua Pesan Tanpa Tanggal Pasti Benar"
+    ],
+    "explanation": "Judul tersebut sesuai informasi pengelola dan tidak memperluas koreksi menjadi jaminan lain.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 99,
+      "case": 9
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nApa usulan Beni?",
+    "answer": "pertukaran buku",
+    "wrong": [
+      "klinik merawat buku",
+      "membeli seluruh rak",
+      "menutup kelas membaca"
+    ],
+    "explanation": "Usulan Beni dinyatakan sebelum alasannya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 101,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nApa bukti yang disampaikan Salma?",
+    "answer": "enam murid membawa buku bersampul rusak",
+    "wrong": [
+      "seluruh buku sekolah hilang",
+      "18 murid mengikuti klinik",
+      "tidak ada buku yang dapat ditukar"
+    ],
+    "explanation": "Salma mengaitkan kebutuhan perawatan dengan contoh kerusakan yang dibawa murid.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 102,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nApa keterbatasan pelaksanaan bulan ini?",
+    "answer": "anggaran hanya cukup satu kegiatan",
+    "wrong": [
+      "ruangan tidak mempunyai pintu",
+      "semua murid tidak hadir",
+      "kedua calon tidak memberi alasan"
+    ],
+    "explanation": "Batas anggaran dijelaskan sebelum rencana bulan berikutnya.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 103,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nApakah kedua usulan mempunyai bukti kebutuhan?",
+    "answer": "ya, tetapi mengarah pada kebutuhan berbeda",
+    "wrong": [
+      "tidak, karena jumlahnya tidak sama",
+      "hanya usulan dengan jumlah lebih besar boleh disebut kebutuhan",
+      "tidak ada contoh yang diberikan"
+    ],
+    "explanation": "Kepemilikan buku untuk ditukar dan buku rusak mendukung dua kebutuhan yang berbeda.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 104,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nApa fungsi kata “jika” pada rencana bulan depan?",
+    "answer": "menyatakan syarat pelaksanaan",
+    "wrong": [
+      "menjamin kegiatan pasti berlangsung",
+      "menghapus evaluasi",
+      "mengubah usulan menjadi hasil yang sudah terjadi"
+    ],
+    "explanation": "Rencana bergantung pada evaluasi dan dana, bukan kepastian tanpa syarat.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 105,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nMengapa membandingkan 18 dan 6 saja belum menyelesaikan semua pertimbangan?",
+    "answer": "jenis kebutuhan, biaya, dan manfaat kedua kegiatan juga perlu dinilai",
+    "wrong": [
+      "jumlah murid tidak dapat dicatat",
+      "enam selalu lebih besar daripada 18",
+      "semua kegiatan pasti berbiaya sama"
+    ],
+    "explanation": "Jumlah pendukung relevan, tetapi dua usulan memiliki tujuan dan kemungkinan biaya berbeda.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 106,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nPertanyaan paling berguna sebelum memilih ialah ....",
+    "answer": "Apa tujuan utama bulan ini, kebutuhan paling mendesak, dan biaya tiap kegiatan?",
+    "wrong": [
+      "Siapa calon yang namanya lebih pendek?",
+      "Warna poster siapa yang paling terang?",
+      "Siapa yang lebih dahulu menulis namanya?"
+    ],
+    "explanation": "Pertanyaan pertama memeriksa kriteria keputusan yang berkaitan dengan dua kebutuhan dan batas anggaran.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 107,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nRingkasan yang adil terhadap dua calon ialah ....",
+    "answer": "Keduanya membawa bukti kebutuhan dan menghadapi batas dana, sehingga perlu memilih prioritas bulan ini.",
+    "wrong": [
+      "Beni tidak peduli pada kerusakan buku karena mengusulkan pertukaran.",
+      "Salma melarang semua pertukaran untuk selamanya.",
+      "Kedua calon telah menjamin semua kegiatan berlangsung bersamaan."
+    ],
+    "explanation": "Pilihan tersebut menjaga isi usulan dan keterbatasan tanpa menebak sifat atau niat calon.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 108,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nKalimat yang melampaui kesepakatan adalah ....",
+    "answer": "Kegiatan kedua pasti diselenggarakan bulan depan tanpa melihat dana.",
+    "wrong": [
+      "Bulan ini hanya satu kegiatan dapat dibiayai.",
+      "Pelaksanaan berikutnya mempertimbangkan evaluasi.",
+      "Ada dua jenis kebutuhan yang diajukan."
+    ],
+    "explanation": "Kesepakatan memakai syarat; kepastian tanpa melihat dana menghapus syarat itu.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 109,
+      "case": 10
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dalam kampanye kelas, dua calon mengusulkan kegiatan berbeda. Beni memilih pertukaran buku karena 18 murid menyatakan memiliki buku yang ingin ditukar. Salma memilih klinik merawat buku karena enam murid membawa buku bersampul rusak. Anggaran hanya cukup untuk satu kegiatan bulan ini. Keduanya sepakat memilih kegiatan kedua pada bulan berikutnya jika hasil evaluasi dan dana memungkinkan.\n\nTanggapan yang menilai gagasan secara santun ialah ....",
+    "answer": "Usulanmu menjawab kebutuhan perawatan; bagaimana biayanya jika dibandingkan dengan pertukaran bulan ini?",
+    "wrong": [
+      "Usulanmu salah karena kamu jarang berbicara.",
+      "Saya memilih teman saya sehingga bukti tak perlu dibaca.",
+      "Orang yang berbeda usulan tidak boleh hadir rapat."
+    ],
+    "explanation": "Pilihan tersebut membahas tujuan dan biaya, bukan menyerang pribadi atau hubungan pertemanan.",
+    "source": {
+      "kind": "baru",
+      "authoring_file": "scripts/sd5_stage1/bahasa-05.txt",
+      "subject": "bahasa-indonesia",
+      "grade": "sd_5",
+      "material": 5,
+      "skill": "klaim, alasan, dan bukti dalam teks",
+      "proof": null,
+      "line": 110,
+      "case": 10
+    }
+  }
+]

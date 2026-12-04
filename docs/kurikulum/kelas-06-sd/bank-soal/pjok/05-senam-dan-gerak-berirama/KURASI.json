@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "subject": "pjok",
+  "material": 5,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "edfe3a17f4fe875c8fae9d4d60a59e86e2ec68be1a51c4df9c172f563a502854",
+  "alignment": "Senam dan gerak berirama: rangkaian, tumpuan, keseimbangan, tempo, koordinasi dan keselamatan.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-06-sd/bank-soal/pjok/05-senam-dan-gerak-berirama/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pjok",
+      "material": 5,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "telah dipelajari",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "menata jarak",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "selang masuk",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "kendali keseimbangan",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "pemeriksaan kestabilan",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "kriteria irama",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "menunggu guru",
+      "status": "passed"
+    },
+    {
+      "subject": "pjok",
+      "material": 5,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "ruang juga berubah",
+      "status": "passed"
+    }
+  ],
+  "science_social_checks": [],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-2.json",
+  "editorial_findings_fixed": [
+    "Pemetaan dasar PJOK dipisah: teknik variasi untuk materi1 dan strategi untuk materi2.",
+    "Dua pengecoh Inggris tentang kamera dan tas diganti dengan alternatif kontekstual.",
+    "Pertanyaan undangan Inggris7 kasus4 diubah agar bentuk pertanyaan cocok dengan jawaban waktu yang benar.",
+    "Judul cerita pembentukan tanah liat tidak lagi mengasumsikan adanya roda putar.",
+    "Hari pengamatan pada dasar presentasi disebut eksplisit agar judul tidak menambah hari yang belum diberikan.",
+    "Garis ilustrasi anyaman dipindah agar tidak menimpa teks."
+  ],
+  "source_review_limits": "1.200 dasar berasal dari paket terkurasi. Pemetaan kompetensi, sumber, ID, opsi, kunci dan semua bidang ekspor diperiksa; tidak mengklaim pembacaan manual baru seluruh dasar.",
+  "limits": [
+    "Kesulitan editorial belum dikalibrasi peserta atau seleksi olimpiade tertentu.",
+    "960 sulit baru menggunakan192konteks, lima pertanyaan per konteks; tidak berarti960cerita terpisah.",
+    "Urutan aplikasi mengembangkan CP FaseC; bukan urutan bab nasional baku tiap kelas.",
+    "Pilihan ganda melengkapi interaksi, menulis, presentasi dan praktik gerak; bukan pengganti pemeriksaan kesehatan atau pelatihan penolong.",
+    "Pemeriksaan otomatis mendukung pembacaan; tidak membuktikan bebas kesalahan mutlak."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/kelas-06-sd/bank-soal/pjok/05-senam-dan-gerak-berirama/gambar/pjok-05-diagram.png",
+      "subject": "pjok",
+      "material": 5,
+      "name": "pjok-05-diagram.png",
+      "sha256": "f16814d89003f7c59e1705aff48795ab7be8063edc4793dbbf71ba700e49a6f5"
+    }
+  ]
+}

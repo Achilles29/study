@@ -1,0 +1,411 @@
+{
+  "title": "Kerja sama lintas perbedaan",
+  "grade": "sd_3",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "B": 25,
+    "C": 25,
+    "D": 25,
+    "A": 25
+  },
+  "maximum_prompt_similarity": 0.5714,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "36e6885cb59ed5b50230b9ba94fd41b04d5b94ca3ada377222319a4b80563f55",
+  "author_review_rounds": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1: membaca naskah100 soal dan opsi, memeriksa kompetensi kerja sama dalam keberagaman, tidak menebak kemampuan dari identitas, serta membedakan rencana/kesediaan dari pelaksanaan. Mengganti hard yang terlalu menyerupai sedang, pola bantuan yang berulang, dan data kemampuan yang semula hanya muncul dalam kunci."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2: membaca seluruh100 stimulus/kunci/bahasan hasil ekspor serta40 set opsi sulit. Memperkuat63/76/83/84/86/87/93/94/96/98/100, memperjelas cakupan foto68, bukti kerja nyata Beni77, kesempatan penataan Ana78, dan batas pemahaman84. PNG asli dibuka dan semua5 butir rujukan dicocokkan."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3: membaca ulang100 pasangan kunci–bahasan, enam belas set yang berubah dengan seluruh opsinya, serta menelaah syarat waktu dan cakupan simpulan. Memastikan bahasan84 tidak memakai nomor opsi sebelum pengacakan, membandingkan seluruh naskah dengan CSV, dan menjalankan model terbatas. Model tidak mengukur kesulitan psikometrik atau membuktikan seluruh bahasa benar."
+    }
+  ],
+  "source_csv_exact_matches": 100,
+  "independent_models": {
+    "34": {
+      "result": 9,
+      "expected": 9,
+      "method": "Dua tahap awal paralel, pemeriksaan dan penempelan setelah keduanya."
+    },
+    "40": {
+      "result": [
+        545,
+        550
+      ],
+      "expected": [
+        545,
+        550
+      ],
+      "method": "Irisan kebutuhan alat09.00–10 dan09.05–15 dalam menit sejak tengah malam."
+    },
+    "61": {
+      "result": [
+        9,
+        7
+      ],
+      "expected": [
+        9,
+        7
+      ],
+      "method": "Bandingkan akibat dua bantuan pada jalur awal yang terlama, bukan kurangi total sembarang tahap."
+    },
+    "62": {
+      "result": [
+        [
+          "write",
+          "read",
+          "check",
+          "draw"
+        ]
+      ],
+      "expected": [
+        [
+          "write",
+          "read",
+          "check",
+          "draw"
+        ]
+      ],
+      "method": "Enumerasi24 susunan peran; kesediaan masing-masing dipenuhi."
+    },
+    "63": {
+      "result": [
+        8,
+        6
+      ],
+      "expected": [
+        8,
+        6
+      ],
+      "method": "Simulasi perubahan sebelum/sesudah pemeriksaan pada identitas label, tidak menambah label baru."
+    },
+    "65": {
+      "result": 3,
+      "expected": 3,
+      "method": "Pencarian lebar keadaan dua kelompok, satu tahap per giliran per kelompok dan kapasitas alat cap1."
+    },
+    "67": {
+      "result": [
+        6,
+        4,
+        24
+      ],
+      "expected": [
+        6,
+        4,
+        24
+      ],
+      "method": "Bedakan pasangan, anak, kartu tiap pasangan, dan kebutuhan bila salah memakai kartu tiap anak."
+    },
+    "69": {
+      "result": [
+        "arrange",
+        "write",
+        "check"
+      ],
+      "expected": [
+        "arrange",
+        "write",
+        "check"
+      ],
+      "method": "Lengkapi tiga kesempatan per orang, bukan hanya peran kosong pada satu putaran."
+    },
+    "70": {
+      "result": 7,
+      "expected": 7,
+      "method": "Enumerasi16 pembagian tugas utuh ke dua orang; minimalkan waktu orang yang selesai terakhir."
+    },
+    "73": {
+      "result": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "method": "Uji jeda awal, dua durasi, ketergantungan menulis→memeriksa, serta batas09.20."
+    },
+    "74": {
+      "result": [
+        8,
+        6.0
+      ],
+      "expected": [
+        8,
+        6.0
+      ],
+      "method": "Dua satuan terpisah: jumlah potongan dan ekuivalen lembar penuh."
+    },
+    "76": {
+      "result": [
+        5,
+        1
+      ],
+      "expected": [
+        5,
+        1
+      ],
+      "method": "Penyampaian nyata lima identitas; permintaan pembacaan F belum menjadi pelaksanaan."
+    },
+    "79": {
+      "result": [
+        6,
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      ],
+      "expected": [
+        6,
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      ],
+      "method": "Enumerasi pilihan pengganti X/Y dan penulisan ulang, perbaiki dua masalah lalu pemeriksaan2+tempel2; Y paling singkat."
+    },
+    "83": {
+      "result": 2,
+      "expected": 2,
+      "method": "Simulasi tiga kelompok akses, dua perubahan lisan→keduanya dan satu tulisan→keduanya, kemudian hilangkan tulisan."
+    },
+    "84": {
+      "result": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "method": "Uji cakupan tanpa pengulangan sekaligus batas pemilik dan pemahaman pada empat opsi."
+    },
+    "85": {
+      "result": [
+        32,
+        36
+      ],
+      "expected": [
+        32,
+        36
+      ],
+      "method": "Hitung kuantitas orang×waktu; tidak memberi penilaian mutu dari kuantitas itu."
+    },
+    "88": {
+      "result": [
+        [
+          "AB",
+          549
+        ],
+        [
+          "BA",
+          551
+        ]
+      ],
+      "expected": [
+        [
+          "AB",
+          549
+        ],
+        [
+          "BA",
+          551
+        ]
+      ],
+      "method": "Enumerasi dua urutan pada satu meja tanpa jeda dalam pemeriksaan; bandingkan akhir kedua pekerjaan."
+    },
+    "89": {
+      "result": [
+        [
+          "S",
+          "Q",
+          "R",
+          "P"
+        ]
+      ],
+      "expected": [
+        [
+          "S",
+          "Q",
+          "R",
+          "P"
+        ]
+      ],
+      "method": "Rani tidak tersedia untuk awal P, kemudian cocokkan satu tugas tiap anak serta kesediaannya."
+    },
+    "90": {
+      "result": 12,
+      "expected": 12,
+      "method": "Pada satu pekerja tidak ada tumpang tindih A/B; setiap durasi penuh tetap diperlukan."
+    },
+    "93": {
+      "result": [
+        [
+          "audio",
+          "text",
+          "image"
+        ]
+      ],
+      "expected": [
+        [
+          "audio",
+          "text",
+          "image"
+        ]
+      ],
+      "method": "Enumerasi6 pembagian tiga media; cek kemampuan serta waktu hadir dan durasi sebelum09.30."
+    },
+    "94": {
+      "result": [
+        "Q"
+      ],
+      "expected": [
+        "Q"
+      ],
+      "method": "Pembantah pasti berhasil DAN kemampuan awal tidak sama; data belum diketahui tidak diisi dugaan."
+    },
+    "95": {
+      "result": [
+        [
+          2,
+          [
+            "write",
+            "read",
+            "arrange",
+            "check"
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          2,
+          [
+            "write",
+            "read",
+            "arrange",
+            "check"
+          ]
+        ]
+      ],
+      "method": "Enumerasi semua penugasan sah, lalu hitung anggota yang berubah dari susunan awal; satu pertukaran dua orang cukup."
+    },
+    "96": {
+      "result": 8,
+      "expected": 8,
+      "method": "Batas dua anak per putaran2 menit dengan dua pendamping; pengantar dan foto di luar praktik."
+    },
+    "64": {
+      "result": [
+        [
+          [
+            "Adi",
+            "Budi"
+          ],
+          [
+            "I"
+          ]
+        ],
+        [
+          [
+            "Adi",
+            "Cici"
+          ],
+          [
+            "J"
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          [
+            "Adi",
+            "Budi"
+          ],
+          [
+            "I"
+          ]
+        ],
+        [
+          [
+            "Adi",
+            "Cici"
+          ],
+          [
+            "J"
+          ]
+        ]
+      ],
+      "method": "Enumerasi tiga pasangan menurut cakupan peran DAN irisan cara komunikasi yang dinyatakan."
+    },
+    "75": {
+      "result": [
+        [
+          "C",
+          "B",
+          "A"
+        ]
+      ],
+      "expected": [
+        [
+          "C",
+          "B",
+          "A"
+        ]
+      ],
+      "method": "Hapus ketergantungan semu C menunggu A setelah informasi guru; pertahankan C→B→A."
+    },
+    "77": {
+      "result": {
+        "minimum_finish_minutes": 6,
+        "key_schedule_present": true
+      },
+      "expected": {
+        "minimum_finish_minutes": 6,
+        "key_schedule_present": true
+      },
+      "method": "Enumerasi mulai empat tahap, dua ketergantungan, kapasitas meja/cap satu, tanpa menghentikan tahap."
+    }
+  },
+  "model_checked_questions": 26,
+  "image_checks": {
+    "06-alur-papan-karya.png": {
+      "sha256": "a2636aeeb9c5ac911d8b14be2e8e24a3ecf15584c4b852e11792e2b47fc91828",
+      "used_in_questions": [
+        4,
+        34,
+        61,
+        79,
+        90
+      ],
+      "visual_review": "Dibuka utuh; empat kotak A/B→C→D, waktu3/5/2/2 terbaca, panah serta syarat satu orang satu tahap sesuai."
+    }
+  },
+  "cross_review_followup": [
+    {
+      "questions": [
+        64,
+        74,
+        75,
+        77,
+        79,
+        91
+      ],
+      "note": "Enam set direvisi menurut Arts; seluruh opsi/bahasan ekspor dibaca ulang.74 kebutuhan luas bukan lembar utuh;91 pertanyaan sejajar dengan alasan kunci."
+    }
+  ]
+}

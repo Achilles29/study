@@ -1,0 +1,2849 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi dua_kali(x) mengembalikan 2*x. Berapa nilai dua_kali(3)?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Nilai argumen menggantikan x; keluaran adalah dua kali argumen.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "return-0",
+      "variant": 1,
+      "case_family": "return",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi luas(p,l) mengembalikan p*l. Pada pemanggilan luas(3,2), berapa hasilnya?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Parameter p dan l menerima nilai sesuai urutan pemanggilan; keduanya dikalikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "parameter-0",
+      "variant": 1,
+      "case_family": "parameter",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 3,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi tambah(x) mengembalikan x+2, tanpa mencetak. Program hanya menjalankan y=tambah(3). Berapa nilai y?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Nilai balik disimpan pada y. Tidak adanya cetakan tidak menghilangkan nilai balik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "bukan-cetak-0",
+      "variant": 1,
+      "case_family": "bukan-cetak",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 3,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi ongkos(jumlah,tarif=3) mengembalikan jumlah*tarif. Argumen tarif tidak diberikan pada ongkos(3). Berapa hasilnya?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Tanpa argumen tarif, nilai baku 3 digunakan untuk setiap satuan jumlah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "default-0",
+      "variant": 1,
+      "case_family": "default",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 3,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memiliki x=3. Di dalam fungsi f(), dibuat variabel lokal x=10; fungsi tidak mengubah variabel luar. Berapa x di luar setelah f() selesai?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Variabel lokal berada di ruang lingkup fungsi; nilai x di luar tidak berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "lokal-0",
+      "variant": 1,
+      "case_family": "lokal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi banyak(data) mengembalikan jumlah anggota daftar. Berapa banyak([0, 1, 2])?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Jumlah anggota daftar dihitung satu kali per anggota, termasuk nilai 0.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "panjang-0",
+      "variant": 1,
+      "case_family": "panjang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "length",
+      "data": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi sisa(awal,pakai) mengembalikan awal-pakai. Kotak memiliki 12 kartu dan dipakai 3. Berapa nilai sisa(12,3)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Fungsi mengurangi jumlah terpakai dari jumlah awal sesuai kontraknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "selisih-0",
+      "variant": 1,
+      "case_family": "selisih",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 12,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi plus(x) mengembalikan x+2. Dua pemanggilan plus(3) dilakukan tanpa mengubah data luar. Berapa hasil pemanggilan kedua?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Fungsi murni dengan argumen sama mengembalikan hasil sama, bukan melanjutkan hitungan sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "argumen-ulang-0",
+      "variant": 1,
+      "case_family": "argumen-ulang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 3,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi terbesar(a,b) mengembalikan nilai yang lebih besar. Berapa terbesar(3,7)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Fungsi membandingkan kedua nilai, bukan menjumlahkan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "maksimum-0",
+      "variant": 1,
+      "case_family": "maksimum",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "max",
+      "data": [
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Modul label memiliki fungsi kode(x) yang mengembalikan x+10. Program memanggil label.kode(3). Berapa nilai baliknya?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Nama modul menunjukkan tempat fungsi; aturan perhitungan kode tetap x+10.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pembungkus-0",
+      "variant": 1,
+      "case_family": "pembungkus",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 3,
+      "b": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi dua_kali(x) mengembalikan 2*x. Berapa nilai dua_kali(4)?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Nilai argumen menggantikan x; keluaran adalah dua kali argumen.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "return-1",
+      "variant": 2,
+      "case_family": "return",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 2,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi luas(p,l) mengembalikan p*l. Pada pemanggilan luas(4,3), berapa hasilnya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Parameter p dan l menerima nilai sesuai urutan pemanggilan; keduanya dikalikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "parameter-1",
+      "variant": 2,
+      "case_family": "parameter",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi tambah(x) mengembalikan x+3, tanpa mencetak. Program hanya menjalankan y=tambah(4). Berapa nilai y?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Nilai balik disimpan pada y. Tidak adanya cetakan tidak menghilangkan nilai balik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "bukan-cetak-1",
+      "variant": 2,
+      "case_family": "bukan-cetak",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 4,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi ongkos(jumlah,tarif=3) mengembalikan jumlah*tarif. Argumen tarif tidak diberikan pada ongkos(4). Berapa hasilnya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Tanpa argumen tarif, nilai baku 3 digunakan untuk setiap satuan jumlah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "default-1",
+      "variant": 2,
+      "case_family": "default",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memiliki x=4. Di dalam fungsi f(), dibuat variabel lokal x=11; fungsi tidak mengubah variabel luar. Berapa x di luar setelah f() selesai?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Variabel lokal berada di ruang lingkup fungsi; nilai x di luar tidak berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "lokal-1",
+      "variant": 2,
+      "case_family": "lokal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi banyak(data) mengembalikan jumlah anggota daftar. Berapa banyak([0, 1, 2, 3])?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Jumlah anggota daftar dihitung satu kali per anggota, termasuk nilai 0.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "panjang-1",
+      "variant": 2,
+      "case_family": "panjang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "length",
+      "data": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi sisa(awal,pakai) mengembalikan awal-pakai. Kotak memiliki 13 kartu dan dipakai 4. Berapa nilai sisa(13,4)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Fungsi mengurangi jumlah terpakai dari jumlah awal sesuai kontraknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "selisih-1",
+      "variant": 2,
+      "case_family": "selisih",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 13,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi plus(x) mengembalikan x+3. Dua pemanggilan plus(4) dilakukan tanpa mengubah data luar. Berapa hasil pemanggilan kedua?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Fungsi murni dengan argumen sama mengembalikan hasil sama, bukan melanjutkan hitungan sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "argumen-ulang-1",
+      "variant": 2,
+      "case_family": "argumen-ulang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 4,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi terbesar(a,b) mengembalikan nilai yang lebih besar. Berapa terbesar(4,8)?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Fungsi membandingkan kedua nilai, bukan menjumlahkan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "maksimum-1",
+      "variant": 2,
+      "case_family": "maksimum",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "max",
+      "data": [
+        4,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Modul label memiliki fungsi kode(x) yang mengembalikan x+10. Program memanggil label.kode(4). Berapa nilai baliknya?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "Nama modul menunjukkan tempat fungsi; aturan perhitungan kode tetap x+10.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pembungkus-1",
+      "variant": 2,
+      "case_family": "pembungkus",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 4,
+      "b": 10
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi dua_kali(x) mengembalikan 2*x. Berapa nilai dua_kali(5)?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Nilai argumen menggantikan x; keluaran adalah dua kali argumen.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "return-2",
+      "variant": 3,
+      "case_family": "return",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 2,
+      "b": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi luas(p,l) mengembalikan p*l. Pada pemanggilan luas(5,4), berapa hasilnya?",
+    "answer": "20",
+    "wrong": [
+      "21",
+      "22",
+      "19"
+    ],
+    "explanation": "Parameter p dan l menerima nilai sesuai urutan pemanggilan; keduanya dikalikan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "parameter-2",
+      "variant": 3,
+      "case_family": "parameter",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi tambah(x) mengembalikan x+4, tanpa mencetak. Program hanya menjalankan y=tambah(5). Berapa nilai y?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Nilai balik disimpan pada y. Tidak adanya cetakan tidak menghilangkan nilai balik.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "bukan-cetak-2",
+      "variant": 3,
+      "case_family": "bukan-cetak",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 5,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi ongkos(jumlah,tarif=3) mengembalikan jumlah*tarif. Argumen tarif tidak diberikan pada ongkos(5). Berapa hasilnya?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Tanpa argumen tarif, nilai baku 3 digunakan untuk setiap satuan jumlah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "default-2",
+      "variant": 3,
+      "case_family": "default",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Program memiliki x=5. Di dalam fungsi f(), dibuat variabel lokal x=12; fungsi tidak mengubah variabel luar. Berapa x di luar setelah f() selesai?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Variabel lokal berada di ruang lingkup fungsi; nilai x di luar tidak berubah.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "lokal-2",
+      "variant": 3,
+      "case_family": "lokal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "identity",
+      "a": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi banyak(data) mengembalikan jumlah anggota daftar. Berapa banyak([0, 1, 2, 3, 4])?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Jumlah anggota daftar dihitung satu kali per anggota, termasuk nilai 0.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "panjang-2",
+      "variant": 3,
+      "case_family": "panjang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "length",
+      "data": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi sisa(awal,pakai) mengembalikan awal-pakai. Kotak memiliki 14 kartu dan dipakai 5. Berapa nilai sisa(14,5)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Fungsi mengurangi jumlah terpakai dari jumlah awal sesuai kontraknya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "selisih-2",
+      "variant": 3,
+      "case_family": "selisih",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 14,
+      "b": 5
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi plus(x) mengembalikan x+4. Dua pemanggilan plus(5) dilakukan tanpa mengubah data luar. Berapa hasil pemanggilan kedua?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Fungsi murni dengan argumen sama mengembalikan hasil sama, bukan melanjutkan hitungan sebelumnya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "argumen-ulang-2",
+      "variant": 3,
+      "case_family": "argumen-ulang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 5,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Fungsi terbesar(a,b) mengembalikan nilai yang lebih besar. Berapa terbesar(5,9)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Fungsi membandingkan kedua nilai, bukan menjumlahkan keduanya.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "maksimum-2",
+      "variant": 3,
+      "case_family": "maksimum",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "max",
+      "data": [
+        5,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Modul label memiliki fungsi kode(x) yang mengembalikan x+10. Program memanggil label.kode(5). Berapa nilai baliknya?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Nama modul menunjukkan tempat fungsi; aturan perhitungan kode tetap x+10.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pembungkus-2",
+      "variant": 3,
+      "case_family": "pembungkus",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "add",
+      "a": 5,
+      "b": 10
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x+2, sedangkan g(x)=2*x. Berapa f(g(4))?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Kerjakan g lebih dulu, lalu masukkan hasilnya sebagai argumen f.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "komposisi-0",
+      "variant": 1,
+      "case_family": "komposisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 4,
+      "a": 2,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "kurang(x,y) mengembalikan x-y. Berapa kurang(9,2)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Argumen pertama menjadi bilangan yang dikurangi; urutan argumen memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "urutan-0",
+      "variant": 1,
+      "case_family": "urutan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 9,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi jumlah(data) memulai total=0, lalu menambahkan setiap anggota data sekali. Berapa jumlah([4, 2, 6])?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Akumulator dijumlahkan dengan setiap unsur, bukan hanya unsur terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "akumulasi-0",
+      "variant": 1,
+      "case_family": "akumulasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sum",
+      "data": [
+        4,
+        2,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi hitung_genap(data) menghitung anggota yang habis dibagi 2. Berapa hasil untuk [4, 5, 6, 7, 8, 9]?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Enam bilangan bulat berurutan memuat tiga bilangan genap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "filter-0",
+      "variant": 1,
+      "case_family": "filter",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "even_count",
+      "data": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi batas(x): jika x>4, kembalikan 4; selain itu kembalikan x. Berapa batas(6)?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Ketika cabang pertama mengembalikan nilai, fungsi selesai; cabang berikutnya tidak dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "nilai-balik-awal-0",
+      "variant": 1,
+      "case_family": "nilai-balik-awal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "clamp",
+      "x": 6,
+      "cap": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi rentang(data) mengembalikan pasangan (terkecil,terbesar). Untuk data [4, 2, 6], berapa jumlah kedua komponen pasangan itu?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Ambil nilai minimum dan maksimum lalu jumlahkan sesuai pertanyaan, bukan seluruh data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "dua-keluaran-0",
+      "variant": 1,
+      "case_family": "dua-keluaran",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "minmaxsum",
+      "data": [
+        4,
+        2,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi harga(n,tarif=5) mengembalikan n*tarif. Berapa harga(4,2)?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "Argumen tarif yang diberikan menggantikan nilai baku 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "baku-diganti-0",
+      "variant": 1,
+      "case_family": "baku-diganti",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 4,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar asal berisi [4, 2, 6]. Fungsi salin_tambah membuat salinan daftar, menambahkan 99 ke salinan, lalu mengembalikan salinan. Berapa panjang daftar asal setelah satu pemanggilan?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Yang ditambah adalah salinan; daftar asal tetap beranggotakan tiga unsur.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salinan-0",
+      "variant": 1,
+      "case_family": "salinan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "length",
+      "data": [
+        4,
+        2,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kontrak fungsi segitiga(n) adalah jumlah 1 sampai n. Implementasi mengembalikan n*n. Pada n=4, berapa hasil yang seharusnya menurut kontrak?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Jumlah bilangan berurutan dapat dipasangkan dari dua ujung: n(n+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kontrak-0",
+      "variant": 1,
+      "case_family": "kontrak",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "triangular",
+      "n": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Modul ukur menyediakan cm(m)=100*m. Modul kemasan menyediakan tambah_ruang(cm)=cm+2. Berapa tambah_ruang(ukur.cm(4))?",
+    "answer": "402",
+    "wrong": [
+      "403",
+      "404",
+      "401"
+    ],
+    "explanation": "Konversi panjang dilakukan dulu; tambahan ruang memakai satuan sentimeter yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "modul-komposisi-0",
+      "variant": 1,
+      "case_family": "modul-komposisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 4,
+      "a": 100,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x+3, sedangkan g(x)=2*x. Berapa f(g(5))?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Kerjakan g lebih dulu, lalu masukkan hasilnya sebagai argumen f.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "komposisi-1",
+      "variant": 2,
+      "case_family": "komposisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 5,
+      "a": 2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "kurang(x,y) mengembalikan x-y. Berapa kurang(10,3)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Argumen pertama menjadi bilangan yang dikurangi; urutan argumen memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "urutan-1",
+      "variant": 2,
+      "case_family": "urutan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 10,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi jumlah(data) memulai total=0, lalu menambahkan setiap anggota data sekali. Berapa jumlah([5, 3, 7])?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Akumulator dijumlahkan dengan setiap unsur, bukan hanya unsur terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "akumulasi-1",
+      "variant": 2,
+      "case_family": "akumulasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sum",
+      "data": [
+        5,
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi hitung_genap(data) menghitung anggota yang habis dibagi 2. Berapa hasil untuk [5, 6, 7, 8, 9, 10]?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Enam bilangan bulat berurutan memuat tiga bilangan genap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "filter-1",
+      "variant": 2,
+      "case_family": "filter",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "even_count",
+      "data": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi batas(x): jika x>5, kembalikan 5; selain itu kembalikan x. Berapa batas(7)?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Ketika cabang pertama mengembalikan nilai, fungsi selesai; cabang berikutnya tidak dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "nilai-balik-awal-1",
+      "variant": 2,
+      "case_family": "nilai-balik-awal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "clamp",
+      "x": 7,
+      "cap": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi rentang(data) mengembalikan pasangan (terkecil,terbesar). Untuk data [5, 3, 7], berapa jumlah kedua komponen pasangan itu?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Ambil nilai minimum dan maksimum lalu jumlahkan sesuai pertanyaan, bukan seluruh data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "dua-keluaran-1",
+      "variant": 2,
+      "case_family": "dua-keluaran",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "minmaxsum",
+      "data": [
+        5,
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi harga(n,tarif=5) mengembalikan n*tarif. Berapa harga(5,3)?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Argumen tarif yang diberikan menggantikan nilai baku 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "baku-diganti-1",
+      "variant": 2,
+      "case_family": "baku-diganti",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 5,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar asal berisi [5, 3, 7]. Fungsi salin_tambah membuat salinan daftar, menambahkan 99 ke salinan, lalu mengembalikan salinan. Berapa panjang daftar asal setelah satu pemanggilan?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Yang ditambah adalah salinan; daftar asal tetap beranggotakan tiga unsur.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salinan-1",
+      "variant": 2,
+      "case_family": "salinan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "length",
+      "data": [
+        5,
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kontrak fungsi segitiga(n) adalah jumlah 1 sampai n. Implementasi mengembalikan n*n. Pada n=5, berapa hasil yang seharusnya menurut kontrak?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Jumlah bilangan berurutan dapat dipasangkan dari dua ujung: n(n+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kontrak-1",
+      "variant": 2,
+      "case_family": "kontrak",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "triangular",
+      "n": 5
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Modul ukur menyediakan cm(m)=100*m. Modul kemasan menyediakan tambah_ruang(cm)=cm+3. Berapa tambah_ruang(ukur.cm(5))?",
+    "answer": "503",
+    "wrong": [
+      "504",
+      "505",
+      "502"
+    ],
+    "explanation": "Konversi panjang dilakukan dulu; tambahan ruang memakai satuan sentimeter yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "modul-komposisi-1",
+      "variant": 2,
+      "case_family": "modul-komposisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 5,
+      "a": 100,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "f(x)=x+4, sedangkan g(x)=2*x. Berapa f(g(6))?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "18",
+      "15"
+    ],
+    "explanation": "Kerjakan g lebih dulu, lalu masukkan hasilnya sebagai argumen f.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "komposisi-2",
+      "variant": 3,
+      "case_family": "komposisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 6,
+      "a": 2,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "kurang(x,y) mengembalikan x-y. Berapa kurang(11,4)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Argumen pertama menjadi bilangan yang dikurangi; urutan argumen memengaruhi hasil.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "urutan-2",
+      "variant": 3,
+      "case_family": "urutan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sub",
+      "a": 11,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi jumlah(data) memulai total=0, lalu menambahkan setiap anggota data sekali. Berapa jumlah([6, 4, 8])?",
+    "answer": "18",
+    "wrong": [
+      "19",
+      "20",
+      "17"
+    ],
+    "explanation": "Akumulator dijumlahkan dengan setiap unsur, bukan hanya unsur terakhir.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "akumulasi-2",
+      "variant": 3,
+      "case_family": "akumulasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "sum",
+      "data": [
+        6,
+        4,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi hitung_genap(data) menghitung anggota yang habis dibagi 2. Berapa hasil untuk [6, 7, 8, 9, 10, 11]?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Enam bilangan bulat berurutan memuat tiga bilangan genap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "filter-2",
+      "variant": 3,
+      "case_family": "filter",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "even_count",
+      "data": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi batas(x): jika x>6, kembalikan 6; selain itu kembalikan x. Berapa batas(8)?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "8",
+      "5"
+    ],
+    "explanation": "Ketika cabang pertama mengembalikan nilai, fungsi selesai; cabang berikutnya tidak dijalankan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "nilai-balik-awal-2",
+      "variant": 3,
+      "case_family": "nilai-balik-awal",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "clamp",
+      "x": 8,
+      "cap": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi rentang(data) mengembalikan pasangan (terkecil,terbesar). Untuk data [6, 4, 8], berapa jumlah kedua komponen pasangan itu?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Ambil nilai minimum dan maksimum lalu jumlahkan sesuai pertanyaan, bukan seluruh data.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "dua-keluaran-2",
+      "variant": 3,
+      "case_family": "dua-keluaran",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "minmaxsum",
+      "data": [
+        6,
+        4,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Fungsi harga(n,tarif=5) mengembalikan n*tarif. Berapa harga(6,4)?",
+    "answer": "24",
+    "wrong": [
+      "25",
+      "26",
+      "23"
+    ],
+    "explanation": "Argumen tarif yang diberikan menggantikan nilai baku 5.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "baku-diganti-2",
+      "variant": 3,
+      "case_family": "baku-diganti",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 6,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Daftar asal berisi [6, 4, 8]. Fungsi salin_tambah membuat salinan daftar, menambahkan 99 ke salinan, lalu mengembalikan salinan. Berapa panjang daftar asal setelah satu pemanggilan?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Yang ditambah adalah salinan; daftar asal tetap beranggotakan tiga unsur.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "salinan-2",
+      "variant": 3,
+      "case_family": "salinan",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "length",
+      "data": [
+        6,
+        4,
+        8
+      ]
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Kontrak fungsi segitiga(n) adalah jumlah 1 sampai n. Implementasi mengembalikan n*n. Pada n=6, berapa hasil yang seharusnya menurut kontrak?",
+    "answer": "21",
+    "wrong": [
+      "22",
+      "23",
+      "20"
+    ],
+    "explanation": "Jumlah bilangan berurutan dapat dipasangkan dari dua ujung: n(n+1)/2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "kontrak-2",
+      "variant": 3,
+      "case_family": "kontrak",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "triangular",
+      "n": 6
+    }
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Modul ukur menyediakan cm(m)=100*m. Modul kemasan menyediakan tambah_ruang(cm)=cm+4. Berapa tambah_ruang(ukur.cm(6))?",
+    "answer": "604",
+    "wrong": [
+      "605",
+      "606",
+      "603"
+    ],
+    "explanation": "Konversi panjang dilakukan dulu; tambahan ruang memakai satuan sentimeter yang sama.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "modul-komposisi-2",
+      "variant": 3,
+      "case_family": "modul-komposisi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 6,
+      "a": 100,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "h(x)=2*x+1. Program menetapkan y=h(h(3))-h(3). Berapa y?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "10",
+      "7"
+    ],
+    "explanation": "h(h(a))=4a+3 dan h(a)=2a+1; selisihnya 2a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pemanggilan-bersarang-0",
+      "variant": 1,
+      "case_family": "pemanggilan-bersarang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 3,
+      "a": 2,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar data mula-mula [3]. Fungsi catat(x) menambahkan x ke data yang sama, lalu mengembalikan panjang data. Program menghitung catat(8)+catat(9), dari kiri ke kanan. Berapa hasilnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Pemanggilan pertama mengembalikan 2 dan kedua 3; mutasi daftar bertahan di antara pemanggilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "samping-0",
+      "variant": 1,
+      "case_family": "samping",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "append_calls",
+      "initial": [
+        3
+      ],
+      "adds": [
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi r(0)=1 dan r(n)=r(n-1)+2 untuk n bulat positif. Berapa r(3)?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "6"
+    ],
+    "explanation": "Dari 0 ke n ada n penambahan sebesar 2; dasar perhitungan adalah 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rekursi-terbatas-0",
+      "variant": 1,
+      "case_family": "rekursi-terbatas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "recurrence_add",
+      "n": 3,
+      "base": 1,
+      "step": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi mahal(x) murni. Pembungkus cache menyimpan hasil per nilai x dan memanggil mahal hanya untuk nilai yang belum tersimpan. Cache mula-mula kosong. Berapa panggilan mahal untuk urutan [3, 4, 3, 5, 4, 3]?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga argumen berbeda; setiap nilai baru memerlukan satu perhitungan dan sisanya memakai hasil tersimpan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "cache-0",
+      "variant": 1,
+      "case_family": "cache",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        3,
+        4,
+        3,
+        5,
+        4,
+        3
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi rata(data) seharusnya mengembalikan rata-rata. Versi salah mengatur total=0 di awal setiap putaran, lalu total=total+x. Untuk data [3, 6, 9], versi salah mengembalikan total/3. Berapa selisih hasil benar dikurangi hasil salah?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Hasil benar a+3; versi salah hanya menyisakan anggota terakhir, sehingga mengembalikan (a+6)/3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "keliru-reset-0",
+      "variant": 1,
+      "case_family": "keliru-reset",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mean_reset_error",
+      "data": [
+        3,
+        6,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "a=[3, 5]. Fungsi ubah(data) menambahkan 1 ke anggota pertama daftar yang diterimanya, tanpa membuat salinan. Program menjalankan ubah(a) dua kali. Berapa jumlah anggota a akhirnya?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "Dua pemanggilan mengubah daftar yang sama; anggota pertama naik 2, anggota kedua tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "alias-0",
+      "variant": 1,
+      "case_family": "alias",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mutate_first",
+      "data": [
+        3,
+        5
+      ],
+      "calls": 2,
+      "delta": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi aman(x) menerima hanya bilangan bulat dari 0 sampai 3, termasuk batas. Penguji mencoba semua bilangan bulat dari -2 sampai 5. Berapa masukan yang harus ditolak?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Bilangan -2,-1 dan dua bilangan di atas batas atas berada di luar kontrak.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "validasi-0",
+      "variant": 1,
+      "case_family": "validasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "rejected_range",
+      "low": 0,
+      "high": 3,
+      "testlow": -2,
+      "testhigh": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi f(0) langsung mengembalikan 1. Untuk n>0, f(n) memanggil f(n-1) dua kali, tanpa cache. Berapa total pemanggilan fungsi, termasuk pemanggilan awal, untuk f(3)?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "17",
+      "14"
+    ],
+    "explanation": "Banyak pemanggilan mengikuti C(0)=1 dan C(n)=1+2C(n-1); setiap tingkat bercabang dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rekursi-pohon-0",
+      "variant": 1,
+      "case_family": "rekursi-pohon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "binary_calls",
+      "n": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x+3 dan g(x)=3*x. Berapa f(g(2))-g(f(2))?",
+    "answer": "-6",
+    "wrong": [
+      "-5",
+      "-4",
+      "-7"
+    ],
+    "explanation": "Urutan fungsi berbeda: f(g(2))=6+a, sedangkan g(f(2))=6+3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "komposisi-tak-komutatif-0",
+      "variant": 1,
+      "case_family": "komposisi-tak-komutatif",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": -2,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Modul menghitung potongan harga dalam rupiah: potong(harga,persen)=harga*persen/100. Pemanggil salah memberikan 3/100 sebagai persen untuk harga 10000. Berapa selisih potongan yang benar untuk 3% dan potongan versi salah?",
+    "answer": "297",
+    "wrong": [
+      "298",
+      "299",
+      "296"
+    ],
+    "explanation": "Masukan persen seharusnya berupa angka a, bukan pecahan a/100; potongan benar 100a dan versi salah a.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "antarmuka-0",
+      "variant": 1,
+      "case_family": "antarmuka",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 99,
+      "b": 3
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "h(x)=2*x+1. Program menetapkan y=h(h(4))-h(4). Berapa y?",
+    "answer": "10",
+    "wrong": [
+      "11",
+      "12",
+      "9"
+    ],
+    "explanation": "h(h(a))=4a+3 dan h(a)=2a+1; selisihnya 2a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pemanggilan-bersarang-1",
+      "variant": 2,
+      "case_family": "pemanggilan-bersarang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 4,
+      "a": 2,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar data mula-mula [4]. Fungsi catat(x) menambahkan x ke data yang sama, lalu mengembalikan panjang data. Program menghitung catat(8)+catat(9), dari kiri ke kanan. Berapa hasilnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Pemanggilan pertama mengembalikan 2 dan kedua 3; mutasi daftar bertahan di antara pemanggilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "samping-1",
+      "variant": 2,
+      "case_family": "samping",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "append_calls",
+      "initial": [
+        4
+      ],
+      "adds": [
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi r(0)=1 dan r(n)=r(n-1)+2 untuk n bulat positif. Berapa r(4)?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "8"
+    ],
+    "explanation": "Dari 0 ke n ada n penambahan sebesar 2; dasar perhitungan adalah 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rekursi-terbatas-1",
+      "variant": 2,
+      "case_family": "rekursi-terbatas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "recurrence_add",
+      "n": 4,
+      "base": 1,
+      "step": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi mahal(x) murni. Pembungkus cache menyimpan hasil per nilai x dan memanggil mahal hanya untuk nilai yang belum tersimpan. Cache mula-mula kosong. Berapa panggilan mahal untuk urutan [4, 5, 4, 6, 5, 4]?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga argumen berbeda; setiap nilai baru memerlukan satu perhitungan dan sisanya memakai hasil tersimpan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "cache-1",
+      "variant": 2,
+      "case_family": "cache",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        4,
+        5,
+        4,
+        6,
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi rata(data) seharusnya mengembalikan rata-rata. Versi salah mengatur total=0 di awal setiap putaran, lalu total=total+x. Untuk data [4, 7, 10], versi salah mengembalikan total/3. Berapa selisih hasil benar dikurangi hasil salah?",
+    "answer": "11/3",
+    "wrong": [
+      "14/3",
+      "17/3",
+      "8/3"
+    ],
+    "explanation": "Hasil benar a+3; versi salah hanya menyisakan anggota terakhir, sehingga mengembalikan (a+6)/3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "keliru-reset-1",
+      "variant": 2,
+      "case_family": "keliru-reset",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mean_reset_error",
+      "data": [
+        4,
+        7,
+        10
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "a=[4, 6]. Fungsi ubah(data) menambahkan 1 ke anggota pertama daftar yang diterimanya, tanpa membuat salinan. Program menjalankan ubah(a) dua kali. Berapa jumlah anggota a akhirnya?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "Dua pemanggilan mengubah daftar yang sama; anggota pertama naik 2, anggota kedua tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "alias-1",
+      "variant": 2,
+      "case_family": "alias",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mutate_first",
+      "data": [
+        4,
+        6
+      ],
+      "calls": 2,
+      "delta": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi aman(x) menerima hanya bilangan bulat dari 0 sampai 4, termasuk batas. Penguji mencoba semua bilangan bulat dari -2 sampai 6. Berapa masukan yang harus ditolak?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Bilangan -2,-1 dan dua bilangan di atas batas atas berada di luar kontrak.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "validasi-1",
+      "variant": 2,
+      "case_family": "validasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "rejected_range",
+      "low": 0,
+      "high": 4,
+      "testlow": -2,
+      "testhigh": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi f(0) langsung mengembalikan 1. Untuk n>0, f(n) memanggil f(n-1) dua kali, tanpa cache. Berapa total pemanggilan fungsi, termasuk pemanggilan awal, untuk f(4)?",
+    "answer": "31",
+    "wrong": [
+      "32",
+      "33",
+      "30"
+    ],
+    "explanation": "Banyak pemanggilan mengikuti C(0)=1 dan C(n)=1+2C(n-1); setiap tingkat bercabang dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rekursi-pohon-1",
+      "variant": 2,
+      "case_family": "rekursi-pohon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "binary_calls",
+      "n": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x+4 dan g(x)=3*x. Berapa f(g(2))-g(f(2))?",
+    "answer": "-8",
+    "wrong": [
+      "-7",
+      "-6",
+      "-9"
+    ],
+    "explanation": "Urutan fungsi berbeda: f(g(2))=6+a, sedangkan g(f(2))=6+3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "komposisi-tak-komutatif-1",
+      "variant": 2,
+      "case_family": "komposisi-tak-komutatif",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": -2,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Modul menghitung potongan harga dalam rupiah: potong(harga,persen)=harga*persen/100. Pemanggil salah memberikan 4/100 sebagai persen untuk harga 10000. Berapa selisih potongan yang benar untuk 4% dan potongan versi salah?",
+    "answer": "396",
+    "wrong": [
+      "397",
+      "398",
+      "395"
+    ],
+    "explanation": "Masukan persen seharusnya berupa angka a, bukan pecahan a/100; potongan benar 100a dan versi salah a.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "antarmuka-1",
+      "variant": 2,
+      "case_family": "antarmuka",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 99,
+      "b": 4
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "h(x)=2*x+1. Program menetapkan y=h(h(5))-h(5). Berapa y?",
+    "answer": "12",
+    "wrong": [
+      "13",
+      "14",
+      "11"
+    ],
+    "explanation": "h(h(a))=4a+3 dan h(a)=2a+1; selisihnya 2a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pemanggilan-bersarang-2",
+      "variant": 3,
+      "case_family": "pemanggilan-bersarang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 5,
+      "a": 2,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar data mula-mula [5]. Fungsi catat(x) menambahkan x ke data yang sama, lalu mengembalikan panjang data. Program menghitung catat(8)+catat(9), dari kiri ke kanan. Berapa hasilnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Pemanggilan pertama mengembalikan 2 dan kedua 3; mutasi daftar bertahan di antara pemanggilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "samping-2",
+      "variant": 3,
+      "case_family": "samping",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "append_calls",
+      "initial": [
+        5
+      ],
+      "adds": [
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi r(0)=1 dan r(n)=r(n-1)+2 untuk n bulat positif. Berapa r(5)?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "10"
+    ],
+    "explanation": "Dari 0 ke n ada n penambahan sebesar 2; dasar perhitungan adalah 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rekursi-terbatas-2",
+      "variant": 3,
+      "case_family": "rekursi-terbatas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "recurrence_add",
+      "n": 5,
+      "base": 1,
+      "step": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi mahal(x) murni. Pembungkus cache menyimpan hasil per nilai x dan memanggil mahal hanya untuk nilai yang belum tersimpan. Cache mula-mula kosong. Berapa panggilan mahal untuk urutan [5, 6, 5, 7, 6, 5]?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga argumen berbeda; setiap nilai baru memerlukan satu perhitungan dan sisanya memakai hasil tersimpan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "cache-2",
+      "variant": 3,
+      "case_family": "cache",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        5,
+        6,
+        5,
+        7,
+        6,
+        5
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi rata(data) seharusnya mengembalikan rata-rata. Versi salah mengatur total=0 di awal setiap putaran, lalu total=total+x. Untuk data [5, 8, 11], versi salah mengembalikan total/3. Berapa selisih hasil benar dikurangi hasil salah?",
+    "answer": "13/3",
+    "wrong": [
+      "16/3",
+      "19/3",
+      "10/3"
+    ],
+    "explanation": "Hasil benar a+3; versi salah hanya menyisakan anggota terakhir, sehingga mengembalikan (a+6)/3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "keliru-reset-2",
+      "variant": 3,
+      "case_family": "keliru-reset",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mean_reset_error",
+      "data": [
+        5,
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "a=[5, 7]. Fungsi ubah(data) menambahkan 1 ke anggota pertama daftar yang diterimanya, tanpa membuat salinan. Program menjalankan ubah(a) dua kali. Berapa jumlah anggota a akhirnya?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "Dua pemanggilan mengubah daftar yang sama; anggota pertama naik 2, anggota kedua tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "alias-2",
+      "variant": 3,
+      "case_family": "alias",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mutate_first",
+      "data": [
+        5,
+        7
+      ],
+      "calls": 2,
+      "delta": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi aman(x) menerima hanya bilangan bulat dari 0 sampai 5, termasuk batas. Penguji mencoba semua bilangan bulat dari -2 sampai 7. Berapa masukan yang harus ditolak?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Bilangan -2,-1 dan dua bilangan di atas batas atas berada di luar kontrak.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "validasi-2",
+      "variant": 3,
+      "case_family": "validasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "rejected_range",
+      "low": 0,
+      "high": 5,
+      "testlow": -2,
+      "testhigh": 7
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi f(0) langsung mengembalikan 1. Untuk n>0, f(n) memanggil f(n-1) dua kali, tanpa cache. Berapa total pemanggilan fungsi, termasuk pemanggilan awal, untuk f(5)?",
+    "answer": "63",
+    "wrong": [
+      "64",
+      "65",
+      "62"
+    ],
+    "explanation": "Banyak pemanggilan mengikuti C(0)=1 dan C(n)=1+2C(n-1); setiap tingkat bercabang dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rekursi-pohon-2",
+      "variant": 3,
+      "case_family": "rekursi-pohon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "binary_calls",
+      "n": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x+5 dan g(x)=3*x. Berapa f(g(2))-g(f(2))?",
+    "answer": "-10",
+    "wrong": [
+      "-9",
+      "-8",
+      "-11"
+    ],
+    "explanation": "Urutan fungsi berbeda: f(g(2))=6+a, sedangkan g(f(2))=6+3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "komposisi-tak-komutatif-2",
+      "variant": 3,
+      "case_family": "komposisi-tak-komutatif",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": -2,
+      "b": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Modul menghitung potongan harga dalam rupiah: potong(harga,persen)=harga*persen/100. Pemanggil salah memberikan 5/100 sebagai persen untuk harga 10000. Berapa selisih potongan yang benar untuk 5% dan potongan versi salah?",
+    "answer": "495",
+    "wrong": [
+      "496",
+      "497",
+      "494"
+    ],
+    "explanation": "Masukan persen seharusnya berupa angka a, bukan pecahan a/100; potongan benar 100a dan versi salah a.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "antarmuka-2",
+      "variant": 3,
+      "case_family": "antarmuka",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 99,
+      "b": 5
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "h(x)=2*x+1. Program menetapkan y=h(h(6))-h(6). Berapa y?",
+    "answer": "14",
+    "wrong": [
+      "15",
+      "16",
+      "13"
+    ],
+    "explanation": "h(h(a))=4a+3 dan h(a)=2a+1; selisihnya 2a+2.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "pemanggilan-bersarang-3",
+      "variant": 4,
+      "case_family": "pemanggilan-bersarang",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "affine",
+      "x": 6,
+      "a": 2,
+      "b": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Daftar data mula-mula [6]. Fungsi catat(x) menambahkan x ke data yang sama, lalu mengembalikan panjang data. Program menghitung catat(8)+catat(9), dari kiri ke kanan. Berapa hasilnya?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Pemanggilan pertama mengembalikan 2 dan kedua 3; mutasi daftar bertahan di antara pemanggilan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "samping-3",
+      "variant": 4,
+      "case_family": "samping",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "append_calls",
+      "initial": [
+        6
+      ],
+      "adds": [
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi r(0)=1 dan r(n)=r(n-1)+2 untuk n bulat positif. Berapa r(6)?",
+    "answer": "13",
+    "wrong": [
+      "14",
+      "15",
+      "12"
+    ],
+    "explanation": "Dari 0 ke n ada n penambahan sebesar 2; dasar perhitungan adalah 1.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rekursi-terbatas-3",
+      "variant": 4,
+      "case_family": "rekursi-terbatas",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "recurrence_add",
+      "n": 6,
+      "base": 1,
+      "step": 2
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi mahal(x) murni. Pembungkus cache menyimpan hasil per nilai x dan memanggil mahal hanya untuk nilai yang belum tersimpan. Cache mula-mula kosong. Berapa panggilan mahal untuk urutan [6, 7, 6, 8, 7, 6]?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "5",
+      "2"
+    ],
+    "explanation": "Ada tiga argumen berbeda; setiap nilai baru memerlukan satu perhitungan dan sisanya memakai hasil tersimpan.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "cache-3",
+      "variant": 4,
+      "case_family": "cache",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "unique_count",
+      "data": [
+        6,
+        7,
+        6,
+        8,
+        7,
+        6
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi rata(data) seharusnya mengembalikan rata-rata. Versi salah mengatur total=0 di awal setiap putaran, lalu total=total+x. Untuk data [6, 9, 12], versi salah mengembalikan total/3. Berapa selisih hasil benar dikurangi hasil salah?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Hasil benar a+3; versi salah hanya menyisakan anggota terakhir, sehingga mengembalikan (a+6)/3.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "keliru-reset-3",
+      "variant": 4,
+      "case_family": "keliru-reset",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mean_reset_error",
+      "data": [
+        6,
+        9,
+        12
+      ]
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "a=[6, 8]. Fungsi ubah(data) menambahkan 1 ke anggota pertama daftar yang diterimanya, tanpa membuat salinan. Program menjalankan ubah(a) dua kali. Berapa jumlah anggota a akhirnya?",
+    "answer": "16",
+    "wrong": [
+      "17",
+      "18",
+      "15"
+    ],
+    "explanation": "Dua pemanggilan mengubah daftar yang sama; anggota pertama naik 2, anggota kedua tetap.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "alias-3",
+      "variant": 4,
+      "case_family": "alias",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mutate_first",
+      "data": [
+        6,
+        8
+      ],
+      "calls": 2,
+      "delta": 1
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi aman(x) menerima hanya bilangan bulat dari 0 sampai 6, termasuk batas. Penguji mencoba semua bilangan bulat dari -2 sampai 8. Berapa masukan yang harus ditolak?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "3"
+    ],
+    "explanation": "Bilangan -2,-1 dan dua bilangan di atas batas atas berada di luar kontrak.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "validasi-3",
+      "variant": 4,
+      "case_family": "validasi",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "rejected_range",
+      "low": 0,
+      "high": 6,
+      "testlow": -2,
+      "testhigh": 8
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Fungsi f(0) langsung mengembalikan 1. Untuk n>0, f(n) memanggil f(n-1) dua kali, tanpa cache. Berapa total pemanggilan fungsi, termasuk pemanggilan awal, untuk f(6)?",
+    "answer": "127",
+    "wrong": [
+      "128",
+      "129",
+      "126"
+    ],
+    "explanation": "Banyak pemanggilan mengikuti C(0)=1 dan C(n)=1+2C(n-1); setiap tingkat bercabang dua.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "rekursi-pohon-3",
+      "variant": 4,
+      "case_family": "rekursi-pohon",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "binary_calls",
+      "n": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "f(x)=x+6 dan g(x)=3*x. Berapa f(g(2))-g(f(2))?",
+    "answer": "-12",
+    "wrong": [
+      "-11",
+      "-10",
+      "-13"
+    ],
+    "explanation": "Urutan fungsi berbeda: f(g(2))=6+a, sedangkan g(f(2))=6+3a.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "komposisi-tak-komutatif-3",
+      "variant": 4,
+      "case_family": "komposisi-tak-komutatif",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": -2,
+      "b": 6
+    }
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Modul menghitung potongan harga dalam rupiah: potong(harga,persen)=harga*persen/100. Pemanggil salah memberikan 6/100 sebagai persen untuk harga 10000. Berapa selisih potongan yang benar untuk 6% dan potongan versi salah?",
+    "answer": "594",
+    "wrong": [
+      "595",
+      "596",
+      "593"
+    ],
+    "explanation": "Masukan persen seharusnya berupa angka a, bukan pecahan a/100; potongan benar 100a dan versi salah a.",
+    "source": {
+      "kind": "baru",
+      "subject": "informatika-kompetitif",
+      "grade": "smp_8",
+      "material": 3,
+      "design": "antarmuka-3",
+      "variant": 4,
+      "case_family": "antarmuka",
+      "authoring_file": "scripts/smp8_remaining/computational.py",
+      "authoring_file_sha256": "80861bdbd419e38d0b3188d85dc00a154dc0a95203afea5e229eaa186c036dc0"
+    },
+    "certificate": {
+      "kind": "mul",
+      "a": 99,
+      "b": 6
+    }
+  }
+]

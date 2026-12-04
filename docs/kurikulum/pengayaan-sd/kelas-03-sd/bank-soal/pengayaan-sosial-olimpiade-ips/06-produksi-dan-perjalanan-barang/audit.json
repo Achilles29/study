@@ -1,0 +1,33 @@
+{
+  "title": "Produksi dan perjalanan barang",
+  "semester": 2,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "sha256_csv": "aff5ed8de078e567901fd55ef86bdcd4a0945b7dd9b34be1a3c9e2bf6e4a338a",
+  "status": "menunggu_pembacaan_ulang_silang",
+  "errors": [],
+  "source_csv_matched": 100,
+  "answer_counts": {
+    "D": 25,
+    "C": 25,
+    "A": 25,
+    "B": 25
+  },
+  "sha256_images": {
+    "06-bagian-dan-hasil.png": "90075549379520451baada9c04ebacdadf67f560e79d27a2c856be2d31b2214b",
+    "06-jadwal-penghubung.png": "40f818114cb2126954af85043a0d04e5cae2ba6ff7d2cb13ccd4aba6db487e6f",
+    "06-kapasitas-jalur.png": "e6458413b953cb06e3e7a0bbb828bdb5acafdc8fba406922a75c66b6517fda9e",
+    "06-ketergantungan-tahap.png": "110ec800898e4f6fc75142a6202b51ec03aef3d57083dd8a153b429e6a148e81"
+  },
+  "bounded_models_passed": 37,
+  "manual_only_hard": [
+    69,
+    75,
+    93
+  ],
+  "scope_note": "Arts full100dan lima revisi telah disetujui;85akhir menunggu reread. Model bukan pengesahan seluruh bahasa/kesulitan empiris."
+}

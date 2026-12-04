@@ -1,0 +1,3422 @@
+[
+  {
+    "number": 1,
+    "question": {
+      "id": "33842",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Papan permainan menyimpan angka dengan nama skor. Semula nilainya 4, lalu aturan menambahnya 2. Nilai skor sekarang ...",
+      "explanation": "Nilai lama empat ditambah dua menjadi enam. Nama skor tetap menunjuk informasi yang sama, tetapi angka yang disimpan telah berubah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "52a6a44cb32b86616930e8d9cb53c643db708733e9f81cde4c3a52c81f8af8e1",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135362",
+          "question_id": "33842",
+          "option_text": "2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135364",
+          "question_id": "33842",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135366",
+          "question_id": "33842",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135368",
+          "question_id": "33842",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 2,
+    "question": {
+      "id": "33844",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kotak informasi bernama pemain semula berisi “Nala”. Petugas menggantinya dengan “Bimo”, tanpa menyimpan dua nama sekaligus. Nilai pemain sesudah penggantian ialah ...",
+      "explanation": "Nama pemain adalah penanda informasi; isinya kini Bimo. Mengganti berbeda dari menambahkan nama ke daftar, sehingga Nala tidak ikut menjadi isi terbaru.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "3834fb55224ab4ee978ac0c9b0875363b475a2f2db5c45db214958e02bd1770b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135370",
+          "question_id": "33844",
+          "option_text": "Nala dan Bimo",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135372",
+          "question_id": "33844",
+          "option_text": "Nala",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135374",
+          "question_id": "33844",
+          "option_text": "Bimo",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135376",
+          "question_id": "33844",
+          "option_text": "pemain",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 3,
+    "question": {
+      "id": "33846",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Angka kelereng tersimpan 7. Satu kelereng keluar dan catatan dikurangi satu. Nilai terbaru ialah ...",
+      "explanation": "Pengurangan satu memakai nilai lama tujuh, sehingga enam. Angka satu menyatakan banyak perubahan, bukan isi akhir catatan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "c96dfb294b88627d49346b0f0c8937e651657a08a046b7258361bc05a253dc89",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135378",
+          "question_id": "33846",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135380",
+          "question_id": "33846",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135382",
+          "question_id": "33846",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135384",
+          "question_id": "33846",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 4,
+    "question": {
+      "id": "33848",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam simulasi, “isi nilai menjadi 5” berarti menaruh 5 sebagai nilai terbaru, bukan menambah 5. Jika mula-mula 8, hasil instruksi itu ialah ...",
+      "explanation": "Instruksi menetapkan nilai baru menggantikan nilai lama. Menjumlah delapan dan lima akan menjalankan perintah berbeda, yaitu tambah lima.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "e2130790220abf052d303fdb14ed6ac6f84e045d618ea6af23934c5cb4064033",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135386",
+          "question_id": "33848",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135388",
+          "question_id": "33848",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135390",
+          "question_id": "33848",
+          "option_text": "13",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135392",
+          "question_id": "33848",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 5,
+    "question": {
+      "id": "33850",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nama yang paling jelas untuk catatan banyak nyawa pemain ialah ...",
+      "explanation": "Penanda yang menggambarkan isi membantu pembaca memahami data. Tiga nama lain memberi dugaan jenis informasi berbeda dari banyak nyawa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "11146de4482cad2e7697310e487aae7a6a0f9847573973f9dbe4d93794927a12",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135394",
+          "question_id": "33850",
+          "option_text": "jumlahNyawa",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135396",
+          "question_id": "33850",
+          "option_text": "jumlahMeja",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135398",
+          "question_id": "33850",
+          "option_text": "namaPemain",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135400",
+          "question_id": "33850",
+          "option_text": "warnaPintu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 6,
+    "question": {
+      "id": "33852",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nilai nyawa mula-mula 3. Satu kejadian mengurangi satu nyawa. Sebelum ada kejadian lain, nilainya ...",
+      "explanation": "Tiga dikurangi satu menjadi dua. Tidak ada perintah untuk mengurangi berulang atau menambah pada kejadian ini.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "41e89732986d720d9eeaad9d42cdc3a39bf07366ea49b56da6f09f8f42f2b342",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135402",
+          "question_id": "33852",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135404",
+          "question_id": "33852",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "135406",
+          "question_id": "33852",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135408",
+          "question_id": "33852",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 7,
+    "question": {
+      "id": "33854",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan warna menyimpan kata “biru”, lalu diganti “kuning”. Yang berubah ialah ...",
+      "explanation": "Mengganti nilai hanya memengaruhi catatan yang dituju. Penanda warna tetap, sedangkan nilai yang dibaca berikutnya kuning.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "cf47f94e79667cf95f001fdbed59fd7ed421a52f7678b16ee2de3a20ac7306e8",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135410",
+          "question_id": "33854",
+          "option_text": "semua catatan angka juga menjadi kuning",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135412",
+          "question_id": "33854",
+          "option_text": "nama catatan menjadi kuning dan isi tetap biru",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135414",
+          "question_id": "33854",
+          "option_text": "isi catatan warna, bukan nama catatannya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135416",
+          "question_id": "33854",
+          "option_text": "dua kata otomatis disimpan sebagai satu daftar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 8,
+    "question": {
+      "id": "33856",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rani ingin melihat berapa angka yang sekarang tersimpan pada skor tanpa mengubahnya. Ia perlu ...",
+      "explanation": "Membaca mengambil informasi nilai yang ada. Tindakan menetapkan, menambah, atau mengganti penanda merupakan operasi lain dan tidak diperlukan untuk melihat nilainya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "8ad0f96910b237dd48b9fba52d9b0bca5c09db2c52d70fe8a23c441a3ea8c455",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135418",
+          "question_id": "33856",
+          "option_text": "membaca nilai skor",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135420",
+          "question_id": "33856",
+          "option_text": "mengisi skor menjadi nol",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135422",
+          "question_id": "33856",
+          "option_text": "mengganti nama skor",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135424",
+          "question_id": "33856",
+          "option_text": "menambah skor satu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 9,
+    "question": {
+      "id": "33858",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Papan mempunyai dua catatan berbeda: skor 5 dan nyawa 3. Aturan menambah skor satu saja. Pasangan nilai sesudahnya ...",
+      "explanation": "Hanya skor yang dituju perintah, jadi berubah lima ke enam. Nyawa tetap tiga; perubahan satu catatan tidak otomatis mengubah catatan lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "60d6ae9d1b2c4130703dd354aa0bb7ebbbdd34dd1c6f3e696e74e9473061feba",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135426",
+          "question_id": "33858",
+          "option_text": "skor 6, nyawa 3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135428",
+          "question_id": "33858",
+          "option_text": "skor 5, nyawa 4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135430",
+          "question_id": "33858",
+          "option_text": "skor 1, nyawa 3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135432",
+          "question_id": "33858",
+          "option_text": "skor 6, nyawa 4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 10,
+    "question": {
+      "id": "33860",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Permainan baru dimulai dengan perintah skor menjadi 0. Putaran sebelumnya berakhir pada 9. Setelah perintah awal putaran baru, skor ialah ...",
+      "explanation": "Perintah awal secara jelas menetapkan nol untuk putaran baru. Skor sembilan dari putaran lama tidak ditambahkan karena tidak ada perintah mempertahankannya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "2b97296eec33278ade81fd9f9ea9532038ca306f34c7c411c0175dc927468d92",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135434",
+          "question_id": "33860",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135436",
+          "question_id": "33860",
+          "option_text": "0",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "135438",
+          "question_id": "33860",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135440",
+          "question_id": "33860",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 11,
+    "question": {
+      "id": "33862",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam model catatan, satu penanda menyimpan satu nilai terbaru. Kata variabel pada model itu paling dekat dengan ...",
+      "explanation": "Variabel dipakai untuk menyimpan informasi dengan penanda. Nilainya dapat dibaca serta diperbarui, dan bentuk pembaruan tidak harus selalu penambahan satu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "72a5eede4afa6b5db25af2597f70e1b873230ce0a8d8f5a97dffae33adb0b70a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135442",
+          "question_id": "33862",
+          "option_text": "tempat informasi bernama yang nilainya dapat diperbarui",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135444",
+          "question_id": "33862",
+          "option_text": "nama yang hanya boleh menyimpan angka nol",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135446",
+          "question_id": "33862",
+          "option_text": "semua nilai lama yang selalu digabung menjadi satu jumlah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135448",
+          "question_id": "33862",
+          "option_text": "perintah yang harus selalu menambah satu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 12,
+    "question": {
+      "id": "33864",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan lampu bernilai “padam”. Tombol permainan menggantinya menjadi “menyala”. Jika tidak ada perintah lain, nilai yang dibaca ialah ...",
+      "explanation": "Nilai terbaru setelah penggantian adalah menyala. Tombol adalah pemicu tindakan, bukan isi keadaan lampu yang disimpan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "9a3203723e7314fa4f836a5bbdeef06281db605ac4029be2ac915c25b5a6be76",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135450",
+          "question_id": "33864",
+          "option_text": "padam",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135452",
+          "question_id": "33864",
+          "option_text": "tombol",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135454",
+          "question_id": "33864",
+          "option_text": "menyala",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135456",
+          "question_id": "33864",
+          "option_text": "padam dan menyala sekaligus",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 13,
+    "question": {
+      "id": "33866",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada catatan banyak kartu = 4. Perintah membaca banyak kartu dilakukan dua kali tanpa perubahan di antaranya. Hasil dua bacaan ialah ...",
+      "explanation": "Membaca tidak menambah isi. Karena tidak ada perubahan nilai di antara dua bacaan, keduanya mengembalikan empat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "810582ee0f6920ca422ab49d7b142263c4d0a3ca8c2c75c0284e2b7a8a3e212d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135458",
+          "question_id": "33866",
+          "option_text": "5 dan 6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135460",
+          "question_id": "33866",
+          "option_text": "4 dan 5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135462",
+          "question_id": "33866",
+          "option_text": "4 dan 4",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135464",
+          "question_id": "33866",
+          "option_text": "4 dan 8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 14,
+    "question": {
+      "id": "33868",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Angka antrean yang tampil adalah 12. Petugas menetapkan angka antrean berikutnya menjadi 13. Nilai lama yang digantikan ialah ...",
+      "explanation": "Nilai sebelum pembaruan dua belas, sesudahnya tiga belas. Selisih satu bukan nilai lama, dan dua angka tidak dijumlahkan ketika hanya diganti.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "626ae510b34c40a72be399a3bcc96cccbe43ff416dbc49a1ecc276a09565f224",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135466",
+          "question_id": "33868",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135468",
+          "question_id": "33868",
+          "option_text": "25",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135470",
+          "question_id": "33868",
+          "option_text": "13",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135472",
+          "question_id": "33868",
+          "option_text": "12",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 15,
+    "question": {
+      "id": "33870",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga catatan menyimpan jenis informasi berbeda: nama berisi “Ari”, skor berisi 6, dan siap berisi “ya”. Catatan mana yang isinya berupa bilangan pada contoh?",
+      "explanation": "Skor berisi angka enam pada contoh. Variabel dapat menyimpan informasi berbeda; tidak semua isi harus berupa jumlah atau angka.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "0cd286c3a3848931828b6d8c5e0bac569a297961fa39ddee884c5231f5ed0010",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135474",
+          "question_id": "33870",
+          "option_text": "siap",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135476",
+          "question_id": "33870",
+          "option_text": "skor",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "135478",
+          "question_id": "33870",
+          "option_text": "ketiganya selalu menyimpan angka",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135480",
+          "question_id": "33870",
+          "option_text": "nama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 16,
+    "question": {
+      "id": "33872",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Papan menyimpan hitungan 0. Setiap kali satu cap selesai, hitungan bertambah satu. Sesudah dua cap selesai, catatan hitungan ...",
+      "explanation": "Nilai nol awal ditambah satu dua kali menjadi dua. Tempat awal tidak dianggap sebagai cap yang sudah selesai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "5f061fe0a3672503d3020980c612a4edd91f47bf305fb17fd74c7ab58ba0acba",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135482",
+          "question_id": "33872",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135484",
+          "question_id": "33872",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135486",
+          "question_id": "33872",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135488",
+          "question_id": "33872",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 17,
+    "question": {
+      "id": "33874",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam catatan tertulis warna = merah. Tanda itu pada model ini menjelaskan isi warna saat itu. Nilai yang disimpan ialah ...",
+      "explanation": "Merah adalah isi, sedangkan warna penandanya. Membedakan nama dari nilai membantu membaca informasi yang tepat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "6c84003e1d21875c475eb024f6a7014a023cbc24a4da304a37ce313b01eaa4e6",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135490",
+          "question_id": "33874",
+          "option_text": "merah",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135492",
+          "question_id": "33874",
+          "option_text": "warna",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135494",
+          "question_id": "33874",
+          "option_text": "tanda sama dengan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135496",
+          "question_id": "33874",
+          "option_text": "kalimat warna sama dengan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 18,
+    "question": {
+      "id": "33876",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan jarak mula-mula 9 petak. Sisa jarak dikurangi 3 setelah bidak bergerak. Nilai sisa jarak sekarang ...",
+      "explanation": "Sisa jarak diperbarui dari sembilan menjadi enam. Tiga petak adalah bagian yang sudah ditempuh pada kejadian itu, bukan sisa akhirnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "fa8245317023925591a1ca76276dbdc21cdfb9d1ee6b687760ed635e4726a67e",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135498",
+          "question_id": "33876",
+          "option_text": "3 petak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135500",
+          "question_id": "33876",
+          "option_text": "6 petak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "135502",
+          "question_id": "33876",
+          "option_text": "9 petak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135504",
+          "question_id": "33876",
+          "option_text": "12 petak",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 19,
+    "question": {
+      "id": "35442",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Bidak diminta tiba di bintang, tetapi setelah seluruh petunjuk dijalankan ia berhenti satu petak sebelumnya. Sebelum mengubah petunjuk, yang perlu dibandingkan ialah ...",
+      "explanation": "Pengujian membandingkan tujuan dengan hasil nyata. Selisih satu petak memberi petunjuk tentang langkah yang perlu ditelusuri, bukan langsung membuktikan semua bagian salah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "cb3681257c8ce9d12f71a8d9d6320b9f8312cb158f8e5ef8deb9eb49cff5529f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141762",
+          "question_id": "35442",
+          "option_text": "hanya banyak kata pada judul petunjuk",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141764",
+          "question_id": "35442",
+          "option_text": "hasil yang diinginkan dengan hasil yang benar-benar terjadi",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141766",
+          "question_id": "35442",
+          "option_text": "hanya warna bidak tanpa melihat letaknya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141768",
+          "question_id": "35442",
+          "option_text": "hanya waktu anak lain selesai tanpa membaca rutenya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 20,
+    "question": {
+      "id": "35444",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam pembelajaran koding, mencari dan memperbaiki kesalahan pada petunjuk disebut ...",
+      "explanation": "Debugging memuat pencarian sebab serta perbaikan. Mengulang atau menyalin tanpa memahami perbedaan hasil belum merupakan pemeriksaan kesalahan yang terarah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "b61a80e0dd1b592be3279745eea7b83f9a0a07db228bf95c8bc735e3e4f6c068",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141770",
+          "question_id": "35444",
+          "option_text": "debugging",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141772",
+          "question_id": "35444",
+          "option_text": "menjalankan ulang tanpa memeriksa hasil",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141774",
+          "question_id": "35444",
+          "option_text": "mengganti tujuan agar semua hasil dianggap tepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141776",
+          "question_id": "35444",
+          "option_text": "menyalin hasil teman tanpa membaca petunjuk",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 21,
+    "question": {
+      "id": "35446",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Untuk menguji rute yang sudah diperbaiki dari awal, bidak perlu ...",
+      "explanation": "Keadaan awal yang sama membantu membandingkan petunjuk lama dan baru. Memulai dari target atau tempat berbeda tanpa ketentuan akan mengubah tugas pengujiannya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "2bf3b0c1b91173b068e1175ad88f6e697d40cab8e78fee60ec9623dd0091344c",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141778",
+          "question_id": "35446",
+          "option_text": "dikembalikan ke posisi dan hadap awal yang ditentukan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141780",
+          "question_id": "35446",
+          "option_text": "diletakkan di target sebelum petunjuk dijalankan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141782",
+          "question_id": "35446",
+          "option_text": "tetap di tempat salah terakhir tanpa mencatat perubahan awal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141784",
+          "question_id": "35446",
+          "option_text": "diubah arah hadapnya secara acak agar uji lebih cepat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 22,
+    "question": {
+      "id": "35448",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan program ialah menambah 1 pada nilai awal. Awal 4, hasil yang diharapkan ialah ...",
+      "explanation": "Hasil yang diharapkan dihitung dari aturan tujuan: empat ditambah satu. Tanpa sasaran yang jelas, hasil nyata belum dapat dinilai sesuai atau tidak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "6d3106d7a57fb131a80a809e14a8dbf63095e487200ab1397111d0b40442298b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141786",
+          "question_id": "35448",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "141788",
+          "question_id": "35448",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141790",
+          "question_id": "35448",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141792",
+          "question_id": "35448",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 23,
+    "question": {
+      "id": "35450",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program cap harus membuat tiga bintang, tetapi membuat empat. Keterangan masalah yang paling tepat ialah ...",
+      "explanation": "Catatan masalah perlu sesuai bukti. Jumlah yang diketahui berlebih satu; bentuk cap atau keadaan tidak dijalankan tidak ditunjukkan oleh data.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "796d3c1d9dbe4f4180d2f71cc49ebf6092fe1ec4eeea975761e6e4c2583e032d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141794",
+          "question_id": "35450",
+          "option_text": "semua cap pasti salah bentuk meski belum diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141796",
+          "question_id": "35450",
+          "option_text": "jumlah cap lebih satu dari target",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141798",
+          "question_id": "35450",
+          "option_text": "hasil sudah tepat karena empat lebih banyak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141800",
+          "question_id": "35450",
+          "option_text": "perintah tidak pernah dijalankan walau empat cap terlihat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 24,
+    "question": {
+      "id": "35452",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nala sudah mengganti satu langkah yang diduga salah. Langkah berikutnya yang membantu ialah ...",
+      "explanation": "Perbaikan adalah dugaan yang perlu diperiksa. Uji ulang menunjukkan apakah perubahan memperbaiki masalah dan tetap menjaga bagian lain sesuai tujuan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "92dc3fcb39a222215fa706b1368faf6f3cfee8dbe5cc403e1794a44b15501325",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141802",
+          "question_id": "35452",
+          "option_text": "mengganti tiga bagian lain sebelum melihat hasil revisi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141804",
+          "question_id": "35452",
+          "option_text": "jalankan kembali dan bandingkan hasil dengan tujuan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141806",
+          "question_id": "35452",
+          "option_text": "langsung menyatakan seluruh program benar tanpa uji",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141808",
+          "question_id": "35452",
+          "option_text": "menghapus catatan hasil lama agar tidak dapat dibandingkan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 25,
+    "question": {
+      "id": "35454",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program harus menerima bilangan 0 sampai 5 dan menolak yang di luar rentang itu. Saat diuji dengan 6, mesin justru menerima. Catatan yang tepat ialah ...",
+      "explanation": "Enam berada di atas batas lima, sehingga tujuan meminta penolakan. Diterima adalah hasil nyata yang berbeda dari harapan. Kejadian pada enam tidak sekaligus membuktikan perilaku angka lain yang belum diuji.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "21e866227cfa3d3cd686fdef024b703e5e592eedd8494c1a38e3250f69de2f33",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141810",
+          "question_id": "35454",
+          "option_text": "semua angka 0 sampai 5 pasti juga ditolak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141812",
+          "question_id": "35454",
+          "option_text": "uji gagal karena 6 seharusnya ditolak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141814",
+          "question_id": "35454",
+          "option_text": "angka harapan diganti menjadi diterima agar cocok",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141816",
+          "question_id": "35454",
+          "option_text": "uji lulus karena 6 dekat dengan 5",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 26,
+    "question": {
+      "id": "35456",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penguji berkata “jelek”, tanpa menyebut bagian yang gagal. Umpan balik yang lebih berguna ialah ...",
+      "explanation": "Letak kejadian serta perbedaan arah memberi informasi yang dapat ditelusuri dan diperbaiki. Penilaian umum saja belum menunjukkan tindakan mana terkait masalah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "145f46c52e66aee0afb384bf2487243f87dcac32192a762cf74538c38709b5bf",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141818",
+          "question_id": "35456",
+          "option_text": "program pasti jelek karena tulisannya pendek",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141820",
+          "question_id": "35456",
+          "option_text": "setelah langkah kedua bidak ke kiri, padahal sasaran membutuhkan kanan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141822",
+          "question_id": "35456",
+          "option_text": "hasilnya tidak bagus menurutku, tetapi aku tidak mencatat apa pun",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141824",
+          "question_id": "35456",
+          "option_text": "semua petunjuk harus diganti tanpa dibaca",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 27,
+    "question": {
+      "id": "35458",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rangkaian panjang sulit diikuti. Agar lokasi kesalahan lebih mudah dicari, penguji dapat ...",
+      "explanation": "Bagian kecil membuat perubahan keadaan lebih mudah diamati. Penelusuran tetap memakai arti simbol dan urutan yang disepakati agar catatan dapat dibandingkan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "f1230c0905866afb485cb1d56c5eda9ddf33a133565fc71b168ef4fee15a6dbd",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141826",
+          "question_id": "35458",
+          "option_text": "menandai semua langkah salah sebelum dijalankan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141828",
+          "question_id": "35458",
+          "option_text": "melompati semua bagian tengah dan hanya menebak akhir",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141830",
+          "question_id": "35458",
+          "option_text": "menelusuri bagian kecil secara berurutan sambil mencatat hasilnya",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "141832",
+          "question_id": "35458",
+          "option_text": "mengubah arti setiap simbol selama uji berlangsung",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 28,
+    "question": {
+      "id": "35460",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu contoh uji sudah menghasilkan jawaban sesuai. Kesimpulan yang didukung ialah ...",
+      "explanation": "Keberhasilan satu contoh merupakan bukti terbatas. Masukan lain, terutama keadaan berbeda atau batas, masih dapat mengungkap masalah yang belum terlihat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "90d27812da79afce5b6248199dea1910e21b501084b1a736d352c7894dc7d330",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141834",
+          "question_id": "35460",
+          "option_text": "tidak ada program lain yang dapat menghasilkan jawaban sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141836",
+          "question_id": "35460",
+          "option_text": "program pasti sesuai pada semua masukan yang belum dicoba",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141838",
+          "question_id": "35460",
+          "option_text": "semua perbaikan berikutnya pasti tidak perlu diperiksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141840",
+          "question_id": "35460",
+          "option_text": "program sesuai pada contoh yang sudah dicoba itu",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 29,
+    "question": {
+      "id": "35462",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada denah, M berarti maju satu petak dan K berputar kanan di tempat. Penguji memperlakukan K sebagai melangkah kanan. Yang perlu diperjelas dahulu ialah ...",
+      "explanation": "Masalah dapat muncul dari pelaksanaan legenda yang keliru, bukan hanya susunan kartu. K harus dijalankan sebagai putaran di tempat sebelum hasil rute dinilai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "f78cf6aab634a732a8ab10d52c0e11c8e464853e2b7ba828af6b934781efab94",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141842",
+          "question_id": "35462",
+          "option_text": "target dipindah ke tempat penguji berhenti",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141844",
+          "question_id": "35462",
+          "option_text": "arti K dan cara menjalankan perintah itu",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "141846",
+          "question_id": "35462",
+          "option_text": "semua putaran diganti langkah agar lebih cepat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "141848",
+          "question_id": "35462",
+          "option_text": "jumlah M dihapus tanpa melihat tujuan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 30,
+    "question": {
+      "id": "35464",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Hasil uji dicatat hanya “berhasil”, tanpa masukan yang dipakai. Informasi yang perlu ditambahkan agar uji dapat diulang ialah ...",
+      "explanation": "Uji ulang memerlukan bahan dan aturan yang sama. Mengetahui nama atau nomor tanpa masukan serta versi petunjuk belum cukup mereproduksi kejadian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "de6a397d7b0edb79f6626d3a7ed7267db372cc471382ee7d5ce4fbdde086dbe7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "141850",
+          "question_id": "35464",
+          "option_text": "nomor uji baru tanpa rincian apa pun",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "141852",
+          "question_id": "35464",
+          "option_text": "hanya nama anak yang menulis paling rapi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "141854",
+          "question_id": "35464",
+          "option_text": "masukan, keadaan awal, dan petunjuk versi yang digunakan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "141856",
+          "question_id": "35464",
+          "option_text": "hanya banyak huruf pada kata berhasil",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 31,
+    "question": {
+      "id": "33902",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor mula-mula 4. Kejadian pertama menambah 2, kejadian kedua mengurangi 3. Catatan yang diminta ialah nilai sesudah KEDUA kejadian. Jawabannya ...",
+      "explanation": "Dari empat menjadi enam sesudah penambahan, lalu tiga sesudah pengurangan. Enam merupakan nilai antara, bukan keadaan akhir yang diminta.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "4354ae0b3f07dd6c325bbd4e9b3549ad8d5fc0689af200632d74baea33db902d",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135602",
+          "question_id": "33902",
+          "option_text": "3",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135604",
+          "question_id": "33902",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135606",
+          "question_id": "33902",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135608",
+          "question_id": "33902",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 32,
+    "question": {
+      "id": "33904",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua simulasi mulai dari 8. P menjalankan “nilai menjadi 5, lalu kurangi 2”; Q “tambah 5, lalu kurangi 2”. Hasil P dan Q ialah ...",
+      "explanation": "P mengganti delapan dengan lima lalu menjadi tiga. Q mempertahankan nilai lama untuk penambahan, 8 + 5 = 13 lalu menjadi sebelas. Kata menjadi berbeda dari tambah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "ca40dfdd6d037aa0a18a28b4cf79e42c2a07ee7dfbad29837b9046bf210d7f97",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135610",
+          "question_id": "33904",
+          "option_text": "11 dan 11",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135612",
+          "question_id": "33904",
+          "option_text": "3 dan 3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135614",
+          "question_id": "33904",
+          "option_text": "5 dan 13",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135616",
+          "question_id": "33904",
+          "option_text": "3 dan 11",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 33,
+    "question": {
+      "id": "33906",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A menyimpan 4. B diberi salinan nilai A saat itu. Kemudian A ditetapkan menjadi 7, tanpa menulis ulang B. Pasangan akhir ialah ...",
+      "explanation": "B menerima angka empat ketika penyalinan dilakukan. Pada model salinan nilai ini, B tidak terhubung otomatis ke pembaruan A. Perintah terakhir hanya mengganti A.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "bfee8432bf941076b6a78c0aeb5d866290691a6765fb0b8852c0177baa700904",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135618",
+          "question_id": "33906",
+          "option_text": "A 4, B 7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135620",
+          "question_id": "33906",
+          "option_text": "A 7, B 7",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135622",
+          "question_id": "33906",
+          "option_text": "A 7, B 4",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135624",
+          "question_id": "33906",
+          "option_text": "A 11, B 4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 34,
+    "question": {
+      "id": "33908",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A mula-mula 2 dan B 5. Jalankan berurutan: A menjadi isi B, lalu B menjadi isi A yang terbaru. Hasilnya ...",
+      "explanation": "Perintah pertama membuat A lima. Ketika perintah kedua membaca A, isinya sudah lima, sehingga B juga lima. Ini belum menukar dua nilai karena angka dua lama tidak disimpan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "87a28f102bd6f0f30e8271a24c7d844a6b8bdd0bb50d27509bd1ef3b3b4e3a2d",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135626",
+          "question_id": "33908",
+          "option_text": "A 5, B 2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135628",
+          "question_id": "33908",
+          "option_text": "A 2, B 2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135630",
+          "question_id": "33908",
+          "option_text": "A 7, B 5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135632",
+          "question_id": "33908",
+          "option_text": "A 5, B 5",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 35,
+    "question": {
+      "id": "33910",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A berisi 2 dan B 5. Untuk bertukar isi, petugas melakukan urutan: simpan A pada catatan sementara T; A menjadi isi B; B menjadi isi T. Pasangan akhir ...",
+      "explanation": "T mempertahankan angka dua lama sebelum A diganti. Setelah A lima, B masih dapat diisi dua dari T. Catatan sementara mencegah nilai awal hilang selama penukaran.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "f74e25743b349fb3ddfce74db646ad8f4399aaad66689092370f536adc4c8be2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135634",
+          "question_id": "33910",
+          "option_text": "A 2, B 2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135636",
+          "question_id": "33910",
+          "option_text": "A 7, B 2",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135638",
+          "question_id": "33910",
+          "option_text": "A 5, B 5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135640",
+          "question_id": "33910",
+          "option_text": "A 5, B 2",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 36,
+    "question": {
+      "id": "33912",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor mulai 3. Aturan pertama selalu menambah 3. Sesudah itu, jika skor TERBARU lebih dari 5, tambahkan 2; selain itu tidak berubah. Skor akhirnya ...",
+      "explanation": "Penambahan pertama menghasilkan enam. Pemeriksaan memakai enam yang terbaru, sehingga lebih dari lima dan mendapat dua lagi menjadi delapan. Memeriksa nilai awal tiga akan melewatkan pembaruan kedua.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "bed6e2a40b6957492226858032ff04f046251888a575bc0c69849a8a13604ed0",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135642",
+          "question_id": "33912",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135644",
+          "question_id": "33912",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135646",
+          "question_id": "33912",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135648",
+          "question_id": "33912",
+          "option_text": "8",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 37,
+    "question": {
+      "id": "33914",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nilai mulai 1. Ulangi tepat tiga kali [tambahkan 2 pada nilai terbaru]. Catatan akhir ...",
+      "explanation": "Nilai berurutan 1→3→5→7. Satu tidak diisi ulang pada awal tiap pengulangan; seluruh penambahan berlaku pada nilai yang sudah diperbarui.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "806ea60e47e66222a719bf9c48d89a9fb265903591e12abb1a3a2aa08c75d499",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135650",
+          "question_id": "33914",
+          "option_text": "7",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135652",
+          "question_id": "33914",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135654",
+          "question_id": "33914",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135656",
+          "question_id": "33914",
+          "option_text": "9",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 38,
+    "question": {
+      "id": "33916",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penghitung mulai 0. Tiga kali periksa: jika nilai sekarang kurang dari 2, tambah 1; selain itu biarkan. Nilai sesudah ketiga pemeriksaan ...",
+      "explanation": "Pemeriksaan pertama 0 menjadi 1, kedua 1 menjadi 2. Pada ketiga, 2 tidak kurang dari 2 sehingga tidak bertambah. Banyak pemeriksaan tidak selalu sama dengan banyak pembaruan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "96ce719a506a2c9a3c892cd96cbfa0dfbb3f1d5dc9ef995629a894c8cb97e52c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135658",
+          "question_id": "33916",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135660",
+          "question_id": "33916",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135662",
+          "question_id": "33916",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135664",
+          "question_id": "33916",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 39,
+    "question": {
+      "id": "33918",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan biji mula-mula 4. Pada setiap giliran, jika tersedia paling sedikit 3, ambil 3 dan kurangi catatan 3; selain itu tidak mengambil. Dua giliran dijalankan. Sisa yang tercatat ...",
+      "explanation": "Giliran pertama 4 − 3 = 1. Pada kedua, satu tidak cukup untuk mengambil tiga, sehingga tetap satu. Aturan tidak memaksa sisa menjadi nol atau mengizinkan mengambil melebihi tersedia.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "4be6d8edacea7e7f910bc9bb2a36e22a2ae0a64e8662a219575f617d6e3d3a82",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135666",
+          "question_id": "33918",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135668",
+          "question_id": "33918",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135670",
+          "question_id": "33918",
+          "option_text": "1",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135672",
+          "question_id": "33918",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 40,
+    "question": {
+      "id": "33920",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua catatan menyimpan isi kantong: A 7 dan B 2. Tiga biji dipindah dari A ke B dan kedua catatan diperbarui. Pasangan akhir dan jumlah bersama ialah ...",
+      "explanation": "Pemindahan mengurangi A tiga dan menambah B tiga, menghasilkan empat serta lima. Total sembilan tetap karena tidak ada biji masuk atau keluar kedua kantong bersama-sama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "24c440e67405871952f2537e3028ff0a16c3a4294956cb5ac76520e91fe8e320",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135674",
+          "question_id": "33920",
+          "option_text": "A 7, B 5; total 12",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135676",
+          "question_id": "33920",
+          "option_text": "A 5, B 4; total 9",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135678",
+          "question_id": "33920",
+          "option_text": "A 4, B 2; total 6",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135680",
+          "question_id": "33920",
+          "option_text": "A 4, B 5; total 9",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 41,
+    "question": {
+      "id": "33922",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor 4 disalin menjadi tulisan pada papan kecil. Sesudahnya skor variabel ditambah 3. Papan kecil hanya berubah jika ada perintah tulis ulang, yang belum dijalankan. Nilai variabel dan tulisan papan kecil sekarang ...",
+      "explanation": "Variabel sudah menjadi tujuh. Papan kecil masih menyimpan hasil bacaan lama empat karena tidak diperbarui otomatis. Catatan lama bukan bukti variabel masih empat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "905abd5d8dd31d74dea2d970e2c60df6813f93c3cbd0b88f743e1116fd8f0b7f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135682",
+          "question_id": "33922",
+          "option_text": "4 dan 7",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135684",
+          "question_id": "33922",
+          "option_text": "4 dan 4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135686",
+          "question_id": "33922",
+          "option_text": "7 dan 4",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135688",
+          "question_id": "33922",
+          "option_text": "7 dan 7",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 42,
+    "question": {
+      "id": "33924",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan bernama sisaKartu berisi 6. Petugas mengganti namanya menjadi kartuTersedia tanpa mengubah isinya. Yang tepat ialah ...",
+      "explanation": "Soal menyebut hanya penggantian nama pada catatan yang sama. Nilai tetap enam; tidak ada penambahan tempat simpan baru, penghapusan isi, atau pengisian kata nama sebagai nilai.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "7717500edf3fb1f0e8754606c09474ffe0224c91dfb02fffc7258b0a50a88096",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135690",
+          "question_id": "33924",
+          "option_text": "isi catatan menjadi kata kartuTersedia",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135692",
+          "question_id": "33924",
+          "option_text": "sisaKartu dan kartuTersedia otomatis menjadi dua catatan terpisah berisi 6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135694",
+          "question_id": "33924",
+          "option_text": "kartuTersedia berisi 6",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135696",
+          "question_id": "33924",
+          "option_text": "kartuTersedia berisi 0 karena setiap ganti nama menghapus isi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 43,
+    "question": {
+      "id": "33926",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga tugas harus selesai untuk menambah penghitung satu per tugas. Catatan awal 0. Dua tugas sudah selesai, satu masih dikerjakan. Nilai yang sesuai saat itu ...",
+      "explanation": "Penghitung berubah saat tugas selesai, bukan saat mulai dikerjakan. Dua yang selesai memberi dua penambahan; tugas ketiga belum memenuhi peristiwa pemicu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "8a868cecb527d86df8672e8ab12a8b010c4418960a5352390b80ec2e646a1772",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135698",
+          "question_id": "33926",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135700",
+          "question_id": "33926",
+          "option_text": "2",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "135702",
+          "question_id": "33926",
+          "option_text": "1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135704",
+          "question_id": "33926",
+          "option_text": "0",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 44,
+    "question": {
+      "id": "33928",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lampu tiruan mulai padam. Satu tekan mengganti padam menjadi menyala, atau menyala menjadi padam. Setelah dua tekan, catatan keadaan dan banyak kejadian tekan ialah ...",
+      "explanation": "Tekan pertama menyala, kedua padam lagi. Keadaan akhir sama dengan awal tidak berarti tidak ada perubahan atau kejadian di antaranya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "9eecc79d489d0ffc1c841240b1f6d722edbc0f126fa5413f990ea85ca0ffdc89",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135706",
+          "question_id": "33928",
+          "option_text": "padam; dua kejadian",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "135708",
+          "question_id": "33928",
+          "option_text": "menyala; dua kejadian",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135710",
+          "question_id": "33928",
+          "option_text": "padam; nol kejadian",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135712",
+          "question_id": "33928",
+          "option_text": "menyala; satu kejadian",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 45,
+    "question": {
+      "id": "33930",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Giliran berjalan melingkar Nala→Bimo→Tia→Nala, dan satu perpindahan berarti maju satu nama. Mulai Nala, setelah empat perpindahan, giliran ...",
+      "explanation": "Urutan sesudah perpindahan ialah Bimo, Tia, Nala, Bimo. Nama awal bukan perpindahan pertama, dan tiap saat hanya satu nama yang disimpan sebagai giliran.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "34796bfb7c5ece6e932e1c6d7cdad3784b599364962aa39eb2ea44c12151323d",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135714",
+          "question_id": "33930",
+          "option_text": "Tia",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135716",
+          "question_id": "33930",
+          "option_text": "Nala dan Bimo bersamaan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135718",
+          "question_id": "33930",
+          "option_text": "Nala",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135720",
+          "question_id": "33930",
+          "option_text": "Bimo",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 46,
+    "question": {
+      "id": "33932",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan awal tidak terlihat. Sesudah ditambah 3 lalu dikurangi 1, nilainya menjadi 8. Berapa nilai awal yang sesuai urutan itu?",
+      "explanation": "Dua tindakan memberi penambahan bersih dua. Agar hasil delapan, awal enam: 6 + 3 − 1 = 8. Pemeriksaan balik juga dapat dimulai dari delapan, ditambah satu lalu dikurangi tiga.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "3bb54198055f31afe611e1c642f10aeb056e83f8659f8048b5b44a7cb9d9c001",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135722",
+          "question_id": "33932",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135724",
+          "question_id": "33932",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135726",
+          "question_id": "33932",
+          "option_text": "8",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135728",
+          "question_id": "33932",
+          "option_text": "6",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 47,
+    "question": {
+      "id": "33934",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nilai awal 2. Perintahnya tambah 3, isi menjadi 4, lalu gandakan nilai terbaru. Hasil akhir ialah ...",
+      "explanation": "Dua ditambah tiga menjadi lima, lalu pengisian baru mengganti lima dengan empat. Penggandaan terakhir memakai empat, menghasilkan delapan. Lima lama tidak ikut ditambahkan lagi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "5e7028357c5b1575e73d268279c685a9f339df3eba4bd3b7029e3c6ca08be14b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135730",
+          "question_id": "33934",
+          "option_text": "14",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135732",
+          "question_id": "33934",
+          "option_text": "8",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "135734",
+          "question_id": "33934",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "135736",
+          "question_id": "33934",
+          "option_text": "10",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 48,
+    "question": {
+      "id": "33936",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua aturan diperiksa TERPISAH secara berurutan. Awal skor 3. Jika skor kurang dari 5, tambah 3. Kemudian jika skor terbaru lebih dari 5, tambah 2. Di luar masing-masing kondisi tidak ada perubahan. Hasilnya ...",
+      "explanation": "Aturan pertama membawa tiga menjadi enam. Aturan kedua tetap diperiksa dan melihat enam, sehingga menambah dua menjadi delapan. Ini bukan rangkaian jika–selain itu yang berhenti setelah cabang pertama.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/04-variabel-dan-keadaan-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 19:51:35",
+      "updated_at": "2026-11-09 19:51:35",
+      "answer_key": null,
+      "fingerprint": "7a7f28621ccb8f48bfed7afb4f2d57ab5762609f9ba5208e4424268276c299b2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "135738",
+          "question_id": "33936",
+          "option_text": "5",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "135740",
+          "question_id": "33936",
+          "option_text": "6",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "135742",
+          "question_id": "33936",
+          "option_text": "8",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "135744",
+          "question_id": "33936",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 49,
+    "question": {
+      "id": "35502",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Penghitung harus memberi banyak benda. Tiga benda diuji, tetapi hasil 4. Jejaknya menunjukkan nilai awal 1, kemudian tambah satu untuk setiap benda dengan benar. Jika hanya nilai awal boleh diperbaiki, pilih ...",
+      "explanation": "Satu awal ditambah tiga menjadi empat, sesuai hasil salah yang diamati. Untuk menghitung dari belum ada benda, awal nol; tiga penambahan lalu menghasilkan tiga. Bagian penambahan tidak perlu diganti karena sudah tepat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "17653431356e13d6dae775d66286681a47d6c5b7fc24008209ae5e1f93c92cb2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142002",
+          "question_id": "35502",
+          "option_text": "mulai dari 2",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142004",
+          "question_id": "35502",
+          "option_text": "mulai dari 0",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "142006",
+          "question_id": "35502",
+          "option_text": "mulai dari 3",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142008",
+          "question_id": "35502",
+          "option_text": "tetap 1, sebab tiga penambahan selalu menghasilkan 3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 50,
+    "question": {
+      "id": "35504",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan mesin ialah menambah 1 pada masukan. Pada uji angka 4, hasil nyata 6. Petunjuk ternyata berbunyi “tambah 2”. Perbaikan yang sesuai untuk semua masukan yang diizinkan ialah ...",
+      "explanation": "Mengubah besar tambahan memperbaiki aturan umumnya. Mengisi lima saja hanya mengatasi contoh empat dan gagal untuk masukan lain, sedangkan mengganti masukan atau tujuan mengubah tugas semula.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "47bbb37149ce21f2a39bdec9c17a97bf8a5a68ceacd198c486398006b9fce3a2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142010",
+          "question_id": "35504",
+          "option_text": "ganti tambah 2 menjadi tambah 1",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "142012",
+          "question_id": "35504",
+          "option_text": "ganti masukan setiap anak menjadi 3 agar hasilnya 5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142014",
+          "question_id": "35504",
+          "option_text": "biarkan tambah 2 lalu ubah tujuan diam-diam",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142016",
+          "question_id": "35504",
+          "option_text": "selalu isi hasil menjadi 5 tanpa melihat masukan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 51,
+    "question": {
+      "id": "35506",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kartu harus diterima tepat ketika nomornya paling sedikit 5; selain itu ditolak. Program keliru memakai lebih dari 5. Angka mana membongkar kesalahan yang belum terlihat pada uji 4 dan 6?",
+      "explanation": "Empat ditolak kedua aturan, enam diterima keduanya. Lima harus diterima oleh paling sedikit lima, tetapi ditolak lebih dari lima. Masukan tepat pada batas membedakan dua aturan itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "d1d166d8acca5c24466375560041dc79ba988d0f3c393fe2c994e9b62d781f28",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142018",
+          "question_id": "35506",
+          "option_text": "4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142020",
+          "question_id": "35506",
+          "option_text": "5",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "142022",
+          "question_id": "35506",
+          "option_text": "7",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142024",
+          "question_id": "35506",
+          "option_text": "3",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 52,
+    "question": {
+      "id": "35508",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Target menerima bilangan bulat 3 sampai 5, termasuk kedua batas, dan menolak lainnya. Program P salah menolak 3 saja, Q salah menolak 5 saja; selain itu masing-masing sesuai target. Untuk menjamin menemukan kesalahan pada P maupun Q, dua masukan yang perlu dipakai ialah ...",
+      "explanation": "Tiga mengungkap P tetapi belum Q; lima mengungkap Q tetapi belum P. Menguji kedua ujung diperlukan untuk meninjau dua kekeliruan yang mungkin itu. Angka dua serta enam sudah ditolak benar oleh keduanya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "c874b9631c1dfb0bbd4b89a442a6bffad52c0577b206802b556f8156dbe292aa",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142026",
+          "question_id": "35508",
+          "option_text": "3 dan 4",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142028",
+          "question_id": "35508",
+          "option_text": "4 dan 5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142030",
+          "question_id": "35508",
+          "option_text": "3 dan 5",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "142032",
+          "question_id": "35508",
+          "option_text": "2 dan 6",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 53,
+    "question": {
+      "id": "35510",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Bidak harus berjalan menuju petak target dan berhenti tanpa langkah jika sejak awal sudah berada di target. Program salah selalu melangkah dahulu baru memeriksa target. Uji yang langsung membongkar kesalahan itu ialah ...",
+      "explanation": "Keadaan mulai sama dengan target seharusnya tidak memerlukan perpindahan. Program yang memaksa satu langkah dahulu sudah gagal pada langkah awal. Dua keadaan sebelum target belum tentu mengungkap masalah pemeriksaan yang terlambat itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "3c0e039b08cd60329b9059cf1ac9642415e19df3435f5979b26fb339f7595d6c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142034",
+          "question_id": "35510",
+          "option_text": "mulai tepat di petak target dengan harapan nol langkah",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "142036",
+          "question_id": "35510",
+          "option_text": "memindah target setelah bidak mulai tanpa mencatatnya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142038",
+          "question_id": "35510",
+          "option_text": "mulai dua petak sebelum target dengan harapan dua langkah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142040",
+          "question_id": "35510",
+          "option_text": "mulai satu petak sebelum target dengan harapan satu langkah",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 54,
+    "question": {
+      "id": "35512",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam tujuan, maju berarti satu petak mengikuti arah hadap. Program salah selalu menggeser ke atas kertas. Uji dari hadap utara sudah berhasil karena utara sama dengan atas kertas. Keadaan uji tambahan yang membedakan dua perilaku ialah ...",
+      "explanation": "Maju dari timur seharusnya menuju kanan kertas, sedangkan program salah tetap ke atas. Mengulang hadap utara tidak membedakan dua makna yang kebetulan sama pada keadaan awal itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "59ee353057d6ee990800d8279b695a2726a1c0c51630d3bb0970109325be5285",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142042",
+          "question_id": "35512",
+          "option_text": "menghadap utara lagi, hasil harapan satu petak atas",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142044",
+          "question_id": "35512",
+          "option_text": "menghadap utara tanpa menjalankan maju",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142046",
+          "question_id": "35512",
+          "option_text": "menghadap utara tetapi mengganti nama bidak saja",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142048",
+          "question_id": "35512",
+          "option_text": "menghadap timur, hasil yang diharapkan satu petak kanan",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 55,
+    "question": {
+      "id": "35514",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Skor boleh paling tinggi 10. Satu kejadian harus menambah 2 lalu membatasi hasil menjadi 10 jika berlebih. Program keliru membatasi dahulu lalu menambah 2. Uji awal 4 berhasil, tetapi awal 9 memberi 11. Perbaikan paling langsung ialah ...",
+      "explanation": "Dari sembilan, batas sebelum penambahan belum terlampaui, lalu tambah dua membuat sebelas lolos tanpa pemeriksaan akhir. Memindah pemeriksaan sesudah penambahan menjaga batas sekaligus tetap memberi hasil enam untuk awal empat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "363d55ee434b669e8849566c9019eb87861576a55a61f8eba86543dd4a0e8bd8",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142050",
+          "question_id": "35514",
+          "option_text": "tempatkan pemeriksaan batas setelah penambahan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "142052",
+          "question_id": "35514",
+          "option_text": "ganti semua skor awal menjadi 4",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142054",
+          "question_id": "35514",
+          "option_text": "hapus pemeriksaan batas karena satu uji berhasil",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142056",
+          "question_id": "35514",
+          "option_text": "tetapkan hasil selalu 10 walau masih di bawah batas",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 56,
+    "question": {
+      "id": "35516",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "A harus berisi banyak kartu merah, B banyak kartu biru. Awalnya nol. Pada kartu merah program malah menambah B satu; pada biru menambah B satu dengan benar. Hasil uji satu merah dan dua biru menjadi A0,B3. Baris yang perlu ditinjau ialah ...",
+      "explanation": "Kesalahan berada pada tujuan penambahan untuk merah. Dengan memperbarui A pada merah dan B pada biru, uji memberi A satu dan B dua. Mengisi awal satu tidak menjadi aturan benar untuk jumlah kartu merah lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "65f2a0add213a368d9850734e242417ce15ad78a9b5a951bad03fc1dd15ef633",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142058",
+          "question_id": "35516",
+          "option_text": "nilai awal A diganti 1 untuk menutupi semua kejadian",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142060",
+          "question_id": "35516",
+          "option_text": "hapus penghitungan kartu biru agar kedua catatan sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142062",
+          "question_id": "35516",
+          "option_text": "pembaruan B pada cabang merah, ganti sasaran menjadi A",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "142064",
+          "question_id": "35516",
+          "option_text": "pembaruan B pada cabang biru, ganti menjadi A",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 57,
+    "question": {
+      "id": "35518",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan menempel satu cap pada setiap tiga kotak. Program membuat total tiga cap, tetapi semuanya ditempel pada kotak pertama. Uji hanya menjumlah cap lalu menyatakan benar. Pemeriksaan tambahan yang diperlukan ialah ...",
+      "explanation": "Tujuan memuat pembagian satu per tempat, bukan total saja. Memeriksa tiap kotak akan menemukan hasil 3,0,0 yang berbeda dari 1,1,1. Mengulang hitungan total tidak menguji syarat yang hilang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "45db54136b5bbf738c33548a369c339f033f965516cb1bd750bf2f6d2f06a82a",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142066",
+          "question_id": "35518",
+          "option_text": "banyak cap pada masing-masing kotak",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "142068",
+          "question_id": "35518",
+          "option_text": "apakah seluruh cap memakai jenis tinta yang sama meski tidak disyaratkan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142070",
+          "question_id": "35518",
+          "option_text": "apakah kotak pertama memiliki tiga cap sebagai sasaran baru",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142072",
+          "question_id": "35518",
+          "option_text": "jumlah tiga cap yang sama dihitung lagi tanpa melihat letaknya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 58,
+    "question": {
+      "id": "35520",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Guru meminta uji tiga jenis masukan penghitung: kosong, satu benda, dan lebih dari satu benda. Pilihan data yang mencakup ketiga jenis tanpa perlu uji tambahan ialah ...",
+      "explanation": "Nol mewakili kosong, satu mewakili tepat satu, dan tiga mewakili beberapa. Tiga angka berbeda saja belum menjamin semua jenis tercakup; misalnya satu-dua-tiga tidak pernah mencoba kosong.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "e51c8ebfdb7027deef86519388dc05f2533146d8d7b04a715a50e0b7df21b18b",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142074",
+          "question_id": "35520",
+          "option_text": "1,2,3 benda",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142076",
+          "question_id": "35520",
+          "option_text": "0,0,3 benda",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "142078",
+          "question_id": "35520",
+          "option_text": "0,2,4 benda",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142080",
+          "question_id": "35520",
+          "option_text": "0,1,3 benda",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 59,
+    "question": {
+      "id": "35522",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tujuan membuat urutan A–B–C. Hasil uji A–B–B–C berasal dari dua salinan B berurutan. Hanya penghapusan kartu boleh dilakukan. Perbaikan paling sedikit ialah ...",
+      "explanation": "Satu B berlebih, dan menghapus salah satunya menghasilkan A–B–C tanpa mengubah bagian lain. Tidak perlu menentukan B pertama atau kedua sebagai satu-satunya yang boleh dihapus karena keduanya identik; opsi kunci memuat tindakan yang setara itu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "888feccaa5884d9a138d2fab628b576f781b33163180d93ff70c7ec10f13b001",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142082",
+          "question_id": "35522",
+          "option_text": "hapus A lalu tulis ulang tujuan menjadi B–B–C",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142084",
+          "question_id": "35522",
+          "option_text": "hapus satu dari dua B yang berdampingan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "142086",
+          "question_id": "35522",
+          "option_text": "hapus kedua B agar tidak ada pengulangan",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142088",
+          "question_id": "35522",
+          "option_text": "hapus C yang terakhir karena jumlah empat harus menjadi tiga",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  },
+  {
+    "number": 60,
+    "question": {
+      "id": "35524",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Program menghitung tiga benda. Uji pertama dari nol memberi 3. Tanpa pengisian ulang, uji kedua tiga benda memberi 6, padahal tiap uji harus berdiri sendiri. Bagian yang hilang ialah ...",
+      "explanation": "Program masih menyimpan hasil sebelumnya. Pengisian nol setiap awal uji memisahkan dua kegiatan yang harus dihitung sendiri-sendiri. Mengubah masukan kedua akan menghindari masalah, bukan memperbaiki aturan penghitungannya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar/05-menguji-dan-mendebug-program; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-09 20:42:27",
+      "updated_at": "2026-11-09 20:42:27",
+      "answer_key": null,
+      "fingerprint": "087a69a0eb24e32f2c71b2e1788bc43ba75caeee864c3658815ae93acbf4cc89",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "koding-dan-kecerdasan-artifisial-pradasar",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "142090",
+          "question_id": "35524",
+          "option_text": "tambah tiga lagi pada akhir setiap uji",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "142092",
+          "question_id": "35524",
+          "option_text": "isi penghitung menjadi 0 pada awal setiap uji baru",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "142094",
+          "question_id": "35524",
+          "option_text": "kurangi tiga hanya pada uji pertama tanpa aturan awal",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "142096",
+          "question_id": "35524",
+          "option_text": "ganti jumlah benda uji kedua menjadi nol",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    }
+  }
+]

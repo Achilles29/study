@@ -6,7 +6,7 @@ class Exam_model extends CI_Model
 {
  public function __construct(){parent::__construct();$this->load->model('Bank_model');}
  public function get($id){return $this->Bank_model->rows('SELECT * FROM st_exam_templates WHERE id=?',array($id))[0]??NULL;}
- public function questions($id){return $this->Bank_model->rows('SELECT q.id,q.prompt,q.status,b.question_difficulty FROM st_exam_questions x JOIN st_questions q ON q.id=x.question_id JOIN st_bank_questions b ON b.question_id=q.id WHERE x.exam_id=? ORDER BY x.sort_order,q.id',array($id));}
+ public function questions($id){return $this->Bank_model->rows('SELECT q.id,q.prompt,q.status,q.question_type,b.question_difficulty FROM st_exam_questions x JOIN st_questions q ON q.id=x.question_id JOIN st_bank_questions b ON b.question_id=q.id WHERE x.exam_id=? ORDER BY x.sort_order,q.id',array($id));}
  private function fail($message,$code=400){return array('ok'=>FALSE,'code'=>$code,'message'=>$message);}
  public function listing($grade,$admin=FALSE)
  {
@@ -31,7 +31,7 @@ class Exam_model extends CI_Model
  public function save($user,$id,$v)
  {
   $sheet=Practice_sheet::validate($v);if(!$sheet)return $this->fail('Periksa tampilan lembar soal dan batas pantau fokus.');
-  $v['draw_count']=$v['draw_count']??'0';
+  $v['draw_count']=$v['draw_count']??'0';$v['question_kind']=$v['question_kind']??'mixed';if(!in_array($v['question_kind'],array('mixed','single_choice','essay'),TRUE))return $this->fail('Jenis soal tidak valid.');
   foreach(array('title','grade_id','duration_minutes','max_daily','credit_price','revision','status','question_shuffle','option_shuffle','parent_live_enabled') as $k){if(!is_string($v[$k]??NULL))return $this->fail('Isian pengaturan harus berupa teks atau angka yang valid.');}
   $v['question_difficulty']=$v['question_difficulty']??'';
   if(!is_string($v['question_difficulty'])||!in_array($v['question_difficulty'],array('','easy','medium','hard'),TRUE))return $this->fail('Pilihan kesulitan simulasi tidak valid.');
@@ -48,12 +48,13 @@ class Exam_model extends CI_Model
    $this->Bank_model->guard();if(!$this->Bank_model->administrator($user))return $this->fail('Akses pengelola tidak berlaku.',403);
    $old=$id?$this->get($id):NULL;if(($id&&!$old)||(int)$v['revision']!==(int)($old['revision']??0))return $this->fail('Pengaturan sudah berubah di halaman lain. Muat ulang sebelum menyimpan.',409);
    $qs=$old?$this->questions($id):array();
+   if($v['question_kind']!=='mixed'&&array_filter($qs,static function($q)use($v){return $q['question_type']!==$v['question_kind'];}))return $this->fail('Masih ada jenis soal lain tertaut. Lepaskan dahulu atau pilih Campuran.',409);
    if($qs&&(int)$grade['id']!==(int)$old['grade_id'])return $this->fail('Kelas belum bisa diubah karena ada soal tertaut. Lepas soal dahulu pada langkah Pilih soal.',409);
    if($v['question_difficulty']!==''&&array_filter($qs,static function($q)use($v){return $q['question_difficulty']!==$v['question_difficulty'];}))return $this->fail('Masih ada soal tanpa tag atau dengan kesulitan berbeda. Lepas atau ubah tag soal dahulu.',409);
    if($v['status']==='published'&&(int)$v['draw_count']>0&&count($qs)<(int)$v['draw_count'])return $this->fail('Jumlah soal dalam kumpulan belum mencukupi jumlah yang diambil per sesi.',409);
    $status=$old?$v['status']:'draft';
    if($status==='published'&&count(array_filter($qs,static function($q){return $q['status']!=='published';})))return $this->fail('Masih ada soal draft/arsip. Aktifkan di bank soal atau lepaskan dari simulasi, lalu coba lagi.',409);
-   $now=gmdate('Y-m-d H:i:s');$data=array('title'=>$title,'grade_id'=>$grade['id'],'question_difficulty'=>$v['question_difficulty']?:NULL,'status'=>$status,'revision'=>(int)($old['revision']??0)+1,'updated_at'=>$now,'available_from'=>$from,'available_until'=>$until);
+   $now=gmdate('Y-m-d H:i:s');$data=array('question_kind'=>$v['question_kind'],'title'=>$title,'grade_id'=>$grade['id'],'question_difficulty'=>$v['question_difficulty']?:NULL,'status'=>$status,'revision'=>(int)($old['revision']??0)+1,'updated_at'=>$now,'available_from'=>$from,'available_until'=>$until);
    foreach(array('duration_minutes','max_daily','credit_price','question_shuffle','option_shuffle','parent_live_enabled','draw_count') as $k)$data[$k]=(int)$v[$k];
    $data['sheet_rules_json']=json_encode($sheet,JSON_THROW_ON_ERROR);
    if($old)$this->db->where('id',$id)->update('st_exam_templates',$data);else{$data['created_at']=$now;$this->db->insert('st_exam_templates',$data);$id=(int)$this->db->insert_id();}
@@ -64,7 +65,7 @@ class Exam_model extends CI_Model
  {
   if(!is_string($revision)||!in_array($status,array('draft','published','archived'),TRUE))return $this->fail('Status tidak valid.');
   $e=$this->get($id);if(!$e)return $this->fail('Simulasi tidak ditemukan.',404);
-  $v=array();foreach(array('title','grade_id','duration_minutes','max_daily','credit_price','question_shuffle','option_shuffle','parent_live_enabled','question_difficulty','draw_count') as $k)$v[$k]=(string)($e[$k]??'');
+  $v=array();foreach(array('title','grade_id','duration_minutes','max_daily','credit_price','question_shuffle','option_shuffle','parent_live_enabled','question_difficulty','question_kind','draw_count') as $k)$v[$k]=(string)($e[$k]??'');
   $v+=Practice_sheet::read($e['sheet_rules_json']);$v['revision']=$revision;$v['status']=$status;$v['available_from']=Exam_schedule::to_form($e['available_from']);$v['available_until']=Exam_schedule::to_form($e['available_until']);
   return $this->save($user,$id,$v);
  }
@@ -81,6 +82,7 @@ class Exam_model extends CI_Model
    foreach($ids as $q){if($remove){$this->db->where('exam_id',$id)->where('question_id',$q)->delete('st_exam_questions');continue;}
     if(!$this->Bank_model->rows('SELECT question_id FROM st_bank_scopes WHERE question_id=? AND grade_id=?',array($q,$e['grade_id'])))return $this->fail('Ada soal yang tidak sesuai kelas simulasi. Tidak ada perubahan yang disimpan.');
     if($e['question_difficulty']!==NULL&&!$this->Bank_model->rows('SELECT question_id FROM st_bank_questions WHERE question_id=? AND question_difficulty=?',array($q,$e['question_difficulty'])))return $this->fail('Ada soal tanpa tag atau dengan kesulitan berbeda dari simulasi. Tidak ada perubahan yang disimpan.',409);
+    if($e['question_kind']!=='mixed'&&!$this->Bank_model->rows('SELECT id FROM st_questions WHERE id=? AND question_type=?',array($q,$e['question_kind'])))return $this->fail('Jenis soal tidak sesuai pengaturan simulasi.',409);
     if(in_array($q,$existing,TRUE))continue;$this->db->insert('st_exam_questions',array('exam_id'=>$id,'question_id'=>$q,'sort_order'=>$next++));$existing[]=$q;
    }
    $this->db->where('id',$id)->update('st_exam_templates',array('revision'=>(int)$e['revision']+1,'updated_at'=>gmdate('Y-m-d H:i:s')));$this->audit($user,$id,'exam.questions_selected');return array('ok'=>TRUE,'id'=>(int)$id);

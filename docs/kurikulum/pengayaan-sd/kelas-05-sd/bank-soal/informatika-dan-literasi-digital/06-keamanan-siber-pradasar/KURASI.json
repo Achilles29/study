@@ -1,0 +1,170 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "material": 6,
+  "questions": 100,
+  "new": 43,
+  "shared": 57,
+  "csv_sha256": "dd63df66b091c3f6145033e7a94054e0485a6480ba95248f6cbf55b99ee2601e",
+  "alignment": "Keamanan siber pradasar: pesan menipu, kanal konfirmasi, rahasia akses, pembaruan, cadangan serta respons insiden dengan pendamping.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/informatika-dan-literasi-digital/06-keamanan-siber-pradasar/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "question_sha256": "944d0ce6e0f1b2b29fc76680037055dc8c065971d559921de2aaea61e83f10be",
+      "expected_answer": "hubungi sekolah lewat kontak yang sudah dikenal bersama pendamping",
+      "reason": "Pemeriksaan tidak bergantung nomor baru dari peminta.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "question_sha256": "a29ba52ffb6b3c2dbdb3beb32895b444fe46d115db37143922b33bfeb3685f2c",
+      "expected_answer": "rahasia yang sama dapat memengaruhi akses lebih dari satu akun",
+      "reason": "Penggunaan ulang memperluas potensi dampak, belum membuktikan penyalahgunaanB.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "question_sha256": "ac234b4433c250e6f525a108e084b97fdb5f0a5bbffa652c2934fdfe2f323e1f",
+      "expected_answer": "asal, jalur, dan kewenangan tindakan berbeda",
+      "reason": "Istilah pembaruan tidak menyamakan sumber.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "question_sha256": "5ebb8eda8f6db79f583c792452c1b5fb9dd9035d2a3576c17b931f0bf9167f5e",
+      "expected_answer": "gunakan Q sebagai dasar lalu bangun ulang tambahan dari catatan yang diperiksa",
+      "reason": "CadanganQtersedia, dua paragrafakhir belumada.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "question_sha256": "c3461cb46fbe305676b325944ec3db62fe0d09b072c010edc867b1dca515d22f",
+      "expected_answer": "tautan sempat dibuka, tindakan berikut belum dilakukan, pemeriksaan perlu bantuan",
+      "reason": "Hanya kejadian yang diketahui dilaporkan, akibat belumdidagnosis.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "question_sha256": "1d9ebd9b414f9c21bf09a16a7281523658959240151a8361b725917578521e5e",
+      "expected_answer": "tujuan serta pemasangnya belum terkonfirmasi",
+      "reason": "QR hanyamedia, pengganti belumdikonfirmasi.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "question_sha256": "07108c9975d1656f4c0e55d411e0a066443b521e56b033d0bb7093384b971404",
+      "expected_answer": "jangan setujui permintaan tak dikenal; laporkan dan amankan melalui pengelola",
+      "reason": "Konfirmasi tambahan tetaprahasia.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "question_sha256": "172f54a9a52e8be02ebe05ba43d6f475e1fb788aec84e9149e187353d9fd3f2f",
+      "expected_answer": "A secukupnya setelah ditinjau bersama pendamping",
+      "reason": "A ringkasan relevan, B/C memuat rahasia atau keluarga yang tak diperlukan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "question_sha256": "f82f513684624472509e705f4cb8e8d737cef89169f9535c7b220d8d29ba96ac",
+      "expected_answer": "kode masuk",
+      "reason": "Rahasia tetap rahasia selama konfirmasiidentitas.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 2,
+      "offset": 3,
+      "question_sha256": "8da707eb8f7ae1419a58f0cd03c9ae499fd4c235c3ab2150458347476b4fcb55",
+      "expected_answer": "B pasti telah disalahgunakan",
+      "reason": "Potensidampak bukan bukti penyalahgunaanB.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 3,
+      "offset": 5,
+      "question_sha256": "00f284dfeb26cbf1b3a2ef23e0a19e88c31dc39b66e4f32cad6e2b54c3d67932",
+      "expected_answer": "baru klaim yang masih perlu dikonfirmasi",
+      "reason": "Tulisanresmitidakmenggantikanbukti sumber atauizinpengelola.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 5,
+      "offset": 3,
+      "question_sha256": "6b11fa7ba2e0bced3548e67d909659c33dc201f4c22ee8de566eff9cd4ac9f5d",
+      "expected_answer": "akibat belum diperiksa dan dua kepastian itu melampaui informasi",
+      "reason": "Tidakmenjaminamanataurusaktanpapemeriksaan.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 7,
+      "offset": 2,
+      "question_sha256": "3031dc60591539f9ba4cd8791f20e3704f39f12390c0bd845ad188106eb2d351",
+      "expected_answer": "akun pasti sudah berhasil dimasuki",
+      "reason": "Tidakadacatatanmasukberhasildi konteks.",
+      "status": "passed"
+    },
+    {
+      "material": 6,
+      "case": 8,
+      "offset": 3,
+      "question_sha256": "2f6f0d66e0a20f7aea76ca732ce4b8e2e91237a5508c617516be6fd9adaf2532",
+      "expected_answer": "bahan perlu disiapkan ulang agar rahasia benar-benar tidak ikut terkirim",
+      "reason": "Menutupvisualberbedadenganmenghilangkanteksdalamberkas.",
+      "status": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Naskah, kunci dan kesesuaian materi ditinjau; prasyarat bersama dipilih dari isi bank terkini.",
+    "Kasus baru menilai sistem, kolaborasi berkas, evaluasi sumber, representasi data, layanan/identitas, keamanan, desain serta dampak sosial sesuai materi.",
+    "Sebelas gambar berbeda dibuka; alur, cabang versi, asal informasi, piktogram, jaringan, jalur konfirmasi, urutan serta skor minat dicocokkan dengan konteks.",
+    "Aturan model dan legenda disebut; kebutuhan fungsi, penyerahan versi, cakupan bukti, satuan, hak/izin dan batas simpulan ditinjau."
+  ],
+  "findings_fixed": [
+    "Tiga kandidat dasar keamanan yang mempunyai salah ketik P ada diganti soal sedang baru, tanpa mengubah sumber.",
+    "Ketersediaan program perekam/pemutar yang sesuai format dinyatakan pada kasus perangkat.",
+    "Konteks kepengarangan foto diperjelas menjadi tiga foto yang dipotret Rani agar tidak disangka hanya pembuat pot.",
+    "Awal berlaku kartu pada model gerbang dinyatakan hari1, batasakhir termasuk.",
+    "Pemutaran otomatis, status pesan, izin, penggantian berkas dan rekomendasi diberi ketentuan model, tidak dianggap universal."
+  ],
+  "limits": [
+    "417 dasar memakai ID bersama dari pengayaan kelas 4, isi tetap; bukan 800 butir baru.",
+    "Jalur ini pengayaan Project Pintar, bukan klaim mapel Informatika wajib nasional SD.",
+    "Kesulitan editorial belum dikalibrasi peserta atau kisi-kisi lomba tertentu.",
+    "Model layanan/izin/rekomendasi bukan jaminan perilaku semua aplikasi.",
+    "Angka waktu latihan bukan aturan kesehatan universal; kegiatan didampingi dan mempunyai alternatif tanpa akun pribadi.",
+    "Asesmen praktik/proyek serta penilaian proses tetap diperlukan.",
+    "Pemeriksaan integritas dan model terpilih tidak menggantikan semua peninjauan semantik atau uji seluruh antarmuka."
+  ]
+}

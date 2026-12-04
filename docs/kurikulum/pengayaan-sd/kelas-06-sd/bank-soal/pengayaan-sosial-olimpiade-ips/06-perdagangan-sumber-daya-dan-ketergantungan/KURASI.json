@@ -1,0 +1,245 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "subject": "pengayaan-sosial-olimpiade-ips",
+  "material": 6,
+  "questions": 100,
+  "new": 40,
+  "shared": 60,
+  "csv_sha256": "b0ece6fb9423ed4f7848c4203587d2ec9f75f606f064976b7e7f598ab005c745",
+  "alignment": "Rantai pasok antardaerah, komoditas, transportasi, kapasitas dan waktu, ketergantungan, alternatif distribusi serta dampak pada pelaku.",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "targeted_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 1,
+      "offset": 1,
+      "answer_meaning_anchor": "hambatan bersama",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 2,
+      "offset": 1,
+      "answer_meaning_anchor": "20 kupon",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 3,
+      "offset": 1,
+      "answer_meaning_anchor": "A",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 4,
+      "offset": 1,
+      "answer_meaning_anchor": "10 barang",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 5,
+      "offset": 1,
+      "answer_meaning_anchor": "kotak C",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 6,
+      "offset": 1,
+      "answer_meaning_anchor": "P 4",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 7,
+      "offset": 1,
+      "answer_meaning_anchor": "35 ikat",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 8,
+      "offset": 1,
+      "answer_meaning_anchor": "ekspor",
+      "status": "passed"
+    }
+  ],
+  "computational_checks": [
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 1,
+      "offset": 2,
+      "expected_meaning": "7",
+      "independent_reason": "Common bridge closure removes both6and4sources; independent Ronly3.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 1,
+      "offset": 3,
+      "expected_meaning": "7",
+      "independent_reason": "Failure of Palone leaves Q4plus R3.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 2,
+      "offset": 2,
+      "expected_meaning": "15",
+      "independent_reason": "Merchant revenue100minus purchase75minus other10.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 2,
+      "offset": 3,
+      "expected_meaning": "biaya petani",
+      "independent_reason": "Farmer sale40without cost does not establish profit40.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 3,
+      "offset": 3,
+      "expected_meaning": "B",
+      "independent_reason": "Reevaluate all arrival/capacity/cost constraints when need falls to6.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 3,
+      "offset": 4,
+      "expected_meaning": "10.30",
+      "independent_reason": "Delay30changes Aarrival600to630minutes after midnight.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 4,
+      "offset": 2,
+      "expected_meaning": "6",
+      "independent_reason": "Vehicle capacity is smallest dispatch bound after processing and stock.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 4,
+      "offset": 3,
+      "expected_meaning": "10",
+      "independent_reason": "Larger vehicle reveals next bound10finished goods/packaging.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 4,
+      "offset": 4,
+      "expected_meaning": "4",
+      "independent_reason": "Four raw units remain unprocessed; initial finished stock is separate.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 5,
+      "offset": 2,
+      "expected_meaning": "2",
+      "independent_reason": "Duplicate identity Anot a third physical box.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 6,
+      "offset": 3,
+      "expected_meaning": "defisit 2",
+      "independent_reason": "Fixed basic requirements total8against supply6.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 7,
+      "offset": 3,
+      "expected_meaning": "20",
+      "independent_reason": "Four explicit model intervals, net depletion5each.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 7,
+      "offset": 4,
+      "expected_meaning": "5 ikat",
+      "independent_reason": "For stable stock withdrawals cannot exceed replenishment5.",
+      "status": "passed"
+    },
+    {
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "case": 8,
+      "offset": 3,
+      "expected_meaning": "jumlah dan arah",
+      "independent_reason": "Physical12imports versus8exports does not determine monetary balance or welfare.",
+      "status": "passed"
+    }
+  ],
+  "content_verification": "../../VERIFIKASI-ISI-TAHAP-8.json",
+  "editorial_findings_fixed": [
+    "Dasar budaya kelas5yang sudah seluruhnya dipakai pada kelas6dikeluarkan; kependudukan/budaya/data sosial ditulis penuh baru.",
+    "Dua rute sama-sama minimum5km dinyatakan dalam satu opsi benar, bukan memaksa satu rute unik.",
+    "Tidak memilih kedua diubah menjadi tidak memilih air maupun transportasi untuk menghindari tafsir bukan keduanya sekaligus.",
+    "Koreksi salah salin suara dijelaskan sebagai kesalahan yang telah ada pada rekap, bukan transaksi baru.",
+    "Kasus lokasi perpustakaan dibedakan data serta prioritasnya dari kasus balai; kini dua calon lolos, biaya menentukan pilihan.",
+    "Spasi angka, satuan dan kode kelompok dirapikan; riwayat dokumen, peristiwa serta unggahan dipisahkan.",
+    "Lima stem ditulis ulang untuk menutup jawaban ganda, membedakan sampel/populasi dan memperjelas pengurangan irisan.",
+    "Rencana X dipakai konsisten pada kasus perpustakaan; satuan harga pada gambar dikoreksi menjadi kupon, sama dengan soal.",
+    "Pilihan benar diringkas secara eksplisit dan label kelompok yang menempel diperbaiki sebelum ekspor."
+  ],
+  "source_review_limits": "300 dasar dari paket sosial kelas5terkurasi dipertahankan utuh. Semua ID/versi/isi diikat; pembacaan ulang terarah terutama unit hitung, peta, kronologi, ekonomi serta8butir bergambar. Tidak mengklaim audit manual baru seluruh opsi300dasar.",
+  "limits": [
+    "Pengayaan Project Pintar melengkapi IPAS, bukan mapel wajib nasional tersendiri.",
+    "Silabus OSN SD2026dibaca untuk cakupan;8unit bukan seluruh silabus, kesulitan belum dikalibrasi peserta/seleksi.",
+    "320sulit baru memakai64konteks, lima pertanyaan berbeda per konteks; bukan320cerita terpisah.",
+    "Data sosial, ambang, kriteria pembagian dan biaya adalah rekaan eksplisit; sejarah Indonesia yang nyata dibedakan dari kasus rekaan.",
+    "Aturan izin rekaman berlaku pada kesepakatan kasus, bukan ringkasan hukum universal. Anggaran tidak meminta pendapatan keluarga dan tidak memberi rekomendasi produk keuangan.",
+    "Pembacaan, perhitungan dan baca balik melengkapi kurasi; bukan jaminan bebas kesalahan mutlak atau seluruh antarmuka teruji."
+  ],
+  "images_visually_reviewed": [
+    {
+      "file": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sosial-olimpiade-ips/06-perdagangan-sumber-daya-dan-ketergantungan/gambar/pasokan-dan-jembatan.png",
+      "subject": "pengayaan-sosial-olimpiade-ips",
+      "material": 6,
+      "name": "pasokan-dan-jembatan.png",
+      "sha256": "832e0ffd93a151451012ff533c94a9a87025182bfe092c4ab07aa0bcf013d298"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "lulus",
+  "date": "2026-11-11",
+  "sha256_csv": "071db9ad281fdf74dab72b5b0e13c31145996a41eafb0e1b2128c750b792b47c",
+  "sha256_images": {
+    "hubungan-kebun.png": "51b170221c624a3401853d6be94291152e7d4170017459ed9d248dcd3b7a4609"
+  },
+  "checks": {
+    "jumlah": 100,
+    "kesulitan": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "sebaran_kunci": {
+      "B": 25,
+      "D": 25,
+      "C": 25,
+      "A": 25
+    },
+    "source_key_explanation_match": 100,
+    "four_distinct_options": 100,
+    "exact_prompt_duplicates": 0,
+    "semantic_review_completed": true,
+    "full_read_count": 1,
+    "targeted_models": 10,
+    "model_scope": "63, 66, 72, 74, 80, 85, 87, 95, 98, 100. Hitungan kecil lain diperiksa saat membaca. Model tidak menggantikan konsep dan bahasa.",
+    "gambar_refs": [
+      2,
+      8,
+      18,
+      25,
+      29,
+      31,
+      38,
+      43,
+      50,
+      61,
+      66,
+      95
+    ],
+    "image_inspection": "PNG asli 1120×850 dibuka; lima panah T→U/T→B/U→R/B→K/K→R cocok. Judul, legenda makanan→pemakan dan footer utuh. Semua rujukan sesuai; soal95 menyebut tambahan yang belum digambar."
+  },
+  "semantic": "Pembacaan aktual 100 set terpisah dari preflight; pembacaan ulang 23 set berubah dan empat presisi."
+}

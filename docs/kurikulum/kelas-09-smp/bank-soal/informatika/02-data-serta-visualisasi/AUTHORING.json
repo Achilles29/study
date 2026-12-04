@@ -1,0 +1,1302 @@
+[
+  {
+    "difficulty": "mudah",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nApa makna angka nol pada Rabu?",
+    "answer": "Tidak ada peminjaman yang terjadi pada hari itu",
+    "wrong": [
+      "Catatan hilang",
+      "Semua buku rusak",
+      "Tidak ada siswa terdaftar"
+    ],
+    "explanation": "Stimulus membedakan nol terverifikasi dari data yang belum tersedia; nol di sini merupakan nilai pengukuran sah.",
+    "source_line": 2,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nHari yang datanya belum tersedia ialah ...",
+    "answer": "Kamis",
+    "wrong": [
+      "Senin",
+      "Selasa",
+      "Rabu"
+    ],
+    "explanation": "Kamis diberi keterangan tidak tercatat, berbeda dari Rabu yang memiliki nilai nol yang sudah diperiksa.",
+    "source_line": 3,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nSatuan yang dihitung dalam daftar itu ialah ...",
+    "answer": "Transaksi peminjaman per hari",
+    "wrong": [
+      "Orang unik per bulan",
+      "Rak per ruang",
+      "Halaman per buku"
+    ],
+    "explanation": "Catatan berisi banyak transaksi harian, bukan jumlah individu unik atau atribut fisik buku.",
+    "source_line": 4,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nJumlah peminjaman pada tiga hari dengan data tersedia ialah ...",
+    "answer": "30",
+    "wrong": [
+      "12",
+      "18",
+      "48"
+    ],
+    "explanation": "Senin dua belas ditambah Selasa delapan belas ditambah Rabu nol menghasilkan tiga puluh transaksi.",
+    "source_line": 5,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nRata-rata untuk tiga hari yang datanya tersedia ialah ...",
+    "answer": "10 peminjaman per hari",
+    "wrong": [
+      "7,5 peminjaman per hari",
+      "15 peminjaman per hari",
+      "30 peminjaman per hari"
+    ],
+    "explanation": "Jumlah tiga puluh dibagi tiga hari teramati menghasilkan sepuluh; Kamis yang hilang tidak dimasukkan diam-diam sebagai nol.",
+    "source_line": 6,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nTampilan yang paling jujur untuk Kamis ialah ...",
+    "answer": "Tandai data belum tersedia dan jelaskan perbedaannya dari nol",
+    "wrong": [
+      "Tampilkan batang nol tanpa catatan",
+      "Salin nilai Selasa tanpa memberi tahu",
+      "Hapus nama harinya agar tampak lengkap"
+    ],
+    "explanation": "Visualisasi perlu membedakan ketiadaan data dari nilai nol agar pembaca tidak menafsirkan hari itu tidak ada transaksi.",
+    "source_line": 7,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nTim membagi tiga puluh dengan empat dan melaporkan rata-rata lengkap empat hari. Apa masalahnya?",
+    "answer": "Perhitungan itu memperlakukan Kamis seperti nol tanpa dasar data",
+    "wrong": [
+      "Pembagi empat selalu dilarang untuk semua rata-rata",
+      "Nol Rabu wajib diganti nilai Senin",
+      "Selasa tidak boleh dihitung karena paling tinggi"
+    ],
+    "explanation": "Jumlah dan banyak hari pengamatan harus sepadan. Rata-rata empat hari belum dapat dipastikan tanpa nilai Kamis atau asumsi yang dijelaskan.",
+    "source_line": 8,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nKamis kemudian terverifikasi 10 transaksi. Rata-rata empat hari menjadi ...",
+    "answer": "10 peminjaman per hari",
+    "wrong": [
+      "7,5 peminjaman per hari",
+      "12,5 peminjaman per hari",
+      "40 peminjaman per hari"
+    ],
+    "explanation": "Jumlah baru empat puluh dibagi empat hari menghasilkan sepuluh, kini berdasarkan seluruh empat hari yang tersedia.",
+    "source_line": 9,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nApakah tiga puluh transaksi pada hari yang diketahui membuktikan tiga puluh siswa berbeda meminjam?",
+    "answer": "Tidak, karena satu siswa dapat melakukan beberapa transaksi dan ID unik belum dicatat di sini",
+    "wrong": [
+      "Ya, karena transaksi selalu sama dengan individu",
+      "Ya, karena semua hari memakai satuan sama",
+      "Tidak, karena tidak mungkin ada lebih dari satu siswa"
+    ],
+    "explanation": "Unit analisis transaksi berbeda dari individu. Jumlah siswa unik memerlukan pengenal peminjam yang dapat dibedakan.",
+    "source_line": 10,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Peminjaman buku selama empat hari dicatat: Senin 12, Selasa 18, Rabu 0, Kamis “tidak tercatat”. Nol pada Rabu telah diverifikasi berarti tidak ada peminjaman; Kamis belum memiliki data yang dapat diperiksa. Satu peminjaman dapat dilakukan orang yang sama lebih dari sekali.\n[GAMBAR: peminjaman-nol-hilang.png]\n\nGrafik Senin, Selasa, Rabu diberi judul “Peminjaman selalu meningkat”. Apa penilaiannya?",
+    "answer": "Judul tidak sesuai karena nilai turun dari delapan belas menjadi nol pada Rabu",
+    "wrong": [
+      "Judul benar karena Selasa lebih tinggi daripada Senin",
+      "Judul benar karena Kamis belum tercatat",
+      "Judul tidak dapat diperiksa meskipun tiga nilai tersedia"
+    ],
+    "explanation": "Klaim selalu meningkat harus konsisten dengan setiap perpindahan waktu yang diamati, bukan hanya satu kenaikan awal.",
+    "source_line": 11,
+    "testlet": "pinjam"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nBanyak responden seluruhnya ialah ...",
+    "answer": "40",
+    "wrong": [
+      "20",
+      "30",
+      "50"
+    ],
+    "explanation": "Responden gabungan sepuluh dari kelas A ditambah tiga puluh dari kelas B, yaitu empat puluh.",
+    "source_line": 13,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nBanyak jawaban mudah seluruhnya ialah ...",
+    "answer": "20",
+    "wrong": [
+      "8",
+      "12",
+      "40"
+    ],
+    "explanation": "Jawaban mudah berjumlah delapan ditambah dua belas, yaitu dua puluh responden.",
+    "source_line": 14,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nKategori jawaban yang dipakai ialah ...",
+    "answer": "Mudah dan belum mudah",
+    "wrong": [
+      "Laki-laki dan perempuan",
+      "Benar dan salah pada ujian",
+      "Hadir dan absen"
+    ],
+    "explanation": "Dua kategori survei menyatakan penilaian kemudahan, bukan identitas atau hasil ujian responden.",
+    "source_line": 15,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nProporsi mudah di kelas A ialah ...",
+    "answer": "80 persen",
+    "wrong": [
+      "8 persen",
+      "10 persen",
+      "40 persen"
+    ],
+    "explanation": "Delapan dari sepuluh responden setara delapan puluh persen.",
+    "source_line": 16,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nProporsi mudah di kelas B ialah ...",
+    "answer": "40 persen",
+    "wrong": [
+      "12 persen",
+      "30 persen",
+      "80 persen"
+    ],
+    "explanation": "Dua belas dibagi tiga puluh sama dengan empat puluh persen; banyak jawaban mentah tidak menunjukkan proporsi tanpa penyebut.",
+    "source_line": 17,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nProporsi mudah seluruh responden ialah ...",
+    "answer": "50 persen",
+    "wrong": [
+      "60 persen",
+      "40 persen",
+      "80 persen"
+    ],
+    "explanation": "Dua puluh dari empat puluh responden memilih mudah, sehingga proporsi gabungan lima puluh persen.",
+    "source_line": 18,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nMengapa rata-rata sederhana 80 persen dan 40 persen tidak mewakili proporsi seluruh responden?",
+    "answer": "Ukuran kedua kelas berbeda sehingga tiap proporsi perlu dibobot jumlah responden untuk tujuan gabungan ini",
+    "wrong": [
+      "Rata-rata dua persen selalu tidak boleh dihitung",
+      "Kelas A tidak memiliki jawaban sah",
+      "Semua jawaban kelas B seharusnya dihapus"
+    ],
+    "explanation": "Rata-rata dua kelas berbobot sama bernilai enam puluh persen, tetapi tujuan di sini berbobot individu, sehingga kelas berisi tiga puluh responden lebih besar kontribusinya.",
+    "source_line": 19,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nKelas C kemudian menambah 20 responden, 16 memilih mudah. Proporsi mudah gabungan A, B, C ialah ...",
+    "answer": "60 persen",
+    "wrong": [
+      "50 persen",
+      "66,7 persen",
+      "80 persen"
+    ],
+    "explanation": "Jawaban mudah menjadi 20+16=36 dari 40+20=60 responden, sehingga enam puluh persen.",
+    "source_line": 20,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nJumlah jawaban mudah B lebih besar daripada A. Kesimpulan yang tetap benar ialah ...",
+    "answer": "B lebih banyak secara jumlah, tetapi A lebih tinggi secara proporsi",
+    "wrong": [
+      "B lebih tinggi pada kedua ukuran",
+      "A lebih tinggi pada kedua ukuran",
+      "Kedua kelas sama pada jumlah dan proporsi"
+    ],
+    "explanation": "B memiliki dua belas dibanding delapan jawaban, tetapi proporsinya empat puluh persen dibanding delapan puluh persen kelas A.",
+    "source_line": 21,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua kelas menilai kemudahan aplikasi melalui pilihan “mudah” atau “belum mudah”. Kelas A memiliki 10 responden dan 8 memilih mudah. Kelas B memiliki 30 responden dan 12 memilih mudah. Setiap siswa hanya menjawab sekali; tidak ada jawaban kosong. Ringkasan gabungan dimaksudkan mewakili seluruh responden, bukan rata-rata dua kelas berbobot sama.\n\nSurvei hanya diisi pengguna yang masuk pada hari itu. Klaim yang perlu dibatasi ialah ...",
+    "answer": "Hasil pasti mewakili semua siswa termasuk yang tidak menggunakan aplikasi hari itu",
+    "wrong": [
+      "Ada empat puluh jawaban sah dari dua kelas",
+      "Delapan jawaban A memilih mudah",
+      "Dua kelas memiliki jumlah responden berbeda"
+    ],
+    "explanation": "Responden pada satu hari belum tentu mewakili siswa yang tidak hadir atau tidak mengakses; lingkup kesimpulan perlu mengikuti cakupan sampel.",
+    "source_line": 22,
+    "testlet": "gabungan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nVariabel yang ditampilkan ialah ...",
+    "answer": "Waktu penyelesaian tugas",
+    "wrong": [
+      "Jumlah siswa per kelas",
+      "Banyak tombol aplikasi",
+      "Panjang meja belajar"
+    ],
+    "explanation": "Data dinyatakan dalam detik untuk menyelesaikan tugas, sehingga variabelnya waktu pengerjaan.",
+    "source_line": 24,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nPerubahan waktu secara mutlak ialah ...",
+    "answer": "Turun 5 detik",
+    "wrong": [
+      "Turun 45 detik",
+      "Naik 5 detik",
+      "Turun 50 detik"
+    ],
+    "explanation": "Selisih awal lima puluh dan akhir empat puluh lima ialah lima detik penurunan.",
+    "source_line": 25,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nSatuan kedua poster ialah ...",
+    "answer": "Detik",
+    "wrong": [
+      "Menit",
+      "Persen responden",
+      "Meter"
+    ],
+    "explanation": "Kedua poster secara eksplisit menyebut satuan detik, meskipun rentang sumbunya berbeda.",
+    "source_line": 26,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nPenurunan relatif terhadap waktu awal ialah ...",
+    "answer": "10 persen",
+    "wrong": [
+      "5 persen",
+      "45 persen",
+      "50 persen"
+    ],
+    "explanation": "Penurunan lima dibagi nilai awal lima puluh menghasilkan sepuluh persen.",
+    "source_line": 27,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nMengapa perubahan pada Q dapat terlihat lebih dramatis?",
+    "answer": "Rentang sumbu yang sempit memperbesar jarak visual relatif terhadap bidang grafik",
+    "wrong": [
+      "Angka data Q berbeda dari P",
+      "Waktu pada Q diukur dalam meter",
+      "Skala linear berarti selalu mulai dari nol"
+    ],
+    "explanation": "Sumbu dipotong mengubah proporsi ruang gambar yang digunakan perubahan lima detik tanpa mengubah data dasarnya.",
+    "source_line": 28,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nPerbaikan paling langsung agar pembaca memahami Q ialah ...",
+    "answer": "Memulai sumbu batang dari nol atau menggantinya dengan grafik titik detail berskala jelas",
+    "wrong": [
+      "Menghapus seluruh label angka",
+      "Mengganti satuan diam-diam",
+      "Menulis hasil akhir 5 detik"
+    ],
+    "explanation": "Panjang batang membandingkan nilai dari garis dasar nol. Jika ingin detail bersumbu sempit, pilih grafik titik atau garis dengan rentang yang jelas.",
+    "source_line": 29,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nApakah poster Q otomatis memuat angka palsu?",
+    "answer": "Tidak, angka dapat benar tetapi pilihan rentang dapat menimbulkan kesan yang perlu dijelaskan",
+    "wrong": [
+      "Ya, semua sumbu tidak mulai nol pasti datanya palsu",
+      "Tidak, sehingga tidak mungkin menyesatkan",
+      "Ya, karena waktu tidak boleh ditampilkan dalam grafik"
+    ],
+    "explanation": "Ketepatan data dan kesan visual merupakan dua hal berbeda. Transparansi skala membantu pembaca menilai keduanya.",
+    "source_line": 30,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nPengamat mengatakan tugas menjadi sepuluh kali lebih cepat karena tinggi batang Q tampak jauh berbeda. Mengapa klaim itu tidak didukung?",
+    "answer": "Perbandingan harus memakai waktu 50 dan 45 detik, bukan tinggi dari sumbu yang dipotong",
+    "wrong": [
+      "Semua perbandingan waktu selalu dilarang",
+      "Nilai awal Q sebenarnya nol detik",
+      "Grafik Q tidak memiliki label angka sama sekali"
+    ],
+    "explanation": "Waktu turun sepuluh persen, bukan menjadi sepersepuluh. Tinggi batang di atas titik empat puluh empat tidak mewakili seluruh waktu.",
+    "source_line": 31,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nKedua poster tidak menjelaskan jumlah pengujian. Kesimpulan yang perlu dihindari ialah ...",
+    "answer": "Penurunan itu pasti stabil pada semua pengguna dan perangkat",
+    "wrong": [
+      "Dua nilai yang ditampilkan berselisih lima detik",
+      "Nilai akhir lebih rendah dari awal",
+      "Satuan kedua poster detik"
+    ],
+    "explanation": "Tanpa ukuran dan variasi uji, dua nilai belum menjamin kinerja universal. Data yang tersedia tetap mendukung selisih yang ditampilkan.",
+    "source_line": 32,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua poster menampilkan data yang sama: waktu menyelesaikan tugas turun dari 50 menjadi 45 detik. Poster P memakai sumbu vertikal 0–60 detik. Poster Q memakai sumbu vertikal 44–51 detik. Keduanya memiliki label angka benar, satuan detik, serta skala linear, tetapi Q tidak menonjolkan bahwa sumbunya dipotong.\n\nJika tujuannya menunjukkan selisih kecil dengan teliti, rancangan yang dapat diterima ialah ...",
+    "answer": "Grafik titik atau garis detail bersumbu sempit dengan rentang jelas, nilai asli, dan penjelasan perubahan",
+    "wrong": [
+      "Grafik detail tanpa angka agar pembaca menebak",
+      "Mengubah 45 menjadi 5 agar selisih menonjol",
+      "Menghilangkan satuan karena ruang terbatas"
+    ],
+    "explanation": "Grafik titik atau garis dapat menonjolkan perubahan dengan rentang yang dijelaskan; ini berbeda dari memotong garis dasar batang yang menyatakan panjang nilai.",
+    "source_line": 33,
+    "testlet": "sumbugrafik"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nNilai terbesar dalam data ialah ...",
+    "answer": "20 detik",
+    "wrong": [
+      "2 detik",
+      "3 detik",
+      "5 detik"
+    ],
+    "explanation": "Dari kelima pengukuran, dua puluh detik merupakan nilai yang paling besar.",
+    "source_line": 35,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nBanyak uji yang dicatat ialah ...",
+    "answer": "5",
+    "wrong": [
+      "2",
+      "3",
+      "20"
+    ],
+    "explanation": "Terdapat lima pengukuran waktu, meskipun beberapa nilainya sama.",
+    "source_line": 36,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nIstilah median pada penjelasan itu berarti ...",
+    "answer": "Nilai tengah dari data yang diurutkan",
+    "wrong": [
+      "Jumlah seluruh waktu",
+      "Nilai tertinggi saja",
+      "Nama uji terakhir"
+    ],
+    "explanation": "Median ditentukan oleh posisi tengah setelah pengurutan, bukan oleh jumlah atau nilai maksimum.",
+    "source_line": 37,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nRata-rata waktu kelima uji ialah ...",
+    "answer": "6 detik",
+    "wrong": [
+      "3 detik",
+      "4 detik",
+      "20 detik"
+    ],
+    "explanation": "Jumlah waktunya tiga puluh detik dan banyak uji lima, sehingga rata-rata enam detik.",
+    "source_line": 38,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nMedian kelima uji ialah ...",
+    "answer": "3 detik",
+    "wrong": [
+      "2 detik",
+      "6 detik",
+      "20 detik"
+    ],
+    "explanation": "Data telah terurut. Nilai ketiga sebagai posisi tengah dari lima angka ialah tiga detik.",
+    "source_line": 39,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nRentang nilai terbesar dikurangi terkecil ialah ...",
+    "answer": "18 detik",
+    "wrong": [
+      "17 detik",
+      "6 detik",
+      "2 detik"
+    ],
+    "explanation": "Dua puluh dikurangi dua menghasilkan delapan belas detik sebagai rentang data.",
+    "source_line": 40,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nMengapa rata-rata lebih tinggi daripada sebagian besar hasil uji?",
+    "answer": "Nilai dua puluh menarik rata-rata naik meskipun empat uji lain hanya dua atau tiga detik",
+    "wrong": [
+      "Rata-rata selalu sama dengan maksimum",
+      "Median selalu harus lebih besar",
+      "Nilai berulang tidak boleh dihitung"
+    ],
+    "explanation": "Rata-rata dipengaruhi seluruh besaran nilai; satu nilai jauh lebih tinggi dapat menaikkan hasilnya cukup besar.",
+    "source_line": 41,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nApakah uji dua puluh detik boleh langsung dihapus karena berbeda?",
+    "answer": "Tidak, perlu menelusuri penyebab dan menjelaskan kriteria sebelum memutuskan perlakuannya",
+    "wrong": [
+      "Ya, semua nilai tinggi pasti salah ukur",
+      "Ya, agar laporan selalu tampak cepat",
+      "Tidak, karena setiap pencilan pasti mewakili semua pengguna"
+    ],
+    "explanation": "Nilai berbeda dapat berasal dari gangguan, kesalahan, atau kondisi nyata penting. Penghapusan tanpa alasan menyembunyikan variasi.",
+    "source_line": 42,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nRingkasan yang paling informatif untuk data ini ialah ...",
+    "answer": "Tampilkan titik data atau distribusi, median dan rata-rata, serta catatan penyelidikan uji lambat",
+    "wrong": [
+      "Tampilkan hanya hasil tercepat sebagai hasil semua pengguna",
+      "Tampilkan hanya median dan sebut tidak ada uji lambat",
+      "Ganti dua puluh dengan tiga tanpa catatan"
+    ],
+    "explanation": "Beberapa ukuran dan data asli membantu pembaca melihat pusat serta variasi, tanpa menutupi kejadian lambat yang belum dijelaskan.",
+    "source_line": 43,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Waktu membuka berkas pada lima uji ialah 2, 2, 3, 3, dan 20 detik. Semua uji sah dicatat, tetapi penyebab uji terakhir belum ditelusuri. Rata-rata adalah jumlah dibagi banyak data; median adalah nilai tengah setelah diurutkan. Tim ingin menampilkan kinerja dan variasinya secara jujur.\n\nJika tujuan laporan adalah pengalaman yang paling sering ditemui dalam lima uji ini, apa yang dapat disampaikan secara hati-hati?",
+    "answer": "Empat uji berlangsung dua sampai tiga detik, tetapi satu uji dua puluh detik tetap perlu dilaporkan",
+    "wrong": [
+      "Semua uji selalu tiga detik",
+      "Tidak pernah ada keterlambatan besar",
+      "Rata-rata enam berarti setiap pengguna pasti menunggu enam"
+    ],
+    "explanation": "Pola mayoritas dapat dijelaskan tanpa menghapus kejadian lain atau menyamaratakan rata-rata sebagai pengalaman setiap orang.",
+    "source_line": 44,
+    "testlet": "pencilan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nKelompok yang benar-benar diamati ialah ...",
+    "answer": "40 anggota klub yang menjawab",
+    "wrong": [
+      "Seluruh 400 siswa",
+      "Semua orang tua siswa",
+      "Seluruh penduduk kota"
+    ],
+    "explanation": "Sampel aktual terdiri atas anggota klub yang mengisi survei, bukan keseluruhan siswa sekolah.",
+    "source_line": 46,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nBanyak responden yang memilih fitur pemrograman ialah ...",
+    "answer": "30",
+    "wrong": [
+      "10",
+      "40",
+      "400"
+    ],
+    "explanation": "Tiga puluh adalah jumlah pilihan fitur pemrograman dalam sampel yang tersedia.",
+    "source_line": 47,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nKeterbatasan utama cakupan survei ialah ...",
+    "answer": "Siswa di luar klub tidak terwakili melalui cara pengambilan tersebut",
+    "wrong": [
+      "Semua responden tidak boleh menyukai pemrograman",
+      "Pilihan harus selalu terbagi sama",
+      "Empat puluh jawaban pasti tidak sah"
+    ],
+    "explanation": "Kanal pengumpulan hanya menjangkau kelompok dengan minat tertentu, sehingga cakupannya terbatas untuk tujuan sekolah keseluruhan.",
+    "source_line": 48,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nProporsi pilihan pemrograman pada responden ialah ...",
+    "answer": "75 persen",
+    "wrong": [
+      "30 persen",
+      "40 persen",
+      "7,5 persen"
+    ],
+    "explanation": "Tiga puluh dibagi empat puluh sama dengan tujuh puluh lima persen, berlaku pada responden yang diamati.",
+    "source_line": 49,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nJudul laporan yang sesuai ialah ...",
+    "answer": "“Pilihan fitur pada 40 responden klub robotika”",
+    "wrong": [
+      "“Semua siswa pasti memilih pemrograman”",
+      "“Tiga ratus siswa telah memilih pemrograman”",
+      "“Seluruh orang tua menolak fitur lain”"
+    ],
+    "explanation": "Judul menyatakan kelompok dan ukuran yang benar-benar diamati, tanpa memperluas kesimpulan melampaui data.",
+    "source_line": 50,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nLangkah awal memperluas cakupan ialah ...",
+    "answer": "Menjangkau siswa dari berbagai kelompok dengan rancangan pengambilan yang sesuai",
+    "wrong": [
+      "Menggandakan setiap jawaban klub sepuluh kali",
+      "Menghapus semua jawaban yang berbeda",
+      "Mengganti label klub menjadi sekolah tanpa data baru"
+    ],
+    "explanation": "Perluasan keterwakilan membutuhkan pengumpulan yang menjangkau kelompok sasaran, bukan manipulasi jumlah catatan.",
+    "source_line": 51,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nMengalikan 75 persen dengan 400 lalu menyebut 300 siswa sudah memilih fitur itu keliru karena ...",
+    "answer": "Perkalian tersebut merupakan proyeksi dengan asumsi keterwakilan yang belum didukung, bukan hitungan jawaban nyata",
+    "wrong": [
+      "Persentase tidak pernah boleh dikalikan",
+      "Tiga puluh responden sebenarnya nol",
+      "Semua anggota klub pasti menjawab tidak jujur"
+    ],
+    "explanation": "Data yang tersedia hanya tiga puluh pilihan nyata. Generalisasi ke sekolah memerlukan dasar sampel, bukan perubahan skala semata.",
+    "source_line": 52,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nTim menambah 200 jawaban lagi tetapi semuanya dari klub yang sama. Apakah masalah cakupan pasti selesai?",
+    "answer": "Tidak, tambahan jumlah belum menjangkau kelompok yang sebelumnya tidak terwakili",
+    "wrong": [
+      "Ya, semua sampel besar pasti mewakili populasi",
+      "Ya, karena total jawaban otomatis sama dengan seluruh sekolah",
+      "Tidak, karena jumlah besar selalu merusak data"
+    ],
+    "explanation": "Ukuran sampel dan keterwakilan adalah persoalan berbeda. Menambah kelompok yang sama belum mengatasi sumber bias pemilihan.",
+    "source_line": 53,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nMengapa hasil klub tetap dapat berguna?",
+    "answer": "Dapat membantu memahami responden klub dan merancang hipotesis untuk survei lebih luas",
+    "wrong": [
+      "Karena membuktikan semua siswa sama minat",
+      "Karena tidak perlu menjelaskan siapa responden",
+      "Karena jawaban di luar klub otomatis tidak relevan untuk sekolah"
+    ],
+    "explanation": "Keterbatasan generalisasi tidak membuat data sama sekali tidak berguna; kegunaannya disesuaikan dengan kelompok dan tujuan yang didukung.",
+    "source_line": 54,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tim mensurvei minat fitur hanya melalui tautan di klub robotika. Dari 40 anggota yang menjawab, 30 memilih fitur pemrograman. Sekolah memiliki 400 siswa dari berbagai kegiatan. Responden tidak dipilih secara acak dari seluruh siswa. Tidak ada informasi tentang pilihan siswa di luar klub.\n\nUntuk membandingkan dua fitur setelah survei diperluas, hal lain yang perlu dijaga ialah ...",
+    "answer": "Pertanyaan dan pilihan jawaban yang setara serta pencegahan respons ganda yang sesuai",
+    "wrong": [
+      "Selalu menempatkan fitur favorit tim sebagai satu-satunya pilihan",
+      "Mengubah arti fitur untuk setiap responden tanpa catatan",
+      "Menganggap klik berulang satu orang sebagai orang baru"
+    ],
+    "explanation": "Kualitas data juga bergantung pada instrumen dan keunikan respons, selain cakupan kelompok yang dijangkau.",
+    "source_line": 55,
+    "testlet": "survei"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nAtribut yang tepat untuk menghubungkan transaksi dengan siswa ialah ...",
+    "answer": "ID siswa",
+    "wrong": [
+      "Nama Nara saja",
+      "Nilai pembelian",
+      "Urutan huruf pada T1"
+    ],
+    "explanation": "ID siswa unik tersedia pada kedua tabel, sedangkan nama sama dapat dimiliki orang berbeda.",
+    "source_line": 57,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nBanyak transaksi pada data ialah ...",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "5"
+    ],
+    "explanation": "Terdapat tiga ID transaksi berbeda: T1, T2, dan T3.",
+    "source_line": 58,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nBanyak siswa berbeda yang melakukan transaksi ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "12"
+    ],
+    "explanation": "Transaksi mengacu pada S1 dan S2. Kesamaan nama tidak membuat keduanya menjadi satu orang.",
+    "source_line": 59,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nTotal pembelian S1 ialah ...",
+    "answer": "17",
+    "wrong": [
+      "12",
+      "20",
+      "25"
+    ],
+    "explanation": "S1 muncul pada transaksi T1 bernilai dua belas dan T3 bernilai lima, sehingga total tujuh belas.",
+    "source_line": 60,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nTotal seluruh nilai pembelian ialah ...",
+    "answer": "25",
+    "wrong": [
+      "17",
+      "20",
+      "36"
+    ],
+    "explanation": "Nilai transaksi dua belas, delapan, dan lima dijumlahkan menjadi dua puluh lima.",
+    "source_line": 61,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nJika ringkasan dikelompokkan hanya menurut nama, apa yang mungkin terjadi?",
+    "answer": "Dua siswa berbeda digabung menjadi satu kelompok bernama Nara",
+    "wrong": [
+      "Transaksi S1 otomatis terhapus semua",
+      "Nilai pembelian selalu menjadi nol",
+      "ID transaksi berubah menjadi nama baru"
+    ],
+    "explanation": "Nama tidak unik sehingga pengelompokan berdasarkan nama saja menyatukan dua identitas yang berbeda pada data ini.",
+    "source_line": 62,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nPengembang menghubungkan setiap transaksi ke semua baris siswa yang bernama Nara. Berapa baris hasil dan total nilai yang tampak?",
+    "answer": "6 baris dan total 50",
+    "wrong": [
+      "3 baris dan total 25",
+      "2 baris dan total 17",
+      "6 baris dan total 25"
+    ],
+    "explanation": "Setiap dari tiga transaksi cocok dengan dua nama, sehingga baris dan nilai terhitung dua kali: enam baris dan lima puluh.",
+    "source_line": 63,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nMengapa sekadar menghapus baris hasil yang nilainya sama belum merupakan perbaikan umum?",
+    "answer": "Transaksi berbeda boleh memiliki nilai sama; kunci hubungan yang salah harus diperbaiki berdasarkan ID",
+    "wrong": [
+      "Semua transaksi bernilai sama pasti salah",
+      "Nama wajib selalu unik di dunia nyata",
+      "Nilai pembelian tidak boleh dijumlahkan"
+    ],
+    "explanation": "Kesamaan angka tidak menunjukkan identitas transaksi. Penanganan harus mengikuti kunci dan makna data, bukan kebetulan nilai.",
+    "source_line": 64,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nTabel siswa kemudian kehilangan baris S2. Agar masalah tidak disembunyikan, laporan gabungan sebaiknya ...",
+    "answer": "Mempertahankan atau menandai transaksi S2 sebagai belum cocok sesuai tujuan, lalu menyelidiki datanya",
+    "wrong": [
+      "Menghapus transaksi S2 diam-diam dari semua total",
+      "Mengganti S2 menjadi S1 karena namanya sama",
+      "Menambah nilai delapan ke semua siswa"
+    ],
+    "explanation": "Ketidakcocokan perlu terlihat dan ditangani dengan aturan yang jelas. Penghapusan atau penggantian identitas tanpa dasar merusak makna laporan.",
+    "source_line": 65,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Tabel transaksi memuat (T1,S1,12), (T2,S2,8), (T3,S1,5), dengan urutan ID transaksi, ID siswa, nilai pembelian. Tabel siswa memuat (S1,“Nara”), (S2,“Nara”). Kedua Nara adalah orang berbeda. ID siswa unik dan setiap transaksi sah. Angka nilai pembelian memakai satuan biaya yang sama.\n\nPemeriksaan ringkasan yang paling membantu mendeteksi penggandaan akibat penggabungan ialah ...",
+    "answer": "Bandingkan banyak ID transaksi unik dan total sebelum serta sesudah penggabungan sesuai hubungan yang dijanjikan",
+    "wrong": [
+      "Hanya periksa warna tabel",
+      "Hanya urutkan nama secara abjad",
+      "Hanya hitung panjang judul laporan"
+    ],
+    "explanation": "Jika hubungan seharusnya satu siswa per transaksi, banyak dan total transaksi tidak boleh berlipat hanya karena penggabungan atribut siswa.",
+    "source_line": 66,
+    "testlet": "gabungtabel"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nWaktu B dalam detik ialah ...",
+    "answer": "120 detik",
+    "wrong": [
+      "2 detik",
+      "60 detik",
+      "200 detik"
+    ],
+    "explanation": "Dua menit dikalikan enam puluh detik per menit menghasilkan seratus dua puluh detik.",
+    "source_line": 68,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nMengapa angka 90 dan 2 tidak boleh langsung dibandingkan tanpa satuan?",
+    "answer": "Keduanya menyatakan durasi dengan satuan berbeda",
+    "wrong": [
+      "Dua selalu lebih cepat dari sembilan puluh dalam satuan apa pun",
+      "Waktu tidak boleh dikonversi",
+      "Semua perangkat memakai laju identik"
+    ],
+    "explanation": "Nilai angka perlu ditafsirkan bersama satuan. Perbandingan durasi dilakukan setelah satuan disamakan.",
+    "source_line": 69,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nPada uji ini perangkat yang selesai lebih dahulu ialah ...",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "Keduanya tepat sama",
+      "Tidak mungkin diketahui setelah konversi"
+    ],
+    "explanation": "A memerlukan sembilan puluh detik, lebih singkat daripada B seratus dua puluh detik.",
+    "source_line": 70,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nSelisih waktu B dan A ialah ...",
+    "answer": "30 detik",
+    "wrong": [
+      "88 detik",
+      "90 detik",
+      "118 detik"
+    ],
+    "explanation": "Setelah konversi, seratus dua puluh dikurangi sembilan puluh menghasilkan tiga puluh detik.",
+    "source_line": 71,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nLaju rata-rata B menurut model ialah ...",
+    "answer": "0,5 megabita per detik",
+    "wrong": [
+      "2 megabita per detik",
+      "30 megabita per detik",
+      "120 megabita per detik"
+    ],
+    "explanation": "Ukuran enam puluh dibagi waktu seratus dua puluh memberi nol koma lima megabita per detik.",
+    "source_line": 72,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nPenurunan waktu dari B ke A relatif terhadap B ialah ...",
+    "answer": "25 persen",
+    "wrong": [
+      "30 persen",
+      "33,3 persen",
+      "75 persen"
+    ],
+    "explanation": "Selisih tiga puluh dibagi acuan B seratus dua puluh ialah seperempat atau dua puluh lima persen.",
+    "source_line": 73,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nApakah penurunan waktu 25 persen sama dengan kenaikan laju 25 persen pada berkas sama?",
+    "answer": "Tidak; laju A sekitar sepertiga lebih tinggi daripada B karena laju berbanding terbalik dengan waktu",
+    "wrong": [
+      "Ya, semua perubahan waktu dan laju selalu sama persentasenya",
+      "Tidak; laju A justru lebih rendah",
+      "Ya, karena satuan ukuran berkas sama"
+    ],
+    "explanation": "Laju A=60/90=2/3 dan B=1/2. Kenaikan relatifnya (2/3−1/2)/(1/2)=1/3 atau sekitar 33,3 persen.",
+    "source_line": 74,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nGrafik memberi label A “90 menit” padahal datanya 90 detik. Mengapa ini kesalahan material?",
+    "answer": "Label mengubah makna besaran enam puluh kali, bukan sekadar tampilan huruf",
+    "wrong": [
+      "Satuan boleh diganti tanpa mengubah angka",
+      "Menit selalu sama dengan detik pada grafik",
+      "Label tidak pernah memengaruhi penafsiran"
+    ],
+    "explanation": "Satu menit enam puluh detik. Satuan keliru menyebabkan pembaca memahami durasi yang jauh berbeda dari pengukuran.",
+    "source_line": 75,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nSatu pengujian ini belum membuktikan A selalu lebih cepat karena ...",
+    "answer": "Kondisi jaringan, perangkat, dan variasi antarpercobaan belum ditelusuri",
+    "wrong": [
+      "Ukuran berkas tidak diketahui pada stimulus",
+      "Waktu A sebenarnya lebih lama daripada B",
+      "Konversi satuan menghapus semua variasi"
+    ],
+    "explanation": "Hasil uji mendukung perbandingan yang diamati, tetapi kinerja umum memerlukan kondisi sebanding dan pengulangan yang memadai.",
+    "source_line": 76,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Dua perangkat mencatat waktu unduh berkas yang sama. Perangkat A mencatat 90 detik, B mencatat 2 menit. Ukuran berkas 60 megabita dan setiap uji selesai penuh. Pada soal ini laju rata-rata dihitung sebagai ukuran berkas dibagi waktu, tanpa biaya tambahan. Satu menit sama dengan 60 detik.\n\nJika berkas B sebenarnya dua kali ukuran A tetapi labelnya tidak diperbarui, ukuran yang lebih tepat untuk membandingkan kecepatan transfer ialah ...",
+    "answer": "Laju dalam satuan ukuran per waktu dengan ukuran berkas yang benar",
+    "wrong": [
+      "Waktu mentah saja tanpa ukuran berkas",
+      "Nama berkas yang lebih pendek",
+      "Nomor urut perangkat"
+    ],
+    "explanation": "Durasi untuk beban berbeda tidak langsung sebanding. Laju memerlukan pembilang ukuran yang benar serta satuan waktu yang sepadan.",
+    "source_line": 77,
+    "testlet": "konversi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nMinggu dengan nilai tertinggi ialah ...",
+    "answer": "Minggu 4",
+    "wrong": [
+      "Minggu 1",
+      "Minggu 2",
+      "Minggu 3"
+    ],
+    "explanation": "Seratus delapan puluh pada minggu keempat lebih besar daripada ketiga nilai lainnya.",
+    "source_line": 79,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nPerubahan dari minggu 2 ke minggu 3 ialah ...",
+    "answer": "Turun 30 pengguna aktif mingguan",
+    "wrong": [
+      "Naik 30 pengguna aktif mingguan",
+      "Turun 120 pengguna",
+      "Naik 270 pengguna"
+    ],
+    "explanation": "Nilai turun dari seratus lima puluh menjadi seratus dua puluh, yaitu tiga puluh.",
+    "source_line": 80,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nVisualisasi yang wajar untuk menunjukkan urutan perubahan ialah ...",
+    "answer": "Grafik garis dengan minggu berurutan dan nilai diberi satuan",
+    "wrong": [
+      "Diagram tanpa urutan waktu dan tanpa label",
+      "Peta ruangan yang tidak terkait data",
+      "Gambar dekorasi tanpa nilai"
+    ],
+    "explanation": "Sumbu waktu berurutan membantu pembaca melihat perubahan antarperiode; label dan satuan tetap diperlukan.",
+    "source_line": 81,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nKenaikan dari minggu 1 ke minggu 2 relatif terhadap minggu 1 ialah ...",
+    "answer": "50 persen",
+    "wrong": [
+      "25 persen",
+      "33,3 persen",
+      "150 persen"
+    ],
+    "explanation": "Kenaikan lima puluh dari nilai awal seratus setara lima puluh persen, bukan nilai akhir seratus lima puluh persen sebagai besarnya kenaikan.",
+    "source_line": 82,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nKenaikan bersih dari minggu 1 ke minggu 4 ialah ...",
+    "answer": "80 pengguna aktif mingguan",
+    "wrong": [
+      "30 pengguna aktif mingguan",
+      "180 pengguna",
+      "550 pengguna"
+    ],
+    "explanation": "Nilai akhir seratus delapan puluh dikurangi awal seratus menghasilkan kenaikan bersih delapan puluh.",
+    "source_line": 83,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nJumlah empat angka mingguan ialah ...",
+    "answer": "550",
+    "wrong": [
+      "180",
+      "400",
+      "450"
+    ],
+    "explanation": "Seratus ditambah seratus lima puluh, seratus dua puluh, dan seratus delapan puluh menghasilkan lima ratus lima puluh.",
+    "source_line": 84,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nMengapa jumlah 550 belum berarti 550 orang berbeda selama empat minggu?",
+    "answer": "Orang yang sama dapat dihitung pada beberapa minggu dan belum dilakukan penggabungan ID lintas minggu",
+    "wrong": [
+      "Setiap minggu pasti berisi orang yang seluruhnya berbeda",
+      "Pengguna aktif tidak dapat dihitung",
+      "Empat minggu selalu hanya memiliki seratus orang"
+    ],
+    "explanation": "Keunikan hanya dijamin di dalam masing-masing minggu. Keunikan lintas minggu memerlukan pemeriksaan pengenal secara gabungan.",
+    "source_line": 85,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nTanpa data ID lintas minggu, batas bawah dan atas jumlah orang berbeda yang mungkin ialah ...",
+    "answer": "180 sampai 550",
+    "wrong": [
+      "100 sampai 180",
+      "550 sampai 720",
+      "0 sampai 100"
+    ],
+    "explanation": "Sedikitnya ada sebanyak kelompok mingguan terbesar, yaitu 180. Jika seluruh kelompok berbeda, maksimum jumlahnya 550; kedua keadaan mungkin menurut data.",
+    "source_line": 86,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nPoster menyebut kenaikan minggu 4 pasti akibat tampilan baru, tetapi tanggal perubahan dan kondisi lain tidak dicatat. Penilaian yang tepat ialah ...",
+    "answer": "Data menunjukkan perubahan jumlah, belum menetapkan penyebab khusus",
+    "wrong": [
+      "Kenaikan selalu membuktikan penyebab yang disukai tim",
+      "Grafik waktu tidak dapat memiliki nilai benar",
+      "Tampilan baru pasti tidak pernah berpengaruh"
+    ],
+    "explanation": "Hubungan sebab perlu bukti tambahan. Deret jumlah saja tidak memisahkan pengaruh tampilan dari faktor lain.",
+    "source_line": 87,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Pengunjung aplikasi per minggu tercatat: minggu 1=100, minggu 2=150, minggu 3=120, minggu 4=180. Angka ini adalah pengguna aktif berbeda di dalam masing-masing minggu; orang yang sama boleh aktif pada beberapa minggu. Definisi pengguna aktif sama pada keempat minggu. Tidak tersedia data tentang penyebab perubahan.\n\nMengapa klaim “naik setiap minggu” tidak cocok?",
+    "answer": "Ada penurunan pada minggu 3 meskipun nilai akhir lebih tinggi daripada awal",
+    "wrong": [
+      "Nilai akhir lebih rendah daripada awal",
+      "Minggu tidak dapat diurutkan",
+      "Semua nilai harus sama untuk disebut naik"
+    ],
+    "explanation": "Tren awal-akhir meningkat tidak sama dengan kenaikan pada setiap perpindahan minggu. Minggu dua ke tiga merupakan contoh penurunan.",
+    "source_line": 88,
+    "testlet": "waktu"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nTujuan laporan publik yang dinyatakan ialah ...",
+    "answer": "Ringkasan penggunaan per kelas",
+    "wrong": [
+      "Daftar kondisi pribadi setiap siswa",
+      "Pemeringkatan nama penerima bantuan",
+      "Publikasi seluruh tabel mentah"
+    ],
+    "explanation": "Stimulus membatasi tujuan pada ringkasan kelompok, bukan rincian identitas atau kebutuhan individu.",
+    "source_line": 90,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nKolom yang jelas tidak dibutuhkan untuk menghitung total sesi per kelas ialah ...",
+    "answer": "Nama lengkap siswa",
+    "wrong": [
+      "Kelas",
+      "Jumlah sesi",
+      "Penanda kelompok kelas"
+    ],
+    "explanation": "Penghitungan total kelompok tidak memerlukan penayangan nama lengkap, meskipun pengolahan internal memiliki kebutuhan sendiri.",
+    "source_line": 91,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nCatatan bantuan belajar dalam tabel internal seharusnya ...",
+    "answer": "Tidak langsung disalin ke papan publik tanpa dasar dan kebutuhan yang sesuai",
+    "wrong": [
+      "Selalu menjadi judul grafik publik",
+      "Dikirim ke semua pengunjung agar ramai",
+      "Diubah menjadi bahan lelucon"
+    ],
+    "explanation": "Tidak ada izin publikasi individu, dan tujuan ringkasan penggunaan tidak memerlukan pengungkapan kondisi pribadi.",
+    "source_line": 92,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nRancangan awal publikasi yang lebih sesuai ialah ...",
+    "answer": "Agregat per kelompok dengan penilaian risiko keterkenalan dan informasi seperlunya",
+    "wrong": [
+      "Seluruh baris nama dan catatan pribadi",
+      "Foto setiap siswa beserta jumlah bantuannya",
+      "Tabel internal utuh dengan judul lebih singkat"
+    ],
+    "explanation": "Agregasi dan pembatasan informasi membantu menyesuaikan laporan dengan tujuan, tetapi tetap perlu memeriksa risiko kelompok kecil.",
+    "source_line": 93,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nMenghapus nama saja belum tentu cukup karena ...",
+    "answer": "Gabungan kelas kecil dan atribut lain dapat membuat individu dikenali",
+    "wrong": [
+      "Semua data tanpa nama pasti aman mutlak",
+      "Angka tidak pernah berkaitan dengan orang",
+      "Setiap kelas memiliki anggota tidak terbatas"
+    ],
+    "explanation": "Identifikasi dapat terjadi melalui kombinasi ciri dan pengetahuan luar, bukan hanya kolom nama.",
+    "source_line": 94,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nTindakan terhadap kelas berisi dua peserta yang layak dipertimbangkan ialah ...",
+    "answer": "Menggabungkan kelompok atau menahan rincian tertentu setelah menilai kegunaan dan risiko",
+    "wrong": [
+      "Menampilkan rincian agar dua peserta mudah ditebak",
+      "Mengganti nama dengan inisial lalu menjamin pasti anonim",
+      "Menganggap kelompok kecil selalu tanpa risiko"
+    ],
+    "explanation": "Kelompok sangat kecil dapat meningkatkan keterkenalan; pilihan pelaporan perlu mempertimbangkan konteks dan tujuan, bukan jaminan sederhana.",
+    "source_line": 95,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nLaporan menampilkan total sesi kelas kecil dan total sesi salah satu dari dua siswanya pada bagian lain. Risiko tambahannya ialah ...",
+    "answer": "Sesi siswa kedua dapat dihitung melalui pengurangan meskipun namanya tidak dicantumkan pada total",
+    "wrong": [
+      "Dua angka tidak pernah dapat dihubungkan",
+      "Total kelompok otomatis menyembunyikan seluruh nilai individu",
+      "Jumlah sesi berubah menjadi acak"
+    ],
+    "explanation": "Pengungkapan beberapa ringkasan dapat memungkinkan rekonstruksi. Perlindungan perlu dilihat pada gabungan laporan, bukan satu tabel terpisah saja.",
+    "source_line": 96,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nMengapa pembatasan informasi bukan alasan membuat angka penggunaan palsu?",
+    "answer": "Laporan tetap harus jujur; pembatasan dapat dijelaskan melalui agregasi atau penahanan rincian",
+    "wrong": [
+      "Privasi selalu mengizinkan mengganti angka sesuka hati",
+      "Semua agregat harus diubah menjadi nol",
+      "Angka benar selalu melanggar privasi"
+    ],
+    "explanation": "Kegunaan dan kejujuran dapat dijaga dengan rancangan publikasi yang sesuai. Mengarang angka tanpa penjelasan menyesatkan pembaca.",
+    "source_line": 97,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nTim ingin mengirim tabel internal ke layanan grafik eksternal. Langkah yang paling relevan sebelum pengiriman ialah ...",
+    "answer": "Memeriksa kebutuhan, kewenangan, ketentuan layanan, dan memakai data minimum yang sesuai",
+    "wrong": [
+      "Mengirim semuanya karena hanya untuk membuat warna grafik",
+      "Menganggap semua layanan memiliki aturan sama",
+      "Menghapus judul berkas lalu menyebut datanya anonim"
+    ],
+    "explanation": "Pemindahan ke layanan lain merupakan penggunaan data yang perlu dinilai, termasuk informasi yang benar-benar dibutuhkan dan dasar pengolahannya.",
+    "source_line": 98,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Papan publik sekolah akan menampilkan hasil penggunaan aplikasi per kelas, bukan menilai individu. Tabel internal memuat ID siswa, nama, kelas, jumlah sesi, dan catatan bantuan belajar. Satu kelas kecil hanya memiliki dua peserta. Sekolah ingin membagikan ringkasan yang berguna sambil mengurangi risiko mengenali kondisi pribadi siswa. Tidak ada izin untuk memublikasikan catatan individu.\n\nKeterangan publik yang paling sesuai jika kelompok kecil digabung ialah ...",
+    "answer": "Jelaskan bahwa beberapa kelompok diringkas bersama untuk mengurangi keterkenalan, tanpa membocorkan rincian yang ditahan",
+    "wrong": [
+      "Sebut seluruh kelas tidak pernah menggunakan aplikasi",
+      "Tampilkan nama yang semula disembunyikan di catatan kaki",
+      "Klaim tidak ada kemungkinan identifikasi dalam semua keadaan"
+    ],
+    "explanation": "Transparansi metode membantu pembaca memahami batas ringkasan, sambil tetap menghindari kebocoran rincian dan klaim keamanan mutlak.",
+    "source_line": 99,
+    "testlet": "publikasi"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nJumlah kategori pada ringkasan itu ialah ...",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "9",
+      "12"
+    ],
+    "explanation": "Kategori yang disebut adalah setuju dan tidak setuju, dua pilihan yang seharusnya saling eksklusif untuk setiap responden.",
+    "source_line": 101,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nJumlah hitungan kategori yang tertulis ialah ...",
+    "answer": "21",
+    "wrong": [
+      "20",
+      "12",
+      "9"
+    ],
+    "explanation": "Dua belas ditambah sembilan menghasilkan dua puluh satu, berbeda dari banyak responden yang dinyatakan.",
+    "source_line": 102,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "mudah",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nApa yang perlu dilakukan sebelum laporan dipublikasikan?",
+    "answer": "Memeriksa ketidaksesuaian dengan data sumber dan aturan penghitungan",
+    "wrong": [
+      "Langsung menerbitkan karena grafik sudah berwarna",
+      "Mengubah angka sesuka hati agar genap",
+      "Menghapus seluruh keterangan metode"
+    ],
+    "explanation": "Ada ketidaksesuaian aritmetika dengan struktur data yang dijanjikan, sehingga sumber dan proses harus ditelusuri.",
+    "source_line": 103,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nMengapa total 21 bermasalah dengan pernyataan 20 responden pada aturan ini?",
+    "answer": "Setiap orang seharusnya dihitung tepat sekali dalam satu dari dua kategori",
+    "wrong": [
+      "Dua kategori selalu wajib memiliki jumlah sama",
+      "Responden tidak boleh berjumlah genap",
+      "Grafik lingkaran hanya menerima angka di bawah sepuluh"
+    ],
+    "explanation": "Jika kategori lengkap dan eksklusif serta setiap orang sekali, jumlah kategorinya harus sama dengan jumlah responden.",
+    "source_line": 104,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nApakah menormalkan 12 dan 9 menjadi 100 persen menyelesaikan masalah data?",
+    "answer": "Tidak, normalisasi tampilan tidak memastikan hitungan sumber benar",
+    "wrong": [
+      "Ya, semua ketidaksesuaian hilang jika grafik penuh",
+      "Ya, karena persen tidak memerlukan responden",
+      "Tidak, karena persen sama sekali tidak dapat dipakai"
+    ],
+    "explanation": "Grafik dapat dibuat dari angka yang tidak konsisten. Perubahan representasi tidak memperbaiki alasan mengapa total berbeda.",
+    "source_line": 105,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "sedang",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nKemungkinan yang perlu ditelusuri ialah ...",
+    "answer": "Respons ganda, kesalahan jumlah responden, atau salah pengelompokan",
+    "wrong": [
+      "Warna grafik yang terlalu cerah sebagai satu-satunya penyebab",
+      "Panjang judul selalu menambah satu responden",
+      "Ukuran font mengubah data sumber"
+    ],
+    "explanation": "Beberapa sumber ketidaksesuaian mungkin terjadi. Pemeriksaan perlu mencari bukti, bukan langsung memilih satu penjelasan tanpa data.",
+    "source_line": 106,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nPengembang mengganti angka 9 menjadi 8 agar total cocok, tanpa melihat sumber. Mengapa langkah ini tidak dapat dibenarkan?",
+    "answer": "Ada beberapa kemungkinan letak kesalahan; kecocokan total saja tidak membuktikan angka yang dipilih benar",
+    "wrong": [
+      "Angka delapan tidak boleh menjadi data",
+      "Total kategori tidak pernah perlu cocok",
+      "Setiap perbaikan wajib membuat kedua kategori sama besar"
+    ],
+    "explanation": "Perbaikan harus mengikuti bukti sumber. Memaksakan satu jumlah dapat menyembunyikan kesalahan lain dan menghasilkan data baru yang tidak berdasar.",
+    "source_line": 107,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nPemeriksaan program yang paling membantu mencegah masalah serupa ialah ...",
+    "answer": "Memvalidasi ID respons, pilihan yang sah, dan kesesuaian total kategori dengan responden unik",
+    "wrong": [
+      "Hanya memastikan grafik dapat disimpan sebagai gambar",
+      "Hanya mengganti warna kategori",
+      "Hanya menambah jumlah angka desimal"
+    ],
+    "explanation": "Validasi perlu memeriksa keunikan, ruang kategori, dan invarian total yang mengikuti aturan, bukan sekadar keberhasilan menggambar.",
+    "source_line": 108,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nJika sumber kemudian menunjukkan 21 responden unik, 12 setuju dan 9 tidak, apa yang perlu diperbaiki?",
+    "answer": "Jumlah responden pada narasi menjadi 21 beserta persentase berbasis penyebut yang benar",
+    "wrong": [
+      "Hapus satu jawaban agar narasi lama tetap 20",
+      "Ubah semua tidak setuju menjadi setuju",
+      "Pertahankan 20 karena sudah ditulis pertama kali"
+    ],
+    "explanation": "Bukti sumber menentukan koreksi. Pada skenario ini kategori konsisten dengan dua puluh satu responden, sehingga narasi dan perhitungan turunan harus mengikuti.",
+    "source_line": 109,
+    "testlet": "ceklaporan"
+  },
+  {
+    "difficulty": "sulit",
+    "prompt": "Sebuah ringkasan otomatis menulis: “Dari 20 responden, 12 setuju, 9 tidak setuju, dan tidak ada pilihan ganda atau jawaban kosong.” Setiap responden seharusnya memilih tepat satu dari dua kategori. Grafik lingkaran dibuat langsung dari angka 12 dan 9. Tim belum memeriksa data sumber.\n\nApa pelajaran utama tentang grafik otomatis dari kasus ini?",
+    "answer": "Keberhasilan membuat grafik tidak menjamin definisi, sumber, dan penghitungan datanya benar",
+    "wrong": [
+      "Grafik otomatis selalu salah pada semua data",
+      "Semua pemeriksaan cukup melihat bentuk lingkaran",
+      "Program visualisasi boleh menentukan jawaban survei"
+    ],
+    "explanation": "Visualisasi adalah tahap penyajian. Ketepatan data dan proses agregasi tetap memerlukan pemeriksaan yang sesuai sebelum kesimpulan dibagikan.",
+    "source_line": 110,
+    "testlet": "ceklaporan"
+  }
+]

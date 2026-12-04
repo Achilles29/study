@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-18",
+  "status": "passed",
+  "scope": "30 butir data latihan/uji dan 70 pelengkap kualitas, label, keterwakilan serta bias model.",
+  "new_author_files": [
+    "code-06.txt"
+  ],
+  "new_model_checks": [
+    {
+      "file": "code-06.txt",
+      "line": 43,
+      "question_sha256": "b17544d125c9ac7da7b96fcdac83b190fc4f169d59495ce87a36ff39820d0df2",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 45,
+      "question_sha256": "7da024c57bab668a1e5b2fe3c1fd11c521570e6e71d62b16eb38f39aae3a4f62",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 46,
+      "question_sha256": "d1aeea5de266c0e7691802ac249a34b62466e3c5eccc6e54c592bb518c449dfb",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 48,
+      "question_sha256": "7ceb754507ab730b5d3616430adff1eda13f9f881c68ef410f8568d39626be78",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 49,
+      "question_sha256": "adbee897b71e66a9065abe2bc9d30983f0eb19ce16a789305e279cd450cb6119",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 51,
+      "question_sha256": "ad4182bbc9b0e628e5e3a27401b6abe14d31fde1f11fbef0d7bc8f1fa7e86586",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 53,
+      "question_sha256": "dde4eecf23c59f54b6ebc9ff9dd4aba17a881602200e5240a7342a796973af84",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 60,
+      "question_sha256": "6afdca4c0159598500a6f282f544a3da0fdd7dd9b4c90eb4f3dd9df4e1669551",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 62,
+      "question_sha256": "e6913b9dba2acb3681ebe47ec59d80990c847b264485b99ff749cda7b3ebaf53",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 67,
+      "question_sha256": "28289e07b356f4f420a3d02c24a5905b79cdc7762785d394184c7a8e102c4863",
+      "result": "passed"
+    },
+    {
+      "file": "code-06.txt",
+      "line": 70,
+      "question_sha256": "73a9c9bb2e8b083af2e81fc1318e31d2635db666a9cfec96079f4db7990750d0",
+      "result": "passed"
+    }
+  ],
+  "source_verifiers": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-03-sd/bank-soal/koding-dan-kecerdasan-artifisial-pradasar/06-belajar-pola-dari-data",
+      "status": "no_verify_script",
+      "note": "Prior review and current-content checks retained; no claim of a rerun."
+    }
+  ],
+  "review_scope": [
+    "Naskah baru dibaca ulang, hitungan/model terpilih dienumerasi, opsi dan pembahasan diperiksa.",
+    "Butir Fase B yang tidak berubah mempertahankan kurasi sumber; hanya empat skrip pemeriksa sumber tersedia untuk dijalankan ulang.",
+    "Seluruh 4000 butir diperiksa struktur/manifest; 79 gambar berbeda dibuka untuk diperiksa keterbacaannya."
+  ],
+  "limits": [
+    "Finite-model checks do not prove every semantic judgment or empirical difficulty.",
+    "Prior curation of unchanged PhaseB questions is reused; source scripts run read-only.",
+    "Not a claim of full OSN2026 syllabus mapping or human classroom calibration."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-20",
+  "status": "passed",
+  "subject": "ipas",
+  "grade": "sd_5",
+  "material": "Metode pengamatan dan bukti",
+  "semester": "1",
+  "questions": 100,
+  "csv_sha256": "5335bbda23359c6d79c1eee448a136c6ec62b25749c0570417de1bb5dba7f44d",
+  "structure": {
+    "path": "/www/wwwroot/study/docs/kurikulum/kelas-05-sd/bank-soal/ipas/01-metode-pengamatan-dan-bukti/impor.csv",
+    "rows": 100,
+    "difficulty": {
+      "mudah": 30,
+      "sedang": 30,
+      "sulit": 40
+    },
+    "errors": []
+  },
+  "scope_bound_items": 100,
+  "numeric_certificates": 0,
+  "targeted_checks": [
+    {
+      "subject": "ipas",
+      "material": 1,
+      "question_sha256": "e32c881d04c231f40b2b31d80e66d4959db41a66d0ea44f056b0aa6333368a41",
+      "expected_answer": "A, karena bertambah 5 cm sedangkan B 4 cm",
+      "calculation": "(8-3,9-5)",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "question_sha256": "ec20442889890d9e007b094bc39d61526ccf701721d20187e600a899c7f5e15b",
+      "expected_answer": "P menahan 18 g air, Q 16 g, sehingga P lebih banyak per potongan pada uji ini.",
+      "calculation": "(28-10,32-16)",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "question_sha256": "daf21e649af2db549b5dbfaf2202d6c5ba5810f54a122b78e37b8515abafed2f",
+      "expected_answer": "8°C",
+      "calculation": "33-25",
+      "factual_source": null,
+      "result": "passed"
+    },
+    {
+      "subject": "ipas",
+      "material": 1,
+      "question_sha256": "ff116a3400a5fe4e907b8fbb2163e1b646ed398284f020ac48e0de618ed0417c",
+      "expected_answer": "P naik 8°C, Q naik 6°C; suhu akhir lebih tinggi tidak berarti kenaikan lebih besar.",
+      "calculation": "(31-23,32-26)",
+      "factual_source": null,
+      "result": "passed"
+    }
+  ],
+  "editorial_review": [
+    "Mapel dan materi dicocokkan dengan rancangan kelas 5/Fase C.",
+    "Naskah, pilihan, satu kunci dan pembahasan ditinjau saat penulisan dan kurasi ulang.",
+    "Keadaan angka/syarat dan keterbacaan gambar diperiksa; kesalahan draf dicatat pada acuan kurasi."
+  ],
+  "limits": [
+    "Checks document bounded calculations, explicit factual anchors, and editorial curation; not an absolute guarantee or empirical difficulty calibration."
+  ]
+}

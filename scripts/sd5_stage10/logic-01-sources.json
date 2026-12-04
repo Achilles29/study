@@ -1,0 +1,4202 @@
+[
+  {
+    "existing": {
+      "id": "46242",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rafi berkata, “Lantai kelas sudah bebas kertas.” Kalimat itu merupakan ....",
+      "explanation": "Kalimat menyatakan keadaan lantai yang sedang diklaim. Untuk menilainya, kita memerlukan pengamatan yang sesuai tempat dan waktunya, bukan langsung memperluas ke seluruh sekolah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "27239dd0579f854f58524a1941d20b65b5a2cef408c6ee23df8cc5261bdf90c4",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "184962",
+          "question_id": "46242",
+          "option_text": "bukti bahwa seluruh sekolah sudah bersih",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "184964",
+          "question_id": "46242",
+          "option_text": "perintah untuk menambah kertas di lantai",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "184966",
+          "question_id": "46242",
+          "option_text": "pertanyaan tentang warna kertas",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "184968",
+          "question_id": "46242",
+          "option_text": "pernyataan yang dapat diperiksa dengan melihat lantai kelas",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 1,
+      "question_id": 46242,
+      "fingerprint": "27239dd0579f854f58524a1941d20b65b5a2cef408c6ee23df8cc5261bdf90c4",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46244",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada pukul 08.00, apakah keenam buku sudah berada di rak? [GAMBAR:1]",
+      "explanation": "Rak 08.00 memuat A/B/C, sedangkan D/E di meja dan F di lantai. Kata keenam meminta seluruh buku, bukan hanya beberapa yang tampak pada rak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "2b280b9537520090c2e3eea79986403ab749d32fa3394a2dbd8605b9de67dd24",
+      "image_json": "{\"storage_key\":\"5c16d5d2a563e0996a2662bba58b448a7b0d75d5648acf4479d9f9bdae56673f.png\",\"mime_type\":\"image\\/png\",\"byte_size\":57528,\"width\":1180,\"height\":630,\"sha256\":\"aed387643e80f8b04c296e9925ee86ccd85cd098a2bf6f26e173c6a8dc72fd55\",\"original_name\":\"01-enam-buku.png\",\"text_markers_version\":1}",
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "184970",
+          "question_id": "46244",
+          "option_text": "belum; D/E di meja dan F di lantai",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "184972",
+          "question_id": "46244",
+          "option_text": "belum; karena tidak ada satu buku pun di rak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "184974",
+          "question_id": "46244",
+          "option_text": "sudah; karena beberapa buku berada di rak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "184976",
+          "question_id": "46244",
+          "option_text": "sudah; karena warna buku berbeda-beda",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 2,
+      "question_id": 46244,
+      "fingerprint": "2b280b9537520090c2e3eea79986403ab749d32fa3394a2dbd8605b9de67dd24",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46246",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Mira ingin menunjukkan bahwa kotak pensil P lebih banyak isinya daripada Q. Bukti yang paling terkait ialah ....",
+      "explanation": "Klaim membandingkan banyak pensil yang sekarang ada di dua kotak. Keduanya perlu diperiksa dengan aturan sama. Ukuran wadah, satu kotak saja, atau jumlah pembelian lama tidak menentukan kedua isi saat ini.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "c6f6261de69e4fb1e2c24a9a8076c5de1df82edf150efa8f2548a113ee6e4570",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "184978",
+          "question_id": "46246",
+          "option_text": "menghitung jumlah pensil yang pernah dibeli pemilik P, tanpa mengecek yang masih di kotak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "184980",
+          "question_id": "46246",
+          "option_text": "menghitung pensil di P dan Q dengan aturan yang sama",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "184982",
+          "question_id": "46246",
+          "option_text": "menghitung hanya pensil di P, tanpa mengetahui isi Q",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "184984",
+          "question_id": "46246",
+          "option_text": "membandingkan besar kotak dari luar tanpa melihat isinya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 3,
+      "question_id": 46246,
+      "fingerprint": "c6f6261de69e4fb1e2c24a9a8076c5de1df82edf150efa8f2548a113ee6e4570",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46248",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan berbunyi “Ada 6 daun di wadah.” Agar orang lain dapat memeriksanya, yang berguna ialah ....",
+      "explanation": "Bukti yang dapat diperiksa mempunyai objek serta keadaan pencatatan yang jelas. Banyak pengulangan atau persetujuan tidak mengganti pemeriksaan daun.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "a9dabb9944d9f048cf3b50eda3c1394f7a084ef6e5ab606cef1722386c249858",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "184986",
+          "question_id": "46248",
+          "option_text": "menceritakan warna meja lain yang tidak dipakai",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "184988",
+          "question_id": "46248",
+          "option_text": "wadah yang dimaksud jelas dan keenam daun dapat diperiksa pada waktu pencatatan",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "184990",
+          "question_id": "46248",
+          "option_text": "mengganti angka sesuai jumlah teman yang setuju",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "184992",
+          "question_id": "46248",
+          "option_text": "menyembunyikan wadah lalu mengulang angka dengan suara keras",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 4,
+      "question_id": 46248,
+      "fingerprint": "a9dabb9944d9f048cf3b50eda3c1394f7a084ef6e5ab606cef1722386c249858",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46250",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Mana yang menyatakan selera pribadi?",
+      "explanation": "Kesukaan menyatakan selera orang yang berbicara. Jumlah, panjang terukur dan keadaan pintu adalah pernyataan tentang hal yang dapat diamati, meskipun ketepatannya tetap dapat diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "b63a5844cb7341020699d20080c3fc23acab98e0caa94e5d855d34ac6d407cb3",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "184994",
+          "question_id": "46250",
+          "option_text": "Aku paling suka sampul biru ini.",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "184996",
+          "question_id": "46250",
+          "option_text": "Penggaris itu panjangnya 20 sentimeter menurut pengukuran.",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "184998",
+          "question_id": "46250",
+          "option_text": "Pintu kelas sedang tertutup.",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185000",
+          "question_id": "46250",
+          "option_text": "Ada dua buku di meja.",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 5,
+      "question_id": 46250,
+      "fingerprint": "b63a5844cb7341020699d20080c3fc23acab98e0caa94e5d855d34ac6d407cb3",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46252",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pukul 09.00, guru ingin mengecek apakah papan tulis sudah kosong. Bukti paling langsung pada waktu itu ialah ....",
+      "explanation": "Pertanyaan menyangkut keadaan sekarang. Bukti dari kemarin atau dugaan tentang barang baru belum menunjukkan isi papan pada 09.00.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "f28d3c5aa626e8f2763a00d8e51fe3b65acf864cfa15b0e3b1ae4603ab998b37",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185002",
+          "question_id": "46252",
+          "option_text": "pendapat bahwa papan baru pasti selalu kosong",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185004",
+          "question_id": "46252",
+          "option_text": "nama petugas yang belum melihat papan hari ini",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185006",
+          "question_id": "46252",
+          "option_text": "foto papan kemarin yang sudah bersih",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185008",
+          "question_id": "46252",
+          "option_text": "melihat keadaan seluruh papan pada 09.00",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 6,
+      "question_id": 46252,
+      "fingerprint": "f28d3c5aa626e8f2763a00d8e51fe3b65acf864cfa15b0e3b1ae4603ab998b37",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46254",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu sudut taman mempunyai tiga bunga kuning. Kalimat yang langsung didukung ialah ....",
+      "explanation": "Cakupan data hanya sudut yang diamati. Jumlah serta warna pada bagian itu tidak otomatis menjadi aturan seluruh taman atau semua taman.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "d91e2e8bd417ec4c60147031c71a4594784550311e9f5dba71e834af48f5488a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185010",
+          "question_id": "46254",
+          "option_text": "tidak ada bunga warna lain di mana pun",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185012",
+          "question_id": "46254",
+          "option_text": "semua taman selalu mempunyai tiga bunga",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185014",
+          "question_id": "46254",
+          "option_text": "semua bunga di seluruh taman kuning",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185016",
+          "question_id": "46254",
+          "option_text": "ada tiga bunga kuning di sudut yang diamati",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 7,
+      "question_id": 46254,
+      "fingerprint": "d91e2e8bd417ec4c60147031c71a4594784550311e9f5dba71e834af48f5488a",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46256",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nia mengatakan satu kursi goyah. Pertanyaan yang membantu memeriksa klaimnya ialah ....",
+      "explanation": "Pertanyaan tentang kursi mana dan tanda kegoyahannya memperjelas benda serta gejala yang sedang diklaim. Hitungan kursi lain, letak kemarin, atau tampilan dari jauh belum memeriksa kursi tersebut. Pemeriksaan dilakukan bersama guru tanpa meminta anak menggunakan kursi bermasalah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "3526f937c804ec7340a2716b9e3e0af881ec1feacce5a9a96b4f9745eb12eacd",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185018",
+          "question_id": "46256",
+          "option_text": "Apakah semua kursi tampak sama dari jauh?",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185020",
+          "question_id": "46256",
+          "option_text": "Berapa kursi lain yang tidak goyah, tanpa menunjuk kursi yang dimaksud?",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185022",
+          "question_id": "46256",
+          "option_text": "Kursi yang mana, dan pada bagian apa kegoyahannya terlihat?",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185024",
+          "question_id": "46256",
+          "option_text": "Apakah kursi itu kemarin berada di sisi kanan atau kiri kelas saja?",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 8,
+      "question_id": 46256,
+      "fingerprint": "3526f937c804ec7340a2716b9e3e0af881ec1feacce5a9a96b4f9745eb12eacd",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46258",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Oki beralasan, “Dua kotak ini sama banyak karena masing-masing berisi 4 kelereng.” Bagian setelah karena merupakan ....",
+      "explanation": "Empat dan empat menunjukkan jumlah yang sama pada dua kotak itu. Dukungan menjawab banyaknya, bukan warna atau seluruh kotak lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "56c1e935df9f0798a709452bf39f99bd6ba93c155862f774bcd8d5023e118735",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185026",
+          "question_id": "46258",
+          "option_text": "bukti bahwa warna semua kelereng pasti sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185028",
+          "question_id": "46258",
+          "option_text": "dukungan yang menghubungkan hitungan dengan klaim sama banyak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185030",
+          "question_id": "46258",
+          "option_text": "alasan untuk tidak perlu melihat isi kedua kotak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185032",
+          "question_id": "46258",
+          "option_text": "pernyataan bahwa setiap kotak di sekolah berisi 4",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 9,
+      "question_id": 46258,
+      "fingerprint": "56c1e935df9f0798a709452bf39f99bd6ba93c155862f774bcd8d5023e118735",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46260",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Ada tiga salinan dari satu pengumuman. Apakah itu otomatis tiga sumber pengamatan yang berbeda?",
+      "explanation": "Banyak lembar berbeda dari banyak sumber yang mengamati sendiri. Salinan dapat menyebarkan satu informasi tanpa menambah pemeriksaan baru.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "87d94c21a692d6576f324e3ef0b94a386832b0fdf5a5b2230652013c63f1f379",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185034",
+          "question_id": "46260",
+          "option_text": "tidak; salinan tidak mungkin mempunyai isi yang sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185036",
+          "question_id": "46260",
+          "option_text": "ya; setiap lembar selalu pengamatan baru",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185038",
+          "question_id": "46260",
+          "option_text": "ya; jumlah salinan menentukan kebenaran isinya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185040",
+          "question_id": "46260",
+          "option_text": "tidak; ketiganya dapat berasal dari informasi awal yang sama",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 10,
+      "question_id": 46260,
+      "fingerprint": "87d94c21a692d6576f324e3ef0b94a386832b0fdf5a5b2230652013c63f1f379",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46262",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Buku apa yang tampak di lantai pada kedua waktu? [GAMBAR:1]",
+      "explanation": "Pada 08.00 maupun 10.00, kotak lantai memuat F. Ini keadaan pada dua saat yang dicatat, bukan bukti bahwa F sama sekali tidak pernah diangkat di antaranya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "41fcc3ecab4fe43b27d0dc195b963939372db6f6a8274cb6285f082e13fa9432",
+      "image_json": "{\"storage_key\":\"5c16d5d2a563e0996a2662bba58b448a7b0d75d5648acf4479d9f9bdae56673f.png\",\"mime_type\":\"image\\/png\",\"byte_size\":57528,\"width\":1180,\"height\":630,\"sha256\":\"aed387643e80f8b04c296e9925ee86ccd85cd098a2bf6f26e173c6a8dc72fd55\",\"original_name\":\"01-enam-buku.png\",\"text_markers_version\":1}",
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185042",
+          "question_id": "46262",
+          "option_text": "D",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185044",
+          "question_id": "46262",
+          "option_text": "E",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185046",
+          "question_id": "46262",
+          "option_text": "C",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185048",
+          "question_id": "46262",
+          "option_text": "F",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 11,
+      "question_id": 46262,
+      "fingerprint": "41fcc3ecab4fe43b27d0dc195b963939372db6f6a8274cb6285f082e13fa9432",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46264",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelas membutuhkan 12 tempat duduk. Untuk mendukung klaim bahwa kursi yang tersedia cukup, catatan paling relevan ialah ....",
+      "explanation": "Kebutuhannya 12 tempat duduk yang dapat dipakai pada kegiatan itu. Daftar lama belum memastikan keadaan sekarang; 10 layak ditambah 2 rusak tidak memberi 12 tempat layak, dan 12 dengan 3 belum tersedia baru menyediakan 9.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "5b6779c33e7a18bf6f86b6f103d955d08c61ac34f7a45ac7b5ed6358b18a20e3",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185050",
+          "question_id": "46264",
+          "option_text": "ada 12 kursi pada daftar tahun lalu, tetapi keadaan sekarang belum diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185052",
+          "question_id": "46264",
+          "option_text": "ada 12 kursi layak yang dapat dipakai oleh 12 anak pada kegiatan itu",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185054",
+          "question_id": "46264",
+          "option_text": "ada 10 kursi layak dan 2 kursi rusak yang tidak dapat dipakai",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185056",
+          "question_id": "46264",
+          "option_text": "ada 12 kursi, tetapi 3 sedang dipakai kegiatan lain dan belum tersedia",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 12,
+      "question_id": 46264,
+      "fingerprint": "5b6779c33e7a18bf6f86b6f103d955d08c61ac34f7a45ac7b5ed6358b18a20e3",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46266",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "“Besok kami akan mengukur panjang meja” adalah ....",
+      "explanation": "Kata akan menunjukkan rencana. Ukuran baru dapat dilaporkan setelah diukur dengan cara yang jelas; niat mengukur tidak menentukan hasilnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "6e8546f6d726284a2550fe10e40133b1ddc9a220dbadb33e4891ee61059e30c0",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185058",
+          "question_id": "46266",
+          "option_text": "bukti panjang meja pasti satu meter",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185060",
+          "question_id": "46266",
+          "option_text": "laporan semua meja sudah sama panjang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185062",
+          "question_id": "46266",
+          "option_text": "rencana memperoleh data",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185064",
+          "question_id": "46266",
+          "option_text": "hasil pengukuran yang sudah terjadi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 13,
+      "question_id": 46266,
+      "fingerprint": "6e8546f6d726284a2550fe10e40133b1ddc9a220dbadb33e4891ee61059e30c0",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46268",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebelumnya Rafi mengira semua krayon di kotak masih utuh. Ia kemudian menemukan satu yang patah. Apa yang sebaiknya ia lakukan?",
+      "explanation": "Satu krayon patah cukup menunjukkan klaim seluruhnya utuh tidak sesuai isi kotak saat diperiksa. Memperbaiki pendapat mengikuti bukti merupakan bagian berpikir teliti.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "c2014dbab8d97849b33163536ab36245b894715f882ac715ff1ad0c1bc15653b",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185066",
+          "question_id": "46268",
+          "option_text": "menyembunyikan krayon patah agar klaim lama tetap terlihat benar",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185068",
+          "question_id": "46268",
+          "option_text": "memperbaiki klaim semua utuh berdasarkan temuan baru",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185070",
+          "question_id": "46268",
+          "option_text": "menambah jumlah teman yang mengulang klaim tanpa memeriksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185072",
+          "question_id": "46268",
+          "option_text": "menyebut yang patah bukan krayon hanya karena berbeda dari dugaannya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 14,
+      "question_id": 46268,
+      "fingerprint": "c2014dbab8d97849b33163536ab36245b894715f882ac715ff1ad0c1bc15653b",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46270",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tidak ada kupu-kupu terlihat selama dua menit di satu pot. Pernyataan yang sesuai batas pengamatan ialah ....",
+      "explanation": "Tidak terlihat pada satu pengamatan belum membuktikan ketiadaan di semua waktu/tempat. Pernyataan perlu mengikuti jangkauan pengamatan yang benar-benar dilakukan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "bb29d697d013e30896ade070c72c811e623f1894b0bb77354115c260b22fe2a7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185074",
+          "question_id": "46270",
+          "option_text": "semua hewan pada taman pasti bersembunyi di tempat sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185076",
+          "question_id": "46270",
+          "option_text": "semua kupu-kupu di seluruh kota sudah tidak ada",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185078",
+          "question_id": "46270",
+          "option_text": "kupu-kupu tidak terlihat pada pot dan waktu itu",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185080",
+          "question_id": "46270",
+          "option_text": "pot tidak pernah dapat didatangi kupu-kupu",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 15,
+      "question_id": 46270,
+      "fingerprint": "bb29d697d013e30896ade070c72c811e623f1894b0bb77354115c260b22fe2a7",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46272",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua tali hendak dibandingkan panjangnya. Bukti yang dapat dibandingkan langsung ialah ....",
+      "explanation": "Ukuran perlu acuan yang sama. Selera, warna atau urutan berbicara bukan ukuran panjang yang setara.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "97d7a6275a0dc6671e5788f41c6429ea901afdbe434157d84992932504bb7e09",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185082",
+          "question_id": "46272",
+          "option_text": "warna tali paling cerah dianggap paling panjang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185084",
+          "question_id": "46272",
+          "option_text": "keduanya diukur dengan satuan dan cara yang sama",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185086",
+          "question_id": "46272",
+          "option_text": "satu diukur sentimeter, satu hanya disebut paling bagus",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185088",
+          "question_id": "46272",
+          "option_text": "pemilik yang paling dahulu berbicara menentukan ukurannya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 16,
+      "question_id": 46272,
+      "fingerprint": "97d7a6275a0dc6671e5788f41c6429ea901afdbe434157d84992932504bb7e09",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46274",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "“Kotak ini pasti paling kuat karena gambarnya kusukai.” Masalah alasan itu ialah ....",
+      "explanation": "Klaim tentang kekuatan memerlukan bukti yang berhubungan dengan penggunaan dan batas yang diuji. Kesukaan gambar membahas selera, bukan kemampuan menahan beban.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "93704bbada148b10bafbeaedd8170a6a27b598b5657c488c1fbf025206940f27",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185090",
+          "question_id": "46274",
+          "option_text": "tidak ada cara apa pun untuk memeriksa kekuatan kotak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185092",
+          "question_id": "46274",
+          "option_text": "kesukaan gambar belum menunjukkan kemampuan kotak menahan beban",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185094",
+          "question_id": "46274",
+          "option_text": "gambar yang disukai selalu membuat semua kotak lebih kecil",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185096",
+          "question_id": "46274",
+          "option_text": "semua kotak harus tidak bergambar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 17,
+      "question_id": 46274,
+      "fingerprint": "93704bbada148b10bafbeaedd8170a6a27b598b5657c488c1fbf025206940f27",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46276",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Guru mengukur panjang pita dan mencatat hasilnya. Rafi hanya mendengar hasil itu dari temannya. Untuk menelusuri asal informasi, Rafi perlu ....",
+      "explanation": "Asal data serta cara memperolehnya membantu pemeriksaan. Mengulang informasi dapat berguna, tetapi berbeda dari pengukuran langsung yang menjadi sumbernya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "05d19d261187cc63a340f14c844ee8004fdf0a73c876db0cb5ed89f753d0b455",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185098",
+          "question_id": "46276",
+          "option_text": "mencari catatan pengukuran guru dan mengetahui cara pengukurannya",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185100",
+          "question_id": "46276",
+          "option_text": "menganggap setiap orang yang mengulang angka mengukur sendiri",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185102",
+          "question_id": "46276",
+          "option_text": "mengubah angka agar berbeda dari ucapan temannya",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185104",
+          "question_id": "46276",
+          "option_text": "memilih hasil berdasarkan siapa yang paling dekat duduknya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 18,
+      "question_id": 46276,
+      "fingerprint": "05d19d261187cc63a340f14c844ee8004fdf0a73c876db0cb5ed89f753d0b455",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46278",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Label foto hanya tertulis “bersih”, tanpa tempat dan tanggal. Mengapa keterangannya belum cukup untuk klaim kelas kita bersih hari ini?",
+      "explanation": "Kekurangan konteks membatasi penggunaan foto. Belum cukup bukan berarti pasti palsu; identitas tempat/waktu perlu diperiksa sebelum dipakai mendukung klaim khusus.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "0ee68de7a5ecf233576881439deb7f80d9fec5489dcaf61c966cb34e499dd594",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185106",
+          "question_id": "46278",
+          "option_text": "jumlah huruf pada kata bersih lebih penting daripada tempatnya",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185108",
+          "question_id": "46278",
+          "option_text": "foto tanpa tanggal pasti palsu pada semua keadaan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185110",
+          "question_id": "46278",
+          "option_text": "kata bersih otomatis membuat semua foto diambil hari ini",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185112",
+          "question_id": "46278",
+          "option_text": "belum jelas foto memperlihatkan kelas mana dan kapan kejadiannya",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 19,
+      "question_id": 46278,
+      "fingerprint": "0ee68de7a5ecf233576881439deb7f80d9fec5489dcaf61c966cb34e499dd594",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46280",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kelompok ingin mengetahui apakah tempat sampah sudah penuh. Pertanyaan yang paling terkait ialah ....",
+      "explanation": "Kepenuhan wadah saat ini bergantung bagian ruang yang sudah terisi menurut batas yang disepakati. Wadah sebelah, isi kemarin, atau ukuran luar saja belum menunjukkan bagian yang terisi sekarang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "401472b563297ff257fe2faa94ec9d0f924e8a59335cbb66985c7dd42188f5ed",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185114",
+          "question_id": "46280",
+          "option_text": "berapa banyak sampah di wadah sebelah yang ukurannya berbeda?",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185116",
+          "question_id": "46280",
+          "option_text": "berapa banyak wadah itu menampung sampah kemarin sebelum dikosongkan?",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185118",
+          "question_id": "46280",
+          "option_text": "berapa besar ukuran luar wadah, tanpa melihat ruang yang terisi?",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185120",
+          "question_id": "46280",
+          "option_text": "berapa bagian wadah yang terisi menurut ukuran penuh yang disepakati?",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 20,
+      "question_id": 46280,
+      "fingerprint": "401472b563297ff257fe2faa94ec9d0f924e8a59335cbb66985c7dd42188f5ed",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46282",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu anak berhasil membuka teka-teki itu. Bukti tersebut sudah cukup untuk menyatakan ....",
+      "explanation": "Satu contoh keberhasilan membuktikan keberadaan contoh tersebut. Ia tidak mencakup hasil seluruh anak, semua cara atau semua waktu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "b24f1633f6737670f56460282e864e206f8d54145ad070935ad28395a3a51f3a",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185122",
+          "question_id": "46282",
+          "option_text": "ada setidaknya satu anak yang berhasil",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185124",
+          "question_id": "46282",
+          "option_text": "teka-teki itu selalu selesai dalam waktu sama untuk semua orang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185126",
+          "question_id": "46282",
+          "option_text": "tidak seorang pun memerlukan bantuan pada teka-teki lain",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185128",
+          "question_id": "46282",
+          "option_text": "semua anak pasti berhasil dengan cara sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 21,
+      "question_id": 46282,
+      "fingerprint": "b24f1633f6737670f56460282e864e206f8d54145ad070935ad28395a3a51f3a",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46284",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Foto hanya menampilkan meja guru yang rapi. Klaim “seluruh ruang kelas sudah rapi” membutuhkan ....",
+      "explanation": "Cakupan foto lebih sempit daripada seluruh kelas. Menambah salinan tidak memperluas bagian yang diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "8e5f05404a5e30eeb408f5acf7d6c066d82e60b62a565a16f2c13a9a79b8af71",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185130",
+          "question_id": "46284",
+          "option_text": "nama pembuat kamera saja",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185132",
+          "question_id": "46284",
+          "option_text": "pemeriksaan bagian kelas lain yang belum tampak",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185134",
+          "question_id": "46284",
+          "option_text": "lebih banyak cetakan foto meja yang sama sebagai pengganti bagian lain",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185136",
+          "question_id": "46284",
+          "option_text": "pendapat bahwa semua bagian ruangan pasti sama dengan satu meja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 22,
+      "question_id": 46284,
+      "fingerprint": "8e5f05404a5e30eeb408f5acf7d6c066d82e60b62a565a16f2c13a9a79b8af71",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46286",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nama jenis daun pada gambar belum pasti. Catatan yang menjaga kejujuran data ialah ....",
+      "explanation": "Hal yang diamati dapat dicatat meski penjelasan identitasnya belum lengkap. Menyebut bagian yang belum pasti membantu pemeriksaan lanjutan tanpa mengarang kepastian.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "5ab284499ff727fa1b5c72df6e2cacb1de0aaf9aa1e0092f4758ee005df0d02d",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185138",
+          "question_id": "46286",
+          "option_text": "hapus semua ciri agar ketidakpastian tidak terlihat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185140",
+          "question_id": "46286",
+          "option_text": "pilih nama paling panjang lalu menyebutnya sudah terkonfirmasi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185142",
+          "question_id": "46286",
+          "option_text": "anggap tidak tahu nama berarti daun itu tidak ada",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185144",
+          "question_id": "46286",
+          "option_text": "tuliskan ciri yang terlihat dan tandai nama jenisnya masih perlu diperiksa",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 23,
+      "question_id": 46286,
+      "fingerprint": "5ab284499ff727fa1b5c72df6e2cacb1de0aaf9aa1e0092f4758ee005df0d02d",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46288",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Bandingkan jumlah buku di rak pada dua waktu. Pernyataan mana cocok dengan gambar? [GAMBAR:1]",
+      "explanation": "Rak 08.00 berisi A/B/C, sedangkan 10.00 A/B/D/E. Jumlahnya 3 menjadi 4, bertambah 1. Kesamaan sebagian buku tidak membuktikan seluruh isi rak atau meja tidak berubah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "92efaa76fe9e7a1c321c7dd93952c263e5a38134e9dabbcdd78c128250284233",
+      "image_json": "{\"storage_key\":\"5c16d5d2a563e0996a2662bba58b448a7b0d75d5648acf4479d9f9bdae56673f.png\",\"mime_type\":\"image\\/png\",\"byte_size\":57528,\"width\":1180,\"height\":630,\"sha256\":\"aed387643e80f8b04c296e9925ee86ccd85cd098a2bf6f26e173c6a8dc72fd55\",\"original_name\":\"01-enam-buku.png\",\"text_markers_version\":1}",
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185146",
+          "question_id": "46288",
+          "option_text": "rak bertambah dari 3 menjadi 4 buku pada dua saat itu",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185148",
+          "question_id": "46288",
+          "option_text": "semua buku di meja tetap sama identitasnya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185150",
+          "question_id": "46288",
+          "option_text": "rak bertambah dari 3 menjadi 6 buku",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185152",
+          "question_id": "46288",
+          "option_text": "rak tidak berubah karena warna A/B sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 24,
+      "question_id": 46288,
+      "fingerprint": "92efaa76fe9e7a1c321c7dd93952c263e5a38134e9dabbcdd78c128250284233",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46290",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kotak P berisi 6 balok, Q berisi 4. Kalimat beralasan yang tepat ialah ....",
+      "explanation": "Perbandingan jumlah memakai 6 dan 4 pada dua objek yang disebut. Selisih 2 mendukung klaim khusus itu tanpa mengubahnya menjadi aturan semua kotak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "4656ed88a4f08e61a0e2cdb51628d20f2f322d0fd44354d62f9b6d28bcd4593f",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185154",
+          "question_id": "46290",
+          "option_text": "Q lebih banyak 2 karena namanya lebih pendek",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185156",
+          "question_id": "46290",
+          "option_text": "P lebih banyak 2 balok karena 6−4=2",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185158",
+          "question_id": "46290",
+          "option_text": "P/Q sama banyak karena sama-sama kotak",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185160",
+          "question_id": "46290",
+          "option_text": "semua kotak lain pasti mempunyai selisih 2",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 25,
+      "question_id": 46290,
+      "fingerprint": "4656ed88a4f08e61a0e2cdb51628d20f2f322d0fd44354d62f9b6d28bcd4593f",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46292",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sesudah poster ajakan membaca dipasang, jumlah kunjungan sudut baca bertambah. Untuk menyatakan poster pasti satu-satunya sebab, kita ....",
+      "explanation": "Dua kejadian yang berurutan dapat berkaitan, tetapi belum meniadakan sebab lain. Pertanyaan lanjutan membantu menilai penjelasan tanpa menghapus data yang sudah dicatat.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "bf94846664291e4fb2cc82909df80aae294e4c329870d00f15f9d9b1df463db7",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185162",
+          "question_id": "46292",
+          "option_text": "cukup mengulang kata pasti tanpa mencatat keadaan lain",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185164",
+          "question_id": "46292",
+          "option_text": "masih perlu memeriksa hal lain yang dapat berubah pada waktu yang sama",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185166",
+          "question_id": "46292",
+          "option_text": "dapat menyimpulkan semua poster selalu memberi kenaikan sama",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185168",
+          "question_id": "46292",
+          "option_text": "harus menghapus catatan kunjungan karena kenaikan tidak boleh terjadi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 26,
+      "question_id": 46292,
+      "fingerprint": "bf94846664291e4fb2cc82909df80aae294e4c329870d00f15f9d9b1df463db7",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46294",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Empat foto memperlihatkan penggaris dengan tanda gores unik yang sama. Jika terbukti semuanya satu penggaris, yang benar ialah ....",
+      "explanation": "Dokumentasi berulang dapat memuat objek yang sama. Banyak gambar berbeda dari banyak objek berbeda, yang perlu ditelusuri lewat identitasnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "e03448509c122218638a4295aa41cb212217c2e0a81c06303b9e996675894544",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185170",
+          "question_id": "46294",
+          "option_text": "setiap foto selalu menambah satu benda baru",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185172",
+          "question_id": "46294",
+          "option_text": "empat foto belum membuktikan ada empat penggaris berbeda",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185174",
+          "question_id": "46294",
+          "option_text": "jumlah foto pasti sama dengan seluruh jumlah penggaris sekolah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185176",
+          "question_id": "46294",
+          "option_text": "satu benda tidak mungkin muncul dalam lebih dari satu foto",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 27,
+      "question_id": 46294,
+      "fingerprint": "e03448509c122218638a4295aa41cb212217c2e0a81c06303b9e996675894544",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46296",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Teman tidak setuju pada kesimpulan Nia tetapi menunjukkan catatan yang relevan. Respons yang membantu ialah ....",
+      "explanation": "Tanggapan dinilai melalui hubungan bukti dengan persoalan, bukan asal kelompok atau kerasnya suara. Kesimpulan dapat diperbaiki tanpa merendahkan orang.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "598895b4400c7d9dd67ed6197c415510bb10d97c1540cdb5caa19d6aeae35fb6",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185178",
+          "question_id": "46296",
+          "option_text": "hapus pertanyaan agar tidak ada perbedaan pendapat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185180",
+          "question_id": "46296",
+          "option_text": "tetapkan bahwa orang yang paling keras pasti benar",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185182",
+          "question_id": "46296",
+          "option_text": "periksa alasan serta catatannya, lalu perbaiki kesimpulan bila perlu",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185184",
+          "question_id": "46296",
+          "option_text": "tolak catatan hanya karena bukan dari kelompok sendiri",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 28,
+      "question_id": 46296,
+      "fingerprint": "598895b4400c7d9dd67ed6197c415510bb10d97c1540cdb5caa19d6aeae35fb6",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46298",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Papan pengumuman lama menyebut rak di sisi timur. Hari ini rak sudah dipindah dan dicatat guru. Sumber yang lebih sesuai untuk letak hari ini ialah ....",
+      "explanation": "Pertanyaan menyangkut letak hari ini setelah pemindahan. Catatan terbaru yang dapat dicocokkan dengan keadaan langsung lebih tepat daripada sumber yang menggambarkan keadaan sebelum benda berpindah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "609c70fe6b60d4ac0fda5595cbbd51fde5d67807ad8e27bc64da65de7c4fa097",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185186",
+          "question_id": "46298",
+          "option_text": "catatan pemindahan terbaru yang dapat dicocokkan dengan keadaan rak",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185188",
+          "question_id": "46298",
+          "option_text": "foto rak di timur yang diambil sebelum dipindah, tanpa keterangan perubahan",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185190",
+          "question_id": "46298",
+          "option_text": "ingatan petugas minggu lalu, tanpa memeriksa kejadian hari ini",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185192",
+          "question_id": "46298",
+          "option_text": "catatan lama sebelum pemindahan, karena dulu pernah sesuai",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 29,
+      "question_id": 46298,
+      "fingerprint": "609c70fe6b60d4ac0fda5595cbbd51fde5d67807ad8e27bc64da65de7c4fa097",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46300",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam laporan, bagian yang menjelaskan mengapa hitungan mendukung kesimpulan berfungsi sebagai ....",
+      "explanation": "Angka atau pengamatan perlu dihubungkan dengan hal yang disimpulkan. Alasan menunjukkan hubungan itu, sehingga orang lain dapat menilai apakah bukti benar-benar mendukung klaim.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "64b5805f7d9e774fc2bbee67da5e98b99f53a941972095fb13e3b7f2822a2cbb",
+      "image_json": null,
+      "question_difficulty": "easy",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185194",
+          "question_id": "46300",
+          "option_text": "bukti bahwa kesimpulan tidak boleh diperiksa lagi",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185196",
+          "question_id": "46300",
+          "option_text": "jaminan semua orang harus mempunyai selera sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185198",
+          "question_id": "46300",
+          "option_text": "pengganti seluruh data yang pernah dicatat",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185200",
+          "question_id": "46300",
+          "option_text": "alasan yang menghubungkan bukti dan klaim",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "mudah",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 30,
+      "question_id": 46300,
+      "fingerprint": "64b5805f7d9e774fc2bbee67da5e98b99f53a941972095fb13e3b7f2822a2cbb",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46302",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua laporan menyebut kelas bersih. P memeriksa lantai saja setelah istirahat; Q memeriksa meja saja sebelum pelajaran. Agar tidak menganggap cakupan keduanya sama, ringkasan perlu ....",
+      "explanation": "Dua laporan dapat sama-sama benar untuk bagian/waktu berbeda. Menggabungkannya memerlukan penjelasan batas sumber, terutama bila klaim akhir menyangkut semua bagian pada saat tertentu.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "e2a09c62ba9623bfc6c33892b6a700cee13e713bb74a7b554ee565af585efba7",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185202",
+          "question_id": "46302",
+          "option_text": "menyebut bagian serta waktu tiap pemeriksaan, dan tidak langsung menyimpulkan seluruh kelas bersih pada satu saat",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185204",
+          "question_id": "46302",
+          "option_text": "menjumlah kata bersih dua kali sebagai bukti semua bagian sudah diperiksa",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185206",
+          "question_id": "46302",
+          "option_text": "menghapus keduanya karena bagian yang berbeda tidak mungkin memberi informasi berguna",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185208",
+          "question_id": "46302",
+          "option_text": "memilih laporan yang tulisannya lebih besar sebagai hasil seluruh kelas",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 31,
+      "question_id": 46302,
+      "fingerprint": "e2a09c62ba9623bfc6c33892b6a700cee13e713bb74a7b554ee565af585efba7",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46304",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Rafi berkata jumlah buku di rak bertambah, maka SEMUA buku yang semula di rak pasti tetap di sana. Bagaimana memeriksa alasannya dengan gambar? [GAMBAR:1]",
+      "explanation": "Buku A/B tetap di rak, tetapi C tampak di meja 10.00. D/E masuk ke rak, membuat jumlah bersih bertambah 1 walau satu buku awal keluar. Perubahan total tidak menentukan nasib setiap benda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "a15d1b79dfc6e0e6f45befa73a4d2c8c73f773a0c6cba7eb44accadff56364e4",
+      "image_json": "{\"storage_key\":\"5c16d5d2a563e0996a2662bba58b448a7b0d75d5648acf4479d9f9bdae56673f.png\",\"mime_type\":\"image\\/png\",\"byte_size\":57528,\"width\":1180,\"height\":630,\"sha256\":\"aed387643e80f8b04c296e9925ee86ccd85cd098a2bf6f26e173c6a8dc72fd55\",\"original_name\":\"01-enam-buku.png\",\"text_markers_version\":1}",
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185210",
+          "question_id": "46304",
+          "option_text": "bertambahnya jumlah membuktikan tidak ada buku yang keluar dari rak",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185212",
+          "question_id": "46304",
+          "option_text": "jumlah sebenarnya tidak berubah karena A/B tetap tampak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185214",
+          "question_id": "46304",
+          "option_text": "C pasti hilang dari seluruh ruang karena tidak ada di rak 10.00",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185216",
+          "question_id": "46304",
+          "option_text": "jumlah memang 3 menjadi 4, tetapi C berpindah dari rak ke meja, sehingga klaim semua buku awal tetap di rak tidak cocok",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 32,
+      "question_id": 46304,
+      "fingerprint": "a15d1b79dfc6e0e6f45befa73a4d2c8c73f773a0c6cba7eb44accadff56364e4",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46306",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua pita diukur untuk klaim P lebih panjang Q. P dicatat 30 sentimeter, Q 35 sentimeter dengan alat dan titik awal sebanding. Kesimpulan mana sesuai?",
+      "explanation": "Ukuran sebanding memberi 35−30=5, dan yang lebih besar Q. Alat sama membantu pembandingan, tetapi tidak memaksa hasil sama atau membenarkan perubahan data untuk menyesuaikan dugaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "d2c62ce592f90b3402c9fccd4b71ad0ecaa860de6ebdc994fb4ae961b09417cb",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185218",
+          "question_id": "46306",
+          "option_text": "P/Q sama panjang karena memakai alat sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185220",
+          "question_id": "46306",
+          "option_text": "P lebih panjang 5 karena namanya disebut dahulu",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185222",
+          "question_id": "46306",
+          "option_text": "catatan 35 harus diganti menjadi 25 agar klaim awal benar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185224",
+          "question_id": "46306",
+          "option_text": "Q lebih panjang 5 sentimeter; klaim P lebih panjang perlu diperbaiki",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 33,
+      "question_id": 46306,
+      "fingerprint": "d2c62ce592f90b3402c9fccd4b71ad0ecaa860de6ebdc994fb4ae961b09417cb",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46308",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Lima teman menyampaikan kabar bahwa perpustakaan tutup. Ternyata semuanya membaca satu pesan yang sama, tanpa tanggal. Bukti apa masih diperlukan untuk pertanyaan apakah tutup HARI INI?",
+      "explanation": "Asal lima ucapan sama, sehingga banyaknya penyampai tidak memperbaiki tanggal yang hilang. Informasi pengelola dan keadaan hari ini lebih langsung menjawab pertanyaan waktunya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "283f07cdb92068fb9e056c5063c6ef9c81ae17b4f7559a6a1d19bbdfbb4729b0",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185226",
+          "question_id": "46308",
+          "option_text": "pilih ucapan teman dengan suara paling keras",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185228",
+          "question_id": "46308",
+          "option_text": "anggap pesan pasti hari ini karena banyak orang membacanya",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185230",
+          "question_id": "46308",
+          "option_text": "informasi berwaktu dari pengelola atau pemeriksaan keadaan hari ini, karena lima ucapan belum lima pengamatan baru",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185232",
+          "question_id": "46308",
+          "option_text": "tambahkan lima salinan pesan tanpa mencari tanggal",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 34,
+      "question_id": 46308,
+      "fingerprint": "283f07cdb92068fb9e056c5063c6ef9c81ae17b4f7559a6a1d19bbdfbb4729b0",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46310",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Aturan model menyatakan setiap buku yang DIPINJAM mendapat stiker. Sebuah buku di rak tidak mempunyai stiker, dan belum diketahui apakah pernah dipinjam. Apakah temuan itu langsung membantah aturan?",
+      "explanation": "Aturan mempunyai syarat dipinjam. Temuan penyangkal perlu memenuhi syarat itu tetapi tidak mendapat stiker. Buku yang tidak dipinjam tanpa stiker masih sejalan dengan aturan; status peminjaman perlu diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "1a85e8cc1d8c44ad970ea8c892d773c77ffd14ae696e1d3e40f770b0ea2187ab",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185234",
+          "question_id": "46310",
+          "option_text": "ya; buku di rak pasti sedang dipinjam",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185236",
+          "question_id": "46310",
+          "option_text": "belum; buku tanpa stiker baru menjadi penyangkal bila juga terbukti dipinjam pada keadaan aturan berlaku",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185238",
+          "question_id": "46310",
+          "option_text": "ya; semua buku di mana pun wajib berstiker menurut kalimat itu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185240",
+          "question_id": "46310",
+          "option_text": "tidak ada keadaan apa pun yang dapat menyangkal aturan tersebut",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 35,
+      "question_id": 46310,
+      "fingerprint": "1a85e8cc1d8c44ad970ea8c892d773c77ffd14ae696e1d3e40f770b0ea2187ab",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46312",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu penggaris diuji dapat dipakai mengukur meja dengan baik. Klaim mana paling dekat dengan bukti itu?",
+      "explanation": "Uji memberi bukti khusus pada alat serta penggunaan yang dilakukan. Memperluas ke semua alat atau semua penggunaan, atau menolak seluruh penggunaan lain, memerlukan dasar tambahan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "4a928fe99870b8a850c312e1a6e46af152dc72696e33aeb9e13115126529d18c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185242",
+          "question_id": "46312",
+          "option_text": "setiap hasil pengukuran masa depan pasti sama angka dengan meja itu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185244",
+          "question_id": "46312",
+          "option_text": "semua alat ukur di seluruh sekolah pasti tepat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185246",
+          "question_id": "46312",
+          "option_text": "penggaris itu bekerja pada pengukuran meja yang dicoba; belum membuktikan semua penggaris selalu tepat",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185248",
+          "question_id": "46312",
+          "option_text": "penggaris itu tidak dapat dipakai untuk benda lain pada keadaan apa pun",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 36,
+      "question_id": 46312,
+      "fingerprint": "4a928fe99870b8a850c312e1a6e46af152dc72696e33aeb9e13115126529d18c",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46314",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pencatat menulis “wadah A berisi 2 liter, wadah B 2 gelas”. Ukuran gelas belum diketahui. Untuk klaim keduanya sama banyak cairan, apa yang kurang?",
+      "explanation": "Angka 2 pada satuan berbeda belum menjadi jumlah sama. Ukuran gelas atau pengukuran ulang dengan satuan sama diperlukan sebelum membandingkan volume kedua wadah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "a3e4ae9e8cc9aa26c63ea0635183657c2dd2a6a6fbdd0aaac7d6176275bf6424",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185250",
+          "question_id": "46314",
+          "option_text": "nama wadah yang disusun menurut abjad",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185252",
+          "question_id": "46314",
+          "option_text": "hubungan ukuran gelas dengan liter atau pengukuran memakai satuan yang sebanding",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185254",
+          "question_id": "46314",
+          "option_text": "jumlah huruf kata liter dan gelas",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185256",
+          "question_id": "46314",
+          "option_text": "warna cairan sebagai pengganti ukuran isi",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 37,
+      "question_id": 46314,
+      "fingerprint": "a3e4ae9e8cc9aa26c63ea0635183657c2dd2a6a6fbdd0aaac7d6176275bf6424",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46316",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Enam dari 30 anak ditanya tentang lokasi pojok baca, semuanya memilih dekat jendela. Keenamnya memang duduk di dekat jendela. Klaim yang sudah didukung ialah ....",
+      "explanation": "Pilihan responden sah sebagai data enam anak itu. Cakupan serta cara memilih responden membatasi perluasan ke seluruh kelas, dan orang yang belum ditanya tidak boleh diisi jawabannya dari dugaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "3513ed6cad066939974658f47a271a2a235a913c840401f323dfce207741bede",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185258",
+          "question_id": "46316",
+          "option_text": "semua 30 pasti memilih sama karena tidak ada yang menolak di antara enam",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185260",
+          "question_id": "46316",
+          "option_text": "24 yang belum ditanya pasti memilih tempat lain",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185262",
+          "question_id": "46316",
+          "option_text": "keenam responden memilih dekat jendela; belum diketahui pilihan 24 anak lain",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185264",
+          "question_id": "46316",
+          "option_text": "kelompok yang ditanya tidak boleh dicatat sama sekali",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 38,
+      "question_id": 46316,
+      "fingerprint": "3513ed6cad066939974658f47a271a2a235a913c840401f323dfce207741bede",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46318",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pagi hari rak tercatat di timur, sore di barat. Guru mengonfirmasi rak dipindah pada siang hari. Bagaimana menilai dua catatan?",
+      "explanation": "Keadaan berubah di antara waktu pencatatan. Identitas benda sama tidak berarti letaknya harus tetap; waktu menjadi bagian penting membaca bukti.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "0a5929b96be3a835a4fac04f905a84f76fcd3021d13cbf01234dbc4d60b40553",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185266",
+          "question_id": "46318",
+          "option_text": "salah satunya pasti palsu karena rak hanya satu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185268",
+          "question_id": "46318",
+          "option_text": "dapat sama-sama benar pada waktu berbeda; catatan tidak otomatis saling membantah",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185270",
+          "question_id": "46318",
+          "option_text": "keduanya harus dihapus karena benda tidak boleh berpindah",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185272",
+          "question_id": "46318",
+          "option_text": "kedua arah berarti sama tanpa perlu memeriksa pemindahan",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 39,
+      "question_id": 46318,
+      "fingerprint": "0a5929b96be3a835a4fac04f905a84f76fcd3021d13cbf01234dbc4d60b40553",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46320",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kotak bertutup diperiksa dan ternyata kosong pukul 08.00. Pukul 10.00 tutupnya masih tertutup, tetapi belum dibuka lagi. Apakah keadaan tertutup membuktikan tetap kosong?",
+      "explanation": "Pemeriksaan 08.00 mendukung isi saat itu. Tutup pada 10.00 tidak merekam apakah kotak sempat dibuka/diisi lalu ditutup lagi; isi sekarang masih perlu bukti, dan belum diperiksa juga bukan bukti pasti bertambah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "608bb830dc6b86ab74f2545e150cc40c46a84a2dfe806218f746cc9f32c3ee61",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185274",
+          "question_id": "46320",
+          "option_text": "ya; semua benda bertutup selalu kosong",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185276",
+          "question_id": "46320",
+          "option_text": "tidak; kita justru sudah pasti tahu isi kotak bertambah",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185278",
+          "question_id": "46320",
+          "option_text": "ya; wadah yang pernah kosong tidak mungkin diisi lagi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185280",
+          "question_id": "46320",
+          "option_text": "tidak; tutup tertutup tidak menunjukkan isi atau kejadian antara dua waktu",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 40,
+      "question_id": 46320,
+      "fingerprint": "608bb830dc6b86ab74f2545e150cc40c46a84a2dfe806218f746cc9f32c3ee61",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46322",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada gambar, apa yang dapat dikatakan tentang buku D/E antara dua pencatatan? [GAMBAR:1]",
+      "explanation": "D/E ada di meja 08.00 dan rak 10.00, memberi perubahan letak pada dua ujung pengamatan. Gambar tidak menunjukkan pelaku, jumlah langkah atau seluruh lintasan di antaranya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "3076916db274079c114fd760c36b647257ac5e207989d7b3735b17bb5cba9d2b",
+      "image_json": "{\"storage_key\":\"5c16d5d2a563e0996a2662bba58b448a7b0d75d5648acf4479d9f9bdae56673f.png\",\"mime_type\":\"image\\/png\",\"byte_size\":57528,\"width\":1180,\"height\":630,\"sha256\":\"aed387643e80f8b04c296e9925ee86ccd85cd098a2bf6f26e173c6a8dc72fd55\",\"original_name\":\"01-enam-buku.png\",\"text_markers_version\":1}",
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185282",
+          "question_id": "46322",
+          "option_text": "keduanya pasti dipindahkan sekali oleh anak yang sama",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185284",
+          "question_id": "46322",
+          "option_text": "foto membuktikan D/E sempat berada di lantai bersama F",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185286",
+          "question_id": "46322",
+          "option_text": "keduanya selalu berada di rak sepanjang dua jam",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185288",
+          "question_id": "46322",
+          "option_text": "letaknya berubah dari meja ke rak pada dua saat itu, tetapi siapa yang memindahkan dan berapa kali belum terekam",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 41,
+      "question_id": 46322,
+      "fingerprint": "3076916db274079c114fd760c36b647257ac5e207989d7b3735b17bb5cba9d2b",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46324",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua catatan tentang kotak yang sama pada waktu sama menyatakan “semua balok merah” dan “ada satu balok biru yang bukan merah”. Keduanya belum diperiksa ulang. Apa yang pasti?",
+      "explanation": "Satu anggota bukan merah bertentangan dengan seluruh anggota merah pada himpunan/waktu sama. Pertentangan memberi alasan memeriksa sumber, tetapi belum memilih sumber mana yang tepat tanpa bukti tambahan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "7ca5e94bdd334a35d0fbee7c5e987cbc14ea7ff6d7e4b37f5088fd32ed1b1f99",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185290",
+          "question_id": "46324",
+          "option_text": "kedua pernyataan tidak dapat sama-sama benar pada arti warna yang ditetapkan; belum diketahui catatan mana keliru",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185292",
+          "question_id": "46324",
+          "option_text": "jumlah orang yang menyalin catatan pertama menentukan warna kotak",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185294",
+          "question_id": "46324",
+          "option_text": "catatan kedua pasti salah karena menyebut lebih sedikit balok",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185296",
+          "question_id": "46324",
+          "option_text": "catatan pertama pasti benar karena memakai kata semua",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 42,
+      "question_id": 46324,
+      "fingerprint": "7ca5e94bdd334a35d0fbee7c5e987cbc14ea7ff6d7e4b37f5088fd32ed1b1f99",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46326",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Seluruh 8 kartu pada meja diperiksa satu per satu, semuanya bertanda lingkaran. Apakah cukup untuk klaim “semua 8 kartu pada meja ini bertanda lingkaran saat diperiksa”?",
+      "explanation": "Klaim tentang himpunan terbatas dapat didukung dengan pemeriksaan semua anggotanya. Batas delapan kartu/tempat/waktu menjaga agar hasil tidak diperluas ke kartu lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "e4ed5249b61afbd54abb8d55a7f0fa1d418bb2ecc8273f88dc119d5dcdca7891",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185298",
+          "question_id": "46326",
+          "option_text": "cukup menurut pemeriksaan lengkap itu, tetapi belum mencakup kartu lain di luar delapan",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185300",
+          "question_id": "46326",
+          "option_text": "tidak pernah cukup karena kata semua sama sekali tidak dapat didukung",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185302",
+          "question_id": "46326",
+          "option_text": "belum karena harus menanyakan selera pemilik kartu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185304",
+          "question_id": "46326",
+          "option_text": "cukup untuk semua kartu di seluruh sekolah tanpa pemeriksaan lain",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 43,
+      "question_id": 46326,
+      "fingerprint": "e4ed5249b61afbd54abb8d55a7f0fa1d418bb2ecc8273f88dc119d5dcdca7891",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46328",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu laporan mengatakan “semua jendela sudah ditutup”. Catatan rinci baru memeriksa tiga dari lima jendela, ketiganya tertutup. Langkah yang melengkapi bukti ialah ....",
+      "explanation": "Klaim meliputi lima objek, sedangkan bukti baru tiga. Dua objek yang belum diperiksa perlu ditinjau, bukan digantikan pengulangan sumber atau perubahan daftar agar cocok dengan klaim.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "b51807f4cad727cbad42f706de633015eaa9eaa9d4c81802a05e781ef2dad1d6",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185306",
+          "question_id": "46328",
+          "option_text": "ubah jumlah jendela menjadi tiga agar klaim terlihat lengkap",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185308",
+          "question_id": "46328",
+          "option_text": "periksa dua yang belum dicatat lalu nilai klaim kelima jendela",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185310",
+          "question_id": "46328",
+          "option_text": "tambah dua salinan foto salah satu jendela yang sudah diperiksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185312",
+          "question_id": "46328",
+          "option_text": "anggap tiga jendela pasti mewakili dua lainnya",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 44,
+      "question_id": 46328,
+      "fingerprint": "b51807f4cad727cbad42f706de633015eaa9eaa9d4c81802a05e781ef2dad1d6",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46330",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "P berisi hasil hitungan langsung 5 kertas di lantai pada 09.00. Q berisi empat ucapan teman yang semuanya menyalin P. Untuk klaim “ada 5 kertas di lantai 09.00”, apa hubungan kedua sumber?",
+      "explanation": "Sumber salinan dapat membantu menyebarkan informasi, namun asalnya tetap satu hitungan. Jumlah ucapan bukan jumlah benda atau jumlah pengamatan baru; ketepatan P tetap dapat diperiksa lewat cara dan catatan aslinya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "5c21a8914f77d49e3e9dc8e68c0c95d08b666f412d4746912b1023e465d25c2d",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185314",
+          "question_id": "46330",
+          "option_text": "Q selalu lebih kuat karena tulisannya lebih panjang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185316",
+          "question_id": "46330",
+          "option_text": "Q membuktikan ada 20 kertas karena empat ucapan dikali 5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185318",
+          "question_id": "46330",
+          "option_text": "Q menyampaikan kembali bukti P, tetapi tidak menambah empat hitungan mandiri",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185320",
+          "question_id": "46330",
+          "option_text": "P pasti salah karena hanya satu pencatat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 45,
+      "question_id": 46330,
+      "fingerprint": "5c21a8914f77d49e3e9dc8e68c0c95d08b666f412d4746912b1023e465d25c2d",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46332",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Nia berkata, “Satu paket berisi 10 kartu karena nama tokonya pendek.” Paket itu belum dibuka. Penilaian yang tepat ialah ....",
+      "explanation": "Kelemahan alasan tidak otomatis membuktikan kebalikan klaim. Hubungan dengan jumlah isi perlu bukti tersendiri, misalnya hitungan atau keterangan paket yang sesuai dan dapat diperiksa.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "fa2b81002a54fde0871668abcf2fca463f7ce828cfc1516c11ff8e035ec74840",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185322",
+          "question_id": "46332",
+          "option_text": "nama pendek selalu membuat paket lebih sedikit dari 10",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185324",
+          "question_id": "46332",
+          "option_text": "jumlah 10 pasti benar karena ada alasan setelah kata karena",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185326",
+          "question_id": "46332",
+          "option_text": "jumlah 10 pasti salah karena alasan yang diberikan buruk",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185328",
+          "question_id": "46332",
+          "option_text": "alasannya tidak relevan; jumlah 10 mungkin benar atau salah tetapi belum dibuktikan oleh nama toko",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 46,
+      "question_id": 46332,
+      "fingerprint": "fa2b81002a54fde0871668abcf2fca463f7ce828cfc1516c11ff8e035ec74840",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46334",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada satu putaran, semua 12 kotak diperiksa tanpa celah, dan satu ditemukan belum tertutup. Temuan itu cukup untuk ....",
+      "explanation": "Klaim seluruh 12 tertutup gugur oleh satu anggota yang belum. Banyak anggota lain yang sesuai tidak menghapus contoh penyangkal, dan contoh itu juga tidak memperluas kegagalan kepada setiap anggota lain.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "9671cbbb72cd275af0da39083a5b58c7da6c5478ffce5ef8351295923b72518f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185330",
+          "question_id": "46334",
+          "option_text": "membantah semua 12 sudah tertutup pada putaran tersebut, tetapi tidak menyatakan 11 lainnya juga terbuka",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185332",
+          "question_id": "46334",
+          "option_text": "menyatakan tidak ada satu kotak pun tertutup",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185334",
+          "question_id": "46334",
+          "option_text": "mengabaikan temuan karena 11 lebih banyak daripada 1",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185336",
+          "question_id": "46334",
+          "option_text": "membuktikan seluruh kotak di sekolah selalu terbuka",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 47,
+      "question_id": 46334,
+      "fingerprint": "9671cbbb72cd275af0da39083a5b58c7da6c5478ffce5ef8351295923b72518f",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46336",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu daftar lengkap berisi 20 buku yang dipakai hari ini. Petugas memastikan semua 20 kembali, tetapi tidak memeriksa buku lain. Kalimat yang menjaga cakupan ialah ....",
+      "explanation": "Daftar lengkap membantu klaim mengenai pemakaian yang didefinisikan. Buku di luar daftar bukan bagian hasil tersebut dan tidak dapat disebut aman atau hilang tanpa pemeriksaan yang relevan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "2b3b552f1f8264bbffb7de05fc1c0204e5737a304f1fe4684715ada3f152b7b5",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185338",
+          "question_id": "46336",
+          "option_text": "tidak ada bukti apa pun karena hanya 20 yang diperiksa",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185340",
+          "question_id": "46336",
+          "option_text": "semua buku pada daftar pemakaian hari ini kembali; keadaan buku di luar daftar belum dinilai",
+          "is_correct": "1",
+          "sort_order": "1"
+        },
+        {
+          "id": "185342",
+          "question_id": "46336",
+          "option_text": "semua buku yang tidak ada pada daftar pasti hilang",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185344",
+          "question_id": "46336",
+          "option_text": "seluruh buku di semua ruangan pasti kembali hari ini",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 48,
+      "question_id": 46336,
+      "fingerprint": "2b3b552f1f8264bbffb7de05fc1c0204e5737a304f1fe4684715ada3f152b7b5",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46338",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Sebanyak 15 dari 30 anak memberikan jawaban tentang waktu membaca: 10 memilih pagi, 5 sore. Penulis hendak menulis “sebagian besar kelas memilih pagi”. Apa yang sudah dapat ditulis tanpa mengisi jawaban yang belum ada?",
+      "explanation": "Sepuluh melebihi setengah 15 responden, tetapi baru 10 suara dari 30 anggota. Lima belas jawaban lain dapat mengubah pilihan mayoritas kelas; belum menjawab bukan jawaban yang dapat ditebak.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "c1a62b43de5406bd5686be72159a473444643688c6fd57d4d6759bd95219fe4f",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185346",
+          "question_id": "46338",
+          "option_text": "pagi tidak dipilih siapa pun karena belum semua menjawab",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185348",
+          "question_id": "46338",
+          "option_text": "pagi pasti dipilih sekurangnya 16 dari 30 karena 10 lebih besar daripada 5",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185350",
+          "question_id": "46338",
+          "option_text": "15 yang belum menjawab pasti semuanya pagi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185352",
+          "question_id": "46338",
+          "option_text": "pagi dipilih mayoritas dari 15 yang menjawab; pilihan mayoritas seluruh 30 belum diketahui",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 49,
+      "question_id": 46338,
+      "fingerprint": "c1a62b43de5406bd5686be72159a473444643688c6fd57d4d6759bd95219fe4f",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46340",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Klaim berbunyi “sudut baca lebih rapi dan semua buku sudah kembali”. Catatan hanya menunjukkan susunan rak lebih teratur, tanpa daftar peminjaman. Tanggapan yang tepat ialah ....",
+      "explanation": "Klaim majemuk memuat dua hal berbeda. Susunan teratur tidak menentukan apakah semua identitas buku sudah kembali, begitu pula kurangnya bukti kelengkapan tidak menghapus pengamatan kerapian yang sah.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "1eebebe5458bb52ed7c8c07dd381a9703e442ea0d4b4dfddda61844189e13ac8",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185354",
+          "question_id": "46340",
+          "option_text": "bukti dapat terkait kerapian rak, tetapi kelengkapan buku kembali memerlukan pemeriksaan identitas/daftar yang sesuai",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185356",
+          "question_id": "46340",
+          "option_text": "karena satu bagian belum terbukti, kerapian yang terlihat juga harus dianggap tidak ada",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185358",
+          "question_id": "46340",
+          "option_text": "daftar peminjaman tidak pernah berkaitan dengan buku kembali",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185360",
+          "question_id": "46340",
+          "option_text": "rak rapi membuktikan tidak ada buku dipinjam atau hilang",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 50,
+      "question_id": 46340,
+      "fingerprint": "1eebebe5458bb52ed7c8c07dd381a9703e442ea0d4b4dfddda61844189e13ac8",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46342",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Daftar menyebut kotak berisi 9 kancing. Catatan rinci mencatat 5 merah dan 3 biru, setiap kancing dinyatakan tepat satu warna: merah atau biru, tanpa warna lain. Belum ada sumber yang dipastikan benar. Langkah yang tepat ialah ....",
+      "explanation": "Tiga keterangan tidak konsisten jika semuanya dimaksud pada himpunan/waktu yang sama. Selisih dapat berasal dari total, kategori atau kelengkapan pencatatan; perlu kembali ke sumber, bukan mengubah objek agar sesuai laporan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "5227d5925bdf9082e9a4222e0cd6c0951dba51fc6f6100fbe6aa604c129bcf51",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185362",
+          "question_id": "46342",
+          "option_text": "cek ulang hitungan serta kelengkapan kategori karena 5+3 tidak sama 9, belum langsung memilih catatan mana keliru",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185364",
+          "question_id": "46342",
+          "option_text": "menganggap selisih satu tidak memengaruhi klaim jumlah berapa pun",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185366",
+          "question_id": "46342",
+          "option_text": "menghapus angka 9 tanpa memeriksa karena catatan rinci selalu pasti benar",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185368",
+          "question_id": "46342",
+          "option_text": "menambah satu kancing ke dalam kotak lalu menyebut catatan lama sudah benar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 51,
+      "question_id": 46342,
+      "fingerprint": "5227d5925bdf9082e9a4222e0cd6c0951dba51fc6f6100fbe6aa604c129bcf51",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46344",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua gambar memperlihatkan F di lantai pukul 08.00 dan 10.00. Apakah cukup untuk klaim “F tidak pernah diangkat selama dua jam itu”? [GAMBAR:1]",
+      "explanation": "Keadaan pada dua saat sama tidak menentukan seluruh riwayat di antaranya. Perpindahan lalu kembali maupun tidak berpindah sama-sama dapat memberi dua gambar itu; belum ada bukti yang membedakannya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "54e198f0fe8325841c1e51e0e1b63091195a482369868c6de9d83ab0b10bbf37",
+      "image_json": "{\"storage_key\":\"5c16d5d2a563e0996a2662bba58b448a7b0d75d5648acf4479d9f9bdae56673f.png\",\"mime_type\":\"image\\/png\",\"byte_size\":57528,\"width\":1180,\"height\":630,\"sha256\":\"aed387643e80f8b04c296e9925ee86ccd85cd098a2bf6f26e173c6a8dc72fd55\",\"original_name\":\"01-enam-buku.png\",\"text_markers_version\":1}",
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185370",
+          "question_id": "46344",
+          "option_text": "belum; gambar justru membuktikan F pasti sempat dipindah",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185372",
+          "question_id": "46344",
+          "option_text": "cukup; letak dua ujung sama berarti seluruh kejadian di antaranya sama",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185374",
+          "question_id": "46344",
+          "option_text": "cukup; semua buku pada rak juga harus tetap diam sepanjang waktu",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185376",
+          "question_id": "46344",
+          "option_text": "belum; F dapat saja sempat diangkat lalu diletakkan kembali sebelum 10.00",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 52,
+      "question_id": 46344,
+      "fingerprint": "54e198f0fe8325841c1e51e0e1b63091195a482369868c6de9d83ab0b10bbf37",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46346",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Kata “cepat selesai” pada dua laporan mempunyai arti berbeda. P memakai paling lama 5 menit, Q memakai paling lama 10. Sebelum membandingkan banyak tugas yang cepat selesai, perlu ....",
+      "explanation": "Kategori yang namanya sama belum tentu aturan masuknya sama. Tugas 7 menit masuk kategori Q tetapi tidak P, sehingga perbedaan jumlah dapat berasal dari definisi, bukan dari hasil kerja yang berbeda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "db67a28c54c45b8297a55882bd11d094c8300c716200ab9562f7886332558230",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185378",
+          "question_id": "46346",
+          "option_text": "bandingkan angka tanpa melihat arti kategori yang dihitung",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185380",
+          "question_id": "46346",
+          "option_text": "hapus waktu penyelesaian karena semua batas sama-sama memakai menit",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185382",
+          "question_id": "46346",
+          "option_text": "samakan atau jelaskan batas arti cepat pada kedua pencatatan",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185384",
+          "question_id": "46346",
+          "option_text": "anggap semua kata cepat otomatis mempunyai batas waktu sama",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 53,
+      "question_id": 46346,
+      "fingerprint": "db67a28c54c45b8297a55882bd11d094c8300c716200ab9562f7886332558230",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46348",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Catatan A menyebut ada 4 anak membaca pada 09.00. Catatan B menyebut ada 6 kunjungan ke sudut baca selama 09.00–10.00, seorang anak boleh datang berulang. Mengapa angka 4 dan 6 belum langsung menentukan berapa anak berbeda selama satu jam?",
+      "explanation": "Ukuran orang sesaat, kunjungan, dan orang berbeda selama satu jam menjawab pertanyaan berbeda. Identitas serta riwayat kunjungan diperlukan untuk menggabungkannya tanpa menghitung ganda.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "1034b943059ba053a69659534f8d7c0af5378093e3f30d0499ddd5d5c52e26c6",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185386",
+          "question_id": "46348",
+          "option_text": "semua kunjungan harus diabaikan karena seseorang dapat datang berulang",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185388",
+          "question_id": "46348",
+          "option_text": "angka 6 selalu berarti enam anak baru yang tidak termasuk empat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185390",
+          "question_id": "46348",
+          "option_text": "empat orang pada 09.00 pasti semuanya pergi sebelum ada kunjungan lain",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185392",
+          "question_id": "46348",
+          "option_text": "yang satu hitungan orang pada satu saat, yang lain kunjungan selama selang waktu; identitas serta waktu cakupannya berbeda",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 54,
+      "question_id": 46348,
+      "fingerprint": "1034b943059ba053a69659534f8d7c0af5378093e3f30d0499ddd5d5c52e26c6",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46350",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dua anak bernama Rani tercantum pada kelas berbeda. Seorang pencatat menggabungkan keduanya menjadi satu orang hanya karena namanya sama. Apa yang perlu diperiksa?",
+      "explanation": "Nama dapat dimiliki orang berbeda. Penggabungan catatan memerlukan identitas yang sesuai, bukan menganggap semua nama sama berarti orang sama atau menghapus salah satu tanpa pemeriksaan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "2a591826b6c172370b5f7e2d97b01664531fbfec8a2acb3321ae79dbe26505b2",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185394",
+          "question_id": "46350",
+          "option_text": "warna sampul buku sebagai satu-satunya bukti identitas",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185396",
+          "question_id": "46350",
+          "option_text": "hanya panjang nama karena nama sama tidak pernah dipakai dua orang",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185398",
+          "question_id": "46350",
+          "option_text": "identitas atau kode siswa, karena kesamaan nama belum menjamin satu individu",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185400",
+          "question_id": "46350",
+          "option_text": "urutan siapa yang ditulis dahulu untuk menentukan siapa yang harus dihapus",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 55,
+      "question_id": 46350,
+      "fingerprint": "2a591826b6c172370b5f7e2d97b01664531fbfec8a2acb3321ae79dbe26505b2",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46352",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Foto asli menampilkan sebagian meja yang rapi; foto dipotong sehingga hanya bagian paling rapi tersisa. Untuk klaim seluruh meja rapi, pemotongan itu ....",
+      "explanation": "Menyunting bidang foto mengubah bagian yang dapat dilihat, bukan keadaan bagian yang dihapus. Bukti seluruh meja memerlukan cakupan yang cukup, dan asal penyuntingan sebaiknya jelas.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "532d224943f72aa333af14e98118f93bbc06167b72711f858f04e829162c6d84",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185402",
+          "question_id": "46352",
+          "option_text": "tidak menambah cakupan bukti, malah menghilangkan bagian yang sebelumnya terlihat",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185404",
+          "question_id": "46352",
+          "option_text": "mengubah waktu pengambilan menjadi hari ini",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185406",
+          "question_id": "46352",
+          "option_text": "menambah jumlah meja yang diperiksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185408",
+          "question_id": "46352",
+          "option_text": "membuktikan bagian di luar potongan sama rapi karena tidak terlihat",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 56,
+      "question_id": 46352,
+      "fingerprint": "532d224943f72aa333af14e98118f93bbc06167b72711f858f04e829162c6d84",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46354",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Pada model pemeriksaan, rak dinyatakan siap bila jumlah buku sesuai daftar DAN tidak ada benda di jalur pintunya. Hitungan buku sudah sesuai, tetapi jalur pintu belum diperiksa. Laporan mana tepat?",
+      "explanation": "Kata dan memerlukan kedua syarat. Yang belum diperiksa tidak otomatis benar atau salah; laporan perlu menyebut hasil yang sudah ada dan kebutuhan bukti berikutnya.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "41c3b61851c5411d42968fc9528460d8b4a1e877a1c554813900a4fb333e3ce4",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185410",
+          "question_id": "46354",
+          "option_text": "rak pasti siap karena satu syarat selalu menggantikan dua syarat",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185412",
+          "question_id": "46354",
+          "option_text": "rak pasti tidak siap karena belum diperiksa berarti ada benda menghalangi",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185414",
+          "question_id": "46354",
+          "option_text": "kedua syarat tidak dapat dipakai karena jenis datanya berbeda",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185416",
+          "question_id": "46354",
+          "option_text": "satu syarat sudah didukung; status siap masih memerlukan pemeriksaan jalur pintu",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 57,
+      "question_id": 46354,
+      "fingerprint": "41c3b61851c5411d42968fc9528460d8b4a1e877a1c554813900a4fb333e3ce4",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46356",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Satu laporan menyebut semua 10 kartu berbentuk lingkaran. Laporan lain menyebut sebagian kartu besar. Apakah dua klaim itu pasti bertentangan?",
+      "explanation": "Dua laporan membahas ciri berbeda, sehingga dapat sama-sama benar. Dapat tidak bertentangan belum berarti sudah terbukti; isi kartu tetap dapat diperiksa bila hendak memastikan.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "8f3738ba66015ebb86dd89d80d13a9b33efb97d8f2fc6dfc8f00f68881f9486a",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185418",
+          "question_id": "46356",
+          "option_text": "tidak; bentuk lingkaran dan ukuran besar dapat dimiliki kartu yang sama",
+          "is_correct": "1",
+          "sort_order": "0"
+        },
+        {
+          "id": "185420",
+          "question_id": "46356",
+          "option_text": "ya; kata semua selalu bertentangan dengan sebagian pada ciri apa pun",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185422",
+          "question_id": "46356",
+          "option_text": "tidak; keduanya pasti benar walau belum diperiksa",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185424",
+          "question_id": "46356",
+          "option_text": "ya; lingkaran tidak mungkin berukuran besar",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 58,
+      "question_id": 46356,
+      "fingerprint": "8f3738ba66015ebb86dd89d80d13a9b33efb97d8f2fc6dfc8f00f68881f9486a",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46358",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Tiga dugaan tentang rak diajukan: P semua buku ada di rak, Q sebagian buku ada di meja, R tidak ada buku di lantai. Satu foto jelas menunjukkan sebuah buku di lantai, tetapi meja tertutup tirai. Temuan itu ....",
+      "explanation": "Buku yang ada di lantai bukan di rak pada saat itu, sehingga tidak semua di rak; keberadaannya juga membantah tidak ada di lantai. Keadaan meja belum ditunjukkan, maka Q belum dapat ditetapkan dari temuan itu saja.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "89aeeca0bbf6bccb6863d8e7bae02accb795bef038d1fd5b9ec3058f5c2f39e8",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185426",
+          "question_id": "46358",
+          "option_text": "mendukung P karena satu buku tidak mewakili keseluruhan",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185428",
+          "question_id": "46358",
+          "option_text": "menyangkal ketiganya karena meja tidak terlihat",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185430",
+          "question_id": "46358",
+          "option_text": "menyangkal P dan R, tetapi belum memastikan Q",
+          "is_correct": "1",
+          "sort_order": "2"
+        },
+        {
+          "id": "185432",
+          "question_id": "46358",
+          "option_text": "membuktikan Q sebab buku di lantai pasti berasal dari meja",
+          "is_correct": "0",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 59,
+      "question_id": 46358,
+      "fingerprint": "89aeeca0bbf6bccb6863d8e7bae02accb795bef038d1fd5b9ec3058f5c2f39e8",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  },
+  {
+    "existing": {
+      "id": "46360",
+      "course_id": null,
+      "created_by_user_id": "1",
+      "target_child_user_id": null,
+      "visibility": "shared",
+      "question_type": "single_choice",
+      "prompt": "Dalam 5 hari sekolah, petugas memeriksa pintu setiap pukul 07.00 dan semuanya terbuka. Laporan “pintu selalu terbuka selama lima hari penuh” perlu diperbaiki menjadi ....",
+      "explanation": "Lima pengamatan mencakup lima saat, bukan setiap saat selama lima hari. Catatan tetap mempunyai informasi, waktu yang belum diperiksa tidak boleh diisi hanya dari keadaan pagi.",
+      "status": "published",
+      "content_version": "1",
+      "rights_status": "owned",
+      "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-03-sd/logika-dan-berpikir-kritis/01-klaim-alasan-dan-bukti; CP 046/H/KR/2025; 2026-11-10.",
+      "reviewed_by_user_id": "1",
+      "created_at": "2026-11-10 05:50:32",
+      "updated_at": "2026-11-10 05:50:32",
+      "answer_key": null,
+      "fingerprint": "0e577cea94e87cf7d8cd6178fad6e0efb586501aced3e4f89e73e80896910d2c",
+      "image_json": null,
+      "question_difficulty": "medium",
+      "subject": "logika-dan-berpikir-kritis",
+      "grade": "sd_4",
+      "scope_difficulty": "basic",
+      "options": [
+        {
+          "id": "185434",
+          "question_id": "46360",
+          "option_text": "tidak ada satu informasi pun dari lima pemeriksaan itu",
+          "is_correct": "0",
+          "sort_order": "0"
+        },
+        {
+          "id": "185436",
+          "question_id": "46360",
+          "option_text": "pintu pasti terbuka seluruh malam karena pagi terbuka",
+          "is_correct": "0",
+          "sort_order": "1"
+        },
+        {
+          "id": "185438",
+          "question_id": "46360",
+          "option_text": "pintu tidak pernah terbuka sebab hanya diperiksa pagi",
+          "is_correct": "0",
+          "sort_order": "2"
+        },
+        {
+          "id": "185440",
+          "question_id": "46360",
+          "option_text": "pintu terbuka pada kelima pemeriksaan 07.00; keadaan pada waktu lain belum dicatat",
+          "is_correct": "1",
+          "sort_order": "3"
+        }
+      ]
+    },
+    "difficulty": "sedang",
+    "source": {
+      "kind": "shared_reviewed_foundation",
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/01-argumen-lengkap-dan-hubungan-bukti",
+      "number": 60,
+      "question_id": 46360,
+      "fingerprint": "0e577cea94e87cf7d8cd6178fad6e0efb586501aced3e4f89e73e80896910d2c",
+      "content_version": 1,
+      "source_subject": "logika-dan-berpikir-kritis",
+      "target_subject": "logika-dan-berpikir-kritis",
+      "target_grade": "sd_5",
+      "target_material": 1,
+      "alignment": "Argumen/asumsi: klaim, alasan, bukti, hubungan pendukung, asumsi tersembunyi serta batas simpulan."
+    }
+  }
+]

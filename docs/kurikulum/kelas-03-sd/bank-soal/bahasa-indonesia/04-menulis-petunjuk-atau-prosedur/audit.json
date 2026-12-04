@@ -1,0 +1,43 @@
+{
+  "title": "Menulis petunjuk atau prosedur",
+  "grade": "sd_3",
+  "semester": 1,
+  "questions": 100,
+  "difficulty": {
+    "mudah": 30,
+    "sedang": 30,
+    "sulit": 40
+  },
+  "answer_positions": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "maximum_prompt_similarity": 0.6273,
+  "exact_duplicate_prompts": 0,
+  "sha256_csv": "34a24d4f77a45e553b2f99300d61a69ee480bc4c6b43bc9b78292178fef5034f",
+  "author_review_rounds": 5,
+  "rounds": [
+    {
+      "round": 1,
+      "scope": "Putaran1: penulisan100 konteks prosedural orisinal sesuai materi04 semester1;30mudah tindakan/keterangan,30sedang hubungan langkah,40sulit gabungan urutan–syarat–tujuan."
+    },
+    {
+      "round": 2,
+      "scope": "Putaran2: pemeriksaan manual seluruh40hard, opsi dan bahasan terhadap setiap syarat. Ganti hard79 menjadi diagnosis perubahan minimum, perjelas jangkauan rak99, perbaiki pengecoh40 yang semula tidak realistis; rujukan gambar pada68 diganti konflik dua bagian teks yang lengkap dinyatakan."
+    },
+    {
+      "round": 3,
+      "scope": "Putaran3: baca ulang100pasangan soal–jawaban–bahasan dan audit seluruh opsi; pertegas kartu63 sudah dilubangi agar tidak mengasumsikan tahap tersembunyi. Metadata,30/30/40,kunci25/25/25/25,keunikanprompt dan ketiadaan rujukan gambar tanpa lampiran diperiksa."
+    },
+    {
+      "round": 4,
+      "scope": "Putaran4 atas audit root:23butir hard ditulis ulang substantif menjadi gabungan3syarat/cabang, minimalperbaikanbeberapakesalahan,atau sumberjumlahakhir;11butirlain pengecoh dan beberapa stem diselaraskan agar semua pilihan prosedural masuk akal. Bahasan diperbarui bersamaan. Solver terpisah memeriksa posisi79,minimumadjacent-swap80,kombinasi97,transferair74/82,dan garis-bagian86."
+    },
+    {
+      "round": 5,
+      "scope": "Putaran5 atas audit silang: pembatas hujan masih berlangsung pada12.00 ditambahkan ke75. Butir82 transferair diganti seluruhnya dengan pemilihan rencana peminjaman bersyarat jumlah,topik,dan urutan pencatatan agar tidak mengulang74. Opsi serta bahasan kedua butir dibaca ulang terhadap tiap syarat."
+    }
+  ]
+}
